@@ -1,0 +1,173 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Belgium](../03_belgium.md) › BE-5
+
+# BE-5 · Brussels Art Nouveau (*Art nouveau bruxellois*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Expressive 1870–1939 | Belgium | High | Rank 7 |
+
+Data: the `BE-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Expressive 1870–1939
+**At a glance:** A tall, narrow terrace front on the bel-étage plot that bulges into bow and box windows on exposed iron columns, wrapped in whiplash ironwork, in white stone or many-coloured brick with a pastel sgraffito frieze under the eaves.
+
+## 1. Name and local term
+
+Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)); its signature wall decoration is the *sgraffite* (sgraffito), a light plaster coat incised to reveal a dark one beneath and then coloured ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)). Style, not building type: the same ironwork, bow windows and sgraffito dress town houses, artists' houses, shopfronts, department stores, a workers' hall, villas and even a school playground ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+
+## 2. Regions and period
+
+- **When.** From the early 1890s; "more formal and geometric after 1900"; Horta's Art Nouveau features faded after about 1910 ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)). The oldest preserved sgraffito front dates from 1882 ([patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
+- **Where.** Brussels and its communes, going by the addresses in the sources: Saint-Gilles, Ixelles, Etterbeek, Schaerbeek, Koekelberg and the Square Ambiorix.
+- **Stood in the 1930s, lost since.** Horta's Maison du Peuple was demolished in 1965 and the À l'Innovation store burned in 1967 ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)); both belong in a 1930s street but survive only in old photographs.
+
+## 3. Building types
+
+- **Town houses and artists' houses.** Tassel, Solvay, van Eetvelde and Hannon; the Hankar, Saint-Cyr and Cauchie houses ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)).
+- **Shops and stores.** The former Chemiserie Niguet shopfront at 13 rue Royale; the Old England, À l'Innovation and Waucquez department stores (same source).
+- **Workers' hall and villa.** The Maison du Peuple; Bloemenwerf at Uccle (same source).
+- **School.** A sgraffito in the covered playground of the Josaphat school group, Schaerbeek ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+
+## 4. Silhouette and roof
+
+- **Tall and narrow.** Saint-Cyr's front is 4 m wide and of "extraordinary height" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hôtel Tassel's four-storey front has bow-window openings that "become increasingly large as the floors go up" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Asymmetric, offset bays.** At the Hankar House the entrance-and-stair third is set half a storey off the two-thirds of reception rooms; a three-storey box bay on stone corbels forms a fourth-floor balcony, and curving iron columns carry an overhanging roof ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+- **Roof.** Beyond Hankar's overhanging eaves, roof forms are not documented online.
+
+## 5. Facade
+
+- **Stone or coloured brick.** Tassel is "white stone with some blue-limestone elements" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)); Saint-Cyr polychrome brick with ornate balustrades on every floor ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hankar "different shades and colours of brick and stone" ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)); Ixelles fronts add metal and *brique émaillée* (glazed brick) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Iron on show.** Tassel's front columns are iron, with large brackets and exposed rivets, carrying the bay window ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
+- **Glass and tile.** Bow windows, stained-glass door lights and skylights, and ceramic tiles on Old England ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)).
+
+**Palette:** white stone with blue-grey limestone, or mixed and glazed brick; sgraffito in black line on a pale ground with pastel fills and occasional gold leaf; ironwork colour not documented (reading of the sources).
+
+## 6. Signature details
+
+- **Whiplash iron.** "Scrolling 'whiplash' forms" on doorways, balconies and gratings ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)); Saint-Cyr carries "a large amount of wrought iron with geometric and vegetal motifs" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
+- **Sgraffito panels.** A black mortar coat under a light one, incised to show the black, coloured in the mortar or painted with pigments in water glass, sometimes gilded; placed "sous les fenêtres, les corniches ou les balcons" (under windows, cornices or balconies), rarely over a whole front; motifs of flowers, interlaced plants, stylised women and geometric figures ([patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
+- **Arcaded eaves frieze.** Painted panels under the windows and in an arcaded frieze at the eaves of the Hankar House ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+
+**Street furniture:** Wrought-iron shop signs such as Louis Van Boeckel's dragon of 1897, with the Brussels street set of about 10,000 repeated street lamps, tram poles and wires, news kiosks and advertising columns ([Bruxelles Patrimoines 32: La rue vue par les artistes](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7)); setts ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)).
+
+## 7. Typical proportions
+
+- **Fronts.** Saint-Cyr 4 m wide ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Tassel on a plot "8 m by 27 m", the frontage side not stated, four storeys and 619 m² of floor ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Sgraffito coats.** A levelling coat of about 10 mm, a dark coat of 10–15 mm and a light coat of 1–2 mm; designs drawn at 1:10 and transferred at full size ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Not found.** Storey heights and window sizes.
+
+**Kit fit:** As an estimate, Saint-Cyr is exactly one 400 cm bay and Tassel's 8 m two bays if 8 m is the frontage; with no storey heights documented, reuse BE-4's estimated 420 cm main floor and 305–405 cm upper floors, and add three special pieces: a bow window that widens floor by floor, a three-storey box bay on corbels, and a stair-bay window column offset half a storey.
+
+## 8. Damaged and ruined look
+
+- **Structure.** Tassel is "Solid Construction", with elaborate stone and iron work ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)), and its bay hangs on iron columns ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
+- **How sgraffito fails.** Frost lifts the coats, driving rain pits the surface, and crystallising salts cause crumbling, flaking and cavities ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)); estimate: where the thin light coat flakes, the near-black coat shows as dark patches.
+- **Estimate for a shelled front.** Bent whiplash railings, empty bow-window frames, rust-streaked iron columns and brick backing behind broken stone.
+- **War record.** No war damage to these houses is documented online.
+
+## 9. Weathering and vegetation
+
+- **Sgraffito ageing.** Colours fade under rain and wind, dust and sulphur form black crusts fixed by gypsum, salts leave a white veil, and sandblasting and overpainting are "the most brutal" damage ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Neglect.** Saint-Cyr stood in poor repair until a restoration completed by March 2013 ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
+- **Vegetation.** Not documented online.
+
+## 10. Architects and builders
+
+- **Architects.** Victor Horta (Hôtel Tassel; Maison Pierron, rue de l'Aqueduc 157; Maison Vinck, rue Washington 85, altered in 1927 by Adrien Blomme); Paul Hankar (his own house; the paired houses for the painters Ciamberlani and Janssens, rue Defacqz 48 and 50) ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)); Gustave Strauven (Saint-Cyr; chaussée de Wavre 519) ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House); [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Sgraffito artists.** Paul Cauchie, Privat-Livemont and Adolphe Crespin ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)); Jean Baes with the sculptor Jean Dillens for the 1882 front ([patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)). At the Hankar House, Wikipedia credits Albert Ciamberlani with the sgraffito and Crespin with the painted panels (attribution uncertain) ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+
+## 11. Real examples
+
+- **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+  - Maps: [Google Maps: Hôtel Tassel, Rue Paul-Émile Janson 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Tassel,+Rue+Paul-%C3%89mile+Janson+6,+Bruxelles)
+  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files)
+  - Images: [Google Images: Art Nouveau Hôtel Tassel Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+H%C3%B4tel+Tassel+Bruxelles)
+- **Saint-Cyr House, Square Ambiorix 11, Brussels (Brussels-Capital Region)**. Strauven, 1901–03: the 4 m polychrome-brick front heavy with iron; survived and was restored by 2013 ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
+  - Maps: [Google Maps: Maison Saint-Cyr, Square Ambiorix 11, Bruxelles](https://www.google.com/maps/search/?api=1&query=Maison+Saint-Cyr,+Square+Ambiorix+11,+Bruxelles)
+  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files)
+  - Images: [Google Images: Art Nouveau Maison Saint-Cyr Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Saint-Cyr+Bruxelles)
+- **Hankar House, Rue Defacqz 71, Saint-Gilles (Brussels-Capital Region)**. Hankar's own house of 1893, with its box bay and eaves frieze ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+  - Maps: [Google Maps: Maison Hankar, Rue Defacqz 71, Saint-Gilles](https://www.google.com/maps/search/?api=1&query=Maison+Hankar,+Rue+Defacqz+71,+Saint-Gilles)
+  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files)
+  - Images: [Google Images: Art Nouveau Maison Hankar Saint-Gilles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Hankar+Saint-Gilles)
+- **Cauchie House, Rue des Francs 5, Etterbeek (Brussels-Capital Region)**. Paul Cauchie's house-studio of 1905, the sgraffito showcase ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
+  - Maps: [Google Maps: Maison Cauchie, Rue des Francs 5, Etterbeek](https://www.google.com/maps/search/?api=1&query=Maison+Cauchie,+Rue+des+Francs+5,+Etterbeek)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Cauchie".
+  - Images: [Google Images: Art Nouveau sgraffito Maison Cauchie Etterbeek](https://www.google.com/search?tbm=isch&q=Art+Nouveau+sgraffito+Maison+Cauchie+Etterbeek)
+
+## 12. Nano Banana 3 prompt
+
+> Paul Hankar's own house at Rue Defacqz 71, Saint-Gilles, Brussels, between plain terrace neighbours, as it stood in the 1930s. Draw an asymmetric narrow front in different shades of brick and stone; the entrance-and-stair third with its small windows set half a storey off the rest; a three-storey projecting box bay on stone corbels ending in a balcony; a ground-floor bow window and a large studio window above; curving iron columns carrying an overhanging roof; wrought-iron railings with floral whiplash curls; pastel sgraffito panels under the windows and an arcaded frieze at the eaves; a sett-paved street with a cast-iron lamp. Leave out modern cars, plastic windows and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels): period, building types, materials, ironwork, architects, addresses, losses.
+- [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House): asymmetric front, offset stair bay, box bay, iron columns, materials, painted panels, attribution.
+- [Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel): iron columns carrying the bay.
+- [Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House): 4 m front, polychrome brick, wrought iron, restoration.
+- [bdt (Brussels Housing atlas): Hôtel Tassel](https://bdt.degruyter.com/?p=22483): plot, storeys, stone, structure.
+- [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite): sgraffito coats, decay, artists, school example.
+- [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade): black and light mortars, water glass, gold leaf, placement, motifs, the 1882 front, Cauchie on rue des Francs.
+- [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): glazed brick, Hankar and Horta addresses.
+- [Bruxelles Patrimoines 32: La rue vue par les artistes de la fin du XIXe siècle](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7): shop signs and street furniture.
+- [nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei): setts, reused from Run 4's common chapter.
+
+## 14. Confidence
+
+**Confidence: High.** The look, ironwork, sgraffito technique and examples are well sourced; numbers are thin (two front widths and the sgraffito coats), storey heights and window sizes are not documented online, and the Hankar House sgraffito attribution is unsettled.
+
+## From the finish chapter: Concept-sheet and kit prompts for the ten
+
+### Nano Banana 3 concept sheet
+
+> One kit sheet on cream paper in a thin ink frame: title "Brussels Art Nouveau Front Kit" top left, a 0 to 10 m scale bar bottom left, a small plain-clothed figure for scale. Part one, intact, 1930s: three narrow terraced fronts: one in white stone and blue limestone, its bow window on riveted iron columns, openings growing floor by floor; one 4 m wide and very tall, in polychrome brick with iron balconies on every floor; one asymmetric, with a stair bay set half a storey off, a three-storey box bay on stone corbels, curving iron columns under an overhanging roof and a painted eaves frieze. Sgraffito panels of flowers and stylised women, black on a pale ground, under windows; whiplash ironwork; a wrought-iron dragon shop sign; setts with tram rails. Part two, damaged: railings bent, bow windows empty, iron columns rust-streaked, sgraffito flaking. Part three, the enterable ruin: brick backing behind broken stone, floors gone, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: bow window, iron column, box bay, offset stair bay, railing, sgraffito panel, eaves frieze, shop sign. Leave out modern shopfronts and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### Astra kit prompt
+
+```text
+Build a modular Blender kit for Unreal Engine 5.9 of Brussels Art Nouveau (Art nouveau bruxellois), as it stood in the 1930s, made as special fronts for the body of the Brussels bel-étage town-house kit. It must assemble Hôtel Tassel, Rue Paul-Émile Janson 6 (1892 to 1894), the Saint-Cyr House, Square Ambiorix 11 (1901 to 1903), the Hankar House, Rue Defacqz 71 (1893), the Cauchie House, Rue des Francs 5 (1905), and shopfronts such as the former Chemiserie Niguet, 13 rue Royale.
+
+Reference: the fronts in the 1930s
+- Walls: white stone with blue-limestone elements (Tassel); polychrome brick (Saint-Cyr); brick and stone in several shades (Hankar); metal and glazed brick (brique émaillée) on Ixelles fronts.
+- Roof: beyond Hankar's overhanging roof on curving iron columns, roof forms are not documented; use the town-house kit's roof.
+- Openings: bow windows whose openings grow larger floor by floor (Tassel); stained-glass door lights and skylights; ceramic tiles on the Old England store. Sizes are not documented.
+- Forms: tall, narrow terraced fronts. Saint-Cyr is 4 m wide and of extraordinary height; Tassel has four storeys on a plot 8 m by 27 m; at Hankar the stair third is set half a storey off the reception rooms. Fronts grow more geometric after 1900.
+- Signature details: riveted iron front columns with large brackets carrying Tassel's bay; Hankar's three-storey box bay on stone corbels, topped by a balcony; whiplash ironwork on doorways, balconies and gratings; sgraffito panels under windows, cornices or balconies (flowers, interlaced plants, stylised women, geometric figures), a black coat showing through an incised light coat, coloured or gilded; an arcaded eaves frieze at Hankar.
+- Street: wrought-iron shop signs such as Van Boeckel's dragon (1897), with the Brussels street set of lamps, tram poles and wires, kiosks and advertising columns over setts.
+- Wartime damage look: none documented. Sgraffito fails by frost lifting the coats, rain pitting and salts; estimate: where the light coat flakes, the near-black coat shows as dark patches. Estimate for a shelled front: bent whiplash railings, empty bow-window frames, rust-streaked iron columns, brick backing behind broken stone.
+- Leave out: modern shopfronts, plastic windows, sandblasted or overpainted sgraffito.
+
+Pieces. Each piece has intact, damaged and ruined versions; walls are 1 bay by 1 storey unless stated. Damaged means bent railings, empty frames and flaking sgraffito; ruined means broken stone over brick backing, with a broken top edge over a heap of rubble.
+1. Bow window: three storey sections, openings growing floor by floor.
+2. Iron front column: riveted, large brackets, one per storey. Ruined: rust-streaked and bent.
+3. Narrow front: polychrome brick with an iron balcony.
+4. Box bay: 1 bay by 3 storeys on stone corbels, its top a balcony.
+5. Offset stair bay: half a bay, windows shifted half a storey.
+6. Overhanging roof: deep eaves on curving iron columns, arcaded frieze.
+7. Balcony railing: whiplash iron; geometric-and-plant version.
+8. Sgraffito panels: under-window, under-cornice and balcony sizes.
+9. Doorway: stained-glass light and whiplash grille.
+10. Stone or glazed-brick wall: white stone with blue-limestone bands, or glazed brick.
+11. Shopfront: iron and glass with ceramic tiles.
+12. Shop sign: wrought-iron dragon-type sign on a bracket.
+13. Street set: reuse the town-house kit's.
+14. Rubble: stone, brick and twisted iron.
+
+Kit rules
+400 cm bays, 350 cm storeys, 40 cm walls, pivot at the bottom-left corner. Walls are built one storey at a time, solid, with painted inside faces. Doors and windows are real openings, with closed versions as optional separate pieces. Damage variants use the same pieces. Collision uses Unreal UCX boxes. Triangle budgets: under 500 for plain walls, pillars and slabs; under 3,000 for window, door and ruined walls; under 1,500 for rubble. Foliage is alpha-cut cards. Use a shared atlas at about 5 px per cm. Deliver an audit table, the .blend, one FBX per piece and the atlas PNG. If the style's real storeys are much taller than 350 cm, say so and suggest a taller storey variant.
+
+Storey height
+No storey heights or window sizes are documented. Reuse the town-house kit's estimates: a 420 cm main floor on a 180 cm plinth and 350 cm above. Estimate: Saint-Cyr's 4 m front is one bay, and Tassel's 8 m two bays if 8 m is the frontage. Sgraffito is coats about 10, 10 to 15 and 1 to 2 mm thick: paint it, do not model it. Wall thickness is not documented; keep 40 cm.
+
+Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: white stone and blue-grey limestone, mixed and glazed brick, sgraffito in black line on a pale ground with pastel fills and occasional gold leaf, stained glass, black crusts and white salt veils as dirt; any sign, flag or insignia on a texture stays blank or illegible.
+```
+
+Sources: see BE-5, fields 1, 2, 3, 4, 5, 6, 7, 8, 9 and 11; storey heights from BE-4, field 7.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **BE-5 Hankar House and sgraffito colours.** The sgraffito attribution (Ciamberlani or Crespin), the house's dimensions and named pigments. Look at the Brussels inventory record for rue Defacqz 71 in a browser (it refused the research tool), colour photographs of a restored panel and restorers' reports.
+
+More gaps that apply here: [Not documented online › Belgium](../12_not-documented-online.md#belgium).

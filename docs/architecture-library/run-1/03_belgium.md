@@ -1,0 +1,904 @@
+[Architecture library](../README.md) › [Run 1](README.md) › Belgium
+
+# Belgium
+
+Eight Belgian styles follow. Three are urban or civic: the civic Gothic town halls and belfries of Brabant and Flanders (BE-1), the Baroque guildhouses of the Brussels Grand-Place (BE-3) and the Brussels bel-étage town house of 1850 to 1914 (BE-4), which is the "brick and stucco townhouse" of the target scene. Two are regional: the Flemish brick stepped-gable house with its revivals and the 1920s Westhoek rebuilding (BE-2), and the Anglo-Norman villa of the coast resorts (BE-6). Three belong to 1870 to 1939: Brussels Art Nouveau (BE-5) and the interwar Art Deco apartment block (BE-7) as expressive styles, and the Antwerp dock warehouse with its sawtooth sheds (BE-8) as the industrial slot. The styles Belgium shares with its neighbours (Mosan Renaissance, the Ardennes slate house, the Lille-Flanders Baroque row house, the coal basin and the Lorraine street-village house) are in the shared chapters.
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| BE-1 | Brabantine and Flemish civic Gothic | Urban or civic | Long pale-stone hall under a very steep slate roof with dormer rows, octagonal corner turrets and a belfry spire | Not documented; build as hero pieces off the grid | High |
+| BE-2 | Flemish brick stepped-gable house and its revivals | Regional or vernacular | Narrow brick gable stepped up to a carved top piece, over a stone plinth, red tiles at about 55° | Not measured; today's Bruges rule is 3.00 m, shops 4.00 m | Medium |
+| BE-3 | Brussels Baroque guildhouse, Grand-Place type | Urban or civic | Narrow cut-stone front of stacked pilasters and balustrades under a sculpted pediment, gablet or ship-stern gable with statues | Not documented; three storeys plus a mezzanine | Medium |
+| BE-4 | Brussels bel-étage town house | Urban or civic | Flat terraced front about 6 m wide in one wide and one narrow bay, raised main floor over a half-buried kitchen, level cornice at 12–14 m | Taller: ceilings 3.8 m and often 4–5 m; estimate a 420 cm main floor, 305–405 cm above | High |
+| BE-5 | Brussels Art Nouveau | Expressive 1870–1939 | Tall narrow terrace front bulging into bow and box windows on iron columns, whiplash ironwork, sgraffito frieze under the eaves | Not documented; reuse BE-4's estimated 420 cm main floor | High |
+| BE-6 | Belgian-coast Anglo-Norman villa | Regional or vernacular | Detached dune villa under half-hipped, bent and catslide roofs with deep eaves, tall chimneys, half-timbered gables and full-height angled bays | Not documented; two to three levels, detached, use 400 cm panels only | Medium |
+| BE-7 | Interwar Art Deco apartment block | Expressive 1870–1939 | Brick and imitation-stone block of three to 18 storeys with stacked oriels and corner rotundas under a stepped, star-shaped or pseudo-mansard crown | Not documented; storey counts only, keep 350 cm as an unverified estimate | Medium |
+| BE-8 | Antwerp dock warehouse and sawtooth shed | Industrial or infrastructure 1870–1939 | Long low shed of parallel north-lit sawtooth naves behind a banded red-brick gable screen, or a five-storey store with stacked loading hatches | Not documented; may exceed 350 cm (estimate), measure on site | Medium |
+
+## BE-1 · Brabantine and Flemish civic Gothic (*Brabantse gotiek*, *gothique brabançon*)
+
+**Category:** Urban or civic
+**At a glance:** A long pale-stone hall of three arcaded, statue-lined storeys under a very steep slate roof with rows of dormers and octagonal corner turrets, beside a belfry crowned by a spire and a gilded figure.
+
+### 1. Name and local term
+
+Brabantine civic Gothic, *Brabantse gotiek* in Dutch and *gothique brabançon* in French, is the late Gothic of the Duchy of Brabant and the Flemish towns ([Wikipedia: Brabantine Gothic](https://en.wikipedia.org/wiki/Brabantine_Gothic)). Its civic set is the *stadhuis* or *hôtel de ville* (town hall), the *lakenhalle* (cloth hall) and the *belfort* or *beffroi* (belfry, a civic rather than church tower) ([Wikipedia: Belfries of Belgium and France](https://en.wikipedia.org/wiki/Belfries_of_Belgium_and_France)). Style, not building type: the same reliquary-box body, corner turrets, dormered roof and niche statues recur on town halls, cloth halls, guildhalls and palaces; the belfry is a building type and the style's signature piece ([Wikipedia: Brabantine Gothic](https://en.wikipedia.org/wiki/Brabantine_Gothic)).
+
+### 2. Regions and period
+
+- **Where and when.** Brussels, Leuven, Mechelen and the Flemish towns, from the 14th century to Oudenaarde's town hall of 1526–37 ([Wikipedia: Brabantine Gothic](https://en.wikipedia.org/wiki/Brabantine_Gothic); [Wikipedia: Oudenaarde Town Hall](https://en.wikipedia.org/wiki/Oudenaarde_Town_Hall)).
+- **Rebuilds.** Diksmuide's town hall and belfry were rebuilt in 1923–25 ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)). The Ypres Cloth Hall is mostly a post-1945 rebuild: only its belfry (1928–34) and west block (finished by 1939) are pre-war ([Inventaris 30236](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30236)).
+- **Shared.** 23 of the 56 UNESCO belfries are in France ([Wikipedia: Belfries of Belgium and France](https://en.wikipedia.org/wiki/Belfries_of_Belgium_and_France)); Dutch pointers are 's-Hertogenbosch cathedral, Breda's Grote Kerk and Gouda town hall ([Wikipedia: Brabantine Gothic](https://en.wikipedia.org/wiki/Brabantine_Gothic)).
+
+### 3. Building types
+
+- **Town hall.** Brussels's Gothic front hides plainer classicist rear wings of 1706–17 ([Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall)).
+- **Belfry and market hall.** Bruges's belfry rises over a courtyard market hall ([Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges)).
+- **Cloth hall.** Ghent's was built to seven of eleven planned bays in about 1425–45 and completed in 1903 ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)).
+
+### 4. Silhouette and roof
+
+- **Reliquary box.** Civic buildings are "shaped like giant box reliquaries, with corner turrets, usually a belfry" ([Wikipedia: Brabantine Gothic](https://en.wikipedia.org/wiki/Brabantine_Gothic)).
+- **Roof.** Brussels has a vast slate saddle roof with four rows of hipped dormers ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125)); Leuven has slate roofs with four dormer rows and stone stepped-gable dormers at the back ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)). No source gives the pitch; estimate well over 45°, since four dormer rows need a roof about four kit storeys high (4 × 350 cm = 14 m).
+- **Turrets.** Leuven has four octagonal corner stair towers with openwork tops and two small turrets on the gable peaks ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)).
+- **Towers.** Brussels: a square base, three octagonal lantern stages and an openwork pyramidal spire, off-centre on a lopsided front ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125); [Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall)). Bruges: a flat top behind an openwork parapet of 1822 ([Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges)). Ghent: a stone spire of 1911–13, replacing a cast-iron one of 1851 ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)). Oudenaarde: a six-storey central tower with three terraces and a stone crown ([Wikipedia: Oudenaarde Town Hall](https://en.wikipedia.org/wiki/Oudenaarde_Town_Hall)).
+
+### 5. Facade
+
+- **Stone.** Light sandstone or limestone that "erodes easily" ([Wikipedia: Brabantine Gothic](https://en.wikipedia.org/wiki/Brabantine_Gothic)); at Leuven calcareous sandstone over ironstone plinths, with blue hardstone mullions, cornices and waterspouts ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)).
+- **Bays.** Brussels has ground-floor arcades of eleven and six arches under three storeys of ten and nine window bays, out of step with the arches ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125)); Leuven is ten bays by three storeys ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)).
+- **Windows.** Pointed and traceried, under ogee hood mouldings (*accoladelijst*) ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)).
+
+**Palette:** pale cream-grey stone, brown ironstone plinths, blue-grey hardstone trim, dark slate roofs and gilded finials (reading of the sources).
+
+### 6. Signature details
+
+- **Niche statues.** Rows of statues in niches over carved corbels: 236 at Leuven, all made after 1850 ([Wikipedia: Leuven Town Hall](https://en.wikipedia.org/wiki/Leuven_Town_Hall)); at Brussels over 150 according to the inventory, more than 300 according to Wikipedia ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125); [Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall)).
+- **Gilded finials.** Brussels's Saint Michael in hammered copper, originally gilded ([Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall)); Ghent's gilded-copper dragon ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)); Oudenaarde's gilded brass warrior ([Wikipedia: Oudenaarde Town Hall](https://en.wikipedia.org/wiki/Oudenaarde_Town_Hall)).
+
+**Street furniture:** A paved market square ([Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place)) of *kasseien* (setts), mostly Quenast porphyry ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)), with a red cast-iron post box bearing a lion, square from 1897 ([Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html)).
+
+### 7. Typical proportions
+
+- **Towers.** Brussels about 96 m ([Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place)); Ghent 91 m ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)); Bruges 83 m, 102 m before 1741, leaning 87 cm east ([Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges)).
+- **Halls.** Bruges 44 × 84 m (same source); Ypres 132 m along the south side according to the Inventaris, 125 m according to Wikipedia ([Inventaris 30236](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30236); [Wikipedia: Ypres Cloth Hall](https://en.wikipedia.org/wiki/Ypres_Cloth_Hall)).
+- **Saint Michael.** About 2.7 m ([Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place)) or 5.7 m to the sword tip ([Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall)).
+- **Not found.** Storey heights, bay widths, window sizes and roof pitch.
+
+**Kit fit:** No storey height or bay width is documented, so build these as hero pieces off the grid; as an estimate, the Bruges hall front is 11 kit bays (44 m ÷ 4 m) and its tower about 24 kit storeys (83 m ÷ 3.5 m), so towers need their own stacked stage modules.
+
+### 8. Damaged and ruined look
+
+- **Stone shell.** Fire in the bombardment of August 1695 gutted Brussels Town Hall and "only the stone shell survived" ([Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall)). The tower holds "at least 20 tons of iron" ([erfgoed.brussels](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf)); estimate: rust-stained cracks and bent cramps in a broken tower.
+- **Inside.** Rib-vaulted cellars, scissor-truss roofs, and great-hall beams changed from timber to iron in 1920–23 at Leuven ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)).
+- **1914–18.** At Leuven on 25 August 1914 the library in the old cloth hall burned out ([Wikipedia: Sack of Louvain](https://en.wikipedia.org/wiki/Sack_of_Louvain)). At Ypres only "een groot puin" (a large heap of rubble) remained: a belfry stump to clock height, the east wing's colonnade, one corner turret and parts of the west block ([Inventaris 30236](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30236)).
+
+### 9. Weathering and vegetation
+
+- **Patched stone.** Leuven's facing was largely replaced in the 19th and early 20th centuries ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)); estimate: eroded carving beside crisper, paler blocks.
+- **Black crusts.** Brussels air formed "croûtes noires" (black crusts) on fronts ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Vegetation.** Not documented online.
+
+### 10. Architects and builders
+
+- **Leuven.** Matthijs de Layens (front house, 1448–69) and Jan II Keldermans (rear house) ([Inventaris 42150](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150)).
+- **Brussels.** Jacob van Thienen, probably, for the east wing; restorers Tilman-François Suys and Pierre-Victor Jamaer ([Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall); [erfgoed.brussels](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf)).
+- **Others.** Hendrik van Pede at Oudenaarde ([Wikipedia: Oudenaarde Town Hall](https://en.wikipedia.org/wiki/Oudenaarde_Town_Hall)); Valentin Vaerwyck for the Ghent spire ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)); Jules Coomans for the Ypres belfry rebuild ([Inventaris 30236](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30236)).
+
+### 11. Real examples
+
+- **Stadhuis, Grote Markt, Leuven (Flemish Brabant)**. The purest reliquary box, 1439–69: original fabric with post-1850 statues, its Second World War bomb damage repaired by 1983 ([Wikipedia: Leuven Town Hall](https://en.wikipedia.org/wiki/Leuven_Town_Hall)).
+  - Maps: [Google Maps: Stadhuis, Grote Markt, Leuven](https://www.google.com/maps/search/?api=1&query=Stadhuis,+Grote+Markt,+Leuven)
+  - Commons: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories)
+  - Images: [Google Images: Brabantine Gothic Leuven Town Hall](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+Leuven+Town+Hall)
+- **Hôtel de Ville, Grand-Place 8, Brussels (Brussels-Capital Region)**. The tower piece, begun in 1401, gutted in 1695 and restored in 1840–1902, so most sculpture is 19th-century ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125)).
+  - Maps: [Google Maps: Hôtel de Ville, Grand-Place 8, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+Ville,+Grand-Place+8,+Bruxelles)
+  - Commons: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories)
+  - Images: [Google Images: Brabantine Gothic Hôtel de Ville Bruxelles](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+H%C3%B4tel+de+Ville+Bruxelles)
+- **Belfort and Halle, Markt, Bruges (West Flanders)**. The flat-topped belfry over its courtyard hall, with an octagon of 1483–87 ([Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges)).
+  - Maps: [Google Maps: Belfort, Markt, Brugge](https://www.google.com/maps/search/?api=1&query=Belfort,+Markt,+Brugge)
+  - Commons: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories)
+  - Images: [Google Images: Brabantine Gothic belfry Brugge](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+belfry+Brugge)
+- **Belfort and Lakenhalle, Ghent (East Flanders)**. The belfry, begun under master mason Jan van Haelst from 1313, with its cloth hall, all pre-war fabric ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)).
+  - Maps: [Google Maps: Belfort van Gent, Gent](https://www.google.com/maps/search/?api=1&query=Belfort+van+Gent,+Gent)
+  - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories)
+  - Images: [Google Images: Brabantine Gothic belfry Gent](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+belfry+Gent)
+
+### 12. Nano Banana 3 prompt
+
+> Leuven Town Hall on the Grote Markt, Leuven, as it stood in the 1930s. Draw a long three-storey front of ten bays in pale cream-grey sandstone on a brown ironstone plinth; pointed traceried windows under ogee hood mouldings; rows of statues in niches over carved corbels; blue-grey stone mullions and waterspouts; a very steep dark slate roof with four rows of dormers; four octagonal corner turrets with openwork tops; grey porphyry setts; a red cast-iron post box with a lion. Leave out floodlights, café parasols, parked cars and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Inventaris Onroerend Erfgoed: Stadhuis van Leuven (42150)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/42150): bays, storeys, slate roofs, dormer rows, turrets, stones, trusses, iron beams, builders.
+- [Brussels inventory: Hôtel de ville, Grand-Place 8](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125): slate roof, dormer rows, spire, arcade and window bays, statuettes, restoration dates.
+- [Inventaris Onroerend Erfgoed: Belfort-Lakenhal, Ieper (30236)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30236): the ruin, rebuild phases, 132 m length, Coomans.
+- [Inventaris Onroerend Erfgoed: Wederopbouw in de frontsteden](https://inventaris.onroerenderfgoed.be/themas/17306): Diksmuide rebuild dates.
+- [Wikipedia: Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall): tower, asymmetry, Saint Michael, statues, 1695 fire, rear wings, attributions.
+- [erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf): iron in the tower, restorers.
+- [Wikipedia: Brabantine Gothic](https://en.wikipedia.org/wiki/Brabantine_Gothic): definition, regions, building types, stone, Dutch examples.
+- [Wikipedia: Belfries of Belgium and France](https://en.wikipedia.org/wiki/Belfries_of_Belgium_and_France): belfry as civic tower; 56 belfries.
+- [Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges): heights, lean, octagon, parapet, hall size.
+- [Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent): height, spires, dragon, cloth hall bays, builders.
+- [Wikipedia: Oudenaarde Town Hall](https://en.wikipedia.org/wiki/Oudenaarde_Town_Hall): tower, warrior figure, architect.
+- [Wikipedia: Leuven Town Hall](https://en.wikipedia.org/wiki/Leuven_Town_Hall): statues, post-war repair.
+- [Wikipedia: Ypres Cloth Hall](https://en.wikipedia.org/wiki/Ypres_Cloth_Hall): 125 m length.
+- [Wikipedia: Sack of Louvain](https://en.wikipedia.org/wiki/Sack_of_Louvain): the 1914 library fire.
+- [Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place): paved square, tower and figure height.
+- [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite): black crusts in Brussels air.
+- [nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei): setts, reused from Run 4's common chapter.
+- [Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html): post box, reused from Run 4's common chapter.
+
+### 14. Confidence
+
+**Confidence: High.** Silhouette, roof covering, turrets, bay and storey counts, stones and war damage are well sourced from the Flemish and Brussels heritage inventories; metric storey heights, bay widths, window sizes and roof pitch are not documented online.
+
+## BE-2 · Flemish brick stepped-gable house and its revivals (*trapgevelhuis*, *wederopbouwstijl*)
+
+**Category:** Regional or vernacular
+**At a glance:** A narrow brick house that turns a steep gable to the street and climbs it in stair steps to a carved top piece, over a stone plinth and a red-tiled roof of about 55°, rebuilt as whole streets of new brick in the 1920s Westhoek.
+
+### 1. Name and local term
+
+The *trapgevelhuis* is named for its *trapgevel* (stepped gable); its fronts carry *kruiskozijnen* (cross windows) and *bolkozijnen* (bull's-eye windows) ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)), and Bruges fronts use the *Brugse travee* (Bruges bay), "a type of Gothic façade division" ([Bruges decision 14846](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666)). The revivals are the *neo-Vlaamse renaissance* (Neo-Flemish Renaissance) and the 1920s *historiserende wederopbouwstijl* (historicising reconstruction style) ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265); [Inventaris 150213](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/150213)). Style, not building type: one gable-fronted brick body serves guild houses, quay stores, town houses, corner shop-houses and, in the revival, town halls ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)).
+
+### 2. Regions and period
+
+- **Original.** Bruges and Ghent, from the Graslei corn store, whose stepped gable has stood "since the 13th century" ([visit.gent: Graslei and Korenlei](https://visit.gent.be/en/see-do/history-graslei-and-korenlei)), to Bruges gables of the 1630s ([Bruges decision 14846](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666)).
+- **Revival.** Antwerp's suburbs into the 1920s ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)) and Poperinge's town hall of 1911–12 ([Inventaris: Grote Markt Poperinge](https://inventaris.onroerenderfgoed.be/themas/4014)).
+- **Westhoek rebuilding.** Ieper, Diksmuide and Nieuwpoort, totally destroyed in 1914–18, were rebuilt from 1919 into the 1930s, peaking in 1921–22 ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)).
+
+### 3. Building types
+
+- **Guild house.** The shoemakers' house at Steenstraat 40, Bruges ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
+- **Quay store.** The corn store on Ghent's Graslei ([visit.gent](https://visit.gent.be/en/see-do/history-graslei-and-korenlei)).
+- **Town house.** Both the *diephuis* (gable-front house) and the *breedhuis* (eaves-front house) in Bruges ([Bruges decision 14846](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666)).
+- **Corner shop-house.** Iepersestraat 54–56, Roeselare, with a splayed corner bay ([Inventaris 150213](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/150213)).
+- **Town hall.** Diksmuide's, rebuilt in yellow brick in place of stone ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)).
+
+### 4. Silhouette and roof
+
+- **Stepped gable.** Steenstraat 40 has a brick gable "with 13 steps and a top piece" on a high stone plinth, under *Vlaamse pannen* (Flemish tiles) ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
+- **Pitch.** 55° measured on a Bruges roof of 1333–48 at Spiegelrei 18 ([Onroerend Erfgoed report 97](https://oar.onroerenderfgoed.be/publicaties/OAOE/97/OAOE097-001.pdf)); today's Bruges rule for new work allows 30–60° ([Bruges building regulation 2023](https://www.brugge.be/sites/default/files/2024-03/Verordening%20Bouwen%20Verkavelen%20Beplantingen%2020230828.pdf)).
+- **Covering.** Flemish tiles on most protected Bruges houses, slate on grander ones ([Bruges decision 14846](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666)); in rebuilt Ieper first clay tiles, then mostly machine-made pantiles ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
+- **Gable menu.** Stepped, spout and bell gables (*trapgevels*, *tuitgevels*, *klokgevels*) on narrow plots, mixed with flat cornice fronts ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)); Ieper adds stepped gables with round oculi and twisted top pieces and a cornice front with a broad pedimented dormer ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)). Bruges's Wollestraat 28 swapped its stepped gable of 1634 for a bell gable, so one body needs both tops ([Bruges decision 14846](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666)).
+
+### 5. Facade
+
+- **Original.** Red or yellow brick ([Bruges decision 14846](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666)) on a stone plinth, with blue-stone (*arduin*) corbels, shuttered rectangular ground-floor openings, a round-arched door up five steps, and cross and bull's-eye windows in the gable ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
+- **Revival.** Red brick with stone bands (*speklagen*) and quoins, a wide basket-arched window, a wooden oriel and a stone cartouche with the year ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)).
+- **Westhoek.** Bare brick "zonder bepleistering!" (without plaster) replaced the white-plastered pre-war fronts of the market squares, with added oriels, balconies and shopfronts ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)); Ieper brick is "mainly yellowish-pink", with blue-stone or Artois-sandstone plinths and frames of *simili* (imitation stone) ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
+
+**Palette:** red to yellowish-pink brick, pale stone bands and frames, blue-grey plinths and corbels, red tile roofs; white plaster on pre-1914 market squares (reading of the sources).
+
+### 6. Signature details
+
+- **Top piece and gable stone.** Steenstraat 40 ends in a carved top piece with flamboyant tracery and carries a polychrome *gevelsteen* (gable stone) with the guild's arms ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
+- **Dated anchors.** Iron wall anchors date the Ieper rebuild from 1920 to 1925 ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
+- **Aedicule windows.** Framed windows in the gable tops of Menenstraat 3 and 9, Ieper ([Inventaris 30387](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30387)).
+- **View gates.** Gateways (*poortdoorgangen*) frame the church and belfry towers in rebuilt Ieper and Diksmuide ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)).
+
+**Street furniture:** Streets of *kasseien* (setts) ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)); 1920s wooden shopfronts, of which only Boterstraat 49 in Ieper survives ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)); a red cast-iron post box with a lion ([Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html)).
+
+### 7. Typical proportions
+
+- **Bays and storeys.** Bruges town houses of three bays and two storeys ([Bruges decision 14846](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666)); rebuilt Ieper houses of two to four bays and two or three storeys ([Inventaris: Menenstraat](https://inventaris.onroerenderfgoed.be/themas/3947)); the 1925 revival house has one wide window bay and one narrow door bay ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)).
+- **Brick and rafters.** Medieval Bruges brick is 28–29.5 × 6–7.5 cm (later 21 × 5 cm); rafters stand 40–65 cm apart ([Onroerend Erfgoed report 97](https://oar.onroerenderfgoed.be/publicaties/OAOE/97/OAOE097-001.pdf)).
+- **Today's rule.** Bruges sets 3.00 m per storey and 4.00 m for a shop ground floor in new work ([Bruges building regulation 2023](https://www.brugge.be/sites/default/files/2024-03/Verordening%20Bouwen%20Verkavelen%20Beplantingen%2020230828.pdf)).
+- **Not found.** Plot widths, storey and gable heights, window sizes.
+
+**Kit fit:** As an estimate, 350 cm suits the upper floors (Bruges's rule storey is 3.00 m) with a 400 cm shop ground floor; bay widths are undocumented, so pair the 400 cm bay with a narrow bay of about 200 cm (by analogy with the measured Brussels split in BE-4) and make the stepped gable a separate piece with a variable number of steps.
+
+### 8. Damaged and ruined look
+
+- **Layers.** Steenstraat 40 is a brick gable wall over two barrel-vaulted cellars, under a 15th-century oak roof with king-post trusses ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)); the 1925 revival oriel stands on concrete ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)).
+- **1914–18.** Ieper, Diksmuide and Nieuwpoort suffered "volledige verwoesting" (total destruction) ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)). Before it, Menenstraat's north side mixed stepped-gable deep houses with plastered wide houses ([Inventaris: Menenstraat](https://inventaris.onroerenderfgoed.be/themas/3947)).
+- **Rebuilt, not copied.** Boterstraat 8, 23 and 31 are near-identical reconstructions, Nos. 33 and 50 looser reminiscences ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
+- **How it fails (estimate).** The oak roof and floors burn first, the brick gable stands alone as a sawtooth silhouette, the vaulted cellars survive, and ruined roofs show rafters about 50 cm apart (eight per kit bay).
+
+### 9. Weathering and vegetation
+
+- **Plaster then brick.** A 1914 Ypres street is partly white-plastered; its 1920s rebuild is bare new brick ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)).
+- **Moss, lichen, soot.** Not documented online for this style.
+
+### 10. Architects and builders
+
+- **Westhoek.** Jules Coomans, Ieper city architect, who also built Poperinge town hall ([Inventaris: Grote Markt Poperinge](https://inventaris.onroerenderfgoed.be/themas/4014)); Jozef Viérin, city architect of Nieuwpoort and Diksmuide ([Inventaris: Wederopbouw](https://inventaris.onroerenderfgoed.be/themas/17306)); Georges Lernould, Menenstraat 3–21 of 1925 ([Inventaris 30387](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30387)); E. Jaspar and H. Landtsheere in Boterstraat ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
+- **Antwerp.** Frans Van Dijk with sculptor Jules Weyns, Cogels-Osylei 65–71 of 1903 ([Inventaris 11088](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11088)).
+- **Original builders.** Not named in the sources opened.
+
+### 11. Real examples
+
+- **Gildehuis van de Schoenmakers, Steenstraat 40, Bruges (West Flanders)**. Shoemakers' guild house of 1527–28; original fabric, restored in 1892–93 and 1981–85 ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
+  - Maps: [Google Maps: Steenstraat 40, Brugge](https://www.google.com/maps/search/?api=1&query=Steenstraat+40,+Brugge)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Steenstraat 40 Brugge".
+  - Images: [Google Images: Flemish stepped gable Steenstraat 40 Brugge](https://www.google.com/search?tbm=isch&q=Flemish+stepped+gable+Steenstraat+40+Brugge)
+- **Boterstraat, Ieper (West Flanders)**. A street rebuilt in 1920–25 with copies and free reminiscences of its lost gables ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
+  - Maps: [Google Maps: Boterstraat, Ieper](https://www.google.com/maps/search/?api=1&query=Boterstraat,+Ieper)
+  - Commons: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory)
+  - Images: [Google Images: wederopbouwstijl Boterstraat Ieper](https://www.google.com/search?tbm=isch&q=wederopbouwstijl+Boterstraat+Ieper)
+- **Drakenhoflaan 80, Deurne, Antwerp (Antwerp)**. A Neo-Flemish Renaissance single house of 1925 by NV "Bouwkunst", its stepped gable beside a cornice front ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)).
+  - Maps: [Google Maps: Drakenhoflaan 80, Deurne, Antwerpen](https://www.google.com/maps/search/?api=1&query=Drakenhoflaan+80,+Deurne,+Antwerpen)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Drakenhoflaan Deurne".
+  - Images: [Google Images: neo-Vlaamse renaissance Drakenhoflaan Deurne](https://www.google.com/search?tbm=isch&q=neo-Vlaamse+renaissance+Drakenhoflaan+Deurne)
+
+### 12. Nano Banana 3 prompt
+
+> A short row on the Boterstraat in Ieper, West Flanders, as rebuilt in 1920–25 and seen in the 1930s. Draw narrow gable-fronted houses of two and three storeys in new, unrendered yellowish-pink brick; stepped gables with round oculi and twisted top pieces beside bell gables; one flat cornice front with a broad pedimented dormer; blue-grey stone plinths; window frames in pale imitation stone; iron wall anchors forming the years 1920 to 1925; steep red pantile roofs; a wooden shopfront; a sett-paved street; a red cast-iron post box with a lion. Leave out post-war plate-glass shopfronts, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Inventaris Onroerend Erfgoed: Gildehuis van de schoenmakers, Steenstraat 40, Brugge (29813)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813): 13-step gable, plinth, tiles, windows, gable stone, roof, cellars, restorations.
+- [Onroerend Erfgoed: protection decision 14846, Bruges](https://besluiten.onroerenderfgoed.be/besluiten/14846/bestanden/28666): Bruges bay, house types, bays and storeys, roof coverings, brick colours, gable swap.
+- [Onroerend Erfgoed report 97: medieval roofs in Bruges](https://oar.onroerenderfgoed.be/publicaties/OAOE/97/OAOE097-001.pdf): 55° pitch, rafter spacing, brick sizes.
+- [Inventaris Onroerend Erfgoed: Wederopbouw in de frontsteden](https://inventaris.onroerenderfgoed.be/themas/17306): destruction, rebuild dates, gable types, brick without plaster, gateways, Viérin.
+- [Inventaris Onroerend Erfgoed: Boterstraat, Ieper](https://inventaris.onroerenderfgoed.be/themas/3906): gable menu, materials, tiles, anchors, copies, shopfront, architects.
+- [Inventaris Onroerend Erfgoed: Menenstraat, Ieper](https://inventaris.onroerenderfgoed.be/themas/3947): pre-war fabric, bays and storeys.
+- [Inventaris Onroerend Erfgoed: Menenstraat 3–21, Ieper (30387)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/30387): Lernould block, aedicule windows.
+- [Inventaris Onroerend Erfgoed: Drakenhoflaan 80, Deurne (11265)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265): 1925 revival house.
+- [Inventaris Onroerend Erfgoed: Iepersestraat 54–56, Roeselare (150213)](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/150213): corner shop-house.
+- [Inventaris Onroerend Erfgoed: Cogels-Osylei 65–71, Antwerpen (11088)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11088): Van Dijk and Weyns.
+- [Inventaris Onroerend Erfgoed: Grote Markt, Poperinge](https://inventaris.onroerenderfgoed.be/themas/4014): Coomans's town hall of 1911–12.
+- [Bruges: Verordening Bouwen, Verkavelen en Beplantingen 2023](https://www.brugge.be/sites/default/files/2024-03/Verordening%20Bouwen%20Verkavelen%20Beplantingen%2020230828.pdf): today's pitch range and storey rule.
+- [visit.gent: History of the Graslei and Korenlei](https://visit.gent.be/en/see-do/history-graslei-and-korenlei): corn store gable.
+- [nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei): setts, reused from Run 4's common chapter.
+- [Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html): post box, reused from Run 4's common chapter.
+
+### 14. Confidence
+
+**Confidence: Medium.** Gable types, materials, the measured 55° pitch and the Westhoek rebuild are well sourced from heritage records; plot widths, storey and gable heights and window sizes are not documented online, and the Bruges bay types are not defined in any source opened.
+
+## BE-3 · Brussels Baroque guildhouse, Grand-Place type (*maison de corporation*, *gildehuis*)
+
+**Category:** Urban or civic
+**At a glance:** A narrow, tall cut-stone front of three storeys stacked with pilasters and balustrades, ending in a sculpted gable shaped as a pediment, a scrolled gablet or the stern of a ship, crowned with statues, in an unbroken ring around a paved square.
+
+### 1. Name and local term
+
+The Brussels Baroque guildhouse is the *maison de corporation* (French) or *gildehuis* (Dutch) of the Grand-Place, a square that Wikipedia calls Italian Baroque with some Flemish influence ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)). Style, not building type: the same stone front with stacked orders and a sculpted gable dresses guild houses of the bakers, archers, boatmen, brewers, tailors and painters, private houses, and a palace front laid across seven houses ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)). It differs from BE-2 in material and outline: cut stone and curved, sculpted tops instead of brick steps.
+
+### 2. Regions and period
+
+- **Where.** The Grand-Place in Brussels; a hero square rather than a regional style.
+- **When.** Rebuilt in stone and brick after the bombardment of 13–15 August 1695, mostly in 1696–1702 ([erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf); [Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)); a few stone fronts survive from 1644 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+- **What a 1930s viewer saw.** Restorations and rebuilds of 1882–1920 according to the Brussels inventory, or 1854–1923 according to Wikipedia, the same campaign measured differently ([Brussels inventory: Grand-Place](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/10002053); [Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)). L'Étoile (No. 8) was rebuilt in 1897 with a ground-floor colonnade, and L'Ange (No. 23) was reconstituted from old images ([erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf)).
+
+### 3. Building types
+
+- **Guild house.** Le Cygne (No. 9) was altered in 1720 by the butchers' guild, which left a chronogram on the front ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
+- **Palace front.** The House of the Dukes of Brabant puts one palace front across seven houses ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+- **Private house.** Several fronts on the square were private houses, not guild seats (same source).
+
+### 4. Silhouette and roof
+
+- **Narrow and tall.** Fronts topped by "lavishly designed gables", with "rich sculptural decoration including pilasters and balustrades" ([Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place)).
+- **Gable forms.** Le Cornet's gable is "shaped like the stern of a ship"; pediments crown La Louve and Le Renard; most houses have "gablet roofs" ([erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf)).
+- **Roof sculpture.** An equestrian statue on L'Arbre d'Or and a phoenix on La Louve ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+- **Roof.** Le Cygne has slate roofs: a dome-like roof (*toiture domicale*) with a saddle roof at right angles behind it, and low openwork dormers in the attic ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)). No pitch is documented.
+
+### 5. Facade
+
+- **Le Cygne, the one house fully described.** "trois niveaux plus entresol et trois travées" (three storeys plus a mezzanine, three bays); a Louis XIV front whose projecting central bay runs up through the entablature into the pediment; a rusticated ground floor with a central door under a drip mould and a stair down to the cellar on the left ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
+- **Stones.** Facing and moulded surrounds of Gobertange stone; balustrade, cartouches, pediment and statues of Euville stone; window crosses and drip moulds of blue stone ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
+- **Windows.** *Croisées à crossettes* (cross windows with eared surrounds), the lower side windows under small triangular pediments with a shell; a balcony on acanthus consoles ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)). No. 12a has a large oculus in its gable ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+
+**Palette:** pale limestone fronts, grey-blue stone window crosses and drips, dark slate roofs, with gold-leaf highlights of uncertain date (reading of the sources).
+
+### 6. Signature details
+
+- **Sign figures and allegories.** Each house carries its sign as sculpture (swan, wolf, fox, star, golden tree, cornet), with busts on Le Roy d'Espagne and continent allegories on Le Renard ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+- **Dated cartouches.** Le Cerf Volant (No. 20) is dated 1710 in its cartouches ([erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf)).
+- **Gilding.** Today's gold leaf "tries to recall" the fronts' original shimmer and is a restoration feature; the record does not say which parts are gilded or since when ([Brussels inventory: Grand-Place](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/10002053)), and early photographs show none after the French Revolution ([fr.wikipedia: Grand-Place de Bruxelles](https://fr.wikipedia.org/wiki/Grand-Place_de_Bruxelles)).
+
+**Street furniture:** The square is "entirely paved" ([Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place)) in *kasseien* (setts) ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)); it had a monumental fountain from 1856 and a cast-iron music kiosk at the end of the 19th century, but whether either stood in the 1930s is not documented ([Brussels inventory: Grand-Place](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/10002053); [fr.wikipedia: Grand-Place de Bruxelles](https://fr.wikipedia.org/wiki/Grand-Place_de_Bruxelles)).
+
+### 7. Typical proportions
+
+- **Square.** 68 × 110 m ([Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place)).
+- **House.** Le Cygne is three bays wide and three storeys plus a mezzanine high ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
+- **Not found.** House widths in metres, storey heights, window sizes and roof pitch for any guildhouse.
+
+**Kit fit:** As an estimate, the square is 17 × 27.5 kit bays (68 m ÷ 4 m; 110 m ÷ 4 m); Le Cygne's three bays would be 12 m at 400 cm each, but its real width is undocumented, so measure a guildhouse before fixing the bay, and plan a mezzanine strip between the ground floor and the first storey.
+
+### 8. Damaged and ruined look
+
+- **Before 1695.** The square's buildings were "largely constructed of thatch and timber, with some made of stone" ([Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place)).
+- **What the 1695 fire left.** The town hall's walls and tower, the skeleton of the Maison du Roi, the cellars, the lower stone fronts on one side and only the first floors of La Brouette, Le Sac and La Louve; about 5,000 buildings, a third of Brussels, were destroyed or badly damaged ([erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf)).
+- **Behind the front.** Le Cygne's cellar has two naves of six groin-vaulted bays on sandstone piers ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
+- **How it fails (estimate).** Fire guts floors and roof, the sculpted upper gable falls first, and the lower stone storeys stand over vaulted cellars, as in 1695.
+
+### 9. Weathering and vegetation
+
+- **Black crusts.** Brussels air formed "croûtes noires" (black crusts) on fronts ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)); estimate: darkest in carving recesses and under balconies.
+- **Vegetation.** Not documented online.
+
+### 10. Architects and builders
+
+- **1690s.** Guillaume de Bruyn (House of the Dukes of Brabant, 1696–98; L'Arbre d'Or; La Chaloupe d'Or); Antoine Pastorana (Le Sac and Le Cornet); Pieter Herbosch (La Louve, 1690–91); probably Jan Cosijn (Le Roy d'Espagne) (attribution uncertain) ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+- **1710.** G. Van den Eynde, stonemason-architect (Le Cerf Volant) ([erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf)).
+- **Restorers.** Victor Jamaer, Segers, François Malfait and Adolphe Samyn, who restored Le Cygne in 1903–04 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place); [Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
+
+### 11. Real examples
+
+- **Le Cornet, Grand-Place 6, Brussels (Brussels-Capital Region)**. The boatmen's ship-stern gable, by Pastorana in 1697–1704, restored in 1885–1902 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+  - Maps: [Google Maps: Le Cornet, Grand-Place 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=Le+Cornet,+Grand-Place+6,+Bruxelles)
+  - Commons: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories)
+  - Images: [Google Images: Grand-Place guildhouse Le Cornet Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+guildhouse+Le+Cornet+Bruxelles)
+- **Le Cygne, Grand-Place 9, Brussels (Brussels-Capital Region)**. A Louis XIV front rebuilt after 1695, possibly by Cornelis van Nerven (attribution uncertain), altered in 1720 and restored by Samyn in 1903–04 ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
+  - Maps: [Google Maps: Le Cygne, Grand-Place 9, Bruxelles](https://www.google.com/maps/search/?api=1&query=Le+Cygne,+Grand-Place+9,+Bruxelles)
+  - Commons: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories)
+  - Images: [Google Images: Grand-Place guildhouse Le Cygne Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+guildhouse+Le+Cygne+Bruxelles)
+- **House of the Dukes of Brabant, Grand-Place 13–19, Brussels (Brussels-Capital Region)**. One palace front over seven houses by De Bruyn, 1696–98, its restoration completed in 1892 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
+  - Maps: [Google Maps: Maison des Ducs de Brabant, Grand-Place, Bruxelles](https://www.google.com/maps/search/?api=1&query=Maison+des+Ducs+de+Brabant,+Grand-Place,+Bruxelles)
+  - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views, dates not checked)
+  - Images: [Google Images: Grand-Place Maison des Ducs de Brabant Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+Maison+des+Ducs+de+Brabant+Bruxelles)
+
+### 12. Nano Banana 3 prompt
+
+> Three guildhouses on the Grand-Place in Brussels, L'Étoile, Le Cygne and L'Arbre d'Or (Nos. 8 to 10), as seen in the 1930s. Draw narrow cut-stone fronts of three storeys plus a mezzanine; pale limestone with blue-grey stone window crosses and drip moulds; cross windows with eared surrounds; a rusticated ground floor; a balcony on acanthus consoles; Le Cygne's projecting central bay rising into a statue-topped pediment with its swan sign; an equestrian statue on the roof of L'Arbre d'Or; L'Étoile's open ground-floor colonnade; dark slate roofs with low openwork dormers; grey setts. Leave out the flower carpet, café parasols and floodlights. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Brussels inventory: Le Cygne, Grand-Place 9](https://monument.heritage.brussels/fr/buildings/40020): bays and storeys, Louis XIV front, stones, windows, slate roofs, cellar, dates, Samyn.
+- [Brussels inventory: Grand-Place](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/10002053): restoration campaign of 1882–1920, gilding as a restoration feature, fountain and kiosk.
+- [erfgoed.brussels: The Grand-Place](https://erfgoed.brussels/links/digitale-publicaties/pdf-versies/bskg/BVAH_56_GrandPlace_GB_LR.pdf): 1695 losses and survivals, gable forms, rebuild and restoration dates, builders.
+- [Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place): every house with date, architect, sculpture and restoration.
+- [Wikipedia: Grand-Place](https://en.wikipedia.org/wiki/Grand-Place): gables, pilasters and balustrades, size, paving, earlier timber and thatch.
+- [fr.wikipedia: Grand-Place de Bruxelles](https://fr.wikipedia.org/wiki/Grand-Place_de_Bruxelles): no gilding in early photographs, kiosk.
+- [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite): black crusts.
+- [nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei): setts, reused from Run 4's common chapter.
+
+### 14. Confidence
+
+**Confidence: Medium.** Silhouette, gable forms, sculpture, stones and restoration history are well sourced, and one house (Le Cygne) is fully described; house widths, storey heights, window sizes, roof pitch and the date of the gilding are not documented online.
+
+## BE-4 · Brussels bel-étage town house (*maison bourgeoise*, *herenhuis*)
+
+**Category:** Urban or civic
+**At a glance:** A flat-fronted terraced house about 6 m wide, split into one wide and one narrow bay, with a half-buried kitchen floor at street level, steps up to a tall raised main floor, windows that shrink floor by floor and a cornice 12 to 14 m up.
+
+### 1. Name and local term
+
+The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maître* in French and the *burgerhuis* or *herenhuis* in Dutch; its raised main floor of reception rooms is the *bel-étage*, over a *cuisine-cave* (half-buried kitchen-cellar), with a *cour basse* (sunken back yard) behind ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)). Style, not building type: one envelope and front order cover the single terraced house, mirrored twin houses and, on avenues, wider *hôtels particuliers* (detached-scale town mansions) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+
+### 2. Regions and period
+
+- **Where and when.** Brussels and its communes, from the second half of the 19th century until the First World War ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)); in Ixelles's Tenbosch quarter mainly from the late 1870s ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **How common.** About 140,000 Brussels houses were built before 1918 ([UCLouvain: Living Utopia](https://research.dial.uclouvain.be/bitstreams/dd9d9c35-c0f6-48e3-83d4-0e1174e6a8d4/download)), so this is the city's bulk street fabric.
+- **Antwerp and Ghent equivalents.** Not documented online in the sources opened.
+
+### 3. Building types
+
+- **Terraced house.** Avenue Jules de Trooz 12 is a single-family house ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Twin pair.** No. 12 is mirrored by No. 14 (same source).
+- **Town mansion.** Plots of 12–16 m on avenues carry larger *hôtels particuliers* ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+- **Picturesque variant.** Rue Faider 35–37 is an asymmetric, Flemish-Renaissance-inspired pair with oriels (*logettes*, *bretèches*), turrets and a half-gable ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+
+### 4. Silhouette and roof
+
+- **Envelope.** A flat front in a continuous terrace, its cornice about 12–14 m above average streets and 10–15 m in general, in proportion to street width ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download); [UCLouvain: Living Utopia](https://research.dial.uclouvain.be/bitstreams/dd9d9c35-c0f6-48e3-83d4-0e1174e6a8d4/download)).
+- **Roof.** The "léopoldienne" type has a pitched roof (*bâtière*) ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)), with staff rooms in the attic ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)). Pitch, covering and dormers are not documented online.
+- **Skyline.** A level cornice line runs from house to house, unlike every gable style in this chapter (reading of the sources).
+
+### 5. Facade
+
+- **Floor order.** A half-buried kitchen-cellar at street level, the raised bel-étage with the reception rooms, private floors above; "ceiling height and window size decrease with each floor up" ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Two unequal bays.** A narrow bay for the staircase and a wide bay for two or three rooms in a row (same source), split about one third to two thirds ([UCLouvain: Porotto and Ledent](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download)).
+- **Materials, one dated example.** "White brick façades with blue-limestone elements" for the base, window surrounds, stringcourses and balcony, with curving iron railings on the first floor (1914) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)); decorative stone in Tenbosch is "pierre blanche ou bleue" (white or blue stone) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Relief.** The main bay projects 5–10 cm; projections over 12 cm were banned below 2.50 m above the pavement ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+- **Render.** Colours of *cimentage* (cement render) fronts are not documented online.
+
+**Palette:** white or buff brick, blue-grey limestone plinth, surrounds and bands, dark ironwork; render colours unknown (reading of the sources).
+
+### 6. Signature details
+
+- **Raised main floor.** Front steps up to a bel-étage about 1.80 m above the pavement in the classic type, 60 cm in 1827 and 0.5–2 m in the 1870s–80s ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+- **Iron balcony and blue-stone bands.** One balcony on the first floor, stringcourses tying the front together ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+
+**Street furniture:** About 10,000 near-identical *réverbères* (street lamps) lit the city around 1900, and a lamp by Frietz Meyer won the 1897 competition; streets also had news kiosks, tram shelters, tram poles with overhead wires, horse troughs, advertising columns, electric clock dials and wrought-iron shop signs ([Bruxelles Patrimoines 32: La rue vue par les artistes](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7)); setts of Quenast porphyry ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)); the square red post box with a lion ([Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html)). The lamp's shape is not documented online.
+
+### 7. Typical proportions
+
+- **Plot.** 5.8–7.2 m on streets, about 6 m on average, 12–16 m on avenues; 10–15 m deep; party walls about 6 m apart because of the timber floor span ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+- **Bays.** Main bay 3–4.5 m; stair bay 1.6–2.1 m (same source).
+- **Ceilings.** The legal minimum was 3 m, but real ceilings "often reach 4–5 m", and the hall above the raised floor exceeds 5 m (same source); at Avenue Jules de Trooz 12 the bel-étage rooms are 3.8 m high and a room in the stair extension 2.6 m ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Not found.** Floor-by-floor heights with an address, window and door sizes, roof pitch.
+
+**Kit fit:** Real storeys are taller than 350 cm. Estimate, assuming three storeys above the half-basement and floors 20–40 cm thick (both unsourced): the average storey is (12 − 1.8) ÷ 3 ≈ 3.4 m to (14 − 1.8) ÷ 3 ≈ 4.1 m; the bel-étage is about 3.8 m + 0.3 m ≈ 410–420 cm; the two upper floors share the rest, (10.2 − 4.1) ÷ 2 ≈ 305 cm to (12.2 − 4.1) ÷ 2 ≈ 405 cm each. So add a 420 cm bel-étage storey on a 180 cm plinth piece with steps, keep 350 cm for the upper floors, and build the 6 m front as one 400 cm bay plus one 200 cm stair bay.
+
+### 8. Damaged and ruined look
+
+- **Structure.** Brick party walls about 6 m apart carry timber floors, and brick vaulting carries the stair ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+- **General pattern under air attack.** Blast strips the roof covering, incendiaries burn the roof trusses and punch through timber floors, and the outer walls are often left standing ([de.wikipedia: Luftmine](https://de.wikipedia.org/wiki/Luftmine); [Wikipedia: Rothenburg ob der Tauber](https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber)).
+- **How this house fails (estimate).** Floors drop into the half-basement, the party walls stand as tall fins showing joist pockets and fireplaces on every level, rendered fronts spall to brick, and brick fronts crack along the stone bands.
+- **War record.** No documented war damage to Brussels row houses was found.
+
+### 9. Weathering and vegetation
+
+- **Crusts and salts.** Black crusts of dust and sulphur, fixed by gypsum, and white salt veils form on Brussels fronts ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Blue stone.** Weathers to light grey outdoors and stays greyish-blue where sheltered or worn, as recorded for the same stone at Aachen ([Aachen: Denkmal-Glossar](https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/expedition-altstadt/download/260305-sta080-denkmal-glossar.pdf?cid=zq7)).
+- **Vegetation.** Not documented online.
+
+### 10. Architects and builders
+
+- **Josse Van Kriekinge.** Rue Jenneval 15, 1902 ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Frans Hemelsoet.** Boulevard Lambermont 73, Schaerbeek, 1908 ([UCLouvain: Porotto and Ledent](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download)).
+- **A. Buissonet and the Carsoel brothers.** Rue Faider 35–37 (1880) and terraces on rue Paul-Émile Janson (1900–03), Ixelles ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Speculative builders.** Not identified in the sources opened.
+
+### 11. Real examples
+
+- **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+  - Maps: [Google Maps: Avenue Jules de Trooz 12, Woluwe-Saint-Pierre](https://www.google.com/maps/search/?api=1&query=Avenue+Jules+de+Trooz+12,+Woluwe-Saint-Pierre)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Avenue Jules de Trooz".
+  - Images: [Google Images: maison bourgeoise bel-étage Avenue Jules de Trooz Woluwe-Saint-Pierre](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+bel-%C3%A9tage+Avenue+Jules+de+Trooz+Woluwe-Saint-Pierre)
+- **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+  - Maps: [Google Maps: Rue Jenneval 15, Bruxelles](https://www.google.com/maps/search/?api=1&query=Rue+Jenneval+15,+Bruxelles)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Jenneval".
+  - Images: [Google Images: maison bourgeoise Rue Jenneval Bruxelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Jenneval+Bruxelles)
+- **Rue Faider, Ixelles (Brussels-Capital Region)**. A street of *maisons bourgeoises* built in 1885–1900 in the Tenbosch quarter ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+  - Maps: [Google Maps: Rue Faider, Ixelles](https://www.google.com/maps/search/?api=1&query=Rue+Faider,+Ixelles)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Faider Ixelles".
+  - Images: [Google Images: maison bourgeoise Rue Faider Ixelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Faider+Ixelles)
+
+### 12. Nano Banana 3 prompt
+
+> Two mirrored town houses at Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels, as they stood in the 1930s in a continuous terrace. Draw flat fronts about 6 m wide, each with one wide bay and one narrow stair bay; a half-buried kitchen floor at street level; front steps up to a tall raised main floor; white brick with a blue-grey limestone plinth, window surrounds and stringcourses; a first-floor balcony with curving iron railings; windows that shrink floor by floor; a level cornice; setts with tram rails, tram poles and overhead wires; a cast-iron street lamp; a square red post box. Leave out roller shutters, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [UCLouvain: La maison mitoyenne bruxelloise (chapter)](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download): plot widths, depth, bays, ceilings, bel-étage height, cornice heights, relief rules, structure, regulations.
+- [bdt (Brussels Housing atlas): Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477): 1914 twin houses, white brick and blue limestone, iron balcony, 3.8 m and 2.6 m rooms.
+- [erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf): floor order, unequal bays, shrinking windows, Rue Jenneval 15.
+- [UCLouvain: Porotto and Ledent, ISUF 2020](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download): one-third and two-thirds split, Hemelsoet.
+- [UCLouvain: Ledent and Masson, Living Utopia – Leaving Utopia](https://research.dial.uclouvain.be/bitstreams/dd9d9c35-c0f6-48e3-83d4-0e1174e6a8d4/download): heights of 10–15 m, 140,000 pre-1918 houses.
+- [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): street dates, plan, white or blue stone, Rue Faider 35–37, Carsoel brothers.
+- [Bruxelles Patrimoines 32: La rue vue par les artistes de la fin du XIXe siècle](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7): street lamps, kiosks, tram poles and other street furniture.
+- [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite): black crusts and salt veils.
+- [Aachen: Denkmal-Glossar](https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/expedition-altstadt/download/260305-sta080-denkmal-glossar.pdf?cid=zq7): blue stone weathering.
+- [de.wikipedia: Luftmine](https://de.wikipedia.org/wiki/Luftmine): general damage sequence, reused from Run 4's common chapter.
+- [Wikipedia: Rothenburg ob der Tauber](https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber): general damage sequence, reused from Run 4's common chapter.
+- [nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei): setts, reused from Run 4's common chapter.
+- [Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html): post box, reused from Run 4's common chapter.
+
+### 14. Confidence
+
+**Confidence: High.** Plot and bay widths, ceiling heights, the raised floor and the front order come from academic studies and a measured atlas entry; render colours, roof details, window sizes, floor-by-floor heights and the street-lamp shape are not documented online, and only one example has recorded materials.
+
+## BE-5 · Brussels Art Nouveau (*Art nouveau bruxellois*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** A tall, narrow terrace front on the bel-étage plot that bulges into bow and box windows on exposed iron columns, wrapped in whiplash ironwork, in white stone or many-coloured brick with a pastel sgraffito frieze under the eaves.
+
+### 1. Name and local term
+
+Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)); its signature wall decoration is the *sgraffite* (sgraffito), a light plaster coat incised to reveal a dark one beneath and then coloured ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)). Style, not building type: the same ironwork, bow windows and sgraffito dress town houses, artists' houses, shopfronts, department stores, a workers' hall, villas and even a school playground ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+
+### 2. Regions and period
+
+- **When.** From the early 1890s; "more formal and geometric after 1900"; Horta's Art Nouveau features faded after about 1910 ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)). The oldest preserved sgraffito front dates from 1882 ([patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
+- **Where.** Brussels and its communes, going by the addresses in the sources: Saint-Gilles, Ixelles, Etterbeek, Schaerbeek, Koekelberg and the Square Ambiorix.
+- **Stood in the 1930s, lost since.** Horta's Maison du Peuple was demolished in 1965 and the À l'Innovation store burned in 1967 ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)); both belong in a 1930s street but survive only in old photographs.
+
+### 3. Building types
+
+- **Town houses and artists' houses.** Tassel, Solvay, van Eetvelde and Hannon; the Hankar, Saint-Cyr and Cauchie houses ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)).
+- **Shops and stores.** The former Chemiserie Niguet shopfront at 13 rue Royale; the Old England, À l'Innovation and Waucquez department stores (same source).
+- **Workers' hall and villa.** The Maison du Peuple; Bloemenwerf at Uccle (same source).
+- **School.** A sgraffito in the covered playground of the Josaphat school group, Schaerbeek ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+
+### 4. Silhouette and roof
+
+- **Tall and narrow.** Saint-Cyr's front is 4 m wide and of "extraordinary height" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hôtel Tassel's four-storey front has bow-window openings that "become increasingly large as the floors go up" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Asymmetric, offset bays.** At the Hankar House the entrance-and-stair third is set half a storey off the two-thirds of reception rooms; a three-storey box bay on stone corbels forms a fourth-floor balcony, and curving iron columns carry an overhanging roof ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+- **Roof.** Beyond Hankar's overhanging eaves, roof forms are not documented online.
+
+### 5. Facade
+
+- **Stone or coloured brick.** Tassel is "white stone with some blue-limestone elements" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)); Saint-Cyr polychrome brick with ornate balustrades on every floor ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hankar "different shades and colours of brick and stone" ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)); Ixelles fronts add metal and *brique émaillée* (glazed brick) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Iron on show.** Tassel's front columns are iron, with large brackets and exposed rivets, carrying the bay window ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
+- **Glass and tile.** Bow windows, stained-glass door lights and skylights, and ceramic tiles on Old England ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)).
+
+**Palette:** white stone with blue-grey limestone, or mixed and glazed brick; sgraffito in black line on a pale ground with pastel fills and occasional gold leaf; ironwork colour not documented (reading of the sources).
+
+### 6. Signature details
+
+- **Whiplash iron.** "Scrolling 'whiplash' forms" on doorways, balconies and gratings ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)); Saint-Cyr carries "a large amount of wrought iron with geometric and vegetal motifs" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
+- **Sgraffito panels.** A black mortar coat under a light one, incised to show the black, coloured in the mortar or painted with pigments in water glass, sometimes gilded; placed "sous les fenêtres, les corniches ou les balcons" (under windows, cornices or balconies), rarely over a whole front; motifs of flowers, interlaced plants, stylised women and geometric figures ([patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
+- **Arcaded eaves frieze.** Painted panels under the windows and in an arcaded frieze at the eaves of the Hankar House ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+
+**Street furniture:** Wrought-iron shop signs such as Louis Van Boeckel's dragon of 1897, with the Brussels street set of about 10,000 repeated street lamps, tram poles and wires, news kiosks and advertising columns ([Bruxelles Patrimoines 32: La rue vue par les artistes](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7)); setts ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)).
+
+### 7. Typical proportions
+
+- **Fronts.** Saint-Cyr 4 m wide ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Tassel on a plot "8 m by 27 m", the frontage side not stated, four storeys and 619 m² of floor ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Sgraffito coats.** A levelling coat of about 10 mm, a dark coat of 10–15 mm and a light coat of 1–2 mm; designs drawn at 1:10 and transferred at full size ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Not found.** Storey heights and window sizes.
+
+**Kit fit:** As an estimate, Saint-Cyr is exactly one 400 cm bay and Tassel's 8 m two bays if 8 m is the frontage; with no storey heights documented, reuse BE-4's estimated 420 cm main floor and 305–405 cm upper floors, and add three special pieces: a bow window that widens floor by floor, a three-storey box bay on corbels, and a stair-bay window column offset half a storey.
+
+### 8. Damaged and ruined look
+
+- **Structure.** Tassel is "Solid Construction", with elaborate stone and iron work ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)), and its bay hangs on iron columns ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
+- **How sgraffito fails.** Frost lifts the coats, driving rain pits the surface, and crystallising salts cause crumbling, flaking and cavities ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)); estimate: where the thin light coat flakes, the near-black coat shows as dark patches.
+- **Estimate for a shelled front.** Bent whiplash railings, empty bow-window frames, rust-streaked iron columns and brick backing behind broken stone.
+- **War record.** No war damage to these houses is documented online.
+
+### 9. Weathering and vegetation
+
+- **Sgraffito ageing.** Colours fade under rain and wind, dust and sulphur form black crusts fixed by gypsum, salts leave a white veil, and sandblasting and overpainting are "the most brutal" damage ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Neglect.** Saint-Cyr stood in poor repair until a restoration completed by March 2013 ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
+- **Vegetation.** Not documented online.
+
+### 10. Architects and builders
+
+- **Architects.** Victor Horta (Hôtel Tassel; Maison Pierron, rue de l'Aqueduc 157; Maison Vinck, rue Washington 85, altered in 1927 by Adrien Blomme); Paul Hankar (his own house; the paired houses for the painters Ciamberlani and Janssens, rue Defacqz 48 and 50) ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)); Gustave Strauven (Saint-Cyr; chaussée de Wavre 519) ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House); [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
+- **Sgraffito artists.** Paul Cauchie, Privat-Livemont and Adolphe Crespin ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)); Jean Baes with the sculptor Jean Dillens for the 1882 front ([patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)). At the Hankar House, Wikipedia credits Albert Ciamberlani with the sgraffito and Crespin with the painted panels (attribution uncertain) ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+
+### 11. Real examples
+
+- **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+  - Maps: [Google Maps: Hôtel Tassel, Rue Paul-Émile Janson 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Tassel,+Rue+Paul-%C3%89mile+Janson+6,+Bruxelles)
+  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files)
+  - Images: [Google Images: Art Nouveau Hôtel Tassel Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+H%C3%B4tel+Tassel+Bruxelles)
+- **Saint-Cyr House, Square Ambiorix 11, Brussels (Brussels-Capital Region)**. Strauven, 1901–03: the 4 m polychrome-brick front heavy with iron; survived and was restored by 2013 ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
+  - Maps: [Google Maps: Maison Saint-Cyr, Square Ambiorix 11, Bruxelles](https://www.google.com/maps/search/?api=1&query=Maison+Saint-Cyr,+Square+Ambiorix+11,+Bruxelles)
+  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files)
+  - Images: [Google Images: Art Nouveau Maison Saint-Cyr Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Saint-Cyr+Bruxelles)
+- **Hankar House, Rue Defacqz 71, Saint-Gilles (Brussels-Capital Region)**. Hankar's own house of 1893, with its box bay and eaves frieze ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
+  - Maps: [Google Maps: Maison Hankar, Rue Defacqz 71, Saint-Gilles](https://www.google.com/maps/search/?api=1&query=Maison+Hankar,+Rue+Defacqz+71,+Saint-Gilles)
+  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files)
+  - Images: [Google Images: Art Nouveau Maison Hankar Saint-Gilles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Hankar+Saint-Gilles)
+- **Cauchie House, Rue des Francs 5, Etterbeek (Brussels-Capital Region)**. Paul Cauchie's house-studio of 1905, the sgraffito showcase ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
+  - Maps: [Google Maps: Maison Cauchie, Rue des Francs 5, Etterbeek](https://www.google.com/maps/search/?api=1&query=Maison+Cauchie,+Rue+des+Francs+5,+Etterbeek)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Cauchie".
+  - Images: [Google Images: Art Nouveau sgraffito Maison Cauchie Etterbeek](https://www.google.com/search?tbm=isch&q=Art+Nouveau+sgraffito+Maison+Cauchie+Etterbeek)
+
+### 12. Nano Banana 3 prompt
+
+> Paul Hankar's own house at Rue Defacqz 71, Saint-Gilles, Brussels, between plain terrace neighbours, as it stood in the 1930s. Draw an asymmetric narrow front in different shades of brick and stone; the entrance-and-stair third with its small windows set half a storey off the rest; a three-storey projecting box bay on stone corbels ending in a balcony; a ground-floor bow window and a large studio window above; curving iron columns carrying an overhanging roof; wrought-iron railings with floral whiplash curls; pastel sgraffito panels under the windows and an arcaded frieze at the eaves; a sett-paved street with a cast-iron lamp. Leave out modern cars, plastic windows and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels): period, building types, materials, ironwork, architects, addresses, losses.
+- [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House): asymmetric front, offset stair bay, box bay, iron columns, materials, painted panels, attribution.
+- [Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel): iron columns carrying the bay.
+- [Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House): 4 m front, polychrome brick, wrought iron, restoration.
+- [bdt (Brussels Housing atlas): Hôtel Tassel](https://bdt.degruyter.com/?p=22483): plot, storeys, stone, structure.
+- [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite): sgraffito coats, decay, artists, school example.
+- [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade): black and light mortars, water glass, gold leaf, placement, motifs, the 1882 front, Cauchie on rue des Francs.
+- [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): glazed brick, Hankar and Horta addresses.
+- [Bruxelles Patrimoines 32: La rue vue par les artistes de la fin du XIXe siècle](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7): shop signs and street furniture.
+- [nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei): setts, reused from Run 4's common chapter.
+
+### 14. Confidence
+
+**Confidence: High.** The look, ironwork, sgraffito technique and examples are well sourced; numbers are thin (two front widths and the sgraffito coats), storey heights and window sizes are not documented online, and the Hankar House sgraffito attribution is unsettled.
+
+## BE-6 · Belgian-coast Anglo-Norman villa (*Anglo-Normandische stijl*, *cottagestijl*)
+
+**Category:** Regional or vernacular
+**At a glance:** A free-standing seaside villa in a garden, under a busy roofscape of half-hipped, bent and catslide roofs with deep eaves and tall chimneys, with half-timbered gables over brick or white render and full-height angled bay windows.
+
+### 1. Name and local term
+
+The Belgian-coast villa is called *Anglo-Normandische stijl* (Anglo-Norman style) or *cottagestijl* (cottage style) in Dutch; the Inventaris calls Villa Ma Normandie an Anglo-Norman *duinhuis* (dune house) ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)). Knokke's records call the later variant *Normandische stijl* (Normandy style) ([Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400)). Style, not building type: the same roofs, half-timbered gables and bays appear on detached villas, hotels, a casino, shop-houses and kiosks of the De Haan resort ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+
+### 2. Regions and period
+
+- **De Haan Concessie.** From 1889 the State leased 50 ha of dunes for 90 years to private developers, Belgium's first large leasehold scheme, with a fixed plan and strict rules; Joseph Stübben's extension plan is dated 20 November 1910 ([VLIZ: Concessie brochure](https://www.vliz.be/imisdocs/publications/ocrd/381910.pdf)). Its villas date from 1890 into the interwar years, built towards "een uniforme stijl" (a uniform style) ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+- **Knokke–Het Zoute.** Stübben's general rules of March 1909 set building heights and lines, and a second set of 1921 governed looks and materials; the early villas follow the English rural cottage, often Arts and Crafts, while after 1918 plans grow more irregular and roofs more complex in the Normandy style, with Art Deco touches in the 1920s ([Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400)).
+- **Post-war, leave out.** The white-fronted *hoevestijl* (farmhouse style) of the Zoute after 1940, and Villa Clair Séjour (1946) at De Haan ([Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400); [Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+
+### 3. Building types
+
+- **Villa.** Detached, in compulsory planting ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+- **Hotel.** Le Grand Hôtel du Coq-sur-Mer, begun in 1898 with 62 rooms; the Grand Hôtel Belle Vue, opened in 1912 (same source).
+- **Casino, shop-house and kiosk.** A casino of 1899, the Haegebaert shop-house of 1931 and kiosks of about 1904 (same source).
+
+### 4. Silhouette and roof
+
+- **Roof menu.** Slate hipped roofs (*leien schilddak*), pantile saddle roofs, bent hipped roofs (*geknikt schilddak*), half-hipped roofs (*afgewolfd zadeldak*, "wolf-ended"), mansards and catslide roofs (*sleepdak*), with many dormers and one villa with a tower ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+- **Deep eaves.** Overhanging eaves on modillions, as on Villa La Bonne Auberge's bent saddle roof (same source); "steep pitches, deep eaves", dormers and chimneys at Het Zoute, where reed thatch also occurs ([Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400)).
+- **Chimneys.** High chimneys with chimney breasts at Ma Normandie ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
+- **Pitch.** No source gives degrees.
+
+### 5. Facade
+
+- **Walls.** Brick, whitewashed brick, or rendered and painted fronts, with pseudo-half-timbering (*pseudo-vakwerk*) and timber cladding in the gable tops, over rubble-stone basements ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)); at Het Zoute a brick base under a plastered upper wall with decorative half-timbering ([Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400)).
+- **Bays and terrace.** Ma Normandie steps down the dune over two to three levels, with full-height angled bay windows (*erkers*) and a terrace whose twin stairs flank a round-arched gateway to the basement ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
+- **Windows.** Small-pane glazing and shutters (*luiken*) ([Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400)).
+- **A 1933 example.** Villa Beaumesnil has a high unpainted brick plinth under a double brick cornice, real (not applied) half-timbering with carved gable tips and bargeboards, bay windows, a long wooden first-floor balcony and flat-tile roofs ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
+
+**Palette:** red-brown brick or whitewashed and painted render, dark timbering, white-painted woodwork (Beaumesnil), grey slate or red pantile roofs; tile and shutter colours not documented (reading of the sources).
+
+### 6. Signature details
+
+- **Half-timbered gables.** Mostly applied boards on brick, real timber at Beaumesnil ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376); [Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
+- **Garage in the dune.** Ma Normandie has a garage cut into the dune ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
+- **Hedges.** Beaumesnil hides behind a high hedge ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
+
+**Street furniture:** A tram station at the edge of the Concessie, pagoda-shaped kiosks, and compulsory garden planting ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+
+### 7. Typical proportions
+
+- **Villa Beaumesnil.** A main volume of five bays and two storeys with a lower east wing of two bays and one storey ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
+- **Heights.** Villas of two to three levels ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)); the Beau Séjour hotel of four storeys plus an attic ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+- **Not found.** Roof pitch, storey heights, window sizes, plot sizes, setbacks and the figures in the 1889, 1909 and 1921 rules.
+
+**Kit fit:** These are detached houses, not terraces, so use the 400 cm bay for wall panels only; as an estimate, Beaumesnil's main front is about 20 m at five kit bays (5 × 400 cm), but its real bay width is undocumented, and the steep roofs need their own half-hipped, bent and catslide pieces at a pitch to be measured on site.
+
+### 8. Damaged and ruined look
+
+- **Construction.** Brick walls, partly rendered and painted, with applied half-timbering over rubble basements ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+- **How it fails (estimate).** Blast strips the applied boards and roof covering, showing plain brick or render behind the "timber"; real half-timbering, as at Beaumesnil, burns and leaves the brick plinth.
+- **War record.** No war damage to these villas is documented online.
+
+### 9. Weathering and vegetation
+
+- **Gardens.** Planting was compulsory under the Concessie rules ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)), and hedges screen the villas ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
+- **Salt and sand wear.** Not documented online.
+
+### 10. Architects and builders
+
+- **Planner.** Joseph Stübben, for the De Haan extension plan of 1910 and the Zoute rules of 1909 ([VLIZ: Concessie brochure](https://www.vliz.be/imisdocs/publications/ocrd/381910.pdf); [Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400)).
+- **Florimond Vervalcke.** Villa Beaumesnil, 1933 ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
+- **De Haan.** Oscar Dumon (Bruges), Georges Hobé (Brussels), René Derleyn (Wenduine), Léon Ide and Maurice Haegebaert (De Haan), Gustave Fache (Mouscron) and Robert Thoelen (Brussels), without house attributions in the record ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+- **Knokke.** A. Pirenne, J. Viérin, R. Heyneman, A. Dugardyn and others ([Inventaris: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400)).
+
+### 11. Real examples
+
+- **Villa Ma Normandie, Koninklijke Baan 9, De Haan (West Flanders)**. Probably of the 1920s: the Anglo-Norman dune house with angled bays, a terrace gateway and a garage in the dune ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
+  - Maps: [Google Maps: Koninklijke Baan 9, De Haan](https://www.google.com/maps/search/?api=1&query=Koninklijke+Baan+9,+De+Haan)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Ma Normandie De Haan".
+  - Images: [Google Images: Anglo-Normandische villa Ma Normandie De Haan](https://www.google.com/search?tbm=isch&q=Anglo-Normandische+villa+Ma+Normandie+De+Haan)
+- **Villa La Bonne Auberge, Maria-Hendrikalaan 10, De Haan (West Flanders)**. Inside the protected Concessie, with an overhanging bent saddle roof on modillions ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
+  - Maps: [Google Maps: Maria-Hendrikalaan 10, De Haan](https://www.google.com/maps/search/?api=1&query=Maria-Hendrikalaan+10,+De+Haan)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Concessie De Haan".
+  - Images: [Google Images: cottagestijl villa Concessie De Haan](https://www.google.com/search?tbm=isch&q=cottagestijl+villa+Concessie+De+Haan)
+- **Villa Beaumesnil, Zoutelaan 126, Knokke-Heist (West Flanders)**. Vervalcke's half-timbered villa of 1933 at Het Zoute; the garage and caretaker's house of 1985 are post-war additions ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
+  - Maps: [Google Maps: Zoutelaan 126, Knokke-Heist](https://www.google.com/maps/search/?api=1&query=Zoutelaan+126,+Knokke-Heist)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zoutelaan Knokke".
+  - Images: [Google Images: Normandische stijl villa Het Zoute Knokke](https://www.google.com/search?tbm=isch&q=Normandische+stijl+villa+Het+Zoute+Knokke)
+
+### 12. Nano Banana 3 prompt
+
+> Villa Ma Normandie and its neighbours on the Koninklijke Baan in the De Haan Concessie, Belgian coast, as they stood in the 1930s. Draw a detached villa stepping down a dune over two to three levels; half-hipped and bent hipped roofs with deep eaves on modillions and many dormers; tall chimneys with chimney breasts; half-timbering in the upper walls and gable tops over brick and white render; full-height angled bay windows; a terrace with twin stairs either side of a round-arched basement gateway; a garage cut into the dune; grey slate and red pantile roofs; white-painted woodwork and small-pane windows with shutters; hedged gardens, a pagoda-shaped kiosk and a coast-tram stop. Leave out post-war apartment blocks, modern cars and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Inventaris Onroerend Erfgoed: De Haan Concessie, central part (13376)](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376): building types, roof menu, walls, half-timbering, planting, tram station, kiosks, architects.
+- [Inventaris Onroerend Erfgoed: Villa Ma Normandie, Koninklijke Baan 9, De Haan (85822)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822): dune house, roofs, chimneys, bays, terrace, garage.
+- [Inventaris Onroerend Erfgoed: Villa Beaumesnil, Zoutelaan 126, Knokke (59018)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018): five bays, plinth, real half-timbering, flat tiles, white joinery, hedge, 1985 additions.
+- [Inventaris Onroerend Erfgoed: Knokke – Het Zoute](https://inventaris.onroerenderfgoed.be/themas/14400): 1909 and 1921 rules, cottage and Normandy styles, materials, steep roofs, architects, post-war drift.
+- [VLIZ: De Haan Concessie brochure](https://www.vliz.be/imisdocs/publications/ocrd/381910.pdf): 1889 leasehold, Stübben plan of 1910.
+
+### 14. Confidence
+
+**Confidence: Medium.** Roof forms, wall materials and the resort setting are well sourced from heritage records; roof pitch, storey heights, window and plot sizes, colours of tiles and shutters and any war record are not documented online.
+
+## BE-7 · Interwar Art Deco apartment block (*immeuble à appartements*, *appartementsgebouw*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** A tall private block of flats in brick and imitation stone over a concrete frame, its front stacked with oriels, corner rotundas and steel-banded balconies, and topped by a stepped, star-shaped or mansard crown.
+
+### 1. Name and local term
+
+The style is the interwar Art Deco apartment block: in French *immeuble à appartements* or *immeuble de rapport* (rental block), in Dutch *appartementsgebouw*, and *art déco* in both ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)). Style, not building type: the same stepped mouldings, oriels and corner rotundas dress blocks of flats and a theatre ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)), and a few town houses ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+
+### 2. Regions and period
+
+- **Brussels, 1921–1939.** Dated examples run from the Halles America (1921) to the Résidence Insula (1939) ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); in the Tenbosch quarter of Ixelles, Art Deco appears only sporadically ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Antwerp, 1928.** François Dens's block on the Jan Van Rijswijcklaan is recorded as Art Deco, before Dens turned to a businesslike modernism ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
+- **Not this style.** The modernist works in the Brussels book, such as Victor Bourgeois's Cité Moderne (1922) and the Clarté block (1938) ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)), and the Blomme blocks of 1928 and 1936, which are sober, with large glazed bays and no ornament ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)), are best left out (reading of the sources).
+
+### 3. Building types
+
+- **Blocks of flats and *résidences*.** The Résidence Palace held 180 flats ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); it is dated from 1923 in the Brussels book but 1927 in the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
+- **Corner blocks.** Corner plots favoured rental blocks ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)), and the Dens block has a large corner shop ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
+- **Theatre and town house.** La Luna theatre (1929), in white render ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)), and Jean-Jules Eggericx's house for the widow Petrucci-Wolfers, rue De Praetere 18–20, Ixelles ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+
+### 4. Silhouette and roof
+
+- **Height.** From three or four levels to nine storeys at the Résidence du Floréal ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); the Résidence de la Cambre has 17 storeys according to Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 18 floors according to the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)) and the Brussels book.
+- **Stepped crowns.** The Cambre tower has a symmetrically stepped profile and was nicknamed "la tour Chicago" ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)); Marcel Peeters's Pavillons Français step back in tiers (*gradins*) after American skyscrapers ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+- **Star and mansard crowns.** A star-shaped crown tops the Palais de la Folle Chanson, and round porthole windows light the mansard of the Résidence Solbosch (1937) (same source); the Dens block has a pseudo-mansard of about ten attic rooms, its centre crowned by a gable-shaped top on spiral ornaments ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
+- **Corners.** Corner rotundas by Jean-Florian Collin and Alphonse Malcorps ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+
+### 5. Facade
+
+- **Walls.** Brick with imitation natural stone ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)); a natural-stone plinth under imitation-stone cladding at the Résidence Palace, dark brick at the Résidence du Floréal, light yellow brick at the Insula ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); Boom brick with white stone pinnacles over a ground floor faced in grey stone and Swedish granite at the Cambre ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)).
+- **Oriels.** At the Dens block, strongly profiled rising bay windows (*erkers*), three-sided alternating with two-sided, stand on stepped corbels and are linked by balconies along the Karel Oomsstraat ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)); Malcorps's block on the rue du Trône (1935) adds steel bands to its balconies ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+- **Entrances.** Collin set vertical glazed bays over the entrance between vertical buttresses crowned in steel, at the Palais du Congo (1931) and the Résidence Ernestine (1937) (same source).
+- **Windows.** Triple-light windows (*drielichten*) with glazing bars ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)); horizontal windows under continuous lintels at the Insula ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+
+**Palette:** dark brick or light yellow brick, white render and pale imitation stone, white stone and grey granite trim, dark steel and wrought iron (reading of the sources).
+
+### 6. Signature details
+
+- **Stepped ornament.** Stepped mouldings (*redents*) and scroll friezes, as at the Résidence Palace, and a stepped canopy over the entrance of the Résidence Basilique, 1937 ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+- **Ironwork.** Wrought-iron railings in a repeating geometric pattern ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
+- **Glazed terracotta.** Eugène Dhuicque's front on the rue Antoine Dansaert (1927) carries banana and orange trees in glazed terracotta ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+
+**Street furniture:** Telephone kiosks came under the state RTT service from 1932, design not found ([nl.wikipedia: Telefooncel](https://nl.wikipedia.org/wiki/Telefooncel)); adverts could show Stella Artois lager, on the market from 1926 ([nl.wikipedia: Stella Artois](https://nl.wikipedia.org/wiki/Stella_Artois)), and Belga cigarettes, launched in 1923 in the national colours ([fr.wikipedia: Belga](https://fr.wikipedia.org/wiki/Belga_(cigarette))).
+
+### 7. Typical proportions
+
+- **The Dens block.** Eight bays wide and eight storeys high, with permission to rise 6.5 m above the maximum height ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
+- **Low variant.** Early social housing blocks stopped at four or five floors because lifts were not yet affordable in the social sector ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
+- **Not found.** Storey heights, bay widths, window sizes and the figures of the communes' height rules, which Stanislas Jasinski criticised ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+
+**Kit fit:** No storey height is documented; as an estimate keep 350 cm (unverified), which makes the Dens front about 32 m (8 × 400 cm), its extra 6.5 m about two storeys (6.5 ÷ 3.5 ≈ 1.9) and the Cambre tower 60–63 m (17 or 18 × 3.5 m). Add three-sided and two-sided oriel pieces on stepped corbels, a corner rotunda, a pseudo-mansard with porthole windows and stepped crown stages.
+
+### 8. Damaged and ruined look
+
+- **Construction.** A reinforced-concrete skeleton on the Hennebique system behind the brick and imitation-stone fronts ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)); a concrete structure at the Cambre ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)).
+- **How it fails (estimate).** Brick infill and cladding fall out of the frame, leaving floor slabs stacked on a grid of columns.
+- **War record.** No war damage to these blocks is documented online.
+
+### 9. Weathering and vegetation
+
+- **Planters.** The Résidence Insula has built-in planters at ground-floor level ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+- **Wear.** How the render, imitation stone and steel joinery weathered is not documented online.
+
+### 10. Architects and builders
+
+- **Antwerp.** François Dens, for August Broeckx & Co., with the contractor P. Lecluyse & Zonen of Berchem ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
+- **Brussels.** Michel Polak and Lucien Kaisin (Résidence Palace), Antoine Courtens (Palais de la Folle Chanson), Jean-Florian Collin and Stanislas Jasinski (Le Tonneau, Avenue du Général de Gaulle 51, Ixelles, 1935), Alphonse Malcorps (rue du Trône) and Eugène Dhuicque (rue Antoine Dansaert) ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); Marcel Peeters (Résidence de la Cambre) ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)); Jean-Jules Eggericx (the Petrucci-Wolfers house) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+
+### 11. Real examples
+
+- **Jan Van Rijswijcklaan 1–3 and Karel Oomsstraat 2–2A, Antwerp (Antwerp)**. Dens designed the corner block in 1928, and a second permit added the pseudo-mansard during building, late that year ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
+  - Maps: [Google Maps: Jan Van Rijswijcklaan 1, Antwerpen](https://www.google.com/maps/search/?api=1&query=Jan+Van+Rijswijcklaan+1,+Antwerpen)
+  - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; not checked for this block)
+  - Images: [Google Images: art deco Jan Van Rijswijcklaan 1 Antwerpen](https://www.google.com/search?tbm=isch&q=art+deco+Jan+Van+Rijswijcklaan+1+Antwerpen)
+- **Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles (Brussels-Capital Region)**. Peeters's tower, protected on 14 July 2005, is dated 1938–39 by Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 1937 by the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
+  - Maps: [Google Maps: Boulevard Général Jacques 20, Ixelles](https://www.google.com/maps/search/?api=1&query=Boulevard+G%C3%A9n%C3%A9ral+Jacques+20,+Ixelles)
+  - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
+  - Images: [Google Images: Résidence de la Cambre art deco Ixelles](https://www.google.com/search?tbm=isch&q=R%C3%A9sidence+de+la+Cambre+art+deco+Ixelles)
+- **Palais de la Folle Chanson, Rond-point de l'Étoile, Ixelles (Brussels-Capital Region)**. Antoine Courtens's block of 1928 ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
+  - Maps: [Google Maps: Palais de la Folle Chanson, Ixelles](https://www.google.com/maps/search/?api=1&query=Palais+de+la+Folle+Chanson,+Ixelles)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Palais de la Folle Chanson".
+  - Images: [Google Images: art deco Palais de la Folle Chanson Ixelles](https://www.google.com/search?tbm=isch&q=art+deco+Palais+de+la+Folle+Chanson+Ixelles)
+
+### 12. Nano Banana 3 prompt
+
+> The Art Deco block of flats by François Dens on the corner of the Jan Van Rijswijcklaan and the Karel Oomsstraat in Antwerp, as it stood in the 1930s. Draw an eight-storey corner block, eight bays wide, with fronts of brick and imitation natural stone; strongly profiled rising bay windows, three-sided alternating with two-sided, on stepped corbels; balconies linking the bays on the side street; triple-light windows with glazing bars; wrought-iron railings in a repeating geometric pattern; a pseudo-mansard attic storey; a gable-shaped top on spiral ornaments crowning the centre; a large corner shop with adverts for Stella Artois lager and Belga cigarettes. Leave out modern cars, plastic window frames and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [patrimoine.brussels: Immeubles à appartements de l'entre-deux-guerres](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres): local terms, Brussels dates, building types, crowns, mansards, rotundas, wall materials, windows, ornament, architects.
+- [Inventaris Onroerend Erfgoed: Jan Van Rijswijcklaan 1–3 / Karel Oomsstraat 2–2A, Antwerpen (6912)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912): Dens 1928, eight bays by eight storeys, height excess, Hennebique frame, oriels, pseudo-mansard, railings, corner shop.
+- [Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre): 1938–39, Peeters, 17 storeys, stepped profile, concrete, Boom brick and stones, protection in 2005.
+- [bdt (Brussels Housing atlas): Perpetuating or Opposing the Terraced House in Brussels](https://bdt.degruyter.com/?p=22478): 18 floors and 1937 for the Cambre, 1927 for the Résidence Palace, four-to-five-floor social blocks.
+- [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): Art Deco sporadic in the quarter, Eggericx house, sober Blomme blocks.
+- [nl.wikipedia: Telefooncel](https://nl.wikipedia.org/wiki/Telefooncel): RTT telephone kiosks from 1932.
+- [nl.wikipedia: Stella Artois](https://nl.wikipedia.org/wiki/Stella_Artois): lager on the market from 1926.
+- [fr.wikipedia: Belga (cigarette)](https://fr.wikipedia.org/wiki/Belga_(cigarette)): cigarettes launched in 1923 in the national colours.
+
+### 14. Confidence
+
+**Confidence: Medium.** Forms, materials and ornament rest on one Brussels heritage book and one Antwerp heritage record; storey heights, bay widths and window sizes are not documented online, and the Cambre's height and date and the Résidence Palace's date are in conflict.
+
+## BE-8 · Antwerp dock warehouse and sawtooth shed (*magazijn*, *loods*, *zaagdak*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** A port warehouse of the Antwerp docks: either a long single-storey shed of parallel north-lit sawtooth naves behind a screen of banded red-brick gables, or a multi-storey store with stacked loading hatches under a hoist beam.
+
+### 1. Name and local term
+
+The Flemish inventory calls these buildings *magazijnen* (warehouses) and *loodsen* (sheds), roofed with a *zaagdak* (sawtooth roof) ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)). Style, not building type: the same banded red brick, hardstone plinths, iron-fitted gates and loading hatches dress quay sheds, a shipping line's customs store and city warehouses with offices and stables ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498); [Inventaris 6285: Vlaanderenstraat 5–7](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285)).
+
+### 2. Regions and period
+
+- **Antwerp docks and the Eilandje, 1893–1922.** The Red Star Line built its buildings 1 to 3 in 1893, 1902 and 1921–22 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)); Montevideo was designed and built in 1897 and handed over in 1899 ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)); Godfried was built in 1904–05 ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+- **City streets.** Private warehouses of 1897 on the Vlaanderenstraat ([Inventaris 6285: Vlaanderenstraat 5–7](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285)) and 1902 on the Marnixstraat ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)).
+
+### 3. Building types
+
+- **Quay shed.** Montevideo is 22 separately let sheds, entered from the Kattendijkdok-Westkaai or the Braziliëstraat ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
+- **Multi-storey store.** Godfried is lit from a small inner courtyard ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+- **City warehouse.** Vlaanderenstraat 5–7 combines a warehouse with offices, a coach house and a stable ([Inventaris 6285: Vlaanderenstraat 5–7](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285)).
+
+### 4. Silhouette and roof
+
+- **Sawtooth shed.** Montevideo is a rectangle of parallel naves under a *zaagdak* on half-Polonceau trusses, the glazed slope of each tooth facing north; its long sides show a row of *manke tuitgevels*, probably lopsided gables following each tooth (estimate from *mank*, "limping"), and its end gables are blind ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
+- **Low quay shed.** Red Star Line 1 is a single-storey shed divided by pilaster strips (*lisenen*) under a lightly pitched saddle roof; its tall chimney has gone ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
+- **Stone-faced store.** Godfried is a flat-roofed block whose two-bay centre rises higher into a blind attic under a heavy cornice ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+- **Gable warehouse.** Marnixstraat 30 has its ridge at right angles to the street behind a pointed gable (*puntgevel*), closed by a cope-shaped timber cornice ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)).
+
+### 5. Facade
+
+- **Banded brick.** Red brick in cross bond with bands of *klampsteen* (clamp-fired brick) and *speklagen* (horizontal bands) of white stone over a blue hardstone plinth ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)); black and yellow brick bands and arch mouldings at Marnixstraat 30 ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)); black-brick bands and posts at Red Star Line 1 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
+- **Gates.** Round-arched gates with radial iron tracery in the fanlights, timber leaves with wrought-iron fittings, cast-iron consoles and flanking pseudo-loopholes ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
+- **Windows.** Segment-arched two-light windows under double relieving arches of purple-red *klampsteen* ([Inventaris 6285: Vlaanderenstraat 5–7](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285)); small-paned windows with timber shutters ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)); wide metal-framed windows between colossal Ionic pilasters at Red Star Line 3 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
+- **Stone front.** Godfried is faced in rubble of Gileppe sandstone (*grès de la Gileppe*) with blue hardstone, symmetrical about its axis ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+
+**Palette:** red brick with purple-red, black or yellow brick bands, white stone bands and dressings, blue-grey hardstone plinths, sandstone rubble, red lettering, timber gates and shutters and wrought iron of unrecorded colour (reading of the sources).
+
+### 6. Signature details
+
+- **Hoisting gear.** A hoist beam under a small timber canopy on the gable axis above a carriage gate, with loading hatches that shrink storey by storey ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)); rows of hatches with wrought-iron balconies on Godfried's flanks ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+- **Lettering.** "GODFRIED" in red letters on a name stone (same source); "RED STAR MAGAZIJN °2" and "TOL DOUANE" (customs) on a stone arch and "RED STAR LINE" on a blind attic ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
+- **Brick friezes.** A double diagonal "mouse-tooth" frieze under a timber cornice (same source).
+
+**Street furniture:** Cobbled floors inside the sheds ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)) and an electric iron winch in Godfried's courtyard ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)); quay cranes, rails and bollards are not documented online.
+
+### 7. Typical proportions
+
+- **Montevideo.** Eleven naves, each seven bays deep, on 60 foundation pillars; the record gives a surface zone of 8,026 m² but a plan of 12,000 m² in its description ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
+- **Godfried.** Eight bays wide and five storeys high, on a concrete grid of seven aisles of four bays ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+- **Street warehouses.** Vlaanderenstraat 5–7 has five bays and three storeys, with a fourth added later ([Inventaris 6285: Vlaanderenstraat 5–7](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285)); Marnixstraat 30 three bays and three storeys ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)); Red Star Line 2 one and a half storeys ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
+- **Not found.** Bay widths, storey heights, hatch sizes, wall thickness and roof pitches.
+
+**Kit fit:** No bay width or storey height is documented. Estimate from the recorded areas: a Montevideo roof bay is 104–156 m² (8,026 or 12,000 m² ÷ 77), about 10–12.5 m square, so one sawtooth nave spans 2.5–3 kit bays; build it as a 1,200 cm roof piece (3 × 400 cm). Add a half-storey knee-wall piece and hatches in two or three heights, and measure storeys, which may exceed 350 cm.
+
+### 8. Damaged and ruined look
+
+- **Construction.** Brick-and-stone screen walls around steel pillars, steel beams and trusses and a timber roof at Montevideo ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)); a Hennebique concrete frame with chamfered columns and flat slabs behind Godfried's stone face ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+- **How it fails (estimate).** Blast clears the north-light glass and roof boarding, the steel trusses survive bent and the gable screen stands on its own; the concrete store survives fire as a blackened frame with spalled concrete and empty hatches.
+- **War record.** V-bombs fell on Antwerp for five months from 13 October 1944, killing about 3,000 residents and more than 600 Allied soldiers ([erfgoed.app: V-bombs in Antwerp](https://en.erfgoed.app/altijd-vrij-nooit-vanzelfsprekend-v-bommen-in-antwerpen)); the Red Star Line, Vlaanderenstraat and Marnixstraat records mention no war damage ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498); [Inventaris 6285: Vlaanderenstraat 5–7](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285); [Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)), but V-2 hits left the iron train hall of the Central station standing with a wave-like distortion in its roofing ([Wikiwand: Antwerpen-Centraal](https://wikiwand.com/en/articles/Antwerpen-Centraal)).
+
+### 9. Weathering and vegetation
+
+- **Not documented online.** As an estimate: soot on the north-light glass, rust streaks below the iron fanlights, salt bloom above the hardstone plinth and weeds in the cobbles.
+
+### 10. Architects and builders
+
+- **Port works.** Frans De Winter, city engineer, designed Montevideo, Godfried and the Nassaubrug control house; the builders were Gebroeders Van Horenbeeck (Montevideo) and J.H. Bolsée, Em. Hargot & Cie (Godfried) ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990); [Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+- **Private and shipping-line work.** Gerard Jan Maas at Vlaanderenstraat 5–7 ([Inventaris 6285: Vlaanderenstraat 5–7](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285)); the contractor-designers Louis Buisseret and Frans Verhoeven at Marnixstraat 30 ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)); Jan Jacobs for Red Star Line 3 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
+
+### 11. Real examples
+
+- **Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerp (Antwerp)**. Protected since 2001; openings were later broken through under iron I-beams, and in 2011 the roof and interior were dismantled behind shored-up façades ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
+  - Maps: [Google Maps: Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerpen](https://www.google.com/maps/search/?api=1&query=Magazijnen+Montevideo,+Kattendijkdok-Westkaai,+Antwerpen)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijnen Montevideo".
+  - Images: [Google Images: zaagdak Magazijnen Montevideo Antwerpen](https://www.google.com/search?tbm=isch&q=zaagdak+Magazijnen+Montevideo+Antwerpen)
+- **Magazijn Godfried, Godefriduskaai 36, Antwerp (Antwerp)**. Protected since 1994; the roof storey added in its conversion of 2000 should be left off a pre-1940 model ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
+  - Maps: [Google Maps: Godefriduskaai 36, Antwerpen](https://www.google.com/maps/search/?api=1&query=Godefriduskaai+36,+Antwerpen)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijn Godfried".
+  - Images: [Google Images: Magazijn Godfried Godefriduskaai Antwerpen](https://www.google.com/search?tbm=isch&q=Magazijn+Godfried+Godefriduskaai+Antwerpen)
+- **Red Star Line buildings, Rijnkaai 12, 14 and 15A and Montevideostraat 3, Antwerp (Antwerp)**. Shed, customs store and 1920s hall side by side, restored towards their 1922 state from 2005 and opened as a museum on 27 September 2013 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
+  - Maps: [Google Maps: Montevideostraat 3, Antwerpen](https://www.google.com/maps/search/?api=1&query=Montevideostraat+3,+Antwerpen)
+  - Commons: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files)
+  - Images: [Google Images: Red Star Line magazijnen Rijnkaai Antwerpen](https://www.google.com/search?tbm=isch&q=Red+Star+Line+magazijnen+Rijnkaai+Antwerpen)
+- **Marnixstraat 30, Antwerp (Antwerp)**. A narrow gable warehouse in anchored brick, with timber only in the cornice, canopy, shutters and windows ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)).
+  - Maps: [Google Maps: Marnixstraat 30, Antwerpen](https://www.google.com/maps/search/?api=1&query=Marnixstraat+30,+Antwerpen)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Marnixstraat (Antwerpen)".
+  - Images: [Google Images: pakhuis Marnixstraat 30 Antwerpen](https://www.google.com/search?tbm=isch&q=pakhuis+Marnixstraat+30+Antwerpen)
+
+### 12. Nano Banana 3 prompt
+
+> The Montevideo warehouses on the Kattendijkdok-Westkaai in the Antwerp docks, as they stood in the 1930s. Draw a long single-storey shed of eleven parallel naves under a sawtooth roof, the glazed slope of every tooth facing north; a row of gables along the quay, one per nave, with pilasters, dentil courses and a wooden cornice; red brick in cross bond with bands of clamp-fired brick and white stone; a blue hardstone plinth and copings; round-arched gates with radial iron tracery in the fanlights; timber gate leaves with wrought-iron fittings on cast-iron consoles; small mock loopholes beside each gate; blind end gables; a cobbled floor inside an open gate. Leave out container cranes, modern cars and plastic signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Inventaris Onroerend Erfgoed: Magazijnen Montevideo, Antwerpen (6990)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990): local terms, dates, sawtooth roof, gables, brick and stone, gates, cobbles, structure, sizes, De Winter, builder, later changes.
+- [Inventaris Onroerend Erfgoed: Magazijn Godfried, Antwerpen (4957)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957): dates, five storeys, Hennebique frame, stone front, hatches, lettering, winch, 2000 roof storey.
+- [Inventaris Onroerend Erfgoed: Red Star Line buildings, Antwerpen (200498)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498): shed, store and hall of 1893–1922, bands, friezes, lettering, builders, restoration.
+- [Inventaris Onroerend Erfgoed: Vlaanderenstraat 5–7, Antwerpen (6285)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6285): city warehouse type, windows, storeys, Maas.
+- [Inventaris Onroerend Erfgoed: Marnixstraat 30, Antwerpen (7308)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308): date, gable, hoist beam, shrinking hatches, brick bands, storeys, anchored brick, builders.
+- [erfgoed.app: V-bombs in Antwerp](https://en.erfgoed.app/altijd-vrij-nooit-vanzelfsprekend-v-bommen-in-antwerpen): dates and deaths of the 1944–45 attacks.
+- [Wikiwand: Antwerpen-Centraal](https://wikiwand.com/en/articles/Antwerpen-Centraal): V-2 damage to the iron train hall.
+
+### 14. Confidence
+
+**Confidence: Medium.** Forms, materials and details come from five full Flemish inventory records; bay widths, storey heights, hatch sizes, roof pitches and the exact gable profile at Montevideo are not documented online.
+
+## Considered and not given a slot: Belgium
+
+**Condroz courtyard farm.** The Condroz and Famenne limestone farm (*ferme condrusienne*) was named in the round-1 survey as a courtyard farm in grey limestone and sandstone, without a source, and kept as an alternate that nobody researched; the Walloon regional building rules for the Condroz were not found. The only sourced Condroz detail comes from Run 4: at Crupet, a limestone base slightly lower than a ground-floor storey carries a timber-framed upper wall ([Beaux Villages de Wallonie: Crupet](https://beauxvillages.be/wp-content/uploads/2021/12/Maison-a-pans-de-bois-Crupet.pdf)). No slot: too little sourced material to build a kit from.
+
+**Leopoldian Beaux-Arts.** The round-1 survey named these monuments, with the Palais de Justice and the Cinquantenaire in Brussels as examples, and described them as domes and colonnades, without a source. No source was opened for them, so nothing about their look is sourced here. No slot: kept as an alternate and never researched.
+
+**Le Logis–Floréal garden city.** The survey describes cottage rows with coloured joinery of 1921–30, without a source. Only the Résidence du Floréal flats, nine storeys in dark brick in the Amsterdam School manner, were documented ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)), and they fall under BE-7. No slot: the garden city itself was barely researched.
+
+**Ghent textile mills.** Ghent's cotton mills are documented on the Industriemuseum's cycling map: UCO Desmet-Guequier (1905) followed the English factory model with a sawtooth roof and enormous windows; Filature Nouvelle Orléans has cast-iron columns, a steel frame, huge windows and a water tank on top of a square stair tower; the Dierman-Seth mill gained a four-storey Manchester-type block in 1928 with a reinforced-concrete skeleton and carved bobbin reliefs; Van Acker keeps a square chimney of 1851; three listed cotton warehouses of 1885–92 stand on the Voorhaven ([Industriemuseum: Cathedrals of industry cycling map](https://industriemuseum.be/en/attachments/view/Fietskaart_Kathedralen-van-de-industrie_ENG_web)). The UCO E.J. Braun mill of 1949 is post-war and out (same source). No slot: the look duplicates the shared Twente–Westmünsterland mill (NLDE-3) and the Roubaix mill (FR-8), so Ghent can supply examples for that family.
+
+**Kempen long-front farm.** The *Kempische langgevelboerderij* is one long, low block of dwelling, byre and barn with every door in the long side, the barn door taller than the byre door so that wagons could pass; it was thatched with a heath-sod ridge, and from the late 19th century the lower roof got red and blue pantiles ten rows high; the dwelling is brick, while byre and barn walls of wattle and daub gave way to brick from the late 19th century ([Wikiwand: Langgevelboerderij](https://wikiwand.com/nl/articles/Langgevelboerderij)). It is common in the Belgian and Dutch Kempen, the Vochtig Haspengouw and the Hageland, and was built from about 1600 to the mid-20th century (same source). No slot: it was proposed as a shared Dutch–Belgian style but not given a shared slot, and no Belgian example was opened.
+
+**Eifel–Venn farm.** In the German-speaking East Cantons, dwelling, byre and barn stand under one roof, in two forms: the broad-gabled *Ardenner Haus*, so deep that its gable is wide, sometimes wider than the ridge, with a low pitch, openings in the south gable and an often blind north gable; and the long *Triererhaus*, which predominates, its best farms fronted by a two-storey dwelling of three bays ([Niessen: Baukultur pour l'Eifel belge](https://matheo.uliege.be/bitstream/2268.2/5514/4/Anna%20NIESSEN_Baukultur%20pour%20l%27Eifel%20belge_TFE.pdf)). Roofs are slate or thatch, hedges shelter plots on flat land, and the examples date from 1780 at Deidenberg to the early 19th century at Recht (same source). No slot: the German side was not opened, and Run 4's ARD-2 and RHL-1 already cover the look.
+
+---
+
+Previous: [Netherlands](02_netherlands.md) · Next: [Luxembourg](04_luxembourg.md)

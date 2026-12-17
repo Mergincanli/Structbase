@@ -1,0 +1,117 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Shared styles: the Low Countries and Germany](../07_shared-low-countries-germany.md) › NLDE-3
+
+# NLDE-3 · Twente–Westmünsterland cotton mill (Dutch *stoomspinnerij*, German *Baumwollspinnerei*)
+
+| Category | Country or group | Shared by | Confidence | Build first |
+| --- | --- | --- | --- | --- |
+| Industrial or infrastructure 1870–1939 | Shared styles: the Low Countries and Germany | Netherlands and Germany | Medium | No |
+
+Data: the `NLDE-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** A long red-brick spinning block of three or four storeys with a corner water or stair tower rising well above it, beside wide fields of sawtooth weaving sheds, a boiler house and a chimney ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf); [PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
+
+## 1. Name and local term
+
+Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mill), *weverij* (weaving mill) with *sheddaken* (sawtooth roofs) and *ketelhuis* (boiler house) ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)). Style, not building type: an industrial archetype built around one building type, the multi-storey spinning mill with its sheds, engine house and tower; it earns a slot because the same English mill type, often by the same Oldham firm, was built on both sides of the border ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)), and it is the red-brick factory of Musti's mixed town.
+
+## 2. Regions and period
+
+- **Which side has what.** Twente has Enschede, Hengelo, Almelo, Oldenzaal and Nijverdal; the Münsterland has Gronau, Bocholt and Rheine ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf); [PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)); Nordhorn's Povel works and Niehues & Dütting spinning mill are named heritage sites ([Niedersachsen: Denkmalpflege in Nordhorn](https://denkmalpflege.niedersachsen.de/download/130382/Tag_der_Niedersaechsischen_Denkmalpflege_in_Nordhorn.pdf)).
+- **When.** The type crossed the border between Enschede and Bocholt from the 1850s, with Stott's mills of 1895–1912 as the peak (field 10) ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Rigtersbleek built on until 1929 (field 11).
+- **War.** Enschede was bombed by mistake on 22 February 1944 (field 8).
+
+## 3. Building types
+
+- **Spinning mill.** A multi-storey block with sprinkler, stair and dust towers ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Weaving sheds.** Sawtooth roofs on cast-iron columns, as at Nijverdal ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)); Bocholt's weaving hall also has shed roofs ([Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
+- **Power and water.** Boiler house, engine room, coal store, water tower and chimney; at Almelo's mill of 1914 the water towers also hold stairs and goods lifts ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
+
+## 4. Silhouette and roof
+
+- **Block and towers.** Lancashire mills were mostly three or four storeys, with water and dust towers at the corners rising well above the main block; the 1850s type had side-by-side pitched roofs, and flat roofs became standard later ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Central tower.** At Jannink in Enschede, three-storey side mills flank a central tower that held the engine and the sprinkler tank ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+- **Spired corner tower.** At Rigtersbleek, Memphis (1929) has four storeys under a flat roof and a tall brick corner tower under a four-sided spire ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+
+## 5. Facade
+
+- **Rigtersbleek brick.** A concrete skeleton stands behind red machine-made brick in cross bond, with flat pilasters ending in brick pinnacles with stone caps, heavy corner buttresses, yellow brick dogtooth courses (*muizentanden*) and corner blocks, a high brick plinth under a stone water table, and stone name-signs over the entrances ("GOOL KATE", "MEMPHIS"); the original windows were probably four- or nine-pane ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Arched windows.** The Laren weaving mill has cast-iron windows with semicircular heads ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
+- **Show tower.** Decoration was concentrated on the water tower ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Bocholt's 1907 mill has a "grand façade" and "an imposing water tower" ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/)).
+
+**Palette:** red brick with yellow brick accents and stone caps ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); dark iron for windows, columns and fire escapes is a reading of the sources.
+
+## 6. Signature details
+
+- **Tank towers.** Sprinkler and stair towers carry water tanks, beside dust towers ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Fire escapes.** Iron fire escapes and fire doors ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Belt drive.** Steam-engine transmission belts, still demonstrated at Bocholt ([Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
+
+**Street furniture:** on the Dutch side, the windowless brick transformer house with a heavy steel door, which replaced the early round transformer pillar ([nl.wikipedia: Transformatorhuisje](https://nl.wikipedia.org/wiki/Transformatorhuisje)); on the German side, cut stone setts laid in rows, diagonals or fan-shaped arcs ([de.wikipedia: Kopfsteinpflaster](https://de.wikipedia.org/wiki/Kopfsteinpflaster)); both from Run 4's common chapter.
+
+## 7. Typical proportions
+
+- **Stott grid.** A double-girder bay grid of 6.75 × 4.57 m, with brick jack arches spanning 2.70–3.30 m between T-beams on hollow cast-iron columns one storey high ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Window axes.** The 1850s type was four storeys, 12–15 axes long and 6 deep ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Memphis has 13 and 14 bays on its long fronts and 4 on its short ones ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Not found.** Storey heights and window sizes.
+
+**Kit fit:** A 4.57 m (15 ft) bay is about 1.14 kit bays (4.57 ÷ 4), so give the mill a 457 cm bay variant. Estimate for storeys: the Roubaix Motte-Bossut mill is 25 m high over five storeys and an attic ([ANMT: Motte-Bossut](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf); [Mérimée IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)), about 4.2 m per level (25 ÷ 6), so plan a 420–450 cm mill storey until a Twente mill is measured.
+
+## 8. Damaged and ruined look
+
+- **Mill fires.** Rheine's mills burned in 1858, 1882 and 1898 and Oldenzaal's in 1883, and Bocholt's 1895 fire is remembered as the "Bocholt Disaster"; such fires drove the move to fireproof iron-column mills ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Layers.** Early mills had timber inside stone or brick walls, later ones brick jack arches on iron and then concrete floors ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)). Estimate: a timber-floored mill burns out to four walls, a fireproof one stands as a gutted grid of vaults, and sheds lose their roof glass and leave rows of iron columns.
+- **Enschede, 1944.** On 22 February 1944 the US 448th Bomb Group bombed Enschede by mistake, taking it for Münster; which mills were hit is not documented online ([448th Bomb Group report](https://secondworldwar.nl/bombardment-enschede-22-feb-1944.php)).
+
+## 9. Weathering and vegetation
+
+- **Not documented online.** Soot on the chimney and boiler house and salt bloom on the plinths are a researcher's guess, not a source.
+
+## 10. Architects and builders
+
+- **Stott & Sons, Oldham.** A. H. Stott patented brick-arch floor systems in 1871 and 1885; the firm built at Bocholt, Rheine, Enschede, Hengelo and Oldenzaal between 1895 and 1912, and perhaps at Gronau in 1898 (attribution uncertain) ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Sidney Stott designed Jannink ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+- **Other designers.** Séquin & Knobel (the Herding mill, Bocholt, 1907) and Philipp Jakob Manz (1911–28, at Greven, Rheine and Nordhorn) ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+
+## 11. Real examples
+
+- **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+  - Maps: [Google Maps: De Museumfabriek, Enschede](https://www.google.com/maps/search/?api=1&query=De+Museumfabriek,+Enschede)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jannink Enschede".
+  - Images: [Google Images: Twente cotton mill Jannink Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Jannink+Enschede)
+- **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
+  - Maps: [Google Maps: Rigtersbleek, Enschede](https://www.google.com/maps/search/?api=1&query=Rigtersbleek,+Enschede)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rigtersbleek".
+  - Images: [Google Images: Twente cotton mill Rigtersbleek Memphis Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Rigtersbleek+Memphis+Enschede)
+- **TextilWerk spinning mill, Bocholt (North Rhine-Westphalia, Germany)**. The Herding spinning mill of 1907 on the river Aa, now the LWL textile museum; whether the museum's weaving hall is original is not stated ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/); [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
+  - Maps: [Google Maps: LWL-Museum TextilWerk Spinnerei, Bocholt](https://www.google.com/maps/search/?api=1&query=LWL-Museum+TextilWerk+Spinnerei,+Bocholt)
+  - Commons: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; parent categories not checked)
+  - Images: [Google Images: cotton mill TextilWerk Bocholt](https://www.google.com/search?tbm=isch&q=cotton+mill+TextilWerk+Bocholt)
+
+## 12. Nano Banana 3 prompt
+
+> The Memphis spinning mill at Rigtersbleek, Enschede, in Twente, as it stood in the 1930s. Draw a four-storey block of red machine-made brick in cross bond under a flat roof, its long front of thirteen bays divided by flat brick pilasters that end in brick pinnacles with stone caps; heavy corner buttresses; yellow brick dogtooth courses and corner blocks; a high brick plinth under a stone water table; four- or nine-pane windows; a stone name-sign reading MEMPHIS over the entrance; and a tall brick corner tower under a four-sided spire, with an iron fire escape on one wall. Leave out modern loft windows, cars and new housing around the mill. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [LWL: Stott cotton mills (PDF)](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf): spread of the Lancashire type, towers, roofs, grid, axes, fires, layers, Stott and other designers.
+- [PIE: rapport 29, Katoenindustrie (PDF)](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf): Dutch terms, towns, building types, sheds, Almelo towers, Laren windows.
+- [Cultureel erfgoed Enschede: redengevende omschrijving Rigtersbleek (PDF)](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf): Memphis and Goolkate, brickwork, tower, axes, concrete frame.
+- [Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek): Jannink mill, central tower, Sidney Stott.
+- [LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/): Bocholt 1907 mill, façade and tower.
+- [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum): shed-roofed weaving hall, belt drive.
+- [Niedersachsen Denkmalpflege: Tag der Denkmalpflege in Nordhorn (PDF)](https://denkmalpflege.niedersachsen.de/download/130382/Tag_der_Niedersaechsischen_Denkmalpflege_in_Nordhorn.pdf): Nordhorn mill sites.
+- [secondworldwar.nl: 448th Bomb Group, Enschede, 22 February 1944](https://secondworldwar.nl/bombardment-enschede-22-feb-1944.php): the mistaken bombing.
+- [ANMT: Motte-Bossut (PDF)](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf) and [Mérimée IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508): the borrowed storey estimate.
+- [nl.wikipedia: Transformatorhuisje](https://nl.wikipedia.org/wiki/Transformatorhuisje) and [de.wikipedia: Kopfsteinpflaster](https://de.wikipedia.org/wiki/Kopfsteinpflaster), as used in Run 4's common chapter: transformer houses and setts.
+
+## 14. Confidence
+
+**Confidence: Medium.** The shared type, its English designers, towers, roofs and Rigtersbleek's brickwork are well documented; storey heights and window sizes are not documented online, the German mills are thinly described, and the 1944 bombing's effect on the mills is unknown.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Mill figures (NLDE-3).** Storey heights, tower heights, bay widths and window sizes; a German register description of a Gronau, Nordhorn or Bocholt mill; which Enschede mills were hit on 22 February 1944; the date of the Povel weaving hall with shell roofs at Nordhorn. Look in LWL-Denkmalpflege, the Stadtmuseum Nordhorn, the Stadsarchief Enschede and the NOS article on the bombing (seen, not opened).
+
+More gaps that apply here: [Not documented online › the Low Countries and Germany](../12_not-documented-online.md#the-low-countries-and-germany).

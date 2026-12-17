@@ -1,0 +1,123 @@
+[Architecture library](../../README.md) › [Run 4](../README.md) › [Alsace-Lorraine](../07_alsace-lorraine.md) › ALS-1
+
+# ALS-1 · Lorraine street-village with usoirs
+
+| Category | Region | Fought over | Confidence | Build first |
+| --- | --- | --- | --- | --- |
+| Village | Alsace-Lorraine | September to November 1944 (Lorraine campaign, Saverne Gap) | Medium | No |
+
+Data: the `ALS-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Kind:** Village
+
+## 1. Name, region and typifying places
+
+- **Names.** A *village-rue* (street-village), fronted by the *usoir*, the open public strip between façades and roadway ([Wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)).
+- **Where.** The Lorraine plateau in Moselle (annexed in 1940–44), Meurthe-et-Moselle and the Meuse, west of about Saint-Avold and Sarrebourg, where the hollow-tile roof ends ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)).
+- **Places.** Prévocourt, Tincry and Chicourt near Delme ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)); Gravelotte, Maizières-lès-Metz and Distroff round Metz (field 7).
+- **Fighting.** The US Third Army's Lorraine campaign, from the Arracourt tank battles of 19–25 September 1944 ([Gabel](https://www.ibiblio.org/hyperwar/USA/CSI/CSI-Lorraine/gabel3.asp.html)) to the November offensive over Delme Ridge ([Cole, ch. VII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-7.html)).
+- **Forest-valley variant.** Low Vosges villages on the Lorraine side, such as Dabo, are the same block houses with usoirs, set among forest ([PNR maison bloc](https://parc-vosges-nord.fr/01-maisonbloc)).
+- **Media.** No reference work is set in this type's places (see the media check).
+
+## 2. Buildings
+
+- **One roof, one row.** Dwelling, stable and barn share one roof, ridge along the street, houses joined gable to gable ([Wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)); each is deeper than wide, with three bays (*travées*) and three doors: a monumental barn door, a lower stable door, a small house door ([Wikipedia: Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)).
+- **Plan.** A labourer's house has one bay and a loft hatch over the door; inside are a best room on the street, a dark central kitchen and a back chamber, with hay over all ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)). A glazed pyramid skylight, the *flamande*, lights the kitchen ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)).
+- **Walls and openings.** Rendered rubble on a dressed-stone plinth with sandstone or limestone surrounds ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); small-paned windows taller than wide, plank shutters, arched plank barn doors, ochre-tinted or limewashed render and bright doors ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)).
+- **Roof.** Low slopes of *tuile creuse* (hollow clay tile), yellow-to-red in the west and an even red in the east ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)); forest-valley houses take beaver-tail tiles and often a *Schopf*, a lean-to over the barn door ([PNR maison bloc](https://parc-vosges-nord.fr/01-maisonbloc)).
+- **The 1920s layer.** Villages rebuilt after 1918, such as Bioncourt, kept the plan but used brick, metal lintels and machine tiles ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)). Nomeny, burned in August 1914, was rebuilt in 1920–28 ([Wikipedia: Nomeny](https://fr.wikipedia.org/wiki/Nomeny)).
+- **Café, church, school.** The only café found is the front room of an ordinary house at Aboncourt ([Maisons Paysannes de Moselle](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2013/11/Une-maison-dAboncourt.pdf)); no source describes the church or the *mairie-école* (town hall and school).
+- **Do not copy.** After 1945 Lemoncourt was rebuilt "pavilion-style", with its farms moved out ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
+
+## 3. Streets
+
+- **Cross-section.** A cambered roadway, a paved gutter each side, then the usoir sloping up to the façades: mostly bare earth, with setts only at doorways, and never fenced ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)).
+- **Roads, two readings.** Main roads were "often hard-surfaced", yet one division's zone had "only one hard-surface road" ([Cole, ch. I](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-1.html); [Cole, ch. VII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-7.html)). In November 1944 flood water stood in the streets of Cattenom and Gavisse ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)).
+- **Not found.** The 1940s surface of village carriageways.
+- **Country-wide.** French national roads were tarred by 1931, minor roads stayed dusty into the 1960s, and kerbs were not documented ([Guillerme, PIARC 2007](https://proceedings-paris2007.piarc.org/ressources/files/4/HS283-Guillerme-F.pdf)).
+
+## 4. Street furniture and village features
+
+- **On the usoir.** Firewood stacks, manure heaps and carts ([Wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)); a bench by the door, fountains, troughs, wash-houses, wells and wayside crosses ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)).
+- **Shrines and trees.** In German-speaking Moselle, the *Bildstock*: a stone shaft with a four-niche head of carved saints ([Wikipedia: Bildstock](https://fr.wikipedia.org/wiki/Bildstock)). Trees stand singly: lime, walnut or pear ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)); rare street gardens have slat fences up to 1.40 m high, never hedges ([PNR abords](https://parc-vosges-nord.fr/13-abords)).
+- **Annexed Moselle, 1940–44.** Place names, street signs and shop signs were Germanised ([Mémorial Alsace-Moselle](https://www.memorial-alsace-moselle.com/?p=2151)); Dabo became *Dagsburg* ([Wikipedia: Dabo](https://fr.wikipedia.org/wiki/Dabo)). Memorials read "À nos morts" (to our dead), and many were attacked under Nazi rule ([Chemins de mémoire](https://www.cheminsdememoire.gouv.fr/en/node/8224)). Keep sign text illegible.
+- **Not found.** Lamps, poles, pumps, and whether German signs or post boxes went up.
+- **Country-wide.** French villages carried blue cast-iron direction plaques, Michelin signs, enamel adverts and blue post boxes ([Wikipedia: Plaque de cocher](https://fr.wikipedia.org/wiki/Plaque_de_cocher); [Wikipedia: Borne Michelin](https://fr.wikipedia.org/wiki/Borne_Michelin); [Wikipedia: Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e); [Wikipedia: Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres)).
+
+## 5. Landscape and vegetation by season
+
+- **Behind the houses.** A kitchen garden, a belt of tall mirabelle, pear, apple and cherry trees, then fields ([PNR abords](https://parc-vosges-nord.fr/13-abords)); mirabelles are picked until the end of September ([Wikipedia: Mirabelle de Lorraine](https://fr.wikipedia.org/wiki/Mirabelle_de_Lorraine)).
+- **Open country.** Rolling farmland "broken by tangled woods" ([Gabel](https://www.ibiblio.org/hyperwar/USA/CSI/CSI-Lorraine/gabel3.asp.html)), lakes and swamps round Dieuze, and beech woods with fir copses ([Cole, ch. VII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-7.html)); 87 per cent of Meuse roads were tree-lined in 1895 ([Pradines](https://rm.coe.int/16806b081f)).
+- **Forest valley.** Dabo is about 91 per cent forest, with sandstone crags ([Wikipedia: Dabo](https://fr.wikipedia.org/wiki/Dabo)).
+- **Seasons.** No source describes the summer or winter look.
+
+## 6. Weather, atmosphere and palette
+
+- **Wet from the start.** Heavy rain on 31 August 1944 ([Breakout and Pursuit, ch. XXXI](https://ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-31.html)); fog round Arracourt on 19–25 September ([Gabel](https://www.ibiblio.org/hyperwar/USA/CSI/CSI-Lorraine/gabel3.asp.html)).
+- **November, two figures.** About 177 mm (6.95 inches) of rain, two to three times normal ([Cole, ch. I](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-1.html)), or about 178 mm (seven inches), "about twice normal" ([Gabel](https://www.ibiblio.org/hyperwar/USA/CSI/CSI-Lorraine/gabel3.asp.html)). Snow joined the rain from 9 November ([Cole, ch. VII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-7.html)); the Moselle spread about 900 m (1,000 yards) wide at Cattenom ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)); at the Saverne Gap rain turned to blizzards ([Riviera to the Rhine, ch. XXI](https://ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-21.html)).
+- **September palette** (both lines are a reading of the sources): buff and ochre-grey render, orange-red tile, green-gold orchards, brown earth verges, grey fog.
+- **November palette:** slate sky, brown flood water, black mud, sodden grey render, dark red tile, bare orchards, wet snow.
+
+## 7. Wartime state, 1944–45
+
+- **Gravelotte.** Destroyed again in September 1944; 25 US tanks were lost in the sector on 4–8 September ([Wikipedia: Gravelotte](https://fr.wikipedia.org/wiki/Gravelotte)).
+- **Maizières-lès-Metz.** Shelled into gutted ruins from 17 September; the town hall fell last, on 27 October, to bazookas and flame-throwers ([Wikipedia: Maizières-lès-Metz](https://fr.wikipedia.org/wiki/Maizi%C3%A8res-l%C3%A8s-Metz)).
+- **North of Metz.** At Distroff men fought "from doors, windows, and roof tops"; Imeldange and Bertrange were "wrecked and gutted"; one German division laid about 40,000 mines ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)).
+- **Older layers.** First World War trenches still lay in the Grémecey Forest ([Gabel](https://www.ibiblio.org/hyperwar/USA/CSI/CSI-Lorraine/gabel3.asp.html)).
+- **Forest valley.** Obstacles and mines blocked the road before Phalsbourg ([Riviera to the Rhine, ch. XXI](https://ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-21.html)); at Dabo stood an unmined barrier of felled trees ([Wikipedia: Libération de Strasbourg](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Strasbourg)).
+- **Not found.** Damage percentages for named villages.
+- **Country-wide.** Defenders fought from inside the village, holing party walls, siting machine guns in cellars and pulling tiles for loopholes ([Lone Sentry: defense of towns](https://lonesentry.com/manuals/tme30/ch4sec5sub4.html)); minefield boards are red and white ([Lone Sentry: minefields](https://lonesentry.com/manuals/tme30/ch4sec7.html)).
+
+## 8. Proportions
+
+- **Bay.** 4–5 m wide and 15–20 m deep, three to a farm, so a 12–15 m front ([Ferme lorraine project sheet](https://static1.squarespace.com/static/6234c8b8a6088153a743dd5c/t/6255b535fe72663bfb12c636/1649784121586/L185_A2_PDF+NOUVELLE+VAGUE+SUR+LA+FERME+LORRAINE.pdf)).
+- **Plot.** About 17 m by 150–200 m for a big farmer, 8.5 m by 70–100 m for a day labourer ([Wikipedia: Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)).
+- **Usoir.** 3–7 m deep ([Wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)), or up to 20 m in the eastern villages ([PNR maison bloc](https://parc-vosges-nord.fr/01-maisonbloc)).
+- **Roof, two figures.** 20–25° ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)), or under a 30 per cent slope (about 17°) in the Meuse ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)).
+- **Height.** Two storeys and 50 cm walls ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); a 17th-century house at Hambach is about 5 m high for two floors ([Maisons Paysannes: Hambach](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2014/01/Hambach-description-de-la-maison.pdf)).
+- **Not found.** Eaves height, barn-door size, carriageway width.
+- **Against the kit.** At about 2.5 m a storey the 350 cm kit storey is about 1 m too tall, while a 4–5 m bay is about one 400 cm kit bay.
+
+## 9. Real examples
+
+- **Prévocourt (Moselle)**. The CAUE's model surviving street-village, below the Delme Ridge fought over in November 1944; its own damage is undocumented ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
+  - Maps: [Google Maps: Prévocourt, Moselle, France](https://www.google.com/maps/search/?api=1&query=Pr%C3%A9vocourt,+Moselle,+France)
+  - 1940s photos: none verified online. Look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
+  - Images: [Google Images: Prévocourt 1944](https://www.google.com/search?tbm=isch&q=Pr%C3%A9vocourt+1944)
+- **Distroff (Moselle)**. The best-described village fight north of Metz, house to house in November 1944 ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)).
+  - Maps: [Google Maps: Distroff, Moselle, France](https://www.google.com/maps/search/?api=1&query=Distroff,+Moselle,+France)
+  - 1940s photos: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories)
+  - Images: [Google Images: Distroff 1944](https://www.google.com/search?tbm=isch&q=Distroff+1944)
+- **Dabo (Moselle)**. The forest-valley variant: four villages and about ten hamlets in one forest commune, crossed by French armour on 23 November 1944 ([Wikipedia: Dabo](https://fr.wikipedia.org/wiki/Dabo); [Wikipedia: Libération de Strasbourg](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Strasbourg)).
+  - Maps: [Google Maps: Dabo, Moselle, France](https://www.google.com/maps/search/?api=1&query=Dabo,+Moselle,+France)
+  - 1940s photos: none verified online. Look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
+  - Images: [Google Images: Dabo 1944](https://www.google.com/search?tbm=isch&q=Dabo+1944)
+
+## 10. Nano Banana 3 prompt
+
+> One Lorraine street-village east of Metz in mid-November 1944, autumn, low grey cloud, wet snow on the roofs. Draw a wide street of joined two-storey farmhouses in ochre-grey rendered stone, eaves to the street, each with a round-arched plank barn door, a lower stable door and a small house door; low hollow-tile roofs, a few of red machine tiles; a bare-earth verge before every house with manure heaps, firewood stacks and carts; a cambered road with stone gutters and brown flood water; a wayside cross; bare mirabelle orchards behind; one shell-stripped roof and one gutted house; a felled-tree barrier and a red-and-white minefield board with illegible lettering. Leave out yellow post boxes, yellow-capped kilometre stones and the deep lawned verges of post-1945 rebuilding. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 11. Sources and confidence
+
+- [Wikipedia (fr): Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain): bays and doors, plot sizes, variants, planned streets. Read in full.
+- [Les usoirs en Moselle (guide hosted by the commune of Saint-Maurice-aux-Forges)](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf): usoir section, surface, uses, water, crosses, trees. Read through a summarising tool.
+- [CAUE de la Moselle and Collège de Delme: villages of the Delme area](https://core.ac.uk/download/15520754.pdf): plan, social ranks, 1920s and post-1945 rebuilding. Read through a summarising tool.
+- [Maisons Paysannes de France: La tuile creuse de Lorraine](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf): roof covering, pitch, tile size and colour, tile boundary. Read through a summarising tool.
+- [DREAL Lorraine: ferme lorraine typology sheet](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf): walls, roof, skylight, storeys. Read through a summarising tool.
+- [Meuse Grand Sud: Faire durer les façades rurales meusiennes](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf): openings, shutters, render, Meuse roof slope. Read through a summarising tool.
+- [Nouvelle vague sur la ferme lorraine (architecture project sheet)](https://static1.squarespace.com/static/6234c8b8a6088153a743dd5c/t/6255b535fe72663bfb12c636/1649784121586/L185_A2_PDF+NOUVELLE+VAGUE+SUR+LA+FERME+LORRAINE.pdf): bay size. Read through a summarising tool.
+- [PNR Vosges du Nord: La maison bloc](https://parc-vosges-nord.fr/01-maisonbloc) and [Les abords](https://parc-vosges-nord.fr/13-abords): forest-valley houses, usoir depth, fences, orchards. Read through a summarising tool.
+- [Hyperwar: Cole, The Lorraine Campaign, ch. I](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-1.html), [ch. VII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-7.html) and [ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html): roads, rain, floods, woods, village fights, mines, Distroff caption. Read through a summarising tool (chapters VII and VIII: first 100,000 characters only).
+- [Hyperwar: Gabel, The Lorraine Campaign: An Overview](https://www.ibiblio.org/hyperwar/USA/CSI/CSI-Lorraine/gabel3.asp.html): Arracourt, fog, rainfall, terrain, fortifications. Read through a summarising tool.
+- [Hyperwar: Riviera to the Rhine, ch. XXI](https://ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-21.html) and [Breakout and Pursuit, ch. XXXI](https://ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-31.html): Saverne Gap weather and obstacles; rain on 31 August 1944. Read through a summarising tool.
+- [Wikipedia (fr): Gravelotte](https://fr.wikipedia.org/wiki/Gravelotte), [Nomeny](https://fr.wikipedia.org/wiki/Nomeny), [Maizières-lès-Metz](https://fr.wikipedia.org/wiki/Maizi%C3%A8res-l%C3%A8s-Metz), [Dabo](https://fr.wikipedia.org/wiki/Dabo), [Libération de Strasbourg](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Strasbourg), [Mirabelle de Lorraine](https://fr.wikipedia.org/wiki/Mirabelle_de_Lorraine) and [Bildstock](https://fr.wikipedia.org/wiki/Bildstock): place histories, German names, orchards, shrines. Read in full.
+- [Wikipedia (fr): Usoir](https://fr.wikipedia.org/wiki/Usoir) and [Wikipedia (en): Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house): usoir name, depth and uses; house form. Read through a summarising tool.
+- [Mémorial Alsace-Moselle: 1940, Germanization and Nazification](https://www.memorial-alsace-moselle.com/?p=2151) and [Chemins de mémoire: remembrance in Alsace-Moselle](https://www.cheminsdememoire.gouv.fr/en/node/8224): Germanisation, memorial wording. Read through a summarising tool.
+- [Maisons Paysannes de Moselle: Une maison d'Aboncourt](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2013/11/Une-maison-dAboncourt.pdf): the café room. Read through a summarising tool.
+- Country-wide lines in fields 3, 4, 5, 7 and 8 carry the common chapter's own citations; that chapter records how each was read.
+
+**Confidence: Medium.** House form, roof, usoir and plot sizes are solid, with several heritage sources agreeing; the 1940s street surface, lamps and poles, church and town hall, eaves heights and damage figures for named villages are thin.
+
+## Not documented online
+
+Gaps that apply here: [Not documented online › Alsace-Lorraine](../12_not-documented-online.md#alsace-lorraine).

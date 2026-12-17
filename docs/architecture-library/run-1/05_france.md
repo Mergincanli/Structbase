@@ -1,0 +1,917 @@
+[Architecture library](../README.md) › [Run 1](README.md) › France
+
+# France
+
+Eight French archetypes follow, weighted to the north and east. Two are urban or civic: the red-brick, white-stone and blue-slate *brique et pierre* (FR-1) and the cream-limestone Haussmann block with its bow-window variant (FR-4). Three are regional or vernacular: the Norman timber-frame town house (FR-2), the Provençal town and village house (FR-3) and the millstone villa of the Paris suburbs (FR-5). Two are expressive styles of 1870 to 1939: École de Nancy Art Nouveau with Guimard's Paris (FR-6) and the Art Deco rebuilding of the towns ruined in 1914–18 (FR-7). One is industrial: the Roubaix "industrial castle" mill (FR-8). Alsace, Lorraine, French Flanders, the coal basin, the Alps and the Riviera are covered in the shared-style chapters.
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| FR-1 | Brick and stone (*brique et pierre*) | Urban or civic | Very steep blue-slate roofs with dormers over red-brick walls framed in white stone, on an arcade | Not documented; bay about 3.9 m (estimate) | Medium |
+| FR-2 | Norman timber-frame town house (*maison à pans de bois*) | Regional or vernacular | Jettied oak-stud fronts with plaster or tile infill under steep flat-tile or slate roofs, mostly eaves to the street | 3.24 m, fits 350 cm (or a 325 cm variant); bay 3.3 m | High |
+| FR-3 | Provençal town and village house (*génoise*, *tuile canal*) | Regional or vernacular | Tall, narrow ochre-rendered houses under low 15–18° canal-tile roofs with *génoise* eaves and no dormers | Not documented; three or four levels on one-window fronts | Medium |
+| FR-4 | Haussmannian apartment block (*immeuble haussmannien*), with the bow-window variant | Urban or civic | Six-level cream limestone street wall with balcony lines on floors 2 and 5 under a grey 45° zinc mansard; oriels and turrets break the cornice after 1902 | Upper floors about 3.0–3.3 m, fit 350 cm; add a 390 cm noble storey and a 700 cm shop-and-entresol piece (estimates) | High |
+| FR-5 | Île-de-France millstone villa (*pavillon en meulière*) | Regional or vernacular | Detached two-level house of rough millstone rubble with brick quoins on a raised basement, under a gable-fronted interlocking-tile roof with a carved overhang | Not documented; use 350 cm plus a basement plinth; 40 cm walls match the kit | Medium |
+| FR-6 | École de Nancy Art Nouveau, with Guimard's Paris (*École de Nancy*) | Expressive 1870–1939 | Asymmetric white-stone, red-brick and millstone villas and blocks with spired oriels, steep slate gables and plant-form iron and glass; green cast-iron Métro entrances in Paris | Not documented; Guimard shelter pillars 308–314 cm, just under one storey | High |
+| FR-7 | Interwar Art Deco reconstruction: Reims, Saint-Quentin, Arras (*Art déco de la Reconstruction*) | Expressive 1870–1939 | Narrow two- to four-storey painted-concrete fronts on classical lines, with fluted pilasters, mosaic lettering, oriels and rounded corners, under mansards, dormered roofs or flat terraces | Not documented; shop plus 2–3 storeys and a roof cap | Medium |
+| FR-8 | Roubaix "industrial castle" textile mill (*château d'industrie*, *filature*) | Industrial or infrastructure 1870–1939 | A 100 m brick mill of five storeys and an attic with crenellated stair towers, stepped gables, a 37 m crenellated chimney and sawtooth sheds behind | About 4.2 m a level (estimate): add a 420 cm mill storey and an 800 cm hall wall | Medium |
+
+## FR-1 · Brick and stone (*brique et pierre*)
+
+**Category:** Urban or civic
+**At a glance:** Red brick framed by white stone quoins and window surrounds under very steep blue-slate roofs with dormers, over an arcaded ground floor on its founding square.
+
+### 1. Name and local term
+
+Brick and stone, or the Louis XIII style: in French *brique et pierre* and *style Louis XIII*, with a late-19th-century revival called *néo-Louis XIII* ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)). Style, not building type: one red-brick, white-stone and blue-slate look dresses arcaded square houses, town mansions (*hôtels*), châteaux, Paris rental blocks, a mill-owner's mansion and a suburban villa.
+
+### 2. Regions and period
+
+The style runs from 1610 to 1661, with Paris and Amiens among its places, and its revival belongs to the end of the 19th and start of the 20th century ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)). The founding Place des Vosges in Paris dates from 1605–1612 ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)). Dated revival work stands in the Plaine Monceau, Paris 8th arrondissement, from 1869 ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)), at Bois-Colombes, 1887–1893 ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)), and at Tourcoing (Nord), 1903 ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+
+### 3. Building types
+
+- **Arcaded square houses.** 36 pavilions over an arcade on the Place des Vosges ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Mansions and rental blocks.** 25 rue Murillo is a néo-Louis XIII *hôtel* "en brique et pierres"; 8 rue Murillo is a stone-and-brick *immeuble de rapport* (rental block) of 1869 ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
+- **Mill-owners' mansions.** 100 rue de Lille, Tourcoing, built in 1903 for a textile manufacturer ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Villas and châteaux.** The Château des Tourelles, Bois-Colombes, 1887–1893, an eclectic villa in brick, stone and slate ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)); the Château de Clermont, Le Cellier, 1643–1649 ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+
+### 4. Silhouette and roof
+
+- **Very steep slate.** Very steep roofs of blue slate (*ardoise bleue*) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)), "toitures pentues à la française" with dormers (*lucarnes*) ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+- **Pavilion stack.** Each Place des Vosges pavilion has an arcaded ground floor, two full storeys and two attic levels (*combles*). The Pavillon du Roi (south side, 1608) and Pavillon de la Reine (north side) rise above the rest, and the rue de Birague passes through the Pavillon du Roi's ground floor ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Revival roof kit.** The Tourelles has a slate mansard with seven dormers, zinc ridge crests, spires (*flèches*), false bull's-eye windows (*œils-de-bœuf*), ridge finials (*épis de faîtage*), terracotta chimney pots (*mitrons*) and two turrets ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)); Tourcoing has slate mansard, hipped and pavilion roofs ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Skyline (estimate).** Inference from steep roofs over 36 separate pavilions: a sawtooth of tall slate roofs over a low arcade, unlike the continuous cornice of FR-4.
+
+### 5. Facade
+
+- **Brick framed by stone.** Red brick with white limestone quoins (*chaînages*) and small-pane windows (*petits carreaux*) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); stone piers (*jambes de pierre*), large projecting keystones (*clés*) and rusticated blocks (*bossage*); stone mullion-and-transom windows (*croisées*) gave way to timber frames ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+- **Ground floor.** An arcaded gallery on the square ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); a basement storey at Tourcoing ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Stone below, brick above.** At 9 rue Murillo (from 1870) the owner kept the stone ground and first floors and let the brick floors above ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)); Tourcoing has a cut-stone street front and brick sides with stone bands ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)). Inference: stone lower pieces, brick upper pieces.
+- **Fakes both ways.** A Place des Vosges caption reads "Vraie brique et fausse brique se côtoient" (real and fake brick side by side) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); at the Tourelles the cut stone is sometimes an imitation coating ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+- **Storeys.** Ground floor plus three at 4–6 rue Murillo ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)); basement, one storey and attic at Tourcoing ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)); ground floor, two storeys and a mansard attic at the Tourelles ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+
+**Palette:** red brick, white limestone and blue slate ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); in the revival also ochre brick, and red brick speckled black alternating with brown or ochre ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)); joinery colours are not documented.
+
+### 6. Signature details
+
+- **Quoins and keystones.** *Chaînage* (stone quoins and bands) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); projecting *clés* and *bossage* round the windows ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+- **Pedimented dormers.** Three large dormers with arched pediments and balconies, and two cornucopias round a medallion over the door, at Tourcoing ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Brick craft.** Recessed mortar joints (*joint creux*), a herringbone-brick frieze (*briques en épis*) and a first-floor bow-window under an imperial roof (a curved, bell-shaped cap) at the Tourelles ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+
+**Street furniture:** Not documented online for this style. In Paris it shares the Haussmann-era cast iron under FR-4; across France, street-name plates and house numbers were enamelled steel ([Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e)), and post boxes were blue until about 1962, including the cast "Mougeotte" (from 1900) and the Art Deco Foulon box (from 1929) ([Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres)).
+
+### 7. Typical proportions
+
+- **Square and bays.** The square is 140 m a side, with 36 pavilions each four bays (*travées*) wide ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Bay estimate.** Inference: with 9 pavilions to a side along about 140 m, a pavilion is about 15.6 m (140 ÷ 9) and a bay about 3.9 m (15.6 ÷ 4). Measure the real frontage before relying on it.
+- **Not found.** Roof pitch, storey heights, window and door sizes and wall thickness.
+
+**Kit fit:** The estimated 3.9 m bay matches the 400 cm kit bay within 10 cm. No storey height was found, so keep the 350 cm storey and measure the Place des Vosges arcade or 4–6 rue Murillo on site.
+
+### 8. Damaged and ruined look
+
+- **No recorded war damage.** No source opened records war or fire damage to this style.
+- **Paint over core.** Inference from the documented fakes: a hit strips fake brick or imitation stone and shows plain masonry or plaster beneath.
+- **Slates on hooks.** Angers slate (*ardoise d'Angers*) hangs on hooks over boards and battens, and the brick walls stand on a rough millstone (*meulière*) base ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)). Inference: a shaken roof sheds slates in patches to show the boarding, and a broken wall foot shows rubble, not brick.
+
+### 9. Weathering and vegetation
+
+- **Not documented.** No source opened describes soot, moss, patina or plants on these fronts; look at the Place des Vosges and the rue Murillo on site.
+
+### 10. Architects and builders
+
+- **Louis Métezeau, or Jacques Androuet du Cerceau and Claude Chastillon (attribution uncertain).** The Place des Vosges article names all three ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Auguste Tronquois.** 4–6 and 8 rue Murillo, Paris, 1869 ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
+- **Jean-Baptiste Maillard.** 100 rue de Lille, Tourcoing, 1903 ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Albert and Paul Leseine.** The Château des Tourelles, Bois-Colombes, 1887–1893 ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+
+### 11. Real examples
+
+- **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+  - Maps: [Google Maps: Place des Vosges, Paris](https://www.google.com/maps/search/?api=1&query=Place+des+Vosges,+Paris)
+  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 237 files and 11 subcategories; parent categories include Louis XIII style and Brick buildings in Paris)
+  - Images: [Google Images: brique et pierre Place des Vosges Paris](https://www.google.com/search?tbm=isch&q=brique+et+pierre+Place+des+Vosges+Paris)
+- **4–6 rue Murillo, Paris (Île-de-France)**. A néo-Louis XIII block in stone and red brick by Auguste Tronquois, 1869, three storeys over a ground floor; the street article records no rebuilding ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
+  - Maps: [Google Maps: 4 rue Murillo, Paris](https://www.google.com/maps/search/?api=1&query=4+rue+Murillo,+Paris)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Murillo Paris".
+  - Images: [Google Images: néo-Louis XIII rue Murillo Paris](https://www.google.com/search?tbm=isch&q=n%C3%A9o-Louis+XIII+rue+Murillo+Paris)
+- **Maison des associations, 100 rue de Lille, Tourcoing (Nord)**. Jean-Baptiste Maillard's mansion of 1903 for a textile manufacturer, in cut stone and brick under slate; it survives as the Maison des associations ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+  - Maps: [Google Maps: 100 rue de Lille, Tourcoing](https://www.google.com/maps/search/?api=1&query=100+rue+de+Lille,+Tourcoing)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "100 rue de Lille Tourcoing".
+  - Images: [Google Images: brique et pierre 100 rue de Lille Tourcoing](https://www.google.com/search?tbm=isch&q=brique+et+pierre+100+rue+de+Lille+Tourcoing)
+
+### 12. Nano Banana 3 prompt
+
+> One short row of brick-and-stone pavilions on the Place des Vosges, Paris, as it stood in the 1930s. Draw very steep blue-slate roofs with dormers; red brick walls framed by white limestone quoins; stone window surrounds with large keystones and rusticated blocks; small-pane timber windows; an arcaded stone ground floor along the whole row; four window bays to each pavilion; one taller pavilion with a street passing through its arcade; a patch of painted fake brick beside real brick; an enamelled street-name plate and a blue cast-iron post box. Leave out cars, modern shop signs and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [POP, Mérimée IA59001950: Tourcoing, hôtel, 100 rue de Lille](https://pop.culture.gouv.fr/notice/merimee/IA59001950): the 1903 northern revival mansion, its materials, roofs, dormers, levels and architect.
+- [Wikimedia Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29): Commons category for the first example, checked by name and file count only.
+- [Wikipedia (fr): Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges): dates, 36 pavilions, four bays, 140 m, storeys, palette, fake brick, architects and Mérimée number.
+- [Wikipedia (fr): Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII): 1610–1661, the revival, stone piers, keystones, bossage, windows, steep roofs and dormers, Amiens and Le Cellier.
+- [Wikipedia (fr): Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo): néo-Louis XIII blocks and hôtels with numbers, dates and architect, and the stone-below, brick-above split.
+- [Ville de Bois-Colombes: Les Tourelles exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf): revival brick colours, joints, slate roof hardware, imitation stone, meulière base and builders.
+- [Wikipedia (fr): Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e): enamelled street-name plates and house numbers (via Run 4's common chapter).
+- [Wikipedia (fr): Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres): blue post boxes, Mougeotte and Foulon models (via Run 4's common chapter).
+
+### 14. Confidence
+
+**Confidence: Medium.** Palette, roof character, building types and the three dated examples are solid; roof pitch, storey heights, window sizes and weathering are not documented online, and the 3.9 m bay is an estimate.
+
+## FR-2 · Norman timber-frame town house (*maison à pans de bois*)
+
+**Category:** Regional or vernacular
+**At a glance:** Fronts of vertical oak studs and braces with plaster or tile infill, upper floors jettied out over carved corbels, under steep flat-tile or slate roofs that mostly run parallel to the street.
+
+### 1. Name and local term
+
+Norman timber-frame (half-timbered) town house: *maison à pans de bois* (house of timber panels), also *colombage*, from the *colombes*, the full-height infill posts; *essentage* is the slate or wood cladding that protects exposed walls ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)). Style, not building type: the same jettied oak frame dresses town houses with shops, tanners' houses, urban manors and even a church.
+
+### 2. Regions and period
+
+Upper Normandy (Rouen) and Lower Normandy, above all the Pays d'Auge; framing is rarer in the Bessin and the Caen and Falaise plains, where limestone takes over ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)). Rouen frames were left exposed until the end of the 18th century, then built to be plastered over ([Rouen PSMV](https://rouen.fr/sites/default/files/download/2019/plan_de_sauvegarde_et_de_mise_en_valeur_de_rouen.pdf)). Jetties were banned there in 1520, and the city keeps about 2,000 timber houses, about 1,000 of them restored ([Vieux Rouen](https://www.techno-science.net/fr/definitions/vieux-rouen)). War cost Rouen about a quarter of its old town, between the Seine and the cathedral ([Vieux Rouen](https://www.techno-science.net/fr/definitions/vieux-rouen)).
+
+### 3. Building types
+
+- **Town houses with shops.** Rouen's rules keep decorative shopfronts to ground-floor height ([Rouen PSMV](https://rouen.fr/sites/default/files/download/2019/plan_de_sauvegarde_et_de_mise_en_valeur_de_rouen.pdf)).
+- **Tanners' houses.** Rue Eau-de-Robec keeps tanners' houses with drying lofts ([Vieux Rouen](https://www.techno-science.net/fr/definitions/vieux-rouen)).
+- **Urban manors.** The Manoir Desmares, Lisieux, is jettied on *sommiers* (beams) with an upper gallery ([POP PA14000035](https://pop.culture.gouv.fr/notice/merimee/PA14000035)); stone or brick ground floors spread from the towns to rural manors ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)).
+
+### 4. Silhouette and roof
+
+- **Eaves to the street.** Gabled fronts are the minority in Rouen: under 20 % of houses of 1450–1520 and 31 of 149 for 1521–1599; they range from 5–6 m wide to nearly 15 m ([Gauthiez 1993](https://lewebpedagogique.com/abcd/files/2022/11/arcme_0153-9337_1993_num_23_1_1027.pdf)).
+- **Jetties.** Upper storeys project as *encorbellements*, with two plates at each storey change ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)), on two or three, rarely four, storeys ([biblio-bois](https://biblio-bois.info/wp-content/uploads/2018/06/IdentifierSystConstructifPanBois.pdf)). Inference from the 1520 ban: the kit needs jettied and flush fronts.
+- **Tile or slate.** The oldest Rouen timber houses were usually roofed in flat clay tiles (*tuiles plates*), other old buildings in natural slate laid in straight courses; dormers (*lucarnes*) are characteristic ([Rouen PSMV](https://rouen.fr/sites/default/files/download/2019/plan_de_sauvegarde_et_de_mise_en_valeur_de_rouen.pdf)).
+- **Pitch.** No measured historic pitch was found; flat-tile roofs need 45° on average, from 40° to 60° ([MPF: la tuile plate](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%203%20La%20tuile%20plate.pdf)).
+
+### 5. Facade
+
+- **Frame.** Posts (*poteaux*), plates (*sablières*), full-height *colombes* and braces (*guettes*, *écharpes*) set as Saint Andrew's crosses or chevrons ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)), mostly in oak, with corner posts up to 50 cm square ([biblio-bois](https://biblio-bois.info/wp-content/uploads/2018/06/IdentifierSystConstructifPanBois.pdf)).
+- **Infill.** *Torchis* (earth and straw on laths) in Lower Normandy, also brick and *tuileaux* (thin tiles, mostly glazed in bright colours) ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)); plaster in Rouen, and *tuileau* set in lime in geometric patterns in the Pays d'Auge ([biblio-bois](https://biblio-bois.info/wp-content/uploads/2018/06/IdentifierSystConstructifPanBois.pdf)).
+- **Plinth.** Flint (*silex*) or limestone rubble, with dressed stone at corners and under posts, often patterned with brick or flint ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)).
+- **Slate-hung walls.** Honfleur's old port is known for "slate-covered frontages" ([Honfleur](https://en.wikipedia.org/wiki/Honfleur)); Rouen used *essentage* to hide the most altered frames ([Rouen PSMV](https://rouen.fr/sites/default/files/download/2019/plan_de_sauvegarde_et_de_mise_en_valeur_de_rouen.pdf)).
+- **Storeys and openings.** Rouen houses averaged 2.8 storeys before 1600 and 3.7 for new houses of 1750–1799, and openings cover about 25 % of the front ([Gauthiez 1993](https://lewebpedagogique.com/abcd/files/2022/11/arcme_0153-9337_1993_num_23_1_1027.pdf)). Inference: the counts include the ground floor, so ground plus two, later ground plus three.
+
+**Palette:** dark red on the oldest frames, later linseed-oiled brown or painted grey or white, with light or ochre infill ([Rouen PSMV](https://rouen.fr/sites/default/files/download/2019/plan_de_sauvegarde_et_de_mise_en_valeur_de_rouen.pdf)); brightly glazed *tuileaux*, grey flint and pale limestone ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)); red-brown flat tiles and white casements in today's Calvados guidance, not a period survey ([UDAP 14 houses](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-maisons-individuelles)).
+
+### 6. Signature details
+
+- **Corbels and niche.** Carved corbels and a slate-canopied statue niche on the second floor of 19 rue des Bons-Enfants, Rouen ([Visit Rouen](https://en.visiterouen.com/heritages/history/5-timber-framed-houses-in-rouen)).
+- **Leaning front.** 4 place Barthélémy, Rouen (17th century), leans visibly and has been reinforced ([Visit Rouen](https://en.visiterouen.com/heritages/history/5-timber-framed-houses-in-rouen)).
+
+**Street furniture:** In Rouen the Gros-Horloge and the old market were the firemen's priorities in April 1944, and the Joan of Arc fountain on the place de la Pucelle was destroyed on 2 June 1944 ([Bourque](https://jmss.org/article/download/58051/43690/158007)). France-wide plates and post boxes are under FR-1.
+
+### 7. Typical proportions
+
+- **Storey.** Each level is "exactement 10 pieds (3,24 m)" in one dated Rouen survey figure ([Gauthiez 1993](https://lewebpedagogique.com/abcd/files/2022/11/arcme_0153-9337_1993_num_23_1_1027.pdf)).
+- **Bays.** The mean structural bay of 1450–1520 is 3.3 m; a front goes from one bay to two at about 5 m and to three at about 8 m ([Gauthiez 1993](https://lewebpedagogique.com/abcd/files/2022/11/arcme_0153-9337_1993_num_23_1_1027.pdf)).
+- **Frontages.** Plots of 6.48, 9.72 or 12.96 m (20, 30 or 40 Rouen feet); the mean front per dwelling is 5.4 m in 1521–1599 and 7.6 m in 1750–1799 ([Gauthiez 1993](https://lewebpedagogique.com/abcd/files/2022/11/arcme_0153-9337_1993_num_23_1_1027.pdf)).
+- **Plinth.** Mostly 0.6 to 1.2 m high ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)).
+- **Walls.** Timber-frame walls of Normandy long houses are 15 cm thick ([Proreno: Longères](https://proreno.fr/storage/media/shares/pdf/00778/RENOSTANDARD-F_TYPO_Longeres-Milieu-Rural-1.pdf)).
+- **Not found.** Jetty depth, stud spacing, window sizes and a measured roof pitch.
+
+**Kit fit:** The 3.24 m storey is 26 cm under the 350 cm kit storey, so the standard storey works (or a 325 cm variant). The 3.3 m bay is 70 cm narrower than 400 cm: add a 330 cm bay and 200 cm half-bays, since a 5.4 m front is about 1.35 kit bays (5.4 ÷ 4). Model the thin frame wall as a skin on the 40 cm module.
+
+### 8. Damaged and ruined look
+
+- **Rouen, 1940.** A fire on 11 June 1940, two days after the German capture and not caused by fighting or bombing, destroyed "almost 900 wooden buildings" ([Bourque](https://jmss.org/article/download/58051/43690/158007)).
+- **Rouen, 1944.** Fires from the raid of 19 April 1944 spread through old wooden houses, and in the "Semaine rouge" the rue des Charrettes was destroyed on 2 June ([Bourque](https://jmss.org/article/download/58051/43690/158007)).
+- **Lisieux, 1944.** Raids on 6–7 June 1944 destroyed "almost eighty per cent of the town" and burned its half-timbered quarter ([D-Day Overlord: Lisieux](https://www.dday-overlord.com/?p=238170)); captions list the rue aux Fèvres and rue Pont-Mortain in ruins ([D-Day Overlord photos](https://www.dday-overlord.com/?p=253337)).
+- **What fails first (estimate).** Inference from the documented layers (infill on laths between posts, floors on the plates, a masonry plinth): burnt plates drop the jettied floors, charred posts stand over the plinth with the infill fallen out, and slate-hung walls shed slates to show battens.
+
+### 9. Weathering and vegetation
+
+- **Rot and patches.** Cement infill traps moisture against the timber and speeds rot; repairs by grafted splices (*greffes*) show as patched timbers ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)).
+- **Damp plinths.** Flint resists rising damp; limestone rubble is porous ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)), so stain the limestone plinths (Inference).
+
+### 10. Architects and builders
+
+- **Anonymous carpenters.** No builder of the old houses is named; repairs "show carpenters' skill" ([UDAP 14 framing](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois)).
+
+### 11. Real examples
+
+- **Maison des Quatre Fils Aymon, 185 rue Eau-de-Robec, Rouen (Normandy)**. About 1475, with two corbelled upper floors under a slate roof and listed façades; whether it was damaged in 1940–44 is not stated ([Visit Rouen](https://en.visiterouen.com/heritages/history/5-timber-framed-houses-in-rouen)).
+  - Maps: [Google Maps: 185 rue Eau-de-Robec, Rouen](https://www.google.com/maps/search/?api=1&query=185+rue+Eau-de-Robec,+Rouen)
+  - Commons: [Commons: File:The old town of Rouen includes about 2,000 half-timbered houses, of which half have been restored (30599720890).jpg](https://commons.wikimedia.org/wiki/File:The_old_town_of_Rouen_includes_about_2,000_half-timbered_houses,_of_which_half_have_been_restored_%2830599720890%29.jpg) (file, photo 11 December 2014; the caption is generic, so the subject rests on the file name)
+  - Images: [Google Images: maison à pans de bois rue Eau-de-Robec Rouen](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+rue+Eau-de-Robec+Rouen)
+- **Rue du Gros-Horloge, Rouen (Normandy)**. Named as keeping its timber houses, with dated fronts from about 1370 (nos. 139–141) through the mid-15th century (no. 42) to 1732 (no. 142) ([Gauthiez 1993](https://lewebpedagogique.com/abcd/files/2022/11/arcme_0153-9337_1993_num_23_1_1027.pdf); [Vieux Rouen](https://www.techno-science.net/fr/definitions/vieux-rouen)). Whether each house stands today was not checked.
+  - Maps: [Google Maps: Rue du Gros-Horloge, Rouen](https://www.google.com/maps/search/?api=1&query=Rue+du+Gros-Horloge,+Rouen)
+  - Commons: [Commons: Category:Timber framing in France by municipality](https://commons.wikimedia.org/wiki/Category:Timber_framing_in_France_by_municipality) (category, 286 subcategories, one per town)
+  - Images: [Google Images: maison à pans de bois rue du Gros-Horloge Rouen](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+rue+du+Gros-Horloge+Rouen)
+- **Manoir Desmares, 5 and 7 rue Aristide-Briand, Lisieux (Normandy)**. Late 15th century, jettied with an upper gallery, listed in 2003 as one of the rare Lisieux timber houses left after the 1944 destruction ([POP PA14000035](https://pop.culture.gouv.fr/notice/merimee/PA14000035)).
+  - Maps: [Google Maps: Manoir Desmares, 5 rue Aristide-Briand, Lisieux](https://www.google.com/maps/search/?api=1&query=Manoir+Desmares,+5+rue+Aristide-Briand,+Lisieux)
+  - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; style not checked)
+  - Images: [Google Images: maison à pans de bois Manoir Desmares Lisieux](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+Manoir+Desmares+Lisieux)
+
+### 12. Nano Banana 3 prompt
+
+> A short row of Norman timber-frame town houses in the rue du Gros-Horloge, Rouen, as it stood in the 1930s. Draw steep roofs of red-brown flat tiles or grey slate running parallel to the street, with small dormers; upper storeys jettied out over carved corbels and doubled plates; rows of vertical oak studs with Saint Andrew's crosses and chevron braces; light or ochre plaster infill with a few glazed-tile panels; dark red and brown timbers; chequered flint-and-stone plinths about a metre high; small ground-floor shopfronts; one front hung with grey slates; a statue niche under a little slate canopy. Leave out post-war rebuilt fronts, plastic windows and modern shop signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [POP, Mérimée PA14000035: Manoir Desmares, Lisieux](https://pop.culture.gouv.fr/notice/merimee/PA14000035): date, jetties, gallery, survival in 1944, listing.
+- [Wikimedia Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29): Commons category for the Lisieux example, checked by name and file count only.
+- [Wikimedia Commons: Category:Timber framing in France by municipality](https://commons.wikimedia.org/wiki/Category:Timber_framing_in_France_by_municipality): per-town Commons categories.
+- [Wikimedia Commons: File:The old town of Rouen includes about 2,000 half-timbered houses (30599720890).jpg](https://commons.wikimedia.org/wiki/File:The_old_town_of_Rouen_includes_about_2,000_half-timbered_houses,_of_which_half_have_been_restored_%2830599720890%29.jpg): a Rouen street file, by file name only.
+- [Bernard Gauthiez, "Les maisons de Rouen, XIIe–XVIIIe siècles", Archéologie médiévale 23, 1993 (copy on lewebpedagogique.com)](https://lewebpedagogique.com/abcd/files/2022/11/arcme_0153-9337_1993_num_23_1_1027.pdf): storey height, bays, frontages, storey counts, gable share and dated addresses.
+- [UDAP 14 (Ministère de la Culture): fiche-conseil pan de bois](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-pan-de-bois): terms, frame, infill, plinths, essentage, decay and repairs.
+- [Ville de Rouen: plan de sauvegarde et de mise en valeur (PSMV)](https://rouen.fr/sites/default/files/download/2019/plan_de_sauvegarde_et_de_mise_en_valeur_de_rouen.pdf): roof coverings, dormers, essentage, frame and infill colours, shopfronts.
+- [UDAP 14 (Ministère de la Culture): fiche-conseil maisons individuelles](https://www.culture.gouv.fr/Media/Regions/Drac-Normandie/fiche-conseil-udap-14-maisons-individuelles): present-day pitch, tile, dormer, colour and joinery rules.
+- [Maisons Paysannes de France: Toitures n° 3, la tuile plate](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%203%20La%20tuile%20plate.pdf): flat-tile roof pitch.
+- [biblio-bois: identifier un système constructif en pan de bois](https://biblio-bois.info/wp-content/uploads/2018/06/IdentifierSystConstructifPanBois.pdf): timber species, corner posts, jettied storeys, infill.
+- [techno-science.net, mirror of Wikipedia (fr): Vieux Rouen](https://www.techno-science.net/fr/definitions/vieux-rouen): house count, 1520 jetty ban, surviving streets, lost quarter.
+- [Visit Rouen: 5 timber-framed houses in Rouen](https://en.visiterouen.com/heritages/history/5-timber-framed-houses-in-rouen): addresses, dates, corbels, niche, leaning house and Le Vieux Logis.
+- [Bourque, "Rouen: La Semaine Rouge", Journal of Military and Strategic Studies](https://jmss.org/article/download/58051/43690/158007): the 1940 fire and the 1944 raids.
+- [D-Day Overlord: Lisieux](https://www.dday-overlord.com/?p=238170): the June 1944 destruction.
+- [D-Day Overlord: photos of Lisieux in 1944](https://www.dday-overlord.com/?p=253337): streets in ruins, from captions only.
+- [Wikipedia (en): Honfleur](https://en.wikipedia.org/wiki/Honfleur): slate-covered fronts.
+- [Proreno: Longères en milieu rural](https://proreno.fr/storage/media/shares/pdf/00778/RENOSTANDARD-F_TYPO_Longeres-Milieu-Rural-1.pdf): 15 cm timber-frame walls (via Run 4's common chapter).
+
+### 14. Confidence
+
+**Confidence: High.** Terms, materials, storey, bay and frontage figures and the 1940–44 damage are well sourced; roof pitch, jetty depth, stud spacing and window sizes are not documented.
+
+## FR-3 · Provençal town and village house (*maison de village*; *génoise*, *tuile canal*)
+
+**Category:** Regional or vernacular
+**At a glance:** Tall, narrow, ochre-rendered houses under low canal-tile roofs with no dormers, edged by rows of tile ends (*génoise*), with two-leaf windows between painted shutters, stacked up a hillside street.
+
+### 1. Name and local term
+
+Provençal town and village house (*maison de village*). Its key terms are the *génoise*, eaves built of rows of canal tiles, from "à la façon de Gênes" ([DRAC eaves](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture)); the *tuile ronde* or *tuile canal*, the half-round clay tile ([DRAC tiles](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-toitures-en-tuiles-rondes)); and the crossed-board shutter, "dit aussi volet provençal" ([UDAP 83: volets](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-du-var/08-Les-volets)). The Luberon's tall village house is the *maison en hauteur* ([Luberon: habitat](https://luberon.fr/luberon/culture/habitat)). Style, not building type: the same roofs, eaves, render and shutters dress village houses, shops on a main street, farmhouses (*mas*) and small-town houses.
+
+### 2. Regions and period
+
+Bouches-du-Rhône, Vaucluse and the Var, on the evidence of their heritage fiches, and the uplands of Alpes-de-Haute-Provence ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)). Tall hilltop village houses go back to the 16th-century Wars of Religion ([Luberon: habitat](https://luberon.fr/luberon/culture/habitat)); the *génoise* is first recorded about 1640 and had replaced projecting-rafter eaves in the towns by the late 17th century ([DRAC eaves](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture)), and the louvred shutter (*persienne*) arrived in the mid-18th century ([UDAP 83: volets](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-du-var/08-Les-volets)). Inference: the look was settled by 1800 and still current in the 1930s. No war or fire damage was found for these villages; the post-1945 change is material, with canal tiles often replaced by corrugated iron or fibre-cement and lime render hidden under cement roughcast ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
+
+### 3. Building types
+
+- **Village houses.** Narrow fronts with one or two windows, a balcony or terrace and an outside stair, a stable below and a hayloft above ([Luberon: habitat](https://luberon.fr/luberon/culture/habitat)).
+- **Main-street shops.** Roussillon's winding central street is lined with galleries, shops and 17th- and 18th-century houses ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))).
+- **Farmhouses.** The *mas* has low roofs of "tuiles romaines", thick walls of "pierre blonde" and few north windows against the mistral ([Luberon: habitat](https://luberon.fr/luberon/culture/habitat)).
+
+### 4. Silhouette and roof
+
+- **Low canal-tile roofs.** "De 27 à 33 %, soit 15 à 18 degrés environ", on one or two symmetrical slopes ([DRAC tiles](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-toitures-en-tuiles-rondes)).
+- **Two tile layers.** A lower *tuile de courant* and an upper *tuile de couvert*, each row lapping the one below by a third, with lime-mortared ridges and hips; roof windows are discouraged ([DRAC tiles](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-toitures-en-tuiles-rondes)). Inference: a stack of low boxes with no dormers.
+- **Génoise eaves.** Rows of canal tiles carried by the wall, more rows on taller fronts, three in the fiche's model; the alternatives are projecting rafters, a plaster cornice "à l'italienne" or "à l'aixoise" on reed mats (*canisses*), or a stone cornice ([DRAC eaves](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture)).
+- **Upland lean-tos.** At Soleilhas two-thirds of houses have a single-pitch roof, with one- or two-row *génoises* and projecting verges ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
+- **Roof-top drying lofts.** A projecting *séchoir* at Caromb and loggia-type *séchoirs* at Oppède-le-Vieux and Goult stand on internal cross walls and stop short of the roof edges ([UDAP 84 lofts](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/fiche-conseil-toitures-sechoirs-et-loggias)).
+
+### 5. Facade
+
+- **Lime render.** Coloured by local sand, usually beige-ochre or beige-brown, with brighter lime washes (*badigeon*) tinted with natural ochres such as those of Roussillon and the Luberon; surrounds in lime wash, thicker render or stone ([UDAP 84: couleurs](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/Fiche-conseil-Les-couleurs)).
+- **Rubble core.** At Soleilhas, rough marly limestone rubble in lime mortar, squared-rubble quoins and timber lintels ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
+- **Storeys.** Of Soleilhas's 156 houses, 74 have three levels and 51 four; the lowest is usually a half-buried base (*soubassement*), and 39 houses have an outside stair ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
+- **Windows.** Two leaves, with "trois ou quatre carreaux par vantail" in the 19th and 20th centuries; the wooden joinery is "toujours peinte" ([UDAP 13: fenêtres](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-des-bouches-du-rhone/les-fenetres)).
+- **Shutters.** Solid, louvred (*persiennes*), crossed-board and framed shutters, in one or two leaves folded flat against the wall, with hinges painted the shutter colour ([UDAP 83: volets](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-du-var/08-Les-volets)).
+
+**Palette:** render beige-ochre to beige-brown, or ochre washes; shutters "gris-vert, gris-brun, gris-bleu", brown or red-brown, with the door deeper in tone and white joinery and cold blues and greens advised against ([UDAP 84: couleurs](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/Fiche-conseil-Les-couleurs)); ochres from yellow and red to Siena and umber, lighter in shaded streets, darker and low-contrast in perched villages ([UDAP 83: couleur](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-du-Var/22-La-couleur)); at Roussillon "du jaune au violet" ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))). These are present-day conservation fiches describing traditional practice, not period surveys.
+
+### 6. Signature details
+
+- **Génoise and cornice.** Two- or three-row *génoises* and the plaster *corniche à l'aixoise* ([DRAC eaves](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture)).
+- **Painted trim.** Painted bands, garlands and floral motifs are "rares et précieux" ([UDAP 84: couleurs](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/Fiche-conseil-Les-couleurs)); five Soleilhas houses have painted false masonry and window surrounds, and doors and shutters there sometimes carry a sun motif ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
+- **Hayloft pulley.** A hoisting pulley in front of the hayloft opening, and a terrace for drying fruit ([Luberon: habitat](https://luberon.fr/luberon/culture/habitat)).
+
+**Street furniture:** zinc gutters and downpipes, copper on grand buildings ([DRAC eaves](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture)); at Roussillon, galleried street fronts, small squares and a bread oven cut into the rock ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))); across France the village wash-house (*lavoir*) was still used weekly in the 1930s ([Lavoir](https://fr.wikipedia.org/wiki/Lavoir_(bassin_public))). Fountains and plane trees were not documented.
+
+### 7. Typical proportions
+
+- **Roof.** 27–33 % (15–18°) ([DRAC tiles](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-toitures-en-tuiles-rondes)).
+- **Width.** 47 of the 64 Soleilhas fronts counted are one window axis wide, and 57 % of the houses have under 50 m² of floor area; 81 share party walls on two sides ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
+- **Loggias.** Today's rule sets a new roof-top loggia at least 2 m behind a kept overhang ([UDAP 84 lofts](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/fiche-conseil-toitures-sechoirs-et-loggias)).
+- **Not found.** Storey and ceiling heights, frontages in metres, window and shutter sizes and the *génoise* projection.
+
+**Kit fit:** No storey height or frontage was found online, so the 350 cm storey and 400 cm bay cannot be checked. The sources give a tall, narrow house of three or four levels on a one-window front under a 15–18° roof; measure in Roussillon, Gordes or Caromb before fixing a narrow module.
+
+### 8. Damaged and ruined look
+
+- **No recorded war damage.** No war or fire account was found for these villages.
+- **Layers.** Ochre wash over lime render over limestone rubble, with timber lintels ([UDAP 84: couleurs](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/Fiche-conseil-Les-couleurs); [POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)); canal tiles on rafters with flat terracotta *mallons* or boards ([DRAC tiles](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-toitures-en-tuiles-rondes)).
+- **Ruin look (estimate).** Inference from those layers: render spalls in patches to show rubble and lime mortar, burnt lintels drop the stone above openings, the tiles slide off in sheets and the *génoise* breaks into a ragged line of tile ends, leaving low, nearly flat-topped stumps.
+
+### 9. Weathering and vegetation
+
+- **Patchy washes and tiles.** Lime washes fade and patch, and old and new tiles differ in colour ([DRAC tiles](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-toitures-en-tuiles-rondes)).
+- **Pines and vines.** Around Roussillon: Aleppo, maritime and Scots pines, some oaks and vineyards ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))).
+- **On the walls.** Moss, lichen and climbing plants were not documented.
+
+### 10. Architects and builders
+
+- **Vernacular masons.** No architect or builder is named in the sources.
+
+### 11. Real examples
+
+- **Central street to the church of Saint-Michel, Roussillon (Vaucluse, Provence)**. A perched village in ochre country, its winding main street lined with galleries, shops and 17th- and 18th-century houses ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))); the page does not describe the fronts house by house.
+  - Maps: [Google Maps: Église Saint-Michel, Roussillon, Vaucluse](https://www.google.com/maps/search/?api=1&query=%C3%89glise+Saint-Michel,+Roussillon,+Vaucluse)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Roussillon Vaucluse".
+  - Images: [Google Images: Provençal village house Roussillon Vaucluse](https://www.google.com/search?tbm=isch&q=Proven%C3%A7al+village+house+Roussillon+Vaucluse)
+- **Village core, Soleilhas (Alpes-de-Haute-Provence, Provence)**. All 156 houses counted by the regional Inventaire: three or four levels on one-axis fronts, single-pitch canal-tile roofs and one- or two-row *génoises*; many roofs and renders were changed after the mid-20th century, so draw the older tile and lime finish ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
+  - Maps: [Google Maps: Soleilhas, Alpes-de-Haute-Provence](https://www.google.com/maps/search/?api=1&query=Soleilhas,+Alpes-de-Haute-Provence)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Soleilhas".
+  - Images: [Google Images: maison de village Soleilhas](https://www.google.com/search?tbm=isch&q=maison+de+village+Soleilhas)
+
+### 12. Nano Banana 3 prompt
+
+> A short climbing street of Provençal village houses in Roussillon, Vaucluse, as it stood in the 1930s. Draw low 15–18° roofs of two-layer red canal tiles with no dormers; two- and three-row génoise eaves of tile ends; tall narrow houses of three or four levels, one window wide; ochre lime-washed render from yellow to red; two-leaf windows with three or four panes per leaf; crossed-board and louvred shutters in grey-green, grey-blue or brown, with darker doors; an outside stair against one front; a roof-top drying loggia; zinc downpipes; a galleried shop front on the main street. Leave out cement roughcast, corrugated-iron roofs, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [POP, Mérimée IA04000252: maisons, Soleilhas (Inventaire PACA)](https://pop.culture.gouv.fr/notice/merimee/IA04000252): counts of storeys, bays, roofs, *génoises*, walls, painted trim and later changes.
+- [DRAC PACA (Ministère de la Culture): les toitures en tuiles rondes](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-toitures-en-tuiles-rondes): pitch, tile layers, ridges, roof structure, tile colour mixing.
+- [DRAC PACA (Ministère de la Culture): les débords de toiture](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture): *génoise* origin and forms, cornices, gutters.
+- [UDAP 84 (Ministère de la Culture): les couleurs](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/Fiche-conseil-Les-couleurs): render, washes, shutter and door colours, painted decoration.
+- [UDAP 84 (Ministère de la Culture): toitures, séchoirs et loggias](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-de-vaucluse/fiche-conseil-toitures-sechoirs-et-loggias): roof-top drying lofts at Caromb, Oppède-le-Vieux and Goult.
+- [UDAP 83 (Ministère de la Culture): les volets](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-du-var/08-Les-volets): shutter types, dates and hinges.
+- [UDAP 83 (Ministère de la Culture): la couleur](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-du-Var/22-La-couleur): ochre range and the light and dark street rule.
+- [UDAP 13 (Ministère de la Culture): les fenêtres](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/udap-des-bouches-du-rhone/les-fenetres): window leaves, panes and painted joinery.
+- [Luberon: l'habitat](https://luberon.fr/luberon/culture/habitat): *maison en hauteur*, *mas* and their origins.
+- [Wikipedia (fr): Roussillon (Vaucluse)](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse)): perched village, main street, ochres, squares, bread oven, vegetation.
+- [Wikipedia (fr): Lavoir (bassin public)](https://fr.wikipedia.org/wiki/Lavoir_(bassin_public)): wash-houses in use in the 1930s (via Run 4's common chapter).
+
+### 14. Confidence
+
+**Confidence: Medium.** Roof pitch, tiles, eaves, shutters, palette and the upland storey and bay counts are solid; no storey height, frontage, window size or lowland street address was found, and the colour advice is present-day.
+
+## FR-4 · Haussmannian apartment block (*immeuble haussmannien*), with the post-1882/1902 bow-window variant
+
+**Category:** Urban or civic
+**At a glance:** A continuous six-level street wall of cream limestone with aligned cornices and two long balcony lines, on the second and fifth floors, capped by a grey 45° zinc mansard with dormers; after 1902, oriels and corner turrets break through the cornice.
+
+### 1. Name and local term
+
+Haussmannian apartment block: *immeuble haussmannien*, a form of the *immeuble de rapport* (rental block) ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)); its later form is the *immeuble post-haussmannien*, dated 1870–1914 by an estate agency's guide ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)). Style, not building type: the same stone, balcony and mansard dress rental blocks with shops, town mansions (*hôtels particuliers*) and corner commercial buildings ([Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne)).
+
+### 2. Regions and period
+
+Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)) and 57,157 buildings went up between 1851 and 1914 ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)), on streets such as the boulevards Haussmann and Saint-Michel ([Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne)). Such blocks, built before 1915, stand in all major French cities ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)). The bow-window variant follows rule changes of 1882, 1884, 1893 and 1902 ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)), and a city façade competition from 1897 rewarded its showpieces ([Concours de façades](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris)).
+
+### 3. Building types
+
+- **Rental block with shops.** Shops on the ground floor, the shopkeepers' lodgings on the low entresol above ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Three classes.** First-class blocks have high ceilings, courtyard stables and a service stair; third-class blocks need neither service stair nor balcony ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
+- **Corner commercial block.** The Félix Potin building, 140bis rue de Rennes, 1904: ten storeys in reinforced concrete with a corner turret ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+
+### 4. Silhouette and roof
+
+- **One street wall.** Balconies and cornices line up across neighbouring buildings, regulated for height, colour, material and design ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)).
+- **Height by street width.** From 1884 the cornice could reach 12 m on streets under 7.80 m wide, 15 m to 9.74 m, 18 m to 20 m and 20 m beyond ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)), never above six storeys ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
+- **Mansard.** A 45° mansard with garret rooms and dormers ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)), covered in zinc ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)). The roof fitted under a 45° line from the gutter until 1884, then under an arc allowing one extra set-back storey ([Règlements d'urbanisme](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris)).
+- **Roofscape.** Zinc, slate and verdigris with clay chimney pots, dormers and bull's-eye windows (*œils-de-bœuf*) ([Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris)); 106 boulevard Haussmann's roof is "zinc, ardoise et cuivre" ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
+- **Breaking the cornice.** Oriels allowed from 1882 (stopping below the cornice), stone or brick bow-windows from 1893, and from 1902 projections running above the cornice ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)); the Félix Potin corner turret is crowned by an open campanile ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+
+### 5. Facade
+
+- **Stone front, rubble behind.** Cut-stone (*pierre de taille*) street fronts, largely from the Saint-Maximin quarries in the Oise, with rubble (*moellons*) party walls ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)).
+- **Floor order.** Shops on the ground floor; a low entresol; the second-floor *étage noble* with a balcony and the richest window surrounds; plainer third and fourth floors; a continuous balcony on the fifth, there for symmetry; maids' rooms in the mansard ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris); [pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Openings.** Windows make up 25–35 % of the front, with single-glazed timber windows and carved surrounds, hoods and recessed joints (*encadrements*, *dais*, *joints creux*) ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)).
+- **Post-Haussmann front.** Bow-windows, loggias, ceramics, exposed brick and plant-motif wrought iron, with freer balconies ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)).
+
+**Palette:** cream Lutetian limestone ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)); grey zinc, slate and green verdigris roofs with clay chimney pots ([Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris)); deep green (*vert profond*) street cast iron ([Fontaine Wallace](https://fr.wikipedia.org/wiki/Fontaine_Wallace)). Balcony ironwork colour is not documented.
+
+### 6. Signature details
+
+- **Long balconies.** The *balcon filant* (continuous balcony) on the second and fifth floors ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Corner campanile.** The Félix Potin turret still carries the firm's name, over Art Nouveau ground-floor arcades with mosaic cartouches ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+
+**Street furniture:** the Wallace fountain, 2.71 m of deep-green cast iron with four caryatids under a pointed dome ([Fontaine Wallace](https://fr.wikipedia.org/wiki/Fontaine_Wallace)); the green cast-iron Morris poster column with a hexagonal canopy, six lion masks and a scaled dome ([Colonne Morris](https://fr.wikipedia.org/wiki/Colonne_Morris)); Gabriel Davioud's kiosks, benches, shelters and railings, and gas street lighting ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)).
+
+### 7. Typical proportions
+
+- **Ceilings.** 2.80–3.20 m on the noble floors, up to 3.50 m on the boulevard Haussmann, and 2.50–2.70 m under the roof (an estate agency's guide) ([homeselect: immeuble haussmannien](https://homeselect.paris/immeuble-haussmannien/)); mouldings at 3.40 m in one second-floor flat ([Espaces Atypiques listing](https://espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675)).
+- **Walls and fronts.** A 45 cm stone front in the typology's sample ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); a stone front of over 80 m at 106 boulevard Haussmann ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
+- **Projections.** The 1882 oriel's "largeur maximale" is 40 cm, most likely its projection ([Règlements d'urbanisme](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris)); a garbled copy of the 1902 decree seems to give balconies 0.80 m and shop awnings 3.00 m (doubtful figure, check) ([La Construction moderne 1902](https://citedelarchitecture.fr/sites/default/files/documents/2025-02/1902.pdf)).
+- **Not found.** Floor-by-floor heights, window-axis spacing, window sizes and balcony depth.
+
+**Kit fit:** Six levels under an 18–20 m cornice average 3.0–3.3 m floor to floor (18 ÷ 6; 20 ÷ 6), so the 350 cm storey fits the upper floors. Estimate: a 3.40–3.50 m boulevard ceiling plus about 0.4 m of floor makes a 3.8–3.9 m *étage noble*: add a **390 cm noble-storey variant**, and a **700 cm shopfront piece** for the ground floor and entresol. A 40 cm oriel projection is one kit wall; an 80 m front is 20 bays (80 ÷ 4), so a repeatable mid-bay piece is essential.
+
+### 8. Damaged and ruined look
+
+- **Layers.** Cut-stone street front, rubble party walls, timber or iron floors, cellars vaulted in masonry or in brick jack-arches on iron, and a timber roof frame under zinc, slate or tile over an unheated attic ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); some courtyard fronts are rendered timber frame ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
+- **No Paris war ruin.** None was documented; for a ruined stone town of the period use FR-7.
+- **Ruin look (estimate).** Inference from those layers: the zinc mansard and its timber frame burn first, floors drop, and the stone front stands as a screen of empty windows with balcony rails still anchored, beside rubble party walls marked with flues and room outlines.
+
+### 9. Weathering and vegetation
+
+- **Ten-yearly cleaning.** An 1852 decree required façades to be maintained every ten years, under a fine of one hundred francs ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)). Inference: soot streaks under cornices and balconies where cleaning lapsed.
+- **Verdigris.** Green copper patina is part of the Paris roofscape ([Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris)).
+
+### 10. Architects and builders
+
+- **Georges-Eugène Haussmann.** Prefect behind the 1852–1870 works ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Gabriel Davioud.** City architect of the street and park furniture ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)).
+- **Paul Auscher.** The Félix Potin building, 1904 ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+- **Façade-competition winners.** Henri-Paul Nénot, 17 rue Laffitte (1902); Albert Benz, 26 rue François-Ier (1904); Eugène Chifflot, 149 boulevard Haussmann (1912) ([Concours de façades](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris)).
+
+### 11. Real examples
+
+- **106 boulevard Haussmann, Paris (Île-de-France)**. A boulevard block with a dressed-stone front over 80 m long and a roof of zinc, slate and copper; the interior is now offices and the build date is not given ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
+  - Maps: [Google Maps: 106 boulevard Haussmann, Paris](https://www.google.com/maps/search/?api=1&query=106+boulevard+Haussmann,+Paris)
+  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files)
+  - Images: [Google Images: immeuble haussmannien boulevard Haussmann Paris](https://www.google.com/search?tbm=isch&q=immeuble+haussmannien+boulevard+Haussmann+Paris)
+- **Immeuble Félix Potin, 140bis rue de Rennes, Paris (Île-de-France)**. Paul Auscher's ten-storey reinforced-concrete corner block of 1904, with a turret and open campanile and Art Nouveau ground-floor arcades; façades and roofs inscribed as a monument on 15 January 1975 ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+  - Maps: [Google Maps: 140 bis rue de Rennes, Paris](https://www.google.com/maps/search/?api=1&query=140+bis+rue+de+Rennes,+Paris)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Félix Potin rue de Rennes".
+  - Images: [Google Images: immeuble post-haussmannien Félix Potin rue de Rennes Paris](https://www.google.com/search?tbm=isch&q=immeuble+post-haussmannien+F%C3%A9lix+Potin+rue+de+Rennes+Paris)
+
+### 12. Nano Banana 3 prompt
+
+> One corner of a Haussmannian block on the boulevard Haussmann, Paris, as it stood in the 1930s. Draw a six-level cream limestone street wall with cornices aligned with the neighbours; shops under a low entresol; the richest carved window surrounds on the second floor; continuous wrought-iron balconies on the second and fifth floors; a grey 45° zinc mansard with dormers and clay chimney pots; a stack of stone bow-windows rising through the cornice to a small corner turret; a touch of green verdigris on the roof; a deep-green Wallace fountain and a green Morris poster column; gas street lamps. Leave out cars, modern shop awnings and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [POP, Mérimée PA00088620: immeuble Félix Potin, 140bis rue de Rennes](https://pop.culture.gouv.fr/notice/merimee/PA00088620): concrete, ten storeys, corner turret and campanile, arcades, listing.
+- [Wikimedia Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg): boulevard view, by caption only.
+- [Wikimedia Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris): style category, by name and file count only.
+- [Pavillon de l'Arsenal: Paris Haussmann press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf): stone, party walls, building count.
+- [techno-science.net, mirror of Wikipedia (fr): Règlements d'urbanisme de Paris](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris): height and roof rules, oriels, bow-windows, minimum storey.
+- [Wikipedia (fr): Règlements d'urbanisme de Paris](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris): 1884 set-back storey, 1882 oriel width.
+- [proreno: typology LC-4, grand collectif haussmannien](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf): national spread, openings, 45 cm stone, layers.
+- [Wikipedia (en): Haussmann's renovation of Paris](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris): uniform fronts, 45° mansard, floor order, limestone, Davioud, gaslights, 1852 decree.
+- [Wikipedia (fr): Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne): streets and reference models.
+- [Wikipedia (fr): Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris): zinc, slate, verdigris, chimney pots, dormers.
+- [Wikipedia (fr): Concours de façades de la ville de Paris](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris): the competition, winners and addresses.
+- [106 boulevard Haussmann sales brochure (2019)](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf): 80 m front, zinc, slate and copper roof.
+- [homeselect: immeuble haussmannien](https://homeselect.paris/immeuble-haussmannien/): ceiling heights by floor (estate agency).
+- [homeselect: style haussmannien et post-haussmannien](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference): zinc mansard, post-Haussmann features (estate agency).
+- [Espaces Atypiques: noble-floor listing near the Parc Monceau](https://espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675): 3.40 m mouldings.
+- [pariszigzag: reconnaître un immeuble haussmannien](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/): dates, storeys, balconies, floor uses.
+- [feuxdeforet: immeubles haussmanniens, le décryptage d'un pompier de Paris](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/): classes, storey cap, rendered timber rear fronts.
+- [Cité de l'architecture: La Construction moderne, 22 November 1902](https://citedelarchitecture.fr/sites/default/files/documents/2025-02/1902.pdf): 1902 decree table (garbled).
+- [Wikipedia (fr): Fontaine Wallace](https://fr.wikipedia.org/wiki/Fontaine_Wallace): fountain models, sizes and colour.
+- [Wikipedia (fr): Colonne Morris](https://fr.wikipedia.org/wiki/Colonne_Morris): Morris column form and numbers.
+
+### 14. Confidence
+
+**Confidence: High.** Height and roof rules, floor order, materials, palette and street furniture are solid; floor-by-floor heights, bay widths and window sizes are not documented, so the noble-storey and shopfront variants are estimates.
+
+## FR-5 · Île-de-France millstone villa (*pavillon en meulière*)
+
+**Category:** Regional or vernacular
+**At a glance:** A detached two-level suburban house of rough, pitted millstone rubble with brick quoins and surrounds, set on a raised basement with an outside stair, under a gable-fronted roof of interlocking tiles with a carved overhang, behind a low wall with railings.
+
+### 1. Name and local term
+
+Millstone villa or suburban pavilion: *pavillon en meulière* or *villa en meulière*, its walls of *moellons de meulière* (millstone rubble) ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)). Meulière is a siliceous sedimentary rock whose hard varieties were used for millstones ([Meulière](https://fr.wikipedia.org/wiki/Meuli%C3%A8re)), "riches en silice et en cavités" ([parisselectbook](https://www.parisselectbook.com/2026/02/07/pierre-meuliere-la-pierre-qui-faconne-larchitecture-de-la-banlieue-parisienne-depuis-la-fin-du-xixe-siecle/)). Style, not building type: the same millstone walls dress detached villas, interwar pavilions, semi-detached pairs, whole estates and the lower floors of brick flats ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf); [Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)).
+
+### 2. Regions and period
+
+The Paris suburbs: Saint-Maur-des-Fossés (Val-de-Marne) has a façade charter for its villas ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)), and the Inventaire records houses at Andrésy (Yvelines) and Enghien-les-Bains (Val-d'Oise) ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107); [POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)). Exposed millstone appears from the late 19th century ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)), on eclectic villas of 1880–1910 ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)) and pavilions of 1918–1939 ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf)); Bois-Colombes dates its heyday "de la fin du XIXe siècle aux années 1930" ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)). A magazine citing no sources traces the stone to the millstone quarries near La Ferté-sous-Jouarre (Seine-et-Marne) and its spread to nearby quarries and the railways ([parisselectbook](https://www.parisselectbook.com/2026/02/07/pierre-meuliere-la-pierre-qui-faconne-larchitecture-de-la-banlieue-parisienne-depuis-la-fin-du-xixe-siecle/)).
+
+### 3. Building types
+
+- **Eclectic villa.** Detached, 1880–1910 ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)).
+- **Interwar pavilion.** Detached, or grouped as twin, triple or urban ensembles ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf)).
+- **Estate.** Pantin's Cité des Foyers, 16 pavilions with gardens of 1910–1912 ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)).
+- **Flats on a millstone base.** Pantin's Leducq block has two lower levels in millstone under brick upper floors with bow-windows ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)).
+
+### 4. Silhouette and roof
+
+- **Villa massing.** Usually "R+1+combles" (ground floor, one storey, attic) over a basement of service rooms, with a raised ground floor; plans very often L-shaped, entrance and stair at the junction ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)).
+- **Interwar massing.** Modest: a raised ground floor and at most one storey under the attic ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf)).
+- **Gable-fronted roof.** Long-pitched roofs of interlocking mechanical tiles with the gable carried over the front wall (*pignon couvert*), and a valley (*noue*) at Enghien ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107); [POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)); a two-pitch timber roof with an overhang ([proreno pavillons](https://proreno.fr/storage/media/shares/pdf/00762/RENOSTANDARD-F_TYPO_Pavillons-Banlieue-Entre-deux-guerres-1.pdf)).
+- **Villa roofs.** Complex roofs mark each volume and overhang the walls; timber framing (*pan de bois*) and gables to the street are borrowed rural features ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)); the magazine adds carved overhangs (*débords sculptés*) ([parisselectbook](https://www.parisselectbook.com/2026/02/07/pierre-meuliere-la-pierre-qui-faconne-larchitecture-de-la-banlieue-parisienne-depuis-la-fin-du-xixe-siecle/)).
+- **Pitch.** Not documented in degrees.
+
+### 5. Facade
+
+- **Two wall types.** Exposed millstone rubble with brick quoin chains, as at Andrésy ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)); or brick walls on a millstone base, as on the Leseine villas of Bois-Colombes, where all-millstone fronts were "rares exceptions" ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)). Both exist; which dominates is not documented.
+- **Brick trim.** Brick quoins, lintels and surrounds, with glazed bricks, ceramic tiles and alternating stones for colour ([parisselectbook](https://www.parisselectbook.com/2026/02/07/pierre-meuliere-la-pierre-qui-faconne-larchitecture-de-la-banlieue-parisienne-depuis-la-fin-du-xixe-siecle/)).
+- **Broken planes.** Villa fronts step in and out, mixing millstone with metal, concrete, cast iron, ceramic and industrial brick ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)).
+- **Openings.** Interwar windows are stacked with aligned lintels and standard joinery ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf)), with stone or brick lintels between metal profiles and brick friezes ([proreno pavillons](https://proreno.fr/storage/media/shares/pdf/00762/RENOSTANDARD-F_TYPO_Pavillons-Banlieue-Entre-deux-guerres-1.pdf)); villas add bow-windows, verandas, terraces and a raised entrance porch ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)).
+
+**Palette:** the materials' own colours in a palette "ouverte, vive et variée" ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf)), with "riches, variées et colorées" villa mouldings ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)); brick-tinted lime mortar coloured with crushed terracotta ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)); in Nancy the stone reads rustic, dark and rough ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)). Clean-stone, tile and ceramic colours are not documented.
+
+### 6. Signature details
+
+- **Joints.** Faces dressed fairly flat and bedded in lime-sand mortar, with buttered, ruled or crazy-paving (*opus incertum*) joints, often finished with an iron tool ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)).
+- **Rocaillage.** Millstone chips, pebbles, ceramic shards, flint, shells or clinker pressed into the joints ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)).
+- **Ceramic friezes.** A thistle frieze above the ground-floor opening and two ceramic cabochons on the gable at Enghien ([POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)); ceramic decor and wide wrought-iron balustrades at Andrésy ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)); Art Nouveau ceramic panels early in the century, Art Deco geometric decor in 1925–1930 ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf)).
+- **Revival flavours.** Neo-medieval, neo-Moorish and Anglo-Norman ([Saint-Maur 8](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf)).
+- **Outside stair.** An exterior stair up to the raised ground floor at Enghien ([POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)).
+
+**Street furniture:** the Leducq pavilions stood behind a wall topped with railings, now gone ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)); France-wide plates and post boxes are under FR-1.
+
+### 7. Typical proportions
+
+- **Levels.** Basement, ground floor, one full storey and attic at Enghien; one storey and attic at Andrésy ([POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282); [POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)).
+- **Walls and area.** 40 cm walls of local stone or brick and about 80 m² of floor (variants 80–120 m²) in the sample house; Loucheur-law minimums of 9 m² a room, 46 m² for two rooms plus 12 m² per extra room ([proreno pavillons](https://proreno.fr/storage/media/shares/pdf/00762/RENOSTANDARD-F_TYPO_Pavillons-Banlieue-Entre-deux-guerres-1.pdf)).
+- **Siting.** On or just behind the street line with a rear garden ([proreno pavillons](https://proreno.fr/storage/media/shares/pdf/00762/RENOSTANDARD-F_TYPO_Pavillons-Banlieue-Entre-deux-guerres-1.pdf)), a short way off one or both side boundaries ([Saint-Maur 9](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf)).
+- **Not found.** Ceiling heights, plot widths and window sizes.
+
+**Kit fit:** The 40 cm wall matches the kit wall. Estimate: 80 m² on two levels is 40 m² a floor, about 8 × 5 m, so two bays wide and 1.25 deep (8 ÷ 4; 5 ÷ 4). Storey heights are undocumented: use the 350 cm storey, a plinth piece for the raised basement, a front-gable roof with a valley join for L plans, and two wall textures, millstone with brick quoins and brick on a millstone base.
+
+### 8. Damaged and ruined look
+
+- **Layers.** Millstone rubble in lime-sand mortar, some joints redone in cement or *mortier bâtard* ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)); floors on metal joists or a concrete slab on earth; a timber roof frame with tiles over plaster ceilings on wood lath ([proreno pavillons](https://proreno.fr/storage/media/shares/pdf/00762/RENOSTANDARD-F_TYPO_Pavillons-Banlieue-Entre-deux-guerres-1.pdf)).
+- **Decay.** Joints crack around fixings and iron anchors, and the rocaille chips fall out ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)).
+- **Bombing.** Six of the sixteen Cité des Foyers pavilions were rebuilt identically in 1951–1955 after the August 1944 bombing ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)).
+- **Ruin look (estimate).** Inference from those layers: rubble walls break into irregular lumps, not coursed blocks; brick quoins stand as straight ragged edges and metal lintels sag over the gaps; the lath ceilings and tile roof fall in together, leaving gable shells.
+
+### 9. Weathering and vegetation
+
+- **Near-black stone.** Millstone is "souvent sale, presque noire" from greasy dust, moss, lichen, fungi and bacteria ([Saint-Maur 19](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf)).
+- **Gardens.** Each pavilion has its garden ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)); planting is not documented.
+
+### 10. Architects and builders
+
+- **Henri Nodet.** The Cité des Foyers, Pantin ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)).
+- **Randon de Grolier.** The Leducq block, Pantin ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)).
+- **Désiré Huché.** Local builder in whose manner the Andrésy house's decor is attributed (attribution uncertain) ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)).
+- **Albert and Paul Leseine.** Builders of Bois-Colombes villas, 1890s to 1914 ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+- **Émile André.** Millstone villas in Nancy, such as Les Glycines ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+
+### 11. Real examples
+
+- **Maison "la Houblonnière", 32 rue Maurice-Berteaux, Andrésy (Île-de-France)**. A house of the first quarter of the 20th century in brick, millstone and rubble with brick quoins, a mechanical-tile gable roof, ceramic decor and wide iron balustrades ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)).
+  - Maps: [Google Maps: 32 rue Maurice-Berteaux, Andrésy](https://www.google.com/maps/search/?api=1&query=32+rue+Maurice-Berteaux,+Andr%C3%A9sy)
+  - Commons: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; this house not checked)
+  - Images: [Google Images: maison meulière Andrésy rue Maurice-Berteaux](https://www.google.com/search?tbm=isch&q=maison+meuli%C3%A8re+Andr%C3%A9sy+rue+Maurice-Berteaux)
+- **Maison, 41 rue Félix-Faure, Enghien-les-Bains (Île-de-France)**. A brick and millstone house of the first quarter of the 20th century with basement, one storey and attic, a thistle frieze, gable cabochons and an outside stair, inside a protected heritage zone (ZPPAUP) ([POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)).
+  - Maps: [Google Maps: 41 rue Félix-Faure, Enghien-les-Bains](https://www.google.com/maps/search/?api=1&query=41+rue+F%C3%A9lix-Faure,+Enghien-les-Bains)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "41 rue Félix-Faure Enghien-les-Bains".
+  - Images: [Google Images: pavillon meulière Enghien-les-Bains rue Félix-Faure](https://www.google.com/search?tbm=isch&q=pavillon+meuli%C3%A8re+Enghien-les-Bains+rue+F%C3%A9lix-Faure)
+
+### 12. Nano Banana 3 prompt
+
+> A millstone pavilion at 41 rue Félix-Faure, Enghien-les-Bains, in the Paris suburbs, as it stood in the 1930s. Draw a detached house of rough, pitted millstone rubble with small chips and pebbles pressed into the joints; brick quoins and window surrounds; a raised ground floor over a basement, reached by an outside stair; one upper storey and an attic under a gable-fronted roof of interlocking mechanical tiles, with a valley where a wing joins and a carved overhang; a ceramic thistle frieze above the ground-floor opening and two ceramic cabochons on the gable; a bow-window; wide wrought-iron balustrades; a low front wall topped with railings and a gate. Leave out cement repointing, plastic paint and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [POP, Mérimée IA95000282: maison, 41 rue Félix-Faure, Enghien-les-Bains](https://pop.culture.gouv.fr/notice/merimee/IA95000282): materials, levels, roof, thistle frieze, cabochons, outside stair, ZPPAUP.
+- [POP, Mérimée IA78002107: maison "la Houblonnière", 32 rue Maurice-Berteaux, Andrésy](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107): materials, brick quoins, roof, ceramics, balustrades, Huché.
+- [Wikimedia Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re): by name and file count only.
+- [Saint-Maur-des-Fossés: façade charter sheet 19, moellons de meulière apparents](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/19_Fiche_Mate__riaux_Moellons_de_meuliere_apparents.pdf): name, first use, laying, joints, rocaillage, mortar colour, soiling, decay.
+- [Saint-Maur-des-Fossés: façade charter sheet 8, maisons de villégiature](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/8_Fiche_Typologie_Maisons_de_villegiature.pdf): villa dates, massing, roofs, materials, openings, mouldings, revival styles.
+- [Saint-Maur-des-Fossés: façade charter sheet 9, pavillons individuels](https://www.saint-maur.com/fileadmin/user_upload/Ma_Ville/Cadre_de_vie/Urbanisme/Chartes_ravalement/9_Fiche_Typologie_Pavillons_individuels.pdf): pavilion dates, types, massing, tiles, openings, palette, ceramics, siting.
+- [proreno: interwar suburban pavilion typology](https://proreno.fr/storage/media/shares/pdf/00762/RENOSTANDARD-F_TYPO_Pavillons-Banlieue-Entre-deux-guerres-1.pdf): roof, lintels, walls, floor area, Loucheur minimums, siting, layers.
+- [Ville de Pantin: Un siècle de logement](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf): Cité des Foyers, Leducq block, wall and railings, 1944 bombing, architects.
+- [Ville de Bois-Colombes: Les Tourelles exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf): period, brick on a millstone base, the Leseine builders.
+- [Ville de Nancy: Architecture Art nouveau, schools pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf): millstone in Nancy, its look, Émile André.
+- [Wikipedia (fr): Meulière](https://fr.wikipedia.org/wiki/Meuli%C3%A8re): definition of the stone.
+- [parisselectbook: pierre meulière](https://www.parisselectbook.com/2026/02/07/pierre-meuliere-la-pierre-qui-faconne-larchitecture-de-la-banlieue-parisienne-depuis-la-fin-du-xixe-siecle/): origin, spread, brick trim, carved overhangs (magazine citing no sources).
+
+### 14. Confidence
+
+**Confidence: Medium.** Materials, joints, decay, levels and roof form come from charters and Inventaire records; storey heights, roof pitch, plot widths and the clean stone's colour are not documented, and which wall type dominates is unknown.
+
+## FR-6 · École de Nancy Art Nouveau, with Guimard's Paris (*École de Nancy*; *Art nouveau*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** Asymmetric villas and apartment blocks of white Euville stone, red brick and dark millstone, with spired and finialled oriels, steep slate gables, horseshoe and basket-handle arches, and iron, glass and ceramic in plant forms; in Paris, Guimard's green cast-iron Métro entrances.
+
+### 1. Name and local term
+
+Nancy School Art Nouveau: *École de Nancy*, presented by the city as its *Art nouveau* architecture ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)). Style, not building type: the same stone, iron, glass and plant motifs dress apartment blocks, villas, a seed merchant's, a bank, a hotel with a brasserie and town houses ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)), and in Paris the Métro entrances ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)).
+
+### 2. Regions and period
+
+Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–1901 (Génin-Louis) to 1910–1911 (the Hôtel d'Angleterre) ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)). Paris, where an estate agency's guide dates Art Nouveau 1895–1910 ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)) and the Métro entrances 1900–1913 ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)), although Guimard himself designed for lines 1, 2 and 6 in 1900–1903 and then left the Métro ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)).
+
+### 3. Building types
+
+- **Apartment blocks.** The Lombard and France-Lanord blocks ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Villas.** Majorelle, Les Glycines, Bergeret and Marguerite; the Parc de Saurupt estate, cut into 88 plots in 1901, had sold eight and built six villas by 1906 ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Commerce and town houses.** The Génin-Louis seed shop, the Banque Renauld, the Hôtel d'Angleterre with its brasserie, and the Huot, Biet and César Pain houses ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+
+### 4. Silhouette and roof
+
+- **Oriels.** With a gable and finial (*fleuron*) on France-Lanord, a spire (*flèche*) on Génin-Louis, and beside a porch tower on the Banque Renauld ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Roofs.** Slate on most buildings, tile on Les Glycines; gables on the Maison Huot and the Villa Bergeret; flat roof terraces on France-Lanord and the Hôtel d'Angleterre; a belvedere, now lost, on the Villa Marguerite ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Villa Majorelle.** Three storeys, the top-floor studio under a slate gabled roof with a large arched bay ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)); a bow-window with a balcony above, and a flying buttress (*arc-boutant*) ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Pitch.** Not documented.
+
+### 5. Facade
+
+- **Stone, brick and millstone.** Very white Euville stone with red brick, ironwork and slate on the avenue Foch blocks; Euville with rough, dark millstone (*meulière*) at Les Glycines, the Maison Huot and the Villa Majorelle ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Mixed tints.** At the Villa Majorelle, Savonnières and Euville stones laid unsorted by tint make polychrome walls, and Alexandre Bigot's glazed stoneware tiles frame the openings in grey cement ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
+- **Arches.** Basket-handle arches (*anse de panier*) on the Lombard gallery; a horseshoe glazed bay under a gable at Les Glycines; a horseshoe arch in blue enamelled brick at the Maison Huot ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Rarer materials.** Pink granite on the César Pain houses, glass bricks on the Villa Bergeret, flamed stoneware (*grès flammé*) on the Villa Majorelle ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+
+**Palette:** white Euville stone, red brick, dark millstone, pink and grey granite, blue enamelled brick, flamed stoneware and stained glass ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)); Guimard's cast iron is a green imitating weathered brass, with red-orange globe lamps ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)). Paint colours of Nancy joinery and ironwork are not documented.
+
+### 6. Signature details
+
+- **Plant motifs.** Thistle on the France-Lanord balcony rail, pine cones on the Hôtel d'Angleterre glass canopy (*marquise*), ginkgo on the Banque Renauld porch, umbellifers on the Biet grilles, honesty (*monnaie-du-pape*) at the Villa Majorelle and Villa Bergeret; also algae, fern, wisteria, poppy, tulip, orchid and elm ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Villa Majorelle iron and glass.** An iron-and-glass front door, honesty-leaf sheet-metal panels, elm-branch brackets carrying a glass canopy, cast-iron downpipes, a studio balcony on raw rolled-iron I-beams, Jacques Gruber's stained glass and Bigot's ceramic chimney caps ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
+
+**Street furniture:** Guimard's Métro entrances, of cast iron set in concrete: three pagoda-like pavilions; eight Type B shelters (*édicules*), three-sided and glass-roofed with a projecting canopy, nicknamed *libellules* (dragonflies); and, most often, open railings (*entourages*). Shelter panels are enamelled lava and the "Métropolitain" sign is in Guimard's own lettering; 86 entrances survive ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)). The Val d'Osne foundry cast the ironwork ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)). Nancy's street furniture is not documented.
+
+### 7. Typical proportions
+
+- **Villa Majorelle.** 24.50 m wide and 17.40 m deep ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
+- **Métro stairs.** Openings about 3 m wide as standard, from 1.80 m (Réaumur-Sébastopol) to 6 m (Nation) ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)).
+- **Type B shelter.** Front pillars 308–314 cm high and 45–46 cm wide, wall posts 294 cm, rear pillars 241 cm ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)).
+- **Not found.** Nancy storey heights, window sizes and roof pitches; Guimard lamp, railing and sign-frame sizes.
+
+**Kit fit:** The Villa Majorelle is about 6 by 4.4 bays (24.50 ÷ 4 = 6.1; 17.40 ÷ 4 = 4.35). Storey heights are undocumented: use FR-4's pieces for the blocks and FR-5's plinth and attic for the villas. Estimate: a shelter stands just under one 350 cm storey, its canopy falling towards the back; a standard 3 m stair fits inside one 400 cm bay with railings on three sides.
+
+### 8. Damaged and ruined look
+
+- **Layers.** A Hennebique reinforced-concrete frame behind cut stone at France-Lanord, an exposed metal frame with hollow-brick infill at Génin-Louis, metal behind stone at the Hôtel d'Angleterre, concrete at the Banque Renauld ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **1916 shelling.** The Villa Majorelle was "partly destroyed by German bombardment in 1916"; one window was replaced by an orientalist one and another bricked up with a French cockerel decoration, and a blockhouse was added in the Second World War ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
+- **Lost parts.** Gruber's glass roof at the Banque Renauld and the Villa Marguerite belvedere have disappeared ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Ruin look (estimate).** Inference from those layers: stained glass, ceramics and glazed brick shatter first; concrete and steel frames stand while hollow-brick and stone infill fall away; iron balconies and canopies twist but stay attached.
+
+### 9. Weathering and vegetation
+
+- **Leaks.** The Villa Majorelle's complex roof and eaves on the north front let water in; a Bigot chimney cap fell in 2004 and the caps were refitted in 2017 ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
+- **Planting.** Not documented; Les Glycines ("the wisterias") is named for a motif, not a recorded plant.
+
+### 10. Architects and builders
+
+- **Émile André.** Lombard plans, Les Glycines, the Maison Huot, and the Banque Renauld with Paul Charbonnier ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Henri Sauvage and Lucien Weissenburger.** Sauvage designed the Villa Majorelle under Weissenburger's supervision; Weissenburger built the Villa Bergeret, and the Hôtel d'Angleterre with Alexandre Mienville ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Henri and Henry Gutton.** Génin-Louis ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Craftsmen.** Alexandre Bigot (ceramics), Jacques Gruber and Joseph Janin (stained glass), the Majorelle workshops (ironwork) ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Paris.** Hector Guimard, whose Castel Béranger, 14 rue Jean-de-La-Fontaine, won the 1898 façade competition; Jules Lavirotte, winner for 29 avenue Rapp (1901) and the Céramic Hôtel, 34 avenue de Wagram (1905) ([Concours de façades](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris)).
+
+### 11. Real examples
+
+- **Villa Majorelle, 1 rue Louis-Majorelle, Nancy (Lorraine)**. Henri Sauvage's villa of 1901–1902 ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)), its exterior restored in 1999, 2013 and 2016–2017 ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
+  - Maps: [Google Maps: Villa Majorelle, 1 rue Louis-Majorelle, Nancy](https://www.google.com/maps/search/?api=1&query=Villa+Majorelle,+1+rue+Louis-Majorelle,+Nancy)
+  - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files)
+  - Images: [Google Images: Art nouveau École de Nancy Villa Majorelle](https://www.google.com/search?tbm=isch&q=Art+nouveau+%C3%89cole+de+Nancy+Villa+Majorelle)
+- **Maison Huot, 92 quai Claude-le-Lorrain, Nancy (Lorraine)**. Émile André's town house of 1903–1904, with gables and a horseshoe arch in blue enamelled brick ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+  - Maps: [Google Maps: 92 quai Claude-le-Lorrain, Nancy](https://www.google.com/maps/search/?api=1&query=92+quai+Claude-le-Lorrain,+Nancy)
+  - Commons: [Commons: File:Maison Huot de style art nouveau (Nancy) (7965996816).jpg](https://commons.wikimedia.org/wiki/File:Maison_Huot_de_style_art_nouveau_%28Nancy%29_%287965996816%29.jpg) (file; caption: entrance of the Maison Huot, Émile André, 1903, 92–92 bis quai Claude-le-Lorrain, photo 23 August 2012)
+  - Images: [Google Images: Art nouveau Maison Huot quai Claude-le-Lorrain Nancy](https://www.google.com/search?tbm=isch&q=Art+nouveau+Maison+Huot+quai+Claude-le-Lorrain+Nancy)
+- **Porte Dauphine Métro entrance, Paris (Île-de-France)**. An original Type B shelter on its original site ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)), restored by the RATP in 1999 ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)). Flag: the Abbesses shelter was moved from the Hôtel de Ville in 1974, and Châtelet's is a 2000 recreation ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)).
+  - Maps: [Google Maps: Porte Dauphine métro station, Paris](https://www.google.com/maps/search/?api=1&query=Porte+Dauphine+m%C3%A9tro+station,+Paris)
+  - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files)
+  - Images: [Google Images: Guimard édicule Porte Dauphine](https://www.google.com/search?tbm=isch&q=Guimard+%C3%A9dicule+Porte+Dauphine)
+
+### 12. Nano Banana 3 prompt
+
+> The Villa Majorelle at 1 rue Louis-Majorelle, Nancy, as it stood in the 1930s. Draw a three-storey asymmetric villa with walls of pale stone in mixed tints and rough dark millstone; glazed stoneware tiles framing the windows; a top-floor studio under a steep slate gable with a large arched window; a bow-window with a balcony above; a studio balcony on raw iron I-beams; a flying buttress; an iron-and-glass front door; elm-branch iron brackets carrying a glass canopy; honesty-leaf sheet-metal panels; stained glass; cast-iron downpipes; ceramic chimney caps. Leave out the wartime blockhouse, modern cars and street signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Wikimedia Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29): by name and file count only.
+- [Wikimedia Commons: File:Maison Huot de style art nouveau (Nancy) (7965996816).jpg](https://commons.wikimedia.org/wiki/File:Maison_Huot_de_style_art_nouveau_%28Nancy%29_%287965996816%29.jpg): Maison Huot entrance, by caption only.
+- [Wikimedia Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard): by name and file count only.
+- [Ville de Nancy: Architecture Art nouveau, schools pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf): buildings, dates, addresses, materials, roofs, oriels, arches, motifs, structure, losses, architects, craftsmen.
+- [Wikipedia (fr): Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle): storeys, roof, stones, ceramics, ironwork, footprint, 1916 damage, restorations.
+- [Le Cercle Guimard: répertoire de la fonte, part 1](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf): Guimard's lines and dates, foundry, stair widths, shelter pillar heights, Porte Dauphine restoration.
+- [Wikipedia (en): Paris Métro entrances by Hector Guimard](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard): entrance types, materials, lettering, colours, survivors, moved and recreated shelters.
+- [Wikipedia (fr): Concours de façades de la ville de Paris](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris): Guimard and Lavirotte prizes and addresses.
+- [homeselect: style haussmannien et post-haussmannien](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference): Paris Art Nouveau dates (estate agency).
+
+### 14. Confidence
+
+**Confidence: High.** Materials, motifs, addresses, architects and Guimard's shelter and stair sizes are well sourced; Nancy storey heights, window sizes and roof pitches are not documented, so the kit pieces borrow FR-4 and FR-5.
+
+## FR-7 · Interwar Art Deco reconstruction: Reims, Saint-Quentin, Arras (*Art déco de la Reconstruction*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** Narrow concrete town fronts of two to four storeys, rebuilt after 1918 on the old classical lines and painted off-white, salmon or blue, with fluted pilasters, geometric bands, mosaic lettering, oriels and rounded corners, under slate mansards, dormered pitched roofs or flat terraces.
+
+### 1. Name and local term
+
+Art Deco of the post-1918 reconstruction: *Art déco*, as the Hauts-de-France Inventaire titles its Arras survey ([Arras dossier](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/cc6af489-d314-4e31-8772-e8e9b642d642/recensement-du-patrimoine-art-deco-d-arras-dossier-de-presentation.pdf)). Style, not building type: the same decor dresses rental blocks with shops, stores, a library, schools, a cinema, a post office, a station and a bridge ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf); [Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
+
+### 2. Regions and period
+
+Towns of the 1914–18 front in Marne, Aisne and Pas-de-Calais. Reims saw the style's "consecration" in 1923–1925 and issued more building permits than any other city in the 1920s ([revueconflits](https://www.revueconflits.com/chemins-de-france-reims-art-deco-nathan-daligault/)). In 1920s Arras, Art Deco appears mainly on the widened streets, regionalism being the preferred style overall ([Arras dossier](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/cc6af489-d314-4e31-8772-e8e9b642d642/recensement-du-patrimoine-art-deco-d-arras-dossier-de-presentation.pdf)). Saint-Quentin built over 3,000 Art Deco buildings, 300 of them with typically Art Deco façades ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
+
+### 3. Building types
+
+- **Rental block with shop.** A shop with two or three storeys above in Arras ([POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383); [POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469)); 13–15 rue Cérès, Reims, 1923 ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
+- **Stores.** The Maison Bleue, Arras ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)); the former Nouvelles Galeries, Saint-Quentin, 1927 ([pss-archi](https://www.pss-archi.eu/immeubles/FR-02691-72234.html)).
+- **Civic.** In Reims the Carnegie library (1921) and the Pommery school (1924) ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)); in Saint-Quentin a cinema, the post office, the station buffet and the Pont d'Isle ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
+- **Not this style.** Reims's Maison Blanche garden city has one-storey brick-and-cement twin houses with painted fake half-timbering "de style basco-landais" ([POP ACR0000531](https://pop.culture.gouv.fr/notice/merimee/ACR0000531)); keep such suburbs out of this kit.
+
+### 4. Silhouette and roof
+
+- **Classical outline.** Arras fronts often kept "leur composition et leur gabarit résolument classiques", with Art Deco elements added ([Arras dossier](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/cc6af489-d314-4e31-8772-e8e9b642d642/recensement-du-patrimoine-art-deco-d-arras-dossier-de-presentation.pdf)).
+- **Mansard and round corner.** The Maison Bleue has a slate mansard over two storeys and an attic, its corner chamfered on the lower floors and rounded above ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)).
+- **Pitched roof and dormer.** 10 rue Saint-Aubert has a two-pitch roof of slate and mechanical tile with an attic storey and a pedimented dormer ([POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383)).
+- **Flat terrace and oriel.** 41 rue Désiré-Delansorne has a concrete roof terrace over three storeys and a pedimented oriel on the second and third floors ([POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469)).
+- **Reims curves.** Curved, colourful fronts and curved windows ([revueconflits](https://www.revueconflits.com/chemins-de-france-reims-art-deco-nathan-daligault/)); the Carnegie library's front is likened to an Egyptian pylon ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
+
+### 5. Facade
+
+- **Concrete dressed as stone.** Reinforced concrete frame and cladding at the Maison Bleue and 10 rue Saint-Aubert; concrete and brick at 41 rue Désiré-Delansorne, with concrete cornices, bands and quoins imitating stone ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419); [POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383); [POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469)).
+- **Render in Reims.** A rendered rubble street front over a plainer brick rear front at the Jacques Simon house-studio ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
+- **Openings.** Six bays of rectangular windows with fluted second-floor pilasters and round capitals at the Maison Bleue ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)); three bays with two-light windows in the middle, low fluted pilasters and geometric motifs on the first-floor band at 10 rue Saint-Aubert ([POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383)).
+- **Saint-Quentin brick.** Local brick with arcades, according to a weak popular page ([journee-mondiale](https://www.journee-mondiale.com/saint-quentin-52-995-habitants-et-70-de-la-ville-reconstruite-en-art-deco-9059.htm)).
+
+**Palette:** concrete painted off-white with blue and flesh-toned mouldings ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)) or pastel salmon and blue ([POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383)); blue mosaic on gold ([POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469)); in Reims marble, mosaic, frescoes and "couleurs vives" ([revueconflits](https://www.revueconflits.com/chemins-de-france-reims-art-deco-nathan-daligault/)) and enamelled decoration ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)). Ironwork colour is not documented.
+
+### 6. Signature details
+
+- **Mosaic lettering.** A pediment reading "maison fondée en 1795" in blue mosaic on a gold ground, and projecting brick cartouches with gear-tooth edges in the frieze ([POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469)).
+- **Allegory dormer.** A dormer pediment carrying an allegory of reading, over a concrete balcony ([POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383)).
+- **Reims ornament.** Concrete sculpture, floral wrought iron and sculpted flower baskets (*corbeilles de fleurs*) ([revueconflits](https://www.revueconflits.com/chemins-de-france-reims-art-deco-nathan-daligault/)).
+
+**Street furniture:** two Art Deco lamp towers (*phares*) on Saint-Quentin's Pont d'Isle ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))); a new war memorial, one of about 35,000 built in 1920–25, mostly an obelisk, column, stele or plaque ([Monument aux morts](https://fr.wikipedia.org/wiki/Monument_aux_morts)). Other reconstruction lamps and kiosks are not documented.
+
+### 7. Typical proportions
+
+- **Storeys and bays.** Shop plus two storeys and an attic, or shop plus three storeys under a terrace; three bays at 10 rue Saint-Aubert, six at the Maison Bleue ([POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383); [POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469); [POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)).
+- **Widened streets.** Arras's plan under the Cornudet law of April 1919 widened and straightened 60 streets, squares and boulevards and was approved in 1924 ([Arras dossier](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/cc6af489-d314-4e31-8772-e8e9b642d642/recensement-du-patrimoine-art-deco-d-arras-dossier-de-presentation.pdf)).
+- **Department store.** The Nouvelles Galeries is R+3 and about 26 m tall, an estimate on a crowd-sourced database (doubtful figure, check) ([pss-archi](https://www.pss-archi.eu/immeubles/FR-02691-72234.html)).
+- **Not found.** Storey heights, bay widths and plot widths in metres.
+
+**Kit fit:** Use the 350 cm storey for three or four storeys with three interchangeable caps: slate mansard, pitched roof with dormer, flat terrace. Estimate: three 400 cm bays make a 12 m front, wide for Arras, so real bays are probably narrower. The store's 26 m over four levels is 6.5 m a level (26 ÷ 4), so the figure probably includes a roof feature; measure before making a tall shop storey.
+
+### 8. Damaged and ruined look
+
+- **Reims.** "Pratiquement continuellement bombardée" from September 1914 to October 1918, and "un peu plus de 80%" razed by 1918 ([revueconflits](https://www.revueconflits.com/chemins-de-france-reims-art-deco-nathan-daligault/)).
+- **Arras.** "Anéantie à 85%", with "seulement 5% des maisons" intact ([Arras dossier](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/cc6af489-d314-4e31-8772-e8e9b642d642/recensement-du-patrimoine-art-deco-d-arras-dossier-de-presentation.pdf)).
+- **Saint-Quentin.** Occupied from September 1914, on the Hindenburg Line from 1916, evacuated in March 1917 and pillaged; 70 % of its buildings, the basilica included, were damaged ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
+- **Ten-year gaps.** The Maison Bleue replaced a war-destroyed building only in 1925–1931 ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)), and 41 rue Désiré-Delansorne was rebuilt about 1931 ([POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469)); Reims's 1919 open-space study dealt with temporary barracks, material depots and rubble storage ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
+- **Ruin look (estimate).** Inference from the concrete-and-brick build: painted concrete breaks to grey concrete and rusting rebar rather than rubble, brick cartouches drop off their concrete backing, and render spalls in sheets.
+
+### 9. Weathering and vegetation
+
+- **Not documented.** Inference: paint on concrete greys and streaks below cornices and sculpture while mosaic and enamel stay bright.
+
+### 10. Architects and builders
+
+- **Reims.** Pierre Bouchette, "le plus gros intervenant" with about 320 permits in 1920–1930; Max Sainsaulieu, for 13–15 rue Cérès, the Carnegie library, the Pommery school and 6–8 place du Chapitre ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
+- **Arras.** Georges Trassoudaine, Ludovic Roussel, René Trubert and André Teppe; concrete contractors Albert Deneuville and Jean Desmartin; art metalworker Édouard Delamotte ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419); [POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383); [POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469)).
+- **Saint-Quentin.** Louis Guindez, city architect 1925–1942; René Delannoy (post office, 1929); Urbain Cassan after Gustave Umbdenstock's plans (station, 1926) ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))); Sylvère Laville (Nouvelles Galeries, 1927) ([pss-archi](https://www.pss-archi.eu/immeubles/FR-02691-72234.html)).
+
+### 11. Real examples
+
+- **Ancien magasin "A la Maison Bleue", 22–28 place du Théâtre, Arras (Hauts-de-France)**. Georges Trassoudaine's six-bay corner store, built 1925–1931 in reinforced concrete painted off-white with blue and flesh-toned mouldings, under a slate mansard ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)).
+  - Maps: [Google Maps: 22 place du Théâtre, Arras](https://www.google.com/maps/search/?api=1&query=22+place+du+Th%C3%A9%C3%A2tre,+Arras)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Bleue Arras place du Théâtre".
+  - Images: [Google Images: Art déco Maison Bleue place du Théâtre Arras](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Maison+Bleue+place+du+Th%C3%A9%C3%A2tre+Arras)
+- **Immeuble de rapport, 13–15 rue Cérès, Reims (Grand Est)**. Max Sainsaulieu's corner rental block of 1923, at the rue Bertin, with enamelled decoration ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
+  - Maps: [Google Maps: 13 rue Cérès, Reims](https://www.google.com/maps/search/?api=1&query=13+rue+C%C3%A9r%C3%A8s,+Reims)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Cérès Reims Art déco".
+  - Images: [Google Images: Art déco Reims rue Cérès Sainsaulieu](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Reims+rue+C%C3%A9r%C3%A8s+Sainsaulieu)
+- **Central post office, rue de Lyon, Saint-Quentin (Hauts-de-France)**. René Delannoy's post office of 1929, with a mosaic in the entrance hall ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
+  - Maps: [Google Maps: Poste centrale, rue de Lyon, Saint-Quentin](https://www.google.com/maps/search/?api=1&query=Poste+centrale,+rue+de+Lyon,+Saint-Quentin)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Poste Saint-Quentin rue de Lyon".
+  - Images: [Google Images: Art déco poste rue de Lyon Saint-Quentin](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+poste+rue+de+Lyon+Saint-Quentin)
+
+### 12. Nano Banana 3 prompt
+
+> The Maison Bleue on the place du Théâtre, Arras, as it stood in the 1930s, a few years after the town was rebuilt. Draw a six-bay reinforced-concrete corner store painted off-white with blue and flesh-toned mouldings; fluted second-floor pilasters with round capitals; a corner chamfered on the lower floors and rounded above; a slate mansard. Beside it, narrow rebuilt rental blocks: one in pastel salmon and blue concrete with low fluted pilasters, geometric bands and a dormer pediment carrying an allegory of reading; one with a flat roof terrace, an oriel and a pediment lettered in blue mosaic on gold; shops on the ground floors; floral wrought-iron balconies. Leave out modern shop signs, cars and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [POP, Mérimée IA62001419: ancien magasin "A la Maison Bleue", 22–28 place du Théâtre, Arras](https://pop.culture.gouv.fr/notice/merimee/IA62001419): concrete, paint colours, mansard, corner, bays, dates, builders.
+- [POP, Mérimée IA62001383: immeuble de rapport, 10 rue Saint-Aubert, Arras](https://pop.culture.gouv.fr/notice/merimee/IA62001383): concrete, pastel colours, roof, dormer, openings, alignment cut, architects.
+- [POP, Mérimée IA62001469: immeuble de rapport, 41 rue Désiré-Delansorne, Arras](https://pop.culture.gouv.fr/notice/merimee/IA62001469): concrete and brick, terrace, oriel, mosaic lettering, cartouches, date, builders.
+- [POP, Mérimée ACR0000531: cité-jardin Maison Blanche, Reims](https://pop.culture.gouv.fr/notice/merimee/ACR0000531): the regionalist garden city.
+- [Inventaire Hauts-de-France: recensement du patrimoine Art déco d'Arras](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/cc6af489-d314-4e31-8772-e8e9b642d642/recensement-du-patrimoine-art-deco-d-arras-dossier-de-presentation.pdf): term, regionalism, classical outline, street plan, destruction figures.
+- [Grand Reims: PVAP public meeting presentation](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf): Reims buildings, dates, render and brick, enamel, 1919 study, architects.
+- [Revue Conflits: Reims Art déco](https://www.revueconflits.com/chemins-de-france-reims-art-deco-nathan-daligault/): dates, permits, curves, ornament, colours, bombardment figures.
+- [Wikipedia (fr): Saint-Quentin (Aisne)](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne)): Art Deco stock, building types, damage, lamp towers, architects.
+- [pss-archi: Nouvelles Galeries, Saint-Quentin](https://www.pss-archi.eu/immeubles/FR-02691-72234.html): store date, architect, levels, height estimate (crowd-sourced).
+- [journee-mondiale: Saint-Quentin, 70 % reconstruite en Art déco](https://www.journee-mondiale.com/saint-quentin-52-995-habitants-et-70-de-la-ville-reconstruite-en-art-deco-9059.htm): local brick and arcades (weak popular page).
+- [Wikipedia (fr): Monument aux morts](https://fr.wikipedia.org/wiki/Monument_aux_morts): memorial numbers and forms (via Run 4's common chapter).
+
+### 14. Confidence
+
+**Confidence: Medium.** Destruction figures, the Arras buildings with their colours and roofs, and the architects are well sourced; storey heights, bay and plot widths are not documented, and Saint-Quentin's street fronts are known only in outline.
+
+## FR-8 · Roubaix "industrial castle" textile mill (*château d'industrie*, *filature*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** A 100 m brick spinning mill of five storeys and an attic, its long fronts broken by crenellated stair towers with polygonal roofs and by stepped gables over groups of bays, beside a 37 m crenellated chimney, with sawtooth sheds behind.
+
+### 1. Name and local term
+
+Castle-fronted textile mill: *château d'industrie*, the name the Archives nationales du monde du travail use for Motte-Bossut ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)); a *filature* (spinning mill) with its *carderie* (carding building), stair tower and *cheminée crénelée* ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)). Style, not building type: the same brick dress covers spinning and weaving mills, their offices and lodges, and the public textile-testing house ([POP IA59001624](https://pop.culture.gouv.fr/notice/merimee/IA59001624); [POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)).
+
+### 2. Regions and period
+
+Roubaix and Tourcoing (Nord). Motte-Bossut grew in campaigns from 1843 to 1922, its standing fabric mainly of 1862–1900 ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); La Condition Publique, 14 place du Général-Faidherbe, was authorised in 1899 and built from 1901, with analysis rooms of 1927, and listed in 1988 according to Mérimée ([POP IA59001624](https://pop.culture.gouv.fr/notice/merimee/IA59001624)) or 1998 according to a school sheet ([school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf)). Tourcoing's later mills include Lepoutre (1921–23) ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)), Masurel Leclercq (shortly after 1900 to about 1930) ([POP IA59000300](https://pop.culture.gouv.fr/notice/merimee/IA59000300)) and Guénot Duprez, dated 1925 on the building though its record says second quarter of the 19th century ([POP IA59000312](https://pop.culture.gouv.fr/notice/merimee/IA59000312)).
+
+### 3. Building types
+
+- **Spinning mill.** Cotton, later wool: carding building, linking building, towers holding stairs, offices and stores, sheds and chimney ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
+- **Weaving mill.** Lepoutre's weaving shed, lodge and enclosure wall, on a site of over four hectares ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)).
+- **Conditioning house.** La Condition Publique, a public warehouse for testing textiles, with a laboratory ([POP IA59001624](https://pop.culture.gouv.fr/notice/merimee/IA59001624)).
+
+### 4. Silhouette and roof
+
+- **Long block.** Five full storeys, an attic and a basement ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); the ANMT book counts four storeys plus an attic of glazed arcading on the long sides, so counts differ by part or source ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Towers.** Two half-projecting towers of 1889 and 1891 flank the rue des Filatures; a crenellated three-storey tower heads the carding front; the stair rises in a projecting tower under a polygonal roof ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)), crenellated, with round-arched openings at each level ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Chimney.** Crenellated and moulded like the stair tower ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); octagonal below, round above, with false round-arched openings ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Roofs.** Sawtooth sheds, long-pitch and polygonal roofs and a flat terrace, in mechanical Flemish tile (*tuile flamande mécanique*) ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
+- **1920s form.** Inference from the Tourcoing records: the castle shrinks to one tower, like Lepoutre's four-storey corner water tower with a balustraded terrace ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)) or Guénot Duprez's half-projecting stair topped by a water reservoir over hipped-end sheds and flat terraces ([POP IA59000312](https://pop.culture.gouv.fr/notice/merimee/IA59000312)).
+
+### 5. Facade
+
+- **Bays under stepped gables.** The carding front runs from its crenellated tower through four groups of three bays, each under a stepped gable (*pignon à redents*) ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
+- **Linking building.** Triple openings recalling a Serlian window, a stepped gable with a statue niche and a brick balustrade ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); the 1891 block adds two large round arches, dentils and modillions ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Style.** Neo-Gothic crenellations, arcading and brick relief on brick and cast iron ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); the ANMT book calls it eclectic, after English High Victorian Gothic mills ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Later fronts.** Lepoutre: red brick with white-brick geometric motifs and paired rectangular windows ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)). Condition Publique: round-arched white-brick bays on a high blue-stone base, red brick with multicoloured glazed-brick checkerboards, friezes and panels, blue ceramic studs and cotton-flower motifs ([school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf)).
+
+**Palette:** red and white brick ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)); blue stone, multicoloured glazed brick and blue ceramic ([school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf)); mechanical Flemish tile and glass ([POP IA59000300](https://pop.culture.gouv.fr/notice/merimee/IA59000300)). Motte-Bossut's brick colour is not stated.
+
+### 6. Signature details
+
+- **Flagpole lightning rod.** A flagpole doubling as lightning conductor on the 1891 stepped gable ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Glass-slab windows.** The fireproof annex of 1862 had windows blocked with thick glass slabs (*dalles de verre*) ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Rams' heads.** The Condition Publique porch, a semicircular stone pediment between brick piers over an ironwork fanlight, carries two rams' heads ([school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf)).
+
+**Street furniture:** Motte-Bossut stood on a branch of the Roubaix canal, since filled in as the boulevards Gambetta and du Général-Leclerc ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); bales came off its quays and boilers drew canal water through cast-iron pipes ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)); Lepoutre is closed by a continuous brick enclosure wall ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)).
+
+### 7. Typical proportions
+
+- **Motte-Bossut.** 100 m long and 25 m high, with a 37 m chimney; the 1876 second building was 55 m long with five floors ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf); [POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
+- **Condition Publique.** Façades of 224 m in all; a U-shaped covered street 140 m long under glass; lattice steel columns 8 m high carrying Hennebique concrete terraces ([school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf)).
+- **Tourcoing.** Lepoutre's front runs about 150 m on the rue Colbert ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)); Guénot Duprez has three storeys over a basement ([POP IA59000312](https://pop.culture.gouv.fr/notice/merimee/IA59000312)).
+- **Not found.** Floor-to-floor heights, window sizes, column grid and bay width.
+
+**Kit fit:** Estimate: 25 m over five storeys and an attic is about 4.2 m a level (25 ÷ 6), less if the 25 m includes the parapet, so add a **420 cm mill-storey variant**. The Condition Publique's 8 m columns need an **800 cm single-storey hall wall**. Motte-Bossut's front is 25 bays (100 ÷ 4) and Lepoutre's about 37 (150 ÷ 4), so make a repeatable mid-bay piece, and a hipped end cap for the sawtooth sheds ([POP IA59000300](https://pop.culture.gouv.fr/notice/merimee/IA59000300)).
+
+### 8. Damaged and ruined look
+
+- **Fires.** An 1845 fire destroyed the first "usine monstre"; in 1866 a mill's two top floors collapsed and fire destroyed it; there were more than eight fires in 1865–1882 ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **Layers.** Brick outer walls; shallow brick vaults (*voûtains*) on iron beams and cast-iron posts; riveted steel roof trusses ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); vaults soaked with machine oil ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)).
+- **War.** Motte-Bossut's second chimney was destroyed in 1943 ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)); the German army used the Condition Publique in the Second World War ([POP IA59001624](https://pop.culture.gouv.fr/notice/merimee/IA59001624)); 1914–18 damage is not documented.
+- **Ruin look (estimate).** Inference from those layers: older timber-floored blocks burn out to crenellated brick shells; the fireproof blocks stand as gutted frames of brick vaults between iron beams, some vaults dropped where a post failed; the chimney is the first thing felled.
+
+### 9. Weathering and vegetation
+
+- **Soot.** The ANMT book notes blackened brick ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)). Inference: heaviest at the chimney crown and upper storeys.
+- **Later decay, not for the 1930s.** Motte-Bossut stood empty about 1982–1989 ([ANMT book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf)); Lepoutre is "en mauvais état" ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)); wild plants now cover the Condition Publique roof ([school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf)).
+
+### 10. Architects and builders
+
+- **Motte-Bossut et Cie.** Owners; the original designers are not named ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
+- **Albert Bouvy.** The Condition Publique, built by the Pennel firm ([POP IA59001624](https://pop.culture.gouv.fr/notice/merimee/IA59001624)).
+- **Marcel and Georges Forest.** Marcel, "specialist in utilitarian building", for Lepoutre ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)); Georges for Masurel Leclercq (attribution uncertain) ([POP IA59000300](https://pop.culture.gouv.fr/notice/merimee/IA59000300)).
+- **Conversions to strip out.** Alain Sarfati's firm Area at Motte-Bossut, 1989–1993 ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)); Patrick Bouchain at the Condition Publique, 2004 ([school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf)).
+
+### 11. Real examples
+
+- **Ancienne filature Motte-Bossut, 78 boulevard du Général-Leclerc, Roubaix (Hauts-de-France)**. The type's model, its fabric mainly of 1862–1900, converted in 1989–1993 into the Archives nationales du monde du travail ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
+  - Maps: [Google Maps: 78 boulevard du Général-Leclerc, Roubaix](https://www.google.com/maps/search/?api=1&query=78+boulevard+du+G%C3%A9n%C3%A9ral-Leclerc,+Roubaix)
+  - Commons: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
+  - Images: [Google Images: château d'industrie filature Motte-Bossut Roubaix](https://www.google.com/search?tbm=isch&q=ch%C3%A2teau+d%27industrie+filature+Motte-Bossut+Roubaix)
+- **Ancien tissage Louis Lepoutre, 156 chaussée Pierre-Curie, Tourcoing (Hauts-de-France)**. Marcel Forest's weaving mill of 1921–23 at the corner of the rue Colbert, with its corner water tower; shed, lodge and wall listed in 2000 ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)).
+  - Maps: [Google Maps: 156 chaussée Pierre-Curie, Tourcoing](https://www.google.com/maps/search/?api=1&query=156+chauss%C3%A9e+Pierre-Curie,+Tourcoing)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "tissage Lepoutre Tourcoing".
+  - Images: [Google Images: tissage Lepoutre Tourcoing château d'eau](https://www.google.com/search?tbm=isch&q=tissage+Lepoutre+Tourcoing+ch%C3%A2teau+d%27eau)
+
+### 12. Nano Banana 3 prompt
+
+> The Motte-Bossut spinning mill on the boulevard du Général-Leclerc, Roubaix, as it stood in the 1930s. Draw a long brick mill of five storeys and an attic with rows of arched windows; two half-projecting towers; a crenellated stair tower with round-arched openings and a polygonal roof; a crenellated factory chimney, octagonal below and round above; four groups of three bays, each under a stepped gable; a brick balustrade; a flagpole on one gable; sawtooth sheds roofed in mechanical Flemish tile behind; soot-darkened brick. Leave out the archive centre's modern signs and glazing, and parked cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [POP, Mérimée IA59001508: ancienne filature Motte-Bossut, Roubaix](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508): terms, campaigns, storeys, towers, chimney, roofs, bays, gables, style, layers, canal, conversion.
+- [POP, Mérimée IA59001624: La Condition Publique, Roubaix](https://pop.culture.gouv.fr/notice/merimee/IA59001624): dates, use, wartime use, architect, listing.
+- [POP, Mérimée PA59000063: ancien tissage Louis Lepoutre, Tourcoing](https://pop.culture.gouv.fr/notice/merimee/PA59000063): dates, water tower, front length, brick colours, windows, wall, condition, architect.
+- [POP, Mérimée IA59000300: filature Masurel Leclercq, Tourcoing](https://pop.culture.gouv.fr/notice/merimee/IA59000300): dates, hipped sheds, tile and glass, attribution.
+- [POP, Mérimée IA59000312: filature Guénot Duprez, Tourcoing](https://pop.culture.gouv.fr/notice/merimee/IA59000312): 1925 date and record conflict, storeys, reservoir stair, roofs.
+- [Wikimedia Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix): by name, file count and parent categories only.
+- [Archives nationales du monde du travail: Motte-Bossut book](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf): term, dimensions, towers, chimney, style models, details, fires, oil-soaked vaults, 1943 loss, canal use, soot, abandonment.
+- [Académie de Lille: La Condition Publique, school sheet](https://education-artistique-avesnes.etab.ac-lille.fr/files/2018/09/E_AE_ConditionPublique-Roubaix.pdf): façades, colours, porch, sizes, columns, later conversion and planting, 1998 listing date.
+
+### 14. Confidence
+
+**Confidence: Medium.** Motte-Bossut is described in depth by its Mérimée record and the ANMT book, and the Tourcoing records add the 1920s form; brick colour, storey heights, window sizes and bay widths are not documented, so the mill-storey and hall variants are estimates.
+
+## Considered and not given a slot: France
+
+**Interwar Paris brick HBM blocks (*habitations à bon marché*).** Six-storey perimeter and courtyard blocks faced mostly in orange brick, decorated only with bricks of other colours; 58,500 HBM dwellings were built in 1921–1939 ([Habitation à bon marché](https://fr.wikipedia.org/wiki/Habitation_%C3%A0_bon_march%C3%A9)), many of them along 17 km of the Paris boundary ([APUR: HBM ceinture study](https://www.apur.org/en/our-works/low-cost-housing-hbm-outskirts-paris-ceinture-historical-study)). At Pantin, Florent Nanquette's rue Méhul block of 1931–32 has a laundry-drying roof terrace and concrete corner pieces carrying the street lamps ([Pantin](https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/siecle_logement.pdf)). Commons: [Category:Cité d'habitations à bon marché du square Dufourmantelle](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_d'habitations_%C3%A0_bon_march%C3%A9_du_square_Dufourmantelle) (16 files). No slot among France's eight: no Paris group, architect or dimension was documented.
+
+**Troyes half-timbering (*maison à pans de bois*, Champagne).** Gabled fronts with jettied upper floors on oak frames filled with torchis (straw and clay) or brick, mostly rebuilt after the fire of May 1524 that destroyed about 1,500 dwellings; fronts were rendered over under a 17th-century edict until restorations from 1965, first in bare wood and since 1995 painted ochre, green, blue and yellow ([Troyes colours guide](https://www.troyeslachampagne.com/es/wp-content/uploads/sites/3/2020/05/troyes_la_ville_aux_mille_couleurs.pdf)). Flag: the three timber houses of the Ruelle des Chats are new, of 2014 (same source). No slot: it would nearly duplicate the Norman timber frame (FR-2) and the Alsatian one in the shared chapters.
+
+**Picardy brick and chalk (*brique et craie*, "rouge barre").** Low houses of one storey under an attic, with 40–50° roofs of orange pantiles (*pannes*) or violet slate; walls of limewashed torchis on a timber frame, of brick in the Santerre and Vermandois, or of brick courses over chalk rubble in the "rouge barre" bond, on brick plinths, with bricks about 22 × 11 × 6 cm and openings always taller than wide ([CAUE 80 guide](https://picardie.maisons-paysannes.org/wp-content/uploads/sites/19/2013/12/117_CAUE80-guide-maison-paysanne.pdf)). No slot: it is rural rather than urban, its period is unsourced and its town forms (Amiens) were not researched, so it suits a local spotlight better.
+
+**Mers-les-Bains seaside villas (*villa balnéaire*).** Of 250 houses surveyed, 97 % date from the 1870s to 1925 and 95.5 % are brick, often red and ochre, with glazed ceramic, white bands, balconies on 83 %, bow-windows on 30 %, slate on 91 % of roofs and narrow, deep plots; today's pastel repaints have no historical basis ([Inventaire Hauts-de-France: Mers-les-Bains](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/9ec4da13-3ff2-41c1-b2de-f1d70b2d4cdd/les-maisons-et-les-immeubles-de-la-station-balneaire-de-mers-les-bains.pdf)). The Villa Rip, 62 esplanade du Général-Leclerc, is fronted by one full-width bow-window ([POP PA80000057](https://www.pop.culture.gouv.fr/notice/merimee/PA80000057)). No slot among France's eight: a spotlight candidate whose brick, ceramic and bow-window vocabulary is close to the millstone villa (FR-5).
+
+**Toulouse brick city (*Ville rose*; *brique foraine*, *toulousaine*).** Flat pink bricks of 42 × 28 × 5 cm, left bare again from about 1910 after centuries of red and then white lime wash ([Toulouse Métropole: brique foraine](https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-05/w2b_b3.2-notereemploibriqueforaine_220525.pdf)); curved-tile roofs; the *toulousaine*, a single-storey street-front house of three to five window bays with shutters in green, red, ochre or blue-grey ([Toulouse ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf)). Commons: [Category:Toulousaines](https://commons.wikimedia.org/wiki/Category:Toulousaines) (4 files). No slot among France's eight; northern brick is already covered by FR-1 and FR-8, and window and frontage sizes were not found.
+
+**Loire tufa and slate (*tuffeau et ardoise*; *maison de bourg*).** Town houses of white or cream tuffeau, a fine micaceous chalk ([Tuffeau](https://fr.wikipedia.org/wiki/Tuffeau)), in ashlar 22–27 cm thick, two storeys and an attic under steep two-slope slate roofs easing on a bell-cast foot (*coyau*), with scrolled dormers, band courses and pediments ([PNR maison de bourg](https://www.parc-loire-anjou-touraine.fr/sites/default/files/2020-04/fiche-3-maison-de-bourg.pdf)); Montsoreau adds troglodyte lanes above the Loire ([Montsoreau](https://fr.wikipedia.org/wiki/Montsoreau)). Flag: over 400 m of the Rue Nationale in Tours, destroyed in 1940, was rebuilt in a modern style by Pierre Patout ([Rue Nationale (Tours)](https://fr.wikipedia.org/wiki/Rue_Nationale_(Tours))). No slot among France's eight; roof pitch and dimensions were not documented.
+
+**Périgord–Quercy golden stone and *lauzes*.** Very steep roofs of dry-laid limestone slabs at least 4 cm thick, corbelled course on course on closely spaced rafters above stone eaves (*gaoulières*) ([CAUE du Lot](https://www.les-caue-occitanie.fr/sites/default/files/fichiers/ressource/field_fichiers/lauzes_calcaires.pdf)); the slabs weigh 600–800 kg a square metre and turn from golden ochre to slate-dark with age, on houses, manors, churches and pigeon towers, as at Saint-Geniès ([Sarlat tourist office: thackstone](https://en.sarlat-tourisme.com/discover-sarlat-and-the-perigord/thackstone-in-the-perigord/)). Commons: [File:Sarlat-la-Canéda toits lauzes.JPG](https://commons.wikimedia.org/wiki/File:Sarlat-la-Can%C3%A9da_toits_lauzes.JPG) (caption: lauze roofs, place de la Liberté, Sarlat). No slot among France's eight: the roof is well described, but walls, openings, proportions and dates are not.
+
+**Breton granite (Locronan, Saint-Malo).** Locronan's square is lined with 14 granite houses, mostly of the 17th and 18th centuries, with blue-grey granite fronts and slate roofs around a stone-rimmed well, destroyed by a bus in 1932 and rebuilt ([Locronan](https://fr.wikipedia.org/wiki/Locronan)). Flag: Saint-Malo inside the walls was 80 % destroyed in August 1944 and rebuilt in 1947–1972, airier than before, so it is not pre-1940 fabric; Saint-Servan's streets were not damaged ([France Today: Saint-Malo](https://francetoday.com/travel/the-reconstruction-of-saint-malo/)). Commons: [Category:Locronan](https://commons.wikimedia.org/wiki/Category:Locronan) (place category). No slot among France's eight; dimensions, and towns such as Brest, Quimper and Dinan, were not researched.
+
+**Lyon silk-weavers' tenement (*immeuble canut*).** Plain, heavily windowed blocks of identical floors, one flat-workshop to a floor, with beamed ceilings high enough for 3.90 m Jacquard looms and shops below; the type spread mainly from 1825 for about thirty years, and 33 rue Burdeau is named as an archetype ([Grand Lyon: Croix-Rousse study](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/grands-projets/concertation-reglementaire/20141208_gl_croix-rousse_creationavap_etude-historique-diagnostic.pdf)). Estimate: floors of well over 4 m, so it would need a tall storey variant. Commons: [Category:La Croix-Rousse](https://commons.wikimedia.org/wiki/Category:La_Croix-Rousse) (district category). No slot among France's eight: a one-city type built mostly before 1870, with storey counts, window sizes and render colours undocumented.
+
+**Bordeaux *échoppe*.** A single-storey dressed-limestone house, deep rather than wide, with a usually neo-classical front: 5–6 m with one or two windows for a simple échoppe, 8–10 m around a central corridor for a double one, two or three steps up to the door, and an asymmetric two-pitch tiled roof with its ridge parallel to the street; built from the Second Empire to just before the Second World War, more than 14,700 of them in 1865–1890 ([Échoppe bordelaise](https://fr.wikipedia.org/wiki/%C3%89choppe_bordelaise)). The national typology gives a 3 m ceiling and 45 cm stone walls ([proreno MI-4a](https://proreno.fr/storage/media/shares/pdf/00086/FicheTypologie-MI4a.pdf)). No slot among France's eight.
+
+**Côte Fleurie seaside villas (Houlgate, Cabourg).** Houlgate's second centre was founded in 1858 on the model of Cabourg's scheme of 1854, and from the end of the July Monarchy to 1914 the resorts built casinos, grand hotels, villas and chalets in a picturesque manner; named examples include the villas Les Clochettes, Berthe and Les Griffons and five villas at 26–34 rue Henri-Dobert, Houlgate ([lieuxdits: Houlgate](https://www.lieuxdits.fr/wp-content/uploads/2012/07/houlgate.pdf)). No slot: materials, roofs and architects were not in the source, and the type could be folded into the Norman timber frame (FR-2) as its 1854–1914 revival variant.
+
+**Cast-iron market hall (*halle métallique*, *pavillon Baltard*).** Victor Baltard's Paris pavilions of 1854–1874 were wholly iron and glass with brick wall panels; demolition began on 2 August 1970, and pavilion no. 8 was re-erected at Nogent-sur-Marne in 1976–77 with a new roof, so it is relocated and altered ([Napoléon.org: Pavillon Baltard](https://www.napoleon.org/magazine/lieux/pavillon-baltard-les-halles-de-paris)). The Limoges halles, place de la Motte, of 1889–1899, have a stone plinth, pink brick patterned in dark green, round-arched glazed bays in iron frames, a flower-and-bird tile frieze and an iron cornice on consoles ([POP PA00100350](https://pop.culture.gouv.fr/notice/merimee/PA00100350)). No slot: market halls lost on the eight-per-country cap, not the era rule, and could be swapped in; no dimensions were found.
+
+**Menier chocolate works, Noisiel (*chocolaterie Menier*).** Jules Saulnier built the courtyard buildings, the large chimney and the entrance gate in 1860–1867 and the mill in 1872–1874; Stephen Sauvestre and Louis Logre added the "cathédrale" factory and a footbridge in 1906–1908; the workers' town ran from 1874 to 1911, the site covered about 6 ha in 1900, and the Saulnier mill was classified a historic monument in 1992 ([POP IA77000030](https://pop.culture.gouv.fr/notice/merimee/IA77000030)). No slot: a single site, better as a local spotlight, and its polychrome brick and ceramic look was not documented in any page opened.
+
+**Kembs Rhine power station (*usine hydroélectrique de Kembs*).** René Koechlin's concrete powerhouse with Art Deco façades, built in 1928–1932 and inaugurated in 1932, runs about 130 m between the banks (masonry width 96 m); the turbine building is divided into six sections, one per turbo-alternator, with the control room on the top floor and a façade fresco lit at night ([POP ACR0000473](https://pop.culture.gouv.fr/notice/merimee/ACR0000473)). No slot: interwar hydro stations lost on the eight-per-country cap, not the era rule, and this one could be swapped in; as a single 130 m landmark it is not kit-friendly, and its façade materials were not documented.
+
+**Jura farmhouse (*ferme comtoise*).** House, stable and upper barn in one block under a vast roof that comes down very low for the snow, with wooden gutters draining to a cistern, a fir or spruce frame on stone ground-floor walls, weather faces clad in wooden or metal shingles (*tavaillons*) and a cart ramp (*levée de grange*) up to the barn ([Ferme comtoise](https://fr.wikipedia.org/wiki/Ferme_comtoise)); the smoke room (*tuyé*) opens through the roof under two flaps worked by chains ([Tuyé](https://fr.wikipedia.org/wiki/Tuy%C3%A9)). No slot: a rural farm type, better as a countryside piece; the Swiss side is only an archive listing ([EPFL: fermes jurassiennes](https://morphe.epfl.ch/index.php/fermes-jurassiennes)), and no dimensions were found.
+
+**Piedmontese arcaded street (Chambéry).** The rue de Boigne, laid out in the 19th century through part of the medieval town, has long, uniform ground-floor arcades "inspired by Italian architecture" that recall the grand avenues of Piedmont; it is named after General Benoît de Boigne, born in Chambéry in 1751 ([Chambéry tourist office](https://www.chamberymontagnes.com/en/discover-chambery-montagnes-a-true-elixir-of-savoie/the-must-sees-in-chambery-montagnes/rue-de-boigne/)). Nice's central grid was laid out by the Consiglio d'Ornato from 1831 ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)). Commons: [Category:Rue de Boigne (Chambéry)](https://commons.wikimedia.org/wiki/Category:Rue_de_Boigne_%28Chamb%C3%A9ry%29) (93 files). No slot: only one French example is sourced, with no materials, storeys or arcade sizes, and no Italian source was opened.
+
+**Catalan brick-and-pebble house of Roussillon (*cayrou*, *galets*).** From the 19th century, walls of rolled river pebbles laced every 40–50 cm with a course of *cayrou* bricks (44 × 22 × 5 cm, an intense orange-red), sometimes set in curves, circles or spirals, with quoins of four or five on-edge bricks, roofs of mortared canal tiles in two layers over tile-and-brick cornices or *génoises*, and Catalan chimney caps of on-edge bricks ([PCI terre cuite fiche](https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/Les-savoir-faire-et-usages-constructifs-de-la-terre-cuite-dans-les-Pyrenees-Orientales)). No slot: town-house and farmhouse (*mas*) forms were not described, the named examples are mostly monuments such as Perpignan's Castillet, and only the French side was opened.
+
+**Pyrenean stone and slate (*maison pyrénéenne*).** On the Andorran side the vernacular house and barn (*casa*, *borda*) have walls of local stone, two-slope roofs of natural slate (*llosa*), grouped stone-clad chimneys, timber shutters (*porticons*) and wrought-iron window grilles, as distilled into present-day building rules ([Govern d'Andorra: criteris constructius](https://govern.ad/documents/d/guest/rural_annex1_criterisconstructius)). The documented French relative, the Béarn house, has a very steep four-sided roof easing on a *coyau*, black in slate or red-orange in tile, over a symmetrical front with one dormer above the door ([CAUE 64](https://www.caue64.fr/wp-content/uploads/2020/05/2020-la-maison-bearnaise3-livret.pdf)). No slot: no genuine French twin (Ariège, Cerdagne, Capcir) was found, and no dates or measurements.
+
+---
+
+Previous: [Luxembourg](04_luxembourg.md) · Next: [Denmark](06_denmark.md)

@@ -1,0 +1,116 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Netherlands](../02_netherlands.md) › NL-3
+
+# NL-3 · Zaan timber house (*Zaanse houtbouw*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Regional or vernacular | Netherlands | Medium | No |
+
+Data: the `NL-3` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** A low, one- or two-storey wooden house of lapped green planks on a brick footing, its gable crowned by a white carved bell, neck or show gable with a twisted finial board at the peak ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf); [Hollandroute: Zaanse architectuur](https://www.hollandroute.nl/?p=1504)).
+
+## 1. Name and local term
+
+Zaan timber house, *Zaanse houtbouw* (Zaan timber building) or *Zaans huis* ([Hollandroute](https://www.hollandroute.nl/?p=1504); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); the local planning rules distinguish "rich" and "simple" Zaan houses (*Rijke* and *Eenvoudige Zaanse huizen*) ([Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333)). Style, not building type: the painted plank body with a carved white gable serves houses, garden and tea houses (*lucht- en theehuizen*), farmhouses and warehouses ([Hollandroute](https://www.hollandroute.nl/?p=1504)); the Zaan windmills are a separate, industrial type ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
+
+## 2. Regions and period
+
+The Zaanstreek north-west of Amsterdam: Zaandam, Zaandijk, Koog aan de Zaan, Krommenie and Westzaan ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). Every wooden house there dates from after 1578, when the villages were burned; the Housing Act of 1901 banned timber for new dwellings, though warehouses could still be wooden ([Hollandroute](https://www.hollandroute.nl/?p=1504)). Gable fashions followed one another: plank gables from the late 16th century, Dutch Renaissance about 1600–1650, Classicism from about 1630, the bell gable from about 1750, Louis XVI gables in the late 18th century, Empire gables with meanders in the 1800s ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). The Zaanse Schans is not an old village but an ensemble moved there on trailers in 1961–74 ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)). War damage of 1940–45 is not documented in the sources opened.
+
+## 3. Building types
+
+- **House.** Older houses have "één bouwlaag met kap" or "twee lagen met kap" (one or two storeys under a roof) ([Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333)).
+- **Brick-fronted house.** Hoogstraat 12, Koog aan de Zaan, shows a brick cornice front to the street with wooden bell gables behind and a long rear wing holding a Zaan room (*Zaankamer*) ([RM 39926: Hoogstraat 12](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+- **Garden house, farm, warehouse.** Garden and tea houses, farmhouses and warehouses in the same timber build ([Hollandroute](https://www.hollandroute.nl/?p=1504)).
+
+## 4. Silhouette and roof
+
+- **Low.** "Zaanse huizen hadden doorgaans maar één verdieping" (Zaan houses usually had only one storey) ([Hollandroute](https://www.hollandroute.nl/?p=1504)); Kerkbuurt 41, Westzaan, of about 1860, has two floors and a loft under a tiled saddle roof ([funda: Kerkbuurt 41, Westzaan](https://www.funda.nl/detail/koop/westzaan/huis-kerkbuurt-41/44476103/print)).
+- **Gable tops.** The plain *topgevel* (pointed gable) is commonest; stepped gables on brick houses; spout gables narrowing to a neck; neck gables with a pediment between volutes, wings or claws; the bell gable from about 1750; and the *pronkgevel*, a show gable rising above the roof line to make the house look bigger ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). The wooden bell gable is the region's signature ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Roof.** Thatch at first, later tiles ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); Hoogstraat 12 has a hipped roof (*schilddak*) and a wooden dormer with curved side wings under an open pediment ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+- **Pitch.** Not measured. The often-quoted 53.13° is a joiner's 3:4:5 proportion rule for the front and its details, not a recorded roof pitch ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); estimate: use 53° as a design default only.
+
+## 5. Facade
+
+- **Frame and planks.** A timber frame (*houtskelet*) of posts, beams and corbels on a low brick footing (*voeting*); front and back gables of vertical planks, side walls of horizontal planks lapped "like roof tiles"; plank length once set the storey height ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Openings.** Corner bay windows (*hoekraam*, *inverdan*) are typical, and doors may carry a carved fanlight (*snijraam*); brick stepped-gable houses are mostly two or three windows wide ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Brick front.** The Hoogstraat 12 entrance has a pilaster surround and a fanlight ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+
+**Palette:** tar-black gables until the 17th century; then white frames and oxblood-red doors and shutters; cream "stone" fronts, ochre-green, purple and brown in the 18th century; *Zaans groen* (Zaan green), a chromium-oxide green from light to very dark, from the early 19th century; up to 1940 mostly light tones of green, yellow, grey and brownish red, with "monumentengroen en lichtgrijs" (monument green and light grey) remembered as the most Zaan pair, and deep green doors on grey houses ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); the green "kent vele tinten" (has many shades), the richest being dearest ([Hollandroute](https://www.hollandroute.nl/?p=1504)). Today's mostly dark-green Zaanse Schans is darker and more uniform than a 1930s street ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+
+## 6. Signature details
+
+- **Finial board.** The *makelaar*, "een witgeschilderd ornament in de geveltop" (a white-painted ornament at the gable peak), often corkscrew-twisted ([Hollandroute](https://www.hollandroute.nl/?p=1504); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Bargeboards.** *Windveren* (bargeboards) cut into trefoils and ogee arches ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Gable ornament.** Cornices, balustrades, cartouches, festoons, meanders and pilasters; dormers with decorative overhangs; acanthus or shell crests on Louis-style gables ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+
+**Street furniture:** Not documented online for this style.
+
+## 7. Typical proportions
+
+- **No metre figures.** No widths, storey heights, eaves or ridge heights, plank widths or window sizes were found; storey height once followed plank length ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). Measure on Zaandijk's Lagedijk or ask the Zaans Museum and Zaanstad's 2009 design-quality plan (*Beeldkwaliteitsplan Buitengebied*), cited but not opened ([Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333)).
+- **Plot.** Kerkbuurt 41 stands on a 467 m² plot ([funda: Kerkbuurt 41](https://www.funda.nl/detail/koop/westzaan/huis-kerkbuurt-41/44476103/print)): detached houses with gardens, not a closed street wall.
+
+**Kit fit:** No real figures to compare. Estimate: a one-storey house with an attic fits one 350 cm storey plus a roof piece, with a two-storey variant beside it; a two- or three-window front is about one bay or a little more. Real plank walls are far thinner than 40 cm, so give the timber wall pieces a thin face with the 40 cm grid kept only for joins.
+
+## 8. Damaged and ruined look
+
+- **Layers.** A timber frame on a low brick footing, plank cladding, and thatch or tiles ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); the light build suited the soft ground ([Hollandroute](https://www.hollandroute.nl/?p=1504)).
+- **Fire.** The villages burned in 1578 ([Hollandroute](https://www.hollandroute.nl/?p=1504)). Estimate: a burnt house leaves the brick footing, a brick chimney stack and charred posts; a damaged one shows the frame behind sprung, split planks.
+- **War damage.** Not documented online for 1940–45.
+
+## 9. Weathering and vegetation
+
+- **Paint over planks.** Not documented online beyond the colour history in field 5; look at surviving houses on the Lagedijk, Zaandijk, rather than the repainted open-air museum.
+
+## 10. Architects and builders
+
+- **Builders:** none named in the sources opened; the houses are carpenters' work without recorded names. The 3:4:5 rule is quoted from Wim Visser of the present-day Timmerfabriek Visser ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+
+## 11. Real examples
+
+- **Noorderhoofdstraat 74, Krommenie (Noord-Holland)**. A wooden bell gable with a shell motif, dated 1786 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); its later history is not stated in the sources opened.
+  - Maps: [Google Maps: Noorderhoofdstraat 74, Krommenie](https://www.google.com/maps/search/?api=1&query=Noorderhoofdstraat+74,+Krommenie)
+  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects)
+  - Images: [Google Images: Zaanse houtbouw klokgevel Krommenie](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+klokgevel+Krommenie)
+- **Hoogstraat 12, Koog aan de Zaan (Noord-Holland)**. An 18th-century house with a brick cornice front and wooden bell gables behind, Rijksmonument 39926 ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+  - Maps: [Google Maps: Hoogstraat 12, Koog aan de Zaan](https://www.google.com/maps/search/?api=1&query=Hoogstraat+12,+Koog+aan+de+Zaan)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hoogstraat 12 Koog aan de Zaan".
+  - Images: [Google Images: Zaans huis Hoogstraat Koog aan de Zaan](https://www.google.com/search?tbm=isch&q=Zaans+huis+Hoogstraat+Koog+aan+de+Zaan)
+- **Lagedijk 94, Zaandijk (Noord-Holland)**. A late-18th-century house with a carved door frame and fanlight ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); Lagedijk 80 nearby gained a Zaan room in 1830 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+  - Maps: [Google Maps: Lagedijk 94, Zaandijk](https://www.google.com/maps/search/?api=1&query=Lagedijk+94,+Zaandijk)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lagedijk Zaandijk".
+  - Images: [Google Images: Zaanse houtbouw Lagedijk Zaandijk](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+Lagedijk+Zaandijk)
+- **Zaanse Schans, Zaandam (Noord-Holland)**. Period houses and mills moved here in 1961–74, with only two mills on their own sites: right for single buildings, wrong as a 1930s street ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
+  - Maps: [Google Maps: Zaanse Schans, Zaandam](https://www.google.com/maps/search/?api=1&query=Zaanse+Schans,+Zaandam)
+  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files)
+  - Images: [Google Images: Zaanse houtbouw Zaanse Schans](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+Zaanse+Schans)
+
+## 12. Nano Banana 3 prompt
+
+> A short row of detached Zaan timber houses on the Lagedijk in Zaandijk as it stood in the 1930s. Draw low one- and two-storey wooden houses on low brick footings, the side walls of horizontal planks lapped like roof tiles and the gables of vertical planks. Paint them in light to mid Zaan greens, light grey and cream, with white window frames, and a deep green or oxblood door under a carved fanlight. Crown them with white bell gables, a neck gable with volutes and a show gable rising above the roof, each with a white twisted finial board at the peak and bargeboards cut into trefoils; add a corner bay window and tiled roofs. Leave out the dark, uniform museum green, modern windows and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [P+: Zaanse gevels (PDF)](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf): gable types and dates, frame and planks, openings, ornament, colour history, the 3:4:5 rule.
+- [Hollandroute: Zaanse architectuur](https://www.hollandroute.nl/?p=1504): one storey, building types, 1578 and 1901, *makelaar*, shades of green.
+- [Rijksmonumentenregister 39926: Hoogstraat 12, Koog aan de Zaan (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926): brick front with wooden bell gables, hipped roof, dormer, Zaan room.
+- [Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333): local house types and storey counts.
+- [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): wooden bell gables, Krommenie and Zaandijk examples.
+- [funda: Kerkbuurt 41, Westzaan](https://www.funda.nl/detail/koop/westzaan/huis-kerkbuurt-41/44476103/print): two floors and a loft, saddle roof, plot (single building; timber not stated).
+- [Zaanse Schans (Wikipedia)](https://en.wikipedia.org/wiki/Zaanse_Schans): the 1961–74 reassembly.
+- [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) and [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans): categories checked by name and file count only.
+
+## 14. Confidence
+
+**Confidence: Medium.** Gable types, construction and the colour history are solid; there is not a single measured dimension, roof pitch or plank size, and weathering, street furniture and builders are undocumented.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Zaan house numbers (NL-3).** Storey heights, eaves and ridge heights, plank widths and profiles, window sizes and a measured roof pitch. Look in: the *Beeldkwaliteitsplan Buitengebied Zaanstad* (2009) and the Zaanstad welstand note; the cultural-historical report on Lagedijk 104–106, Zaandijk; the Zaans Museum and the Vereniging Zaans Erfgoed.
+
+More gaps that apply here: [Not documented online › Netherlands](../12_not-documented-online.md#netherlands).

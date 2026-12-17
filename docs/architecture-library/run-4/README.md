@@ -1,0 +1,59 @@
+[Architecture library](../README.md) › Run 4
+
+# Run 4: WW2 Western Front villages, 1944–45
+
+Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria. Delivered on 16 December 2026: 22 village types and 82 example places.
+
+The report's own title is "WW2 Western Front villages 1944–45: reference library (Run 4)".
+
+## What is in this folder
+
+- **Chapters**, one Markdown file each, numbered in report order (listed below).
+- **[run4_village_types.csv](run4_village_types.csv)**: one row per village type, one column per field, with the Google Maps, Wikimedia Commons, Google Images and source links in columns of their own and the build-first prompts in the last columns.
+- **[run4_examples.csv](run4_examples.csv)**: one row per real example place, with its links.
+- **[styles/](styles/)**: one file per village type, named by its code. Each holds the whole entry, its build-first prompts if it has them, and the gaps the research could not fill for it.
+- **[full-report/](full-report/)**: the whole report as one Markdown file and as a Word file.
+- **[research-notes/](research-notes/)**: the researchers' raw notes, each ending with its log of the pages actually opened.
+- **[process/](process/)**: the plan, briefs, prompts, build scripts, chapter drafts and continuation notes that produced this run.
+
+## Chapters
+
+1. [How to read this library](01_how-to-read-this-library.md)
+2. [Media check: what the reference works depict, and where they were made](02_media-check.md)
+3. [Normandy, including the bocage](03_normandy-including-bocage.md)
+4. [Picardy and Nord-Pas-de-Calais](04_picardy-nord-pas-de-calais.md)
+5. [The Belgian and Luxembourg Ardennes](05_belgian-luxembourg-ardennes.md)
+6. [The southern Netherlands and the Arnhem area](06_southern-netherlands-arnhem-area.md)
+7. [Alsace-Lorraine](07_alsace-lorraine.md)
+8. [The Rhineland](08_rhineland.md)
+9. [Bavaria](09_bavaria.md)
+10. [Finish: from research to kit](10_finish.md)
+11. [Common to every type: streets, signs, village features, proportions and wartime dressing](11_common-to-every-type.md)
+12. [Not documented online: things to look up yourself](12_not-documented-online.md)
+
+## Entries
+
+| Code | Name | Category | Region | Confidence | Build first |
+| --- | --- | --- | --- | --- | --- |
+| [NOR-1](styles/NOR-1.md) | Cotentin hedgerow-and-marsh stone village and market bourg | Village and market bourg | Normandy, including the bocage | Medium | 1 |
+| [NOR-2](styles/NOR-2.md) | Caen-plain limestone village with closed farms | Village | Normandy, including the bocage | Medium |  |
+| [NOR-3](styles/NOR-3.md) | Pays d'Auge half-timbered farmstead country and bourg | Village and bourg | Normandy, including the bocage | Medium |  |
+| [NPC-1](styles/NPC-1.md) | Flemish brick town and drained plain | Small town and countryside | Picardy and Nord-Pas-de-Calais | Medium |  |
+| [NPC-2](styles/NPC-2.md) | Boulonnais and Opal Coast stone-and-limewash village | Village | Picardy and Nord-Pas-de-Calais | Medium |  |
+| [ARD-1](styles/ARD-1.md) | Central Ardenne plateau farm hamlet and crossroads village (Bastogne perimeter) | Village | The Belgian and Luxembourg Ardennes | Medium | 4 |
+| [ARD-2](styles/ARD-2.md) | East Cantons border farm village and plateau market town | Village and small town | The Belgian and Luxembourg Ardennes | Medium |  |
+| [ARD-3](styles/ARD-3.md) | Gorge-and-bridge small town of the Ourthe, Amblève and Salm valleys | Small town | The Belgian and Luxembourg Ardennes | Medium |  |
+| [NL-1](styles/NL-1.md) | Betuwe river-dike and levee village ("the Island") | Village | The southern Netherlands and the Arnhem area | Medium |  |
+| [NL-2](styles/NL-2.md) | Veluwe-edge villa village (Oosterbeek, Wolfheze, Renkum) | Village | The southern Netherlands and the Arnhem area | Medium |  |
+| [NL-3](styles/NL-3.md) | Brabant sand village on Hell's Highway and the Peel edge | Village | The southern Netherlands and the Arnhem area | Medium |  |
+| [ALS-1](styles/ALS-1.md) | Lorraine street-village with usoirs | Village | Alsace-Lorraine | Medium |  |
+| [ALS-2](styles/ALS-2.md) | Alsace wine village of the Vosges foothills | Village | Alsace-Lorraine | Medium |  |
+| [ALS-3](styles/ALS-3.md) | Alsace plain and Outre-Forêt half-timbered courtyard-farm village, with Haguenau | Village and small town | Alsace-Lorraine | Medium | 3 |
+| [RHL-1](styles/RHL-1.md) | North Eifel ridge-top street village (Hürtgen type), with the Monschau hedge country as a variant | Village | The Rhineland | Medium |  |
+| [RHL-2](styles/RHL-2.md) | Brick farming village and small town of the Roer plain and Lower Rhine | Village and small town | The Rhineland | Medium |  |
+| [RHL-3](styles/RHL-3.md) | Middle Rhine and Ahr river town (Remagen, Erpel, Ahrweiler) | Small town | The Rhineland | Medium | 2 |
+| [RHL-CH](styles/RHL-CH.md) | Rhineland moated country house (Rimburg, Merode, Moyland) | Country house | The Rhineland | Medium |  |
+| [BAV-1](styles/BAV-1.md) | Franconian walled small town and barn-ringed village | Small town and village | Bavaria | Medium | 5 |
+| [BAV-2](styles/BAV-2.md) | Upper Bavarian Alpine-foothill farm village and resort, with the Berchtesgaden pair-farm variant | Village | Bavaria | Medium |  |
+| [BAV-3](styles/BAV-3.md) | Old Bavarian–Swabian river-terrace market town (Landsberg am Lech) | Small town | Bavaria | Medium |  |
+| [BAV-CH](styles/BAV-CH.md) | Bavarian country house: the Obersalzberg Landhaus compound and three wider variants | Country house | Bavaria | Medium |  |

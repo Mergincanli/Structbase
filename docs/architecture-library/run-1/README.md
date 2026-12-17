@@ -1,0 +1,94 @@
+[Architecture library](../README.md) › Run 1
+
+# Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
+
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 57 styles and 178 example places.
+
+The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
+
+## What is in this folder
+
+- **Chapters**, one Markdown file each, numbered in report order (listed below).
+- **[run1_styles.csv](run1_styles.csv)**: one row per style, one column per field, with the Google Maps, Wikimedia Commons, Google Images and source links in columns of their own and the build-first prompts in the last columns.
+- **[run1_examples.csv](run1_examples.csv)**: one row per real example place, with its links.
+- **[styles/](styles/)**: one file per style, named by its code. Each holds the whole entry, its build-first prompts if it has them, and the gaps the research could not fill for it.
+- **[full-report/](full-report/)**: the whole report as one Markdown file and as a Word file.
+- **[research-notes/](research-notes/)**: the researchers' raw notes, each ending with its log of the pages actually opened.
+- **[process/](process/)**: the plan, briefs, prompts, build scripts, chapter drafts and continuation notes that produced this run.
+
+## Chapters
+
+1. [How to read this library](01_how-to-read-this-library.md)
+2. [Netherlands](02_netherlands.md)
+3. [Belgium](03_belgium.md)
+4. [Luxembourg](04_luxembourg.md)
+5. [France](05_france.md)
+6. [Denmark](06_denmark.md)
+7. [Shared styles: the Low Countries and Germany](07_shared-low-countries-germany.md)
+8. [Shared styles: France's northern and eastern borders](08_shared-france-northern-eastern-borders.md)
+9. [Shared styles: the Alps, the Riviera, the Basque coast and the Danish border](09_shared-alps-riviera-basque-coast-danish-border.md)
+10. [Local spotlights](10_local-spotlights.md)
+11. [Finish: from styles to kits](11_finish.md)
+12. [Not documented online: things to research on the street yourself](12_not-documented-online.md)
+
+## Entries
+
+| Code | Name | Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- | --- | --- |
+| [NL-1](styles/NL-1.md) | Golden Age canal house and its gable family (*grachtenpand*) | Urban or civic | Netherlands | High |  |
+| [NL-2](styles/NL-2.md) | Dutch Renaissance and its Neo-Renaissance revival (*Hollandse renaissance*, *neorenaissance*) | Urban or civic | Netherlands | Medium |  |
+| [NL-3](styles/NL-3.md) | Zaan timber house (*Zaanse houtbouw*) | Regional or vernacular | Netherlands | Medium |  |
+| [NL-4](styles/NL-4.md) | Revolutiebouw expansion block, about 1870–1905 (*revolutiebouw*) | Urban or civic | Netherlands | Medium | 5 |
+| [NL-5](styles/NL-5.md) | Nieuwe Kunst and Berlage's brick rationalism (*Nieuwe Kunst*, *rationalisme*) | Expressive 1870–1939 | Netherlands | Medium |  |
+| [NL-6](styles/NL-6.md) | Amsterdam School (*Amsterdamse School*) | Expressive 1870–1939 | Netherlands | Medium | 8 |
+| [NL-7](styles/NL-7.md) | Interwar traditionalism: Delft School, garden villages, Gooi country houses (*Delftse School*, *tuindorp*, *Gooische landhuisstijl*) | Regional or vernacular | Netherlands | Medium |  |
+| [NL-8](styles/NL-8.md) | Steam pumping station (*stoomgemaal*) | Industrial or infrastructure 1870–1939 | Netherlands | Medium |  |
+| [BE-1](styles/BE-1.md) | Brabantine and Flemish civic Gothic (*Brabantse gotiek*, *gothique brabançon*) | Urban or civic | Belgium | High |  |
+| [BE-2](styles/BE-2.md) | Flemish brick stepped-gable house and its revivals (*trapgevelhuis*, *wederopbouwstijl*) | Regional or vernacular | Belgium | Medium |  |
+| [BE-3](styles/BE-3.md) | Brussels Baroque guildhouse, Grand-Place type (*maison de corporation*, *gildehuis*) | Urban or civic | Belgium | Medium |  |
+| [BE-4](styles/BE-4.md) | Brussels bel-étage town house (*maison bourgeoise*, *herenhuis*) | Urban or civic | Belgium | High | 1 |
+| [BE-5](styles/BE-5.md) | Brussels Art Nouveau (*Art nouveau bruxellois*) | Expressive 1870–1939 | Belgium | High | 7 |
+| [BE-6](styles/BE-6.md) | Belgian-coast Anglo-Norman villa (*Anglo-Normandische stijl*, *cottagestijl*) | Regional or vernacular | Belgium | Medium |  |
+| [BE-7](styles/BE-7.md) | Interwar Art Deco apartment block (*immeuble à appartements*, *appartementsgebouw*) | Expressive 1870–1939 | Belgium | Medium |  |
+| [BE-8](styles/BE-8.md) | Antwerp dock warehouse and sawtooth shed (*magazijn*, *loods*, *zaagdak*) | Industrial or infrastructure 1870–1939 | Belgium | Medium |  |
+| [LU-1](styles/LU-1.md) | Fortress-town old quarters (Ville Haute, Grund, Pfaffenthal, Clausen) | Urban or civic | Luxembourg | Medium |  |
+| [LU-2](styles/LU-2.md) | Belle Époque boulevards and corporate palaces (Plateau Bourbon, ARBED) | Urban or civic | Luxembourg | Medium |  |
+| [LU-3](styles/LU-3.md) | Stone arch bridges and viaducts, Pont Adolphe type (*Pont Adolphe*, *Passerelle*) | Industrial or infrastructure 1870–1939 | Luxembourg | Medium | 10 |
+| [FR-1](styles/FR-1.md) | Brick and stone (*brique et pierre*) | Urban or civic | France | Medium |  |
+| [FR-2](styles/FR-2.md) | Norman timber-frame town house (*maison à pans de bois*) | Regional or vernacular | France | High |  |
+| [FR-3](styles/FR-3.md) | Provençal town and village house (*maison de village*; *génoise*, *tuile canal*) | Regional or vernacular | France | Medium |  |
+| [FR-4](styles/FR-4.md) | Haussmannian apartment block (*immeuble haussmannien*), with the post-1882/1902 bow-window variant | Urban or civic | France | High | 4 |
+| [FR-5](styles/FR-5.md) | Île-de-France millstone villa (*pavillon en meulière*) | Regional or vernacular | France | Medium |  |
+| [FR-6](styles/FR-6.md) | École de Nancy Art Nouveau, with Guimard's Paris (*École de Nancy*; *Art nouveau*) | Expressive 1870–1939 | France | High |  |
+| [FR-7](styles/FR-7.md) | Interwar Art Deco reconstruction: Reims, Saint-Quentin, Arras (*Art déco de la Reconstruction*) | Expressive 1870–1939 | France | Medium | 6 |
+| [FR-8](styles/FR-8.md) | Roubaix "industrial castle" textile mill (*château d'industrie*, *filature*) | Industrial or infrastructure 1870–1939 | France | Medium | 2 |
+| [DK-1](styles/DK-1.md) | Christian IV Renaissance (*Rosenborgstil*) | Urban or civic | Denmark | Medium |  |
+| [DK-2](styles/DK-2.md) | Half-timbered market town (*bindingsværk*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-3](styles/DK-3.md) | Plastered merchant house with wall dormer (*gavlkvist*, *ildebrandshus*) | Urban or civic | Denmark | Medium |  |
+| [DK-4](styles/DK-4.md) | Skagen yellow house and West Jutland limewashed brick (*gulkalkede huse*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-5](styles/DK-5.md) | Copenhagen tenement and copper-crowned corner block (*etageejendom*, *københavnertag*) | Urban or civic | Denmark | Medium | 3 |
+| [DK-6](styles/DK-6.md) | National Romanticism and Skønvirke (*nationalromantik*, *skønvirke*) | Expressive 1870–1939 | Denmark | Medium |  |
+| [DK-7](styles/DK-7.md) | Nordic Classicism (*nyklassicisme*) | Urban or civic | Denmark | Medium |  |
+| [DK-8](styles/DK-8.md) | Carlsberg-type brewery, Copenhagen industrial historicism (*bryggeri*) | Industrial or infrastructure 1870–1939 | Denmark | Medium |  |
+| [NLBE-1](styles/NLBE-1.md) | Mosan (Maasland) Renaissance (Dutch *Maaslandse renaissance*, French *Renaissance mosane*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
+| [NLDE-1](styles/NLDE-1.md) | Low German hall house (Dutch *hallehuis*, German *Niederdeutsches Hallenhaus*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
+| [NLDE-2](styles/NLDE-2.md) | Gulf house (German *Gulfhaus*; in Groningen the *Oldambtster boerderij*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
+| [NLDE-3](styles/NLDE-3.md) | Twente–Westmünsterland cotton mill (Dutch *stoomspinnerij*, German *Baumwollspinnerei*) | Industrial or infrastructure 1870–1939 | Shared styles: the Low Countries and Germany | Medium |  |
+| [BELU-1](styles/BELU-1.md) | Ardennes schist-and-slate house (French *maison ardennaise*, Luxembourgish *Eislécker Haus*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
+| [LUDE-1](styles/LUDE-1.md) | Trier–Saar–Luxembourg rendered farmhouse (German *Südwestdeutsches Einhaus*, *Trierer Einhaus*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
+| [BEFR-1](styles/BEFR-1.md) | Lille–Flanders Baroque brick-and-stone row house (French *style lillois*, Dutch *Vlaamse barok*) | Urban or civic | Shared styles: France's northern and eastern borders | Medium |  |
+| [BEFR-2](styles/BEFR-2.md) | Franco-Belgian coal basin: headframes, spoil heaps and miners' terraces (French *bassin minier*, *charbonnages*) | Industrial or infrastructure 1870–1939 | Shared styles: France's northern and eastern borders | Medium | 9 |
+| [LUFR-1](styles/LUFR-1.md) | Minette iron and steel basin (Luxembourgish *Minett*, French *bassin ferrifère*) | Industrial or infrastructure 1870–1939 | Shared styles: France's northern and eastern borders | Medium |  |
+| [FRDE-1](styles/FRDE-1.md) | Upper Rhine half-timbered house: Alsace and Baden (French *maison à colombages*, German *alemannisches Fachwerkhaus*) | Regional or vernacular | Shared styles: France's northern and eastern borders | High |  |
+| [FRDE-2](styles/FRDE-2.md) | Wilhelmine Reichsland architecture: Strasbourg Neustadt and Metz Imperial Quarter (French *architecture wilhelmienne*, German *Neustadt*) | Urban or civic | Shared styles: France's northern and eastern borders | Medium |  |
+| [FRDE-3](styles/FRDE-3.md) | Lorraine street-village house, with the Belgian Gaume and the Saarland (French *maison lorraine*, *usoir*; German *Lothringer Haus*) | Regional or vernacular | Shared styles: France's northern and eastern borders | High |  |
+| [FRCH-1](styles/FRCH-1.md) | Alpine timber chalet (Savoyard and Swiss *chalet*; Valais *mazot* and *raccard*) | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
+| [FRIT-1](styles/FRIT-1.md) | Ligurian painted-façade town (French *façades peintes*, *trompe-l'œil*; Italian *finestre dipinte*) | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
+| [FRES-1](styles/FRES-1.md) | Basque house and neo-Basque villa (French Basque *etxe*, *néo-basque*; Spanish *caserío*, Basque *baserri*) | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
+| [FRMC-1](styles/FRMC-1.md) | Riviera Belle Époque resort (French *villégiature d'hiver*, *palace*, *palais*) | Expressive 1870–1939 | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
+| [DKDE-1](styles/DKDE-1.md) | Uthland-Frisian and West Schleswig thatched brick house (German *Uthlandfriesisches Haus*; Danish *vestslesvigsk gård* with *arkengab*) | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
+| [DKDE-2](styles/DKDE-2.md) | Brick Gothic with stepped gables (German *Backsteingotik*; Danish *kamtakkede gavle*; Dutch *Hanze-gevels*) | Urban or civic | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
+| [SP-1](styles/SP-1.md) | Canal du Centre hydraulic boat lifts (*ascenseurs hydrauliques du canal du Centre*) | Industrial or infrastructure 1870–1939 | Local spotlights | Medium |  |
+| [SP-2](styles/SP-2.md) | Burgundian glazed polychrome roofs (*tuiles plates émaillées*) | Regional or vernacular | Local spotlights | Medium |  |
+| [SP-3](styles/SP-3.md) | Villeurbanne town hall and the Gratte-Ciel (*Gratte-Ciel*, *hôtel de ville*) | Expressive 1870–1939 | Local spotlights | Medium |  |
+| [SP-4](styles/SP-4.md) | Grundtvig's Church and På Bjerget (*Grundtvigs Kirke*, *På Bjerget*) | Expressive 1870–1939 | Local spotlights | Medium |  |

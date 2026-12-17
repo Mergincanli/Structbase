@@ -1,0 +1,345 @@
+[Architecture library](../README.md) › [Run 1](README.md) › Luxembourg
+
+# Luxembourg
+
+Three Luxembourg styles follow, fewer than for the larger countries because the research found fewer truly distinct ones and the list was not padded. Two are urban or civic: the fortress-town old quarters of Luxembourg City, with plain rendered houses under steep slate roofs among cliffs, casemates, gates and towers (LU-1), and the Belle Époque boulevards and corporate palaces built on the Plateau Bourbon from 1907 into the 1920s (LU-2). One is industrial or infrastructure: the great stone arch bridges and viaducts of the Pont Adolphe type (LU-3). Luxembourg's rural house types and its steel country are shared with its neighbours and sit in the shared chapters: the Ardennes schist-and-slate house (BELU-1), the Trier–Saar–Luxembourg rendered farmhouse (LUDE-1) and the Minette iron and steel basin (LUFR-1).
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| LU-1 | Fortress-town old quarters | Urban or civic | Plain rendered houses under steep four-sided black slate roofs, on ramparts and in valleys among sandstone cliffs, gates and round towers | Not measured online | Medium |
+| LU-2 | Belle Époque boulevards and corporate palaces | Urban or civic | Stone-fronted palaces with a clock tower, corner domes and gabled dormers along a curving boulevard | Not measured online; the savings bank has two storeys on a high plinth | Medium |
+| LU-3 | Stone arch bridges and viaducts | Industrial or infrastructure 1870–1939 | Twin 85 m stone arches with small open arches above, high over a deep valley | No storeys; deck about 42 to 45 m above the valley | Medium |
+
+## LU-1 · Fortress-town old quarters (Ville Haute, Grund, Pfaffenthal, Clausen)
+
+**Category:** Urban or civic
+**At a glance:** Plain rendered houses under steep four-sided slate roofs, on the old ramparts and down in the valley quarters, among sandstone cliffs cut with casemates, round towers and gates ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+
+### 1. Name and local term
+
+The fortress-town old quarters of Luxembourg City. The local names are place names: the *Ville Haute* (upper town) on the plateau; the lower towns of Grund, Pfaffenthal and Clausen in the valleys; the Bock rock with its *casemates* (chambers and passages dug into the rock); and the Corniche, a street of houses on the ramparts ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)). Style, not building type: plain rendered houses under steep slate roofs packed against the walls, cliffs, gates and towers of a former fortress, so one kit covers houses, rampart walls, gates, towers, bridges and rock openings; a gate or a bridge is a signature piece inside the style.
+
+### 2. Regions and period
+
+- **Where.** Luxembourg City only.
+- **Fortress works.** The works run from a 16th-century rampart, to which the Three Towers Gate belongs, to Fort Thüngen of 1732, and the casemates were dug in the 17th and 18th centuries ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **End of the fortress.** The Treaty of London of 11 May 1867 required the major fortifications to be dismantled and forbade rebuilding them ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)). Estimate: a 1930s scene shows a town grown around partly demolished works.
+- **Houses.** No building dates for the houses were found online.
+
+### 3. Building types
+
+- **Rampart town houses.** The Corniche houses stand on the 17th-century ramparts and are called "typical of the local style" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Valley-quarter houses.** Grund has corner and riverside houses, such as the three the City restored for social rent ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)).
+- **Gates and towers.** The Three Towers Gate, the Grund Gate (or Spanish Gate), the round "Three Acorns" towers of Fort Thüngen and the Wenzel wall with its towers ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Bridge and casemates.** The Castle Bridge and the casemates "dug in the sandstone rock" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Palace.** The Grand Ducal Palace, the city hall from 1572 to 1795 ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
+
+### 4. Silhouette and roof
+
+- **Steep hipped roofs.** The Corniche houses have "steep, four-sided roofs" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Pitch and slate.** Luxembourg's national model rules for protected sectors ask for at least two equal slopes at 30 to 42 degrees in natural slate, black or anthracite and not glossy, with unglazed terracotta tiles only where a tiled roof is historically handed down ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Dormers.** The same rules allow one type of roof opening per slope, and each dormer must be narrower than the façade windows and lined up with the openings below ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Towers.** The roof forms of the round towers and gate towers (field 3) are not described in the sources opened.
+
+### 5. Facade
+
+- **Mineral render.** The national model rules ask for fronts in mineral render (*enduit minéral*) in traditional regional colours, with nothing glossy or bright; other materials may cover at most 25% of a main front, and nothing meant to be rendered may be left bare ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Lime render.** Traditional render is "chaux, sable et eau" (lime, sand and water) and takes its colour from the sand; new render should match the old renders nearby ([INPA: heritage and energy](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+- **Building stone.** The country's building stones are Luxembourg sandstone (Ernzen stone, for example), Gilsdorf sandstone and Rumelange limestone ([INPA: heritage and energy](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+- **Openings.** Window and door shapes, shopfronts and storey counts are not documented online.
+
+**Palette:** matt black or anthracite slate ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)); render in the colour of local sand, which no source names (pale ochre to buff is a reading of the sources); sandstone, which in the wider Luxembourg, Saar and Trier region runs from pale yellowish through dark red to mid-brown ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); the colour of the city's own cliffs and walls is not described online.
+
+### 6. Signature details
+
+- **Casemate openings.** Openings in the cliff faces, beside bastions, round towers and gates ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Two-level bridge.** The Castle Bridge stands "on two levels, with four passages at different heights" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+
+**Street furniture:** Not documented online for this style. Run 4 found almost nothing for Luxembourg: the state post dates from 1842, but no page gives the colour or model of its boxes ([Wikipedia: Post Luxembourg](https://en.wikipedia.org/wiki/Post_Luxembourg)).
+
+### 7. Typical proportions
+
+- **Bays.** Corniche fronts are two, three or five window bays wide ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Roof edges.** Eaves project at most 0.15 m, gutter excluded, and gable verges at most 0.05 m ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Depth and attic.** The rules allow a habitable depth of 12 m, or 14 m where a building is already deeper, and a usable attic of at most 60% of the floor below ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+
+**Kit fit:** No storey heights or bay widths were found online; measure a Corniche or Grund front on the street. The 12 m depth is three 400 cm bays (12 ÷ 4 = 3). Estimate: over a 12 m depth a roof of 30 to 42 degrees rises 3.5 m (6 m × tan 30°) to 5.4 m (6 m × tan 42°), one to one and a half 350 cm storeys, with almost no overhang.
+
+### 8. Damaged and ruined look
+
+- **Render over masonry.** Estimate: broken render exposes rough masonry; what that masonry is made of is not documented online.
+- **Timber roofs.** The corner house at 38 rue de Trèves and 3 rue du Rahm keeps its original timber roof framing, visible on the top floor ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)). Estimate: a burnt roof shows timber trusses between masonry walls.
+- **Dismantled fortress.** Estimate, from the 1867 treaty: cut-down bastions and wall stumps are period-correct ruins.
+- **War.** The German occupiers used the Grand Ducal Palace as a concert hall and tavern ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)); damage to the old quarters was not researched.
+
+### 9. Weathering and vegetation
+
+- **Not documented online.** The walk calls Grund a "harmonious mixture of architecture and nature" but names no plants ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)); moss on north-facing sandstone and ivy on the bastions are a researcher's guess, not a source.
+
+### 10. Architects and builders
+
+- **Vauban-era works.** The Beck Bastion of 1644 was reinforced in the late 1680s, the work the walk calls the "Vauban fortifications" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Palace wing.** Gédéon Bordiau and the state architect Charles Arendt designed a new palace wing for Grand Duke Adolphe ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
+- **House builders.** Not documented online.
+
+### 11. Real examples
+
+- **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+  - Maps: [Google Maps: Chemin de la Corniche, Luxembourg](https://www.google.com/maps/search/?api=1&query=Chemin+de+la+Corniche,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chemin de la Corniche".
+  - Images: [Google Images: Luxembourg old quarters Chemin de la Corniche](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Chemin+de+la+Corniche)
+- **21 rue Munster, Grund, Luxembourg City (Luxembourg)**. A historic house on the Alzette, restored by the City for social rent; its date is not given and its front is newly restored, so check it before use ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)).
+  - Maps: [Google Maps: 21 rue Munster, Luxembourg](https://www.google.com/maps/search/?api=1&query=21+rue+Munster,+Luxembourg)
+  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; not specific to this house)
+  - Images: [Google Images: Luxembourg old quarters rue Munster Grund](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+rue+Munster+Grund)
+- **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+  - Maps: [Google Maps: Casemates du Bock, Montée de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Casemates+du+Bock,+Mont%C3%A9e+de+Clausen,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bock casemates".
+  - Images: [Google Images: Luxembourg fortress Bock casemates Castle Bridge](https://www.google.com/search?tbm=isch&q=Luxembourg+fortress+Bock+casemates+Castle+Bridge)
+- **Grand Ducal Palace, Luxembourg City (Luxembourg)**. The palace in the upper town was restored in 1991–96, so its fronts are a post-war restoration, and the page opened describes no façade ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
+  - Maps: [Google Maps: Grand Ducal Palace, Luxembourg](https://www.google.com/maps/search/?api=1&query=Grand+Ducal+Palace,+Luxembourg)
+  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories)
+  - Images: [Google Images: Luxembourg old quarters Grand Ducal Palace](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Grand+Ducal+Palace)
+
+### 12. Nano Banana 3 prompt
+
+> Four rendered town houses on the Chemin de la Corniche, Luxembourg City, on the old fortress rampart, as it stood in the 1930s. Draw steep hipped roofs at about 40 degrees in matt black slate; one small dormer type per slope, narrower than the windows below and lined up with them; tight eaves with almost no overhang; fronts of two, three or five window bays in smooth lime render, pale ochre and buff; a tall stone rampart over a sandstone cliff cut with casemate openings; in the background a two-level stone bridge with four passages at different heights and a round fortress tower. Leave out cars, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [UNESCO Luxembourg: Wenzel walk (PDF)](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf): place names, fortress dates and pieces, the 1867 treaty, Corniche houses with steep four-sided roofs and two, three or five bays, casemates, Castle Bridge, Grund, examples.
+- [INPA: Dispositions-types PAG SPIC + PAP QE (PDF)](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf): national model rules for roof pitch, slate and tiles, dormers, render, eaves and verges, depth, attic.
+- [INPA: Patrimoine et efficience énergétique (PDF)](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf): building stones, lime render coloured by its sand.
+- [Paperjam: trois maisons historiques restaurées](https://paperjam.lu/article/trois-maisons-historiques-rest): Grund addresses and restoration, original roof timbers.
+- [Wikipedia: Grand Ducal Palace, Luxembourg](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg): city hall dates, wing architects, wartime use, 1991–96 restoration.
+- [Uni Saarland: Bauernhaustypen (PDF)](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf): regional sandstone colours.
+- [Wikipedia: Post Luxembourg](https://en.wikipedia.org/wiki/Post_Luxembourg), as used in Run 4's common chapter: postal service date, no box colour.
+
+### 14. Confidence
+
+**Confidence: Medium.** The fortress pieces and the roof, dormer and render rules are solid; the houses are thin, with no storey heights, window sizes, named render colours, building dates, war damage or weathering found online.
+
+## LU-2 · Belle Époque boulevards and corporate palaces (Plateau Bourbon, ARBED)
+
+**Category:** Urban or civic
+**At a glance:** Stone-fronted hotels, banks and company palaces on French and Belgian models along a curving boulevard, marked by a corner dome, a 46 m clock tower and a French-château steel headquarters ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf); [Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf); [Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+
+### 1. Name and local term
+
+Luxembourg's Belle Époque boulevard architecture. The source calls it historicism or eclecticism on French and Belgian models and does not use the label "Belle Époque"; its home is the *Plateau Bourbon* (the Bourbon plateau), with the Avenue de la Liberté, the Avenue de la Gare and the station quarter ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)). Wikipedia calls the savings bank "French-inspired Neo-Renaissance with Art Nouveau elements" ([Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building)). Style, not building type: one historicist vocabulary of stone fronts, corner domes, towers and dormered roofs runs through hotels, shops, a bank, a railway office and a company headquarters.
+
+### 2. Regions and period
+
+- **Where.** Luxembourg City: the Avenue de la Liberté runs from the Adolphe Bridge at its north end to the central station at its south end ([Wikipedia: Avenue de la Liberté](https://en.wikipedia.org/wiki/Avenue_de_la_Libert%C3%A9)).
+- **When.** Building ran from the station, inaugurated in 1907, through Konditorei Weber (1908), Haus Wirtz (1910), the Hôtel de Paris (1909–12) and Hotel Molitor (1913–14) ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)), to the ARBED palace, inaugurated in December 1922 ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)), and the savings bank's east extension of 1933 ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)). The dates peak in 1907–14.
+- **Later changes.** The Hôtel de Paris was gutted in 1978, when the BIL bank bought it, keeping only its protected front; Hotel Molitor's renovations of 1965–66 and 1974–75 changed its front little ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+
+### 3. Building types
+
+- **Hotels.** The Hôtel de Paris and Hotel Molitor ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Shops and a pastry shop.** The plateau has houses with shops and a pastry shop, Konditorei Weber ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Bank and railway office.** The State Savings Bank and the railway administration face each other at the southern end of the Adolphe Bridge ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Corporate palace.** The headquarters of the ARBED steel company ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+
+### 4. Silhouette and roof
+
+- **Corner dome.** Hotel Molitor's corner dome "originally had a two-storey superstructure" ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Clock tower.** The savings bank's tower is 46.10 m high (46 m per Wikipedia): rectangular at the base, chamfered at the upper floor, then polygonal, with its clock facing east ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf); [Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building)).
+- **Gabled dormers.** The savings bank has dormers with triangular gables ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **Corner turrets.** The railway administration has a small tower on its north-east corner and a turret-like north-west pavilion ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+- **Château block.** ARBED follows 17th- and 18th-century French château architecture: two wings joined to a central block on the avenue side, a courtyard of honour on the valley side linked by a portico, and representation rooms under the roof ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+- **Rare Jugendstil.** Art Nouveau touches are rare, one being the roof of Hotel Graaf ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)); other roofs are not described online.
+
+### 5. Facade
+
+- **Paris balconies.** The Hôtel de Paris has gridded balconies after Haussmann's Paris ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Pilasters and bay window.** Haus Wirtz has Corinthianising pilasters, a two-storey bay window and corbelled cornices ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Brick arcades.** Konditorei Weber is plainer, with red-brick blind arcades on Belgian-Flemish models ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Sandstone fronts.** The savings bank has fronts of Larochette sandstone on foundations of Gilsdorf stone ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)); the railway administration has a basalt plinth, ashlar of Ernzen sandstone, rendered pilaster strips and railed balconies on its central axes ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+- **French stone at ARBED.** Philippart names Comblanchien and Savonnières stone from France, chosen over local stone, together with copper; Wikipedia calls the front "sandstone" ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf); [Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+
+**Palette:** French limestone and copper at ARBED ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)); Larochette and Ernzen sandstone of undescribed colour ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)); red brick at Weber ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)). Pale limestone, a dark grey basalt plinth and green copper are a reading of the sources.
+
+### 6. Signature details
+
+- **Pediment group.** Over the ARBED entrance, Mercury crowns Victoria, with putti holding globes, coins, a cogwheel and fruit, and "modern" appliqués for industry, commerce and agriculture ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+- **Bank portal.** The savings bank has a central portal on its north front with canopy figures, a crocketed gable and the national arms ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)). Its figures are Mercury and Fortuna per Wikipedia, or an allegory of thrift with Mercury per the Saarland text ([Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building); [Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+
+**Street furniture:** ARBED marked its property boundary with copper terrestrial globes ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)). The avenue's tram dates from 2018–21 ([Wikipedia: Avenue de la Liberté](https://en.wikipedia.org/wiki/Avenue_de_la_Libert%C3%A9)); whether a tram ran here before 1940 is not documented in the sources opened.
+
+### 7. Typical proportions
+
+- **Savings bank.** It has two storeys on a high plinth ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **ARBED.** The palace stands on a site of 59.37 ares (5,937 m²) ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)) and has about 15,000 m² of usable floor ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+- **Street layout.** The streets were planned on Haussmann's principles, with curves added under the influence of the Cologne planner Joseph Stübben ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Not found.** Storey heights, bay widths, plot widths and building heights.
+
+**Kit fit:** No storey heights or bay widths were found online, so no taller-storey figure can be given; two storeys on a high plinth suggest civic storeys above 350 cm, so measure the Place de Metz fronts first. Estimate: the tower is a hero piece of about 13 kit storeys (46.10 ÷ 3.5 = 13.2).
+
+### 8. Damaged and ruined look
+
+- **Hidden frames.** ARBED's steel and reinforced concrete, made by the group, are hidden behind its historicist decoration ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)); the savings bank is reinforced concrete with ARBED steel in its foundations, load-bearing walls and roof and tower frames ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **Exposed frame.** Estimate: a damaged palace shows stone facing torn from a concrete-and-steel frame rather than rubble walls.
+- **War damage.** Not documented for these buildings.
+
+### 9. Weathering and vegetation
+
+- **Planting.** ARBED bought a further 16.39 ares in 1922 for planting ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+- **Not documented.** Copper patina, soot and staining are not described online; check period photographs.
+
+### 10. Architects and builders
+
+- **ARBED.** René Théry (1869–1922) designed it but died before it was finished, and Sosthène Weis completed it; the pediment is by the sculptor René Rozet, with further façade sculpture by Duilio Donzelli ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf); [Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+- **Savings bank.** Jean-Pierre Kœnig designed it, with the contractors Ledrut and Schrader and the sculptor Jean Mich on the portal; the 1933 extension is by Joseph Nouveau ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **Railway administration.** The German architect Jüsgen designed it after Wilhelmine Berlin office buildings by Alfred Messel and Ludwig Hoffmann ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+- **Hotels and shops.** Joseph Nouveau & Muller designed the Hôtel de Paris, Jean Warken the Molitor and Haus Wirtz, and Léon Bouvard Konditorei Weber ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+
+### 11. Real examples
+
+- **Spuerkeess building, Place de Metz, Luxembourg City (Luxembourg)**. The State Savings Bank, its plans approved on 16 March 1910 and in use from 15 November 1913; no rebuilding is recorded ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+  - Maps: [Google Maps: Spuerkeess, Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=Spuerkeess,+Place+de+Metz,+Luxembourg)
+  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details)
+  - Images: [Google Images: Belle Époque Luxembourg Spuerkeess Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Spuerkeess+Place+de+Metz)
+- **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+  - Maps: [Google Maps: 2 Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=2+Place+de+Metz,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Place de Metz Luxembourg".
+  - Images: [Google Images: Belle Époque Luxembourg railway administration Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+railway+administration+Place+de+Metz)
+- **Former ARBED headquarters, Avenue de la Liberté, Luxembourg City (Luxembourg)**. The steel company's palace, listed as a national monument on 4 April 2013, bought by the BCEE in 2014 and reopened in July 2016; its house number is not given on the pages opened ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+  - Maps: [Google Maps: ARBED building, Avenue de la Liberté, Luxembourg](https://www.google.com/maps/search/?api=1&query=ARBED+building,+Avenue+de+la+Libert%C3%A9,+Luxembourg)
+  - Commons: [Commons: File:Luxembourg City ARBED building pediment.jpg](https://commons.wikimedia.org/wiki/File:Luxembourg_City_ARBED_building_pediment.jpg) (file; caption: pediment over the main entrance of the ARBED building, rue de la Liberté, sculpture by René Rozet; photo 14 April 2013)
+  - Images: [Google Images: Belle Époque Luxembourg ARBED building](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+ARBED+building)
+- **Hotel Molitor, Luxembourg City (Luxembourg)**. The corner-dome hotel; whether the dome's superstructure survived the post-war renovations is not documented, and its relayed house number, 28, is shared with Konditorei Weber and probably wrong ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+  - Maps: [Google Maps: Hotel Molitor, Luxembourg](https://www.google.com/maps/search/?api=1&query=Hotel+Molitor,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Molitor Luxembourg".
+  - Images: [Google Images: Belle Époque Luxembourg Hotel Molitor](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Hotel+Molitor)
+
+### 12. Nano Banana 3 prompt
+
+> The Place de Metz at the south end of the Adolphe Bridge, Luxembourg City, as it stood in the 1930s, with the State Savings Bank facing the railway administration. Draw the bank's clock tower, rectangular at the base, chamfered higher up and polygonal at the top, with the clock facing east; two storeys on a high plinth in sandstone; dormers with triangular gables; a central portal with canopy figures and a crocketed gable, its coat of arms left blank. Opposite, draw the three-wing railway office with a dark basalt plinth, sandstone ashlar, rendered pilaster strips, railed balconies on the central axes and a small corner tower. Leave out the modern tram, overhead wires and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Uni Saarland: Plateau Bourbon (PDF)](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf): style label and models, building types, dates of the station, Weber, Wirtz, the Hôtel de Paris and Molitor, fronts, Molitor's dome, the Stübben layout, the 1978 and 1965–75 changes, architects.
+- [Uni Saarland: Sparkasse Luxemburg (PDF)](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf): savings bank dates, storeys, tower, stones, structure, dormers, portal, sculptors, 1933 extension.
+- [Uni Saarland: Eisenbahnverwaltung Luxemburg (PDF)](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf): railway administration dates, plan, corner tower, plinth, stone, pilasters, balconies, models.
+- [forum.lu: Philippart on the ARBED palace (PDF)](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf): ARBED plan, French stone, copper, hidden frame, sculpture, boundary globes, site areas, architects.
+- [Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building): "sandstone", floor space, Donzelli, 2013 listing, 2014–16 restoration.
+- [Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building): 46 m tower, style label, portal figures.
+- [Wikipedia: Avenue de la Liberté](https://en.wikipedia.org/wiki/Avenue_de_la_Libert%C3%A9): avenue layout, modern tram.
+
+### 14. Confidence
+
+**Confidence: Medium.** Named buildings, stones, towers, sculpture and architects are well sourced; there are no storey heights, bay widths, roof pitches or colours beyond stone names, and the ARBED stone and the bank's portal figures are disputed between sources.
+
+## LU-3 · Stone arch bridges and viaducts, Pont Adolphe type (*Pont Adolphe*, *Passerelle*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** Twin stone arches of about 85 m, each carrying a row of small open arches under a flat deck with baluster parapets, high over a deep valley, with an older, slightly curved viaduct of 24 arches nearby ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Luxembourg City tourism: Viaduct](https://luxembourg-city.com/en/place/monument/viaduct)).
+
+### 1. Name and local term
+
+Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adolphe* (Adolphe Bridge) was named by grand-ducal decree after the sovereign ([AFGC: Séjourné](https://afgc.asso.fr/app/uploads/2024/11/Livre-01_Sejourne-1.pdf)); the older *Passerelle* (footbridge, here a viaduct) is also called Al Bréck, Vieux pont or Alte Brücke, all meaning the old bridge ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))). Style, not building type: this is an infrastructure archetype built around one type, the stone arch bridge across a gorge; it earns a slot because Pont Adolphe was for some years the largest stone arch bridge in the world ([AFGC: Séjourné](https://afgc.asso.fr/app/uploads/2024/11/Livre-01_Sejourne-1.pdf)), and the type gives a scene its deep-valley set pieces.
+
+### 2. Regions and period
+
+- **Where.** Luxembourg City, over the Pétrusse and Alzette valleys ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge); [Wikipedia: Pulvermuhl Viaduct](https://en.wikipedia.org/wiki/Pulvermuhl_Viaduct)), with smaller bridges in the countryside, such as in the Mullerthal ([Chronicle.lu: historic bridges, part 2](https://chronicle.lu/category/at-home/52769-a-look-at-luxembourgs-historic-bridges-part-2)).
+- **When.** The Passerelle dates from 1859–61, before the period but standing through it ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))); the Pulvermühle railway viaduct opened in 1862 ([Wikipedia: Pulvermuhl Viaduct](https://en.wikipedia.org/wiki/Pulvermuhl_Viaduct)); the Schiessentümpel bridge in the Mullerthal was built in March–July 1879 ([Chronicle.lu](https://chronicle.lu/category/at-home/52769-a-look-at-luxembourgs-historic-bridges-part-2)); Pont Adolphe's foundation stone was laid on 14 July 1900 and the bridge inaugurated on 24 July 1903 ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
+- **War and rebuilding.** One documented war ruin, at Echternach (field 8); later changes to the city bridges are listed with each example (field 11).
+
+### 3. Building types
+
+- **Road and light-railway bridge.** Pont Adolphe also carried the Echternach light railway and opened the city towards the station quarter on the Plateau Bourbon ([AFGC: Séjourné](https://afgc.asso.fr/app/uploads/2024/11/Livre-01_Sejourne-1.pdf)); trams have run on it again since 13 December 2020 ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
+- **Multi-arch viaduct.** The Passerelle over the Pétrusse ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))).
+- **Railway viaduct.** The Pulvermühle viaduct over the Alzette, opened with the railway ([Wikipedia: Pulvermuhl Viaduct](https://en.wikipedia.org/wiki/Pulvermuhl_Viaduct)).
+- **Small rural bridge.** The Schiessentümpel bridge, on the boundary between Waldbillig and Consdorf ([Chronicle.lu](https://chronicle.lu/category/at-home/52769-a-look-at-luxembourgs-historic-bridges-part-2)).
+
+### 4. Silhouette and roof
+
+- **Twin great arches.** Pont Adolphe has two parallel central arch rings spanning 84.65 m, its "record span" of 85 m in round figures ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf)).
+- **Arch sequence.** Eight small arches of 5.40 m stand above the main arches; two arches of 21.60 m flank the main span and two of 6.00 m close the ends ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
+- **Flat deck.** A reinforced-concrete roadway runs level across the top ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
+- **Height.** The deck is 42 m above the valley per Wikipedia and 45 m per the AFGC book ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge); [AFGC: Séjourné](https://afgc.asso.fr/app/uploads/2024/11/Livre-01_Sejourne-1.pdf)).
+- **Long arcade.** The Passerelle is a long arcade of 24 arches in two sizes on tall piers, 45 m above the valley ([Luxembourg City tourism: Viaduct](https://luxembourg-city.com/en/place/monument/viaduct)).
+
+### 5. Facade
+
+- **Local sandstone.** Stone came from quarries at Ernzen, Dillingen, Gilsdorf and Verlorenkost ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)), and the great arches alone took 2,850 m³ of Gilsdorf stone ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf)); the AFGC book stresses that only local stone, "pierres du pays", was used ([AFGC: Séjourné](https://afgc.asso.fr/app/uploads/2024/11/Livre-01_Sejourne-1.pdf)).
+- **Not documented.** Stone colour, cornices, arch-ring thickness and lamps are not given on any page opened.
+
+**Palette:** sandstone whose colour no page states; regional sandstone runs from pale yellowish through dark red to mid-brown ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)), so pick from that range only after checking photographs; a grey concrete deck edge is a reading of the sources.
+
+### 6. Signature details
+
+- **Open spandrels.** Rows of small arches stand on the great arches instead of solid walls ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
+- **Twin rings.** The two rings stand 6 m apart ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf)). Estimate: from below, daylight shows between them, so the underside reads as two separate barrels.
+- **Baluster parapet.** The 500 balusters of the parapets were replaced in 1936, so a 1930s bridge has a fresh balustrade ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf)).
+- **Bent viaduct.** The Passerelle has a slight curve in the middle, which the city's page puts down to military and strategic reasons ([Luxembourg City tourism: Viaduct](https://luxembourg-city.com/en/place/monument/viaduct)).
+
+**Street furniture:** the baluster parapet above; lamps are not documented. Estimate: light-railway rails on the Pont Adolphe deck fit a 1930s scene, since the bridge carried the Echternach line (field 3).
+
+### 7. Typical proportions
+
+- **Pont Adolphe.** The bridge is 153 m long; its deck was 16 m wide in 1903 and is 17.20 m today, with footways of 1.80 m (2.10 m planned) and a planned roadway of 13.50 m ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
+- **Passerelle.** The viaduct is 290 m long, with arches of 8 or 15 m on piers up to 30 m high ([Luxembourg City tourism: Viaduct](https://luxembourg-city.com/en/place/monument/viaduct)).
+- **Pulvermühle masonry viaduct.** Not measured online; Wikipedia's 242 m and 37 m probably describe the new concrete twin, whose pier layout the AFGC paper matches ([Wikipedia: Pulvermuhl Viaduct](https://en.wikipedia.org/wiki/Pulvermuhl_Viaduct); [AFGC: Pulvermühle](https://afgc.asso.fr/app/uploads/2014/06/05-Viaduc-Pulvermhule-Luxembourg.pdf)).
+
+**Kit fit:** A bridge has no storeys, so it needs its own grid. Estimates: a Passerelle arch of 8 m is exactly 2 kit bays and one of 15 m is 3.75 bays; a 30 m pier is about 8.6 kit storeys (30 ÷ 3.5). On Pont Adolphe the 1903 deck of 16 m is exactly 4 bays, the 6 m gap between the rings 1.5 bays, a 5.40 m spandrel arch 1.35 bays and a 6 m end arch 1.5 bays; build the spandrel arcade as a 540 cm module, or scale it to 400 cm and say so. The parapets run about 2 × 153 m, so 500 balusters give about 0.6 m each (306 ÷ 500), six or seven per 400 cm parapet piece.
+
+### 8. Damaged and ruined look
+
+- **Two layers.** Sandstone masonry arches carry a reinforced-concrete roadway ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)). Estimate: a break shows stone blocks below and concrete slabs with bent reinforcement above.
+- **Half-bridge.** Estimate: because the two rings are separate, one can fall while its twin stands, a readable ruin.
+- **War ruin reference.** A major part of the four-arched Al Sauerbréck at Echternach was destroyed in 1944, the "final blow" coming in the Rundstedt offensive; it was replaced in 1949 with a wider central arch ([Chronicle.lu](https://chronicle.lu/category/at-home/52769-a-look-at-luxembourgs-historic-bridges-part-2)). Estimate: the type's ruin state is one or two dropped arches with the piers standing.
+- **City bridges.** No war damage to Pont Adolphe or the Passerelle appears in the pages opened ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))).
+
+### 9. Weathering and vegetation
+
+- **Not documented online.** Dark crusts and algae on north-facing sandstone and plants rooting in the spandrel joints are a researcher's guess, not a source.
+
+### 10. Architects and builders
+
+- **Paul Séjourné.** The French engineer designed Pont Adolphe, with the Luxembourger Albert Rodange, hired in 1896 to draw up the plans ([Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge); [AFGC: Séjourné](https://afgc.asso.fr/app/uploads/2024/11/Livre-01_Sejourne-1.pdf)).
+- **Grenier, Letellier and Waring Brothers.** The engineers Achille N. Grenier and Auguste Letellier and the British contractors Waring Brothers built the Passerelle ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))); the Pulvermühle viaduct followed Waring Brothers' plans ([Wikipedia: Pulvermuhl Viaduct](https://en.wikipedia.org/wiki/Pulvermuhl_Viaduct)).
+
+### 11. Real examples
+
+- **Pont Adolphe, Pétrusse valley, Luxembourg City (Luxembourg)**. Séjourné's bridge stands; for the 1930s model the 1903 deck, because it was widened in 1961–62, resurfaced with raised footways in 1976, strengthened with 258 prestressed steel bars in 2003–04 and given a hung cycle deck 154 m long and 4 m wide in 2014–17 ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
+  - Maps: [Google Maps: Pont Adolphe, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pont+Adolphe,+Luxembourg)
+  - Commons: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
+  - Images: [Google Images: stone arch bridge Pont Adolphe Luxembourg](https://www.google.com/search?tbm=isch&q=stone+arch+bridge+Pont+Adolphe+Luxembourg)
+- **Passerelle, from the Avenue de la Gare to the Boulevard Franklin D. Roosevelt, Luxembourg City (Luxembourg)**. The long multi-arch viaduct, standing; it received "major improvements" in 2018 that are not described ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))).
+  - Maps: [Google Maps: Passerelle, Avenue de la Gare, Luxembourg](https://www.google.com/maps/search/?api=1&query=Passerelle,+Avenue+de+la+Gare,+Luxembourg)
+  - Commons: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory)
+  - Images: [Google Images: stone viaduct Passerelle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+viaduct+Passerelle+Luxembourg)
+- **Pulvermühle viaduct, Alzette valley, Luxembourg City (Luxembourg)**. The railway form of the type; since 2009–15 a concrete-and-steel twin stands beside it on the north-east side and must be left out ([AFGC: Pulvermühle](https://afgc.asso.fr/app/uploads/2014/06/05-Viaduc-Pulvermhule-Luxembourg.pdf)).
+  - Maps: [Google Maps: Pulvermühle viaduct, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pulverm%C3%BChle+viaduct,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pulvermühle viaduct".
+  - Images: [Google Images: stone railway viaduct Pulvermühle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+railway+viaduct+Pulverm%C3%BChle+Luxembourg)
+
+### 12. Nano Banana 3 prompt
+
+> Pont Adolphe over the Pétrusse valley in Luxembourg City, as it stood in the 1930s. Draw two parallel sandstone arch rings of about 85 m span with a narrow strip of daylight between them; a row of small open arches standing on each great arch; smaller flanking arches and short end arches; a flat deck about 16 m wide with a stone baluster parapet along both edges; light-railway rails on the roadway; the deck high above the valley floor; and in the distance a long, slightly curved viaduct of many stone arches on tall piers. Leave out the cycle deck hung under the bridge, modern lamps and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Ponts et Chaussées: Pont Adolphe exhibition panels (PDF)](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf): spans, ring gap, stone volume, 1936 balusters, 1903 deck and later works.
+- [Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge): arch sequence, length, width, 42 m height, quarries, concrete roadway, dates, Séjourné and Rodange, later works, trams.
+- [AFGC: Paul Séjourné (PDF)](https://afgc.asso.fr/app/uploads/2024/11/Livre-01_Sejourne-1.pdf): name, record span, 45 m height, local stone, light railway, Séjourné's plans.
+- [Wikipedia: Passerelle (Luxembourg)](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg)): dates, engineers and contractors, other names, 2018 works.
+- [Luxembourg City tourism: Viaduct](https://luxembourg-city.com/en/place/monument/viaduct): Passerelle length, arches, piers, height, curve.
+- [Wikipedia: Pulvermuhl Viaduct](https://en.wikipedia.org/wiki/Pulvermuhl_Viaduct): 1862 opening, Waring Brothers, figures of the new twin.
+- [AFGC: Viaduc de Pulvermühle (PDF)](https://afgc.asso.fr/app/uploads/2014/06/05-Viaduc-Pulvermhule-Luxembourg.pdf): the 2009–15 twin.
+- [Chronicle.lu: a look at Luxembourg's historic bridges, part 2](https://chronicle.lu/category/at-home/52769-a-look-at-luxembourgs-historic-bridges-part-2): Schiessentümpel bridge, Al Sauerbréck damage and rebuild.
+- [Uni Saarland: Bauernhaustypen (PDF)](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf): regional sandstone colours.
+
+### 14. Confidence
+
+**Confidence: Medium.** Pont Adolphe's and the Passerelle's spans, lengths, stone and builders are solid; stone colour, arch-ring thickness, lamps, the masonry Pulvermühle viaduct's spans and weathering are not documented online, and the deck height differs between sources (42 or 45 m).
+
+## Considered and not given a slot: Luxembourg
+
+**Moselle winegrowers' village (S-LUDE-2).** On the Luxembourg bank of the Moselle, Ehnen's Wäinhaus complex joins the Wellenstein, Schëntgen and Kelterhaus houses, national monuments of the 16th and 18th centuries: a *maison de maître* (master's house), winegrowing outbuildings and inner courtyards, with a large vaulted hall under the Kelterhaus (wine-press house); the complex "defines the character of Ehnen's Moselle frontage" ([gouvernement.lu: Wäinhaus press kit](https://gouvernement.lu/dam-assets/documents/actualites/2022/10-octobre/10-delles-wainhaus/dossier-de-presse.pdf)). Ehnen also has Luxembourg's only round church, covered walkways in the Rue Clas von Ehnen and wineries ([Wikipedia: Ehnen](https://en.wikipedia.org/wiki/Ehnen)). It has no slot because it is too thin: roofs, render colours, door and window surrounds and house sizes were not found, and the German bank of the river was not researched.
+
+---
+
+Previous: [Belgium](03_belgium.md) · Next: [France](05_france.md)

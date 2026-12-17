@@ -1,0 +1,116 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Shared styles: France's northern and eastern borders](../08_shared-france-northern-eastern-borders.md) › LUFR-1
+
+# LUFR-1 · Minette iron and steel basin (Luxembourgish *Minett*, French *bassin ferrifère*)
+
+| Category | Country or group | Shared by | Confidence | Build first |
+| --- | --- | --- | --- | --- |
+| Industrial or infrastructure 1870–1939 | Shared styles: France's northern and eastern borders | Luxembourg and France | Medium | No |
+
+Data: the `LUFR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** Rolling-mill halls 280–320 m long, red brick panels in steel frames under skylit gable roofs, beside a green spherical water tank on a lattice tower, a concrete cooling tower and pipelines on lattice posts.
+
+## 1. Name and local term
+
+The landscape of the *minette*, an oolitic iron ore mined from hillside galleries (*à flanc de coteau*) or shafts (*par puits*), with company estates (*cités*) ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)). Luxembourg's works use German names such as *Walzwerkhalle* (rolling-mill hall) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)). Style, not building type: the archetype is built around the integrated steelworks, and it earns a slot because brick-clad, metal-framed works halls line both sides of the border, from Longwy's 1864 campaign to Esch's 1937 cooling tower ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf); [POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
+
+## 2. Regions and period
+
+- **Luxembourg.** Esch-sur-Alzette and Schifflange: the Metzeschmelz works, from 1871 halls to a 1937 cooling tower ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **France.** Longwy, 1864–1928 ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)); Uckange from 1890 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)); Hagondange from 1910 ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)); the Briey basin, German-held from 1914 to 1918 ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)).
+- **Era cut.** Belval's furnaces (1965, 1970) and Esch's 1950s–70s gates and offices are post-war ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); Uckange's furnace U4, rebuilt 1932–35, was altered in 1969 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+
+## 3. Building types
+
+- **Steelworks.** Rolling-mill, foundry and blower halls, a workshop, a director's building, a water tower and a cooling tower ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); blast furnaces with cowpers (hot-blast stoves) and a charging gantry at Uckange ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+- **Mines.** About 50 hillside mines and 28 shaft mines in 1914, the shafts with coal-style headframes ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)).
+- **Housing.** Works estates with a garden per house ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)); 248 houses at Hagondange by 1919 ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+
+## 4. Silhouette and roof
+
+- **Mill halls.** Long gable roofs with skylights over steel frames ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Other halls.** A metal barrel vault on the gas-turbine hall, round-arched brick gables on the foundry halls, a mansard nave with lean-to aisles on the 1913 workshop ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Towers.** A spherical tank on an octagonal steel lattice (1920) and a concrete cooling cylinder (1937) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Longwy.** Pitched, hipped, sawtooth, curved and lantern roofs on exposed metal frames ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
+- **Housing.** Briey miners' terraces under two pitches of terracotta tile ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)); at Hagondange, broken roof pitches and Baroque-style pediments on curved streets laid out after Camillo Sitte ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+
+## 5. Facade
+
+- **Works.** Red-brown brick (1871), red brick panels with window bands in steel frames, concrete frames with brick infill (about 1913) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); sand-lime brick, limestone, rubble and render at Longwy ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
+- **Miners' house.** Ground floor, one upper floor and an attic; rendered limestone rubble or brick with plinth and cornice; timber windows taller than wide with two casements and shutters ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+
+**Palette:** red-brown and red brick, a green tank on a grey lattice, sand-lime brick and render ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf); [POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)); house render colours are not given.
+
+## 6. Signature details
+
+- **Works.** Crane rails inside the halls and gas pipelines on lattice posts ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); masonry-lined mine mouths in the hillsides ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)).
+- **Esch town.** The Maison Sichel (1909 and 1924) with reliefs of a miner and a forge on its tower ([Esch walk](https://citylife.esch.lu/wp-content/uploads/sites/3/2018/02/promenade_architecturale_esch.pdf)).
+
+**Street furniture:** hand-pushed ore wagons of timber or iron on rails, horse-drawn wagon trains and, after 1910, electric mine locomotives ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)); a web of rails, gas pipes and power lines across the Esch works by about 1926 ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+
+## 7. Typical proportions
+
+- **Works.** Mill halls about 280 m long (hall 4 about 320 m) and 30 m wide, in 20 bays of 14 m; cooling tower over 20 m high and 25 m across ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Miners' house.** Rubble walls 50 cm thick; four rooms in 65 m² ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+
+**Kit fit:** A 14 m frame bay is 3.5 kit bays (14 ÷ 4), so clad it in 350 or 700 cm panels, and add a tall industrial wall module (eaves heights were not found). The house is about 32 m² a floor (estimate: 65 ÷ 2), one to two bays wide, and its 50 cm wall needs a deeper-reveal variant of the 40 cm kit wall.
+
+## 8. Damaged and ruined look
+
+- **Wars.** Germany mined Briey throughout 1914–18 ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)), and Uckange was largely rebuilt after 1918 ([Memotransfront: Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf)); in 1944 some mines became underground factories, Tiercelet making V1 flying bombs ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)). Physical war damage to the works was not found.
+- **Layers.** Brick panels in steel frames and concrete frames with brick infill ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); cement render over rubble in the houses ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+
+## 9. Weathering and vegetation
+
+Not documented online; the ore seams are named red, yellow, grey, brown and black ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)), a hint for dust colours (inference).
+
+## 10. Architects and builders
+
+- **Emile Nennig:** the Esch cooling tower, 1937 ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Stumm brothers, then Société Nord et Lorraine:** Uckange, from 1890 and 1918 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+- **Thyssen:** the Hagondange works town, 1910 ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+
+## 11. Real examples
+
+- **Metzeschmelz steelworks, Esch-sur-Alzette (Luxembourg)**. Halls of 1871, the long rolling-mill halls, the 1920 water tower and the 1937 cooling tower; leave out the post-1945 buildings ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+  - Maps: [Google Maps: Metzeschmelz, Esch-sur-Alzette](https://www.google.com/maps/search/?api=1&query=Metzeschmelz,+Esch-sur-Alzette)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Metzeschmelz".
+  - Images: [Google Images: Minette steelworks Metzeschmelz Esch-sur-Alzette](https://www.google.com/search?tbm=isch&q=Minette+steelworks+Metzeschmelz+Esch-sur-Alzette)
+- **Uckange steelworks, Parc du haut-fourneau U4, Uckange (Moselle, Grand Est)**. Offices of 1925, boiler house of 1929 and the blower house are interwar; furnace U4 dates from 1932–35 but was altered in 1969 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+  - Maps: [Google Maps: Parc du haut-fourneau U4, Uckange](https://www.google.com/maps/search/?api=1&query=Parc+du+haut-fourneau+U4,+Uckange)
+  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; parent categories not checked)
+  - Images: [Google Images: Minette haut-fourneau U4 Uckange](https://www.google.com/search?tbm=isch&q=Minette+haut-fourneau+U4+Uckange)
+- **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+  - Maps: [Google Maps: Cité Waldheim, Hagondange](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Waldheim,+Hagondange)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hagondange".
+  - Images: [Google Images: cité ouvrière Hagondange](https://www.google.com/search?tbm=isch&q=cit%C3%A9+ouvri%C3%A8re+Hagondange)
+
+## 12. Nano Banana 3 prompt
+
+> The yard of the Metzeschmelz steelworks at Esch-sur-Alzette in southern Luxembourg, as it stood in the 1930s. Draw: a very long rolling-mill hall of red brick panels in a steel frame, with window bands and a skylit gable roof; older foundry halls with round-arched brick gables; a workshop with a mansard nave and lean-to aisles; a green spherical water tank on an octagonal grey lattice tower; a concrete cooling tower; gas pipelines on lattice posts; rails with ore wagons. Leave out the 1960s blast furnaces of Belval, modern cladding and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [INPA (Luxembourg heritage institute): COPAC advice on the Metzeschmelz steelworks, Esch](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf): buildings, dates, materials, roofs, dimensions, colours, post-war parts.
+- [POP (Mérimée): PA00135420, Uckange steelworks](https://pop.culture.gouv.fr/notice/merimee/PA00135420): campaigns 1890–1969 and protected parts.
+- [POP (Mérimée): IA00079829, Longwy works at Mont-Saint-Martin](https://pop.culture.gouv.fr/notice/merimee/IA00079829): dates, materials, roof forms.
+- [Académie de Nancy-Metz: teachers' dossier on the Neufchef iron mine](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf): terms, mine counts, wagons, both wars.
+- [Proreno: the Lorraine miners' house](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf): walls, roof, windows, size.
+- [Memotransfront (Saarland University): Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf): works town, Sitte layout, Wilhelmine style, counts.
+- [Memotransfront (Saarland University): Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf): 1920–30 rebuilding.
+- [Ville d'Esch-sur-Alzette: architectural walk](https://citylife.esch.lu/wp-content/uploads/sites/3/2018/02/promenade_architecturale_esch.pdf): Maison Sichel reliefs.
+- [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange): photo category.
+
+## 14. Confidence
+
+**Confidence: Medium.** The Esch works are well measured by Luxembourg's heritage advice and Uckange's parts by the Mérimée register; pre-1940 blast furnaces, Luxembourg works housing, hall eaves heights and the Belgian end at Athus are not documented.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Furnaces, halls and works housing (LUFR-1).** A blast furnace standing in its pre-1940 form; U4's height and hot-blast stoves (*cowpers*), whose Mérimée dossier is consultable only at Charenton-le-Pont; hall eaves heights; Hagondange's house storeys and materials; works housing in Esch-sur-Alzette, Dudelange and Longwy. Look in: INPA (Luxembourg's heritage institute); the national iron-mining museum at Rumelange; the HistorEsch catalogue and the Esch architectural walk; hf-u4.com; the Moselle architecture sheet AI-57-01.
+- **Places not researched (LUFR-1).** Micheville and Hayange; the Belgian end of the basin at Athus; Lorraine iron-mine headframes such as Aumetz (the page tried was blocked). Look in: their Mérimée notices; the Lorraine iron-mine museum.
+
+More gaps that apply here: [Not documented online › France's northern and eastern borders](../12_not-documented-online.md#frances-northern-and-eastern-borders).

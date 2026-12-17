@@ -1,0 +1,179 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [France](../05_france.md) › FR-4
+
+# FR-4 · Haussmannian apartment block (*immeuble haussmannien*), with the post-1882/1902 bow-window variant
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Urban or civic | France | High | Rank 4 |
+
+Data: the `FR-4` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Urban or civic
+**At a glance:** A continuous six-level street wall of cream limestone with aligned cornices and two long balcony lines, on the second and fifth floors, capped by a grey 45° zinc mansard with dormers; after 1902, oriels and corner turrets break through the cornice.
+
+## 1. Name and local term
+
+Haussmannian apartment block: *immeuble haussmannien*, a form of the *immeuble de rapport* (rental block) ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)); its later form is the *immeuble post-haussmannien*, dated 1870–1914 by an estate agency's guide ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)). Style, not building type: the same stone, balcony and mansard dress rental blocks with shops, town mansions (*hôtels particuliers*) and corner commercial buildings ([Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne)).
+
+## 2. Regions and period
+
+Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)) and 57,157 buildings went up between 1851 and 1914 ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)), on streets such as the boulevards Haussmann and Saint-Michel ([Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne)). Such blocks, built before 1915, stand in all major French cities ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)). The bow-window variant follows rule changes of 1882, 1884, 1893 and 1902 ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)), and a city façade competition from 1897 rewarded its showpieces ([Concours de façades](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris)).
+
+## 3. Building types
+
+- **Rental block with shops.** Shops on the ground floor, the shopkeepers' lodgings on the low entresol above ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Three classes.** First-class blocks have high ceilings, courtyard stables and a service stair; third-class blocks need neither service stair nor balcony ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
+- **Corner commercial block.** The Félix Potin building, 140bis rue de Rennes, 1904: ten storeys in reinforced concrete with a corner turret ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+
+## 4. Silhouette and roof
+
+- **One street wall.** Balconies and cornices line up across neighbouring buildings, regulated for height, colour, material and design ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)).
+- **Height by street width.** From 1884 the cornice could reach 12 m on streets under 7.80 m wide, 15 m to 9.74 m, 18 m to 20 m and 20 m beyond ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)), never above six storeys ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
+- **Mansard.** A 45° mansard with garret rooms and dormers ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)), covered in zinc ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)). The roof fitted under a 45° line from the gutter until 1884, then under an arc allowing one extra set-back storey ([Règlements d'urbanisme](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris)).
+- **Roofscape.** Zinc, slate and verdigris with clay chimney pots, dormers and bull's-eye windows (*œils-de-bœuf*) ([Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris)); 106 boulevard Haussmann's roof is "zinc, ardoise et cuivre" ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
+- **Breaking the cornice.** Oriels allowed from 1882 (stopping below the cornice), stone or brick bow-windows from 1893, and from 1902 projections running above the cornice ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)); the Félix Potin corner turret is crowned by an open campanile ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+
+## 5. Facade
+
+- **Stone front, rubble behind.** Cut-stone (*pierre de taille*) street fronts, largely from the Saint-Maximin quarries in the Oise, with rubble (*moellons*) party walls ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)).
+- **Floor order.** Shops on the ground floor; a low entresol; the second-floor *étage noble* with a balcony and the richest window surrounds; plainer third and fourth floors; a continuous balcony on the fifth, there for symmetry; maids' rooms in the mansard ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris); [pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Openings.** Windows make up 25–35 % of the front, with single-glazed timber windows and carved surrounds, hoods and recessed joints (*encadrements*, *dais*, *joints creux*) ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)).
+- **Post-Haussmann front.** Bow-windows, loggias, ceramics, exposed brick and plant-motif wrought iron, with freer balconies ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)).
+
+**Palette:** cream Lutetian limestone ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)); grey zinc, slate and green verdigris roofs with clay chimney pots ([Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris)); deep green (*vert profond*) street cast iron ([Fontaine Wallace](https://fr.wikipedia.org/wiki/Fontaine_Wallace)). Balcony ironwork colour is not documented.
+
+## 6. Signature details
+
+- **Long balconies.** The *balcon filant* (continuous balcony) on the second and fifth floors ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Corner campanile.** The Félix Potin turret still carries the firm's name, over Art Nouveau ground-floor arcades with mosaic cartouches ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+
+**Street furniture:** the Wallace fountain, 2.71 m of deep-green cast iron with four caryatids under a pointed dome ([Fontaine Wallace](https://fr.wikipedia.org/wiki/Fontaine_Wallace)); the green cast-iron Morris poster column with a hexagonal canopy, six lion masks and a scaled dome ([Colonne Morris](https://fr.wikipedia.org/wiki/Colonne_Morris)); Gabriel Davioud's kiosks, benches, shelters and railings, and gas street lighting ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)).
+
+## 7. Typical proportions
+
+- **Ceilings.** 2.80–3.20 m on the noble floors, up to 3.50 m on the boulevard Haussmann, and 2.50–2.70 m under the roof (an estate agency's guide) ([homeselect: immeuble haussmannien](https://homeselect.paris/immeuble-haussmannien/)); mouldings at 3.40 m in one second-floor flat ([Espaces Atypiques listing](https://espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675)).
+- **Walls and fronts.** A 45 cm stone front in the typology's sample ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); a stone front of over 80 m at 106 boulevard Haussmann ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
+- **Projections.** The 1882 oriel's "largeur maximale" is 40 cm, most likely its projection ([Règlements d'urbanisme](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris)); a garbled copy of the 1902 decree seems to give balconies 0.80 m and shop awnings 3.00 m (doubtful figure, check) ([La Construction moderne 1902](https://citedelarchitecture.fr/sites/default/files/documents/2025-02/1902.pdf)).
+- **Not found.** Floor-by-floor heights, window-axis spacing, window sizes and balcony depth.
+
+**Kit fit:** Six levels under an 18–20 m cornice average 3.0–3.3 m floor to floor (18 ÷ 6; 20 ÷ 6), so the 350 cm storey fits the upper floors. Estimate: a 3.40–3.50 m boulevard ceiling plus about 0.4 m of floor makes a 3.8–3.9 m *étage noble*: add a **390 cm noble-storey variant**, and a **700 cm shopfront piece** for the ground floor and entresol. A 40 cm oriel projection is one kit wall; an 80 m front is 20 bays (80 ÷ 4), so a repeatable mid-bay piece is essential.
+
+## 8. Damaged and ruined look
+
+- **Layers.** Cut-stone street front, rubble party walls, timber or iron floors, cellars vaulted in masonry or in brick jack-arches on iron, and a timber roof frame under zinc, slate or tile over an unheated attic ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); some courtyard fronts are rendered timber frame ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
+- **No Paris war ruin.** None was documented; for a ruined stone town of the period use FR-7.
+- **Ruin look (estimate).** Inference from those layers: the zinc mansard and its timber frame burn first, floors drop, and the stone front stands as a screen of empty windows with balcony rails still anchored, beside rubble party walls marked with flues and room outlines.
+
+## 9. Weathering and vegetation
+
+- **Ten-yearly cleaning.** An 1852 decree required façades to be maintained every ten years, under a fine of one hundred francs ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)). Inference: soot streaks under cornices and balconies where cleaning lapsed.
+- **Verdigris.** Green copper patina is part of the Paris roofscape ([Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris)).
+
+## 10. Architects and builders
+
+- **Georges-Eugène Haussmann.** Prefect behind the 1852–1870 works ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
+- **Gabriel Davioud.** City architect of the street and park furniture ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)).
+- **Paul Auscher.** The Félix Potin building, 1904 ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+- **Façade-competition winners.** Henri-Paul Nénot, 17 rue Laffitte (1902); Albert Benz, 26 rue François-Ier (1904); Eugène Chifflot, 149 boulevard Haussmann (1912) ([Concours de façades](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris)).
+
+## 11. Real examples
+
+- **106 boulevard Haussmann, Paris (Île-de-France)**. A boulevard block with a dressed-stone front over 80 m long and a roof of zinc, slate and copper; the interior is now offices and the build date is not given ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
+  - Maps: [Google Maps: 106 boulevard Haussmann, Paris](https://www.google.com/maps/search/?api=1&query=106+boulevard+Haussmann,+Paris)
+  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files)
+  - Images: [Google Images: immeuble haussmannien boulevard Haussmann Paris](https://www.google.com/search?tbm=isch&q=immeuble+haussmannien+boulevard+Haussmann+Paris)
+- **Immeuble Félix Potin, 140bis rue de Rennes, Paris (Île-de-France)**. Paul Auscher's ten-storey reinforced-concrete corner block of 1904, with a turret and open campanile and Art Nouveau ground-floor arcades; façades and roofs inscribed as a monument on 15 January 1975 ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
+  - Maps: [Google Maps: 140 bis rue de Rennes, Paris](https://www.google.com/maps/search/?api=1&query=140+bis+rue+de+Rennes,+Paris)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Félix Potin rue de Rennes".
+  - Images: [Google Images: immeuble post-haussmannien Félix Potin rue de Rennes Paris](https://www.google.com/search?tbm=isch&q=immeuble+post-haussmannien+F%C3%A9lix+Potin+rue+de+Rennes+Paris)
+
+## 12. Nano Banana 3 prompt
+
+> One corner of a Haussmannian block on the boulevard Haussmann, Paris, as it stood in the 1930s. Draw a six-level cream limestone street wall with cornices aligned with the neighbours; shops under a low entresol; the richest carved window surrounds on the second floor; continuous wrought-iron balconies on the second and fifth floors; a grey 45° zinc mansard with dormers and clay chimney pots; a stack of stone bow-windows rising through the cornice to a small corner turret; a touch of green verdigris on the roof; a deep-green Wallace fountain and a green Morris poster column; gas street lamps. Leave out cars, modern shop awnings and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [POP, Mérimée PA00088620: immeuble Félix Potin, 140bis rue de Rennes](https://pop.culture.gouv.fr/notice/merimee/PA00088620): concrete, ten storeys, corner turret and campanile, arcades, listing.
+- [Wikimedia Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg): boulevard view, by caption only.
+- [Wikimedia Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris): style category, by name and file count only.
+- [Pavillon de l'Arsenal: Paris Haussmann press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf): stone, party walls, building count.
+- [techno-science.net, mirror of Wikipedia (fr): Règlements d'urbanisme de Paris](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris): height and roof rules, oriels, bow-windows, minimum storey.
+- [Wikipedia (fr): Règlements d'urbanisme de Paris](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris): 1884 set-back storey, 1882 oriel width.
+- [proreno: typology LC-4, grand collectif haussmannien](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf): national spread, openings, 45 cm stone, layers.
+- [Wikipedia (en): Haussmann's renovation of Paris](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris): uniform fronts, 45° mansard, floor order, limestone, Davioud, gaslights, 1852 decree.
+- [Wikipedia (fr): Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne): streets and reference models.
+- [Wikipedia (fr): Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris): zinc, slate, verdigris, chimney pots, dormers.
+- [Wikipedia (fr): Concours de façades de la ville de Paris](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris): the competition, winners and addresses.
+- [106 boulevard Haussmann sales brochure (2019)](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf): 80 m front, zinc, slate and copper roof.
+- [homeselect: immeuble haussmannien](https://homeselect.paris/immeuble-haussmannien/): ceiling heights by floor (estate agency).
+- [homeselect: style haussmannien et post-haussmannien](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference): zinc mansard, post-Haussmann features (estate agency).
+- [Espaces Atypiques: noble-floor listing near the Parc Monceau](https://espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675): 3.40 m mouldings.
+- [pariszigzag: reconnaître un immeuble haussmannien](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/): dates, storeys, balconies, floor uses.
+- [feuxdeforet: immeubles haussmanniens, le décryptage d'un pompier de Paris](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/): classes, storey cap, rendered timber rear fronts.
+- [Cité de l'architecture: La Construction moderne, 22 November 1902](https://citedelarchitecture.fr/sites/default/files/documents/2025-02/1902.pdf): 1902 decree table (garbled).
+- [Wikipedia (fr): Fontaine Wallace](https://fr.wikipedia.org/wiki/Fontaine_Wallace): fountain models, sizes and colour.
+- [Wikipedia (fr): Colonne Morris](https://fr.wikipedia.org/wiki/Colonne_Morris): Morris column form and numbers.
+
+## 14. Confidence
+
+**Confidence: High.** Height and roof rules, floor order, materials, palette and street furniture are solid; floor-by-floor heights, bay widths and window sizes are not documented, so the noble-storey and shopfront variants are estimates.
+
+## From the finish chapter: Concept-sheet and kit prompts for the ten
+
+### Nano Banana 3 concept sheet
+
+> One kit sheet on cream paper in a thin ink frame: title "Paris Haussmann Corner Block Kit" top left, a 0 to 10 m scale bar bottom left, a small plain-clothed figure for scale. Part one, intact, 1930s: a corner block of cream cut limestone; ground-floor shops under a low entresol; a second-floor noble storey with a balcony and the richest window surrounds; plainer third and fourth floors; a continuous iron balcony on the fifth; a 45-degree zinc mansard with dormers, bull's-eye windows and chimney pots; at the corner a stone bow window rising past the cornice into a turret with an open campanile under verdigris copper; a deep-green Wallace fountain and Morris column. Part two, damaged: the mansard burned open, windows empty, soot streaks under cornices and balconies. Part three, the enterable ruin: the stone front a screen of empty windows with balcony rails still anchored, party walls marked with flues, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: shop-and-entresol wall, noble-floor wall, upper window wall, balcony, cornice, mansard with dormer, bow window, corner turret. Leave out modern shopfronts and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### Astra kit prompt
+
+```text
+Build a modular Blender kit for Unreal Engine 5.9 of the Haussmannian apartment block (immeuble haussmannien) and its bow-window variant of 1882 to 1914, as it stood in the 1930s. It must assemble Paris boulevard blocks such as 106 boulevard Haussmann (a stone front over 80 m long), corner blocks such as the Félix Potin building at 140bis rue de Rennes (1904), and the same type in the major French cities.
+
+Reference: the blocks in the 1930s
+- Walls: cut-stone (pierre de taille) fronts in cream Lutetian limestone, rubble party walls; some courtyard fronts are rendered timber frame.
+- Roof: a 45-degree zinc mansard with garrets and dormers; from 1884 under an arc allowing one extra set-back storey. A zinc, slate and verdigris roofscape with clay chimney pots and bull's-eye windows (oeils-de-boeuf). Which corner roofs were copper is not documented, so a copper corner roof is a designer's choice.
+- Openings: windows are 25 to 35 per cent of the front, single-glazed timber, with carved surrounds and hoods; sizes are not documented.
+- Forms: shops, a low entresol, the second-floor étage noble with a balcony and the richest surrounds, plainer upper floors, a continuous fifth-floor balcony (balcon filant), maids' rooms in the mansard; at most six storeys, the cornice 12 to 20 m high by street width and lined up across neighbours.
+- Signature details: oriels from 1882, bow windows from 1893, projections above the cornice from 1902; the Félix Potin corner turret with an open campanile, over Art Nouveau arcades with mosaic cartouches.
+- Street: the deep-green cast-iron Wallace fountain (2.71 m, four caryatids, pointed dome), the Morris column with a hexagonal canopy, Davioud's kiosks and benches, gas lamps.
+- Wartime damage look: no Paris war ruin is documented. Estimate: the mansard burns first, floors drop, and the stone front stands as a screen of empty windows with balcony rails still anchored, beside party walls marked with flues and room outlines.
+- Leave out: modern shopfronts, plastic windows, satellite dishes.
+
+Pieces. Each piece has intact, damaged and ruined versions; walls are 1 bay by 1 storey unless stated. Damaged means empty windows, chipped stone and soot under cornices and balconies; ruined means a stone screen with a broken top edge over a heap of rubble.
+1. Shop-and-entresol wall: 700 cm high.
+2. Noble-floor window wall: 390 cm high, richest surround.
+3. Upper window wall: plainer surround.
+4. Continuous balcony: stone slab, iron rail. Ruined: rail anchored, slab broken.
+5. Stone cornice.
+6. Mansard module: zinc slope with a dormer; slate version. Ruined: burned frame.
+7. Post-1884 arc mansard with a set-back storey.
+8. Roof details: bull's-eye window, chimney stack with clay pots.
+9. Corner piece: stone, one section per storey.
+10. Bow window: one section per storey; a 40 cm oriel version.
+11. Corner turret: rising past the cornice to an open campanile; zinc and copper versions.
+12. Arcade shopfront: Art Nouveau arcade with a blank mosaic cartouche.
+13. Party wall with flues and room outlines. Ruined: a tall fin.
+14. Floor slab: timber or iron joists. Ruined: dropped.
+15. Street: pavement, kerb and road (paving not documented).
+16. Street furniture: Wallace fountain, Morris column, kiosk, bench, gas lamp.
+17. Rubble: cut stone, zinc sheet, burned timber.
+
+Kit rules
+400 cm bays, 350 cm storeys, 40 cm walls, pivot at the bottom-left corner. Walls are built one storey at a time, solid, with painted inside faces. Doors and windows are real openings, with closed versions as optional separate pieces. Damage variants use the same pieces. Collision uses Unreal UCX boxes. Triangle budgets: under 500 for plain walls, pillars and slabs; under 3,000 for window, door and ruined walls; under 1,500 for rubble. Foliage is alpha-cut cards. Use a shared atlas at about 5 px per cm. Deliver an audit table, the .blend, one FBX per piece and the atlas PNG. If the style's real storeys are much taller than 350 cm, say so and suggest a taller storey variant.
+
+Storey height
+Six levels under an 18 to 20 m cornice average 3.0 to 3.3 m floor to floor, so 350 cm fits the upper floors. Ceilings are 2.80 to 3.20 m on noble floors and up to 3.50 m on the boulevard Haussmann (an estate agency's guide). Estimate: a 3.40 to 3.50 m ceiling plus about 0.4 m of floor needs a 390 cm noble storey; add a 700 cm shop-and-entresol piece. Axis spacing is not documented: keep 400 cm bays (an 80 m front is 20 bays). One sample stone front is 45 cm thick against the kit's 40 cm.
+
+Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: cream limestone, grey zinc, blue-grey slate, verdigris copper on the corner, clay chimney pots, deep-green street cast iron, soot under cornices and balconies (an estimate); any sign, flag or insignia on a texture stays blank or illegible.
+```
+
+Sources: see FR-4, fields 1, 2, 3, 4, 5, 6, 7, 8, 9 and 11.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **FR-4 storey by storey.** Heights of the ground floor, entresol, *étage noble*, upper floors and attic; window-axis spacing; window sizes; balcony depth and height. Look: François Loyer, *Paris XIXe siècle: l'immeuble et la rue* (1987); the Pavillon de l'Arsenal catalogue *Paris Haussmann* (2017); building permits at the Archives de Paris; laser-measure a boulevard Haussmann front.
+- **FR-4 rules and roofs.** The 1884 and 1902 roof-arc radii, the full 1902 projection table and the 1882 oriel text; which corner roofs and domes are copper. Look: *La Construction moderne* vol. 17 (1901–02) at the Cité de l'architecture library; the *Recueil des règlements de voirie* at the Archives de Paris; on site.
+
+More gaps that apply here: [Not documented online › France](../12_not-documented-online.md#france).

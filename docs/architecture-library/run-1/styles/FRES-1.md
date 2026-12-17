@@ -1,0 +1,116 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Shared styles: the Alps, the Riviera, the Basque coast and the Danish border](../09_shared-alps-riviera-basque-coast-danish-border.md) › FRES-1
+
+# FRES-1 · Basque house and neo-Basque villa (French Basque *etxe*, *néo-basque*; Spanish *caserío*, Basque *baserri*)
+
+| Category | Country or group | Shared by | Confidence | Build first |
+| --- | --- | --- | --- | --- |
+| Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | France and Spain | Medium | No |
+
+Data: the `FRES-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** A broad gable front under a low two-pitched tile roof with deep front eaves: white lime-washed stone below, a red or green painted timber-framed upper floor, and a deep recessed porch.
+
+## 1. Name and local term
+
+English: Basque house. Basque *etxe* (house), with its *lorio* (deep porch) and *eskaratz* (central hall) ([CAUE 64: habitat traditionnel du Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); Spanish *caserío* ([es.wikipedia: Caserío (arquitectura)](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))) and Basque *baserri* ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)); the 20th-century revival is *néo-basque* ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)). Style, not building type: the same front makes farmhouses, holiday villas, hotels, a town hall, a post office and a cinema.
+
+## 2. Regions and period
+
+The caserío belongs to the Spanish Basque Country, Navarre and the French Basque Country; its form dates from the 16th century, and Landetxo Goikoa is dated 1510 ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))). In Gipuzkoa the first stone farmhouses are 15th century, the last half-timbered fronts 17th century ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)). The French side is Labourd, where from the 1900s the old forms were reused for upper-class holiday homes, and this neo-Basque spread far beyond the Basque Country ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)), especially after the First World War ([Google Arts & Culture: neo-Basque Guéthary](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)), as far as Toulouse's suburbs ([Toulouse ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf)). The dated old farms are Spanish; the revival was built on both sides (field 10).
+
+## 3. Building types
+
+- **Farmhouse.** The *caserío*, with barn and stables under the living floors ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))).
+- **Villa and hotel.** Villa Saraléguinéa (1909), Villa Halidrys (1928) and the hotel Eskualduna (1920s) at Guéthary ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+- **Civic.** Guéthary's town hall (1920s), post office (1939) and Getari Enea cinema (1936); Bidart town hall (1937) ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+
+## 4. Silhouette and roof
+
+- **Low two-pitched roof.** Curved tiles (*tuiles creuses*) at a low slope that runs on down over side extensions ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)). Pitch: not documented online.
+- **Lopsided eaves.** Large at the front, small or none at the back; the north end often hipped, the *miru-buztana* ("kite tail"); beech shingles survive where snowy Navarre and Soule have steeper roofs ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Revival roofs.** "Larges avancées de toits en génoise" (wide tile-eave overhangs) on the 1927 Chiberta clubhouse ([CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf)); flat tiles in Toulouse ([Toulouse ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf)).
+
+## 5. Facade
+
+- **Gable front.** Three symmetrical bays round the *eskaratz* door, facing east, sometimes south; about 80 % stone; timber framing mainly on this front ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)).
+- **Timber upper floor.** Vertical painted posts with earth-and-straw infill coated white over a stone ground floor; upper windows set between the posts, not lined up with those below; shutters the colour of the timber ([CAUE 64: la maison basque](https://www.caue64.fr/wp-content/uploads/2020/05/2020-lamaison-basque3-livret.pdf)).
+- **Revival walls.** Light ochre roughcast at Chiberta ([CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf)); continuous balconies in Toulouse ([Toulouse ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf)).
+
+**Palette:** white lime, sometimes ochre; timber red or green, on some older houses brown, grey or blue ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); a red stain of "olive oil, ochre, and ox blood" in Gipuzkoa ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)). A popular claim colour-codes timber by trade (oxblood for breeders, dark green for farmers, Prussian blue for fishermen) ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)); the CAUE gives no such code, so treat it as folklore.
+
+## 6. Signature details
+
+- **Deep porch.** The *lorio* ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); in Spain an arch opens onto the porch ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))).
+- **Carved stones.** Dated lintels naming the builder, and crest stones (*armarriak*) ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Interwar touch.** A Basque man in a beret sculpted on Guéthary town hall, with Art Deco influence ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+
+**Street furniture:** on the French side, Run 4's war memorial: about 35,000 were built in 1920–25, most an obelisk, column, stele or plaque without a statue ([fr.wikipedia: Monument aux morts](https://fr.wikipedia.org/wiki/Monument_aux_morts)); Basque street furniture is not documented online.
+
+## 7. Typical proportions
+
+- **Porch.** The *lorio* is 2–5 m deep ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); the portal can take up a third of the front and need pillars ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Floors.** Most have three, the top one a large produce attic ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Size.** Up to about 15 m high, plans up to about 1,000 m² ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))).
+
+**Kit fit:** storey heights, window and door sizes and pitch are not documented, so keep 350 cm. Estimate: a three-bay front is three 400 cm bays (12 m), with the middle bay recessed one bay (400 cm) as the *lorio*; two kit storeys plus a big attic.
+
+## 8. Damaged and ruined look
+
+- **War damage.** None recorded in the sources.
+- **How it fails.** Inference: the stone walls survive a fire, while the timber-framed upper gable and roof burn out, leaving a stone shell with a ragged gable.
+
+## 9. Weathering and vegetation
+
+- **Washes.** Not documented online. Inference: walls kept white by fresh lime wash; red timber fading to pink-brown.
+- **Vegetation.** Not documented online.
+
+## 10. Architects and builders
+
+Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Arnaga with Edmond Rostand ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)). At Chiberta, Anglet: Paul Furiet, Georges-Henri Pingusson and Henri Godbarge (clubhouse, 1927) ([CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf)). At Guéthary: Ferdinand Brana (town hall) and Jean-Louis Canouet (post office, "decorated in neo-Basque colours") ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)). In Spain, Manuel María Smith (1879–1956) worked in neo-Basque and "mountain" styles until about 1930, at Neguri and Getxo ([en.wikipedia: Manuel María Smith](https://en.wikipedia.org/wiki/Manuel_Mar%C3%ADa_Smith)).
+
+## 11. Real examples
+
+- **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)).
+  - Maps: [Google Maps: Villa Arnaga, Cambo-les-Bains](https://www.google.com/maps/search/?api=1&query=Villa+Arnaga,+Cambo-les-Bains)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Arnaga".
+  - Images: [Google Images: néo-basque Villa Arnaga Cambo-les-Bains](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Villa+Arnaga+Cambo-les-Bains)
+- **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+  - Maps: [Google Maps: Mairie de Guéthary, Guéthary](https://www.google.com/maps/search/?api=1&query=Mairie+de+Gu%C3%A9thary,+Gu%C3%A9thary)
+  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; Guéthary not checked)
+  - Images: [Google Images: néo-basque Guéthary mairie](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Gu%C3%A9thary+mairie)
+- **Igartubeiti farmhouse, town not stated (Gipuzkoa, Spain)**. A baserri of 1530, now a museum ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+  - Maps: [Google Maps: Igartubeiti, Gipuzkoa](https://www.google.com/maps/search/?api=1&query=Igartubeiti,+Gipuzkoa)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Igartubeiti".
+  - Images: [Google Images: caserío Igartubeiti](https://www.google.com/search?tbm=isch&q=caser%C3%ADo+Igartubeiti)
+
+## 12. Nano Banana 3 prompt
+
+> A neo-Basque village centre at Guéthary in the French Basque Country, as it stood in the 1930s, with a Labourd farmhouse beside the town hall. Draw broad gable fronts of three symmetrical bays under low two-pitched roofs of curved clay tiles, with deep eaves at the front and almost none at the back; white lime-washed stone ground floors; upper floors of vertical posts painted red or dark green with white infill between them; upper windows set between the posts, not lined up with those below, their shutters painted the colour of the timber; a deep recessed porch in the middle bay; on the town hall a sculpted Basque man in a beret. Leave out PVC windows, roller shutters and white cubist villas. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [CAUE 64: habitat traditionnel du Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf): terms, roof, gable front, stone share, colours, porch depth, neo-Basque spread.
+- [CAUE 64: la maison basque (booklet)](https://www.caue64.fr/wp-content/uploads/2020/05/2020-lamaison-basque3-livret.pdf): timber upper floor, windows, shutters.
+- [CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf): 1926–30 villas and clubhouse, ochre render, génoise eaves, architects.
+- [CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf): Villa Arnaga, Tournaire, listing.
+- [Google Arts & Culture: neo-Basque architecture in Guéthary](https://artsandculture.google.com/story/6gWBMvVsOMTbLA): dates, Guéthary buildings, architects, the trade-colour claim.
+- [Wikipedia (en): Baserri](https://en.wikipedia.org/wiki/Baserri): Gipuzkoa dates, eaves, hipped north end, shingles, carved stones, floors, red stain, Igartubeiti.
+- [Wikipedia (es): Caserío (arquitectura)](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura)): range, 16th-century form, Landetxo Goikoa, porch arch, size.
+- [Ministère de la Culture: Toulouse, ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf): neo-Basque in Toulouse's suburbs.
+- [Wikipedia (en): Manuel María Smith](https://en.wikipedia.org/wiki/Manuel_Mar%C3%ADa_Smith): the Spanish neo-Basque architect.
+- [Wikipedia (fr): Monument aux morts](https://fr.wikipedia.org/wiki/Monument_aux_morts): French war memorials (reused from Run 4).
+
+## 14. Confidence
+
+**Confidence: Medium.** Form, colours and the 1900–1939 revival are well covered by the CAUE 64 booklets and the Guéthary story; roof pitch, storey heights and window sizes were not found, and the trade-colour code is doubtful.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Basque roof pitch, openings and storeys (FRES-1).** Also Guéthary street addresses, Gipuzkoa examples other than Igartubeiti and its exact location, and neo-Basque villas at San Sebastián. Look in: the Musée basque, Bayonne; the Getxo architecture guide; the Gipuzkoa heritage service; the Kobie study of Manuel María Smith.
+- **The trade-colour code (FRES-1).** Red, green and blue by trade is a popular claim against the CAUE's plain "red or green". Look in: the Musée basque, Bayonne.
+- **Ainhoa and Espelette (FRES-1).** No opened source describes their houses, though Commons has [Commons: Category:Ainhoa](https://commons.wikimedia.org/wiki/Category:Ainhoa) (62 files), [Commons: Category:Espelette](https://commons.wikimedia.org/wiki/Category:Espelette) (42 files) and [Commons: File:Espelette Euskadi.jpg](https://commons.wikimedia.org/wiki/File:Espelette_Euskadi.jpg) (caption: Espelette house front hung with drying peppers; photo 17 August 2007). Look in: CAUE 64 village studies.
+
+More gaps that apply here: [Not documented online › the Alps, the Riviera, the Basque coast and the Danish border](../12_not-documented-online.md#the-alps-the-riviera-the-basque-coast-and-the-danish-border).

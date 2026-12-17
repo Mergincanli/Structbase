@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structbase · Architecture library</title>
+<meta name="description" content="A visual browser for the Structbase architecture library: real European building styles and WW2 village types as cards with live Wikimedia Commons photos, filters by run, country, era, category and confidence, and one-click copy of the Nano Banana 3, concept-sheet and Astra prompts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f7f5f1; --card:#fff; --ink:#1d1b19; --mute:#655f58; --line:#e2dcd2; --soft:#efebe4;
+  --brick:#952f1e; --brick-ink:#fff; --verdi:#2c7466; --verdi-soft:#dcece8; --ochre:#e3ac1c;
+  --head:"Big Shoulders Display","Arial Narrow",Impact,system-ui,sans-serif;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#131211;--card:#1c1a18;--ink:#ece7e0;--mute:#a59e95;--line:#312d29;--soft:#26231f;
+    --brick:#a63923;--verdi:#5fb0a0;--verdi-soft:#1f3833;}
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+a{color:var(--verdi)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+h1,h2,h3{line-height:1.1;margin:0}
+
+/* header band */
+.band{background:var(--brick);color:var(--brick-ink)}
+.band .in{max-width:1440px;margin:auto;padding:18px 20px 16px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end}
+.band h1{font:800 46px/1 var(--head);letter-spacing:.01em}
+.band p{margin:4px 0 0;opacity:.9;font-size:15px}
+.band .sr{flex:1 1 320px;display:flex;flex-direction:column;gap:6px;max-width:560px;margin-left:auto}
+.band input[type=search]{width:100%;height:46px;border:0;border-radius:8px;padding:0 14px;font-size:16px;background:#fff;color:#1d1b19}
+.band label.deep{font-size:13px;display:flex;gap:6px;align-items:center;opacity:.92}
+
+/* filters */
+.filters{max-width:1440px;margin:auto;padding:14px 20px 4px}
+.fg{display:flex;flex-wrap:wrap;gap:6px 6px;align-items:center;margin:0 0 8px}
+.fg > b{font-size:13px;font-weight:600;color:var(--mute);width:84px;flex:none}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer;min-height:36px}
+.chip span{color:var(--mute);font-size:12px;margin-left:4px}
+.chip[aria-pressed=true]{background:var(--verdi);border-color:var(--verdi);color:#fff}
+.chip[aria-pressed=true] span{color:#e6f3f0}
+.chip:disabled{opacity:.45;cursor:default}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:6px 0 0;font-size:14px}
+.bar select{height:38px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:0 8px}
+.bar .count{font-weight:600}
+.linkbtn{background:none;border:0;color:var(--verdi);text-decoration:underline;cursor:pointer;padding:6px 2px}
+details.more summary{cursor:pointer;color:var(--mute);font-size:14px;padding:4px 0}
+@media(min-width:900px){details.more > summary{display:none}}
+
+/* grid */
+main{max-width:1440px;margin:auto;padding:8px 20px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s}
+.card:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.ph{aspect-ratio:4/3;background:repeating-linear-gradient(0deg,var(--soft) 0 10px,var(--line) 10px 11px),var(--soft);position:relative;display:grid;place-items:center;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .ghost{font:800 34px/1 var(--head);color:var(--mute);opacity:.55}
+.ph .note{position:absolute;left:8px;bottom:8px;right:8px;font-size:12px;color:var(--mute)}
+.cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.top{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.code{font:800 22px/1 var(--head);letter-spacing:.02em}
+.rank{background:var(--ochre);color:#1d1b19;font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.card h3{font-size:16px;font-weight:600;line-height:1.3}
+.meta{font-size:13px;color:var(--mute);margin:0}
+.glance{font-size:14px;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.btn{border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:7px 10px;font-size:13px;font-weight:600;cursor:pointer;min-height:36px}
+.btn:hover{border-color:var(--verdi)}
+.btn.ok{background:var(--verdi);color:#fff;border-color:var(--verdi)}
+.empty{padding:40px 0;color:var(--mute)}
+
+/* detail sheet */
+dialog.sheet{position:fixed;inset:0 0 0 auto;margin:0;height:100dvh;max-height:100dvh;width:min(940px,100vw);max-width:100vw;border:0;padding:0;background:var(--bg);color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(20,16,12,.5)}
+.sh{position:sticky;top:0;z-index:2;background:var(--brick);color:#fff;padding:12px 18px;display:flex;gap:10px;align-items:center}
+.sh .code{font-size:26px}
+.sh .sp{flex:1}
+.sh button{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:8px;min-width:44px;min-height:40px;padding:0 12px;cursor:pointer;font-weight:600}
+.sb{padding:18px 22px 60px;display:flex;flex-direction:column;gap:22px}
+.sb h2{font:800 34px/1.05 var(--head)}
+.sb h3.sec{font:700 24px/1.1 var(--head);margin:0 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.tag.r{background:var(--ochre);border-color:var(--ochre);color:#1d1b19;font-weight:700}
+.lead{font-size:17px;margin:0}
+.caveat{font-size:13px;color:var(--mute);margin:0 0 10px}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.photos figure{margin:0;background:var(--soft);border-radius:6px;overflow:hidden;cursor:zoom-in;aspect-ratio:1}
+.photos img{width:100%;height:100%;object-fit:cover;display:block}
+.pgroup{font-size:13px;color:var(--mute);margin:12px 0 6px}
+.pgroup:first-child{margin-top:0}
+.pmsg{font-size:13px;color:var(--mute)}
+.prompt{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.prompt .ph2{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.prompt .ph2 b{font-size:15px}
+.prompt pre{white-space:pre-wrap;font:14px/1.5 var(--body);margin:0;max-height:9.5em;overflow:hidden;position:relative}
+.prompt.open pre{max-height:none}
+.prompt .tg{margin-top:6px}
+.kv{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.kv > div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.kv b{display:block;font-size:13px;color:var(--mute);margin-bottom:2px}
+.md p{margin:.4em 0}
+.md ul,.md ol{margin:.4em 0;padding-left:1.3em}
+.md li{margin:.25em 0}
+.md blockquote{margin:.5em 0;padding-left:12px;border-left:3px solid var(--line)}
+.md table{border-collapse:collapse;font-size:14px;width:100%}
+.md th,.md td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.md code{font-size:.92em;background:var(--soft);padding:0 3px;border-radius:3px}
+.tbl{overflow-x:auto}
+details.f{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 14px;margin:0 0 8px}
+details.f summary{cursor:pointer;font-weight:600;padding:11px 0}
+details.f[open] summary{border-bottom:1px solid var(--line);margin-bottom:6px}
+.ex{display:grid;gap:10px}
+.ex > div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.ex .l{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:4px}
+.files{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px}
+.sres .photos{margin-top:6px}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;background:#0d0c0b;color:#eee;width:min(1100px,96vw);max-height:94dvh;border-radius:10px;overflow:auto}
+.lb img{display:block;max-width:100%;max-height:72dvh;margin:auto;object-fit:contain}
+.lb .cap{padding:12px 16px;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.lb .cap a{color:#8fd3c4}
+.lb .bar2{display:flex;gap:8px;justify-content:flex-end;padding:8px}
+.lb .bar2 button{background:#2a2724;border:0;color:#fff;border-radius:8px;min-height:40px;min-width:44px;padding:0 12px;cursor:pointer}
+
+footer{max-width:1440px;margin:auto;padding:10px 20px 40px;color:var(--mute);font-size:13px}
+.loader{max-width:1440px;margin:auto;padding:40px 20px}
+.loader input{margin-top:10px}
+@media(max-width:600px){
+  .band h1{font-size:38px}
+  .fg > b{width:100%}
+  .sb{padding:14px 14px 50px}
+}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <div>
+      <h1>Structbase</h1>
+      <p id="sub">Architecture library</p>
+    </div>
+    <div class="sr">
+      <input id="q" type="search" placeholder="Search codes, names, local terms, places" aria-label="Search the library" autocomplete="off">
+      <label class="deep"><input id="deep" type="checkbox"> Also search inside every field</label>
+    </div>
+  </div>
+</header>
+
+<section class="filters" id="filters" hidden>
+  <details class="more" id="more" open>
+    <summary>Filters</summary>
+    <div id="groups"></div>
+  </details>
+  <div class="bar">
+    <span class="count" id="count"></span>
+    <label>Sort <select id="sort" aria-label="Sort">
+      <option value="report">Report order</option>
+      <option value="rank">Build first</option>
+      <option value="old">Oldest first</option>
+      <option value="name">Name</option>
+    </select></label>
+    <label><input type="checkbox" id="firstonly"> Build-first only</label>
+    <button class="linkbtn" id="reset" type="button">Clear filters</button>
+  </div>
+</section>
+
+<main>
+  <div id="loader" class="loader">Loading the library…</div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No entries match these filters.</p>
+</main>
+<footer id="foot"></footer>
+
+<dialog class="sheet" id="sheet" aria-labelledby="dTitle">
+  <div class="sh">
+    <span class="code" id="dCode"></span>
+    <span class="sp"></span>
+    <button type="button" id="dPrev" aria-label="Previous entry">Prev</button>
+    <button type="button" id="dNext" aria-label="Next entry">Next</button>
+    <button type="button" id="dClose" aria-label="Close">Close</button>
+  </div>
+  <div class="sb" id="dBody"></div>
+</dialog>
+
+<dialog class="lb" id="lb" aria-label="Photo">
+  <div class="bar2">
+    <button type="button" id="lbPrev" aria-label="Previous photo">Prev</button>
+    <button type="button" id="lbNext" aria-label="Next photo">Next</button>
+    <button type="button" id="lbClose" aria-label="Close photo">Close</button>
+  </div>
+  <img id="lbImg" alt="">
+  <div class="cap" id="lbCap"></div>
+</dialog>
+
+<script src="library-data.js"></script>
+<script>
+{
+/* ---------- schemas: how each run's CSV columns map onto one card ---------- */
+const SCHEMAS = {
+  styles: {
+    code: 'code', name: 'style_name', local: 'local_term', cat: 'category', where: 'country_or_group',
+    conf: 'confidence', rank: 'build_first_rank', glance: 'at_a_glance',
+    nb3: 'f12_nano_banana_prompt', sheet: 'concept_sheet_prompt', astra: 'astra_kit_prompt',
+    commons: 'commons_links', images: 'google_images_links', maps: 'google_maps_links', exnames: 'example_names',
+    fields: [['f01_name_local_term', '1. Name and local term'], ['f02_regions_period', '2. Regions and period'],
+      ['f03_building_types', '3. Building types'], ['f04_silhouette_roof', '4. Silhouette and roof'],
+      ['f05_facade', '5. Facade'], ['f06_signature_details', '6. Signature details'],
+      ['f07_typical_proportions', '7. Typical proportions'], ['f08_damaged_ruined_look', '8. Damaged and ruined look'],
+      ['f09_weathering_vegetation', '9. Weathering and vegetation'], ['f10_architects_builders', '10. Architects and builders'],
+      ['f11_real_examples', '11. Real examples'], ['f13_sources', '13. Sources'], ['f14_confidence', '14. Confidence']],
+    kit: [['palette', 'Palette'], ['street_furniture', 'Street furniture'], ['kit_fit', 'Kit fit'],
+      ['real_storey_vs_350cm', 'Real storey against the 350 cm grid']],
+    ex: {code: 'style_code', name: 'example', area: 'area', why: 'why_this_example', maps: 'google_maps_link',
+      commons: 'commons_links', note: 'commons_check_note', images: 'google_images_link'}
+  },
+  villages: {
+    code: 'id', name: 'type_name', cat: 'kind', where: 'region', conf: 'confidence', rank: 'build_first_rank',
+    places: 'typical_places', fought: 'fought_over',
+    nb3: 'f10_nano_banana_prompt', sheet: 'concept_sheet_prompt', astra: 'astra_kit_prompt',
+    commons: 'photo_links_1940s', images: 'google_images_links', maps: 'google_maps_links', exnames: 'example_places',
+    fields: [['f01_name_region_places', '1. Name, region and typifying places'], ['f02_buildings', '2. Buildings'],
+      ['f03_streets', '3. Streets'], ['f04_street_furniture', '4. Street furniture and village features'],
+      ['f05_landscape_vegetation', '5. Landscape and vegetation by season'], ['f06_weather_palette', '6. Weather, atmosphere and palette'],
+      ['f07_wartime_state', '7. Wartime state, 1944–45'], ['f08_proportions', '8. Proportions'],
+      ['f09_real_examples', '9. Real examples'], ['f11_sources_confidence', '11. Sources and confidence']],
+    kit: [['vegetation_kit_pieces', 'Vegetation kit pieces'], ['props_kit_pieces', 'Props kit pieces'],
+      ['pieces_shared_with_other_types', 'Kit pieces shared with other types']],
+    ex: {code: 'type_id', name: 'place', area: 'area', why: 'why_this_example', maps: 'google_maps_link',
+      commons: 'photo_links_1940s', note: 'photo_check_note', images: 'google_images_link'}
+  }
+};
+const COUNTRY_ORDER = ['Netherlands', 'Belgium', 'Luxembourg', 'France', 'Denmark', 'Germany', 'Austria', 'Switzerland',
+  'Poland', 'Czechia', 'Slovakia', 'Hungary', 'Slovenia', 'Croatia', 'Latvia', 'Italy', 'Spain', 'Monaco'];
+const CONF_ORDER = ['High', 'Medium', 'Low'];
+const $ = id => document.getElementById(id);
+
+/* ---------- small helpers ---------- */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const fold = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const split = s => String(s ?? '').split(/\s+\|\s+/).map(x => x.trim()).filter(Boolean);
+const store = {
+  get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+
+function parseCSV(text) {
+  text = text.replace(/^\ufeff/, '');
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; }
+      else f += c;
+    } else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; }
+    else if (c !== '\r') f += c;
+  }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0] !== '').map(r => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
+}
+
+/* Markdown, the little the CSV fields use: paragraphs, lists, quotes, tables, links, bold, italics, code. */
+const LINK = /\[([^\]]+)\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g;
+function fmt(h) {
+  return h.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*([^*\n]+?)\*(?![*\w])/g, '$1<em>$2</em>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
+}
+function inline(s) {
+  let out = '', last = 0, m;
+  LINK.lastIndex = 0;
+  while ((m = LINK.exec(s))) {
+    out += fmt(esc(s.slice(last, m.index))) + `<a href="${esc(m[2])}" target="_blank" rel="noopener">${fmt(esc(m[1]))}</a>`;
+    last = LINK.lastIndex;
+  }
+  return out + fmt(esc(s.slice(last)));
+}
+function md(text) {
+  const L = String(text ?? '').replace(/\r/g, '').split('\n');
+  let html = '', i = 0;
+  const isBlock = l => /^\s*[-*] |^\d+\. |^\||^> ?/.test(l);
+  while (i < L.length) {
+    const l = L[i];
+    if (!l.trim()) { i++; continue; }
+    if (/^\s*[-*] /.test(l) || /^\d+\. /.test(l)) {
+      const ordered = /^\d+\. /.test(l), re = ordered ? /^\d+\. / : /^\s*[-*] /, items = [];
+      while (i < L.length && re.test(L[i])) {
+        items.push(L[i].replace(re, '')); i++;
+        while (i < L.length && /^\s{2,}\S/.test(L[i]) && !re.test(L[i])) { items[items.length - 1] += ' ' + L[i].trim(); i++; }
+      }
+      const tag = ordered ? 'ol' : 'ul';
+      html += `<${tag}>` + items.map(x => '<li>' + inline(x) + '</li>').join('') + `</${tag}>`;
+      continue;
+    }
+    if (/^\|/.test(l)) {
+      const rows = [];
+      while (i < L.length && /^\|/.test(L[i])) { rows.push(L[i]); i++; }
+      const cells = r => r.replace(/^\||\|$/g, '').split(/(?<!\\)\|/).map(c => c.trim().replace(/\\\|/g, '|'));
+      const body = rows.filter(r => !/^\|[\s:|-]+\|?$/.test(r));
+      html += '<div class="tbl"><table>' + body.map((r, k) => '<tr>' + cells(r).map(c => (k ? '<td>' : '<th>') + inline(c) + (k ? '</td>' : '</th>')).join('') + '</tr>').join('') + '</table></div>';
+      continue;
+    }
+    if (/^> ?/.test(l)) {
+      const q = [];
+      while (i < L.length && /^> ?/.test(L[i])) { q.push(L[i].replace(/^> ?/, '')); i++; }
+      html += '<blockquote>' + md(q.join('\n')) + '</blockquote>';
+      continue;
+    }
+    const p = [l]; i++;
+    while (i < L.length && L[i].trim() && !isBlock(L[i])) { p.push(L[i]); i++; }
+    html += '<p>' + p.map(inline).join('<br>') + '</p>';
+  }
+  return html;
+}
+const nameHTML = s => inline(s);
+/* text without its bracketed citations, for the short card text */
+const CITE = /\s*\((?:\[[^\]]*\]\(https?:\/\/(?:[^()\s]|\([^()\s]*\))+\)[;,]?\s*)+\)/g;
+const plainText = s => String(s ?? '').replace(CITE, '').replace(LINK, '$1');
+
+/* ---------- data ---------- */
+let LIB = null, ENTRIES = [], BYKEY = new Map();
+
+async function loadLibrary() {
+  if (window.STRUCTBASE) return window.STRUCTBASE;
+  // served over http without the bundle: read the manifest and the CSVs themselves
+  const man = await (await fetch('library.json')).json();
+  man.files = {};
+  for (const r of man.runs) for (const k of ['entries', 'examples']) man.files[r[k]] = await (await fetch(r[k])).text();
+  return man;
+}
+
+function commonsTitles(cell) {
+  const out = [];
+  for (const m of String(cell ?? '').matchAll(/https?:\/\/commons\.wikimedia\.org\/wiki\/([^\s|)]+)/g)) {
+    let t;
+    try { t = decodeURIComponent(m[1]); } catch (e) { t = m[1]; }
+    t = t.replace(/_/g, ' ').split('#')[0].split('?')[0];
+    if (/^(File|Category):/i.test(t) && !out.includes(t)) out.push(t);
+  }
+  return out;
+}
+
+function build(lib) {
+  const entries = [];
+  for (const run of lib.runs) {
+    const S = SCHEMAS[run.schema];
+    if (!S) continue;
+    const rows = parseCSV(lib.files[run.entries] || '');
+    const exRows = parseCSV(lib.files[run.examples] || '');
+    const exBy = new Map();
+    for (const e of exRows) {
+      const c = e[S.ex.code];
+      if (!exBy.has(c)) exBy.set(c, []);
+      exBy.get(c).push(e);
+    }
+    rows.forEach((r, idx) => {
+      const code = r[S.code], key = `${run.run}:${code}`, d = (lib.derived || {})[key] || {};
+      const examples = (exBy.get(code) || []).map(e => ({
+        name: e[S.ex.name], area: e[S.ex.area], why: e[S.ex.why], maps: e[S.ex.maps], note: e[S.ex.note],
+        images: e[S.ex.images], commons: commonsTitles(e[S.ex.commons]),
+        search: ((e[S.ex.note] || '').match(/search (?:Wikimedia )?Commons for "([^"]+)"/) || [])[1] || ''
+      }));
+      const photoSources = [];
+      for (const t of commonsTitles(r[S.commons])) photoSources.push({title: t, from: run.schema === 'styles' ? 'Style' : 'Type'});
+      for (const e of examples) for (const t of e.commons) if (!photoSources.some(p => p.title === t)) photoSources.push({title: t, from: e.name});
+      let cat = r[S.cat];
+      if (run.schema === 'villages') cat = /country house/i.test(cat) ? 'Country house, 1944–45' : 'Village or small town, 1944–45';
+      const rank = parseInt(r[S.rank], 10) || 0;
+      const e = {
+        key, run: run.run, runInfo: run, schema: run.schema, S, row: r, idx, code,
+        name: r[S.name], local: S.local ? r[S.local] : '', cat, where: r[S.where], conf: r[S.conf] || '',
+        rank, countries: d.countries || [], eras: d.eras || [], years: d.years || null,
+        chapter: d.chapter || '', chapterFile: d.chapter_file || '', file: d.file || '',
+        glance: S.glance ? r[S.glance] : '', places: S.places ? r[S.places] : '', fought: S.fought ? r[S.fought] : '',
+        nb3: r[S.nb3] || '', sheet: r[S.sheet] || '', astra: r[S.astra] || '',
+        examples, photoSources
+      };
+      e.hay = fold([code, e.name, e.local, e.where, e.cat, e.countries.join(' '), e.glance, e.places, r[S.exnames],
+        examples.map(x => x.name + ' ' + x.area).join(' ')].join(' '));
+      e.deep = fold(Object.values(r).join(' '));
+      entries.push(e);
+    });
+  }
+  return entries;
+}
+
+/* ---------- filters ---------- */
+const GROUPS = [
+  {id: 'run', label: 'Run', get: e => [`Run ${e.run}`]},
+  {id: 'country', label: 'Country', get: e => e.countries},
+  {id: 'era', label: 'Built in', get: e => e.eras},
+  {id: 'cat', label: 'Category', get: e => [e.cat]},
+  {id: 'conf', label: 'Confidence', get: e => [e.conf]}
+];
+let state = Object.assign({q: '', deep: false, sort: 'report', first: false, sel: {}}, store.get('structbase-view-v1') || {});
+for (const g of GROUPS) state.sel[g.id] = state.sel[g.id] || [];
+
+function matches(e, skip) {
+  for (const g of GROUPS) {
+    if (g.id === skip) continue;
+    const want = state.sel[g.id];
+    if (want.length && !g.get(e).some(v => want.includes(v))) return false;
+  }
+  if (state.first && !e.rank) return false;
+  if (state.q) {
+    const words = fold(state.q).split(/\s+/).filter(Boolean);
+    const hay = state.deep ? e.hay + ' ' + e.deep : e.hay;
+    if (!words.every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+
+function groupValues(g) {
+  const vals = new Set();
+  ENTRIES.forEach(e => g.get(e).forEach(v => v && vals.add(v)));
+  let list = [...vals];
+  if (g.id === 'country') list.sort((a, b) => (COUNTRY_ORDER.indexOf(a) + 1 || 99) - (COUNTRY_ORDER.indexOf(b) + 1 || 99) || a.localeCompare(b));
+  else if (g.id === 'era') list.sort((a, b) => (LIB.eras || []).indexOf(a) - (LIB.eras || []).indexOf(b));
+  else if (g.id === 'conf') list.sort((a, b) => CONF_ORDER.indexOf(a) - CONF_ORDER.indexOf(b));
+  else list.sort((a, b) => a.localeCompare(b, undefined, {numeric: true}));
+  return list;
+}
+
+function renderFilters() {
+  $('groups').innerHTML = GROUPS.map(g => {
+    const pool = ENTRIES.filter(e => matches(e, g.id));
+    const chips = groupValues(g).map(v => {
+      const n = pool.filter(e => g.get(e).includes(v)).length, on = state.sel[g.id].includes(v);
+      let title = '';
+      if (g.id === 'run') { const r = LIB.runs.find(x => `Run ${x.run}` === v); title = r ? r.title : ''; }
+      if (g.id === 'era' && v !== (LIB.eras || []).slice(-1)[0]) title = 'Read from the years named in the entry’s name and period field, so a long-lived style shows under several eras';
+      return `<button type="button" class="chip" data-g="${g.id}" data-v="${esc(v)}" aria-pressed="${on}" ${!n && !on ? 'disabled' : ''} title="${esc(title)}">${esc(v)}<span>${n}</span></button>`;
+    }).join('');
+    const planned = g.id === 'run' ? (LIB.planned || []).map(p => `<button type="button" class="chip" disabled title="${esc(p.title)}">Run ${p.num}<span>${esc(p.status.toLowerCase())}</span></button>`).join('') : '';
+    return `<div class="fg" role="group" aria-label="${g.label}"><b>${g.label}</b>${chips}${planned}</div>`;
+  }).join('');
+}
+
+function sorted(list) {
+  const by = {
+    report: (a, b) => a.run - b.run || a.idx - b.idx,
+    rank: (a, b) => (a.rank || 99) - (b.rank || 99) || a.run - b.run || a.idx - b.idx,
+    old: (a, b) => ((a.years || [9999])[0] - (b.years || [9999])[0]) || a.run - b.run || a.idx - b.idx,
+    name: (a, b) => fold(a.name).localeCompare(fold(b.name))
+  }[state.sort] || ((a, b) => 0);
+  return [...list].sort(by);
+}
+
+let SHOWN = [];
+function render() {
+  store.set('structbase-view-v1', state);
+  renderFilters();
+  SHOWN = sorted(ENTRIES.filter(e => matches(e)));
+  $('count').textContent = `${SHOWN.length} of ${ENTRIES.length} entries`;
+  $('empty').hidden = SHOWN.length > 0;
+  $('grid').innerHTML = SHOWN.map(cardHTML).join('');
+  document.querySelectorAll('#grid .card').forEach(el => watcher.observe(el));
+}
+
+function yearsText(e) {
+  if (e.fought) return e.fought;
+  if (!e.years) return '';
+  return e.years[0] === e.years[1] ? `${e.years[0]}` : `${e.years[0]}–${e.years[1]}`;
+}
+
+function cardHTML(e) {
+  const meta = [e.countries.join(', ') || e.where, e.schema === 'styles' ? e.cat : e.where, e.schema === 'styles' ? yearsText(e) : ''].filter(Boolean);
+  const text = e.glance || (e.places ? 'Places: ' + e.places : '');
+  return `<article class="card" tabindex="0" data-key="${esc(e.key)}" aria-label="${esc(e.code)}">
+    <div class="ph"><span class="ghost">${esc(e.code)}</span></div>
+    <div class="cb">
+      <div class="top"><span class="code">${esc(e.code)}</span>${e.rank ? `<span class="rank">Build first · ${e.rank}</span>` : ''}</div>
+      <h3>${nameHTML(e.name)}</h3>
+      <p class="meta">${esc(meta.join(' · '))}</p>
+      ${text ? `<p class="glance">${fmt(esc(plainText(text)))}</p>` : ''}
+      <div class="acts">
+        ${e.nb3 ? `<button type="button" class="btn" data-copy="nb3">Copy Nano Banana 3</button>` : ''}
+        ${e.astra ? `<button type="button" class="btn" data-copy="astra">Copy Astra</button>` : ''}
+      </div>
+    </div>
+  </article>`;
+}
+
+/* ---------- Wikimedia Commons photos, fetched live ---------- */
+const API = 'https://commons.wikimedia.org/w/api.php';
+const META = 'DateTimeOriginal|ImageDescription|Artist|LicenseShortName|Credit';
+const TTL = 14 * 864e5;
+let active = 0; const waiting = [];
+const slot = () => new Promise(r => { const go = () => { active++; r(); }; active < 2 ? go() : waiting.push(go); });
+const release = () => { active--; const n = waiting.shift(); if (n) setTimeout(n, 120); };
+async function api(params) {
+  await slot();
+  try {
+    const u = new URL(API);
+    for (const [k, v] of Object.entries(Object.assign({action: 'query', format: 'json', formatversion: '2', origin: '*'}, params))) u.searchParams.set(k, v);
+    const r = await fetch(u);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return await r.json();
+  } finally { release(); }
+}
+const textOf = h => { try { return new DOMParser().parseFromString(String(h || ''), 'text/html').body.textContent.replace(/\s+/g, ' ').trim(); } catch (e) { return ''; } };
+function info(p) {
+  const ii = p && p.imageinfo && p.imageinfo[0];
+  if (!ii || !ii.thumburl) return null;
+  const m = ii.extmetadata || {}, g = k => textOf(m[k] && m[k].value);
+  return {title: p.title, thumb: ii.thumburl, url: ii.url, w: ii.width, page: ii.descriptionurl,
+    date: g('DateTimeOriginal'), desc: g('ImageDescription'), artist: g('Artist'), license: g('LicenseShortName'), credit: g('Credit')};
+}
+function cached(k) { const v = store.get('sb1:' + k); return v && Date.now() - v.t < TTL ? v.d : null; }
+const memo = new Map();
+function catFiles(title) {
+  if (memo.has(title)) return memo.get(title);
+  const p = (async () => {
+    const c = cached(title);
+    if (c) return c;
+    const j = await api({generator: 'categorymembers', gcmtitle: title, gcmtype: 'file', gcmlimit: '12',
+      prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '330', iiextmetadatafilter: META});
+    const files = ((j.query && j.query.pages) || []).map(info).filter(Boolean);
+    store.set('sb1:' + title, {t: Date.now(), d: files});
+    return files;
+  })();
+  p.catch(() => memo.delete(title));
+  memo.set(title, p);
+  return p;
+}
+let pending = new Map(), timer = null;
+function fileInfo(title) {
+  if (memo.has(title)) return memo.get(title);
+  const c = cached(title);
+  const p = c ? Promise.resolve(c) : new Promise((res, rej) => { pending.set(title, {res, rej}); if (!timer) timer = setTimeout(flush, 60); });
+  memo.set(title, p);
+  p.catch(() => memo.delete(title));
+  return p;
+}
+async function flush() {
+  timer = null;
+  const batch = [...pending.entries()].slice(0, 50);
+  batch.forEach(([t]) => pending.delete(t));
+  if (pending.size) timer = setTimeout(flush, 60);
+  try {
+    const j = await api({titles: batch.map(b => b[0]).join('|'), redirects: '1', prop: 'imageinfo',
+      iiprop: 'url|size|extmetadata', iiurlwidth: '330', iiextmetadatafilter: META});
+    const back = {};
+    for (const n of (j.query && j.query.normalized) || []) back[n.to] = n.from;
+    for (const n of (j.query && j.query.redirects) || []) back[n.to] = back[n.from] || n.from;
+    const got = {};
+    for (const p of (j.query && j.query.pages) || []) got[back[p.title] || p.title] = info(p);
+    for (const [t, {res}] of batch) {
+      const d = got[t] ? [got[t]] : [];
+      store.set('sb1:' + t, {t: Date.now(), d});
+      res(d);
+    }
+  } catch (err) { batch.forEach(([, {rej}]) => rej(err)); }
+}
+const filesFor = t => /^File:/i.test(t) ? fileInfo(t) : catFiles(t);
+function searchFiles(q) {
+  const key = 'search:' + q;
+  if (memo.has(key)) return memo.get(key);
+  const p = (async () => {
+    const c = cached(key);
+    if (c) return c;
+    const j = await api({generator: 'search', gsrsearch: q, gsrnamespace: '6', gsrlimit: '12',
+      prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '330', iiextmetadatafilter: META});
+    const files = ((j.query && j.query.pages) || []).sort((a, b) => (a.index || 0) - (b.index || 0)).map(info).filter(Boolean);
+    store.set('sb1:' + key, {t: Date.now(), d: files});
+    return files;
+  })();
+  p.catch(() => memo.delete(key));
+  memo.set(key, p);
+  return p;
+}
+async function runSearch(btn) {
+  const q = btn.dataset.search, box = btn.nextElementSibling, e = CURRENT;
+  btn.disabled = true;
+  box.innerHTML = '<p class="pmsg">Searching Wikimedia Commons…</p>';
+  let files = [];
+  try { files = await searchFiles(q); } catch (err) { box.innerHTML = '<p class="pmsg">Could not reach Wikimedia Commons.</p>'; btn.disabled = false; return; }
+  if (CURRENT !== e) return;
+  const start = PHOTOS.length;
+  files.forEach(f => PHOTOS.push(f));
+  box.innerHTML = files.length
+    ? `<p class="pgroup">Unverified search results: the research did not check these, so some may show other buildings.</p><div class="photos">${files.map((f, i) => `<figure data-i="${start + i}" title="${esc(f.title.replace(/^File:/, ''))}"><img src="${esc(f.thumb)}" alt="${esc(f.title.replace(/^File:/, ''))}" loading="lazy"></figure>`).join('')}</div>`
+    : '<p class="pmsg">No files found for this search.</p>';
+}
+
+async function cover(e) {
+  const order = [...e.photoSources.filter(s => /^File:/i.test(s.title)), ...e.photoSources.filter(s => /^Category:/i.test(s.title))];
+  let failed = 0;
+  for (const s of order.slice(0, 4)) {
+    try { const f = await filesFor(s.title); if (f.length) return f[0]; } catch (err) { failed++; }
+  }
+  if (failed) throw new Error('offline');
+  return null;
+}
+
+const watcher = new IntersectionObserver(items => {
+  for (const it of items) {
+    if (!it.isIntersecting) continue;
+    watcher.unobserve(it.target);
+    const e = BYKEY.get(it.target.dataset.key), ph = it.target.querySelector('.ph');
+    if (!e || !ph) continue;
+    if (!e.photoSources.length) { ph.insertAdjacentHTML('beforeend', '<span class="note">No verified Commons photo yet</span>'); continue; }
+    cover(e).then(f => {
+      if (!f) { ph.insertAdjacentHTML('beforeend', '<span class="note">No photo found in its Commons links</span>'); return; }
+      const img = new Image();
+      img.alt = f.title.replace(/^File:/, '');
+      img.decoding = 'async';
+      img.onload = () => { ph.textContent = ''; ph.appendChild(img); };
+      img.src = f.thumb;
+    }).catch(() => ph.insertAdjacentHTML('beforeend', '<span class="note">Photos need an internet connection</span>'));
+  }
+}, {rootMargin: '300px'});
+
+/* ---------- copying ---------- */
+async function copyText(text, btn) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+    ta.remove();
+  }
+  if (btn) {
+    const was = btn.textContent;
+    btn.textContent = ok ? 'Copied' : 'Copy failed';
+    btn.classList.toggle('ok', ok);
+    setTimeout(() => { btn.textContent = was; btn.classList.remove('ok'); }, 1600);
+  }
+}
+
+/* ---------- detail sheet ---------- */
+let CURRENT = null, PHOTOS = [];
+function promptBox(id, label, text, note) {
+  if (!text) return '';
+  return `<div class="prompt" id="p-${id}">
+    <div class="ph2"><b>${esc(label)}</b><button type="button" class="btn" data-copyp="${id}">Copy</button></div>
+    ${note ? `<p class="caveat">${esc(note)}</p>` : ''}
+    <pre>${esc(text)}</pre>
+    <button type="button" class="linkbtn tg" data-toggle="p-${id}">Show all</button>
+  </div>`;
+}
+function linkList(cell, label) {
+  return split(cell).filter(u => /^https?:\/\//.test(u)).map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(label)}${split(cell).length > 1 ? ' ' + (i + 1) : ''}</a>`).join('');
+}
+
+function openEntry(key, push = true) {
+  const e = BYKEY.get(key);
+  if (!e) return;
+  CURRENT = e;
+  const r = e.row, S = e.S, gh = LIB.github || '';
+  $('dCode').textContent = e.code;
+  const tags = [`Run ${e.run}`, ...e.countries, e.cat, e.schema === 'styles' ? (yearsText(e) ? 'Years named: ' + yearsText(e) : '') : 'Fought over: ' + e.fought, e.conf ? `Confidence: ${e.conf}` : '']
+    .filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`).join('') + (e.rank ? `<span class="tag r">Build first · ${e.rank}</span>` : '');
+  const kit = S.kit.filter(([k]) => r[k]).map(([k, label]) => `<div><b>${esc(label)}</b><div class="md">${md(r[k])}</div></div>`).join('');
+  const fields = S.fields.filter(([k]) => r[k]).map(([k, label]) => `<details class="f"><summary>${esc(label)}</summary><div class="md">${md(r[k])}</div></details>`).join('');
+  const exs = e.examples.map(x => `<div>
+      <b>${esc(x.name)}</b>${x.area ? ` <span class="meta">· ${esc(x.area)}</span>` : ''}
+      ${x.why ? `<div class="md">${md(x.why)}</div>` : ''}
+      <div class="l">${x.maps ? `<a href="${esc(x.maps)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
+        ${x.commons.map(t => `<a href="https://commons.wikimedia.org/wiki/${esc(encodeURI(t.replace(/ /g, '_')))}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}
+        ${x.images ? `<a href="${esc(x.images)}" target="_blank" rel="noopener">Google Images</a>` : ''}</div>
+      ${x.note ? `<p class="caveat" style="margin:6px 0 0">Commons check: ${inline(x.note)}</p>` : ''}
+      ${x.search ? `<button type="button" class="btn" style="margin-top:8px" data-search="${esc(x.search)}">Search Commons for “${esc(x.search)}” (unverified)</button><div class="sres"></div>` : ''}
+    </div>`).join('');
+  const lead = e.glance ? `<p class="lead">${inline(e.glance)}</p>` : (e.places ? `<p class="lead"><b>Typical places:</b> ${esc(e.places)}</p>` : '');
+  $('dBody').innerHTML = `
+    <div>
+      <h2 id="dTitle">${nameHTML(e.name)}</h2>
+      <div class="tags" style="margin-top:10px">${tags}</div>
+    </div>
+    ${lead}
+    <section>
+      <h3 class="sec">Photos</h3>
+      <p class="caveat">Live from Wikimedia Commons. The research checked these links by caption and metadata only, so nobody has looked at the photos before you: a category can also hold modern views of rebuilt places.</p>
+      <div id="dPhotos"><p class="pmsg">${e.photoSources.length ? 'Loading photos…' : 'The research found no Commons page it could verify for this entry.' + (e.examples.some(x => x.search) ? ' Each real example below has the Commons search the researchers suggested; its results are not checked.' : '')}</p></div>
+    </section>
+    <section>
+      <h3 class="sec">Prompts</h3>
+      ${promptBox('nb3', 'Nano Banana 3 prompt', e.nb3)}
+      ${promptBox('sheet', 'Nano Banana 3 concept sheet', e.sheet, 'From the finish chapter, for the entries to build first.')}
+      ${promptBox('astra', 'Astra kit prompt', e.astra, 'From the finish chapter, for the entries to build first.')}
+    </section>
+    ${kit ? `<section><h3 class="sec">${e.schema === 'styles' ? 'Kit notes' : 'Vegetation, props and shared pieces'}</h3><div class="kv">${kit}</div></section>` : ''}
+    ${exs ? `<section><h3 class="sec">Real examples</h3><div class="ex">${exs}</div></section>` : ''}
+    <section><h3 class="sec">The full entry</h3>${fields}</section>
+    <section><h3 class="sec">Files and searches</h3><div class="files">
+      ${e.file && gh ? `<a href="${esc(gh + e.file)}" target="_blank" rel="noopener">This entry on GitHub</a>` : ''}
+      ${e.file ? `<a href="${esc(e.file)}" target="_blank" rel="noopener">This entry as a local file</a>` : ''}
+      ${e.chapterFile && gh ? `<a href="${esc(gh + e.chapterFile)}" target="_blank" rel="noopener">Chapter: ${esc(e.chapter)}</a>` : ''}
+      ${linkList(r[S.images], 'Google Images')}
+      ${linkList(r[S.maps], 'Google Maps')}
+    </div></section>`;
+  const sheet = $('sheet');
+  if (!sheet.open) sheet.showModal();
+  sheet.scrollTop = 0;
+  if (push) history.replaceState(null, '', '#r' + e.run + '-' + e.code);
+  loadPhotos(e);
+}
+
+async function loadPhotos(e) {
+  const box = $('dPhotos');
+  PHOTOS = [];
+  if (!e.photoSources.length) return;
+  const parts = [];
+  let failed = 0;
+  for (const s of e.photoSources) {
+    let files = [];
+    try { files = await filesFor(s.title); } catch (err) { failed++; }
+    if (CURRENT !== e) return;
+    const from = s.from === 'Style' || s.from === 'Type' ? `This ${e.runInfo.entry_word || 'entry'}` : s.from;
+    const link = `<a href="https://commons.wikimedia.org/wiki/${esc(encodeURI(s.title.replace(/ /g, '_')))}" target="_blank" rel="noopener">${esc(s.title)}</a>`;
+    const start = PHOTOS.length;
+    files.forEach(f => PHOTOS.push(f));
+    parts.push(`<p class="pgroup">${esc(from)} · ${link}${files.length ? '' : ' · no photos returned'}</p>` +
+      (files.length ? `<div class="photos">${files.map((f, i) => `<figure data-i="${start + i}" title="${esc(f.title.replace(/^File:/, ''))}"><img src="${esc(f.thumb)}" alt="${esc(f.title.replace(/^File:/, ''))}" loading="lazy"></figure>`).join('')}</div>` : ''));
+    box.innerHTML = parts.join('');
+  }
+  if (failed === e.photoSources.length) box.innerHTML = '<p class="pmsg">Could not reach Wikimedia Commons. The photos need an internet connection; the links below each heading still work.</p>' + parts.join('');
+}
+
+function step(dir) {
+  if (!CURRENT) return;
+  const i = SHOWN.findIndex(x => x.key === CURRENT.key);
+  const n = SHOWN[(i + dir + SHOWN.length) % SHOWN.length];
+  if (n) openEntry(n.key);
+}
+
+/* ---------- lightbox ---------- */
+let LBI = 0;
+function bigUrl(f) {
+  if (f.w && f.w > 960 && /\/330px-/.test(f.thumb)) return f.thumb.replace('/330px-', '/960px-');
+  return /\.(jpe?g|png|gif|webp)$/i.test(f.url || '') ? f.url : f.thumb;
+}
+function showPhoto(i) {
+  const f = PHOTOS[i];
+  if (!f) return;
+  LBI = i;
+  const img = $('lbImg');
+  img.onerror = () => { img.onerror = null; img.src = f.thumb; };
+  img.src = bigUrl(f);
+  img.alt = f.title.replace(/^File:/, '');
+  $('lbCap').innerHTML = `<b>${esc(f.title.replace(/^File:/, ''))}</b>
+    ${f.desc ? `<span>${esc(f.desc)}</span>` : ''}
+    <span>${[f.date && 'Date: ' + f.date, f.artist && 'By ' + f.artist, f.license].filter(Boolean).map(esc).join(' · ')}</span>
+    <a href="${esc(f.page)}" target="_blank" rel="noopener">Open on Wikimedia Commons</a>`;
+  if (!$('lb').open) $('lb').showModal();
+}
+
+/* ---------- events ---------- */
+function bind() {
+  $('groups').addEventListener('click', ev => {
+    const b = ev.target.closest('.chip');
+    if (!b || b.disabled || !b.dataset.g) return;
+    const list = state.sel[b.dataset.g], v = b.dataset.v, i = list.indexOf(v);
+    i < 0 ? list.push(v) : list.splice(i, 1);
+    render();
+  });
+  $('q').addEventListener('input', () => { state.q = $('q').value; render(); });
+  $('deep').addEventListener('change', () => { state.deep = $('deep').checked; render(); });
+  $('sort').addEventListener('change', () => { state.sort = $('sort').value; render(); });
+  $('firstonly').addEventListener('change', () => { state.first = $('firstonly').checked; render(); });
+  $('reset').addEventListener('click', () => {
+    GROUPS.forEach(g => state.sel[g.id] = []);
+    state.q = ''; state.first = false; state.deep = false;
+    $('q').value = ''; $('firstonly').checked = false; $('deep').checked = false;
+    render();
+  });
+  $('grid').addEventListener('click', ev => {
+    const card = ev.target.closest('.card');
+    if (!card) return;
+    const e = BYKEY.get(card.dataset.key), cb = ev.target.closest('[data-copy]');
+    if (cb) { ev.stopPropagation(); copyText(e[cb.dataset.copy], cb); return; }
+    openEntry(card.dataset.key);
+  });
+  $('grid').addEventListener('keydown', ev => {
+    const card = ev.target.closest('.card');
+    if (card && ev.target === card && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); openEntry(card.dataset.key); }
+  });
+  $('dBody').addEventListener('click', ev => {
+    const c = ev.target.closest('[data-copyp]');
+    if (c) { copyText(CURRENT[c.dataset.copyp], c); return; }
+    const t = ev.target.closest('[data-toggle]');
+    if (t) { const box = $(t.dataset.toggle); box.classList.toggle('open'); t.textContent = box.classList.contains('open') ? 'Show less' : 'Show all'; return; }
+    const sb = ev.target.closest('[data-search]');
+    if (sb) { runSearch(sb); return; }
+    const fig = ev.target.closest('figure[data-i]');
+    if (fig) showPhoto(+fig.dataset.i);
+  });
+  $('dClose').addEventListener('click', () => $('sheet').close());
+  $('dPrev').addEventListener('click', () => step(-1));
+  $('dNext').addEventListener('click', () => step(1));
+  $('sheet').addEventListener('close', () => { CURRENT = null; if (location.hash) history.replaceState(null, '', location.pathname + location.search); });
+  $('sheet').addEventListener('click', ev => { if (ev.target === $('sheet')) $('sheet').close(); });
+  $('sheet').addEventListener('keydown', ev => {
+    if ($('lb').open || /INPUT|TEXTAREA|SELECT/.test(ev.target.tagName)) return;
+    if (ev.key === 'ArrowLeft') step(-1);
+    if (ev.key === 'ArrowRight') step(1);
+  });
+  $('lbClose').addEventListener('click', () => $('lb').close());
+  $('lbPrev').addEventListener('click', () => showPhoto((LBI - 1 + PHOTOS.length) % PHOTOS.length));
+  $('lbNext').addEventListener('click', () => showPhoto((LBI + 1) % PHOTOS.length));
+  $('lb').addEventListener('keydown', ev => {
+    if (ev.key === 'ArrowLeft') { ev.stopPropagation(); showPhoto((LBI - 1 + PHOTOS.length) % PHOTOS.length); }
+    if (ev.key === 'ArrowRight') { ev.stopPropagation(); showPhoto((LBI + 1) % PHOTOS.length); }
+  });
+  $('lb').addEventListener('click', ev => { if (ev.target === $('lb')) $('lb').close(); });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !$('sheet').open) { ev.preventDefault(); $('q').focus(); }
+  });
+  window.addEventListener('hashchange', fromHash);
+  if (matchMedia('(max-width:899px)').matches) $('more').open = false;
+}
+function fromHash() {
+  const m = location.hash.match(/^#r(\d+)-(.+)$/);
+  if (m) openEntry(`${m[1]}:${decodeURIComponent(m[2])}`, false);
+}
+
+/* ---------- start ---------- */
+async function start() {
+  try { LIB = await loadLibrary(); } catch (e) { LIB = null; }
+  if (!LIB) {
+    $('loader').innerHTML = `<p><b>The library data did not load.</b> Open this page from the <code>docs/architecture-library</code> folder of the repo, beside <code>library-data.js</code>. If that file is missing, rebuild it with <code>process/publish_library.py</code>.</p>`;
+    return;
+  }
+  ENTRIES = build(LIB);
+  ENTRIES.forEach(e => BYKEY.set(e.key, e));
+  $('loader').remove();
+  $('filters').hidden = false;
+  const runs = LIB.runs.map(r => `Run ${r.run}`).join(' and ');
+  $('sub').textContent = `Architecture library · ${ENTRIES.length} entries from ${runs} · photos live from Wikimedia Commons`;
+  $('q').value = state.q; $('deep').checked = state.deep; $('sort').value = state.sort; $('firstonly').checked = state.first;
+  $('foot').innerHTML = `Built from the CSV files of each run on ${esc(LIB.generated || '')}. ` +
+    LIB.runs.map(r => `Run ${r.run}: ${esc(r.title)}, ${r.count} ${esc(r.entries_word)} and ${r.example_count} example places.`).join(' ') +
+    ` Photos and their licences belong to their authors on Wikimedia Commons; open a photo to see its author and licence.`;
+  bind();
+  render();
+  fromHash();
+}
+start();
+}
+</script>
+</body>
+</html>

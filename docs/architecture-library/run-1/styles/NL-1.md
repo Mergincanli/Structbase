@@ -1,0 +1,135 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Netherlands](../02_netherlands.md) › NL-1
+
+# NL-1 · Golden Age canal house and its gable family (*grachtenpand*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Urban or civic | Netherlands | High | No |
+
+Data: the `NL-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Urban or civic
+**At a glance:** A slim, tall, deep brick house with its gable to the canal, crowned by one of six dated gable tops and a hoist beam ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house); [Grachtenhuis](https://grachten.museum/en/?p=5673)).
+
+## 1. Name and local term
+
+Dutch canal house, *grachtenpand* (canal-side building) ([funda: Herengracht 423](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print)). The gable tops are the *trapgevel* (stepped gable), *tuitgevel* (spout gable), *halsgevel* (neck gable), *klokgevel* (bell gable), *verhoogde kroonlijst* (raised cornice) and *lijstgevel* (straight cornice front) ([Grachtenhuis](https://grachten.museum/en/?p=5673)). Style, not building type: one narrow brick body with a swappable crown serves the merchant house, the warehouse, rows of identical houses and the double-wide mansion.
+
+## 2. Regions and period
+
+Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prinsengracht and Leidsegracht ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)), and Middelburg in Zeeland ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)). Amsterdam dates its crowns: stepped about 1600–1665, spout 1620–1720, neck 1640–1770, bell 1660–1790, raised cornice in the 18th century, and the straight cornice mostly in the 19th century and until about 1920 ([Grachtenhuis](https://grachten.museum/en/?p=5673)). In the 1940 fire (field 8) Middelburg's cornice fronts fell from about 160 to about 100 ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)), and Rotterdam's centre was destroyed on 14 May 1940 ([Rotterdam Blitz, Wikipedia](https://en.wikipedia.org/wiki/Rotterdam_Blitz)).
+
+## 3. Building types
+
+- **Merchant house.** Basement and loft for trade goods, from the later 17th century often with a back house across a courtyard ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+- **Rows and mansions.** Twin to quintuple houses by one builder, and double-wide houses on two plots, mostly on the Herengracht ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+- **Warehouse.** Spout gables mark warehouses ([Grachtenhuis](https://grachten.museum/en/?p=5673)), which ran up to about 40 m deep ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+
+## 4. Silhouette and roof
+
+- **Body.** "Often slim, high and deep" ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)): long beams were costly, so houses grew back, not wide ([Meischke 2000](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572)).
+- **Crowns.** Stepped; spout, a triangle with semicircular windows, often shuttered; neck, two right angles, often with fruit or flower carving; bell, a neck with rounded shoulders; raised cornice, with the hoist hatch in its raised centre; straight cornice ([Grachtenhuis](https://grachten.museum/en/?p=5673)). Neck crowns were often Bentheim sandstone with volutes and a small pediment, as stated for the Zaan region ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Roof.** Tiled timber roof with lead gutters ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)); the lead painted white or red ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)).
+- **Pitch.** Not measured on canal houses; Dutch roofs were at least 45°, late-medieval ones 60° or more, and 17th-century lead pediments 22½° ([Janse, DBNL](https://dbnl.org/tekst/jans353hout01_01/jans353hout01_01_0004.php)). Estimate: main roof 50–60°, ridges running back from the gable, so the skyline is a row of separate crowns.
+
+## 5. Facade
+
+- **Brick.** Bare brick of 18–19 × 9 × 4.3 cm in lime mortar ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)), sometimes oiled to one tone or painted ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)), dark grey at Leidsegracht 1 ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+- **Windows.** Stone-coloured cross windows (*kruiskozijnen*) came first, then sashes ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)), set in deep reveals, with two tall sashes on the main floor ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+- **Storeys.** Four living floors over a basement ([funda: Herengracht 423](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print)).
+- **Raised entrance.** The main floor (*bel-étage*) could sit "seven to nine steps above street level", though many stoops went in the 19th century ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)), with the basement half a floor down ([TU Delft thesis](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download)); stone steps lead to a black panelled door under a barred fanlight ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+- **1880s body.** Herengracht 538 (1885) is three windows wide with a first-floor bay window (*erker*) ([mva: Herengracht 538](https://mva.nl/en/koop/woningen/herengracht-538)).
+
+**Palette:** red-brown brick; white sashes, dark olive on some after about 1780; doors and shutters dark canal green (*grachtengroen*) after 1850, earlier copper green, soft green or purplish brown, oxblood on Renaissance shutters; black iron anchors; grey-blue painted stone plinths; red-brown to purple stoop railings; white or red roof lead ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)).
+
+## 6. Signature details
+
+- **Hoist beam.** The *hijsbalk* (hoist beam) and pulley at the peak ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+- **Gable stones.** Carved sandstone picture stones (*gevelstenen*) set in the brick, once painted ([Rijksmuseum: Fortuna](https://www.rijksmuseum.nl/nl/collectie/object/Gevelsteen-met-Fortuna--00528e7a9cafa16f64c6bf18951528be); [Rijksmuseum: Soldatengasthuis](https://www.rijksmuseum.nl/nl/collectie/object/BK-AM-77-A--2a13506c3c8efc1e75929f2df0a48e21)); year stones such as 1606 on Singel 423 ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
+- **Pilasters.** Philips Vingboons' fronts stack pilasters up to the neck gable ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Ironwork.** Wall anchors (*muurankers*) and the stoop railing (*stoephek*) ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)).
+
+**Street furniture:** red-brown cast-iron *Amsterdammertje* bollards with the city's three St Andrew's crosses, a standard model from 1915 ([Amsterdammertje, Wikipedia](https://en.wikipedia.org/wiki/Amsterdammertje)); canal lamps of the *Kroonlantaarn* and *Rittlerlantaarn* types, known now from replicas ([Selux](https://www.selux.com/NOR/en/cases/grachten-lanterns-amsterdam)); hard-fired, brown to purplish *klinker* brick paving ([nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen))).
+
+## 7. Typical proportions
+
+- **Plot width.** 18 to 26 Amsterdam feet, 5.06–7.31 m at 28.13 cm a foot ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)). City plots ran 3–5 m, and frames were set out in whole and half feet, often 1:2 ([Meischke 2000](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572)).
+- **Storeys.** Basement ceilings 2.29 and 2.27 m; main-floor ceilings 3.81 m (Herengracht 423) and 4.15 m (Leidsegracht 1); attic headroom 1.85 m under the trusses of a house of 1733 ([funda](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print); [mva](https://mva.nl/en/koop/woningen/herengracht-538); [Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf); [TU Delft thesis](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download)). Upper floors: not measured.
+- **Window axes.** Four sashes over "more than eight metres" ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)): over 2 m per axis.
+- **Panes.** In an 1812 pattern book, fronts three windows by three, panes 18 × 21½ and 14 × 19½ *duim* (inches), upper sashes three panes by four (OCR reading: doubtful figure, check) ([Meischke and Zantkuijl 2006](https://bulletin.knob.nl/index.php/knob/article/download/Meischke15/657/707)). Estimate at 2.57 cm a *duim* ([Meertens](https://mgw.meertens.knaw.nl/maat/70)): panes about 46 × 55 and 36 × 50 cm, a sash about 1.1 × 2.0 m of glass.
+- **Walls.** One or one and a half bricks, 18–28 cm ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)); gable stones 80 × 86 × 13 cm and 103.3 × 121 cm ([Rijksmuseum: Fortuna](https://www.rijksmuseum.nl/nl/collectie/object/Gevelsteen-met-Fortuna--00528e7a9cafa16f64c6bf18951528be); [Rijksmuseum: Soldatengasthuis](https://www.rijksmuseum.nl/nl/collectie/object/BK-AM-77-A--2a13506c3c8efc1e75929f2df0a48e21)).
+
+**Kit fit:** A 5.1–7.3 m front is 1.3–1.8 bays: build a 1.5-bay (600 cm) house module and a 2-bay double-wide one, two window axes per bay. The main floor is much taller than 350 cm: estimate 3.81–4.15 m ceiling plus about 30 cm of floor (assumed) = 4.1–4.45 m, so add a **450 cm main-floor piece** over a basement piece of about 260 cm (2.27–2.29 m plus 30 cm) half below the pavement; keep 350 cm above until measured. Real walls (18–28 cm) are thinner than the kit's 40 cm.
+
+## 8. Damaged and ruined look
+
+- **Layers.** Brick walls on heavy beams over paired timber piles "13 to 20 meters long", which rot unless kept under water; pine floor beams with tarred heads ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)).
+- **Middelburg, 17 May 1940.** Shelling lit fires that a north-east wind spread through the evacuated town; roofs and wooden floors fell in, leaving blackened walls; unsafe walls were pulled down; nearly 600 buildings were lost ([Bombardement van Middelburg](https://wikiwand.com/nl/articles/Bombardement_van_Middelburg)).
+- **Burnt shell.** Estimate: a tall blackened slab with empty windows and beam sockets in the party walls, the unbraced crown leaning or fallen first; a gap shows the neighbours' inner walls.
+
+## 9. Weathering and vegetation
+
+- **Subsidence.** Corner houses sag and bulge toward the alley and are held with iron cross ties ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)); houses lean ([TU Delft thesis](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download)).
+- **Moss, soot, ivy.** Not documented online for canal houses.
+
+## 10. Architects and builders
+
+- **Philips Vingboons:** the first neck gable, at Herengracht 168 ([Grachtenhuis](https://grachten.museum/en/?p=5673)), and the Cromhout houses, 1660–62 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Johannes van Straaten:** an 1812 drawing book of four town-house fronts ([Meischke and Zantkuijl 2006](https://bulletin.knob.nl/index.php/knob/article/download/Meischke15/657/707)).
+
+## 11. Real examples
+
+- **Cromhout houses (Cromhouthuizen), Herengracht 364–370, Amsterdam (Noord-Holland)**. Four neck-gabled houses in a row by Vingboons, 1660–62 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
+  - Maps: [Google Maps: Herengracht 364, Amsterdam](https://www.google.com/maps/search/?api=1&query=Herengracht+364,+Amsterdam)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cromhouthuizen".
+  - Images: [Google Images: canal house neck gable Cromhouthuizen Amsterdam](https://www.google.com/search?tbm=isch&q=canal+house+neck+gable+Cromhouthuizen+Amsterdam)
+- **Herengracht 168, Amsterdam (Noord-Holland)**. Vingboons' first neck gable; with Nieuwe Herengracht 99 (raised cornice), Oudezijds Voorburgwal 14 (stepped) and Zandhoek 10 (a spout gable on a house) it gives four crowns for one body ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
+  - Maps: [Google Maps: Herengracht 168, Amsterdam](https://www.google.com/maps/search/?api=1&query=Herengracht+168,+Amsterdam)
+  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; not specific to this house)
+  - Images: [Google Images: grachtenpand Herengracht 168 Amsterdam](https://www.google.com/search?tbm=isch&q=grachtenpand+Herengracht+168+Amsterdam)
+- **Leidsegracht 1, Amsterdam (Noord-Holland)**. A four-bay, double-width front of five levels, a 17th-century body under an 18th-century cornice with three balusters; Rijksmonument 3316, dated 1625–50 in one place of its brochure and 1675 in another ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+  - Maps: [Google Maps: Leidsegracht 1, Amsterdam](https://www.google.com/maps/search/?api=1&query=Leidsegracht+1,+Amsterdam)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Leidsegracht 1".
+  - Images: [Google Images: canal house cornice Leidsegracht 1 Amsterdam](https://www.google.com/search?tbm=isch&q=canal+house+cornice+Leidsegracht+1+Amsterdam)
+
+## 12. Nano Banana 3 prompt
+
+> A row of four Amsterdam canal houses on the Herengracht as it stood in the 1930s, seen across the water. Draw slim, tall, deep brick fronts in red-brown, one painted dark grey, each with a different crown: a stepped gable, a spout gable with shuttered semicircular windows, a sandstone neck gable with volutes and fruit carving, and a straight cornice with three balusters. Add a hoist beam at each peak, white sashes in deep reveals, taller on the raised main floor, stone steps with a red-brown iron railing to a black or canal-green door, and one carved gable stone. Pave the quay with brown klinker bricks and line it with red-brown cast-iron bollards. Leave out post-war shopfronts, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Het Grachtenhuis: canal-district architecture](https://grachten.museum/en/?p=5673): the six gable tops and their dates, hoist hatch, year stone, example addresses.
+- [Pellemans 2007: kleurenbeleid binnenstad, Amsterdam (PDF)](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf): historic paint colours by period and building part, ironwork terms.
+- [Getty Conservation Institute: Our Lord in the Attic, construction](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html): piles, brick size, wall thickness, beams, roof, cross ties.
+- [Broersma: Leidsegracht 1 brochure (PDF)](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf): front, cornice, sashes, steps, door, 4.15 m main floor (single building).
+- [Canal house (Wikipedia)](https://en.wikipedia.org/wiki/Canal_house): silhouette, plot widths, building types, hoist beam, raised entrance.
+- [Meischke 2000 (Bulletin KNOB, PDF)](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572): narrow plots, foot module.
+- [Meischke and Zantkuijl 2006 (Bulletin KNOB, PDF)](https://bulletin.knob.nl/index.php/knob/article/download/Meischke15/657/707): the 1812 pattern book and its panes.
+- [Janse, Houten kappen in Nederland, ch. 1 (DBNL)](https://dbnl.org/tekst/jans353hout01_01/jans353hout01_01_0004.php): Dutch roof pitches and 22½° pediments.
+- [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): Vingboons and the Cromhout houses.
+- [Monumenten in Nederland: Zeeland, Middelburg (DBNL)](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php): Middelburg's canal houses and their 1940 losses.
+- [funda: Herengracht 423](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print) and [mva: Herengracht 538](https://mva.nl/en/koop/woningen/herengracht-538): storeys, ceiling heights, 1885 front (single buildings).
+- [TU Delft thesis: Oudezijds Voorburgwal 136 (PDF)](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download): basement level, attic headroom, lean.
+- [Rijksmuseum: Gevelsteen met Fortuna](https://www.rijksmuseum.nl/nl/collectie/object/Gevelsteen-met-Fortuna--00528e7a9cafa16f64c6bf18951528be) and [Rijksmuseum: gable stone of the Soldatengasthuis](https://www.rijksmuseum.nl/nl/collectie/object/BK-AM-77-A--2a13506c3c8efc1e75929f2df0a48e21): gable-stone sizes, stone and paint traces.
+- [Bombardement van Middelburg (Dutch Wikipedia via Wikiwand)](https://wikiwand.com/nl/articles/Bombardement_van_Middelburg) and [Rotterdam Blitz (Wikipedia)](https://en.wikipedia.org/wiki/Rotterdam_Blitz): damage of May 1940.
+- [Amsterdammertje (Wikipedia)](https://en.wikipedia.org/wiki/Amsterdammertje), [Selux: Grachten lanterns, Amsterdam](https://www.selux.com/NOR/en/cases/grachten-lanterns-amsterdam) and [nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen)) (via Run 4's common chapter): street furniture and paving.
+- [P+: Zaanse gevels (PDF)](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf): sandstone neck crowns.
+- [Meertens: oude maten, duim](https://mgw.meertens.knaw.nl/maat/70): the Amsterdam *duim*.
+- [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands): style category, checked by name and file count only.
+
+## 14. Confidence
+
+**Confidence: High.** Gable chronology, plot widths, construction layers and paint palette are solid; storey heights come from three houses sold through agents, roof pitch only from general Dutch figures, and weathering is undocumented.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Canal-house storeys above the main floor (NL-1).** First to third floors and attic as one measured section; only basement and main-floor ceilings were found, all from sale listings. Look in: the house files of the Vereniging Hendrick de Keyser; building-history reports of Monumenten en Archeologie, Amsterdam; drawings of Museum Van Loon or Huis Bartolotti; or measure.
+- **Canal-house roof pitches (NL-1).** Only general Dutch figures were found. Look in: the later chapters of Janse's *Houten kappen in Nederland 1000–1940* on DBNL (only the first was opened).
+- **Sash sizes and glazing by period (NL-1).** Only the 1812 pattern book was found, as a doubtful OCR reading. Look in: Meischke and Zantkuijl, *Het Nederlandse woonhuis van 1300–1800*; the RCE's guidance on historic windows; or measure.
+- **Hoist beams, stoops and gable stones (NL-1).** Hoist-beam lengths and hook types, stoop heights, railing patterns and where gable stones sit. Look in: the Stadsarchief Amsterdam image bank; the Vereniging Vrienden van de Amsterdamse Gevelsteen; measure on the street.
+- **The Amsterdam foot (NL-1).** 28.13 cm on Wikipedia's canal-house page; 11 *duim* of 2.57 cm, the Meertens figure, would make it about 28.3 cm, but the 11 is not confirmed. Look in: the Meertens Institute's "Oude Nederlandse maten en gewichten" page for Amsterdam.
+- **Canal lamps, bridges and quays before 1940 (NL-1).** Dates, heights and colours of the original *Kroonlantaarn* and *Rittlerlantaarn*; quay walls and bridges before Kramer; canal-side trees. Look in: the Stadsarchief Amsterdam image bank; the city's bridges and quay-walls programme; the Amsterdam Museum.
+
+More gaps that apply here: [Not documented online › Netherlands](../12_not-documented-online.md#netherlands).

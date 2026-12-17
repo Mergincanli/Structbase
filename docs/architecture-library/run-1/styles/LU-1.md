@@ -1,0 +1,127 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Luxembourg](../04_luxembourg.md) › LU-1
+
+# LU-1 · Fortress-town old quarters (Ville Haute, Grund, Pfaffenthal, Clausen)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Urban or civic | Luxembourg | Medium | No |
+
+Data: the `LU-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Urban or civic
+**At a glance:** Plain rendered houses under steep four-sided slate roofs, on the old ramparts and down in the valley quarters, among sandstone cliffs cut with casemates, round towers and gates ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+
+## 1. Name and local term
+
+The fortress-town old quarters of Luxembourg City. The local names are place names: the *Ville Haute* (upper town) on the plateau; the lower towns of Grund, Pfaffenthal and Clausen in the valleys; the Bock rock with its *casemates* (chambers and passages dug into the rock); and the Corniche, a street of houses on the ramparts ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)). Style, not building type: plain rendered houses under steep slate roofs packed against the walls, cliffs, gates and towers of a former fortress, so one kit covers houses, rampart walls, gates, towers, bridges and rock openings; a gate or a bridge is a signature piece inside the style.
+
+## 2. Regions and period
+
+- **Where.** Luxembourg City only.
+- **Fortress works.** The works run from a 16th-century rampart, to which the Three Towers Gate belongs, to Fort Thüngen of 1732, and the casemates were dug in the 17th and 18th centuries ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **End of the fortress.** The Treaty of London of 11 May 1867 required the major fortifications to be dismantled and forbade rebuilding them ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)). Estimate: a 1930s scene shows a town grown around partly demolished works.
+- **Houses.** No building dates for the houses were found online.
+
+## 3. Building types
+
+- **Rampart town houses.** The Corniche houses stand on the 17th-century ramparts and are called "typical of the local style" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Valley-quarter houses.** Grund has corner and riverside houses, such as the three the City restored for social rent ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)).
+- **Gates and towers.** The Three Towers Gate, the Grund Gate (or Spanish Gate), the round "Three Acorns" towers of Fort Thüngen and the Wenzel wall with its towers ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Bridge and casemates.** The Castle Bridge and the casemates "dug in the sandstone rock" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Palace.** The Grand Ducal Palace, the city hall from 1572 to 1795 ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
+
+## 4. Silhouette and roof
+
+- **Steep hipped roofs.** The Corniche houses have "steep, four-sided roofs" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Pitch and slate.** Luxembourg's national model rules for protected sectors ask for at least two equal slopes at 30 to 42 degrees in natural slate, black or anthracite and not glossy, with unglazed terracotta tiles only where a tiled roof is historically handed down ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Dormers.** The same rules allow one type of roof opening per slope, and each dormer must be narrower than the façade windows and lined up with the openings below ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Towers.** The roof forms of the round towers and gate towers (field 3) are not described in the sources opened.
+
+## 5. Facade
+
+- **Mineral render.** The national model rules ask for fronts in mineral render (*enduit minéral*) in traditional regional colours, with nothing glossy or bright; other materials may cover at most 25% of a main front, and nothing meant to be rendered may be left bare ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Lime render.** Traditional render is "chaux, sable et eau" (lime, sand and water) and takes its colour from the sand; new render should match the old renders nearby ([INPA: heritage and energy](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+- **Building stone.** The country's building stones are Luxembourg sandstone (Ernzen stone, for example), Gilsdorf sandstone and Rumelange limestone ([INPA: heritage and energy](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+- **Openings.** Window and door shapes, shopfronts and storey counts are not documented online.
+
+**Palette:** matt black or anthracite slate ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)); render in the colour of local sand, which no source names (pale ochre to buff is a reading of the sources); sandstone, which in the wider Luxembourg, Saar and Trier region runs from pale yellowish through dark red to mid-brown ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); the colour of the city's own cliffs and walls is not described online.
+
+## 6. Signature details
+
+- **Casemate openings.** Openings in the cliff faces, beside bastions, round towers and gates ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Two-level bridge.** The Castle Bridge stands "on two levels, with four passages at different heights" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+
+**Street furniture:** Not documented online for this style. Run 4 found almost nothing for Luxembourg: the state post dates from 1842, but no page gives the colour or model of its boxes ([Wikipedia: Post Luxembourg](https://en.wikipedia.org/wiki/Post_Luxembourg)).
+
+## 7. Typical proportions
+
+- **Bays.** Corniche fronts are two, three or five window bays wide ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Roof edges.** Eaves project at most 0.15 m, gutter excluded, and gable verges at most 0.05 m ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Depth and attic.** The rules allow a habitable depth of 12 m, or 14 m where a building is already deeper, and a usable attic of at most 60% of the floor below ([INPA model rules](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+
+**Kit fit:** No storey heights or bay widths were found online; measure a Corniche or Grund front on the street. The 12 m depth is three 400 cm bays (12 ÷ 4 = 3). Estimate: over a 12 m depth a roof of 30 to 42 degrees rises 3.5 m (6 m × tan 30°) to 5.4 m (6 m × tan 42°), one to one and a half 350 cm storeys, with almost no overhang.
+
+## 8. Damaged and ruined look
+
+- **Render over masonry.** Estimate: broken render exposes rough masonry; what that masonry is made of is not documented online.
+- **Timber roofs.** The corner house at 38 rue de Trèves and 3 rue du Rahm keeps its original timber roof framing, visible on the top floor ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)). Estimate: a burnt roof shows timber trusses between masonry walls.
+- **Dismantled fortress.** Estimate, from the 1867 treaty: cut-down bastions and wall stumps are period-correct ruins.
+- **War.** The German occupiers used the Grand Ducal Palace as a concert hall and tavern ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)); damage to the old quarters was not researched.
+
+## 9. Weathering and vegetation
+
+- **Not documented online.** The walk calls Grund a "harmonious mixture of architecture and nature" but names no plants ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)); moss on north-facing sandstone and ivy on the bastions are a researcher's guess, not a source.
+
+## 10. Architects and builders
+
+- **Vauban-era works.** The Beck Bastion of 1644 was reinforced in the late 1680s, the work the walk calls the "Vauban fortifications" ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Palace wing.** Gédéon Bordiau and the state architect Charles Arendt designed a new palace wing for Grand Duke Adolphe ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
+- **House builders.** Not documented online.
+
+## 11. Real examples
+
+- **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+  - Maps: [Google Maps: Chemin de la Corniche, Luxembourg](https://www.google.com/maps/search/?api=1&query=Chemin+de+la+Corniche,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chemin de la Corniche".
+  - Images: [Google Images: Luxembourg old quarters Chemin de la Corniche](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Chemin+de+la+Corniche)
+- **21 rue Munster, Grund, Luxembourg City (Luxembourg)**. A historic house on the Alzette, restored by the City for social rent; its date is not given and its front is newly restored, so check it before use ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)).
+  - Maps: [Google Maps: 21 rue Munster, Luxembourg](https://www.google.com/maps/search/?api=1&query=21+rue+Munster,+Luxembourg)
+  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; not specific to this house)
+  - Images: [Google Images: Luxembourg old quarters rue Munster Grund](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+rue+Munster+Grund)
+- **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+  - Maps: [Google Maps: Casemates du Bock, Montée de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Casemates+du+Bock,+Mont%C3%A9e+de+Clausen,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bock casemates".
+  - Images: [Google Images: Luxembourg fortress Bock casemates Castle Bridge](https://www.google.com/search?tbm=isch&q=Luxembourg+fortress+Bock+casemates+Castle+Bridge)
+- **Grand Ducal Palace, Luxembourg City (Luxembourg)**. The palace in the upper town was restored in 1991–96, so its fronts are a post-war restoration, and the page opened describes no façade ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
+  - Maps: [Google Maps: Grand Ducal Palace, Luxembourg](https://www.google.com/maps/search/?api=1&query=Grand+Ducal+Palace,+Luxembourg)
+  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories)
+  - Images: [Google Images: Luxembourg old quarters Grand Ducal Palace](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Grand+Ducal+Palace)
+
+## 12. Nano Banana 3 prompt
+
+> Four rendered town houses on the Chemin de la Corniche, Luxembourg City, on the old fortress rampart, as it stood in the 1930s. Draw steep hipped roofs at about 40 degrees in matt black slate; one small dormer type per slope, narrower than the windows below and lined up with them; tight eaves with almost no overhang; fronts of two, three or five window bays in smooth lime render, pale ochre and buff; a tall stone rampart over a sandstone cliff cut with casemate openings; in the background a two-level stone bridge with four passages at different heights and a round fortress tower. Leave out cars, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [UNESCO Luxembourg: Wenzel walk (PDF)](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf): place names, fortress dates and pieces, the 1867 treaty, Corniche houses with steep four-sided roofs and two, three or five bays, casemates, Castle Bridge, Grund, examples.
+- [INPA: Dispositions-types PAG SPIC + PAP QE (PDF)](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf): national model rules for roof pitch, slate and tiles, dormers, render, eaves and verges, depth, attic.
+- [INPA: Patrimoine et efficience énergétique (PDF)](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf): building stones, lime render coloured by its sand.
+- [Paperjam: trois maisons historiques restaurées](https://paperjam.lu/article/trois-maisons-historiques-rest): Grund addresses and restoration, original roof timbers.
+- [Wikipedia: Grand Ducal Palace, Luxembourg](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg): city hall dates, wing architects, wartime use, 1991–96 restoration.
+- [Uni Saarland: Bauernhaustypen (PDF)](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf): regional sandstone colours.
+- [Wikipedia: Post Luxembourg](https://en.wikipedia.org/wiki/Post_Luxembourg), as used in Run 4's common chapter: postal service date, no box colour.
+
+## 14. Confidence
+
+**Confidence: Medium.** The fortress pieces and the roof, dormer and render rules are solid; the houses are thin, with no storey heights, window sizes, named render colours, building dates, war damage or weathering found online.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Old-town rules (LU-1).** Chapter D of the City's PAP QE sets the roof, dormer and colour rules for the Vieille Ville (from p. 74), the Ville Haute (from p. 81) and Grund, Pulvermuhl, Rham, Clausen and Pfaffenthal (from p. 112), but lay beyond the research tool's reach ([Ville de Luxembourg: PAP QE written part](https://www.vdl.lu/sites/default/files/media/document/VDL_PE%20PAPQE_Mopo%2006_%20texte%20coordonn%C3%A9_2023-06.pdf)). Open the PDF in a reader.
+- **Old-town houses (LU-1).** Render colours by name or code, storey heights, plot widths, window sizes, the wall material under the render, and the building dates of the three Grund houses (38 rue de Trèves and 3 rue du Rahm, 21 rue Munster, 22 rue de Trèves). Look in the INPA commune inventories and the Photothèque de la Ville de Luxembourg, or measure on the street.
+- **War damage and weathering (LU-1).** Damage to the old quarters in 1914–18 and 1940–45; moss, algae and ivy on the cliffs and bastions are only a researcher's guess. Look in period photographs at the Photothèque de la Ville de Luxembourg.
+- **Grand Ducal Palace address (LU-1).** The page opened gives none; the rue du Marché-aux-Herbes is a researcher's memory to verify on site.
+
+More gaps that apply here: [Not documented online › Luxembourg](../12_not-documented-online.md#luxembourg).

@@ -1,0 +1,111 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Shared styles: the Alps, the Riviera, the Basque coast and the Danish border](../09_shared-alps-riviera-basque-coast-danish-border.md) › DKDE-1
+
+# DKDE-1 · Uthland-Frisian and West Schleswig thatched brick house (German *Uthlandfriesisches Haus*; Danish *vestslesvigsk gård* with *arkengab*)
+
+| Category | Country or group | Shared by | Confidence | Build first |
+| --- | --- | --- | --- | --- |
+| Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Denmark and Germany | Medium | No |
+
+Data: the `DKDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** A long, low red-brick house under steep reed thatch, with a pointed entrance gable on the south side rising almost to the ridge, white-limed cornices and small-paned white windows.
+
+## 1. Name and local term
+
+English: Uthland-Frisian house; German *Uthlandfriesisches Haus* ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), its entrance gable the *Friesengiebel* ([sanier.de: Friesisch herb, das Friesenhaus](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)). Danish *vestslesvigsk gård*, whose triangular entrance dormer is the *arkengab* ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Style, not building type: one thatched brick range makes farmhouses, captains' houses and town street houses.
+
+## 2. Regions and period
+
+Germany has the island houses of the Uthlande (the North Frisian Islands, the Halligen and the marshes): Haus Olesen of 1617 is the oldest, Tadsen dates from 1741 ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Haus Olesen, "the oldest house on Föhr", was moved from Alkersum and rebuilt in the garden of the Dr.-Carl-Haeberlin-Friesenmuseum ([museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN)). Denmark has the Tønder marsh, Højer, Møgeltønder, Rømø and Fanø, a tradition credited to Frisian settlers of the 1100s ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Caveat: the article sets the islands' pointed gable against a wider mainland gable ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Højer has a steep front dormer (*frontkvist*) instead of the rounded *arkengab* ([Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+
+## 3. Building types
+
+- **Farmhouse.** Haus Olesen's loft held hay and grain, and its window sizes showed which end housed people ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
+- **Captain's house.** The Altfriesisches Haus at Keitum, Sylt ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
+- **Town house.** Single long ranges on Højer's streets ([Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf)).
+
+## 4. Silhouette and roof
+
+- **Long and low.** An east–west range with its doors on the sheltered south side; the pointed entrance gable reaches just under the ridge ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
+- **Thatch.** Steep reed thatch with turf or heather ridges and eaves cut level ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); hipped ends, brick chimneys in the ridge, the thatch curving round the *arkengab* ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **Variants.** Fanø has round-arched or triangular gable dormers and boarded gables; some street houses have red pantiles (*vingetegl*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); Højer adds slate about 1875–1900 and red interlocking tiles on Bedre Byggeskik (Better Building) houses ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+
+## 5. Facade
+
+- **Brick skin.** Red brick round an internal post-and-beam frame, not load-bearing, on field-boulder foundations, usually without a cellar; a split half door (*Klöntür*) ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
+- **Brick and joints.** Large old bricks in cross bond, with scraped lime joints sometimes struck white ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); brick arches over the windows ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **German variants.** Whitewashed brick or red clinker; some round-arched window heads ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)).
+
+**Palette:** brick from dark brown-violet to light red ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); white-limed cornices and door surrounds, white windows ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); doors and frames mostly blue or green ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)); green, black and white at Sønderho on Fanø ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+
+## 6. Signature details
+
+- **Fire gable.** The entrance gable let burning thatch slide off to both sides and kept the way out clear ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
+- **Fire mop.** A long pole with a cloth mop hung on the front to beat out thatch fires ([museum.de](https://www.museum.de/audioguide/80/20/EN)): the kit's signature prop.
+- **Green double door.** A green double panel door of 1670 at Søndergade 11, Højer ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+
+**Street furniture:** not documented online for this style.
+
+## 7. Typical proportions
+
+- **Windows.** Thin glazing bars, 6–8 panes per sash on older windows, some 3 ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Not measured.** Length, depth, eaves height, roof pitch and wall thickness: not documented online.
+
+**Kit fit:** keep 350 cm and 40 cm until a house is measured. Inference: one storey of brick under a tall thatch module, with the entrance gable as a dormer piece the full height of the roof.
+
+## 8. Damaged and ruined look
+
+- **Frame survives.** The house stands on its beam frame and could survive a fallen outer wall; the loft was a refuge in storm surges ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
+- **Fire.** No war damage is recorded. Inference: the thatch burns in minutes, leaving the brick shell and ridge chimneys.
+
+## 9. Weathering and vegetation
+
+- **Lime trim.** Cornice and door-surround limewash is renewed every 5–8 years ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)). Inference: greyed, flaking trim between coats.
+- **Vegetation.** Not documented online.
+
+## 10. Architects and builders
+
+No builders are named. Haus Olesen is named after its last occupant ([museum.de](https://www.museum.de/audioguide/80/20/EN)); the Altfriesisches Haus was the home of the teacher and chronicler C.P. Hansen ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
+
+## 11. Real examples
+
+- **Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)**. About 1748, a museum since 1951, with a thatched roof, brick arches over the windows and a green front door ([Kommandørgården museum](https://kommandoergaardmuseum.dk/en)).
+  - Maps: [Google Maps: Kommandørgården, Juvrevej 60, Rømø](https://www.google.com/maps/search/?api=1&query=Kommand%C3%B8rg%C3%A5rden,+Juvrevej+60,+R%C3%B8m%C3%B8)
+  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories)
+  - Images: [Google Images: Kommandørgården Rømø stråtag](https://www.google.com/search?tbm=isch&q=Kommand%C3%B8rg%C3%A5rden+R%C3%B8m%C3%B8+str%C3%A5tag)
+- **Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)**. A red-brick house of 1804 with an *arkengab* and a bay window (*karnap*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+  - Maps: [Google Maps: Sønderbyvej 32, Møgeltønder](https://www.google.com/maps/search/?api=1&query=S%C3%B8nderbyvej+32,+M%C3%B8gelt%C3%B8nder)
+  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories)
+  - Images: [Google Images: vestslesvigsk gård arkengab Møgeltønder](https://www.google.com/search?tbm=isch&q=vestslesvigsk+g%C3%A5rd+arkengab+M%C3%B8gelt%C3%B8nder)
+- **Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)**. A captain's house, built in 1739 by the page's text though its heading says "seit 1640" ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
+  - Maps: [Google Maps: Altfriesisches Haus, Keitum](https://www.google.com/maps/search/?api=1&query=Altfriesisches+Haus,+Keitum)
+  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
+  - Images: [Google Images: Altfriesisches Haus Keitum](https://www.google.com/search?tbm=isch&q=Altfriesisches+Haus+Keitum)
+
+## 12. Nano Banana 3 prompt
+
+> Kommandørgården at Toftum on the island of Rømø, Denmark, as it stood in the 1930s, with a neighbouring farmhouse along the village lane. Draw long, low houses on an east–west axis with their doors on the south side; red to brown-violet brick in cross bond with white-struck lime joints on a field-boulder base; steep reed thatch with hipped ends and brick chimneys in the ridge; a pointed entrance gable rising almost to the ridge, the thatch curving round it; brick arches over the windows; white-limed cornices; small-paned white windows with thin glazing bars; a green split front door; a long pole with a cloth fire mop hanging on the front. Leave out skylights, plastic windows and concrete roof tiles. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Wikipedia (en): Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house): name, region, dates, layout, gable, construction, door, colours.
+- [SLKS (Danish Agency for Culture and Palaces): Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf): *arkengab*, Danish range, roofs, brick, colours, Sønderbyvej 32.
+- [Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf): thatch, later roofs, brick and joints, lime trim, windows, Søndergade 11.
+- [museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN): fire gable, fire mop, loft, frame, windows, re-erection.
+- [sanier.de: Friesisch herb, das Friesenhaus](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus): *Friesengiebel*, German wall and door variants (general building guide).
+- [Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf): Højer long ranges.
+- [Kommandørgården museum](https://kommandoergaardmuseum.dk/en): date, museum, thatch, arches, green door.
+- [Sylt Marketing: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640): captain's house, conflicting dates, C.P. Hansen.
+
+## 14. Confidence
+
+**Confidence: Medium.** Materials, colours, the entrance gable and its fire role are well sourced on both sides of the border; no length, height or pitch was found, and the German monument list could not be opened.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Frisian house dimensions (DKDE-1).** Length, depth, eaves height, roof pitch and wall thickness; Tadsen's location; which Højer addresses are thatched long houses; whale-jaw fences on Rømø. Look in: the Kreis Nordfriesland monument list (blocked to the fetch tool); the Söl'ring Museen; measure Kommandørgården or the Keitum house.
+
+More gaps that apply here: [Not documented online › the Alps, the Riviera, the Basque coast and the Danish border](../12_not-documented-online.md#the-alps-the-riviera-the-basque-coast-and-the-danish-border).

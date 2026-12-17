@@ -1,0 +1,129 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [Luxembourg](../04_luxembourg.md) › LU-2
+
+# LU-2 · Belle Époque boulevards and corporate palaces (Plateau Bourbon, ARBED)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Urban or civic | Luxembourg | Medium | No |
+
+Data: the `LU-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Urban or civic
+**At a glance:** Stone-fronted hotels, banks and company palaces on French and Belgian models along a curving boulevard, marked by a corner dome, a 46 m clock tower and a French-château steel headquarters ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf); [Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf); [Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+
+## 1. Name and local term
+
+Luxembourg's Belle Époque boulevard architecture. The source calls it historicism or eclecticism on French and Belgian models and does not use the label "Belle Époque"; its home is the *Plateau Bourbon* (the Bourbon plateau), with the Avenue de la Liberté, the Avenue de la Gare and the station quarter ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)). Wikipedia calls the savings bank "French-inspired Neo-Renaissance with Art Nouveau elements" ([Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building)). Style, not building type: one historicist vocabulary of stone fronts, corner domes, towers and dormered roofs runs through hotels, shops, a bank, a railway office and a company headquarters.
+
+## 2. Regions and period
+
+- **Where.** Luxembourg City: the Avenue de la Liberté runs from the Adolphe Bridge at its north end to the central station at its south end ([Wikipedia: Avenue de la Liberté](https://en.wikipedia.org/wiki/Avenue_de_la_Libert%C3%A9)).
+- **When.** Building ran from the station, inaugurated in 1907, through Konditorei Weber (1908), Haus Wirtz (1910), the Hôtel de Paris (1909–12) and Hotel Molitor (1913–14) ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)), to the ARBED palace, inaugurated in December 1922 ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)), and the savings bank's east extension of 1933 ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)). The dates peak in 1907–14.
+- **Later changes.** The Hôtel de Paris was gutted in 1978, when the BIL bank bought it, keeping only its protected front; Hotel Molitor's renovations of 1965–66 and 1974–75 changed its front little ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+
+## 3. Building types
+
+- **Hotels.** The Hôtel de Paris and Hotel Molitor ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Shops and a pastry shop.** The plateau has houses with shops and a pastry shop, Konditorei Weber ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Bank and railway office.** The State Savings Bank and the railway administration face each other at the southern end of the Adolphe Bridge ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Corporate palace.** The headquarters of the ARBED steel company ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+
+## 4. Silhouette and roof
+
+- **Corner dome.** Hotel Molitor's corner dome "originally had a two-storey superstructure" ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Clock tower.** The savings bank's tower is 46.10 m high (46 m per Wikipedia): rectangular at the base, chamfered at the upper floor, then polygonal, with its clock facing east ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf); [Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building)).
+- **Gabled dormers.** The savings bank has dormers with triangular gables ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **Corner turrets.** The railway administration has a small tower on its north-east corner and a turret-like north-west pavilion ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+- **Château block.** ARBED follows 17th- and 18th-century French château architecture: two wings joined to a central block on the avenue side, a courtyard of honour on the valley side linked by a portico, and representation rooms under the roof ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+- **Rare Jugendstil.** Art Nouveau touches are rare, one being the roof of Hotel Graaf ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)); other roofs are not described online.
+
+## 5. Facade
+
+- **Paris balconies.** The Hôtel de Paris has gridded balconies after Haussmann's Paris ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Pilasters and bay window.** Haus Wirtz has Corinthianising pilasters, a two-storey bay window and corbelled cornices ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Brick arcades.** Konditorei Weber is plainer, with red-brick blind arcades on Belgian-Flemish models ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Sandstone fronts.** The savings bank has fronts of Larochette sandstone on foundations of Gilsdorf stone ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)); the railway administration has a basalt plinth, ashlar of Ernzen sandstone, rendered pilaster strips and railed balconies on its central axes ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+- **French stone at ARBED.** Philippart names Comblanchien and Savonnières stone from France, chosen over local stone, together with copper; Wikipedia calls the front "sandstone" ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf); [Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+
+**Palette:** French limestone and copper at ARBED ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)); Larochette and Ernzen sandstone of undescribed colour ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)); red brick at Weber ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)). Pale limestone, a dark grey basalt plinth and green copper are a reading of the sources.
+
+## 6. Signature details
+
+- **Pediment group.** Over the ARBED entrance, Mercury crowns Victoria, with putti holding globes, coins, a cogwheel and fruit, and "modern" appliqués for industry, commerce and agriculture ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+- **Bank portal.** The savings bank has a central portal on its north front with canopy figures, a crocketed gable and the national arms ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)). Its figures are Mercury and Fortuna per Wikipedia, or an allegory of thrift with Mercury per the Saarland text ([Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building); [Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+
+**Street furniture:** ARBED marked its property boundary with copper terrestrial globes ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)). The avenue's tram dates from 2018–21 ([Wikipedia: Avenue de la Liberté](https://en.wikipedia.org/wiki/Avenue_de_la_Libert%C3%A9)); whether a tram ran here before 1940 is not documented in the sources opened.
+
+## 7. Typical proportions
+
+- **Savings bank.** It has two storeys on a high plinth ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **ARBED.** The palace stands on a site of 59.37 ares (5,937 m²) ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)) and has about 15,000 m² of usable floor ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+- **Street layout.** The streets were planned on Haussmann's principles, with curves added under the influence of the Cologne planner Joseph Stübben ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+- **Not found.** Storey heights, bay widths, plot widths and building heights.
+
+**Kit fit:** No storey heights or bay widths were found online, so no taller-storey figure can be given; two storeys on a high plinth suggest civic storeys above 350 cm, so measure the Place de Metz fronts first. Estimate: the tower is a hero piece of about 13 kit storeys (46.10 ÷ 3.5 = 13.2).
+
+## 8. Damaged and ruined look
+
+- **Hidden frames.** ARBED's steel and reinforced concrete, made by the group, are hidden behind its historicist decoration ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)); the savings bank is reinforced concrete with ARBED steel in its foundations, load-bearing walls and roof and tower frames ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **Exposed frame.** Estimate: a damaged palace shows stone facing torn from a concrete-and-steel frame rather than rubble walls.
+- **War damage.** Not documented for these buildings.
+
+## 9. Weathering and vegetation
+
+- **Planting.** ARBED bought a further 16.39 ares in 1922 for planting ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
+- **Not documented.** Copper patina, soot and staining are not described online; check period photographs.
+
+## 10. Architects and builders
+
+- **ARBED.** René Théry (1869–1922) designed it but died before it was finished, and Sosthène Weis completed it; the pediment is by the sculptor René Rozet, with further façade sculpture by Duilio Donzelli ([Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf); [Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+- **Savings bank.** Jean-Pierre Kœnig designed it, with the contractors Ledrut and Schrader and the sculptor Jean Mich on the portal; the 1933 extension is by Joseph Nouveau ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+- **Railway administration.** The German architect Jüsgen designed it after Wilhelmine Berlin office buildings by Alfred Messel and Ludwig Hoffmann ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+- **Hotels and shops.** Joseph Nouveau & Muller designed the Hôtel de Paris, Jean Warken the Molitor and Haus Wirtz, and Léon Bouvard Konditorei Weber ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+
+## 11. Real examples
+
+- **Spuerkeess building, Place de Metz, Luxembourg City (Luxembourg)**. The State Savings Bank, its plans approved on 16 March 1910 and in use from 15 November 1913; no rebuilding is recorded ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
+  - Maps: [Google Maps: Spuerkeess, Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=Spuerkeess,+Place+de+Metz,+Luxembourg)
+  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details)
+  - Images: [Google Images: Belle Époque Luxembourg Spuerkeess Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Spuerkeess+Place+de+Metz)
+- **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+  - Maps: [Google Maps: 2 Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=2+Place+de+Metz,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Place de Metz Luxembourg".
+  - Images: [Google Images: Belle Époque Luxembourg railway administration Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+railway+administration+Place+de+Metz)
+- **Former ARBED headquarters, Avenue de la Liberté, Luxembourg City (Luxembourg)**. The steel company's palace, listed as a national monument on 4 April 2013, bought by the BCEE in 2014 and reopened in July 2016; its house number is not given on the pages opened ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
+  - Maps: [Google Maps: ARBED building, Avenue de la Liberté, Luxembourg](https://www.google.com/maps/search/?api=1&query=ARBED+building,+Avenue+de+la+Libert%C3%A9,+Luxembourg)
+  - Commons: [Commons: File:Luxembourg City ARBED building pediment.jpg](https://commons.wikimedia.org/wiki/File:Luxembourg_City_ARBED_building_pediment.jpg) (file; caption: pediment over the main entrance of the ARBED building, rue de la Liberté, sculpture by René Rozet; photo 14 April 2013)
+  - Images: [Google Images: Belle Époque Luxembourg ARBED building](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+ARBED+building)
+- **Hotel Molitor, Luxembourg City (Luxembourg)**. The corner-dome hotel; whether the dome's superstructure survived the post-war renovations is not documented, and its relayed house number, 28, is shared with Konditorei Weber and probably wrong ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
+  - Maps: [Google Maps: Hotel Molitor, Luxembourg](https://www.google.com/maps/search/?api=1&query=Hotel+Molitor,+Luxembourg)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Molitor Luxembourg".
+  - Images: [Google Images: Belle Époque Luxembourg Hotel Molitor](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Hotel+Molitor)
+
+## 12. Nano Banana 3 prompt
+
+> The Place de Metz at the south end of the Adolphe Bridge, Luxembourg City, as it stood in the 1930s, with the State Savings Bank facing the railway administration. Draw the bank's clock tower, rectangular at the base, chamfered higher up and polygonal at the top, with the clock facing east; two storeys on a high plinth in sandstone; dormers with triangular gables; a central portal with canopy figures and a crocketed gable, its coat of arms left blank. Opposite, draw the three-wing railway office with a dark basalt plinth, sandstone ashlar, rendered pilaster strips, railed balconies on the central axes and a small corner tower. Leave out the modern tram, overhead wires and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Uni Saarland: Plateau Bourbon (PDF)](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf): style label and models, building types, dates of the station, Weber, Wirtz, the Hôtel de Paris and Molitor, fronts, Molitor's dome, the Stübben layout, the 1978 and 1965–75 changes, architects.
+- [Uni Saarland: Sparkasse Luxemburg (PDF)](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf): savings bank dates, storeys, tower, stones, structure, dormers, portal, sculptors, 1933 extension.
+- [Uni Saarland: Eisenbahnverwaltung Luxemburg (PDF)](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf): railway administration dates, plan, corner tower, plinth, stone, pilasters, balconies, models.
+- [forum.lu: Philippart on the ARBED palace (PDF)](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf): ARBED plan, French stone, copper, hidden frame, sculpture, boundary globes, site areas, architects.
+- [Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building): "sandstone", floor space, Donzelli, 2013 listing, 2014–16 restoration.
+- [Wikipedia: Spuerkeess Building](https://en.wikipedia.org/wiki/Spuerkeess_Building): 46 m tower, style label, portal figures.
+- [Wikipedia: Avenue de la Liberté](https://en.wikipedia.org/wiki/Avenue_de_la_Libert%C3%A9): avenue layout, modern tram.
+
+## 14. Confidence
+
+**Confidence: Medium.** Named buildings, stones, towers, sculpture and architects are well sourced; there are no storey heights, bay widths, roof pitches or colours beyond stone names, and the ARBED stone and the bank's portal figures are disputed between sources.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Belle Époque figures (LU-2).** The ARBED building's house number on the Avenue de la Liberté and its façade stone (Comblanchien and Savonnières per Philippart, "sandstone" per Wikipedia); storey heights and bay widths of ARBED, the Spuerkeess and the railway administration; the Spuerkeess portal figures (Mercury and Fortuna, or thrift and Mercury); mansard and dome details, and whether Hotel Molitor's dome keeps its two-storey superstructure; the addresses of Molitor and Konditorei Weber, both relayed as No. 28. Look in the INPA listing file for the ARBED building (listed 4 April 2013), BCEE publications on the 2014–16 restoration and Antoinette Lorang's 1988 study, which the Saarland text cites.
+- **Railway administration use (LU-2).** That it now serves the CFL railways is a researcher's memory to verify.
+- **Copper and stone weathering, trams (LU-2).** Green patina on the copper, soot on the stone, and whether a tram ran on the Avenue de la Liberté before 1940. Check period photographs and postcards.
+
+More gaps that apply here: [Not documented online › Luxembourg](../12_not-documented-online.md#luxembourg).

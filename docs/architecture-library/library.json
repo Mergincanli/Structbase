@@ -1,0 +1,1387 @@
+{
+ "generated": "2026-12-17",
+ "github": "https://github.com/Mergincanli/Structbase/blob/main/docs/architecture-library/",
+ "eras": [
+  "Before 1700",
+  "1700–1869",
+  "1870–1913",
+  "1914–1939",
+  "1944–45 front line"
+ ],
+ "runs": [
+  {
+   "run": 1,
+   "title": "Netherlands, Belgium, Luxembourg, France and Denmark",
+   "status": "Done",
+   "date": "17 December 2026",
+   "schema": "styles",
+   "folder": "run-1",
+   "entries": "run-1/run1_styles.csv",
+   "examples": "run-1/run1_examples.csv",
+   "entry_word": "style",
+   "entries_word": "styles",
+   "count": 57,
+   "example_count": 178,
+   "chapters": [
+    {
+     "title": "How to read this library",
+     "file": "run-1/01_how-to-read-this-library.md"
+    },
+    {
+     "title": "Netherlands",
+     "file": "run-1/02_netherlands.md"
+    },
+    {
+     "title": "Belgium",
+     "file": "run-1/03_belgium.md"
+    },
+    {
+     "title": "Luxembourg",
+     "file": "run-1/04_luxembourg.md"
+    },
+    {
+     "title": "France",
+     "file": "run-1/05_france.md"
+    },
+    {
+     "title": "Denmark",
+     "file": "run-1/06_denmark.md"
+    },
+    {
+     "title": "Shared styles: the Low Countries and Germany",
+     "file": "run-1/07_shared-low-countries-germany.md"
+    },
+    {
+     "title": "Shared styles: France's northern and eastern borders",
+     "file": "run-1/08_shared-france-northern-eastern-borders.md"
+    },
+    {
+     "title": "Shared styles: the Alps, the Riviera, the Basque coast and the Danish border",
+     "file": "run-1/09_shared-alps-riviera-basque-coast-danish-border.md"
+    },
+    {
+     "title": "Local spotlights",
+     "file": "run-1/10_local-spotlights.md"
+    },
+    {
+     "title": "Finish: from styles to kits",
+     "file": "run-1/11_finish.md"
+    },
+    {
+     "title": "Not documented online: things to research on the street yourself",
+     "file": "run-1/12_not-documented-online.md"
+    }
+   ]
+  },
+  {
+   "run": 4,
+   "title": "WW2 Western Front villages, 1944–45",
+   "status": "Done",
+   "date": "16 December 2026",
+   "schema": "villages",
+   "folder": "run-4",
+   "entries": "run-4/run4_village_types.csv",
+   "examples": "run-4/run4_examples.csv",
+   "entry_word": "village type",
+   "entries_word": "village types",
+   "count": 22,
+   "example_count": 82,
+   "chapters": [
+    {
+     "title": "How to read this library",
+     "file": "run-4/01_how-to-read-this-library.md"
+    },
+    {
+     "title": "Media check: what the reference works depict, and where they were made",
+     "file": "run-4/02_media-check.md"
+    },
+    {
+     "title": "Normandy, including the bocage",
+     "file": "run-4/03_normandy-including-bocage.md"
+    },
+    {
+     "title": "Picardy and Nord-Pas-de-Calais",
+     "file": "run-4/04_picardy-nord-pas-de-calais.md"
+    },
+    {
+     "title": "The Belgian and Luxembourg Ardennes",
+     "file": "run-4/05_belgian-luxembourg-ardennes.md"
+    },
+    {
+     "title": "The southern Netherlands and the Arnhem area",
+     "file": "run-4/06_southern-netherlands-arnhem-area.md"
+    },
+    {
+     "title": "Alsace-Lorraine",
+     "file": "run-4/07_alsace-lorraine.md"
+    },
+    {
+     "title": "The Rhineland",
+     "file": "run-4/08_rhineland.md"
+    },
+    {
+     "title": "Bavaria",
+     "file": "run-4/09_bavaria.md"
+    },
+    {
+     "title": "Finish: from research to kit",
+     "file": "run-4/10_finish.md"
+    },
+    {
+     "title": "Common to every type: streets, signs, village features, proportions and wartime dressing",
+     "file": "run-4/11_common-to-every-type.md"
+    },
+    {
+     "title": "Not documented online: things to look up yourself",
+     "file": "run-4/12_not-documented-online.md"
+    }
+   ]
+  }
+ ],
+ "planned": [
+  {
+   "num": 2,
+   "status": "Next",
+   "title": "Germany, Austria and Switzerland"
+  },
+  {
+   "num": 3,
+   "status": "Planned",
+   "title": "Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia"
+  }
+ ],
+ "derived": {
+  "1:NL-1": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1600,
+    1920
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-1.md"
+  },
+  "1:NL-2": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1875,
+    1913
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-2.md"
+  },
+  "1:NL-3": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1566,
+    1901
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-3.md"
+  },
+  "1:NL-4": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1870,
+    1905
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-4.md"
+  },
+  "1:NL-5": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1898,
+    1918
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-5.md"
+  },
+  "1:NL-6": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1910,
+    1931
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-6.md"
+  },
+  "1:NL-7": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1913,
+    1939
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-7.md"
+  },
+  "1:NL-8": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": [
+    1873,
+    1920
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Netherlands",
+   "chapter_file": "run-1/02_netherlands.md",
+   "file": "run-1/styles/NL-8.md"
+  },
+  "1:BE-1": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1300,
+    1939
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-1.md"
+  },
+  "1:BE-2": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1200,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-2.md"
+  },
+  "1:BE-3": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1644,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-3.md"
+  },
+  "1:BE-4": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1850,
+    1918
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-4.md"
+  },
+  "1:BE-5": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1882,
+    1930
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-5.md"
+  },
+  "1:BE-6": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1889,
+    1921
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-6.md"
+  },
+  "1:BE-7": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1921,
+    1939
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-7.md"
+  },
+  "1:BE-8": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1893,
+    1922
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Belgium",
+   "chapter_file": "run-1/03_belgium.md",
+   "file": "run-1/styles/BE-8.md"
+  },
+  "1:LU-1": {
+   "countries": [
+    "Luxembourg"
+   ],
+   "years": [
+    1500,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Luxembourg",
+   "chapter_file": "run-1/04_luxembourg.md",
+   "file": "run-1/styles/LU-1.md"
+  },
+  "1:LU-2": {
+   "countries": [
+    "Luxembourg"
+   ],
+   "years": [
+    1907,
+    1933
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Luxembourg",
+   "chapter_file": "run-1/04_luxembourg.md",
+   "file": "run-1/styles/LU-2.md"
+  },
+  "1:LU-3": {
+   "countries": [
+    "Luxembourg"
+   ],
+   "years": [
+    1859,
+    1903
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Luxembourg",
+   "chapter_file": "run-1/04_luxembourg.md",
+   "file": "run-1/styles/LU-3.md"
+  },
+  "1:FR-1": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1605,
+    1910
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-1.md"
+  },
+  "1:FR-2": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1520,
+    1799
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-2.md"
+  },
+  "1:FR-3": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1500,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-3.md"
+  },
+  "1:FR-4": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1882,
+    1882
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-4.md"
+  },
+  "1:FR-5": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1866,
+    1939
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-5.md"
+  },
+  "1:FR-6": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1895,
+    1913
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-6.md"
+  },
+  "1:FR-7": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1914,
+    1925
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-7.md"
+  },
+  "1:FR-8": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1825,
+    1930
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "France",
+   "chapter_file": "run-1/05_france.md",
+   "file": "run-1/styles/FR-8.md"
+  },
+  "1:DK-1": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1550,
+    1900
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-1.md"
+  },
+  "1:DK-2": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1500,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-2.md"
+  },
+  "1:DK-3": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1650,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-3.md"
+  },
+  "1:DK-4": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1800,
+    1930
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-4.md"
+  },
+  "1:DK-5": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1856,
+    1902
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-5.md"
+  },
+  "1:DK-6": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1890,
+    1930
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-6.md"
+  },
+  "1:DK-7": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1912,
+    1930
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-7.md"
+  },
+  "1:DK-8": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1847,
+    1923
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Denmark",
+   "chapter_file": "run-1/06_denmark.md",
+   "file": "run-1/styles/DK-8.md"
+  },
+  "1:NLBE-1": {
+   "countries": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "years": [
+    1500,
+    1933
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the Low Countries and Germany",
+   "chapter_file": "run-1/07_shared-low-countries-germany.md",
+   "file": "run-1/styles/NLBE-1.md"
+  },
+  "1:NLDE-1": {
+   "countries": [
+    "Netherlands",
+    "Germany"
+   ],
+   "years": [
+    1466,
+    1939
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the Low Countries and Germany",
+   "chapter_file": "run-1/07_shared-low-countries-germany.md",
+   "file": "run-1/styles/NLDE-1.md"
+  },
+  "1:NLDE-2": {
+   "countries": [
+    "Netherlands",
+    "Germany"
+   ],
+   "years": [
+    1500,
+    1899
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Shared styles: the Low Countries and Germany",
+   "chapter_file": "run-1/07_shared-low-countries-germany.md",
+   "file": "run-1/styles/NLDE-2.md"
+  },
+  "1:NLDE-3": {
+   "countries": [
+    "Netherlands",
+    "Germany"
+   ],
+   "years": [
+    1850,
+    1929
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the Low Countries and Germany",
+   "chapter_file": "run-1/07_shared-low-countries-germany.md",
+   "file": "run-1/styles/NLDE-3.md"
+  },
+  "1:BELU-1": {
+   "countries": [
+    "Belgium",
+    "Luxembourg"
+   ],
+   "years": [
+    1500,
+    1900
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Shared styles: the Low Countries and Germany",
+   "chapter_file": "run-1/07_shared-low-countries-germany.md",
+   "file": "run-1/styles/BELU-1.md"
+  },
+  "1:LUDE-1": {
+   "countries": [
+    "Luxembourg",
+    "Germany"
+   ],
+   "years": [
+    1666,
+    1899
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Shared styles: the Low Countries and Germany",
+   "chapter_file": "run-1/07_shared-low-countries-germany.md",
+   "file": "run-1/styles/LUDE-1.md"
+  },
+  "1:BEFR-1": {
+   "countries": [
+    "Belgium",
+    "France"
+   ],
+   "years": [
+    1600,
+    1899
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Shared styles: France's northern and eastern borders",
+   "chapter_file": "run-1/08_shared-france-northern-eastern-borders.md",
+   "file": "run-1/styles/BEFR-1.md"
+  },
+  "1:BEFR-2": {
+   "countries": [
+    "Belgium",
+    "France"
+   ],
+   "years": [
+    1800,
+    1939
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: France's northern and eastern borders",
+   "chapter_file": "run-1/08_shared-france-northern-eastern-borders.md",
+   "file": "run-1/styles/BEFR-2.md"
+  },
+  "1:LUFR-1": {
+   "countries": [
+    "Luxembourg",
+    "France"
+   ],
+   "years": [
+    1864,
+    1937
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: France's northern and eastern borders",
+   "chapter_file": "run-1/08_shared-france-northern-eastern-borders.md",
+   "file": "run-1/styles/LUFR-1.md"
+  },
+  "1:FRDE-1": {
+   "countries": [
+    "France",
+    "Germany"
+   ],
+   "years": [
+    1566,
+    1840
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Shared styles: France's northern and eastern borders",
+   "chapter_file": "run-1/08_shared-france-northern-eastern-borders.md",
+   "file": "run-1/styles/FRDE-1.md"
+  },
+  "1:FRDE-2": {
+   "countries": [
+    "France",
+    "Germany"
+   ],
+   "years": [
+    1871,
+    1930
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: France's northern and eastern borders",
+   "chapter_file": "run-1/08_shared-france-northern-eastern-borders.md",
+   "file": "run-1/styles/FRDE-2.md"
+  },
+  "1:FRDE-3": {
+   "countries": [
+    "France",
+    "Germany"
+   ],
+   "years": [
+    1648,
+    1918
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: France's northern and eastern borders",
+   "chapter_file": "run-1/08_shared-france-northern-eastern-borders.md",
+   "file": "run-1/styles/FRDE-3.md"
+  },
+  "1:FRCH-1": {
+   "countries": [
+    "France",
+    "Switzerland"
+   ],
+   "years": [
+    1645,
+    1926
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the Alps, the Riviera, the Basque coast and the Danish border",
+   "chapter_file": "run-1/09_shared-alps-riviera-basque-coast-danish-border.md",
+   "file": "run-1/styles/FRCH-1.md"
+  },
+  "1:FRIT-1": {
+   "countries": [
+    "France",
+    "Italy"
+   ],
+   "years": [
+    1600,
+    1938
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the Alps, the Riviera, the Basque coast and the Danish border",
+   "chapter_file": "run-1/09_shared-alps-riviera-basque-coast-danish-border.md",
+   "file": "run-1/styles/FRIT-1.md"
+  },
+  "1:FRES-1": {
+   "countries": [
+    "France",
+    "Spain"
+   ],
+   "years": [
+    1400,
+    1900
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Shared styles: the Alps, the Riviera, the Basque coast and the Danish border",
+   "chapter_file": "run-1/09_shared-alps-riviera-basque-coast-danish-border.md",
+   "file": "run-1/styles/FRES-1.md"
+  },
+  "1:FRMC-1": {
+   "countries": [
+    "France",
+    "Monaco"
+   ],
+   "years": [
+    1760,
+    1939
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the Alps, the Riviera, the Basque coast and the Danish border",
+   "chapter_file": "run-1/09_shared-alps-riviera-basque-coast-danish-border.md",
+   "file": "run-1/styles/FRMC-1.md"
+  },
+  "1:DKDE-1": {
+   "countries": [
+    "Denmark",
+    "Germany"
+   ],
+   "years": [
+    1100,
+    1741
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Shared styles: the Alps, the Riviera, the Basque coast and the Danish border",
+   "chapter_file": "run-1/09_shared-alps-riviera-basque-coast-danish-border.md",
+   "file": "run-1/styles/DKDE-1.md"
+  },
+  "1:DKDE-2": {
+   "countries": [
+    "Denmark",
+    "Germany"
+   ],
+   "years": [
+    1250,
+    1699
+   ],
+   "eras": [
+    "Before 1700"
+   ],
+   "chapter": "Shared styles: the Alps, the Riviera, the Basque coast and the Danish border",
+   "chapter_file": "run-1/09_shared-alps-riviera-basque-coast-danish-border.md",
+   "file": "run-1/styles/DKDE-2.md"
+  },
+  "1:SP-1": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": [
+    1888,
+    1917
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-1/10_local-spotlights.md",
+   "file": "run-1/styles/SP-1.md"
+  },
+  "1:SP-2": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1200,
+    1902
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-1/10_local-spotlights.md",
+   "file": "run-1/styles/SP-2.md"
+  },
+  "1:SP-3": {
+   "countries": [
+    "France"
+   ],
+   "years": [
+    1927,
+    1936
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-1/10_local-spotlights.md",
+   "file": "run-1/styles/SP-3.md"
+  },
+  "1:SP-4": {
+   "countries": [
+    "Denmark"
+   ],
+   "years": [
+    1913,
+    1924
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-1/10_local-spotlights.md",
+   "file": "run-1/styles/SP-4.md"
+  },
+  "4:NOR-1": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Normandy, including the bocage",
+   "chapter_file": "run-4/03_normandy-including-bocage.md",
+   "file": "run-4/styles/NOR-1.md"
+  },
+  "4:NOR-2": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Normandy, including the bocage",
+   "chapter_file": "run-4/03_normandy-including-bocage.md",
+   "file": "run-4/styles/NOR-2.md"
+  },
+  "4:NOR-3": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Normandy, including the bocage",
+   "chapter_file": "run-4/03_normandy-including-bocage.md",
+   "file": "run-4/styles/NOR-3.md"
+  },
+  "4:NPC-1": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Picardy and Nord-Pas-de-Calais",
+   "chapter_file": "run-4/04_picardy-nord-pas-de-calais.md",
+   "file": "run-4/styles/NPC-1.md"
+  },
+  "4:NPC-2": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Picardy and Nord-Pas-de-Calais",
+   "chapter_file": "run-4/04_picardy-nord-pas-de-calais.md",
+   "file": "run-4/styles/NPC-2.md"
+  },
+  "4:ARD-1": {
+   "countries": [
+    "Belgium",
+    "Luxembourg"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The Belgian and Luxembourg Ardennes",
+   "chapter_file": "run-4/05_belgian-luxembourg-ardennes.md",
+   "file": "run-4/styles/ARD-1.md"
+  },
+  "4:ARD-2": {
+   "countries": [
+    "Belgium"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The Belgian and Luxembourg Ardennes",
+   "chapter_file": "run-4/05_belgian-luxembourg-ardennes.md",
+   "file": "run-4/styles/ARD-2.md"
+  },
+  "4:ARD-3": {
+   "countries": [
+    "Belgium",
+    "Luxembourg"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The Belgian and Luxembourg Ardennes",
+   "chapter_file": "run-4/05_belgian-luxembourg-ardennes.md",
+   "file": "run-4/styles/ARD-3.md"
+  },
+  "4:NL-1": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The southern Netherlands and the Arnhem area",
+   "chapter_file": "run-4/06_southern-netherlands-arnhem-area.md",
+   "file": "run-4/styles/NL-1.md"
+  },
+  "4:NL-2": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The southern Netherlands and the Arnhem area",
+   "chapter_file": "run-4/06_southern-netherlands-arnhem-area.md",
+   "file": "run-4/styles/NL-2.md"
+  },
+  "4:NL-3": {
+   "countries": [
+    "Netherlands"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The southern Netherlands and the Arnhem area",
+   "chapter_file": "run-4/06_southern-netherlands-arnhem-area.md",
+   "file": "run-4/styles/NL-3.md"
+  },
+  "4:ALS-1": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Alsace-Lorraine",
+   "chapter_file": "run-4/07_alsace-lorraine.md",
+   "file": "run-4/styles/ALS-1.md"
+  },
+  "4:ALS-2": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Alsace-Lorraine",
+   "chapter_file": "run-4/07_alsace-lorraine.md",
+   "file": "run-4/styles/ALS-2.md"
+  },
+  "4:ALS-3": {
+   "countries": [
+    "France"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Alsace-Lorraine",
+   "chapter_file": "run-4/07_alsace-lorraine.md",
+   "file": "run-4/styles/ALS-3.md"
+  },
+  "4:RHL-1": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The Rhineland",
+   "chapter_file": "run-4/08_rhineland.md",
+   "file": "run-4/styles/RHL-1.md"
+  },
+  "4:RHL-2": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The Rhineland",
+   "chapter_file": "run-4/08_rhineland.md",
+   "file": "run-4/styles/RHL-2.md"
+  },
+  "4:RHL-3": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The Rhineland",
+   "chapter_file": "run-4/08_rhineland.md",
+   "file": "run-4/styles/RHL-3.md"
+  },
+  "4:RHL-CH": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "The Rhineland",
+   "chapter_file": "run-4/08_rhineland.md",
+   "file": "run-4/styles/RHL-CH.md"
+  },
+  "4:BAV-1": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Bavaria",
+   "chapter_file": "run-4/09_bavaria.md",
+   "file": "run-4/styles/BAV-1.md"
+  },
+  "4:BAV-2": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Bavaria",
+   "chapter_file": "run-4/09_bavaria.md",
+   "file": "run-4/styles/BAV-2.md"
+  },
+  "4:BAV-3": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Bavaria",
+   "chapter_file": "run-4/09_bavaria.md",
+   "file": "run-4/styles/BAV-3.md"
+  },
+  "4:BAV-CH": {
+   "countries": [
+    "Germany"
+   ],
+   "years": null,
+   "eras": [
+    "1944–45 front line"
+   ],
+   "chapter": "Bavaria",
+   "chapter_file": "run-4/09_bavaria.md",
+   "file": "run-4/styles/BAV-CH.md"
+  }
+ }
+}

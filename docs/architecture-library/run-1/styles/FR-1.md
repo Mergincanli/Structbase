@@ -1,0 +1,120 @@
+[Architecture library](../../README.md) › [Run 1](../README.md) › [France](../05_france.md) › FR-1
+
+# FR-1 · Brick and stone (*brique et pierre*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Urban or civic | France | Medium | No |
+
+Data: the `FR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Urban or civic
+**At a glance:** Red brick framed by white stone quoins and window surrounds under very steep blue-slate roofs with dormers, over an arcaded ground floor on its founding square.
+
+## 1. Name and local term
+
+Brick and stone, or the Louis XIII style: in French *brique et pierre* and *style Louis XIII*, with a late-19th-century revival called *néo-Louis XIII* ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)). Style, not building type: one red-brick, white-stone and blue-slate look dresses arcaded square houses, town mansions (*hôtels*), châteaux, Paris rental blocks, a mill-owner's mansion and a suburban villa.
+
+## 2. Regions and period
+
+The style runs from 1610 to 1661, with Paris and Amiens among its places, and its revival belongs to the end of the 19th and start of the 20th century ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)). The founding Place des Vosges in Paris dates from 1605–1612 ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)). Dated revival work stands in the Plaine Monceau, Paris 8th arrondissement, from 1869 ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)), at Bois-Colombes, 1887–1893 ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)), and at Tourcoing (Nord), 1903 ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+
+## 3. Building types
+
+- **Arcaded square houses.** 36 pavilions over an arcade on the Place des Vosges ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Mansions and rental blocks.** 25 rue Murillo is a néo-Louis XIII *hôtel* "en brique et pierres"; 8 rue Murillo is a stone-and-brick *immeuble de rapport* (rental block) of 1869 ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
+- **Mill-owners' mansions.** 100 rue de Lille, Tourcoing, built in 1903 for a textile manufacturer ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Villas and châteaux.** The Château des Tourelles, Bois-Colombes, 1887–1893, an eclectic villa in brick, stone and slate ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)); the Château de Clermont, Le Cellier, 1643–1649 ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+
+## 4. Silhouette and roof
+
+- **Very steep slate.** Very steep roofs of blue slate (*ardoise bleue*) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)), "toitures pentues à la française" with dormers (*lucarnes*) ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+- **Pavilion stack.** Each Place des Vosges pavilion has an arcaded ground floor, two full storeys and two attic levels (*combles*). The Pavillon du Roi (south side, 1608) and Pavillon de la Reine (north side) rise above the rest, and the rue de Birague passes through the Pavillon du Roi's ground floor ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Revival roof kit.** The Tourelles has a slate mansard with seven dormers, zinc ridge crests, spires (*flèches*), false bull's-eye windows (*œils-de-bœuf*), ridge finials (*épis de faîtage*), terracotta chimney pots (*mitrons*) and two turrets ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)); Tourcoing has slate mansard, hipped and pavilion roofs ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Skyline (estimate).** Inference from steep roofs over 36 separate pavilions: a sawtooth of tall slate roofs over a low arcade, unlike the continuous cornice of FR-4.
+
+## 5. Facade
+
+- **Brick framed by stone.** Red brick with white limestone quoins (*chaînages*) and small-pane windows (*petits carreaux*) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); stone piers (*jambes de pierre*), large projecting keystones (*clés*) and rusticated blocks (*bossage*); stone mullion-and-transom windows (*croisées*) gave way to timber frames ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+- **Ground floor.** An arcaded gallery on the square ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); a basement storey at Tourcoing ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Stone below, brick above.** At 9 rue Murillo (from 1870) the owner kept the stone ground and first floors and let the brick floors above ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)); Tourcoing has a cut-stone street front and brick sides with stone bands ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)). Inference: stone lower pieces, brick upper pieces.
+- **Fakes both ways.** A Place des Vosges caption reads "Vraie brique et fausse brique se côtoient" (real and fake brick side by side) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); at the Tourelles the cut stone is sometimes an imitation coating ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+- **Storeys.** Ground floor plus three at 4–6 rue Murillo ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)); basement, one storey and attic at Tourcoing ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)); ground floor, two storeys and a mansard attic at the Tourelles ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+
+**Palette:** red brick, white limestone and blue slate ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); in the revival also ochre brick, and red brick speckled black alternating with brown or ochre ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)); joinery colours are not documented.
+
+## 6. Signature details
+
+- **Quoins and keystones.** *Chaînage* (stone quoins and bands) ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)); projecting *clés* and *bossage* round the windows ([Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII)).
+- **Pedimented dormers.** Three large dormers with arched pediments and balconies, and two cornucopias round a medallion over the door, at Tourcoing ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Brick craft.** Recessed mortar joints (*joint creux*), a herringbone-brick frieze (*briques en épis*) and a first-floor bow-window under an imperial roof (a curved, bell-shaped cap) at the Tourelles ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+
+**Street furniture:** Not documented online for this style. In Paris it shares the Haussmann-era cast iron under FR-4; across France, street-name plates and house numbers were enamelled steel ([Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e)), and post boxes were blue until about 1962, including the cast "Mougeotte" (from 1900) and the Art Deco Foulon box (from 1929) ([Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres)).
+
+## 7. Typical proportions
+
+- **Square and bays.** The square is 140 m a side, with 36 pavilions each four bays (*travées*) wide ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Bay estimate.** Inference: with 9 pavilions to a side along about 140 m, a pavilion is about 15.6 m (140 ÷ 9) and a bay about 3.9 m (15.6 ÷ 4). Measure the real frontage before relying on it.
+- **Not found.** Roof pitch, storey heights, window and door sizes and wall thickness.
+
+**Kit fit:** The estimated 3.9 m bay matches the 400 cm kit bay within 10 cm. No storey height was found, so keep the 350 cm storey and measure the Place des Vosges arcade or 4–6 rue Murillo on site.
+
+## 8. Damaged and ruined look
+
+- **No recorded war damage.** No source opened records war or fire damage to this style.
+- **Paint over core.** Inference from the documented fakes: a hit strips fake brick or imitation stone and shows plain masonry or plaster beneath.
+- **Slates on hooks.** Angers slate (*ardoise d'Angers*) hangs on hooks over boards and battens, and the brick walls stand on a rough millstone (*meulière*) base ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)). Inference: a shaken roof sheds slates in patches to show the boarding, and a broken wall foot shows rubble, not brick.
+
+## 9. Weathering and vegetation
+
+- **Not documented.** No source opened describes soot, moss, patina or plants on these fronts; look at the Place des Vosges and the rue Murillo on site.
+
+## 10. Architects and builders
+
+- **Louis Métezeau, or Jacques Androuet du Cerceau and Claude Chastillon (attribution uncertain).** The Place des Vosges article names all three ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Auguste Tronquois.** 4–6 and 8 rue Murillo, Paris, 1869 ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
+- **Jean-Baptiste Maillard.** 100 rue de Lille, Tourcoing, 1903 ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+- **Albert and Paul Leseine.** The Château des Tourelles, Bois-Colombes, 1887–1893 ([Bois-Colombes exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf)).
+
+## 11. Real examples
+
+- **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+  - Maps: [Google Maps: Place des Vosges, Paris](https://www.google.com/maps/search/?api=1&query=Place+des+Vosges,+Paris)
+  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 237 files and 11 subcategories; parent categories include Louis XIII style and Brick buildings in Paris)
+  - Images: [Google Images: brique et pierre Place des Vosges Paris](https://www.google.com/search?tbm=isch&q=brique+et+pierre+Place+des+Vosges+Paris)
+- **4–6 rue Murillo, Paris (Île-de-France)**. A néo-Louis XIII block in stone and red brick by Auguste Tronquois, 1869, three storeys over a ground floor; the street article records no rebuilding ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
+  - Maps: [Google Maps: 4 rue Murillo, Paris](https://www.google.com/maps/search/?api=1&query=4+rue+Murillo,+Paris)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Murillo Paris".
+  - Images: [Google Images: néo-Louis XIII rue Murillo Paris](https://www.google.com/search?tbm=isch&q=n%C3%A9o-Louis+XIII+rue+Murillo+Paris)
+- **Maison des associations, 100 rue de Lille, Tourcoing (Nord)**. Jean-Baptiste Maillard's mansion of 1903 for a textile manufacturer, in cut stone and brick under slate; it survives as the Maison des associations ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
+  - Maps: [Google Maps: 100 rue de Lille, Tourcoing](https://www.google.com/maps/search/?api=1&query=100+rue+de+Lille,+Tourcoing)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "100 rue de Lille Tourcoing".
+  - Images: [Google Images: brique et pierre 100 rue de Lille Tourcoing](https://www.google.com/search?tbm=isch&q=brique+et+pierre+100+rue+de+Lille+Tourcoing)
+
+## 12. Nano Banana 3 prompt
+
+> One short row of brick-and-stone pavilions on the Place des Vosges, Paris, as it stood in the 1930s. Draw very steep blue-slate roofs with dormers; red brick walls framed by white limestone quoins; stone window surrounds with large keystones and rusticated blocks; small-pane timber windows; an arcaded stone ground floor along the whole row; four window bays to each pavilion; one taller pavilion with a street passing through its arcade; a patch of painted fake brick beside real brick; an enamelled street-name plate and a blue cast-iron post box. Leave out cars, modern shop signs and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [POP, Mérimée IA59001950: Tourcoing, hôtel, 100 rue de Lille](https://pop.culture.gouv.fr/notice/merimee/IA59001950): the 1903 northern revival mansion, its materials, roofs, dormers, levels and architect.
+- [Wikimedia Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29): Commons category for the first example, checked by name and file count only.
+- [Wikipedia (fr): Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges): dates, 36 pavilions, four bays, 140 m, storeys, palette, fake brick, architects and Mérimée number.
+- [Wikipedia (fr): Style Louis XIII](https://fr.wikipedia.org/wiki/Style_Louis_XIII): 1610–1661, the revival, stone piers, keystones, bossage, windows, steep roofs and dormers, Amiens and Le Cellier.
+- [Wikipedia (fr): Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo): néo-Louis XIII blocks and hôtels with numbers, dates and architect, and the stone-below, brick-above split.
+- [Ville de Bois-Colombes: Les Tourelles exhibition](https://www.bois-colombes.fr/wp-content/uploads/2024/01/expo-Tourelles.pdf): revival brick colours, joints, slate roof hardware, imitation stone, meulière base and builders.
+- [Wikipedia (fr): Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e): enamelled street-name plates and house numbers (via Run 4's common chapter).
+- [Wikipedia (fr): Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres): blue post boxes, Mougeotte and Foulon models (via Run 4's common chapter).
+
+## 14. Confidence
+
+**Confidence: Medium.** Palette, roof character, building types and the three dated examples are solid; roof pitch, storey heights, window sizes and weathering are not documented online, and the 3.9 m bay is an estimate.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **FR-1 measurements.** Roof pitch, storey heights, window and door sizes, and the real frontage per side of the Place des Vosges and the rue Murillo blocks. Look: measure on the street; the Mérimée file PA00086476 at the Médiathèque du patrimoine et de la photographie, Charenton-le-Pont.
+- **FR-1 more examples.** A sourced néo-Louis XIII town hall, school or station of 1870–1914; a source for the Place Ducale, Charleville-Mézières, and the Sedan sub-prefecture; joinery colours. Look: the Inventaire Île-de-France and Inventaire Grand Est; the Archives départementales des Ardennes; on site.
+
+More gaps that apply here: [Not documented online › France](../12_not-documented-online.md#france).
