@@ -1,0 +1,633 @@
+## Shared styles: the Low Countries and Germany
+
+Six styles shared across the borders of the Netherlands, Belgium, Luxembourg and Germany follow, grouped by country pair. One is a regional town style of brick and stone, the Mosan Renaissance of the Meuse valley (NLBE-1). Four are regional or vernacular farmhouse styles: the Low German hall house (NLDE-1) and the Gulf house (NLDE-2) on the Dutch–German border, the Ardennes schist-and-slate house of Belgium and Luxembourg (BELU-1), and the rendered farmhouse of Trier, the Saar and Luxembourg (LUDE-1). One is industrial: the cotton mill with weaving sheds of Twente and the Westmünsterland (NLDE-3).
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| NLBE-1 | Mosan (Maasland) Renaissance | Regional or vernacular | Broad brick fronts striped with stone bands through stone cross windows, under high, steep roofs | Not measured online | Medium |
+| NLDE-1 | Low German hall house | Regional or vernacular | One long roof, plain, half-hipped or hipped, over people, cattle and harvest, with a great barn door in the gable | Not measured; the 2.5 m frame bay needs its own module | Medium |
+| NLDE-2 | Gulf house | Regional or vernacular | Huge barn roof, tiled low and thatched above, sweeping down over side aisles behind a narrower front house | One-storey front house over a cellar; barn up to 12 m high, about 3.4 storeys | Medium |
+| NLDE-3 | Twente–Westmünsterland cotton mill | Industrial or infrastructure 1870–1939 | Long red-brick spinning block of three or four storeys with a tall corner tower, beside sawtooth weaving sheds | Not measured; estimate 420–450 cm per mill storey | Medium |
+| BELU-1 | Ardennes schist-and-slate house | Regional or vernacular | Long farms of schist rubble, bare or washed white, under plain slate roofs of 25–35° with slate-hung weather walls | Not measured; two storeys to three at the ridge at Laforêt | Medium |
+| LUDE-1 | Trier–Saar–Luxembourg rendered farmhouse | Regional or vernacular | House, byre and barn in one long rendered two-storey block under one steep tiled or slated roof, with sandstone surrounds | Not measured; two storeys at Otzenhausen | Medium |
+
+**Netherlands and Belgium**
+
+### NLBE-1 · Mosan (Maasland) Renaissance (Dutch *Maaslandse renaissance*, French *Renaissance mosane*)
+
+**Category:** Regional or vernacular
+**At a glance:** Broad red-brick fronts striped with pale stone bands that run through stone cross windows, under a high, steep roof with its ridge along the street and stepped or scrolled side gables ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf); [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
+
+#### 1. Name and local term
+
+Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, German *Maasländische Renaissance*, a term an Aachen glossary calls disputed ([Aachen: Denkmal-Glossar](https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/expedition-altstadt/download/260305-sta080-denkmal-glossar.pdf?cid=zq7)). The Limburg monuments volume calls it a *Maaslandse bouwwijze*, a Meuse-region way of building rather than a true Renaissance style ([DBNL: Limburg style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)). Style, not building type: one banded brick-and-stone wall with cross windows dresses town houses, town halls, convents, castles and farms.
+
+#### 2. Regions and period
+
+- **Which side has what.** Belgium has Liège, the Land of Herve and Belgian Limburg; the Netherlands has South Limburg, above all Maastricht; the style also reaches Aachen, whose Domkeller is listed ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
+- **When.** The 16th to 18th centuries, beginning under Prince-Bishop Érard de La Marck of Liège (1506–38), with a revival, *néo-mosane*, in the late 19th and early 20th centuries ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
+
+#### 3. Building types
+
+- **Town houses.** Broad-fronted houses in Maaseik ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)) and mansions such as Maison Curtius in Liège ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)).
+- **Civic halls.** The town hall of Visé (1574–1612) and the butchers' hall of Namur (1588–90) ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
+- **Castles and convents.** Limbricht, Eijsden, Neubourg and Hoensbroek castles of about 1630–40 in Dutch Limburg, and convents in Maastricht ([DBNL: Limburg style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
+
+#### 4. Silhouette and roof
+
+- **Broad front.** In Maaseik's "Maasstijl" the ridge runs parallel to the street and a high, steep roof rests on ornamented wooden consoles; stepped gables close the side walls, and scrolled gables (*krulgevels*) also occur ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Walloon roofs.** Slate pitched roofs, often with a *coyau* (a flared foot of the slope), lead or iron ridge finials and, on grander buildings, mansards ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
+- **Spires and dormers.** Grand buildings have "square pavilions topped with ornate roof spires" ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); Curtius has four levels of staggered dormers in its steep slate roof ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)). No pitch in degrees was found.
+
+#### 5. Facade
+
+- **Banded brick.** Red brick contrasts with courses of bluish Namur limestone and marl (*mergel*) ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); in Maaseik, red-brown field-kiln brick fills the walls and Namur stone forms plinth, surrounds, crosses and lintels ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Bands through the windows.** Stone bands run along sills, transoms and lintels and down the jambs of the stone cross windows, over a stone plinth; blue stone replaced brick in the 18th century ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
+
+**Palette:** red to red-brown brick, blue-grey Namur stone and pale marl ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture); [Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); a slate roof with gilded ornament at Curtius ([Grand Curtius](https://www.grandcurtius.be/en/node/220)). Blue-black slate is a reading of the sources.
+
+#### 6. Signature details
+
+- **Relief squares.** Plain stone squares in the brick, "sometimes carrying reliefs of an animal or head", and round-arched doorways ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
+- **Maas capitals.** Capitals with water-lily and iris leaves ([DBNL: Limburg style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
+- **Curled anchors.** Wrought, curled wall anchors ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+
+**Street furniture:** Belgian main roads were paved with *kasseien* (small dressed setts), mostly porphyry from Quenast ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)), and Walloon house fronts and corners carry the *potale*, a niche with a statuette of the Virgin or a saint ([fr.wikipedia: Potale](https://fr.wikipedia.org/wiki/Potale)); both from Run 4's common chapter.
+
+#### 7. Typical proportions
+
+- **Windows and bays.** Cross windows have four or six lights, and 18th-century fronts in Liège run to five bays ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
+- **Curtius.** "Three and a half levels" and a four-storey tower ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)).
+
+**Kit fit:** No metric dimensions were found online; measure a broad-fronted house on the Markt in Maaseik or in Maastricht. Estimate: the ridge-to-street plan needs a wide module of two or more 400 cm bays with the eaves to the street, and each opening in two states, with and without its stone cross.
+
+#### 8. Damaged and ruined look
+
+- **Crosses removed.** At Tongersestraat 10, Maastricht, a 17th-century house in this manner, the stone window crosses have been taken out ([RM 27634](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/27634)).
+- **Render over brick.** After a fire destroyed 172 houses in 1684, Maaseik was slowly rebuilt in brick and stone, and in the 19th century many fronts were plastered ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); estimate: falling render shows banded brick.
+- **Dinant, 1914.** Sacked on 21–28 August 1914, the Meuse town lost about 750 buildings, two-thirds of it; the page does not say its houses were Mosan ([Wikipedia: Sack of Dinant](https://en.wikipedia.org/wiki/Sack_of_Dinant)).
+- **How it fails.** Timber framing survived on rear walls in Liège and Verviers ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)); estimate: fire takes those walls, the floors and the roof, while the banded front stands with empty stone-framed windows.
+
+#### 9. Weathering and vegetation
+
+- **Fading blue stone.** Aachen's blue limestone weathers to light grey outdoors ([Aachen: Denkmal-Glossar](https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/expedition-altstadt/download/260305-sta080-denkmal-glossar.pdf?cid=zq7)); estimate: Namur stone does the same. Soot and plants are not documented.
+
+#### 10. Architects and builders
+
+- **Liège masters.** Lambert Lombard; Paul de Richelle of Dinant, active from 1536; and in the 18th century Jacques-Barthélemy Renoz, Barthélemy Digneffe and Jean-André Anneessens ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
+- **Curtius restorer.** Lousberg restored Maison Curtius in 1904–09 ([Grand Curtius](https://www.grandcurtius.be/en/node/220)).
+
+#### 11. Real examples
+
+- **Maison Curtius (Grand Curtius), Quai de Maestricht 13, Liège (Liège, Wallonia)**. Built in 1597–1605 for Jean de Corte, it is the type specimen; its tower was rebuilt in 1904, and the museum speaks of "calcareous stone and bricks" while the inventory mentions only limestone ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02); [Grand Curtius](https://www.grandcurtius.be/en/node/220)).
+  - Maps: {{MAPS: Grand Curtius, Quai de Maestricht 13, Liège}}
+  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, 0 files and 8 subcategories; not specific to this building)
+  - Images: {{IMAGES: Mosan Renaissance Maison Curtius Liège}}
+- **Refugie van Hocht, Boschstraat 69–71, Maastricht (Limburg, Netherlands)**. A marl building dated 1646 by an arms stone, with square stair towers at front and back, the front one under a pyramid roof ([DBNL: Limburg, Maastricht](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php)).
+  - Maps: {{MAPS: Boschstraat 69, Maastricht}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Refugie van Hocht".
+  - Images: {{IMAGES: Maaslandse renaissance Refugie van Hocht Maastricht}}
+- **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A house of about 1695 in Maaseik's protected centre ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+  - Maps: {{MAPS: Markt 46, Maaseik}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Markt Maaseik".
+  - Images: {{IMAGES: Maaslandse renaissance Markt Maaseik}}
+
+#### 12. Nano Banana 3 prompt
+
+> A broad-fronted brick house on the Markt in Maaseik, Belgian Limburg, as it stood in the 1930s. Draw a red-brown brick front striped with pale stone bands that run along the sills and lintels and through stone cross windows of four or six lights; a stone plinth; a round-arched doorway in a stone surround; plain stone squares set in the brick; curled iron wall anchors; a high, steep roof with its ridge parallel to the street, resting on carved wooden consoles; and a stepped side gable. Lay porphyry setts in front. Leave out shop signs, plastic windows and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Maaseik: beheersplan stadscentrum (PDF)](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf): Maasstijl plan and roof, gables, brick and stone, anchors, 1684 fire and render, Markt 46.
+- [Wallonie: architecture civile 16e–18e siècles (PDF)](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf): building types, Walloon roofs, bands, cross windows, rear timber walls, masters.
+- [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture): regions, dates, materials, relief squares, spires, revival, Aachen.
+- [Walloon inventory: Maison Curtius (PDF)](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02): Curtius roof, walls, levels, dates.
+- [Grand Curtius: palace and residence](https://www.grandcurtius.be/en/node/220): gilded slate roof, brick, restoration.
+- [Rijksmonumentenregister 27634: Tongersestraat 10 (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/27634): Maastricht house and its removed crosses.
+- [DBNL: Monumenten in Nederland, Limburg, style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php): Maaslandse bouwwijze, castles, Maas capitals.
+- [DBNL: Monumenten in Nederland, Limburg, Maastricht](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php): Refugie van Hocht.
+- [Aachen: Denkmal-Glossar (PDF)](https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/expedition-altstadt/download/260305-sta080-denkmal-glossar.pdf?cid=zq7): German term, blue stone weathering.
+- [Wikipedia: Sack of Dinant](https://en.wikipedia.org/wiki/Sack_of_Dinant): the 1914 destruction.
+- [nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei) and [fr.wikipedia: Potale](https://fr.wikipedia.org/wiki/Potale), as used in Run 4's common chapter: setts and niche shrines.
+
+#### 14. Confidence
+
+**Confidence: Medium.** It is clearly one style across the Meuse border, and its walls, windows and roofs are well described; no storey heights, window sizes or roof pitches were found, and Curtius's brick-or-stone front is disputed.
+
+**Netherlands and Germany**
+
+### NLDE-1 · Low German hall house (Dutch *hallehuis*, German *Niederdeutsches Hallenhaus*)
+
+**Category:** Regional or vernacular
+**At a glance:** One long roof, plain, half-hipped or hipped, over people, cattle and harvest, with a great basket-arched barn door in the gable end ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus); [RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
+
+#### 1. Name and local term
+
+Low German hall house: German *Niederdeutsches Hallenhaus*, built round a central hall, the *Diele* ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)); the Dutch register calls such a farm a *hallehuisboerderij* (hall-house farm) ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)). Style, not building type: the same timber frame, brick skin, great door and long roof shape large farms, L-shaped farms and small cottagers' houses on both sides of the border.
+
+#### 2. Regions and period
+
+- **German side.** Westphalia, Lower Saxony and Holstein, with the oldest examples from the late 15th century, such as Schwinde (1494/95) ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)).
+- **Dutch side.** The east, from Drenthe to Twente and the Achterhoek, with lower gables and lofts than in Germany ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)); Twente farms often have a timber-clad gable top, in places reed-thatched hipped roofs, much half-timbering and German-influenced sandstone window surrounds ([DBNL: Overijssel style introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **When.** Farms were still being rebuilt in the 19th and 20th centuries: Geesteren mostly in 1854, with an end room of about 1929 ([RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)).
+
+#### 3. Building types
+
+- **Large farmhouse.** People, animals and harvest under one roof round the central hall ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)).
+- **L-shaped farm.** The *krukhuis* (L-shaped farm) at Geesteren, with a lengthwise threshing floor, also served as a brewery ([RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)).
+- **Cottager's house.** A *Heuerlingshaus* (cottager's house) of the late 18th century at Vreden ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
+
+#### 4. Silhouette and roof
+
+- **German roofs.** Westphalia has almost only plain gable roofs, parts of Lower Saxony and Holstein half-hips, and full hips are rare; roofs were originally reed-thatched, and some gables near Hanover are pitched "etwa 80°" ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)).
+- **Dutch roofs.** At Diepenheim a saddle roof with hipped ends in red pantiles, its south slope raised where the living part was enlarged ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)); at Geesteren a hipped roof over the front house and a half-hipped one over the rear, in "gesmoorde en rode Hollandse pannen" (smoked and red pantiles) ([RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)).
+
+#### 5. Facade
+
+- **Frame.** A post-and-beam frame with two, three or four rows of posts, of oak and from the 18th century pine, filled with wattle and daub and later brick ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)).
+- **Brick skin.** Diepenheim has brick walls all round ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)); Geesteren is brick in cross bond on a cement plinth ([RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)).
+- **Living end.** Diepenheim's front gable has the door right of centre under a fanlight, small-paned sashes with shutters and three wall anchors ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
+
+**Palette:** red and smoked dark pantiles ([RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)) and red-brown brick; dark oak, pale daub and grey reed thatch on framed houses are a reading of the sources.
+
+#### 6. Signature details
+
+- **Great door.** At Diepenheim the barn doors and the small stable doors beside them sit under basket arches with emphasised springers and keystones, with kerb stones at the central doors ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)); at Geesteren a pair of split doors closes on a central post marked with an X ([RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)).
+- **Gable peak and beam.** Carved horse-head boards, the *Ulenlock* (owl hole) for smoke, and builders' names and the year carved on the gate beam ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)).
+- **Stable windows.** Small cast-iron windows under segmental or round arches ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933); [RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)).
+
+**Street furniture:** on the Dutch side, roads of hard-fired brown to purplish *klinker* brick, the commonest surface from 1850 to 1950 ([DBNL: Techniek in Nederland, deel 5](https://dbnl.org/tekst/lint011tech05_01/lint011tech05_01_0003.php); [nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen))), and the low concrete *paddenstoel* (mushroom) cycle signpost, placed from 1919 ([ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/voertuigen-en-infrastructuur/de-paddenstoel-wegwijzericoon-in-het-landschap)), both from Run 4's common chapter. Not documented for the German side.
+
+#### 7. Typical proportions
+
+- **Bays and size.** One frame bay is about 2.5 m, houses have 2 to 10 bays, the stone base is about 50 cm high and the open hearth about 1.5 m across ([Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)); a captioned example is 27 m long, 13 m wide and 12 m high, and 18th-century houses reach 50 by 15 m ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)).
+- **Counts.** Geesteren's rear part has six timber bays ([RM 516431](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431)) and Vreden's frame five cross-frames ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
+
+**Kit fit:** The 2.5 m frame bay does not fit the 400 cm grid, so give the hall house its own 250 cm frame module: eight frame bays make 20 m, exactly five kit bays (8 × 2.5 = 5 × 4). Estimate: the 27 × 13 m example is about 6.75 by 3.25 kit bays, and its 12 m ridge is about 3.4 kit storeys (12 ÷ 3.5). Eaves height, roof pitch, door size and hall width are not documented online.
+
+#### 8. Damaged and ruined look
+
+- **Old frame, newer skin.** At Anderen (Drenthe) an inner frame of 1385 (de.wikipedia) or 1386 (en.wikipedia) stands inside outer walls rebuilt in brick in the 18th and 19th centuries ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus); [Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)). Estimate: a burnt-out house shows charred posts inside brick walls.
+- **Smoke-black timber.** The Vreden house had no chimney until 1840–80 ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)), so estimate smoke-blackened timbers inside.
+- **War damage.** Not documented for this type.
+
+#### 9. Weathering and vegetation
+
+- **Not documented online.** Moss on thatch, grey weathered oak and daub falling out of panels are a researcher's guess, not a source.
+
+#### 10. Architects and builders
+
+- **Unnamed builders.** No builders are named in the sources opened; the names carved on gate beams (field 6) are the only record ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus)).
+
+#### 11. Real examples
+
+- **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; its date is not given ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
+  - Maps: {{MAPS: Nijenhuizerlaan 3, Diepenheim}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijenhuizerlaan Diepenheim".
+  - Images: {{IMAGES: hallehuis boerderij Nijenhuizerlaan Diepenheim}}
+- **Butenwall 11, Vreden (North Rhine-Westphalia, Germany)**. A listed monument since 17 October 1986 and now a farmhouse museum, with a two-post frame and collar beams ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
+  - Maps: {{MAPS: Butenwall 11, Vreden}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Butenwall Vreden".
+  - Images: {{IMAGES: Hallenhaus Bauernhausmuseum Vreden}}
+- **Kötnerhaus, Museumsdorf Hösseringen (Lower Saxony, Germany)**. A hall house dated 1596, in a museum village ([Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)).
+  - Maps: {{MAPS: Museumsdorf Hösseringen, Hösseringen}}
+  - Commons: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; the museum village, not this house alone)
+  - Images: {{IMAGES: Hallenhaus Kötnerhaus Hösseringen}}
+
+#### 12. Nano Banana 3 prompt
+
+> The hall-house farm at Nijenhuizerlaan 3, Diepenheim, in Twente, as it stood in the 1930s. Draw a long red-brown brick farmhouse under one saddle roof with hipped ends in red pantiles; in the rear gable, wide barn doors with small stable doors beside them, all under basket arches with emphasised springers and keystones, and kerb stones at the doors; small cast-iron stable windows under segmental arches; wooden bargeboards; on the front gable, the house door right of centre under a fanlight, small-paned sash windows with shutters and three iron wall anchors under the hip. Put a brick-paved lane in front. Leave out modern farm machinery, metal sheds and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus): name, regions, roofs, frame, gate, horse heads, owl hole, sizes, Anderen.
+- [Rijksmonumentenregister 513933: Nijenhuizerlaan 3, Diepenheim (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933): roof, brick, doors, windows, anchors.
+- [Rijksmonumentenregister 516431: Dorpsstraat 13, Geesteren (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516431): L-plan, dates, roofs and pantiles, bays, bond, doors.
+- [Kreis Borken: Denkmalliste Vreden, Butenwall 11 (PDF)](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf): cottager's house, frame, chimney, listing.
+- [Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house): bay, base, hearth, Anderen 1386, Kötnerhaus.
+- [DBNL: Monumenten in Nederland, Overijssel, style introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php): Twente farm features.
+- [DBNL: Techniek in Nederland, deel 5](https://dbnl.org/tekst/lint011tech05_01/lint011tech05_01_0003.php), [nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen)) and [ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/voertuigen-en-infrastructuur/de-paddenstoel-wegwijzericoon-in-het-landschap), as used in Run 4's common chapter: brick roads and signposts.
+
+#### 14. Confidence
+
+**Confidence: Medium.** One archetype across the border, with good frame, roof and door descriptions from the registers; eaves height, roof pitch, door size and colours are not documented online, and Anderen's frame date differs between sources (1385 or 1386).
+
+### NLDE-2 · Gulf house (German *Gulfhaus*; in Groningen the *Oldambtster boerderij*)
+
+**Category:** Regional or vernacular
+**At a glance:** A huge barn roof, tiled low down and thatched above, sweeping down over side aisles behind a narrower front house, the whole up to 40 m long and 12 m high ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus); [topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+
+#### 1. Name and local term
+
+Gulf house: German *Gulfhaus* or *Gulfhof*, named for the *Gulf*, the storage bay between four central posts ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)); the Dutch register calls the Groningen form an *Oldambtster boerderij* (Oldambt farm) ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)). Style, not building type: the same post-framed barn joined to a front dwelling, with the same roof and doors, recurs in farms from North Holland to Jutland, and its front houses take on 19th-century eclectic dress.
+
+#### 2. Regions and period
+
+- **Which side has what.** It runs along the North Sea coast "from the southern Netherlands through North Holland, West Frisia, Groningen, East Frisia, and Oldenburg to Schleswig-Holstein and Jutland", and later reached Drenthe, the Emsland and the Wesermarsch ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)); East Frisia holds that it came from the Netherlands from the 16th century ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+- **When.** From the 16th and 17th centuries, with a barn at Woquard dated 1579 ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)); fronts grew more ornamental in the late 18th and 19th centuries ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+
+#### 3. Building types
+
+- **Marsh farm.** A front dwelling with the best rooms joined to a huge barn ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)); behind a fire wall, the narrower living part holds kitchen, parlour, bedrooms and the *Upkammer*, a raised room over the cellar ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+- **Groningen farm.** At Veendam, a front house in an eclectic style with the barn behind ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+
+#### 4. Silhouette and roof
+
+- **Inner frame.** The roof rests on an inner post frame, not on the outer walls, and the barn is wider than the dwelling because its roof comes down lower at the rear over side aisles (*Abseiten*) ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+- **Half-hips.** A half-hip at least on the windward gable, often with a *Maljan* finial ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+- **Two coverings.** The dwelling roof is all red clay tile; the barn roof is tiled in its lower third and reed-thatched above ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+- **Groningen tiles.** At Veendam the front house has black glazed Frisian pantiles and the barn a hipped end in grey and red pantiles ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+
+#### 5. Facade
+
+- **Brick and reed.** East Frisian farms used brick, reed and straw, with clay tiles for richer owners; timber was scarce and came from southern Scandinavia or the southern Weser-Ems area ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+- **Raised room.** Older dwellings often show staggered windows where the *Upkammer* sits higher ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+- **Veendam front.** Grey-plastered walls on a projecting plastered plinth; a central entrance with two panelled doors and a half-round fanlight between T-windows ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+- **Veendam barn.** Red-brown brick on a partly plastered plinth, double boarded barn doors under a concrete lintel, arched six-pane windows and six-pane seed windows ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+
+**Palette:** red clay tile and reed thatch ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)); black glazed pantiles, grey plaster and red-brown brick at Veendam ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)). A grey-brown thatch colour is a reading of the sources.
+
+#### 6. Signature details
+
+- **Two barn doors.** A large barn gate (*Schküürdör*) to the threshing floor and a small two-part door (*Messeldör*) for mucking out ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+- **Rising-sun window.** Over the barn gate, a half-round metal-framed window whose glazing bars form a stylised rising sun ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+
+**Street furniture:** on the Dutch side, roads of hard-fired brown to purplish *klinker* brick, the commonest surface from 1850 to 1950 ([DBNL: Techniek in Nederland, deel 5](https://dbnl.org/tekst/lint011tech05_01/lint011tech05_01_0003.php); [nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen))), from Run 4's common chapter. Not documented for the German side.
+
+#### 7. Typical proportions
+
+- **Size.** East Frisian marsh houses are "40 m und mehr lang, 20 m breit und bis zu 12 m hoch" (40 m or more long, 20 m wide and up to 12 m high) ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+- **Front house.** One storey over a full cellar at Veendam ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+
+**Kit fit:** Estimate: 40 × 20 m is 10 by 5 kit bays and a 12 m ridge about 3.4 kit storeys (12 ÷ 3.5), so the barn is a giant module of its own; the front house fits one 350 cm storey on a raised cellar base. Eaves height, roof pitch, Gulf width and barn-door size are not documented online.
+
+#### 8. Damaged and ruined look
+
+- **Neglect.** In the early 1990s Landkreis Aurich counted about 6,000 Gulf houses, about 2,000 no longer farmed and a third of those dilapidated ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)). Estimate: a sagging barn roof behind a sound front house is a common sight.
+- **Fire.** Estimate: the thatched upper barn roof burns first, while the brick front house and the tiled lower band last longer.
+- **War damage.** Not documented for this type.
+
+#### 9. Weathering and vegetation
+
+- **Not documented online.** Moss on the thatch and lichen on the tiles are a researcher's guess, not a source.
+
+#### 10. Architects and builders
+
+- **Unnamed builders.** No builders are named in the sources opened.
+
+#### 11. Real examples
+
+- **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+  - Maps: {{MAPS: Beneden Westerdiep 89, Veendam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Beneden Westerdiep Veendam".
+  - Images: {{IMAGES: Oldambtster boerderij Beneden Westerdiep Veendam}}
+- **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568 ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+  - Maps: {{MAPS: Gulfhof Rieken, Westerende-Kirchloog}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gulfhof Rieken".
+  - Images: {{IMAGES: Gulfhaus Gulfhof Rieken Westerende-Kirchloog}}
+- **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored) ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+  - Maps: {{MAPS: Haus Paradies, Nesse, Dornum}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Haus Paradies Nesse".
+  - Images: {{IMAGES: Gulfhaus Haus Paradies Nesse}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Gulfhof Rieken at Westerende-Kirchloog in East Frisia, as it stood in the 1930s. Draw a narrow brick front house under a roof of red clay tiles, with staggered windows where a raised room sits over the cellar, joined to a much larger and wider barn whose roof sweeps down lower at the rear over side aisles; tile the barn roof in its lower third and thatch it with reed above, with a half-hip on the windward gable topped by a small finial. In the barn gable, draw a large barn gate with a half-round metal-framed window above it, its glazing bars forming a rising sun, and a small two-part door beside it. Leave out modern sheds, solar panels, metal gates and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus): name, spread, dates, frame, aisles, half-hips, tile and thatch, doors, rising-sun window, Rieken and Woquard.
+- [topagrar: Typisch Ostfriesland, das Gulfhaus ist Bauernhaus des Jahres](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html): origin, plan, materials, size, decay figures, Haus Paradies.
+- [Rijksmonumentenregister 515389: Beneden Westerdiep 89, Veendam (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389): Dutch name, dates, roofs, front house and barn.
+- [DBNL: Techniek in Nederland, deel 5](https://dbnl.org/tekst/lint011tech05_01/lint011tech05_01_0003.php) and [nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen)), as used in Run 4's common chapter: brick roads.
+
+#### 14. Confidence
+
+**Confidence: Medium.** The frame, roof coverings, doors and overall size are sourced on both sides of the border; eaves height, roof pitch, Gulf width, door sizes and Dutch examples beyond Veendam are not documented online, and the Dutch name *kop-hals-romp* was not confirmed on any page opened.
+
+### NLDE-3 · Twente–Westmünsterland cotton mill (Dutch *stoomspinnerij*, German *Baumwollspinnerei*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** A long red-brick spinning block of three or four storeys with a corner water or stair tower rising well above it, beside wide fields of sawtooth weaving sheds, a boiler house and a chimney ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf); [PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
+
+#### 1. Name and local term
+
+Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mill), *weverij* (weaving mill) with *sheddaken* (sawtooth roofs) and *ketelhuis* (boiler house) ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)). Style, not building type: an industrial archetype built around one building type, the multi-storey spinning mill with its sheds, engine house and tower; it earns a slot because the same English mill type, often by the same Oldham firm, was built on both sides of the border ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)), and it is the red-brick factory of Musti's mixed town.
+
+#### 2. Regions and period
+
+- **Which side has what.** Twente has Enschede, Hengelo, Almelo, Oldenzaal and Nijverdal; the Münsterland has Gronau, Bocholt and Rheine ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf); [PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)); Nordhorn's Povel works and Niehues & Dütting spinning mill are named heritage sites ([Niedersachsen: Denkmalpflege in Nordhorn](https://denkmalpflege.niedersachsen.de/download/130382/Tag_der_Niedersaechsischen_Denkmalpflege_in_Nordhorn.pdf)).
+- **When.** The type crossed the border between Enschede and Bocholt from the 1850s, with Stott's mills of 1895–1912 as the peak (field 10) ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Rigtersbleek built on until 1929 (field 11).
+- **War.** Enschede was bombed by mistake on 22 February 1944 (field 8).
+
+#### 3. Building types
+
+- **Spinning mill.** A multi-storey block with sprinkler, stair and dust towers ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Weaving sheds.** Sawtooth roofs on cast-iron columns, as at Nijverdal ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)); Bocholt's weaving hall also has shed roofs ([Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
+- **Power and water.** Boiler house, engine room, coal store, water tower and chimney; at Almelo's mill of 1914 the water towers also hold stairs and goods lifts ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Block and towers.** Lancashire mills were mostly three or four storeys, with water and dust towers at the corners rising well above the main block; the 1850s type had side-by-side pitched roofs, and flat roofs became standard later ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Central tower.** At Jannink in Enschede, three-storey side mills flank a central tower that held the engine and the sprinkler tank ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+- **Spired corner tower.** At Rigtersbleek, Memphis (1929) has four storeys under a flat roof and a tall brick corner tower under a four-sided spire ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+
+#### 5. Facade
+
+- **Rigtersbleek brick.** A concrete skeleton stands behind red machine-made brick in cross bond, with flat pilasters ending in brick pinnacles with stone caps, heavy corner buttresses, yellow brick dogtooth courses (*muizentanden*) and corner blocks, a high brick plinth under a stone water table, and stone name-signs over the entrances ("GOOL KATE", "MEMPHIS"); the original windows were probably four- or nine-pane ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Arched windows.** The Laren weaving mill has cast-iron windows with semicircular heads ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
+- **Show tower.** Decoration was concentrated on the water tower ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Bocholt's 1907 mill has a "grand façade" and "an imposing water tower" ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/)).
+
+**Palette:** red brick with yellow brick accents and stone caps ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); dark iron for windows, columns and fire escapes is a reading of the sources.
+
+#### 6. Signature details
+
+- **Tank towers.** Sprinkler and stair towers carry water tanks, beside dust towers ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Fire escapes.** Iron fire escapes and fire doors ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Belt drive.** Steam-engine transmission belts, still demonstrated at Bocholt ([Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
+
+**Street furniture:** on the Dutch side, the windowless brick transformer house with a heavy steel door, which replaced the early round transformer pillar ([nl.wikipedia: Transformatorhuisje](https://nl.wikipedia.org/wiki/Transformatorhuisje)); on the German side, cut stone setts laid in rows, diagonals or fan-shaped arcs ([de.wikipedia: Kopfsteinpflaster](https://de.wikipedia.org/wiki/Kopfsteinpflaster)); both from Run 4's common chapter.
+
+#### 7. Typical proportions
+
+- **Stott grid.** A double-girder bay grid of 6.75 × 4.57 m, with brick jack arches spanning 2.70–3.30 m between T-beams on hollow cast-iron columns one storey high ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Window axes.** The 1850s type was four storeys, 12–15 axes long and 6 deep ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Memphis has 13 and 14 bays on its long fronts and 4 on its short ones ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Not found.** Storey heights and window sizes.
+
+**Kit fit:** A 4.57 m (15 ft) bay is about 1.14 kit bays (4.57 ÷ 4), so give the mill a 457 cm bay variant. Estimate for storeys: the Roubaix Motte-Bossut mill is 25 m high over five storeys and an attic ([ANMT: Motte-Bossut](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf); [Mérimée IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)), about 4.2 m per level (25 ÷ 6), so plan a 420–450 cm mill storey until a Twente mill is measured.
+
+#### 8. Damaged and ruined look
+
+- **Mill fires.** Rheine's mills burned in 1858, 1882 and 1898 and Oldenzaal's in 1883, and Bocholt's 1895 fire is remembered as the "Bocholt Disaster"; such fires drove the move to fireproof iron-column mills ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+- **Layers.** Early mills had timber inside stone or brick walls, later ones brick jack arches on iron and then concrete floors ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)). Estimate: a timber-floored mill burns out to four walls, a fireproof one stands as a gutted grid of vaults, and sheds lose their roof glass and leave rows of iron columns.
+- **Enschede, 1944.** On 22 February 1944 the US 448th Bomb Group bombed Enschede by mistake, taking it for Münster; which mills were hit is not documented online ([448th Bomb Group report](https://secondworldwar.nl/bombardment-enschede-22-feb-1944.php)).
+
+#### 9. Weathering and vegetation
+
+- **Not documented online.** Soot on the chimney and boiler house and salt bloom on the plinths are a researcher's guess, not a source.
+
+#### 10. Architects and builders
+
+- **Stott & Sons, Oldham.** A. H. Stott patented brick-arch floor systems in 1871 and 1885; the firm built at Bocholt, Rheine, Enschede, Hengelo and Oldenzaal between 1895 and 1912, and perhaps at Gronau in 1898 (attribution uncertain) ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Sidney Stott designed Jannink ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+- **Other designers.** Séquin & Knobel (the Herding mill, Bocholt, 1907) and Philipp Jakob Manz (1911–28, at Greven, Rheine and Nordhorn) ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
+
+#### 11. Real examples
+
+- **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+  - Maps: {{MAPS: De Museumfabriek, Enschede}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jannink Enschede".
+  - Images: {{IMAGES: Twente cotton mill Jannink Enschede}}
+- **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
+  - Maps: {{MAPS: Rigtersbleek, Enschede}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rigtersbleek".
+  - Images: {{IMAGES: Twente cotton mill Rigtersbleek Memphis Enschede}}
+- **TextilWerk spinning mill, Bocholt (North Rhine-Westphalia, Germany)**. The Herding spinning mill of 1907 on the river Aa, now the LWL textile museum; whether the museum's weaving hall is original is not stated ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/); [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
+  - Maps: {{MAPS: LWL-Museum TextilWerk Spinnerei, Bocholt}}
+  - Commons: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; parent categories not checked)
+  - Images: {{IMAGES: cotton mill TextilWerk Bocholt}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Memphis spinning mill at Rigtersbleek, Enschede, in Twente, as it stood in the 1930s. Draw a four-storey block of red machine-made brick in cross bond under a flat roof, its long front of thirteen bays divided by flat brick pilasters that end in brick pinnacles with stone caps; heavy corner buttresses; yellow brick dogtooth courses and corner blocks; a high brick plinth under a stone water table; four- or nine-pane windows; a stone name-sign reading MEMPHIS over the entrance; and a tall brick corner tower under a four-sided spire, with an iron fire escape on one wall. Leave out modern loft windows, cars and new housing around the mill. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [LWL: Stott cotton mills (PDF)](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf): spread of the Lancashire type, towers, roofs, grid, axes, fires, layers, Stott and other designers.
+- [PIE: rapport 29, Katoenindustrie (PDF)](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf): Dutch terms, towns, building types, sheds, Almelo towers, Laren windows.
+- [Cultureel erfgoed Enschede: redengevende omschrijving Rigtersbleek (PDF)](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf): Memphis and Goolkate, brickwork, tower, axes, concrete frame.
+- [Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek): Jannink mill, central tower, Sidney Stott.
+- [LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/): Bocholt 1907 mill, façade and tower.
+- [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum): shed-roofed weaving hall, belt drive.
+- [Niedersachsen Denkmalpflege: Tag der Denkmalpflege in Nordhorn (PDF)](https://denkmalpflege.niedersachsen.de/download/130382/Tag_der_Niedersaechsischen_Denkmalpflege_in_Nordhorn.pdf): Nordhorn mill sites.
+- [secondworldwar.nl: 448th Bomb Group, Enschede, 22 February 1944](https://secondworldwar.nl/bombardment-enschede-22-feb-1944.php): the mistaken bombing.
+- [ANMT: Motte-Bossut (PDF)](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf) and [Mérimée IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508): the borrowed storey estimate.
+- [nl.wikipedia: Transformatorhuisje](https://nl.wikipedia.org/wiki/Transformatorhuisje) and [de.wikipedia: Kopfsteinpflaster](https://de.wikipedia.org/wiki/Kopfsteinpflaster), as used in Run 4's common chapter: transformer houses and setts.
+
+#### 14. Confidence
+
+**Confidence: Medium.** The shared type, its English designers, towers, roofs and Rigtersbleek's brickwork are well documented; storey heights and window sizes are not documented online, the German mills are thinly described, and the 1944 bombing's effect on the mills is unknown.
+
+**Belgium and Luxembourg**
+
+### BELU-1 · Ardennes schist-and-slate house (French *maison ardennaise*, Luxembourgish *Eislécker Haus*)
+
+**Category:** Regional or vernacular
+**At a glance:** Long farms and houses of flat blue to grey schist rubble, bare or washed white, under a plain slate roof, with pale stone surrounds, small upright windows and slate-hung weather walls ([RGBSR, art. 426](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf); [GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+
+#### 1. Name and local term
+
+Ardennes schist-and-slate house. *Maison ardennaise* and *Eislécker Haus* are the research notes' working labels; the Luxembourg source speaks of the old Éislek village, *alen Eislécker Duerf* ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)). Style, not building type: one way of building in schist rubble, dressed stone and slate serves every kind of village building (field 3).
+
+#### 2. Regions and period
+
+- **Which side has what.** In Belgium, the Ardenne as zoned in the Walloon rural building rules ([RGBSR, art. 426](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf)), with examples here from Vielsalm and Laforêt; in Luxembourg, the Éislek (Oesling), part of the High Ardennes ([Cole: The Ardennes, ch. III](https://ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-3.html)). The Luxembourg *Hochscheune*, a barn over the byres, also occurs in the Belgian Eifel ([Niessen: Baukultur pour l'Eifel belge](https://matheo.uliege.be/bitstream/2268.2/5514/4/Anna%20NIESSEN_Baukultur%20pour%20l%27Eifel%20belge_TFE.pdf)); whitewash frequency differs (field 9).
+- **When.** Slate wall cladding from the 16th and 17th centuries, schist surrounds from the 18th and brick surrounds from about 1850 to 1950 ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)); Éislek roofs changed from about 1900 (field 4).
+
+#### 3. Building types
+
+- **Farms.** House, stable and barn under one roof ([Niessen: Baukultur pour l'Eifel belge](https://matheo.uliege.be/bitstream/2268.2/5514/4/Anna%20NIESSEN_Baukultur%20pour%20l%27Eifel%20belge_TFE.pdf)); Laforêt has three-cell farms (dwelling, stable, barn), four-cell farms and long farms ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)). In the Éislek, plain smallholders' houses (*Doléinerhaiser*) stand beside big farmers' houses with imposing fronts (*Härebauerenhaiser*) ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)).
+- **Other buildings.** Presbyteries, chapels, icehouses and outbuildings ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)), the village forge ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)) and tobacco-drying sheds behind the Laforêt farms ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Two equal slopes.** Two equal straight slopes at 25–35°, half-hipped ends (*croupes faîtières*) where characteristic, few chimneys, set near the ridge, and slate ([RGBSR, arts. 419 and 426](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf)); these are planning rules for new building, not surveys.
+- **Laforêt roofs.** Low-pitched, often of *faisiaux* (uncalibrated slates bedded on clay), some with small hips (*croupettes*) ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+- **Old coverings.** *Cherbins*, slates sometimes over 1 m² and 1–2 cm thick, bedded in mortar on boards ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)); thatch on some farms ([Niessen, p. 82](https://matheo.uliege.be/bitstream/2268.2/5514/4/Anna%20NIESSEN_Baukultur%20pour%20l%27Eifel%20belge_TFE.pdf)); in the Éislek, slate or sheet metal from about 1900 ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)).
+
+#### 5. Facade
+
+- **Rubble walls.** Thick two-faced walls of flat schist rubble with through-stones and little mortar, since lime had to be brought in; small openings and dressed corners ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+- **Stones.** Deep-blue schist with pale arkose quoins, surrounds and plinths ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)); at Laforêt, grey schist and *grès schisteux* (schisty sandstone) with beige limestone dressings ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+- **Bare or washed.** Schist or schist-sandstone, as masonry or render in white to mid-grey, or slate cladding ([RGBSR, art. 426](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf)); Laforêt's walls were once rendered or washed light ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+- **Openings.** Upright, with less window than solid wall ([RGBSR, art. 419](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf)); dark frames on light fronts and light frames on dark ones ([PNDO: nuancier, Sainte-Ode](https://cdn.s-pass.org/SPASSDATA/attachments/2023_04/17/146936-2022-pndo-nuancier-sainte-ode.pdf)).
+
+**Palette:** deep-blue to grey schist with pale arkose or beige limestone ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf); [Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)); white lime wash, blue-grey joinery, orange-red brick surrounds and slate from blue to black ([PNDO: nuancier, Sainte-Ode](https://cdn.s-pass.org/SPASSDATA/attachments/2023_04/17/146936-2022-pndo-nuancier-sainte-ode.pdf)).
+
+#### 6. Signature details
+
+- **Schist lintels.** Squared lintels, the moulded ones with a drip (*larmier*) and a soffit curved up 4–5 cm; double lintels hold a fanlight 30–40 cm above ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+- **Carved stones.** False keystones carved with IHS, a date or a sundial, and one-piece jambs with a chamfered base about 60 cm high ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+- **Slate-hung walls.** *Essentage*, wall cladding of small slates sometimes cut to patterns ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)); at Laforêt, gables slate-clad against the westerly winds ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+- **Laforêt touches.** Oval oculi over the sink, a hen hole (*bawette*) in a door and a barn door under a gently curved wooden lintel ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+
+**Street furniture:** schist roadside crosses, often carved with IHS; property walls about 1.5 m high with slate coping; *chasse-roues* (wheel guards) at gate corners ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)). At Laforêt, a covered wash-house, a circular blue-stone watering trough, dry-stone walls and schist paving laid on edge ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+
+#### 7. Typical proportions
+
+- **Rules.** Façade-to-gable ratio of 1 to 1.5; eaves at two or three levels, one of them partly in the roof ([RGBSR, art. 426](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf)).
+- **Laforêt heights.** From two storeys of two bays (rue du Pont de Claies 27) to three storeys at the ridge (rue Sainte-Agathe 65) ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+- **Measured pieces.** Ottré's triple lintel of 1788 is 2.93 m long and 35 cm thick; a vaulted cellar is 2.20 m high and 4.50 m wide; wall slates are 48 × 28 cm ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+
+**Kit fit:** Estimate: two 350 cm storeys, the upper one partly in a 30° roof (the middle of 25–35°); the 2.93 m lintel fits inside one 400 cm bay with 1.07 m to spare (4.00 − 2.93); a house three bays by two (12 × 8 m) meets the 1.5 ratio (12 ÷ 8). Storey heights, window sizes and wall thickness are not documented online.
+
+#### 8. Damaged and ruined look
+
+- **1944–45.** Houffalize was practically destroyed by bombing on the night of 5–6 January 1945, with 350 houses ruined ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)); Wiltz lost more than 80% of its houses ([Liberation Route: Wiltz](https://www.liberationroute.com/stories/370)); artillery obliterated some outlying Éislek farms, and shell scars still show on house fronts ([luxembourg.public.lu: Battle of the Bulge](https://luxembourg.public.lu/en/society-and-culture/history/battle-bulge.html)).
+- **What survives.** Vaulted schist cellars sheltered families in 1944–45, and storm- and war-damaged wall slates on a Vielsalm building were replaced with ordinary ones ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+- **Neglect.** A classified Laforêt farm (rue du Pont de Claies 21–22) is deteriorating, as are many tobacco sheds ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)).
+- **How it fails.** Estimate: mortar-poor rubble slumps into heaps of flat stones, and slate strips off to bare boards.
+
+#### 9. Weathering and vegetation
+
+- **Whitewash.** Éislek fronts were whitewashed almost every year before the *Kirmes* (parish fair) ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)); a Belgian Ardennes guide renews lime wash every three years ([PNDO: nuancier, Sainte-Ode](https://cdn.s-pass.org/SPASSDATA/attachments/2023_04/17/146936-2022-pndo-nuancier-sainte-ode.pdf)). Estimate: fronts range from fresh white to grey-streaked.
+- **Render.** Lintels were roughened so render would grip ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+- **Trees.** Espaliered pear trees on the long fronts at Laforêt ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)). Moss and lichen are not documented online.
+
+#### 10. Architects and builders
+
+- **Unnamed builders.** None are named; the Vielsalm study names Recht and Ottré as craft centres and Cahay and Joubiéval as quarries ([GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
+
+#### 11. Real examples
+
+- **Rue Sainte-Agathe 65, Laforêt (Vresse-sur-Semois, Wallonia, Belgium)**. A three-cell farm with a slate-clad gable, a *faisiaux* roof, brick-framed windows with wooden shutters and two tobacco sheds ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)); later changes are not described.
+  - Maps: {{MAPS: Rue Sainte-Agathe 65, Laforêt, Vresse-sur-Semois}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Laforêt Vresse-sur-Semois".
+  - Images: {{IMAGES: Laforêt Vresse-sur-Semois ferme ardennaise schiste}}
+- **Bourg-Schweisthal farmstead, Weicherdange (Clervaux, Éislek, Luxembourg)**. A restored Ardennes farmstead; the restoration date is not given ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)).
+  - Maps: {{MAPS: Weicherdange, Clervaux, Luxembourg}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Weicherdange".
+  - Images: {{IMAGES: Weicherdange Eislek farmhouse}}
+- **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945 (field 8); since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
+  - Maps: {{MAPS: Houffalize, Belgium}}
+  - Commons: [Commons: Photograph of Damage Done in Houffalize, Belgium](https://commons.wikimedia.org/wiki/File:Photograph_of_Damage_Done_in_Houffalize,_Belgium_-_NARA_-_12010159.jpg) (file; NARA caption: shelling damage in Houffalize, retaken by the 2nd Armored Division; dated 18 January 1945)
+  - Images: {{IMAGES: Houffalize January 1945 damage}}
+
+#### 12. Nano Banana 3 prompt
+
+> The three-cell farm at rue Sainte-Agathe 65 in Laforêt, Vresse-sur-Semois, in the Belgian Ardennes, as it stood in the 1930s. Draw one long building of house, stable and barn under a low-pitched roof of uneven blue-grey slates, its weather gable hung with slate; walls of grey schist rubble washed in a light tone; beige limestone sills and jambs; brick-framed windows with wooden shutters; a barn door under a gently curved wooden lintel; and two tobacco-drying sheds behind. Around it, add espaliered pear trees on the long front, low dry-stone walls, schist paving laid on edge and a circular blue-stone watering trough. Leave out roof windows, plastic window frames and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [RGBSR, Walloon rural building rules, Stoumont copy (PDF)](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf): Ardenne zone, roof form and pitch, walls, openings, ratios, eaves levels.
+- [GSB: Le patrimoine en schiste dans la région de Vielsalm (PDF)](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf): dates, walls, stones, lintels, slates, cellars, measured pieces, crosses and walls, war damage, craft centres.
+- [Les Plus Beaux Villages de Wallonie: Laforêt heritage trail (PDF)](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf): Laforêt plans, roofs, stones, details, heights, street furniture, decay, rue Sainte-Agathe 65.
+- [PNDO: nuancier, Sainte-Ode (PDF)](https://cdn.s-pass.org/SPASSDATA/attachments/2023_04/17/146936-2022-pndo-nuancier-sainte-ode.pdf): lime wash, joinery, frame and slate colours.
+- [Bauler: Zeugen alter Dorfarchitektur (PDF)](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf): Éislek terms, house classes, roofs, whitewash, forge, Weicherdange.
+- [Niessen: Baukultur pour l'Eifel belge (PDF)](https://matheo.uliege.be/bitstream/2268.2/5514/4/Anna%20NIESSEN_Baukultur%20pour%20l%27Eifel%20belge_TFE.pdf): one-roof farms, *Hochscheune*, thatch.
+- [Cole: The Ardennes, ch. III](https://ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-3.html): the Éislek as part of the High Ardennes.
+- [Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage), [Liberation Route: Wiltz](https://www.liberationroute.com/stories/370) and [luxembourg.public.lu: Battle of the Bulge](https://luxembourg.public.lu/en/society-and-culture/history/battle-bulge.html), as used in Run 4's Ardennes notes: 1944–45 damage.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Walls, stones, lintels, slates and the Belgian village fabric are well sourced; the Luxembourg side rests on one local-history text, most sizes are not documented online (field 7), and the roof figures are planning rules.
+
+**Luxembourg and Germany**
+
+### LUDE-1 · Trier–Saar–Luxembourg rendered farmhouse (German *Südwestdeutsches Einhaus*, *Trierer Einhaus*)
+
+**Category:** Regional or vernacular
+**At a glance:** House, byre and barn in one long two-storey block under a single steep ridge roof, its rubble walls rendered off-white, with sandstone surrounds round upright windows, a dated front door and a round-arched barn gate ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf); [KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)).
+
+#### 1. Name and local term
+
+Trier–Saar–Luxembourg rendered farmhouse. The Saarland source calls it the *Südwestdeutsches Einhaus* or *Bauernhaus* ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); a Hunsrück listing calls its example a *Trierer Einhaus* ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)); and the Luxembourg inventory names the farm forms in German (field 3) ([INPA: Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf)). Style, not building type: one rendered, sandstone-framed front under one long roof serves farms of several plan forms and mills alike.
+
+#### 2. Regions and period
+
+- **Which side has what.** Most of the Saarland, south-east and east Luxembourg, the Trier area and the border edge of north-east Lorraine ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); Kehlen, west of Luxembourg City, shows the same farm forms ([INPA: Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf)). Roof coverings differ: tile in the Saarland sources, slate in the Trier and Luxembourg ones (field 4).
+- **When.** Rebuilt from the late 17th century, after the Thirty Years' War, through the 19th century; straw and shingle roofs were banned for fire safety in the 19th century ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Not Lorraine.** The Lorraine house has a much flatter roof of half-round *Mönch* and *Nonne* tiles over a knee-wall storey ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)), so it is a different style.
+
+#### 3. Building types
+
+- **Single-roof farm.** House and byre under one ridge, split by a through-passage from front door to yard door ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Farm forms.** The in-line farmstead (*Streckhof*), as at 6 rue de Keispelt, Kehlen; the cross-divided house (*Quereinhaus*); and parallel and L-shaped farms (*Parallelhof*, *Winkelhof*) ([INPA: Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf)).
+- **Mills.** The Stolzemillen mill house at Dondelange ([INPA: Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Long, not tall.** A steep roof; for more storage, builders lengthened the ridge rather than adding a storey ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Pitch.** 35–45° for pre-1950 Saarland roofs ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)); 35–50° at Haus Gorges ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)); 30–42° under Luxembourg's model rules ([INPA: dispositions-types](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+- **Tile or slate.** In the Saarland, unglazed natural-red clay tiles, historically beaver-tail, double-interlocking and heart tiles ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)); natural slate at Haus Gorges ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)); in Luxembourg, natural black slate, with tiles only where historical ([INPA: dispositions-types](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)), and a half-hipped slate roof on the Stolzemillen ([INPA: Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf)).
+- **Tight edges.** Eaves overhang 10–40 cm plus the gutter; verges flush, with mortared tiles ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)).
+
+#### 5. Facade
+
+- **Rendered rubble.** Rubble stone, often taken from ruined castles and monasteries, under lime render ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); in the Saarland, single-leaf sandstone and brick walls in plain mineral lime render, on a sandstone, shell-limestone or rendered plinth ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)); at Haus Gorges the render runs to the ground with no plinth ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)); a Kehlen house has an unrendered rear ([INPA: Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf)).
+- **Sandstone frames.** Local sandstone round windows, doors and barn gates ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)), sometimes with segmental lintels ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)); at the Neckelshaus, a straight lintel under a segmental relieving arch ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+- **Bands.** A vertical stone strip (*Lisene*) marks the internal division, and cornices mark the storeys ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Windows.** Upright two-leaf timber windows with glazing bars, single-glazed, with timber folding shutters ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)).
+
+**Palette:** render in "kalk-ockerweiße Töne" (lime-ochre whites), kept lighter than the surrounds and cornices ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)), or broken white and cream, with sandstone from pale yellowish through dark red to mid-brown ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); in Luxembourg the render takes the colour of its sand ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+
+#### 6. Signature details
+
+- **Dated lintel.** The door lintel carries the year and the builders' names or monograms, often a couple's ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); at Haus Gorges the year 1843 sits in the fanlight instead ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
+- **Barn gate.** Round-arched, with keystone and impost stones ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)), or flat-headed, often with a wicket door ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)).
+- **Front door.** Frame-and-panel, with stiles 120–160 mm wide and at least 40 mm thick ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)).
+
+**Street furniture:** the *Mischdkaul* (dung pit) in front of the house, its size a sign of wealth ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); wheel-guard stones (*Prellsteine*) at barn gates ([Saarpfalz-Kreis: Gestaltungshandbuch](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed)); on the German side, wayside crosses at junctions and field edges, of local sandstone or basalt in the Eifel and Rhineland, sometimes flanked by two trees, often limes ([de.wikipedia: Flurkreuz](https://de.wikipedia.org/wiki/Flurkreuz), from Run 4's common chapter).
+
+#### 7. Typical proportions
+
+- **Front.** Two window axes either side of the door, so five axes ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); four on the Stolzemillen's two-storey front ([INPA: Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf)).
+- **Depth and height.** Two rooms deep ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); two storeys at Otzenhausen ([KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)); a 12 m habitable depth under Luxembourg's model rules ([INPA: dispositions-types](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf)).
+
+**Kit fit:** Estimate: two 350 cm storeys under a 40° roof, a pitch inside all three ranges; a depth of three kit bays (12 ÷ 4); the round-arched barn gate in one 400 cm bay; and, until axis widths are measured, a five-axis dwelling front of 200 cm window modules, 2½ kit bays long (5 × 2 = 10 m). Eaves stay tight and verges flush (field 4). Storey heights, axis widths, window and gate sizes and wall thickness are not documented online.
+
+#### 8. Damaged and ruined look
+
+- **Layers.** Rubble walls under render, framed in sandstone; timber framing disappeared after the Thirty Years' War ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); a vaulted cellar under the Otzenhausen house ([KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)); the Henschen-Stropek house at Steinsel (1776) keeps its oak roof truss ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+- **How it fails.** Estimate: render sheds in sheets to show the rubble, while the sandstone surrounds and the barn arch stand longest.
+- **War damage.** Not documented for this type in the sources opened.
+
+#### 9. Weathering and vegetation
+
+- **House tree and garden.** A *Hausbaum* (lime, walnut or pear) in front and a farm garden (*Bauerngarten*) behind ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Road trees.** An 1894 Luxembourg circular fixed roadside tree species canton by canton, with forest trees on the main roads, and fruit trees were planted along roads from the 1870s ([Council of Europe: Pradines, tree avenues report](https://rm.coe.int/16806b081f), from Run 4's notes).
+- **Weathering.** Not documented online.
+
+#### 10. Architects and builders
+
+- **Unnamed builders.** No builders are named in the sources opened.
+
+#### 11. Real examples
+
+- **Neckelshaus, 16 Kierchewee, Septfontaines (Luxembourg)**. Second half of the 18th century, with a lintel dated 1784, an annex of 1770–1840 and a barn (*Ries*) of 1856; on the supplementary inventory since 23 March 2011 ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
+  - Maps: {{MAPS: Neckelshaus, 16 Kierchewee, Septfontaines}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Neckelshaus Septfontaines".
+  - Images: {{IMAGES: Neckelshaus Septfontaines}}
+- **Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)**. A listed classicist *Quereinhaus* of 1843, with two-leaf windows in an orderly grid and wooden barn and stable doors ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
+  - Maps: {{MAPS: Hauptstraße 9, Berglicht}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Berglicht".
+  - Images: {{IMAGES: Haus Gorges Berglicht Trierer Einhaus}}
+- **Altes Bauernhaus, Brunnenstraße 23, Nonnweiler-Otzenhausen (St. Wendel, Saarland, Germany)**. Built 1862, with house, stable and barn under one ridge, an arched barn gateway and original sandstone window parts; a prize-winner in the state farmhouse competition of 2000, it now holds three flats, so the barn has been converted ([KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)).
+  - Maps: {{MAPS: Brunnenstraße 23, Nonnweiler-Otzenhausen}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Otzenhausen".
+  - Images: {{IMAGES: Altes Bauernhaus Otzenhausen Brunnenstraße}}
+
+#### 12. Nano Banana 3 prompt
+
+> The old farmhouse at Brunnenstraße 23, Otzenhausen, in the Saarland, as it stood in the 1930s. Draw a two-storey house, stable and barn in one long block under a single steep ridge roof of unglazed red clay tiles, with tight eaves and flush verges; rubble walls in lime-ochre white render, lighter than the sandstone window and door surrounds; upright two-leaf timber windows with glazing bars and wooden folding shutters; a front door under a lintel carved with a year and two names; a round-arched sandstone barn gate with keystone and wheel-guard stones; a dung pit in front and a lime tree beside the house. Leave out the flats' modern windows, roof windows and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Universität des Saarlandes: Bauernhaustypen (PDF)](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf): names, area, dates, plan, roof, walls, surrounds, axes, lintels, barn gate, dung pit, house tree, Lorraine contrast.
+- [Saarpfalz-Kreis: Gestaltungshandbuch (PDF)](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed): pitch, tiles, eaves and verges, walls, render colour, windows, shutters, doors, gates, wheel-guard stones.
+- [KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334): Trierer Einhaus, 1843, slate roof and pitch, render, doors.
+- [KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659): 1862 farmhouse, storeys, tiles, windows, cellar, conversion.
+- [INPA: Kehlen inventory (PDF)](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf): farm forms, Stolzemillen, unrendered rear.
+- [INPA: dispositions-types PAG, SPIC and PAP QE (PDF)](https://inpa.public.lu/dam-assets/fr/publications/dispositions-types-pag-spic-%2B-pap-qe.pdf): Luxembourg slate, pitch and depth rules.
+- [INPA: Patrimoine et efficience énergétique (PDF)](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf): Neckelshaus, lintel and arch, render colour, Steinsel truss.
+- [de.wikipedia: Flurkreuz](https://de.wikipedia.org/wiki/Flurkreuz), as used in Run 4's common chapter: wayside crosses.
+- [Council of Europe: Pradines, tree avenues report (PDF)](https://rm.coe.int/16806b081f), as used in Run 4's notes: Luxembourg roadside trees.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Render, sandstone surrounds, roofs, pitches and doors are sourced on both sides of the border; sizes are not documented online (field 7), the roof covering differs by area, and war damage was not researched.
+
+### Not documented online: the Low Countries and Germany
+
+- **Mosan sizes (NLBE-1).** Storey heights, window sizes and roof pitches for any named house, and the address of De Bonte Os in Maaseik. Look in the Flemish Inventaris Onroerend Erfgoed for the Markt in Maaseik and in the unread last parts of the [Maaseik plan](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf) and the [DBNL Maastricht entry](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php), or measure on site.
+- **Mosan open questions (NLBE-1).** Whether the front of Maison Curtius is limestone alone or stone and brick (field 11); whether "Lenculenstraat 34" (about 1640) on one DBNL page and Lenculenstraat 33, the former Reformed orphanage whose gable was set back about a metre in 1913, on another are different houses; and how Dinant was rebuilt after 1914. Check the Rijksmonumentenregister and the Walloon inventory.
+- **Hall-house sizes (NLDE-1).** Width and height of the great door, eaves height, roof pitch and overall farm dimensions. Look in the Stichting Historisch Boerderij-Onderzoek, the Nederlands Openluchtmuseum at Arnhem and the farmhouse museum at Vreden, or measure.
+- **Hall-house dates (NLDE-1).** Anderen's frame (1385 or 1386, field 8); a farm at Best (North Brabant) said to date from 1262, and the Armenhoef, perhaps the same building, which no register page confirmed.
+- **Gulf-house sizes and Frisian examples (NLDE-2).** Eaves height, roof pitch, Gulf width and barn-door size; whether Dutch sources call the type *kop-hals-romp*, and Frisian examples with addresses; which part of the Menkemaborg at Uithuizen is said to date from 1525. Look in Tjaden's *Gulfhäuser* and Bergmann's building analysis in the Ostfriesische Landschaft library, and in the Stichting Historisch Boerderij-Onderzoek.
+- **Mill figures (NLDE-3).** Storey heights, tower heights, bay widths and window sizes; a German register description of a Gronau, Nordhorn or Bocholt mill; which Enschede mills were hit on 22 February 1944; the date of the Povel weaving hall with shell roofs at Nordhorn. Look in LWL-Denkmalpflege, the Stadtmuseum Nordhorn, the Stadsarchief Enschede and the NOS article on the bombing (seen, not opened).
+- **Ardennes sizes and examples (BELU-1).** Wall thickness, window sizes, storey heights and Laforêt's roof pitch in degrees; what the Ottré triple lintel spanned; Éislek houses with addresses. Look in the Walloon heritage inventory sheets for Laforêt and Ottré, the INPA inventory sheets for Weicherdange, Lellingen and Consthum, the Naturpark Our and Öewersauer building guides and the rural museum A Schiewesch at Binsfeld.
+- **French Ardennes (BELU-1).** Whether the slate villages round Fumay and Revin share the style was not researched.
+- **Rendered farmhouse sizes (LUDE-1).** Storey heights, axis widths, window and barn-gate sizes and wall thickness for every example. Look in the later pages (about pp. 77–95) of the [Saarpfalz-Kreis handbook](https://www.saarpfalz-kreis.de/klima-umwelt/pdf-nachhaltige-entwicklung/gestaltungshandbuch.pdf?cid=1ed), KuLaDig records with measured drawings, the INPA supplementary-inventory sheet for the Neckelshaus (23 March 2011) and the "Typische Materialien" section (p. 458) of the [Kehlen inventory](https://inpa.public.lu/dam-assets/fr/publications/kehlen-web.pdf).
+- **Rendered farmhouse open questions (LUDE-1).** Whether tiled roofs survive in southern Luxembourg (cantons Esch and Remich), a round-1 lead without a source; whether render covered every wall or only the front, since two readings of the Saarland text differ and a Kehlen house has an unrendered rear; and war damage in the Saarland, the Trier area and the Luxembourg Gutland.
+- **Weathering (all six).** Moss, lichen, soot and render staining are not documented for any of these styles beyond the blue-stone note (NLBE-1) and the whitewash cycles (BELU-1). Check dated period photographs.
+- **German-side street furniture (NLDE-1, NLDE-2).** Paving, lamps and signs in the German hall-house and Gulf-house areas. Look in period photographs and at the museum villages named in field 11.
+- **Commons (all six).** Most examples have no verified Commons link, and no category was tried for Neckelshaus, Haus Gorges or Otzenhausen; search Commons under the names in field 11.

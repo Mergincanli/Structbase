@@ -1,0 +1,660 @@
+## Shared styles: France's northern and eastern borders
+
+Six styles straddle France's borders with Belgium, Luxembourg and Germany. Two are urban or civic: the Lille–Flanders Baroque row house of brick and carved stone, at home in Lille, with its Belgian side in Tournai still unconfirmed (BEFR-1), and the Wilhelmine architecture that German architects built in Strasbourg and Metz while Alsace and Moselle were German, 1871 to 1918 (FRDE-2). Two are regional or vernacular: the half-timbered house on both banks of the Upper Rhine, in Alsace and Baden (FRDE-1), and the Lorraine street-village house behind its open verge, the *usoir*, which reaches into the Saarland and the Belgian Gaume (FRDE-3). Two are industrial landscapes of 1870 to 1939 that run across the frontier: the coal country of the Nord–Pas-de-Calais, Hainaut and Liège, with its headframes, spoil heaps and miners' terraces (BEFR-2), and the minette iron and steel basin from Esch-sur-Alzette to Longwy, Uckange and Hagondange (LUFR-1). None is an expressive style of 1870 to 1939; the Jugendstil fronts of the Strasbourg Neustadt come closest. Belfries are covered with Belgian civic Gothic (BE-1).
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| BEFR-1 | Lille–Flanders Baroque brick-and-stone row house | Urban or civic | Tall, narrow two-window brick fronts in identical rows, split by stone pilasters on a sandstone base and crowned with carved cartouches | About 360 cm a level (estimate from a crowd-sourced 18 m over five levels): fits; narrow bay about 350 cm | Medium |
+| BEFR-2 | Franco-Belgian coal basin: headframes, spoil heaps, *corons* | Industrial or infrastructure 1870–1939 | Riveted steel lattice headframe with two pulley wheels over a brick pithead, spoil heaps behind, long rows of low brick miners' houses | Not documented; Lens houses had one storey, later raised; the 45 m headframe is about 13 kit storeys (estimate) | Medium |
+| LUFR-1 | Minette iron and steel basin | Industrial or infrastructure 1870–1939 | Rolling-mill halls 280–320 m long, red brick in steel frames under skylit roofs, beside a spherical water tank, a cooling tower and pipelines | Not documented: hall eaves and house storeys not found; use a tall industrial wall module (inference) | Medium |
+| FRDE-1 | Upper Rhine half-timbered house: Alsace and Baden | Regional or vernacular | Steep 40–60° beaver-tail roofs over dark red-brown timber frames braced in lozenges, gable to the street on sandstone plinths | Not measured; 1807 ceilings of 6½–7 old feet point well below 350 cm: low-storey variant | High |
+| FRDE-2 | Wilhelmine Reichsland architecture: Strasbourg Neustadt, Metz Imperial Quarter | Urban or civic | Four- to six-storey brick and sandstone blocks with iron balconies in Strasbourg; pink and grey sandstone villas, banks and a Romanesque-revival station in Metz | Not documented; borrow FR-4's storey heights (inference) | Medium |
+| FRDE-3 | Lorraine street-village house, with the Belgian Gaume and the Saarland | Regional or vernacular | Joined two-storey farmhouses, eaves to the street, under low 20–25° hollow-tile roofs behind an open earth verge | About 250 cm (5 m for two floors at Hambach): about 1 m lower, low-storey variant | High |
+
+**Belgium and France**
+
+### BEFR-1 · Lille–Flanders Baroque brick-and-stone row house (French *style lillois*, Dutch *Vlaamse barok*)
+
+**Category:** Urban or civic
+**At a glance:** Tall, narrow two-window brick fronts in identical rows, split by stone pilasters on a sandstone base and crowned with carved cartouches that differ from house to house.
+
+#### 1. Name and local term
+
+In Lille this is the *style lillois* ("Lille style") ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)). The Vieux-Lille article calls the 17th-century rows *Renaissance flamande* ("Flemish Renaissance") and the 18th-century fronts *style classique lillois* ([Vieux-Lille](https://fr.wikipedia.org/wiki/Vieux-Lille)); the Dutch *Vlaamse barok* ("Flemish Baroque") is a descriptive label for the Belgian side that no opened source uses for these houses. Style, not building type: one brick-and-carved-stone front dresses house rows, an exchange and a guardhouse ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+
+#### 2. Regions and period
+
+- **Lille, 1650–1720.** From the Vieille Bourse (1652) to the Grand'Garde (after 1717), with motifs that "come from Antwerp and Brussels" ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **French drift.** The 1670 extension took a Paris-style *style français* ([Vieux-Lille](https://fr.wikipedia.org/wiki/Vieux-Lille)); a 1774 ordinance imposed aligned, symmetrical fronts ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **Belgian side.** Tournai's 17th-century houses hide behind 19th-century render ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01)); no Belgian Baroque row was confirmed.
+
+#### 3. Building types
+
+- **Row houses.** Fourteen houses in one design at the Rang du Beauregard ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **Exchange.** The Vieille Bourse: 24 identical houses in four galleries round a courtyard ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+- **Guardhouse.** The Grand'Garde ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **Town house.** Lille-area houses between party walls, three or four levels high ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Skyline.** Rows of "tall, narrow gables" ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)); no source gives the Lille roof form, pitch or covering.
+- **Height and dormers.** About 18 m to the Beauregard roof, a crowd-sourced estimate ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); one or two dormers per town house ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Tower piece.** The Vieille Bourse's campanile, topped by Mercury ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+- **Tournai.** Slate with three pedimented dormers over a cornice on mutules (small block brackets), or tile ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01); [Tournai inventory 0661](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01)).
+
+#### 5. Facade
+
+- **Walls.** Brick and stone on a sandstone (*grès*) base, divided vertically by pilasters or brick piers ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **Bays.** Each Beauregard house is two bays wide and three storeys high ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **Tournai.** Rubble, stone and some brick, rendered and whitewashed, with string courses (*cordons*) and toothed quoins (*chaînage harpé*) ([Tournai inventory 0661](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01)).
+
+**Palette:** brick, stone dressings and a sandstone base, colours unstated (red brick with paler stone is a reading of the sources); whitewash in Tournai.
+
+#### 6. Signature details
+
+- **Crowns.** Horns of plenty, cartouches and cherubs on the Beauregard; warrior heads, vermiculated rustication (stone cut with worm-like grooves) and curved pediments on Carpentier's rows ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **Openings.** Cornice drips, keystones and stepped surrounds on the houses of about 1650 ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+- **Vieille Bourse.** Fruit garlands, cornucopias, carved *trumeaux* (wall strips between windows), pilaster figures of Lille trades and a cartouche over each entrance ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+
+**Street furniture:** setts (Lille's main streets were paved in 1920–21), enamel street plates and blue post boxes ([Guillerme](https://proceedings-paris2007.piarc.org/ressources/files/4/HS283-Guillerme-F.pdf); [Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e); [Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres)); in Belgium, porphyry setts and the red lion post box ([Kassei](https://nl.wikipedia.org/wiki/Kassei); [Belgian Senate](https://senaat.be/virtualtour/brievenbus_en.html)).
+
+#### 7. Typical proportions
+
+- **Plots.** 4–7 m wide and 10–20 m or more deep ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Beauregard.** About 18 m over five levels ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); the brochure's "three storeys" probably leaves out the ground floor and attic (inference).
+
+**Kit fit:** About 3.6 m a level (estimate: 18 ÷ 5), close to 350 cm. Two bays on a 4–7 m plot are 2.0–3.5 m each (estimate: 4 ÷ 2 to 7 ÷ 2), so use a narrow bay of about 350 cm. Window sizes and wall thickness: measure on the place du Théâtre.
+
+#### 8. Damaged and ruined look
+
+- **Under the render.** Tournai fronts hide a 17th-century rubble (*moellons*) gable or a mix of rubble, stone and brick ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01); [Tournai inventory 0661](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01)); inference: fallen render exposes a patchy wall, not clean brick.
+- **War damage.** None documented; the Vieille Bourse was restored in the 19th century and in 1989–1998 ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+
+#### 9. Weathering and vegetation
+
+Not documented online for this style; dated photographs from before the 1989–1998 restoration would show the 1930s surface ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+
+#### 10. Architects and builders
+
+- **Julien Destrée** (Destrez in the VPAH brochure): the Vieille Bourse ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+- **Simon Vollant:** the Rang du Beauregard, after Destrée's plans ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)).
+- **Anselme Carpentier:** the rows of 1687; **Thomas Joseph Gombert:** the Grand'Garde ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
+
+#### 11. Real examples
+
+- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687 by Simon Vollant; fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
+  - Maps: {{MAPS: Rang du Beauregard, place du Théâtre, Lille}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rang du Beauregard".
+  - Images: {{IMAGES: style lillois Rang du Beauregard Lille}}
+- **Vieille Bourse, Grand'Place, Lille (Hauts-de-France)**. Destrée's exchange of 1652–1653, restored in 1989–1998 ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+  - Maps: {{MAPS: Vieille Bourse, Grand'Place, Lille}}
+  - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille))
+  - Images: {{IMAGES: style lillois Vieille Bourse Lille}}
+- **36 rue des Jésuites, Tournai (Hainaut)**. The Belgian-side lead: a 17th-century rubble gable behind a rendered 19th-century front ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01)).
+  - Maps: {{MAPS: 36 rue des Jésuites, Tournai}}
+  - Commons: [Commons: File:TOURNAI (Doornik) Maison du XVIIe Siècle, 8 quai Notre Dame.jpg](https://commons.wikimedia.org/wiki/File:TOURNAI_%28Doornik%29_Maison_du_XVIIe_Si%C3%A8cle,_8_quai_Notre_Dame.jpg) (another Tournai house; the caption is only a heritage template and the file name says a 17th-century house at 8 quai Notre-Dame, so style and date are unconfirmed)
+  - Images: {{IMAGES: maison XVIIe siècle Tournai}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Rang du Beauregard, a row of Lille–Flanders Baroque houses on the place du Théâtre, Lille, as it stood in the 1930s. Draw: narrow houses two windows wide and three storeys high, with an attic and one or two dormers; brick fronts divided by stone pilasters and brick piers; a sandstone base; carved horns of plenty, cartouches and cherubs crowning each front, different on every house; keystones and stepped window surrounds; the Vieille Bourse's campanile across the square; setts; an enamel street plate and a blue post box. Leave out modern shopfronts, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [VPAH Hauts-de-France: Laissez-vous conter la Grand'Place de Lille](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf): *style lillois*, dates, Antwerp and Brussels models, materials, two bays by three storeys, ornament, builders.
+- [POP (Mérimée): PA00107664, îlot Beauregard](https://pop.culture.gouv.fr/notice/merimee/PA00107664): Beauregard addresses and 1966 listing.
+- [Walloon heritage inventory: 57081-INV-0666-01, 36 rue des Jésuites, Tournai](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01): rubble gable behind render, slate roof, dormers, cornice.
+- [Walloon heritage inventory: 57081-INV-0661-01, 21–23 rue des Jésuites, Tournai](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01): mixed walls, whitewash, string courses, quoins, tile roofs.
+- [Wikipedia (fr): Vieille Bourse de Lille](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille): 24 houses, galleries, campanile, ornament, Destrée, restorations.
+- [Wikipedia (fr): Vieux-Lille](https://fr.wikipedia.org/wiki/Vieux-Lille): house families, the 1670 extension, restoration.
+- [Métropole européenne de Lille: PLU heritage inventory (IPAP)](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf): plot sizes, levels and dormers of the Lille-area town house.
+- [pss-archi (crowd-sourced): Rang du Beauregard](https://www.pss-archi.eu/immeubles/FR-59350-3258.html): five levels, about 18 m, Vollant after Destrée.
+- [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse): photo category.
+- [Guillerme, PIARC 2007](https://proceedings-paris2007.piarc.org/ressources/files/4/HS283-Guillerme-F.pdf), [Wikipedia (fr): Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e), [Wikipedia (fr): Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres), [Wikipedia (nl): Kassei](https://nl.wikipedia.org/wiki/Kassei), [Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html): street furniture, as cited in Run 4's common chapter.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Ornament, dates, builders and the Lille examples rest on a heritage brochure and the Mérimée register; roof form, colours and storey heights are crowd-sourced or missing, and the Belgian half is only a Tournai lead.
+
+### BEFR-2 · Franco-Belgian coal basin: headframes, spoil heaps and miners' terraces (French *bassin minier*, *charbonnages*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** A riveted steel lattice headframe with two big pulley wheels over a brick pithead, spoil heaps behind, and long straight rows of low brick miners' houses behind low concrete garden rails.
+
+#### 1. Name and local term
+
+The sources' terms: *fosse* (pit), *chevalement* (headframe), *terril* (spoil heap), *cavalier* (mine-railway embankment), *coron* (terrace row of miners' houses) and *cité-jardin* (company garden city) ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)). Style, not building type: the archetype is built around the colliery pithead, and it earns a slot because the same pieces (headframes, brick terraces with rear gardens, spoil heaps) recur on both sides of the border and the companies built whole towns round them ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf); [Major Mining Sites of Wallonia](https://en.wikipedia.org/wiki/Major_Mining_Sites_of_Wallonia)).
+
+#### 2. Regions and period
+
+- **France.** The Nord–Pas-de-Calais basin, about 120 km long, with 600 shafts and 18 companies in 1939 ([Mission Bassin Minier](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf)).
+- **Belgium.** Bois-du-Luc and Bois du Cazier in Hainaut, Blegny and Cheratte near Liège ([Major Mining Sites of Wallonia](https://en.wikipedia.org/wiki/Major_Mining_Sites_of_Wallonia); [AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)).
+- **Housing periods.** *Corons* 1800–1890, paired-house estates 1890–1939, garden cities 1904–1939 ([Mission Bassin Minier](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf)); another guide starts the first two in 1820 and 1860 ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)).
+- **Rebuilt after 1918.** The occupied part of the French basin was rebuilt to the same design (*à l'identique*) by 1925 ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf); [CHM Lewarde](https://www.chm-lewarde.com/wp-content/uploads/2019/02/catalogue-paysage-aneanti.pdf)); Lens's cités date from 1921–27, Cité 1 rebuilt "almost identically" ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+
+#### 3. Building types
+
+- **Pithead.** Headframe, machine hall, pithead baths, workshops, transformer station and a concrete water tower ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
+- **Housing.** Terrace rows, then paired houses with gardens, then garden cities ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)).
+- **Company town.** 26 churches, 46 schools and 3 stations in the French basin ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Steel headframe.** Fosse 11, Loos-en-Gohelle, rebuilt 1920–25 in riveted lattice girders with pulley wheels (*molettes*) 5.50 m across ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
+- **Masonry headframe.** Cheratte's tower no. 1 (1907) is neo-medieval, "inspired by the English Perpendicular style" ([AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)); a metal headframe (1920) and a concrete tower (1927) followed ([Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte)).
+- **Spoil heaps.** Conical or flat-topped; the 11/19 twins, over 140 m ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)) or 186 m ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)), grew after 1952, so 1930s heaps were smaller.
+- **House roofs.** Ochre and red Flemish pantiles, mechanical tiles, slate or zinc, with dormers, chimney stacks, hips and half-hips ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)).
+
+#### 5. Facade
+
+- **Terrace rows.** Repetitive brick fronts on straight paved streets ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)); in Lens, bare or rendered brick with white-painted sills and lintels, one storey later raised, three-storey central pavilions ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+- **Garden cities.** White-brick bands, red-and-white patterns, relief faux half-timbering, sometimes blue glazed brick ([Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
+- **Pithead.** Concrete-and-brick machine hall; baths with a Flemish-style stepped gable ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
+
+**Palette:** red brick with red joints, white brick bands, white sills, ochre and red tiles, grey render and concrete, blue glazed accents ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf); [Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
+
+#### 6. Signature details
+
+- **House trim.** Relief cornices and friezes, cement faux half-timbering and joints struck with an iron ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)); half-moon porches forming an alcove ([Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
+- **Landmarks.** Twisted brick chimneys and a slate spire on the Clochette parish hall ([La Clochette](https://www.bassinminier-patrimoinemondial.org/wp-content/uploads/2015/03/Le-quartier-de-la-Clochette.pdf)).
+
+**Street furniture:** low concrete rails (*lisses basses en béton*) with hedges between gardens and street, lean-to sheds for hens and tools, mine railways on embankments and subsidence ponds ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf); [Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf); [ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)).
+
+#### 7. Typical proportions
+
+- **Headframe.** 45 m high, nearly 350 t ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
+- **Rows.** A few dozen metres long at first, later over 100 m ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)).
+- **Bois-du-Luc house.** Two ground-floor rooms, two bedrooms added above by 1880, and a 250 m² rear garden ([FWB panel](https://patrimoineculturel.cfwb.be/fileadmin/sites/colpat/uploads/GRAPHISME/Museobus/Documents_pedagogiques/Grisou/Panneau-6-SitesMiniers.pdf)).
+
+**Kit fit:** No house frontage or ceiling height was found online; a two-room, two-storey house plausibly takes one or two 400 cm bays and two 350 cm storeys (estimate, unverified). The headframe is about 13 kit storeys (estimate: 45 ÷ 3.5). Measure a house in Lens Cité 2.
+
+#### 8. Damaged and ruined look
+
+- **1914–18.** Front-zone pits were flooded and their surface plant dynamited in 1915; in all 212 pits, 800 km of mine railway and 16,000 miners' houses were wrecked and Lens was razed ([CHM Lewarde](https://www.chm-lewarde.com/wp-content/uploads/2019/02/catalogue-paysage-aneanti.pdf)).
+- **1940.** The Belgian Army destroyed the Blegny headframe ([Blegny-Mine](https://en.wikipedia.org/wiki/Blegny-Mine)); the French plant was largely spared ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)).
+- **Modern ruin.** Cheratte's shafts 1 and 3 stood in ruins in 2016 ([Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte)).
+
+#### 9. Weathering and vegetation
+
+Not documented online: soot, coal dust and greening heaps need dated photographs, for example at the Centre historique minier, Lewarde.
+
+#### 10. Architects and builders
+
+- **Companies.** Anzin, whose "Coron des 120" was shown in Paris in 1867 ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)); Aniche, builder of the Douai garden cities ([Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
+- **Belgium.** Beer de Jemeppe, Cheratte washhouse of 1920 ([Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte)).
+
+#### 11. Real examples
+
+- **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60 ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
+  - Maps: {{MAPS: Base 11/19, Loos-en-Gohelle}}
+  - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories)
+  - Images: {{IMAGES: chevalement fosse 11/19 Loos-en-Gohelle}}
+- **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+  - Maps: {{MAPS: Cité 2, Lens}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cité 2 Lens".
+  - Images: {{IMAGES: coron cité 2 Lens}}
+- **Charbonnages du Hasard, 76 rue de Visé, Cheratte (Liège)**. Tower no. 1 and machine hall of 1907 and a workers' estate of 1923 ([AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)) or 1925 ([Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte)); closed in 1977, in ruins by 2016.
+  - Maps: {{MAPS: Charbonnage du Hasard, rue de Visé 76, Cheratte}}
+  - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents, dates not checked) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view)
+  - Images: {{IMAGES: charbonnage du Hasard Cheratte}}
+
+#### 12. Nano Banana 3 prompt
+
+> Pit 11 and its miners' estate at Loos-en-Gohelle in the Nord–Pas-de-Calais coal basin, as they stood in the 1930s. Draw: a 45 m riveted steel lattice headframe with two large pulley wheels; a brick and concrete machine hall; pithead baths with a stepped gable; a conical spoil heap behind; long straight rows of brick miners' houses with white-painted sills and lintels; ochre and red pantile roofs with chimney stacks; low concrete rails and hedges before small gardens; lean-to sheds; a mine railway on an embankment. Leave out the 1950s concrete tower of pit 19, plastic windows and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [ICOMOS: evaluation of the Nord–Pas-de-Calais Mining Basin (French)](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf): terms, materials, company buildings, rebuild to the same design, 1940.
+- [VPAH Hauts-de-France: brochure on the 11/19 base](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf): headframe size and build, pithead buildings, heaps, post-war parts.
+- [Ville de Lens: planning rules, Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf): cités, rebuild dates, storeys, finishes, concrete rails.
+- [Ville de Douai: mining OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf): Aniche cités, brick patterns, porches.
+- [Porte du Hainaut: guide UNESCO](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf): housing types, roofs, brick decoration, row lengths, sheds, Anzin.
+- [Mission Bassin Minier: booklet](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf): basin size, shafts, companies, housing periods.
+- [Mission Bassin Minier: Le quartier de la Clochette](https://www.bassinminier-patrimoinemondial.org/wp-content/uploads/2015/03/Le-quartier-de-la-Clochette.pdf): parish hall chimneys and spire.
+- [CHM Lewarde: Paysage anéanti](https://www.chm-lewarde.com/wp-content/uploads/2019/02/catalogue-paysage-aneanti.pdf): 1914–18 destruction.
+- [AWaP (Walloon heritage inventory): 62108-INV-0095-02, Charbonnages du Hasard](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02): Cheratte dates and the neo-medieval tower.
+- [Wikipedia (en): Coal mine of Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte): later headframes, washhouse, ruin state.
+- [Fédération Wallonie-Bruxelles: panel on mining sites](https://patrimoineculturel.cfwb.be/fileadmin/sites/colpat/uploads/GRAPHISME/Museobus/Documents_pedagogiques/Grisou/Panneau-6-SitesMiniers.pdf): Bois-du-Luc houses.
+- [Wikipedia (en): Major Mining Sites of Wallonia](https://en.wikipedia.org/wiki/Major_Mining_Sites_of_Wallonia) and [Wikipedia (en): Blegny-Mine](https://en.wikipedia.org/wiki/Blegny-Mine): Belgian sites and the 1940 headframe demolition.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Headframes, heaps, house finishes, palette and the 1914–18 destruction come from French heritage bodies; house frontages and storey heights were not found, and the Belgian side rests on one Walloon pit and short Wikipedia summaries.
+
+**Luxembourg and France**
+
+### LUFR-1 · Minette iron and steel basin (Luxembourgish *Minett*, French *bassin ferrifère*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** Rolling-mill halls 280–320 m long, red brick panels in steel frames under skylit gable roofs, beside a green spherical water tank on a lattice tower, a concrete cooling tower and pipelines on lattice posts.
+
+#### 1. Name and local term
+
+The landscape of the *minette*, an oolitic iron ore mined from hillside galleries (*à flanc de coteau*) or shafts (*par puits*), with company estates (*cités*) ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)). Luxembourg's works use German names such as *Walzwerkhalle* (rolling-mill hall) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)). Style, not building type: the archetype is built around the integrated steelworks, and it earns a slot because brick-clad, metal-framed works halls line both sides of the border, from Longwy's 1864 campaign to Esch's 1937 cooling tower ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf); [POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
+
+#### 2. Regions and period
+
+- **Luxembourg.** Esch-sur-Alzette and Schifflange: the Metzeschmelz works, from 1871 halls to a 1937 cooling tower ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **France.** Longwy, 1864–1928 ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)); Uckange from 1890 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)); Hagondange from 1910 ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)); the Briey basin, German-held from 1914 to 1918 ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)).
+- **Era cut.** Belval's furnaces (1965, 1970) and Esch's 1950s–70s gates and offices are post-war ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); Uckange's furnace U4, rebuilt 1932–35, was altered in 1969 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+
+#### 3. Building types
+
+- **Steelworks.** Rolling-mill, foundry and blower halls, a workshop, a director's building, a water tower and a cooling tower ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); blast furnaces with cowpers (hot-blast stoves) and a charging gantry at Uckange ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+- **Mines.** About 50 hillside mines and 28 shaft mines in 1914, the shafts with coal-style headframes ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)).
+- **Housing.** Works estates with a garden per house ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)); 248 houses at Hagondange by 1919 ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Mill halls.** Long gable roofs with skylights over steel frames ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Other halls.** A metal barrel vault on the gas-turbine hall, round-arched brick gables on the foundry halls, a mansard nave with lean-to aisles on the 1913 workshop ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Towers.** A spherical tank on an octagonal steel lattice (1920) and a concrete cooling cylinder (1937) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Longwy.** Pitched, hipped, sawtooth, curved and lantern roofs on exposed metal frames ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
+- **Housing.** Briey miners' terraces under two pitches of terracotta tile ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)); at Hagondange, broken roof pitches and Baroque-style pediments on curved streets laid out after Camillo Sitte ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+
+#### 5. Facade
+
+- **Works.** Red-brown brick (1871), red brick panels with window bands in steel frames, concrete frames with brick infill (about 1913) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); sand-lime brick, limestone, rubble and render at Longwy ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
+- **Miners' house.** Ground floor, one upper floor and an attic; rendered limestone rubble or brick with plinth and cornice; timber windows taller than wide with two casements and shutters ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+
+**Palette:** red-brown and red brick, a green tank on a grey lattice, sand-lime brick and render ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf); [POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)); house render colours are not given.
+
+#### 6. Signature details
+
+- **Works.** Crane rails inside the halls and gas pipelines on lattice posts ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); masonry-lined mine mouths in the hillsides ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)).
+- **Esch town.** The Maison Sichel (1909 and 1924) with reliefs of a miner and a forge on its tower ([Esch walk](https://citylife.esch.lu/wp-content/uploads/sites/3/2018/02/promenade_architecturale_esch.pdf)).
+
+**Street furniture:** hand-pushed ore wagons of timber or iron on rails, horse-drawn wagon trains and, after 1910, electric mine locomotives ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)); a web of rails, gas pipes and power lines across the Esch works by about 1926 ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+
+#### 7. Typical proportions
+
+- **Works.** Mill halls about 280 m long (hall 4 about 320 m) and 30 m wide, in 20 bays of 14 m; cooling tower over 20 m high and 25 m across ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Miners' house.** Rubble walls 50 cm thick; four rooms in 65 m² ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+
+**Kit fit:** A 14 m frame bay is 3.5 kit bays (14 ÷ 4), so clad it in 350 or 700 cm panels, and add a tall industrial wall module (eaves heights were not found). The house is about 32 m² a floor (estimate: 65 ÷ 2), one to two bays wide, and its 50 cm wall needs a deeper-reveal variant of the 40 cm kit wall.
+
+#### 8. Damaged and ruined look
+
+- **Wars.** Germany mined Briey throughout 1914–18 ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)), and Uckange was largely rebuilt after 1918 ([Memotransfront: Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf)); in 1944 some mines became underground factories, Tiercelet making V1 flying bombs ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)). Physical war damage to the works was not found.
+- **Layers.** Brick panels in steel frames and concrete frames with brick infill ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); cement render over rubble in the houses ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+
+#### 9. Weathering and vegetation
+
+Not documented online; the ore seams are named red, yellow, grey, brown and black ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)), a hint for dust colours (inference).
+
+#### 10. Architects and builders
+
+- **Emile Nennig:** the Esch cooling tower, 1937 ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+- **Stumm brothers, then Société Nord et Lorraine:** Uckange, from 1890 and 1918 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+- **Thyssen:** the Hagondange works town, 1910 ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+
+#### 11. Real examples
+
+- **Metzeschmelz steelworks, Esch-sur-Alzette (Luxembourg)**. Halls of 1871, the long rolling-mill halls, the 1920 water tower and the 1937 cooling tower; leave out the post-1945 buildings ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
+  - Maps: {{MAPS: Metzeschmelz, Esch-sur-Alzette}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Metzeschmelz".
+  - Images: {{IMAGES: Minette steelworks Metzeschmelz Esch-sur-Alzette}}
+- **Uckange steelworks, Parc du haut-fourneau U4, Uckange (Moselle, Grand Est)**. Offices of 1925, boiler house of 1929 and the blower house are interwar; furnace U4 dates from 1932–35 but was altered in 1969 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
+  - Maps: {{MAPS: Parc du haut-fourneau U4, Uckange}}
+  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; parent categories not checked)
+  - Images: {{IMAGES: Minette haut-fourneau U4 Uckange}}
+- **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+  - Maps: {{MAPS: Cité Waldheim, Hagondange}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hagondange".
+  - Images: {{IMAGES: cité ouvrière Hagondange}}
+
+#### 12. Nano Banana 3 prompt
+
+> The yard of the Metzeschmelz steelworks at Esch-sur-Alzette in southern Luxembourg, as it stood in the 1930s. Draw: a very long rolling-mill hall of red brick panels in a steel frame, with window bands and a skylit gable roof; older foundry halls with round-arched brick gables; a workshop with a mansard nave and lean-to aisles; a green spherical water tank on an octagonal grey lattice tower; a concrete cooling tower; gas pipelines on lattice posts; rails with ore wagons. Leave out the 1960s blast furnaces of Belval, modern cladding and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [INPA (Luxembourg heritage institute): COPAC advice on the Metzeschmelz steelworks, Esch](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf): buildings, dates, materials, roofs, dimensions, colours, post-war parts.
+- [POP (Mérimée): PA00135420, Uckange steelworks](https://pop.culture.gouv.fr/notice/merimee/PA00135420): campaigns 1890–1969 and protected parts.
+- [POP (Mérimée): IA00079829, Longwy works at Mont-Saint-Martin](https://pop.culture.gouv.fr/notice/merimee/IA00079829): dates, materials, roof forms.
+- [Académie de Nancy-Metz: teachers' dossier on the Neufchef iron mine](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf): terms, mine counts, wagons, both wars.
+- [Proreno: the Lorraine miners' house](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf): walls, roof, windows, size.
+- [Memotransfront (Saarland University): Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf): works town, Sitte layout, Wilhelmine style, counts.
+- [Memotransfront (Saarland University): Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf): 1920–30 rebuilding.
+- [Ville d'Esch-sur-Alzette: architectural walk](https://citylife.esch.lu/wp-content/uploads/sites/3/2018/02/promenade_architecturale_esch.pdf): Maison Sichel reliefs.
+- [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange): photo category.
+
+#### 14. Confidence
+
+**Confidence: Medium.** The Esch works are well measured by Luxembourg's heritage advice and Uckange's parts by the Mérimée register; pre-1940 blast furnaces, Luxembourg works housing, hall eaves heights and the Belgian end at Athus are not documented.
+
+**France and Germany**
+
+### FRDE-1 · Upper Rhine half-timbered house: Alsace and Baden (French *maison à colombages*, German *alemannisches Fachwerkhaus*)
+
+**Category:** Regional or vernacular
+**At a glance:** Steep 40–60° beaver-tail roofs over dark red-brown timber frames braced in lozenges and "Mann" figures, gable-end to the street on red sandstone plinths.
+
+#### 1. Name and local term
+
+French *maison à colombages* or *pans de bois* ("timber-framed house"), Alsatian *Fachwärik*, German *alemannisches Fachwerk* ("Alemannic half-timbering") ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3); [de.wikipedia: Fachwerkhaus](https://de.wikipedia.org/wiki/Fachwerkhaus)). Style, not building type: one frame-on-sandstone construction and one set of bracing figures serve courtyard farms, wine-growers' houses and town houses with arcaded stone ground floors, oriels and stair turrets ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3); [Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
+
+#### 2. Regions and period
+
+- **Both banks.** Alemannic framing is found mainly in south-west Germany, Switzerland and Alsace ([de.wikipedia: Fachwerkhaus](https://de.wikipedia.org/wiki/Fachwerkhaus)): Strasbourg, Colmar and the Alsace villages on one side, Gengenbach in Baden on the other ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
+- **Dates.** Dated houses run from the late 16th century, most 1760–1840 ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)); Gengenbach burned in 1689 ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
+- **What survives.** Riquewihr escaped the 1944–45 fighting ([fr.wikipedia: Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr)); Ammerschwihr was about 85% destroyed and rebuilt from 1946 on widened streets, so its houses are post-war ([POP ACR0000505](https://pop.culture.gouv.fr/notice/merimee/ACR0000505)).
+
+#### 3. Building types
+
+- **Courtyard farm.** House and outbuildings in an L or U round a gated yard, the house gable-on to the street ([PNR Vosges du Nord](https://parc-vosges-nord.fr/02-maisoncour)).
+- **Wine-grower's house.** A taller sandstone plinth over cellars entered from outside ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)), round-arched doors and a stair tower ([POP IA68004014](https://pop.culture.gouv.fr/notice/merimee/IA68004014)).
+- **Town house.** Two or three frame storeys over a masonry cellar or ground floor; gateway houses with a cart passage on Gengenbach's Hauptstraße ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Pitch.** 40–60° ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)), or 45–52° under Haguenau's rules, written to match the old houses ([PLUi Haguenau](https://plui.agglo-haguenau.fr/site/wp-content/uploads/2024/12/7.16.-Bati-patrimonial.pdf)).
+- **Covering.** Flat beaver-tail tiles (*Biberschwanz*, *queue de castor*), "clouded or shaded red" or brown; mechanical tiles spread only at the end of the 19th century ([UDAP Alsace](https://www.culture.gouv.fr/de/mc/content/download/80679/file/fiche_patrimoine_UDAP_Alsace_Les_couvertures.pdf?version=4)).
+- **Forms.** Ridge along or across the street, with or without a half-hip, and bell-cast eaves (*coyaux*) ([UDAP Alsace](https://www.culture.gouv.fr/de/mc/content/download/80679/file/fiche_patrimoine_UDAP_Alsace_Les_couvertures.pdf?version=4)); in villages the narrow gable faces the street, with a narrow gap (*Schlupf*) to the neighbour ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)); Gengenbach's houses mostly stand eaves to the street ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
+- **Town crown.** Two attic levels in the roof, a two-storey corner oriel and an octagonal stair turret with a bulb cap at Colmar's Maison Pfister ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
+
+#### 5. Facade
+
+- **Frame.** Oak in wealthier houses, otherwise fir, on a rubble sandstone plinth with cut-stone steps and gate surrounds ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)).
+- **Infill.** *Torchis* (loam, lime and chopped straw on staves or wattle), rendered ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)).
+- **Stone storeys.** Red sandstone (*Buntsandstein*) ground floors in Gengenbach ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)); yellow sandstone arcades at the Maison Pfister ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
+- **Windows.** About 1 m high by 80 cm wide with leaded panes; two casements from the 18th century ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)).
+
+**Palette:** timbers usually dark red-brown, less often ochre, sometimes black ([fr.wikipedia: Maison à colombages](https://fr.wikipedia.org/wiki/Maison_%C3%A0_colombages)); red or brown tiles ([UDAP Alsace](https://www.culture.gouv.fr/de/mc/content/download/80679/file/fiche_patrimoine_UDAP_Alsace_Les_couvertures.pdf?version=4)); red or yellow sandstone; infill render colours not documented.
+
+#### 6. Signature details
+
+- **Bracing figures.** The "Mann" figure, lozenges, St Andrew's crosses, curule-chair crosses and radiating discs ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)); in Baden, curved St Andrew's crosses under the windows, jettied upper floors, carved-post oriels and street cellar hatches (*Kellerhälse*) ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
+- **Marks.** Inscriptions painted white or in colours, IHS monograms and Madonna statuettes ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)).
+- **Show pieces.** Carved senses, virtues, zodiac and Worthies on the Kammerzell ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)); 1577 painted fronts on the Pfister ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
+
+**Street furniture:** a market fountain at Gengenbach ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)); a pink sandstone well at Riquewihr ([fr.wikipedia: Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr)); slatted yard fences about 1.40–1.50 m high on sandstone posts ([PNR Vosges du Nord](https://parc-vosges-nord.fr/02-maisoncour); [PNR abords](https://parc-vosges-nord.fr/13-abords)).
+
+#### 7. Typical proportions
+
+- **Windows and tiles.** Windows about 100 × 80 cm ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)); tiles 16 × 38 cm ([UDAP Alsace](https://www.culture.gouv.fr/de/mc/content/download/80679/file/fiche_patrimoine_UDAP_Alsace_Les_couvertures.pdf?version=4)).
+- **Roof parts.** Eaves overhang 0.20–0.40 m, dormers at most 1.00 × 1.20 m ([PLUi Haguenau](https://plui.agglo-haguenau.fr/site/wp-content/uploads/2024/12/7.16.-Bati-patrimonial.pdf)).
+- **Ceilings.** 6½ to 7 old feet (*pieds*) in plain houses in 1807, not converted by the source ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)).
+
+**Kit fit:** No storey height, post spacing or plot width was found online. Ceilings of 6½–7 old feet mean village storeys well below 350 cm, so plan a low-storey variant and measure one in Colmar or Gengenbach; two 80 cm windows fit a 400 cm bay.
+
+#### 8. Damaged and ruined look
+
+- **Built to come apart.** Members were numbered in Roman numerals, test-assembled and pegged, and a house could be moved ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)).
+- **1944–45.** Fire swept Ammerschwihr; its church, gate, towers and the town hall's ground floor survived ([fr.wikipedia: Ammerschwihr](https://fr.wikipedia.org/wiki/Ammerschwihr)). Hatten lost 350 of 365 houses ([en.wikipedia: Hatten](https://en.wikipedia.org/wiki/Hatten,_Bas-Rhin)) or 81% ([POP IA00118851](https://pop.culture.gouv.fr/notice/merimee/IA00118851)). Inference: fire takes the frame storeys and roofs and leaves the sandstone ground floors and cellars.
+- **Restored looks.** The Kammerzell's paintings date from its 1892 restoration ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)).
+
+#### 9. Weathering and vegetation
+
+Old tiles without engobe (a coloured slip) are preferred because they take on patina ([UDAP Alsace](https://www.culture.gouv.fr/de/mc/content/download/80679/file/fiche_patrimoine_UDAP_Alsace_Les_couvertures.pdf?version=4)); nothing else is documented online.
+
+#### 10. Architects and builders
+
+- **Carpenters.** Mostly anonymous, known from owners' and builders' inscriptions ([Musée Alsacien](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3)); the Schini brothers added carved double balconies in the 18th century ([PNR Vosges du Nord](https://parc-vosges-nord.fr/02-maisoncour)).
+- **Martin Braun:** the Kammerzell's timber floors, 1589 ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)).
+- **Christian Vacksterffer (attribution uncertain):** the Pfister frescoes, 1577 ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
+
+#### 11. Real examples
+
+- **Maison Pfister, 11 rue des Marchands, Colmar (Haut-Rhin, Grand Est)**. Built 1537: arcaded ground floor, two floors, two attic levels, corner oriel and bulb-capped stair turret; restored in 1909 ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
+  - Maps: {{MAPS: Maison Pfister, 11 rue des Marchands, Colmar}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Pfister Colmar".
+  - Images: {{IMAGES: maison à colombages Maison Pfister Colmar}}
+- **Maison Kammerzell, 16 place de la Cathédrale, Strasbourg (Bas-Rhin, Grand Est)**. A 15th-century stone ground floor under carved timber floors of 1589 ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)).
+  - Maps: {{MAPS: Maison Kammerzell, 16 place de la Cathédrale, Strasbourg}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Kammerzell".
+  - Images: {{IMAGES: maison à colombages Maison Kammerzell Strasbourg}}
+- **Oberdorfstraße 16–22 and Engelgasse, Gengenbach (Baden-Württemberg)**. Gable-fronted frame houses on red sandstone; Engelgasse 18 has "fire-trestle" braces (*Feuerböcke*) ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
+  - Maps: {{MAPS: Engelgasse 18, Gengenbach}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gengenbach Engelgasse".
+  - Images: {{IMAGES: alemannisches Fachwerkhaus Gengenbach Engelgasse}}
+
+#### 12. Nano Banana 3 prompt
+
+> The corner of rue des Marchands in Colmar with the Maison Pfister and its half-timbered neighbours, as it stood in the 1930s. Draw: an arcaded yellow-sandstone ground floor; two upper floors and two attic levels under a steep beaver-tail tile roof; a two-storey corner oriel, stone below and a wooden balustraded gallery above; an octagonal stair turret with a bulb cap; painted wall frescoes; neighbouring gable-fronted houses with dark red-brown timbers braced in lozenges, St Andrew's crosses and "Mann" figures over rendered infill on sandstone plinths; small leaded windows. Leave out café parasols, modern shop signs and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Musée Alsacien (Strasbourg museums): Habiter une maison alsacienne](https://www.musees.strasbourg.eu/documents/30424/2702271/Dossier+Habiter+une+maison+alsacienne.pdf/88db9682-9e82-b170-0536-612cc85813d3): terms, frame, infill, roof pitch, windows, motifs, inscriptions, 1807 ceilings, prefabrication.
+- [UDAP Alsace (state heritage office): Les couvertures](https://www.culture.gouv.fr/de/mc/content/download/80679/file/fiche_patrimoine_UDAP_Alsace_Les_couvertures.pdf?version=4): tiles, colours, roof forms, patina.
+- [Landesamt für Denkmalpflege Baden-Württemberg: Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf): Baden house types, roofs, framing terms, fires, addresses.
+- [Wikipedia (fr): Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister) and [Wikipedia (fr): Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell): the two town examples.
+- [Wikipedia (de): Fachwerkhaus](https://de.wikipedia.org/wiki/Fachwerkhaus): the shared Alemannic area.
+- [Wikipedia (fr): Maison à colombages](https://fr.wikipedia.org/wiki/Maison_%C3%A0_colombages) and [PLUi Haguenau: bâti patrimonial](https://plui.agglo-haguenau.fr/site/wp-content/uploads/2024/12/7.16.-Bati-patrimonial.pdf): timber colours and Haguenau roof figures, as cited in Run 4's Alsace chapter.
+- [PNR des Vosges du Nord: La maison cour](https://parc-vosges-nord.fr/02-maisoncour) and [PNR des Vosges du Nord: Les abords](https://parc-vosges-nord.fr/13-abords): courtyard farm, fences, Schini brothers.
+- [POP (Mérimée): IA68004014, Niedermorschwihr](https://pop.culture.gouv.fr/notice/merimee/IA68004014), [POP (Mérimée): ACR0000505, Ammerschwihr](https://pop.culture.gouv.fr/notice/merimee/ACR0000505) and [POP (Mérimée): IA00118851, Hatten](https://pop.culture.gouv.fr/notice/merimee/IA00118851): wine-grower's house, destruction and rebuilding.
+- [Wikipedia (fr): Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr), [Wikipedia (fr): Ammerschwihr](https://fr.wikipedia.org/wiki/Ammerschwihr) and [Wikipedia (en): Hatten](https://en.wikipedia.org/wiki/Hatten,_Bas-Rhin): survival and 1944–45 damage.
+
+#### 14. Confidence
+
+**Confidence: High.** The shared area, roofs, frame, palette and town examples rest on museum, state heritage and monument-office sources; storey heights, post spacing and plot widths were not found and the low-storey figure is an estimate.
+
+### FRDE-2 · Wilhelmine Reichsland architecture: Strasbourg Neustadt and Metz Imperial Quarter (French *architecture wilhelmienne*, German *Neustadt*)
+
+**Category:** Urban or civic
+**At a glance:** German imperial historicism on French soil: four- to six-storey brick and sandstone blocks with wrought-iron balconies and front gardens in Strasbourg, and pink and grey sandstone villas, banks and a Romanesque-revival station in Metz.
+
+#### 1. Name and local term
+
+French *Neustadt* ("new town") in Strasbourg and *Quartier impérial* or *Nouvelle Ville* in Metz; German *wilhelminische Architektur* ("Wilhelmine architecture", after the emperors William I and II) ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg)); [en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)). Style, not building type: one German imperial vocabulary of revival styles and Jugendstil (German Art Nouveau) covers apartment blocks, official buildings, barracks, villas, banks, a station and a post office ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg)); [en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+
+#### 2. Regions and period
+
+- **Strasbourg.** The fortified area grew from 232 to 618 ha after 1871; the extension plan dates from 1885 and about 1,800 new buildings went up between 1880 and 1914 ([PSMV Strasbourg](https://www.culture.gouv.fr/Media/Medias-creation-rapide/RP_CAH1-DIAG22.pdf)); UNESCO listing came on 9 July 2017 ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))).
+- **Metz.** The Imperial Quarter was built in 1902–1914 ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+- **Why shared.** German architects built it while Alsace and Moselle were German, 1871–1918; both towns were French again in the 1930s ([de.wikipedia: Neustadt (Straßburg)](https://de.wikipedia.org/wiki/Neustadt_(Stra%C3%9Fburg)); [en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+- **War.** Strasbourg's Hôtel des Postes lost its south front to bombing and was rebuilt in a 1950s style ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))).
+
+#### 3. Building types
+
+- **Strasbourg.** Apartment blocks, official buildings, barracks and a garage in the rue Finkmatt once called Europe's largest ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))).
+- **Metz.** Station, post office, governor's palace, villas, banks, schools, hotels and a beer hall ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+- **Mixed block.** Shops on the ground floor and large flats above at 16 rue du 22-Novembre, Strasbourg ([POP PA67000085](https://pop.culture.gouv.fr/notice/merimee/PA67000085)).
+
+#### 4. Silhouette and roof
+
+- **Height.** Strasbourg blocks have four or five floors ([de.wikipedia: Neustadt (Straßburg)](https://de.wikipedia.org/wiki/Neustadt_(Stra%C3%9Fburg))); a 1912–13 block has six over its shops ([POP PA67000085](https://pop.culture.gouv.fr/notice/merimee/PA67000085)); Metz's 1903 rule held the north side of the ring to three levels with houses in gardens ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)).
+- **Landmarks.** Metz station carries a water tower of 1908 ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+- **Roofs.** Roof forms, coverings and pitch are not documented online for either town.
+
+#### 5. Facade
+
+- **Strasbourg.** Official buildings in cut stone or Vosges sandstone; apartment fronts often brick over cut-stone ground floors; barracks in red and yellow brick; styles from neo-Renaissance, neo-Gothic and neo-Romanesque to neo-Byzantine and Jugendstil ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))).
+- **Late blocks.** A giant order and semicircular pediments at 16 rue du 22-Novembre ([POP PA67000085](https://pop.culture.gouv.fr/notice/merimee/PA67000085)); German-Baroque historicism at 26 allée de la Robertsau ([POP PA67000082](https://www.pop.culture.gouv.fr/notice/merimee/PA67000082)).
+- **Metz.** Grey and pink sandstone dominate, with yellow Jaumont limestone on some buildings ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)); a Rhenish-Romanesque station and post office, a Flemish-Renaissance governor's palace, Art Nouveau and "traditional Alsatian" villas and a Vienna Secession bank of 1907 ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+
+**Palette:** red, yellow, grey and pink sandstone, yellow Jaumont limestone, red and yellow brick and white stone ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg)); [en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+
+#### 6. Signature details
+
+- **Street fronts.** Wrought-iron balconies and small front gardens (*Vorgarten*) ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))).
+- **Show fronts.** The Palais de Cristal in Metz was faced in Bohemian crystal, now hidden ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)).
+- **Stairs.** Polychrome stained glass and an original lift at 16 rue du 22-Novembre ([POP PA67000085](https://pop.culture.gouv.fr/notice/merimee/PA67000085)).
+
+**Street furniture:** blue plates announcing water and gas "on every floor" on Strasbourg fronts ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))); a central walk and green strip down the avenue Foch, Metz ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+
+#### 7. Typical proportions
+
+- **Streets.** Strasbourg's avenue des Vosges is 30 m wide, and the district's ground was raised 2 to 3 m with fill ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))).
+- **Rules.** Zoning by height and density came with the Bauordnung (building code) of 1910, after a law of 1879 and a regulation of 1892; the rule figures themselves were not found ([PSMV Strasbourg](https://www.culture.gouv.fr/Media/Medias-creation-rapide/RP_CAH1-DIAG22.pdf)).
+
+**Kit fit:** No storey height or bay width was found online. Four to six floors make five to seven kit storeys with the roof; until a front is measured, borrow the Haussmannian block's storey heights from FR-4 (inference), and expect taller ground and first floors.
+
+#### 8. Damaged and ruined look
+
+- **War losses.** The Alte Synagoge of Strasbourg was destroyed in 1940 ([de.wikipedia: Neustadt (Straßburg)](https://de.wikipedia.org/wiki/Neustadt_(Stra%C3%9Fburg))); in Metz the Frederick III statue was toppled in 1918 ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)).
+- **Inference.** Brick apartment walls over cut-stone ground floors would show a brick core above a stone base; no source describes a ruin.
+
+#### 9. Weathering and vegetation
+
+Not documented online beyond the front gardens and the avenue Foch's green strip (field 6).
+
+#### 10. Architects and builders
+
+- **Jean Geoffroy Conrath:** Strasbourg city architect, the extension plan; **Johann Eduard Jacobsthal:** the main station; **Otto Warth:** the university ([de.wikipedia: Neustadt (Straßburg)](https://de.wikipedia.org/wiki/Neustadt_(Stra%C3%9Fburg))).
+- **Hermann Eggert:** the Palais du Rhin ([fr.wikipedia: Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))).
+- **Jürgen Kröger:** Metz station, 1905–08 ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+- **Robert Curjel and Karl Moser:** 10–12 avenue Foch, Metz, 1907 ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)).
+- **Lütke and Backes:** 26 allée de la Robertsau, Strasbourg ([POP PA67000082](https://www.pop.culture.gouv.fr/notice/merimee/PA67000082)).
+
+#### 11. Real examples
+
+- **Villas at 14–24 avenue Foch, Metz (Moselle, Grand Est)**. Six villas of 1903–1906, among them the Villa Wahn (18) and Villa Lentz (24) ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+  - Maps: {{MAPS: 18 avenue Foch, Metz}}
+  - Commons: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories)
+  - Images: {{IMAGES: Wilhelmine villas avenue Foch Metz}}
+- **10–12 avenue Foch, Metz (Moselle, Grand Est)**. Curjel and Moser's pink sandstone building of 1907, the former Banque impériale according to fr.wikipedia ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)) but the Chamber of Commerce according to en.wikipedia ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+  - Maps: {{MAPS: 10 avenue Foch, Metz}}
+  - Commons: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories)
+  - Images: {{IMAGES: Quartier impérial Metz avenue Foch grès rose}}
+- **Gare de Metz, place du Général-de-Gaulle, Metz (Moselle, Grand Est)**. Kröger's Rhenish-Romanesque station of 1905–08, with its 1908 water tower ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+  - Maps: {{MAPS: Gare de Metz-Ville, Metz}}
+  - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories)
+  - Images: {{IMAGES: Wilhelmine Gare de Metz}}
+- **26 allée de la Robertsau, Strasbourg (Bas-Rhin, Grand Est)**. A block of 1905–09 in German-Baroque historicism, fronts and roofs listed on 6 February 2009 ([POP PA67000082](https://www.pop.culture.gouv.fr/notice/merimee/PA67000082)).
+  - Maps: {{MAPS: 26 allée de la Robertsau, Strasbourg}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "allée de la Robertsau".
+  - Images: {{IMAGES: Neustadt Strasbourg allée de la Robertsau}}
+
+#### 12. Nano Banana 3 prompt
+
+> A stretch of the avenue Foch in the Imperial Quarter of Metz, as it stood in the 1930s. Draw: villas of up to three levels standing in front gardens, with Art Nouveau and Alsatian-style fronts; a pink sandstone bank building with a classical front; walls of grey and pink sandstone and yellow Jaumont limestone; wrought-iron balconies; a central walk with a green strip down the avenue; in the distance a Romanesque-revival station with a water tower; blue enamel plates for water and gas by the doors. Leave out post-war shopfronts, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Wikipedia (fr): Neustadt (Strasbourg)](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg)): materials, storeys, styles, balconies, front gardens, water-and-gas plates, avenue widths, Hôtel des Postes damage.
+- [Wikipedia (en): Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz): dates, building types, styles, architects, avenue Foch villas, station.
+- [Wikipedia (fr): Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz): stones by building, 1903 rule, Banque impériale, Palais de Cristal.
+- [Wikipedia (de): Neustadt (Straßburg)](https://de.wikipedia.org/wiki/Neustadt_(Stra%C3%9Fburg)): storeys, architects, synagogue.
+- [Ministère de la Culture: PSMV Strasbourg, diagnostic report, part 1](https://www.culture.gouv.fr/Media/Medias-creation-rapide/RP_CAH1-DIAG22.pdf): growth, 1885 plan, building count, building codes.
+- [POP (Mérimée): PA67000085, 16 rue du 22-Novembre, Strasbourg](https://pop.culture.gouv.fr/notice/merimee/PA67000085) and [POP (Mérimée): PA67000082, 26 allée de la Robertsau, Strasbourg](https://www.pop.culture.gouv.fr/notice/merimee/PA67000082): two late blocks.
+- Commons categories as listed under field 11.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Materials, styles, building types, addresses and architects are well sourced; roof forms, storey heights and bay widths, the core of a kit, were not found for either town.
+
+### FRDE-3 · Lorraine street-village house, with the Belgian Gaume and the Saarland (French *maison lorraine*, *usoir*; German *Lothringer Haus*)
+
+**Category:** Regional or vernacular
+**At a glance:** Joined rows of deep two-storey farmhouses in rendered rubble, eaves to the street under low 20–25° hollow-tile roofs, each with a big barn door and an open earth verge in front heaped with manure, firewood and carts.
+
+#### 1. Name and local term
+
+French *maison lorraine*, lining a *village-rue* ("street-village") ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)) behind the *usoir*, the open public strip between roadway and houses ([fr.wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)); German *Lothringer Haus* or *Lothringer Bauernhaus*, an *Einhaus* with dwelling and stall under one roof ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)). Style, not building type: one joined, rendered, eaves-to-street shell serves farms of every rank ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)) and even the village café, which at Aboncourt was the front room of an ordinary house ([Aboncourt house](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2013/11/Une-maison-dAboncourt.pdf)).
+
+#### 2. Regions and period
+
+- **France.** Most of Lorraine ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); the low hollow-tile roof reaches east to about Saint-Avold and Sarrebourg ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)).
+- **Germany (Saarland).** The Saargau and the land north-west of Merzig ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); further north, as in south-east and east Luxembourg, stands the south-west German *Einhaus* instead ([KuLaDig KLD-252664](https://www.kuladig.de/Objektansicht/Drucken/KLD-252664); [memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Belgium (Gaume).** Row villages with usoirs, such as Lamorteau, Ethe-Belmont and Chantemelle, with houses of the 18th–19th centuries ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)); Wallonia's rural building rules keep a "Lorraine" zone ([Wallonia: RGBSR list](https://lampspw.wallonie.be/dgo4/site_thema/index.php/dossier/listing/RGBSR/RGBSR.pdf)).
+- **Dates.** Villages were replanned along straight streets after 1648, with knee-wall storeys from the 18th century ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); machine tiles came in the late 19th century ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); Bioncourt was rebuilt after 1918 on the old plan, in brick with metal lintels ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
+
+#### 3. Building types
+
+- **By rank.** A day labourer had one bay with a loft hatch over the door; a big farmer (*laboureur*) had cow stable, barn and horse stable side by side on the usoir ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
+- **Inside.** A three-room-deep dwelling with a windowless middle kitchen; carts pass through the barn to the yard behind ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)); Gaume farms also house people and animals under one roof ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Row.** Ridge and eaves along the street, houses joined in a continuous row ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)) under two symmetrical slopes ([DRAC Grand Est](https://www.culture.gouv.fr/en/mc/content/download/61893/file/Implantation%20et%20volum%C3%A9trie.pdf?version=3)), with gable walls longer than the street front ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)).
+- **Pitch, two figures.** About 20–25° ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)), or under a 30% slope (about 17°) in the Meuse ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)).
+- **Covering.** Hollow tiles (*tuiles creuses*) ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)); half-round "Mönch" and "Nonne" tiles in the Saarland ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); slate or tile in the Gaume ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+- **Knee wall.** A half-storey (*Drempel*) with small vent hatches above the upper windows ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)).
+- **Roof parts.** Street gutter, masonry chimney and a glazed pyramid skylight (*flamande*) over the middle kitchen ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)).
+
+#### 5. Facade
+
+- **Walls.** Rendered rubble on a dressed-stone plinth ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); sandstone or limestone surrounds "picked out in relief and colour" ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)).
+- **Doors.** A carriage gate, often arched; a monumental barn door; a lower stable door; a small kitchen door ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); Saarland barn arches have keystones ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Windows.** Timber, taller than wide, small-paned, with wooden shutters ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); Gaume fronts add a poultry hatch and a window for passing in sheaves ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+
+**Palette:** off-white or cream lime render on the street front in the Saarland ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)), off-white ochre in the Gaume ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)), ochre-tinted or limewashed with bright doors in the Meuse ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)); pink sandstone in the Vosges, ochre Jaumont stone round Metz ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); tiles yellow to orange-red in the west, an even red in the east ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)).
+
+#### 6. Signature details
+
+- **The usoir.** Never fenced ([DRAC Grand Est](https://www.culture.gouv.fr/en/mc/content/download/61893/file/Implantation%20et%20volum%C3%A9trie.pdf?version=3)), mostly bare earth with setts only at doorways ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)), and stacked with firewood, manure, carts and tools ([fr.wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)); the Saarland has a manure pit (*Mischdkaul*) in front ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
+- **Street section.** A cambered roadway and paved gutters, then the usoir sloping up to a 0.5–1 m strip along the front (*tour de volet*) and a bench by the door ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)).
+- **Gable and fruit.** The *ramée*, plank cladding that airs the loft ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); pear trees trained on Gaume fronts ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+
+**Street furniture:** fountains, troughs, wash-houses, wells and wayside crosses on the usoir ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)); in German-speaking Moselle the *Bildstock*, a stone shaft with a four-niche head ([fr.wikipedia: Bildstock](https://fr.wikipedia.org/wiki/Bildstock)).
+
+#### 7. Typical proportions
+
+- **Bays.** 4–5 m wide and 15–20 m deep, three to a farm, so a 12–15 m front ([Ferme lorraine sheet](https://static1.squarespace.com/static/6234c8b8a6088153a743dd5c/t/6255b535fe72663bfb12c636/1649784121586/L185_A2_PDF+NOUVELLE+VAGUE+SUR+LA+FERME+LORRAINE.pdf)).
+- **Plots.** About 17 m by 150–200 m for a big farmer, 8.5 m by 70–100 m for a day labourer ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)).
+- **Usoir.** 3–7 m deep ([fr.wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)), up to 20 m in eastern villages ([PNR maison bloc](https://parc-vosges-nord.fr/01-maisonbloc)).
+- **Height.** Two storeys, with 50 cm walls in a Meuse example ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); a late-17th-century timber-framed house at Hambach is about 5 m high for two floors, with ceilings of about 2.20 m ([Hambach](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2014/01/Hambach-description-de-la-maison.pdf)).
+
+**Kit fit:** Eaves height and barn-door size were not found. Inference: a 4–5 m bay is about one kit bay, so a farm is three kit bays wide and four to five deep (15–20 m ÷ 4 m); storeys of about 250 cm (5 m ÷ 2) need a low-storey variant; 50 cm walls need deeper reveals; the usoir is one to two kit bays deep.
+
+#### 8. Damaged and ruined look
+
+- **Losses.** The two world wars destroyed over a thousand Lorraine villages ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)); in November 1944 Imeldange and Bertrange, north of Metz, were "wrecked and gutted" ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)).
+- **Inference.** Joined rows burn into lines of stone gable fins; render falls away to rubble while sandstone arches stand.
+- **Do not copy.** Lemoncourt, rebuilt "pavilion-style" after 1945 ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)), and the much deeper usoirs of rebuilt communes ([fr.wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)).
+
+#### 9. Weathering and vegetation
+
+- **Trees.** Few on the usoir, a single lime, walnut or pear ([Usoirs guide](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf)), and in the Saarland a house tree by the door ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); behind, a belt of mirabelle, pear, apple and cherry orchards ([PNR abords](https://parc-vosges-nord.fr/13-abords)).
+- **Inference.** Mud and manure on the bare usoir, splash-greyed render at the foot of the walls.
+
+#### 10. Architects and builders
+
+Anonymous masons, named with the year on Saarland door lintels ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); the village plans were standardised under Dukes Léopold and François III ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
+
+#### 11. Real examples
+
+- **Street-village, Prévocourt (Moselle, Grand Est)**. The model surviving *village-rue* of the Delme area in the CAUE's study ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
+  - Maps: {{MAPS: Prévocourt, Moselle, France}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Prévocourt".
+  - Images: {{IMAGES: maison lorraine usoir Prévocourt}}
+- **Maison Lorraine, Hemmersdorf (Saarland)**. A Lorraine house on the German side ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); no street address was found.
+  - Maps: {{MAPS: Hemmersdorf, Saarland, Germany}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hemmersdorf".
+  - Images: {{IMAGES: Lothringer Haus Hemmersdorf}}
+- **Row village with usoirs, Lamorteau (Gaume, Belgium)**. Named by the Gaume nature park as a row village with an usoir ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+  - Maps: {{MAPS: Lamorteau, Belgium}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lamorteau".
+  - Images: {{IMAGES: maison lorraine usoir Lamorteau}}
+
+#### 12. Nano Banana 3 prompt
+
+> A short row of farmhouses on the village street of Prévocourt in Moselle, as it stood in the 1930s. Draw joined two-storey houses, eaves to the street, in off-white and ochre render with sandstone surrounds; on each a big arched plank barn door, a lower stable door and a small house door; small-paned windows taller than wide with shutters, small vent hatches above; low hollow-tile roofs, yellow-orange to red, one in red machine tile; a bare-earth verge before every house with woodpiles, manure heaps, carts and a bench; a cambered road with paved gutters; a stone trough and a wayside cross; mirabelle orchards behind. Leave out fences or hedges on the verge, lawns and post-1945 detached houses. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Les usoirs en Moselle (guide hosted by the commune of Saint-Maurice-aux-Forges)](https://www.saint-maurice-aux-forges.mairie54.fr/UserFiles/557/File/usoir/lesusoirsenmose.pdf): village-rue, usoir surface and section, tour de volet, bench, water and crosses, trees.
+- [Wikipedia (fr): Usoir](https://fr.wikipedia.org/wiki/Usoir): definition, uses, 3–7 m depth, deeper usoirs after the wars.
+- [Universität des Saarlandes, memotransfront: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf): German terms, Saarland and Luxembourg extent, post-1648 replanning, knee wall, Mönch and Nonne tiles, Saarland front, manure pit and house tree.
+- [Wikipedia (en): Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house): row and ridge, plan, knee wall, coloured surrounds.
+- [Wikipedia (fr): Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain): deep plan, doors, ramée, local stones, machine tiles, plots, Hemmersdorf.
+- [CAUE de la Moselle and Collège de Delme: villages of the Delme area](https://core.ac.uk/download/15520754.pdf): ranks, Prévocourt, Bioncourt, Lemoncourt, war losses, ducal replanning.
+- [DREAL Lorraine: ferme lorraine typology sheet](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf): walls, plinth, windows, roof parts, flamande, two storeys, 50 cm walls.
+- [Maisons Paysannes de France: La tuile creuse de Lorraine](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf): pitch, tile colours, tile boundary.
+- [Meuse Grand Sud: Faire durer les façades rurales meusiennes](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf): Meuse roof slope, render and door colours.
+- [Nouvelle vague sur la ferme lorraine (architecture project sheet)](https://static1.squarespace.com/static/6234c8b8a6088153a743dd5c/t/6255b535fe72663bfb12c636/1649784121586/L185_A2_PDF+NOUVELLE+VAGUE+SUR+LA+FERME+LORRAINE.pdf), [Maisons Paysannes de Lorraine: Hambach](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2014/01/Hambach-description-de-la-maison.pdf), [PNR des Vosges du Nord: La maison bloc](https://parc-vosges-nord.fr/01-maisonbloc) and [PNR des Vosges du Nord: Les abords](https://parc-vosges-nord.fr/13-abords): bay size, height and ceilings, eastern usoirs, orchards, as cited in Run 4's Alsace-Lorraine chapter.
+- [DRAC Grand Est: Implantation et volumétrie](https://www.culture.gouv.fr/en/mc/content/download/61893/file/Implantation%20et%20volum%C3%A9trie.pdf?version=3): symmetrical slopes, unfenced usoirs.
+- [Parc naturel de Gaume: Bâtir rural](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf): Gaume villages, one-roof farm, render, roofs, openings, trained pears.
+- [Wallonia: RGBSR village list](https://lampspw.wallonie.be/dgo4/site_thema/index.php/dossier/listing/RGBSR/RGBSR.pdf): the "Lorraine" zone.
+- [KuLaDig: KLD-252664, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252664): the different north-Saarland type.
+- [Maisons Paysannes de Moselle: Une maison d'Aboncourt](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2013/11/Une-maison-dAboncourt.pdf), [Wikipedia (fr): Bildstock](https://fr.wikipedia.org/wiki/Bildstock) and [Hyperwar: Cole, The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html): the village café, wayside shrines, November 1944 damage, as cited in Run 4's Alsace-Lorraine chapter.
+
+#### 14. Confidence
+
+**Confidence: High.** Several independent heritage sources agree on the row, roof, front and usoir, and three place the type in France, the Saarland and the Gaume; eaves height, barn-door size and any Saarland or Gaume figure were not found.
+
+### Not documented online: France's northern and eastern borders
+
+- **Lille roofs, storeys and colours (BEFR-1).** Roof form, pitch and covering; storey heights (the Rang du Beauregard's 18 m is a crowd-sourced figure); row length and plot widths; the colours of brick, stone and sandstone, and whether the dressings are Lezennes stone. Look in: the full Mérimée files, consultable only at the Médiathèque du patrimoine et de la photographie, Charenton-le-Pont; the Lille thesis on pepite-depot.univ-lille.fr (it failed to open); or measure on the place du Théâtre.
+- **Lille house families (BEFR-1).** What the *style lillois à arcures* looks like, and the form of the "little-known type" of Lille house at 12–14 rue Saint-François (1658, Mérimée PA00125630). Look in: the Mérimée file at Charenton-le-Pont; or see the houses on site.
+- **The Belgian side of BEFR-1.** No unrendered Baroque brick-and-stone row was confirmed. Check in Tournai whether 17th-century fronts survive under the 19th-century render, whether the town's French period (1667–1709 in the research notes, unverified) brought Lille's style, and what the inventory's *baies tournaisiennes* are. Look in: Tournai's façade guide (it failed to open); the Walloon heritage inventory; or walk the quai Notre-Dame and the rue des Jésuites.
+- **Miners' houses (BEFR-2).** Coron frontage, plot width, depth, ceiling heights and wall thickness. Look in: the unread end of Lens's planning annex; the isover sheet on workers' houses of the north and east built before 1915 (open it in a browser); or measure in Lens Cité 2 or the Douai corons Saint-Joseph.
+- **Pitheads, heaps and soot (BEFR-2).** Heights and materials of the Hasard towers at Cheratte; a dated Walloon headframe from before 1940; spoil-heap heights in 1939; the Nord basin in 1940–44; how soot, coal dust and greening heaps looked. Look in: AWaP inventory sheet 62108-INV-0095-01 and classification file 62108-CLT-0013-01; the Bois-du-Luc ecomuseum; dated photographs at the Centre historique minier, Lewarde.
+- **Furnaces, halls and works housing (LUFR-1).** A blast furnace standing in its pre-1940 form; U4's height and hot-blast stoves (*cowpers*), whose Mérimée dossier is consultable only at Charenton-le-Pont; hall eaves heights; Hagondange's house storeys and materials; works housing in Esch-sur-Alzette, Dudelange and Longwy. Look in: INPA (Luxembourg's heritage institute); the national iron-mining museum at Rumelange; the HistorEsch catalogue and the Esch architectural walk; hf-u4.com; the Moselle architecture sheet AI-57-01.
+- **Places not researched (LUFR-1).** Micheville and Hayange; the Belgian end of the basin at Athus; Lorraine iron-mine headframes such as Aumetz (the page tried was blocked). Look in: their Mérimée notices; the Lorraine iron-mine museum.
+- **Half-timber sizes and colours (FRDE-1).** Storey heights, jetty depths, post spacing and plot widths in Colmar, Strasbourg and Gengenbach; Baden timber colours; infill render colours before 1940. Look in: the BLB Karlsruhe article on the Ried half-timbered house (behind a bot check); the unread end of the Gengenbach Ortsanalyse; the Association pour la Sauvegarde de la Maison Alsacienne (ASMA), the Écomusée d'Alsace and the Musée Alsacien; or measure in Colmar or Gengenbach.
+- **Reichsland roofs and storeys (FRDE-2).** Roof forms, coverings and pitches in Strasbourg and Metz; storey heights and bay widths; the figures of Strasbourg's 1892 regulation and 1910 building code. Look in: the Strasbourg PSMV regulation (RE-22.pdf, it failed to open); the Inventaire Grand Est study of the Neustadt; *La Neustadt de Strasbourg: un laboratoire urbain (1871–1930)* (Lieux Dits, 2017); the UNESCO extension file; or measure a front on the allée de la Robertsau.
+- **Lorraine house heights and gates (FRDE-3).** Eaves height, cart-gate and barn-door sizes, window sizes. Look in: the DRAC Grand Est sheets "Couverture et toiture" and "Ouvertures et menuiseries" (seen, not opened); Claude Gérard, *L'architecture rurale française: Lorraine*; Maisons Paysannes de France (Lorraine); or measure in Prévocourt.
+- **The Gaume and the Saargau (FRDE-3).** Gaume roof pitch, façade width and usoir depth; Saargau Lorraine houses with street addresses, Hemmersdorf's Maison Lorraine among them; tiled Lorraine-type roofs in southern Luxembourg (cantons Esch and Remich, an unverified lead). Look in: the RGBSR "Lorraine" rules in Wallonia's regional urbanism guide (*Guide régional d'urbanisme*); Parc naturel de Gaume publications; KuLaDig, the Saarland cultural-landscape database; or measure in Lamorteau.
+- **Commons and 1930s photographs (all six).** No Commons category or file was verified for FRDE-1, FRDE-3, the Rang du Beauregard, Lens Cité 2, the Metzeschmelz, the Cité Waldheim at Hagondange or 26 allée de la Robertsau, and the Tournai file's style and date are not confirmed by its caption. Look in: Wikimedia Commons under the names in each field 11; for the 1930s look, dated photographs and postcards in departmental archives and at the Médiathèque du patrimoine et de la photographie.

@@ -1,0 +1,939 @@
+## Netherlands
+
+Eight Dutch styles follow. Three are urban or civic: the canal house with its family of gable crowns (NL-1), Dutch Renaissance with its late-19th-century revival for stations, museums and town halls (NL-2), and the flat-fronted *revolutiebouw* block of the 1870 to 1905 town extensions (NL-4). Two are regional or vernacular: the green-boarded Zaan timber house (NL-3) and the interwar traditionalism of the Delft School, the garden villages and the Gooi country houses (NL-7). Two are expressive: Nieuwe Kunst with Berlage's brick rationalism (NL-5) and the Amsterdam School (NL-6). One is industrial: the steam pumping station on its dike (NL-8). Between them they give a mixed Dutch town its gabled old core, its brick expansion streets, its sculpted interwar housing and its water works.
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| NL-1 | Golden Age canal house and its gable family | Urban or civic | Slim, tall, deep brick front topped by one of six gable crowns and a hoist beam | Main floor 3.81 to 4.15 m ceiling: taller, add a 450 cm piece; basement 2.3 m; upper floors not measured | High |
+| NL-2 | Dutch Renaissance and its Neo-Renaissance revival | Urban or civic | Red brick striped with pale stone bands under stepped or scrolled gables | Not measured online | Medium |
+| NL-3 | Zaan timber house | Regional or vernacular | Low, green-boarded wooden house with a white bell, neck or plain gable | Not measured online; one or two storeys and a loft | Medium |
+| NL-4 | Revolutiebouw expansion block | Urban or civic | Long, flat brick rows of three or four storeys under a continuous cornice | Not measured online; no basement | Medium |
+| NL-5 | Nieuwe Kunst and Berlage's brick rationalism | Expressive 1870–1939 | Flat brick fronts with tile-filled arches; a planar brick block with a clock tower | Not measured online | Medium |
+| NL-6 | Amsterdam School | Expressive 1870–1939 | Sculpted brick blocks with rounded corners, steep tiled faces and towers | Not measured online; four or five storeys | Medium |
+| NL-7 | Interwar traditionalism | Regional or vernacular | Low brick walls under a high, steep tiled or thatched roof | Not measured online; one or two storeys and an attic | Medium |
+| NL-8 | Steam pumping station | Industrial or infrastructure 1870–1939 | Long, low brick hall on a dike with one tall chimney | Hall 16.40 m to the ridge: needs a 700 to 1,050 cm hall wall | Medium |
+
+
+### NL-1 · Golden Age canal house and its gable family (*grachtenpand*)
+
+**Category:** Urban or civic
+**At a glance:** A slim, tall, deep brick house with its gable to the canal, crowned by one of six dated gable tops and a hoist beam ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house); [Grachtenhuis](https://grachten.museum/en/?p=5673)).
+
+#### 1. Name and local term
+
+Dutch canal house, *grachtenpand* (canal-side building) ([funda: Herengracht 423](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print)). The gable tops are the *trapgevel* (stepped gable), *tuitgevel* (spout gable), *halsgevel* (neck gable), *klokgevel* (bell gable), *verhoogde kroonlijst* (raised cornice) and *lijstgevel* (straight cornice front) ([Grachtenhuis](https://grachten.museum/en/?p=5673)). Style, not building type: one narrow brick body with a swappable crown serves the merchant house, the warehouse, rows of identical houses and the double-wide mansion.
+
+#### 2. Regions and period
+
+Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prinsengracht and Leidsegracht ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)), and Middelburg in Zeeland ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)). Amsterdam dates its crowns: stepped about 1600–1665, spout 1620–1720, neck 1640–1770, bell 1660–1790, raised cornice in the 18th century, and the straight cornice mostly in the 19th century and until about 1920 ([Grachtenhuis](https://grachten.museum/en/?p=5673)). In the 1940 fire (field 8) Middelburg's cornice fronts fell from about 160 to about 100 ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)), and Rotterdam's centre was destroyed on 14 May 1940 ([Rotterdam Blitz, Wikipedia](https://en.wikipedia.org/wiki/Rotterdam_Blitz)).
+
+#### 3. Building types
+
+- **Merchant house.** Basement and loft for trade goods, from the later 17th century often with a back house across a courtyard ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+- **Rows and mansions.** Twin to quintuple houses by one builder, and double-wide houses on two plots, mostly on the Herengracht ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+- **Warehouse.** Spout gables mark warehouses ([Grachtenhuis](https://grachten.museum/en/?p=5673)), which ran up to about 40 m deep ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+
+#### 4. Silhouette and roof
+
+- **Body.** "Often slim, high and deep" ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)): long beams were costly, so houses grew back, not wide ([Meischke 2000](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572)).
+- **Crowns.** Stepped; spout, a triangle with semicircular windows, often shuttered; neck, two right angles, often with fruit or flower carving; bell, a neck with rounded shoulders; raised cornice, with the hoist hatch in its raised centre; straight cornice ([Grachtenhuis](https://grachten.museum/en/?p=5673)). Neck crowns were often Bentheim sandstone with volutes and a small pediment, as stated for the Zaan region ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Roof.** Tiled timber roof with lead gutters ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)); the lead painted white or red ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)).
+- **Pitch.** Not measured on canal houses; Dutch roofs were at least 45°, late-medieval ones 60° or more, and 17th-century lead pediments 22½° ([Janse, DBNL](https://dbnl.org/tekst/jans353hout01_01/jans353hout01_01_0004.php)). Estimate: main roof 50–60°, ridges running back from the gable, so the skyline is a row of separate crowns.
+
+#### 5. Facade
+
+- **Brick.** Bare brick of 18–19 × 9 × 4.3 cm in lime mortar ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)), sometimes oiled to one tone or painted ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)), dark grey at Leidsegracht 1 ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+- **Windows.** Stone-coloured cross windows (*kruiskozijnen*) came first, then sashes ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)), set in deep reveals, with two tall sashes on the main floor ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+- **Storeys.** Four living floors over a basement ([funda: Herengracht 423](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print)).
+- **Raised entrance.** The main floor (*bel-étage*) could sit "seven to nine steps above street level", though many stoops went in the 19th century ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)), with the basement half a floor down ([TU Delft thesis](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download)); stone steps lead to a black panelled door under a barred fanlight ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+- **1880s body.** Herengracht 538 (1885) is three windows wide with a first-floor bay window (*erker*) ([mva: Herengracht 538](https://mva.nl/en/koop/woningen/herengracht-538)).
+
+**Palette:** red-brown brick; white sashes, dark olive on some after about 1780; doors and shutters dark canal green (*grachtengroen*) after 1850, earlier copper green, soft green or purplish brown, oxblood on Renaissance shutters; black iron anchors; grey-blue painted stone plinths; red-brown to purple stoop railings; white or red roof lead ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)).
+
+#### 6. Signature details
+
+- **Hoist beam.** The *hijsbalk* (hoist beam) and pulley at the peak ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)).
+- **Gable stones.** Carved sandstone picture stones (*gevelstenen*) set in the brick, once painted ([Rijksmuseum: Fortuna](https://www.rijksmuseum.nl/nl/collectie/object/Gevelsteen-met-Fortuna--00528e7a9cafa16f64c6bf18951528be); [Rijksmuseum: Soldatengasthuis](https://www.rijksmuseum.nl/nl/collectie/object/BK-AM-77-A--2a13506c3c8efc1e75929f2df0a48e21)); year stones such as 1606 on Singel 423 ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
+- **Pilasters.** Philips Vingboons' fronts stack pilasters up to the neck gable ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Ironwork.** Wall anchors (*muurankers*) and the stoop railing (*stoephek*) ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)).
+
+**Street furniture:** red-brown cast-iron *Amsterdammertje* bollards with the city's three St Andrew's crosses, a standard model from 1915 ([Amsterdammertje, Wikipedia](https://en.wikipedia.org/wiki/Amsterdammertje)); canal lamps of the *Kroonlantaarn* and *Rittlerlantaarn* types, known now from replicas ([Selux](https://www.selux.com/NOR/en/cases/grachten-lanterns-amsterdam)); hard-fired, brown to purplish *klinker* brick paving ([nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen))).
+
+#### 7. Typical proportions
+
+- **Plot width.** 18 to 26 Amsterdam feet, 5.06–7.31 m at 28.13 cm a foot ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house)). City plots ran 3–5 m, and frames were set out in whole and half feet, often 1:2 ([Meischke 2000](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572)).
+- **Storeys.** Basement ceilings 2.29 and 2.27 m; main-floor ceilings 3.81 m (Herengracht 423) and 4.15 m (Leidsegracht 1); attic headroom 1.85 m under the trusses of a house of 1733 ([funda](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print); [mva](https://mva.nl/en/koop/woningen/herengracht-538); [Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf); [TU Delft thesis](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download)). Upper floors: not measured.
+- **Window axes.** Four sashes over "more than eight metres" ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)): over 2 m per axis.
+- **Panes.** In an 1812 pattern book, fronts three windows by three, panes 18 × 21½ and 14 × 19½ *duim* (inches), upper sashes three panes by four (OCR reading: doubtful figure, check) ([Meischke and Zantkuijl 2006](https://bulletin.knob.nl/index.php/knob/article/download/Meischke15/657/707)). Estimate at 2.57 cm a *duim* ([Meertens](https://mgw.meertens.knaw.nl/maat/70)): panes about 46 × 55 and 36 × 50 cm, a sash about 1.1 × 2.0 m of glass.
+- **Walls.** One or one and a half bricks, 18–28 cm ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)); gable stones 80 × 86 × 13 cm and 103.3 × 121 cm ([Rijksmuseum: Fortuna](https://www.rijksmuseum.nl/nl/collectie/object/Gevelsteen-met-Fortuna--00528e7a9cafa16f64c6bf18951528be); [Rijksmuseum: Soldatengasthuis](https://www.rijksmuseum.nl/nl/collectie/object/BK-AM-77-A--2a13506c3c8efc1e75929f2df0a48e21)).
+
+**Kit fit:** A 5.1–7.3 m front is 1.3–1.8 bays: build a 1.5-bay (600 cm) house module and a 2-bay double-wide one, two window axes per bay. The main floor is much taller than 350 cm: estimate 3.81–4.15 m ceiling plus about 30 cm of floor (assumed) = 4.1–4.45 m, so add a **450 cm main-floor piece** over a basement piece of about 260 cm (2.27–2.29 m plus 30 cm) half below the pavement; keep 350 cm above until measured. Real walls (18–28 cm) are thinner than the kit's 40 cm.
+
+#### 8. Damaged and ruined look
+
+- **Layers.** Brick walls on heavy beams over paired timber piles "13 to 20 meters long", which rot unless kept under water; pine floor beams with tarred heads ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)).
+- **Middelburg, 17 May 1940.** Shelling lit fires that a north-east wind spread through the evacuated town; roofs and wooden floors fell in, leaving blackened walls; unsafe walls were pulled down; nearly 600 buildings were lost ([Bombardement van Middelburg](https://wikiwand.com/nl/articles/Bombardement_van_Middelburg)).
+- **Burnt shell.** Estimate: a tall blackened slab with empty windows and beam sockets in the party walls, the unbraced crown leaning or fallen first; a gap shows the neighbours' inner walls.
+
+#### 9. Weathering and vegetation
+
+- **Subsidence.** Corner houses sag and bulge toward the alley and are held with iron cross ties ([Getty OLITA](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html)); houses lean ([TU Delft thesis](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download)).
+- **Moss, soot, ivy.** Not documented online for canal houses.
+
+#### 10. Architects and builders
+
+- **Philips Vingboons:** the first neck gable, at Herengracht 168 ([Grachtenhuis](https://grachten.museum/en/?p=5673)), and the Cromhout houses, 1660–62 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Johannes van Straaten:** an 1812 drawing book of four town-house fronts ([Meischke and Zantkuijl 2006](https://bulletin.knob.nl/index.php/knob/article/download/Meischke15/657/707)).
+
+#### 11. Real examples
+
+- **Cromhout houses (Cromhouthuizen), Herengracht 364–370, Amsterdam (Noord-Holland)**. Four neck-gabled houses in a row by Vingboons, 1660–62 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
+  - Maps: {{MAPS: Herengracht 364, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cromhouthuizen".
+  - Images: {{IMAGES: canal house neck gable Cromhouthuizen Amsterdam}}
+- **Herengracht 168, Amsterdam (Noord-Holland)**. Vingboons' first neck gable; with Nieuwe Herengracht 99 (raised cornice), Oudezijds Voorburgwal 14 (stepped) and Zandhoek 10 (a spout gable on a house) it gives four crowns for one body ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
+  - Maps: {{MAPS: Herengracht 168, Amsterdam}}
+  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; not specific to this house)
+  - Images: {{IMAGES: grachtenpand Herengracht 168 Amsterdam}}
+- **Leidsegracht 1, Amsterdam (Noord-Holland)**. A four-bay, double-width front of five levels, a 17th-century body under an 18th-century cornice with three balusters; Rijksmonument 3316, dated 1625–50 in one place of its brochure and 1675 in another ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
+  - Maps: {{MAPS: Leidsegracht 1, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Leidsegracht 1".
+  - Images: {{IMAGES: canal house cornice Leidsegracht 1 Amsterdam}}
+
+#### 12. Nano Banana 3 prompt
+
+> A row of four Amsterdam canal houses on the Herengracht as it stood in the 1930s, seen across the water. Draw slim, tall, deep brick fronts in red-brown, one painted dark grey, each with a different crown: a stepped gable, a spout gable with shuttered semicircular windows, a sandstone neck gable with volutes and fruit carving, and a straight cornice with three balusters. Add a hoist beam at each peak, white sashes in deep reveals, taller on the raised main floor, stone steps with a red-brown iron railing to a black or canal-green door, and one carved gable stone. Pave the quay with brown klinker bricks and line it with red-brown cast-iron bollards. Leave out post-war shopfronts, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Het Grachtenhuis: canal-district architecture](https://grachten.museum/en/?p=5673): the six gable tops and their dates, hoist hatch, year stone, example addresses.
+- [Pellemans 2007: kleurenbeleid binnenstad, Amsterdam (PDF)](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf): historic paint colours by period and building part, ironwork terms.
+- [Getty Conservation Institute: Our Lord in the Attic, construction](https://getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html): piles, brick size, wall thickness, beams, roof, cross ties.
+- [Broersma: Leidsegracht 1 brochure (PDF)](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf): front, cornice, sashes, steps, door, 4.15 m main floor (single building).
+- [Canal house (Wikipedia)](https://en.wikipedia.org/wiki/Canal_house): silhouette, plot widths, building types, hoist beam, raised entrance.
+- [Meischke 2000 (Bulletin KNOB, PDF)](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572): narrow plots, foot module.
+- [Meischke and Zantkuijl 2006 (Bulletin KNOB, PDF)](https://bulletin.knob.nl/index.php/knob/article/download/Meischke15/657/707): the 1812 pattern book and its panes.
+- [Janse, Houten kappen in Nederland, ch. 1 (DBNL)](https://dbnl.org/tekst/jans353hout01_01/jans353hout01_01_0004.php): Dutch roof pitches and 22½° pediments.
+- [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): Vingboons and the Cromhout houses.
+- [Monumenten in Nederland: Zeeland, Middelburg (DBNL)](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php): Middelburg's canal houses and their 1940 losses.
+- [funda: Herengracht 423](https://www.funda.nl/en/detail/koop/amsterdam/huis-herengracht-423/43271838/print) and [mva: Herengracht 538](https://mva.nl/en/koop/woningen/herengracht-538): storeys, ceiling heights, 1885 front (single buildings).
+- [TU Delft thesis: Oudezijds Voorburgwal 136 (PDF)](https://repository.tudelft.nl/islandora/object/uuid:0b76b018-5ff1-4b31-98f5-bdd9e0cfdcbd/datastream/OBJ/download): basement level, attic headroom, lean.
+- [Rijksmuseum: Gevelsteen met Fortuna](https://www.rijksmuseum.nl/nl/collectie/object/Gevelsteen-met-Fortuna--00528e7a9cafa16f64c6bf18951528be) and [Rijksmuseum: gable stone of the Soldatengasthuis](https://www.rijksmuseum.nl/nl/collectie/object/BK-AM-77-A--2a13506c3c8efc1e75929f2df0a48e21): gable-stone sizes, stone and paint traces.
+- [Bombardement van Middelburg (Dutch Wikipedia via Wikiwand)](https://wikiwand.com/nl/articles/Bombardement_van_Middelburg) and [Rotterdam Blitz (Wikipedia)](https://en.wikipedia.org/wiki/Rotterdam_Blitz): damage of May 1940.
+- [Amsterdammertje (Wikipedia)](https://en.wikipedia.org/wiki/Amsterdammertje), [Selux: Grachten lanterns, Amsterdam](https://www.selux.com/NOR/en/cases/grachten-lanterns-amsterdam) and [nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen)) (via Run 4's common chapter): street furniture and paving.
+- [P+: Zaanse gevels (PDF)](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf): sandstone neck crowns.
+- [Meertens: oude maten, duim](https://mgw.meertens.knaw.nl/maat/70): the Amsterdam *duim*.
+- [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands): style category, checked by name and file count only.
+
+#### 14. Confidence
+
+**Confidence: High.** Gable chronology, plot widths, construction layers and paint palette are solid; storey heights come from three houses sold through agents, roof pitch only from general Dutch figures, and weathering is undocumented.
+
+### NL-2 · Dutch Renaissance and its Neo-Renaissance revival (*Hollandse renaissance*, *neorenaissance*)
+
+**Category:** Urban or civic
+**At a glance:** Red brick striped with pale stone bands under stepped or scrolled gables over stone cross windows, on town halls, weigh houses and meat halls, and revived after 1875 for stations and museums ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php); [ERNiE: Architecture: Dutch](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)).
+
+#### 1. Name and local term
+
+Dutch Renaissance, also called Dutch Mannerism (*maniërisme*) ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)) or *Hollandse renaissance*, about 1600–1650 ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); the 19th-century revival is *neorenaissance* ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)). Style, not building type: the striped brick-and-stone front with stepped or scrolled gables dresses town halls, weigh houses, meat halls, gates, churches and merchant houses, and in the revival stations, museums, post offices, villas and whole new quarters.
+
+#### 2. Regions and period
+
+The whole country, with regional flavours: many small steps and stone cross windows in Zeeland, cross windows almost everywhere in the eastern provinces, big steps with claw-shaped scrolls (*klauwstukken*) in Deventer, shell ornament and very narrow windows in Groningen, plain cross windows in Maastricht ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)). The revival ran from about 1875 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)) to at least the weigh house of Almelo in 1913 ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)). Middelburg's gabled streets burnt on 17 May 1940 ([Bombardement van Middelburg](https://wikiwand.com/nl/articles/Bombardement_van_Middelburg)); war damage to the revival town halls of Venray, Echt and Horst is not documented.
+
+#### 3. Building types
+
+- **Town hall.** Naarden (1601), Bolsward (1613–17), Venlo (1591–1601) ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)); revival town halls at Venray (1884), Echt (1887) and Horst (1890) ([DBNL: Limburg](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
+- **Market buildings.** Weigh houses at Haarlem (1595–98) and Nijmegen (1612), the Haarlem meat hall, a civic-guard hall, town gates at Kampen (1615, 1617) ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Merchant house.** De Drie Haringen, Deventer (1575), a pilaster front with a strapwork gable ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **Revival buildings.** Cuypers's Central Station and Rijksmuseum (1876–85), Peters's Main Post Office in Amsterdam (1895–99) and whole quarters such as Amsterdam's Vondelpark quarter ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)); a town house at Breed 38, Hoorn (1878) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+
+#### 4. Silhouette and roof
+
+- **Stepped gables.** The main type; the Haarlem meat hall's are called "gecanteelde" (crenellated) ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)), and Naarden's town hall is dominated by stone bands and stepped gables ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Scrolled gables.** The early S-shaped gable carries six decorative orbs, as on Singel 423 of 1606 ([Grachtenhuis](https://grachten.museum/en/?p=5673)); Overijssel has stepped gables with claw pieces and in-and-out curving gables, as at Menstraat 20, Deventer, about 1620 ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **Flat and towered tops.** Civic buildings sometimes hide a flat roof behind a balustrade, as on Amsterdam's old weigh house ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)); churches carry steeples, such as the Westerkerk of 1620–31 ([Dutch Baroque architecture, Wikipedia](https://en.wikipedia.org/wiki/Dutch_Baroque_architecture)); Leiden's town hall has a bell tower ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)).
+- **Revival roofline.** Central Station has two turrets and a train shed of 50 curved trusses ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)).
+- **Pitch.** Not measured for this style: use NL-1's general Dutch figures.
+
+#### 5. Facade
+
+- **Stone bands.** Brick laid with courses of pale natural stone (*speklagen*) and strap- and scrollwork; exuberant stone carving on the Haarlem meat hall; pilasters alternating brick and stone on Graft's town hall (1613) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); in Middelburg red brick itself forms the bands, as at Gortstraat 63 ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)).
+- **Windows.** Stone cross windows (*kruiskozijnen*) under half-round or elliptical heads, sometimes plain, moulded Tudor arches in Haarlem; sandstone or Namur stone for portals, surrounds and ornament ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)); diamond-shaped heads in Overijssel ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **Raised main floor.** The Haarlem weigh house and buildings in Venlo stand on a raised main floor ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Revival fronts.** "Red brick and white sandstone" with vases, mouldings, decorative brick bonds and stucco scrollwork ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)); the Rijksmuseum combines Gothic and Renaissance ([Rijksmuseum: the building from the exterior](https://www.rijksmuseum.nl/en/visitor-information/inside-the-rijksmuseum/the-building-from-the-exterior)).
+
+**Palette:** red brick, in the early 17th century sometimes painted an even red; pale sandstone bands and dressings; cross frames painted sandstone colour; shutters and doors copper green or English red (oxblood) ([Pellemans 2007](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf)).
+
+#### 6. Signature details
+
+- **Strapwork.** *Band- en krulwerk* (strapwork and scrollwork) copied from Hans Vredeman de Vries's prints, on gable tops and in the fields under window heads ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Shell motifs.** Shells on the front of Markt 19, Oldenzaal ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **Pilasters and stoops.** Pilasters on Hendrick de Keyser's Amsterdam houses; a carved sandstone stoop by Lieven de Key at Haarlem town hall ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Civic gate.** A small gate of 1670 bearing the city arms at Leiden town hall ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)).
+- **Revival passage.** The Rijksmuseum has a road passage through the building, built as a gate between the old town and the new districts ([Rijksmuseum: 10 things about the Cuypers building](https://www.rijksmuseum.nl/en/stories/10-things/story/cuypers-museum-building)).
+
+**Street furniture:** an 18th-century hardstone pump and a proclamation stand (*roepstoel*) beside Leiden town hall ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)); otherwise not documented online for this style.
+
+#### 7. Typical proportions
+
+- **Module.** Fronts follow the same foot-based module as NL-1, frames in whole and half feet, often 1:2 ([Meischke 2000](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572)).
+- **Bell turret.** Leiden's bell, cast by Van Bergen in 1938, is 204.5 cm across ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)); estimate: the turret needs about 3 m clear inside.
+- **Train shed.** Central Station's shed spans "approximately 40 metres" in one place of its Wikipedia page and "almost 45 meters" in another; the platform is 695 m long ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)).
+- **Not measured.** No front widths, storey heights, gable heights or window sizes were found online for the meat hall, Leiden town hall, the Rijksmuseum or Central Station.
+
+**Kit fit:** For houses, reuse NL-1's 1.5-bay module and 450 cm main-floor piece. Civic halls on a raised main floor will need taller storeys than 350 cm, but no figure exists: measure from elevation drawings before fixing one. A 40–45 m shed is 10–11 bays (40 ÷ 4 to 45 ÷ 4), so it needs its own span piece.
+
+#### 8. Damaged and ruined look
+
+- **Front survives.** After the 1929 fire Leiden town hall was "ingrijpend hersteld" (thoroughly restored) in 1935–41, the front surviving "in hoofdzaak" (mainly) ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)); Middelburg's Kloveniersdoelen (1607–11, already reconstructed in 1914–19) kept its front through the 1940 fire ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)).
+- **Burnt shell.** Estimate from these two cases: the banded front stands while roof and floors burn behind it.
+- **Foundations.** The revival landmarks stand on forests of timber piles: 8,687 under Central Station ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)) and 8,000 under the Rijksmuseum ([Rijksmuseum: 10 things](https://www.rijksmuseum.nl/en/stories/10-things/story/cuypers-museum-building)).
+
+#### 9. Weathering and vegetation
+
+- **Not documented.** Soot, moss, ivy and stone decay are not documented online for this style.
+- **Soft stone.** Estimate: worn, darkened sandstone bands and blurred scrollwork against harder brick.
+
+#### 10. Architects and builders
+
+- **Lieven de Key:** Haarlem city architect from 1593; the Leiden town-hall front, the Haarlem weigh house and meat hall ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Hendrick de Keyser:** Amsterdam city architect; the Westerkerk and the Huis met de Hoofden, Keizersgracht 123 (1622) ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Regional masters:** Emond Hellenraad in Zutphen and Deventer, Willem van Bommel in Venlo ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Revival:** P.J.H. Cuypers (Rijksmuseum), Cornelis Peters (Main Post Office), Jacob van Lokhorst ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)); L.J. Eijmer designed the Central Station shed trusses and Andrew Handyside and Company of Derby made them ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)).
+
+#### 11. Real examples
+
+- **Vleeshal (meat hall), Grote Markt, Haarlem (Noord-Holland)**. Lieven de Key's meat hall (fields 4 and 5), dated 1601–02 and 1601–04 in different passages of the sources ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
+  - Maps: {{MAPS: Vleeshal, Grote Markt, Haarlem}}
+  - Commons: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; parent categories include Lieven de Key and Stepped gables in Haarlem)
+  - Images: {{IMAGES: Dutch Renaissance Vleeshal Haarlem}}
+- **Stadhuis (town hall), Breestraat 92, Leiden (Zuid-Holland)**. Mainly De Key's front of 1595–97; the building behind it was rebuilt after the 1929 fire (field 8) ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)).
+  - Maps: {{MAPS: Breestraat 92, Leiden}}
+  - Commons: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories)
+  - Images: {{IMAGES: Dutch Renaissance Stadhuis Leiden}}
+- **Amsterdam Centraal, Amsterdam (Noord-Holland)**. Cuypers's revival station, begun in 1881 ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)) or 1882 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)) and opened on 15 October 1889 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)).
+  - Maps: {{MAPS: Amsterdam Centraal, Amsterdam}}
+  - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories)
+  - Images: {{IMAGES: Neo-Renaissance Amsterdam Centraal station}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Grote Markt in Haarlem as it stood in the 1930s, with Lieven de Key's Vleeshal meat hall seen from a corner of the square. Draw a red-brick hall under tall crenellated stepped gables, the brick striped with pale sandstone bands and the front rich with exuberant carved stone ornament. Add stone cross windows under round or Tudor-arched heads, with strapwork and scrollwork on the gable steps and in the fields over the windows. Paint the doors and shutters copper green or oxblood red and the window frames sandstone colour, and pave the square with brown klinker bricks. Leave out post-war signs, modern cars and plastic window frames. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Duizend jaar bouwen in Nederland, ch. Manierisme (DBNL)](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php): gables, cross windows, regional variants, building types, De Key, De Keyser and regional masters.
+- [Rijksmonumentenregister 24647: Stadhuis Leiden (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647): De Key's front, 1670 gate, 1929 fire and 1935–41 restoration, pump, proclamation stand, bell.
+- [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): stone bands, Naarden, Graft, revival dates and examples.
+- [Monumenten in Nederland: Overijssel, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php): Deventer and Zwolle gables, diamond heads, Almelo weigh house.
+- [ERNiE: Architecture: Dutch](https://ernie.uva.nl/viewer.p/21/56/object/122-160756): Neo-Renaissance materials, buildings, architects, quarters.
+- [Amsterdam Centraal station (Wikipedia)](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station): dates, turrets, piles, train shed, makers.
+- [Rijksmuseum: 10 things about the Cuypers building](https://www.rijksmuseum.nl/en/stories/10-things/story/cuypers-museum-building) and [Rijksmuseum: the building from the exterior](https://www.rijksmuseum.nl/en/visitor-information/inside-the-rijksmuseum/the-building-from-the-exterior): piles, passage, Gothic and Renaissance mix.
+- [Monumenten in Nederland: Limburg, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php): revival town halls.
+- [Monumenten in Nederland: Zeeland, Middelburg (DBNL)](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php): brick bands, Kloveniersdoelen.
+- [Pellemans 2007 (PDF)](https://www.amsterdamsebinnenstad.nl/binnenstad/218/2007-pellemans-kleurenbeleid.pdf): early paint colours.
+- [Het Grachtenhuis](https://grachten.museum/en/?p=5673): the S-shaped gable with orbs.
+- [P+: Zaanse gevels (PDF)](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf): the term *Hollandse renaissance*.
+- [Dutch Baroque architecture (Wikipedia)](https://en.wikipedia.org/wiki/Dutch_Baroque_architecture): Westerkerk date.
+- [Meischke 2000 (Bulletin KNOB, PDF)](https://bulletin.knob.nl/index.php/knob/article/download/Meischke213/524/572): module.
+- [Bombardement van Middelburg (Dutch Wikipedia via Wikiwand)](https://wikiwand.com/nl/articles/Bombardement_van_Middelburg): the 1940 fire.
+- [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem), [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) and [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station): categories checked by name and file count only.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Identity, regional variants, building types and examples are solid; there are no measured storey heights, front widths or roof pitches, and weathering is undocumented.
+
+### NL-3 · Zaan timber house (*Zaanse houtbouw*)
+
+**Category:** Regional or vernacular
+**At a glance:** A low, one- or two-storey wooden house of lapped green planks on a brick footing, its gable crowned by a white carved bell, neck or show gable with a twisted finial board at the peak ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf); [Hollandroute: Zaanse architectuur](https://www.hollandroute.nl/?p=1504)).
+
+#### 1. Name and local term
+
+Zaan timber house, *Zaanse houtbouw* (Zaan timber building) or *Zaans huis* ([Hollandroute](https://www.hollandroute.nl/?p=1504); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); the local planning rules distinguish "rich" and "simple" Zaan houses (*Rijke* and *Eenvoudige Zaanse huizen*) ([Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333)). Style, not building type: the painted plank body with a carved white gable serves houses, garden and tea houses (*lucht- en theehuizen*), farmhouses and warehouses ([Hollandroute](https://www.hollandroute.nl/?p=1504)); the Zaan windmills are a separate, industrial type ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
+
+#### 2. Regions and period
+
+The Zaanstreek north-west of Amsterdam: Zaandam, Zaandijk, Koog aan de Zaan, Krommenie and Westzaan ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). Every wooden house there dates from after 1578, when the villages were burned; the Housing Act of 1901 banned timber for new dwellings, though warehouses could still be wooden ([Hollandroute](https://www.hollandroute.nl/?p=1504)). Gable fashions followed one another: plank gables from the late 16th century, Dutch Renaissance about 1600–1650, Classicism from about 1630, the bell gable from about 1750, Louis XVI gables in the late 18th century, Empire gables with meanders in the 1800s ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). The Zaanse Schans is not an old village but an ensemble moved there on trailers in 1961–74 ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)). War damage of 1940–45 is not documented in the sources opened.
+
+#### 3. Building types
+
+- **House.** Older houses have "één bouwlaag met kap" or "twee lagen met kap" (one or two storeys under a roof) ([Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333)).
+- **Brick-fronted house.** Hoogstraat 12, Koog aan de Zaan, shows a brick cornice front to the street with wooden bell gables behind and a long rear wing holding a Zaan room (*Zaankamer*) ([RM 39926: Hoogstraat 12](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+- **Garden house, farm, warehouse.** Garden and tea houses, farmhouses and warehouses in the same timber build ([Hollandroute](https://www.hollandroute.nl/?p=1504)).
+
+#### 4. Silhouette and roof
+
+- **Low.** "Zaanse huizen hadden doorgaans maar één verdieping" (Zaan houses usually had only one storey) ([Hollandroute](https://www.hollandroute.nl/?p=1504)); Kerkbuurt 41, Westzaan, of about 1860, has two floors and a loft under a tiled saddle roof ([funda: Kerkbuurt 41, Westzaan](https://www.funda.nl/detail/koop/westzaan/huis-kerkbuurt-41/44476103/print)).
+- **Gable tops.** The plain *topgevel* (pointed gable) is commonest; stepped gables on brick houses; spout gables narrowing to a neck; neck gables with a pediment between volutes, wings or claws; the bell gable from about 1750; and the *pronkgevel*, a show gable rising above the roof line to make the house look bigger ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). The wooden bell gable is the region's signature ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Roof.** Thatch at first, later tiles ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); Hoogstraat 12 has a hipped roof (*schilddak*) and a wooden dormer with curved side wings under an open pediment ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+- **Pitch.** Not measured. The often-quoted 53.13° is a joiner's 3:4:5 proportion rule for the front and its details, not a recorded roof pitch ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); estimate: use 53° as a design default only.
+
+#### 5. Facade
+
+- **Frame and planks.** A timber frame (*houtskelet*) of posts, beams and corbels on a low brick footing (*voeting*); front and back gables of vertical planks, side walls of horizontal planks lapped "like roof tiles"; plank length once set the storey height ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Openings.** Corner bay windows (*hoekraam*, *inverdan*) are typical, and doors may carry a carved fanlight (*snijraam*); brick stepped-gable houses are mostly two or three windows wide ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Brick front.** The Hoogstraat 12 entrance has a pilaster surround and a fanlight ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+
+**Palette:** tar-black gables until the 17th century; then white frames and oxblood-red doors and shutters; cream "stone" fronts, ochre-green, purple and brown in the 18th century; *Zaans groen* (Zaan green), a chromium-oxide green from light to very dark, from the early 19th century; up to 1940 mostly light tones of green, yellow, grey and brownish red, with "monumentengroen en lichtgrijs" (monument green and light grey) remembered as the most Zaan pair, and deep green doors on grey houses ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); the green "kent vele tinten" (has many shades), the richest being dearest ([Hollandroute](https://www.hollandroute.nl/?p=1504)). Today's mostly dark-green Zaanse Schans is darker and more uniform than a 1930s street ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+
+#### 6. Signature details
+
+- **Finial board.** The *makelaar*, "een witgeschilderd ornament in de geveltop" (a white-painted ornament at the gable peak), often corkscrew-twisted ([Hollandroute](https://www.hollandroute.nl/?p=1504); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Bargeboards.** *Windveren* (bargeboards) cut into trefoils and ogee arches ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+- **Gable ornament.** Cornices, balustrades, cartouches, festoons, meanders and pilasters; dormers with decorative overhangs; acanthus or shell crests on Louis-style gables ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+
+**Street furniture:** Not documented online for this style.
+
+#### 7. Typical proportions
+
+- **No metre figures.** No widths, storey heights, eaves or ridge heights, plank widths or window sizes were found; storey height once followed plank length ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)). Measure on Zaandijk's Lagedijk or ask the Zaans Museum and Zaanstad's 2009 design-quality plan (*Beeldkwaliteitsplan Buitengebied*), cited but not opened ([Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333)).
+- **Plot.** Kerkbuurt 41 stands on a 467 m² plot ([funda: Kerkbuurt 41](https://www.funda.nl/detail/koop/westzaan/huis-kerkbuurt-41/44476103/print)): detached houses with gardens, not a closed street wall.
+
+**Kit fit:** No real figures to compare. Estimate: a one-storey house with an attic fits one 350 cm storey plus a roof piece, with a two-storey variant beside it; a two- or three-window front is about one bay or a little more. Real plank walls are far thinner than 40 cm, so give the timber wall pieces a thin face with the 40 cm grid kept only for joins.
+
+#### 8. Damaged and ruined look
+
+- **Layers.** A timber frame on a low brick footing, plank cladding, and thatch or tiles ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); the light build suited the soft ground ([Hollandroute](https://www.hollandroute.nl/?p=1504)).
+- **Fire.** The villages burned in 1578 ([Hollandroute](https://www.hollandroute.nl/?p=1504)). Estimate: a burnt house leaves the brick footing, a brick chimney stack and charred posts; a damaged one shows the frame behind sprung, split planks.
+- **War damage.** Not documented online for 1940–45.
+
+#### 9. Weathering and vegetation
+
+- **Paint over planks.** Not documented online beyond the colour history in field 5; look at surviving houses on the Lagedijk, Zaandijk, rather than the repainted open-air museum.
+
+#### 10. Architects and builders
+
+- **Builders:** none named in the sources opened; the houses are carpenters' work without recorded names. The 3:4:5 rule is quoted from Wim Visser of the present-day Timmerfabriek Visser ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)).
+
+#### 11. Real examples
+
+- **Noorderhoofdstraat 74, Krommenie (Noord-Holland)**. A wooden bell gable with a shell motif, dated 1786 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); its later history is not stated in the sources opened.
+  - Maps: {{MAPS: Noorderhoofdstraat 74, Krommenie}}
+  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects)
+  - Images: {{IMAGES: Zaanse houtbouw klokgevel Krommenie}}
+- **Hoogstraat 12, Koog aan de Zaan (Noord-Holland)**. An 18th-century house with a brick cornice front and wooden bell gables behind, Rijksmonument 39926 ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
+  - Maps: {{MAPS: Hoogstraat 12, Koog aan de Zaan}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hoogstraat 12 Koog aan de Zaan".
+  - Images: {{IMAGES: Zaans huis Hoogstraat Koog aan de Zaan}}
+- **Lagedijk 94, Zaandijk (Noord-Holland)**. A late-18th-century house with a carved door frame and fanlight ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); Lagedijk 80 nearby gained a Zaan room in 1830 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+  - Maps: {{MAPS: Lagedijk 94, Zaandijk}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lagedijk Zaandijk".
+  - Images: {{IMAGES: Zaanse houtbouw Lagedijk Zaandijk}}
+- **Zaanse Schans, Zaandam (Noord-Holland)**. Period houses and mills moved here in 1961–74, with only two mills on their own sites: right for single buildings, wrong as a 1930s street ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
+  - Maps: {{MAPS: Zaanse Schans, Zaandam}}
+  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files)
+  - Images: {{IMAGES: Zaanse houtbouw Zaanse Schans}}
+
+#### 12. Nano Banana 3 prompt
+
+> A short row of detached Zaan timber houses on the Lagedijk in Zaandijk as it stood in the 1930s. Draw low one- and two-storey wooden houses on low brick footings, the side walls of horizontal planks lapped like roof tiles and the gables of vertical planks. Paint them in light to mid Zaan greens, light grey and cream, with white window frames, and a deep green or oxblood door under a carved fanlight. Crown them with white bell gables, a neck gable with volutes and a show gable rising above the roof, each with a white twisted finial board at the peak and bargeboards cut into trefoils; add a corner bay window and tiled roofs. Leave out the dark, uniform museum green, modern windows and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [P+: Zaanse gevels (PDF)](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf): gable types and dates, frame and planks, openings, ornament, colour history, the 3:4:5 rule.
+- [Hollandroute: Zaanse architectuur](https://www.hollandroute.nl/?p=1504): one storey, building types, 1578 and 1901, *makelaar*, shades of green.
+- [Rijksmonumentenregister 39926: Hoogstraat 12, Koog aan de Zaan (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926): brick front with wooden bell gables, hipped roof, dormer, Zaan room.
+- [Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333): local house types and storey counts.
+- [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): wooden bell gables, Krommenie and Zaandijk examples.
+- [funda: Kerkbuurt 41, Westzaan](https://www.funda.nl/detail/koop/westzaan/huis-kerkbuurt-41/44476103/print): two floors and a loft, saddle roof, plot (single building; timber not stated).
+- [Zaanse Schans (Wikipedia)](https://en.wikipedia.org/wiki/Zaanse_Schans): the 1961–74 reassembly.
+- [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) and [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans): categories checked by name and file count only.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Gable types, construction and the colour history are solid; there is not a single measured dimension, roof pitch or plank size, and weathering, street furniture and builders are undocumented.
+
+### NL-4 · Revolutiebouw expansion block, about 1870–1905 (*revolutiebouw*)
+
+**Category:** Urban or civic
+**At a glance:** A long, flat brick street wall of three or four storeys over rendered ground floors, with keystoned windows in three axes per house, one continuous cornice on consoles and shared dormers, and no gables at all ([Smit 2012, Bulletin KNOB](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15); [CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+
+#### 1. Name and local term
+
+Late-19th-century speculative expansion housing, *revolutiebouw* ("revolution building"), the name for fast, cheap and flimsy building for the market ([Smit 2012, Bulletin KNOB](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)). Style, not building type: one flat brick front with a rendered base and a cornice dresses upper flats, back-to-back houses, workers' housing, middle-class houses with shops below, and the richer town houses of the same streets.
+
+#### 2. Regions and period
+
+Amsterdam's 19th-century rings, De Pijp, the Kinkerstraat and Da Costakade area, the Vondelpark area and the Funen, built under Jan Kalff's expansion plan of 1875–76 until the building bye-law (*bouwverordening*) of 1905 first set rules for materials and construction ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)). In De Pijp the oldest dated runs are Eerste Jacob van Campenstraat 1–21 (1875) and Tweede Jan van der Heijdenstraat 42–56a (1889); the strip built around 1900 is "veel soberder" (much plainer) ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)). Rotterdam laid out the Cool and Rubroek streets around 1860, and much of Rubroek was later lost to bombing (date not given) ([MIP: Rotterdam](https://020apps.nl/mip/beschrijvingen/Rotterdam.pdf)).
+
+#### 3. Building types
+
+- **Upper flats.** Upper dwellings (*bovenwoningen*) and double upper dwellings, as at Amsteldijk 27–31 ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **Back-to-backs.** *Rug-aan-rugwoningen*, the cheapest type, at Eerste Jacob van Campenstraat 10–22 ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)) and in Rotterdam's Crooswijk ([MIP: Rotterdam](https://020apps.nl/mip/beschrijvingen/Rotterdam.pdf)).
+- **Shop streets.** The Govert Flinckstraat and the Gerard Doustraat ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+- **Middle-class houses.** Multi-storey middle-class houses and some town houses (*herenhuizen*) on Rotterdam's new streets ([MIP: Rotterdam](https://020apps.nl/mip/beschrijvingen/Rotterdam.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Flat wall.** One dormer (*dakkapel*) straddles two houses and the cornices run on along the block, as at Eerste Jacob van Campenstraat 36–38 and Frans Halsstraat 25–27 ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **Height.** Mostly three to four storeys, some two ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+- **Roof direction.** In the first housing of about 1870–95 the ridges run at right angles to the street; later blocks have roofs parallel to it ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)). Estimate: two roof kits, a row of short cross roofs behind the cornice and one long roof.
+- **Covering.** A tiled saddle roof at Albert Cuypstraat 13, built 1890 ([funda: Albert Cuypstraat 13-1](https://www.funda.nl/en/detail/koop/amsterdam/appartement-albert-cuypstraat-13-1/80813938/print)). Pitch: not documented online.
+
+#### 5. Facade
+
+- **Brick and render.** Brick fronts with wall anchors, three floors high over a rendered ground floor at Eerste Jacob van Campenstraat 36–38 ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **Axes.** Until 1900 a house was usually three window axes wide, the door in the left or right axis ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)); "large windows at the front" ([funda: Albert Cuypstraat 13-1](https://www.funda.nl/en/detail/koop/amsterdam/appartement-albert-cuypstraat-13-1/80813938/print)).
+- **Door at pavement level.** From 1873 ground floors had to be at street level, no lower than 65 cm below the Amsterdam datum, which ruled out cellars ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+- **Rich and plain.** Richer fronts use "red brick and white sandstone", vases, decorative brick bonds and stucco scrollwork ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)); the Sarphatipark and Amsteldijk houses are richer than those of the Eerste Jan Steenstraat, and around 1900 fronts mix bricks of several colours ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+
+**Palette:** red brick over a rendered ground floor; white sandstone trim on richer fronts; mixed brick colours around 1900 ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15); [ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756); [CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)). Render colour and paint colours are not documented online for these districts.
+
+#### 6. Signature details
+
+- **Mouldings.** A profiled water-table moulding (*waterlijst*) over the render, keystones (*sluitstenen*) over the windows and a three-part cornice with profiles and consoles ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **Shopfronts.** Open shopfronts (*winkelpuien*) on the ground floor of the shop streets ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+
+**Street furniture:** double rows of trees on the Stadhouderskade and the Amsteldijk, "twee of soms drie rijen" (two or sometimes three rows) on the Amsteldijk ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)); the 1915 cast-iron *Amsterdammertje* bollard ([Amsterdammertje, Wikipedia](https://en.wikipedia.org/wiki/Amsterdammertje)); the *peperbus* poster pillar, often a sheet-steel or concrete-pipe transformer pillar let for posters ([nl.wikipedia: Aanplakzuil](https://nl.wikipedia.org/wiki/Aanplakzuil)); enamel signs, made in the Netherlands from 1898 ([nl.wikipedia: Langcat](https://nl.wikipedia.org/wiki/Langcat)).
+
+#### 7. Typical proportions
+
+- **Streets.** 15 m wide in the northern Pijp; the Ceintuurbaan 30 m as a ring road ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+- **Rotterdam rule of 1860.** At least 10 m between fronts and a height of at most one and a half times the street width ([MIP: Rotterdam](https://020apps.nl/mip/beschrijvingen/Rotterdam.pdf)).
+- **Back yards.** Rear walls of the Funen workers' housing only 8 m apart, 7 m and about 6 m in practice ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **Plan.** A wider front zone of living rooms and a narrower zone with stair, hall and kitchen, often in a rear extension ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **Not measured.** Storey heights, house widths and the 1905 bye-law's figures were not found online; look in the Gemeenteblad Amsterdam of 1905 or measure in the Pijp.
+
+**Kit fit:** Estimate: on a 10 m Rotterdam street a front may rise 15 m (10 × 1.5), four 350 cm storeys plus a 100 cm cornice zone; a 15 m Pijp street with three or four storeys keeps a similar ratio. Using NL-1's figure of about 2 m per window axis (not measured here), a three-axis house is about 6 m, 1.5 bays. Leave out the basement and stoop pieces: the door sits at pavement level.
+
+#### 8. Damaged and ruined look
+
+- **Thin walls.** "Halve steens buiten- en halve steens binnenmuren" (half-brick outer and inner walls), lime mortar with "75 percent zand" (75 per cent sand), floor joists of deal boards set on edge ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)); piles were driven by steam engine from the 1870s ([Geschiedenis van de techniek III, Bouw (DBNL)](https://dbnl.org/tekst/lint011gesc03_01/lint011gesc03_01_0011.php)).
+- **The Hague, 3 March 1945.** Bombing of the Bezuidenhout destroyed 3,300 homes completely and burnt out 3,250; the fire ran "largely unchecked" and "caused numerous buildings to collapse entirely" ([Bombing of the Bezuidenhout, Wikipedia](https://en.wikipedia.org/wiki/Bombing_of_the_Bezuidenhout)). The page does not give the district's building dates, so applying it to this style is an estimate.
+- **Collapse.** Estimate: half-brick walls in sandy mortar do not stand as burnt shells the way canal-house walls do; fronts fold into the street, leaving party walls with chimney breasts and joist pockets, and the render of the ground floor cracks away from the brick above.
+
+#### 9. Weathering and vegetation
+
+- **Not documented.** Weathering, soot and planting on these fronts are not documented online; look on the street in the Pijp.
+
+#### 10. Architects and builders
+
+- **Jan Kalff:** the Amsterdam expansion plan of 1875–76 ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **R. Cruijff and H. Schouten:** a carpenter's son and a bricklayer building in the Pijp; the rich front of Frederiksplein 28 (1877) ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **L. Hartog:** Roemer Visscherstraat 18 (1892) and, with P.J. de Kam, Sarphatipark 63 (1895) ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+- **J.S. Driessen:** the Vinkzicht complex, Kinkerstraat and Da Costakade (1891) ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)).
+
+#### 11. Real examples
+
+- **Eerste Jacob van Campenstraat 36–38 and Frans Halsstraat 25–27, Amsterdam (Noord-Holland)**. Smit's type front for the style (fields 4 and 5) ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)); no war damage is reported on the pages opened, but later renewal was not checked.
+  - Maps: {{MAPS: Eerste Jacob van Campenstraat 36, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Eerste Jacob van Campenstraat".
+  - Images: {{IMAGES: revolutiebouw Eerste Jacob van Campenstraat Amsterdam}}
+- **Tweede Jan van der Heijdenstraat 42–56a, Amsterdam (Noord-Holland)**. A dated run of 1889 that the city's 2016 survey counts as surviving 19th-century fabric ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+  - Maps: {{MAPS: Tweede Jan van der Heijdenstraat 42, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Tweede Jan van der Heijdenstraat".
+  - Images: {{IMAGES: revolutiebouw De Pijp Amsterdam}}
+- **Gerard Doustraat, Amsterdam (Noord-Holland)**. A 19th-century Pijp shop street, the shopfront variant ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
+  - Maps: {{MAPS: Gerard Doustraat, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gerard Doustraat".
+  - Images: {{IMAGES: revolutiebouw Gerard Doustraat Amsterdam}}
+
+#### 12. Nano Banana 3 prompt
+
+> A street corner on the Gerard Doustraat in De Pijp, Amsterdam, as it stood in the 1930s. Draw a long, flat street wall of three- and four-storey red-brick houses with no gables: rendered ground floors with a profiled water-table moulding and open shopfronts, three window axes per house with the front door in an outer axis at pavement level, keystones over the windows, iron wall anchors, one continuous cornice on consoles, a dormer shared by each pair of houses and short roofs running back from the street behind the cornice. Give a richer corner house white sandstone trim. Pave the street with brown klinker bricks and add red-brown cast-iron bollards, a round poster pillar and enamel shop signs. Leave out post-war shopfronts, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Smit 2012 on revolutiebouw (Bulletin KNOB, PDF)](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15): the term, districts, types, front vocabulary, walls and mortar, plans, builders.
+- [Cultuurhistorische verkenning De Pijp 2016 (ruimtelijkeplannen.nl, PDF)](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf): storeys, three axes, 1873 street-level rule, roof directions, street widths, trees, shopfronts, dated runs.
+- [MIP: Rotterdam (PDF)](https://020apps.nl/mip/beschrijvingen/Rotterdam.pdf): Cool and Rubroek streets, the 1860 height rule, Rubroek's loss.
+- [ERNiE: Architecture: Dutch](https://ernie.uva.nl/viewer.p/21/56/object/122-160756): richer red-brick and sandstone fronts.
+- [funda: Albert Cuypstraat 13-1](https://www.funda.nl/en/detail/koop/amsterdam/appartement-albert-cuypstraat-13-1/80813938/print): tiled roof, large front windows (single building).
+- [Bombing of the Bezuidenhout (Wikipedia)](https://en.wikipedia.org/wiki/Bombing_of_the_Bezuidenhout): The Hague, 3 March 1945.
+- [Geschiedenis van de techniek in Nederland III, Bouw (DBNL)](https://dbnl.org/tekst/lint011gesc03_01/lint011gesc03_01_0011.php): steam pile driving.
+- [Amsterdammertje (Wikipedia)](https://en.wikipedia.org/wiki/Amsterdammertje), [nl.wikipedia: Aanplakzuil](https://nl.wikipedia.org/wiki/Aanplakzuil) and [nl.wikipedia: Langcat](https://nl.wikipedia.org/wiki/Langcat) (the last two via Run 4's common chapter): street furniture.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Construction, front vocabulary, storey counts, street widths and roof directions are well sourced; storey heights, house widths, roof pitch, paint colours and weathering are not documented online.
+
+### NL-5 · Nieuwe Kunst and Berlage's brick rationalism (*Nieuwe Kunst*, *rationalisme*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** Flat brick fronts with horseshoe and segmental arches whose fields are filled with hand-painted tiles, wrought-iron grilles and a tiled bay window, and at civic scale a block of "enormous brick walls" under a 40 m clock tower ([RM 505324: Van Eeghenstraat 68](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324); [Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)).
+
+#### 1. Name and local term
+
+Dutch Art Nouveau, *Nieuwe Kunst* ("new art") ([Art Nouveau, Wikipedia](https://en.wikipedia.org/wiki/Art_Nouveau)), called *jugendstil* in the Dutch heritage volumes ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)); Berlage's plainer brick manner "is often described as Rationalism" (*rationalisme*) ([Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)), and the register calls a 1918–19 housing block "Rationalistische trant" (rationalist manner) ([RM 526734: Hembrugstraat 342–346](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)). Style, not building type: brick walls with tiled arch fields, wrought iron and stone accents appear on an exchange, hotels, offices, shops, banks, villas, town houses and workers' housing.
+
+#### 2. Regions and period
+
+The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's American Hotel (1898–1900) ([Art Nouveau, Wikipedia](https://en.wikipedia.org/wiki/Art_Nouveau)) through Haarlem and Bloemendaal (1906, 1909–10) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)), Middelburg (1904–05) ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)) and the Overijssel towns of Steenwijk, Kampen, Deventer and Zwolle (1898–1914) ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)), to rationalist housing of 1918–19 in Amsterdam's Spaarndammerbuurt ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)). War damage is not documented in the sources opened.
+
+#### 3. Building types
+
+- **Exchange.** The Beurs, Amsterdam ([Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)).
+- **Hotel and office.** The American Hotel and the Astoria office building (1904–05), Amsterdam ([Art Nouveau, Wikipedia](https://en.wikipedia.org/wiki/Art_Nouveau)).
+- **Shop and bank.** Magazijn De Zon, Deventer (1905), and the Sallandsche Bank at Kampen (1910) and Deventer (1913–14) ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **Villa and town house.** Villa Rams Woerthe, Steenwijk (1898–99) ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)); town houses at Wilhelminapark 18–22, Haarlem (1906) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Workers' housing.** A Patrimonium block at Hembrugstraat 342–346, Amsterdam, 1918–19 ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
+
+#### 4. Silhouette and roof
+
+- **Civic block.** "Enormous brick walls" in "sweeping planes", the entrance under a clock tower, and an iron-and-glass roof over three large halls ([Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)).
+- **Villa.** Red-tiled pitched roofs with dormers front and back and a flat part between; a three-sided bay window under a red-tiled lean-to roof with chalet-like woodwork ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
+- **Small house.** A tiled saddle roof behind a front gable carried on heavy corbels, with a profiled cornice and a stepped brick top ([RM 508619: Onnastraat 14, Steenwijk](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **Rationalist housing.** A slate pyramid roof with a kink (*geknikt tentdak*) round a central chimney, a polygonal corner tower with a pyramid roof and finial, and a corbelled bay cutting into the roof ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
+- **Pitch.** Not documented online.
+
+#### 5. Facade
+
+- **Geometric, not floral.** The Dutch branch was more geometric than the Belgian, with colourful ceramics in "contrasting dark and light colours" taken from Javanese batik ([Art Nouveau, Wikipedia](https://en.wikipedia.org/wiki/Art_Nouveau)); "hard, light-coloured materials were important" ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **Arches.** Horseshoe arches (*hoefijzerbogen*) on the Haarlem town houses ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); straight and segmental window heads and a round-arched attic window at Steenwijk ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **Brick skins.** At Steenwijk the front is a skin of smooth extruded facing brick (*strengperssteen*), mainly orange with accents in other colours, over a plastered plinth ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)); the villa has brick walls over a natural-stone plinth with stone dressings ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)); the housing block is brick in cross bond with diagonally toothed corners ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
+- **Beurs walls.** "Small red bricks" with stone keystones and stone reliefs on the piers, other stone sculpture "limited" ([Bluffton: Beurs van Berlage](https://homepages.bluffton.edu/~Sullivanm/netherlands/amsterdam/berlage/beurs.html)), and "lines of rivets" as wall decoration ([Art Nouveau, Wikipedia](https://en.wikipedia.org/wiki/Art_Nouveau)).
+
+**Palette:** red or orange brick with pale stone accents; red glazed tiles and multicoloured tile pictures; red roof tiles on houses, slate on rationalist housing ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324); [RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619); [RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)); inside the Beurs, glazed brick in ivory white and warm brown with blue, green, black and yellow accents ([Wienerberger: Let Berlage shine](https://www.wienerberger.nl/en/glazed-bricks/let-berlage-shine-beurs-van-berlage.html)). Exterior paint colours are not documented online.
+
+#### 6. Signature details
+
+- **Tile pictures.** Tile tableaux: water lilies over the door and in the arched light of the first-floor window, a pelican with spread wings, bird medallions, all framed in red glazed tiles ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)); hand-painted tiles filling the arch fields over the windows at Steenwijk ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **Wrought iron.** Nieuwe Kunst ironwork on the double door and a balcony railing on cast-iron brackets over stone corbels; grilles on the basement windows; a curved wooden glazing pattern in the transom ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)); Art Nouveau window grilles (*raamijzers*) at Steenwijk ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **Door and gable.** A door with transom, pediment and fluted pilasters and a cast-iron handle with letter slot, and a black glass name plate by Bouvy of Amsterdam in the gable ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **Beurs art.** Lambertus Zijl's sculpture, keystones and carved verses, Jan Toorop's tile panels, Antoon Derkinderen's stained glass and R.N. Roland Holst's murals ([Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)).
+
+**Street furniture:** Not documented online for this style.
+
+#### 7. Typical proportions
+
+- **Tower.** The Beurs clock tower is 40 m high ([Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)); the building's length, width and wall heights are not documented online.
+- **Villa.** Five levels (*vijf bouwlagen*) and a porch reached by five stone steps ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
+- **Small house.** Two storeys, three narrow bays below and two windows above ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **Housing block.** Three storeys ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
+- **Not measured.** No storey heights, window sizes or bay widths were found; measure at Van Eeghenstraat 68 or ask Het Nieuwe Instituut for Berlage's drawings.
+
+**Kit fit:** Estimate: the villa's five levels read as a basement, three floors and a roof storey, with the ground floor about 0.8–0.9 m up (five steps of an assumed 16–18 cm); the Steenwijk front is about one bay wide; the housing block is three 350 cm storeys under a tall slate roof with a corner-tower piece; the Beurs tower is about eleven 350 cm storeys (40 ÷ 3.5). No real storey height is known, so keep 350 cm until measured.
+
+#### 8. Damaged and ruined look
+
+- **Layers.** Load-bearing brick with stone dressings under an iron-and-glass roof at the Beurs ([Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)); a facing-brick skin (*voorzetgevel*) over machine-made brick walls at Steenwijk ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **Breakage.** The black glass name plate in the Steenwijk gable is partly destroyed ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+- **War damage.** Not documented online. Estimate: a facing skin peels away from the common brick behind it, and glass roofs and glazed tiles shatter before the thick civic walls give.
+
+#### 9. Weathering and vegetation
+
+- **Not documented.** Weathering of tiles, brick and ironwork is not documented online for this style.
+
+#### 10. Architects and builders
+
+- **H.P. Berlage:** the Beurs, Amsterdam ([Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)).
+- **W. Kromhout and H.G. Jansen:** the American Hotel; **H.H. Baanders and Gerrit van Arkel:** the Astoria ([Art Nouveau, Wikipedia](https://en.wikipedia.org/wiki/Art_Nouveau)).
+- **J. Herman:** the double villa at Van Eeghenstraat 68, with tiles designed by Lambertus Nienhuis and made by Lotus and De Distel ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
+
+#### 11. Real examples
+
+- **Beurs van Berlage, Damrak 277, Amsterdam (Noord-Holland)**. The rationalist civic block with its clock tower, built 1896–1903 ([Bluffton: Beurs van Berlage](https://homepages.bluffton.edu/~Sullivanm/netherlands/amsterdam/berlage/beurs.html)), completed 1898–1903 by another account ([archiweb: Beurs van Berlage](https://archiweb.cz/en/b/amsterodamska-komoditni-burza-beurs-van-berlage-de-niuewe-beurs-te-amsterdam)); its glazed interior brick was restored in 2017 ([Wienerberger](https://www.wienerberger.nl/en/glazed-bricks/let-berlage-shine-beurs-van-berlage.html)).
+  - Maps: {{MAPS: Beurs van Berlage, Damrak 277, Amsterdam}}
+  - Commons: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories)
+  - Images: {{IMAGES: Berlage rationalism Beurs van Berlage Amsterdam}}
+- **Van Eeghenstraat 68, Amsterdam (Noord-Holland)**. The left half of a double villa by J. Herman, 1900–01, which the register calls transitional architecture with Art Nouveau influence ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
+  - Maps: {{MAPS: Van Eeghenstraat 68, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Eeghenstraat 68".
+  - Images: {{IMAGES: Nieuwe Kunst Van Eeghenstraat Amsterdam}}
+- **Onnastraat 14, Steenwijk (Overijssel)**. A small house in "eenvoudige art nouveau stijl" (simple Art Nouveau), first stone laid 14 September 1907 ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
+  - Maps: {{MAPS: Onnastraat 14, Steenwijk}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Onnastraat Steenwijk".
+  - Images: {{IMAGES: jugendstil Onnastraat Steenwijk}}
+- **Hembrugstraat 342–346, Amsterdam (Noord-Holland)**. A rationalist Patrimonium housing block of 1918–19; architect not named ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
+  - Maps: {{MAPS: Hembrugstraat 342, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hembrugstraat Amsterdam".
+  - Images: {{IMAGES: rationalisme Hembrugstraat Amsterdam}}
+
+#### 12. Nano Banana 3 prompt
+
+> A Nieuwe Kunst double villa on the Van Eeghenstraat in Amsterdam as it stood in the 1930s, seen from the pavement. Draw five levels of brick in red or orange over a pale natural-stone plinth with stone dressings, a porch reached by five stone steps to a double door with Nieuwe Kunst wrought iron, and a three-sided bay window under a red-tiled lean-to roof with chalet-like woodwork. Fill the arched upper light of the first-floor window with a tile picture of water lilies framed in red glazed tiles, set a pelican tile panel high in the front, add a wrought-iron balcony railing on cast-iron brackets, iron grilles over the basement windows and red-tiled roofs with dormers. Leave out post-war dormers, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Rijksmonumentenregister 505324: Van Eeghenstraat 68 (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324): villa storeys, materials, tile tableaux, ironwork, bay window, roofs, makers.
+- [Rijksmonumentenregister 508619: Onnastraat 14, Steenwijk (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619): extruded facing brick, arches, tile tympana, grilles, door, gable, glass plate.
+- [Rijksmonumentenregister 526734: Hembrugstraat 342–346 (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734): rationalist housing, slate roof, corner tower, brick bond.
+- [Beurs van Berlage (Wikipedia)](https://en.wikipedia.org/wiki/Beurs_van_Berlage): walls, tower, roof, artists, the term rationalism.
+- [Art Nouveau (Wikipedia), Netherlands section](https://en.wikipedia.org/wiki/Art_Nouveau): geometric Dutch branch, batik colours, rivets, Amsterdam examples and architects.
+- [Bluffton: Beurs van Berlage](https://homepages.bluffton.edu/~Sullivanm/netherlands/amsterdam/berlage/beurs.html) and [archiweb: Beurs van Berlage](https://archiweb.cz/en/b/amsterodamska-komoditni-burza-beurs-van-berlage-de-niuewe-beurs-te-amsterdam): dates, brick, stone details, address.
+- [Wienerberger: Let Berlage shine](https://www.wienerberger.nl/en/glazed-bricks/let-berlage-shine-beurs-van-berlage.html): glazed-brick colours of the 2017 restoration.
+- [Monumenten in Nederland: Overijssel, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php), [Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php) and [Zeeland, Middelburg (DBNL)](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php): dated provincial examples, horseshoe arches, light materials.
+- [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage): category checked by name and file count only.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Three register records and the Beurs sources make the house-scale ornament and materials solid; storey heights, window sizes, roof pitches, exterior paint colours, street furniture and weathering are not documented online.
+
+### NL-6 · Amsterdam School (*Amsterdamse School*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** Housing blocks modelled in brick like clay, with rounded barrel corner bays, ladder windows, bands of brick and tile, a dark hard base under softer orange brick, and pointed towers and spires at the ends ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
+
+#### 1. Name and local term
+
+Amsterdam School, *Amsterdamse School*, filed as expressionism in the Noord-Holland heritage volume ([Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)). Style, not building type: the sculpted brick skin covers working-class housing, schools and local institutions ([Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)), an office building, a department store, canal bridges ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)), a cinema, a bank, a church and water towers (field 3).
+
+#### 2. Regions and period
+
+Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its start and De Bijenkorf in The Hague (1926) as its last classic work; its magazine *Wendingen* ran from 1918 to 1931 ([Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)). It fills Amsterdam's Spaarndammerbuurt ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)), Plan Zuid and Plan West ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)) and the Transvaalbuurt ([KNB Baksteen 68: 100 jaar Amsterdamse School](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf)); houses in the Burgemeester Tellegenbuurt, developed by De Klerk and Kramer, are dated 1923 ([funda: Henriëtte Ronnerstraat 17-4](https://www.funda.nl/detail/koop/amsterdam/appartement-henriette-ronnerstraat-17-4/43234076/print)). Outside Amsterdam it appears at Andijk, Deventer and Enschede ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)). No war damage to these buildings is reported in the sources opened.
+
+#### 3. Building types
+
+- **Housing block.** Het Schip holds flats with a post office, a school and a meeting hall ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)).
+- **Office.** The Scheepvaarthuis, a brick skin on a concrete skeleton ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf)).
+- **Shop and bridge.** De Bijenkorf, The Hague (1924–26), and Kramer's canal bridges with their bridge-keepers' houses ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)).
+- **Cinema, bank, church.** The Luxor cinema, Deventer (1918), the Incassobank, Enschede (1929) ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)), and the Reformed church at Andijk (1929–30) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Water tower.** Arnhem (1926) and Schimmert (1927) ([PIE 08: Watertorens in Nederland](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_08_watertorens_in_nederland.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Traditional mass, sculpted skin.** Massing "relatively traditional" but with complicated masonry of rounded, organic look, and spires ([Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)); "robuuste bakstenen bouwvolumes" (robust brick volumes) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Het Schip.** A triangular perimeter block round a garden court, five storeys at its highest, stepping down to three at the east end, with a pointed tower at the west end ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
+- **Corners.** Barrel-shaped corner bays (*tonvormige hoekerkers*) on the 1917–20 block on the Spaarndammerplantsoen ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Roofs.** A "combination roof" of asphalt roofing and tiles on 1923 flats ([funda: Henriëtte Ronnerplein 5-2](https://www.funda.nl/en/detail/koop/amsterdam/appartement-henriette-ronnerplein-5-2/43829351)); estimate: flat roofs edged by tiled faces, two roof pieces per block. Pitches and tile types are not documented online.
+
+#### 5. Facade
+
+- **Two bricks.** "The ubiquitous red brick", "a darker, hard brick" at the lower levels and "a softer, orange brick above", with bands of brick and tile across the front ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
+- **Thin bricks.** Small, thin bricks with "flinterdunne" (wafer-thin) joints; small *klinkertjes* (little hard bricks) on cheap housing ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf)).
+- **Windows.** Ladder windows (*laddervensters*) with horizontal bars ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)); faceted strip windows drawing a horizontal line; windows, doorways and attic cranes "eccentrically angled and detailed" ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
+- **Crafts.** Decorative masonry, art glass, wrought iron and sculpture built into the wall ([Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
+
+**Palette:** dark, hard brick at the base; softer orange-red brick above; brick and tile bands ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)). Window-frame, door and roof-tile colours are not documented online.
+
+#### 6. Signature details
+
+- **Sculpture.** Hildo Krop's stone and brick details ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)) and "small, carved windmills and other flourishes" set into Het Schip's front ([Getty: Het Schip](https://www.getty.edu/foundation/pdfs/kim/het_schip_amsterdam_english.pdf)); captions on its Wikipedia page name a brick sculpture at the Spaarndammerplantsoen corner, a brick emblem of the housing society Eigen Haard and a post-office telephone cell marked "Spreek" ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)).
+
+**Street furniture:** Piet Kramer's brick canal bridges, more than 500 drawn and 220 built, often with his own bridge houses, ironwork and landscaping and sculpture by Hildo Krop ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)); the 1915 cast-iron *Amsterdammertje* bollard ([Amsterdammertje, Wikipedia](https://en.wikipedia.org/wiki/Amsterdammertje)); the state telephone kiosk designed in 1932 ([nl.wikipedia: Telefooncel](https://nl.wikipedia.org/wiki/Telefooncel)); windowless brick transformer houses with heavy steel doors ([nl.wikipedia: Transformatorhuisje](https://nl.wikipedia.org/wiki/Transformatorhuisje)).
+
+#### 7. Typical proportions
+
+- **Flats.** Het Schip held 102 flats of 18 types, now 82 homes ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam); [Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)); a 1923 flat lies on the fourth residential level ([funda: Henriëtte Ronnerstraat 17-4](https://www.funda.nl/detail/koop/amsterdam/appartement-henriette-ronnerstraat-17-4/43234076/print)).
+- **Curves.** In present-day bricklaying guidance a curved stretcher-bond wall needs a radius of at least 5 m, a header bond works down to about 1.5 m, and tighter curves need cut bricks ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf)).
+- **Not measured.** Storey heights, window sizes and roof pitches were not found online; Museum Het Schip's library and the register are the places to look.
+
+**Kit fit:** No real storey height is known: keep 350 cm, with blocks of three to five storeys. Estimate for corner bays: a quarter-round of 5 m radius has an arc of about 7.9 m (2 × π × 5 ÷ 4), two bays of wall; a 1.5 m radius bay fits inside one bay.
+
+#### 8. Damaged and ruined look
+
+- **Layers.** Housing stands on load-bearing brick walls; the Scheepvaarthuis has a concrete skeleton by Bureau Van Gendt with brick as decoration; cavity walls and steel or concrete let fronts be shaped freely ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf)).
+- **Repairs.** Het Schip's conservation plan covered the "restoration of damaged and missing elements" ([Getty: Het Schip](https://www.getty.edu/foundation/pdfs/kim/het_schip_amsterdam_english.pdf)).
+- **War damage.** Not documented online. Estimate: a burnt block loses its timber floors and roofs and leaves thin, highly decorated brick skins with unbraced towers and corner bays; the Scheepvaarthuis would keep its concrete frame with the brick skin torn away.
+
+#### 9. Weathering and vegetation
+
+- **Soft brick.** Not documented for this style. In Dudok's Hilversum town hall, a related brick building, soft bricks had to be replaced in 1989–95 ([Hilversum Town Hall, Wikipedia](https://en.wikipedia.org/wiki/Hilversum_Town_Hall)); estimate: the soft orange upper brick wears faster than the hard dark base.
+
+#### 10. Architects and builders
+
+- **Michel de Klerk:** Het Schip ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)).
+- **Piet Kramer:** De Dageraad with De Klerk, De Bijenkorf in The Hague and the city's bridges ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)).
+- **Others:** Joan van der Mey, Jan Gratama, H.Th. Wijdeveld, J.F. Staal, the style rooted in Eduard Cuypers's office ([Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)); Leliman, the Tugela blocks in the Transvaalbuurt (1915–20) ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf)).
+- **Hildo Krop:** sculptor at Het Schip and on Kramer's bridges ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam); [Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)).
+
+#### 11. Real examples
+
+- **Het Schip, Oostzaanstraat 45, Amsterdam (Noord-Holland)**. De Klerk's triangular block with its tower, stepped heights, post office and sculpture, built mainly in brick in 1917–21 ([Getty: Het Schip report](https://getty.edu/foundation/initiatives/current/keeping_it_modern/report_library/het_schip.html)); Rijksmonument 3961 ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)), restored with a 2015 Getty grant ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
+  - Maps: {{MAPS: Het Schip, Oostzaanstraat 45, Amsterdam}}
+  - Commons: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories)
+  - Images: {{IMAGES: Amsterdam School Het Schip Amsterdam}}
+- **De Klerk's first Eigen Haard block, Spaarndammerplantsoen, Amsterdam (Noord-Holland)**. His first block on the square, 1913–15, followed by a second in 1916 ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
+  - Maps: {{MAPS: Spaarndammerplantsoen, Amsterdam}}
+  - Commons: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories)
+  - Images: {{IMAGES: Amsterdam School Spaarndammerplantsoen Amsterdam}}
+- **De Dageraad, Pieter Lodewijk Takstraat, Amsterdam (Noord-Holland)**. Kramer and De Klerk's Plan Zuid housing, 1919/20–23, on the P.L. Takstraat and its side streets ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)).
+  - Maps: {{MAPS: Pieter Lodewijk Takstraat, Amsterdam}}
+  - Commons: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; parent categories name Michel de Klerk, Piet Kramer and built 1923)
+  - Images: {{IMAGES: Amsterdam School De Dageraad Amsterdam}}
+- **Scheepvaarthuis, Prins Hendrikkade, Amsterdam (Noord-Holland)**. The office-building version, 1912–16, a brick skin over a concrete frame ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
+  - Maps: {{MAPS: Scheepvaarthuis, Prins Hendrikkade, Amsterdam}}
+  - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files)
+  - Images: {{IMAGES: Amsterdam School Scheepvaarthuis Amsterdam}}
+
+#### 12. Nano Banana 3 prompt
+
+> The tower end of Het Schip, the workers' housing block in Amsterdam's Spaarndammerbuurt, as it stood in the 1930s. Draw a long brick block stepping down from five storeys to three, ending in a slender pointed tower, its walls of thin bricks with hairline joints, dark hard brick along the base and softer orange-red brick above. Wrap a corner in a rounded barrel-shaped bay, run bands of brick and tile across the front, and fit ladder windows with horizontal bars, faceted strip windows and oddly angled doorways. Set small carved brick sculptures and a brick emblem of the housing society into the wall. Pave the street with brown klinker bricks and add red-brown cast-iron bollards. Leave out post-war shopfronts, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Brick Bulletin: Het Schip, Amsterdam](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam): block shape, storeys, tower, two bricks, bands, windows, Krop, flats.
+- [Amsterdam School (Wikipedia)](https://en.wikipedia.org/wiki/Amsterdam_School): period, massing, spires, crafts, architects.
+- [KNB Baksteen 68: 100 jaar Amsterdamse School (PDF)](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf): thin bricks and joints, concrete skeleton, curved-wall radii, Transvaalbuurt.
+- [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): barrel corner bays, ladder windows, brick volumes, Andijk.
+- [Het Schip (Wikipedia)](https://en.wikipedia.org/wiki/Het_Schip): address, uses, register number, captions.
+- [Piet Kramer (Wikipedia)](https://en.wikipedia.org/wiki/Piet_Kramer): bridges, De Dageraad, Bijenkorf, Plan Zuid and West.
+- [Getty Foundation: Het Schip (Keeping It Modern, PDF)](https://www.getty.edu/foundation/pdfs/kim/het_schip_amsterdam_english.pdf) and [Getty: Het Schip report page](https://getty.edu/foundation/initiatives/current/keeping_it_modern/report_library/het_schip.html): carved flourishes, repairs, dates.
+- [funda: Henriëtte Ronnerstraat 17-4](https://www.funda.nl/detail/koop/amsterdam/appartement-henriette-ronnerstraat-17-4/43234076/print) and [funda: Henriëtte Ronnerplein 5-2](https://www.funda.nl/en/detail/koop/amsterdam/appartement-henriette-ronnerplein-5-2/43829351): 1923 date, levels, combination roof (single buildings).
+- [Monumenten in Nederland: Overijssel, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php): Deventer cinema, Enschede bank.
+- [PIE 08: Watertorens in Nederland (PDF)](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_08_watertorens_in_nederland.pdf): Amsterdam School water towers.
+- [Hilversum Town Hall (Wikipedia)](https://en.wikipedia.org/wiki/Hilversum_Town_Hall): soft-brick replacement (related building).
+- [Amsterdammertje (Wikipedia)](https://en.wikipedia.org/wiki/Amsterdammertje), [nl.wikipedia: Telefooncel](https://nl.wikipedia.org/wiki/Telefooncel) and [nl.wikipedia: Transformatorhuisje](https://nl.wikipedia.org/wiki/Transformatorhuisje) (the last two via Run 4's common chapter): street furniture.
+- [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip), [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt), [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29), [Commons: the Eigen Haard photograph](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg), [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) and [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis): categories and one file, checked by name, caption and file count only.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Identity, examples, brick types and the signature shapes are solid; storey heights, window sizes, roof pitches, tile types, paint colours, weathering and war damage are not documented online.
+
+### NL-7 · Interwar traditionalism: Delft School, garden villages, Gooi country houses (*Delftse School*, *tuindorp*, *Gooische landhuisstijl*)
+
+**Category:** Regional or vernacular
+**At a glance:** Low brick walls under a tall, steep roof of pantiles or thatch, with small multi-pane windows in a quiet rhythm, capped chimneys and gardens all round ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [RM 508388: Monnikendammerplantsoen 29–36](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+
+#### 1. Name and local term
+
+Three related things: the Delft School of traditionalist architects (*Delftse School*), the garden village (*tuindorp*) and the Gooi country-house style (*Gooische landhuisstijl*) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [Vreewijk, nl.wikipedia via Wikiwand](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)). M.J. Granpré Molière is "seen as founder of the Traditionalist School" ([Granpré Molière, Wikipedia](https://en.wikipedia.org/wiki/Marinus_Jan_Granpr%C3%A9_Moli%C3%A8re)). Style, not building type: brick under a big roof serves garden-village rows, villas, country houses, town halls, a police station, churches and a pumping station (field 3).
+
+#### 2. Regions and period
+
+The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 and first homes in 1919, its last part finished during the Second World War ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)); Tuindorp Heijplaat, Rotterdam, was founded in 1914 ([MIP: Rotterdam](https://020apps.nl/mip/beschrijvingen/Rotterdam.pdf)). Country houses and villas run from Oranjestein, Laren (1919–22) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)) and an Arnhem villa of 1921 ([RM 516944: Van Lawick van Pabststraat 33](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)) to De Boogerd, Rotterdam (1929–30) ([Rotterdam Woont: De Boogerd](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)); civic work to the town halls of Enschede (1930–33) ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)) and Medemblik (1939–42) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)). **Post-war look-alikes:** Middelburg was rebuilt "in traditionalistische vormen" from 1940, with work stopped in 1943 and resumed in 1945 ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)); in Vreewijk streets were renovated in the early 1980s and parts demolished and rebuilt in the early 1990s and in 2003–04 ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)). Check each street.
+
+#### 3. Building types
+
+- **Garden-village row.** Eight houses of one storey and an attic under one long roof, with a gatehouse into an inner court, at Monnikendammerplantsoen, Amsterdam-Noord ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+- **Villa and country house.** Granpré Molière's Arnhem villa (1921) ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)) and De Boogerd ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)); thatched Gooi houses ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Civic.** 't Hooge Huys, Alkmaar (1930–31), and the Alkmaar police station (1936) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Church and pumping station.** A church in Breda and a pumping station at Nijmegen by Granpré Molière ([Granpré Molière, Wikipedia](https://en.wikipedia.org/wiki/Marinus_Jan_Granpr%C3%A9_Moli%C3%A8re)).
+
+#### 4. Silhouette and roof
+
+- **The tall roof.** Traditionalism centres on "traditionele baksteenbouw en het hoogopgaande dak" (traditional brick building and the tall, rising roof) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); steep roofs are noted for Limburg traditionalism too ([DBNL: Limburg](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
+- **Thatch.** Gooi country houses have thatched roofs (*rieten daken*) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
+- **Tiles.** The Arnhem villa had three saddle roofs of smoked improved Dutch pantiles, with bargeboards (*windveren*) and gutters on brackets ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)); the Amsterdam-Noord row has one red pantile saddle roof with five evenly spaced capped chimneys, and its paired doors sit in small projections under little red-tiled hipped roofs ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+- **Pitch.** Not documented online.
+
+#### 5. Facade
+
+- **Brick.** Red-brown brick in cross bond, with tarred bricks in recessed bands and herringbone brickwork (*keperverband*) in a side gable ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)); at De Boogerd, closed walls of brick limewashed white (*wit gekeimde baksteen*) ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
+- **Windows.** Small windows in a regular rhythm with traditionally detailed frames ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)); ladder windows, paired casements (*stolpramen*) and 15-pane casements in wooden frames with wooden drip sills under flat brick arches (*strekken*), and louvred shutters at the back ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)); multi-pane windows in the Amsterdam-Noord row ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+- **Door.** The Arnhem front door stands between stone-slab pilasters under a transom of four small horizontal panes ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)).
+- **Boarding.** Green-painted timber boarding over a brick ground floor at the end of the Amsterdam-Noord row ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+
+**Palette:** red-brown brick with dark tarred-brick bands; smoked dark or red pantiles; white limewashed brick; green-painted boarding; thatch ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944); [RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388); [Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)). Window and door paint colours are not documented online.
+
+#### 6. Signature details
+
+- **Gatehouse.** A gatehouse with a half-round "boerenvenster" (farm window) and a half-round gateway into the inner court ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+- **Garden edges.** A small bridge to the front garden and a saddle-roofed garage joined to the house by a garden wall ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)); a round-arched gate into a walled, brick-paved yard ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)).
+- **Village plan.** At Vreewijk the streets follow the old ditch lines, a green square called the Brink sits at the centre, a wide ditch (the Vliet) runs along the Langegeer, and nearly every house has a garden, with courts between the rows ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)).
+
+**Street furniture:** a brick bench with a stone slab in the Amsterdam-Noord complex ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)); on the cycle paths out of town, the low concrete *paddenstoel* (mushroom) signpost, placed from 1919 and given a steel cap from 1927 ([ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/voertuigen-en-infrastructuur/de-paddenstoel-wegwijzericoon-in-het-landschap)).
+
+#### 7. Typical proportions
+
+- **Storeys.** Two and an attic at De Boogerd ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)); two over a partial basement, standing fully above ground on the street side, at Arnhem ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)); a ground floor and an attic storey in the Amsterdam-Noord row ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+- **Floor area.** About 315 m² over two floors at De Boogerd ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
+- **Village size.** Berlage planned Vreewijk's streets for about 240 homes and Granpré Molière for about 4,000 more; about 300 of its buildings are national monuments ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)).
+- **Not measured.** Roof pitches, storey heights, house widths and window sizes were not found online; the register's Vreewijk records and the Laren and Blaricum monument lists are the places to look.
+
+**Kit fit:** No real storey height is known: keep 350 cm, one or two storeys under a large roof piece, plus a one-storey-and-attic row for the garden village. Estimate: about 160 m² a floor (315 ÷ 2) is a footprint of about 4 × 2.5 bays (16 × 10 m).
+
+#### 8. Damaged and ruined look
+
+- **War damage.** Not documented online for these examples.
+- **Broken roof.** Estimate: with low walls and a huge roof, damage reads as a broken roof (stripped tiles, bare rafters, burnt thatch) over largely intact brick.
+
+#### 9. Weathering and vegetation
+
+- **Not documented.** Weathering, moss on tiles and thatch, and garden planting are not documented online for this style; Vreewijk's protected-townscape description is the place to look.
+
+#### 10. Architects and builders
+
+- **M.J. Granpré Molière:** the Arnhem villa (1921) and De Boogerd (1929–30) ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944); [Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)); with Verhagen and Kok the 1925 plan of the 's-Gravenhof villa park ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
+- **J.H. de Roos and W.F. Overeijnder:** houses at Vreewijk, where H.P. Berlage drew part of the plan ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)).
+- **K. van der Mandele:** the banker who started Vreewijk and commissioned De Boogerd ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
+
+#### 11. Real examples
+
+- **Tuindorp Vreewijk, the Brink, Rotterdam (Zuid-Holland)**. The garden village of 1919 onward round its green square ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)); parts were demolished and rebuilt in the 1990s and 2003–04 (field 2), so check which streets keep their original houses.
+  - Maps: {{MAPS: Brink, Vreewijk, Rotterdam}}
+  - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; parent categories: Garden cities in the Netherlands, Feijenoord)
+  - Images: {{IMAGES: tuindorp Vreewijk Rotterdam}}
+- **De Boogerd, 's Gravenweg 69, Rotterdam (Zuid-Holland)**. Granpré Molière's white-limewashed country house of 1929–30, described as Delft School and protected since 1985 ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
+  - Maps: {{MAPS: 's Gravenweg 69, Rotterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "De Boogerd Rotterdam".
+  - Images: {{IMAGES: Delftse School De Boogerd Rotterdam}}
+- **Van Lawick van Pabststraat 33, Arnhem (Gelderland)**. Granpré Molière's 1921 villa, which the register calls traditionalist and a forerunner of the Delft School; Rijksmonument 516944 ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)).
+  - Maps: {{MAPS: Van Lawick van Pabststraat 33, Arnhem}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Lawick van Pabststraat 33".
+  - Images: {{IMAGES: Granpré Molière villa Arnhem}}
+- **Monnikendammerplantsoen 29–36, Amsterdam (Noord-Holland)**. A garden-village row with red pantiles, capped chimneys, a gatehouse and green boarding; Rijksmonument 508388, its architect and date not given on the register page, so check that it is pre-1940 ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+  - Maps: {{MAPS: Monnikendammerplantsoen 29, Amsterdam}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Monnikendammerplantsoen".
+  - Images: {{IMAGES: tuindorp Monnikendammerplantsoen Amsterdam-Noord}}
+
+#### 12. Nano Banana 3 prompt
+
+> Granpré Molière's villa at Van Lawick van Pabststraat 33 in Arnhem, a forerunner of the Delft School, as it stood in the 1930s. Draw two storeys of red-brown brick in cross bond over a partial basement that stands fully above ground at the front, under three saddle roofs of dark smoked pantiles with bargeboards and gutters on brackets. Set recessed bands of tarred brick into the walls and herringbone brickwork into the side-wing gable. Fit wooden ladder windows, paired casements and 15-pane casements with drip sills under flat brick arches. Put the front door between stone-slab pilasters under a transom of four small panes, and add a round-arched gate into a walled, brick-paved yard. Leave out post-war extensions, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Rijksmonumentenregister 516944: Van Lawick van Pabststraat 33, Arnhem (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944): storeys, roofs, pantiles, brick bonds, windows, shutters, door, yard gate.
+- [Rotterdam Woont: De Boogerd project sheet (PDF)](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf): limewashed brick, storeys, roof, windows, bridge, garage, area, architects, client.
+- [Rijksmonumentenregister 508388: Monnikendammerplantsoen 29–36 (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388): row, red pantiles, chimneys, door porches, boarding, gatehouse, bench.
+- [Vreewijk (Rotterdam) (Dutch Wikipedia via Wikiwand)](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29): dates, plan, layout, architects, monuments, later demolitions.
+- [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): the tall roof, thatch, dated civic and country-house examples.
+- [Marinus Jan Granpré Molière (Wikipedia)](https://en.wikipedia.org/wiki/Marinus_Jan_Granpr%C3%A9_Moli%C3%A8re): founder role, church, pumping station.
+- [Monumenten in Nederland: Overijssel and Limburg, style introductions (DBNL)](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php): Enschede town hall (with [Limburg](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php): steep roofs).
+- [Monumenten in Nederland: Zeeland, Middelburg (DBNL)](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php): the post-1940 traditionalist rebuilding.
+- [MIP: Rotterdam (PDF)](https://020apps.nl/mip/beschrijvingen/Rotterdam.pdf): Heijplaat.
+- [ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/voertuigen-en-infrastructuur/de-paddenstoel-wegwijzericoon-in-het-landschap) (via Run 4's common chapter): the cycle-path signpost.
+- [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk): category checked by name and file count only.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Three register-level descriptions make walls, windows, roof coverings and layout solid; roof pitches, storey heights, window paint colours, weathering and war damage are not documented online, and one example's date is unknown.
+
+### NL-8 · Steam pumping station (*stoomgemaal*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** A long, austere brick engine hall under a tiled pitched roof, with a boiler house, an open coal store and one tall free-standing chimney, among dikes, quays, basins and storm doors ([ICOMOS evaluation 867: Woudagemaal](https://whc.unesco.org/document/154479); [RM 25772: Woudagemaal](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)).
+
+#### 1. Name and local term
+
+The steam pumping station (*stoomgemaal*) drains a polder or lowers a regional storage basin (*boezem*) ([RM 31026: Nijkerkergemaal](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026); [bjmgerard: Ir. D.F. Woudagemaal](https://www.bjmgerard.nl/wp-content/uploads/2022/11/Ir._D.F._Woudagemaal.pdf)). Style, not building type: this industrial archetype is built around one building type, the steam pumping station with its dike, quays, basins and flood doors, and it earns its slot as the only Dutch entry read through water engineering.
+
+#### 2. Regions and period
+
+The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095: Anna Paulowna](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)), on the old Zuiderzee dike at Nijkerk, Gelderland (1882–83) ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026); [RM complex 482340: Nijkerkergemaal](https://monumentenregister.cultureelerfgoed.nl/print/pdf/node/569752)), and at Lemmer, Friesland, where the register places the Woudagemaal at the very end of the Dutch steam-pumping era ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)). Approved in 1913 and begun in 1916 ([ICOMOS 867](https://whc.unesco.org/document/154479)), it opened on 7 October 1920 ([bjmgerard](https://www.bjmgerard.nl/wp-content/uploads/2022/11/Ir._D.F._Woudagemaal.pdf)), though the register gives 1917–1918 ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)).
+
+#### 3. Building types
+
+- **Engine hall.** Four tandem-compound steam engines and eight centrifugal pumps at Lemmer ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)).
+- **Boiler house and coal store.** At Lemmer, with an open coal store at right angles and underground flues ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); at Nijkerk at right angles to the hall, with a coal shed (*kolenloods*) ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
+- **Small polder station.** Two joined one-storey volumes, a lower side section and a rear annex at Anna Paulowna ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+- **Keeper's house.** At Nijkerk, in the octagonal brick base of the former polder mill "Hertog Reynout" (1860) ([RM complex 482340](https://monumentenregister.cultureelerfgoed.nl/print/pdf/node/569752)).
+- **Water works.** A feeder canal, quays with flanking walls, and inlet and outlet basins ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); a new inlet sluice of 1936–38 ([ICOMOS 867](https://whc.unesco.org/document/154479)); a small sluice in the old dike at Nijkerk ([RM complex 482340](https://monumentenregister.cultureelerfgoed.nl/print/pdf/node/569752)).
+
+#### 4. Silhouette and roof
+
+- **Long hall, one chimney.** A long gabled hall and a boiler house, each under "an open steel-framed pitched roof covered with tiles" ([ICOMOS 867](https://whc.unesco.org/document/154479)), a timber roof on steel trusses in the register's words ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)).
+- **Roof tiles.** The original "Hoogenlandsche" tiles gave way in 1985 to Dutch pantiles (*Hollandse dakpan*) ([Fahrner 2021, TU Delft](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f)); tile colour is not documented online.
+- **Chimney.** Free-standing on an octagonal base, tapering upwards ([ICOMOS 867](https://whc.unesco.org/document/154479)).
+- **Water front.** On the south (IJsselmeer) side three heavy piers frame four openings, closed by storm doors and now carrying the outlet tubes, and brick piers articulate the north and south elevations ([ICOMOS 867](https://whc.unesco.org/document/154479)).
+- **Older stations.** Grey-tiled gable roofs and a lean-to at Anna Paulowna, whose rear stands high above the water ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)); a saddle roof (*zadeldak*) and a chimney on a high plinth (*hoge sokkel*) at Nijkerk ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
+
+#### 5. Facade
+
+- **Austere brick, 1920.** ICOMOS calls the Woudagemaal "austere and lacking in decoration" ([ICOMOS 867](https://whc.unesco.org/document/154479)); the register links it to Berlage's Beurs period ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)), and Wouda drew it in a traditional manner with rationalist influences ([bjmgerard](https://www.bjmgerard.nl/wp-content/uploads/2022/11/Ir._D.F._Woudagemaal.pdf); [Wikiwand](https://www.wikiwand.com/en/articles/Ir.D.F._Woudagemaal)).
+- **Plastered eclecticism, 1873.** At Anna Paulowna, white-plastered brick front and side walls, round-arched windows, small semicircular side windows and a central pair of swing doors under a semicircular fanlight ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+- **Pilastered brick, 1880s.** Segment-arched windows and pilaster strips (*lisenen*) at Nijkerk ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
+
+**Palette:** white plaster and grey roof tiles at Anna Paulowna ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)); inside the Woudagemaal, light brick, black-grey engines, grey pumps and copper fittings ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)). The Woudagemaal's outside brick and paint colours are not documented online.
+
+#### 6. Signature details
+
+- **Corbel frieze.** A saw-toothed corbel frieze under the eaves, Anna Paulowna's only ornament ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+- **Cast-iron windows.** Cast-iron frames and tracery, rose windows over the round-arched windows front and rear, and six-pane windows with slightly arched heads on the lean-to ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+- **Climbing friezes.** Stepped friezes (*klimmende friezen*) in the Nijkerk gables ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
+- **Open paddle wheels.** Two riveted and bolted paddle wheels (*schepraderen*) of cast iron, steel and wood turn in the open air beside the Nijkerk hall; the register also lists cast-iron gears with wooden teeth ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
+
+**Street furniture:** quay railings on both sides of the hall, the clinker road on the dike and the coal quay ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); paving bricks with faces of 210 × 50, 210 × 70 or 200 × 100 mm ([nl.wikipedia: Klinker](https://nl.wikipedia.org/wiki/Klinker_(steen))).
+
+#### 7. Typical proportions
+
+- **Engine hall.** 62 m long, 15 m wide and 16.40 m to the ridge; boiler house 31 × 16 m ([ICOMOS 867](https://whc.unesco.org/document/154479)).
+- **Chimney.** 6.25 m across at the base, 3 m at the top, and 55 m high ([ICOMOS 867](https://whc.unesco.org/document/154479)) or 60 m ([Fahrner 2021](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f)).
+- **Basement.** 0.80 m below sea level, with condensers and filters ([ICOMOS 867](https://whc.unesco.org/document/154479)).
+- **Machinery.** Flywheels 6.50 m across and suction tubes 6.42 m wide ([ICOMOS 867](https://whc.unesco.org/document/154479)); pump impellers 1.70 m across ([Wikiwand](https://www.wikiwand.com/en/articles/Ir.D.F._Woudagemaal)).
+- **Not measured.** Roof pitch, eaves height, wall thickness, window sizes and the small stations' dimensions are not documented online.
+
+**Kit fit:** Estimate: the hall is 15.5 × 3.75 bays (62 ÷ 4, 15 ÷ 4), its ridge 4.7 storeys up (16.40 ÷ 3.5). A 40 to 50° roof would rise 6.3 to 8.9 m over the 7.5 m half-span, leaving 7.5 to 10 m of wall: use a two- to three-storey hall wall (700 to 1,050 cm). The boiler house is about 7.75 × 4 bays, the chimney 16 to 17 storeys (55 or 60 ÷ 3.5) on an octagonal plinth. Anna Paulowna's one storey can keep 350 cm (no height is given).
+
+#### 8. Damaged and ruined look
+
+- **Chimney collapse.** The first chimney's upper 30 m fell in summer 1918 after a lightning strike; its replacement was finished in August 1919, and metal bands came only in 1955, after cracks of about 7 cm ([Fahrner 2021](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f)), so a 1930s chimney has none.
+- **Storm-stripped roof.** The first tiles, laid in 1918, blew off in January 1920 ([Fahrner 2021](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f)).
+- **Under the surface.** Timber piles under a reinforced-concrete bed ([ICOMOS 867](https://whc.unesco.org/document/154479)); brick under the plaster at Anna Paulowna ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+- **Later changes.** The coal-fired boilers, six according to the thesis and two other accounts ([Fahrner 2021](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f); [bjmgerard](https://www.bjmgerard.nl/wp-content/uploads/2022/11/Ir._D.F._Woudagemaal.pdf); [Wikiwand](https://www.wikiwand.com/en/articles/Ir.D.F._Woudagemaal)) and eight according to ICOMOS ([ICOMOS 867](https://whc.unesco.org/document/154479)), were replaced in 1955 ([bjmgerard](https://www.bjmgerard.nl/wp-content/uploads/2022/11/Ir._D.F._Woudagemaal.pdf)); four green storage tanks and a plastic-roofed building in the coal store are modern ([ICOMOS 867](https://whc.unesco.org/document/154479)); Anna Paulowna now pumps electrically and has later doors ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+- **War damage.** Not documented online: ICOMOS and the thesis do not mention 1940–45 ([ICOMOS 867](https://whc.unesco.org/document/154479); [Fahrner 2021](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f)).
+
+#### 9. Weathering and vegetation
+
+- **Not documented.** Weathering is not documented online for these stations.
+- **Estimate.** Coal firing would leave soot at the chimney crown and dust on the coal quay.
+
+#### 10. Architects and builders
+
+- **D.F. Wouda (1880–1961):** chief engineer of Friesland's Provinciale Waterstaat and designer of the Woudagemaal ([bjmgerard](https://www.bjmgerard.nl/wp-content/uploads/2022/11/Ir._D.F._Woudagemaal.pdf); [Fahrner 2021](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f)).
+- **J.C. Dijxhoorn and Machinefabriek Jaffa, Utrecht:** the Woudagemaal engines ([Wikiwand](https://www.wikiwand.com/en/articles/Ir.D.F._Woudagemaal)); the register writes "Dijkshoorn" and names Louis Smulders and Jaffa, 1919 ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)).
+- **Becker en Rueb:** the Nijkerk engine, 1882 ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
+- **P. Wilius of Anna Paulowna:** contractor for the 1873 station ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+
+#### 11. Real examples
+
+- **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)**. Wouda's complete station of 1916–20, listed with its original engines ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); pre-war fabric, with later boilers and roof tiles.
+  - Maps: {{MAPS: Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer}}
+  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories)
+  - Images: {{IMAGES: stoomgemaal Woudagemaal Lemmer}}
+- **Former steam pumping station, Van Ewijcksvaart 3a, Anna Paulowna (Noord-Holland)**. The small plastered polder station of 1873; it survives, with later changes (field 8) ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
+  - Maps: {{MAPS: Van Ewijcksvaart 3a, Anna Paulowna}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "stoomgemaal Anna Paulowna".
+  - Images: {{IMAGES: stoomgemaal Anna Paulowna Van Ewijcksvaart}}
+- **Nijkerkergemaal, Zeedijk 6, Nijkerk (Gelderland)**. The Arkemheen polder's paddle-wheel station of 1882–83, a national monument since 1977; later changes are not stated ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
+  - Maps: {{MAPS: Nijkerkergemaal, Zeedijk 6, Nijkerk}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijkerkergemaal".
+  - Images: {{IMAGES: stoomgemaal Nijkerkergemaal Arkemheen}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Ir. D.F. Woudagemaal at Lemmer, Friesland, a steam pumping station on the IJsselmeer, as it stood in the 1930s, seen from the water. Draw a long, austere brick engine hall under a tiled pitched roof, with a matching boiler house and an open coal store at right angles. Beside them rises one tall free-standing brick chimney on an octagonal base, tapering upwards, without metal bands. On the water front, three heavy brick piers frame four storm-door openings; more piers articulate the walls. Add the coal quay, quay railings along the hall, the inlet and outlet basins and a brown clinker road on the dike. Leave out the green storage tanks, the plastic-roofed shed in the coal store and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [UNESCO World Heritage Centre: ICOMOS evaluation of site 867, Woudagemaal](https://whc.unesco.org/document/154479): hall, boiler-house and chimney dimensions, roof, storm doors, foundations, basement, flywheels, eight boilers, later additions.
+- [Rijksmonumentenregister 25772: Ir. D.F. Woudagemaal](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772): parts of the ensemble, roof structure, flood doors, quays, railings, clinker road, interior colours, engines, Beurs-period link, 1917–1918 dates.
+- [TU Delft repository: Fahrner 2021, thesis on the Woudagemaal](https://repository.tudelft.nl/file/File_b99b7297-1d48-4ae7-992f-c24b9a63681f): roof tiles, chimney collapse, rebuild and bands, 60 m height, six boilers, Wouda's dates.
+- [Rijksmonumentenregister 512095: former steam pumping station, Anna Paulowna (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095): volumes, roofs, plaster, windows, frieze, contractor, later changes.
+- [Rijksmonumentenregister 31026: Nijkerkergemaal (PDF)](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026): dates, roof, windows, pilaster strips, friezes, chimney plinth, paddle wheels, gears, engine builder.
+- [Rijksmonumentenregister complex 482340: Nijkerkergemaal (print PDF)](https://monumentenregister.cultureelerfgoed.nl/print/pdf/node/569752): machinist's house in a mill base, sluice.
+- [bjmgerard: Ir. D.F. Woudagemaal (PDF)](https://www.bjmgerard.nl/wp-content/uploads/2022/11/Ir._D.F._Woudagemaal.pdf): opening date, designer, style, basin, boilers.
+- [Ir.D.F. Woudagemaal (Wikipedia via Wikiwand)](https://www.wikiwand.com/en/articles/Ir.D.F._Woudagemaal): World Heritage date, style, impeller size, engine builders, boilers.
+- [nl.wikipedia: Klinker (steen)](https://nl.wikipedia.org/wiki/Klinker_(steen)) (via Run 4's common chapter): paving-brick formats.
+- [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal): category checked by name and file count only.
+
+#### 14. Confidence
+
+**Confidence: Medium.** ICOMOS, the register and a TU Delft thesis document the Woudagemaal's size, chimney, water front, roof and history well; brick colour and bond, roof pitch, window sizes, the small stations' dimensions and war damage are not, and the chimney height is disputed.
+
+### Considered and not given a slot: Netherlands
+
+**Dudok's brick cubism (NL-08).** The Amsterdam School article links W.M. Dudok, with Berlage, to "Brick-Cubism" ([Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)); his work centres on Hilversum, where he became director of public works in 1915 ([Hilversum Town Hall, Wikipedia](https://en.wikipedia.org/wiki/Hilversum_Town_Hall)). Its landmark, the town hall (sketched 1924, completed 1931), is light-coloured brick with a prominent tower and rises from water ([Hilversum Town Hall, Wikipedia](https://en.wikipedia.org/wiki/Hilversum_Town_Hall)); Dudok's buildings show "dramatic massing, asymmetry, and overhanging eaves" drawn from Frank Lloyd Wright ([Willem Marinus Dudok, Wikipedia](https://en.wikipedia.org/wiki/Willem_Marinus_Dudok)), with canopies (*luifels*) and window bands (*vensterstroken*) as horizontal accents ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)). The tower was camouflaged in the Second World War, when the town hall was a Wehrmacht headquarters ([Hilversum Town Hall, Wikipedia](https://en.wikipedia.org/wiki/Hilversum_Town_Hall)), and his Bijenkorf store in Rotterdam (1930) was partly destroyed in the bombing of May 1940 ([Willem Marinus Dudok, Wikipedia](https://en.wikipedia.org/wiki/Willem_Marinus_Dudok)). No slot: it was thinly sourced, and the researcher named it the first to cut when the steam pumping station (NL-8) needed room. Commons: [Commons: Raadhuis Hilversum](https://commons.wikimedia.org/wiki/Category:Raadhuis_Hilversum) (category, 33 files and 11 subcategories).
+
+**Dutch Classicism (NL-09).** Jacob van Campen and Pieter Post used giant-order pilasters, gable roofs, central pediments and steeples, as on the town halls of Amsterdam and Maastricht, and the Mauritshuis and Huis ten Bosch are symmetrical blocks with large windows, marked by "sobriety and restraint" ([Dutch Baroque architecture, Wikipedia](https://en.wikipedia.org/wiki/Dutch_Baroque_architecture)). Provincial houses include Vlasmarkt 51 (1665) and Balans 11 (1661) in Middelburg ([DBNL: Middelburg](https://dbnl.org/tekst/sten009monu09_01/sten009monu09_01_0061.php)), the Huis met de Stenen Trappen in Roermond (1666) and Kleine Gracht 31 in Maastricht (1659), with colossal pilasters ([DBNL: Limburg](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)). No slot: its house form, the Vingboons neck-gabled front, is already inside NL-1, and its civic form is a handful of landmarks.
+
+**Cuypers's Neo-Gothic (NL-10).** P.J.H. Cuypers, born in Roermond, began the St Martinuskerk at Maastricht-Wyck in 1857 and built twelve Neo-Gothic parish churches in Limburg, from Jabeek (1858) to Venlo (1913), beside other church builders such as Joh. Kayser and C.J.H. Franssen ([DBNL: Limburg](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)); he also built a church at Alkmaar (1859–61) ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)), and Overijssel has Neo-Gothic churches at Hengelo (1888–90) and Enschede (1892–94), the Statenzaal at Zwolle (1897–98) and a post office at Ommen (1907) ([DBNL: Overijssel](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)). No slot: it is mostly one building type, the church, and common to the whole of north-west Europe; Cuypers's secular buildings, the Rijksmuseum and Central Station, are inside NL-2.
+
+**North Holland *stolp* farmhouse (NL-13).** The pyramid-roofed *stolpboerderij* (stolp farmhouse) is typical of Noord-Holland north of the IJ ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); Zaanstad's housing note describes its main form as "een lage begane grondlaag met een piramidevormig dak" (a low ground floor under a pyramid roof) on a very large plot ([Zaanstad: Nota Woonbebouwing 2020](https://lokaleregelgeving.overheid.nl/CVDR645333)). The Gulf house's range also takes in North Holland and West Frisia ([Gulfhaus, de.wikipedia](https://de.wikipedia.org/wiki/Gulfhaus)), so the *stolp* may be related to the shared Gulf-house entry (NLDE-2), which is unverified. No slot: rural, named only in passing, and not researched.
+
+**Marken pile houses (NL-11).** On Marken the houses crowd mounds (*werven*), and those at the edge or beyond stand partly or wholly on piles, a form that came once the mounds were full; they are mostly detached timber houses with green or black boarding, white window frames and roof edges, scalloped bargeboards and a *makelaar* (gable-peak board) ([DBNL: Marken](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0107.php)). Kerkbuurt 9 keeps a frame and roof of 1602, the Havenbuurt was rebuilt after the 1916 flood, and the piles at Kets 21–33 gave way to brick bases around 1930 ([DBNL: Marken](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0107.php)); Havenbuurt 15 is a timber house under a long saddle roof, with eaves on brackets and a gallery on piles ([RM 28199: Havenbuurt 15](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/28199)). Marken was still an island in the 1930s: its causeway was closed only on 17 October 1957 ([DBNL: Marken](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0107.php); [Marken, Wikipedia](https://en.wikipedia.org/wiki/Marken)). No slot: a local spotlight candidate, held as the fallback if the Villeurbanne spotlight (SP-3) is dropped. Commons: [Commons: Marken](https://commons.wikimedia.org/wiki/Category:Marken) (place category, 221 files and 25 subcategories).
+
+**Thorn, the white town (NL-12).** Thorn, which grew round a Benedictine nunnery founded about 975 and abolished in 1797, "is known as 'the white city' for its white-washed brick houses in the centre of town" ([Thorn, Netherlands, Wikipedia](https://en.wikipedia.org/wiki/Thorn,_Netherlands)). When and why the houses were whitewashed was not found. No slot: it rests on one source and needs a second before it can be a local spotlight. Commons: [Commons: Thorn (Netherlands)](https://commons.wikimedia.org/wiki/Category:Thorn_%28Netherlands%29) (place category, 127 files and 11 subcategories).
+
+**Brick water tower (IN-NL-2).** A national survey counted 410 water towers built and 248 standing in 1993, in styles from eclecticism (Rotterdam 1873) to the Amsterdam School (Arnhem 1926, Schimmert 1927), many with a brick mantle (*bakstenen mantel*) hiding a concrete or steel structure; the Germans blew up the tower at Fijnaart ([PIE 08: Watertorens in Nederland](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_08_watertorens_in_nederland.pdf)). H.F. Mertens's tower at Bilthoven (1926–27), based on a 1912 work by Michel de Klerk, is 42 m high with a 300 m³ tank ([Watertoren (Bilthoven), Dutch Wikipedia via Wikiwand](https://wikiwand.com/nl/articles/Watertoren_(Bilthoven))); Ootmarsum's (1934, Almelosestraat 65) is a red-brick cylinder in stretcher bond with a square stair tower and flat roofs, about 9.05 m high and called the lowest in the country ([RM 513204: Ootmarsum](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513204)). No slot: it lost on the eight-per-country cap, not on the era rule, and could be swapped in.
+
+**Westergasfabriek gasworks (IN-NL-3).** Amsterdam's western gasworks was ready in 1885; most of its 13 buildings were designed by Isaac Gosschalk in Dutch Neo-Renaissance, the big gasholder dates from 1902, and 19 original buildings became national monuments in 1989 ([Westergasfabriek, Wikipedia](https://en.wikipedia.org/wiki/Westergasfabriek)). No slot: the source gives style and dates but no visual detail, and its buildings can be dressed from the NL-2 Neo-Renaissance kit.
+
+**Tilburg woollen mills (IN-NL-5).** The TextielMuseum in Tilburg occupies a textile factory built in the 1860s by the woollen manufacturer Christiaan Mommers, a group of buildings of different dates with a steam engine of 1906 ([TextielMuseum: history and building](https://www.textielmuseum.nl/en/history-and-building)). No slot: the page describes no architecture, and the shared Twente–Westmünsterland cotton mill (NLDE-3) covers the Dutch textile mill.
+
+### Not documented online: Netherlands
+
+- **Canal-house storeys above the main floor (NL-1).** First to third floors and attic as one measured section; only basement and main-floor ceilings were found, all from sale listings. Look in: the house files of the Vereniging Hendrick de Keyser; building-history reports of Monumenten en Archeologie, Amsterdam; drawings of Museum Van Loon or Huis Bartolotti; or measure.
+- **Canal-house roof pitches (NL-1).** Only general Dutch figures were found. Look in: the later chapters of Janse's *Houten kappen in Nederland 1000–1940* on DBNL (only the first was opened).
+- **Sash sizes and glazing by period (NL-1).** Only the 1812 pattern book was found, as a doubtful OCR reading. Look in: Meischke and Zantkuijl, *Het Nederlandse woonhuis van 1300–1800*; the RCE's guidance on historic windows; or measure.
+- **Hoist beams, stoops and gable stones (NL-1).** Hoist-beam lengths and hook types, stoop heights, railing patterns and where gable stones sit. Look in: the Stadsarchief Amsterdam image bank; the Vereniging Vrienden van de Amsterdamse Gevelsteen; measure on the street.
+- **The Amsterdam foot (NL-1).** 28.13 cm on Wikipedia's canal-house page; 11 *duim* of 2.57 cm, the Meertens figure, would make it about 28.3 cm, but the 11 is not confirmed. Look in: the Meertens Institute's "Oude Nederlandse maten en gewichten" page for Amsterdam.
+- **Canal lamps, bridges and quays before 1940 (NL-1).** Dates, heights and colours of the original *Kroonlantaarn* and *Rittlerlantaarn*; quay walls and bridges before Kramer; canal-side trees. Look in: the Stadsarchief Amsterdam image bank; the city's bridges and quay-walls programme; the Amsterdam Museum.
+- **Landmark measurements (NL-2, NL-5).** Front widths, storey and gable heights, brick and stone colours of the Haarlem meat hall, Leiden town hall, the Rijksmuseum and Central Station; the Beurs van Berlage's length, width, wall heights, axis spacing and brick colour. Look in: Het Nieuwe Instituut (Cuypers and Berlage archives); the Cuypershuis, Roermond; the Noord-Hollands Archief; van Ommen's KNOB article on the Leiden rebuild; the register record for Damrak 277.
+- **Zaan house numbers (NL-3).** Storey heights, eaves and ridge heights, plank widths and profiles, window sizes and a measured roof pitch. Look in: the *Beeldkwaliteitsplan Buitengebied Zaanstad* (2009) and the Zaanstad welstand note; the cultural-historical report on Lagedijk 104–106, Zaandijk; the Zaans Museum and the Vereniging Zaans Erfgoed.
+- **Revolutiebouw numbers (NL-4).** Storey heights, plot widths in metres and the numeric rules of Amsterdam's 1905 building bylaw (*bouwverordening*). Look in: the Gemeenteblad Amsterdam of 1905; *De Bouwwereld* of 1905; DBNL's *Geschiedenis van de techniek in Nederland*, volume III, chapters 12 and 14; measure in the Pijp.
+- **Nieuwe Kunst house fronts (NL-5).** Arch shapes, tile-panel placement, colour schemes and The Hague examples in the Zeeheldenkwartier; the Dutch Wikipedia article would not open. Look in: The Hague's municipal monument descriptions; the register records of the NL-5 examples.
+- **Amsterdam School numbers and colours (NL-6).** Storey heights, window sizes, roof pitches, roof-tile types and original paint colours; the Het Schip conservation plan (Wansing 2018) did not open. Look in: the Museum Het Schip library; the register records of the De Klerk blocks and De Dageraad; the Stadsarchief Amsterdam.
+- **Amsterdam School transformer houses (NL-6).** No example was confirmed. Look in: the register records seen but not opened for Groningen, Borculo, Hattem, Heilig Landstichting, Winschoten, Ter Apel, Bilthoven and Bakel.
+- **Interwar traditionalism (NL-7).** Roof pitches, tile colours, window types and house widths at Vreewijk; which Vreewijk streets keep 1919–40 houses; a dated Gooi country house besides Oranjestein; the date and architect of Monnikendammerplantsoen 29–36. Look in: the register's Vreewijk complex records and its protected-townscape description; the Laren and Blaricum municipal monument lists.
+- **Woudagemaal exterior (NL-8).** Brick colour and bond, window shapes and sizes, roof pitch, eaves height, wall thickness and any keeper's houses; whether the chimney is 55 m or 60 m. Look in: the UNESCO nomination file for site 867 (only the ICOMOS evaluation was read); the full text of Fahrner's 2021 TU Delft thesis; the register's own record for monument 25772; measure at Gemaalweg 1, Lemmer.
+- **More pumping stations (NL-8).** Dimensions and colours of the Nijkerk and Anna Paulowna stations; further 1870–1939 stations and lock-keepers' houses; a national count and the peak years. Look in: Stichting Stoomgemaal Hertog Reijnout, Zeedijk 6, Nijkerk; the register searched by the subcategory "Gemaal"; the PIE (Projectbureau Industrieel Erfgoed) report series.
+- **War and fire damage (all).** Photographs and descriptions of burnt gabled streets (Middelburg and Rotterdam, May 1940) and of 1880–1930 housing (The Hague, Bezuidenhout, 1945); damage to the other examples in 1940–45. Look in: the Zeeuws Archief; the Stadsarchief Rotterdam; the NIOD image bank; the thesis "De brand van Middelburg" (University of Amsterdam).
+- **Weathering and street furniture (all).** Soot, moss, efflorescence and planting for most styles; street furniture for Zaan villages and Nieuwe Kunst streets; village pumps, kerbs, tram poles and lamp types. Look in: period photographs and postcards in the city archives and the Zaans Museum; look on the street.
+- **Brick colours and formats by region (all).** Waal, IJssel and Frisian bricks for every style. Look in: the publications of the KNB (Koninklijke Nederlandse Bouwkeramiek); Run 4's common chapter for paving-brick formats.
+- **Dudok (considered).** Brick colour and format, tower height, named Hilversum schools and housing with dates. Look in: the Dudok Architectuur Centrum; the register record of Hilversum town hall.
+- **Thorn (considered).** When and why the houses were whitewashed, and what is under the paint. Look in: the RCE's protected-townscape (*beschermd gezicht*) description for Thorn.
+- **Water towers (considered).** Heights, diameters and roof forms of the eclectic and neo-Gothic towers, and a full list with heights. Look in: Dutch Wikipedia's list of water towers; the appendix of PIE report 08.

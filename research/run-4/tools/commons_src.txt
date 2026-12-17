@@ -1,0 +1,144 @@
+# region | place | kind (C=category, F=file) | exact Commons title | what the API check showed
+Normandy | Carentan | C | Battle of Carentan | 24 files; 7 of the first 10 carry 1944 dates (US troops, tanks and patrols in the streets of Carentan, June 1944)
+Normandy | Carentan | F | Americans Patrol Streets of Carentan.jpg | dated 1944
+Normandy | Carentan | F | American tank in Carentan.jpg | dated 1944-06-18
+Normandy | Saint-Lô | C | Battle of Saint-Lô | 61 files; 9 of the first 10 dated 1944 (ruins, aerial views after bombing, troops entering the town, July 1944)
+Normandy | Saint-Lô | F | Aerial view of St. Lo, France, 1944.jpg | dated 1944
+Normandy | Saint-Lô | F | SC 192101 - Motor vehicles of an infantry division drive through the streets of battle-scarred St. Lo, on their way to the front lines. 29 July, 1944.jpg | dated 1944-07-29, US Signal Corps
+Normandy | Sainte-Mère-Église | F | SC 190593 - U.S. medics giving blood plasma to a wounded German soldier. St. Mere Eglise, Normandy, 15 June, 1944. (49622011507).jpg | dated 1944-06-15, US Signal Corps; shows people more than buildings
+Normandy | Sainte-Mère-Église | C | Sainte-Mère-Église | 29 files, 18 subcategories; place category, mostly modern photos (dates not checked)
+Normandy | Sainte-Marie-du-Mont | F | Le 12 juin 1944 à Sainte-Marie-du-Mont.jpg | description: US soldiers including four MPs at the village fountain surrounded by villagers, 12 June 1944
+Normandy | Valognes | F | Valognes 1944-Ville.jpg | description: town of Valognes, bombing of 1944
+Normandy | Isigny-sur-Mer | F | SC 191978 - French Colonel and mayor of Isigny, France, place flowers at monument to French World War I dead, at first Bastille Day celebration in Isigny in four years. 14 July, 1944.jpg | dated 1944-07-14; shows the WW1 memorial in use
+Normandy | Trévières | F | Trevieres placemarche 1944.jpg | dated 1944; aerial view of the market place of Trévières
+Normandy | Trévières | F | Trevieres rue 1944.jpg | dated 1944; a bulldozer clears the streets of Trévières
+Normandy | Colleville-sur-Mer | F | Collevillesurmer eglise 1944.jpg | dated 1944; three US soldiers pass the church of Colleville-sur-Mer
+Normandy | Villers-Bocage | C | Battle of Villers-Bocage | 29 files; 9 of the first 10 dated June 1944 (Bundesarchiv and British photos of wrecked tanks in the town)
+Normandy | Caen | C | World War II destructions in Caen | 24 files; all of the first 10 dated 1944
+Normandy | Caen | C | Battle for Caen | 139 files, 12 subcategories; 1944 photos
+Normandy | Buron | F | Frenchciviliansburon.jpg | dated 1944-07-18; a French family returns to the village of Buron (IWM)
+Normandy | Bretteville-l'Orgueilleuse | F | The British Army in the Normandy Campaign 1944 B7799.jpg | dated 1944; jeeps passing in the flooded village of Bretteville (IWM)
+Normandy | Rots | F | Rots eglise 1944.jpg | dated 1944-06-15; the church at Rots
+Normandy | Carpiquet | F | Carpiquet aeroport 1944 ruines.jpg | dated 1944; shell hole and ruined hangars of Carpiquet airfield
+Normandy | Lisieux | C | World War II destructions in Lisieux | 11 files; all of the first 10 dated 1944
+Normandy | Lisieux | F | Lisieux en ruines après les bombardements alliés de juin 1944.jpg | dated 1944 or later; Lisieux in ruins after the June 1944 bombing
+Normandy | Saint-Lambert-sur-Dive | F | St.-Lambert-surrender.3.jpg | dated 21 August 1944; German forces surrendering in Saint-Lambert-sur-Dive
+Normandy | Saint-Lambert-sur-Dive | F | Major david currie vc.jpg | dated 1944-08-19; the well-known street scene in Saint-Lambert-sur-Dive
+Normandy | Chambois | F | AmbushedGermanconvoy.jpg | about 1944; description: an ambushed convoy in Chambois
+Normandy | Mortain | C | Battle of Mortain | 19 files; 3 of the first 10 dated 1944
+Normandy | Mortain | F | Hôtel de la poste à Mortain (1944).jpg | dated 1944-06
+Normandy | Vire | C | Vire in World War II | 4 files; 3 dated 1944
+Normandy | Vire | F | Vire 1944.jpg | dated June 1944
+Normandy | Pont-l'Évêque | F | Pont LEveque Bridge August 1944.jpg | dated 1944-08-23; airborne troops crossing the remains of a bridge
+Normandy | (region) | C | Battle of Normandy | 312 files, 14 subcategories; battle category
+Normandy | (props) | C | Calvaries in Manche | 10 files, 4 subcategories; wayside calvaries (modern photos, dates not checked)
+Picardy and Nord-Pas-de-Calais | Bergues | F | Porte fortifiée, entrée de la ville de Bergues - btv1b10588663c.jpg | dated between 1925 and the late 1930s (Gallica press photo); a fortified gate of Bergues before the war
+Picardy and Nord-Pas-de-Calais | Dunkirk | C | Battle of Dunkirk | 11 files; 2 of the first 10 dated 1940
+Picardy and Nord-Pas-de-Calais | Dunkirk | F | Dunkirk 1940 HU2280.jpg | dated 30 May 1940 (IWM)
+Picardy and Nord-Pas-de-Calais | Cap Gris-Nez / Audinghen | F | The British Army in North-west Europe 1944-45 Troops investigate one of the German cross-Channel gun emplacements at Cap Gris Nez, 1 October 1944.jpg | dated 1 October 1944 (IWM)
+Picardy and Nord-Pas-de-Calais | Calais area | C | 1940 in Pas-de-Calais | 34 files; all of the first 10 dated 1940
+Picardy and Nord-Pas-de-Calais | Amiens | C | Amiens in World War II | 7 files; all dated to the war years
+Picardy and Nord-Pas-de-Calais | Abbeville | C | Battle of Abbeville | 14 files; 9 of the first 10 dated 1940
+Ardennes | Bastogne | C | Battle of the Bulge in Bastogne | 63 files; 7 of the first 10 dated 1944-45
+Ardennes | Noville | F | Noville Belgium.jpg | dated 1944
+Ardennes | Bois Jacques (Foy) | C | Bois Jacques | 26 files, 2 subcategories; the wood outside Foy (modern photos of the foxholes, dates not checked)
+Ardennes | St. Vith | C | Sankt-Vith in World War II | 21 files; 9 of the first 10 dated 1944-45
+Ardennes | St. Vith | F | 117th Infantry North Carolina NG at St. Vith 1945.jpg | dated January 1945
+Ardennes | Krinkelt | F | Krinkelt Belgium 17 December 1944.jpg | dated 1944-12-17
+Ardennes | Krinkelt | F | Two knocked-out German Panzer V Panther tanks in Krinkelt, Belgium, 17 December 1944 (111-SC-198204).jpg | dated 17 December 1944, US Signal Corps
+Ardennes | Krinkelt | F | Krinkelt Snow Scene.jpg | dated 1944
+Ardennes | Bütgenbach | F | SC 196219-S - A member of an Engineer unit uses a grader to clear the first snowfall off a road near Butgenbach, Belgium. 1st Army area, 9 November, 1944. (51981407966).jpg | dated 1944-11-09
+Ardennes | Elsenborn | F | 393rd Elsenborn fighting hole.png | dated December 1944; a fighting hole on Elsenborn Ridge
+Ardennes | Malmedy | C | 1944 in Malmedy | 5 files; 4 dated 1944
+Ardennes | Houffalize | C | 1945 in Houffalize | 16 files; all of the first 10 dated 1945
+Ardennes | Houffalize | F | Aerial view of Houffalize, Belgium, 25-26 December 1944 (152951337).jpg | dated 25-26 December 1944
+Ardennes | Stavelot | C | 1944 in Stavelot | 6 files; 4 dated 1944
+Ardennes | Stoumont | F | STOUMONT, SHOWING THE SANATORIUM.jpg | dated 1944
+Ardennes | Trois-Ponts | F | Destroyed German self-propelled gun near Trois-Ponts, Belgium, circa in February 1945 (204841188).jpg | dated about February 1945
+Ardennes | Hotton | C | Hotton in the 1940s | 1 file, dated to the 1940s
+Ardennes | Wiltz (Luxembourg) | C | History of Wiltz | 8 files; 7 dated 1930s-40s
+Ardennes | Wiltz (Luxembourg) | F | SC 374829 - Patrol of 26th Division walks cautiously through the woods near Wiltz, looking for signs of enemy in the area. 11 January, 1945. (52144405629).jpg | dated 1945-01-11
+Ardennes | Hosingen (Luxembourg) | C | History of Hosingen | 4 files; all dated 1940s
+Ardennes | Hosingen (Luxembourg) | F | German Flakpanzer IV Möbelwagen at Hosingen, Luxembourg, in February 1945 (342-FH-3A19950-D56218AC).jpg | dated February 1945
+Ardennes | Marnach (Luxembourg) | F | SC 337213 - Signalmen of the 17th Airborne Division are laying wire through the town of Marnach, Luxembourg, to an artillery observation post. (52204180839).jpg | dated 1945-01-31; signal wire being laid through the village
+Ardennes | Marnach (Luxembourg) | F | Destroyed German vehicles at Marnach, Luxembourg, in early 1945 (204918115).jpg | dated early 1945
+Ardennes | Echternach (Luxembourg) | C | Echternach in World War II | 2 files, both dated to the war
+Ardennes | (region) | C | Battle of the Bulge | 248 files, 13 subcategories; battle category
+Southern Netherlands and Arnhem | Oosterbeek | C | 1944 in Oosterbeek | 21 files; 9 of the first 10 dated 1944
+Southern Netherlands and Arnhem | Oosterbeek | C | Airborne Museum Hartenstein | 214 files, 9 subcategories; the Hartenstein villa (mostly modern photos, dates not checked)
+Southern Netherlands and Arnhem | Arnhem | C | Battle of Arnhem | 126 files, 13 subcategories; battle category
+Southern Netherlands and Arnhem | Arnhem | C | Liberation of Arnhem | 32 files; 8 of the first 10 dated 1945
+Southern Netherlands and Arnhem | Renkum | F | C-47s dropping 1 Airborne Brigade at Renkum 1944.jpg | dated 1944-09-17
+Southern Netherlands and Arnhem | Elst | F | Prikkeldraadversperring over spoorbaan Arnhem-Nijmegen bij Elst Rechts een Nede, Bestanddeelnr 900-5249.jpg | dated 1945; barbed-wire barrier across the Arnhem-Nijmegen railway at Elst (Nationaal Archief)
+Southern Netherlands and Arnhem | Opheusden | F | Toren voor en na het opblazen - Opheusden - 20177322 - RCE.jpg | dated May 1940; the church tower before and after being blown up (RCE)
+Southern Netherlands and Arnhem | Randwijk | F | Kerk vanuit het zuiden en vanuit het zuid-westen - Randwijk - 20184416 - RCE.jpg | dated 1945; the church of Randwijk (RCE)
+Southern Netherlands and Arnhem | Huissen | F | Verwoeste kerk in Huissen, 1945.jpg | dated 1945; the destroyed church in Huissen
+Southern Netherlands and Arnhem | Driel | C | Driel | 52 files, 8 subcategories; place category (dates not checked)
+Southern Netherlands and Arnhem | Eindhoven | C | Liberation of Eindhoven | 38 files; 6 of the first 10 dated 1944
+Southern Netherlands and Arnhem | Nijmegen | C | Liberation of Nijmegen | 44 files; all of the first 10 dated 1944
+Southern Netherlands and Arnhem | Valkenswaard | C | Liberation of Valkenswaard | 4 files, all dated 1944
+Southern Netherlands and Arnhem | Valkenswaard | F | Sherman tanks advancing through cheering crowds in Valkenswaard, Holland, 18 September 1944. BU932.jpg | dated 18 September 1944 (IWM)
+Southern Netherlands and Arnhem | Sint-Oedenrode | F | NIMH - 2155 033301 - Aerial photograph of Sint Oedenrode, The Netherlands.jpg | dated between 1920 and 1940; pre-war air photo of the village
+Southern Netherlands and Arnhem | Son | C | Son en Breugel | 29 files, 11 subcategories; place category (dates not checked)
+Southern Netherlands and Arnhem | Nuenen | C | Nuenen | 33 files, 17 subcategories; place category (dates not checked)
+Southern Netherlands and Arnhem | Overloon | C | Battle of Overloon | 11 files; 9 of the first 10 dated 1944
+Southern Netherlands and Arnhem | Venray | C | Liberation of Venray | 28 files; all of the first 10 dated 1944
+Southern Netherlands and Arnhem | Mheer (South Limburg) | F | NIMH - 2011 - 0840 - Aerial photograph of Mheer, The Netherlands - 1920 - 1940.jpg | dated 1920-1940; pre-war air photo of the village
+Southern Netherlands and Arnhem | Vlissingen (Walcheren) | C | 1945 in Vlissingen | 85 files; all of the first 10 dated 1945
+Southern Netherlands and Arnhem | Walcheren | C | Inundation of Walcheren | 93 files, 4 subcategories; flooded Walcheren 1944-45
+Southern Netherlands and Arnhem | (region) | C | Operation Market Garden | 632 files, 18 subcategories; battle category
+Southern Netherlands and Arnhem | (props) | C | T-boerderijen | 12 files, 23 subcategories; T-plan farmhouses (modern photos, dates not checked)
+Alsace-Lorraine | Riquewihr | F | Vignerons de Riquewihr - btv1b10212810n.jpg | dated 1931 (Gallica press photo); wine-growers of Riquewihr
+Alsace-Lorraine | Riquewihr | F | Riquewihr, scène de vendanges - btv1b101120824.jpg | dated 1930s (Gallica press photo); grape harvest in Riquewihr
+Alsace-Lorraine | Bennwihr | C | Bennwihr | 12 files, 7 subcategories; place category (dates not checked; the village is post-war)
+Alsace-Lorraine | Ammerschwihr | C | Ammerschwihr | 52 files, 21 subcategories; place category (dates not checked; largely post-war)
+Alsace-Lorraine | Colmar | C | 1944 in Colmar | 37 files; all of the first 10 dated 1944
+Alsace-Lorraine | Rittershoffen | F | View of Rittershoffen, France, during Operation Nordwind, 13 January 1945 (111-SC-332237).jpg | dated 13 January 1945, US Signal Corps
+Alsace-Lorraine | Hatten | C | Hatten (Bas-Rhin) | 2 files, 14 subcategories; place category (dates not checked)
+Alsace-Lorraine | Haguenau | C | Haguenau | 9 files, 96 subcategories; place category (dates not checked)
+Alsace-Lorraine | Metz | C | 1944 in Metz | 11 files; 7 of the first 10 dated 1944
+Alsace-Lorraine | Saint-Dié | F | 2nd Battalion, 442nd RCT near Saint-Dié 1944-11-13.jpg | dated 1944-11-13
+Alsace-Lorraine | Bruyères | F | 522nd Field Artillery Bn. in action in Bruyères 1944-10-18.jpg | dated 18 October 1944
+Alsace-Lorraine | Bruyères | F | 442nd RCT citation presentation in Bruyères 1944-11-12.jpg | dated 1944-11-12
+Alsace-Lorraine | Bitche | F | SC 474767 - Infantrymen prepare to move up to relieve the 100th Division, after the fall of the city of Bitche. 17 March, 1945. (52119248468).jpg | dated 17 March 1945
+Alsace-Lorraine | (region) | C | Operation Nordwind | 18 files; battle category
+Alsace-Lorraine | (region) | C | Lorraine Campaign | 11 files, 2 subcategories; battle category
+Rhineland | Hürtgen Forest | C | Battle of Hürtgen Forest | 50 files; 3 of the first 10 dated 1944-45
+Rhineland | Hürtgen Forest | F | Artillery-damaged trees in the Hürtgen Forest.jpg | dated 1944-45
+Rhineland | Vossenack | F | SC 334972 - Infantrymen moving through Hurtgen Forest near Vossenack, Germany. 2 November, 1944. (52233509325).jpg | dated 1944-11-02, US Signal Corps
+Rhineland | Vossenack | C | Vossenack | 30 files, 6 subcategories; place category (modern photos, dates not checked; the village is post-war)
+Rhineland | Monschau | C | Monschau in the 1940s | 5 files; 4 dated to the 1940s
+Rhineland | Monschau | F | Rhineland Campaign 1944 Monschau Kontrolle.jpg | dated 1944; a checkpoint in Monschau
+Rhineland | Monschau | F | Rhineland Campaign 1944 Monschau Brücke.jpg | dated 1944; a bridge in Monschau
+Rhineland | Monschau hedge country | C | Monschauer Heckenland | 49 files; the beech windbreak hedges (modern photos, dates not checked)
+Rhineland | Jülich | F | SC 201388 - A 9th U.S. Army tank-dozer moves up into Julich, Germany, after crossing the Roer River. 24 February, 1945. (53005674626).jpg | dated 1945-02-24
+Rhineland | Linnich | F | SC 201462 - Wrecked and burning buildings are all that meet the eyes of these Ninth Army soldiers as they move through Linnich, Germany. 25 February, 1945. (53006492583).jpg | dated 1945-02-25
+Rhineland | Geilenkirchen | C | History of Geilenkirchen | 31 files; all of the first 10 dated 1940s
+Rhineland | Goch | C | February 1945 in Goch | 17 files; all of the first 10 dated 1945
+Rhineland | Xanten | C | March 1945 in Xanten | 4 files, all dated 1945
+Rhineland | Aachen | C | World War II destructions in Aachen | 9 files, all dated to the war
+Rhineland | Lower Rhine | C | Operation Veritable | 78 files, 2 subcategories; battle category (Reichswald, Kleve, Goch, February 1945)
+Rhineland | Remagen | C | Remagen in the 1940s | 19 files; 8 of the first 10 dated 1940s
+Rhineland | Remagen | C | Ludendorff Bridge | 63 files, 5 subcategories
+Rhineland | Erpel | C | Erpel in the 1940s | 12 files; all of the first 10 dated 1940s
+Rhineland | Linz am Rhein | C | 1941 in Linz am Rhein | 9 files, all dated 1941; the town before any damage
+Rhineland | Ahrweiler | C | History of Ahrweiler | 6 files; 5 dated 1930s-40s
+Rhineland | Schloss Rimburg | C | Schloss Rimburg | 31 files; the moated house (modern photos, dates not checked)
+Rhineland | Schloss Merode | C | Schloss Merode | 32 files; the moated house (modern photos, dates not checked)
+Rhineland | Westwall | C | Siegfried Line | 124 files, 24 subcategories; Westwall bunkers and dragon's teeth
+Bavaria | Rothenburg ob der Tauber | C | 1945 in Rothenburg ob der Tauber | 2 files, both dated 1945
+Bavaria | Rothenburg ob der Tauber | F | Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945.jpg | dated about 1945; bomb destruction in Rothenburg
+Bavaria | Dinkelsbühl | C | History of Dinkelsbühl | 29 files; 5 of the first 10 dated 1930s-40s
+Bavaria | Ochsenfurt | C | History of Ochsenfurt | 14 files; 4 of the first 10 dated 1930s-40s
+Bavaria | Würzburg | C | World War II aerial photographs of Würzburg | 6 files, all dated to the war
+Bavaria | Aschaffenburg | C | 1945 in Aschaffenburg | 24 files; all of the first 10 dated 1945
+Bavaria | Berchtesgaden | C | 1944 in Berchtesgaden | 16 files; all of the first 10 dated 1944
+Bavaria | Obersalzberg | C | Bombing of Obersalzberg | 3 files; 2 dated 1945
+Bavaria | Obersalzberg | C | Berghof | 61 files, 3 subcategories (dates not checked)
+Bavaria | Kaufering (Landsberg) | F | Kaufering IV Dachau sub-camp 1945-04-29 Nr 81368 ushmm.jpg | dated 1945-04-29 (USHMM); the camp after liberation, distressing content
+Bavaria | Kaufering (Landsberg) | C | Kaufering concentration camp | 15 files, 16 subcategories
+Bavaria | Landsberg am Lech | C | Landsberg am Lech | 126 files, 29 subcategories; place category (modern photos, dates not checked)
+Bavaria | (props) | C | Marterl | 28 files; Bavarian wayside shrines (modern photos, dates not checked)
+Bavaria | (props) | C | Lüftlmalerei | 7 files, 3 subcategories; painted facades (modern photos, dates not checked)
+Props, all regions | France | C | Michelin road signs | 56 files, 3 subcategories; Michelin signposts and wall plaques (dates not checked)
+Props, all regions | all | C | Enamel advertising signs | 282 files, 10 subcategories (dates not checked)

@@ -1,0 +1,640 @@
+## Shared styles: the Alps, the Riviera, the Basque coast and the Danish border
+
+Six styles cross France's Alpine and southern borders and the Danish–German border. Four are regional or vernacular: the Alpine timber chalet of Savoy, Valais and Vaud; the painted-façade old town that runs from Old Nice and Menton along the Italian Riviera; the Basque house with its 1900–1939 neo-Basque villa revival; and the thatched Uthland-Frisian brick house of the North Sea marshes and islands. One is urban and civic: Brick Gothic with stepped gables, from the Danish town house and whitewashed village church through Flensburg and Lübeck to the IJssel towns of the Netherlands. One is expressive: the Riviera Belle Époque resort of Nice, Menton and Monte-Carlo, whose palace hotels need a taller storey than the kit's 350 cm. None is industrial, but two vernacular entries carry strong 1870–1939 variants: the interwar Megève ski chalet and the neo-Basque villa, town hall and post office.
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| FRCH-1 | Alpine timber chalet | Regional or vernacular | Grey log storeys on a stone base under a low (about 14–22°), deep-eaved shingle or slate roof, balconies on the gable | Not documented; log walls of 10 × 10 to 10 × 20 cm timbers | Medium |
+| FRIT-1 | Ligurian painted-façade town | Regional or vernacular | Flat rendered fronts in ochres and Genoa pinks under shallow (about 17°) canal-tile roofs, with painted frames, rustication and false windows | Not documented | Medium |
+| FRES-1 | Basque house and neo-Basque villa | Regional or vernacular | Broad, low gable front with white lime walls, a red or green timber-framed upper floor and a deep recessed porch | Not documented; three floors (two kit storeys plus a large attic, estimate) | Medium |
+| FRMC-1 | Riviera Belle Époque resort | Expressive 1870–1939 | Stucco palace hotels and villas with belvederes, domes, loggias and bow windows over palm promenades | About 400 cm a level (Negresco estimate): needs a taller storey | Medium |
+| DKDE-1 | Uthland-Frisian and West Schleswig thatched brick house | Regional or vernacular | Long, low red-brick house under reed thatch with a pointed entrance gable rising almost to the ridge | Not documented | Medium |
+| DKDE-2 | Brick Gothic with stepped gables | Urban or civic | Steep roofs behind stepped brick gables with tall blind niches; whitewashed village churches with stepped towers | Not documented | Medium |
+
+**France and Switzerland**
+
+### FRCH-1 · Alpine timber chalet (Savoyard and Swiss *chalet*; Valais *mazot* and *raccard*)
+
+**Category:** Regional or vernacular
+**At a glance:** A wide, low, deep-eaved roof of grey shingles or slate, half-hipped in Vaud, over grey log storeys on a rubble-stone base, with fretwork balconies on the gable front.
+
+#### 1. Name and local term
+
+English: Alpine timber chalet. The French *chalet* serves on both sides of the border; Valais adds the *raccard* (grain store) and the *mazot* (small vineyard house) ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)). Style, not building type: log storeys on a stone base under a low, wide-eaved roof make farmhouses, dairies, grain stores, a 17th-century town hall and 1867–1939 resort and ski villas.
+
+#### 2. Regions and period
+
+The chalets of Valais, the Vaud Pre-Alps, the Bernese Oberland, Fribourg and Savoie form one family ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)). Switzerland holds the oldest dated fabric: Rossinière (Vaud) keeps chalets of 1645, 1664, 1752–56 and 1770 ([ISOS 4738: Rossinière](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)). In Savoy, split shingles cover the Aravis, the Vallée Verte and Chamonix ([UDAP 73-74 fiche C9](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-C9-Couverture-en-tavaillons-en-Savoie-et-Haute-Savoie)) and slate the Maurienne and Morzine ([UDAP 73-74 fiche C3](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-C3-Couverture-en-ardoise-a-debord-maitrise-en-Savoie-et-Haute-Savoie)). The 1867 Paris Exposition made the "Swiss chalet" a French fashion ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)), and Megève added the ski chalet from 1926 ([CAUE 74: Henry Jacques Le Même journal](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)). No war damage is recorded.
+
+#### 3. Building types
+
+- **Farm and dairy.** Alpine farms lived in all year in Savoie; dairies with milk and cheese rooms in the Jura vaudois ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)).
+- **Town hall.** Rossinière's Hôtel de Ville of 1645 ([ISOS 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)).
+- **Resort and ski villa.** The Chalet des Roses at Vichy ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)); Le Même's "chalet du skieur" at Megève ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Low pitch.** 25 % for long split boards (*ancelles*), 35–40 % for small split shingles (*tavaillons*), over 20° for slate and under 30° for stone slabs (*lauze*) ([Saint-Gervais roof guide](https://www.saintgervais.com/app/uploads/saint-gervais/2023/09/06_toiture.pdf)). Estimate: 25 % rises 25 cm per metre, about 14°; 35–40 % is about 19–22°.
+- **Deep eaves.** "Largement débordante" (widely projecting) downhill and on exposed sides, with no figure ([Magland: chalets d'alpage](https://www.magland.fr/IMG/pdf/plaquette_chalets_d_alpage_74_compressed.pdf)); old shingles were weighted with stones ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)).
+- **Hips and slabs.** Half-hips (*demi-croupes*) with upturned eaves at Rossinière ([ISOS 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)); stone roofs in Valais ([Evolène planning report 2024](https://www.commune-evolene.ch/data/documents/administration/publications/Politiques_par_secteur/AT/AZUR_Evolene_PAZ_RCCZ_info_publique.pdf)).
+- **One chimney, no dormers.** One stack, or a hooded smoke chimney (*bourne*) several square metres at its base; no dormers; corrugated iron for about a century ([Saint-Gervais roof guide](https://www.saintgervais.com/app/uploads/saint-gervais/2023/09/06_toiture.pdf)).
+
+#### 5. Facade
+
+- **Log walls.** Squared logs (*madriers*) on a stone base, rough-sawn untreated cladding and a high hayloft door ([Magland](https://www.magland.fr/IMG/pdf/plaquette_chalets_d_alpage_74_compressed.pdf)).
+- **Storeys.** One log storey over a rubble ground floor, or two on a masonry base ([ISOS 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)).
+- **Balconies.** Centred on one bay in town; on a mountain chalet on the gable only, never wrapping the house, sometimes under an openwork gallery; a south-facing drying balcony (*solaret*); larch throughout ([UDAP 73-74 fiche F6](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-F6-Facades-en-Savoie-et-Haute-Savoie-Diversite-de-balcons-en-bois)).
+- **Interwar render.** Coarse ochre-red roughcast (*crépi tyrolien*) on Le Même's 1928–29 house ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
+
+**Palette:** silver-grey to brown-grey wood, grey schist slate and stone slabs, ochre-red roughcast at Megève; the stone base colour is not documented.
+
+#### 6. Signature details
+
+- **Balustrades.** Cut-board balusters (*palines*), diamond-pattern or woven rails, light supports without braces ([UDAP 73-74 fiche F6](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-F6-Facades-en-Savoie-et-Haute-Savoie-Diversite-de-balcons-en-bois)).
+- **Fretwork.** Cut-out planks (*planches découpées*) ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)).
+- **Painted fronts.** About 2,800 painted letters, friezes, coats of arms and flower and animal frescoes on the Grand Chalet, colours not given ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
+
+**Street furniture:** stone walls, gardens and fountains in Evolène's old village ([Evolène planning report 2024](https://www.commune-evolene.ch/data/documents/administration/publications/Politiques_par_secteur/AT/AZUR_Evolene_PAZ_RCCZ_info_publique.pdf)); on the French side, Run 4's dark sky-blue cast-iron direction plaques (*plaques de cocher*, 30 × 60 cm) ([fr.wikipedia: Plaque de cocher](https://fr.wikipedia.org/wiki/Plaque_de_cocher)).
+
+#### 7. Typical proportions
+
+- **Timber.** *Madriers* of 10 × 10 to 10 × 20 cm ([Magland](https://www.magland.fr/IMG/pdf/plaquette_chalets_d_alpage_74_compressed.pdf)).
+- **Shingles.** *Tavaillon* 33 × 8 cm; *bardeau* 40–45 × 15 cm; *ancelle* 60–80 × 10–20 cm ([Saint-Gervais roof guide](https://www.saintgervais.com/app/uploads/saint-gervais/2023/09/06_toiture.pdf)).
+- **Big chalet.** The Grand Chalet's front is "27.0 m by 19.5 m" (the second figure probably the height: doubtful figure, check), 15.0 m deep, with five floors and 113 windows ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
+- **Small chalet.** The ski chalet could cover under 50 m² ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
+
+**Kit fit:** no storey, eaves or balcony figure was found, so keep 350 cm until a chalet is measured. Estimates: the Grand Chalet is about 6.75 bays wide (27.0 ÷ 4.0); the ski chalet is about 7 × 7 m, under two bays square; log walls of 10–20 cm are far thinner than the 40 cm kit wall, so model them as a skin over a 40 cm stone base.
+
+#### 8. Damaged and ruined look
+
+- **Beneath the logs.** Log storeys stand on a rubble or dry-stone base ([Magland](https://www.magland.fr/IMG/pdf/plaquette_chalets_d_alpage_74_compressed.pdf)).
+- **How it fails.** No war damage is recorded. Inference: the logs burn and fall, leaving the stone ground floor and the chimney, and the stone-weighted roof falls in.
+
+#### 9. Weathering and vegetation
+
+- **Grey wood.** Larch weathers grey ([UDAP 73-74 fiche F6](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-F6-Facades-en-Savoie-et-Haute-Savoie-Diversite-de-balcons-en-bois)); shingles turn silver-grey ([Saint-Gervais roof guide](https://www.saintgervais.com/app/uploads/saint-gervais/2023/09/06_toiture.pdf)) or grey-brown ([UDAP 73-74 fiche C9](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-C9-Couverture-en-tavaillons-en-Savoie-et-Haute-Savoie)).
+- **Vegetation.** Not documented online.
+
+#### 10. Architects and builders
+
+The Spring brothers' Geneva firm built over 600 buildings in the canton in 1903–1942 ([fr.wikipedia: Chalet](https://fr.wikipedia.org/wiki/Chalet)). The Grand Chalet's carpenter was Joseph Genayne and its painters Jean Raynaud and Marie Perronet, all of Château-d'Œx ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)). Henry Jacques Le Même (1897–1997) built Megève chalets for Baroness Noémie de Rothschild in 1926–27 ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
+
+#### 11. Real examples
+
+- **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
+  - Maps: {{MAPS: Grand Chalet, Rossinière}}
+  - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
+  - Images: {{IMAGES: chalet Grand Chalet Rossinière}}
+- **Maison de la Place, Rossinière (Vaud, Switzerland)**. The ordinary village chalet: a double house of 1664, log storeys on a masonry ground floor under a two-pitched shingle roof ([ISOS 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)).
+  - Maps: {{MAPS: Maison de la Place, Rossinière}}
+  - Commons: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
+  - Images: {{IMAGES: chalet vaudois Maison de la Place Rossinière}}
+- **Henry Jacques Le Même's house-studio, Megève (Haute-Savoie, Auvergne-Rhône-Alpes)**. The interwar resort chalet, 1928–29, at the foot of the Calvaire, listed (*inscrit*) on 12 July 1995; no street address is given ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
+  - Maps: {{MAPS: Maison Henry Jacques Le Même, Megève}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Henry Jacques Le Même Megève".
+  - Images: {{IMAGES: chalet Henry Jacques Le Même Megève}}
+
+#### 12. Nano Banana 3 prompt
+
+> One village street of Alpine timber chalets at Rossinière in the Vaud Pre-Alps, Switzerland, as it stood in the 1930s, with the five-storey Grand Chalet as the hero building. Draw low half-hipped roofs of about 14 to 22 degrees with deep upturned eaves; small split shingles weathered silver-grey; one squat chimney per house; squared log walls on a rubble-stone ground floor; a high hayloft door; gable balconies with cut-board balusters and diamond-pattern rails under an openwork gallery; painted inscriptions and flower friezes across the front; a stone garden wall and a stone fountain at the roadside. Leave out roof dormers, glass balcony panels, plastic windows and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [ISOS (Swiss federal inventory): Rossinière, sheet 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf): dated chalets, storey layouts, half-hipped roofs with upturned eaves.
+- [Ville de Saint-Gervais: guide toiture](https://www.saintgervais.com/app/uploads/saint-gervais/2023/09/06_toiture.pdf): roof pitches, coverings, shingle sizes, chimney and dormer rules, weathering.
+- [UDAP 73-74: fiche F6, balcons en bois](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-F6-Facades-en-Savoie-et-Haute-Savoie-Diversite-de-balcons-en-bois): balconies, balusters, rails, larch.
+- [UDAP 73-74: fiche C9, couverture en tavaillons](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-C9-Couverture-en-tavaillons-en-Savoie-et-Haute-Savoie): shingle valleys and weathering.
+- [UDAP 73-74: fiche C3, couverture en ardoise](https://www.culture.gouv.fr/Media/Regions/Drac-Auvergne-Rhone-Alpes/Files/services-patrimoniaux/UDAP-73-74/Fiche-C3-Couverture-en-ardoise-a-debord-maitrise-en-Savoie-et-Haute-Savoie): slate valleys.
+- [Commune de Magland: chalets d'alpage de Haute-Savoie](https://www.magland.fr/IMG/pdf/plaquette_chalets_d_alpage_74_compressed.pdf): log sizes, cladding, stone base, eaves.
+- [CAUE 74: journal Henry Jacques Le Même](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf): Megève chalets, dates, roughcast, ski-chalet footprint, listing.
+- [Wikipedia (en): Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet): dimensions, dates, dormers, re-roofing, painted decoration, builders.
+- [Wikipedia (fr): Chalet](https://fr.wikipedia.org/wiki/Chalet): names, regions, building types, the 1867 fashion, the Spring brothers.
+- [Commune d'Evolène: planning report 2024](https://www.commune-evolene.ch/data/documents/administration/publications/Politiques_par_secteur/AT/AZUR_Evolene_PAZ_RCCZ_info_publique.pdf): stone roofs, walls, gardens and fountains in Valais.
+- [Wikipedia (fr): Plaque de cocher](https://fr.wikipedia.org/wiki/Plaque_de_cocher): French direction plaques (reused from Run 4).
+- [Wikimedia Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re): photographs of the main example (captions only checked).
+
+#### 14. Confidence
+
+**Confidence: Medium.** Roof pitches, coverings, timber sizes and the dated Vaud examples are well sourced from planning guides and the Swiss inventory; storey heights, eaves overhang, balcony depth and Valais roof figures were not found online.
+
+
+**France and Italy**
+
+### FRIT-1 · Ligurian painted-façade town (French *façades peintes*, *trompe-l'œil*; Italian *finestre dipinte*)
+
+**Category:** Regional or vernacular
+**At a glance:** Flat rendered house fronts in ochres, Genoa pinks and soft greens under shallow canal-tile roofs, dressed with painted window frames, painted rustication and painted false windows and shutters.
+
+#### 1. Name and local term
+
+English: Ligurian painted-façade town. French *façades peintes* and *trompe-l'œil*; Italian *finestre dipinte*, "painted windows" ([immobiliare.it: painted windows in Liguria](https://www.immobiliare.it/news/vivere-a/italia/perche-in-liguria-alcune-finestre-sono-dipinte-sulle-facciate-135627/)). The tile eave, the *génoise*, is named "à la façon de Gênes" ([DRAC PACA: débords de toiture](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture)). Style, not building type: one painted, rendered skin covers town houses, palazzi and harbour houses.
+
+#### 2. Regions and period
+
+The Italian side has the fullest painted scheme: Camogli, Portofino, Santa Margherita, Loano, Sanremo, Bordighera and Genoa ([immobiliare.it](https://www.immobiliare.it/news/vivere-a/italia/perche-in-liguria-alcune-finestre-sono-dipinte-sulle-facciate-135627/)), and Finalmarina, whose baroque fronts are mostly 18th century ([Boero: piano del colore, Finale Ligure](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)). Painted windows trace back to an 18th-century window tax of the Republic of Genoa: owners walled windows up and painters hid the gaps ([immobiliare.it](https://www.immobiliare.it/news/vivere-a/italia/perche-in-liguria-alcune-finestre-sono-dipinte-sulle-facciate-135627/)). The French side is Old Nice, built from the 17th century to about 1840–50 ([Nice: guide du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)), and Menton's old town ([Menton PSMV regulation](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)). Check dates: Èze's "Château Eza" was built in 1931 and 1938 from three demolished houses to give "l'illusion d'une maison ancienne" ([POP: Château Eza, IA06000897](https://pop.culture.gouv.fr/notice/merimee/IA06000897)).
+
+#### 3. Building types
+
+- **Palazzi and town houses.** The painted palazzi of via Roma and via Rossi, Finalmarina ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)).
+- **Harbour houses.** Camogli and Portofino ([immobiliare.it](https://www.immobiliare.it/news/vivere-a/italia/perche-in-liguria-alcune-finestre-sono-dipinte-sulle-facciate-135627/)).
+- **Arcaded houses.** On Finalmarina's piazza Vittorio Emanuele II and piazza XXV Aprile ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Shallow roof.** About 30 % (about 17°) in Menton, in red canal tile (*tuile canal*) or flat Marseille tile ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)); orange-red canal tile, Marseille or Monier tile, or slate in Nice ([Nice AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Eaves.** One or two rows of *génoise* on simple houses; a plaster cornice "à l'italienne" on 18th–19th-century houses of the lower town ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
+- **Height.** Storey counts and building heights: not documented online.
+
+#### 5. Facade
+
+- **Render.** Lime-and-sand render under a tinted lime wash ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+- **Windows.** Tall wooden windows ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)); small panes before 1830, three or four panes per leaf after, large uneven panes from the eclectic period ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Shutters.** Folding louvred shutters, *persiennes à partissol* in Menton ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)), *volets à portissol* in Nice ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)), folded back flat on the wall ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+- **Balconies.** On slate slabs before 1850, marble after ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+
+**Palette:** Ligurian "rosa genovese", "rosso genovese", "giallo ocra" and "giallino", with fewer "celeste", "grigino" and "verdino" ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)); ochres in Menton ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)); an Old Nice front of 1817 first in "bleus, verts, gris clair et ardoise", later "ocre orangé fort" ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+
+#### 6. Signature details
+
+- **Painted architecture.** In rising richness: a thin white string course and painted frames; a darker base band; painted rustication (*finto bugnato*), balconies, pediments and moulded cornices; a cushion or diamond-point painted base; false windows and false shutters ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)).
+- **Trompe-l'œil.** Painted bands, window surrounds and trompe-l'œil shutters in Menton ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)); false stone courses with stuccoed joints in Nice ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+- **Plaster and iron.** Painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)); painted railings of scrolls, volutes and interlaced flat iron ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+
+**Street furniture:** on the French side, Run 4's blue post boxes, the ornate cast "Mougeotte" from 1900 and the plain Art Deco Foulon box from 1929 ([fr.wikipedia: Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres)); the Italian side is not documented online.
+
+#### 7. Typical proportions
+
+- **Sills.** Slate sills project 30 mm; openings are taller than wide ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
+- **Shopfronts.** Applied timber shopfronts project at most 10 cm, blind boxes 15 cm; a traditional *store* about 1.20 m wide (blind or shop bay unclear: check) ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
+- **Not measured.** Storey heights, window widths and frontages: not documented online.
+
+**Kit fit:** keep 350 cm storeys and 40 cm walls until measured. Estimate: a 30 % pitch rises 30 cm per metre, so about 120 cm over one 400 cm bay. The painted architecture is flat, so one plain rendered wall with decal sets (frames, base band, rustication, false windows) covers the style.
+
+#### 8. Damaged and ruined look
+
+- **War damage.** None recorded in the sources.
+- **How it fails.** Inference: the render spalls in patches to show rubble or brick, and the painted frames and false windows go with it, leaving a plainer wall than the painted one.
+
+#### 9. Weathering and vegetation
+
+- **Aged tile.** Canal tile may be new or "naturally aged" ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
+- **Washes and vegetation.** Not documented online. Inference: sun-faded lime washes and salt stains near the sea.
+
+#### 10. Architects and builders
+
+No architect is named. Nice's World Heritage brochure credits unnamed Italian artisans with bringing coloured plasterwork, painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+
+#### 11. Real examples
+
+- **Via Rossi 19, Finale Ligure (Liguria, Italy)**. "Forse il più ricco e scenografico" (perhaps the richest and most theatrical) painted front of Finalmarina; via Rossi 1 pairs "verdino" with light brick red ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)). Repainting dates are not given.
+  - Maps: {{MAPS: Via Rossi 19, Finale Ligure}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Finalmarina via Rossi".
+  - Images: {{IMAGES: facciate dipinte Finale Ligure via Rossi}}
+- **Old Nice around the place du Palais de Justice, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The 1817 front in the palette stands here, its address not given ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+  - Maps: {{MAPS: Place du Palais de Justice, Nice}}
+  - Commons: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
+  - Images: {{IMAGES: façades peintes Vieux-Nice}}
+- **Rue Saint-Michel, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The protected old town; the regulation also names place du Marché, quai Bonaparte and the Bastion, without house-by-house descriptions ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
+  - Maps: {{MAPS: Rue Saint-Michel, Menton}}
+  - Commons: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files, dates not checked)
+  - Images: {{IMAGES: vieille ville Menton façades}}
+
+#### 12. Nano Banana 3 prompt
+
+> A street of Old Nice near the place du Palais de Justice on the French Riviera, as it stood in the 1930s. Draw flat rendered house fronts in tinted lime washes, most in strong orange ochre and one in older blues, greens and light grey; false stone courses drawn on the ground floors; a painted frieze under the eaves and a panel of sgraffito; tall wooden windows of three or four panes per leaf; louvred shutters folded back flat on the wall; small balconies on slate slabs with railings of scrolled and interlaced flat iron; shallow roofs of orange-red canal tiles; one neoclassical front with painted decoration. Leave out roller shutters, solid board shutters and pure white paint. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Boero: piano del colore, Finale Ligure](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf): painted scheme by richness, Ligurian palette, Finalmarina dates and examples.
+- [Ville de Menton: PSMV regulation](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf): pitch, tiles, eaves, ochres, trompe-l'œil, shutters, sills, shopfronts, street names.
+- [Métropole Nice Côte d'Azur: AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf): Nice coverings, panes by period, shutters, balcony slabs.
+- [Ville de Nice: guide pratique du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice): periods, render and wash, windows, false stone courses, the 1817 colours, ironwork.
+- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf): Italian artisans, plasterwork, friezes, sgraffito.
+- [immobiliare.it: painted windows in Liguria](https://www.immobiliare.it/news/vivere-a/italia/perche-in-liguria-alcune-finestre-sono-dipinte-sulle-facciate-135627/): *finestre dipinte*, the window tax, Ligurian towns.
+- [DRAC PACA: débords de toiture](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture): the name of the *génoise*.
+- [POP (Mérimée): Château Eza, IA06000897](https://pop.culture.gouv.fr/notice/merimee/IA06000897): the 1931 and 1938 pastiche at Èze.
+- [Wikipedia (fr): Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres): French post boxes (reused from Run 4).
+
+#### 14. Confidence
+
+**Confidence: Medium.** The painted scheme, roofs, shutters and windows come from the Menton, Nice and Finale Ligure regulations and colour plan; storey heights, frontages and window sizes were not found, and Villefranche-sur-Mer and Monaco-Ville are unsourced.
+
+**France and Spain**
+
+### FRES-1 · Basque house and neo-Basque villa (French Basque *etxe*, *néo-basque*; Spanish *caserío*, Basque *baserri*)
+
+**Category:** Regional or vernacular
+**At a glance:** A broad gable front under a low two-pitched tile roof with deep front eaves: white lime-washed stone below, a red or green painted timber-framed upper floor, and a deep recessed porch.
+
+#### 1. Name and local term
+
+English: Basque house. Basque *etxe* (house), with its *lorio* (deep porch) and *eskaratz* (central hall) ([CAUE 64: habitat traditionnel du Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); Spanish *caserío* ([es.wikipedia: Caserío (arquitectura)](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))) and Basque *baserri* ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)); the 20th-century revival is *néo-basque* ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)). Style, not building type: the same front makes farmhouses, holiday villas, hotels, a town hall, a post office and a cinema.
+
+#### 2. Regions and period
+
+The caserío belongs to the Spanish Basque Country, Navarre and the French Basque Country; its form dates from the 16th century, and Landetxo Goikoa is dated 1510 ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))). In Gipuzkoa the first stone farmhouses are 15th century, the last half-timbered fronts 17th century ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)). The French side is Labourd, where from the 1900s the old forms were reused for upper-class holiday homes, and this neo-Basque spread far beyond the Basque Country ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)), especially after the First World War ([Google Arts & Culture: neo-Basque Guéthary](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)), as far as Toulouse's suburbs ([Toulouse ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf)). The dated old farms are Spanish; the revival was built on both sides (field 10).
+
+#### 3. Building types
+
+- **Farmhouse.** The *caserío*, with barn and stables under the living floors ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))).
+- **Villa and hotel.** Villa Saraléguinéa (1909), Villa Halidrys (1928) and the hotel Eskualduna (1920s) at Guéthary ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+- **Civic.** Guéthary's town hall (1920s), post office (1939) and Getari Enea cinema (1936); Bidart town hall (1937) ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+
+#### 4. Silhouette and roof
+
+- **Low two-pitched roof.** Curved tiles (*tuiles creuses*) at a low slope that runs on down over side extensions ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)). Pitch: not documented online.
+- **Lopsided eaves.** Large at the front, small or none at the back; the north end often hipped, the *miru-buztana* ("kite tail"); beech shingles survive where snowy Navarre and Soule have steeper roofs ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Revival roofs.** "Larges avancées de toits en génoise" (wide tile-eave overhangs) on the 1927 Chiberta clubhouse ([CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf)); flat tiles in Toulouse ([Toulouse ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf)).
+
+#### 5. Facade
+
+- **Gable front.** Three symmetrical bays round the *eskaratz* door, facing east, sometimes south; about 80 % stone; timber framing mainly on this front ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)).
+- **Timber upper floor.** Vertical painted posts with earth-and-straw infill coated white over a stone ground floor; upper windows set between the posts, not lined up with those below; shutters the colour of the timber ([CAUE 64: la maison basque](https://www.caue64.fr/wp-content/uploads/2020/05/2020-lamaison-basque3-livret.pdf)).
+- **Revival walls.** Light ochre roughcast at Chiberta ([CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf)); continuous balconies in Toulouse ([Toulouse ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf)).
+
+**Palette:** white lime, sometimes ochre; timber red or green, on some older houses brown, grey or blue ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); a red stain of "olive oil, ochre, and ox blood" in Gipuzkoa ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)). A popular claim colour-codes timber by trade (oxblood for breeders, dark green for farmers, Prussian blue for fishermen) ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)); the CAUE gives no such code, so treat it as folklore.
+
+#### 6. Signature details
+
+- **Deep porch.** The *lorio* ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); in Spain an arch opens onto the porch ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))).
+- **Carved stones.** Dated lintels naming the builder, and crest stones (*armarriak*) ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Interwar touch.** A Basque man in a beret sculpted on Guéthary town hall, with Art Deco influence ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+
+**Street furniture:** on the French side, Run 4's war memorial: about 35,000 were built in 1920–25, most an obelisk, column, stele or plaque without a statue ([fr.wikipedia: Monument aux morts](https://fr.wikipedia.org/wiki/Monument_aux_morts)); Basque street furniture is not documented online.
+
+#### 7. Typical proportions
+
+- **Porch.** The *lorio* is 2–5 m deep ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); the portal can take up a third of the front and need pillars ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Floors.** Most have three, the top one a large produce attic ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Size.** Up to about 15 m high, plans up to about 1,000 m² ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))).
+
+**Kit fit:** storey heights, window and door sizes and pitch are not documented, so keep 350 cm. Estimate: a three-bay front is three 400 cm bays (12 m), with the middle bay recessed one bay (400 cm) as the *lorio*; two kit storeys plus a big attic.
+
+#### 8. Damaged and ruined look
+
+- **War damage.** None recorded in the sources.
+- **How it fails.** Inference: the stone walls survive a fire, while the timber-framed upper gable and roof burn out, leaving a stone shell with a ragged gable.
+
+#### 9. Weathering and vegetation
+
+- **Washes.** Not documented online. Inference: walls kept white by fresh lime wash; red timber fading to pink-brown.
+- **Vegetation.** Not documented online.
+
+#### 10. Architects and builders
+
+Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Arnaga with Edmond Rostand ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)). At Chiberta, Anglet: Paul Furiet, Georges-Henri Pingusson and Henri Godbarge (clubhouse, 1927) ([CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf)). At Guéthary: Ferdinand Brana (town hall) and Jean-Louis Canouet (post office, "decorated in neo-Basque colours") ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)). In Spain, Manuel María Smith (1879–1956) worked in neo-Basque and "mountain" styles until about 1930, at Neguri and Getxo ([en.wikipedia: Manuel María Smith](https://en.wikipedia.org/wiki/Manuel_Mar%C3%ADa_Smith)).
+
+#### 11. Real examples
+
+- **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)).
+  - Maps: {{MAPS: Villa Arnaga, Cambo-les-Bains}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Arnaga".
+  - Images: {{IMAGES: néo-basque Villa Arnaga Cambo-les-Bains}}
+- **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+  - Maps: {{MAPS: Mairie de Guéthary, Guéthary}}
+  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; Guéthary not checked)
+  - Images: {{IMAGES: néo-basque Guéthary mairie}}
+- **Igartubeiti farmhouse, town not stated (Gipuzkoa, Spain)**. A baserri of 1530, now a museum ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+  - Maps: {{MAPS: Igartubeiti, Gipuzkoa}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Igartubeiti".
+  - Images: {{IMAGES: caserío Igartubeiti}}
+
+#### 12. Nano Banana 3 prompt
+
+> A neo-Basque village centre at Guéthary in the French Basque Country, as it stood in the 1930s, with a Labourd farmhouse beside the town hall. Draw broad gable fronts of three symmetrical bays under low two-pitched roofs of curved clay tiles, with deep eaves at the front and almost none at the back; white lime-washed stone ground floors; upper floors of vertical posts painted red or dark green with white infill between them; upper windows set between the posts, not lined up with those below, their shutters painted the colour of the timber; a deep recessed porch in the middle bay; on the town hall a sculpted Basque man in a beret. Leave out PVC windows, roller shutters and white cubist villas. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [CAUE 64: habitat traditionnel du Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf): terms, roof, gable front, stone share, colours, porch depth, neo-Basque spread.
+- [CAUE 64: la maison basque (booklet)](https://www.caue64.fr/wp-content/uploads/2020/05/2020-lamaison-basque3-livret.pdf): timber upper floor, windows, shutters.
+- [CAUE 64: Chiberta](https://www.caue64.fr/wp-content/uploads/2016/02/a.-guindet-chiberta.pdf): 1926–30 villas and clubhouse, ochre render, génoise eaves, architects.
+- [CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf): Villa Arnaga, Tournaire, listing.
+- [Google Arts & Culture: neo-Basque architecture in Guéthary](https://artsandculture.google.com/story/6gWBMvVsOMTbLA): dates, Guéthary buildings, architects, the trade-colour claim.
+- [Wikipedia (en): Baserri](https://en.wikipedia.org/wiki/Baserri): Gipuzkoa dates, eaves, hipped north end, shingles, carved stones, floors, red stain, Igartubeiti.
+- [Wikipedia (es): Caserío (arquitectura)](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura)): range, 16th-century form, Landetxo Goikoa, porch arch, size.
+- [Ministère de la Culture: Toulouse, ville et faubourgs](https://www.culture.gouv.fr/content/download/106372/file/Toulouse_ville_et_faubourgs.pdf): neo-Basque in Toulouse's suburbs.
+- [Wikipedia (en): Manuel María Smith](https://en.wikipedia.org/wiki/Manuel_Mar%C3%ADa_Smith): the Spanish neo-Basque architect.
+- [Wikipedia (fr): Monument aux morts](https://fr.wikipedia.org/wiki/Monument_aux_morts): French war memorials (reused from Run 4).
+
+#### 14. Confidence
+
+**Confidence: Medium.** Form, colours and the 1900–1939 revival are well covered by the CAUE 64 booklets and the Guéthary story; roof pitch, storey heights and window sizes were not found, and the trade-colour code is doubtful.
+
+**France and Monaco**
+
+### FRMC-1 · Riviera Belle Époque resort (French *villégiature d'hiver*, *palace*, *palais*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** Long stucco palace hotels and villas washed pale yellow, pink and antique red, with belvederes, loggias, bow windows and iron-and-glass canopies, behind a double row of palms on the sea front.
+
+#### 1. Name and local term
+
+English: Riviera Belle Époque resort. French *villégiature d'hiver* (winter resort); holiday blocks were named "palais", "palace" or "palazzo", and *immeubles d'agrément* ([Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)). Style, not building type: one dress of stucco, belvederes and iron canopies covers hotels, villas, flats, a casino, an opera and churches.
+
+#### 2. Regions and period
+
+The winter resort was Nice's main activity from 1760 to 1939, and its listed hotels date from 1835 to 1949 (drop the post-1945 ones) ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)). Nice's own periods are eclecticism 1850–85, Belle Époque 1885–1914, then the 1920s and 1930s ([Nice: guide du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)). France has the Nice sea front and Menton's palace row of 1898–1914 ([culture.gouv.fr: Menton, Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)). Monaco has the Monte-Carlo square of casino, opera and hotel: Charles Garnier's casino of 1878–79, extended in 1889–90 and finished about 1910 ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+
+#### 3. Building types
+
+- **Palace hotels.** Over 450 historic hotels in Nice, a third still hotels ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Villas and rental blocks.** Seaside villas, mostly about 1900 ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)), and rental blocks (*immeubles de rapport*) on the planned streets ([Nice AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Leisure and worship.** Foreign churches, an opera, a casino (the Palais de la Méditerranée) and department stores ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Skyline.** Belvederes, large roof overhangs, bow windows and loggias ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Palace blocks.** The Negresco: four wings of equal height round an elliptical courtyard under a glass roof, on a lozenge-shaped site ([culture.gouv.fr: Nice, Hôtel Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)); the Régina: domes, colonnades, oriels and a wrought-iron crown ([Architecture de Collection: the Régina](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/)).
+- **Grown in stages.** Menton's Riviera Palace was raised by two storeys and given two towers in 1910–14 ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
+- **Roof dress.** Fish-scale tiles, faience cabochons, decorated ridges and terracotta finials in Nice, 1885–1923 ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+
+#### 5. Facade
+
+- **Render.** Three-coat lime-and-sand render under two or three ochre-tinted lime washes; stucco cartouches, garlands and rosettes; classical and Florentine Renaissance manners ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Palace fronts.** 18th-century classical styles on early-20th-century technique at the Negresco ([culture.gouv.fr: Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)); neoclassicism mixed with orientalism, with rustication, pilasters and cornices, at the Régina ([Architecture de Collection](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/)).
+- **Villa fronts.** Three central bays with a porch between two pavilion projections, superimposed orders, pediments and balustrades at the former Impérial ([POP: Impérial hôtel, PA06000074](https://pop.culture.gouv.fr/notice/merimee/PA06000074)).
+
+**Palette:** washes of "jaune pâle, du rose au rouge antique ou 'sarde'" (pale yellow, pink to antique or "Sardinian" red) in 1885–1923 ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)); "vert et rose" (green and pink) the commonest pairing in the 1930s ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+
+#### 6. Signature details
+
+- **Sgraffito and friezes.** A darker coat, usually brown-red, under a white or pale ochre coat, incised with a stylus; frescoed friezes under eaves and cornices ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Iron and glass.** Curved cast-iron balcony railings, Art Nouveau doors, gates crowned with cartouches or fleurs-de-lys, glass canopies (*marquises*) and winter gardens on iron frames ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Murals.** Façade murals by Cerutti-Maori on Menton's Riviera Palace ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
+
+**Street furniture:** a double row of palms on the Promenade des Anglais, private beaches and a diving board at La Réserve ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)); at Monte-Carlo the 1865 casino garden with a fountain and palms ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+
+#### 7. Typical proportions
+
+- **Height.** The Negresco is about 32 m, ground floor plus seven ([pss-archi: Hôtel Negresco](https://www.pss-archi.eu/immeubles/FR-06088-3976.html)).
+- **Length.** The Régina is over 104 m long ([Architecture de Collection](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/)).
+- **Villa.** Four levels on a square plan round a central hall ([POP: PA06000074](https://pop.culture.gouv.fr/notice/merimee/PA06000074)).
+
+**Kit fit:** estimate: 32 m over eight levels is about 400 cm a level, so palaces need a 400 cm storey variant; the Régina is about 26 bays long (104 ÷ 4). Windows and domes are not measured.
+
+#### 8. Damaged and ruined look
+
+- **War use, not damage.** The Negresco was a military hospital from September 1914 to 1918 ([pss-archi](https://www.pss-archi.eu/immeubles/FR-06088-3976.html)), the Régina too; the Régina went bankrupt after 1929 and became flats in 1937 ([Architecture de Collection](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/)).
+- **How it fails.** Inference: stucco and washes strip first to show brick or rubble; domes and belvederes are the first silhouette pieces to go.
+
+#### 9. Weathering and vegetation
+
+- **Gardens.** Palms, pines and exotic gardens ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Washes.** Not documented online. Inference: sun-faded washes and salt bloom.
+
+#### 10. Architects and builders
+
+Édouard-Jean Niermans (1859–1928) drew the Negresco in 1911 for Henri Negresco ([culture.gouv.fr: Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)); Sébastien-Marcel Biasini and François-Félix Gordolon-Maubert built the Régina in 1896, and the same source credits Biasini with "the Riviera Palace in 1897", town not named ([Architecture de Collection](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/)). Menton's Riviera Palace is by Abel Gléna and Alfred-Auguste Marsang ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)). Charles Touzet extended Garnier's casino ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+
+#### 11. Real examples
+
+- **Hôtel Negresco, 37 promenade des Anglais, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Opened in January 1913 with 420 rooms; façades and roofs listed in 1975, *classé* on 13 June 2003 ([culture.gouv.fr: Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)).
+  - Maps: {{MAPS: Hôtel Negresco, 37 promenade des Anglais, Nice}}
+  - Commons: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
+  - Images: {{IMAGES: Belle Époque Hôtel Negresco Nice}}
+- **Former Winter Palace, 20B avenue Riviera, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Albert Tournaire, 1901, 220 rooms, listed on 29 October 1975, now flats ([culture.gouv.fr: Menton, Winter-Palace](https://www.culture.gouv.fr/switchToLanguage/40692/fre-FR)); the Riviera Palace, with its 1910–14 towers, stands at no. 28 ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
+  - Maps: {{MAPS: Winter Palace, 20B avenue Riviera, Menton}}
+  - Commons: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
+  - Images: {{IMAGES: Belle Époque Winter Palace Menton}}
+- **Hôtel de Paris, Place du Casino, Monte-Carlo (Monaco)**. Built by Dutrou and finished in 1864 with 100 rooms, then "enlarged no less than seven times", dates not given, so its 1930s outline is uncertain ([Historic Hotels Then and Now: Hôtel de Paris](https://historichotelsthenandnow.com/parismontecarlo.html)).
+  - Maps: {{MAPS: Hôtel de Paris, Place du Casino, Monaco}}
+  - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
+  - Images: {{IMAGES: Belle Époque Hôtel de Paris Monte-Carlo}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Promenade des Anglais at Nice on the French Riviera, as it stood in the 1930s, with a long Belle Époque palace hotel as the hero building. Draw an eight-level stucco front washed pale yellow, with a neighbouring villa in pink and antique red; a rooftop belvedere and large roof overhangs; bow windows and loggias; curved cast-iron balcony railings; a glass canopy on an iron frame over the entrance; a brown-red sgraffito frieze on a pale ochre band under the cornice; fish-scale roof tiles with terracotta finials; a winter garden on an iron frame beside the villa; a double row of palm trees along the promenade, with private beaches below. Leave out post-war apartment towers, glass curtain walls and plastic awnings. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf): terms, dates, building types, skyline features, promenade, gardens.
+- [Métropole Nice Côte d'Azur: AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf): 1885–1923 render, colours, sgraffito, ironwork, canopies, roof dress.
+- [Ville de Nice: guide pratique du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice): Nice periods, 1930s colours.
+- [Ministère de la Culture: Nice, Hôtel Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR): plan, style, architect, dates, rooms, listing.
+- [pss-archi: Hôtel Negresco](https://www.pss-archi.eu/immeubles/FR-06088-3976.html): height, levels, wartime hospital.
+- [Architecture de Collection: the Régina](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/): length, domes, style, architects, history.
+- [Ministère de la Culture: Menton, Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR): dates, raising and towers, murals, architects, address.
+- [Ministère de la Culture: Menton, Winter-Palace](https://www.culture.gouv.fr/switchToLanguage/40692/fre-FR): Tournaire, date, rooms, listing.
+- [POP (Mérimée): former Impérial hôtel, PA06000074](https://pop.culture.gouv.fr/notice/merimee/PA06000074): villa front and plan.
+- [Wikipedia (fr): Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo): Garnier, Touzet, dates, square, garden.
+- [Historic Hotels Then and Now: Hôtel de Paris](https://historichotelsthenandnow.com/parismontecarlo.html): Dutrou, 1864, rooms, enlargements.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Building types, dates, colours and ornament are well sourced for Nice and Menton; the 400 cm storey is an estimate from one building, window and dome sizes were not found, and Monaco has only the casino and the Hôtel de Paris.
+
+**Denmark and Germany**
+
+### DKDE-1 · Uthland-Frisian and West Schleswig thatched brick house (German *Uthlandfriesisches Haus*; Danish *vestslesvigsk gård* with *arkengab*)
+
+**Category:** Regional or vernacular
+**At a glance:** A long, low red-brick house under steep reed thatch, with a pointed entrance gable on the south side rising almost to the ridge, white-limed cornices and small-paned white windows.
+
+#### 1. Name and local term
+
+English: Uthland-Frisian house; German *Uthlandfriesisches Haus* ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), its entrance gable the *Friesengiebel* ([sanier.de: Friesisch herb, das Friesenhaus](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)). Danish *vestslesvigsk gård*, whose triangular entrance dormer is the *arkengab* ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Style, not building type: one thatched brick range makes farmhouses, captains' houses and town street houses.
+
+#### 2. Regions and period
+
+Germany has the island houses of the Uthlande (the North Frisian Islands, the Halligen and the marshes): Haus Olesen of 1617 is the oldest, Tadsen dates from 1741 ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Haus Olesen, "the oldest house on Föhr", was moved from Alkersum and rebuilt in the garden of the Dr.-Carl-Haeberlin-Friesenmuseum ([museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN)). Denmark has the Tønder marsh, Højer, Møgeltønder, Rømø and Fanø, a tradition credited to Frisian settlers of the 1100s ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Caveat: the article sets the islands' pointed gable against a wider mainland gable ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Højer has a steep front dormer (*frontkvist*) instead of the rounded *arkengab* ([Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+
+#### 3. Building types
+
+- **Farmhouse.** Haus Olesen's loft held hay and grain, and its window sizes showed which end housed people ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
+- **Captain's house.** The Altfriesisches Haus at Keitum, Sylt ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
+- **Town house.** Single long ranges on Højer's streets ([Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Long and low.** An east–west range with its doors on the sheltered south side; the pointed entrance gable reaches just under the ridge ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
+- **Thatch.** Steep reed thatch with turf or heather ridges and eaves cut level ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); hipped ends, brick chimneys in the ridge, the thatch curving round the *arkengab* ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **Variants.** Fanø has round-arched or triangular gable dormers and boarded gables; some street houses have red pantiles (*vingetegl*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); Højer adds slate about 1875–1900 and red interlocking tiles on Bedre Byggeskik (Better Building) houses ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+
+#### 5. Facade
+
+- **Brick skin.** Red brick round an internal post-and-beam frame, not load-bearing, on field-boulder foundations, usually without a cellar; a split half door (*Klöntür*) ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
+- **Brick and joints.** Large old bricks in cross bond, with scraped lime joints sometimes struck white ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); brick arches over the windows ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **German variants.** Whitewashed brick or red clinker; some round-arched window heads ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)).
+
+**Palette:** brick from dark brown-violet to light red ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); white-limed cornices and door surrounds, white windows ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); doors and frames mostly blue or green ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)); green, black and white at Sønderho on Fanø ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+
+#### 6. Signature details
+
+- **Fire gable.** The entrance gable let burning thatch slide off to both sides and kept the way out clear ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
+- **Fire mop.** A long pole with a cloth mop hung on the front to beat out thatch fires ([museum.de](https://www.museum.de/audioguide/80/20/EN)): the kit's signature prop.
+- **Green double door.** A green double panel door of 1670 at Søndergade 11, Højer ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+
+**Street furniture:** not documented online for this style.
+
+#### 7. Typical proportions
+
+- **Windows.** Thin glazing bars, 6–8 panes per sash on older windows, some 3 ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Not measured.** Length, depth, eaves height, roof pitch and wall thickness: not documented online.
+
+**Kit fit:** keep 350 cm and 40 cm until a house is measured. Inference: one storey of brick under a tall thatch module, with the entrance gable as a dormer piece the full height of the roof.
+
+#### 8. Damaged and ruined look
+
+- **Frame survives.** The house stands on its beam frame and could survive a fallen outer wall; the loft was a refuge in storm surges ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
+- **Fire.** No war damage is recorded. Inference: the thatch burns in minutes, leaving the brick shell and ridge chimneys.
+
+#### 9. Weathering and vegetation
+
+- **Lime trim.** Cornice and door-surround limewash is renewed every 5–8 years ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)). Inference: greyed, flaking trim between coats.
+- **Vegetation.** Not documented online.
+
+#### 10. Architects and builders
+
+No builders are named. Haus Olesen is named after its last occupant ([museum.de](https://www.museum.de/audioguide/80/20/EN)); the Altfriesisches Haus was the home of the teacher and chronicler C.P. Hansen ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
+
+#### 11. Real examples
+
+- **Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)**. About 1748, a museum since 1951, with a thatched roof, brick arches over the windows and a green front door ([Kommandørgården museum](https://kommandoergaardmuseum.dk/en)).
+  - Maps: {{MAPS: Kommandørgården, Juvrevej 60, Rømø}}
+  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories)
+  - Images: {{IMAGES: Kommandørgården Rømø stråtag}}
+- **Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)**. A red-brick house of 1804 with an *arkengab* and a bay window (*karnap*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+  - Maps: {{MAPS: Sønderbyvej 32, Møgeltønder}}
+  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories)
+  - Images: {{IMAGES: vestslesvigsk gård arkengab Møgeltønder}}
+- **Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)**. A captain's house, built in 1739 by the page's text though its heading says "seit 1640" ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
+  - Maps: {{MAPS: Altfriesisches Haus, Keitum}}
+  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
+  - Images: {{IMAGES: Altfriesisches Haus Keitum}}
+
+#### 12. Nano Banana 3 prompt
+
+> Kommandørgården at Toftum on the island of Rømø, Denmark, as it stood in the 1930s, with a neighbouring farmhouse along the village lane. Draw long, low houses on an east–west axis with their doors on the south side; red to brown-violet brick in cross bond with white-struck lime joints on a field-boulder base; steep reed thatch with hipped ends and brick chimneys in the ridge; a pointed entrance gable rising almost to the ridge, the thatch curving round it; brick arches over the windows; white-limed cornices; small-paned white windows with thin glazing bars; a green split front door; a long pole with a cloth fire mop hanging on the front. Leave out skylights, plastic windows and concrete roof tiles. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Wikipedia (en): Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house): name, region, dates, layout, gable, construction, door, colours.
+- [SLKS (Danish Agency for Culture and Palaces): Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf): *arkengab*, Danish range, roofs, brick, colours, Sønderbyvej 32.
+- [Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf): thatch, later roofs, brick and joints, lime trim, windows, Søndergade 11.
+- [museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN): fire gable, fire mop, loft, frame, windows, re-erection.
+- [sanier.de: Friesisch herb, das Friesenhaus](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus): *Friesengiebel*, German wall and door variants (general building guide).
+- [Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf): Højer long ranges.
+- [Kommandørgården museum](https://kommandoergaardmuseum.dk/en): date, museum, thatch, arches, green door.
+- [Sylt Marketing: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640): captain's house, conflicting dates, C.P. Hansen.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Materials, colours, the entrance gable and its fire role are well sourced on both sides of the border; no length, height or pitch was found, and the German monument list could not be opened.
+
+### DKDE-2 · Brick Gothic with stepped gables (German *Backsteingotik*; Danish *kamtakkede gavle*; Dutch *Hanze-gevels*)
+
+**Category:** Urban or civic
+**At a glance:** Steep roofs behind brick stepped gables cut with tall pointed blind niches, from Danish and Hanseatic town houses and gates to whitewashed village churches with stepped-gable towers.
+
+#### 1. Name and local term
+
+English: Brick Gothic; German *Backsteingotik* ([en.wikipedia: Brick Gothic](https://en.wikipedia.org/wiki/Brick_Gothic)). Danish *kamtakkede gavle*, stepped gables ([lex.dk: kirke, arkitektur](https://lex.dk/kirke_-_arkitektur)); Deventer's are called "Hanze-gevels", Hanseatic gables ([Overijssel monuments: style introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)). Style, not building type: the same stepped brick gable makes town houses, church towers and porches, town gates, a weigh house and a town hall.
+
+#### 2. Regions and period
+
+Danish Gothic runs from about 1250 to 1550, late Gothic from about 1400 ([lex.dk: kirke](https://lex.dk/kirke_-_arkitektur)), and the Gothic town houses from 1480 to 1550 ([SLKS: Byhusenes arkitekturhistorie](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)). In Holstein brick came first at Oldenburg, Segeberg, Ratzeburg and Lübeck, where St Mary's is the principal church, and Denmark's density of Gothic brick came to match the southern Baltic coast ([en.wikipedia: Brick Gothic](https://en.wikipedia.org/wiki/Brick_Gothic)). The IJssel towns are a western outlier, from Zwolle's Sassenpoort (1409) to Hasselt town hall (1550) ([Overijssel introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)). The stepped gable outlived the Gothic: Flensburg's Nordertor dates from about 1595 ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)), Geerstraat 34 in Kampen from the 17th century ([Rijksmonumentenregister 23034](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/23034)).
+
+#### 3. Building types
+
+- **Town houses.** Danish Gothic town houses ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)) and Deventer's merchant houses ([Overijssel introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **Church additions.** Gothic towers, sacristies and porches added to Romanesque village churches ([lex.dk: kirke](https://lex.dk/kirke_-_arkitektur)).
+- **Civic.** Deventer's weigh house (1528) and Hasselt town hall ([Overijssel introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+
+#### 4. Silhouette and roof
+
+- **Steep roof, stepped gable.** Steep roofs behind stepped gables with blind niches (*blændinger*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)); Gothic work is marked by "spidsbuen og de kamtakkede gavle" (the pointed arch and stepped gables) ([lex.dk: kirke](https://lex.dk/kirke_-_arkitektur)).
+- **IJssel tops.** Ogee tops (*ezelsrug*) and pinnacles ([Overijssel introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)); narrow pinnacled gables lasted in Deventer ([Duizend jaar bouwen](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php)).
+- **Church tower.** Stepped crests with pinnacles, blind arches in the gables and a small ridge turret at Sandager ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
+
+#### 5. Facade
+
+- **Monk brick.** *Munkesten* in monk bond or Polish (Wendish) bond, sometimes banded with chalk or limestone; windows mostly flat-arched inside a blind niche ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
+- **Stone.** Granite ashlar corners on St Mary's towers, Lübeck ([en.wikipedia: Brick Gothic](https://en.wikipedia.org/wiki/Brick_Gothic)); a Bentheim sandstone front with trefoil tracery on the Gotische Huis, Kampen ([Overijssel introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)); stone covers on the steps and decorative wall anchors at Geerstraat 34 ([RM 23034](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/23034)).
+- **White church.** Sandager has a granite Romanesque nave and a late-Gothic brick tower and porch, "i dag" (today) whitewashed under red tile roofs ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
+
+**Palette:** brick (its colour is not given), grey granite, pale chalk or limestone bands; whitewashed churches with red tile roofs, as above.
+
+#### 6. Signature details
+
+- **Blind niches.** Tall pointed-arch niches at Stengade 66, Helsingør ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)); two-part niches on Sandager's tower ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
+- **Gate plaque.** The Nordertor's north face carries Christian IV's arms and the motto "Regna Firmat Pietas" ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)); draw the arms blank.
+- **Later trim.** A stepped gable of 1579 at Stengade 76, Helsingør, ends in a small triangular pediment ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
+
+**Street furniture:** not documented online for this style.
+
+#### 7. Typical proportions
+
+- **Brick.** *Munkesten* about 27 × 13 × 9 cm ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)), "a little larger than modern bricks" ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
+- **Not measured.** Gable heights and widths and tower heights: not documented online. The Sassenpoort's "50. Meters" and "mostly trachyte and tuff" (doubtful figure, check) ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)).
+
+**Kit fit:** keep 350 cm storeys. Estimate: one stretcher plus one header is 27 + 13 = 40 cm, the kit wall, though no wall thickness was found; the stepped gable is a separate piece set on each gable bay.
+
+#### 8. Damaged and ruined look
+
+- **Restored, not ruined.** The Nordertor was restored in 1767, in 1913–14 by Paul Ziegler, who added a clock, and in the 1990s, when the clock was removed, so the 1930s gate had its clock ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)); Brink 69, Deventer, is a reconstruction ([Overijssel introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php)).
+- **How it fails.** No war damage is recorded. Inference: stepped gables and thick walls outlast a roof fire and stand as saw-toothed outlines.
+
+#### 9. Weathering and vegetation
+
+- **Weathering.** Not documented online. Inference: soot and lichen on the brick, patchy whitewash on village churches.
+- **Vegetation.** Not documented online.
+
+#### 10. Architects and builders
+
+Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikipedia: Brick Gothic](https://en.wikipedia.org/wiki/Brick_Gothic)); Paul Ziegler restored the Nordertor ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)). The masons are not named.
+
+#### 11. Real examples
+
+- **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
+  - Maps: {{MAPS: Stengade 66, Helsingør}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stengade 66 Helsingør".
+  - Images: {{IMAGES: gotisk kamtakket gavl Stengade Helsingør}}
+- **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
+  - Maps: {{MAPS: Sandager Kirke, Sandager}}
+  - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; parent categories include White churches in Denmark)
+  - Images: {{IMAGES: Sandager Kirke hvidkalket}}
+- **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)).
+  - Maps: {{MAPS: Nordertor, Flensburg}}
+  - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
+  - Images: {{IMAGES: Nordertor Flensburg Treppengiebel}}
+- **Sassenpoort, Sassenstraat 51, Zwolle (Overijssel, Netherlands)**. Begun in 1409, with corner towers and a machicolation; its dormers and neo-Gothic clock spire date from the 1893–98 restoration ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)).
+  - Maps: {{MAPS: Sassenpoort, Sassenstraat 51, Zwolle}}
+  - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; parent categories include City gates in Zwolle)
+  - Images: {{IMAGES: Sassenpoort Zwolle}}
+
+#### 12. Nano Banana 3 prompt
+
+> Stengade in Helsingør, Denmark, as it stood in the 1930s, with the Gothic town house at Stengade 66 as the hero building. Draw a steep roof behind a brick stepped gable; tall pointed-arch blind niches running up the gable; large monk bricks laid in monk bond; pale chalk or limestone bands across the brick; flat-arched windows set inside the blind niches; a pointed-arch doorway; next door a stepped gable of 1579 ending in a small triangular pediment. Leave out curved Dutch gables, plastic windows and modern shop signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [SLKS: Byhusenes arkitekturhistorie 1480–1930](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf): Gothic town houses, roofs, niches, brick and bond, windows, Stengade 66 and 76.
+- [lex.dk: kirke, arkitektur](https://lex.dk/kirke_-_arkitektur): Danish term, dates, church additions, pointed arch.
+- [lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke): tower, porch, niches, pinnacles, whitewash, red tiles.
+- [Wikipedia (en): Brick Gothic](https://en.wikipedia.org/wiki/Brick_Gothic): German term, Holstein and Lübeck, Danish density, granite corners, 1173.
+- [Wikipedia (en): Nordertor](https://en.wikipedia.org/wiki/Nordertor): date, gables, plaque, restorations, clock.
+- [Wikipedia (en): Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort): date, towers, 1893–98 roofline, doubtful height and material.
+- [DBNL: Overijssel monuments, style introduction](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php): "Hanze-gevels", IJssel dates, ogee tops, pinnacles, tracery, Brink 69.
+- [DBNL: Duizend jaar bouwen](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php): late pinnacled gables in Deventer.
+- [Rijksmonumentenregister 23034: Geerstraat 34, Kampen](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/23034): 17th-century stepped gable, stone step covers, wall anchors.
+
+#### 14. Confidence
+
+**Confidence: Medium.** The Danish and Dutch sides are documented by named buildings and official texts; the German side rests on encyclopedia pages, no gable or tower was measured, and whether churches were whitewashed outside before 1940 is not documented.
+
+### Not documented online: the Alps, the Riviera, the Basque coast and the Danish border
+
+- **Chalet eaves, balconies and storeys (FRCH-1).** Eaves overhang, balcony depth, storey heights, the Valais roof pitch and stone-slab sizes. Look in: the draft Evolène building rules (RCCZ, not yet published); the ISOS sheets for Evolène and Grimentz; the Ballenberg open-air museum; *Die Bauernhäuser der Schweiz* (Valais and Vaud volumes); the Auvergne-Rhône-Alpes Inventaire dossiers on Megève; Megève's inventory of 280 dwellings.
+- **Le Même's chalet addresses and the Grand Chalet's figures (FRCH-1).** Only names and dates were found, and the Grand Chalet's "27.0 m by 19.5 m" is ambiguous. Look in: the Megève Inventaire dossiers; Mérimée notice PA00135663; measure at Rossinière.
+- **Painted-town storeys, windows and frontages (FRIT-1).** Old Nice, Menton and Liguria, and what Menton's 1.20 m *store* means. Look in: the Menton PSMV presentation report (a .doc file) and the end of the regulation (after article 11-18); the Vieux-Nice part of Nice's heritage plan; Genoa's *piano del colore*.
+- **Villefranche-sur-Mer and Monaco-Ville (FRIT-1).** Neither was described by an opened source. Look in: their heritage plans or on site.
+- **Basque roof pitch, openings and storeys (FRES-1).** Also Guéthary street addresses, Gipuzkoa examples other than Igartubeiti and its exact location, and neo-Basque villas at San Sebastián. Look in: the Musée basque, Bayonne; the Getxo architecture guide; the Gipuzkoa heritage service; the Kobie study of Manuel María Smith.
+- **The trade-colour code (FRES-1).** Red, green and blue by trade is a popular claim against the CAUE's plain "red or green". Look in: the Musée basque, Bayonne.
+- **Ainhoa and Espelette (FRES-1).** No opened source describes their houses, though Commons has [Commons: Category:Ainhoa](https://commons.wikimedia.org/wiki/Category:Ainhoa) (62 files), [Commons: Category:Espelette](https://commons.wikimedia.org/wiki/Category:Espelette) (42 files) and [Commons: File:Espelette Euskadi.jpg](https://commons.wikimedia.org/wiki/File:Espelette_Euskadi.jpg) (caption: Espelette house front hung with drying peppers; photo 17 August 2007). Look in: CAUE 64 village studies.
+- **Palace storeys, windows, domes and colours (FRMC-1).** Measured figures for the Negresco, the Régina and the Menton palaces; dates and architects of the Hôtel de Paris enlargements; Monaco beyond the casino square; Cannes and the Italian Riviera. Look in: the Archives municipales of Nice and Menton; the Archives du Palais princier, Monaco; the Mérimée notices for the Régina and the Menton palaces.
+- **Which "Riviera Palace" Biasini built in 1897 (FRMC-1).** Menton's is by Gléna and Marsang; Commons has [Commons: File:Beausoleil, ancien hôtel Riviera Palace.jpg](https://commons.wikimedia.org/wiki/File:Beausoleil,_ancien_h%C3%B4tel_Riviera_Palace.jpg) (caption only a Mérimée template, PA00080928). Look in: Mérimée PA00080928.
+- **Frisian house dimensions (DKDE-1).** Length, depth, eaves height, roof pitch and wall thickness; Tadsen's location; which Højer addresses are thatched long houses; whale-jaw fences on Rømø. Look in: the Kreis Nordfriesland monument list (blocked to the fetch tool); the Söl'ring Museen; measure Kommandørgården or the Keitum house.
+- **Gable and tower sizes, Lübeck and the German side (DKDE-2).** Gable heights and widths, tower heights, the Sassenpoort's real height and material, and the Schiffergesellschaft's date and gable (Commons: [Commons: Category:Schiffergesellschaft](https://commons.wikimedia.org/wiki/Category:Schiffergesellschaft), 37 files, whose parent categories include "Built in Schleswig-Holstein in 1535" and "Stepped gables in Lübeck"). Look in: Rijksmonumenten building surveys; de.wikipedia "Backsteingotik"; the Run 2 Germany notes for Lower Rhine and Westphalian gables.
+- **Whitewashed churches before 1940 (DKDE-2).** When Danish village churches were first whitewashed outside; only Sandager's present state was found, and a study of limewash covers interiors only ([Wienberg 2023: Vita kyrkoväggar](https://lup.lub.lu.se/search/files/167206759/Ale2023JesWVitaKyrkov_ggar.pdf)). Look in: Nationalmuseet's *Danmarks Kirker*.
+- **The Danish style name *teglstensgotik* (DKDE-2).** Not found on an opened page. Look in: lex.dk or Den Store Danske.
+- **Street furniture south and north.** Ligurian, Basque, Monegasque and West Schleswig street furniture before 1940. Look in: town archives and postcard collections.
