@@ -8,8 +8,8 @@ Everything researched so far is in **[docs/architecture-library/](docs/architect
 | Run | Scope | Status |
 | --- | --- | --- |
 | 1 | Netherlands, Belgium, Luxembourg, France and Denmark | Done, 17 December 2026: 57 styles |
-| 2 | Germany, Austria and Switzerland | Next |
-| 3 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia | Planned |
+| 2 | Germany, Austria and Switzerland | Done, 18 December 2026: 42 styles |
+| 3 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia | Next |
 | 4 | WW2 Western Front villages, 1944–45 | Done, 16 December 2026: 22 village types |
 
 Each run has its own folder, with the report split into chapter files, one file per style or village type, and the CSV files beside them.

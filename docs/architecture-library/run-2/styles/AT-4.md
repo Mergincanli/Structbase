@@ -1,0 +1,117 @@
+[Architecture library](../../README.md) › [Run 2](../README.md) › [Austria](../03_austria.md) › AT-4
+
+# AT-4 · Four-sided courtyard farm of Upper and Lower Austria (*Vierkanthof*, *Vierkanter*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Regional or vernacular | Austria | Medium | No |
+
+Data: the `AT-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** A whole farm built as one closed square of two-storey wings round a courtyard, its ridge running unbroken at one height round all four sides, in bare brick, stone or render with white window surrounds ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof); [Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+
+## 1. Name and local term
+
+Four-sided courtyard farm: *Vierkanthof*, in Austria also *Vierkanter* ("four-edger"), "conceived as a single enclosed building body", unlike the four-sided *Vierseithof*, which is open at its corners ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)). Style, not building type: a regional way of building the whole farm as one closed ring under one continuous roof, with regional wall finishes. Run 4's BAV-2 covers the Alpine single-ridge and pair farms, not this one.
+
+## 2. Regions and period
+
+Upper and Lower Austria, above all the Linz, Wels, Steyr and Amstetten area; the largest farms stand in the Mostviertel and the eastern Traunviertel, while the *Vierseithof* dominates the Innviertel and Hausruckviertel ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)). Gunter Dimt puts the zone "from Ybbs in the east to Wels in the west", with the Florianer Land as a centre by the mid-19th century, and says cider built the farms ("Diese Häuser hat der Most gebaut") ([denkmal 28](https://noe.gv.at/noe/Kunst-Kultur/denkmal_Band_28.pdf)). The regular form dates from the 18th century and was the main form in the 19th ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+
+## 3. Building types
+
+- **One ring, many uses.** The dwelling (*Hausstock*) takes one-eighth to one-quarter of the ring, the rest stables, barn and granary; a press house often stood beside the farm ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+- **Rooms at Stübing.** A tiled parlour (*Stube*) beside a smoke kitchen with open hearth, a cider press room opposite, bedrooms upstairs and a grain loft (*Schüttboden*) in the Stübing farm ([Museum Joanneum: Vierkanthof](https://www.museum-joanneum.at/en/open-air-museum/discover/museum-grounds/valley-of-stories/oberoesterreich/vierkanthof)).
+
+## 4. Silhouette and roof
+
+- **Closed square.** Four wings with the ridge at one height on all four sides, usually two storeys, occasionally one, and a perimeter of up to about 200 m in the Mostviertel and Traunviertel ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)).
+- **Unbroken ridge.** The continuous ridge line (*durchlaufende Firstlinie*) is the defining feature, and the eaves overhang both the courtyard and the outer side ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+- **Hard roofs.** First straw; after the railway of 1858, roofs near the line had to be tiled, and later roofs were made hard against fire ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)). Pitch, corner form and tile type not documented.
+
+## 5. Facade
+
+- **Brick or stone.** Stone by region or brick: clay brick until about the mid-19th century, then fired brick, whose making Italian workers on the Westbahn introduced; bare brick farms with white-painted surrounds (*Faschen*) survive round St. Valentin and Haag ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)).
+- **Striped fronts.** Fired and unfired bricks in alternate bands, the unfired ones plastered and limewashed; grey fired brick in the plinth in the Florianer Landl; granite in the Mühlviertel, sandstone chips in the Kremstal, conglomerate in the Almtal ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)); striped masonry is captioned on a farm at Hofkirchen bei St. Valentin ([denkmal 28](https://noe.gv.at/noe/Kunst-Kultur/denkmal_Band_28.pdf)).
+- **Two textures.** At Stübing, sgraffito or scratched render below and herringbone brick (*opus spicatum*) above ([Museum Joanneum: Vierkanthof](https://www.museum-joanneum.at/en/open-air-museum/discover/museum-grounds/valley-of-stories/oberoesterreich/vierkanthof)).
+- **Town manners.** Box windows (*Kastenfenster*), window grilles, roughcast and sgraffito, and rendered fronts in the urban manner from 1870 ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)) and historicist, classicist, Baroque or Art Nouveau detail ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)).
+
+**Palette:** pale *Seitenstettner Gelb* (#FFE8A6) with white surrounds on Mostviertel farms ([Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb)), a paler cousin of ATCZ-1's yellow; bare brick with white surrounds and exposed granite ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)); grey plinth brick and limewash ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+
+## 6. Signature details
+
+- **Decorated gateway.** The gate arch (*Torbogen*) carries sun symbols, diamond patterns, little gables and coats of arms ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)); draw the arms as blank cartouches.
+- **Sparrow grilles.** Ventilation openings (*Spatzengitter*) in the granary wall, iron window grilles, and vaulted cattle halls of three to five aisles inside ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+
+**Street furniture:** none documented; the sourced surroundings are the meadow orchard of cider trees and the press house beside the farm ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)), for which see ATCZ-2.
+
+## 7. Typical proportions
+
+- **House fronts.** Small under 30 m with 6 to 10 window axes, medium 30 to 40 m, large 40 to 60 m with usually 15 to 20 axes; Maier in der Hilm has 21 axes and 2,750 m² of built area ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+- **Thick walls.** At least 0.5 m and up to 1 m ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)).
+- **Not documented.** Storey, eaves and ridge heights, wing depth, courtyard size and gate size.
+
+**Kit fit:** The 350 cm storey is an assumption until measured, giving eaves at about 700 cm. Estimates: window axes run about 3 m apart (50 m ÷ 17 axes = 2.9 m), so the dwelling front takes four axes to every three 400 cm bays (300 cm each), while barn and stable wings keep 400 cm bays; the largest farm, 200 m round, is about 50 m a side, 12 to 13 bays per wing; walls need a thick variant of 50 to 100 cm with deep reveals; the gate is estimated at one bay under a round arch (not measured).
+
+## 8. Damaged and ruined look
+
+- **Mostly spared.** The front stood at St. Pölten in late April 1945, Army Group South surrendered at Steyr on 7 May and the Enns became the demarcation line; the Waidhofen chronicle records no fires from fighting or air attack on villages or farms, but isolated farmsteads were especially exposed to looting ([Zambal: Waidhofen 1938–1945](https://login.waidhofen.at/getmedia/4794/3)).
+- **Soviet requisition.** Soviet troops took animals, machines and seed, and timber was allotted to repair war-damaged farmhouses, place and kind of damage not stated ([Zankl 2005](https://login.waidhofen.at/media/stadtarchiv/1741779640-vom-bauern-zum-landwirt-pdf.pdf)). Estimate: an intact ring with empty stalls and a forced gate rather than a ruin.
+- **Under the render.** Rubble, clay brick, fired brick or rammed walls of clay, straw, stone and wood waste; vaulted stalls ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)). Estimate: render falls away to striped brick and stone, and unfired clay brick slumps where rain gets in.
+- **Peacetime fire.** The Dorferhof at Weistrach was rebuilt in 1901 after a fire ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)). Estimate: a roof fire runs round the continuous ring and leaves a square of thick walls with the vaulted stalls standing.
+
+## 9. Weathering and vegetation
+
+- **Meadow orchards.** Fruit trees round the farms, planted on Maria Theresa's order of 1763, for cider sold to Linz, Wels, Tulln and Vienna ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
+- **Not documented.** Moss, lichen and the ageing of render and limewash.
+
+## 10. Architects and builders
+
+- **Anonymous master builders** and the Italian brickmakers of the Westbahn era ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)).
+- **A model in stone.** Seitenstetten Abbey, 160 × 90 m, is called the "Vierkanter Gottes" and named as a probable model for the farms ([denkmal 28](https://noe.gv.at/noe/Kunst-Kultur/denkmal_Band_28.pdf)).
+
+## 11. Real examples
+
+- **Zehetnergut, Gemering, St. Florian (Upper Austria)**. Called the largest four-sided farm in Upper Austria; an image credit gives a rebuilding of 1867 ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)); war damage not checked.
+  - Maps: [Google Maps: Zehetnergut, Gemering, St. Florian](https://www.google.com/maps/search/?api=1&query=Zehetnergut,+Gemering,+St.+Florian)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zehetnergut".
+  - Images: [Google Images: Vierkanthof Zehetnergut St. Florian](https://www.google.com/search?tbm=isch&q=Vierkanthof+Zehetnergut+St.+Florian)
+- **Maier in der Hilm, St. Valentin (Lower Austria)**. A large farm with 21 window axes and 2,750 m² of built area ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)); war damage not checked.
+  - Maps: [Google Maps: Maier in der Hilm, St. Valentin](https://www.google.com/maps/search/?api=1&query=Maier+in+der+Hilm,+St.+Valentin)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maier in der Hilm".
+  - Images: [Google Images: Vierkanter Maier in der Hilm St. Valentin](https://www.google.com/search?tbm=isch&q=Vierkanter+Maier+in+der+Hilm+St.+Valentin)
+- **Vierkanthof Oberweitrag 13, Altenberg bei Linz (Upper Austria)**. A listed farm, known here only from its Commons category under the heritage monuments of Altenberg bei Linz ([Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13)); date and war history not checked.
+  - Maps: [Google Maps: Oberweitrag 13, Altenberg bei Linz](https://www.google.com/maps/search/?api=1&query=Oberweitrag+13,+Altenberg+bei+Linz)
+  - Commons: [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) (category, 3 files, dates not checked; pick photographs from before 1945)
+  - Images: [Google Images: Vierkanthof Oberweitrag Altenberg bei Linz](https://www.google.com/search?tbm=isch&q=Vierkanthof+Oberweitrag+Altenberg+bei+Linz)
+- **Vierkanthof from St. Ulrich bei Steyr (Schwarzmaier-Hof), Österreichisches Freilichtmuseum, Stübing (Styria)**. A complete two-storey farm, moved for a reservoir after 1966 and re-erected: museum fabric, not the farm in place; the museum dates it 1577/1892 in one line and to the 18th century in its text ([Museum Joanneum: Vierkanthof](https://www.museum-joanneum.at/en/open-air-museum/discover/museum-grounds/valley-of-stories/oberoesterreich/vierkanthof); [Lipp 1971](https://www.zobodat.at/pdf/JOM_116b_0092.pdf)).
+  - Maps: [Google Maps: Österreichisches Freilichtmuseum Stübing](https://www.google.com/maps/search/?api=1&query=%C3%96sterreichisches+Freilichtmuseum+St%C3%BCbing)
+  - Commons: [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr) (category, 31 files, filed under Buildings in Österreichisches Freilichtmuseum; dates not checked, pick photographs from before 1945) · [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria) (type category, 45 files, none dated before 1946)
+  - Images: [Google Images: Vierkanthof St. Ulrich bei Steyr Stübing](https://www.google.com/search?tbm=isch&q=Vierkanthof+St.+Ulrich+bei+Steyr+St%C3%BCbing)
+
+## 12. Nano Banana 3 prompt
+
+> A large Vierkanthof, a four-sided farm, in the farmland round St. Valentin in Lower Austria, as it stood in the late 1930s, before wartime damage. Draw one closed square of two-storey wings round a courtyard, its tiled ridge running unbroken at one height round all four sides, the eaves overhanging inside and out. Give the dwelling front about twenty close-set window axes, box windows in white-painted surrounds on bare brick walls and iron grilles on the ground floor; make the rest stables, barn and granary, with small sparrow-grille vents. Put a round-arched gateway in the front with a sun symbol, diamond patterns and a little gable over a blank cartouche. Surround the farm with a meadow orchard. Leave out tractors, satellite dishes and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof) (a copy of the German Wikipedia article, so Wikipedia): the closed ring, regions, ridge, storeys, perimeter, walls, materials, gate motifs, builders, Zehetnergut.
+- [TU Wien: Huber 2021, Umnutzung und Sanierung von Vierkanthöfen (PDF)](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf): period, plan shares, roofs, striped walls, façade elements, front sizes, vaults, orchards, Maier in der Hilm, Dorferhof.
+- [Land Niederösterreich: denkmal 28, Most- und Eisenstraße (PDF)](https://noe.gv.at/noe/Kunst-Kultur/denkmal_Band_28.pdf): the Ybbs to Wels zone, cider wealth, Hofkirchen caption, Seitenstetten.
+- [Museum Joanneum: Vierkanthof, St. Ulrich near Steyr](https://www.museum-joanneum.at/en/open-air-museum/discover/museum-grounds/valley-of-stories/oberoesterreich/vierkanthof) and [Lipp 1971 (PDF)](https://www.zobodat.at/pdf/JOM_116b_0092.pdf): the Stübing farm, its rooms, walls, dates and move.
+- [Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb): *Seitenstettner Gelb* and white *Faschen*.
+- [Zambal: Waidhofen 1938–1945, chapter 20 (PDF)](https://login.waidhofen.at/getmedia/4794/3) and [Zankl 2005, Vom Bauern zum Landwirt (PDF)](https://login.waidhofen.at/media/stadtarchiv/1741779640-vom-bauern-zum-landwirt-pdf.pdf), from the Waidhofen city archive: the end of the war, looting, requisition and repairs.
+- [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr), [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) and [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria): checked by metadata only.
+
+## 14. Confidence
+
+**Confidence: Medium.** Plan, ridge, materials, front sizes, colours and the 1945 story of the Mostviertel are sourced; roof pitch, storey and eaves heights, wing depth and gate size are not documented, and none of the named farms has a verified photograph from before 1945.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **AT-4 four-sided farm: roof pitch and corner form, storey, eaves and ridge heights, wing depth, courtyard and gate sizes, any 1945 damage in the farm belt (air raids round St. Valentin and Amstetten, farms burnt west of St. Pölten), and a dated photograph of a named farm from before 1945.** Look in the Stübing open-air museum's documentation of the Schwarzmaier-Hof; the measured drawings in Huber 2021 (TU Wien); Land Niederösterreich's "Baukulturerbe Niederösterreich" poster series, which plans a four-sided-farm topic; the Austrian Academy of Sciences' air-raid database (daacda.acdh.oeaw.ac.at); the local chronicles of St. Valentin, Haag and Amstetten; or measure the Stübing farm.
+
+More gaps that apply here: [Not documented online › Austria](../10_not-documented-online.md#austria).

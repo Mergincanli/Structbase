@@ -74,6 +74,62 @@
    ]
   },
   {
+   "run": 2,
+   "title": "Germany, Austria and Switzerland",
+   "status": "Done",
+   "date": "18 December 2026",
+   "schema": "styles",
+   "folder": "run-2",
+   "entries": "run-2/run2_styles.csv",
+   "examples": "run-2/run2_examples.csv",
+   "entry_word": "style",
+   "entries_word": "styles",
+   "count": 42,
+   "example_count": 144,
+   "chapters": [
+    {
+     "title": "How to read this library",
+     "file": "run-2/01_how-to-read-this-library.md"
+    },
+    {
+     "title": "Germany",
+     "file": "run-2/02_germany.md"
+    },
+    {
+     "title": "Austria",
+     "file": "run-2/03_austria.md"
+    },
+    {
+     "title": "Switzerland",
+     "file": "run-2/04_switzerland.md"
+    },
+    {
+     "title": "Shared styles: Germany, Austria and Switzerland",
+     "file": "run-2/05_shared-germany-austria-switzerland.md"
+    },
+    {
+     "title": "Shared styles: the southern Alps and the Baltic coast",
+     "file": "run-2/06_shared-southern-alps-baltic-coast.md"
+    },
+    {
+     "title": "Shared styles: Germany and Austria with Czechia and Hungary",
+     "file": "run-2/07_shared-germany-austria-with-czechia-hungary.md"
+    },
+    {
+     "title": "Local spotlights",
+     "file": "run-2/08_local-spotlights.md"
+    },
+    {
+     "title": "Finish: from styles to kits",
+     "file": "run-2/09_finish.md"
+    },
+    {
+     "title": "Not documented online: things to research on the street yourself",
+     "file": "run-2/10_not-documented-online.md"
+    }
+   ]
+  },
+  {
    "run": 4,
    "title": "WW2 Western Front villages, 1944–45",
    "status": "Done",
@@ -140,13 +196,8 @@
  ],
  "planned": [
   {
-   "num": 2,
-   "status": "Next",
-   "title": "Germany, Austria and Switzerland"
-  },
-  {
    "num": 3,
-   "status": "Planned",
+   "status": "Next",
    "title": "Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia"
   }
  ],
@@ -1116,6 +1167,713 @@
    "chapter": "Local spotlights",
    "chapter_file": "run-1/10_local-spotlights.md",
    "file": "run-1/styles/SP-4.md"
+  },
+  "2:DE-1": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1770,
+    1770
+   ],
+   "eras": [
+    "1700–1869"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-1.md"
+  },
+  "2:DE-2": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1532,
+    1933
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-2.md"
+  },
+  "2:DE-3": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1685,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-3.md"
+  },
+  "2:DE-4": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1862,
+    1925
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-4.md"
+  },
+  "2:DE-5": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1892,
+    1939
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-5.md"
+  },
+  "2:DE-6": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1910,
+    1937
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-6.md"
+  },
+  "2:DE-7": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1883,
+    1927
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-7.md"
+  },
+  "2:DE-8": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1850,
+    1932
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Germany",
+   "chapter_file": "run-2/02_germany.md",
+   "file": "run-2/styles/DE-8.md"
+  },
+  "2:AT-1": {
+   "countries": [
+    "Austria"
+   ],
+   "years": [
+    1829,
+    1900
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Austria",
+   "chapter_file": "run-2/03_austria.md",
+   "file": "run-2/styles/AT-1.md"
+  },
+  "2:AT-2": {
+   "countries": [
+    "Austria"
+   ],
+   "years": [
+    1895,
+    1920
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Austria",
+   "chapter_file": "run-2/03_austria.md",
+   "file": "run-2/styles/AT-2.md"
+  },
+  "2:AT-3": {
+   "countries": [
+    "Austria"
+   ],
+   "years": [
+    1919,
+    1934
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Austria",
+   "chapter_file": "run-2/03_austria.md",
+   "file": "run-2/styles/AT-3.md"
+  },
+  "2:AT-4": {
+   "countries": [
+    "Austria"
+   ],
+   "years": [
+    1700,
+    1866
+   ],
+   "eras": [
+    "1700–1869"
+   ],
+   "chapter": "Austria",
+   "chapter_file": "run-2/03_austria.md",
+   "file": "run-2/styles/AT-4.md"
+  },
+  "2:AT-5": {
+   "countries": [
+    "Austria"
+   ],
+   "years": [
+    1882,
+    1938
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Austria",
+   "chapter_file": "run-2/03_austria.md",
+   "file": "run-2/styles/AT-5.md"
+  },
+  "2:AT-6": {
+   "countries": [
+    "Austria"
+   ],
+   "years": [
+    1892,
+    1930
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Austria",
+   "chapter_file": "run-2/03_austria.md",
+   "file": "run-2/styles/AT-6.md"
+  },
+  "2:CH-1": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1266,
+    1932
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Switzerland",
+   "chapter_file": "run-2/04_switzerland.md",
+   "file": "run-2/styles/CH-1.md"
+  },
+  "2:CH-2": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1684,
+    1883
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Switzerland",
+   "chapter_file": "run-2/04_switzerland.md",
+   "file": "run-2/styles/CH-2.md"
+  },
+  "2:CH-3": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1500,
+    1839
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Switzerland",
+   "chapter_file": "run-2/04_switzerland.md",
+   "file": "run-2/styles/CH-3.md"
+  },
+  "2:CH-4": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1830,
+    1914
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Switzerland",
+   "chapter_file": "run-2/04_switzerland.md",
+   "file": "run-2/styles/CH-4.md"
+  },
+  "2:CH-5": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1794,
+    1930
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Switzerland",
+   "chapter_file": "run-2/04_switzerland.md",
+   "file": "run-2/styles/CH-5.md"
+  },
+  "2:CH-6": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1895,
+    1935
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Switzerland",
+   "chapter_file": "run-2/04_switzerland.md",
+   "file": "run-2/styles/CH-6.md"
+  },
+  "2:CH-7": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1882,
+    1920
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Switzerland",
+   "chapter_file": "run-2/04_switzerland.md",
+   "file": "run-2/styles/CH-7.md"
+  },
+  "2:DEAT-1": {
+   "countries": [
+    "Germany",
+    "Austria"
+   ],
+   "years": [
+    1500,
+    1920
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany, Austria and Switzerland",
+   "chapter_file": "run-2/05_shared-germany-austria-switzerland.md",
+   "file": "run-2/styles/DEAT-1.md"
+  },
+  "2:DEAT-2": {
+   "countries": [
+    "Germany",
+    "Austria"
+   ],
+   "years": [
+    1488,
+    1732
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Shared styles: Germany, Austria and Switzerland",
+   "chapter_file": "run-2/05_shared-germany-austria-switzerland.md",
+   "file": "run-2/styles/DEAT-2.md"
+  },
+  "2:DEAT-3": {
+   "countries": [
+    "Germany",
+    "Austria"
+   ],
+   "years": [
+    1700,
+    1935
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany, Austria and Switzerland",
+   "chapter_file": "run-2/05_shared-germany-austria-switzerland.md",
+   "file": "run-2/styles/DEAT-3.md"
+  },
+  "2:DEAT-4": {
+   "countries": [
+    "Germany",
+    "Austria"
+   ],
+   "years": [
+    1874,
+    1933
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany, Austria and Switzerland",
+   "chapter_file": "run-2/05_shared-germany-austria-switzerland.md",
+   "file": "run-2/styles/DEAT-4.md"
+  },
+  "2:DECH-1": {
+   "countries": [
+    "Germany",
+    "Switzerland"
+   ],
+   "years": [
+    1422,
+    1911
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Shared styles: Germany, Austria and Switzerland",
+   "chapter_file": "run-2/05_shared-germany-austria-switzerland.md",
+   "file": "run-2/styles/DECH-1.md"
+  },
+  "2:DECH-2": {
+   "countries": [
+    "Germany",
+    "Switzerland"
+   ],
+   "years": [
+    1909,
+    1933
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany, Austria and Switzerland",
+   "chapter_file": "run-2/05_shared-germany-austria-switzerland.md",
+   "file": "run-2/styles/DECH-2.md"
+  },
+  "2:ATCH-1": {
+   "countries": [
+    "Austria",
+    "Switzerland"
+   ],
+   "years": [
+    1499,
+    1800
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Shared styles: Germany, Austria and Switzerland",
+   "chapter_file": "run-2/05_shared-germany-austria-switzerland.md",
+   "file": "run-2/styles/ATCH-1.md"
+  },
+  "2:CHIT-1": {
+   "countries": [
+    "Switzerland",
+    "Italy"
+   ],
+   "years": [
+    1492,
+    1599
+   ],
+   "eras": [
+    "Before 1700"
+   ],
+   "chapter": "Shared styles: the southern Alps and the Baltic coast",
+   "chapter_file": "run-2/06_shared-southern-alps-baltic-coast.md",
+   "file": "run-2/styles/CHIT-1.md"
+  },
+  "2:CHIT-2": {
+   "countries": [
+    "Switzerland",
+    "Italy"
+   ],
+   "years": [
+    1556,
+    1799
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Shared styles: the southern Alps and the Baltic coast",
+   "chapter_file": "run-2/06_shared-southern-alps-baltic-coast.md",
+   "file": "run-2/styles/CHIT-2.md"
+  },
+  "2:DEPL-1": {
+   "countries": [
+    "Germany",
+    "Poland"
+   ],
+   "years": [
+    1875,
+    1915
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the southern Alps and the Baltic coast",
+   "chapter_file": "run-2/06_shared-southern-alps-baltic-coast.md",
+   "file": "run-2/styles/DEPL-1.md"
+  },
+  "2:DEPL-2": {
+   "countries": [
+    "Germany",
+    "Poland"
+   ],
+   "years": [
+    1793,
+    1918
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: the southern Alps and the Baltic coast",
+   "chapter_file": "run-2/06_shared-southern-alps-baltic-coast.md",
+   "file": "run-2/styles/DEPL-2.md"
+  },
+  "2:DECZ-1": {
+   "countries": [
+    "Germany",
+    "Czechia"
+   ],
+   "years": [
+    1580,
+    1799
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Shared styles: Germany and Austria with Czechia and Hungary",
+   "chapter_file": "run-2/07_shared-germany-austria-with-czechia-hungary.md",
+   "file": "run-2/styles/DECZ-1.md"
+  },
+  "2:DECZ-2": {
+   "countries": [
+    "Germany",
+    "Czechia"
+   ],
+   "years": [
+    1566,
+    1922
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany and Austria with Czechia and Hungary",
+   "chapter_file": "run-2/07_shared-germany-austria-with-czechia-hungary.md",
+   "file": "run-2/styles/DECZ-2.md"
+  },
+  "2:ATCZ-1": {
+   "countries": [
+    "Austria",
+    "Czechia"
+   ],
+   "years": [
+    1770,
+    1930
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany and Austria with Czechia and Hungary",
+   "chapter_file": "run-2/07_shared-germany-austria-with-czechia-hungary.md",
+   "file": "run-2/styles/ATCZ-1.md"
+  },
+  "2:ATCZ-2": {
+   "countries": [
+    "Austria",
+    "Czechia"
+   ],
+   "years": [
+    1400,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany and Austria with Czechia and Hungary",
+   "chapter_file": "run-2/07_shared-germany-austria-with-czechia-hungary.md",
+   "file": "run-2/styles/ATCZ-2.md"
+  },
+  "2:ATCZ-3": {
+   "countries": [
+    "Austria",
+    "Czechia"
+   ],
+   "years": [
+    1700,
+    1930
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany and Austria with Czechia and Hungary",
+   "chapter_file": "run-2/07_shared-germany-austria-with-czechia-hungary.md",
+   "file": "run-2/styles/ATCZ-3.md"
+  },
+  "2:ATHU-1": {
+   "countries": [
+    "Austria",
+    "Hungary"
+   ],
+   "years": [
+    1798,
+    1935
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Germany and Austria with Czechia and Hungary",
+   "chapter_file": "run-2/07_shared-germany-austria-with-czechia-hungary.md",
+   "file": "run-2/styles/ATHU-1.md"
+  },
+  "2:SP-1": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1901,
+    1901
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-2/08_local-spotlights.md",
+   "file": "run-2/styles/SP-1.md"
+  },
+  "2:SP-2": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1922,
+    1931
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-2/08_local-spotlights.md",
+   "file": "run-2/styles/SP-2.md"
+  },
+  "2:SP-3": {
+   "countries": [
+    "Germany"
+   ],
+   "years": [
+    1901,
+    1914
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-2/08_local-spotlights.md",
+   "file": "run-2/styles/SP-3.md"
+  },
+  "2:SP-4": {
+   "countries": [
+    "Switzerland"
+   ],
+   "years": [
+    1332,
+    1898
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-2/08_local-spotlights.md",
+   "file": "run-2/styles/SP-4.md"
   },
   "4:NOR-1": {
    "countries": [

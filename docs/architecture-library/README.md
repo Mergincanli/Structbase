@@ -9,8 +9,8 @@ A reference library of real European building styles and WW2-era village types, 
 | Run | Scope | Status | Entries | Folder |
 | --- | --- | --- | --- | --- |
 | 1 | Netherlands, Belgium, Luxembourg, France and Denmark | Done, 17 December 2026 | 57 styles, 178 example places | [run-1/](run-1/README.md) |
-| 2 | Germany, Austria and Switzerland | Next | | |
-| 3 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia | Planned | | |
+| 2 | Germany, Austria and Switzerland | Done, 18 December 2026 | 42 styles, 144 example places | [run-2/](run-2/README.md) |
+| 3 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia | Next | | |
 | 4 | WW2 Western Front villages, 1944–45 | Done, 16 December 2026 | 22 village types, 82 example places | [run-4/](run-4/README.md) |
 
 ## Visual browser

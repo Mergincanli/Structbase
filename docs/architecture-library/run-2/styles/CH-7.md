@@ -1,0 +1,116 @@
+[Architecture library](../../README.md) › [Run 2](../README.md) › [Switzerland](../04_switzerland.md) › CH-7
+
+# CH-7 · Alpine railway: Rhaetian Railway and Gotthard viaducts, galleries and stations (*Viadukt*, *Kehrtunnel*, *Galerie*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Industrial or infrastructure 1870–1939 | Switzerland | Medium | No |
+
+Data: the `CH-7` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** Curving stone viaducts of short round arches on very tall, slender piers that run straight into tunnels in the cliff, with spiral tunnels, avalanche galleries, masonry portals and small two-storey stations.
+
+## 1. Name and local term
+
+English: Alpine railway engineering of the Rhaetian Railway's Albula and Bernina lines and of the Gotthard line. Local terms: *Viadukt* (viaduct), *Kehrtunnel* (spiral tunnel) and *Kehrschleife* (loop), *Galerie* (gallery, also an avalanche gallery) ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn); [de.wikipedia: Gotthardbahn](https://de.wikipedia.org/wiki/Gotthardbahn)), and *Stationsgebäude* (station building). Style, not building type: the archetype is built around the solid-masonry viaduct, repeated with its portals, galleries and loops along whole lines, and earns a slot because no other entry gives a mountain railway kit. For a city bridge of two great stone arches, see Run 1's LU-3 Pont Adolphe entry.
+
+## 2. Regions and period
+
+Graubünden: the Albula line from Thusis to St. Moritz, opened in 1903 and 1904, electrified in 1919 ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn)); the Bernina line of 1910, 61 km from St. Moritz to Tirano in Italy ([UNESCO: Rhaetian Railway](https://whc.unesco.org/en/list/1276)). Uri and Ticino: the Gotthard line of 1882, electrified in 1920–22 from its own power stations at Ritom and Amsteg ([de.wikipedia: Gotthardbahn](https://de.wikipedia.org/wiki/Gotthardbahn)). The Bernina's Italian end and the Gotthard's Ticino ramp are the overlap with Italy; Austria's Semmering and Arlberg lines are cousins, not researched. After the war Airolo station was rebuilt in 1954 and Göschenen's in 1957, with a second portal beside the old one ([de.wikipedia: Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel)), so the 1940s Göschenen has one portal.
+
+## 3. Building types
+
+- **Viaducts, tunnels and galleries.** The Albula's 67 km have 144 viaducts and bridges and 42 tunnels and covered galleries; the Bernina has 52 and 13 ([UNESCO](https://whc.unesco.org/en/list/1276)).
+- **Stations.** An intermediate station building with a guard house and a locomotive shed at Bergün/Bravuogn ([ourheritage.ch](https://ourheritage.ch/rhatische-bahn-in-der-landschaft-albula-bernina)); small stations such as Alvaneu ([Ferien im Baudenkmal: Alvaneu](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf)).
+
+## 4. Silhouette and roof
+
+- **Curving viaduct.** At Landwasser six round arches stand on five tall piers; the deck curves and climbs, and its south-east end sits in a high rock face, the track running straight into a tunnel ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)).
+- **Loops.** Three spiral and two reversing tunnels between Bergün and Preda ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn)); on the Gotthard the Wassen double loop and the Pfaffensprung loop tunnel ([de.wikipedia: Gotthardbahn](https://de.wikipedia.org/wiki/Gotthardbahn)). Estimate: a loop shows the line at two or three levels on one valley side.
+- **Portal.** The Gotthard tunnel opens in a semicircular vault ([de.wikipedia: Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel)).
+- **Station.** At Alvaneu one roof covers the office, waiting room, goods shed and the station master's flat ([Ferien im Baudenkmal](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf)); its form is not documented.
+
+## 5. Facade
+
+- **Viaduct stone.** The Albula viaducts are "exclusively" solid masonry ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn)); Landwasser is dark limestone, about 9,200 m³, faced with limestone dolomite ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)).
+- **Gallery.** The Maliera gallery is masonry above and concrete below ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn)).
+- **Tunnel lining.** The whole Gotthard bore is lined with masonry ([de.wikipedia: Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel)); the portal's stonework is not described.
+- **Small station.** Alvaneu, of about 1901, has two storeys; its original "Karamell-Braun" (caramel brown), found under up to seven coats of paint, was restored in 2020–21; the release does not say if that is the outside colour ([Ferien im Baudenkmal](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf)).
+
+**Palette:** dark limestone (Landwasser); masonry over concrete (Maliera, colours not given); caramel brown (Alvaneu, check that it is the outside); no other colours are documented.
+
+## 6. Signature details
+
+- **Pier rhythm.** Tall piers, round arches and a curved parapet line ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn)).
+- **Avalanche walls.** About 11 km of dry-stone avalanche walls on the Albula, besides its galleries ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn)).
+- **Dated portal.** The Göschenen portal carries the year 1882 in Roman numerals, by the caption of a 2013 Commons photograph ([Commons: Göschenen traforo Gottardo portale nord.jpg](https://commons.wikimedia.org/wiki/File:G%C3%B6schenen_traforo_Gottardo_portale_nord.jpg)); check that it is original.
+- **Overhead wires.** The catenary of field 2; its masts are not documented.
+
+**Street furniture:** a guard booth (Bergün/Bravuogn) ([ourheritage.ch](https://ourheritage.ch/rhatische-bahn-in-der-landschaft-albula-bernina)); a goods ramp and a paved forecourt, rare for so small a station and linked to the guests of the Alvaneu Bad spa (Alvaneu) ([Ferien im Baudenkmal](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf)).
+
+## 7. Typical proportions
+
+- **Landwasser.** 65 m high; six arches of about 20 m; pier axes 23.5 m apart; curve radius 100 m; gradient 20‰ (2%) ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)). 142 m long ([Portacultura GR: Landwasser-Viadukt](https://portacultura.gr.ch/api/records/building-329/export)) or 136 m between the abutments ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)); estimate: the 142 m includes them.
+- **Other viaducts.** Solis 89 m high ([de.wikipedia: Albulabahn](https://de.wikipedia.org/wiki/Albulabahn)) and Wiesen 88.9 m high and 210 m long ([ourheritage.ch](https://ourheritage.ch/rhatische-bahn-in-der-landschaft-albula-bernina)), each called the Rhaetian Railway's highest; on the Gotthard the Intschireuss bridge, 77 m ([de.wikipedia: Gotthardbahn](https://de.wikipedia.org/wiki/Gotthardbahn)).
+- **Gotthard bore.** 8 m wide at the springing and 7.1 m high above the track bed, double track at 3.8 m centres, lining 0.4–0.7 m thick and up to 3 m in squeezing ground ([de.wikipedia: Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel)).
+- **Not found.** Track gauge, deck and parapet sizes, gallery and station plans.
+
+**Kit fit:** a viaduct has no storeys, so build to bays: a 20 m arch is 5 bays, the pier spacing almost 6; Landwasser is 35½ bays long and about 18½ kit storeys high (65 ÷ 3.5); a 400 cm deck piece on the 100 m radius turns about 2.3° (4 ÷ 100 radians) and climbs 8 cm; the portal is exactly 2 bays wide, and its semicircle rises 4 m, so it springs about 310 cm above the track bed (estimate: 710 − 400); the 40 cm wall fits the thin lining, the portal ring needs a 70 cm reveal; Alvaneu takes two storeys on a goods-ramp plinth.
+
+## 8. Damaged and ruined look
+
+- **No war damage.** No source opened records war damage on these lines.
+- **Inside a broken pier.** Landwasser's three main piers rose without scaffolding round an iron tower cast into each, from which a crane bridge hung and climbed with the pier ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)); the frame was then walled in ([Portacultura GR](https://portacultura.gr.ch/api/records/building-329/export)). Estimate: a broken pier shows that iron inside its stone, and a fallen arch leaves stepped stubs of arch stones on the piers.
+- **Leave out.** The injected joints and granite-faced deck trough of 2009 ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)).
+
+## 9. Weathering and vegetation
+
+- **Not found online.** No source describes weathering on these lines. Estimate: lichen and frost spalling on the limestone, rust streaks below rail fixings, rockfall debris and snow on gallery roofs.
+
+## 10. Architects and builders
+
+Müller & Zeerleder (builders) and the engineer Alexander Acatos for the Landwasser viaduct ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)); Friedrich Hennings, chief engineer of the Albula line, and Richard Coray, formwork builder ([ourheritage.ch](https://ourheritage.ch/rhatische-bahn-in-der-landschaft-albula-bernina)).
+
+## 11. Real examples
+
+- **Landwasserviadukt, Filisur (Graubünden)**. Built in 1901–02 on the Albula line, a listed cultural property (KGS 03009 and 10499) ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)), at Dorfstrasse ([Portacultura GR](https://portacultura.gr.ch/api/records/building-329/export)).
+  - Maps: [Google Maps: Landwasserviadukt, Filisur](https://www.google.com/maps/search/?api=1&query=Landwasserviadukt,+Filisur)
+  - Commons: [Commons: Landwasserviadukt](https://commons.wikimedia.org/wiki/Category:Landwasserviadukt) (category, 153 files; 5 dated 1839–1945; pick photographs from before 1945) · [Commons: ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Filisur,_Albula,_Landwasserviadukt_v._W._aus_2500_m-Inlandfl%C3%BCge-LBS_MH01-005571.tif) (dated 1928; an aerial view by its title)
+  - Images: [Google Images: Landwasserviadukt Filisur 1930](https://www.google.com/search?tbm=isch&q=Landwasserviadukt+Filisur+1930)
+- **RhB station Alvaneu (Graubünden)**. A small Albula station, now a holiday let of Swiss Heritage's *Ferien im Baudenkmal*, its outside repaired in 2020 ([Ferien im Baudenkmal](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf)).
+  - Maps: [Google Maps: Bahnhof Alvaneu](https://www.google.com/maps/search/?api=1&query=Bahnhof+Alvaneu)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bahnhof Alvaneu".
+  - Images: [Google Images: RhB Station Alvaneu](https://www.google.com/search?tbm=isch&q=RhB+Station+Alvaneu)
+- **Gotthard tunnel north portal, Göschenen (Uri)**. The portal of 1882, before its 1957 twin ([de.wikipedia: Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel)).
+  - Maps: [Google Maps: Gotthardtunnel Nordportal, Göschenen](https://www.google.com/maps/search/?api=1&query=Gotthardtunnel+Nordportal,+G%C3%B6schenen)
+  - Commons: [Commons: Gotthard rail tunnel - northern portal](https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel_-_northern_portal) (category, 30 files; 9 dated 1839–1945; pick photographs from before 1945) · [Commons: SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff](https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff) (dated 1905; the north portal with an express train, by its title)
+  - Images: [Google Images: Gotthardtunnel Nordportal Göschenen 1930](https://www.google.com/search?tbm=isch&q=Gotthardtunnel+Nordportal+G%C3%B6schenen+1930)
+
+## 12. Nano Banana 3 prompt
+
+> The Landwasser viaduct at Filisur, in Graubünden, Switzerland, as it stood in the late 1930s, before wartime damage. Draw a stone railway viaduct of dark limestone, 65 metres high, curving on a tight radius as it climbs: six round arches of about 20 metres on five tall, slender piers and a curved parapet line; at its south-east end a high rock face, into which the track runs straight through a tunnel mouth; overhead contact wire above the track; the Landwasser river below. Leave out the granite facing of 2009, modern trains and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Wikipedia (de): Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt): dimensions, stone, curve, gradient, tunnel, pier towers, builders, 2009 repair, KGS numbers.
+- [Portacultura GR: Landwasser-Viadukt](https://portacultura.gr.ch/api/records/building-329/export): length, address, walled-in frames.
+- [Wikipedia (de): Albulabahn](https://de.wikipedia.org/wiki/Albulabahn): dates, solid masonry, Solis, loops, galleries, avalanche walls, parapet line.
+- [UNESCO World Heritage Centre: Rhaetian Railway (list entry 1276)](https://whc.unesco.org/en/list/1276): the Bernina line, counts of bridges and tunnels.
+- [ourheritage.ch: Rhätische Bahn in der Landschaft Albula/Bernina](https://ourheritage.ch/rhatische-bahn-in-der-landschaft-albula-bernina): the Wiesen viaduct, Bergün station, engineers.
+- [Wikipedia (de): Gotthardbahn](https://de.wikipedia.org/wiki/Gotthardbahn): 1882, electrification, power stations, loops, the Intschireuss bridge.
+- [Wikipedia (de): Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel): bore, lining, track centres, the 1954 and 1957 rebuilds.
+- [Ferien im Baudenkmal: RhB-Station Alvaneu, press release 2022](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf): the Alvaneu station, its rooms, forecourt and colour.
+- [Wikimedia Commons: Göschenen traforo Gottardo portale nord.jpg](https://commons.wikimedia.org/wiki/File:G%C3%B6schenen_traforo_Gottardo_portale_nord.jpg): caption on the dated portal.
+
+## 14. Confidence
+
+**Confidence: Medium.** The viaducts, loops and the Gotthard bore are measured in several sources; station buildings, portal stonework, galleries, masts and colours are barely documented, and Alvaneu's colour may be an inside one.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **CH-7 Alpine railway: station types and their architects, gallery sections, the catenary masts of 1919 and 1920–22, the Gotthard station buildings, the masonry and ornament of the Göschenen and Airolo portals, track gauge, deck and parapet sizes, and whether Alvaneu's caramel brown is the outside colour.** Look in the Rhaetian Railway's UNESCO nomination dossier (site 1276); the Bahnmuseum Albula in Bergün; SBB Historic and its albums on Commons, such as "Schutzbauten an der Gotthardlinie" and "Historical images of the Gotthardbahn"; the Portacultura GR records for the stations; the KGS entries 03009 and 10499.
+
+More gaps that apply here: [Not documented online › Switzerland](../10_not-documented-online.md#switzerland).

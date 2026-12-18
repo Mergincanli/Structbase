@@ -1,0 +1,86 @@
+DE-1|Fembohaus Nürnberg|285|285|3|0|1906@@Alt-Nürnbergs Profanarchitektur T 064.jpg^^1901@@Ekipage på gata i Nürnberg - TEK - TEKA0115270.tif^^1891@@Denkmäler deutscher Renaissance - Band3 - 0154.jpg|
+DE-1|Chörlein in Nürnberg|183|183|41|0|1910@@Photo - Nürnberg- Karolinenstrasse 30 - F T Schulz - 1910.jpg^^1908@@Photo - Nürnberg- Burgstraße 10-12 - F T Schulz - 1908.jpg^^1906@@Alt-Nürnbergs Profanarchitektur T 038.jpg|Die interessantesten Chörlein an Nürnbergs mittelalterlichen Gebäuden (1845)
+DE-1|Pellerhaus|86|86|28|0|1928@@Nürnberg - KMB - 16001000129704.jpg^^1915@@Nürnberg, Peller-Hof.jpg^^1915@@AK - Nürnberg - Egidienplatz - Winter - 1915.jpg|
+DE-1|Albrecht-Dürer-Haus|69|69|3|0|1905@@1905-08-08 Kuche in Durerhaus A.jpg^^1901@@Transportvagn med tunnor på gata i Nürnberg - TEK - TEKA0115268.tif^^1870@@Nürnberg-Albrecht-Dürer-Haus-Albrecht-Dürer-Straße 39-ZI-1094-04-00-367561.jpg|History of Albrecht-Dürer-Haus
+DE-1|Nassauer Haus|58|58|1|0|1890@@Nassauerhaus, Nuremberg, Bavaria, Germany-LCCN2002696169.tif|History of Nassauer Haus
+DE-1|Altstadt (Nürnberg)|114|114|0|0||
+DE-2|Knochenhaueramtshaus (Hildesheim)|118|118|10|1|1927@@Hildesheim - KMB - 16001000132044.jpg^^1922@@A summer in northern lands; the journal of a trip to Scandinavia (1922) (14778806231).jpg|
+DE-2|Historischer Marktplatz (Hildesheim)|69|69|4|0|1927@@The old Market Square in Hildesheim, Germany (35848703282).jpg^^1900@@Hildesheim, Niedersachsen - Rolandsbrunnen, Templerherrenhaus und Wedekindhaus (Zeno Ansichtskarten).jpg^^1890@@Hildesheim um 1900.jpg|
+DE-2|Brusttuch|46|46|8|0|1912@@Brusttuch goslar.jpg^^1910@@Alfred Scherres - The Brusttuch in Goslar.jpg^^1908@@09749-Goslar-1908-Brusttuch-Brück & Sohn Kunstverlag.jpg|
+DE-2|Rathaus Alsfeld|65|65|9|0|1874@@Alsfeld, Rathaus, spätgotische Tür.jpg^^1874@@Alsfeld, Rathaus, Reste der alten Tür.jpg^^1874@@Alsfeld, Rathaus, Tür zum Fürstensaal.jpg|
+DE-2|Ostzeile|34|34|2|1|1930@@ETH-BIB-Frankfurt am Main, Römerberg-Dia 247-05280.tif^^1900@@Frankfurt a. Main, Hessen - Alter Markt mit Dom (Zeno Ansichtskarten).jpg|
+DE-3|Zwinger, Dresden|144|144|19|0|1913@@Zwinger palace and gardens - DPLA - bb66e42b04aebc7ac7bc886c1f579e55.jpg^^1913@@Zwinger palace and gardens - DPLA - a6e6f59cb0c3db2d2bd9acdcd57dc6bd.jpg^^1913@@Zwinger gardens - DPLA - c84898010a1d6190f57d5885fd4275e5.jpg|
+DE-3|Neumarkt, Dresden|500|500|3|0|1889@@800 años casa Wettin bella época dresde.jpg^^1850@@Album von Dresden (ca. 1850) 10.jpg^^1850@@Album von Dresden (ca. 1852) 08.jpg|800 year celebration of House of Wettin in Dresden 1889^^History of Neumarkt, Dresden
+DE-3|Königstraße, Dresden|45|45|4|0|1913@@Mackowsky Tafel 14.jpg^^1905@@Dresden sonst und jetzt 111b.jpg^^1905@@Dresden sonst und jetzt 111a.jpg|
+DE-4|Denkmalensemble Chamissoplatz|129|129|0|0||
+DE-5|Chilehaus|264|264|5|0|1927@@Moderne bouw 20e eeuw, SFA022811074.jpg^^1925@@Das Chilehaus in Hamburg.jpg|
+DE-5|Sprinkenhof|15|15|1|1||
+DE-5|Kontorhausviertel|18|18|3|0|1916@@Eduard Steinbach Die Türme Hamburgs.jpg^^1911@@Sanierungsplan-Altstadt-Kontorhausviertel 1911.jpg^^1900@@Hamburg Messberg um 1900.jpg|
+DE-5|Anzeiger-Hochhaus|80|80|9|2|1942@@Hannover- Nordmannstraße mit Haus des Hannoverschen Kuriers - LABW - Staatsarchiv Freiburg W 134 Nr. 017243.jpg^^1933@@1933-06-12 Trinks & Co. Nr. 458702 Tr. 7279 82 Foto Steintor mit Blick auf das Gasthaus, Angekauft mit Platte von Fr. Schröder, Hannover, 1000 Bromsilber 500 sw.jpg^^1928@@Anzeiger high-rise facade detail Fritz Hoeger Carl Dransfeld Goseriede Mitte Hannover Germany.jpg|
+DE-6|Stuttgart Hauptbahnhof|28|28|7|5|1945@@Stuttgart Hbf. Bahnsteig 1 Zerstörung Bomben Brand - LABW - Staatsarchiv Ludwigsburg PL 734 FG 70.jpg^^1941@@Stuttgart Hbf. Bastion Cannstatter Straße - LABW - Staatsarchiv Ludwigsburg PL 734 FG 29.jpg^^1941@@Stuttgart Hbf. Brücke 4004 Wolframstraße - LABW - Staatsarchiv Ludwigsburg PL 734 FG 30.jpg|
+DE-6|Haus der Kunst Munich|98|98|2|2|1945@@Special Film Project 186 - Haus der Deutschen Kunst.jpg^^1940@@Haus der Kunst (1940).jpg|Historical images of Haus der Kunst Munich
+DE-7|Speicherstadt|489|489|16|3|1943@@Bundesarchiv Bild 183-R97622, Hamburg, Löschen nach Luftangriff.jpg^^1942@@Paul Kayser Speicherstadt.jpg^^1942@@Paul Kayser Speicherstadt mit Kran.jpg|Historic photographs of Speicherstadt
+DE-8|Zollverein Coal Mine industrial complex|500|500|0|0||
+DE-8|Zeche Zollern|32|32|1|0|1911@@Zeche Zollern Konzession und Schächte.jpg|
+DE-8|Malakoff towers|24|24|2|0|1889@@Gouley1889.jpg^^1880@@TeutMalakoff1880.jpg|
+AT-1|History of the exterior of the Vienna State Opera House|73|73|61|11|1945@@Franz Brenner Wiener Staatsoper.jpg^^1945@@Friedrich Frank Kärntner Straße Wien.jpg^^1945@@Фото "Регулировщица" (184095 7).jpg|
+AT-1|Heinrichhof|9|9|9|2|1945@@Фото "Похороны боевого товарища" (184120 1).jpg^^1945@@Фото "Советские войска входят в Вену" (185029 6).jpg^^1904@@Backhausen-Hohe-Warte-1904-Heft-6.jpg|
+AT-1|Palais Ephrussi|30|30|2|0|1915@@Franzen Ring, Vienna LCCN2014703213.tif^^1888@@Palais Ephrussi 1888.jpeg|
+AT-1|Vienna Ring Road|27|27|5|0|1905@@S 275 Abb 248 Bogenlichtmast auf der Ringstraße.jpg^^1904@@Vlaho Bukovac - The Ringstrasse, Vienna (1904) - Private collection.jpg^^1893@@Shop front in the Ringstraße, Vienna, designed by Hans Prutscher.jpg|Historical images of Ringstraße, Vienna
+AT-2|Stadtbahnpavillons Karlsplatz|159|159|1|0|1905@@S 120 Abb 70 Station Karlsplatz.jpg|Historical plans of Stadtbahnpavillons Karlsplatz
+AT-2|Secession Hall (Austria)|152|152|5|0|1918@@Secession. 49 Ausstellung... Egon Schiele 1918.jpg^^1913@@Städtische Straßenbahnen Wien 1903–1913 (page 23 crop) – Haltestelle Friedrichstraße vor der »Sezession«.jpg^^1901@@Julius Victor Berger - Junge Dame am Naschmarkt 1901.jpg|
+AT-2|Linke Wienzeile 38|141|141|0|0||
+AT-2|Majolikahaus|123|123|1|0|1899@@Wienzeile-40.jpg|
+AT-2|Österreichische Postsparkasse (building by Otto Wagner)|78|78|0|0||Historical plans of the Oesterreichische Postsparkasse
+AT-3|Karl-Marx-Hof|138|138|2|1|1930@@Karl Marx Hof (ca. 1930).jpg^^1899@@Gelände Karl-Marx-Hof 1899.jpg|
+AT-3|Reumannhof|28|28|0|0||
+AT-3|Rabenhof|30|30|0|0||
+AT-5|Südbahnhotel Semmering|48|48|4|1|1939@@Déli Vasút Szálloda (Südbahnhotel) Fortepan 7173.jpg^^1908@@Südbahnhotel. Balra a Silberer kastély látszik. Fortepan 17836.jpg^^1890@@Semmering Railway, Hotel at Semmering, Styria, Austro-Hungary-LCCN2002710986.jpg|
+AT-5|Hotel Panhans|31|31|4|3|1939@@Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 18340.jpg^^1935@@Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 73183.jpg^^1930@@HallenbadSemmering.JPG|
+AT-6|Hofpavillon Hietzing|146|146|2|0|1905@@S 121 Abb 71 Hofwartesaal in Hietzing.jpg^^1899@@Hofpavillion Hietzing 1899.jpg|
+AT-6|Bahnhof Wien Hernals|178|178|1|0|1896@@Bahnhof Hernals Wien Museum Online Sammlung 208026.jpg|
+AT-6|Vienna Stadtbahn arches|49|49|1|0|1905@@S 113 Abb 59 Ansicht der Viaduktstrecke.jpg|
+AT-6|Wiener Stadtbahn|44|44|25|2|1939@@Stadtbahn 1939.jpg^^1937@@Stadtbahnnetz Wien 1937.jpg^^1928@@Stadtbahn 1928.jpg|Wiener Stadtbahn um 1900
+CH-1|Kramgasse (Bern)|272|272|15|9|1945@@Stadtarchiv-Bern SAB 1038 16 5 265-Kramgasse 10 01.06.1945.jpg^^1945@@Stadtarchiv-Bern SAB 1038 16 5 266-Kramgasse 10 und 12 01.06.1945.jpg^^1945@@Stadtarchiv-Bern SAB 1038 16 5 314-Kramgasse 35 IX 09.11.1945.jpg|
+CH-1|Gerechtigkeitsgasse (Bern)|246|246|15|13|1945@@Stadtarchiv-Bern SAB 1038 16 3 356-Gerechtigkeitsgasse-68,-Zunfthaus-zu-Webern-II 01.06.1945.jpg^^1945@@Stadtarchiv-Bern SAB 1038 16 3 360-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-II 01.06.1945.jpg^^1945@@Stadtarchiv-Bern SAB 1038 16 3 361-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-III 01.06.1945.jpg|
+CH-1|Marktgasse (Bern)|135|135|25|21|1945@@Stadtarchiv-Bern SAB 1038 16 6 216 Marktgasse 1, Kiosk ca. 1945.jpg^^1945@@Stadtarchiv-Bern SAB 1038 16 6 223 Marktgasse 8 I 29.12.1945.jpg^^1945@@Stadtarchiv-Bern SAB 1038 16 6 230 Marktgasse 13 I 07.1945.jpg|
+CH-4|Grandhotel Giessbach|49|49|13|0|1925@@ETH-BIB-Giessbach, Grandhotel Giessbach-Inlandflüge-LBS MH03-0322.tif^^1925@@ETH-BIB-Giessbach, Grandhotel Giessbach-Inlandflüge-LBS MH03-0323.tif^^1920@@Europeanvacation 23.tif|
+CH-4|Hôtel Montreux-Palace|43|43|3|0|1911@@CH-NB Photoglob-Wehrli EAD-WEHR-20771-B.tiff^^1910@@CH-NB Photoglob-Wehrli EAD-WEHR-12350-B.tif^^1906@@Montreux, hall originel du Montreux par Marcel de Chollet.jpg|
+CH-4|Historical images of Badrutt's Palace|17|17|16|5|1938@@Háttérben a Badrutt's Palace Hotel. Fortepan 28713.jpg^^1934@@ETH-BIB-St. Moritz, Palace Hotel-Inlandflüge-LBS MH01-008079.tif^^1934@@ETH-BIB-St. Moritzer-See, Fokker CH-162, Dragon Rapide HB-ARA der "Aero St. Gallen" sowie Dewoitine D-27 und Fokker C-V der schweiz. Fliegertruppe, Winter 1934-40-Inlandflüge-LBS MH05-28-09.tif|
+CH-7|Landwasserviadukt|153|153|5|0|1928@@ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif^^1928@@ETH-BIB-Filisur, Landwasser-Viadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005578.tif^^1908@@CH-NB Photoglob-Wehrli EAD-WEHR-15400-B.tif|
+CH-7|Albula line|209|209|10|0|1910@@CH-NB Photoglob-Wehrli EAD-WEHR-17391-B.tif|
+DEAT-1|Herzog-Friedrich-Straße (Innsbruck)|196|196|10|5|1944@@Herzog Friedrich Strasse, ivókút a Trautsonhaus előtt. Fortepan 12515.jpg^^1938@@CH-NB - Österreich, Innsbruck- Häuserzeile - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-046.jpg^^1938@@CH-NB - Österreich, Innsbruck- Häuserzeile - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-058.jpg|
+DEAT-1|Goldenes Dachl|189|189|2|0|1890@@Innsbruck das Goldene Dachl LCCN2017659101.jpg^^1890@@Innsbruck das Goldene Dachl LCCN2017659101.tif|Historical images of Goldenes Dachl
+DEAT-1|Stadtplatz (Burghausen)|49|49|2|0|1923@@AK - Burghausen - Marktplatz - 1923.jpg^^1923@@AK - Burghausen - Stadtplatz - 1923.jpg|
+DEAT-1|Laubengasse (Meran)|98|98|2|0|1917@@Meran, Laubengasse. (176B) (NBY 419422).jpg^^1903@@Meran, Laubengasse. (NBY 443280).jpg|
+DEAT-2|Wiltener Basilika|84|84|5|0|1911@@CH-NB Photoglob-Wehrli EAD-WEHR-20410-B.tif^^1911@@CH-NB Photoglob-Wehrli EAD-WEHR-20406-B.tif^^1890@@Innsbruck gegen Norden 1890.jpg|
+DEAT-2|History of Frauenkirche (München)|59|59|32|4|1945@@Special Film Project 186 - Muenchner Frauenkirche 1.jpg^^1945@@Frauenkirche 2.png^^1945@@Special Film Project 186 - Muenchner Frauenkirche 2.jpg|
+DEAT-2|Onion domes in Upper Bavaria|500|500|0|0||
+DEAT-4|Gasometer, Vienna|111|111|4|0|1909@@MAN Gasometer Wien.jpg^^1906@@Wien Museum Online Sammlung 32241 1-2.jpg^^1901@@Gasometer Simmering 1901.jpg|
+DEAT-4|Gasometer Fichtestraße|23|23|4|1|1930@@Schwedlerkuppel über dem Gasbehälter der städtischen Gasanstalt in der Fichtestraße, Berlin-Kreuzberg.jpg^^1876@@Berlin Gasometer Fichtestrasse Ansicht ZfB.jpg^^1876@@Berlin Gasometer Fichtestrasse Grundriss ZfB.jpg|
+DECH-1|Altes Rathaus Lindau (Bodensee)|140|140|7|0|1924@@Kurt Hielscher Deutschland 1924 Lindau Rathaus.jpg^^1910@@CH-NB Photoglob-Wehrli EAD-WEHR-17939-B.tif^^1910@@CH-NB Photoglob-Wehrli EAD-WEHR-17938-B.tif|
+DECH-1|Haus zum Ritter (Schaffhausen)|34|34|4|0|1909@@CH-NB Photoglob-Wehrli EAD-WEHR-11280-B.tif^^1907@@CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif^^1880@@Casa dels cavallers a Schaffhausen.jpg|
+DECH-2|Kraftwerk Laufenburg|38|38|14|0|1929@@ETH-BIB-Laufenburg, E.W.Laufenburg v. S. O. aus 250 m-Inlandflüge-LBS MH01-005847.tif^^1928@@ETH-BIB-Laufenburg, Holzbetrieb und Elektrizitätswerk-Inlandflüge-LBS MH03-0624.tif^^1920@@ETH-BIB-Kaisten, Laufenburg-Inlandflüge-LBS MH01-002644.tif|
+DECH-2|Kraftwerk NOK Eglisau – Rheinsfelden|89|89|20|15|1937@@ETH-BIB-Elektrizitätswerk Eglisau, Rheinsfelden, Wassersturz-Dia 247-10631.tif^^1937@@ETH-BIB-Elektrizitätswerk Eglisau, Rheinsfelden, Tal-Front vom linken Ufer-Dia 247-10629.tif^^1937@@ETH-BIB-Elektrizitätswerk Eglisau, Rheinsfelden, Wassersturz-Dia 247-10630.tif|
+ATCH-1|Engadinerhaus|121|121|1|0|1924@@Ftan Pitschen (Klein-Fetan) 1924.jpg|
+ATCH-1|Guarda, Switzerland|46|46|0|0||Historical photographs of Guarda
+ATCZ-1|Palace of Schönbrunn|400|400|11|3|1938@@Josephine Siccard-Redl Schönbrunn.jpg^^1936@@Schönbrunni-kastély, távolban a Főkapu (Haupttor). Fortepan 71169.jpg^^1936@@Vienne Schönbrunn 1936.jpg|
+ATCZ-1|Karlskirche, Vienna|469|469|9|0|1912@@19120217 wien karlskirche.jpg^^1907@@Gezicht op de Karlskirche te Wenen Wien, Carlskirche (titel op object), RP-F-00-3974.jpg|Karlskirche, Vienna - Historical images
+ATCZ-3|Mlýnská kolonáda|142|142|1|0|1890@@Karlsbad Schlossberg 1900.jpg|Historical images of Mlýnská kolonáda
+ATCZ-3|Grandhotel Pupp|158|158|70|18|1944@@28067-Karlsbad-1944-Hotel Pupp-Brück & Sohn Kunstverlag.jpg^^1943@@27922-Karlsbad-1943-verschiedene Stadtansichten-Brück & Sohn Kunstverlag.jpg^^1940@@27628-Karlsbad-1940-Blick auf Pupp-Brück & Sohn Kunstverlag.jpg|
+ATCZ-3|Lázeňská kolonáda (Mariánské Lázně)|173|173|19|0|1927@@Mariánské Lázně – perla světových lázní 11.jpg^^1927@@Mariánské Lázně – perla světových lázní 28.jpg^^1914@@17645-Marienbad-1914-Kreuzbrunnen-Kolonnade-Brück & Sohn Kunstverlag.jpg|
+DEPL-1|Postfuhramt (Berlin)|97|97|16|14|1945@@Fotothek df pk 0000139 019 Reportagen.jpg^^1945@@Fotothek df pk 0000139 020 Reportagen.jpg^^1945@@Fotothek df pk 0000139 021 Reportagen.jpg|
+DEPL-1|Gdańsk Główny|115|115|7|0|1906@@Danzig Stadtgraben.JPG^^1905@@Danzig Vor dem Hauptbahnhof.JPG|
+DEPL-2|Ahlbeck pier|94|94|10|0|1908@@Ahlbeck Auf der Seebrücke.jpg^^1908@@Usedom Postkarte 073.jpg^^1900@@Usedom Postkarte 072.jpg|
+DEPL-2|Kurhaus (Heiligendamm)|46|46|5|0|1925@@Heiligendamm um 1925, Kur- und Badehaus, Godewind Verlag.jpg^^1900@@Heiligendamm, Mecklenburg-Vorpommern - Kurhaus und Kolonnaden (Zeno Ansichtskarten).jpg^^1900@@Heiligendamm, Mecklenburg-Vorpommern - Kurhaus und Chaussee (Zeno Ansichtskarten).jpg|
+DECZ-1|Umgebinde in Upper Lusatia|7|7|1|1|1945@@Fotothek df ps 0002161 Wohnhäuser.jpg|
+DECZ-1|Reiterhaus|81|81|0|0||
+SP-1|Schwebebahn station Werther Brücke|23|23|0|0||Old Schwebebahn station Werther Brücke
+SP-2|Böttcherstraße, Bremen|77|77|0|0||
+SP-2|Atlantis House|42|42|0|0||
+SP-3|Hochzeitsturm|122|122|1|0|1916@@Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg|
+SP-3|Mathildenhöhe|100|100|11|0|1925@@Villa Roehmheld.jpg^^1920@@Deutscher Expressionismus - 1920 - Darmstadt Mathildenhöhe.jpg|1st Darmstadt Artists’ Colony Exhibition (1901)^^2nd Darmstadt Artists’ Colony Exhibition (1904)^^Hessische Landesausstellung für freie und angewandte Kunst 1908^^4th Darmstadt Artists’ Colony Exhibition (1914)
+SP-3|Ernst-Ludwig-Haus|55|55|4|0|1918@@Ernst-Ludwig-Haus,-Darmstadt.jpg^^1918@@Darmstadt, Hessen - Ernst-Ludwig-Haus (Zeno Ansichtskarten).jpg^^1901@@Darmstadt, Mathildenhöhe, Künstlerkolonie, Ansichtskarte.tif|
+SP-4|Kapellbrücke|137|137|3|1|1931@@Lucerna 1931 foto ZSzcz 14.jpg^^1890@@CH-NB Archive Rudolf Zinggeler EAD-ZING-13337.tif^^1858@@Lucerne by Joaquim Morelló (cropped from stereocard).jpg|Historical images of Kappelbrücke
+SP-4|Spreuerbrücke|104|104|21|5|1935@@Gutersohn Ulrich Spreuerbrucke.jpg^^1931@@Lucerna zurich 001.jpg^^1931@@Lucerna zurich10.jpg|
+SP-4|Kapellbrücke panels|70|70|1|1|1931@@Dreiecksbild der alten Kapellbrücke in Luzern.jpg|

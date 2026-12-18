@@ -1,0 +1,122 @@
+[Architecture library](../../README.md) › [Run 2](../README.md) › [Shared styles: the southern Alps and the Baltic coast](../06_shared-southern-alps-baltic-coast.md) › DEPL-2
+
+# DEPL-2 · Baltic seaside-resort villa (German *Bäderarchitektur*, *Bädervilla*; Polish *wille i pensjonaty*)
+
+| Category | Country or group | Shared by | Confidence | Build first |
+| --- | --- | --- | --- | --- |
+| Regional or vernacular | Shared styles: the southern Alps and the Baltic coast | Germany and Poland | Medium | No |
+
+Data: the `DEPL-2` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** A white villa of two to four storeys in a garden, its front stacked with wide timber verandas and balconies under triangular gables and a small tower or turret.
+
+## 1. Name and local term
+
+*Bäderarchitektur* (resort architecture); one free-standing villa is a *Bädervilla* ([en.wikipedia: Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture)). A Polish article speaks of "wille i pensjonaty z ogrodami" (villas and guest houses with gardens) ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)). Style, not building type: a mix of Classicism, historicism and Jugendstil rather than one period ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)), used for villas, guest houses, hotels, spa halls and piers. For the inland spa town, see ATCZ-3; for the Belgian coast, Run 1's BE-6.
+
+## 2. Regions and period
+
+- **German side.** Heiligendamm, Kühlungsborn, Rügen (Sassnitz, Sellin, Binz, Göhren) and Usedom (Bansin, Heringsdorf, Ahlbeck, Zinnowitz) ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Polish side.** Swinemünde (Świnoujście), counted among Usedom's "Kaiserbäder" (imperial resorts) ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)), Misdroy (Międzyzdroje) and Kolberg (Kołobrzeg): German when the villas went up, Polish resorts today ([en.wikipedia: Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture)). When they changed hands is not in an opened source.
+- **Period.** From Heiligendamm's Kurhaus of 1793 to 1918 ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)), flourishing from about 1870 as railways arrived ([en.wikipedia: Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture)); Swinemünde's coast was parcelled for villas in 1885–1890 ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)).
+
+## 3. Building types
+
+- **Villas and guest houses.** In gardens (field 1).
+- **Grand hotels.** The Ahlbecker Hof, with corner turrets and a mansard roof ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)).
+- **Kit houses.** Prefabricated timber houses from Wolgast, 1868–1910, shipped to Usedom, Rügen and Berlin's Wannsee ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Piers.** With restaurant pavilions (field 6).
+
+## 4. Silhouette and roof
+
+- **Gables and turrets.** Two to four storeys, central and corner projections (*Risalite*), triangular gables, occasionally curved gables or small turrets on top ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Towers.** Villa Undine, Strandpromenade 30, Binz, built in 1890 from Wolgast parts shown in the firm's 1892 catalogue (de.wikipedia gives 1885 ([Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur))), has a tower with a helmet roof; Villa Quisisana's T-shaped plan has a central tower and spire; Villa Ruscha a massive pitched roof ([Bręczewska-Kulesza and Wieloch 2019](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)).
+- **Modern roof rules.** Kühlungsborn's statute allows 35–55° roofs and mansards, tower roofs of 45° or more, and red to red-brown or anthracite clay tiles ([Kühlungsborn design statute](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf)): a proxy, not a historic measurement.
+
+## 5. Facade
+
+- **White pearls.** Most fronts are white, hence "weiße Perlen"; bordeaux, olive green, beige and blue are rare ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Verandas.** Wide timber verandas across the fronts ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)), on upper floors too, on gable and eaves sides ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+- **Windows.** Large round-arched or rectangular, sometimes between half-columns or pilasters with maritime or floral Jugendstil capitals ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Timber.** Undine has a board-filled timber frame, Quisisana half-timbering over a plastered ground floor ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)); Wisełka's villa is half-timber under painted weatherboarding ([zabytek.pl: Wisełka villa](https://zabytek.pl/en/obiekty/wiselka-willa)).
+
+**Palette:** mostly white; dark burgundy with white joinery (Undine) and grey-blue with white window frames (Ruscha) ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)); "shades of brown and tan" at Wisełka ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+
+## 6. Signature details
+
+- **Fretwork.** Sawn fretwork (*Laubsägearbeit*) on Quisisana's verandas ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)); "lavish fretwork detailing" at Wisełka ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+- **Mosaic gable.** Antonio Salviati's glass mosaic on Villa Oechsler, Heringsdorf, 1883 ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Piers.** Heringsdorf's 500 m timber pier of 1891–93 with turrets, colonnades, restaurants and shops, by Johannes Lange ([de.wikipedia: Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)); Ahlbeck's of 280 m with two wooden pavilions ([de.wikipedia: Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck)).
+
+**Street furniture:** the two-person beach chair (*Strandkorb*), from 1883 ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)); low fences of vertical wooden slats or filigree metal, at most 1.20 m (modern statute) ([Kühlungsborn statute](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf)).
+
+## 7. Typical proportions
+
+- **Statute proxy.** Eaves at most 7.0 m for two storeys and 10.0 m for three; ground floor at most 1.2 m up; verandas at most 2.50 m deep ([Kühlungsborn statute](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf)).
+- **Wisełka.** 14.5 × 11.5 m, one storey with basement and attic, four axes ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+
+**Kit fit:** 7.0 m for two storeys is 350 cm each (estimate: 700 ÷ 2), the kit storey, on a plinth piece of up to 120 cm, with a 250 cm deep veranda piece; Wisełka's axes are about 360 cm (estimate: 1,450 ÷ 4), close to the 400 cm bay.
+
+## 8. Damaged and ruined look
+
+- **Almost untouched.** Usedom's German *Kaiserbäder* came through the war "niemal nietknięte" (almost untouched); Świnoujście was largely destroyed ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)).
+- **Swinemünde, 12 March 1945.** The raid aimed 1,609 tonnes at the naval base; 55 per cent destruction is given, the villa quarter not mentioned ([de.wikipedia: Luftangriff auf Swinemünde](https://de.wikipedia.org/wiki/Luftangriff_auf_Swinem%C3%BCnde)).
+- **Ice and fire.** Ice and a storm surge took Ahlbeck's landing jetty in winter 1941/42 ([Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck)); Heringsdorf's pier burned on 27 June 1958 ([Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)).
+- **Timber first.** Verandas burn first, leaving a rendered brick cube with charred joist stubs (estimate).
+
+## 9. Weathering and vegetation
+
+- **Check the white.** Ahlbeck's pier was painted white for a film in 1991 ([Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck)).
+- **Salt wear.** Not documented online.
+
+## 10. Architects and builders
+
+The Wolgaster Actien-Gesellschaft für Holzbearbeitung: Villa Undine and Heringsdorf's pier ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf); [Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)). Wilhelm Klünder: Binz's Strandhotel, 1880 ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)). Karl Friedrich Schinkel: Heringsdorf's Weißes Schloss, 1825, the classicist root ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+
+## 11. Real examples
+
+- **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+  - Maps: [Google Maps: Delbrückstraße 5, Heringsdorf](https://www.google.com/maps/search/?api=1&query=Delbr%C3%BCckstra%C3%9Fe+5,+Heringsdorf)
+  - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files) (pick photographs from before 1945)
+  - Images: [Google Images: Bäderarchitektur Villa Oechsler Heringsdorf](https://www.google.com/search?tbm=isch&q=B%C3%A4derarchitektur+Villa+Oechsler+Heringsdorf)
+- **Kaiser-Wilhelm-Brücke, Heringsdorf (Usedom)**. The 1893 pier, gone since 1958; its drawings are in the Landesarchiv Greifswald, and today's pier of 1995 stands about 50 m away ([Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)).
+  - Maps: [Google Maps: Seebrücke Heringsdorf, Heringsdorf](https://www.google.com/maps/search/?api=1&query=Seebr%C3%BCcke+Heringsdorf,+Heringsdorf)
+  - Commons: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files, 31 dated 1839–1945) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
+  - Images: [Google Images: Kaiser-Wilhelm-Brücke Heringsdorf 1930](https://www.google.com/search?tbm=isch&q=Kaiser-Wilhelm-Br%C3%BCcke+Heringsdorf+1930)
+- **Villa, ul. Nowowiejska 16, Wisełka (Wolin island, West Pomerania)**. About 1900, on the Polish register with its layout and décor kept ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+  - Maps: [Google Maps: Nowowiejska 16, Wisełka](https://www.google.com/maps/search/?api=1&query=Nowowiejska+16,+Wise%C5%82ka)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Wisełka willa Nowowiejska 16".
+  - Images: [Google Images: willa Wisełka Nowowiejska](https://www.google.com/search?tbm=isch&q=willa+Wise%C5%82ka+Nowowiejska)
+
+## 12. Nano Banana 3 prompt
+
+> Three resort villas on the Delbrückstraße in Heringsdorf, Usedom, as they stood in the late 1930s. Draw white two- and three-storey villas with central and corner projections, triangular gables and small turrets; wide timber verandas and balconies stacked across the fronts, with sawn fretwork; large round-arched windows between pilasters; a glass-mosaic gable; one villa in rare bordeaux red with white joinery; gardens; beach chairs; in the distance the 500 m timber pier with turrets and colonnades. Leave out today's 1995 pier, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Wikipedia (de): Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur): resorts, period, storeys, gables, turrets, colours, windows, Wolgast houses, Oechsler mosaic.
+- [Bręczewska-Kulesza and Wieloch 2019: use of wood in the resort architecture of Binz (BazTech)](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf): Undine, Quisisana, Ruscha, colours, verandas, Klünder.
+- [Wikipedia (de): Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf): the 1893 pier, Lange, Wolgast firm, 1958 fire, drawings, today's pier.
+- [Wikipedia (de): Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck): length, pavilions, 1941/42 loss, 1991 paint.
+- [Wikipedia (de): Liste der Baudenkmale in Heringsdorf](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf): addresses, upper-floor verandas, Weißes Schloss.
+- [zabytek.pl (Polish National Heritage Board): Wisełka villa](https://zabytek.pl/en/obiekty/wiselka-willa): construction, fretwork, colours, dimensions.
+- [Stadt Kühlungsborn: Gestaltungssatzung](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf): modern limits on roofs, tiles, eaves, verandas, fences.
+- [xyz.pl: Świnoujście kontra cesarskie kurorty](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/): Polish term, parcelling, Ahlbecker Hof, beach chair, war damage.
+- [Wikipedia (en): Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture): *Bädervilla*, Polish resorts, railways.
+- [Wikipedia (de): Luftangriff auf Swinemünde](https://de.wikipedia.org/wiki/Luftangriff_auf_Swinem%C3%BCnde): the raid of 12 March 1945.
+
+## 14. Confidence
+
+**Confidence: Medium.** Look, colours and places are well sourced for Usedom and Rügen; dimensions come only from a modern statute and one Polish villa, and Polish-side survivors are thin.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **DEPL-1 and DEPL-2 borders.** The notes give Bromberg as Polish from 1920 and Gleiwitz as German until 1945 without a source, and no opened page dates the 1945 border for Stettin, Neudamm, Danzig, Swinemünde, Misdroy or Kolberg; check in a historical atlas before placing a 1930s German street in each town.
+- **DEPL-2 veranda depths, storey heights, roof pitches and pre-1945 colours.** Look in the Wolgast firm's 1892 catalogue, the Usedom museums, and the Heringsdorf pier drawings in the Landesarchiv Greifswald, or measure on the Delbrückstraße.
+- **DEPL-2 Polish side.** What the 1945 raid did to Swinemünde's villa quarter, and register villas in Misdroy and Swinemünde; try the Świnoujście museum, zabytek.pl by town, and Arlet's 2022 article on Pomeranian timber building.
+- **DEPL-2 weathering.** Salt wear on paint and render; no source.
+
+More gaps that apply here: [Not documented online › the southern Alps and the Baltic coast](../10_not-documented-online.md#the-southern-alps-and-the-baltic-coast).

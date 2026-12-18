@@ -1,0 +1,423 @@
+## Shared styles: the southern Alps and the Baltic coast
+
+Four styles cross Switzerland's southern border and Germany's eastern border on the Baltic. Two are shared by Italian-speaking Switzerland and Italy: the slab-roofed stone house of the Ticino valleys, the Bregaglia and the Ossola (CHIT-1, regional or vernacular) and the arcaded square of Locarno and Domodossola (CHIT-2, urban or civic). Two are shared by Germany and Poland, built when the towns on both sides of today's border were German: the Prussian state's red-brick post offices and stations (DEPL-1, urban or civic) and the white veranda villas of the Baltic resorts from Heiligendamm to Swinemünde (DEPL-2, regional or vernacular). Neither pair holds an expressive or industrial style; the German and Polish pair carries the chapter's 1870 to 1939 weight.
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| CHIT-1 | Southern Alpine stone house with a stone-slab roof | Regional or vernacular | A bare stone block of three to five storeys under a heavy, flush-eaved roof of split-stone slabs | Not documented online; tiny openings point to low rooms | Medium |
+| CHIT-2 | Lombard arcaded lake and market town | Urban or civic | One side of a square walled by three- and four-storey palazzi on arcades, a civic tower above | Not documented online | Low |
+| DEPL-1 | Prussian state red-brick public building | Urban or civic | A symmetrical red-brick block with avant-corps, pinnacles and a corner or clock tower | Not documented online; probably taller than 350 cm (unmeasured guess) | Medium |
+| DEPL-2 | Baltic seaside-resort villa | Regional or vernacular | A white villa stacked with timber verandas under gables and a small tower | About 350 cm (modern statute: 7.0 m eaves for two storeys) | Medium |
+
+**Switzerland and Italy**
+
+### CHIT-1 · Southern Alpine stone house with a stone-slab roof (Italian *tetto in piode*, in Ticino and the Ossola alike)
+
+**Category:** Regional or vernacular
+**At a glance:** A bare stone block of three to five storeys under a heavy two-pitched roof of hand-split stone slabs, almost flush with the walls, with tiny openings and timber gable galleries.
+
+#### 1. Name and local term
+
+The roof is the *tetto in piode* (roof of stone slabs; one slab is a *pioda*) on both sides of the border ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf); [it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)). Style, not building type: bare rubble walls under a heavy slab roof with timber galleries, used alike for houses, stalls, granaries, chapels and wash-houses ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)). For the Walser houses of the Ossola's Formazza and Antigorio valleys ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)), see Run 1's FRCH-1 Alpine timber chalet.
+
+#### 2. Regions and period
+
+- **Swiss side.** Ticino's Valle Maggia, Verzasca, Onsernone and Centovalli ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)) and Graubünden's Bregaglia, Misox, Calanca and Poschiavo ([atlas sheet 08](https://kulturforschung.ch/storage/atlasgr/seiten/08_haus--und-stallbauten.pdf)); much the better documented side.
+- **Italian side.** The Ossola and Lake Orta ([Restauro](https://www.restauroeconservazione.info/tetti-facciate-abitazioni-storiche-lago-d-orta-piode-beole/?print=pdf)).
+- **Period.** From a stone barn of 1492 at Stampa ([atlas sheet 08](https://kulturforschung.ch/storage/atlasgr/seiten/08_haus--und-stallbauten.pdf)) to Corippo's mostly 16th-century houses ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)). No border moved.
+
+#### 3. Building types
+
+- **Houses.** Three to three and a half storeys at Linescio ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)), five at Broglio ([ISOS 3789](https://api.isos.bak.admin.ch/ob/3789/doc/ISOS_3789.pdf)).
+- **Stalls.** With cantilevered outside stairs ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)); Broglio's stables have pyramid slab roofs ([ISOS 3789](https://api.isos.bak.admin.ch/ob/3789/doc/ISOS_3789.pdf)).
+- **Granaries.** *Torbe*, raised on stone "mushrooms" ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
+
+#### 4. Silhouette and roof
+
+- **Two pitches of slab.** Mostly two-pitched *piode*; a four-pitched tiled roof marks the rare "bourgeois" house ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
+- **Dark and scaly.** "Scuri tetti squamati" (dark scaly roofs) in the upper valleys; southern Ticino uses clay *coppi* ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)).
+- **Laid by weight.** Slabs trimmed to fit and held by their weight on unnailed chestnut or larch timbers; almost no eaves, no gutter ([Restauro](https://www.restauroeconservazione.info/tetti-facciate-abitazioni-storiche-lago-d-orta-piode-beole/?print=pdf)).
+- **Hand-split.** Gneiss split by hand, never sawn ([Ticino directive](https://m4.ti.ch/fileadmin/DT/temi/puc_paesaggi_edifici_impianti_protetti/tetti_piode/Direttiva_contributi_tetti_materiale_tradizionale.pdf)), so courses are irregular (reading of the sources). Pitch is not documented online.
+
+#### 5. Facade
+
+- **Bare or barely plastered.** Bare stone or plaster drawn flush with the stones (*rasapietra*), with "molto piccole" (very small) openings ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)); farm buildings are laid "senza malta" (without mortar) ([Valmaggia museum](https://www.museovalmaggia.ch/files/vivere-tra-le-pietre-04-funzioni-di-splui-e-gronde.pdf)).
+- **Galleries.** Timber *ballatoi* across the gable ends ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)); in the lower Valle Maggia the *lobbia*, a timber gallery over a portico on stone pillars ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)).
+
+**Palette:** dark stone and dark slab roofs, white plaster only as a later intrusion ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)); light-grey gneiss, chestnut and larch at Lake Orta ([Restauro](https://www.restauroeconservazione.info/tetti-facciate-abitazioni-storiche-lago-d-orta-piode-beole/?print=pdf)).
+
+#### 6. Signature details
+
+- **Terraces.** About 25 km of dry-stone terrace walls at Linescio ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
+- **Caryatid balconies.** In Domodossola's Via Briona ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+
+**Street furniture:** frescoed wayside shrines (*edicole*) and a granite wash-house basin at Linescio ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)); paving of slabs too poor for roofs in the Verzasca ([Verzasca museum](https://static1.squarespace.com/static/5c99e57e755be2544e09655b/t/5e9eb52e92d5502c24071e25/1587459378288/2_Attivit%C3%A0_estrattiva_in_valle_verzasca.pdf)).
+
+#### 7. Typical proportions
+
+- **Roof slabs.** About 40 × 50 cm with about 10 cm showing, some 300 kg/m² ([Restauro](https://www.restauroeconservazione.info/tetti-facciate-abitazioni-storiche-lago-d-orta-piode-beole/?print=pdf)).
+- **Farm openings.** A 54 × 168 cm calf-shelter door and a 105 × 110 cm loft hatch ([Valmaggia museum](https://www.museovalmaggia.ch/files/vivere-tra-le-pietre-04-funzioni-di-splui-e-gronde.pdf)).
+
+**Kit fit:** The 168 cm door and tiny windows suggest rooms well under 350 cm; a low-storey variant of about 250 cm is a guess, not a measurement (estimate), so measure in Sonogno or Corippo. Roof texture: 35 slab courses per 350 cm of slope (estimate: 350 ÷ 10).
+
+#### 8. Damaged and ruined look
+
+- **Abandonment, not war.** Abandoned stalls at Linescio ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)); Mogno's granary of 1651 "ormai fatiscente" (falling apart) ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)).
+- **Roof falls as one.** When the unnailed timbers rot, the loose slabs drop together, leaving bare gables over a heap of slabs (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Smoke-blackened stone.** Hearth smoke blackened the stones in the Verzasca ([Bianconi](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)).
+- **Lichen and moss.** Not documented online.
+
+#### 10. Architects and builders
+
+Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzasca museum](https://static1.squarespace.com/static/5c99e57e755be2544e09655b/t/5e9eb52e92d5502c24071e25/1587459378288/2_Attivit%C3%A0_estrattiva_in_valle_verzasca.pdf)); no named builder was found.
+
+#### 11. Real examples
+
+- **Linescio, Valle Maggia (Ticino)**. A protected village of slab-roofed houses and stalls on terraces ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
+  - Maps: {{MAPS: Linescio, Ticino}}
+  - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files) (pick photographs from before 1945)
+  - Images: {{IMAGES: tetto in piode Linescio}}
+- **Sonogno, Valle Verzasca (Ticino)**. On Ticino's 2017 list of villages with subsidised slab roofs ([Ticino directive](https://m4.ti.ch/fileadmin/DT/temi/puc_paesaggi_edifici_impianti_protetti/tetti_piode/Direttiva_contributi_tetti_materiale_tradizionale.pdf)).
+  - Maps: {{MAPS: Sonogno, Ticino}}
+  - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; some dated 1934) (pick photographs from before 1945)
+  - Images: {{IMAGES: tetti in piode Sonogno}}
+- **Via Briona, Domodossola (Piedmont, Italy)**. The Italian side in a town: a street of houses with "tetti in piode" ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+  - Maps: {{MAPS: Via Briona, Domodossola}}
+  - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects) (pick photographs from before 1945)
+  - Images: {{IMAGES: tetti in piode Via Briona Domodossola}}
+
+#### 12. Nano Banana 3 prompt
+
+> Three slab-roofed houses and a granary on the terraced slope of Linescio, Ticino, as they stood in the late 1930s. Draw heavy, dark, scaly two-pitched roofs of irregular hand-split gneiss slabs with almost no eaves and no gutters; bare rubble walls, some thinly plastered; three-storey gable fronts with very small openings; timber galleries across the gables; the granary raised on stone mushrooms; dry-stone terraces; a frescoed wayside shrine. Leave out white modern plaster, enlarged windows and tiled roofs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [ISOS 3963: Linescio (Federal Inventory of Swiss Heritage Sites)](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf): building types, roofs, plaster, openings, galleries, storeys, granaries, terraces, shrines, wash-house, abandoned stalls.
+- [ISOS 3789: Broglio](https://api.isos.bak.admin.ch/ob/3789/doc/ISOS_3789.pdf): five-storey front, pyramid-roofed stables.
+- [Restauro e conservazione: tetti e facciate delle abitazioni storiche del Lago d'Orta](https://www.restauroeconservazione.info/tetti-facciate-abitazioni-storiche-lago-d-orta-piode-beole/?print=pdf): slab size, laying, load, timbers, eaves, gneiss colour.
+- [Scuola ticinese no. 42: Bianconi, divagazioni sull'architettura rustica](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf): valleys, roof kinds, *lobbia*, smoke, palette, decay, Walser link, Corippo's date.
+- [Canton Ticino: direttiva contributi tetti in materiale tradizionale (2017)](https://m4.ti.ch/fileadmin/DT/temi/puc_paesaggi_edifici_impianti_protetti/tetti_piode/Direttiva_contributi_tetti_materiale_tradizionale.pdf): hand-split gneiss, subsidised villages.
+- [Museo di Valmaggia: funzioni di splüi e gronde](https://www.museovalmaggia.ch/files/vivere-tra-le-pietre-04-funzioni-di-splui-e-gronde.pdf): dry walls, farm opening sizes.
+- [Museo di Val Verzasca: attività estrattiva in valle Verzasca](https://static1.squarespace.com/static/5c99e57e755be2544e09655b/t/5e9eb52e92d5502c24071e25/1587459378288/2_Attivit%C3%A0_estrattiva_in_valle_verzasca.pdf): quarried roof slabs, slab paving.
+- [Institut für Kulturforschung Graubünden: atlas sheet 08, house and stable buildings](https://kulturforschung.ch/storage/atlasgr/seiten/08_haus--und-stallbauten.pdf): southern Graubünden valleys, Stampa barn of 1492.
+- [ISOS 3965: Locarno](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf): the term in Locarno.
+- [Wikipedia (it): Domodossola](https://it.wikipedia.org/wiki/Domodossola): Via Briona's slab roofs and caryatid balconies.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Roof, walls, galleries and village forms are well sourced from Swiss inventories, a restoration article and two valley museums; pitch, storey heights and weathering are undocumented, and the Italian side is thin.
+
+### CHIT-2 · Lombard arcaded lake and market town (Italian *portici*, in Locarno and Domodossola alike)
+
+**Category:** Urban or civic
+**At a glance:** A market square walled by three- and four-storey palazzi standing on stone arcades of mismatched arches, a civic tower above the roofs and river-pebble paving in front.
+
+#### 1. Name and local term
+
+The arcades are *portici*, as in Domodossola's "portici quattrocenteschi" (15th-century arcades) ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)). Style, not building type: ground-floor arcades carrying palazzi round a market square or former lake front, used for town halls, patrician houses, courtyard houses and a theatre ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf); [it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)). For Locarno's lakeside promenade and *Kursaal* (casino), see CH-4.
+
+#### 2. Regions and period
+
+- **Swiss side.** Locarno's Piazza Grande and the partly arcaded Via Marcacci ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+- **Italian side.** Domodossola's Piazza Mercato ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+- **Lake front no longer.** The lake left Locarno's arcades between the flood of 1556 ([Locarno square study](https://www.locarno.ch/files/documenti/Studio_preliminare_(sito).pdf)) and the end of the 18th century ([it.wikipedia: Piazza Grande](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno))).
+- **The 1940s.** Domodossola was capital of the partisan Republic of the Ossola from 10 September to 23 October 1944; no damage is described ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)). No border moved.
+
+#### 3. Building types
+
+- **Palazzi.** Palazzo Pedrazzini, four storeys and nine bays (1857, altered 1903) ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+- **Town hall.** Palazzo Marcacci, four storeys, town hall from 1854, refitted in neo-Renaissance form in 1896–97 ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+- **Courtyard houses.** Casa Rusca, round a porticoed court with two orders of loggias ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+- **Theatre and palace.** The Teatro Galletti on the south side of Domodossola's square, the bishop-count's palace with its tower on the north ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+
+#### 4. Silhouette and roof
+
+- **One arcaded side.** In Locarno only the north-west side, at the foot of the hill, is arcaded, under the civic tower (*torre civica*), tied to Visconti's 14th-century walls; the south side has 19th- and 20th-century buildings such as Giuseppe Pioda's palazzo of 1837–38 ([it.wikipedia: Piazza Grande](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno))), so the kit needs an arcaded side facing a plain one (inference).
+- **Turret.** The Casa del Negromante has a three-storey turret ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+- **Roofs.** Not documented online for Locarno; Domodossola's Via Briona has the slab roofs of CHIT-1.
+
+#### 5. Facade
+
+- **Mismatched arches.** Domodossola's columns carry "archi romanici e gotici scompagnati" (mismatched Romanesque and Gothic arches), with balconies and small loggias of the 15th and 16th centuries above ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+- **Locarno fronts.** Palazzo Morettini's seven-bay neoclassical front (1854); stucco and busts on the three-storey, four-bay Casa dei Canonici (about 1600); the Casa del Negromante's loggia floor on wooden posts ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+- **Stone.** Domodossola's Torretta is of local *beola* stone ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+
+**Palette:** not documented online; no source gives facade colours for either town.
+
+#### 6. Signature details
+
+- **Carved capitals.** Arcade capitals carved with the arms of the De Rodis, Silva, Da Ponte and Ferrari families ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+- **Cart tracks.** River-pebble paving ("selciatura con ciotoli di fiume") crossed by the old cart tracks in stone slabs ([Locarno square study](https://www.locarno.ch/files/documenti/Studio_preliminare_(sito).pdf)).
+
+**Street furniture:** the Piazza Grande was cobbled in 1825, with a public garden by Domenico Fontana where the 1988–95 post office now stands ([it.wikipedia: Piazza Grande](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno))); a granite fountain on the Piazza Sant'Antonio ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+
+#### 7. Typical proportions
+
+No measured dimensions were found online for this style: arcade spans and heights, storey heights and facade widths are missing for both towns. Measure on the Piazza Grande.
+
+**Kit fit:** A nine-bay front on the 400 cm bay would run 36 m (estimate: 9 × 400 cm), so check the real axis spacing; Domodossola's mismatched arches need arcade pieces of unequal span and shape (inference).
+
+#### 8. Damaged and ruined look
+
+- **Rebuilt before the war.** Locarno's Castello Visconteo was rebuilt in historicist form in 1924–29 ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+- **Stone screen.** After a fire the arcades would stand as a screen of columns and arches (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Not documented online.** No source on either town describes weathering.
+
+#### 10. Architects and builders
+
+Giuseppe Pioda and Domenico Fontana (fields 4 and 6) ([it.wikipedia: Piazza Grande](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno))); no other builder is tied to a building in the sources.
+
+#### 11. Real examples
+
+- **Piazza Grande, Locarno (Ticino)**. Arcaded fronts altered or rebuilt between the 16th and the 20th century ([it.wikipedia: Piazza Grande](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno))) on a porticoed line documented from the 16th century ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
+  - Maps: {{MAPS: Piazza Grande, Locarno}}
+  - Commons: [Commons: Piazza Grande (Locarno)](https://commons.wikimedia.org/wiki/Category:Piazza_Grande_%28Locarno%29) (category, 72 files, 3 subcategories) (pick photographs from before 1945)
+  - Images: {{IMAGES: portici Piazza Grande Locarno}}
+- **Piazza Mercato, Domodossola (Piedmont, Italy)**. A trapezoid of 15th-century arcades, open since its town hall was pulled down in 1805 for Napoleon's Simplon road ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)); italia.it calls it a "pentagonal square" ([italia.it: Domodossola market square](https://www.italia.it/en/piedmont/domodossola/market-square-domodossola)).
+  - Maps: {{MAPS: Piazza Mercato, Domodossola}}
+  - Commons: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files, none dated before 1946)
+  - Images: {{IMAGES: portici Piazza Mercato Domodossola}}
+
+#### 12. Nano Banana 3 prompt
+
+> The arcaded north-west side of the Piazza Grande in Locarno, Ticino, as it stood in the late 1930s. Draw a row of three- and four-storey palazzi on ground-floor arcades at the foot of a hill, fronts of different centuries side by side; the civic tower rising behind them; an open square paved in river pebbles, crossed by stone-slab cart tracks; across the square, unarcaded 19th-century palazzi and a public garden. Leave out the 1988–95 post office, festival screens and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [ISOS 3965: Locarno (Federal Inventory of Swiss Heritage Sites)](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf): palazzi, town hall, storeys and bays, Casa Rusca, Casa del Negromante, castle rebuilding, Piazza Sant'Antonio, Via Marcacci.
+- [Wikipedia (it): Piazza Grande (Locarno)](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno)): one arcaded side, civic tower, Pioda palazzo, 1825 cobbles and garden, post office, lake.
+- [Wikipedia (it): Domodossola](https://it.wikipedia.org/wiki/Domodossola): Piazza Mercato, arches, capitals, balconies, *beola* Torretta, theatre, palace, town hall of 1805, 1944.
+- [Città di Locarno: studio preliminare Largo Zorzi – Piazza Grande (2018)](https://www.locarno.ch/files/documenti/Studio_preliminare_(sito).pdf): river-pebble paving, cart tracks, lake after 1556.
+- [italia.it: Domodossola market square](https://www.italia.it/en/piedmont/domodossola/market-square-domodossola): "pentagonal square".
+
+#### 14. Confidence
+
+**Confidence: Low.** The plan of both squares, the arches, the towers and the paving are sourced; arcade sizes, storey heights, colours and Locarno's roofs are not documented online, and Lugano, Bellinzona and Como were not researched.
+
+**Germany and Poland**
+
+### DEPL-1 · Prussian state red-brick public building (German *Ziegelarchitektur*; no Polish term found, "Prussian national style" in English)
+
+**Category:** Urban or civic
+**At a glance:** A symmetrical red-brick post office or station of two or three storeys, with projecting bays, glazed-brick friezes, pinnacles and a corner or clock tower above a high stone plinth.
+
+#### 1. Name and local term
+
+Brandenburg's monument list calls Großräschen's post "anspruchsvolle *Ziegelarchitektur*" (ambitious brick architecture) ([KuLaDig: Alte Post Großräschen](https://www.kuladig.de/Objektansicht/Drucken/BKM-32001730)); Bydgoszcz's main post is "Prussian national style" or "Northern German Neo-Gothic" ([en.wikipedia: Bydgoszcz post](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz)). No Polish-language term was found. Style, not building type: the brick public building of one state administration, in neo-Gothic ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)) or northern neo-Renaissance ([zabytek.pl](https://zabytek.pl/en/obiekty/debno-urzad-pocztowy)) dress, for post offices and stations; schools and courts were not checked. For medieval Brick Gothic, see Run 1's DKDE-2.
+
+#### 2. Regions and period
+
+- **German side.** Berlin and Großräschen in Lower Lusatia (field 1).
+- **Polish side.** Stettin (Szczecin), Neudamm (Dębno), Danzig (Gdańsk), Bromberg (Bydgoszcz) and Gleiwitz (Gliwice), German when these buildings went up and Polish today ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post); [zabytek.pl: Dębno post office](https://zabytek.pl/en/obiekty/debno-urzad-pocztowy); [gliwice.eu](https://gliwice.eu/en/wizytowka/ciekawe-miejsca-zabytki/the-old-post-office)). When each changed hands is not in an opened source.
+- **Period.** From Berlin's Postfuhramt of 1875–81 ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)) to Großräschen's post of 1892, extended in 1901 and 1915 ([KuLaDig](https://www.kuladig.de/Objektansicht/Drucken/BKM-32001730)); Danzig's station is of 1894–1900 ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
+
+#### 3. Building types
+
+- **City post palaces.** Bydgoszcz: three storeys with attic and basement, four floors in the page's infobox ([en.wikipedia: Bydgoszcz post](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz)).
+- **Small-town posts.** Often built by investors or towns to the post's designs and leased to it, fit to become houses later ([Neumann 1908](https://digital.ub.uni-paderborn.de/download/pdf/7414084.pdf)); Gliwice's has two storeys ([gliwice.eu](https://gliwice.eu/en/wizytowka/ciekawe-miejsca-zabytki/the-old-post-office)).
+- **Stations.** Danzig's main station (field 4).
+
+#### 4. Silhouette and roof
+
+- **Tower and hall.** Danzig: "a tall tower abutting a main hall with a sloped roof", "widely copied across the German Empire's railways" ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
+- **Corner tower.** Bydgoszcz: a high corner tower, a pentagonal stair tower in the court, a pitched roof with dormers ([en.wikipedia: Bydgoszcz post](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz)).
+- **Villa roof.** Dębno: "a tall gable roof with three dormers" in ceramic tiles, over outer bays with corner pinnacles and semicircular shell-motif pediments ([zabytek.pl](https://zabytek.pl/en/obiekty/debno-urzad-pocztowy)).
+- **Domes.** Three on Berlin's Postfuhramt ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)). No pitch is documented online.
+
+#### 5. Facade
+
+- **Red, partly glazed brick.** Stettin: three storeys in "red, partly-glazed brick" on a high stone plinth, with three avant-corps ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)).
+- **Glazed friezes.** Bydgoszcz: Marienburg (Malbork) clinker, friezes of "red and green glazed bricks", greenish or maroon glazed pinnacles and tracery ([en.wikipedia: Bydgoszcz post](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz)).
+- **White trim.** Gliwice: white decoration round the entrance and clock ([gliwice.eu](https://gliwice.eu/en/wizytowka/ciekawe-miejsca-zabytki/the-old-post-office)).
+- **Yellow variant.** Berlin: "yellow clinker brick" with tiles in "turquoise blue and terracotta red" ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)).
+
+**Palette:** red brick and clinker, green and maroon glazed bricks, white trim, stone plinths; Berlin's yellow clinker with turquoise-blue and terracotta-red tiles (sources above).
+
+#### 6. Signature details
+
+- **Ironwork.** Wrought "steel gratings, balustrades and handrails" in Stettin ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)).
+- **Busts.** 26 terracotta busts between the Postfuhramt's ground-floor arches ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)).
+
+**Street furniture:** tram rails ran through the Stettin post's gateways and "have survived to this day" ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)); German post boxes were red from the end of May 1934, lettered "Reichspost" ([de.wikipedia: Postbriefkasten](https://de.wikipedia.org/wiki/Postbriefkasten_(Deutschland))), and telephone kiosks red from 1934 ([de.wikipedia: Telefonzelle](https://de.wikipedia.org/wiki/Telefonzelle_(Deutschland))), as in Run 4's German street furniture.
+
+#### 7. Typical proportions
+
+- **Axes.** Stettin's middle avant-corps is five axes wide, the outer ones one each ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)); Dębno has eight axes over two storeys ([zabytek.pl](https://zabytek.pl/en/obiekty/debno-urzad-pocztowy)). Storey heights and axis widths are not documented online.
+
+**Kit fit:** Storeys of 4–5 m for these buildings are a round-1 guess, not a measurement; if confirmed, a civic storey of about 450 cm (estimate: the middle of 400–500 cm) fits better than 350 cm. Eight 400 cm axes would give Dębno a 32 m front (estimate: 8 × 400 cm), so measure the real axis first.
+
+#### 8. Damaged and ruined look
+
+- **Burnt halls.** Danzig's station "was set on fire" in 1945, but "the tower escaped the fire" ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)); the Postfuhramt's Oranienburger Straße side "was burned down to the first floor" ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)).
+- **Lost ornament.** Bydgoszcz lost decoration to "acts of war and inappropriate reconstruction work" ([en.wikipedia: Bydgoszcz post](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz)).
+- **Breslau.** An August 1945 report put the destruction of Breslau (Wrocław) after the siege at 80 to 90 per cent ([en.wikipedia: Siege of Breslau](https://en.wikipedia.org/wiki/Siege_of_Breslau)).
+
+#### 9. Weathering and vegetation
+
+- **Not documented online.** No source describes soot, efflorescence or rust streaks on these buildings.
+
+#### 10. Architects and builders
+
+Carl Schwatlo with Wilhelm Tuckermann, and J. W. Schwedler for the iron dome: the Postfuhramt ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)). Kleinfeldt and L. Neumann of Königsberg: Bydgoszcz, 1896–1900 ([en.wikipedia: Bydgoszcz post](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz)). Salomon Lubowski: Gliwice, 1887 ([gliwice.eu](https://gliwice.eu/en/wizytowka/ciekawe-miejsca-zabytki/the-old-post-office)). Neumann's 1908 handbook has each postal directorate's building officer (*Postbaurat*) drafting designs for Berlin to revise in chapter 1 ([ch. 1](https://digital.ub.uni-paderborn.de/download/pdf/7414084.pdf)) but Berlin drawing them for the *Postbaurat* to carry out in chapter 2 ([ch. 2](https://digital.ub.uni-paderborn.de/download/pdf/7414085.pdf)); the OCR is garbled, so check the scan.
+
+#### 11. Real examples
+
+- **Former Prussian Royal Post, Stettin (Szczecin, West Pomerania)**. Between the Port Gate and the Royal Bastion, still a post office ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)).
+  - Maps: {{MAPS: Former Prussian Royal Post, Szczecin}}
+  - Commons: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; check it is this building) (pick photographs from before 1945)
+  - Images: {{IMAGES: Prussian red-brick post office Szczecin}}
+- **Main station, Danzig (Gdańsk Główny, Pomerania)**. Restored after 1945 and in 2017–2023, so not clean pre-war fabric ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
+  - Maps: {{MAPS: Gdańsk Główny, Gdańsk}}
+  - Commons: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 115 files) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
+  - Images: {{IMAGES: Danzig Hauptbahnhof red brick station}}
+- **Postfuhramt, Oranienburger Straße, Berlin-Mitte (Berlin)**. The yellow-clinker variant in North Italian early Renaissance dress ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)).
+  - Maps: {{MAPS: Postfuhramt, Oranienburger Straße, Berlin}}
+  - Commons: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files, 16 dated 1839–1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
+  - Images: {{IMAGES: Postfuhramt Berlin}}
+
+#### 12. Nano Banana 3 prompt
+
+> The former Prussian Royal Post in Stettin, Pomerania, as it stood in the late 1930s, before wartime damage. Draw a three-storey neo-Gothic block of red, partly glazed brick on a high stone plinth; three projecting avant-corps, the middle one five window axes wide, the outer ones one axis each; ground-floor gateways with tram rails through them; wrought-iron gratings, balustrades and handrails; a red post box lettered "Reichspost" and a red telephone kiosk on the pavement. Leave out Polish Post signs, plastic windows and modern trams. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [visitszczecin.eu: former seat of the Prussian Royal Post, currently Polish Post](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post): storeys, brick, plinth, avant-corps, axes, ironwork, tram gateways, location.
+- [zabytek.pl (Polish National Heritage Board): Dębno post office](https://zabytek.pl/en/obiekty/debno-urzad-pocztowy): roof, dormers, pinnacles, pediments, axes.
+- [Wikipedia (en): Main Post Office, Bydgoszcz](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz): style names, storeys, towers, glazed bricks, clinker, losses, architects.
+- [Wikipedia (en): Gdańsk Główny railway station](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station): dates, tower and hall, 1945 fire, restorations.
+- [Wikipedia (en): Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt): dates, domes, yellow clinker, tiles, busts, war damage, architects.
+- [Neumann 1908, Gebäude für den Post-, Telegraphen- und Fernsprechdienst, ch. 1 (Paderborn digital library)](https://digital.ub.uni-paderborn.de/download/pdf/7414084.pdf): *Postbaurat*, leased small-town posts, who drew the plans.
+- [Neumann 1908, ch. 2](https://digital.ub.uni-paderborn.de/download/pdf/7414085.pdf): who drew the plans.
+- [KuLaDig: Alte Post Großräschen](https://www.kuladig.de/Objektansicht/Drucken/BKM-32001730): *Ziegelarchitektur*, 1892.
+- [gliwice.eu: the old post office](https://gliwice.eu/en/wizytowka/ciekawe-miejsca-zabytki/the-old-post-office): 1887, Lubowski, two storeys, white trim.
+- [Wikipedia (en): Siege of Breslau](https://en.wikipedia.org/wiki/Siege_of_Breslau): destruction in 1945.
+- [Wikipedia (de): Postbriefkasten (Deutschland)](https://de.wikipedia.org/wiki/Postbriefkasten_(Deutschland)) and [Wikipedia (de): Telefonzelle (Deutschland)](https://de.wikipedia.org/wiki/Telefonzelle_(Deutschland)): red post boxes and kiosks from 1934, via Run 4.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Single post offices and stations are documented on both sides; storey heights, axis widths, roof pitches and weathering are not, and schools and courts were not checked.
+
+### DEPL-2 · Baltic seaside-resort villa (German *Bäderarchitektur*, *Bädervilla*; Polish *wille i pensjonaty*)
+
+**Category:** Regional or vernacular
+**At a glance:** A white villa of two to four storeys in a garden, its front stacked with wide timber verandas and balconies under triangular gables and a small tower or turret.
+
+#### 1. Name and local term
+
+*Bäderarchitektur* (resort architecture); one free-standing villa is a *Bädervilla* ([en.wikipedia: Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture)). A Polish article speaks of "wille i pensjonaty z ogrodami" (villas and guest houses with gardens) ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)). Style, not building type: a mix of Classicism, historicism and Jugendstil rather than one period ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)), used for villas, guest houses, hotels, spa halls and piers. For the inland spa town, see ATCZ-3; for the Belgian coast, Run 1's BE-6.
+
+#### 2. Regions and period
+
+- **German side.** Heiligendamm, Kühlungsborn, Rügen (Sassnitz, Sellin, Binz, Göhren) and Usedom (Bansin, Heringsdorf, Ahlbeck, Zinnowitz) ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Polish side.** Swinemünde (Świnoujście), counted among Usedom's "Kaiserbäder" (imperial resorts) ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)), Misdroy (Międzyzdroje) and Kolberg (Kołobrzeg): German when the villas went up, Polish resorts today ([en.wikipedia: Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture)). When they changed hands is not in an opened source.
+- **Period.** From Heiligendamm's Kurhaus of 1793 to 1918 ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)), flourishing from about 1870 as railways arrived ([en.wikipedia: Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture)); Swinemünde's coast was parcelled for villas in 1885–1890 ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)).
+
+#### 3. Building types
+
+- **Villas and guest houses.** In gardens (field 1).
+- **Grand hotels.** The Ahlbecker Hof, with corner turrets and a mansard roof ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)).
+- **Kit houses.** Prefabricated timber houses from Wolgast, 1868–1910, shipped to Usedom, Rügen and Berlin's Wannsee ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Piers.** With restaurant pavilions (field 6).
+
+#### 4. Silhouette and roof
+
+- **Gables and turrets.** Two to four storeys, central and corner projections (*Risalite*), triangular gables, occasionally curved gables or small turrets on top ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Towers.** Villa Undine, Strandpromenade 30, Binz, built in 1890 from Wolgast parts shown in the firm's 1892 catalogue (de.wikipedia gives 1885 ([Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur))), has a tower with a helmet roof; Villa Quisisana's T-shaped plan has a central tower and spire; Villa Ruscha a massive pitched roof ([Bręczewska-Kulesza and Wieloch 2019](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)).
+- **Modern roof rules.** Kühlungsborn's statute allows 35–55° roofs and mansards, tower roofs of 45° or more, and red to red-brown or anthracite clay tiles ([Kühlungsborn design statute](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf)): a proxy, not a historic measurement.
+
+#### 5. Facade
+
+- **White pearls.** Most fronts are white, hence "weiße Perlen"; bordeaux, olive green, beige and blue are rare ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Verandas.** Wide timber verandas across the fronts ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)), on upper floors too, on gable and eaves sides ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+- **Windows.** Large round-arched or rectangular, sometimes between half-columns or pilasters with maritime or floral Jugendstil capitals ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Timber.** Undine has a board-filled timber frame, Quisisana half-timbering over a plastered ground floor ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)); Wisełka's villa is half-timber under painted weatherboarding ([zabytek.pl: Wisełka villa](https://zabytek.pl/en/obiekty/wiselka-willa)).
+
+**Palette:** mostly white; dark burgundy with white joinery (Undine) and grey-blue with white window frames (Ruscha) ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)); "shades of brown and tan" at Wisełka ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+
+#### 6. Signature details
+
+- **Fretwork.** Sawn fretwork (*Laubsägearbeit*) on Quisisana's verandas ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)); "lavish fretwork detailing" at Wisełka ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+- **Mosaic gable.** Antonio Salviati's glass mosaic on Villa Oechsler, Heringsdorf, 1883 ([de.wikipedia: Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur)).
+- **Piers.** Heringsdorf's 500 m timber pier of 1891–93 with turrets, colonnades, restaurants and shops, by Johannes Lange ([de.wikipedia: Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)); Ahlbeck's of 280 m with two wooden pavilions ([de.wikipedia: Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck)).
+
+**Street furniture:** the two-person beach chair (*Strandkorb*), from 1883 ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)); low fences of vertical wooden slats or filigree metal, at most 1.20 m (modern statute) ([Kühlungsborn statute](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf)).
+
+#### 7. Typical proportions
+
+- **Statute proxy.** Eaves at most 7.0 m for two storeys and 10.0 m for three; ground floor at most 1.2 m up; verandas at most 2.50 m deep ([Kühlungsborn statute](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf)).
+- **Wisełka.** 14.5 × 11.5 m, one storey with basement and attic, four axes ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+
+**Kit fit:** 7.0 m for two storeys is 350 cm each (estimate: 700 ÷ 2), the kit storey, on a plinth piece of up to 120 cm, with a 250 cm deep veranda piece; Wisełka's axes are about 360 cm (estimate: 1,450 ÷ 4), close to the 400 cm bay.
+
+#### 8. Damaged and ruined look
+
+- **Almost untouched.** Usedom's German *Kaiserbäder* came through the war "niemal nietknięte" (almost untouched); Świnoujście was largely destroyed ([xyz.pl](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/)).
+- **Swinemünde, 12 March 1945.** The raid aimed 1,609 tonnes at the naval base; 55 per cent destruction is given, the villa quarter not mentioned ([de.wikipedia: Luftangriff auf Swinemünde](https://de.wikipedia.org/wiki/Luftangriff_auf_Swinem%C3%BCnde)).
+- **Ice and fire.** Ice and a storm surge took Ahlbeck's landing jetty in winter 1941/42 ([Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck)); Heringsdorf's pier burned on 27 June 1958 ([Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)).
+- **Timber first.** Verandas burn first, leaving a rendered brick cube with charred joist stubs (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Check the white.** Ahlbeck's pier was painted white for a film in 1991 ([Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck)).
+- **Salt wear.** Not documented online.
+
+#### 10. Architects and builders
+
+The Wolgaster Actien-Gesellschaft für Holzbearbeitung: Villa Undine and Heringsdorf's pier ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf); [Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)). Wilhelm Klünder: Binz's Strandhotel, 1880 ([Bręczewska-Kulesza and Wieloch](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf)). Karl Friedrich Schinkel: Heringsdorf's Weißes Schloss, 1825, the classicist root ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+
+#### 11. Real examples
+
+- **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+  - Maps: {{MAPS: Delbrückstraße 5, Heringsdorf}}
+  - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files) (pick photographs from before 1945)
+  - Images: {{IMAGES: Bäderarchitektur Villa Oechsler Heringsdorf}}
+- **Kaiser-Wilhelm-Brücke, Heringsdorf (Usedom)**. The 1893 pier, gone since 1958; its drawings are in the Landesarchiv Greifswald, and today's pier of 1995 stands about 50 m away ([Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)).
+  - Maps: {{MAPS: Seebrücke Heringsdorf, Heringsdorf}}
+  - Commons: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files, 31 dated 1839–1945) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
+  - Images: {{IMAGES: Kaiser-Wilhelm-Brücke Heringsdorf 1930}}
+- **Villa, ul. Nowowiejska 16, Wisełka (Wolin island, West Pomerania)**. About 1900, on the Polish register with its layout and décor kept ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
+  - Maps: {{MAPS: Nowowiejska 16, Wisełka}}
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Wisełka willa Nowowiejska 16".
+  - Images: {{IMAGES: willa Wisełka Nowowiejska}}
+
+#### 12. Nano Banana 3 prompt
+
+> Three resort villas on the Delbrückstraße in Heringsdorf, Usedom, as they stood in the late 1930s. Draw white two- and three-storey villas with central and corner projections, triangular gables and small turrets; wide timber verandas and balconies stacked across the fronts, with sawn fretwork; large round-arched windows between pilasters; a glass-mosaic gable; one villa in rare bordeaux red with white joinery; gardens; beach chairs; in the distance the 500 m timber pier with turrets and colonnades. Leave out today's 1995 pier, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Wikipedia (de): Bäderarchitektur](https://de.wikipedia.org/wiki/B%C3%A4derarchitektur): resorts, period, storeys, gables, turrets, colours, windows, Wolgast houses, Oechsler mosaic.
+- [Bręczewska-Kulesza and Wieloch 2019: use of wood in the resort architecture of Binz (BazTech)](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6fa79f91-98f2-461e-9275-bef987c52705/c/Use-of-wood-in-the...-104-114.pdf): Undine, Quisisana, Ruscha, colours, verandas, Klünder.
+- [Wikipedia (de): Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf): the 1893 pier, Lange, Wolgast firm, 1958 fire, drawings, today's pier.
+- [Wikipedia (de): Seebrücke Ahlbeck](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Ahlbeck): length, pavilions, 1941/42 loss, 1991 paint.
+- [Wikipedia (de): Liste der Baudenkmale in Heringsdorf](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf): addresses, upper-floor verandas, Weißes Schloss.
+- [zabytek.pl (Polish National Heritage Board): Wisełka villa](https://zabytek.pl/en/obiekty/wiselka-willa): construction, fretwork, colours, dimensions.
+- [Stadt Kühlungsborn: Gestaltungssatzung](https://www.stadt-kuehlungsborn.de/files/content/service/ortsrecht/bauverwaltung-umwelt-landschaftspflege/Gestaltungssatzung%204.%20%C3%84nderung%20mit%20Unterschrift%20und%20Siegel%20sowie%20Anlagen.pdf): modern limits on roofs, tiles, eaves, verandas, fences.
+- [xyz.pl: Świnoujście kontra cesarskie kurorty](https://xyz.pl/swinoujscie-kontra-cesarskie-kurorty-jak-zmienila-sie-wyspa-uznam/): Polish term, parcelling, Ahlbecker Hof, beach chair, war damage.
+- [Wikipedia (en): Resort architecture](https://en.wikipedia.org/wiki/Resort_architecture): *Bädervilla*, Polish resorts, railways.
+- [Wikipedia (de): Luftangriff auf Swinemünde](https://de.wikipedia.org/wiki/Luftangriff_auf_Swinem%C3%BCnde): the raid of 12 March 1945.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Look, colours and places are well sourced for Usedom and Rügen; dimensions come only from a modern statute and one Polish villa, and Polish-side survivors are thin.
+
+### Not documented online: the southern Alps and the Baltic coast
+
+- **CHIT-1 roof pitch, slab thickness, storey heights, wall thickness and house windows.** Look in Max Gschwend's *La casa rurale nel Canton Ticino*, the Museo di Val Verzasca and the Fondazione Verzasca, or measure in Sonogno, Corippo or Linescio.
+- **CHIT-1 on the Italian side and in the Bregaglia.** No measured Ossola, Vigezzo or Soglio farmhouse was found; ask the Regione Piemonte landscape office, or the ISOS office for a Soglio sheet.
+- **CHIT-1 weathering.** Lichen, moss and stone colour by valley; check the 1931 and 1934 photographs in Rudolf Zinggeler's archive at the Swiss National Library.
+- **CHIT-2 arcade spans, heights and depths, storey heights, facade widths, colours and Locarno's roof covering.** Ask Ticino's Ufficio dei beni culturali or Locarno's planning office, or measure on the Piazza Grande; for Domodossola ask the town's technical office.
+- **CHIT-2 elsewhere.** Lugano, Bellinzona and Como were not researched; start from their ISOS sheets.
+- **DEPL-1 storey heights, axis widths, window sizes and roof pitches.** Look in the later chapters of Neumann's 1908 handbook (Paderborn digital library), the *Zentralblatt der Bauverwaltung* and the *Zeitschrift für Bauwesen*.
+- **DEPL-1 stations, schools and courts.** No general source on Prussian standard plans was opened; the same journals hold them.
+- **DEPL-1 and DEPL-2 borders.** The notes give Bromberg as Polish from 1920 and Gleiwitz as German until 1945 without a source, and no opened page dates the 1945 border for Stettin, Neudamm, Danzig, Swinemünde, Misdroy or Kolberg; check in a historical atlas before placing a 1930s German street in each town.
+- **DEPL-1 Polish term and the Stettin post.** No Polish-language style name was found; check whether Commons' "Post Office No 2 in Szczecin" is the visitszczecin building, and the Gliwice post's war condition.
+- **DEPL-2 veranda depths, storey heights, roof pitches and pre-1945 colours.** Look in the Wolgast firm's 1892 catalogue, the Usedom museums, and the Heringsdorf pier drawings in the Landesarchiv Greifswald, or measure on the Delbrückstraße.
+- **DEPL-2 Polish side.** What the 1945 raid did to Swinemünde's villa quarter, and register villas in Misdroy and Swinemünde; try the Świnoujście museum, zabytek.pl by town, and Arlet's 2022 article on Pomeranian timber building.
+- **DEPL-2 weathering.** Salt wear on paint and render; no source.

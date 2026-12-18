@@ -1,0 +1,119 @@
+[Architecture library](../../README.md) › [Run 2](../README.md) › [Switzerland](../04_switzerland.md) › CH-2
+
+# CH-2 · Bernese Mittelland farmhouse with the curved gable arch (*Berner Bauernhaus*, *Ründi*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Regional or vernacular | Switzerland | Medium | No |
+
+Data: the `CH-2` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** A giant hipped roof sweeping almost to the ground over a two-storey timber house, its sun gable cut back by a steep half-hip and opened by a curved boarded arch, the *Ründi*, over bands of windows.
+
+## 1. Name and local term
+
+English: Bernese Mittelland or Emmental farmhouse. German *Berner Bauernhaus* or *Emmentaler Bauernhaus*; the curved boarded arch closing the gable is the *Ründi*, which Ballenberg calls "an elegantly swung gable arch" ([Ballenberg 331](https://ballenberg.ch/en/331/)). Style, not building type: one timber house under a giant hipped roof makes the farmhouse with its barn, the retirement house (*Stöckli*), the granary and the village tavern. For the low-pitched log chalet of the Bernese Oberland, see Run 1's FRCH-1 Alpine timber chalet.
+
+## 2. Regions and period
+
+The Emmental and the Bernese Mittelland around Bern and Thun, with dated houses from 1684–85 (Eggiwil) ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)) to 1797 (Ostermundigen) ([Ballenberg 331](https://ballenberg.ch/en/331/)). The *Ründi* appears at Oberdiessbach in 1771 ([Oberdiessbach booklet](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1)) and on the Brandösch houses of 1842 and 1883, but not on that farm's house of 1786 ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)), so a 1940s farm group can mix older hip-roofed houses without it and younger ones with it (estimate). No war damage is recorded, and the Ballenberg houses of field 11 still stood in their villages in the 1940s.
+
+## 3. Building types
+
+- **Farmhouse with barn.** Living part facing the sun, barn part (threshing floor, stable, hay loft) under the same roof ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)).
+- **Retirement house (*Stöckli*).** A small two-storey framed house under a half-hip roof, with a boarded gable and galleries ([Ballenberg 382](https://boris.unibe.ch/188383/1/382_Stoeckli_Wabern_BE_web.pdf)).
+- **Granary (*Speicher*).** Part of the farm group, beside farmhouse and *Stöckli* ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
+- **Village tavern.** Rapperswil's farmhouse gained a tavern room in 1834 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); a double farmhouse of 1775 with a "sehr weit gespannter Ründi" (very wide *Ründi*) and a 16-axis front is an inn today ([KGS sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
+
+## 4. Silhouette and roof
+
+- **Hip and half-hip.** Eggiwil's broad hip roof (*Walmdach*) has a half-hip on the south gable and quarter-hips: main pitch **38°**, half-hip **52°**, widely projecting eaves ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)).
+- **Down to the ground floor.** Madiswil's full hip (*Vollwalmdach*) reaches the ground floor, carried on two ridge posts (*Hochstüde*) ([Ballenberg 321](https://boris.unibe.ch/188369/1/321_Bauernhaus_Madiswil_BE_web.pdf)).
+- **Shingles, tiles, iron.** Nailed shingles (*Nagelschindel*) were standard in the Emmental by the late 17th century, "largely covered by corrugated sheeting in the 20th century" ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); the lowland Rapperswil house has quarter hips and plain tiles (*Biberschwanz*) ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)).
+- **The *Ründi*.** It closes the gable under the half-hip; at Oberdiessbach it frames a gallery with a board-baluster parapet, a twisted post and boldly profiled brackets ([Oberdiessbach booklet](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1)).
+- **Barn ramp.** A ramp-fed high entrance (*Hocheinfahrt*) to the hay loft on the barn side ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)).
+
+## 5. Facade
+
+- **Plank frame.** Two storeys of post-and-plank frame (*Ständerbau*) in spruce and silver fir on a masonry plinth, corner posts up to 60 cm across ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); at Madiswil horizontal planks below and upright planks above ([Ballenberg 321](https://boris.unibe.ch/188369/1/321_Bauernhaus_Madiswil_BE_web.pdf)).
+- **Lowland infill.** Rapperswil's oak frame is filled with rubble, clay-wrapped laths or tiles ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); the Wabern *Stöckli* has sandstone slabs upstairs and brick downstairs ([Ballenberg 382](https://boris.unibe.ch/188383/1/382_Stoeckli_Wabern_BE_web.pdf)).
+- **Window bands.** Madiswil's main parlour has a four-part window band, each upper chamber two windows ([Ballenberg 321](https://boris.unibe.ch/188369/1/321_Bauernhaus_Madiswil_BE_web.pdf)); Rapperswil's gable five single six-pane windows a floor and two in the gable field ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)).
+- **Paint.** Ostermundigen is grey "from floor to roof" to suggest stone ([Ballenberg 331](https://ballenberg.ch/en/331/)); Rapperswil's shutters carry diagonal stripes ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); most outer timber is unpainted ([Ballenberg 382](https://boris.unibe.ch/188383/1/382_Stoeckli_Wabern_BE_web.pdf)).
+
+**Palette:** unpainted spruce and fir; stone-grey paint on wealthy houses; traces of black paint in the carved lettering ([Oberdiessbach booklet](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1)); shingle roofs, clay plain tiles in the lowland and grey corrugated iron (reading of the sources); shutter stripe colours not documented.
+
+## 6. Signature details
+
+- **Galleries (*Lauben*).** Upper chambers open onto galleries under the roof ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)).
+- **House inscriptions.** Fraktur lettering on the beams, with prayers against fire ([Oberdiessbach booklet](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1)).
+- **Sham windows.** Round and square windows painted on Ostermundigen's grey gable ([Ballenberg 331](https://ballenberg.ch/en/331/)).
+- **Shingled edge.** The Brandösch *Stöckli* has painted and carved ornament and a shingled edge (*Schindelrand*) ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
+
+**Street furniture:** a formal fenced garden in front of the wealthy house, and a kitchen garden ([Ballenberg 331](https://ballenberg.ch/en/331/); [Oberdiessbach booklet](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1)); the hanging "Bären" sign of a farmhouse tavern ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)).
+
+## 7. Typical proportions
+
+- **Room height.** One measured ground-floor room: "lediglich 2,18 Metern" (only 2.18 m), Rapperswil ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)).
+- **House and roof.** Eggiwil: body 11.5 × 14.2 m, roof 17.5 × 17.5 m, walls 20 cm, parlours 4.42 and 3 m wide ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); Rapperswil about 11 × 17 m ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); Ostermundigen 19 m wide with its eaves ([Ballenberg 331](https://ballenberg.ch/en/331/)).
+- **Stöckli.** 7.3 × 5.5 m and about 7.4 m high ([Ballenberg 382](https://boris.unibe.ch/188383/1/382_Stoeckli_Wabern_BE_web.pdf)).
+- **Sill and shingles.** Oak sill nearly 30 cm thick; spruce shingles about 51 cm long, laid at 16 cm exposure ([Ballenberg 321](https://boris.unibe.ch/188369/1/321_Bauernhaus_Madiswil_BE_web.pdf)).
+- **Not found.** *Ründi* span and rise, window sizes, upper storey heights.
+
+**Kit fit:** the real storey is about 1 m lower than the kit's: add a 250 cm farmhouse storey (estimate: 2.18 m room plus about 0.3 m of floor). An 11 m gable is 2.75 bays (11 ÷ 4), so three bays with a narrow 300 cm end bay; the 17.5 to 19 m roof needs a five-bay roof over the three-bay body; one parlour per bay; timber walls of 20 cm, half the kit's 40 cm.
+
+## 8. Damaged and ruined look
+
+- **Inside the shell.** Timber frame on a partly cellared masonry plinth around a central open smoke kitchen with two hearths ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); the Ostermundigen owner's earlier house burned on 3 April 1797 ([Ballenberg 331](https://ballenberg.ch/en/331/)).
+- **How it burns.** Estimate: a plank house burns through, leaving plinth, cellar mouths, hearth block and the heavy corner posts under a fallen, charred roof; a lowland house leaves a charred oak grid with its rubble and clay infill dropping out.
+
+## 9. Weathering and vegetation
+
+- **Garden trees.** Espaliers and fruit trees around the house ([Ballenberg 331](https://ballenberg.ch/en/331/); [Oberdiessbach booklet](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1)).
+- **Not found.** The weathered colour of the timber and moss or lichen on the shingles.
+
+## 10. Architects and builders
+
+Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); Niklaus Althaus of Vechingen (Ostermundigen, 1797) ([Ballenberg 331](https://ballenberg.ch/en/331/)); master carpenter Ullerich Hapbegger of Trub (Brandösch no. 146, 1786) ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)); Daniel Schober (the double farmhouse of 1775) ([KGS sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
+
+## 11. Real examples
+
+- **Hofgruppe Brandösch, Trub (Emmental, canton of Bern)**. A whole farm group in place: the dated farmhouses of field 2, a *Stöckli* and a double granary of 1851 ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
+  - Maps: [Google Maps: Brandösch, Trub](https://www.google.com/maps/search/?api=1&query=Brand%C3%B6sch,+Trub)
+  - Commons: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; dates not checked)
+  - Images: [Google Images: Bernese farmhouse Ründi Brandösch Trub](https://www.google.com/search?tbm=isch&q=Bernese+farmhouse+R%C3%BCndi+Brand%C3%B6sch+Trub)
+- **Farmhouse from Ostermundigen, Ballenberg Open-Air Museum no. 331, Hofstetten bei Brienz (canton of Bern)**. The grey-painted wealthy type of 1797 with the gable arch, moved here after the 1940s ([Ballenberg 331](https://ballenberg.ch/en/331/)).
+  - Maps: [Google Maps: Freilichtmuseum Ballenberg, Hofstetten bei Brienz](https://www.google.com/maps/search/?api=1&query=Freilichtmuseum+Ballenberg,+Hofstetten+bei+Brienz)
+  - Commons: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - Images: [Google Images: Ballenberg 331 Bauernhaus Ostermundigen](https://www.google.com/search?tbm=isch&q=Ballenberg+331+Bauernhaus+Ostermundigen)
+- **Farmhouse "Bären" from Rapperswil, Ballenberg no. 311 (canton of Bern)**. The tiled, quarter-hipped lowland variant of about 1795; it stood at Hauptstrasse 64, Rapperswil, until February 1974 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)).
+  - Maps: [Google Maps: Freilichtmuseum Ballenberg, Hofstetten bei Brienz](https://www.google.com/maps/search/?api=1&query=Freilichtmuseum+Ballenberg,+Hofstetten+bei+Brienz)
+  - Commons: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - Images: [Google Images: Ballenberg 311 Bauernhaus Rapperswil](https://www.google.com/search?tbm=isch&q=Ballenberg+311+Bauernhaus+Rapperswil)
+
+## 12. Nano Banana 3 prompt
+
+> One Bernese Mittelland farmhouse with its granary at Brandösch in the Emmental, Switzerland, as it stood in the late 1930s, before wartime damage. Draw a giant hipped roof of grey shingles sweeping almost to the ground, cut back on the sun gable by a steeper half-hip; under it a curved boarded arch framing a gallery with board balusters; two storeys of unpainted spruce plank walls on a low masonry plinth; bands of small six-pane windows; a ramp up to the high barn door; a black inscription on a beam; patches of corrugated iron; a fenced kitchen garden and fruit trees. Leave out farm machinery, plastic windows and post-war extensions. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Ballenberg documentation 351 (University of Bern repository): Bauernhaus Eggiwil](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf): roof pitches and sizes, frame, walls, plan, smoke kitchen, carpenter.
+- [Ballenberg documentation 311: Bauernhaus Rapperswil](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf): 2.18 m room, size, quarter hips, tiles, windows, shutters, tavern, former address.
+- [Ballenberg documentation 321: Bauernhaus Madiswil](https://boris.unibe.ch/188369/1/321_Bauernhaus_Madiswil_BE_web.pdf): full hip, ridge posts, window bands, sill, shingles.
+- [Ballenberg documentation 382: Stöckli Wabern](https://boris.unibe.ch/188383/1/382_Stoeckli_Wabern_BE_web.pdf): retirement house, sizes, infill, paint.
+- [Ballenberg Open-Air Museum: 331, Farmhouse from Ostermundigen](https://ballenberg.ch/en/331/): the *Ründi*, grey paint, sham windows, width, garden, 1797 fire, builder.
+- [Municipality of Oberdiessbach: Bauernhaus 1771](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1): the *Ründi* gallery, inscriptions, gardens.
+- [Municipality of Trub: art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf): the Brandösch farm group, *Ründi* dates, a carpenter.
+- [Swiss KGS inventory: sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf): the 1775 double farmhouse and its builder.
+
+## 14. Confidence
+
+**Confidence: Medium.** Roof pitches, roof and plan sizes, one room height and the window rows are measured in the Ballenberg documentation; the *Ründi*'s span and paint, window sizes and the weathered colours are not documented online.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **CH-2 Bernese farmhouse: the *Ründi*'s span, rise, board widths and paint, the shutter colours, window sizes, and storey heights other than Rapperswil's 2.18 m room; the municipality of KGS sheet 1160 (a double farmhouse of 1775).** Look in H.-C. Affolter and others, *Die Bauernhäuser des Kantons Bern*, vol. 2 (1990); Ballenberg's documentation of buildings 321 and 331; the KGS map viewer; or measure at Ballenberg (nos. 311, 321, 331 and 382) and at Brandösch, Trub.
+
+More gaps that apply here: [Not documented online › Switzerland](../10_not-documented-online.md#switzerland).

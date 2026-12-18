@@ -54,6 +54,14 @@ RUNS = [
          schema='styles', cols=STYLE_COLS, ex_code='style_code',
          entry_word='style', entries_word='styles',
          countries={'SP-1': ['Belgium'], 'SP-2': ['France'], 'SP-3': ['France'], 'SP-4': ['Denmark']}),
+    dict(num=2, folder='run-2', status='Done', date='18 December 2026',
+         title='Germany, Austria and Switzerland',
+         scope='Building styles of Germany, Austria and Switzerland, the styles they share with each other '
+               'and with Italy, Poland, Czechia and Hungary, and four local spotlights.',
+         report='run2_report', entries_csv='run2_styles.csv', examples_csv='run2_examples.csv',
+         schema='styles', cols=STYLE_COLS, ex_code='style_code',
+         entry_word='style', entries_word='styles',
+         countries={'SP-1': ['Germany'], 'SP-2': ['Germany'], 'SP-3': ['Germany'], 'SP-4': ['Switzerland']}),
     dict(num=4, folder='run-4', status='Done', date='16 December 2026',
          title='WW2 Western Front villages, 1944–45',
          scope='Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, '
@@ -73,8 +81,7 @@ RUNS = [
          }),
 ]
 PLANNED = [
-    dict(num=2, status='Next', title='Germany, Austria and Switzerland'),
-    dict(num=3, status='Planned', title='Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia'),
+    dict(num=3, status='Next', title='Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia'),
 ]
 # (source relative to the research folder, name under process/); '../' means the folder above it
 SHARED = [

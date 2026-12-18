@@ -1,0 +1,77 @@
+[Architecture library](../README.md) › Run 2
+
+# Run 2: Germany, Austria and Switzerland
+
+Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 42 styles and 144 example places.
+
+The report's own title is "Reference library Run 2: building styles of Germany, Austria and Switzerland".
+
+## What is in this folder
+
+- **Chapters**, one Markdown file each, numbered in report order (listed below).
+- **[run2_styles.csv](run2_styles.csv)**: one row per style, one column per field, with the Google Maps, Wikimedia Commons, Google Images and source links in columns of their own and the build-first prompts in the last columns.
+- **[run2_examples.csv](run2_examples.csv)**: one row per real example place, with its links.
+- **[styles/](styles/)**: one file per style, named by its code. Each holds the whole entry, its build-first prompts if it has them, and the gaps the research could not fill for it.
+- **[full-report/](full-report/)**: the whole report as one Markdown file and as a Word file.
+- **[research-notes/](research-notes/)**: the researchers' raw notes, each ending with its log of the pages actually opened.
+- **[process/](process/)**: the plan, briefs, prompts, build scripts, chapter drafts and continuation notes that produced this run.
+
+## Chapters
+
+1. [How to read this library](01_how-to-read-this-library.md)
+2. [Germany](02_germany.md)
+3. [Austria](03_austria.md)
+4. [Switzerland](04_switzerland.md)
+5. [Shared styles: Germany, Austria and Switzerland](05_shared-germany-austria-switzerland.md)
+6. [Shared styles: the southern Alps and the Baltic coast](06_shared-southern-alps-baltic-coast.md)
+7. [Shared styles: Germany and Austria with Czechia and Hungary](07_shared-germany-austria-with-czechia-hungary.md)
+8. [Local spotlights](08_local-spotlights.md)
+9. [Finish: from styles to kits](09_finish.md)
+10. [Not documented online: things to research on the street yourself](10_not-documented-online.md)
+
+## Entries
+
+| Code | Name | Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- | --- | --- |
+| [DE-1](styles/DE-1.md) | Nuremberg sandstone burgher house (*Nürnberger Bürgerhaus*, *Chörlein*) | Urban or civic | Germany | Medium |  |
+| [DE-2](styles/DE-2.md) | Lower Saxon half-timbered town house, with the Franconian–Hessian variant (*niedersächsisches Fachwerkhaus*, *fränkisches Fachwerk*) | Regional or vernacular | Germany | Medium |  |
+| [DE-3](styles/DE-3.md) | Dresden Baroque, as it stood before 13 February 1945 (*Dresdner Barock*) | Urban or civic | Germany | Medium |  |
+| [DE-4](styles/DE-4.md) | Berlin Gründerzeit tenement block, with its Jugendstil fronts (*Berliner Mietshaus*, *Mietskaserne*) | Urban or civic | Germany | Medium | 4 |
+| [DE-5](styles/DE-5.md) | Hamburg Kontorhaus and northern Brick Expressionism (*Kontorhaus*, *Backsteinexpressionismus*) | Expressive 1870–1939 | Germany | Medium | 3 |
+| [DE-6](styles/DE-6.md) | Interwar traditionalism and monumental stone civic building: the Stuttgart School and Heimatschutz (*Stuttgarter Schule*, *Heimatschutzarchitektur*) | Expressive 1870–1939 | Germany | Medium |  |
+| [DE-7](styles/DE-7.md) | Hamburg Speicherstadt canal warehouse (*Speicherstadt*, *Speicher*) | Industrial or infrastructure 1870–1939 | Germany | Medium | 10 |
+| [DE-8](styles/DE-8.md) | Ruhr colliery: Malakow towers and steel-frame shaft halls (*Zeche*, *Malakowturm*, *Fördergerüst*) | Industrial or infrastructure 1870–1939 | Germany | Medium | 2 |
+| [AT-1](styles/AT-1.md) | Viennese Ringstraße and Gründerzeit apartment house (*Ringstraßenstil*, *Zinshaus*) | Urban or civic | Austria | High | 1 |
+| [AT-2](styles/AT-2.md) | Vienna Secession and the Otto Wagner school (*Wiener Secession*, *Wagnerschule*) | Expressive 1870–1939 | Austria | Medium | 9 |
+| [AT-3](styles/AT-3.md) | Red Vienna municipal housing court (*Gemeindebau*, *Superblock*) | Expressive 1870–1939 | Austria | Medium | 7 |
+| [AT-4](styles/AT-4.md) | Four-sided courtyard farm of Upper and Lower Austria (*Vierkanthof*, *Vierkanter*) | Regional or vernacular | Austria | Medium |  |
+| [AT-5](styles/AT-5.md) | Semmering-style Alpine resort villa and hotel (*Semmeringstil*, *Palasthotel*) | Regional or vernacular | Austria | Medium |  |
+| [AT-6](styles/AT-6.md) | Vienna Stadtbahn: Otto Wagner's stations, viaducts and cuttings (*Wiener Stadtbahn*, *Stadtbahnbögen*) | Industrial or infrastructure 1870–1939 | Austria | Medium |  |
+| [CH-1](styles/CH-1.md) | Bernese sandstone arcade town house (*Lauben*) | Urban or civic | Switzerland | Medium |  |
+| [CH-2](styles/CH-2.md) | Bernese Mittelland farmhouse with the curved gable arch (*Berner Bauernhaus*, *Ründi*) | Regional or vernacular | Switzerland | Medium |  |
+| [CH-3](styles/CH-3.md) | Appenzell house (*Appenzellerhaus*) | Regional or vernacular | Switzerland | Medium |  |
+| [CH-4](styles/CH-4.md) | Swiss Belle Époque grand hotel (*Hotelpalast*) | Expressive 1870–1939 | Switzerland | Medium |  |
+| [CH-5](styles/CH-5.md) | Jura watchmaking-town house (*urbanisme horloger*) | Urban or civic | Switzerland | Medium | 8 |
+| [CH-6](styles/CH-6.md) | Swiss homeland style, with the fir-tree style of La Chaux-de-Fonds (*Heimatstil*, *Style Sapin*) | Expressive 1870–1939 | Switzerland | Medium |  |
+| [CH-7](styles/CH-7.md) | Alpine railway: Rhaetian Railway and Gotthard viaducts, galleries and stations (*Viadukt*, *Kehrtunnel*, *Galerie*) | Industrial or infrastructure 1870–1939 | Switzerland | Medium |  |
+| [DEAT-1](styles/DEAT-1.md) | Inn-Salzach and Tyrolean town house (Bavarian and Austrian *Inn-Salzach-Stil* or *Grabendachhaus*, Tyrolean *Laubenhaus*) | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Medium |  |
+| [DEAT-2](styles/DEAT-2.md) | Bavarian–Salzburg–Tyrolean Baroque with onion domes (*süddeutscher Barock*; Bavarian and Austrian *Zwiebelturm* and *welsche Haube*) | Urban or civic | Shared styles: Germany, Austria and Switzerland | Medium |  |
+| [DEAT-3](styles/DEAT-3.md) | Alpine painted façade (Bavarian and Tyrolean *Lüftlmalerei*) | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Medium |  |
+| [DEAT-4](styles/DEAT-4.md) | Brick-encased gasholder (German and Austrian *Gasometer*, *ummauerter Glockengasbehälter*) | Industrial or infrastructure 1870–1939 | Shared styles: Germany, Austria and Switzerland | Medium | 5 |
+| [DECH-1](styles/DECH-1.md) | Lake Constance and High Rhine oriel and painted-façade town house (German and Swiss German *Erker* and *Fassadenmalerei*, Schaffhausen's *Erkerstadt*) | Urban or civic | Shared styles: Germany, Austria and Switzerland | Medium |  |
+| [DECH-2](styles/DECH-2.md) | Upper Rhine run-of-river power station (German and Swiss German *Flusskraftwerk am Hochrhein*, with its *Maschinenhaus*, *Wehr* and *Windwerkbrücke*) | Industrial or infrastructure 1870–1939 | Shared styles: Germany, Austria and Switzerland | Medium |  |
+| [ATCH-1](styles/ATCH-1.md) | Engadine house (Swiss German *Engadinerhaus*, Romansh *chasa* or *chesa*, Tyrolean *Durchfahrtshaus*) | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Medium |  |
+| [CHIT-1](styles/CHIT-1.md) | Southern Alpine stone house with a stone-slab roof (Italian *tetto in piode*, in Ticino and the Ossola alike) | Regional or vernacular | Shared styles: the southern Alps and the Baltic coast | Medium |  |
+| [CHIT-2](styles/CHIT-2.md) | Lombard arcaded lake and market town (Italian *portici*, in Locarno and Domodossola alike) | Urban or civic | Shared styles: the southern Alps and the Baltic coast | Low |  |
+| [DEPL-1](styles/DEPL-1.md) | Prussian state red-brick public building (German *Ziegelarchitektur*; no Polish term found, "Prussian national style" in English) | Urban or civic | Shared styles: the southern Alps and the Baltic coast | Medium | 6 |
+| [DEPL-2](styles/DEPL-2.md) | Baltic seaside-resort villa (German *Bäderarchitektur*, *Bädervilla*; Polish *wille i pensjonaty*) | Regional or vernacular | Shared styles: the southern Alps and the Baltic coast | Medium |  |
+| [DECZ-1](styles/DECZ-1.md) | Upper Lusatian Umgebinde house (German *Umgebindehaus*, Czech *podstávkový dům*, Polish *dom przysłupowy*) | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | High |  |
+| [DECZ-2](styles/DECZ-2.md) | Egerland ornamental half-timbered farmstead (German *Egerländer Fachwerkhof*, Czech *chebský statek*) | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Medium |  |
+| [ATCZ-1](styles/ATCZ-1.md) | Habsburg imperial yellow, from palace to district office, barracks and station (German *Schönbrunner Gelb*, *Kaisergelb*; no Czech term found) | Urban or civic | Shared styles: Germany and Austria with Czechia and Hungary | Medium |  |
+| [ATCZ-2](styles/ATCZ-2.md) | Wine-cellar lane and press house (German *Kellergasse*, *Presshaus*; Czech *búdy*, *vinné sklepy*) | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Medium |  |
+| [ATCZ-3](styles/ATCZ-3.md) | Habsburg spa town: colonnades, spa houses and hotels (German *Kurhaus*, *Kolonnade*, *Trinkhalle*; Czech *lázně*, *kolonáda*) | Expressive 1870–1939 | Shared styles: Germany and Austria with Czechia and Hungary | Medium |  |
+| [ATHU-1](styles/ATHU-1.md) | Pannonian long house (German *Streckhof*, *Hakenhof*; Hungarian *soros alaprajzú ház*) | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Medium |  |
+| [SP-1](styles/SP-1.md) | Wuppertal suspension railway (German *Wuppertaler Schwebebahn*) | Industrial or infrastructure 1870–1939 | Local spotlights | Medium |  |
+| [SP-2](styles/SP-2.md) | Bremen's Böttcherstraße (German *Böttcherstraße*, coopers' street) | Expressive 1870–1939 | Local spotlights | Medium |  |
+| [SP-3](styles/SP-3.md) | Darmstadt's Mathildenhöhe artists' colony and Wedding Tower (German *Darmstädter Künstlerkolonie*, *Hochzeitsturm*) | Expressive 1870–1939 | Local spotlights | Medium |  |
+| [SP-4](styles/SP-4.md) | Covered wooden bridges: Lucerne's Kapellbrücke before the 1993 fire (German *gedeckte Holzbrücke*) | Regional or vernacular | Local spotlights | Medium |  |
