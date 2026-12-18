@@ -51,4 +51,4 @@ DN and DS propose up to 6 each toward Germany's 8; AT and CH up to 7 each; IN 1�
 - 18 Dec, 19:31–20:26 UTC: six chapter writers wrote `parts/10` to `parts/30`, saving after every entry. 20:26: digest (`parts/run2_digest.md`). About 20:27–21:09: finish writer (`parts/40_finish.md`).
 - 18 Dec, 21:11 UTC: `parts/00_method.md` filled; `tools/run2_build.py` built `run2_report.md` (100,328 words, "no problems found"), `run2_styles.csv` (42 rows) and `run2_examples.csv` (144 rows), both with exactly Run 1's columns; `tools/check_links.py`: 3,062 URLs, none outside the opened logs; pandoc made `run2_report.docx`.
 - 18 Dec, 21:15 UTC: Claude Doc made by Word import: https://claude.ai/artifact/PrsurkegkJp5YKbaxkxta4
-- 18 Dec, about 21:30 UTC: `CONTINUATION.md` written; publishing to the repo under `docs/architecture-library/run-2/`.
+- 18 Dec, about 21:20 UTC: `CONTINUATION.md` written. Published to the repo under `docs/architecture-library/run-2/`: branch `claude/project-thread-pcazxl`, draft pull request https://github.com/Mergincanli/Structbase/pull/1, then main.
