@@ -22,6 +22,8 @@ Builds REPO/docs/architecture-library/ from the project's research folder
 It never touches the repo's root README.md. Files under docs/architecture-library/
 that the build no longer makes are listed and kept; --delete removes them.
 To add a run, add it to RUNS (and take it out of PLANNED), then run this script.
+Working from a fresh clone: rebuild the research folder first with restore_research.py
+(beside this script), then pass it with --research.
 """
 import argparse
 import csv
@@ -74,13 +76,16 @@ PLANNED = [
     dict(num=2, status='Next', title='Germany, Austria and Switzerland'),
     dict(num=3, status='Planned', title='Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia'),
 ]
-# (source relative to the project folder, name under process/)
+# (source relative to the research folder, name under process/); '../' means the folder above it
 SHARED = [
-    ('README.md', 'original-plan.md'),
-    ('research/runs-1-3-base-prompt.md', 'runs-1-3-base-prompt.md'),
-    ('research/runs-1-3-rules.md', 'runs-1-3-rules.md'),
-    ('research/HANDOVER-PROMPT.md', 'handover-prompt.md'),
+    ('../README.md', 'original-plan.md'),
+    ('runs-1-3-base-prompt.md', 'runs-1-3-base-prompt.md'),
+    ('runs-1-3-rules.md', 'runs-1-3-rules.md'),
+    ('HANDOVER-PROMPT.md', 'handover-prompt.md'),
+    ('HANDOVER-RUNS-2-3.md', 'handover-runs-2-3.md'),
 ]
+# scripts kept beside this one and published with it
+TOOLS = ['restore_research.py']
 EXCLUDE = {'run-4/tools/docs_guide.txt'}  # tool documentation, not research
 SKIP_NAMES = {'__pycache__', '.DS_Store'}
 
@@ -132,6 +137,10 @@ class Out:
 
     def copy(self, rel, src):
         self.write(rel, Path(src).read_bytes())
+
+    def keep(self, rel):
+        """Count a file already in the repo as made, without changing it."""
+        self.made.add(Path(rel).as_posix())
 
 
 def fence_flags(lines):
@@ -570,7 +579,6 @@ def main():
     ap.add_argument('--delete', action='store_true', help='delete files the build no longer makes')
     args = ap.parse_args()
     repo, research = args.repo.resolve(), args.research.resolve()
-    project = research.parent
     out = Out(repo)
     manifest = {'generated': datetime.date.today().isoformat(), 'github': GITHUB_BLOB,
                 'eras': [e[0] for e in ERAS] + [FRONT_ERA], 'runs': [], 'planned': PLANNED, 'derived': {}}
@@ -581,17 +589,21 @@ def main():
         counts[run['num']] = (n, ne)
 
     for srcrel, name in SHARED:
-        s = project / srcrel
+        s = research.parent / srcrel[3:] if srcrel.startswith('../') else research / srcrel
         if s.exists():
             out.copy(LIB / 'process' / name, s)
         else:
             problems.append(f'shared file missing: {s}')
     out.copy(LIB / 'process' / 'publish_library.py', Path(__file__).resolve())
-    browser = HERE / 'browser' / 'index.html'
-    if browser.exists():
-        out.copy(LIB / 'index.html', browser)
-    else:
-        problems.append(f'browser page missing: {browser}')
+    # the browser page and the helper scripts: from beside this script, else keep the repo's copy
+    for src, dest in [(HERE / 'browser' / 'index.html', LIB / 'index.html')] + \
+                     [(HERE / t, LIB / 'process' / t) for t in TOOLS]:
+        if src.exists():
+            out.copy(dest, src)
+        elif (repo / dest).exists():
+            out.keep(dest)
+        else:
+            problems.append(f'missing: {src}')
     out.write(LIB / 'README.md', library_readme(counts))
     out.write('docs/.nojekyll', '')
 
