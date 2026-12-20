@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | Bavaria | 29 April to 4 May 1945: mostly handed over intact; fighting at Bad Tölz | Medium | No |
 
-Data: the `BAV-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BAV-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -83,19 +83,19 @@ Data: the `BAV-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Lenggries (Bavaria)**. The monument list confirms the farmhouse, latticed barns, onion-domed church, wayside cross and shrine ([Lenggries list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_173135.pdf)); US troops passed it by nightfall on 3 May 1945 ([141st Infantry history](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm)).
   - Maps: [Google Maps: Lenggries, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Lenggries,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
+  - 1940s photos: [Commons: Lenggries](https://commons.wikimedia.org/wiki/Category:Lenggries) (category, 49 files and 15 subcategories; 1 dated before 1946, the latest 1939) · [Commons: History of Lenggries](https://commons.wikimedia.org/wiki/Category:History_of_Lenggries) (subcategory, 11 files, old views by its title) · For wartime photographs, look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
   - Images: [Google Images: Lenggries 1945](https://www.google.com/search?tbm=isch&q=Lenggries+1945)
 - **Bad Tölz (Bavaria)**. The type's market town, with a curved street of wide-roofed, painted houses; shelled in its lower market and occupied in the night of 1–2 May 1945 as snow set in ([Bad Tölz list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bad_T%C3%B6lz); [Bad Tölz](https://de.wikipedia.org/wiki/Bad_T%C3%B6lz)).
   - Maps: [Google Maps: Bad Tölz, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Bad+T%C3%B6lz,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
+  - 1940s photos: [Commons: Bad Tölz](https://commons.wikimedia.org/wiki/Category:Bad_T%C3%B6lz) (category, 57 files and 19 subcategories; 3 dated before 1946, the latest 1900) · [Commons: History of Bad Tölz](https://commons.wikimedia.org/wiki/Category:History_of_Bad_T%C3%B6lz) (subcategory, 32 files, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
   - Images: [Google Images: Bad Tölz 1945](https://www.google.com/search?tbm=isch&q=Bad+T%C3%B6lz+1945)
 - **Garmisch-Partenkirchen (Bavaria)**. Farm village and resort side by side, with parapet-gabled farmhouses, painted Heimatstil fronts and hotels; handed over undamaged on 29 April 1945 ([Ludwigstraße](https://de.wikipedia.org/wiki/Ludwigstra%C3%9Fe_(Garmisch-Partenkirchen)); [Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen)).
   - Maps: [Google Maps: Garmisch-Partenkirchen, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Garmisch-Partenkirchen,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
+  - 1940s photos: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) · For wartime photographs, look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
   - Images: [Google Images: Garmisch-Partenkirchen 1945](https://www.google.com/search?tbm=isch&q=Garmisch-Partenkirchen+1945)
 - **Berchtesgaden (Bavaria)**. The pair-farm variant: isolated log pair farms across the valleys around a market town handed over with almost no damage on 4 May 1945 ([LfU: unit 61](https://www.lfu.bayern.de/natur/kulturlandschaft/gliederung/doc/61.pdf); [Berchtesgaden](https://de.wikipedia.org/wiki/Berchtesgaden)).
   - Maps: [Google Maps: Berchtesgaden, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Berchtesgaden,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; all of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; 16 dated before 1946, the latest 1944)
   - Images: [Google Images: Berchtesgaden 1945](https://www.google.com/search?tbm=isch&q=Berchtesgaden+1945)
 
 ## 10. Nano Banana 3 prompt

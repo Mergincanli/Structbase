@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Denmark | Medium | No |
 
-Data: the `DK-6` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-6` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Heavy red brick masses on grey granite bases, broken by one tall off-centre tower or a cluster of copper-clad spires, small gable dormers and storytelling carved ornament of plants, animals and gilded figures.
@@ -78,15 +78,15 @@ Martin Nyrop won the City Hall competition and Vilhelm Fischer supervised the wo
 
 - **Copenhagen City Hall, Rådhuspladsen, Copenhagen (Capital Region)**. The defining building, by Martin Nyrop, 1892–1905, listed in 1981 ([Wikipedia: Copenhagen City Hall](https://en.wikipedia.org/wiki/Copenhagen_City_Hall); [lex.dk: Københavns Rådhus](https://lex.dk/K%C3%B8benhavns_R%C3%A5dhus)); its tower carries new bricks and tiles from the 2023 repair.
   - Maps: [Google Maps: Københavns Rådhus, Rådhuspladsen, Copenhagen](https://www.google.com/maps/search/?api=1&query=K%C3%B8benhavns+R%C3%A5dhus,+R%C3%A5dhuspladsen,+Copenhagen)
-  - Commons: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files)
+  - Commons: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files; 3 dated before 1946, the latest 1941) · [Commons: History of Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:History_of_Copenhagen_City_Hall) (subcategory, 36 files, old views by its title)
   - Images: [Google Images: National Romanticism Copenhagen City Hall](https://www.google.com/search?tbm=isch&q=National+Romanticism+Copenhagen+City+Hall)
 - **Gefion og Gylfe, Østbanegade 19 and 21, Østerbro, Copenhagen (Capital Region)**. A four-storey National Romantic tenement of 1902 by Philip Smidth, with copper-clad towers and spires and a central portal tower ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Østbanegade 19, Copenhagen](https://www.google.com/maps/search/?api=1&query=%C3%98stbanegade+19,+Copenhagen)
-  - Commons: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; parent categories include Built in Denmark in 1902 and Philip Smidth)
+  - Commons: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; 3 dated before 1946, the latest 1922; parent categories include Built in Denmark in 1902 and Philip Smidth)
   - Images: [Google Images: National Romanticism Gefion og Gylfe Østbanegade](https://www.google.com/search?tbm=isch&q=National+Romanticism+Gefion+og+Gylfe+%C3%98stbanegade)
 - **Villas of the Sygehuskvarteret, Varde (Southern Denmark)**. The villa version, built from the 1890s to the First World War, with carved rafter ends, bargeboards and Viking-symbol gables ([Varde Kommune: Nationalromantik i Sygehuskvarteret](https://vardekommune.dk/wp-content/uploads/2021/08/nationalromantik_sygehuskvarteret.pdf)); no house address was relayed, so pick houses on site.
   - Maps: [Google Maps: Sygehuskvarteret, Varde](https://www.google.com/maps/search/?api=1&query=Sygehuskvarteret,+Varde)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Varde villa".
+  - Commons: none found: no Commons category for this place turned up in a search for "Varde villa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: nationalromantisk villa Varde](https://www.google.com/search?tbm=isch&q=nationalromantisk+villa+Varde)
 
 ## 12. Nano Banana 3 prompt

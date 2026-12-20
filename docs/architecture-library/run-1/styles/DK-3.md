@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | No |
 
-Data: the `DK-3` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-3` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A narrow, brightly limewashed two- or three-storey town front of four to eight window axes, crowned by one big gabled dormer rising straight out of the façade plane under a red tile or later mansard roof.
@@ -78,19 +78,19 @@ Johan Cornelius Krieger drew the generic post-1728 house designs, inspired by Ch
 
 - **Gråbrødretorv 1–9, Copenhagen (Capital Region)**. Among the best-preserved *ildebrandshuse*: five red houses, nos. 5 and 7 altered later, with a large yellow house at no. 11 that lost its gable dormer when it was raised ([lex.dk: ildebrandshus](https://lex.dk/ildebrandshus)).
   - Maps: [Google Maps: Gråbrødretorv, Copenhagen](https://www.google.com/maps/search/?api=1&query=Gr%C3%A5br%C3%B8dretorv,+Copenhagen)
-  - Commons: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories)
+  - Commons: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories; 3 dated before 1946, the latest 1904)
   - Images: [Google Images: ildebrandshus Gråbrødretorv Copenhagen](https://www.google.com/search?tbm=isch&q=ildebrandshus+Gr%C3%A5br%C3%B8dretorv+Copenhagen)
 - **Valkendorfsgade 36, Copenhagen (Capital Region)**. Eight bays, a gabled wall dormer and painted brick; its keystone is dated 1739, though the same page also says the building dates from 1838; raised in 1886, listed in 1918 and restored in 2018 ([Wikiwand: Valkendorfsgade 36](https://wikiwand.com/en/articles/Valkendorfsgade_36)).
   - Maps: [Google Maps: Valkendorfsgade 36, Copenhagen](https://www.google.com/maps/search/?api=1&query=Valkendorfsgade+36,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Valkendorfsgade 36".
+  - Commons: [Commons: Valkendorfsgade 36 (Copenhagen)](https://commons.wikimedia.org/wiki/Category:Valkendorfsgade_36_%28Copenhagen%29) (category, 13 files; 2 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: ildebrandshus Valkendorfsgade 36 Copenhagen](https://www.google.com/search?tbm=isch&q=ildebrandshus+Valkendorfsgade+36+Copenhagen)
 - **Rådhusstræde 7, Copenhagen (Capital Region)**. The post-1795 plastered corner house with a chamfer, built 1797–98 and listed in 1918 ([Wikiwand: Rådhusstræde 7](https://wikiwand.com/en/R%C3%A5dhusstr%C3%A6de_7)).
   - Maps: [Google Maps: Rådhusstræde 7, Copenhagen](https://www.google.com/maps/search/?api=1&query=R%C3%A5dhusstr%C3%A6de+7,+Copenhagen)
-  - Commons: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; style not checked)
+  - Commons: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; none dated before 1946; style not checked)
   - Images: [Google Images: classicist house Rådhusstræde 7 Copenhagen](https://www.google.com/search?tbm=isch&q=classicist+house+R%C3%A5dhusstr%C3%A6de+7+Copenhagen)
 - **Nyhavn 18, Copenhagen (Capital Region)**. A six-bay merchant's house of about 1770, raised to four storeys with a mansard roof in 1846; the recessed fifth floor with a glazed front is post-1959, so leave it out ([Wikipedia: Nyhavn 18](https://en.wikipedia.org/wiki/Nyhavn_18)).
   - Maps: [Google Maps: Nyhavn 18, Copenhagen](https://www.google.com/maps/search/?api=1&query=Nyhavn+18,+Copenhagen)
-  - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files)
+  - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files; 2 dated before 1946, the latest 1909) · [Commons: History of Nyhavn](https://commons.wikimedia.org/wiki/Category:History_of_Nyhavn) (subcategory, 40 files, old views by its title)
   - Images: [Google Images: Nyhavn merchant houses Copenhagen](https://www.google.com/search?tbm=isch&q=Nyhavn+merchant+houses+Copenhagen)
 
 ## 12. Nano Banana 3 prompt

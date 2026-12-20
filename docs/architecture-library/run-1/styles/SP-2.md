@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Local spotlights | Medium | No |
 
-Data: the `SP-2` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `SP-2` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Steep roofs of small flat tiles glazed red, brown, yellow and green and laid in interlaced patterns, with finely worked wooden dormers.
@@ -62,11 +62,11 @@ The tile works are named above; Louis Brossard remodelled the Château des Toure
 
 - **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
   - Maps: [Google Maps: Hôtel-Dieu, Hospices de Beaune, Beaune](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel-Dieu,+Hospices+de+Beaune,+Beaune)
-  - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; parent categories include Built in France in 1457)
+  - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; 1 dated before 1946, the latest 1909; parent categories include Built in France in 1457) · [Commons: Historical images of Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:Historical_images_of_H%C3%B4tel-Dieu_de_Beaune) (subcategory, 41 files, old views by its title)
   - Images: [Google Images: toits vernissés Hôtel-Dieu Beaune](https://www.google.com/search?tbm=isch&q=toits+verniss%C3%A9s+H%C3%B4tel-Dieu+Beaune)
 - **Château des Tourelles, 2 rue Mercey, Chevigny-en-Valière (Côte-d'Or, Bourgogne-Franche-Comté)**. A small château with one glazed slope; when its tiles were laid is not stated ([Inventaire IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827)).
   - Maps: [Google Maps: 2 rue Mercey, Chevigny-en-Valière](https://www.google.com/maps/search/?api=1&query=2+rue+Mercey,+Chevigny-en-Vali%C3%A8re)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chevigny-en-Valière".
+  - Commons: [Commons: Chevigny-en-Valière](https://commons.wikimedia.org/wiki/Category:Chevigny-en-Vali%C3%A8re) (category, 2 files and 2 subcategories; none dated before 1946) (the village, not the château; pick photographs from before 1945)
   - Images: [Google Images: Château des Tourelles Chevigny-en-Valière](https://www.google.com/search?tbm=isch&q=Ch%C3%A2teau+des+Tourelles+Chevigny-en-Vali%C3%A8re)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Denmark | Medium | No |
 
-Data: the `DK-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Long, low, single-storey brick houses limewashed ochre yellow under red tile roofs whose outer tile rows are mortared and painted white, so every roof is outlined in a white stripe against the sky.
@@ -79,15 +79,15 @@ Ulrik Plesner is Skagen's architect: the station (Banegården), the former Skage
 
 - **Michael and Anna Ancher's House, Markvej 2, Skagen (North Jutland)**. Bought in 1884; the family lived in the long, low wing facing the road, and Plesner added a studio in 1913–14 ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)). The studio wing belongs to the red period, so check which wing is limewashed.
   - Maps: [Google Maps: Anchers Hus, Markvej 2, Skagen](https://www.google.com/maps/search/?api=1&query=Anchers+Hus,+Markvej+2,+Skagen)
-  - Commons: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
+  - Commons: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; 1 dated before 1946, the latest 1915; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
   - Images: [Google Images: Skagen yellow house Anchers Hus Skagen](https://www.google.com/search?tbm=isch&q=Skagen+yellow+house+Anchers+Hus+Skagen)
 - **Østerbyvej and Østre Strandvej, Østerby, Skagen (North Jutland)**. Old fishing-quarter streets where yellow, black and red houses stand side by side ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)), in the preserved Østerby ([lex.dk: Skagen](https://lex.dk/Skagen)). The guide page is a weak source; verify each house's colour on site.
   - Maps: [Google Maps: Østerbyvej, Skagen](https://www.google.com/maps/search/?api=1&query=%C3%98sterbyvej,+Skagen)
-  - Commons: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories)
+  - Commons: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories; 1 dated before 1946, the latest 1913) · [Commons: Skagens Museums historiske fotografier](https://commons.wikimedia.org/wiki/Category:Skagens_Museums_historiske_fotografier) (subcategory, 78 files, old views by its title)
   - Images: [Google Images: Skagen yellow houses Østerby Skagen](https://www.google.com/search?tbm=isch&q=Skagen+yellow+houses+%C3%98sterby+Skagen)
 - **Skagen Kirke, Skagen (North Jutland)**. C.F. Hansen's church of 1841, rebuilt by Plesner in 1909–10 with a tall tower and painted yellow ([lex.dk: Skagen](https://lex.dk/Skagen)).
   - Maps: [Google Maps: Skagen Kirke, Skagen](https://www.google.com/maps/search/?api=1&query=Skagen+Kirke,+Skagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Skagen Kirke".
+  - Commons: [Commons: Skagen Kirke](https://commons.wikimedia.org/wiki/Category:Skagen_Kirke) (category, 18 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Skagen yellow Skagen Kirke](https://www.google.com/search?tbm=isch&q=Skagen+yellow+Skagen+Kirke)
 
 ## 12. Nano Banana 3 prompt

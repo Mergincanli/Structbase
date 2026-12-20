@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village and small town | The Rhineland | October 1944 to March 1945 | Medium | No |
 
-Data: the `RHL-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `RHL-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village and small town
 
@@ -82,11 +82,11 @@ Data: the `RHL-2` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Jülich 1945](https://www.google.com/search?tbm=isch&q=J%C3%BClich+1945)
 - **Goch (North Rhine-Westphalia)**. The Lower Rhine town ringed by an outer and an inner ditch, taken street by street in February 1945 ([Stacey ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html)).
   - Maps: [Google Maps: Goch, Kreis Kleve, Germany](https://www.google.com/maps/search/?api=1&query=Goch,+Kreis+Kleve,+Germany)
-  - 1940s photos: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; all of the first 10 dated 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; Reichswald, Kleve and Goch, February 1945)
+  - 1940s photos: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; 17 dated before 1946, the latest 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; 75 dated before 1946, the latest 1945; Reichswald, Kleve and Goch, February 1945)
   - Images: [Google Images: Goch 1945](https://www.google.com/search?tbm=isch&q=Goch+1945)
 - **Kalkar (North Rhine-Westphalia)**. The T-house variant: the Hanselaer farm survives intact with its outbuildings ([KuLaDig: Hanselaer farm](https://www.kuladig.de/Objektansicht/Drucken/O-49305-20120605-7)), in a town hit far less than Kleve or Goch.
   - Maps: [Google Maps: Kalkar, Kreis Kleve, Germany](https://www.google.com/maps/search/?api=1&query=Kalkar,+Kreis+Kleve,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
+  - 1940s photos: [Commons: Kalkar](https://commons.wikimedia.org/wiki/Category:Kalkar) (category, 5 files and 14 subcategories; none dated before 1946) · [Commons: History of Kalkar](https://commons.wikimedia.org/wiki/Category:History_of_Kalkar) (subcategory, 21 files, old views by its title) · [Commons: Rathaus Kalkar](https://commons.wikimedia.org/wiki/Category:Rathaus_Kalkar) (category, 47 files; 5 dated before 1946, the latest 1915) (the town and its town hall) · For wartime photographs, look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
   - Images: [Google Images: Kalkar 1945](https://www.google.com/search?tbm=isch&q=Kalkar+1945)
 
 ## 10. Nano Banana 3 prompt

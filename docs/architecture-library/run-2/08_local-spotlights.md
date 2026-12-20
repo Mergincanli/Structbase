@@ -71,11 +71,11 @@ The girders are of a type named after Rieppel ([de.wikipedia](https://de.wikiped
 
 - **Werther Brücke station, Barmen, Wuppertal (North Rhine-Westphalia)**. The only surviving pre-war station with clearly visible Jugendstil, restored to its original colours in 1984, dismantled at the end of 2012 and rebuilt identical in form, opened 19 August 2013 ([de.wikipedia: Werther Brücke](https://de.wikipedia.org/wiki/Schwebebahnstation_Werther_Br%C3%BCcke)); round 1 had it rebuilt after 1996.
   - Maps: [Google Maps: Schwebebahnstation Werther Brücke, Wuppertal](https://www.google.com/maps/search/?api=1&query=Schwebebahnstation+Werther+Br%C3%BCcke,+Wuppertal)
-  - Commons: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files, contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Schwebebahn Werther Brücke Jugendstil](https://www.google.com/search?tbm=isch&q=Schwebebahn+Werther+Br%C3%BCcke+Jugendstil)
 - **River section, Oberbarmen to Sonnborner Straße, Wuppertal (North Rhine-Westphalia)**. About 12 m above the Wupper ([en.wikipedia](https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn)); its steel has since been renewed ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)).
   - Maps: [Google Maps: Wuppertaler Schwebebahn, Oberbarmen, Wuppertal](https://www.google.com/maps/search/?api=1&query=Wuppertaler+Schwebebahn,+Oberbarmen,+Wuppertal)
-  - Commons: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, 8 files and 9 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Wuppertaler Schwebebahn 1930s](https://www.google.com/search?tbm=isch&q=Wuppertaler+Schwebebahn+1930s)
 
 ### 12. Nano Banana 3 prompt
@@ -153,11 +153,11 @@ Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https:/
 
 - **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999 ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
   - Maps: [Google Maps: Böttcherstraße, Bremen](https://www.google.com/maps/search/?api=1&query=B%C3%B6ttcherstra%C3%9Fe,+Bremen)
-  - Commons: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files, none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, contents not checked)
+  - Commons: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files; none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, 2 files and 10 subcategories; 1 dated before 1946, the latest 1939)
   - Images: [Google Images: Böttcherstraße Bremen Backsteinexpressionismus](https://www.google.com/search?tbm=isch&q=B%C3%B6ttcherstra%C3%9Fe+Bremen+Backsteinexpressionismus)
 - **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))).
   - Maps: [Google Maps: Haus des Glockenspiels, Bremen](https://www.google.com/maps/search/?api=1&query=Haus+des+Glockenspiels,+Bremen)
-  - Commons: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
+  - Commons: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files; 1 dated before 1946, the latest 1934) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
   - Images: [Google Images: Haus des Glockenspiels Bremen](https://www.google.com/search?tbm=isch&q=Haus+des+Glockenspiels+Bremen)
 
 ### 12. Nano Banana 3 prompt
@@ -237,11 +237,11 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 - **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)); its war damage is not described.
   - Maps: [Google Maps: Hochzeitsturm, Darmstadt](https://www.google.com/maps/search/?api=1&query=Hochzeitsturm,+Darmstadt)
-  - Commons: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
+  - Commons: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
   - Images: [Google Images: Hochzeitsturm Mathildenhöhe Darmstadt](https://www.google.com/search?tbm=isch&q=Hochzeitsturm+Mathildenh%C3%B6he+Darmstadt)
 - **Haus Behrens, Mathildenhöhe, Darmstadt (Hesse)**. Exterior largely restored to its original state ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
   - Maps: [Google Maps: Haus Behrens, Darmstadt](https://www.google.com/maps/search/?api=1&query=Haus+Behrens,+Darmstadt)
-  - Commons: [Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt) (category, 32 files, 6 dated 1839–1945) · [Commons: Haus Behrens Pläne DKD 1901 02.jpg](https://commons.wikimedia.org/wiki/File:Haus_Behrens_Pl%C3%A4ne_DKD_1901_02.jpg) (plans published in 1901)
+  - Commons: [Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt) (category, 32 files; 6 dated before 1946, the latest 1931) · [Commons: Haus Behrens Pläne DKD 1901 02.jpg](https://commons.wikimedia.org/wiki/File:Haus_Behrens_Pl%C3%A4ne_DKD_1901_02.jpg) (plans published in 1901)
   - Images: [Google Images: Haus Behrens Darmstadt](https://www.google.com/search?tbm=isch&q=Haus+Behrens+Darmstadt)
 
 ### 12. Nano Banana 3 prompt
@@ -323,11 +323,11 @@ Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https:/
 
 - **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994 (field 2), so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)).
   - Maps: [Google Maps: Kapellbrücke, Luzern](https://www.google.com/maps/search/?api=1&query=Kapellbr%C3%BCcke,+Luzern)
-  - Commons: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files, contents not checked) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
+  - Commons: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files; 32 dated before 1946, the latest 1933) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
   - Images: [Google Images: Kapellbrücke Luzern vor 1993](https://www.google.com/search?tbm=isch&q=Kapellbr%C3%BCcke+Luzern+vor+1993)
 - **Spreuerbrücke, Lucerne (Lucerne)**. Rebuilt after the flood of 1566 with hanging trusses ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
   - Maps: [Google Maps: Spreuerbrücke, Luzern](https://www.google.com/maps/search/?api=1&query=Spreuerbr%C3%BCcke,+Luzern)
-  - Commons: [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files, 21 dated 1839–1945) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata)
+  - Commons: [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files; 21 dated before 1946, the latest 1935) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata)
   - Images: [Google Images: Spreuerbrücke Luzern](https://www.google.com/search?tbm=isch&q=Spreuerbr%C3%BCcke+Luzern)
 
 ### 12. Nano Banana 3 prompt

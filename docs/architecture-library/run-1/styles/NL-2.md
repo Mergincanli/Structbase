@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Netherlands | Medium | No |
 
-Data: the `NL-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Red brick striped with pale stone bands under stepped or scrolled gables over stone cross windows, on town halls, weigh houses and meat halls, and revived after 1875 for stations and museums ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php); [ERNiE: Architecture: Dutch](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)).
@@ -84,15 +84,15 @@ The whole country, with regional flavours: many small steps and stone cross wind
 
 - **Vleeshal (meat hall), Grote Markt, Haarlem (Noord-Holland)**. Lieven de Key's meat hall (fields 4 and 5), dated 1601–02 and 1601–04 in different passages of the sources ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
   - Maps: [Google Maps: Vleeshal, Grote Markt, Haarlem](https://www.google.com/maps/search/?api=1&query=Vleeshal,+Grote+Markt,+Haarlem)
-  - Commons: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; parent categories include Lieven de Key and Stepped gables in Haarlem)
+  - Commons: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; 89 dated before 1946, the latest 1939; parent categories include Lieven de Key and Stepped gables in Haarlem)
   - Images: [Google Images: Dutch Renaissance Vleeshal Haarlem](https://www.google.com/search?tbm=isch&q=Dutch+Renaissance+Vleeshal+Haarlem)
 - **Stadhuis (town hall), Breestraat 92, Leiden (Zuid-Holland)**. Mainly De Key's front of 1595–97; the building behind it was rebuilt after the 1929 fire (field 8) ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)).
   - Maps: [Google Maps: Breestraat 92, Leiden](https://www.google.com/maps/search/?api=1&query=Breestraat+92,+Leiden)
-  - Commons: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories)
+  - Commons: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories; 100 dated before 1946, the latest 1942)
   - Images: [Google Images: Dutch Renaissance Stadhuis Leiden](https://www.google.com/search?tbm=isch&q=Dutch+Renaissance+Stadhuis+Leiden)
 - **Amsterdam Centraal, Amsterdam (Noord-Holland)**. Cuypers's revival station, begun in 1881 ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)) or 1882 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)) and opened on 15 October 1889 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)).
   - Maps: [Google Maps: Amsterdam Centraal, Amsterdam](https://www.google.com/maps/search/?api=1&query=Amsterdam+Centraal,+Amsterdam)
-  - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories)
+  - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories; 47 dated before 1946, the latest 1940) · [Commons: History of Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:History_of_Amsterdam_Central_station) (subcategory, 1 file, old views by its title)
   - Images: [Google Images: Neo-Renaissance Amsterdam Centraal station](https://www.google.com/search?tbm=isch&q=Neo-Renaissance+Amsterdam+Centraal+station)
 
 ## 12. Nano Banana 3 prompt

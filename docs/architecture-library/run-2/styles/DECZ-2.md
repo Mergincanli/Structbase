@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Germany and Czechia | Medium | No |
 
-Data: the `DECZ-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DECZ-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A two-storey farmhouse with a rendered masonry ground floor and an upper floor and gable of dense dark-red framing in chequer, star and cross patterns on white panels, set with its barns and sheds round a square yard.
@@ -79,19 +79,19 @@ Village carpenters; no names were found online. Dated beams give the building ye
 
 - **Milíkov No. 18, Milíkov (Cheb district, Czechia)**. A four-sided farmstead with a barn of 1781 and a shed of 1786, one range a newer replacement; listed in 2005 and restored in 2014–21, so partly renewed ([Muzeum Cheb: Milíkov](https://muzeumcheb.cz/farm-milikov/)).
   - Maps: [Google Maps: Milíkov 18, Milíkov](https://www.google.com/maps/search/?api=1&query=Mil%C3%ADkov+18,+Mil%C3%ADkov)
-  - Commons: [Commons: Milíkov (Cheb District)](https://commons.wikimedia.org/wiki/Category:Mil%C3%ADkov_%28Cheb_District%29) (village category, 28 files and 10 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Milíkov (Cheb District)](https://commons.wikimedia.org/wiki/Category:Mil%C3%ADkov_%28Cheb_District%29) (village category, 28 files and 10 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: chebský statek Milíkov](https://www.google.com/search?tbm=isch&q=chebsk%C3%BD+statek+Mil%C3%ADkov)
 - **Doubrava, Lipová (Cheb district, Czechia)**. A village heritage zone that "survived all historical upheavals", with the Rustler farmstead ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
   - Maps: [Google Maps: Doubrava, Lipová](https://www.google.com/maps/search/?api=1&query=Doubrava,+Lipov%C3%A1)
-  - Commons: [Commons: Doubrava (Lipová)](https://commons.wikimedia.org/wiki/Category:Doubrava_%28Lipov%C3%A1%29) (31 files and 4 subcategories; a parent category is Timber framed buildings in Cheb District; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Doubrava (Lipová)](https://commons.wikimedia.org/wiki/Category:Doubrava_%28Lipov%C3%A1%29) (31 files and 4 subcategories; none dated before 1946; a parent category is Timber framed buildings in Cheb District) (pick photographs from before 1945)
   - Images: [Google Images: hrázděný statek Doubrava Lipová](https://www.google.com/search?tbm=isch&q=hr%C3%A1zd%C4%9Bn%C3%BD+statek+Doubrava+Lipov%C3%A1)
 - **Marktplatz 8, Neualbenreuth (Bad Neualbenreuth) (Upper Palatinate, Bavaria)**. A *Vierseithof* dwelling of the second half of the 18th century with a hipped roof, a framed upper floor and a basket-arched gateway ([BLfD](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_377142.pdf)).
   - Maps: [Google Maps: Marktplatz 8, Bad Neualbenreuth](https://www.google.com/maps/search/?api=1&query=Marktplatz+8,+Bad+Neualbenreuth)
-  - Commons: [Commons: Cultural heritage monuments in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Bad_Neualbenreuth) (24 files, 8 subcategories; dates not checked) · [Commons: Buildings in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Buildings_in_Bad_Neualbenreuth) (45 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Cultural heritage monuments in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Bad_Neualbenreuth) (24 files, 8 subcategories; none dated before 1946) · [Commons: Buildings in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Buildings_in_Bad_Neualbenreuth) (45 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Egerländer Fachwerk Neualbenreuth](https://www.google.com/search?tbm=isch&q=Egerl%C3%A4nder+Fachwerk+Neualbenreuth)
 - **Špalíček, Eger (Cheb) (Bohemia, Czechia)**. The town form of the style: eleven framed merchant houses in one block ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
   - Maps: [Google Maps: Špalíček, Cheb](https://www.google.com/maps/search/?api=1&query=%C5%A0pal%C3%AD%C4%8Dek,+Cheb)
-  - Commons: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Špalíček Cheb](https://www.google.com/search?tbm=isch&q=%C5%A0pal%C3%AD%C4%8Dek+Cheb)
 
 ## 12. Nano Banana 3 prompt

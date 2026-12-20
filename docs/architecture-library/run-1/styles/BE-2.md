@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Belgium | Medium | No |
 
-Data: the `BE-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A narrow brick house that turns a steep gable to the street and climbs it in stair steps to a carved top piece, over a stone plinth and a red-tiled roof of about 55°, rebuilt as whole streets of new brick in the 1920s Westhoek.
@@ -84,15 +84,15 @@ The *trapgevelhuis* is named for its *trapgevel* (stepped gable); its fronts car
 
 - **Gildehuis van de Schoenmakers, Steenstraat 40, Bruges (West Flanders)**. Shoemakers' guild house of 1527–28; original fabric, restored in 1892–93 and 1981–85 ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
   - Maps: [Google Maps: Steenstraat 40, Brugge](https://www.google.com/maps/search/?api=1&query=Steenstraat+40,+Brugge)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Steenstraat 40 Brugge".
+  - Commons: [Commons: Steenstraat 40 (Brugge)](https://commons.wikimedia.org/wiki/Category:Steenstraat_40_%28Brugge%29) (category, 7 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Flemish stepped gable Steenstraat 40 Brugge](https://www.google.com/search?tbm=isch&q=Flemish+stepped+gable+Steenstraat+40+Brugge)
 - **Boterstraat, Ieper (West Flanders)**. A street rebuilt in 1920–25 with copies and free reminiscences of its lost gables ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
   - Maps: [Google Maps: Boterstraat, Ieper](https://www.google.com/maps/search/?api=1&query=Boterstraat,+Ieper)
-  - Commons: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory)
+  - Commons: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory; none dated before 1946)
   - Images: [Google Images: wederopbouwstijl Boterstraat Ieper](https://www.google.com/search?tbm=isch&q=wederopbouwstijl+Boterstraat+Ieper)
 - **Drakenhoflaan 80, Deurne, Antwerp (Antwerp)**. A Neo-Flemish Renaissance single house of 1925 by NV "Bouwkunst", its stepped gable beside a cornice front ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)).
   - Maps: [Google Maps: Drakenhoflaan 80, Deurne, Antwerpen](https://www.google.com/maps/search/?api=1&query=Drakenhoflaan+80,+Deurne,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Drakenhoflaan Deurne".
+  - Commons: [Commons: Drakenhoflaan (Deurne)](https://commons.wikimedia.org/wiki/Category:Drakenhoflaan_%28Deurne%29) (category, 7 files and 2 subcategories; none dated before 1946) (the street, not this house; pick photographs from before 1945)
   - Images: [Google Images: neo-Vlaamse renaissance Drakenhoflaan Deurne](https://www.google.com/search?tbm=isch&q=neo-Vlaamse+renaissance+Drakenhoflaan+Deurne)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Expressive 1870–1939 | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | France and Monaco | Medium | No |
 
-Data: the `FRMC-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FRMC-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Long stucco palace hotels and villas washed pale yellow, pink and antique red, with belvederes, loggias, bow windows and iron-and-glass canopies, behind a double row of palms on the sea front.
@@ -74,15 +74,15 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 
 - **Hôtel Negresco, 37 promenade des Anglais, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Opened in January 1913 with 420 rooms; façades and roofs listed in 1975, *classé* on 13 June 2003 ([culture.gouv.fr: Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)).
   - Maps: [Google Maps: Hôtel Negresco, 37 promenade des Anglais, Nice](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Negresco,+37+promenade+des+Anglais,+Nice)
-  - Commons: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
+  - Commons: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files; 4 dated before 1946, the latest 1921) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
   - Images: [Google Images: Belle Époque Hôtel Negresco Nice](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+H%C3%B4tel+Negresco+Nice)
 - **Former Winter Palace, 20B avenue Riviera, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Albert Tournaire, 1901, 220 rooms, listed on 29 October 1975, now flats ([culture.gouv.fr: Menton, Winter-Palace](https://www.culture.gouv.fr/switchToLanguage/40692/fre-FR)); the Riviera Palace, with its 1910–14 towers, stands at no. 28 ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
   - Maps: [Google Maps: Winter Palace, 20B avenue Riviera, Menton](https://www.google.com/maps/search/?api=1&query=Winter+Palace,+20B+avenue+Riviera,+Menton)
-  - Commons: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
+  - Commons: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; none dated before 1946; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
   - Images: [Google Images: Belle Époque Winter Palace Menton](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Winter+Palace+Menton)
 - **Hôtel de Paris, Place du Casino, Monte-Carlo (Monaco)**. Built by Dutrou and finished in 1864 with 100 rooms, then "enlarged no less than seven times", dates not given, so its 1930s outline is uncertain ([Historic Hotels Then and Now: Hôtel de Paris](https://historichotelsthenandnow.com/parismontecarlo.html)).
   - Maps: [Google Maps: Hôtel de Paris, Place du Casino, Monaco](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+Paris,+Place+du+Casino,+Monaco)
-  - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
+  - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files; 4 dated before 1946, the latest 1921) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
   - Images: [Google Images: Belle Époque Hôtel de Paris Monte-Carlo](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+H%C3%B4tel+de+Paris+Monte-Carlo)
 
 ## 12. Nano Banana 3 prompt

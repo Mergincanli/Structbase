@@ -88,19 +88,19 @@ Village carpenters built them; no builder's name was found online. One client is
 
 - **Schunkelhaus, Obercunnersdorf (Saxony)**. An original house of 1740 on a slope, noted for its decorated front ([Wikipedia (de)](https://de.wikipedia.org/wiki/Umgebindehaus)); a museum house, by its Commons categories.
   - Maps: {{MAPS: Schunkelhaus, Obercunnersdorf}}
-  - Commons: [Commons: Schunkelhaus in Obercunnersdorf](https://commons.wikimedia.org/wiki/Category:Schunkelhaus_in_Obercunnersdorf) (category, 15 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Schunkelhaus in Obercunnersdorf](https://commons.wikimedia.org/wiki/Category:Schunkelhaus_in_Obercunnersdorf) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Umgebindehaus Schunkelhaus Obercunnersdorf}}
 - **Hauptstraße 88, Cunewalde (Saxony)**. Built about 1790 and still under its slate cladding of 1888, so the slate is pre-war fabric ([LfD Sachsen 2018](https://www.denkmalpflege.sachsen.de/download/Broschure_Tag_des_offenen_Umgebindehauses_2018_gesamt.pdf)).
   - Maps: {{MAPS: Hauptstraße 88, Cunewalde}}
-  - Commons: [Commons: Umgebinde in Upper Lusatia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Upper_Lusatia) (regional category of the style, 7 files and 33 subcategories; one file dated 1945 in its metadata) (pick photographs from before 1945)
+  - Commons: [Commons: Umgebinde in Upper Lusatia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Upper_Lusatia) (regional category of the style, 7 files and 33 subcategories; 1 dated before 1946, the latest 1945) (pick photographs from before 1945)
   - Images: {{IMAGES: Umgebindehaus Cunewalde Hauptstraße 88}}
 - **Šmilovského 879/27, Rumburk (Bohemia, Czechia)**. One of eighteen wooden houses built in 1786–1805 in this street, under repair in 2018 ([LfD Sachsen 2018](https://www.denkmalpflege.sachsen.de/download/Broschure_Tag_des_offenen_Umgebindehauses_2018_gesamt.pdf)).
   - Maps: {{MAPS: Šmilovského 879/27, Rumburk}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rumburk Šmilovského".
+  - Commons: [Commons: Šmilovského 27 (Rumburk)](https://commons.wikimedia.org/wiki/Category:%C5%A0milovsk%C3%A9ho_27_%28Rumburk%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: podstávkový dům Rumburk}}
 - **Aleja Żytawska 32, Bogatynia (Upper Lusatia, Poland)**. A registered timber Umgebinde house; the register page gives no description ([zabytek.pl](https://zabytek.pl/en/obiekty/bogatynia-dom-przyslupowy-139)).
   - Maps: {{MAPS: Aleja Żytawska 32, Bogatynia}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "dom przysłupowy Bogatynia".
+  - Commons: [Commons: Umgebinde in Bogatynia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Bogatynia) (category, 30 files and 23 subcategories; none dated before 1946) (the town's Umgebinde houses; no category for number 32 turned up; pick photographs from before 1945)
   - Images: {{IMAGES: dom przysłupowy Bogatynia}}
 
 #### 12. Nano Banana 3 prompt
@@ -203,19 +203,19 @@ Village carpenters; no names were found online. Dated beams give the building ye
 
 - **Milíkov No. 18, Milíkov (Cheb district, Czechia)**. A four-sided farmstead with a barn of 1781 and a shed of 1786, one range a newer replacement; listed in 2005 and restored in 2014–21, so partly renewed ([Muzeum Cheb: Milíkov](https://muzeumcheb.cz/farm-milikov/)).
   - Maps: {{MAPS: Milíkov 18, Milíkov}}
-  - Commons: [Commons: Milíkov (Cheb District)](https://commons.wikimedia.org/wiki/Category:Mil%C3%ADkov_%28Cheb_District%29) (village category, 28 files and 10 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Milíkov (Cheb District)](https://commons.wikimedia.org/wiki/Category:Mil%C3%ADkov_%28Cheb_District%29) (village category, 28 files and 10 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: chebský statek Milíkov}}
 - **Doubrava, Lipová (Cheb district, Czechia)**. A village heritage zone that "survived all historical upheavals", with the Rustler farmstead ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
   - Maps: {{MAPS: Doubrava, Lipová}}
-  - Commons: [Commons: Doubrava (Lipová)](https://commons.wikimedia.org/wiki/Category:Doubrava_%28Lipov%C3%A1%29) (31 files and 4 subcategories; a parent category is Timber framed buildings in Cheb District; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Doubrava (Lipová)](https://commons.wikimedia.org/wiki/Category:Doubrava_%28Lipov%C3%A1%29) (31 files and 4 subcategories; none dated before 1946; a parent category is Timber framed buildings in Cheb District) (pick photographs from before 1945)
   - Images: {{IMAGES: hrázděný statek Doubrava Lipová}}
 - **Marktplatz 8, Neualbenreuth (Bad Neualbenreuth) (Upper Palatinate, Bavaria)**. A *Vierseithof* dwelling of the second half of the 18th century with a hipped roof, a framed upper floor and a basket-arched gateway ([BLfD](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_377142.pdf)).
   - Maps: {{MAPS: Marktplatz 8, Bad Neualbenreuth}}
-  - Commons: [Commons: Cultural heritage monuments in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Bad_Neualbenreuth) (24 files, 8 subcategories; dates not checked) · [Commons: Buildings in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Buildings_in_Bad_Neualbenreuth) (45 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Cultural heritage monuments in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Bad_Neualbenreuth) (24 files, 8 subcategories; none dated before 1946) · [Commons: Buildings in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Buildings_in_Bad_Neualbenreuth) (45 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Egerländer Fachwerk Neualbenreuth}}
 - **Špalíček, Eger (Cheb) (Bohemia, Czechia)**. The town form of the style: eleven framed merchant houses in one block ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
   - Maps: {{MAPS: Špalíček, Cheb}}
-  - Commons: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Špalíček Cheb}}
 
 #### 12. Nano Banana 3 prompt
@@ -315,19 +315,19 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 
 - **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945 (field 8), so check photo dates.
   - Maps: {{MAPS: Schloss Schönbrunn, Wien}}
-  - Commons: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated 1839–1945 in their metadata, 3 of them 1936–38) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated before 1946, the latest 1938) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; 24 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: Schloss Schönbrunn 1936}}
 - **Stift Seitenstetten (Lower Austria)**. The Benedictine abbey of Seitenstetten, the place that names the paler *Seitenstettner Gelb*, worn with white *Faschen* ([Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb)).
   - Maps: {{MAPS: Stift Seitenstetten}}
-  - Commons: [Commons: Stift Seitenstetten](https://commons.wikimedia.org/wiki/Category:Stift_Seitenstetten) (60 files, 8 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Stift Seitenstetten](https://commons.wikimedia.org/wiki/Category:Stift_Seitenstetten) (60 files, 8 subcategories; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: {{IMAGES: Stift Seitenstetten Fassade}}
 - **Josefov, Jaroměř (Bohemia, Czechia)**. The garrison town of 1780–87, a municipal monument reserve since 1971; its façade colours are not documented online ([Wikipedia (de): Josefov](https://de.wikipedia.org/wiki/Josefov_%28Jaroměř%29)).
   - Maps: {{MAPS: Josefov, Jaroměř}}
-  - Commons: [Commons: Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Josefov_%28Jarom%C4%9B%C5%99%29) (4 files, 14 subcategories) · [Commons: Military headquarters in Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Military_headquarters_in_Josefov_%28Jarom%C4%9B%C5%99%29) (12 files; a parent category is Austro-Hungarian Army barracks in Josefov (Jaroměř); dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Josefov_%28Jarom%C4%9B%C5%99%29) (4 files, 14 subcategories; 2 dated before 1946, the latest 1898) · [Commons: History of Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:History_of_Josefov_%28Jarom%C4%9B%C5%99%29) (subcategory, 6 files, old views by its title) · [Commons: Military headquarters in Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Military_headquarters_in_Josefov_%28Jarom%C4%9B%C5%99%29) (12 files; none dated before 1946; a parent category is Austro-Hungarian Army barracks in Josefov (Jaroměř)) (pick photographs from before 1945)
   - Images: {{IMAGES: Josefov pevnost kasárna}}
 - **Provincial Mansion, Ljubljana (Slovenia)**. The Carniolan *Deželni dvorec* of 1899–1902, today the University; restorers found traces of golden-yellow paint from an undated earlier renovation on its turrets ([University of Ljubljana](https://www.uni-lj.si/en/news/2025-02-03-the-provincial-mansion-home-of-the-university-of-ljubljana-to-shine-in-its-restored-historic-appearance)).
   - Maps: {{MAPS: Deželni dvorec, Ljubljana}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Deželni dvorec Ljubljana".
+  - Commons: [Commons: University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:University_of_Ljubljana_Administration_Building) (category, 10 files and 4 subcategories; none dated before 1946) · [Commons: Historical images of the University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_University_of_Ljubljana_Administration_Building) (subcategory, 18 files, old views by its title) (the Provincial Mansion under its present use; pick photographs from before 1945)
   - Images: {{IMAGES: Deželni dvorec Ljubljana}}
 
 #### 12. Nano Banana 3 prompt
@@ -427,19 +427,19 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 
 - **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of press houses side by side, the size of one kit row (field 7).
   - Maps: {{MAPS: Kellergasse Zipf, Mailberg}}
-  - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Kellergasse Zipf Mailberg Presshaus}}
 - **Untere Kellergasse, Hadres (Weinviertel, Lower Austria)**. Named by the Land as the longest lane ([NÖ press, 4 November 2014](https://www.noe.gv.at/pdf/114344_kellergassen_54741_1732195698.pdf)); its length and count are in field 7.
   - Maps: {{MAPS: Untere Kellergasse, Hadres}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kellergasse Hadres".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kellergasse Hadres" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Untere Kellergasse Hadres}}
 - **Kellerviertel, Heiligenbrunn (Burgenland)**. About 140 cellar buildings, 107 of them protected log cellars of the 18th and 19th centuries; two thatched 18th-century cellars were restored as show cellars in 2001, so partly renewed ([Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn)).
   - Maps: {{MAPS: Kellerviertel Heiligenbrunn}}
-  - Commons: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Kellerviertel Heiligenbrunn strohgedeckt}}
 - **Plže, Petrov (South Moravia, Czechia)**. About 80 cellar and press buildings, a village monument reservation ([Wikipedia (en): Petrov](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29)), some fronts white and blue (field 5).
   - Maps: {{MAPS: Plže, Petrov}}
-  - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; a parent category is Kellergasse in the Czech Republic; dates not checked) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; none dated before 1946; a parent category is Kellergasse in the Czech Republic) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Plže vinné sklepy Petrov}}
 
 #### 12. Nano Banana 3 prompt
@@ -545,19 +545,19 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 
 - **Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. The stone colonnade of 1871–81 (fields 5 and 7).
   - Maps: {{MAPS: Mlýnská kolonáda, Karlovy Vary}}
-  - Commons: [Commons: Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (142 files; 1 dated before 1946, from 1890) · [Commons: Historical images of Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (105 files; contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (142 files; none dated before 1946) · [Commons: Historical images of Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (105 files; 97 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: {{IMAGES: Karlsbad Mill Colonnade old photograph}}
 - **Main Colonnade, Marienbad (Mariánské Lázně) (West Bohemia, Czechia)**. The cast-iron colonnade of 1888–89; Josef Vyleťal's ceiling frescoes on human flight, inspired partly by the cosmonaut Vladimír Remek, are post-war ([CNN Prima](https://cnn.iprima.cz/cast-je-pouze-fiktivni-presto-je-nejdelsi-u-nas-kolonada-v-marianskych-laznich-373389)).
   - Maps: {{MAPS: Lázeňská kolonáda, Mariánské Lázně}}
-  - Commons: [Commons: Lázeňská kolonáda (Mariánské Lázně)](https://commons.wikimedia.org/wiki/Category:L%C3%A1ze%C5%88sk%C3%A1_kolon%C3%A1da_%28Mari%C3%A1nsk%C3%A9_L%C3%A1zn%C4%9B%29) (173 files; 19 dated 1839–1945, none 1930–45) · [Commons: 17645-Marienbad-1914-Kreuzbrunnen-Kolonnade](https://commons.wikimedia.org/wiki/File:17645-Marienbad-1914-Kreuzbrunnen-Kolonnade-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1914 in its metadata, not checked against the picture) (pick photographs from before 1945)
+  - Commons: [Commons: Lázeňská kolonáda (Mariánské Lázně)](https://commons.wikimedia.org/wiki/Category:L%C3%A1ze%C5%88sk%C3%A1_kolon%C3%A1da_%28Mari%C3%A1nsk%C3%A9_L%C3%A1zn%C4%9B%29) (173 files; 18 dated before 1946, the latest 1927) · [Commons: 17645-Marienbad-1914-Kreuzbrunnen-Kolonnade](https://commons.wikimedia.org/wiki/File:17645-Marienbad-1914-Kreuzbrunnen-Kolonnade-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1914 in its metadata, not checked against the picture) (pick photographs from before 1945)
   - Images: {{IMAGES: Marienbad Kolonnade 1930}}
 - **Grandhotel Pupp, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. Fellner & Helmer's neo-Baroque block (field 3); called Grandhotel Moskva from 1950, restored and renamed back in 1989, so check photo dates ([Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp)).
   - Maps: {{MAPS: Grandhotel Pupp, Karlovy Vary}}
-  - Commons: [Commons: Grandhotel Pupp](https://commons.wikimedia.org/wiki/Category:Grandhotel_Pupp) (158 files; 70 dated 1839–1945, 18 of them 1930–45; some files are from a 2006 film shoot) · [Commons: 28067-Karlsbad-1944-Hotel Pupp](https://commons.wikimedia.org/wiki/File:28067-Karlsbad-1944-Hotel_Pupp-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1944 in its metadata, not checked against the picture)
+  - Commons: [Commons: Grandhotel Pupp](https://commons.wikimedia.org/wiki/Category:Grandhotel_Pupp) (158 files; 67 dated before 1946, the latest 1944; some files are from a 2006 film shoot) · [Commons: 28067-Karlsbad-1944-Hotel Pupp](https://commons.wikimedia.org/wiki/File:28067-Karlsbad-1944-Hotel_Pupp-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1944 in its metadata, not checked against the picture)
   - Images: {{IMAGES: Hotel Pupp Karlsbad 1940}}
 - **Trinkhalle, Bad Ischl (Upper Austria)**. The pump room of 1829–31 with its 1838 promenade and 1853 wings, cut back in 1936 (fields 6 and 8).
   - Maps: {{MAPS: Trinkhalle, Auböckplatz, Bad Ischl}}
-  - Commons: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; one dated before 1946) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
+  - Commons: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; 1 dated before 1946, the latest 1845) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
   - Images: {{IMAGES: Trinkhalle Bad Ischl historisch}}
 
 #### 12. Nano Banana 3 prompt
@@ -662,19 +662,19 @@ Village builders and farmers; no names were found online. The 18th-century build
 
 - **Pinkagasse 22, Oberwart (Burgenland)**. A Streckhof of 1869 in Meyer's study of the district's arcade houses ([Meyer 1990: Oberwart](https://www.zobodat.at/pdf/Wiss-Arbeiten-Burgenland_085_0341-0398.pdf)).
   - Maps: {{MAPS: Pinkagasse 22, Oberwart}}
-  - Commons: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; none dated before 1946; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland) (pick photographs from before 1945)
   - Images: {{IMAGES: Arkadenhaus Oberwart Streckhof}}
 - **Unterwart (Alsóőr) No. 20 (Burgenland)**. A Hakenhof of about 1829 (Meyer 1990); the Hungarian lexicon names the village, as Alsóőr, for the western house type.
   - Maps: {{MAPS: Unterwart 20, Burgenland}}
-  - Commons: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; none dated before 1946; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects) (pick photographs from before 1945)
   - Images: {{IMAGES: Unterwart Hakenhof Arkaden}}
 - **Heimathaus, Mörbisch am See (Burgenland)**. A *Hofzeile* farmhouse furnished as about 1900, bought by the Land in 1965 and opened as a museum on 8 June 1972; the address is not given ([Gürtler 1984](https://www.zobodat.at/pdf/Oesterr-Museen-stellen-sich-vor_20_0016-0017.pdf)).
   - Maps: {{MAPS: Heimathaus Mörbisch am See}}
-  - Commons: [Commons: Mörbisch am See](https://commons.wikimedia.org/wiki/Category:M%C3%B6rbisch_am_See) (65 files, 6 subcategories; village category, mixed subjects; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Mörbisch am See](https://commons.wikimedia.org/wiki/Category:M%C3%B6rbisch_am_See) (65 files, 6 subcategories; 1 dated before 1946, the latest 1873; village category, mixed subjects) (pick photographs from before 1945)
   - Images: {{IMAGES: Mörbisch Hofgassen}}
 - **Szalafő-Pityerszer Nos. 1, 3 and 12, Szalafő (Őrség, Hungary)**. Three 19th-century farmsteads with ten buildings in timber and brick, on their own site: bought by the Vas County museums in 1970, an open-air museum there until 2007, now run by the Őrség National Park ([Documenta Pannonica: Szalafő-Pityerszer](https://www.documenta-pannonica.eu/built-cultural-heritage/folk-monument-complex-in-orseg-at-szalafo-pityerszer/)).
   - Maps: {{MAPS: Pityerszer, Szalafő}}
-  - Commons: [Commons: Szalafő](https://commons.wikimedia.org/wiki/Category:Szalaf%C5%91) (29 files, 3 subcategories; village category, mixed subjects; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Szalafő](https://commons.wikimedia.org/wiki/Category:Szalaf%C5%91) (29 files, 3 subcategories; none dated before 1946; village category, mixed subjects) (pick photographs from before 1945)
   - Images: {{IMAGES: Szalafő Pityerszer kerített ház}}
 
 #### 12. Nano Banana 3 prompt

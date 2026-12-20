@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | Normandy, including the bocage | June to August 1944 | Medium | No |
 
-Data: the `NOR-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NOR-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -83,7 +83,7 @@ Data: the `NOR-2` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Buron Calvados 1944](https://www.google.com/search?tbm=isch&q=Buron+Calvados+1944)
 - **Tilly-sur-Seulles (Calvados)**. A Bessin-edge village heavily destroyed in fighting from 7 June 1944; its church, a chapel, the bridge and wash-houses survive ([fr.wikipedia: Tilly-sur-Seulles](https://fr.wikipedia.org/wiki/Tilly-sur-Seulles)).
   - Maps: [Google Maps: Tilly-sur-Seulles, Calvados, France](https://www.google.com/maps/search/?api=1&query=Tilly-sur-Seulles,+Calvados,+France)
-  - 1940s photos: [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
+  - 1940s photos: [Commons: Tilly-sur-Seulles](https://commons.wikimedia.org/wiki/Category:Tilly-sur-Seulles) (category, 13 files and 7 subcategories; 9 dated before 1946, the latest 1944) · [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
   - Images: [Google Images: Tilly-sur-Seulles 1944](https://www.google.com/search?tbm=isch&q=Tilly-sur-Seulles+1944)
 - **Trévières (Calvados)**. The largest village behind Omaha, about 800 people, damaged by naval and artillery fire before 10 June 1944 ([Omaha Beachhead, ch. 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html)); manor-farms such as Douville stand nearby ([fr.wikipedia: Ferme-manoir de Douville](https://fr.wikipedia.org/wiki/Ferme-manoir_de_Douville)).
   - Maps: [Google Maps: Trévières, Calvados, France](https://www.google.com/maps/search/?api=1&query=Tr%C3%A9vi%C3%A8res,+Calvados,+France)

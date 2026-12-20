@@ -85,15 +85,15 @@ The Spring brothers' Geneva firm built over 600 buildings in the canton in 1903�
 
 - **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
   - Maps: [Google Maps: Grand Chalet, Rossinière](https://www.google.com/maps/search/?api=1&query=Grand+Chalet,+Rossini%C3%A8re)
-  - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
+  - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files; 5 dated before 1946, the latest 1899) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
   - Images: [Google Images: chalet Grand Chalet Rossinière](https://www.google.com/search?tbm=isch&q=chalet+Grand+Chalet+Rossini%C3%A8re)
 - **Maison de la Place, Rossinière (Vaud, Switzerland)**. The ordinary village chalet: a double house of 1664, log storeys on a masonry ground floor under a two-pitched shingle roof ([ISOS 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)).
   - Maps: [Google Maps: Maison de la Place, Rossinière](https://www.google.com/maps/search/?api=1&query=Maison+de+la+Place,+Rossini%C3%A8re)
-  - Commons: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
+  - Commons: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file; none dated before 1946) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
   - Images: [Google Images: chalet vaudois Maison de la Place Rossinière](https://www.google.com/search?tbm=isch&q=chalet+vaudois+Maison+de+la+Place+Rossini%C3%A8re)
 - **Henry Jacques Le Même's house-studio, Megève (Haute-Savoie, Auvergne-Rhône-Alpes)**. The interwar resort chalet, 1928–29, at the foot of the Calvaire, listed (*inscrit*) on 12 July 1995; no street address is given ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
   - Maps: [Google Maps: Maison Henry Jacques Le Même, Megève](https://www.google.com/maps/search/?api=1&query=Maison+Henry+Jacques+Le+M%C3%AAme,+Meg%C3%A8ve)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Henry Jacques Le Même Megève".
+  - Commons: [Commons: Henry-Jacques Le Même](https://commons.wikimedia.org/wiki/Category:Henry-Jacques_Le_M%C3%AAme) (category, 1 file and 2 subcategories; none dated before 1946) (the architect's category; the house's own category is empty; pick photographs from before 1945)
   - Images: [Google Images: chalet Henry Jacques Le Même Megève](https://www.google.com/search?tbm=isch&q=chalet+Henry+Jacques+Le+M%C3%AAme+Meg%C3%A8ve)
 
 ### 12. Nano Banana 3 prompt
@@ -189,15 +189,15 @@ No architect is named. Nice's World Heritage brochure credits unnamed Italian ar
 
 - **Via Rossi 19, Finale Ligure (Liguria, Italy)**. "Forse il più ricco e scenografico" (perhaps the richest and most theatrical) painted front of Finalmarina; via Rossi 1 pairs "verdino" with light brick red ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)). Repainting dates are not given.
   - Maps: [Google Maps: Via Rossi 19, Finale Ligure](https://www.google.com/maps/search/?api=1&query=Via+Rossi+19,+Finale+Ligure)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Finalmarina via Rossi".
+  - Commons: none found: no Commons category for this place turned up in a search for "Finalmarina via Rossi" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: facciate dipinte Finale Ligure via Rossi](https://www.google.com/search?tbm=isch&q=facciate+dipinte+Finale+Ligure+via+Rossi)
 - **Old Nice around the place du Palais de Justice, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The 1817 front in the palette stands here, its address not given ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
   - Maps: [Google Maps: Place du Palais de Justice, Nice](https://www.google.com/maps/search/?api=1&query=Place+du+Palais+de+Justice,+Nice)
-  - Commons: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
+  - Commons: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files; 1 dated before 1946, the latest 1871) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
   - Images: [Google Images: façades peintes Vieux-Nice](https://www.google.com/search?tbm=isch&q=fa%C3%A7ades+peintes+Vieux-Nice)
 - **Rue Saint-Michel, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The protected old town; the regulation also names place du Marché, quai Bonaparte and the Bastion, without house-by-house descriptions ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
   - Maps: [Google Maps: Rue Saint-Michel, Menton](https://www.google.com/maps/search/?api=1&query=Rue+Saint-Michel,+Menton)
-  - Commons: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files, dates not checked)
+  - Commons: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files; 168 dated before 1946, the latest 1942)
   - Images: [Google Images: vieille ville Menton façades](https://www.google.com/search?tbm=isch&q=vieille+ville+Menton+fa%C3%A7ades)
 
 ### 12. Nano Banana 3 prompt
@@ -289,15 +289,15 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
 
 - **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)).
   - Maps: [Google Maps: Villa Arnaga, Cambo-les-Bains](https://www.google.com/maps/search/?api=1&query=Villa+Arnaga,+Cambo-les-Bains)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Arnaga".
+  - Commons: [Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga) (category, 103 files; 7 dated before 1946, the latest 1922) (pick photographs from before 1945)
   - Images: [Google Images: néo-basque Villa Arnaga Cambo-les-Bains](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Villa+Arnaga+Cambo-les-Bains)
 - **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
   - Maps: [Google Maps: Mairie de Guéthary, Guéthary](https://www.google.com/maps/search/?api=1&query=Mairie+de+Gu%C3%A9thary,+Gu%C3%A9thary)
-  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; Guéthary not checked)
+  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; 1 dated before 1946, the latest 1873; Guéthary not checked)
   - Images: [Google Images: néo-basque Guéthary mairie](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Gu%C3%A9thary+mairie)
 - **Igartubeiti farmhouse, town not stated (Gipuzkoa, Spain)**. A baserri of 1530, now a museum ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
   - Maps: [Google Maps: Igartubeiti, Gipuzkoa](https://www.google.com/maps/search/?api=1&query=Igartubeiti,+Gipuzkoa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Igartubeiti".
+  - Commons: [Commons: Igartubeiti baserria](https://commons.wikimedia.org/wiki/Category:Igartubeiti_baserria) (category, 34 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: caserío Igartubeiti](https://www.google.com/search?tbm=isch&q=caser%C3%ADo+Igartubeiti)
 
 ### 12. Nano Banana 3 prompt
@@ -391,15 +391,15 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 
 - **Hôtel Negresco, 37 promenade des Anglais, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Opened in January 1913 with 420 rooms; façades and roofs listed in 1975, *classé* on 13 June 2003 ([culture.gouv.fr: Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)).
   - Maps: [Google Maps: Hôtel Negresco, 37 promenade des Anglais, Nice](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Negresco,+37+promenade+des+Anglais,+Nice)
-  - Commons: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
+  - Commons: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files; 4 dated before 1946, the latest 1921) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
   - Images: [Google Images: Belle Époque Hôtel Negresco Nice](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+H%C3%B4tel+Negresco+Nice)
 - **Former Winter Palace, 20B avenue Riviera, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Albert Tournaire, 1901, 220 rooms, listed on 29 October 1975, now flats ([culture.gouv.fr: Menton, Winter-Palace](https://www.culture.gouv.fr/switchToLanguage/40692/fre-FR)); the Riviera Palace, with its 1910–14 towers, stands at no. 28 ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
   - Maps: [Google Maps: Winter Palace, 20B avenue Riviera, Menton](https://www.google.com/maps/search/?api=1&query=Winter+Palace,+20B+avenue+Riviera,+Menton)
-  - Commons: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
+  - Commons: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; none dated before 1946; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
   - Images: [Google Images: Belle Époque Winter Palace Menton](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Winter+Palace+Menton)
 - **Hôtel de Paris, Place du Casino, Monte-Carlo (Monaco)**. Built by Dutrou and finished in 1864 with 100 rooms, then "enlarged no less than seven times", dates not given, so its 1930s outline is uncertain ([Historic Hotels Then and Now: Hôtel de Paris](https://historichotelsthenandnow.com/parismontecarlo.html)).
   - Maps: [Google Maps: Hôtel de Paris, Place du Casino, Monaco](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+Paris,+Place+du+Casino,+Monaco)
-  - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
+  - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files; 4 dated before 1946, the latest 1921) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
   - Images: [Google Images: Belle Époque Hôtel de Paris Monte-Carlo](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+H%C3%B4tel+de+Paris+Monte-Carlo)
 
 ### 12. Nano Banana 3 prompt
@@ -492,15 +492,15 @@ No builders are named. Haus Olesen is named after its last occupant ([museum.de]
 
 - **Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)**. About 1748, a museum since 1951, with a thatched roof, brick arches over the windows and a green front door ([Kommandørgården museum](https://kommandoergaardmuseum.dk/en)).
   - Maps: [Google Maps: Kommandørgården, Juvrevej 60, Rømø](https://www.google.com/maps/search/?api=1&query=Kommand%C3%B8rg%C3%A5rden,+Juvrevej+60,+R%C3%B8m%C3%B8)
-  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories)
+  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories; none dated before 1946)
   - Images: [Google Images: Kommandørgården Rømø stråtag](https://www.google.com/search?tbm=isch&q=Kommand%C3%B8rg%C3%A5rden+R%C3%B8m%C3%B8+str%C3%A5tag)
 - **Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)**. A red-brick house of 1804 with an *arkengab* and a bay window (*karnap*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
   - Maps: [Google Maps: Sønderbyvej 32, Møgeltønder](https://www.google.com/maps/search/?api=1&query=S%C3%B8nderbyvej+32,+M%C3%B8gelt%C3%B8nder)
-  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories)
+  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories; 1 dated before 1946, the latest 1920)
   - Images: [Google Images: vestslesvigsk gård arkengab Møgeltønder](https://www.google.com/search?tbm=isch&q=vestslesvigsk+g%C3%A5rd+arkengab+M%C3%B8gelt%C3%B8nder)
 - **Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)**. A captain's house, built in 1739 by the page's text though its heading says "seit 1640" ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
   - Maps: [Google Maps: Altfriesisches Haus, Keitum](https://www.google.com/maps/search/?api=1&query=Altfriesisches+Haus,+Keitum)
-  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
+  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; 1 dated before 1946, the latest 1882; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
   - Images: [Google Images: Altfriesisches Haus Keitum](https://www.google.com/search?tbm=isch&q=Altfriesisches+Haus+Keitum)
 
 ### 12. Nano Banana 3 prompt
@@ -588,19 +588,19 @@ Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikip
 
 - **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
   - Maps: [Google Maps: Stengade 66, Helsingør](https://www.google.com/maps/search/?api=1&query=Stengade+66,+Helsing%C3%B8r)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stengade 66 Helsingør".
+  - Commons: none found: no Commons category for this place turned up in a search for "Stengade 66 Helsingør" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: gotisk kamtakket gavl Stengade Helsingør](https://www.google.com/search?tbm=isch&q=gotisk+kamtakket+gavl+Stengade+Helsing%C3%B8r)
 - **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
   - Maps: [Google Maps: Sandager Kirke, Sandager](https://www.google.com/maps/search/?api=1&query=Sandager+Kirke,+Sandager)
-  - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; parent categories include White churches in Denmark)
+  - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; none dated before 1946; parent categories include White churches in Denmark)
   - Images: [Google Images: Sandager Kirke hvidkalket](https://www.google.com/search?tbm=isch&q=Sandager+Kirke+hvidkalket)
 - **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)).
   - Maps: [Google Maps: Nordertor, Flensburg](https://www.google.com/maps/search/?api=1&query=Nordertor,+Flensburg)
-  - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
+  - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; none dated before 1946; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
   - Images: [Google Images: Nordertor Flensburg Treppengiebel](https://www.google.com/search?tbm=isch&q=Nordertor+Flensburg+Treppengiebel)
 - **Sassenpoort, Sassenstraat 51, Zwolle (Overijssel, Netherlands)**. Begun in 1409, with corner towers and a machicolation; its dormers and neo-Gothic clock spire date from the 1893–98 restoration ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)).
   - Maps: [Google Maps: Sassenpoort, Sassenstraat 51, Zwolle](https://www.google.com/maps/search/?api=1&query=Sassenpoort,+Sassenstraat+51,+Zwolle)
-  - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; parent categories include City gates in Zwolle)
+  - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; 9 dated before 1946, the latest 1945; parent categories include City gates in Zwolle)
   - Images: [Google Images: Sassenpoort Zwolle](https://www.google.com/search?tbm=isch&q=Sassenpoort+Zwolle)
 
 ### 12. Nano Banana 3 prompt

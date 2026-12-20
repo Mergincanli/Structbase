@@ -58,9 +58,10 @@ The last column gives the rank of the five types the finish chooses to build fir
 
 ### Links
 
-- **Only opened pages.** Every link to a source or a photo page points to a page that a researcher actually opened. A script checked all 3,182 such links in this document against the researchers' logs of opened pages; none falls outside them.
+- **Only opened pages.** Every link to a source or a photo page points to a page that a researcher actually opened, or that was read through the Wikimedia Commons database. A script checked all 3,226 such links in this document against the logs of opened pages; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from place names. They were not opened, and the Maps links never use coordinates.
 - **Photo links.** Wikimedia Commons categories and files were checked through the Commons database: that they exist, how many files they hold, and that their capture dates fall in the 1940s. Archive pages were checked by their captions. Nobody has looked at the photographs themselves, so open one before you rely on it.
+- **Commons check of 20 December 2026.** Every category and file on the photo lines was read again through the Commons API, from a cloud session signed in to Commons. The counts were refreshed, and each category's note now says how many of its files carry a year before 1946 in their date field, and the latest such year: of the 69 categories whose files were read, 56 hold at least one. The 27 places that had no Commons link now link the Commons category of the village, town or castle, with 14 subcategories whose titles mark old views, such as "History of" or "Postcards of". These place categories mostly hold later views: for 7 of the 27 places a file is dated 1930 to 1945, for 13 only older files are, and for 7 none is dated before 1946. So the lines keep their pointers to wartime photographs elsewhere, and the finish's scores count only the 1940s photo pages known when it was written. The photo lines now link 84 categories and 32 single files. A date field is the uploader's statement, not a check of the picture: a postcard may carry its printing year. **Nobody has looked at the photographs themselves, so open one before you rely on it.** The details are in the run's notes, `commons_verified_2.md`.
 
 ### Confidence, gaps and the kit grid
 
@@ -395,15 +396,15 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Images: [Google Images: Sainte-Mère-Église 1944](https://www.google.com/search?tbm=isch&q=Sainte-M%C3%A8re-%C3%89glise+1944)
 - **Saint-Côme-du-Mont (Manche)**. A marsh-edge village at the north end of the Carentan causeway, whose stone spire was rebuilt after 1944 ([fr.wikipedia: Saint-Côme-du-Mont](https://fr.wikipedia.org/wiki/Saint-C%C3%B4me-du-Mont)).
   - Maps: [Google Maps: Saint-Côme-du-Mont, Manche, France](https://www.google.com/maps/search/?api=1&query=Saint-C%C3%B4me-du-Mont,+Manche,+France)
-  - 1940s photos: [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
+  - 1940s photos: [Commons: Saint-Côme-du-Mont](https://commons.wikimedia.org/wiki/Category:Saint-C%C3%B4me-du-Mont) (category, 20 files and 9 subcategories; none dated before 1946) · [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
   - Images: [Google Images: Saint-Côme-du-Mont 1944](https://www.google.com/search?tbm=isch&q=Saint-C%C3%B4me-du-Mont+1944)
 - **Carentan (Manche)**. The marsh bourg, with medieval arcaded houses and a Gothic church that survived its capture by the 101st Airborne in June 1944 ([fr.wikipedia: Carentan](https://fr.wikipedia.org/wiki/Carentan)).
   - Maps: [Google Maps: Carentan, Manche, France](https://www.google.com/maps/search/?api=1&query=Carentan,+Manche,+France)
-  - 1940s photos: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 7 of the first 10 dated 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
+  - 1940s photos: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 18 dated before 1946, the latest 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
   - Images: [Google Images: Carentan 1944](https://www.google.com/search?tbm=isch&q=Carentan+1944)
 - **Villers-Bocage (Calvados)**. An eastern market bourg, burned on 13 June and bombed on 30 June 1944, then rebuilt in the early 1950s ([en.wikipedia: Battle of Villers-Bocage](https://en.wikipedia.org/wiki/Battle_of_Villers-Bocage); [fr.wikipedia: Bocage normand](https://fr.wikipedia.org/wiki/Bocage_normand)).
   - Maps: [Google Maps: Villers-Bocage, Calvados, France](https://www.google.com/maps/search/?api=1&query=Villers-Bocage,+Calvados,+France)
-  - 1940s photos: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 9 of the first 10 dated June 1944)
+  - 1940s photos: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 27 dated before 1946, the latest 1944)
   - Images: [Google Images: Villers-Bocage 1944](https://www.google.com/search?tbm=isch&q=Villers-Bocage+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -529,7 +530,7 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Images: [Google Images: Buron Calvados 1944](https://www.google.com/search?tbm=isch&q=Buron+Calvados+1944)
 - **Tilly-sur-Seulles (Calvados)**. A Bessin-edge village heavily destroyed in fighting from 7 June 1944; its church, a chapel, the bridge and wash-houses survive ([fr.wikipedia: Tilly-sur-Seulles](https://fr.wikipedia.org/wiki/Tilly-sur-Seulles)).
   - Maps: [Google Maps: Tilly-sur-Seulles, Calvados, France](https://www.google.com/maps/search/?api=1&query=Tilly-sur-Seulles,+Calvados,+France)
-  - 1940s photos: [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
+  - 1940s photos: [Commons: Tilly-sur-Seulles](https://commons.wikimedia.org/wiki/Category:Tilly-sur-Seulles) (category, 13 files and 7 subcategories; 9 dated before 1946, the latest 1944) · [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
   - Images: [Google Images: Tilly-sur-Seulles 1944](https://www.google.com/search?tbm=isch&q=Tilly-sur-Seulles+1944)
 - **Trévières (Calvados)**. The largest village behind Omaha, about 800 people, damaged by naval and artillery fire before 10 June 1944 ([Omaha Beachhead, ch. 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html)); manor-farms such as Douville stand nearby ([fr.wikipedia: Ferme-manoir de Douville](https://fr.wikipedia.org/wiki/Ferme-manoir_de_Douville)).
   - Maps: [Google Maps: Trévières, Calvados, France](https://www.google.com/maps/search/?api=1&query=Tr%C3%A9vi%C3%A8res,+Calvados,+France)
@@ -655,11 +656,11 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
 
 - **Orbec (Calvados)**. The best surviving Auge bourg, hardly damaged in 1944, with its paved main street, timber houses and carriage doorways intact ([Orbec heritage study](https://www.culture.gouv.fr/Media/medias-creation-rapide/Etude-prealable-pour-le-classement-en-SPR-de-la-commune-d-Orbec_presentation.pdf)).
   - Maps: [Google Maps: Orbec, Calvados, France](https://www.google.com/maps/search/?api=1&query=Orbec,+Calvados,+France)
-  - 1940s photos: none verified online. Look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
+  - 1940s photos: [Commons: Orbec](https://commons.wikimedia.org/wiki/Category:Orbec) (category, 16 files and 3 subcategories; 2 dated before 1946, the latest 1920) · For wartime photographs, look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
   - Images: [Google Images: Orbec 1944](https://www.google.com/search?tbm=isch&q=Orbec+1944)
 - **Lisieux (Calvados)**. The carved-timber town as it was before the bombing of 6–7 June 1944, and its two-thirds ruin afterwards ([fr.wikipedia: Lisieux](https://fr.wikipedia.org/wiki/Lisieux)).
   - Maps: [Google Maps: Lisieux, Calvados, France](https://www.google.com/maps/search/?api=1&query=Lisieux,+Calvados,+France)
-  - 1940s photos: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; all of the first 10 dated 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
+  - 1940s photos: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; 11 dated before 1946, the latest 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
   - Images: [Google Images: Lisieux 1944](https://www.google.com/search?tbm=isch&q=Lisieux+1944)
 - **Pont-l'Évêque (Calvados)**. A Touques valley town, 65 per cent destroyed by the time it was liberated on 24 August 1944 ([fr.wikipedia: Pont-l'Évêque](https://fr.wikipedia.org/wiki/Pont-l'%C3%89v%C3%AAque_(Calvados))).
   - Maps: [Google Maps: Pont-l'Évêque, Calvados, France](https://www.google.com/maps/search/?api=1&query=Pont-l%27%C3%89v%C3%AAque,+Calvados,+France)
@@ -667,7 +668,7 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Images: [Google Images: Pont-l'Évêque 1944](https://www.google.com/search?tbm=isch&q=Pont-l%27%C3%89v%C3%AAque+1944)
 - **Vimoutiers (Orne)**. The Orne Auge bourg bombed almost flat in 1944, only its church left, then liberated on 22 August ([fr.wikipedia: Vimoutiers](https://fr.wikipedia.org/wiki/Vimoutiers)).
   - Maps: [Google Maps: Vimoutiers, Orne, France](https://www.google.com/maps/search/?api=1&query=Vimoutiers,+Orne,+France)
-  - 1940s photos: none verified online. Look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
+  - 1940s photos: [Commons: Vimoutiers](https://commons.wikimedia.org/wiki/Category:Vimoutiers) (category, 30 files and 8 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Postcards of Vimoutiers](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vimoutiers) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
   - Images: [Google Images: Vimoutiers 1944](https://www.google.com/search?tbm=isch&q=Vimoutiers+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -784,11 +785,11 @@ Autumn and winter palette (September 1944 to May 1945): grey floodwater and sky,
   - Images: [Google Images: Bergues 1944](https://www.google.com/search?tbm=isch&q=Bergues+1944)
 - **Cassel (Nord)**. Part-ruined from 1940 until Polish armour entered it unopposed on 6 September 1944 ([140th Field Regiment: Cassel](https://140th-field-regiment-ra-1940.co.uk/?p=820)); the brick Collégiale, the stone-fronted Hôtel de la Noble Cour and the Porte du Château of 1621 survive ([en.wikipedia: Cassel](https://en.wikipedia.org/wiki/Cassel,_Nord)).
   - Maps: [Google Maps: Cassel, Nord, France](https://www.google.com/maps/search/?api=1&query=Cassel,+Nord,+France)
-  - 1940s photos: [140th Field Regiment RA 1940: Cassel aftermath, 30th May 1940 onwards](https://140th-field-regiment-ra-1940.co.uk/?p=820) (regimental-history page, not an archive; captions of German photographs of Cassel's squares, one dated 30 May 1940; images not viewed)
+  - 1940s photos: [Commons: Cassel](https://commons.wikimedia.org/wiki/Category:Cassel) (category, 104 files and 16 subcategories; 16 dated before 1946, the latest 1928) · [Commons: Postcards of Cassel](https://commons.wikimedia.org/wiki/Category:Postcards_of_Cassel) (subcategory, 19 files, old views by its title) · [140th Field Regiment RA 1940: Cassel aftermath, 30th May 1940 onwards](https://140th-field-regiment-ra-1940.co.uk/?p=820) (regimental-history page, not an archive; captions of German photographs of Cassel's squares, one dated 30 May 1940; images not viewed)
   - Images: [Google Images: Cassel 1940](https://www.google.com/search?tbm=isch&q=Cassel+1940)
 - **Hondschoote (Nord)**. Its church tower, town hall and Noordmeulen post mill (worked until 1959) stood in the 1940s and stand today; neither Wikipedia article records a wartime event there ([fr.wikipedia: Hondschoote](https://fr.wikipedia.org/wiki/Hondschoote); [en.wikipedia: Hondschoote](https://en.wikipedia.org/wiki/Hondschoote)).
   - Maps: [Google Maps: Hondschoote, Nord, France](https://www.google.com/maps/search/?api=1&query=Hondschoote,+Nord,+France)
-  - 1940s photos: none verified online. Look up yourself: Commons category "Hondschoote" (found in a search, never opened); IWM series F (France, 1940).
+  - 1940s photos: [Commons: Hondschoote](https://commons.wikimedia.org/wiki/Category:Hondschoote) (category, 28 files and 7 subcategories; 2 dated before 1946, the latest 1890) · For wartime photographs, look up yourself: IWM series F (France, 1940).
   - Images: [Google Images: Hondschoote 1944](https://www.google.com/search?tbm=isch&q=Hondschoote+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -909,7 +910,7 @@ Late-spring palette (May 1940): fresh green hedges and orchards, white walls, re
 
 - **Wissant (Pas-de-Calais)**. The model village of the Deux Caps fisherman's house ([Deux Caps building guide](https://proreno.fr/storage/media/shares/pdf/00497/040_Construire_renover_2_Caps_Pas-de-Calais.pdf)), fortified by the German navy and liberated on 6 September 1944 ([fr.wikipedia: Wissant](https://fr.wikipedia.org/wiki/Wissant)).
   - Maps: [Google Maps: Wissant, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Wissant,+Pas-de-Calais,+France)
-  - 1940s photos: none verified online. Look up yourself: IWM, search "Wissant 1944"; Library and Archives Canada, Department of National Defence photographs.
+  - 1940s photos: [Commons: Wissant](https://commons.wikimedia.org/wiki/Category:Wissant) (category, 63 files and 9 subcategories; 4 dated before 1946, the latest 1917) · For wartime photographs, look up yourself: IWM, search "Wissant 1944"; Library and Archives Canada, Department of National Defence photographs.
   - Images: [Google Images: Wissant 1944](https://www.google.com/search?tbm=isch&q=Wissant+1944)
 - **Audinghen and Cap Gris-Nez (Pas-de-Calais)**. The farming village behind the Todt battery, destroyed in 1943 and 95% rebuilt, so only the concrete is 1940s fabric; the batteries fell on 29 September 1944 ([fr.wikipedia: Audinghen](https://fr.wikipedia.org/wiki/Audinghen); [Stacey, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html)).
   - Maps: [Google Maps: Audinghen, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Audinghen,+Pas-de-Calais,+France)
@@ -917,11 +918,11 @@ Late-spring palette (May 1940): fresh green hedges and orchards, white walls, re
   - Images: [Google Images: Cap Gris-Nez 1944](https://www.google.com/search?tbm=isch&q=Cap+Gris-Nez+1944)
 - **Mont Lambert, Boulogne (Pas-de-Calais)**. The key fortified height of the Boulogne battle of 17–22 September 1944, about 3 km (2 miles) east of the town centre ([en.wikipedia: Operation Wellhit](https://en.wikipedia.org/wiki/Operation_Wellhit)).
   - Maps: [Google Maps: Mont Lambert, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Mont+Lambert,+Pas-de-Calais,+France)
-  - 1940s photos: [IWM: B 10695, Boulogne Bombing. German fortifications on Mont Lambert](https://www.iwm.org.uk/collections/item/object/205410607) (9 October 1944; caption read only) · [IWM: B 10946, Flame throwers which were placed all around Boulogne Harbour](https://www.iwm.org.uk/collections/item/object/205410839) (14 October 1944; caption read only)
+  - 1940s photos: [Commons: Mont Lambert](https://commons.wikimedia.org/wiki/Category:Mont_Lambert) (category, 3 files; none dated before 1946) (the hill) · [IWM: B 10695, Boulogne Bombing. German fortifications on Mont Lambert](https://www.iwm.org.uk/collections/item/object/205410607) (9 October 1944; caption read only) · [IWM: B 10946, Flame throwers which were placed all around Boulogne Harbour](https://www.iwm.org.uk/collections/item/object/205410839) (14 October 1944; caption read only)
   - Images: [Google Images: Mont Lambert Boulogne 1944](https://www.google.com/search?tbm=isch&q=Mont+Lambert+Boulogne+1944)
 - **Sangatte (Pas-de-Calais)**. The village behind the Lindemann battery, with a labour camp from 1941 and a church of 1868 shelled at the liberation ([fr.wikipedia: Sangatte](https://fr.wikipedia.org/wiki/Sangatte)).
   - Maps: [Google Maps: Sangatte, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Sangatte,+Pas-de-Calais,+France)
-  - 1940s photos: [Commons: Category:1940 in Pas-de-Calais](https://commons.wikimedia.org/wiki/Category:1940_in_Pas-de-Calais) (34 files, all of the first 10 dated 1940; département-wide, filed under the Calais area, not specific to Sangatte)
+  - 1940s photos: [Commons: Category:1940 in Pas-de-Calais](https://commons.wikimedia.org/wiki/Category:1940_in_Pas-de-Calais) (34 files; 34 dated before 1946, the latest 1940; département-wide, filed under the Calais area, not specific to Sangatte)
   - Images: [Google Images: Sangatte 1944](https://www.google.com/search?tbm=isch&q=Sangatte+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -1035,7 +1036,7 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
 
 - **Bastogne (Luxembourg province, Belgium)**. The market town, hub of seven main roads in one source and eleven hard-topped roads in another, besieged in December 1944 ([Willems thesis](https://matheo.uliege.be/bitstream/2268.2/18267/7/M%c3%a9moire_MattiaWillems_s181432.pdf); [en.wikipedia: Battle of the Bulge](https://en.wikipedia.org/wiki/Battle_of_the_Bulge); [en.wikipedia: Siege of Bastogne](https://en.wikipedia.org/wiki/Siege_of_Bastogne)).
   - Maps: [Google Maps: Bastogne, Luxembourg province, Belgium](https://www.google.com/maps/search/?api=1&query=Bastogne,+Luxembourg+province,+Belgium)
-  - 1940s photos: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 7 of the first 10 dated 1944–45) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
+  - 1940s photos: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 27 dated before 1946, the latest 1945) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
   - Images: [Google Images: Bastogne 1944](https://www.google.com/search?tbm=isch&q=Bastogne+1944)
 - **Noville (Luxembourg province, Belgium)**. The crossroads village north of Bastogne, held from 18 to 20 December 1944 by Team Desobry and the 1st Battalion, 506th Parachute Infantry against 2nd Panzer Division ([en.wikipedia: Noville](https://en.wikipedia.org/wiki/Noville,_Bastogne)).
   - Maps: [Google Maps: Noville, Bastogne, Belgium](https://www.google.com/maps/search/?api=1&query=Noville,+Bastogne,+Belgium)
@@ -1043,11 +1044,11 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
   - Images: [Google Images: Noville Bastogne 1944](https://www.google.com/search?tbm=isch&q=Noville+Bastogne+1944)
 - **Foy (Luxembourg province, Belgium)**. The village on the Houffalize road held by the Germans while the Americans held the Bois Jacques beside it; battle marks remain on some houses and the wood's foxholes were listed in 2017 ([fr.wikipedia: Foy](https://fr.wikipedia.org/wiki/Foy_(Bastogne))).
   - Maps: [Google Maps: Foy, Bastogne, Belgium](https://www.google.com/maps/search/?api=1&query=Foy,+Bastogne,+Belgium)
-  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files, dates not checked).
+  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files and 2 subcategories; none dated before 1946).
   - Images: [Google Images: Foy Bastogne 1945](https://www.google.com/search?tbm=isch&q=Foy+Bastogne+1945)
 - **Hosingen (Éislek, Luxembourg)**. The Éislek variant: a ridge village on Skyline Drive whose church tower and water tower served as American observation posts ([en.wikipedia: Battle of Hosingen](https://en.wikipedia.org/wiki/Battle_of_Hosingen)).
   - Maps: [Google Maps: Hosingen, Éislek, Luxembourg](https://www.google.com/maps/search/?api=1&query=Hosingen,+%C3%89islek,+Luxembourg)
-  - 1940s photos: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files, all dated 1940s) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
+  - 1940s photos: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files; 4 dated before 1946, the latest 1945) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
   - Images: [Google Images: Hosingen 1944](https://www.google.com/search?tbm=isch&q=Hosingen+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -1171,7 +1172,7 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
 
 - **St. Vith (Liège province, Belgium)**. The plateau market town, over 90% destroyed or badly damaged by the Christmas 1944 bombing and rebuilt into the 1960s ([de.wikipedia: Sankt Vith](https://de.wikipedia.org/wiki/Sankt_Vith)).
   - Maps: [Google Maps: Sankt Vith, Belgian Eifel, Belgium](https://www.google.com/maps/search/?api=1&query=Sankt+Vith,+Belgian+Eifel,+Belgium)
-  - 1940s photos: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 9 of the first 10 dated 1944–45) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
+  - 1940s photos: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 20 dated before 1946, the latest 1945) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
   - Images: [Google Images: St. Vith 1945](https://www.google.com/search?tbm=isch&q=St.+Vith+1945)
 - **Krinkelt-Rocherath (Liège province, Belgium)**. The twin farm village on the northern shoulder, where more than two-thirds of the dwellings were destroyed between 18 December 1944 and 31 January 1945 ([de.wikipedia: Rocherath-Krinkelt](https://de.wikipedia.org/wiki/Rocherath-Krinkelt)).
   - Maps: [Google Maps: Krinkelt, Büllingen, Belgium](https://www.google.com/maps/search/?api=1&query=Krinkelt,+B%C3%BCllingen,+Belgium)
@@ -1183,7 +1184,7 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
   - Images: [Google Images: Bütgenbach 1944](https://www.google.com/search?tbm=isch&q=B%C3%BCtgenbach+1944)
 - **Burg-Reuland (Liège province, Belgium)**. The best documented village for wall finish: white-plastered rubble houses and a manor with Recht-slate surrounds ([Heritage Days 2023, East Belgium](https://www.journeesdupatrimoine.be/wp-content/uploads/2023/08/jp2023-ostbelgien-bdef-6.pdf)); its 1944–45 damage was not documented.
   - Maps: [Google Maps: Burg-Reuland, Belgian Eifel, Belgium](https://www.google.com/maps/search/?api=1&query=Burg-Reuland,+Belgian+Eifel,+Belgium)
-  - 1940s photos: none verified online. Look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
+  - 1940s photos: [Commons: Burg-Reuland](https://commons.wikimedia.org/wiki/Category:Burg-Reuland) (category, 5 files and 35 subcategories; none dated before 1946) (the municipality) · For wartime photographs, look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
   - Images: [Google Images: Burg-Reuland 1945](https://www.google.com/search?tbm=isch&q=Burg-Reuland+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -1296,19 +1297,19 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
 
 - **Houffalize (Luxembourg province, Belgium)**. The Ourthe crossing town bombed on the night of 5–6 January 1945 until its street pattern was hardly recognisable, and the meeting point of First and Third Armies on 16 January ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage); [MacDonald, ch. II](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-2.html)).
   - Maps: [Google Maps: Houffalize, Luxembourg province, Belgium](https://www.google.com/maps/search/?api=1&query=Houffalize,+Luxembourg+province,+Belgium)
-  - 1940s photos: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; all of the first 10 dated 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
+  - 1940s photos: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; 15 dated before 1946, the latest 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
   - Images: [Google Images: Houffalize 1945](https://www.google.com/search?tbm=isch&q=Houffalize+1945)
 - **Stavelot (Liège province, Belgium)**. The best surviving model for slate-hung and half-timbered town houses round a square ([Stavelot tourist office: town walk](https://tourismestavelot.be/en/node/3140)); its 1944–45 fighting is not described in the pages opened.
   - Maps: [Google Maps: Stavelot, Amblève valley, Belgium](https://www.google.com/maps/search/?api=1&query=Stavelot,+Ambl%C3%A8ve+valley,+Belgium)
-  - 1940s photos: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated before 1946, the latest 1944)
   - Images: [Google Images: Stavelot 1944](https://www.google.com/search?tbm=isch&q=Stavelot+1944)
 - **Malmedy (Liège province, Belgium)**. A half-timbered valley town bombed in error by US aircraft on 23–25 December 1944, losing about half its houses ([Europe Remembers: Malmedy](https://www.europeremembers.com/pois/873/the-bombing-of-malmedy)).
   - Maps: [Google Maps: Malmedy, East Cantons, Belgium](https://www.google.com/maps/search/?api=1&query=Malmedy,+East+Cantons,+Belgium)
-  - 1940s photos: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated before 1946, the latest 1944)
   - Images: [Google Images: Malmedy 1944](https://www.google.com/search?tbm=isch&q=Malmedy+1944)
 - **Wiltz (Éislek, Luxembourg)**. The Luxembourg variant: a tannery town surrounded by 20 December 1944, freed on 21 January 1945 and called the "Cité Martyre" ([Liberation Route: Wiltz](https://www.liberationroute.com/stories/370); [de.wikipedia: Wiltz](https://de.wikipedia.org/wiki/Wiltz)).
   - Maps: [Google Maps: Wiltz, Éislek, Luxembourg](https://www.google.com/maps/search/?api=1&query=Wiltz,+%C3%89islek,+Luxembourg)
-  - 1940s photos: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated 1930s–40s) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
+  - 1940s photos: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated before 1946, the latest 1945) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
   - Images: [Google Images: Wiltz 1945](https://www.google.com/search?tbm=isch&q=Wiltz+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -1435,7 +1436,7 @@ Operation Market Garden opened on 17 September 1944 with airborne landings at So
   - Images: [Google Images: Elst Gelderland 1944](https://www.google.com/search?tbm=isch&q=Elst+Gelderland+1944)
 - **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
   - Maps: [Google Maps: Driel, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Driel,+Gelderland,+Netherlands)
-  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; dates not checked)
+  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
   - Images: [Google Images: Driel 1944](https://www.google.com/search?tbm=isch&q=Driel+1944)
 - **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945 ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
   - Maps: [Google Maps: Opheusden, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Opheusden,+Gelderland,+Netherlands)
@@ -1556,7 +1557,7 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
 
 - **Oosterbeek (Gelderland)**. The heart of the type; the heritage survey lists some 30 pre-1940 villas, houses and shops still standing ([DBNL: Monumenten in Nederland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php)).
   - Maps: [Google Maps: Oosterbeek, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Oosterbeek,+Gelderland,+Netherlands)
-  - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 9 of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 20 dated before 1946, the latest 1944)
   - Images: [Google Images: Oosterbeek 1944](https://www.google.com/search?tbm=isch&q=Oosterbeek+1944)
 - **Renkum (Gelderland)**. Beside the drop zones; rebuilt to a 1950 plan with a new square and a moved Veerweg, so the centre is post-war ([RCE report](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf)).
   - Maps: [Google Maps: Renkum, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Renkum,+Gelderland,+Netherlands)
@@ -1564,11 +1565,11 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
   - Images: [Google Images: Renkum 1944](https://www.google.com/search?tbm=isch&q=Renkum+1944)
 - **Heveadorp (Gelderland)**. The thatched factory-village face of the type, by Doorwerth ([nl.wikipedia: Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth)).
   - Maps: [Google Maps: Heveadorp, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Heveadorp,+Gelderland,+Netherlands)
-  - 1940s photos: none verified online. Look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
+  - 1940s photos: [Commons: Heveadorp](https://commons.wikimedia.org/wiki/Category:Heveadorp) (category, 17 files and 7 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
   - Images: [Google Images: Heveadorp 1944](https://www.google.com/search?tbm=isch&q=Heveadorp+1944)
 - **Arnhem bridge quarter (Gelderland)**. Arnhem bridge quarter annex: the bridge, rebuilt in its original style and renamed John Frost Bridge in 1977, stands in a quarter no opened source describes ([en.wikipedia: Battle of Arnhem](https://en.wikipedia.org/wiki/Arnhem_1944)).
   - Maps: [Google Maps: John Frost Bridge, Arnhem, Netherlands](https://www.google.com/maps/search/?api=1&query=John+Frost+Bridge,+Arnhem,+Netherlands)
-  - 1940s photos: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 8 of the first 10 dated 1945)
+  - 1940s photos: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories; 106 dated before 1946, the latest 1945) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 30 dated before 1946, the latest 1945)
   - Images: [Google Images: Arnhem bridge 1944](https://www.google.com/search?tbm=isch&q=Arnhem+bridge+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -1679,15 +1680,15 @@ Season: late September 1944, the week of the battle.
   - Images: [Google Images: Sint-Oedenrode 1944](https://www.google.com/search?tbm=isch&q=Sint-Oedenrode+1944)
 - **Son (Noord-Brabant)**. The landing village with the blown canal bridge; the town hall and old church tower survive ([nl.wikipedia: Son](https://nl.wikipedia.org/wiki/Son_(Nederland))).
   - Maps: [Google Maps: Son, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Son,+Noord-Brabant,+Netherlands)
-  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; dates not checked)
+  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946)
   - Images: [Google Images: Son 1944](https://www.google.com/search?tbm=isch&q=Son+1944)
 - **Overloon (Noord-Brabant)**. Destroyed in October 1944 and rebuilt, so what stands today is post-war ([DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php)).
   - Maps: [Google Maps: Overloon, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Overloon,+Noord-Brabant,+Netherlands)
-  - 1940s photos: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 9 of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 10 dated before 1946, the latest 1945)
   - Images: [Google Images: Overloon 1944](https://www.google.com/search?tbm=isch&q=Overloon+1944)
 - **Venray (Limburg)**. The empty front-line town of the winter, rebuilt to a 1948 plan that moved through traffic out of the core ([RCE report](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf)).
   - Maps: [Google Maps: Venray, Limburg, Netherlands](https://www.google.com/maps/search/?api=1&query=Venray,+Limburg,+Netherlands)
-  - 1940s photos: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; all of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; 28 dated before 1946, the latest 1945)
   - Images: [Google Images: Venray 1944](https://www.google.com/search?tbm=isch&q=Venray+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -1836,15 +1837,15 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
 
 - **Prévocourt (Moselle)**. The CAUE's model surviving street-village, below the Delme Ridge fought over in November 1944; its own damage is undocumented ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
   - Maps: [Google Maps: Prévocourt, Moselle, France](https://www.google.com/maps/search/?api=1&query=Pr%C3%A9vocourt,+Moselle,+France)
-  - 1940s photos: none verified online. Look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
+  - 1940s photos: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
   - Images: [Google Images: Prévocourt 1944](https://www.google.com/search?tbm=isch&q=Pr%C3%A9vocourt+1944)
 - **Distroff (Moselle)**. The best-described village fight north of Metz, house to house in November 1944 ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)).
   - Maps: [Google Maps: Distroff, Moselle, France](https://www.google.com/maps/search/?api=1&query=Distroff,+Moselle,+France)
-  - 1940s photos: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories)
+  - 1940s photos: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories; 4 dated before 1946, the latest 1944)
   - Images: [Google Images: Distroff 1944](https://www.google.com/search?tbm=isch&q=Distroff+1944)
 - **Dabo (Moselle)**. The forest-valley variant: four villages and about ten hamlets in one forest commune, crossed by French armour on 23 November 1944 ([Wikipedia: Dabo](https://fr.wikipedia.org/wiki/Dabo); [Wikipedia: Libération de Strasbourg](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Strasbourg)).
   - Maps: [Google Maps: Dabo, Moselle, France](https://www.google.com/maps/search/?api=1&query=Dabo,+Moselle,+France)
-  - 1940s photos: none verified online. Look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
+  - 1940s photos: [Commons: Dabo](https://commons.wikimedia.org/wiki/Category:Dabo) (category, 64 files and 13 subcategories; 1 dated before 1946, the latest 1894) · For wartime photographs, look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
   - Images: [Google Images: Dabo 1944](https://www.google.com/search?tbm=isch&q=Dabo+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -1951,11 +1952,11 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
   - Images: [Google Images: Riquewihr 1944](https://www.google.com/search?tbm=isch&q=Riquewihr+1944)
 - **Ammerschwihr (Haut-Rhin)**. A walled wine town burned in December 1944 and January 1945, with gate, towers, church and fountain left standing (field 7).
   - Maps: [Google Maps: Ammerschwihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Ammerschwihr,+Haut-Rhin,+France)
-  - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; dates not checked, largely post-war)
+  - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; 25 dated before 1946, the latest 1938)
   - Images: [Google Images: Ammerschwihr 1944](https://www.google.com/search?tbm=isch&q=Ammerschwihr+1944)
 - **Bennwihr (Haut-Rhin)**. "Leveled in December 1944", the clearest case of a wine village wiped out ([Wikipedia (en): Bennwihr](https://en.wikipedia.org/wiki/Bennwihr)).
   - Maps: [Google Maps: Bennwihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Bennwihr,+Haut-Rhin,+France)
-  - 1940s photos: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; dates not checked; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files, the first 10 dated 1944; the nearby town)
+  - 1940s photos: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; none dated before 1946; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files; 37 dated before 1946, the latest 1944; the nearby town)
   - Images: [Google Images: Bennwihr 1944](https://www.google.com/search?tbm=isch&q=Bennwihr+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -2055,11 +2056,11 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
 
 - **Haguenau (Bas-Rhin)**. The town case of fields 2, 3 and 7, on the front line from late January to mid-March 1945 ([Wikipedia: Haguenau](https://fr.wikipedia.org/wiki/Haguenau)).
   - Maps: [Google Maps: Haguenau, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Haguenau,+Bas-Rhin,+France)
-  - 1940s photos: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 96 subcategories; dates not checked) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
+  - 1940s photos: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 98 subcategories; 4 dated before 1946, the latest 1905) · [Commons: History of Haguenau](https://commons.wikimedia.org/wiki/Category:History_of_Haguenau) (subcategory, 31 files, old views by its title) · [Commons: Historical images of Haguenau](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haguenau) (subcategory, 6 files, old views by its title) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
   - Images: [Google Images: Haguenau 1945](https://www.google.com/search?tbm=isch&q=Haguenau+1945)
 - **Hatten (Bas-Rhin)**. The Nordwind village fight, with Maginot blockhouses at its edge (field 7).
   - Maps: [Google Maps: Hatten, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Hatten,+Bas-Rhin,+France)
-  - 1940s photos: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; dates not checked) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
+  - 1940s photos: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; none dated before 1946) · [Commons: Historical images of Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hatten_%28Bas-Rhin%29) (subcategory, 2 files, old views by its title) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
   - Images: [Google Images: Hatten 1945](https://www.google.com/search?tbm=isch&q=Hatten+1945)
 - **Rittershoffen (Bas-Rhin)**. Hatten's twin; one pocked stretch of pink sandstone wall is kept as a relic ([Wikipedia: Rittershoffen](https://fr.wikipedia.org/wiki/Rittershoffen)).
   - Maps: [Google Maps: Rittershoffen, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Rittershoffen,+Bas-Rhin,+France)
@@ -2067,7 +2068,7 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
   - Images: [Google Images: Rittershoffen 1945](https://www.google.com/search?tbm=isch&q=Rittershoffen+1945)
 - **Hunspach (Bas-Rhin)**. The intact white village, a protected site since 1969, with no war damage recorded ([DREAL: Hunspach](https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/67_drealgrandest_hunspach_web.pdf)).
   - Maps: [Google Maps: Hunspach, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Hunspach,+Bas-Rhin,+France)
-  - 1940s photos: none verified online. Look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
+  - 1940s photos: [Commons: Hunspach](https://commons.wikimedia.org/wiki/Category:Hunspach) (category, 5 files and 21 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Historical images of Hunspach](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hunspach) (subcategory, 7 files, old views by its title) · For wartime photographs, look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
   - Images: [Google Images: Hunspach 1944](https://www.google.com/search?tbm=isch&q=Hunspach+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -2172,15 +2173,15 @@ The German Rhineland was fought over from the first breach of the Westwall in Se
 
 - **Vossenack (North Rhine-Westphalia)**. The ridge street village above the Kall, attacked on 2 November 1944 and almost entirely destroyed by February 1945; today's village is rebuilt ([Liberation Route: Vossenack church](https://luxembourg.liberationroute.com/pois/244/church-vossenack)).
   - Maps: [Google Maps: Vossenack, Hürtgenwald, Germany](https://www.google.com/maps/search/?api=1&query=Vossenack,+H%C3%BCrtgenwald,+Germany)
-  - 1940s photos: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 3 of the first 10 dated 1944–45)
+  - 1940s photos: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 19 dated before 1946, the latest 1945)
   - Images: [Google Images: Vossenack 1944](https://www.google.com/search?tbm=isch&q=Vossenack+1944)
 - **Eicherscheid (North Rhine-Westphalia)**. Its 19 listed half-timbered Winkelhof farms make it, on the researcher's reading, the best surviving model of the type ([Simmerath list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Simmerath)); its own 1944–45 events are not recorded, but neighbouring Kesternich was attacked on 13–15 December 1944 ([MacDonald ch. 26](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-26.html)).
   - Maps: [Google Maps: Eicherscheid, Simmerath, Germany](https://www.google.com/maps/search/?api=1&query=Eicherscheid,+Simmerath,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
+  - 1940s photos: [Commons: Eicherscheid (Simmerath)](https://commons.wikimedia.org/wiki/Category:Eicherscheid_%28Simmerath%29) (category, 104 files and 12 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
   - Images: [Google Images: Eicherscheid 1944](https://www.google.com/search?tbm=isch&q=Eicherscheid+1944)
 - **Höfen (North Rhine-Westphalia)**. The best hedge village: nine listed house-and-hedge units, with a 1938 bunker and 1944 field positions in the village ([Höfen list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%B6fen)).
   - Maps: [Google Maps: Höfen, Monschau, Germany](https://www.google.com/maps/search/?api=1&query=H%C3%B6fen,+Monschau,+Germany)
-  - 1940s photos: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files, 4 dated to the 1940s; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
+  - 1940s photos: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files; 4 dated before 1946, the latest 1944; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
   - Images: [Google Images: Höfen Monschau 1944](https://www.google.com/search?tbm=isch&q=H%C3%B6fen+Monschau+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -2286,11 +2287,11 @@ Further country-wide sources are cited in place; the common chapter lists them.
   - Images: [Google Images: Jülich 1945](https://www.google.com/search?tbm=isch&q=J%C3%BClich+1945)
 - **Goch (North Rhine-Westphalia)**. The Lower Rhine town ringed by an outer and an inner ditch, taken street by street in February 1945 ([Stacey ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html)).
   - Maps: [Google Maps: Goch, Kreis Kleve, Germany](https://www.google.com/maps/search/?api=1&query=Goch,+Kreis+Kleve,+Germany)
-  - 1940s photos: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; all of the first 10 dated 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; Reichswald, Kleve and Goch, February 1945)
+  - 1940s photos: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; 17 dated before 1946, the latest 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; 75 dated before 1946, the latest 1945; Reichswald, Kleve and Goch, February 1945)
   - Images: [Google Images: Goch 1945](https://www.google.com/search?tbm=isch&q=Goch+1945)
 - **Kalkar (North Rhine-Westphalia)**. The T-house variant: the Hanselaer farm survives intact with its outbuildings ([KuLaDig: Hanselaer farm](https://www.kuladig.de/Objektansicht/Drucken/O-49305-20120605-7)), in a town hit far less than Kleve or Goch.
   - Maps: [Google Maps: Kalkar, Kreis Kleve, Germany](https://www.google.com/maps/search/?api=1&query=Kalkar,+Kreis+Kleve,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
+  - 1940s photos: [Commons: Kalkar](https://commons.wikimedia.org/wiki/Category:Kalkar) (category, 5 files and 14 subcategories; none dated before 1946) · [Commons: History of Kalkar](https://commons.wikimedia.org/wiki/Category:History_of_Kalkar) (subcategory, 21 files, old views by its title) · [Commons: Rathaus Kalkar](https://commons.wikimedia.org/wiki/Category:Rathaus_Kalkar) (category, 47 files; 5 dated before 1946, the latest 1915) (the town and its town hall) · For wartime photographs, look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
   - Images: [Google Images: Kalkar 1945](https://www.google.com/search?tbm=isch&q=Kalkar+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -2393,19 +2394,19 @@ Further country-wide sources are cited in place; the common chapter lists them.
 
 - **Remagen (Rhineland-Palatinate)**. The rendered promenade and railway town at the west end of the bridge, shelled until 17 March 1945 ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)).
   - Maps: [Google Maps: Remagen, Landkreis Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Remagen,+Landkreis+Ahrweiler,+Germany)
-  - 1940s photos: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 8 of the first 10 dated 1940s) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories)
+  - 1940s photos: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 17 dated before 1946, the latest 1945) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories; 41 dated before 1946, the latest 1945)
   - Images: [Google Images: Remagen 1945](https://www.google.com/search?tbm=isch&q=Remagen+1945)
 - **Erpel (Rhineland-Palatinate)**. The best-kept wine-town core, with three-storey half-timbered houses on the market, at the bridge's east end ([Erpel list](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Erpel)).
   - Maps: [Google Maps: Erpel, Landkreis Neuwied, Germany](https://www.google.com/maps/search/?api=1&query=Erpel,+Landkreis+Neuwied,+Germany)
-  - 1940s photos: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; all of the first 10 dated 1940s)
+  - 1940s photos: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; 11 dated before 1946, the latest 1945)
   - Images: [Google Images: Erpel 1945](https://www.google.com/search?tbm=isch&q=Erpel+1945)
 - **Linz am Rhein (Rhineland-Palatinate)**. Three-storey half-timbered houses, partly slate-hung, round the market place ([Linz list](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Linz_am_Rhein)).
   - Maps: [Google Maps: Linz am Rhein, Landkreis Neuwied, Germany](https://www.google.com/maps/search/?api=1&query=Linz+am+Rhein,+Landkreis+Neuwied,+Germany)
-  - 1940s photos: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files, all dated 1941; the town before any damage)
+  - 1940s photos: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files; 9 dated before 1946, the latest 1941; the town before any damage)
   - Images: [Google Images: Linz am Rhein 1945](https://www.google.com/search?tbm=isch&q=Linz+am+Rhein+1945)
 - **Ahrweiler (Rhineland-Palatinate)**. The walled red-wine town of the Ahr, with a four-storey half-timbered house on its market place ([Ahrweiler](https://de.wikipedia.org/wiki/Ahrweiler)).
   - Maps: [Google Maps: Ahrweiler, Bad Neuenahr-Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Ahrweiler,+Bad+Neuenahr-Ahrweiler,+Germany)
-  - 1940s photos: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 5 dated 1930s to 1940s)
+  - 1940s photos: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 6 dated before 1946, the latest 1940)
   - Images: [Google Images: Ahrweiler 1945](https://www.google.com/search?tbm=isch&q=Ahrweiler+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -2517,19 +2518,19 @@ For a country house, this field covers features in the grounds.
 
 - **Schloss Rimburg (North Rhine-Westphalia)**. The moated German outpost on the Wurm at Übach-Palenberg in October 1944, now private ([KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527)).
   - Maps: [Google Maps: Schloss Rimburg, Übach-Palenberg, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Rimburg,+%C3%9Cbach-Palenberg,+Germany)
-  - 1940s photos: none verified online. Look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
+  - 1940s photos: [Commons: Schloss Rimburg](https://commons.wikimedia.org/wiki/Category:Schloss_Rimburg) (category, 31 files; none dated before 1946) · For wartime photographs, look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
   - Images: [Google Images: Schloss Rimburg 1944](https://www.google.com/search?tbm=isch&q=Schloss+Rimburg+1944)
 - **Schloss Merode (North Rhine-Westphalia)**. The Flemish Renaissance brick house at Langerwehe, largely destroyed and rebuilt simpler, so today's roofline is not that of 1944 ([KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19)).
   - Maps: [Google Maps: Schloss Merode, Langerwehe, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Merode,+Langerwehe,+Germany)
-  - 1940s photos: [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
+  - 1940s photos: [Commons: Schloss Merode](https://commons.wikimedia.org/wiki/Category:Schloss_Merode) (category, 32 files; 7 dated before 1946, the latest 1915) · [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
   - Images: [Google Images: Schloss Merode 1944](https://www.google.com/search?tbm=isch&q=Schloss+Merode+1944)
 - **Schloss Moyland (North Rhine-Westphalia)**. The neo-Gothic red-brick house at Bedburg-Hau, taken intact in February 1945, a ruin after 1956 and reopened in 1997 ([Museum Schloss Moyland](https://moyland.de/en/castle-and-garden/castle/)).
   - Maps: [Google Maps: Schloss Moyland, Bedburg-Hau, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Moyland,+Bedburg-Hau,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
+  - 1940s photos: [Commons: Exterior of Schloss Moyland](https://commons.wikimedia.org/wiki/Category:Exterior_of_Schloss_Moyland) (category, 80 files; 2 dated before 1946, the latest 1909) (the castle's exterior views) · For wartime photographs, look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
   - Images: [Google Images: Schloss Moyland 1945](https://www.google.com/search?tbm=isch&q=Schloss+Moyland+1945)
 - **Schloss Trips (North Rhine-Westphalia)**. The best-described layout, still on its four islands at Geilenkirchen ([Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips)).
   - Maps: [Google Maps: Schloss Trips, Geilenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Trips,+Geilenkirchen,+Germany)
-  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
+  - 1940s photos: [Commons: Schloss Trips](https://commons.wikimedia.org/wiki/Category:Schloss_Trips) (category, 36 files and 1 subcategory; 9 dated before 1946, the latest 1916) · For wartime photographs, look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
   - Images: [Google Images: Schloss Trips 1944](https://www.google.com/search?tbm=isch&q=Schloss+Trips+1944)
 
 #### 10. Nano Banana 3 prompt
@@ -2654,19 +2655,19 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 - **Rothenburg ob der Tauber (Bavaria)**. Walls and towers stood without their timber tops after the raid of 31 March 1945, and the town surrendered under a white flag on 17 April; draw from the untouched western part ([Rothenburg, Wikipedia](https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber)).
   - Maps: [Google Maps: Rothenburg ob der Tauber, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Rothenburg+ob+der+Tauber,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files, both dated 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
+  - 1940s photos: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files; 2 dated before 1946, the latest 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
   - Images: [Google Images: Rothenburg ob der Tauber 1945](https://www.google.com/search?tbm=isch&q=Rothenburg+ob+der+Tauber+1945)
 - **Dinkelsbühl (Bavaria)**. Funnel-shaped markets, gate towers, old paving and house-mounted lamps, in a townscape that still matches an engraving of 1643 ([Dinkelsbühl](https://de.wikipedia.org/wiki/Dinkelsb%C3%BChl)). Its April 1945 events were not found.
   - Maps: [Google Maps: Dinkelsbühl, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Dinkelsb%C3%BChl,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 5 of the first 10 dated to the 1930s–40s)
+  - 1940s photos: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 18 dated before 1946, the latest 1941) · [Commons: Postcards of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:Postcards_of_Dinkelsb%C3%BChl) (subcategory, 26 files, old views by its title)
   - Images: [Google Images: Dinkelsbühl 1945](https://www.google.com/search?tbm=isch&q=Dinkelsb%C3%BChl+1945)
 - **Ochsenfurt (Bavaria)**. Narrow half-timbered houses on a long market street in a walled rectangle on the Main; its gate barriers came down on 29 March 1945, and the old town was handed over undamaged after the middle arch of its bridge was blown on 31 March ([Ochsenfurt](https://de.wikipedia.org/wiki/Ochsenfurt)).
   - Maps: [Google Maps: Ochsenfurt, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Ochsenfurt,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 4 of the first 10 dated to the 1930s–40s)
+  - 1940s photos: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 9 dated before 1946, the latest 1939)
   - Images: [Google Images: Ochsenfurt 1945](https://www.google.com/search?tbm=isch&q=Ochsenfurt+1945)
 - **Leutershausen (Bavaria)**. An elliptical walled town with a double moat, an S-curved street market and farm villages around it; the destruction of 1945 struck the old town and parts of the walls ([Leutershausen list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Leutershausen)).
   - Maps: [Google Maps: Leutershausen, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Leutershausen,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
+  - 1940s photos: [Commons: Leutershausen](https://commons.wikimedia.org/wiki/Category:Leutershausen) (category, 23 files and 15 subcategories; 1 dated before 1946, the latest 1918) · [Commons: History of Leutershausen](https://commons.wikimedia.org/wiki/Category:History_of_Leutershausen) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
   - Images: [Google Images: Leutershausen 1945](https://www.google.com/search?tbm=isch&q=Leutershausen+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -2784,19 +2785,19 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 - **Lenggries (Bavaria)**. The monument list confirms the farmhouse, latticed barns, onion-domed church, wayside cross and shrine ([Lenggries list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_173135.pdf)); US troops passed it by nightfall on 3 May 1945 ([141st Infantry history](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm)).
   - Maps: [Google Maps: Lenggries, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Lenggries,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
+  - 1940s photos: [Commons: Lenggries](https://commons.wikimedia.org/wiki/Category:Lenggries) (category, 49 files and 15 subcategories; 1 dated before 1946, the latest 1939) · [Commons: History of Lenggries](https://commons.wikimedia.org/wiki/Category:History_of_Lenggries) (subcategory, 11 files, old views by its title) · For wartime photographs, look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
   - Images: [Google Images: Lenggries 1945](https://www.google.com/search?tbm=isch&q=Lenggries+1945)
 - **Bad Tölz (Bavaria)**. The type's market town, with a curved street of wide-roofed, painted houses; shelled in its lower market and occupied in the night of 1–2 May 1945 as snow set in ([Bad Tölz list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bad_T%C3%B6lz); [Bad Tölz](https://de.wikipedia.org/wiki/Bad_T%C3%B6lz)).
   - Maps: [Google Maps: Bad Tölz, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Bad+T%C3%B6lz,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
+  - 1940s photos: [Commons: Bad Tölz](https://commons.wikimedia.org/wiki/Category:Bad_T%C3%B6lz) (category, 57 files and 19 subcategories; 3 dated before 1946, the latest 1900) · [Commons: History of Bad Tölz](https://commons.wikimedia.org/wiki/Category:History_of_Bad_T%C3%B6lz) (subcategory, 32 files, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
   - Images: [Google Images: Bad Tölz 1945](https://www.google.com/search?tbm=isch&q=Bad+T%C3%B6lz+1945)
 - **Garmisch-Partenkirchen (Bavaria)**. Farm village and resort side by side, with parapet-gabled farmhouses, painted Heimatstil fronts and hotels; handed over undamaged on 29 April 1945 ([Ludwigstraße](https://de.wikipedia.org/wiki/Ludwigstra%C3%9Fe_(Garmisch-Partenkirchen)); [Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen)).
   - Maps: [Google Maps: Garmisch-Partenkirchen, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Garmisch-Partenkirchen,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
+  - 1940s photos: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) · For wartime photographs, look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
   - Images: [Google Images: Garmisch-Partenkirchen 1945](https://www.google.com/search?tbm=isch&q=Garmisch-Partenkirchen+1945)
 - **Berchtesgaden (Bavaria)**. The pair-farm variant: isolated log pair farms across the valleys around a market town handed over with almost no damage on 4 May 1945 ([LfU: unit 61](https://www.lfu.bayern.de/natur/kulturlandschaft/gliederung/doc/61.pdf); [Berchtesgaden](https://de.wikipedia.org/wiki/Berchtesgaden)).
   - Maps: [Google Maps: Berchtesgaden, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Berchtesgaden,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; all of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; 16 dated before 1946, the latest 1944)
   - Images: [Google Images: Berchtesgaden 1945](https://www.google.com/search?tbm=isch&q=Berchtesgaden+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -2900,11 +2901,11 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 - **Landsberg am Lech (Bavaria)**. Gate towers, brick gable houses, the Hauptplatz and the stepped weir survive in substance, since the 1945 damage was "relatively slight" ([Stadt Landsberg](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf); [Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf)).
   - Maps: [Google Maps: Landsberg am Lech, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Landsberg+am+Lech,+Bavaria,+Germany)
-  - 1940s photos: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; mostly modern, dates not checked)
+  - 1940s photos: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; 16 dated before 1946, the latest 1939; mostly modern) · [Commons: History of Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:History_of_Landsberg_am_Lech) (subcategory, 17 files, old views by its title)
   - Images: [Google Images: Landsberg am Lech 1945](https://www.google.com/search?tbm=isch&q=Landsberg+am+Lech+1945)
 - **Burghausen (Bavaria)**. The one verified town of the Inn–Salzach variant, with parapet walls hiding trough roofs; no 1945 role was found ([Burghausen: Inn–Salzach style](https://burghausen.de/en/art/art-history/in-salzach-construction/)).
   - Maps: [Google Maps: Burghausen, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Burghausen,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
+  - 1940s photos: [Commons: Burghausen](https://commons.wikimedia.org/wiki/Category:Burghausen) (category, 99 files and 26 subcategories; 1 dated before 1946, the latest 1862) · [Commons: History of Burghausen](https://commons.wikimedia.org/wiki/Category:History_of_Burghausen) (subcategory, 37 files, old views by its title) · [Commons: Burg Burghausen](https://commons.wikimedia.org/wiki/Category:Burg_Burghausen) (category, 259 files and 17 subcategories; 7 dated before 1946, the latest 1940) (the town and its castle) · For wartime photographs, look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
   - Images: [Google Images: Burghausen 1945](https://www.google.com/search?tbm=isch&q=Burghausen+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -3008,19 +3009,19 @@ For this country-house entry, this field covers the features in the grounds.
 
 - **Obersalzberg, Berchtesgaden (Bavaria)**. Bombed on 25 April 1945, the Berghof burned on 4 May and its shell was blown up in 1952 ([Berghof, Wikipedia](https://en.wikipedia.org/wiki/Berghof_(house))); a private site reproduces US air photographs of March and mid-May 1945, read by their captions only ([Third Reich in Ruins, private site](https://www.thirdreichruins.com/obersalzberg.htm)).
   - Maps: [Google Maps: Obersalzberg, Berchtesgaden, Germany](https://www.google.com/maps/search/?api=1&query=Obersalzberg,+Berchtesgaden,+Germany)
-  - 1940s photos: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files, 2 dated 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories, dates not checked)
+  - 1940s photos: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files; 2 dated before 1946, the latest 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories; 45 dated before 1946, the latest 1945)
   - Images: [Google Images: Obersalzberg 1945](https://www.google.com/search?tbm=isch&q=Obersalzberg+1945)
 - **Garmisch-Partenkirchen villa streets (Bavaria)**. Gernackerstraße 15 (1925) and the Dreitorspitzstraße villas of 1923 to 1933 are the closest documented match to a well-off family's country house ([Garmisch list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Garmisch-Partenkirchen)), in a town handed over undamaged on 29 April 1945 ([Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen)).
   - Maps: [Google Maps: Dreitorspitzstraße, Garmisch-Partenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Dreitorspitzstra%C3%9Fe,+Garmisch-Partenkirchen,+Germany)
-  - 1940s photos: none verified online. Look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
+  - 1940s photos: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) (the town, not its villa streets) · For wartime photographs, look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
   - Images: [Google Images: Garmisch-Partenkirchen 1945](https://www.google.com/search?tbm=isch&q=Garmisch-Partenkirchen+1945)
 - **Schloss Hirschberg am Haarsee (Bavaria)**. The best-described large private house, standing in 1945 and holding Horthy until 1 May ([Hirschberg](https://de.wikipedia.org/wiki/Schloss_Hirschberg_am_Haarsee)).
   - Maps: [Google Maps: Schloss Hirschberg am Haarsee, Weilheim, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Hirschberg+am+Haarsee,+Weilheim,+Germany)
-  - 1940s photos: none verified online. Look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
+  - 1940s photos: [Commons: Schloss Hirschberg am Haarsee](https://commons.wikimedia.org/wiki/Category:Schloss_Hirschberg_am_Haarsee) (category, 13 files; 5 dated before 1946, the latest 1912) · For wartime photographs, look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
   - Images: [Google Images: Schloss Hirschberg Haarsee 1945](https://www.google.com/search?tbm=isch&q=Schloss+Hirschberg+Haarsee+1945)
 - **Schloss Wässerndorf (Bavaria)**. A Franconian four-wing house in a towered ring wall, burned on 5 April 1945 and a ruin today ([Schloss Wässerndorf](https://de.wikipedia.org/wiki/Schloss_W%C3%A4sserndorf)).
   - Maps: [Google Maps: Schloss Wässerndorf, Seinsheim, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+W%C3%A4sserndorf,+Seinsheim,+Germany)
-  - 1940s photos: none verified online. Look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
+  - 1940s photos: [Commons: Schloss Wässerndorf](https://commons.wikimedia.org/wiki/Category:Schloss_W%C3%A4sserndorf) (category, 17 files; 6 dated before 1946, the latest 1911) · For wartime photographs, look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
   - Images: [Google Images: Schloss Wässerndorf 1945](https://www.google.com/search?tbm=isch&q=Schloss+W%C3%A4sserndorf+1945)
 
 #### 10. Nano Banana 3 prompt
@@ -4049,7 +4050,7 @@ These are the things the research looked for and could not find on any page it c
 - **The Dunkirk pocket.** The extent of the flooding and the state of the pocket villages in the winter of 1944–45, plus two leads the first-pass researcher names without a source: an October 1944 civilian truce and a Czechoslovak brigade at the siege. The Dunkirk section of Stacey's chapter XIV was not returned. Look in the Musée Dunkerque 1940, Opération Dynamo.
 - **Wartime dressing in 1944.** Roadblocks, wire, signs and wrecks in ordinary village streets: nothing was found for the Picard villages, and for the other two types the sources describe the batteries, the Boulogne defences and the Bergues demolitions rather than the streets. Look in IWM photographs (series B) and Library and Archives Canada.
 - **Weather.** Day-by-day weather on the Somme from 20 May to 7 June 1940 (only one misty dawn was found), in the pursuit of 1–5 September 1944 and in the Dunkirk pocket. Look in the Met Office Daily Weather Reports, the Royal Meteorological Society's history papers, the Canadian war diaries for Boulogne, Ellis's "Victory in the West" and "Breakout and Pursuit" chapter XXXII (located, not opened).
-- **Photographs.** None was viewed. Commons categories found in searches but never opened: "1940 in Nord", "Albert (Somme)", "Hondschoote" and "Historical images of Boulogne-sur-Mer"; a stock-library copy of a 1940 German photograph of flooding at Bergues was also found and not opened. Look in Library and Archives Canada (Department of National Defence photographs) for Boulogne, Calais and Cap Gris-Nez in September 1944, the Bundesarchiv picture database and ECPAD for 1940 and the occupation, and IWM series F (1940) and B (1944–45).
+- **Photographs.** None was viewed. Commons categories found in searches but never opened: "1940 in Nord", "Albert (Somme)" and "Historical images of Boulogne-sur-Mer" ("Hondschoote" was read through the Commons database on 20 December 2026 and is now linked in NPC-1); a stock-library copy of a 1940 German photograph of flooding at Bergues was also found and not opened. Look in Library and Archives Canada (Department of National Defence photographs) for Boulogne, Calais and Cap Gris-Nez in September 1944, the Bundesarchiv picture database and ECPAD for 1940 and the occupation, and IWM series F (1940) and B (1944–45).
 - **Unverified leads.** The first-pass researcher recalls, without a source, moated Flemish farms, and dates Abbeville's main destruction to May 1940; the Somme landscape atlas puts Abbeville and Drucat at over 70% destroyed without a date ([Atlas des paysages de la Somme](https://objectif-paysages.developpement-durable.gouv.fr/sites/default/files/2020-02/Atlas-des-paysages-de-la-Somme-T2.pdf)).
 - **Hops and estaminets in 1940.** The hop acreage round Steenvoorde in 1940, since its title of hop capital dates only from 1965 ([fr.wikipedia: Steenvoorde](https://fr.wikipedia.org/wiki/Steenvoorde)), and whether the "no swearing" notice and hanging hops of today's revived estaminets go back to the war years ([fr.wikipedia: Estaminet](https://fr.wikipedia.org/wiki/Estaminet)).
 - **The mining basin in 1940–45.** The 1941 strike and the 1944 bombing were not researched, and no source gives the height of the spoil heaps in the 1940s. Start with the departmental archives of the Nord and the Pas-de-Calais.

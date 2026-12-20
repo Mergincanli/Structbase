@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Small town | Bavaria | 27–28 April 1945: bridges blown, a few hours of tank and machine-gun fire | Medium | No |
 
-Data: the `BAV-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 2 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BAV-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 2 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Small town
 
@@ -77,11 +77,11 @@ Data: the `BAV-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Landsberg am Lech (Bavaria)**. Gate towers, brick gable houses, the Hauptplatz and the stepped weir survive in substance, since the 1945 damage was "relatively slight" ([Stadt Landsberg](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf); [Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf)).
   - Maps: [Google Maps: Landsberg am Lech, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Landsberg+am+Lech,+Bavaria,+Germany)
-  - 1940s photos: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; mostly modern, dates not checked)
+  - 1940s photos: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; 16 dated before 1946, the latest 1939; mostly modern) · [Commons: History of Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:History_of_Landsberg_am_Lech) (subcategory, 17 files, old views by its title)
   - Images: [Google Images: Landsberg am Lech 1945](https://www.google.com/search?tbm=isch&q=Landsberg+am+Lech+1945)
 - **Burghausen (Bavaria)**. The one verified town of the Inn–Salzach variant, with parapet walls hiding trough roofs; no 1945 role was found ([Burghausen: Inn–Salzach style](https://burghausen.de/en/art/art-history/in-salzach-construction/)).
   - Maps: [Google Maps: Burghausen, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Burghausen,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
+  - 1940s photos: [Commons: Burghausen](https://commons.wikimedia.org/wiki/Category:Burghausen) (category, 99 files and 26 subcategories; 1 dated before 1946, the latest 1862) · [Commons: History of Burghausen](https://commons.wikimedia.org/wiki/Category:History_of_Burghausen) (subcategory, 37 files, old views by its title) · [Commons: Burg Burghausen](https://commons.wikimedia.org/wiki/Category:Burg_Burghausen) (category, 259 files and 17 subcategories; 7 dated before 1946, the latest 1940) (the town and its castle) · For wartime photographs, look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
   - Images: [Google Images: Burghausen 1945](https://www.google.com/search?tbm=isch&q=Burghausen+1945)
 
 ## 10. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Switzerland | Medium | No |
 
-Data: the `CH-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CH-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** An unbroken wall of grey-green sandstone fronts, three or four storeys under red tiled roofs with a deep eaves "brim", built out over a continuous street arcade with an arch at every party wall.
@@ -79,15 +79,15 @@ Hans Gieng carved most fountain figures in the 1540s, and Niklaus Hebler and Lud
 
 - **Gerechtigkeitsgasse, Bern (canton of Bern)**. Fronts of 1531, 1703, 1743 and 1764 side by side over one arcade, with the Gerechtigkeitsbrunnen in the axis; the street escaped a 1954 demolition plan and stands ([en.wikipedia: Gerechtigkeitsgasse](https://en.wikipedia.org/wiki/Gerechtigkeitsgasse)).
   - Maps: [Google Maps: Gerechtigkeitsgasse, Bern](https://www.google.com/maps/search/?api=1&query=Gerechtigkeitsgasse,+Bern)
-  - Commons: [Commons: Gerechtigkeitsgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Gerechtigkeitsgasse_%28Bern%29) (category, 246 files, 13 dated 1930–1945; pick photographs from before 1945) · [Commons: Gerechtigkeitsgasse 79, Zunfthaus zum Distelzwang II](https://commons.wikimedia.org/wiki/File:Stadtarchiv-Bern_SAB_1038_16_3_360-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-II_01.06.1945.jpg) (file dated 1 June 1945)
+  - Commons: [Commons: Gerechtigkeitsgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Gerechtigkeitsgasse_%28Bern%29) (category, 246 files; 15 dated before 1946, the latest 1945; pick photographs from before 1945) · [Commons: Gerechtigkeitsgasse 79, Zunfthaus zum Distelzwang II](https://commons.wikimedia.org/wiki/File:Stadtarchiv-Bern_SAB_1038_16_3_360-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-II_01.06.1945.jpg) (file dated 1 June 1945)
   - Images: [Google Images: Bern Lauben Gerechtigkeitsgasse](https://www.google.com/search?tbm=isch&q=Bern+Lauben+Gerechtigkeitsgasse)
 - **Kramgasse, Bern (canton of Bern)**. The merchants' street under the Zytglogge ([en.wikipedia: Old City of Bern](https://en.wikipedia.org/wiki/Old_City_of_Bern)); Kramgasse 5 and 20 are the city's model shopfronts ([Bern sheet 08](https://www.bern.ch/themen/planen-und-bauen/baubewilligung/unesco-managementplan-praxisblaetter-architektur/praxisblaetter-architektur-unesco-managementplan/08_Praxisblatt_Lauben_und_Schaufenster.pdf/at_download/file)).
   - Maps: [Google Maps: Kramgasse, Bern](https://www.google.com/maps/search/?api=1&query=Kramgasse,+Bern)
-  - Commons: [Commons: Kramgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Kramgasse_%28Bern%29) (category, 272 files, 9 dated 1930–1945; pick photographs from before 1945)
+  - Commons: [Commons: Kramgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Kramgasse_%28Bern%29) (category, 272 files; 15 dated before 1946, the latest 1945; pick photographs from before 1945)
   - Images: [Google Images: Bern Kramgasse Lauben Sandstein](https://www.google.com/search?tbm=isch&q=Bern+Kramgasse+Lauben+Sandstein)
 - **Spitalgasse 36 and 38, Bern (canton of Bern)**. Two Baroque sandstone fronts of 1736–40 ([Bern inventory](https://bkm-bauinv.bern.ch/gruppen/obere-altstadt.pdf)).
   - Maps: [Google Maps: Spitalgasse 36, Bern](https://www.google.com/maps/search/?api=1&query=Spitalgasse+36,+Bern)
-  - Commons: [Commons: Häuser Spitalgasse 36 38, Bern](https://commons.wikimedia.org/wiki/Category:H%C3%A4user_Spitalgasse_36_38,_Bern) (category, 5 files; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Häuser Spitalgasse 36 38, Bern](https://commons.wikimedia.org/wiki/Category:H%C3%A4user_Spitalgasse_36_38,_Bern) (category, 5 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Bern Spitalgasse Barock Sandsteinfassade](https://www.google.com/search?tbm=isch&q=Bern+Spitalgasse+Barock+Sandsteinfassade)
 
 ## 12. Nano Banana 3 prompt

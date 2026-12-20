@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Germany | Medium | No |
 
-Data: the `DE-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Plain, eaves-fronted sandstone houses of about four storeys under long tiled roofs of even ridge height, broken by dormers, hoist hatches, the odd scrolled show gable and small box oriels (*Chörlein*) hung from an upper floor.
@@ -85,15 +85,15 @@ The walled old town of Nuremberg, Sebald and Lorenz sides, in Middle Franconia (
   - Images: [Google Images: Nürnberger Bürgerhaus Fembohaus Nürnberg](https://www.google.com/search?tbm=isch&q=N%C3%BCrnberger+B%C3%BCrgerhaus+Fembohaus+N%C3%BCrnberg)
 - **Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nuremberg (Bavaria)**. About 1420, the stone-and-timber type with a half-hipped roof; it survived severe damage and reopened in 1949 ([Wikipedia: Albrecht-Dürer-Haus](https://de.wikipedia.org/wiki/Albrecht-D%C3%BCrer-Haus)).
   - Maps: [Google Maps: Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nürnberg](https://www.google.com/maps/search/?api=1&query=Albrecht-D%C3%BCrer-Haus,+Albrecht-D%C3%BCrer-Stra%C3%9Fe+39,+N%C3%BCrnberg)
-  - Commons: [Commons: Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:Albrecht-D%C3%BCrer-Haus) (category, 69 files) · [Commons: History of Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:History_of_Albrecht-D%C3%BCrer-Haus) (category, 44 files, contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:Albrecht-D%C3%BCrer-Haus) (category, 69 files; 3 dated before 1946, the latest 1905) · [Commons: History of Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:History_of_Albrecht-D%C3%BCrer-Haus) (category, 44 files; 33 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: Nürnberger Bürgerhaus Albrecht-Dürer-Haus](https://www.google.com/search?tbm=isch&q=N%C3%BCrnberger+B%C3%BCrgerhaus+Albrecht-D%C3%BCrer-Haus)
 - **Pilatushaus, Obere Schmiedgasse 64/66, Nuremberg (Bavaria)**. "One of the few surviving burgher houses of the late Gothic", standing in pre-war fabric; the extent of post-war repair is not given ([VU Altstadt Nord, p. 53](https://www.nuernberg.de/imperia/md/qb_altstadt/dokumente/alt_web_vu_nord_.pdf)).
   - Maps: [Google Maps: Pilatushaus, Obere Schmiedgasse 66, Nürnberg](https://www.google.com/maps/search/?api=1&query=Pilatushaus,+Obere+Schmiedgasse+66,+N%C3%BCrnberg)
-  - Commons: [Commons: Pilatushaus (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28N%C3%BCrnberg%29) (category, 42 files; parent categories include Built in Bavaria in 1489; 3 dated before 1946, the latest 1872)
+  - Commons: [Commons: Pilatushaus (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28N%C3%BCrnberg%29) (category, 42 files; 3 dated before 1946, the latest 1872; parent categories include Built in Bavaria in 1489)
   - Images: [Google Images: Nürnberger Bürgerhaus Pilatushaus Nürnberg](https://www.google.com/search?tbm=isch&q=N%C3%BCrnberger+B%C3%BCrgerhaus+Pilatushaus+N%C3%BCrnberg)
 - **Nassauer Haus, Karolinenstraße 2, Nuremberg (Bavaria)**. The tower house opposite St Lorenz, 13th century below and about 1433 above; burned out in 1945, its top storey and turrets were rebuilt in 1950–1954 over original lower storeys ([Wikipedia: Nassauer Haus](https://de.wikipedia.org/wiki/Nassauer_Haus)).
   - Maps: [Google Maps: Nassauer Haus, Karolinenstraße 2, Nürnberg](https://www.google.com/maps/search/?api=1&query=Nassauer+Haus,+Karolinenstra%C3%9Fe+2,+N%C3%BCrnberg)
-  - Commons: [Commons: History of Nassauer Haus](https://commons.wikimedia.org/wiki/Category:History_of_Nassauer_Haus) (category, 36 files, dates not checked) · [Commons: Nassauer Haus](https://commons.wikimedia.org/wiki/Category:Nassauer_Haus) (category, 58 files) (pick photographs from before 1945)
+  - Commons: [Commons: History of Nassauer Haus](https://commons.wikimedia.org/wiki/Category:History_of_Nassauer_Haus) (category, 36 files; 29 dated before 1946, the latest 1925) · [Commons: Nassauer Haus](https://commons.wikimedia.org/wiki/Category:Nassauer_Haus) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Nassauer Haus Nürnberg Chörlein](https://www.google.com/search?tbm=isch&q=Nassauer+Haus+N%C3%BCrnberg+Ch%C3%B6rlein)
 
 ## 12. Nano Banana 3 prompt

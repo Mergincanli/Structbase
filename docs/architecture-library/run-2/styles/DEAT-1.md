@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Germany and Austria | Medium | No |
 
-Data: the `DEAT-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DEAT-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Long closed street walls of flat, light-rendered fronts carried up past the top windows as straight, stepped or battlemented screen walls that hide inward-sloping trough roofs, over vaulted arcades and stacked oriels.
@@ -87,11 +87,11 @@ Data: the `DEAT-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 exampl
   - Images: [Google Images: Inn-Salzach-Stil Stadtplatz Mühldorf am Inn](https://www.google.com/search?tbm=isch&q=Inn-Salzach-Stil+Stadtplatz+M%C3%BChldorf+am+Inn)
 - **Herzog-Friedrich-Straße, Innsbruck (Tyrol)**. A 300 m arcade street of raised fronts and oriels, from the Ottoburg (No. 1) to the Trautsonhaus (No. 22) and the Golden Roof; damage to single houses in 1943–45 is not documented ([Austria-Forum: Herzog-Friedrich-Straße](https://austria-forum.org/af/AustriaWiki/Herzog-Friedrich-Stra%C3%9Fe)).
   - Maps: [Google Maps: Herzog-Friedrich-Straße, Innsbruck](https://www.google.com/maps/search/?api=1&query=Herzog-Friedrich-Stra%C3%9Fe,+Innsbruck)
-  - Commons: [Commons: Herzog-Friedrich-Straße (Innsbruck)](https://commons.wikimedia.org/wiki/Category:Herzog-Friedrich-Stra%C3%9Fe_%28Innsbruck%29) (category, 196 files; 10 dated 1839–1945, 5 of them 1930–1945) · [Commons: File:Herzog Friedrich Strasse, ivókút a Trautsonhaus előtt. Fortepan 12515.jpg](https://commons.wikimedia.org/wiki/File:Herzog_Friedrich_Strasse,_iv%C3%B3k%C3%BAt_a_Trautsonhaus_el%C5%91tt._Fortepan_12515.jpg) (dated 1944; its Hungarian title names the drinking fountain before the Trautsonhaus)
+  - Commons: [Commons: Herzog-Friedrich-Straße (Innsbruck)](https://commons.wikimedia.org/wiki/Category:Herzog-Friedrich-Stra%C3%9Fe_%28Innsbruck%29) (category, 196 files; 8 dated before 1946, the latest 1944) · [Commons: File:Herzog Friedrich Strasse, ivókút a Trautsonhaus előtt. Fortepan 12515.jpg](https://commons.wikimedia.org/wiki/File:Herzog_Friedrich_Strasse,_iv%C3%B3k%C3%BAt_a_Trautsonhaus_el%C5%91tt._Fortepan_12515.jpg) (dated 1944; its Hungarian title names the drinking fountain before the Trautsonhaus)
   - Images: [Google Images: Herzog-Friedrich-Straße Innsbruck Altstadt Erker](https://www.google.com/search?tbm=isch&q=Herzog-Friedrich-Stra%C3%9Fe+Innsbruck+Altstadt+Erker)
 - **Laubengasse, Bozen (South Tyrol, Italy)**. Over 300 m of narrow, unusually deep arcade houses with oriels and stucco, laid east to west against the cold north winds ([Stadt Bozen: Stadtrundgang](https://www.bolzano-bozen.it/images/pdf/bz-rundgang.pdf)).
   - Maps: [Google Maps: Laubengasse, Bozen](https://www.google.com/maps/search/?api=1&query=Laubengasse,+Bozen)
-  - Commons: [Commons: Via dei Portici (Bolzano)](https://commons.wikimedia.org/wiki/Category:Via_dei_Portici_%28Bolzano%29) (category, 32 files, 32 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Via dei Portici (Bolzano)](https://commons.wikimedia.org/wiki/Category:Via_dei_Portici_%28Bolzano%29) (category, 32 files, 32 subcategories; 1 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Bozner Lauben Laubengasse Bozen](https://www.google.com/search?tbm=isch&q=Bozner+Lauben+Laubengasse+Bozen)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Luxembourg | Medium | No |
 
-Data: the `LU-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `LU-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Plain rendered houses under steep four-sided slate roofs, on the old ramparts and down in the valley quarters, among sandstone cliffs cut with casemates, round towers and gates ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
@@ -82,19 +82,19 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
 
 - **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Chemin de la Corniche, Luxembourg](https://www.google.com/maps/search/?api=1&query=Chemin+de+la+Corniche,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chemin de la Corniche".
+  - Commons: [Commons: Chemin de la Corniche](https://commons.wikimedia.org/wiki/Category:Chemin_de_la_Corniche) (category, 34 files and 1 subcategory; 1 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: [Google Images: Luxembourg old quarters Chemin de la Corniche](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Chemin+de+la+Corniche)
 - **21 rue Munster, Grund, Luxembourg City (Luxembourg)**. A historic house on the Alzette, restored by the City for social rent; its date is not given and its front is newly restored, so check it before use ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)).
   - Maps: [Google Maps: 21 rue Munster, Luxembourg](https://www.google.com/maps/search/?api=1&query=21+rue+Munster,+Luxembourg)
-  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; not specific to this house)
+  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; 22 dated before 1946, the latest 1939; not specific to this house)
   - Images: [Google Images: Luxembourg old quarters rue Munster Grund](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+rue+Munster+Grund)
 - **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Casemates du Bock, Montée de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Casemates+du+Bock,+Mont%C3%A9e+de+Clausen,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bock casemates".
+  - Commons: [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
   - Images: [Google Images: Luxembourg fortress Bock casemates Castle Bridge](https://www.google.com/search?tbm=isch&q=Luxembourg+fortress+Bock+casemates+Castle+Bridge)
 - **Grand Ducal Palace, Luxembourg City (Luxembourg)**. The palace in the upper town was restored in 1991–96, so its fronts are a post-war restoration, and the page opened describes no façade ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
   - Maps: [Google Maps: Grand Ducal Palace, Luxembourg](https://www.google.com/maps/search/?api=1&query=Grand+Ducal+Palace,+Luxembourg)
-  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories)
+  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories; 6 dated before 1946, the latest 1924)
   - Images: [Google Images: Luxembourg old quarters Grand Ducal Palace](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Grand+Ducal+Palace)
 
 ## 12. Nano Banana 3 prompt

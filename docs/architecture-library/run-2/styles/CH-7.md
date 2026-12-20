@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Switzerland | Medium | No |
 
-Data: the `CH-7` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CH-7` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Curving stone viaducts of short round arches on very tall, slender piers that run straight into tunnels in the cliff, with spiral tunnels, avalanche galleries, masonry portals and small two-storey stations.
@@ -76,15 +76,15 @@ Müller & Zeerleder (builders) and the engineer Alexander Acatos for the Landwas
 
 - **Landwasserviadukt, Filisur (Graubünden)**. Built in 1901–02 on the Albula line, a listed cultural property (KGS 03009 and 10499) ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)), at Dorfstrasse ([Portacultura GR](https://portacultura.gr.ch/api/records/building-329/export)).
   - Maps: [Google Maps: Landwasserviadukt, Filisur](https://www.google.com/maps/search/?api=1&query=Landwasserviadukt,+Filisur)
-  - Commons: [Commons: Landwasserviadukt](https://commons.wikimedia.org/wiki/Category:Landwasserviadukt) (category, 153 files; 5 dated 1839–1945; pick photographs from before 1945) · [Commons: ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Filisur,_Albula,_Landwasserviadukt_v._W._aus_2500_m-Inlandfl%C3%BCge-LBS_MH01-005571.tif) (dated 1928; an aerial view by its title)
+  - Commons: [Commons: Landwasserviadukt](https://commons.wikimedia.org/wiki/Category:Landwasserviadukt) (category, 153 files; 5 dated before 1946, the latest 1928; pick photographs from before 1945) · [Commons: ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Filisur,_Albula,_Landwasserviadukt_v._W._aus_2500_m-Inlandfl%C3%BCge-LBS_MH01-005571.tif) (dated 1928; an aerial view by its title)
   - Images: [Google Images: Landwasserviadukt Filisur 1930](https://www.google.com/search?tbm=isch&q=Landwasserviadukt+Filisur+1930)
 - **RhB station Alvaneu (Graubünden)**. A small Albula station, now a holiday let of Swiss Heritage's *Ferien im Baudenkmal*, its outside repaired in 2020 ([Ferien im Baudenkmal](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf)).
   - Maps: [Google Maps: Bahnhof Alvaneu](https://www.google.com/maps/search/?api=1&query=Bahnhof+Alvaneu)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bahnhof Alvaneu".
+  - Commons: [Commons: Alvaneu railway station](https://commons.wikimedia.org/wiki/Category:Alvaneu_railway_station) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: RhB Station Alvaneu](https://www.google.com/search?tbm=isch&q=RhB+Station+Alvaneu)
 - **Gotthard tunnel north portal, Göschenen (Uri)**. The portal of 1882, before its 1957 twin ([de.wikipedia: Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel)).
   - Maps: [Google Maps: Gotthardtunnel Nordportal, Göschenen](https://www.google.com/maps/search/?api=1&query=Gotthardtunnel+Nordportal,+G%C3%B6schenen)
-  - Commons: [Commons: Gotthard rail tunnel - northern portal](https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel_-_northern_portal) (category, 30 files; 9 dated 1839–1945; pick photographs from before 1945) · [Commons: SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff](https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff) (dated 1905; the north portal with an express train, by its title)
+  - Commons: [Commons: Gotthard rail tunnel - northern portal](https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel_-_northern_portal) (category, 31 files; 10 dated before 1946, the latest 1908; pick photographs from before 1945) · [Commons: SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff](https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff) (dated 1905; the north portal with an express train, by its title)
   - Images: [Google Images: Gotthardtunnel Nordportal Göschenen 1930](https://www.google.com/search?tbm=isch&q=Gotthardtunnel+Nordportal+G%C3%B6schenen+1930)
 
 ## 12. Nano Banana 3 prompt

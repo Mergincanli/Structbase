@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Netherlands | Medium | Rank 5 |
 
-Data: the `NL-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A long, flat brick street wall of three or four storeys over rendered ground floors, with keystoned windows in three axes per house, one continuous cornice on consoles and shared dormers, and no gables at all ([Smit 2012, Bulletin KNOB](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15); [CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
@@ -80,15 +80,15 @@ Amsterdam's 19th-century rings, De Pijp, the Kinkerstraat and Da Costakade area,
 
 - **Eerste Jacob van Campenstraat 36–38 and Frans Halsstraat 25–27, Amsterdam (Noord-Holland)**. Smit's type front for the style (fields 4 and 5) ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)); no war damage is reported on the pages opened, but later renewal was not checked.
   - Maps: [Google Maps: Eerste Jacob van Campenstraat 36, Amsterdam](https://www.google.com/maps/search/?api=1&query=Eerste+Jacob+van+Campenstraat+36,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Eerste Jacob van Campenstraat".
+  - Commons: [Commons: Eerste Jacob van Campenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Eerste_Jacob_van_Campenstraat,_Amsterdam) (category, 20 files and 1 subcategory; 1 dated before 1946, the latest 1898) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: revolutiebouw Eerste Jacob van Campenstraat Amsterdam](https://www.google.com/search?tbm=isch&q=revolutiebouw+Eerste+Jacob+van+Campenstraat+Amsterdam)
 - **Tweede Jan van der Heijdenstraat 42–56a, Amsterdam (Noord-Holland)**. A dated run of 1889 that the city's 2016 survey counts as surviving 19th-century fabric ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
   - Maps: [Google Maps: Tweede Jan van der Heijdenstraat 42, Amsterdam](https://www.google.com/maps/search/?api=1&query=Tweede+Jan+van+der+Heijdenstraat+42,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Tweede Jan van der Heijdenstraat".
+  - Commons: [Commons: Tweede Jan van der Heijdenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Tweede_Jan_van_der_Heijdenstraat,_Amsterdam) (category, 66 files; 28 dated before 1946, the latest 1920) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: revolutiebouw De Pijp Amsterdam](https://www.google.com/search?tbm=isch&q=revolutiebouw+De+Pijp+Amsterdam)
 - **Gerard Doustraat, Amsterdam (Noord-Holland)**. A 19th-century Pijp shop street, the shopfront variant ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
   - Maps: [Google Maps: Gerard Doustraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Gerard+Doustraat,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gerard Doustraat".
+  - Commons: [Commons: Gerard Doustraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Gerard_Doustraat,_Amsterdam) (category, 59 files and 4 subcategories; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: revolutiebouw Gerard Doustraat Amsterdam](https://www.google.com/search?tbm=isch&q=revolutiebouw+Gerard+Doustraat+Amsterdam)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-1` row of [run1_styles.csv](../run1_styles.csv) and its 1 example place in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `SP-1` row of [run1_styles.csv](../run1_styles.csv) and its 1 example place in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Two riveted steel water tanks side by side on lattice frames, each riding one central ram, lifting barges 15–17 m between canal levels beside brick-and-stone machine houses.
@@ -63,7 +63,7 @@ Edwin Clark of Clark, Stansfield and Clark designed it after the Anderton lift; 
 
 - **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)).
   - Maps: [Google Maps: Ascenseur hydraulique n°3, Strépy-Bracquegnies](https://www.google.com/maps/search/?api=1&query=Ascenseur+hydraulique+n%C2%B03,+Str%C3%A9py-Bracquegnies)
-  - Commons: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, 0 files, 4 subcategories)
+  - Commons: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own, 4 subcategories)
   - Images: [Google Images: ascenseur hydraulique canal du Centre Strépy-Bracquegnies](https://www.google.com/search?tbm=isch&q=ascenseur+hydraulique+canal+du+Centre+Str%C3%A9py-Bracquegnies)
 
 ## 12. Nano Banana 3 prompt

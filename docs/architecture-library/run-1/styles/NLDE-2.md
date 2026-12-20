@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Low Countries and Germany | Netherlands and Germany | Medium | No |
 
-Data: the `NLDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NLDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A huge barn roof, tiled low down and thatched above, sweeping down over side aisles behind a narrower front house, the whole up to 40 m long and 12 m high ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus); [topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
@@ -73,15 +73,15 @@ Gulf house: German *Gulfhaus* or *Gulfhof*, named for the *Gulf*, the storage ba
 
 - **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
   - Maps: [Google Maps: Beneden Westerdiep 89, Veendam](https://www.google.com/maps/search/?api=1&query=Beneden+Westerdiep+89,+Veendam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Beneden Westerdiep Veendam".
+  - Commons: [Commons: Beneden Westerdiep 89, Veendam](https://commons.wikimedia.org/wiki/Category:Beneden_Westerdiep_89,_Veendam) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oldambtster boerderij Beneden Westerdiep Veendam](https://www.google.com/search?tbm=isch&q=Oldambtster+boerderij+Beneden+Westerdiep+Veendam)
 - **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568 ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
   - Maps: [Google Maps: Gulfhof Rieken, Westerende-Kirchloog](https://www.google.com/maps/search/?api=1&query=Gulfhof+Rieken,+Westerende-Kirchloog)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gulfhof Rieken".
+  - Commons: none found: no Commons category for this place turned up in a search for "Gulfhof Rieken" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Gulfhof Rieken Westerende-Kirchloog](https://www.google.com/search?tbm=isch&q=Gulfhaus+Gulfhof+Rieken+Westerende-Kirchloog)
 - **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored) ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
   - Maps: [Google Maps: Haus Paradies, Nesse, Dornum](https://www.google.com/maps/search/?api=1&query=Haus+Paradies,+Nesse,+Dornum)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Haus Paradies Nesse".
+  - Commons: none found: no Commons category for this place turned up in a search for "Haus Paradies Nesse" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Haus Paradies Nesse](https://www.google.com/search?tbm=isch&q=Gulfhaus+Haus+Paradies+Nesse)
 
 ## 12. Nano Banana 3 prompt

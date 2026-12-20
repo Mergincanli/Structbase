@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Denmark and Germany | Medium | No |
 
-Data: the `DKDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DKDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A long, low red-brick house under steep reed thatch, with a pointed entrance gable on the south side rising almost to the ridge, white-limed cornices and small-paned white windows.
@@ -72,15 +72,15 @@ No builders are named. Haus Olesen is named after its last occupant ([museum.de]
 
 - **Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)**. About 1748, a museum since 1951, with a thatched roof, brick arches over the windows and a green front door ([Kommandørgården museum](https://kommandoergaardmuseum.dk/en)).
   - Maps: [Google Maps: Kommandørgården, Juvrevej 60, Rømø](https://www.google.com/maps/search/?api=1&query=Kommand%C3%B8rg%C3%A5rden,+Juvrevej+60,+R%C3%B8m%C3%B8)
-  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories)
+  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories; none dated before 1946)
   - Images: [Google Images: Kommandørgården Rømø stråtag](https://www.google.com/search?tbm=isch&q=Kommand%C3%B8rg%C3%A5rden+R%C3%B8m%C3%B8+str%C3%A5tag)
 - **Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)**. A red-brick house of 1804 with an *arkengab* and a bay window (*karnap*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
   - Maps: [Google Maps: Sønderbyvej 32, Møgeltønder](https://www.google.com/maps/search/?api=1&query=S%C3%B8nderbyvej+32,+M%C3%B8gelt%C3%B8nder)
-  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories)
+  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories; 1 dated before 1946, the latest 1920)
   - Images: [Google Images: vestslesvigsk gård arkengab Møgeltønder](https://www.google.com/search?tbm=isch&q=vestslesvigsk+g%C3%A5rd+arkengab+M%C3%B8gelt%C3%B8nder)
 - **Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)**. A captain's house, built in 1739 by the page's text though its heading says "seit 1640" ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
   - Maps: [Google Maps: Altfriesisches Haus, Keitum](https://www.google.com/maps/search/?api=1&query=Altfriesisches+Haus,+Keitum)
-  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
+  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; 1 dated before 1946, the latest 1882; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
   - Images: [Google Images: Altfriesisches Haus Keitum](https://www.google.com/search?tbm=isch&q=Altfriesisches+Haus+Keitum)
 
 ## 12. Nano Banana 3 prompt

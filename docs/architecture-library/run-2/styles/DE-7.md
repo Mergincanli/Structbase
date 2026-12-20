@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Germany | Medium | Rank 10 |
 
-Data: the `DE-7` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-7` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A continuous wall of five- to seven-storey red-brick Neo-Gothic warehouse blocks rising straight out of canals, stacks of loading hatches on both the water and the street front, winch hoods and gables along the roofline, small turrets and oriels, and riveted lattice-arch bridges between the islands.
@@ -84,19 +84,19 @@ Hamburg's free port, on a group of narrow islands in the Elbe 1.1 km long ([UNES
 
 - **Block L, Speicherstadt, Hamburg (HafenCity)**. One of the three blocks least damaged in 1943 ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
   - Maps: [Google Maps: Speicherstadt Block L, Hamburg](https://www.google.com/maps/search/?api=1&query=Speicherstadt+Block+L,+Hamburg)
-  - Commons: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, three of them 1942–1943) (pick photographs from before 1945)
+  - Commons: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; none dated before 1946; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, the latest 1943) · [Commons: Historic photographs of Speicherstadt](https://commons.wikimedia.org/wiki/Category:Historic_photographs_of_Speicherstadt) (subcategory, 8 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Speicherstadt Block L Hamburg](https://www.google.com/search?tbm=isch&q=Speicherstadt+Block+L+Hamburg)
 - **Block D, Speicherstadt, Hamburg (HafenCity)**. Less damaged, like E and L ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
   - Maps: [Google Maps: Speicherstadt Block D, Hamburg](https://www.google.com/maps/search/?api=1&query=Speicherstadt+Block+D,+Hamburg)
-  - Commons: [Commons: Block D (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_D_%28Speicherstadt%29) (category, 13 files, 2 subcategories; parent categories include Kehrwieder (street in Hamburg)) · [Commons: Kehrwieder (street in Hamburg)](https://commons.wikimedia.org/wiki/Category:Kehrwieder_%28street_in_Hamburg%29) (category, 38 files) (pick photographs from before 1945)
+  - Commons: [Commons: Block D (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_D_%28Speicherstadt%29) (category, 13 files, 2 subcategories; none dated before 1946; parent categories include Kehrwieder (street in Hamburg)) · [Commons: Kehrwieder (street in Hamburg)](https://commons.wikimedia.org/wiki/Category:Kehrwieder_%28street_in_Hamburg%29) (category, 38 files; 14 dated before 1946, the latest 1884) (pick photographs from before 1945)
   - Images: [Google Images: Speicherstadt Block D Kehrwieder Hamburg](https://www.google.com/search?tbm=isch&q=Speicherstadt+Block+D+Kehrwieder+Hamburg)
 - **Block E, Speicherstadt, Hamburg (HafenCity)**. The third of the less damaged blocks ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
   - Maps: [Google Maps: Speicherstadt Block E, Hamburg](https://www.google.com/maps/search/?api=1&query=Speicherstadt+Block+E,+Hamburg)
-  - Commons: [Commons: Block E (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_E_%28Speicherstadt%29) (category, 23 files) (pick photographs from before 1945)
+  - Commons: [Commons: Block E (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_E_%28Speicherstadt%29) (category, 23 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: [Google Images: Speicherstadt Block E Hamburg](https://www.google.com/search?tbm=isch&q=Speicherstadt+Block+E+Hamburg)
 - **Block V, Brooktorkai 11–16, Hamburg (HafenCity)**. An office and warehouse block that keeps its wooden roof structure, windows and decorative façade elements; its inside is being remodelled, so use it for the outside only ([HHLA: Block V](https://hhla.de/en/company/subsidiaries/real-estate/construction-projects/block-v)).
   - Maps: [Google Maps: Brooktorkai 11, Hamburg](https://www.google.com/maps/search/?api=1&query=Brooktorkai+11,+Hamburg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Block V Speicherstadt".
+  - Commons: [Commons: Block V (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_V_%28Speicherstadt%29) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Speicherstadt Block V Brooktorkai Hamburg](https://www.google.com/search?tbm=isch&q=Speicherstadt+Block+V+Brooktorkai+Hamburg)
 
 ## 12. Nano Banana 3 prompt

@@ -86,19 +86,19 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
 
 - **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Chemin de la Corniche, Luxembourg](https://www.google.com/maps/search/?api=1&query=Chemin+de+la+Corniche,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chemin de la Corniche".
+  - Commons: [Commons: Chemin de la Corniche](https://commons.wikimedia.org/wiki/Category:Chemin_de_la_Corniche) (category, 34 files and 1 subcategory; 1 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: [Google Images: Luxembourg old quarters Chemin de la Corniche](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Chemin+de+la+Corniche)
 - **21 rue Munster, Grund, Luxembourg City (Luxembourg)**. A historic house on the Alzette, restored by the City for social rent; its date is not given and its front is newly restored, so check it before use ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)).
   - Maps: [Google Maps: 21 rue Munster, Luxembourg](https://www.google.com/maps/search/?api=1&query=21+rue+Munster,+Luxembourg)
-  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; not specific to this house)
+  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; 22 dated before 1946, the latest 1939; not specific to this house)
   - Images: [Google Images: Luxembourg old quarters rue Munster Grund](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+rue+Munster+Grund)
 - **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Casemates du Bock, Montée de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Casemates+du+Bock,+Mont%C3%A9e+de+Clausen,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bock casemates".
+  - Commons: [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
   - Images: [Google Images: Luxembourg fortress Bock casemates Castle Bridge](https://www.google.com/search?tbm=isch&q=Luxembourg+fortress+Bock+casemates+Castle+Bridge)
 - **Grand Ducal Palace, Luxembourg City (Luxembourg)**. The palace in the upper town was restored in 1991–96, so its fronts are a post-war restoration, and the page opened describes no façade ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
   - Maps: [Google Maps: Grand Ducal Palace, Luxembourg](https://www.google.com/maps/search/?api=1&query=Grand+Ducal+Palace,+Luxembourg)
-  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories)
+  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories; 6 dated before 1946, the latest 1924)
   - Images: [Google Images: Luxembourg old quarters Grand Ducal Palace](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Grand+Ducal+Palace)
 
 ### 12. Nano Banana 3 prompt
@@ -198,11 +198,11 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
 
 - **Spuerkeess building, Place de Metz, Luxembourg City (Luxembourg)**. The State Savings Bank, its plans approved on 16 March 1910 and in use from 15 November 1913; no rebuilding is recorded ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
   - Maps: [Google Maps: Spuerkeess, Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=Spuerkeess,+Place+de+Metz,+Luxembourg)
-  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details)
+  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory; none dated before 1946) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details; none dated before 1946)
   - Images: [Google Images: Belle Époque Luxembourg Spuerkeess Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Spuerkeess+Place+de+Metz)
 - **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
   - Maps: [Google Maps: 2 Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=2+Place+de+Metz,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Place de Metz Luxembourg".
+  - Commons: [Commons: Place de Metz](https://commons.wikimedia.org/wiki/Category:Place_de_Metz) (category, 20 files and 5 subcategories; none dated before 1946) (the square, not this building; pick photographs from before 1945)
   - Images: [Google Images: Belle Époque Luxembourg railway administration Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+railway+administration+Place+de+Metz)
 - **Former ARBED headquarters, Avenue de la Liberté, Luxembourg City (Luxembourg)**. The steel company's palace, listed as a national monument on 4 April 2013, bought by the BCEE in 2014 and reopened in July 2016; its house number is not given on the pages opened ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
   - Maps: [Google Maps: ARBED building, Avenue de la Liberté, Luxembourg](https://www.google.com/maps/search/?api=1&query=ARBED+building,+Avenue+de+la+Libert%C3%A9,+Luxembourg)
@@ -210,7 +210,7 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Images: [Google Images: Belle Époque Luxembourg ARBED building](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+ARBED+building)
 - **Hotel Molitor, Luxembourg City (Luxembourg)**. The corner-dome hotel; whether the dome's superstructure survived the post-war renovations is not documented, and its relayed house number, 28, is shared with Konditorei Weber and probably wrong ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
   - Maps: [Google Maps: Hotel Molitor, Luxembourg](https://www.google.com/maps/search/?api=1&query=Hotel+Molitor,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Molitor Luxembourg".
+  - Commons: none found: no Commons category for this place turned up in a search for "Hotel Molitor Luxembourg" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Belle Époque Luxembourg Hotel Molitor](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Hotel+Molitor)
 
 ### 12. Nano Banana 3 prompt
@@ -305,15 +305,15 @@ Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adol
 
 - **Pont Adolphe, Pétrusse valley, Luxembourg City (Luxembourg)**. Séjourné's bridge stands; for the 1930s model the 1903 deck, because it was widened in 1961–62, resurfaced with raised footways in 1976, strengthened with 258 prestressed steel bars in 2003–04 and given a hung cycle deck 154 m long and 4 m wide in 2014–17 ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
   - Maps: [Google Maps: Pont Adolphe, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pont+Adolphe,+Luxembourg)
-  - Commons: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
+  - Commons: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; 1 dated before 1946, the latest 1905; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
   - Images: [Google Images: stone arch bridge Pont Adolphe Luxembourg](https://www.google.com/search?tbm=isch&q=stone+arch+bridge+Pont+Adolphe+Luxembourg)
 - **Passerelle, from the Avenue de la Gare to the Boulevard Franklin D. Roosevelt, Luxembourg City (Luxembourg)**. The long multi-arch viaduct, standing; it received "major improvements" in 2018 that are not described ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))).
   - Maps: [Google Maps: Passerelle, Avenue de la Gare, Luxembourg](https://www.google.com/maps/search/?api=1&query=Passerelle,+Avenue+de+la+Gare,+Luxembourg)
-  - Commons: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory)
+  - Commons: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory; 14 dated before 1946, the latest 1921)
   - Images: [Google Images: stone viaduct Passerelle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+viaduct+Passerelle+Luxembourg)
 - **Pulvermühle viaduct, Alzette valley, Luxembourg City (Luxembourg)**. The railway form of the type; since 2009–15 a concrete-and-steel twin stands beside it on the north-east side and must be left out ([AFGC: Pulvermühle](https://afgc.asso.fr/app/uploads/2014/06/05-Viaduc-Pulvermhule-Luxembourg.pdf)).
   - Maps: [Google Maps: Pulvermühle viaduct, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pulverm%C3%BChle+viaduct,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pulvermühle viaduct".
+  - Commons: none found: no Commons category for this place turned up in a search for "Pulvermühle viaduct" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stone railway viaduct Pulvermühle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+railway+viaduct+Pulverm%C3%BChle+Luxembourg)
 
 ### 12. Nano Banana 3 prompt

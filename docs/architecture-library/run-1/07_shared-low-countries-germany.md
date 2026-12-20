@@ -83,15 +83,15 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 - **Maison Curtius (Grand Curtius), Quai de Maestricht 13, Liège (Liège, Wallonia)**. Built in 1597–1605 for Jean de Corte, it is the type specimen; its tower was rebuilt in 1904, and the museum speaks of "calcareous stone and bricks" while the inventory mentions only limestone ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02); [Grand Curtius](https://www.grandcurtius.be/en/node/220)).
   - Maps: [Google Maps: Grand Curtius, Quai de Maestricht 13, Liège](https://www.google.com/maps/search/?api=1&query=Grand+Curtius,+Quai+de+Maestricht+13,+Li%C3%A8ge)
-  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, 0 files and 8 subcategories; not specific to this building)
+  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, no files of its own and 8 subcategories; not specific to this building)
   - Images: [Google Images: Mosan Renaissance Maison Curtius Liège](https://www.google.com/search?tbm=isch&q=Mosan+Renaissance+Maison+Curtius+Li%C3%A8ge)
 - **Refugie van Hocht, Boschstraat 69–71, Maastricht (Limburg, Netherlands)**. A marl building dated 1646 by an arms stone, with square stair towers at front and back, the front one under a pyramid roof ([DBNL: Limburg, Maastricht](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php)).
   - Maps: [Google Maps: Boschstraat 69, Maastricht](https://www.google.com/maps/search/?api=1&query=Boschstraat+69,+Maastricht)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Refugie van Hocht".
+  - Commons: [Commons: Refugie van Hocht](https://commons.wikimedia.org/wiki/Category:Refugie_van_Hocht) (category, 23 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Refugie van Hocht Maastricht](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Refugie+van+Hocht+Maastricht)
 - **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A house of about 1695 in Maaseik's protected centre ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
   - Maps: [Google Maps: Markt 46, Maaseik](https://www.google.com/maps/search/?api=1&query=Markt+46,+Maaseik)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Markt Maaseik".
+  - Commons: [Commons: Markt (Maaseik)](https://commons.wikimedia.org/wiki/Category:Markt_%28Maaseik%29) (category, 49 files and 4 subcategories; 8 dated before 1946, the latest 1944) (the square, not this house; pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Markt Maaseik](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Markt+Maaseik)
 
 ### 12. Nano Banana 3 prompt
@@ -185,15 +185,15 @@ Low German hall house: German *Niederdeutsches Hallenhaus*, built round a centra
 
 - **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; its date is not given ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
   - Maps: [Google Maps: Nijenhuizerlaan 3, Diepenheim](https://www.google.com/maps/search/?api=1&query=Nijenhuizerlaan+3,+Diepenheim)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijenhuizerlaan Diepenheim".
+  - Commons: none found: no Commons category for this place turned up in a search for "Nijenhuizerlaan Diepenheim" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: hallehuis boerderij Nijenhuizerlaan Diepenheim](https://www.google.com/search?tbm=isch&q=hallehuis+boerderij+Nijenhuizerlaan+Diepenheim)
 - **Butenwall 11, Vreden (North Rhine-Westphalia, Germany)**. A listed monument since 17 October 1986 and now a farmhouse museum, with a two-post frame and collar beams ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
   - Maps: [Google Maps: Butenwall 11, Vreden](https://www.google.com/maps/search/?api=1&query=Butenwall+11,+Vreden)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Butenwall Vreden".
+  - Commons: none found: no Commons category for this place turned up in a search for "Butenwall Vreden" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Hallenhaus Bauernhausmuseum Vreden](https://www.google.com/search?tbm=isch&q=Hallenhaus+Bauernhausmuseum+Vreden)
 - **Kötnerhaus, Museumsdorf Hösseringen (Lower Saxony, Germany)**. A hall house dated 1596, in a museum village ([Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)).
   - Maps: [Google Maps: Museumsdorf Hösseringen, Hösseringen](https://www.google.com/maps/search/?api=1&query=Museumsdorf+H%C3%B6sseringen,+H%C3%B6sseringen)
-  - Commons: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; the museum village, not this house alone)
+  - Commons: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; none dated before 1946; the museum village, not this house alone)
   - Images: [Google Images: Hallenhaus Kötnerhaus Hösseringen](https://www.google.com/search?tbm=isch&q=Hallenhaus+K%C3%B6tnerhaus+H%C3%B6sseringen)
 
 ### 12. Nano Banana 3 prompt
@@ -281,15 +281,15 @@ Gulf house: German *Gulfhaus* or *Gulfhof*, named for the *Gulf*, the storage ba
 
 - **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
   - Maps: [Google Maps: Beneden Westerdiep 89, Veendam](https://www.google.com/maps/search/?api=1&query=Beneden+Westerdiep+89,+Veendam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Beneden Westerdiep Veendam".
+  - Commons: [Commons: Beneden Westerdiep 89, Veendam](https://commons.wikimedia.org/wiki/Category:Beneden_Westerdiep_89,_Veendam) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oldambtster boerderij Beneden Westerdiep Veendam](https://www.google.com/search?tbm=isch&q=Oldambtster+boerderij+Beneden+Westerdiep+Veendam)
 - **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568 ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
   - Maps: [Google Maps: Gulfhof Rieken, Westerende-Kirchloog](https://www.google.com/maps/search/?api=1&query=Gulfhof+Rieken,+Westerende-Kirchloog)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gulfhof Rieken".
+  - Commons: none found: no Commons category for this place turned up in a search for "Gulfhof Rieken" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Gulfhof Rieken Westerende-Kirchloog](https://www.google.com/search?tbm=isch&q=Gulfhaus+Gulfhof+Rieken+Westerende-Kirchloog)
 - **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored) ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
   - Maps: [Google Maps: Haus Paradies, Nesse, Dornum](https://www.google.com/maps/search/?api=1&query=Haus+Paradies,+Nesse,+Dornum)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Haus Paradies Nesse".
+  - Commons: none found: no Commons category for this place turned up in a search for "Haus Paradies Nesse" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Haus Paradies Nesse](https://www.google.com/search?tbm=isch&q=Gulfhaus+Haus+Paradies+Nesse)
 
 ### 12. Nano Banana 3 prompt
@@ -377,15 +377,15 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 - **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
   - Maps: [Google Maps: De Museumfabriek, Enschede](https://www.google.com/maps/search/?api=1&query=De+Museumfabriek,+Enschede)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jannink Enschede".
+  - Commons: [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Twente cotton mill Jannink Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Jannink+Enschede)
 - **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
   - Maps: [Google Maps: Rigtersbleek, Enschede](https://www.google.com/maps/search/?api=1&query=Rigtersbleek,+Enschede)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rigtersbleek".
+  - Commons: none found: no Commons category for this place turned up in a search for "Rigtersbleek" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Twente cotton mill Rigtersbleek Memphis Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Rigtersbleek+Memphis+Enschede)
 - **TextilWerk spinning mill, Bocholt (North Rhine-Westphalia, Germany)**. The Herding spinning mill of 1907 on the river Aa, now the LWL textile museum; whether the museum's weaving hall is original is not stated ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/); [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
   - Maps: [Google Maps: LWL-Museum TextilWerk Spinnerei, Bocholt](https://www.google.com/maps/search/?api=1&query=LWL-Museum+TextilWerk+Spinnerei,+Bocholt)
-  - Commons: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; parent categories not checked)
+  - Commons: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; none dated before 1946; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: [Google Images: cotton mill TextilWerk Bocholt](https://www.google.com/search?tbm=isch&q=cotton+mill+TextilWerk+Bocholt)
 
 ### 12. Nano Banana 3 prompt
@@ -483,11 +483,11 @@ Ardennes schist-and-slate house. *Maison ardennaise* and *Eislécker Haus* are t
 
 - **Rue Sainte-Agathe 65, Laforêt (Vresse-sur-Semois, Wallonia, Belgium)**. A three-cell farm with a slate-clad gable, a *faisiaux* roof, brick-framed windows with wooden shutters and two tobacco sheds ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)); later changes are not described.
   - Maps: [Google Maps: Rue Sainte-Agathe 65, Laforêt, Vresse-sur-Semois](https://www.google.com/maps/search/?api=1&query=Rue+Sainte-Agathe+65,+Lafor%C3%AAt,+Vresse-sur-Semois)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Laforêt Vresse-sur-Semois".
+  - Commons: [Commons: Laforêt](https://commons.wikimedia.org/wiki/Category:Lafor%C3%AAt) (category, 16 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Laforêt Vresse-sur-Semois ferme ardennaise schiste](https://www.google.com/search?tbm=isch&q=Lafor%C3%AAt+Vresse-sur-Semois+ferme+ardennaise+schiste)
 - **Bourg-Schweisthal farmstead, Weicherdange (Clervaux, Éislek, Luxembourg)**. A restored Ardennes farmstead; the restoration date is not given ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)).
   - Maps: [Google Maps: Weicherdange, Clervaux, Luxembourg](https://www.google.com/maps/search/?api=1&query=Weicherdange,+Clervaux,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Weicherdange".
+  - Commons: [Commons: Weicherdange](https://commons.wikimedia.org/wiki/Category:Weicherdange) (category, 29 files and 2 subcategories; 2 dated before 1946, the latest 1927) (the village, not this farmstead; pick photographs from before 1945)
   - Images: [Google Images: Weicherdange Eislek farmhouse](https://www.google.com/search?tbm=isch&q=Weicherdange+Eislek+farmhouse)
 - **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945 (field 8); since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
   - Maps: [Google Maps: Houffalize, Belgium](https://www.google.com/maps/search/?api=1&query=Houffalize,+Belgium)
@@ -587,15 +587,15 @@ Trier–Saar–Luxembourg rendered farmhouse. The Saarland source calls it the *
 
 - **Neckelshaus, 16 Kierchewee, Septfontaines (Luxembourg)**. Second half of the 18th century, with a lintel dated 1784, an annex of 1770–1840 and a barn (*Ries*) of 1856; on the supplementary inventory since 23 March 2011 ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
   - Maps: [Google Maps: Neckelshaus, 16 Kierchewee, Septfontaines](https://www.google.com/maps/search/?api=1&query=Neckelshaus,+16+Kierchewee,+Septfontaines)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Neckelshaus Septfontaines".
+  - Commons: none found: no Commons category for this place turned up in a search for "Neckelshaus Septfontaines" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Neckelshaus Septfontaines](https://www.google.com/search?tbm=isch&q=Neckelshaus+Septfontaines)
 - **Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)**. A listed classicist *Quereinhaus* of 1843, with two-leaf windows in an orderly grid and wooden barn and stable doors ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
   - Maps: [Google Maps: Hauptstraße 9, Berglicht](https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe+9,+Berglicht)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Berglicht".
+  - Commons: [Commons: Berglicht](https://commons.wikimedia.org/wiki/Category:Berglicht) (category, 7 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Haus Gorges Berglicht Trierer Einhaus](https://www.google.com/search?tbm=isch&q=Haus+Gorges+Berglicht+Trierer+Einhaus)
 - **Altes Bauernhaus, Brunnenstraße 23, Nonnweiler-Otzenhausen (St. Wendel, Saarland, Germany)**. Built 1862, with house, stable and barn under one ridge, an arched barn gateway and original sandstone window parts; a prize-winner in the state farmhouse competition of 2000, it now holds three flats, so the barn has been converted ([KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)).
   - Maps: [Google Maps: Brunnenstraße 23, Nonnweiler-Otzenhausen](https://www.google.com/maps/search/?api=1&query=Brunnenstra%C3%9Fe+23,+Nonnweiler-Otzenhausen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Otzenhausen".
+  - Commons: [Commons: Otzenhausen](https://commons.wikimedia.org/wiki/Category:Otzenhausen) (category, 21 files and 3 subcategories; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Altes Bauernhaus Otzenhausen Brunnenstraße](https://www.google.com/search?tbm=isch&q=Altes+Bauernhaus+Otzenhausen+Brunnenstra%C3%9Fe)
 
 ### 12. Nano Banana 3 prompt

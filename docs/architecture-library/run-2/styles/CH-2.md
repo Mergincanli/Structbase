@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Switzerland | Medium | No |
 
-Data: the `CH-2` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CH-2` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A giant hipped roof sweeping almost to the ground over a two-storey timber house, its sun gable cut back by a steep half-hip and opened by a curved boarded arch, the *Ründi*, over bands of windows.
@@ -80,15 +80,15 @@ Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) (
 
 - **Hofgruppe Brandösch, Trub (Emmental, canton of Bern)**. A whole farm group in place: the dated farmhouses of field 2, a *Stöckli* and a double granary of 1851 ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
   - Maps: [Google Maps: Brandösch, Trub](https://www.google.com/maps/search/?api=1&query=Brand%C3%B6sch,+Trub)
-  - Commons: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; dates not checked)
+  - Commons: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; none dated before 1946; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; none dated before 1946)
   - Images: [Google Images: Bernese farmhouse Ründi Brandösch Trub](https://www.google.com/search?tbm=isch&q=Bernese+farmhouse+R%C3%BCndi+Brand%C3%B6sch+Trub)
 - **Farmhouse from Ostermundigen, Ballenberg Open-Air Museum no. 331, Hofstetten bei Brienz (canton of Bern)**. The grey-painted wealthy type of 1797 with the gable arch, moved here after the 1940s ([Ballenberg 331](https://ballenberg.ch/en/331/)).
   - Maps: [Google Maps: Freilichtmuseum Ballenberg, Hofstetten bei Brienz](https://www.google.com/maps/search/?api=1&query=Freilichtmuseum+Ballenberg,+Hofstetten+bei+Brienz)
-  - Commons: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Ballenberg 331 Bauernhaus Ostermundigen](https://www.google.com/search?tbm=isch&q=Ballenberg+331+Bauernhaus+Ostermundigen)
 - **Farmhouse "Bären" from Rapperswil, Ballenberg no. 311 (canton of Bern)**. The tiled, quarter-hipped lowland variant of about 1795; it stood at Hauptstrasse 64, Rapperswil, until February 1974 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)).
   - Maps: [Google Maps: Freilichtmuseum Ballenberg, Hofstetten bei Brienz](https://www.google.com/maps/search/?api=1&query=Freilichtmuseum+Ballenberg,+Hofstetten+bei+Brienz)
-  - Commons: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Ballenberg 311 Bauernhaus Rapperswil](https://www.google.com/search?tbm=isch&q=Ballenberg+311+Bauernhaus+Rapperswil)
 
 ## 12. Nano Banana 3 prompt

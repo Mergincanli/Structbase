@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | France | Medium | No |
 
-Data: the `FR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Red brick framed by white stone quoins and window surrounds under very steep blue-slate roofs with dormers, over an arcaded ground floor on its founding square.
@@ -80,15 +80,15 @@ The style runs from 1610 to 1661, with Paris and Amiens among its places, and it
 
 - **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
   - Maps: [Google Maps: Place des Vosges, Paris](https://www.google.com/maps/search/?api=1&query=Place+des+Vosges,+Paris)
-  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 237 files and 11 subcategories; parent categories include Louis XIII style and Brick buildings in Paris)
+  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 238 files and 11 subcategories; 6 dated before 1946, the latest 1934; parent categories include Louis XIII style and Brick buildings in Paris) · [Commons: Historical images of Place des Vosges](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Place_des_Vosges) (subcategory, 50 files, old views by its title)
   - Images: [Google Images: brique et pierre Place des Vosges Paris](https://www.google.com/search?tbm=isch&q=brique+et+pierre+Place+des+Vosges+Paris)
 - **4–6 rue Murillo, Paris (Île-de-France)**. A néo-Louis XIII block in stone and red brick by Auguste Tronquois, 1869, three storeys over a ground floor; the street article records no rebuilding ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
   - Maps: [Google Maps: 4 rue Murillo, Paris](https://www.google.com/maps/search/?api=1&query=4+rue+Murillo,+Paris)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Murillo Paris".
+  - Commons: [Commons: Rue Murillo (Paris)](https://commons.wikimedia.org/wiki/Category:Rue_Murillo_%28Paris%29) (category, 23 files and 6 subcategories; 2 dated before 1946, the latest 1932) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: néo-Louis XIII rue Murillo Paris](https://www.google.com/search?tbm=isch&q=n%C3%A9o-Louis+XIII+rue+Murillo+Paris)
 - **Maison des associations, 100 rue de Lille, Tourcoing (Nord)**. Jean-Baptiste Maillard's mansion of 1903 for a textile manufacturer, in cut stone and brick under slate; it survives as the Maison des associations ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
   - Maps: [Google Maps: 100 rue de Lille, Tourcoing](https://www.google.com/maps/search/?api=1&query=100+rue+de+Lille,+Tourcoing)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "100 rue de Lille Tourcoing".
+  - Commons: none found: no Commons category for this place turned up in a search for "100 rue de Lille Tourcoing" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: brique et pierre 100 rue de Lille Tourcoing](https://www.google.com/search?tbm=isch&q=brique+et+pierre+100+rue+de+Lille+Tourcoing)
 
 ## 12. Nano Banana 3 prompt

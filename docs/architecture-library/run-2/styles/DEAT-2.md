@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: Germany, Austria and Switzerland | Germany and Austria | Medium | No |
 
-Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Rendered Baroque churches, white with one accent colour, under tall square towers that step into an octagon and end in a bellied onion cap or a stacked *welsche Haube* with a lantern, over every village and small town.
@@ -87,15 +87,15 @@ Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 exampl
 
 - **Wieskirche, Steingaden (Upper Bavaria)**. The pink-and-white Rococo pilgrimage church, 1744–1754, its interior finished in 1757; no war damage is named ([de.wikipedia: Wieskirche](https://de.wikipedia.org/wiki/Wieskirche)).
   - Maps: [Google Maps: Wieskirche, Steingaden](https://www.google.com/maps/search/?api=1&query=Wieskirche,+Steingaden)
-  - Commons: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Wieskirche Steingaden Rokoko](https://www.google.com/search?tbm=isch&q=Wieskirche+Steingaden+Rokoko)
 - **St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald (Bavaria)**. A painted tower of 1746 with octagonal upper stages, in a painted-façade town; no war damage is named ([de.wikipedia: St. Peter und Paul (Mittenwald)](https://de.wikipedia.org/wiki/St._Peter_und_Paul_(Mittenwald))).
   - Maps: [Google Maps: St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald](https://www.google.com/maps/search/?api=1&query=St.+Peter+und+Paul,+Matthias-Klotz-Stra%C3%9Fe+2,+Mittenwald)
-  - Commons: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; one dated 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
+  - Commons: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; 1 dated before 1946, the latest 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
   - Images: [Google Images: St. Peter und Paul Mittenwald Kirchturm](https://www.google.com/search?tbm=isch&q=St.+Peter+und+Paul+Mittenwald+Kirchturm)
 - **Basilika Wilten, Innsbruck (Tyrol)**. A Rococo twin-tower front with double-constricted caps, 1751–1756 ([de.wikipedia: Basilika Wilten](https://de.wikipedia.org/wiki/Basilika_Wilten)); its wartime state is not documented on the pages opened.
   - Maps: [Google Maps: Basilika Wilten, Innsbruck](https://www.google.com/maps/search/?api=1&query=Basilika+Wilten,+Innsbruck)
-  - Commons: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated 1839–1945, among them two of 1911) (pick photographs from before 1945)
+  - Commons: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Basilika Wilten Innsbruck Türme](https://www.google.com/search?tbm=isch&q=Basilika+Wilten+Innsbruck+T%C3%BCrme)
 - **Pfarrkirche St. Nikolaus, Tannheim (Tyrol)**. The Tyrolean village type at full size, built in 1725–1729 and renovated in 1990–1997 ([de.wikipedia: Pfarrkirche Tannheim](https://de.wikipedia.org/wiki/Pfarrkirche_Tannheim)).
   - Maps: [Google Maps: Pfarrkirche St. Nikolaus, Tannheim, Tirol](https://www.google.com/maps/search/?api=1&query=Pfarrkirche+St.+Nikolaus,+Tannheim,+Tirol)

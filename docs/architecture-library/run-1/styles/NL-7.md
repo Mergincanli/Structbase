@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Netherlands | Medium | No |
 
-Data: the `NL-7` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-7` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Low brick walls under a tall, steep roof of pantiles or thatch, with small multi-pane windows in a quiet rhythm, capped chimneys and gardens all round ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [RM 508388: Monnikendammerplantsoen 29–36](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
@@ -78,19 +78,19 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
 
 - **Tuindorp Vreewijk, the Brink, Rotterdam (Zuid-Holland)**. The garden village of 1919 onward round its green square ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)); parts were demolished and rebuilt in the 1990s and 2003–04 (field 2), so check which streets keep their original houses.
   - Maps: [Google Maps: Brink, Vreewijk, Rotterdam](https://www.google.com/maps/search/?api=1&query=Brink,+Vreewijk,+Rotterdam)
-  - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; parent categories: Garden cities in the Netherlands, Feijenoord)
+  - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; 1 dated before 1946, the latest 1939; parent categories: Garden cities in the Netherlands, Feijenoord)
   - Images: [Google Images: tuindorp Vreewijk Rotterdam](https://www.google.com/search?tbm=isch&q=tuindorp+Vreewijk+Rotterdam)
 - **De Boogerd, 's Gravenweg 69, Rotterdam (Zuid-Holland)**. Granpré Molière's white-limewashed country house of 1929–30, described as Delft School and protected since 1985 ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
   - Maps: [Google Maps: 's Gravenweg 69, Rotterdam](https://www.google.com/maps/search/?api=1&query=%27s+Gravenweg+69,+Rotterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "De Boogerd Rotterdam".
+  - Commons: [Commons: De Boogerd (Kralingen)](https://commons.wikimedia.org/wiki/Category:De_Boogerd_%28Kralingen%29) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Delftse School De Boogerd Rotterdam](https://www.google.com/search?tbm=isch&q=Delftse+School+De+Boogerd+Rotterdam)
 - **Van Lawick van Pabststraat 33, Arnhem (Gelderland)**. Granpré Molière's 1921 villa, which the register calls traditionalist and a forerunner of the Delft School; Rijksmonument 516944 ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)).
   - Maps: [Google Maps: Van Lawick van Pabststraat 33, Arnhem](https://www.google.com/maps/search/?api=1&query=Van+Lawick+van+Pabststraat+33,+Arnhem)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Lawick van Pabststraat 33".
+  - Commons: [Commons: Van Lawick van Pabststraat 33, Arnhem](https://commons.wikimedia.org/wiki/Category:Van_Lawick_van_Pabststraat_33,_Arnhem) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Granpré Molière villa Arnhem](https://www.google.com/search?tbm=isch&q=Granpr%C3%A9+Moli%C3%A8re+villa+Arnhem)
 - **Monnikendammerplantsoen 29–36, Amsterdam (Noord-Holland)**. A garden-village row with red pantiles, capped chimneys, a gatehouse and green boarding; Rijksmonument 508388, its architect and date not given on the register page, so check that it is pre-1940 ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
   - Maps: [Google Maps: Monnikendammerplantsoen 29, Amsterdam](https://www.google.com/maps/search/?api=1&query=Monnikendammerplantsoen+29,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Monnikendammerplantsoen".
+  - Commons: [Commons: Monnikendammerplantsoen](https://commons.wikimedia.org/wiki/Category:Monnikendammerplantsoen) (category, 3 files; none dated before 1946) (the square, not these houses; pick photographs from before 1945)
   - Images: [Google Images: tuindorp Monnikendammerplantsoen Amsterdam-Noord](https://www.google.com/search?tbm=isch&q=tuindorp+Monnikendammerplantsoen+Amsterdam-Noord)
 
 ## 12. Nano Banana 3 prompt

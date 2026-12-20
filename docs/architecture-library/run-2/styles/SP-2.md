@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-2` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `SP-2` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** One short lane of hand-modelled brick and sandstone houses with sculpted gables, a porcelain carillon and a steel-gridded glass front.
@@ -65,11 +65,11 @@ Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https:/
 
 - **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999 ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
   - Maps: [Google Maps: Böttcherstraße, Bremen](https://www.google.com/maps/search/?api=1&query=B%C3%B6ttcherstra%C3%9Fe,+Bremen)
-  - Commons: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files, none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, contents not checked)
+  - Commons: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files; none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, 2 files and 10 subcategories; 1 dated before 1946, the latest 1939)
   - Images: [Google Images: Böttcherstraße Bremen Backsteinexpressionismus](https://www.google.com/search?tbm=isch&q=B%C3%B6ttcherstra%C3%9Fe+Bremen+Backsteinexpressionismus)
 - **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))).
   - Maps: [Google Maps: Haus des Glockenspiels, Bremen](https://www.google.com/maps/search/?api=1&query=Haus+des+Glockenspiels,+Bremen)
-  - Commons: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
+  - Commons: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files; 1 dated before 1946, the latest 1934) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
   - Images: [Google Images: Haus des Glockenspiels Bremen](https://www.google.com/search?tbm=isch&q=Haus+des+Glockenspiels+Bremen)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Country house | The Rhineland | October 1944 to February 1945 | Medium | No |
 
-Data: the `RHL-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `RHL-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Country house
 
@@ -84,19 +84,19 @@ For a country house, this field covers features in the grounds.
 
 - **Schloss Rimburg (North Rhine-Westphalia)**. The moated German outpost on the Wurm at Übach-Palenberg in October 1944, now private ([KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527)).
   - Maps: [Google Maps: Schloss Rimburg, Übach-Palenberg, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Rimburg,+%C3%9Cbach-Palenberg,+Germany)
-  - 1940s photos: none verified online. Look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
+  - 1940s photos: [Commons: Schloss Rimburg](https://commons.wikimedia.org/wiki/Category:Schloss_Rimburg) (category, 31 files; none dated before 1946) · For wartime photographs, look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
   - Images: [Google Images: Schloss Rimburg 1944](https://www.google.com/search?tbm=isch&q=Schloss+Rimburg+1944)
 - **Schloss Merode (North Rhine-Westphalia)**. The Flemish Renaissance brick house at Langerwehe, largely destroyed and rebuilt simpler, so today's roofline is not that of 1944 ([KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19)).
   - Maps: [Google Maps: Schloss Merode, Langerwehe, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Merode,+Langerwehe,+Germany)
-  - 1940s photos: [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
+  - 1940s photos: [Commons: Schloss Merode](https://commons.wikimedia.org/wiki/Category:Schloss_Merode) (category, 32 files; 7 dated before 1946, the latest 1915) · [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
   - Images: [Google Images: Schloss Merode 1944](https://www.google.com/search?tbm=isch&q=Schloss+Merode+1944)
 - **Schloss Moyland (North Rhine-Westphalia)**. The neo-Gothic red-brick house at Bedburg-Hau, taken intact in February 1945, a ruin after 1956 and reopened in 1997 ([Museum Schloss Moyland](https://moyland.de/en/castle-and-garden/castle/)).
   - Maps: [Google Maps: Schloss Moyland, Bedburg-Hau, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Moyland,+Bedburg-Hau,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
+  - 1940s photos: [Commons: Exterior of Schloss Moyland](https://commons.wikimedia.org/wiki/Category:Exterior_of_Schloss_Moyland) (category, 80 files; 2 dated before 1946, the latest 1909) (the castle's exterior views) · For wartime photographs, look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
   - Images: [Google Images: Schloss Moyland 1945](https://www.google.com/search?tbm=isch&q=Schloss+Moyland+1945)
 - **Schloss Trips (North Rhine-Westphalia)**. The best-described layout, still on its four islands at Geilenkirchen ([Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips)).
   - Maps: [Google Maps: Schloss Trips, Geilenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Trips,+Geilenkirchen,+Germany)
-  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
+  - 1940s photos: [Commons: Schloss Trips](https://commons.wikimedia.org/wiki/Category:Schloss_Trips) (category, 36 files and 1 subcategory; 9 dated before 1946, the latest 1916) · For wartime photographs, look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
   - Images: [Google Images: Schloss Trips 1944](https://www.google.com/search?tbm=isch&q=Schloss+Trips+1944)
 
 ## 10. Nano Banana 3 prompt

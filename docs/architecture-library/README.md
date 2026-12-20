@@ -17,7 +17,7 @@ A reference library of real European building styles and WW2-era village types, 
 
 Open **[index.html](index.html)** in a web browser after downloading or cloning the repo. It shows every entry as a card with live Wikimedia Commons photos, filters by run, country, era, category and confidence, and copies the Nano Banana 3, concept-sheet and Astra prompts with one click. It reads `library-data.js`, which this folder's publish script builds from the CSVs, so it also works when opened straight from disk; the photos need an internet connection.
 
-The photos load from Wikimedia Commons as you browse. Runs 1, 2 and 4 checked them by caption and metadata, and Run 3 by file counts and the dates in the files' metadata, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
+The photos load from Wikimedia Commons as you browse. Every run checked them by file counts and the dates in the files' metadata, through the Commons API on 20 December 2026, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
 
 ## How to find things
 
@@ -30,7 +30,7 @@ The photos load from Wikimedia Commons as you browse. Runs 1, 2 and 4 checked th
 ## Rules the data follows
 
 - Every source and photo link points to a page a researcher actually opened, and a script checked this before each release. Google Maps and Google Images links are searches built from names, never coordinates.
-- Wikimedia Commons links were checked through the Commons database. In Runs 1, 2 and 4 that means that each page exists, how many files it holds, and the captions and dates of single files. In Run 3 a script finished the check through the Commons API on 20 December 2026: each category's file count, parent categories and redirects, a search for every example without a category, and the date fields of up to 500 files per category; 158 of its 173 examples link a category. Nobody has looked at the photographs themselves.
+- Wikimedia Commons links were checked through the Commons database: that each page exists, how many files it holds, and the captions and dates of single files. On 20 December 2026 a script went over every run again through the Commons API: each category's file count, parent categories and redirects, the date fields of up to 500 files per category, and a search for every example without a Commons link. Run 1 now links a Commons page for 154 of its 178 examples, Run 2 for 137 of 144, Run 3 for 158 of 173 and Run 4 for all 82; the others say what was searched for. Nobody has looked at the photographs themselves.
 - What could not be found online is listed in each run's "Not documented online" chapter, and under each entry, with where to look instead.
 - Runs 1 to 3 cover buildings up to 1939, as they stood in the 1940s: no post-1945 work, no International Style glass boxes, Brutalism or prefab slabs. Run 4 covers villages as they were fought over in 1944–45.
 - Every art prompt keeps flags and insignia blank or blurred.

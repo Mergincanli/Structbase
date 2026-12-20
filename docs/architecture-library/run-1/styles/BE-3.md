@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Belgium | Medium | No |
 
-Data: the `BE-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A narrow, tall cut-stone front of three storeys stacked with pilasters and balustrades, ending in a sculpted gable shaped as a pediment, a scrolled gablet or the stern of a ship, crowned with statues, in an unbroken ring around a paved square.
@@ -80,15 +80,15 @@ The Brussels Baroque guildhouse is the *maison de corporation* (French) or *gild
 
 - **Le Cornet, Grand-Place 6, Brussels (Brussels-Capital Region)**. The boatmen's ship-stern gable, by Pastorana in 1697–1704, restored in 1885–1902 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
   - Maps: [Google Maps: Le Cornet, Grand-Place 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=Le+Cornet,+Grand-Place+6,+Bruxelles)
-  - Commons: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories)
+  - Commons: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories; 6 dated before 1946, the latest 1900)
   - Images: [Google Images: Grand-Place guildhouse Le Cornet Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+guildhouse+Le+Cornet+Bruxelles)
 - **Le Cygne, Grand-Place 9, Brussels (Brussels-Capital Region)**. A Louis XIV front rebuilt after 1695, possibly by Cornelis van Nerven (attribution uncertain), altered in 1720 and restored by Samyn in 1903–04 ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
   - Maps: [Google Maps: Le Cygne, Grand-Place 9, Bruxelles](https://www.google.com/maps/search/?api=1&query=Le+Cygne,+Grand-Place+9,+Bruxelles)
-  - Commons: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories)
+  - Commons: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories; 3 dated before 1946, the latest 1875)
   - Images: [Google Images: Grand-Place guildhouse Le Cygne Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+guildhouse+Le+Cygne+Bruxelles)
 - **House of the Dukes of Brabant, Grand-Place 13–19, Brussels (Brussels-Capital Region)**. One palace front over seven houses by De Bruyn, 1696–98, its restoration completed in 1892 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
   - Maps: [Google Maps: Maison des Ducs de Brabant, Grand-Place, Bruxelles](https://www.google.com/maps/search/?api=1&query=Maison+des+Ducs+de+Brabant,+Grand-Place,+Bruxelles)
-  - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views, dates not checked)
+  - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views; 57 dated before 1946, the latest 1945)
   - Images: [Google Images: Grand-Place Maison des Ducs de Brabant Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+Maison+des+Ducs+de+Brabant+Bruxelles)
 
 ## 12. Nano Banana 3 prompt

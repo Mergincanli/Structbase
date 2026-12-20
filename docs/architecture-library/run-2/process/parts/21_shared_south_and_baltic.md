@@ -78,15 +78,15 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
 
 - **Linescio, Valle Maggia (Ticino)**. A protected village of slab-roofed houses and stalls on terraces ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
   - Maps: {{MAPS: Linescio, Ticino}}
-  - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files) (pick photographs from before 1945)
+  - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
   - Images: {{IMAGES: tetto in piode Linescio}}
 - **Sonogno, Valle Verzasca (Ticino)**. On Ticino's 2017 list of villages with subsidised slab roofs ([Ticino directive](https://m4.ti.ch/fileadmin/DT/temi/puc_paesaggi_edifici_impianti_protetti/tetti_piode/Direttiva_contributi_tetti_materiale_tradizionale.pdf)).
   - Maps: {{MAPS: Sonogno, Ticino}}
-  - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; some dated 1934) (pick photographs from before 1945)
+  - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; 5 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: {{IMAGES: tetti in piode Sonogno}}
 - **Via Briona, Domodossola (Piedmont, Italy)**. The Italian side in a town: a street of houses with "tetti in piode" ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
   - Maps: {{MAPS: Via Briona, Domodossola}}
-  - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects) (pick photographs from before 1945)
+  - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects; none dated before 1946) · [Commons: Historical images of Domodossola](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Domodossola) (subcategory, 24 files, old views by its title) · [Commons: History of Domodossola](https://commons.wikimedia.org/wiki/Category:History_of_Domodossola) (subcategory, 5 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: tetti in piode Via Briona Domodossola}}
 
 #### 12. Nano Banana 3 prompt
@@ -177,11 +177,11 @@ Giuseppe Pioda and Domenico Fontana (fields 4 and 6) ([it.wikipedia: Piazza Gran
 
 - **Piazza Grande, Locarno (Ticino)**. Arcaded fronts altered or rebuilt between the 16th and the 20th century ([it.wikipedia: Piazza Grande](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno))) on a porticoed line documented from the 16th century ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
   - Maps: {{MAPS: Piazza Grande, Locarno}}
-  - Commons: [Commons: Piazza Grande (Locarno)](https://commons.wikimedia.org/wiki/Category:Piazza_Grande_%28Locarno%29) (category, 72 files, 3 subcategories) (pick photographs from before 1945)
+  - Commons: [Commons: Piazza Grande (Locarno)](https://commons.wikimedia.org/wiki/Category:Piazza_Grande_%28Locarno%29) (category, 72 files, 3 subcategories; 9 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: portici Piazza Grande Locarno}}
 - **Piazza Mercato, Domodossola (Piedmont, Italy)**. A trapezoid of 15th-century arcades, open since its town hall was pulled down in 1805 for Napoleon's Simplon road ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)); italia.it calls it a "pentagonal square" ([italia.it: Domodossola market square](https://www.italia.it/en/piedmont/domodossola/market-square-domodossola)).
   - Maps: {{MAPS: Piazza Mercato, Domodossola}}
-  - Commons: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files, none dated before 1946)
+  - Commons: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files; none dated before 1946)
   - Images: {{IMAGES: portici Piazza Mercato Domodossola}}
 
 #### 12. Nano Banana 3 prompt
@@ -270,15 +270,15 @@ Carl Schwatlo with Wilhelm Tuckermann, and J. W. Schwedler for the iron dome: th
 
 - **Former Prussian Royal Post, Stettin (Szczecin, West Pomerania)**. Between the Port Gate and the Royal Bastion, still a post office ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)).
   - Maps: {{MAPS: Former Prussian Royal Post, Szczecin}}
-  - Commons: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; check it is this building) (pick photographs from before 1945)
+  - Commons: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; none dated before 1946; check it is this building) (pick photographs from before 1945)
   - Images: {{IMAGES: Prussian red-brick post office Szczecin}}
 - **Main station, Danzig (Gdańsk Główny, Pomerania)**. Restored after 1945 and in 2017–2023, so not clean pre-war fabric ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
   - Maps: {{MAPS: Gdańsk Główny, Gdańsk}}
-  - Commons: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 115 files) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
+  - Commons: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 117 files; 7 dated before 1946, the latest 1914) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
   - Images: {{IMAGES: Danzig Hauptbahnhof red brick station}}
 - **Postfuhramt, Oranienburger Straße, Berlin-Mitte (Berlin)**. The yellow-clinker variant in North Italian early Renaissance dress ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)).
   - Maps: {{MAPS: Postfuhramt, Oranienburger Straße, Berlin}}
-  - Commons: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files, 16 dated 1839–1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
+  - Commons: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files; 16 dated before 1946, the latest 1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
   - Images: {{IMAGES: Postfuhramt Berlin}}
 
 #### 12. Nano Banana 3 prompt
@@ -375,15 +375,15 @@ The Wolgaster Actien-Gesellschaft für Holzbearbeitung: Villa Undine and Herings
 
 - **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
   - Maps: {{MAPS: Delbrückstraße 5, Heringsdorf}}
-  - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files) (pick photographs from before 1945)
+  - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Bäderarchitektur Villa Oechsler Heringsdorf}}
 - **Kaiser-Wilhelm-Brücke, Heringsdorf (Usedom)**. The 1893 pier, gone since 1958; its drawings are in the Landesarchiv Greifswald, and today's pier of 1995 stands about 50 m away ([Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)).
   - Maps: {{MAPS: Seebrücke Heringsdorf, Heringsdorf}}
-  - Commons: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files, 31 dated 1839–1945) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
+  - Commons: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files; 25 dated before 1946, the latest 1929) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
   - Images: {{IMAGES: Kaiser-Wilhelm-Brücke Heringsdorf 1930}}
 - **Villa, ul. Nowowiejska 16, Wisełka (Wolin island, West Pomerania)**. About 1900, on the Polish register with its layout and décor kept ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
   - Maps: {{MAPS: Nowowiejska 16, Wisełka}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Wisełka willa Nowowiejska 16".
+  - Commons: [Commons: 16 Nowowiejska Street in Wisełka](https://commons.wikimedia.org/wiki/Category:16_Nowowiejska_Street_in_Wise%C5%82ka) (category, 5 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: willa Wisełka Nowowiejska}}
 
 #### 12. Nano Banana 3 prompt

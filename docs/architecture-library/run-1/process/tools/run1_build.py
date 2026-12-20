@@ -85,6 +85,10 @@ def sections(part, problems, code):
                 break
         secs[f] = part[start:nxt].strip() if nxt else part[start:].strip()
         pos = start
+    # The pair heading that opens the next pair (a bold line such as "**Germany and Switzerland**")
+    # sits after the last field of the entry before it: keep it out of that field (fixed 20 Dec 2026).
+    last = FIELDS[-1]
+    secs[last] = re.sub(r'(\n\s*\*\*[^*:\n]+\*\*\s*)+$', '', secs[last]).strip()
     return secs
 
 

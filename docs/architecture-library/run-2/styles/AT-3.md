@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Austria | Medium | Rank 7 |
 
-Data: the `AT-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `AT-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Brick housing blocks of three to five storeys wrapped round large planted courtyards and reached from the street only through great arched gates, with towers, flagpoles, loggias and ceramic art on the fronts ([Wien Geschichte Wiki: Wohnbaupolitik](https://www.geschichtewiki.wien.gv.at/Wohnbaupolitik_des_%22Roten_Wien%22); [Wikipedia (de): Karl-Marx-Hof](https://de.wikipedia.org/wiki/Karl-Marx-Hof); [wien.info: 100 years of Red Vienna](https://www.wien.info/en/art-culture/red-vienna/100-years-of-red-vienna-337622)).
@@ -82,15 +82,15 @@ Vienna, 1919 to 1934. The Social Democrats won the city council on 4 May 1919, a
 
 - **Karl-Marx-Hof (the Heiligenstädter Hof from 1935), Heiligenstädter Straße 82–92, Vienna (19th district, Döbling)**. Ehn's superblock of 1927–30 ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)); bomb damage of 1945 repaired in the 1950s (field 8).
   - Maps: [Google Maps: Karl-Marx-Hof, Heiligenstädter Straße 82, Wien](https://www.google.com/maps/search/?api=1&query=Karl-Marx-Hof,+Heiligenst%C3%A4dter+Stra%C3%9Fe+82,+Wien)
-  - Commons: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files, two dated before 1946, of 1899 and about 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
+  - Commons: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files; 2 dated before 1946, the latest 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
   - Images: [Google Images: Gemeindebau Karl-Marx-Hof Wien](https://www.google.com/search?tbm=isch&q=Gemeindebau+Karl-Marx-Hof+Wien)
 - **Reumannhof, Margaretengürtel 100–110, Vienna (5th district, Margareten)**. Gessner's symmetrical superblock of 1924–26 ([Wien Geschichte Wiki: Reumannhof](https://www.geschichtewiki.wien.gv.at/Reumannhof)); damage of 1945 not checked.
   - Maps: [Google Maps: Margaretengürtel 100, Wien](https://www.google.com/maps/search/?api=1&query=Margareteng%C3%BCrtel+100,+Wien)
-  - Commons: [Commons: Reumannhof](https://commons.wikimedia.org/wiki/Category:Reumannhof) (category, 28 files, none dated before 1946 in their metadata)
+  - Commons: [Commons: Reumannhof](https://commons.wikimedia.org/wiki/Category:Reumannhof) (category, 28 files; none dated before 1946)
   - Images: [Google Images: Gemeindebau Reumannhof Margaretengürtel Wien](https://www.google.com/search?tbm=isch&q=Gemeindebau+Reumannhof+Margareteng%C3%BCrtel+Wien)
 - **Rabenhof, Rabengasse and Baumgasse, Vienna (3rd district, Landstraße)**. Schmid and Aichinger's court of 1925–28 ([Wien Geschichte Wiki: Rabenhof](https://www.geschichtewiki.wien.gv.at/Rabenhof)), at Rabengasse 1–9 and 2–12 and Baumgasse 37–41 by the city's plate ([City of Vienna plate: Rabenhof](https://www.digital.wienbibliothek.at/download/pdf/2581112.pdf)), not Baumgasse 29–41 as round 1 had it; restored in 1947–50.
   - Maps: [Google Maps: Rabenhof, Rabengasse, Wien](https://www.google.com/maps/search/?api=1&query=Rabenhof,+Rabengasse,+Wien)
-  - Commons: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files, none dated before 1946 in their metadata; pick photographs from before 1945)
+  - Commons: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Gemeindebau Rabenhof Wien](https://www.google.com/search?tbm=isch&q=Gemeindebau+Rabenhof+Wien)
 
 ## 12. Nano Banana 3 prompt

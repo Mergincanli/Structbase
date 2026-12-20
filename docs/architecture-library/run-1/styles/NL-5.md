@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Netherlands | Medium | No |
 
-Data: the `NL-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Flat brick fronts with horseshoe and segmental arches whose fields are filled with hand-painted tiles, wrought-iron grilles and a tiled bay window, and at civic scale a block of "enormous brick walls" under a 40 m clock tower ([RM 505324: Van Eeghenstraat 68](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324); [Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)).
@@ -83,19 +83,19 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
 
 - **Beurs van Berlage, Damrak 277, Amsterdam (Noord-Holland)**. The rationalist civic block with its clock tower, built 1896–1903 ([Bluffton: Beurs van Berlage](https://homepages.bluffton.edu/~Sullivanm/netherlands/amsterdam/berlage/beurs.html)), completed 1898–1903 by another account ([archiweb: Beurs van Berlage](https://archiweb.cz/en/b/amsterodamska-komoditni-burza-beurs-van-berlage-de-niuewe-beurs-te-amsterdam)); its glazed interior brick was restored in 2017 ([Wienerberger](https://www.wienerberger.nl/en/glazed-bricks/let-berlage-shine-beurs-van-berlage.html)).
   - Maps: [Google Maps: Beurs van Berlage, Damrak 277, Amsterdam](https://www.google.com/maps/search/?api=1&query=Beurs+van+Berlage,+Damrak+277,+Amsterdam)
-  - Commons: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories)
+  - Commons: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories; 19 dated before 1946, the latest 1945) · [Commons: History of the Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:History_of_the_Beurs_van_Berlage) (subcategory, 9 files, old views by its title) · [Commons: Historical images of Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Beurs_van_Berlage) (subcategory, 166 files, old views by its title)
   - Images: [Google Images: Berlage rationalism Beurs van Berlage Amsterdam](https://www.google.com/search?tbm=isch&q=Berlage+rationalism+Beurs+van+Berlage+Amsterdam)
 - **Van Eeghenstraat 68, Amsterdam (Noord-Holland)**. The left half of a double villa by J. Herman, 1900–01, which the register calls transitional architecture with Art Nouveau influence ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
   - Maps: [Google Maps: Van Eeghenstraat 68, Amsterdam](https://www.google.com/maps/search/?api=1&query=Van+Eeghenstraat+68,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Eeghenstraat 68".
+  - Commons: none found: no Commons category for this place turned up in a search for "Van Eeghenstraat 68" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Nieuwe Kunst Van Eeghenstraat Amsterdam](https://www.google.com/search?tbm=isch&q=Nieuwe+Kunst+Van+Eeghenstraat+Amsterdam)
 - **Onnastraat 14, Steenwijk (Overijssel)**. A small house in "eenvoudige art nouveau stijl" (simple Art Nouveau), first stone laid 14 September 1907 ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
   - Maps: [Google Maps: Onnastraat 14, Steenwijk](https://www.google.com/maps/search/?api=1&query=Onnastraat+14,+Steenwijk)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Onnastraat Steenwijk".
+  - Commons: none found: no Commons category for this place turned up in a search for "Onnastraat Steenwijk" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: jugendstil Onnastraat Steenwijk](https://www.google.com/search?tbm=isch&q=jugendstil+Onnastraat+Steenwijk)
 - **Hembrugstraat 342–346, Amsterdam (Noord-Holland)**. A rationalist Patrimonium housing block of 1918–19; architect not named ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
   - Maps: [Google Maps: Hembrugstraat 342, Amsterdam](https://www.google.com/maps/search/?api=1&query=Hembrugstraat+342,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hembrugstraat Amsterdam".
+  - Commons: [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: rationalisme Hembrugstraat Amsterdam](https://www.google.com/search?tbm=isch&q=rationalisme+Hembrugstraat+Amsterdam)
 
 ## 12. Nano Banana 3 prompt

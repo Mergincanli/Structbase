@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Small town and countryside | Picardy and Nord-Pas-de-Calais | 25 May to 4 June 1940 (round Dunkirk); September 1944 to 9 May 1945 (Dunkirk pocket) | Medium | No |
 
-Data: the `NPC-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NPC-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Small town and countryside
 
@@ -83,11 +83,11 @@ Autumn and winter palette (September 1944 to May 1945): grey floodwater and sky,
   - Images: [Google Images: Bergues 1944](https://www.google.com/search?tbm=isch&q=Bergues+1944)
 - **Cassel (Nord)**. Part-ruined from 1940 until Polish armour entered it unopposed on 6 September 1944 ([140th Field Regiment: Cassel](https://140th-field-regiment-ra-1940.co.uk/?p=820)); the brick Collégiale, the stone-fronted Hôtel de la Noble Cour and the Porte du Château of 1621 survive ([en.wikipedia: Cassel](https://en.wikipedia.org/wiki/Cassel,_Nord)).
   - Maps: [Google Maps: Cassel, Nord, France](https://www.google.com/maps/search/?api=1&query=Cassel,+Nord,+France)
-  - 1940s photos: [140th Field Regiment RA 1940: Cassel aftermath, 30th May 1940 onwards](https://140th-field-regiment-ra-1940.co.uk/?p=820) (regimental-history page, not an archive; captions of German photographs of Cassel's squares, one dated 30 May 1940; images not viewed)
+  - 1940s photos: [Commons: Cassel](https://commons.wikimedia.org/wiki/Category:Cassel) (category, 104 files and 16 subcategories; 16 dated before 1946, the latest 1928) · [Commons: Postcards of Cassel](https://commons.wikimedia.org/wiki/Category:Postcards_of_Cassel) (subcategory, 19 files, old views by its title) · [140th Field Regiment RA 1940: Cassel aftermath, 30th May 1940 onwards](https://140th-field-regiment-ra-1940.co.uk/?p=820) (regimental-history page, not an archive; captions of German photographs of Cassel's squares, one dated 30 May 1940; images not viewed)
   - Images: [Google Images: Cassel 1940](https://www.google.com/search?tbm=isch&q=Cassel+1940)
 - **Hondschoote (Nord)**. Its church tower, town hall and Noordmeulen post mill (worked until 1959) stood in the 1940s and stand today; neither Wikipedia article records a wartime event there ([fr.wikipedia: Hondschoote](https://fr.wikipedia.org/wiki/Hondschoote); [en.wikipedia: Hondschoote](https://en.wikipedia.org/wiki/Hondschoote)).
   - Maps: [Google Maps: Hondschoote, Nord, France](https://www.google.com/maps/search/?api=1&query=Hondschoote,+Nord,+France)
-  - 1940s photos: none verified online. Look up yourself: Commons category "Hondschoote" (found in a search, never opened); IWM series F (France, 1940).
+  - 1940s photos: [Commons: Hondschoote](https://commons.wikimedia.org/wiki/Category:Hondschoote) (category, 28 files and 7 subcategories; 2 dated before 1946, the latest 1890) · For wartime photographs, look up yourself: IWM series F (France, 1940).
   - Images: [Google Images: Hondschoote 1944](https://www.google.com/search?tbm=isch&q=Hondschoote+1944)
 
 ## 10. Nano Banana 3 prompt
@@ -132,4 +132,8 @@ Type-specific sources, most important first; the country-wide lines in fields 3,
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › Picardy and Nord-Pas-de-Calais](../12_not-documented-online.md#picardy-and-nord-pas-de-calais).
+What the research could not find for this entry, and where to look instead:
+
+- **Photographs.** None was viewed. Commons categories found in searches but never opened: "1940 in Nord", "Albert (Somme)" and "Historical images of Boulogne-sur-Mer" ("Hondschoote" was read through the Commons database on 20 December 2026 and is now linked in NPC-1); a stock-library copy of a 1940 German photograph of flooding at Bergues was also found and not opened. Look in Library and Archives Canada (Department of National Defence photographs) for Boulogne, Calais and Cap Gris-Nez in September 1944, the Bundesarchiv picture database and ECPAD for 1940 and the occupation, and IWM series F (1940) and B (1944–45).
+
+More gaps that apply here: [Not documented online › Picardy and Nord-Pas-de-Calais](../12_not-documented-online.md#picardy-and-nord-pas-de-calais).

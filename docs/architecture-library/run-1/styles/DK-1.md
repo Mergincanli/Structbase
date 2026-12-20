@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | No |
 
-Data: the `DK-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Long dark-red brick ranges striped with pale sandstone, crowned by rows of curved Dutch gables and gable dormers and by copper-clad towers and spires, with Børsen's twisted dragon-tail spire as the signature.
@@ -83,19 +83,19 @@ Christian IV may have designed Rosenborg himself (attribution uncertain) ([lex.d
 
 - **Jens Bangs Stenhus, Østerågade 9, Aalborg (North Jutland)**. A merchant's stone house of 1623–24 in brick with sandstone-framed openings, the most kit-sized example ([SLKS: Renæssance 2006](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarshefte/2006/renaissance06.pdf); [DAC: Renaissance](https://dac.dk/en/magazine/renaissance)); the sources mention no rebuilding.
   - Maps: [Google Maps: Jens Bangs Stenhus, Østerågade 9, Aalborg](https://www.google.com/maps/search/?api=1&query=Jens+Bangs+Stenhus,+%C3%98ster%C3%A5gade+9,+Aalborg)
-  - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files)
+  - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files; 5 dated before 1946, the latest 1909)
   - Images: [Google Images: Christian IV Renaissance Jens Bangs Stenhus Aalborg](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Jens+Bangs+Stenhus+Aalborg)
 - **Rosenborg, Kongens Have, Copenhagen (Capital Region)**. A summer house of 1606, given towers and bay windows in 1613–15 and an east stair tower in 1634 ([lex.dk: Rosenborg Slot](https://lex.dk/Rosenborg_Slot)); its present fabric could not be checked online.
   - Maps: [Google Maps: Rosenborg Slot, Copenhagen](https://www.google.com/maps/search/?api=1&query=Rosenborg+Slot,+Copenhagen)
-  - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files)
+  - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files; 6 dated before 1946, the latest 1922)
   - Images: [Google Images: Christian IV Renaissance Rosenborg Copenhagen](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Rosenborg+Copenhagen)
 - **Børsen, Slotsholmen, Copenhagen (Capital Region)**. Christian IV's exchange of 1619–40, re-faced in 1879–83, so its 1930s look is the re-faced one; it burned on 16 April 2024 and is being rebuilt to about 2029, so use photographs taken before the fire ([Wikipedia: Børsen](https://en.wikipedia.org/wiki/B%C3%B8rsen); [lex.dk: Børsen](https://lex.dk/B%C3%B8rsen)).
   - Maps: [Google Maps: Børsen, Slotsholmen, Copenhagen](https://www.google.com/maps/search/?api=1&query=B%C3%B8rsen,+Slotsholmen,+Copenhagen)
-  - Commons: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; check photo dates) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire)
+  - Commons: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; none dated before 1946) · [Commons: History of Børsen](https://commons.wikimedia.org/wiki/Category:History_of_B%C3%B8rsen) (subcategory, 28 files, old views by its title) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire; none dated before 1946)
   - Images: [Google Images: Christian IV Renaissance Børsen Copenhagen](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+B%C3%B8rsen+Copenhagen)
 - **Stavangergade 4 og 6, Østerbro, Copenhagen (Capital Region)**. A four-storey twin tenement of 1902 and 1907 by Philip Smidth, labelled *Rosenborgstil* ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)); its present state was not relayed.
   - Maps: [Google Maps: Stavangergade 4, Copenhagen](https://www.google.com/maps/search/?api=1&query=Stavangergade+4,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stavangergade".
+  - Commons: [Commons: Stavangergade](https://commons.wikimedia.org/wiki/Category:Stavangergade) (category, 6 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: Rosenborgstil Stavangergade Copenhagen](https://www.google.com/search?tbm=isch&q=Rosenborgstil+Stavangergade+Copenhagen)
 
 ## 12. Nano Banana 3 prompt

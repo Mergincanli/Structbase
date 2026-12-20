@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Netherlands | Medium | No |
 
-Data: the `NL-3` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-3` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A low, one- or two-storey wooden house of lapped green planks on a brick footing, its gable crowned by a white carved bell, neck or show gable with a twisted finial board at the peak ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf); [Hollandroute: Zaanse architectuur](https://www.hollandroute.nl/?p=1504)).
@@ -73,19 +73,19 @@ The Zaanstreek north-west of Amsterdam: Zaandam, Zaandijk, Koog aan de Zaan, Kro
 
 - **Noorderhoofdstraat 74, Krommenie (Noord-Holland)**. A wooden bell gable with a shell motif, dated 1786 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); its later history is not stated in the sources opened.
   - Maps: [Google Maps: Noorderhoofdstraat 74, Krommenie](https://www.google.com/maps/search/?api=1&query=Noorderhoofdstraat+74,+Krommenie)
-  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects)
+  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects; 11 dated before 1946, the latest 1945)
   - Images: [Google Images: Zaanse houtbouw klokgevel Krommenie](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+klokgevel+Krommenie)
 - **Hoogstraat 12, Koog aan de Zaan (Noord-Holland)**. An 18th-century house with a brick cornice front and wooden bell gables behind, Rijksmonument 39926 ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
   - Maps: [Google Maps: Hoogstraat 12, Koog aan de Zaan](https://www.google.com/maps/search/?api=1&query=Hoogstraat+12,+Koog+aan+de+Zaan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hoogstraat 12 Koog aan de Zaan".
+  - Commons: [Commons: Hoogstraat 12, Koog aan de Zaan](https://commons.wikimedia.org/wiki/Category:Hoogstraat_12,_Koog_aan_de_Zaan) (category, 5 files; 1 dated before 1946, the latest 1868) (pick photographs from before 1945)
   - Images: [Google Images: Zaans huis Hoogstraat Koog aan de Zaan](https://www.google.com/search?tbm=isch&q=Zaans+huis+Hoogstraat+Koog+aan+de+Zaan)
 - **Lagedijk 94, Zaandijk (Noord-Holland)**. A late-18th-century house with a carved door frame and fanlight ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); Lagedijk 80 nearby gained a Zaan room in 1830 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
   - Maps: [Google Maps: Lagedijk 94, Zaandijk](https://www.google.com/maps/search/?api=1&query=Lagedijk+94,+Zaandijk)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lagedijk Zaandijk".
+  - Commons: [Commons: Lagedijk, Zaandijk](https://commons.wikimedia.org/wiki/Category:Lagedijk,_Zaandijk) (category, 2 files and 4 subcategories; 2 dated before 1946, the latest 1868) (the street; no category for number 94 turned up; pick photographs from before 1945)
   - Images: [Google Images: Zaanse houtbouw Lagedijk Zaandijk](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+Lagedijk+Zaandijk)
 - **Zaanse Schans, Zaandam (Noord-Holland)**. Period houses and mills moved here in 1961–74, with only two mills on their own sites: right for single buildings, wrong as a 1930s street ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
   - Maps: [Google Maps: Zaanse Schans, Zaandam](https://www.google.com/maps/search/?api=1&query=Zaanse+Schans,+Zaandam)
-  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files)
+  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files; none dated before 1946)
   - Images: [Google Images: Zaanse houtbouw Zaanse Schans](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+Zaanse+Schans)
 
 ## 12. Nano Banana 3 prompt

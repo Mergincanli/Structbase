@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | The southern Netherlands and the Arnhem area | 17 September to 18 October 1944; Venray an empty front-line town all winter | Medium | No |
 
-Data: the `NL-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -77,15 +77,15 @@ Data: the `NL-3` row of [run4_village_types.csv](../run4_village_types.csv) and 
   - Images: [Google Images: Sint-Oedenrode 1944](https://www.google.com/search?tbm=isch&q=Sint-Oedenrode+1944)
 - **Son (Noord-Brabant)**. The landing village with the blown canal bridge; the town hall and old church tower survive ([nl.wikipedia: Son](https://nl.wikipedia.org/wiki/Son_(Nederland))).
   - Maps: [Google Maps: Son, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Son,+Noord-Brabant,+Netherlands)
-  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; dates not checked)
+  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946)
   - Images: [Google Images: Son 1944](https://www.google.com/search?tbm=isch&q=Son+1944)
 - **Overloon (Noord-Brabant)**. Destroyed in October 1944 and rebuilt, so what stands today is post-war ([DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php)).
   - Maps: [Google Maps: Overloon, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Overloon,+Noord-Brabant,+Netherlands)
-  - 1940s photos: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 9 of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 10 dated before 1946, the latest 1945)
   - Images: [Google Images: Overloon 1944](https://www.google.com/search?tbm=isch&q=Overloon+1944)
 - **Venray (Limburg)**. The empty front-line town of the winter, rebuilt to a 1948 plan that moved through traffic out of the core ([RCE report](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf)).
   - Maps: [Google Maps: Venray, Limburg, Netherlands](https://www.google.com/maps/search/?api=1&query=Venray,+Limburg,+Netherlands)
-  - 1940s photos: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; all of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; 28 dated before 1946, the latest 1945)
   - Images: [Google Images: Venray 1944](https://www.google.com/search?tbm=isch&q=Venray+1944)
 
 ## 10. Nano Banana 3 prompt

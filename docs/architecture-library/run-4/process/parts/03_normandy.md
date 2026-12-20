@@ -87,15 +87,15 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Images: {{IMAGES: Sainte-Mère-Église 1944}}
 - **Saint-Côme-du-Mont (Manche)**. A marsh-edge village at the north end of the Carentan causeway, whose stone spire was rebuilt after 1944 ([fr.wikipedia: Saint-Côme-du-Mont](https://fr.wikipedia.org/wiki/Saint-C%C3%B4me-du-Mont)).
   - Maps: {{MAPS: Saint-Côme-du-Mont, Manche, France}}
-  - 1940s photos: [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
+  - 1940s photos: [Commons: Saint-Côme-du-Mont](https://commons.wikimedia.org/wiki/Category:Saint-C%C3%B4me-du-Mont) (category, 20 files and 9 subcategories; none dated before 1946) · [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
   - Images: {{IMAGES: Saint-Côme-du-Mont 1944}}
 - **Carentan (Manche)**. The marsh bourg, with medieval arcaded houses and a Gothic church that survived its capture by the 101st Airborne in June 1944 ([fr.wikipedia: Carentan](https://fr.wikipedia.org/wiki/Carentan)).
   - Maps: {{MAPS: Carentan, Manche, France}}
-  - 1940s photos: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 7 of the first 10 dated 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
+  - 1940s photos: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 18 dated before 1946, the latest 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
   - Images: {{IMAGES: Carentan 1944}}
 - **Villers-Bocage (Calvados)**. An eastern market bourg, burned on 13 June and bombed on 30 June 1944, then rebuilt in the early 1950s ([en.wikipedia: Battle of Villers-Bocage](https://en.wikipedia.org/wiki/Battle_of_Villers-Bocage); [fr.wikipedia: Bocage normand](https://fr.wikipedia.org/wiki/Bocage_normand)).
   - Maps: {{MAPS: Villers-Bocage, Calvados, France}}
-  - 1940s photos: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 9 of the first 10 dated June 1944)
+  - 1940s photos: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 27 dated before 1946, the latest 1944)
   - Images: {{IMAGES: Villers-Bocage 1944}}
 
 #### 10. Nano Banana 3 prompt
@@ -221,7 +221,7 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Images: {{IMAGES: Buron Calvados 1944}}
 - **Tilly-sur-Seulles (Calvados)**. A Bessin-edge village heavily destroyed in fighting from 7 June 1944; its church, a chapel, the bridge and wash-houses survive ([fr.wikipedia: Tilly-sur-Seulles](https://fr.wikipedia.org/wiki/Tilly-sur-Seulles)).
   - Maps: {{MAPS: Tilly-sur-Seulles, Calvados, France}}
-  - 1940s photos: [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
+  - 1940s photos: [Commons: Tilly-sur-Seulles](https://commons.wikimedia.org/wiki/Category:Tilly-sur-Seulles) (category, 13 files and 7 subcategories; 9 dated before 1946, the latest 1944) · [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
   - Images: {{IMAGES: Tilly-sur-Seulles 1944}}
 - **Trévières (Calvados)**. The largest village behind Omaha, about 800 people, damaged by naval and artillery fire before 10 June 1944 ([Omaha Beachhead, ch. 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html)); manor-farms such as Douville stand nearby ([fr.wikipedia: Ferme-manoir de Douville](https://fr.wikipedia.org/wiki/Ferme-manoir_de_Douville)).
   - Maps: {{MAPS: Trévières, Calvados, France}}
@@ -347,11 +347,11 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
 
 - **Orbec (Calvados)**. The best surviving Auge bourg, hardly damaged in 1944, with its paved main street, timber houses and carriage doorways intact ([Orbec heritage study](https://www.culture.gouv.fr/Media/medias-creation-rapide/Etude-prealable-pour-le-classement-en-SPR-de-la-commune-d-Orbec_presentation.pdf)).
   - Maps: {{MAPS: Orbec, Calvados, France}}
-  - 1940s photos: none verified online. Look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
+  - 1940s photos: [Commons: Orbec](https://commons.wikimedia.org/wiki/Category:Orbec) (category, 16 files and 3 subcategories; 2 dated before 1946, the latest 1920) · For wartime photographs, look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
   - Images: {{IMAGES: Orbec 1944}}
 - **Lisieux (Calvados)**. The carved-timber town as it was before the bombing of 6–7 June 1944, and its two-thirds ruin afterwards ([fr.wikipedia: Lisieux](https://fr.wikipedia.org/wiki/Lisieux)).
   - Maps: {{MAPS: Lisieux, Calvados, France}}
-  - 1940s photos: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; all of the first 10 dated 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
+  - 1940s photos: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; 11 dated before 1946, the latest 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
   - Images: {{IMAGES: Lisieux 1944}}
 - **Pont-l'Évêque (Calvados)**. A Touques valley town, 65 per cent destroyed by the time it was liberated on 24 August 1944 ([fr.wikipedia: Pont-l'Évêque](https://fr.wikipedia.org/wiki/Pont-l'%C3%89v%C3%AAque_(Calvados))).
   - Maps: {{MAPS: Pont-l'Évêque, Calvados, France}}
@@ -359,7 +359,7 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Images: {{IMAGES: Pont-l'Évêque 1944}}
 - **Vimoutiers (Orne)**. The Orne Auge bourg bombed almost flat in 1944, only its church left, then liberated on 22 August ([fr.wikipedia: Vimoutiers](https://fr.wikipedia.org/wiki/Vimoutiers)).
   - Maps: {{MAPS: Vimoutiers, Orne, France}}
-  - 1940s photos: none verified online. Look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
+  - 1940s photos: [Commons: Vimoutiers](https://commons.wikimedia.org/wiki/Category:Vimoutiers) (category, 30 files and 8 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Postcards of Vimoutiers](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vimoutiers) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
   - Images: {{IMAGES: Vimoutiers 1944}}
 
 #### 10. Nano Banana 3 prompt

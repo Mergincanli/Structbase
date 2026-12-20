@@ -78,15 +78,15 @@ The German Rhineland was fought over from the first breach of the Westwall in Se
 
 - **Vossenack (North Rhine-Westphalia)**. The ridge street village above the Kall, attacked on 2 November 1944 and almost entirely destroyed by February 1945; today's village is rebuilt ([Liberation Route: Vossenack church](https://luxembourg.liberationroute.com/pois/244/church-vossenack)).
   - Maps: [Google Maps: Vossenack, Hürtgenwald, Germany](https://www.google.com/maps/search/?api=1&query=Vossenack,+H%C3%BCrtgenwald,+Germany)
-  - 1940s photos: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 3 of the first 10 dated 1944–45)
+  - 1940s photos: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 19 dated before 1946, the latest 1945)
   - Images: [Google Images: Vossenack 1944](https://www.google.com/search?tbm=isch&q=Vossenack+1944)
 - **Eicherscheid (North Rhine-Westphalia)**. Its 19 listed half-timbered Winkelhof farms make it, on the researcher's reading, the best surviving model of the type ([Simmerath list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Simmerath)); its own 1944–45 events are not recorded, but neighbouring Kesternich was attacked on 13–15 December 1944 ([MacDonald ch. 26](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-26.html)).
   - Maps: [Google Maps: Eicherscheid, Simmerath, Germany](https://www.google.com/maps/search/?api=1&query=Eicherscheid,+Simmerath,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
+  - 1940s photos: [Commons: Eicherscheid (Simmerath)](https://commons.wikimedia.org/wiki/Category:Eicherscheid_%28Simmerath%29) (category, 104 files and 12 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
   - Images: [Google Images: Eicherscheid 1944](https://www.google.com/search?tbm=isch&q=Eicherscheid+1944)
 - **Höfen (North Rhine-Westphalia)**. The best hedge village: nine listed house-and-hedge units, with a 1938 bunker and 1944 field positions in the village ([Höfen list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%B6fen)).
   - Maps: [Google Maps: Höfen, Monschau, Germany](https://www.google.com/maps/search/?api=1&query=H%C3%B6fen,+Monschau,+Germany)
-  - 1940s photos: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files, 4 dated to the 1940s; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
+  - 1940s photos: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files; 4 dated before 1946, the latest 1944; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
   - Images: [Google Images: Höfen Monschau 1944](https://www.google.com/search?tbm=isch&q=H%C3%B6fen+Monschau+1944)
 
 ### 10. Nano Banana 3 prompt
@@ -192,11 +192,11 @@ Further country-wide sources are cited in place; the common chapter lists them.
   - Images: [Google Images: Jülich 1945](https://www.google.com/search?tbm=isch&q=J%C3%BClich+1945)
 - **Goch (North Rhine-Westphalia)**. The Lower Rhine town ringed by an outer and an inner ditch, taken street by street in February 1945 ([Stacey ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html)).
   - Maps: [Google Maps: Goch, Kreis Kleve, Germany](https://www.google.com/maps/search/?api=1&query=Goch,+Kreis+Kleve,+Germany)
-  - 1940s photos: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; all of the first 10 dated 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; Reichswald, Kleve and Goch, February 1945)
+  - 1940s photos: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; 17 dated before 1946, the latest 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; 75 dated before 1946, the latest 1945; Reichswald, Kleve and Goch, February 1945)
   - Images: [Google Images: Goch 1945](https://www.google.com/search?tbm=isch&q=Goch+1945)
 - **Kalkar (North Rhine-Westphalia)**. The T-house variant: the Hanselaer farm survives intact with its outbuildings ([KuLaDig: Hanselaer farm](https://www.kuladig.de/Objektansicht/Drucken/O-49305-20120605-7)), in a town hit far less than Kleve or Goch.
   - Maps: [Google Maps: Kalkar, Kreis Kleve, Germany](https://www.google.com/maps/search/?api=1&query=Kalkar,+Kreis+Kleve,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
+  - 1940s photos: [Commons: Kalkar](https://commons.wikimedia.org/wiki/Category:Kalkar) (category, 5 files and 14 subcategories; none dated before 1946) · [Commons: History of Kalkar](https://commons.wikimedia.org/wiki/Category:History_of_Kalkar) (subcategory, 21 files, old views by its title) · [Commons: Rathaus Kalkar](https://commons.wikimedia.org/wiki/Category:Rathaus_Kalkar) (category, 47 files; 5 dated before 1946, the latest 1915) (the town and its town hall) · For wartime photographs, look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
   - Images: [Google Images: Kalkar 1945](https://www.google.com/search?tbm=isch&q=Kalkar+1945)
 
 ### 10. Nano Banana 3 prompt
@@ -299,19 +299,19 @@ Further country-wide sources are cited in place; the common chapter lists them.
 
 - **Remagen (Rhineland-Palatinate)**. The rendered promenade and railway town at the west end of the bridge, shelled until 17 March 1945 ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)).
   - Maps: [Google Maps: Remagen, Landkreis Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Remagen,+Landkreis+Ahrweiler,+Germany)
-  - 1940s photos: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 8 of the first 10 dated 1940s) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories)
+  - 1940s photos: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 17 dated before 1946, the latest 1945) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories; 41 dated before 1946, the latest 1945)
   - Images: [Google Images: Remagen 1945](https://www.google.com/search?tbm=isch&q=Remagen+1945)
 - **Erpel (Rhineland-Palatinate)**. The best-kept wine-town core, with three-storey half-timbered houses on the market, at the bridge's east end ([Erpel list](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Erpel)).
   - Maps: [Google Maps: Erpel, Landkreis Neuwied, Germany](https://www.google.com/maps/search/?api=1&query=Erpel,+Landkreis+Neuwied,+Germany)
-  - 1940s photos: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; all of the first 10 dated 1940s)
+  - 1940s photos: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; 11 dated before 1946, the latest 1945)
   - Images: [Google Images: Erpel 1945](https://www.google.com/search?tbm=isch&q=Erpel+1945)
 - **Linz am Rhein (Rhineland-Palatinate)**. Three-storey half-timbered houses, partly slate-hung, round the market place ([Linz list](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Linz_am_Rhein)).
   - Maps: [Google Maps: Linz am Rhein, Landkreis Neuwied, Germany](https://www.google.com/maps/search/?api=1&query=Linz+am+Rhein,+Landkreis+Neuwied,+Germany)
-  - 1940s photos: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files, all dated 1941; the town before any damage)
+  - 1940s photos: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files; 9 dated before 1946, the latest 1941; the town before any damage)
   - Images: [Google Images: Linz am Rhein 1945](https://www.google.com/search?tbm=isch&q=Linz+am+Rhein+1945)
 - **Ahrweiler (Rhineland-Palatinate)**. The walled red-wine town of the Ahr, with a four-storey half-timbered house on its market place ([Ahrweiler](https://de.wikipedia.org/wiki/Ahrweiler)).
   - Maps: [Google Maps: Ahrweiler, Bad Neuenahr-Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Ahrweiler,+Bad+Neuenahr-Ahrweiler,+Germany)
-  - 1940s photos: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 5 dated 1930s to 1940s)
+  - 1940s photos: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 6 dated before 1946, the latest 1940)
   - Images: [Google Images: Ahrweiler 1945](https://www.google.com/search?tbm=isch&q=Ahrweiler+1945)
 
 ### 10. Nano Banana 3 prompt
@@ -423,19 +423,19 @@ For a country house, this field covers features in the grounds.
 
 - **Schloss Rimburg (North Rhine-Westphalia)**. The moated German outpost on the Wurm at Übach-Palenberg in October 1944, now private ([KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527)).
   - Maps: [Google Maps: Schloss Rimburg, Übach-Palenberg, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Rimburg,+%C3%9Cbach-Palenberg,+Germany)
-  - 1940s photos: none verified online. Look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
+  - 1940s photos: [Commons: Schloss Rimburg](https://commons.wikimedia.org/wiki/Category:Schloss_Rimburg) (category, 31 files; none dated before 1946) · For wartime photographs, look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
   - Images: [Google Images: Schloss Rimburg 1944](https://www.google.com/search?tbm=isch&q=Schloss+Rimburg+1944)
 - **Schloss Merode (North Rhine-Westphalia)**. The Flemish Renaissance brick house at Langerwehe, largely destroyed and rebuilt simpler, so today's roofline is not that of 1944 ([KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19)).
   - Maps: [Google Maps: Schloss Merode, Langerwehe, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Merode,+Langerwehe,+Germany)
-  - 1940s photos: [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
+  - 1940s photos: [Commons: Schloss Merode](https://commons.wikimedia.org/wiki/Category:Schloss_Merode) (category, 32 files; 7 dated before 1946, the latest 1915) · [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
   - Images: [Google Images: Schloss Merode 1944](https://www.google.com/search?tbm=isch&q=Schloss+Merode+1944)
 - **Schloss Moyland (North Rhine-Westphalia)**. The neo-Gothic red-brick house at Bedburg-Hau, taken intact in February 1945, a ruin after 1956 and reopened in 1997 ([Museum Schloss Moyland](https://moyland.de/en/castle-and-garden/castle/)).
   - Maps: [Google Maps: Schloss Moyland, Bedburg-Hau, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Moyland,+Bedburg-Hau,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
+  - 1940s photos: [Commons: Exterior of Schloss Moyland](https://commons.wikimedia.org/wiki/Category:Exterior_of_Schloss_Moyland) (category, 80 files; 2 dated before 1946, the latest 1909) (the castle's exterior views) · For wartime photographs, look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
   - Images: [Google Images: Schloss Moyland 1945](https://www.google.com/search?tbm=isch&q=Schloss+Moyland+1945)
 - **Schloss Trips (North Rhine-Westphalia)**. The best-described layout, still on its four islands at Geilenkirchen ([Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips)).
   - Maps: [Google Maps: Schloss Trips, Geilenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Trips,+Geilenkirchen,+Germany)
-  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
+  - 1940s photos: [Commons: Schloss Trips](https://commons.wikimedia.org/wiki/Category:Schloss_Trips) (category, 36 files and 1 subcategory; 9 dated before 1946, the latest 1916) · For wartime photographs, look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
   - Images: [Google Images: Schloss Trips 1944](https://www.google.com/search?tbm=isch&q=Schloss+Trips+1944)
 
 ### 10. Nano Banana 3 prompt

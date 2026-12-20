@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | No |
 
-Data: the `DK-7` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-7` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Long, smooth blocks of red or yellow brick or grey render with one plain window repeated across dozens of even bays, a low tile roof over a deep cornice, quoins at the corners and one monumental gateway into a garden courtyard.
@@ -77,19 +77,19 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
 
 - **Hornbækhus, Borups Allé 10, Copenhagen (Capital Region)**. Kay Fisker's block of 1922–23 between Borups Allé, Åboulevard, Hornbækgade and Skotterupgade, listed in 1983 ([Wikipedia: Hornbækhus](https://en.wikipedia.org/wiki/Hornb%C3%A6khus)); Borups Allé 10 is one doorway, and the listing suggests original fabric (Inference).
   - Maps: [Google Maps: Hornbækhus, Borups Allé 10, Copenhagen](https://www.google.com/maps/search/?api=1&query=Hornb%C3%A6khus,+Borups+All%C3%A9+10,+Copenhagen)
-  - Commons: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files)
+  - Commons: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files; none dated before 1946)
   - Images: [Google Images: Nordic Classicism Hornbækhus Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Hornb%C3%A6khus+Copenhagen)
 - **Ved Classens Have, Classensgade 52–68, Østerbro, Copenhagen (Capital Region)**. The block of 1924–25 in "meget enkel og stram nyklassicisme" (very simple and strict neoclassicism) ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)); later alterations were not checked.
   - Maps: [Google Maps: Classensgade 52, Copenhagen](https://www.google.com/maps/search/?api=1&query=Classensgade+52,+Copenhagen)
-  - Commons: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
+  - Commons: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; none dated before 1946; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
   - Images: [Google Images: Nordic Classicism Ved Classens Have Classensgade](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Ved+Classens+Have+Classensgade)
 - **Politigården, Polititorvet, Copenhagen (Capital Region)**. The civic showpiece: excavation began in August 1918, the foundation stone was laid on 6 November 1920 and the building was inaugurated on 30 March 1924; the main entrance is on Polititorvet, another on Otto Mønsteds Gade, no street number was relayed, and later alterations were not checked ([Københavns Politi: Folder Politigården](https://politi.dk/-/media/mediefiler/kbh/dokumenter/historie/folder-politig%C3%A5rden.pdf)).
   - Maps: [Google Maps: Politigården, Polititorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=Politig%C3%A5rden,+Polititorvet,+Copenhagen)
-  - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters)
+  - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters; 3 dated before 1946, the latest 1924)
   - Images: [Google Images: Nordic Classicism Politigården Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Politig%C3%A5rden+Copenhagen)
 - **Faaborg Museum, Faaborg (Southern Denmark)**. Carl Petersen's museum of 1912–15 ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)); its street address and later alterations were not relayed.
   - Maps: [Google Maps: Faaborg Museum, Faaborg](https://www.google.com/maps/search/?api=1&query=Faaborg+Museum,+Faaborg)
-  - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories)
+  - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
   - Images: [Google Images: Nordic Classicism Faaborg Museum](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Faaborg+Museum)
 
 ## 12. Nano Banana 3 prompt

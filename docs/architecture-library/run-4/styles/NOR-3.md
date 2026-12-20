@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village and bourg | Normandy, including the bocage | Bombing of 6–7 June 1944; retreat of late August 1944 | Medium | No |
 
-Data: the `NOR-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NOR-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village and bourg
 
@@ -81,11 +81,11 @@ Data: the `NOR-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Orbec (Calvados)**. The best surviving Auge bourg, hardly damaged in 1944, with its paved main street, timber houses and carriage doorways intact ([Orbec heritage study](https://www.culture.gouv.fr/Media/medias-creation-rapide/Etude-prealable-pour-le-classement-en-SPR-de-la-commune-d-Orbec_presentation.pdf)).
   - Maps: [Google Maps: Orbec, Calvados, France](https://www.google.com/maps/search/?api=1&query=Orbec,+Calvados,+France)
-  - 1940s photos: none verified online. Look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
+  - 1940s photos: [Commons: Orbec](https://commons.wikimedia.org/wiki/Category:Orbec) (category, 16 files and 3 subcategories; 2 dated before 1946, the latest 1920) · For wartime photographs, look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
   - Images: [Google Images: Orbec 1944](https://www.google.com/search?tbm=isch&q=Orbec+1944)
 - **Lisieux (Calvados)**. The carved-timber town as it was before the bombing of 6–7 June 1944, and its two-thirds ruin afterwards ([fr.wikipedia: Lisieux](https://fr.wikipedia.org/wiki/Lisieux)).
   - Maps: [Google Maps: Lisieux, Calvados, France](https://www.google.com/maps/search/?api=1&query=Lisieux,+Calvados,+France)
-  - 1940s photos: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; all of the first 10 dated 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
+  - 1940s photos: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; 11 dated before 1946, the latest 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
   - Images: [Google Images: Lisieux 1944](https://www.google.com/search?tbm=isch&q=Lisieux+1944)
 - **Pont-l'Évêque (Calvados)**. A Touques valley town, 65 per cent destroyed by the time it was liberated on 24 August 1944 ([fr.wikipedia: Pont-l'Évêque](https://fr.wikipedia.org/wiki/Pont-l'%C3%89v%C3%AAque_(Calvados))).
   - Maps: [Google Maps: Pont-l'Évêque, Calvados, France](https://www.google.com/maps/search/?api=1&query=Pont-l%27%C3%89v%C3%AAque,+Calvados,+France)
@@ -93,7 +93,7 @@ Data: the `NOR-3` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Pont-l'Évêque 1944](https://www.google.com/search?tbm=isch&q=Pont-l%27%C3%89v%C3%AAque+1944)
 - **Vimoutiers (Orne)**. The Orne Auge bourg bombed almost flat in 1944, only its church left, then liberated on 22 August ([fr.wikipedia: Vimoutiers](https://fr.wikipedia.org/wiki/Vimoutiers)).
   - Maps: [Google Maps: Vimoutiers, Orne, France](https://www.google.com/maps/search/?api=1&query=Vimoutiers,+Orne,+France)
-  - 1940s photos: none verified online. Look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
+  - 1940s photos: [Commons: Vimoutiers](https://commons.wikimedia.org/wiki/Category:Vimoutiers) (category, 30 files and 8 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Postcards of Vimoutiers](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vimoutiers) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
   - Images: [Google Images: Vimoutiers 1944](https://www.google.com/search?tbm=isch&q=Vimoutiers+1944)
 
 ## 10. Nano Banana 3 prompt

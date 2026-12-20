@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Austria and Czechia | Medium | No |
 
-Data: the `ATCZ-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ATCZ-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A row of tiny chimneyless whitewashed press houses set just below the level of a sunken loess lane outside the village, each with a plank door and a grape hatch, its cellar tube running back into the bank under vent pipes.
@@ -82,19 +82,19 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 
 - **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of press houses side by side, the size of one kit row (field 7).
   - Maps: [Google Maps: Kellergasse Zipf, Mailberg](https://www.google.com/maps/search/?api=1&query=Kellergasse+Zipf,+Mailberg)
-  - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kellergasse Zipf Mailberg Presshaus](https://www.google.com/search?tbm=isch&q=Kellergasse+Zipf+Mailberg+Presshaus)
 - **Untere Kellergasse, Hadres (Weinviertel, Lower Austria)**. Named by the Land as the longest lane ([NÖ press, 4 November 2014](https://www.noe.gv.at/pdf/114344_kellergassen_54741_1732195698.pdf)); its length and count are in field 7.
   - Maps: [Google Maps: Untere Kellergasse, Hadres](https://www.google.com/maps/search/?api=1&query=Untere+Kellergasse,+Hadres)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kellergasse Hadres".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kellergasse Hadres" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Untere Kellergasse Hadres](https://www.google.com/search?tbm=isch&q=Untere+Kellergasse+Hadres)
 - **Kellerviertel, Heiligenbrunn (Burgenland)**. About 140 cellar buildings, 107 of them protected log cellars of the 18th and 19th centuries; two thatched 18th-century cellars were restored as show cellars in 2001, so partly renewed ([Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn)).
   - Maps: [Google Maps: Kellerviertel Heiligenbrunn](https://www.google.com/maps/search/?api=1&query=Kellerviertel+Heiligenbrunn)
-  - Commons: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kellerviertel Heiligenbrunn strohgedeckt](https://www.google.com/search?tbm=isch&q=Kellerviertel+Heiligenbrunn+strohgedeckt)
 - **Plže, Petrov (South Moravia, Czechia)**. About 80 cellar and press buildings, a village monument reservation ([Wikipedia (en): Petrov](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29)), some fronts white and blue (field 5).
   - Maps: [Google Maps: Plže, Petrov](https://www.google.com/maps/search/?api=1&query=Pl%C5%BEe,+Petrov)
-  - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; a parent category is Kellergasse in the Czech Republic; dates not checked) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; none dated before 1946; a parent category is Kellergasse in the Czech Republic) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Plže vinné sklepy Petrov](https://www.google.com/search?tbm=isch&q=Pl%C5%BEe+vinn%C3%A9+sklepy+Petrov)
 
 ## 12. Nano Banana 3 prompt

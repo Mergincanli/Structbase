@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | Rank 3 |
 
-Data: the `DK-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Long, regular four- and five-storey street walls of red or yellow fair-faced brick over a rusticated base, under a near-flat "Copenhagen roof", breaking at the corners into bay windows and an octagonal tower with a copper spire.
@@ -79,19 +79,19 @@ The Østerbro survey ties Eugen Jørgensen to Strandboulevarden 35, Philip Smidt
 
 - **Strandboulevarden 35, Østerbro, Copenhagen (Capital Region)**. A five-storey corner block of 1902 by Eugen Jørgensen with an octagonal corner tower, bay windows and black glazed tiles; the survey calls its idiom National Romantic (DK-6) ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Strandboulevarden 35, Copenhagen](https://www.google.com/maps/search/?api=1&query=Strandboulevarden+35,+Copenhagen)
-  - Commons: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; parent categories include Corner buildings in Østerbro)
+  - Commons: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; none dated before 1946; parent categories include Corner buildings in Østerbro)
   - Images: [Google Images: Copenhagen corner tower Strandboulevarden 35](https://www.google.com/search?tbm=isch&q=Copenhagen+corner+tower+Strandboulevarden+35)
 - **Trondhjemsgade 13/15, Østerbro, Copenhagen (Capital Region)**. A four-storey double corner building of 1907 with copper-clad dormers and frontispieces; architect not named ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Trondhjemsgade 13, Copenhagen](https://www.google.com/maps/search/?api=1&query=Trondhjemsgade+13,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Trondhjemsgade".
+  - Commons: [Commons: Trondhjemsgade](https://commons.wikimedia.org/wiki/Category:Trondhjemsgade) (category, 9 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: Copenhagen tenement Trondhjemsgade Østerbro](https://www.google.com/search?tbm=isch&q=Copenhagen+tenement+Trondhjemsgade+%C3%98sterbro)
 - **Sortedam Dossering 93A/95A, Østerbro, Copenhagen (Capital Region)**. A five-storey, nine-bay red brick block of 1902 by A. Bertelsen on a granite basement, with bay windows under black glazed tiles ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Sortedam Dossering 95A, Copenhagen](https://www.google.com/maps/search/?api=1&query=Sortedam+Dossering+95A,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Sortedam Dossering".
+  - Commons: [Commons: Sortedam Dossering 93](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_93) (category, 4 files; none dated before 1946) · [Commons: Sortedam Dossering 95](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_95) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Copenhagen tenement Sortedam Dossering](https://www.google.com/search?tbm=isch&q=Copenhagen+tenement+Sortedam+Dossering)
 - **Søtorvet, Copenhagen (Capital Region)**. Commons files it under Historicist architecture and Housing in Copenhagen and links it to Ferdinand Meldahl, Vilhelm Petersen and Ferdinand Vilhelm Jensen ([Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet)); no page describing it could be opened, so its date, towers and roofs are unconfirmed.
   - Maps: [Google Maps: Søtorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=S%C3%B8torvet,+Copenhagen)
-  - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories)
+  - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories; 6 dated before 1946, the latest 1937)
   - Images: [Google Images: Copenhagen historicist corner Søtorvet](https://www.google.com/search?tbm=isch&q=Copenhagen+historicist+corner+S%C3%B8torvet)
 
 ## 12. Nano Banana 3 prompt

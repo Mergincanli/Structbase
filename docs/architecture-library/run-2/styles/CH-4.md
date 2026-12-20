@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Switzerland | Medium | No |
 
-Data: the `CH-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CH-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A long rendered palace of five to seven storeys on a lake shore or a mountain terrace, its front broken into wings and blocks with tiers of balconies, crowned by towers, a stepped hipped roof or a giant curved gable, or simply cut off flat.
@@ -81,19 +81,19 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
 
 - **Grand Hotel National, Lucerne (canton of Lucerne)**. The lake-front palace built for the 1870 season, with additions of 1897 to 1910; it stands, but its front was stripped in 1957–58 ([en.wikipedia: Grand Hotel National](https://en.wikipedia.org/wiki/Grand_Hotel_National)).
   - Maps: [Google Maps: Grand Hotel National, Luzern](https://www.google.com/maps/search/?api=1&query=Grand+Hotel+National,+Luzern)
-  - Commons: [Commons: Grand Hotel National (Luzern)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_National_%28Luzern%29) (category, 18 files; pick photographs from before 1945) · [Commons: Lucerne in the 1930s](https://commons.wikimedia.org/wiki/Category:Lucerne_in_the_1930s) (decade category, 14 files, contents not checked)
+  - Commons: [Commons: Grand Hotel National (Luzern)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_National_%28Luzern%29) (category, 18 files; 2 dated before 1946, the latest 1904; pick photographs from before 1945) · [Commons: Lucerne in the 1930s](https://commons.wikimedia.org/wiki/Category:Lucerne_in_the_1930s) (decade category, 14 files; 14 dated before 1946, the latest 1933)
   - Images: [Google Images: Grand Hotel National Luzern historisch](https://www.google.com/search?tbm=isch&q=Grand+Hotel+National+Luzern+historisch)
 - **Suvretta House, St. Moritz (Graubünden)**. Karl Koller's palace of 1911–12, the reference silhouette of stepped roof, curved gable and twin round towers; it stands ([Graubünden heritage record](https://portacultura.gr.ch/api/records/building-163/export)).
   - Maps: [Google Maps: Suvretta House, St. Moritz](https://www.google.com/maps/search/?api=1&query=Suvretta+House,+St.+Moritz)
-  - Commons: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files, 15 dated 1839–1945, the latest 1923)
+  - Commons: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files; 15 dated before 1946, the latest 1923)
   - Images: [Google Images: Suvretta House St. Moritz 1920](https://www.google.com/search?tbm=isch&q=Suvretta+House+St.+Moritz+1920)
 - **Le Montreux Palace, Grand-Rue 100, Montreux (Vaud)**. An east wing of 1864 and a five-block west wing of 1904–06, recast by Jost in a neo-Baroque manner ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); it stands.
   - Maps: [Google Maps: Grand-Rue 100, Montreux](https://www.google.com/maps/search/?api=1&query=Grand-Rue+100,+Montreux)
-  - Commons: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
+  - Commons: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; 3 dated before 1946, the latest 1911; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
   - Images: [Google Images: Montreux Palace Belle Époque](https://www.google.com/search?tbm=isch&q=Montreux+Palace+Belle+%C3%89poque)
 - **Grandhotel Giessbach, Brienz (canton of Bern)**. Davinet's five-storey palace of 1875 above its own funicular; through the war years it had "a difficult time" and reopened in 1949 after a total renovation ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)).
   - Maps: [Google Maps: Grandhotel Giessbach, Brienz](https://www.google.com/maps/search/?api=1&query=Grandhotel+Giessbach,+Brienz)
-  - Commons: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files, 13 dated 1839–1945, the latest 1925; pick photographs from before 1945)
+  - Commons: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files; 12 dated before 1946, the latest 1925; pick photographs from before 1945)
   - Images: [Google Images: Grandhotel Giessbach historisch](https://www.google.com/search?tbm=isch&q=Grandhotel+Giessbach+historisch)
 
 ## 12. Nano Banana 3 prompt

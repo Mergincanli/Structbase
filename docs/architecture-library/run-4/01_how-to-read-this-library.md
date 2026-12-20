@@ -58,9 +58,10 @@ The last column gives the rank of the five types the finish chooses to build fir
 
 ## Links
 
-- **Only opened pages.** Every link to a source or a photo page points to a page that a researcher actually opened. A script checked all 3,182 such links in this document against the researchers' logs of opened pages; none falls outside them.
+- **Only opened pages.** Every link to a source or a photo page points to a page that a researcher actually opened, or that was read through the Wikimedia Commons database. A script checked all 3,226 such links in this document against the logs of opened pages; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from place names. They were not opened, and the Maps links never use coordinates.
 - **Photo links.** Wikimedia Commons categories and files were checked through the Commons database: that they exist, how many files they hold, and that their capture dates fall in the 1940s. Archive pages were checked by their captions. Nobody has looked at the photographs themselves, so open one before you rely on it.
+- **Commons check of 20 December 2026.** Every category and file on the photo lines was read again through the Commons API, from a cloud session signed in to Commons. The counts were refreshed, and each category's note now says how many of its files carry a year before 1946 in their date field, and the latest such year: of the 69 categories whose files were read, 56 hold at least one. The 27 places that had no Commons link now link the Commons category of the village, town or castle, with 14 subcategories whose titles mark old views, such as "History of" or "Postcards of". These place categories mostly hold later views: for 7 of the 27 places a file is dated 1930 to 1945, for 13 only older files are, and for 7 none is dated before 1946. So the lines keep their pointers to wartime photographs elsewhere, and the finish's scores count only the 1940s photo pages known when it was written. The photo lines now link 84 categories and 32 single files. A date field is the uploader's statement, not a check of the picture: a postcard may carry its printing year. **Nobody has looked at the photographs themselves, so open one before you rely on it.** The details are in the run's notes, `commons_verified_2.md`.
 
 ## Confidence, gaps and the kit grid
 

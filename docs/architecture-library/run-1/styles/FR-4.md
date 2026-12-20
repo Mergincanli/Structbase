@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | France | High | Rank 4 |
 
-Data: the `FR-4` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-4` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A continuous six-level street wall of cream limestone with aligned cornices and two long balcony lines, on the second and fifth floors, capped by a grey 45° zinc mansard with dormers; after 1902, oriels and corner turrets break through the cornice.
@@ -80,11 +80,11 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 
 - **106 boulevard Haussmann, Paris (Île-de-France)**. A boulevard block with a dressed-stone front over 80 m long and a roof of zinc, slate and copper; the interior is now offices and the build date is not given ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
   - Maps: [Google Maps: 106 boulevard Haussmann, Paris](https://www.google.com/maps/search/?api=1&query=106+boulevard+Haussmann,+Paris)
-  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files)
+  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files; 1 dated before 1946, the latest 1900)
   - Images: [Google Images: immeuble haussmannien boulevard Haussmann Paris](https://www.google.com/search?tbm=isch&q=immeuble+haussmannien+boulevard+Haussmann+Paris)
 - **Immeuble Félix Potin, 140bis rue de Rennes, Paris (Île-de-France)**. Paul Auscher's ten-storey reinforced-concrete corner block of 1904, with a turret and open campanile and Art Nouveau ground-floor arcades; façades and roofs inscribed as a monument on 15 January 1975 ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
   - Maps: [Google Maps: 140 bis rue de Rennes, Paris](https://www.google.com/maps/search/?api=1&query=140+bis+rue+de+Rennes,+Paris)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Félix Potin rue de Rennes".
+  - Commons: [Commons: Immeuble Félix Potin](https://commons.wikimedia.org/wiki/Category:Immeuble_F%C3%A9lix_Potin) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: immeuble post-haussmannien Félix Potin rue de Rennes Paris](https://www.google.com/search?tbm=isch&q=immeuble+post-haussmannien+F%C3%A9lix+Potin+rue+de+Rennes+Paris)
 
 ## 12. Nano Banana 3 prompt

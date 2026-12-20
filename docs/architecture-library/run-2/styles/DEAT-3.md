@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Germany and Austria | Medium | No |
 
-Data: the `DEAT-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DEAT-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** White lime-rendered Alpine house fronts painted in fresco with false window surrounds, columns and marbling, saints in cartouches, scenes, mottoes and sundials, under deep, low-pitched gable eaves: a painted skin for the farmhouses and market houses of Run 4's BAV-2.
@@ -80,15 +80,15 @@ Data: the `DEAT-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 exampl
 
 - **Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau (Bavaria)**. Zwinck's masterpiece, painted in 1784 ([Brillux](https://www.brillux.com/company/blog/living-picture-books/); [Ammergauer Alpen: Pilatushaus](https://www.ammergauer-alpen.de/en/poi/pilatushaus)); what the painting shows was not recorded on the pages opened.
   - Maps: [Google Maps: Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau](https://www.google.com/maps/search/?api=1&query=Pilatushaus,+Ludwig-Thoma-Stra%C3%9Fe+10,+Oberammergau)
-  - Commons: [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; parent categories include Built in Bavaria in 1775; none dated before 1946)
+  - Commons: [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; none dated before 1946; parent categories include Built in Bavaria in 1775)
   - Images: [Google Images: Lüftlmalerei Pilatushaus Oberammergau](https://www.google.com/search?tbm=isch&q=L%C3%BCftlmalerei+Pilatushaus+Oberammergau)
 - **Hornsteinerhaus and Seitzhaus, Mittenwald (Bavaria)**. Two painted corner houses, by Franz Zwinck and Franz Karner, named among Mittenwald's most important fronts, with the Rococo-period fronts of Im Gries 20 and 28/30 nearby ([Mittenwald list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Mittenwald)); their addresses were not recorded.
   - Maps: [Google Maps: Hornsteinerhaus, Mittenwald](https://www.google.com/maps/search/?api=1&query=Hornsteinerhaus,+Mittenwald)
-  - Commons: [Commons: Lüftlmalerei in Mittenwald](https://commons.wikimedia.org/wiki/Category:L%C3%BCftlmalerei_in_Mittenwald) (category, 23 files, 23 subcategories; none dated before 1946) · [Commons: Ensemble Ballenhausgasse (Mittenwald)](https://commons.wikimedia.org/wiki/Category:Ensemble_Ballenhausgasse_%28Mittenwald%29) (category, 4 files; parent categories include Lüftlmalerei in Mittenwald; dates not checked)
+  - Commons: [Commons: Lüftlmalerei in Mittenwald](https://commons.wikimedia.org/wiki/Category:L%C3%BCftlmalerei_in_Mittenwald) (category, 23 files, 23 subcategories; none dated before 1946) · [Commons: Ensemble Ballenhausgasse (Mittenwald)](https://commons.wikimedia.org/wiki/Category:Ensemble_Ballenhausgasse_%28Mittenwald%29) (category, 4 files; none dated before 1946; parent categories include Lüftlmalerei in Mittenwald)
   - Images: [Google Images: Lüftlmalerei Mittenwald Hornsteinerhaus Seitzhaus](https://www.google.com/search?tbm=isch&q=L%C3%BCftlmalerei+Mittenwald+Hornsteinerhaus+Seitzhaus)
 - **Grünes Haus, Untermarkt 25, Reutte (Tyrol)**. The Austrian side: a 16th-century house with Johann Jakob Zeiller's late-Baroque painted front of 1779, a museum since 1989 ([Land Tirol: Grünes Haus](https://tirol.gv.at/fileadmin/themen/kunst-kultur/museum/Museen_in_Tirol/Fachartikel_A-Z_2010-2022/Reutte-MuseumGruenesHaus_MdM_12-2017_SG.pdf)).
   - Maps: [Google Maps: Grünes Haus, Untermarkt 25, Reutte](https://www.google.com/maps/search/?api=1&query=Gr%C3%BCnes+Haus,+Untermarkt+25,+Reutte)
-  - Commons: [Commons: Grünes Haus, Reutte](https://commons.wikimedia.org/wiki/Category:Gr%C3%BCnes_Haus,_Reutte) (category, 21 files; parent categories include Johann Jakob Zeiller; none dated before 1946)
+  - Commons: [Commons: Grünes Haus, Reutte](https://commons.wikimedia.org/wiki/Category:Gr%C3%BCnes_Haus,_Reutte) (category, 21 files; none dated before 1946; parent categories include Johann Jakob Zeiller)
   - Images: [Google Images: Grünes Haus Reutte Fassadenmalerei](https://www.google.com/search?tbm=isch&q=Gr%C3%BCnes+Haus+Reutte+Fassadenmalerei)
 
 ## 12. Nano Banana 3 prompt

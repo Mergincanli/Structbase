@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Germany | Medium | Rank 2 |
 
-Data: the `DE-8` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-8` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A pithead of three ages: a fortress-like brick winding tower with round-arched windows and corner turrets, a brick "palace" of gables round a forecourt with a Jugendstil iron engine hall, and the 1930s flat-topped boxes of brick-red painted steel grid and brick under a 55 m riveted double-strut headframe.
@@ -87,15 +87,15 @@ The Ruhr, with Essen, Dortmund, Bochum, Gelsenkirchen, Bottrop, Oberhausen and H
   - Images: [Google Images: Zeche Zollverein Schacht XII Essen](https://www.google.com/search?tbm=isch&q=Zeche+Zollverein+Schacht+XII+Essen)
 - **Zeche Zollern II/IV, Dortmund (North Rhine-Westphalia)**. The c. 1900 brick palace pithead at Bövinghausen with its Jugendstil engine hall; its present headframes came from other pits in 1986–1988 ([Wikipedia: Zeche Zollern](https://de.wikipedia.org/wiki/Zeche_Zollern); [baukunst-nrw: Zeche Zollern](https://www.baukunst-nrw.de/en/projects/Zeche-Zollern-Schaechte-IIIV-Dortmund--418.htm)).
   - Maps: [Google Maps: Zeche Zollern, Dortmund-Bövinghausen](https://www.google.com/maps/search/?api=1&query=Zeche+Zollern,+Dortmund-B%C3%B6vinghausen)
-  - Commons: [Commons: Zeche Zollern](https://commons.wikimedia.org/wiki/Category:Zeche_Zollern) (category, 32 files, 3 subcategories; one dated before 1946, of 1911) (pick photographs from before 1945)
+  - Commons: [Commons: Zeche Zollern](https://commons.wikimedia.org/wiki/Category:Zeche_Zollern) (category, 32 files, 3 subcategories; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Zeche Zollern Dortmund Maschinenhalle](https://www.google.com/search?tbm=isch&q=Zeche+Zollern+Dortmund+Maschinenhalle)
 - **Malakowturm Prosper II, Knappenstraße 34, Bottrop (North Rhine-Westphalia)**. The measured tower of 1875 with battlements and corner towers, rescued from decay from the mid-1990s; its viewing platform of 2013 is modern and it now stands alone ([EGLV](https://www.eglv.de/app/uploads/2021/05/43_Malakoffturm_Bottrop.pdf); [baukunst-nrw: Prosper II](https://baukunst-nrw.de/en/projects/Malakow-Turm-Zeche-Prosper-II--415.htm)).
   - Maps: [Google Maps: Knappenstraße 34, Bottrop](https://www.google.com/maps/search/?api=1&query=Knappenstra%C3%9Fe+34,+Bottrop)
-  - Commons: [Commons: Zeche Prosper II](https://commons.wikimedia.org/wiki/Category:Zeche_Prosper_II) (category, 28 files, 9 subcategories) · [Commons: Malakoff towers](https://commons.wikimedia.org/wiki/Category:Malakoff_towers) (category, 24 files, 14 subcategories; a type category beyond the Ruhr, two files dated 1880 and 1889) (pick photographs from before 1945)
+  - Commons: [Commons: Zeche Prosper II](https://commons.wikimedia.org/wiki/Category:Zeche_Prosper_II) (category, 28 files, 9 subcategories; none dated before 1946) · [Commons: Malakoff towers](https://commons.wikimedia.org/wiki/Category:Malakoff_towers) (category, 24 files, 14 subcategories; 2 dated before 1946, the latest 1889; a type category beyond the Ruhr) (pick photographs from before 1945)
   - Images: [Google Images: Malakowturm Prosper II Bottrop](https://www.google.com/search?tbm=isch&q=Malakowturm+Prosper+II+Bottrop)
 - **Zeche Hannover, Günnigfelder Straße 251, Bochum (North Rhine-Westphalia)**. A Malakow tower beside an engine house whose steam winding engine of 1893 is the oldest of its type still in place in the Ruhr; most other buildings went after 1973 ([LWL: Zeche Hannover guide](https://www.lwl.org/wim-download/PDF/Zeche%20Hannover_E_2010.pdf); [baukunst-nrw: Zeche Hannover](https://baukunst-nrw.de/en/projects/Zeche-Hannover-IIIV--402.htm)).
   - Maps: [Google Maps: Günnigfelder Straße 251, Bochum](https://www.google.com/maps/search/?api=1&query=G%C3%BCnnigfelder+Stra%C3%9Fe+251,+Bochum)
-  - Commons: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; one dated before 1946, of 1892) (pick photographs from before 1945)
+  - Commons: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; 1 dated before 1946, the latest 1892) (pick photographs from before 1945)
   - Images: [Google Images: Malakowturm Zeche Hannover Bochum](https://www.google.com/search?tbm=isch&q=Malakowturm+Zeche+Hannover+Bochum)
 
 ## 12. Nano Banana 3 prompt

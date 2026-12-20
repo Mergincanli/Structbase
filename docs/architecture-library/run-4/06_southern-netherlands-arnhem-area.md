@@ -74,7 +74,7 @@ Operation Market Garden opened on 17 September 1944 with airborne landings at So
   - Images: [Google Images: Elst Gelderland 1944](https://www.google.com/search?tbm=isch&q=Elst+Gelderland+1944)
 - **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
   - Maps: [Google Maps: Driel, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Driel,+Gelderland,+Netherlands)
-  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; dates not checked)
+  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
   - Images: [Google Images: Driel 1944](https://www.google.com/search?tbm=isch&q=Driel+1944)
 - **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945 ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
   - Maps: [Google Maps: Opheusden, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Opheusden,+Gelderland,+Netherlands)
@@ -195,7 +195,7 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
 
 - **Oosterbeek (Gelderland)**. The heart of the type; the heritage survey lists some 30 pre-1940 villas, houses and shops still standing ([DBNL: Monumenten in Nederland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php)).
   - Maps: [Google Maps: Oosterbeek, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Oosterbeek,+Gelderland,+Netherlands)
-  - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 9 of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 20 dated before 1946, the latest 1944)
   - Images: [Google Images: Oosterbeek 1944](https://www.google.com/search?tbm=isch&q=Oosterbeek+1944)
 - **Renkum (Gelderland)**. Beside the drop zones; rebuilt to a 1950 plan with a new square and a moved Veerweg, so the centre is post-war ([RCE report](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf)).
   - Maps: [Google Maps: Renkum, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Renkum,+Gelderland,+Netherlands)
@@ -203,11 +203,11 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
   - Images: [Google Images: Renkum 1944](https://www.google.com/search?tbm=isch&q=Renkum+1944)
 - **Heveadorp (Gelderland)**. The thatched factory-village face of the type, by Doorwerth ([nl.wikipedia: Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth)).
   - Maps: [Google Maps: Heveadorp, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Heveadorp,+Gelderland,+Netherlands)
-  - 1940s photos: none verified online. Look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
+  - 1940s photos: [Commons: Heveadorp](https://commons.wikimedia.org/wiki/Category:Heveadorp) (category, 17 files and 7 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
   - Images: [Google Images: Heveadorp 1944](https://www.google.com/search?tbm=isch&q=Heveadorp+1944)
 - **Arnhem bridge quarter (Gelderland)**. Arnhem bridge quarter annex: the bridge, rebuilt in its original style and renamed John Frost Bridge in 1977, stands in a quarter no opened source describes ([en.wikipedia: Battle of Arnhem](https://en.wikipedia.org/wiki/Arnhem_1944)).
   - Maps: [Google Maps: John Frost Bridge, Arnhem, Netherlands](https://www.google.com/maps/search/?api=1&query=John+Frost+Bridge,+Arnhem,+Netherlands)
-  - 1940s photos: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 8 of the first 10 dated 1945)
+  - 1940s photos: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories; 106 dated before 1946, the latest 1945) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 30 dated before 1946, the latest 1945)
   - Images: [Google Images: Arnhem bridge 1944](https://www.google.com/search?tbm=isch&q=Arnhem+bridge+1944)
 
 ### 10. Nano Banana 3 prompt
@@ -318,15 +318,15 @@ Season: late September 1944, the week of the battle.
   - Images: [Google Images: Sint-Oedenrode 1944](https://www.google.com/search?tbm=isch&q=Sint-Oedenrode+1944)
 - **Son (Noord-Brabant)**. The landing village with the blown canal bridge; the town hall and old church tower survive ([nl.wikipedia: Son](https://nl.wikipedia.org/wiki/Son_(Nederland))).
   - Maps: [Google Maps: Son, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Son,+Noord-Brabant,+Netherlands)
-  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; dates not checked)
+  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946)
   - Images: [Google Images: Son 1944](https://www.google.com/search?tbm=isch&q=Son+1944)
 - **Overloon (Noord-Brabant)**. Destroyed in October 1944 and rebuilt, so what stands today is post-war ([DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php)).
   - Maps: [Google Maps: Overloon, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Overloon,+Noord-Brabant,+Netherlands)
-  - 1940s photos: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 9 of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 10 dated before 1946, the latest 1945)
   - Images: [Google Images: Overloon 1944](https://www.google.com/search?tbm=isch&q=Overloon+1944)
 - **Venray (Limburg)**. The empty front-line town of the winter, rebuilt to a 1948 plan that moved through traffic out of the core ([RCE report](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf)).
   - Maps: [Google Maps: Venray, Limburg, Netherlands](https://www.google.com/maps/search/?api=1&query=Venray,+Limburg,+Netherlands)
-  - 1940s photos: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; all of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; 28 dated before 1946, the latest 1945)
   - Images: [Google Images: Venray 1944](https://www.google.com/search?tbm=isch&q=Venray+1944)
 
 ### 10. Nano Banana 3 prompt

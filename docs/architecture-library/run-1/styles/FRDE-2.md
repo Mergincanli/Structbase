@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: France's northern and eastern borders | France and Germany | Medium | No |
 
-Data: the `FRDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FRDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** German imperial historicism on French soil: four- to six-storey brick and sandstone blocks with wrought-iron balconies and front gardens in Strasbourg, and pink and grey sandstone villas, banks and a Romanesque-revival station in Metz.
@@ -78,19 +78,19 @@ Not documented online beyond the front gardens and the avenue Foch's green strip
 
 - **Villas at 14–24 avenue Foch, Metz (Moselle, Grand Est)**. Six villas of 1903–1906, among them the Villa Wahn (18) and Villa Lentz (24) ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: 18 avenue Foch, Metz](https://www.google.com/maps/search/?api=1&query=18+avenue+Foch,+Metz)
-  - Commons: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories)
+  - Commons: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories; none dated before 1946)
   - Images: [Google Images: Wilhelmine villas avenue Foch Metz](https://www.google.com/search?tbm=isch&q=Wilhelmine+villas+avenue+Foch+Metz)
 - **10–12 avenue Foch, Metz (Moselle, Grand Est)**. Curjel and Moser's pink sandstone building of 1907, the former Banque impériale according to fr.wikipedia ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)) but the Chamber of Commerce according to en.wikipedia ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: 10 avenue Foch, Metz](https://www.google.com/maps/search/?api=1&query=10+avenue+Foch,+Metz)
-  - Commons: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories)
+  - Commons: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories; none dated before 1946)
   - Images: [Google Images: Quartier impérial Metz avenue Foch grès rose](https://www.google.com/search?tbm=isch&q=Quartier+imp%C3%A9rial+Metz+avenue+Foch+gr%C3%A8s+rose)
 - **Gare de Metz, place du Général-de-Gaulle, Metz (Moselle, Grand Est)**. Kröger's Rhenish-Romanesque station of 1905–08, with its 1908 water tower ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: Gare de Metz-Ville, Metz](https://www.google.com/maps/search/?api=1&query=Gare+de+Metz-Ville,+Metz)
-  - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories)
+  - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories; 10 dated before 1946, the latest 1920)
   - Images: [Google Images: Wilhelmine Gare de Metz](https://www.google.com/search?tbm=isch&q=Wilhelmine+Gare+de+Metz)
 - **26 allée de la Robertsau, Strasbourg (Bas-Rhin, Grand Est)**. A block of 1905–09 in German-Baroque historicism, fronts and roofs listed on 6 February 2009 ([POP PA67000082](https://www.pop.culture.gouv.fr/notice/merimee/PA67000082)).
   - Maps: [Google Maps: 26 allée de la Robertsau, Strasbourg](https://www.google.com/maps/search/?api=1&query=26+all%C3%A9e+de+la+Robertsau,+Strasbourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "allée de la Robertsau".
+  - Commons: [Commons: Immeuble au 26, allée de la Robertsau à Strasbourg](https://commons.wikimedia.org/wiki/Category:Immeuble_au_26,_all%C3%A9e_de_la_Robertsau_%C3%A0_Strasbourg) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Neustadt Strasbourg allée de la Robertsau](https://www.google.com/search?tbm=isch&q=Neustadt+Strasbourg+all%C3%A9e+de+la+Robertsau)
 
 ## 12. Nano Banana 3 prompt

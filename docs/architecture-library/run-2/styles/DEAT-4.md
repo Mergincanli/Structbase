@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: Germany, Austria and Switzerland | Germany and Austria | Medium | Rank 5 |
 
-Data: the `DEAT-4` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DEAT-4` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A huge round brick drum, 56 to about 63 m across, hiding a gas bell that floats in a water basin; in Berlin, two tiers of round-arched windows under cornices and a low, riveted steel-lattice dome.
@@ -77,11 +77,11 @@ Data: the `DEAT-4` row of [run2_styles.csv](../run2_styles.csv) and its 2 exampl
 
 - **Gasometer Fichtestraße (Fichtebunker), Berlin-Kreuzberg (Berlin)**. The only surviving brick holder in Berlin, listed in 1991; a bunker inside from 1940–41, with post-war flats set on the roof under the dome in 2007–10 ([de.wikipedia: Fichtebunker](https://de.wikipedia.org/wiki/Fichtebunker); [Ernst & Sohn](https://ernst-und-sohn.de/en/node/2539)).
   - Maps: [Google Maps: Fichtebunker, Fichtestraße, Berlin](https://www.google.com/maps/search/?api=1&query=Fichtebunker,+Fichtestra%C3%9Fe,+Berlin)
-  - Commons: [Commons: Gasometer Fichtestraße](https://commons.wikimedia.org/wiki/Category:Gasometer_Fichtestra%C3%9Fe) (category, 23 files; 4 dated 1839–1945, 1 of them 1930–1945) · [Commons: File:Schwedlerkuppel über dem Gasbehälter der städtischen Gasanstalt in der Fichtestraße, Berlin-Kreuzberg.jpg](https://commons.wikimedia.org/wiki/File:Schwedlerkuppel_%C3%BCber_dem_Gasbeh%C3%A4lter_der_st%C3%A4dtischen_Gasanstalt_in_der_Fichtestra%C3%9Fe,_Berlin-Kreuzberg.jpg) (dated 1930; its title names the Schwedler dome over the holder of the municipal gasworks)
+  - Commons: [Commons: Gasometer Fichtestraße](https://commons.wikimedia.org/wiki/Category:Gasometer_Fichtestra%C3%9Fe) (category, 23 files; 4 dated before 1946, the latest 1930) · [Commons: File:Schwedlerkuppel über dem Gasbehälter der städtischen Gasanstalt in der Fichtestraße, Berlin-Kreuzberg.jpg](https://commons.wikimedia.org/wiki/File:Schwedlerkuppel_%C3%BCber_dem_Gasbeh%C3%A4lter_der_st%C3%A4dtischen_Gasanstalt_in_der_Fichtestra%C3%9Fe,_Berlin-Kreuzberg.jpg) (dated 1930; its title names the Schwedler dome over the holder of the municipal gasworks)
   - Images: [Google Images: Gasometer Fichtestraße Berlin Schwedlerkuppel](https://www.google.com/search?tbm=isch&q=Gasometer+Fichtestra%C3%9Fe+Berlin+Schwedlerkuppel)
 - **Gasometers A to D, Vienna-Simmering (Vienna)**. Four holders of 1896–99; the 1999–2001 conversion kept the brick shells and roof trusses and gutted the interiors ([de.wikipedia: Gasometer (Wien)](https://de.wikipedia.org/wiki/Gasometer_%28Wien%29); [en.wikipedia: Gasometer, Vienna](https://en.wikipedia.org/wiki/Gasometer,_Vienna)); one had been restored in 1988 for the 1989 exhibition "Die ersten 100 Jahre" ([Wien Geschichte Wiki: Gasbehälter Simmering](https://www.geschichtewiki.wien.gv.at/Gasbeh%C3%A4lter_Simmering)).
   - Maps: [Google Maps: Gasometer, Simmering, Wien](https://www.google.com/maps/search/?api=1&query=Gasometer,+Simmering,+Wien)
-  - Commons: [Commons: Gasometer, Vienna](https://commons.wikimedia.org/wiki/Category:Gasometer,_Vienna) (category, 111 files, mostly the converted buildings; 4 dated 1839–1945, none of them 1930–1945) (pick photographs from before 1945) · [Commons: File:Gasometer Simmering 1901.jpg](https://commons.wikimedia.org/wiki/File:Gasometer_Simmering_1901.jpg) (dated 1901)
+  - Commons: [Commons: Gasometer, Vienna](https://commons.wikimedia.org/wiki/Category:Gasometer,_Vienna) (category, 111 files, mostly the converted buildings; 4 dated before 1946, the latest 1909) (pick photographs from before 1945) · [Commons: File:Gasometer Simmering 1901.jpg](https://commons.wikimedia.org/wiki/File:Gasometer_Simmering_1901.jpg) (dated 1901)
   - Images: [Google Images: Gasometer Simmering Wien historisch](https://www.google.com/search?tbm=isch&q=Gasometer+Simmering+Wien+historisch)
 
 ## 12. Nano Banana 3 prompt

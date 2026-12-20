@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | France | Medium | No |
 
-Data: the `FR-3` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-3` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Tall, narrow, ochre-rendered houses under low canal-tile roofs with no dormers, edged by rows of tile ends (*génoise*), with two-leaf windows between painted shutters, stacked up a hillside street.
@@ -80,11 +80,11 @@ Bouches-du-Rhône, Vaucluse and the Var, on the evidence of their heritage fiche
 
 - **Central street to the church of Saint-Michel, Roussillon (Vaucluse, Provence)**. A perched village in ochre country, its winding main street lined with galleries, shops and 17th- and 18th-century houses ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))); the page does not describe the fronts house by house.
   - Maps: [Google Maps: Église Saint-Michel, Roussillon, Vaucluse](https://www.google.com/maps/search/?api=1&query=%C3%89glise+Saint-Michel,+Roussillon,+Vaucluse)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Roussillon Vaucluse".
+  - Commons: [Commons: Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:Roussillon_%28Vaucluse%29) (category, 60 files and 13 subcategories; none dated before 1946) · [Commons: Postcards of Roussillon](https://commons.wikimedia.org/wiki/Category:Postcards_of_Roussillon) (subcategory, 3 files, old views by its title) · [Commons: Église de Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:%C3%89glise_de_Roussillon_%28Vaucluse%29) (category, 23 files and 1 subcategory; 1 dated before 1946, the latest 1920) (the village and its church; pick photographs from before 1945)
   - Images: [Google Images: Provençal village house Roussillon Vaucluse](https://www.google.com/search?tbm=isch&q=Proven%C3%A7al+village+house+Roussillon+Vaucluse)
 - **Village core, Soleilhas (Alpes-de-Haute-Provence, Provence)**. All 156 houses counted by the regional Inventaire: three or four levels on one-axis fronts, single-pitch canal-tile roofs and one- or two-row *génoises*; many roofs and renders were changed after the mid-20th century, so draw the older tile and lime finish ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
   - Maps: [Google Maps: Soleilhas, Alpes-de-Haute-Provence](https://www.google.com/maps/search/?api=1&query=Soleilhas,+Alpes-de-Haute-Provence)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Soleilhas".
+  - Commons: [Commons: Soleilhas](https://commons.wikimedia.org/wiki/Category:Soleilhas) (category, 5 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison de village Soleilhas](https://www.google.com/search?tbm=isch&q=maison+de+village+Soleilhas)
 
 ## 12. Nano Banana 3 prompt

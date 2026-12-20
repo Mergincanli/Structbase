@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Austria | Medium | No |
 
-Data: the `AT-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `AT-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A whole farm built as one closed square of two-storey wings round a courtyard, its ridge running unbroken at one height round all four sides, in bare brick, stone or render with white window surrounds ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof); [Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)).
@@ -75,19 +75,19 @@ Upper and Lower Austria, above all the Linz, Wels, Steyr and Amstetten area; the
 
 - **Zehetnergut, Gemering, St. Florian (Upper Austria)**. Called the largest four-sided farm in Upper Austria; an image credit gives a rebuilding of 1867 ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)); war damage not checked.
   - Maps: [Google Maps: Zehetnergut, Gemering, St. Florian](https://www.google.com/maps/search/?api=1&query=Zehetnergut,+Gemering,+St.+Florian)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zehetnergut".
+  - Commons: none found: no Commons category for this place turned up in a search for "Zehetnergut" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Vierkanthof Zehetnergut St. Florian](https://www.google.com/search?tbm=isch&q=Vierkanthof+Zehetnergut+St.+Florian)
 - **Maier in der Hilm, St. Valentin (Lower Austria)**. A large farm with 21 window axes and 2,750 m² of built area ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)); war damage not checked.
   - Maps: [Google Maps: Maier in der Hilm, St. Valentin](https://www.google.com/maps/search/?api=1&query=Maier+in+der+Hilm,+St.+Valentin)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maier in der Hilm".
+  - Commons: none found: no Commons category for this place turned up in a search for "Maier in der Hilm" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Vierkanter Maier in der Hilm St. Valentin](https://www.google.com/search?tbm=isch&q=Vierkanter+Maier+in+der+Hilm+St.+Valentin)
 - **Vierkanthof Oberweitrag 13, Altenberg bei Linz (Upper Austria)**. A listed farm, known here only from its Commons category under the heritage monuments of Altenberg bei Linz ([Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13)); date and war history not checked.
   - Maps: [Google Maps: Oberweitrag 13, Altenberg bei Linz](https://www.google.com/maps/search/?api=1&query=Oberweitrag+13,+Altenberg+bei+Linz)
-  - Commons: [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) (category, 3 files, dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) (category, 3 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Vierkanthof Oberweitrag Altenberg bei Linz](https://www.google.com/search?tbm=isch&q=Vierkanthof+Oberweitrag+Altenberg+bei+Linz)
 - **Vierkanthof from St. Ulrich bei Steyr (Schwarzmaier-Hof), Österreichisches Freilichtmuseum, Stübing (Styria)**. A complete two-storey farm, moved for a reservoir after 1966 and re-erected: museum fabric, not the farm in place; the museum dates it 1577/1892 in one line and to the 18th century in its text ([Museum Joanneum: Vierkanthof](https://www.museum-joanneum.at/en/open-air-museum/discover/museum-grounds/valley-of-stories/oberoesterreich/vierkanthof); [Lipp 1971](https://www.zobodat.at/pdf/JOM_116b_0092.pdf)).
   - Maps: [Google Maps: Österreichisches Freilichtmuseum Stübing](https://www.google.com/maps/search/?api=1&query=%C3%96sterreichisches+Freilichtmuseum+St%C3%BCbing)
-  - Commons: [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr) (category, 31 files, filed under Buildings in Österreichisches Freilichtmuseum; dates not checked, pick photographs from before 1945) · [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria) (type category, 45 files, none dated before 1946)
+  - Commons: [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr) (category, 31 files, filed under Buildings in Österreichisches Freilichtmuseum; none dated before 1946; pick photographs from before 1945) · [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria) (type category, 45 files; none dated before 1946)
   - Images: [Google Images: Vierkanthof St. Ulrich bei Steyr Stübing](https://www.google.com/search?tbm=isch&q=Vierkanthof+St.+Ulrich+bei+Steyr+St%C3%BCbing)
 
 ## 12. Nano Banana 3 prompt

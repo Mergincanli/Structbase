@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | The Rhineland | September 1944 to February 1945; the villages mainly in November and December 1944 | Medium | No |
 
-Data: the `RHL-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `RHL-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -73,15 +73,15 @@ Data: the `RHL-1` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Vossenack (North Rhine-Westphalia)**. The ridge street village above the Kall, attacked on 2 November 1944 and almost entirely destroyed by February 1945; today's village is rebuilt ([Liberation Route: Vossenack church](https://luxembourg.liberationroute.com/pois/244/church-vossenack)).
   - Maps: [Google Maps: Vossenack, Hürtgenwald, Germany](https://www.google.com/maps/search/?api=1&query=Vossenack,+H%C3%BCrtgenwald,+Germany)
-  - 1940s photos: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 3 of the first 10 dated 1944–45)
+  - 1940s photos: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 19 dated before 1946, the latest 1945)
   - Images: [Google Images: Vossenack 1944](https://www.google.com/search?tbm=isch&q=Vossenack+1944)
 - **Eicherscheid (North Rhine-Westphalia)**. Its 19 listed half-timbered Winkelhof farms make it, on the researcher's reading, the best surviving model of the type ([Simmerath list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Simmerath)); its own 1944–45 events are not recorded, but neighbouring Kesternich was attacked on 13–15 December 1944 ([MacDonald ch. 26](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-26.html)).
   - Maps: [Google Maps: Eicherscheid, Simmerath, Germany](https://www.google.com/maps/search/?api=1&query=Eicherscheid,+Simmerath,+Germany)
-  - 1940s photos: none verified online. Look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
+  - 1940s photos: [Commons: Eicherscheid (Simmerath)](https://commons.wikimedia.org/wiki/Category:Eicherscheid_%28Simmerath%29) (category, 104 files and 12 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
   - Images: [Google Images: Eicherscheid 1944](https://www.google.com/search?tbm=isch&q=Eicherscheid+1944)
 - **Höfen (North Rhine-Westphalia)**. The best hedge village: nine listed house-and-hedge units, with a 1938 bunker and 1944 field positions in the village ([Höfen list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%B6fen)).
   - Maps: [Google Maps: Höfen, Monschau, Germany](https://www.google.com/maps/search/?api=1&query=H%C3%B6fen,+Monschau,+Germany)
-  - 1940s photos: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files, 4 dated to the 1940s; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
+  - 1940s photos: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files; 4 dated before 1946, the latest 1944; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
   - Images: [Google Images: Höfen Monschau 1944](https://www.google.com/search?tbm=isch&q=H%C3%B6fen+Monschau+1944)
 
 ## 10. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Netherlands | Medium | Rank 8 |
 
-Data: the `NL-6` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-6` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Housing blocks modelled in brick like clay, with rounded barrel corner bays, ladder windows, bands of brick and tile, a dark hard base under softer orange brick, and pointed towers and spires at the ends ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
@@ -78,19 +78,19 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
 
 - **Het Schip, Oostzaanstraat 45, Amsterdam (Noord-Holland)**. De Klerk's triangular block with its tower, stepped heights, post office and sculpture, built mainly in brick in 1917–21 ([Getty: Het Schip report](https://getty.edu/foundation/initiatives/current/keeping_it_modern/report_library/het_schip.html)); Rijksmonument 3961 ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)), restored with a 2015 Getty grant ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
   - Maps: [Google Maps: Het Schip, Oostzaanstraat 45, Amsterdam](https://www.google.com/maps/search/?api=1&query=Het+Schip,+Oostzaanstraat+45,+Amsterdam)
-  - Commons: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories)
+  - Commons: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files; 1 dated before 1946, the latest 1917) · [Commons: Het Schip - Historische foto's](https://commons.wikimedia.org/wiki/Category:Het_Schip_-_Historische_foto's) (subcategory, 28 files, old views by its title) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories; 1 dated before 1946, the latest 1920)
   - Images: [Google Images: Amsterdam School Het Schip Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+Het+Schip+Amsterdam)
 - **De Klerk's first Eigen Haard block, Spaarndammerplantsoen, Amsterdam (Noord-Holland)**. His first block on the square, 1913–15, followed by a second in 1916 ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
   - Maps: [Google Maps: Spaarndammerplantsoen, Amsterdam](https://www.google.com/maps/search/?api=1&query=Spaarndammerplantsoen,+Amsterdam)
-  - Commons: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories)
+  - Commons: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories; 2 dated before 1946, the latest 1923)
   - Images: [Google Images: Amsterdam School Spaarndammerplantsoen Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+Spaarndammerplantsoen+Amsterdam)
 - **De Dageraad, Pieter Lodewijk Takstraat, Amsterdam (Noord-Holland)**. Kramer and De Klerk's Plan Zuid housing, 1919/20–23, on the P.L. Takstraat and its side streets ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)).
   - Maps: [Google Maps: Pieter Lodewijk Takstraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Pieter+Lodewijk+Takstraat,+Amsterdam)
-  - Commons: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; parent categories name Michel de Klerk, Piet Kramer and built 1923)
+  - Commons: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; 13 dated before 1946, the latest 1940; parent categories name Michel de Klerk, Piet Kramer and built 1923)
   - Images: [Google Images: Amsterdam School De Dageraad Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+De+Dageraad+Amsterdam)
 - **Scheepvaarthuis, Prins Hendrikkade, Amsterdam (Noord-Holland)**. The office-building version, 1912–16, a brick skin over a concrete frame ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
   - Maps: [Google Maps: Scheepvaarthuis, Prins Hendrikkade, Amsterdam](https://www.google.com/maps/search/?api=1&query=Scheepvaarthuis,+Prins+Hendrikkade,+Amsterdam)
-  - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files)
+  - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files; 24 dated before 1946, the latest 1939)
   - Images: [Google Images: Amsterdam School Scheepvaarthuis Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+Scheepvaarthuis+Amsterdam)
 
 ## 12. Nano Banana 3 prompt

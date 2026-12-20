@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Belgium | High | No |
 
-Data: the `BE-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A long pale-stone hall of three arcaded, statue-lined storeys under a very steep slate roof with rows of dormers and octagonal corner turrets, beside a belfry crowned by a spire and a gilded figure.
@@ -80,19 +80,19 @@ Brabantine civic Gothic, *Brabantse gotiek* in Dutch and *gothique brabançon* i
 
 - **Stadhuis, Grote Markt, Leuven (Flemish Brabant)**. The purest reliquary box, 1439–69: original fabric with post-1850 statues, its Second World War bomb damage repaired by 1983 ([Wikipedia: Leuven Town Hall](https://en.wikipedia.org/wiki/Leuven_Town_Hall)).
   - Maps: [Google Maps: Stadhuis, Grote Markt, Leuven](https://www.google.com/maps/search/?api=1&query=Stadhuis,+Grote+Markt,+Leuven)
-  - Commons: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories)
+  - Commons: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories; 22 dated before 1946, the latest 1932)
   - Images: [Google Images: Brabantine Gothic Leuven Town Hall](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+Leuven+Town+Hall)
 - **Hôtel de Ville, Grand-Place 8, Brussels (Brussels-Capital Region)**. The tower piece, begun in 1401, gutted in 1695 and restored in 1840–1902, so most sculpture is 19th-century ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125)).
   - Maps: [Google Maps: Hôtel de Ville, Grand-Place 8, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+Ville,+Grand-Place+8,+Bruxelles)
-  - Commons: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories)
+  - Commons: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories; 2 dated before 1946, the latest 1943) · [Commons: History of the Brussels town hall](https://commons.wikimedia.org/wiki/Category:History_of_the_Brussels_town_hall) (subcategory, 94 files, old views by its title)
   - Images: [Google Images: Brabantine Gothic Hôtel de Ville Bruxelles](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+H%C3%B4tel+de+Ville+Bruxelles)
 - **Belfort and Halle, Markt, Bruges (West Flanders)**. The flat-topped belfry over its courtyard hall, with an octagon of 1483–87 ([Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges)).
   - Maps: [Google Maps: Belfort, Markt, Brugge](https://www.google.com/maps/search/?api=1&query=Belfort,+Markt,+Brugge)
-  - Commons: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories)
+  - Commons: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories; 1 dated before 1946, the latest 1945) · [Commons: Historical images of the Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Brugge) (subcategory, 13 files, old views by its title)
   - Images: [Google Images: Brabantine Gothic belfry Brugge](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+belfry+Brugge)
 - **Belfort and Lakenhalle, Ghent (East Flanders)**. The belfry, begun under master mason Jan van Haelst from 1313, with its cloth hall, all pre-war fabric ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)).
   - Maps: [Google Maps: Belfort van Gent, Gent](https://www.google.com/maps/search/?api=1&query=Belfort+van+Gent,+Gent)
-  - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories)
+  - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories; 2 dated before 1946, the latest 1890) · [Commons: Historical images of the Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Ghent) (subcategory, 8 files, old views by its title)
   - Images: [Google Images: Brabantine Gothic belfry Gent](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+belfry+Gent)
 
 ## 12. Nano Banana 3 prompt

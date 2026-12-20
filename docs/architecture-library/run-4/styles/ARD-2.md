@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village and small town | The Belgian and Luxembourg Ardennes | Northern shoulder from 16 December 1944; St. Vith bombed 25–26 December 1944 and re-entered 23 January 1945 | Medium | No |
 
-Data: the `ARD-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ARD-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village and small town
 
@@ -74,7 +74,7 @@ Data: the `ARD-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **St. Vith (Liège province, Belgium)**. The plateau market town, over 90% destroyed or badly damaged by the Christmas 1944 bombing and rebuilt into the 1960s ([de.wikipedia: Sankt Vith](https://de.wikipedia.org/wiki/Sankt_Vith)).
   - Maps: [Google Maps: Sankt Vith, Belgian Eifel, Belgium](https://www.google.com/maps/search/?api=1&query=Sankt+Vith,+Belgian+Eifel,+Belgium)
-  - 1940s photos: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 9 of the first 10 dated 1944–45) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
+  - 1940s photos: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 20 dated before 1946, the latest 1945) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
   - Images: [Google Images: St. Vith 1945](https://www.google.com/search?tbm=isch&q=St.+Vith+1945)
 - **Krinkelt-Rocherath (Liège province, Belgium)**. The twin farm village on the northern shoulder, where more than two-thirds of the dwellings were destroyed between 18 December 1944 and 31 January 1945 ([de.wikipedia: Rocherath-Krinkelt](https://de.wikipedia.org/wiki/Rocherath-Krinkelt)).
   - Maps: [Google Maps: Krinkelt, Büllingen, Belgium](https://www.google.com/maps/search/?api=1&query=Krinkelt,+B%C3%BCllingen,+Belgium)
@@ -86,7 +86,7 @@ Data: the `ARD-2` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Bütgenbach 1944](https://www.google.com/search?tbm=isch&q=B%C3%BCtgenbach+1944)
 - **Burg-Reuland (Liège province, Belgium)**. The best documented village for wall finish: white-plastered rubble houses and a manor with Recht-slate surrounds ([Heritage Days 2023, East Belgium](https://www.journeesdupatrimoine.be/wp-content/uploads/2023/08/jp2023-ostbelgien-bdef-6.pdf)); its 1944–45 damage was not documented.
   - Maps: [Google Maps: Burg-Reuland, Belgian Eifel, Belgium](https://www.google.com/maps/search/?api=1&query=Burg-Reuland,+Belgian+Eifel,+Belgium)
-  - 1940s photos: none verified online. Look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
+  - 1940s photos: [Commons: Burg-Reuland](https://commons.wikimedia.org/wiki/Category:Burg-Reuland) (category, 5 files and 35 subcategories; none dated before 1946) (the municipality) · For wartime photographs, look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
   - Images: [Google Images: Burg-Reuland 1945](https://www.google.com/search?tbm=isch&q=Burg-Reuland+1945)
 
 ## 10. Nano Banana 3 prompt

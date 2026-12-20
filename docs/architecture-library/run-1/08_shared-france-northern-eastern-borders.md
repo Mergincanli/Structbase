@@ -86,11 +86,11 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 - **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687 by Simon Vollant; fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
   - Maps: [Google Maps: Rang du Beauregard, place du Théâtre, Lille](https://www.google.com/maps/search/?api=1&query=Rang+du+Beauregard,+place+du+Th%C3%A9%C3%A2tre,+Lille)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rang du Beauregard".
+  - Commons: [Commons: Rang de Beauregard](https://commons.wikimedia.org/wiki/Category:Rang_de_Beauregard) (category, 13 files and 3 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: style lillois Rang du Beauregard Lille](https://www.google.com/search?tbm=isch&q=style+lillois+Rang+du+Beauregard+Lille)
 - **Vieille Bourse, Grand'Place, Lille (Hauts-de-France)**. Destrée's exchange of 1652–1653, restored in 1989–1998 ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
   - Maps: [Google Maps: Vieille Bourse, Grand'Place, Lille](https://www.google.com/maps/search/?api=1&query=Vieille+Bourse,+Grand%27Place,+Lille)
-  - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille))
+  - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille); 4 dated before 1946, the latest 1918) · [Commons: Postcards of Vieille Bourse (Lille)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vieille_Bourse_%28Lille%29) (subcategory, 16 files, old views by its title)
   - Images: [Google Images: style lillois Vieille Bourse Lille](https://www.google.com/search?tbm=isch&q=style+lillois+Vieille+Bourse+Lille)
 - **36 rue des Jésuites, Tournai (Hainaut)**. The Belgian-side lead: a 17th-century rubble gable behind a rendered 19th-century front ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01)).
   - Maps: [Google Maps: 36 rue des Jésuites, Tournai](https://www.google.com/maps/search/?api=1&query=36+rue+des+J%C3%A9suites,+Tournai)
@@ -189,15 +189,15 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
 
 - **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60 ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
   - Maps: [Google Maps: Base 11/19, Loos-en-Gohelle](https://www.google.com/maps/search/?api=1&query=Base+11%2F19,+Loos-en-Gohelle)
-  - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories)
+  - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: chevalement fosse 11/19 Loos-en-Gohelle](https://www.google.com/search?tbm=isch&q=chevalement+fosse+11%2F19+Loos-en-Gohelle)
 - **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
   - Maps: [Google Maps: Cité 2, Lens](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+2,+Lens)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cité 2 Lens".
+  - Commons: [Commons: Cité n° 2 de Lens (Lens)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_n%C2%B0_2_de_Lens_%28Lens%29) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: coron cité 2 Lens](https://www.google.com/search?tbm=isch&q=coron+cit%C3%A9+2+Lens)
 - **Charbonnages du Hasard, 76 rue de Visé, Cheratte (Liège)**. Tower no. 1 and machine hall of 1907 and a workers' estate of 1923 ([AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)) or 1925 ([Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte)); closed in 1977, in ruins by 2016.
   - Maps: [Google Maps: Charbonnage du Hasard, rue de Visé 76, Cheratte](https://www.google.com/maps/search/?api=1&query=Charbonnage+du+Hasard,+rue+de+Vis%C3%A9+76,+Cheratte)
-  - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents, dates not checked) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view)
+  - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents; 1 dated before 1946, the latest 1905) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view; none dated before 1946)
   - Images: [Google Images: charbonnage du Hasard Cheratte](https://www.google.com/search?tbm=isch&q=charbonnage+du+Hasard+Cheratte)
 
 ### 12. Nano Banana 3 prompt
@@ -294,15 +294,15 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
 
 - **Metzeschmelz steelworks, Esch-sur-Alzette (Luxembourg)**. Halls of 1871, the long rolling-mill halls, the 1920 water tower and the 1937 cooling tower; leave out the post-1945 buildings ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
   - Maps: [Google Maps: Metzeschmelz, Esch-sur-Alzette](https://www.google.com/maps/search/?api=1&query=Metzeschmelz,+Esch-sur-Alzette)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Metzeschmelz".
+  - Commons: [Commons: Cultural heritage monuments at Metzeschmelz](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_at_Metzeschmelz) (category, 94 files; none dated before 1946) (the works' listed structures; pick photographs from before 1945)
   - Images: [Google Images: Minette steelworks Metzeschmelz Esch-sur-Alzette](https://www.google.com/search?tbm=isch&q=Minette+steelworks+Metzeschmelz+Esch-sur-Alzette)
 - **Uckange steelworks, Parc du haut-fourneau U4, Uckange (Moselle, Grand Est)**. Offices of 1925, boiler house of 1929 and the blower house are interwar; furnace U4 dates from 1932–35 but was altered in 1969 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
   - Maps: [Google Maps: Parc du haut-fourneau U4, Uckange](https://www.google.com/maps/search/?api=1&query=Parc+du+haut-fourneau+U4,+Uckange)
-  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; parent categories not checked)
+  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; 2 dated before 1946, the latest 1920; parent categories not checked)
   - Images: [Google Images: Minette haut-fourneau U4 Uckange](https://www.google.com/search?tbm=isch&q=Minette+haut-fourneau+U4+Uckange)
 - **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
   - Maps: [Google Maps: Cité Waldheim, Hagondange](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Waldheim,+Hagondange)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hagondange".
+  - Commons: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
   - Images: [Google Images: cité ouvrière Hagondange](https://www.google.com/search?tbm=isch&q=cit%C3%A9+ouvri%C3%A8re+Hagondange)
 
 ### 12. Nano Banana 3 prompt
@@ -400,15 +400,15 @@ Old tiles without engobe (a coloured slip) are preferred because they take on pa
 
 - **Maison Pfister, 11 rue des Marchands, Colmar (Haut-Rhin, Grand Est)**. Built 1537: arcaded ground floor, two floors, two attic levels, corner oriel and bulb-capped stair turret; restored in 1909 ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
   - Maps: [Google Maps: Maison Pfister, 11 rue des Marchands, Colmar](https://www.google.com/maps/search/?api=1&query=Maison+Pfister,+11+rue+des+Marchands,+Colmar)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Pfister Colmar".
+  - Commons: [Commons: Maison Pfister (Colmar)](https://commons.wikimedia.org/wiki/Category:Maison_Pfister_%28Colmar%29) (category, 107 files and 4 subcategories; 21 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: maison à colombages Maison Pfister Colmar](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+colombages+Maison+Pfister+Colmar)
 - **Maison Kammerzell, 16 place de la Cathédrale, Strasbourg (Bas-Rhin, Grand Est)**. A 15th-century stone ground floor under carved timber floors of 1589 ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)).
   - Maps: [Google Maps: Maison Kammerzell, 16 place de la Cathédrale, Strasbourg](https://www.google.com/maps/search/?api=1&query=Maison+Kammerzell,+16+place+de+la+Cath%C3%A9drale,+Strasbourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Kammerzell".
+  - Commons: [Commons: Kammerzell House](https://commons.wikimedia.org/wiki/Category:Kammerzell_House) (category, 242 files and 4 subcategories; 6 dated before 1946, the latest 1930) · [Commons: Historical images of Kammerzell House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kammerzell_House) (subcategory, 107 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: maison à colombages Maison Kammerzell Strasbourg](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+colombages+Maison+Kammerzell+Strasbourg)
 - **Oberdorfstraße 16–22 and Engelgasse, Gengenbach (Baden-Württemberg)**. Gable-fronted frame houses on red sandstone; Engelgasse 18 has "fire-trestle" braces (*Feuerböcke*) ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
   - Maps: [Google Maps: Engelgasse 18, Gengenbach](https://www.google.com/maps/search/?api=1&query=Engelgasse+18,+Gengenbach)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gengenbach Engelgasse".
+  - Commons: [Commons: Engelgasse (Gengenbach)](https://commons.wikimedia.org/wiki/Category:Engelgasse_%28Gengenbach%29) (category, 61 files and 16 subcategories; none dated before 1946) (the Engelgasse; no category for Oberdorfstraße 16–22 turned up; pick photographs from before 1945)
   - Images: [Google Images: alemannisches Fachwerkhaus Gengenbach Engelgasse](https://www.google.com/search?tbm=isch&q=alemannisches+Fachwerkhaus+Gengenbach+Engelgasse)
 
 ### 12. Nano Banana 3 prompt
@@ -503,19 +503,19 @@ Not documented online beyond the front gardens and the avenue Foch's green strip
 
 - **Villas at 14–24 avenue Foch, Metz (Moselle, Grand Est)**. Six villas of 1903–1906, among them the Villa Wahn (18) and Villa Lentz (24) ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: 18 avenue Foch, Metz](https://www.google.com/maps/search/?api=1&query=18+avenue+Foch,+Metz)
-  - Commons: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories)
+  - Commons: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories; none dated before 1946)
   - Images: [Google Images: Wilhelmine villas avenue Foch Metz](https://www.google.com/search?tbm=isch&q=Wilhelmine+villas+avenue+Foch+Metz)
 - **10–12 avenue Foch, Metz (Moselle, Grand Est)**. Curjel and Moser's pink sandstone building of 1907, the former Banque impériale according to fr.wikipedia ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)) but the Chamber of Commerce according to en.wikipedia ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: 10 avenue Foch, Metz](https://www.google.com/maps/search/?api=1&query=10+avenue+Foch,+Metz)
-  - Commons: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories)
+  - Commons: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories; none dated before 1946)
   - Images: [Google Images: Quartier impérial Metz avenue Foch grès rose](https://www.google.com/search?tbm=isch&q=Quartier+imp%C3%A9rial+Metz+avenue+Foch+gr%C3%A8s+rose)
 - **Gare de Metz, place du Général-de-Gaulle, Metz (Moselle, Grand Est)**. Kröger's Rhenish-Romanesque station of 1905–08, with its 1908 water tower ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: Gare de Metz-Ville, Metz](https://www.google.com/maps/search/?api=1&query=Gare+de+Metz-Ville,+Metz)
-  - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories)
+  - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories; 10 dated before 1946, the latest 1920)
   - Images: [Google Images: Wilhelmine Gare de Metz](https://www.google.com/search?tbm=isch&q=Wilhelmine+Gare+de+Metz)
 - **26 allée de la Robertsau, Strasbourg (Bas-Rhin, Grand Est)**. A block of 1905–09 in German-Baroque historicism, fronts and roofs listed on 6 February 2009 ([POP PA67000082](https://www.pop.culture.gouv.fr/notice/merimee/PA67000082)).
   - Maps: [Google Maps: 26 allée de la Robertsau, Strasbourg](https://www.google.com/maps/search/?api=1&query=26+all%C3%A9e+de+la+Robertsau,+Strasbourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "allée de la Robertsau".
+  - Commons: [Commons: Immeuble au 26, allée de la Robertsau à Strasbourg](https://commons.wikimedia.org/wiki/Category:Immeuble_au_26,_all%C3%A9e_de_la_Robertsau_%C3%A0_Strasbourg) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Neustadt Strasbourg allée de la Robertsau](https://www.google.com/search?tbm=isch&q=Neustadt+Strasbourg+all%C3%A9e+de+la+Robertsau)
 
 ### 12. Nano Banana 3 prompt
@@ -609,15 +609,15 @@ Anonymous masons, named with the year on Saarland door lintels ([memotransfront]
 
 - **Street-village, Prévocourt (Moselle, Grand Est)**. The model surviving *village-rue* of the Delme area in the CAUE's study ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
   - Maps: [Google Maps: Prévocourt, Moselle, France](https://www.google.com/maps/search/?api=1&query=Pr%C3%A9vocourt,+Moselle,+France)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Prévocourt".
+  - Commons: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison lorraine usoir Prévocourt](https://www.google.com/search?tbm=isch&q=maison+lorraine+usoir+Pr%C3%A9vocourt)
 - **Maison Lorraine, Hemmersdorf (Saarland)**. A Lorraine house on the German side ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); no street address was found.
   - Maps: [Google Maps: Hemmersdorf, Saarland, Germany](https://www.google.com/maps/search/?api=1&query=Hemmersdorf,+Saarland,+Germany)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hemmersdorf".
+  - Commons: [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Lothringer Haus Hemmersdorf](https://www.google.com/search?tbm=isch&q=Lothringer+Haus+Hemmersdorf)
 - **Row village with usoirs, Lamorteau (Gaume, Belgium)**. Named by the Gaume nature park as a row village with an usoir ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
   - Maps: [Google Maps: Lamorteau, Belgium](https://www.google.com/maps/search/?api=1&query=Lamorteau,+Belgium)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lamorteau".
+  - Commons: [Commons: Lamorteau](https://commons.wikimedia.org/wiki/Category:Lamorteau) (category, 9 files and 1 subcategory; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison lorraine usoir Lamorteau](https://www.google.com/search?tbm=isch&q=maison+lorraine+usoir+Lamorteau)
 
 ### 12. Nano Banana 3 prompt

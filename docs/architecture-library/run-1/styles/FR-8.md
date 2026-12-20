@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | France | Medium | Rank 2 |
 
-Data: the `FR-8` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-8` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A 100 m brick spinning mill of five storeys and an attic, its long fronts broken by crenellated stair towers with polygonal roofs and by stepped gables over groups of bays, beside a 37 m crenellated chimney, with sawtooth sheds behind.
@@ -82,11 +82,11 @@ Roubaix and Tourcoing (Nord). Motte-Bossut grew in campaigns from 1843 to 1922, 
 
 - **Ancienne filature Motte-Bossut, 78 boulevard du Général-Leclerc, Roubaix (Hauts-de-France)**. The type's model, its fabric mainly of 1862–1900, converted in 1989–1993 into the Archives nationales du monde du travail ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
   - Maps: [Google Maps: 78 boulevard du Général-Leclerc, Roubaix](https://www.google.com/maps/search/?api=1&query=78+boulevard+du+G%C3%A9n%C3%A9ral-Leclerc,+Roubaix)
-  - Commons: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
+  - Commons: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; 1 dated before 1946, the latest 1900; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
   - Images: [Google Images: château d'industrie filature Motte-Bossut Roubaix](https://www.google.com/search?tbm=isch&q=ch%C3%A2teau+d%27industrie+filature+Motte-Bossut+Roubaix)
 - **Ancien tissage Louis Lepoutre, 156 chaussée Pierre-Curie, Tourcoing (Hauts-de-France)**. Marcel Forest's weaving mill of 1921–23 at the corner of the rue Colbert, with its corner water tower; shed, lodge and wall listed in 2000 ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)).
   - Maps: [Google Maps: 156 chaussée Pierre-Curie, Tourcoing](https://www.google.com/maps/search/?api=1&query=156+chauss%C3%A9e+Pierre-Curie,+Tourcoing)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "tissage Lepoutre Tourcoing".
+  - Commons: [Commons: Tissage Louis Lepoutre](https://commons.wikimedia.org/wiki/Category:Tissage_Louis_Lepoutre) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: tissage Lepoutre Tourcoing château d'eau](https://www.google.com/search?tbm=isch&q=tissage+Lepoutre+Tourcoing+ch%C3%A2teau+d%27eau)
 
 ## 12. Nano Banana 3 prompt

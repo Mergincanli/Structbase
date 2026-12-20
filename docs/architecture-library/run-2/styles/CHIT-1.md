@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the southern Alps and the Baltic coast | Switzerland and Italy | Medium | No |
 
-Data: the `CHIT-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CHIT-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A bare stone block of three to five storeys under a heavy two-pitched roof of hand-split stone slabs, almost flush with the walls, with tiny openings and timber gable galleries.
@@ -73,15 +73,15 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
 
 - **Linescio, Valle Maggia (Ticino)**. A protected village of slab-roofed houses and stalls on terraces ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
   - Maps: [Google Maps: Linescio, Ticino](https://www.google.com/maps/search/?api=1&query=Linescio,+Ticino)
-  - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files) (pick photographs from before 1945)
+  - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
   - Images: [Google Images: tetto in piode Linescio](https://www.google.com/search?tbm=isch&q=tetto+in+piode+Linescio)
 - **Sonogno, Valle Verzasca (Ticino)**. On Ticino's 2017 list of villages with subsidised slab roofs ([Ticino directive](https://m4.ti.ch/fileadmin/DT/temi/puc_paesaggi_edifici_impianti_protetti/tetti_piode/Direttiva_contributi_tetti_materiale_tradizionale.pdf)).
   - Maps: [Google Maps: Sonogno, Ticino](https://www.google.com/maps/search/?api=1&query=Sonogno,+Ticino)
-  - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; some dated 1934) (pick photographs from before 1945)
+  - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; 5 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: [Google Images: tetti in piode Sonogno](https://www.google.com/search?tbm=isch&q=tetti+in+piode+Sonogno)
 - **Via Briona, Domodossola (Piedmont, Italy)**. The Italian side in a town: a street of houses with "tetti in piode" ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
   - Maps: [Google Maps: Via Briona, Domodossola](https://www.google.com/maps/search/?api=1&query=Via+Briona,+Domodossola)
-  - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects) (pick photographs from before 1945)
+  - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects; none dated before 1946) · [Commons: Historical images of Domodossola](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Domodossola) (subcategory, 24 files, old views by its title) · [Commons: History of Domodossola](https://commons.wikimedia.org/wiki/Category:History_of_Domodossola) (subcategory, 5 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: tetti in piode Via Briona Domodossola](https://www.google.com/search?tbm=isch&q=tetti+in+piode+Via+Briona+Domodossola)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | Alsace-Lorraine | December 1944 to February 1945 (Colmar Pocket) | Medium | No |
 
-Data: the `ALS-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ALS-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -85,11 +85,11 @@ Data: the `ALS-2` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Riquewihr 1944](https://www.google.com/search?tbm=isch&q=Riquewihr+1944)
 - **Ammerschwihr (Haut-Rhin)**. A walled wine town burned in December 1944 and January 1945, with gate, towers, church and fountain left standing (field 7).
   - Maps: [Google Maps: Ammerschwihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Ammerschwihr,+Haut-Rhin,+France)
-  - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; dates not checked, largely post-war)
+  - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; 25 dated before 1946, the latest 1938)
   - Images: [Google Images: Ammerschwihr 1944](https://www.google.com/search?tbm=isch&q=Ammerschwihr+1944)
 - **Bennwihr (Haut-Rhin)**. "Leveled in December 1944", the clearest case of a wine village wiped out ([Wikipedia (en): Bennwihr](https://en.wikipedia.org/wiki/Bennwihr)).
   - Maps: [Google Maps: Bennwihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Bennwihr,+Haut-Rhin,+France)
-  - 1940s photos: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; dates not checked; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files, the first 10 dated 1944; the nearby town)
+  - 1940s photos: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; none dated before 1946; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files; 37 dated before 1946, the latest 1944; the nearby town)
   - Images: [Google Images: Bennwihr 1944](https://www.google.com/search?tbm=isch&q=Bennwihr+1944)
 
 ## 10. Nano Banana 3 prompt

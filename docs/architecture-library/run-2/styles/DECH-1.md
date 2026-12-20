@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: Germany, Austria and Switzerland | Germany and Switzerland | Medium | No |
 
-Data: the `DECH-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DECH-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Tall gabled burgher houses on both shores of Lake Constance and the High Rhine, their fronts painted with figures, painted architecture and house signs and stacked with oriels, over arcades in Lindau.
@@ -84,15 +84,15 @@ Data: the `DECH-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 exampl
 
 - **Haus zum Ritter, Vordergasse 65, Schaffhausen (canton of Schaffhausen)**. In 1940 the front was Carl Roesch's fresh copy of 1938–39; the ground floor became a shop in 1942 ([de.wikipedia: Haus zum Ritter](https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Schaffhausen))).
   - Maps: [Google Maps: Haus zum Ritter, Vordergasse 65, Schaffhausen](https://www.google.com/maps/search/?api=1&query=Haus+zum+Ritter,+Vordergasse+65,+Schaffhausen)
-  - Commons: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 4 dated 1839–1945, none 1930–1945) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
+  - Commons: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 3 dated before 1946, the latest 1909) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
   - Images: [Google Images: Haus zum Ritter Schaffhausen Fassade](https://www.google.com/search?tbm=isch&q=Haus+zum+Ritter+Schaffhausen+Fassade)
 - **Rathaus and Rathausplatz, Stein am Rhein (canton of Schaffhausen)**. Paintings of about 1900 by Häberlin and Schmidt on a timber-framed wall ([Stein am Rhein, 2014](https://www.steinamrhein.ch/public/upload/assets/1235/20141003_Publikation_Sanierung-Rathausfassade_Abschluss.pdf?fp=1)); no Commons category was found for the town's Weisser Adler.
   - Maps: [Google Maps: Rathaus, Rathausplatz, Stein am Rhein](https://www.google.com/maps/search/?api=1&query=Rathaus,+Rathausplatz,+Stein+am+Rhein)
-  - Commons: [Commons: Rathaus, Stein am Rhein](https://commons.wikimedia.org/wiki/Category:Rathaus,_Stein_am_Rhein) (category, 41 files; one dated 1908) · [Commons: Rathausplatz (Stein am Rhein)](https://commons.wikimedia.org/wiki/Category:Rathausplatz_%28Stein_am_Rhein%29) (category, 38 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Rathaus, Stein am Rhein](https://commons.wikimedia.org/wiki/Category:Rathaus,_Stein_am_Rhein) (category, 41 files; 1 dated before 1946, the latest 1908) · [Commons: Rathausplatz (Stein am Rhein)](https://commons.wikimedia.org/wiki/Category:Rathausplatz_%28Stein_am_Rhein%29) (category, 38 files; 2 dated before 1946, the latest 1908) (pick photographs from before 1945)
   - Images: [Google Images: Stein am Rhein Rathausplatz bemalte Fassaden](https://www.google.com/search?tbm=isch&q=Stein+am+Rhein+Rathausplatz+bemalte+Fassaden)
 - **Altes Rathaus and Maximilianstraße, Lindau (Bavaria)**. The town hall of 1422 with its stepped gable, outside stair and history paintings, and the street's arcades, hoist dormers and oriels ([de.wikipedia: Lindau](https://de.wikipedia.org/wiki/Lindau_(Bodensee))).
   - Maps: [Google Maps: Altes Rathaus, Bismarckplatz, Lindau](https://www.google.com/maps/search/?api=1&query=Altes+Rathaus,+Bismarckplatz,+Lindau)
-  - Commons: [Commons: Altes Rathaus Lindau (Bodensee)](https://commons.wikimedia.org/wiki/Category:Altes_Rathaus_Lindau_%28Bodensee%29) (category, 140 files; 7 dated 1839–1945) · [Commons: File:Kurt Hielscher Deutschland 1924 Lindau Rathaus.jpg](https://commons.wikimedia.org/wiki/File:Kurt_Hielscher_Deutschland_1924_Lindau_Rathaus.jpg) (dated 1924)
+  - Commons: [Commons: Altes Rathaus Lindau (Bodensee)](https://commons.wikimedia.org/wiki/Category:Altes_Rathaus_Lindau_%28Bodensee%29) (category, 140 files; 7 dated before 1946, the latest 1924) · [Commons: File:Kurt Hielscher Deutschland 1924 Lindau Rathaus.jpg](https://commons.wikimedia.org/wiki/File:Kurt_Hielscher_Deutschland_1924_Lindau_Rathaus.jpg) (dated 1924)
   - Images: [Google Images: Altes Rathaus Lindau Bodensee](https://www.google.com/search?tbm=isch&q=Altes+Rathaus+Lindau+Bodensee)
 
 ## 12. Nano Banana 3 prompt

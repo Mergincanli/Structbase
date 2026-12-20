@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Switzerland | Medium | Rank 8 |
 
-Data: the `CH-5` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CH-5` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Long, narrow three- and four-storey blocks lined up along parallel contour streets, each row facing south over its own front gardens, their fronts crowded with windows and their workshop floors glazed in near-continuous bands under steep tiled roofs.
@@ -75,15 +75,15 @@ Moïse Perret-Gentil (the plan for La Chaux-de-Fonds) and the engineer Charles-H
 
 - **Rue Jaquet-Droz 23, La Chaux-de-Fonds (canton of Neuchâtel)**. The Espace de l'urbanisme horloger on one of the parallel strips ([BFH](https://www.bfh.ch/de/aktuell/storys/2024/la-chaux-de-fonds-grosse-flexibilitaet/)), in a town whose pre-1930 fabric is largely unaltered ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1302.pdf)).
   - Maps: [Google Maps: Rue Jaquet-Droz 23, La Chaux-de-Fonds](https://www.google.com/maps/search/?api=1&query=Rue+Jaquet-Droz+23,+La+Chaux-de-Fonds)
-  - Commons: [Commons: Rue Jaquet-Droz (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Jaquet-Droz_%28La_Chaux-de-Fonds%29) (category, 1 file, 1 subcategory) · [Commons: La Chaux-de-Fonds/Le Locle Watchmaking Town Planning](https://commons.wikimedia.org/wiki/Category:La_Chaux-de-Fonds/Le_Locle_Watchmaking_Town_Planning) (World Heritage umbrella, 2 subcategories; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Rue Jaquet-Droz (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Jaquet-Droz_%28La_Chaux-de-Fonds%29) (category, 1 file, 1 subcategory; none dated before 1946) · [Commons: La Chaux-de-Fonds/Le Locle Watchmaking Town Planning](https://commons.wikimedia.org/wiki/Category:La_Chaux-de-Fonds/Le_Locle_Watchmaking_Town_Planning) (World Heritage umbrella, 2 subcategories; pick photographs from before 1945)
   - Images: [Google Images: urbanisme horloger La Chaux-de-Fonds rue](https://www.google.com/search?tbm=isch&q=urbanisme+horloger+La+Chaux-de-Fonds+rue)
 - **Rue du Progrès, La Chaux-de-Fonds (canton of Neuchâtel)**. A strip street with the back lane of Nos. 65A–89A behind it ([BFH](https://www.bfh.ch/de/aktuell/storys/2024/la-chaux-de-fonds-grosse-flexibilitaet/)).
   - Maps: [Google Maps: Rue du Progrès, La Chaux-de-Fonds](https://www.google.com/maps/search/?api=1&query=Rue+du+Progr%C3%A8s,+La+Chaux-de-Fonds)
-  - Commons: [Commons: Rue du Progrès (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_du_Progr%C3%A8s_%28La_Chaux-de-Fonds%29) (category, 9 files, 5 subcategories; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Rue du Progrès (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_du_Progr%C3%A8s_%28La_Chaux-de-Fonds%29) (category, 9 files, 5 subcategories; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Rue du Progrès La Chaux-de-Fonds](https://www.google.com/search?tbm=isch&q=Rue+du+Progr%C3%A8s+La+Chaux-de-Fonds)
 - **Angelus factory, Rue Alexis-Marie-Piaget 12–14, Le Locle (canton of Neuchâtel)**. Crivelli's factory of 1905 with its open workshop floor; converted in 2016, when its windows were replaced at the same sizes ([EPFL brief](https://infoscience.epfl.ch/record/289394/files/2021_059_husi_enonce_enonce_01.pdf?version=1)).
   - Maps: [Google Maps: Rue Alexis-Marie-Piaget 12, Le Locle](https://www.google.com/maps/search/?api=1&query=Rue+Alexis-Marie-Piaget+12,+Le+Locle)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Angelus Le Locle".
+  - Commons: none found: no Commons category for this place turned up in a search for "Angelus Le Locle" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: fabrique Angelus Le Locle](https://www.google.com/search?tbm=isch&q=fabrique+Angelus+Le+Locle)
 
 ## 12. Nano Banana 3 prompt

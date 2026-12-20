@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Germany | Medium | Rank 3 |
 
-Data: the `DE-5` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-5` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Eight- to ten-storey office blocks in dark, rough clinker over concrete frames, combed by close vertical piers, stepping back in galleries at the top, their corners cut as ship's bows, crystals or curves; beyond Hamburg the same brick builds a domed newspaper tower and a pointed-arched church.
@@ -93,19 +93,19 @@ Mainly the 1920s, alongside the plain *Neues Bauen* but keeping ornament ([Wikip
 
 - **Chilehaus, Fischertwiete, Hamburg (Altstadt)**. The type case of 1922–1924 between Niedernstraße, Burchardstraße, Pumpen, Klingberg and Depenau: bow tip, stepped top, 4.8 million clinkers; it came through the war and was restored in 1991–1993 ([Wikipedia: Chilehaus](https://de.wikipedia.org/wiki/Chilehaus); [Wikipedia (English): Chilehaus](https://en.wikipedia.org/wiki/Chilehaus)).
   - Maps: [Google Maps: Chilehaus, Fischertwiete, Hamburg](https://www.google.com/maps/search/?api=1&query=Chilehaus,+Fischertwiete,+Hamburg)
-  - Commons: [Commons: Chilehaus](https://commons.wikimedia.org/wiki/Category:Chilehaus) (category, 264 files; five dated before 1946, the latest 1927) · [Commons: Kontorhausviertel](https://commons.wikimedia.org/wiki/Category:Kontorhausviertel) (category, 18 files, 23 subcategories) (pick photographs from before 1945)
+  - Commons: [Commons: Chilehaus](https://commons.wikimedia.org/wiki/Category:Chilehaus) (category, 264 files; 5 dated before 1946, the latest 1927) · [Commons: Kontorhausviertel](https://commons.wikimedia.org/wiki/Category:Kontorhausviertel) (category, 18 files, 23 subcategories; 3 dated before 1946, the latest 1916) (pick photographs from before 1945)
   - Images: [Google Images: Backsteinexpressionismus Chilehaus Hamburg](https://www.google.com/search?tbm=isch&q=Backsteinexpressionismus+Chilehaus+Hamburg)
 - **Sprinkenhof, Altstädter Straße 2, Hamburg (Altstadt)**. The district's largest block by floor area ([ICOMOS 2015](https://whc.unesco.org/document/152744)), with diamond-patterned clinker and Kunstmann's terracotta, its last wing of 1939–1943 (field 2); partly rebuilt in 1999–2002 ([hamburg.de](https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/themen/unesco-welterbe/welterbe-erklaert-kontorhausviertel-105904?view=); [Wikipedia (English): Sprinkenhof](https://en.wikipedia.org/wiki/Sprinkenhof)).
   - Maps: [Google Maps: Sprinkenhof, Altstädter Straße 2, Hamburg](https://www.google.com/maps/search/?api=1&query=Sprinkenhof,+Altst%C3%A4dter+Stra%C3%9Fe+2,+Hamburg)
-  - Commons: [Commons: Sprinkenhof](https://commons.wikimedia.org/wiki/Category:Sprinkenhof) (category, 15 files; one dated 1930–1945) · [Commons: Sprinkenhof facade decorations by Ludwig Kunstmann](https://commons.wikimedia.org/wiki/Category:Sprinkenhof_facade_decorations_by_Ludwig_Kunstmann) (category, 16 files) (pick photographs from before 1945)
+  - Commons: [Commons: Sprinkenhof](https://commons.wikimedia.org/wiki/Category:Sprinkenhof) (category, 15 files; 1 dated before 1946, the latest 1931) · [Commons: Sprinkenhof facade decorations by Ludwig Kunstmann](https://commons.wikimedia.org/wiki/Category:Sprinkenhof_facade_decorations_by_Ludwig_Kunstmann) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Backsteinexpressionismus Sprinkenhof Hamburg](https://www.google.com/search?tbm=isch&q=Backsteinexpressionismus+Sprinkenhof+Hamburg)
 - **Anzeiger-Hochhaus, Goseriede, Hanover (Lower Saxony)**. The tower variant of 1927–1928: 51 m of dark red clinker, partly gold-glazed, under a green copper dome whose planetarium burned in March 1945 ([Wikipedia: Anzeiger-Hochhaus](https://de.wikipedia.org/wiki/Anzeiger-Hochhaus)).
   - Maps: [Google Maps: Anzeiger-Hochhaus, Goseriede, Hannover](https://www.google.com/maps/search/?api=1&query=Anzeiger-Hochhaus,+Goseriede,+Hannover)
-  - Commons: [Commons: Anzeiger-Hochhaus](https://commons.wikimedia.org/wiki/Category:Anzeiger-Hochhaus) (category, 80 files; nine dated before 1946, the latest 1942) (pick photographs from before 1945)
+  - Commons: [Commons: Anzeiger-Hochhaus](https://commons.wikimedia.org/wiki/Category:Anzeiger-Hochhaus) (category, 80 files; 9 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: [Google Images: Backsteinexpressionismus Anzeiger-Hochhaus Hannover](https://www.google.com/search?tbm=isch&q=Backsteinexpressionismus+Anzeiger-Hochhaus+Hannover)
 - **Kirche am Hohenzollernplatz, Berlin (Wilmersdorf)**. The church variant of 1930–1934, its 66 m tower and pointed concrete arches clad in clinker; burnt out on 22 November 1943 and reconsecrated in 1955 ([Wikipedia: Kirche am Hohenzollernplatz](https://de.wikipedia.org/wiki/Kirche_am_Hohenzollernplatz)).
   - Maps: [Google Maps: Kirche am Hohenzollernplatz, Berlin](https://www.google.com/maps/search/?api=1&query=Kirche+am+Hohenzollernplatz,+Berlin)
-  - Commons: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory) (pick photographs from before 1945)
+  - Commons: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
   - Images: [Google Images: Backsteinexpressionismus Kirche am Hohenzollernplatz Berlin](https://www.google.com/search?tbm=isch&q=Backsteinexpressionismus+Kirche+am+Hohenzollernplatz+Berlin)
 
 ## 12. Nano Banana 3 prompt

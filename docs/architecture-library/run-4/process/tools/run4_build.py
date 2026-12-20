@@ -6,8 +6,8 @@ Reads the parts in /home/claude/reports/run4_parts/ and writes to /home/claude/r
 """
 import re, os, csv, urllib.parse, subprocess, sys
 
-PARTS = "/home/claude/reports/run4_parts"
-BUILD = "/home/claude/reports/run4_build"
+PARTS = os.environ.get("RUN4_PARTS", "/home/claude/reports/run4_parts")
+BUILD = os.environ.get("RUN4_BUILD", "/home/claude/reports/run4_build")
 TITLE = "WW2 Western Front villages 1944–45: reference library (Run 4)"
 REGION_FILES = ["03_normandy.md", "04_picardy_npdc.md", "05_ardennes.md", "06_netherlands.md",
                 "07_alsace_lorraine.md", "08_rhineland.md", "09_bavaria.md"]

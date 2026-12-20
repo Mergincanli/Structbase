@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Luxembourg | Medium | No |
 
-Data: the `LU-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `LU-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Stone-fronted hotels, banks and company palaces on French and Belgian models along a curving boulevard, marked by a corner dome, a 46 m clock tower and a French-château steel headquarters ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf); [Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf); [Philippart](https://www.forum.lu/wp-content/uploads/2015/11/7095_304_Philippart.pdf)).
@@ -85,11 +85,11 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
 
 - **Spuerkeess building, Place de Metz, Luxembourg City (Luxembourg)**. The State Savings Bank, its plans approved on 16 March 1910 and in use from 15 November 1913; no rebuilding is recorded ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
   - Maps: [Google Maps: Spuerkeess, Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=Spuerkeess,+Place+de+Metz,+Luxembourg)
-  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details)
+  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory; none dated before 1946) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details; none dated before 1946)
   - Images: [Google Images: Belle Époque Luxembourg Spuerkeess Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Spuerkeess+Place+de+Metz)
 - **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
   - Maps: [Google Maps: 2 Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=2+Place+de+Metz,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Place de Metz Luxembourg".
+  - Commons: [Commons: Place de Metz](https://commons.wikimedia.org/wiki/Category:Place_de_Metz) (category, 20 files and 5 subcategories; none dated before 1946) (the square, not this building; pick photographs from before 1945)
   - Images: [Google Images: Belle Époque Luxembourg railway administration Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+railway+administration+Place+de+Metz)
 - **Former ARBED headquarters, Avenue de la Liberté, Luxembourg City (Luxembourg)**. The steel company's palace, listed as a national monument on 4 April 2013, bought by the BCEE in 2014 and reopened in July 2016; its house number is not given on the pages opened ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
   - Maps: [Google Maps: ARBED building, Avenue de la Liberté, Luxembourg](https://www.google.com/maps/search/?api=1&query=ARBED+building,+Avenue+de+la+Libert%C3%A9,+Luxembourg)
@@ -97,7 +97,7 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Images: [Google Images: Belle Époque Luxembourg ARBED building](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+ARBED+building)
 - **Hotel Molitor, Luxembourg City (Luxembourg)**. The corner-dome hotel; whether the dome's superstructure survived the post-war renovations is not documented, and its relayed house number, 28, is shared with Konditorei Weber and probably wrong ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
   - Maps: [Google Maps: Hotel Molitor, Luxembourg](https://www.google.com/maps/search/?api=1&query=Hotel+Molitor,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Molitor Luxembourg".
+  - Commons: none found: no Commons category for this place turned up in a search for "Hotel Molitor Luxembourg" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Belle Époque Luxembourg Hotel Molitor](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Hotel+Molitor)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-3` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `SP-3` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Jugendstil villas, studios and an exhibition hall on a hill under a 48.5 m dark-red brick tower crowned by five rounded "fingers".
@@ -67,11 +67,11 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 - **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)); its war damage is not described.
   - Maps: [Google Maps: Hochzeitsturm, Darmstadt](https://www.google.com/maps/search/?api=1&query=Hochzeitsturm,+Darmstadt)
-  - Commons: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
+  - Commons: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
   - Images: [Google Images: Hochzeitsturm Mathildenhöhe Darmstadt](https://www.google.com/search?tbm=isch&q=Hochzeitsturm+Mathildenh%C3%B6he+Darmstadt)
 - **Haus Behrens, Mathildenhöhe, Darmstadt (Hesse)**. Exterior largely restored to its original state ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
   - Maps: [Google Maps: Haus Behrens, Darmstadt](https://www.google.com/maps/search/?api=1&query=Haus+Behrens,+Darmstadt)
-  - Commons: [Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt) (category, 32 files, 6 dated 1839–1945) · [Commons: Haus Behrens Pläne DKD 1901 02.jpg](https://commons.wikimedia.org/wiki/File:Haus_Behrens_Pl%C3%A4ne_DKD_1901_02.jpg) (plans published in 1901)
+  - Commons: [Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt) (category, 32 files; 6 dated before 1946, the latest 1931) · [Commons: Haus Behrens Pläne DKD 1901 02.jpg](https://commons.wikimedia.org/wiki/File:Haus_Behrens_Pl%C3%A4ne_DKD_1901_02.jpg) (plans published in 1901)
   - Images: [Google Images: Haus Behrens Darmstadt](https://www.google.com/search?tbm=isch&q=Haus+Behrens+Darmstadt)
 
 ## 12. Nano Banana 3 prompt

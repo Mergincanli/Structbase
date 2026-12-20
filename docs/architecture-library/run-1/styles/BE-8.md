@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Belgium | Medium | No |
 
-Data: the `BE-8` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-8` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A port warehouse of the Antwerp docks: either a long single-storey shed of parallel north-lit sawtooth naves behind a screen of banded red-brick gables, or a multi-storey store with stacked loading hatches under a hoist beam.
@@ -78,19 +78,19 @@ The Flemish inventory calls these buildings *magazijnen* (warehouses) and *loods
 
 - **Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerp (Antwerp)**. Protected since 2001; openings were later broken through under iron I-beams, and in 2011 the roof and interior were dismantled behind shored-up façades ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
   - Maps: [Google Maps: Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerpen](https://www.google.com/maps/search/?api=1&query=Magazijnen+Montevideo,+Kattendijkdok-Westkaai,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijnen Montevideo".
+  - Commons: [Commons: Magazijnen Montevideo](https://commons.wikimedia.org/wiki/Category:Magazijnen_Montevideo) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: zaagdak Magazijnen Montevideo Antwerpen](https://www.google.com/search?tbm=isch&q=zaagdak+Magazijnen+Montevideo+Antwerpen)
 - **Magazijn Godfried, Godefriduskaai 36, Antwerp (Antwerp)**. Protected since 1994; the roof storey added in its conversion of 2000 should be left off a pre-1940 model ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
   - Maps: [Google Maps: Godefriduskaai 36, Antwerpen](https://www.google.com/maps/search/?api=1&query=Godefriduskaai+36,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijn Godfried".
+  - Commons: [Commons: Magazijn Godfried (Antwerp)](https://commons.wikimedia.org/wiki/Category:Magazijn_Godfried_%28Antwerp%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Magazijn Godfried Godefriduskaai Antwerpen](https://www.google.com/search?tbm=isch&q=Magazijn+Godfried+Godefriduskaai+Antwerpen)
 - **Red Star Line buildings, Rijnkaai 12, 14 and 15A and Montevideostraat 3, Antwerp (Antwerp)**. Shed, customs store and 1920s hall side by side, restored towards their 1922 state from 2005 and opened as a museum on 27 September 2013 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
   - Maps: [Google Maps: Montevideostraat 3, Antwerpen](https://www.google.com/maps/search/?api=1&query=Montevideostraat+3,+Antwerpen)
-  - Commons: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files)
+  - Commons: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files; none dated before 1946)
   - Images: [Google Images: Red Star Line magazijnen Rijnkaai Antwerpen](https://www.google.com/search?tbm=isch&q=Red+Star+Line+magazijnen+Rijnkaai+Antwerpen)
 - **Marnixstraat 30, Antwerp (Antwerp)**. A narrow gable warehouse in anchored brick, with timber only in the cornice, canopy, shutters and windows ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)).
   - Maps: [Google Maps: Marnixstraat 30, Antwerpen](https://www.google.com/maps/search/?api=1&query=Marnixstraat+30,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Marnixstraat (Antwerpen)".
+  - Commons: none found: no Commons category for this place turned up in a search for "Marnixstraat (Antwerpen)" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: pakhuis Marnixstraat 30 Antwerpen](https://www.google.com/search?tbm=isch&q=pakhuis+Marnixstraat+30+Antwerpen)
 
 ## 12. Nano Banana 3 prompt

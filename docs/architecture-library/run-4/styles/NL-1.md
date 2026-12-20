@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | The southern Netherlands and the Arnhem area | Late September 1944 to spring 1945; flooded from 2 December 1944 | Medium | No |
 
-Data: the `NL-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -70,7 +70,7 @@ Data: the `NL-1` row of [run4_village_types.csv](../run4_village_types.csv) and 
   - Images: [Google Images: Elst Gelderland 1944](https://www.google.com/search?tbm=isch&q=Elst+Gelderland+1944)
 - **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
   - Maps: [Google Maps: Driel, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Driel,+Gelderland,+Netherlands)
-  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; dates not checked)
+  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
   - Images: [Google Images: Driel 1944](https://www.google.com/search?tbm=isch&q=Driel+1944)
 - **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945 ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
   - Maps: [Google Maps: Opheusden, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Opheusden,+Gelderland,+Netherlands)

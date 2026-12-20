@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | The southern Netherlands and the Arnhem area | 17–25 September 1944; emptied and looted until April 1945 | Medium | No |
 
-Data: the `NL-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -69,7 +69,7 @@ Data: the `NL-2` row of [run4_village_types.csv](../run4_village_types.csv) and 
 
 - **Oosterbeek (Gelderland)**. The heart of the type; the heritage survey lists some 30 pre-1940 villas, houses and shops still standing ([DBNL: Monumenten in Nederland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php)).
   - Maps: [Google Maps: Oosterbeek, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Oosterbeek,+Gelderland,+Netherlands)
-  - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 9 of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 20 dated before 1946, the latest 1944)
   - Images: [Google Images: Oosterbeek 1944](https://www.google.com/search?tbm=isch&q=Oosterbeek+1944)
 - **Renkum (Gelderland)**. Beside the drop zones; rebuilt to a 1950 plan with a new square and a moved Veerweg, so the centre is post-war ([RCE report](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf)).
   - Maps: [Google Maps: Renkum, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Renkum,+Gelderland,+Netherlands)
@@ -77,11 +77,11 @@ Data: the `NL-2` row of [run4_village_types.csv](../run4_village_types.csv) and 
   - Images: [Google Images: Renkum 1944](https://www.google.com/search?tbm=isch&q=Renkum+1944)
 - **Heveadorp (Gelderland)**. The thatched factory-village face of the type, by Doorwerth ([nl.wikipedia: Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth)).
   - Maps: [Google Maps: Heveadorp, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Heveadorp,+Gelderland,+Netherlands)
-  - 1940s photos: none verified online. Look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
+  - 1940s photos: [Commons: Heveadorp](https://commons.wikimedia.org/wiki/Category:Heveadorp) (category, 17 files and 7 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
   - Images: [Google Images: Heveadorp 1944](https://www.google.com/search?tbm=isch&q=Heveadorp+1944)
 - **Arnhem bridge quarter (Gelderland)**. Arnhem bridge quarter annex: the bridge, rebuilt in its original style and renamed John Frost Bridge in 1977, stands in a quarter no opened source describes ([en.wikipedia: Battle of Arnhem](https://en.wikipedia.org/wiki/Arnhem_1944)).
   - Maps: [Google Maps: John Frost Bridge, Arnhem, Netherlands](https://www.google.com/maps/search/?api=1&query=John+Frost+Bridge,+Arnhem,+Netherlands)
-  - 1940s photos: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 8 of the first 10 dated 1945)
+  - 1940s photos: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories; 106 dated before 1946, the latest 1945) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 30 dated before 1946, the latest 1945)
   - Images: [Google Images: Arnhem bridge 1944](https://www.google.com/search?tbm=isch&q=Arnhem+bridge+1944)
 
 ## 10. Nano Banana 3 prompt

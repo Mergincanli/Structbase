@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: France's northern and eastern borders | Belgium and France | Medium | Rank 9 |
 
-Data: the `BEFR-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BEFR-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A riveted steel lattice headframe with two big pulley wheels over a brick pithead, spoil heaps behind, and long straight rows of low brick miners' houses behind low concrete garden rails.
@@ -77,15 +77,15 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
 
 - **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60 ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
   - Maps: [Google Maps: Base 11/19, Loos-en-Gohelle](https://www.google.com/maps/search/?api=1&query=Base+11%2F19,+Loos-en-Gohelle)
-  - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories)
+  - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: chevalement fosse 11/19 Loos-en-Gohelle](https://www.google.com/search?tbm=isch&q=chevalement+fosse+11%2F19+Loos-en-Gohelle)
 - **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
   - Maps: [Google Maps: Cité 2, Lens](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+2,+Lens)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cité 2 Lens".
+  - Commons: [Commons: Cité n° 2 de Lens (Lens)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_n%C2%B0_2_de_Lens_%28Lens%29) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: coron cité 2 Lens](https://www.google.com/search?tbm=isch&q=coron+cit%C3%A9+2+Lens)
 - **Charbonnages du Hasard, 76 rue de Visé, Cheratte (Liège)**. Tower no. 1 and machine hall of 1907 and a workers' estate of 1923 ([AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)) or 1925 ([Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte)); closed in 1977, in ruins by 2016.
   - Maps: [Google Maps: Charbonnage du Hasard, rue de Visé 76, Cheratte](https://www.google.com/maps/search/?api=1&query=Charbonnage+du+Hasard,+rue+de+Vis%C3%A9+76,+Cheratte)
-  - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents, dates not checked) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view)
+  - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents; 1 dated before 1946, the latest 1905) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view; none dated before 1946)
   - Images: [Google Images: charbonnage du Hasard Cheratte](https://www.google.com/search?tbm=isch&q=charbonnage+du+Hasard+Cheratte)
 
 ## 12. Nano Banana 3 prompt

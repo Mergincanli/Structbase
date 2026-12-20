@@ -76,7 +76,7 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
 
 - **Bastogne (Luxembourg province, Belgium)**. The market town, hub of seven main roads in one source and eleven hard-topped roads in another, besieged in December 1944 ([Willems thesis](https://matheo.uliege.be/bitstream/2268.2/18267/7/M%c3%a9moire_MattiaWillems_s181432.pdf); [en.wikipedia: Battle of the Bulge](https://en.wikipedia.org/wiki/Battle_of_the_Bulge); [en.wikipedia: Siege of Bastogne](https://en.wikipedia.org/wiki/Siege_of_Bastogne)).
   - Maps: {{MAPS: Bastogne, Luxembourg province, Belgium}}
-  - 1940s photos: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 7 of the first 10 dated 1944–45) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
+  - 1940s photos: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 27 dated before 1946, the latest 1945) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
   - Images: {{IMAGES: Bastogne 1944}}
 - **Noville (Luxembourg province, Belgium)**. The crossroads village north of Bastogne, held from 18 to 20 December 1944 by Team Desobry and the 1st Battalion, 506th Parachute Infantry against 2nd Panzer Division ([en.wikipedia: Noville](https://en.wikipedia.org/wiki/Noville,_Bastogne)).
   - Maps: {{MAPS: Noville, Bastogne, Belgium}}
@@ -84,11 +84,11 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
   - Images: {{IMAGES: Noville Bastogne 1944}}
 - **Foy (Luxembourg province, Belgium)**. The village on the Houffalize road held by the Germans while the Americans held the Bois Jacques beside it; battle marks remain on some houses and the wood's foxholes were listed in 2017 ([fr.wikipedia: Foy](https://fr.wikipedia.org/wiki/Foy_(Bastogne))).
   - Maps: {{MAPS: Foy, Bastogne, Belgium}}
-  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files, dates not checked).
+  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files and 2 subcategories; none dated before 1946).
   - Images: {{IMAGES: Foy Bastogne 1945}}
 - **Hosingen (Éislek, Luxembourg)**. The Éislek variant: a ridge village on Skyline Drive whose church tower and water tower served as American observation posts ([en.wikipedia: Battle of Hosingen](https://en.wikipedia.org/wiki/Battle_of_Hosingen)).
   - Maps: {{MAPS: Hosingen, Éislek, Luxembourg}}
-  - 1940s photos: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files, all dated 1940s) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
+  - 1940s photos: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files; 4 dated before 1946, the latest 1945) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
   - Images: {{IMAGES: Hosingen 1944}}
 
 #### 10. Nano Banana 3 prompt
@@ -212,7 +212,7 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
 
 - **St. Vith (Liège province, Belgium)**. The plateau market town, over 90% destroyed or badly damaged by the Christmas 1944 bombing and rebuilt into the 1960s ([de.wikipedia: Sankt Vith](https://de.wikipedia.org/wiki/Sankt_Vith)).
   - Maps: {{MAPS: Sankt Vith, Belgian Eifel, Belgium}}
-  - 1940s photos: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 9 of the first 10 dated 1944–45) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
+  - 1940s photos: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 20 dated before 1946, the latest 1945) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
   - Images: {{IMAGES: St. Vith 1945}}
 - **Krinkelt-Rocherath (Liège province, Belgium)**. The twin farm village on the northern shoulder, where more than two-thirds of the dwellings were destroyed between 18 December 1944 and 31 January 1945 ([de.wikipedia: Rocherath-Krinkelt](https://de.wikipedia.org/wiki/Rocherath-Krinkelt)).
   - Maps: {{MAPS: Krinkelt, Büllingen, Belgium}}
@@ -224,7 +224,7 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
   - Images: {{IMAGES: Bütgenbach 1944}}
 - **Burg-Reuland (Liège province, Belgium)**. The best documented village for wall finish: white-plastered rubble houses and a manor with Recht-slate surrounds ([Heritage Days 2023, East Belgium](https://www.journeesdupatrimoine.be/wp-content/uploads/2023/08/jp2023-ostbelgien-bdef-6.pdf)); its 1944–45 damage was not documented.
   - Maps: {{MAPS: Burg-Reuland, Belgian Eifel, Belgium}}
-  - 1940s photos: none verified online. Look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
+  - 1940s photos: [Commons: Burg-Reuland](https://commons.wikimedia.org/wiki/Category:Burg-Reuland) (category, 5 files and 35 subcategories; none dated before 1946) (the municipality) · For wartime photographs, look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
   - Images: {{IMAGES: Burg-Reuland 1945}}
 
 #### 10. Nano Banana 3 prompt
@@ -337,19 +337,19 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
 
 - **Houffalize (Luxembourg province, Belgium)**. The Ourthe crossing town bombed on the night of 5–6 January 1945 until its street pattern was hardly recognisable, and the meeting point of First and Third Armies on 16 January ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage); [MacDonald, ch. II](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-2.html)).
   - Maps: {{MAPS: Houffalize, Luxembourg province, Belgium}}
-  - 1940s photos: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; all of the first 10 dated 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
+  - 1940s photos: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; 15 dated before 1946, the latest 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
   - Images: {{IMAGES: Houffalize 1945}}
 - **Stavelot (Liège province, Belgium)**. The best surviving model for slate-hung and half-timbered town houses round a square ([Stavelot tourist office: town walk](https://tourismestavelot.be/en/node/3140)); its 1944–45 fighting is not described in the pages opened.
   - Maps: {{MAPS: Stavelot, Amblève valley, Belgium}}
-  - 1940s photos: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated before 1946, the latest 1944)
   - Images: {{IMAGES: Stavelot 1944}}
 - **Malmedy (Liège province, Belgium)**. A half-timbered valley town bombed in error by US aircraft on 23–25 December 1944, losing about half its houses ([Europe Remembers: Malmedy](https://www.europeremembers.com/pois/873/the-bombing-of-malmedy)).
   - Maps: {{MAPS: Malmedy, East Cantons, Belgium}}
-  - 1940s photos: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated before 1946, the latest 1944)
   - Images: {{IMAGES: Malmedy 1944}}
 - **Wiltz (Éislek, Luxembourg)**. The Luxembourg variant: a tannery town surrounded by 20 December 1944, freed on 21 January 1945 and called the "Cité Martyre" ([Liberation Route: Wiltz](https://www.liberationroute.com/stories/370); [de.wikipedia: Wiltz](https://de.wikipedia.org/wiki/Wiltz)).
   - Maps: {{MAPS: Wiltz, Éislek, Luxembourg}}
-  - 1940s photos: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated 1930s–40s) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
+  - 1940s photos: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated before 1946, the latest 1945) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
   - Images: {{IMAGES: Wiltz 1945}}
 
 #### 10. Nano Banana 3 prompt

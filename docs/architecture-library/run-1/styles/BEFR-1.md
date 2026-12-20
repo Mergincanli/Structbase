@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: France's northern and eastern borders | Belgium and France | Medium | No |
 
-Data: the `BEFR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BEFR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Tall, narrow two-window brick fronts in identical rows, split by stone pilasters on a sandstone base and crowned with carved cartouches that differ from house to house.
@@ -77,11 +77,11 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 - **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687 by Simon Vollant; fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
   - Maps: [Google Maps: Rang du Beauregard, place du Théâtre, Lille](https://www.google.com/maps/search/?api=1&query=Rang+du+Beauregard,+place+du+Th%C3%A9%C3%A2tre,+Lille)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rang du Beauregard".
+  - Commons: [Commons: Rang de Beauregard](https://commons.wikimedia.org/wiki/Category:Rang_de_Beauregard) (category, 13 files and 3 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: style lillois Rang du Beauregard Lille](https://www.google.com/search?tbm=isch&q=style+lillois+Rang+du+Beauregard+Lille)
 - **Vieille Bourse, Grand'Place, Lille (Hauts-de-France)**. Destrée's exchange of 1652–1653, restored in 1989–1998 ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
   - Maps: [Google Maps: Vieille Bourse, Grand'Place, Lille](https://www.google.com/maps/search/?api=1&query=Vieille+Bourse,+Grand%27Place,+Lille)
-  - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille))
+  - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille); 4 dated before 1946, the latest 1918) · [Commons: Postcards of Vieille Bourse (Lille)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vieille_Bourse_%28Lille%29) (subcategory, 16 files, old views by its title)
   - Images: [Google Images: style lillois Vieille Bourse Lille](https://www.google.com/search?tbm=isch&q=style+lillois+Vieille+Bourse+Lille)
 - **36 rue des Jésuites, Tournai (Hainaut)**. The Belgian-side lead: a 17th-century rubble gable behind a rendered 19th-century front ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01)).
   - Maps: [Google Maps: 36 rue des Jésuites, Tournai](https://www.google.com/maps/search/?api=1&query=36+rue+des+J%C3%A9suites,+Tournai)

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Austria and Hungary | Medium | No |
 
-Data: the `ATHU-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ATHU-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A single-storey whitewashed house with its gable to the village street and its rooms, stable and barn in one line down a narrow plot, an arcaded walk along the yard side, under straw, reed or later tile.
@@ -80,19 +80,19 @@ Village builders and farmers; no names were found online. The 18th-century build
 
 - **Pinkagasse 22, Oberwart (Burgenland)**. A Streckhof of 1869 in Meyer's study of the district's arcade houses ([Meyer 1990: Oberwart](https://www.zobodat.at/pdf/Wiss-Arbeiten-Burgenland_085_0341-0398.pdf)).
   - Maps: [Google Maps: Pinkagasse 22, Oberwart](https://www.google.com/maps/search/?api=1&query=Pinkagasse+22,+Oberwart)
-  - Commons: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; none dated before 1946; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland) (pick photographs from before 1945)
   - Images: [Google Images: Arkadenhaus Oberwart Streckhof](https://www.google.com/search?tbm=isch&q=Arkadenhaus+Oberwart+Streckhof)
 - **Unterwart (Alsóőr) No. 20 (Burgenland)**. A Hakenhof of about 1829 (Meyer 1990); the Hungarian lexicon names the village, as Alsóőr, for the western house type.
   - Maps: [Google Maps: Unterwart 20, Burgenland](https://www.google.com/maps/search/?api=1&query=Unterwart+20,+Burgenland)
-  - Commons: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; none dated before 1946; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects) (pick photographs from before 1945)
   - Images: [Google Images: Unterwart Hakenhof Arkaden](https://www.google.com/search?tbm=isch&q=Unterwart+Hakenhof+Arkaden)
 - **Heimathaus, Mörbisch am See (Burgenland)**. A *Hofzeile* farmhouse furnished as about 1900, bought by the Land in 1965 and opened as a museum on 8 June 1972; the address is not given ([Gürtler 1984](https://www.zobodat.at/pdf/Oesterr-Museen-stellen-sich-vor_20_0016-0017.pdf)).
   - Maps: [Google Maps: Heimathaus Mörbisch am See](https://www.google.com/maps/search/?api=1&query=Heimathaus+M%C3%B6rbisch+am+See)
-  - Commons: [Commons: Mörbisch am See](https://commons.wikimedia.org/wiki/Category:M%C3%B6rbisch_am_See) (65 files, 6 subcategories; village category, mixed subjects; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Mörbisch am See](https://commons.wikimedia.org/wiki/Category:M%C3%B6rbisch_am_See) (65 files, 6 subcategories; 1 dated before 1946, the latest 1873; village category, mixed subjects) (pick photographs from before 1945)
   - Images: [Google Images: Mörbisch Hofgassen](https://www.google.com/search?tbm=isch&q=M%C3%B6rbisch+Hofgassen)
 - **Szalafő-Pityerszer Nos. 1, 3 and 12, Szalafő (Őrség, Hungary)**. Three 19th-century farmsteads with ten buildings in timber and brick, on their own site: bought by the Vas County museums in 1970, an open-air museum there until 2007, now run by the Őrség National Park ([Documenta Pannonica: Szalafő-Pityerszer](https://www.documenta-pannonica.eu/built-cultural-heritage/folk-monument-complex-in-orseg-at-szalafo-pityerszer/)).
   - Maps: [Google Maps: Pityerszer, Szalafő](https://www.google.com/maps/search/?api=1&query=Pityerszer,+Szalaf%C5%91)
-  - Commons: [Commons: Szalafő](https://commons.wikimedia.org/wiki/Category:Szalaf%C5%91) (29 files, 3 subcategories; village category, mixed subjects; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Szalafő](https://commons.wikimedia.org/wiki/Category:Szalaf%C5%91) (29 files, 3 subcategories; none dated before 1946; village category, mixed subjects) (pick photographs from before 1945)
   - Images: [Google Images: Szalafő Pityerszer kerített ház](https://www.google.com/search?tbm=isch&q=Szalaf%C5%91+Pityerszer+ker%C3%ADtett+h%C3%A1z)
 
 ## 12. Nano Banana 3 prompt

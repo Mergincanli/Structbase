@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-1` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `SP-1` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A riveted steel track hung 8 to 14 m up, on splayed frames over the river Wupper and portal frames over the street, with cars hanging below and small stations slung between the supports.
@@ -66,11 +66,11 @@ The girders are of a type named after Rieppel ([de.wikipedia](https://de.wikiped
 
 - **Werther Brücke station, Barmen, Wuppertal (North Rhine-Westphalia)**. The only surviving pre-war station with clearly visible Jugendstil, restored to its original colours in 1984, dismantled at the end of 2012 and rebuilt identical in form, opened 19 August 2013 ([de.wikipedia: Werther Brücke](https://de.wikipedia.org/wiki/Schwebebahnstation_Werther_Br%C3%BCcke)); round 1 had it rebuilt after 1996.
   - Maps: [Google Maps: Schwebebahnstation Werther Brücke, Wuppertal](https://www.google.com/maps/search/?api=1&query=Schwebebahnstation+Werther+Br%C3%BCcke,+Wuppertal)
-  - Commons: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files, contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Schwebebahn Werther Brücke Jugendstil](https://www.google.com/search?tbm=isch&q=Schwebebahn+Werther+Br%C3%BCcke+Jugendstil)
 - **River section, Oberbarmen to Sonnborner Straße, Wuppertal (North Rhine-Westphalia)**. About 12 m above the Wupper ([en.wikipedia](https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn)); its steel has since been renewed ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)).
   - Maps: [Google Maps: Wuppertaler Schwebebahn, Oberbarmen, Wuppertal](https://www.google.com/maps/search/?api=1&query=Wuppertaler+Schwebebahn,+Oberbarmen,+Wuppertal)
-  - Commons: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, 8 files and 9 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Wuppertaler Schwebebahn 1930s](https://www.google.com/search?tbm=isch&q=Wuppertaler+Schwebebahn+1930s)
 
 ## 12. Nano Banana 3 prompt

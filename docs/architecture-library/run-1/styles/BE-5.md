@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Belgium | High | Rank 7 |
 
-Data: the `BE-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A tall, narrow terrace front on the bel-étage plot that bulges into bow and box windows on exposed iron columns, wrapped in whiplash ironwork, in white stone or many-coloured brick with a pastel sgraffito frieze under the eaves.
@@ -80,19 +80,19 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 - **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
   - Maps: [Google Maps: Hôtel Tassel, Rue Paul-Émile Janson 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Tassel,+Rue+Paul-%C3%89mile+Janson+6,+Bruxelles)
-  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files)
+  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files; none dated before 1946)
   - Images: [Google Images: Art Nouveau Hôtel Tassel Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+H%C3%B4tel+Tassel+Bruxelles)
 - **Saint-Cyr House, Square Ambiorix 11, Brussels (Brussels-Capital Region)**. Strauven, 1901–03: the 4 m polychrome-brick front heavy with iron; survived and was restored by 2013 ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
   - Maps: [Google Maps: Maison Saint-Cyr, Square Ambiorix 11, Bruxelles](https://www.google.com/maps/search/?api=1&query=Maison+Saint-Cyr,+Square+Ambiorix+11,+Bruxelles)
-  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files)
+  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files; none dated before 1946)
   - Images: [Google Images: Art Nouveau Maison Saint-Cyr Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Saint-Cyr+Bruxelles)
 - **Hankar House, Rue Defacqz 71, Saint-Gilles (Brussels-Capital Region)**. Hankar's own house of 1893, with its box bay and eaves frieze ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
   - Maps: [Google Maps: Maison Hankar, Rue Defacqz 71, Saint-Gilles](https://www.google.com/maps/search/?api=1&query=Maison+Hankar,+Rue+Defacqz+71,+Saint-Gilles)
-  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files)
+  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files; none dated before 1946)
   - Images: [Google Images: Art Nouveau Maison Hankar Saint-Gilles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Hankar+Saint-Gilles)
 - **Cauchie House, Rue des Francs 5, Etterbeek (Brussels-Capital Region)**. Paul Cauchie's house-studio of 1905, the sgraffito showcase ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
   - Maps: [Google Maps: Maison Cauchie, Rue des Francs 5, Etterbeek](https://www.google.com/maps/search/?api=1&query=Maison+Cauchie,+Rue+des+Francs+5,+Etterbeek)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Cauchie".
+  - Commons: [Commons: Maison Cauchie](https://commons.wikimedia.org/wiki/Category:Maison_Cauchie) (category, 74 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Art Nouveau sgraffito Maison Cauchie Etterbeek](https://www.google.com/search?tbm=isch&q=Art+Nouveau+sgraffito+Maison+Cauchie+Etterbeek)
 
 ## 12. Nano Banana 3 prompt

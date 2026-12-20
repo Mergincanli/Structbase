@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Luxembourg | Medium | Rank 10 |
 
-Data: the `LU-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `LU-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Twin stone arches of about 85 m, each carrying a row of small open arches under a flat deck with baluster parapets, high over a deep valley, with an older, slightly curved viaduct of 24 arches nearby ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Luxembourg City tourism: Viaduct](https://luxembourg-city.com/en/place/monument/viaduct)).
@@ -80,15 +80,15 @@ Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adol
 
 - **Pont Adolphe, Pétrusse valley, Luxembourg City (Luxembourg)**. Séjourné's bridge stands; for the 1930s model the 1903 deck, because it was widened in 1961–62, resurfaced with raised footways in 1976, strengthened with 258 prestressed steel bars in 2003–04 and given a hung cycle deck 154 m long and 4 m wide in 2014–17 ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
   - Maps: [Google Maps: Pont Adolphe, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pont+Adolphe,+Luxembourg)
-  - Commons: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
+  - Commons: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; 1 dated before 1946, the latest 1905; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
   - Images: [Google Images: stone arch bridge Pont Adolphe Luxembourg](https://www.google.com/search?tbm=isch&q=stone+arch+bridge+Pont+Adolphe+Luxembourg)
 - **Passerelle, from the Avenue de la Gare to the Boulevard Franklin D. Roosevelt, Luxembourg City (Luxembourg)**. The long multi-arch viaduct, standing; it received "major improvements" in 2018 that are not described ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))).
   - Maps: [Google Maps: Passerelle, Avenue de la Gare, Luxembourg](https://www.google.com/maps/search/?api=1&query=Passerelle,+Avenue+de+la+Gare,+Luxembourg)
-  - Commons: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory)
+  - Commons: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory; 14 dated before 1946, the latest 1921)
   - Images: [Google Images: stone viaduct Passerelle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+viaduct+Passerelle+Luxembourg)
 - **Pulvermühle viaduct, Alzette valley, Luxembourg City (Luxembourg)**. The railway form of the type; since 2009–15 a concrete-and-steel twin stands beside it on the north-east side and must be left out ([AFGC: Pulvermühle](https://afgc.asso.fr/app/uploads/2014/06/05-Viaduc-Pulvermhule-Luxembourg.pdf)).
   - Maps: [Google Maps: Pulvermühle viaduct, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pulverm%C3%BChle+viaduct,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pulvermühle viaduct".
+  - Commons: none found: no Commons category for this place turned up in a search for "Pulvermühle viaduct" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stone railway viaduct Pulvermühle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+railway+viaduct+Pulverm%C3%BChle+Luxembourg)
 
 ## 12. Nano Banana 3 prompt

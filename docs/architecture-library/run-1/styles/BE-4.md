@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Belgium | High | Rank 1 |
 
-Data: the `BE-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A flat-fronted terraced house about 6 m wide, split into one wide and one narrow bay, with a half-buried kitchen floor at street level, steps up to a tall raised main floor, windows that shrink floor by floor and a cornice 12 to 14 m up.
@@ -84,15 +84,15 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 - **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
   - Maps: [Google Maps: Avenue Jules de Trooz 12, Woluwe-Saint-Pierre](https://www.google.com/maps/search/?api=1&query=Avenue+Jules+de+Trooz+12,+Woluwe-Saint-Pierre)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Avenue Jules de Trooz".
+  - Commons: none found: no Commons category for this place turned up in a search for "Avenue Jules de Trooz" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: maison bourgeoise bel-étage Avenue Jules de Trooz Woluwe-Saint-Pierre](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+bel-%C3%A9tage+Avenue+Jules+de+Trooz+Woluwe-Saint-Pierre)
 - **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
   - Maps: [Google Maps: Rue Jenneval 15, Bruxelles](https://www.google.com/maps/search/?api=1&query=Rue+Jenneval+15,+Bruxelles)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Jenneval".
+  - Commons: none found: no Commons category for this place turned up in a search for "Rue Jenneval" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: maison bourgeoise Rue Jenneval Bruxelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Jenneval+Bruxelles)
 - **Rue Faider, Ixelles (Brussels-Capital Region)**. A street of *maisons bourgeoises* built in 1885–1900 in the Tenbosch quarter ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
   - Maps: [Google Maps: Rue Faider, Ixelles](https://www.google.com/maps/search/?api=1&query=Rue+Faider,+Ixelles)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Faider Ixelles".
+  - Commons: [Commons: Rue Faider/Faiderstraat](https://commons.wikimedia.org/wiki/Category:Rue_Faider/Faiderstraat) (category, 2 files and 2 subcategories; 1 dated before 1946, the latest 1895) (pick photographs from before 1945)
   - Images: [Google Images: maison bourgeoise Rue Faider Ixelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Faider+Ixelles)
 
 ## 12. Nano Banana 3 prompt

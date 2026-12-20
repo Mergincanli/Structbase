@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village and market bourg | Normandy, including the bocage | June and July 1944 | Medium | Rank 1 |
 
-Data: the `NOR-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NOR-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village and market bourg
 
@@ -85,15 +85,15 @@ Data: the `NOR-1` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Sainte-Mère-Église 1944](https://www.google.com/search?tbm=isch&q=Sainte-M%C3%A8re-%C3%89glise+1944)
 - **Saint-Côme-du-Mont (Manche)**. A marsh-edge village at the north end of the Carentan causeway, whose stone spire was rebuilt after 1944 ([fr.wikipedia: Saint-Côme-du-Mont](https://fr.wikipedia.org/wiki/Saint-C%C3%B4me-du-Mont)).
   - Maps: [Google Maps: Saint-Côme-du-Mont, Manche, France](https://www.google.com/maps/search/?api=1&query=Saint-C%C3%B4me-du-Mont,+Manche,+France)
-  - 1940s photos: [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
+  - 1940s photos: [Commons: Saint-Côme-du-Mont](https://commons.wikimedia.org/wiki/Category:Saint-C%C3%B4me-du-Mont) (category, 20 files and 9 subcategories; none dated before 1946) · [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
   - Images: [Google Images: Saint-Côme-du-Mont 1944](https://www.google.com/search?tbm=isch&q=Saint-C%C3%B4me-du-Mont+1944)
 - **Carentan (Manche)**. The marsh bourg, with medieval arcaded houses and a Gothic church that survived its capture by the 101st Airborne in June 1944 ([fr.wikipedia: Carentan](https://fr.wikipedia.org/wiki/Carentan)).
   - Maps: [Google Maps: Carentan, Manche, France](https://www.google.com/maps/search/?api=1&query=Carentan,+Manche,+France)
-  - 1940s photos: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 7 of the first 10 dated 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
+  - 1940s photos: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 18 dated before 1946, the latest 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
   - Images: [Google Images: Carentan 1944](https://www.google.com/search?tbm=isch&q=Carentan+1944)
 - **Villers-Bocage (Calvados)**. An eastern market bourg, burned on 13 June and bombed on 30 June 1944, then rebuilt in the early 1950s ([en.wikipedia: Battle of Villers-Bocage](https://en.wikipedia.org/wiki/Battle_of_Villers-Bocage); [fr.wikipedia: Bocage normand](https://fr.wikipedia.org/wiki/Bocage_normand)).
   - Maps: [Google Maps: Villers-Bocage, Calvados, France](https://www.google.com/maps/search/?api=1&query=Villers-Bocage,+Calvados,+France)
-  - 1940s photos: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 9 of the first 10 dated June 1944)
+  - 1940s photos: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 27 dated before 1946, the latest 1944)
   - Images: [Google Images: Villers-Bocage 1944](https://www.google.com/search?tbm=isch&q=Villers-Bocage+1944)
 
 ## 10. Nano Banana 3 prompt

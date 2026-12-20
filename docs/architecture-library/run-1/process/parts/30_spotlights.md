@@ -66,7 +66,7 @@ Edwin Clark of Clark, Stansfield and Clark designed it after the Anderton lift; 
 
 - **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)).
   - Maps: {{MAPS: Ascenseur hydraulique n°3, Strépy-Bracquegnies}}
-  - Commons: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, 0 files, 4 subcategories)
+  - Commons: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own, 4 subcategories)
   - Images: {{IMAGES: ascenseur hydraulique canal du Centre Strépy-Bracquegnies}}
 
 #### 12. Nano Banana 3 prompt
@@ -144,11 +144,11 @@ The tile works are named above; Louis Brossard remodelled the Château des Toure
 
 - **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
   - Maps: {{MAPS: Hôtel-Dieu, Hospices de Beaune, Beaune}}
-  - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; parent categories include Built in France in 1457)
+  - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; 1 dated before 1946, the latest 1909; parent categories include Built in France in 1457) · [Commons: Historical images of Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:Historical_images_of_H%C3%B4tel-Dieu_de_Beaune) (subcategory, 41 files, old views by its title)
   - Images: {{IMAGES: toits vernissés Hôtel-Dieu Beaune}}
 - **Château des Tourelles, 2 rue Mercey, Chevigny-en-Valière (Côte-d'Or, Bourgogne-Franche-Comté)**. A small château with one glazed slope; when its tiles were laid is not stated ([Inventaire IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827)).
   - Maps: {{MAPS: 2 rue Mercey, Chevigny-en-Valière}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chevigny-en-Valière".
+  - Commons: [Commons: Chevigny-en-Valière](https://commons.wikimedia.org/wiki/Category:Chevigny-en-Vali%C3%A8re) (category, 2 files and 2 subcategories; none dated before 1946) (the village, not the château; pick photographs from before 1945)
   - Images: {{IMAGES: Château des Tourelles Chevigny-en-Valière}}
 
 #### 12. Nano Banana 3 prompt
@@ -224,11 +224,11 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 - **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991 ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
   - Maps: {{MAPS: Hôtel de ville de Villeurbanne}}
-  - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory)
+  - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: {{IMAGES: Art Deco hôtel de ville Villeurbanne}}
 - **Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. The stepped blocks stand along the avenue in an alternating layout, "implantation alternée" ([Grand Lyon 2019](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2019/20190712_gratte-ciel-centre-ville.pdf)).
   - Maps: {{MAPS: Avenue Henri-Barbusse, Villeurbanne}}
-  - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories)
+  - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories; 8 dated before 1946, the latest 1934)
   - Images: {{IMAGES: Gratte-Ciel Villeurbanne 1934}}
 
 #### 12. Nano Banana 3 prompt
@@ -305,11 +305,11 @@ P.V. Jensen-Klint, completed by Kaare Klint ([Wikipedia](https://en.wikipedia.or
 
 - **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)).
   - Maps: {{MAPS: Grundtvigs Kirke, På Bjerget 14B, København}}
-  - Commons: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory)
+  - Commons: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory; 1 dated before 1946, the latest 1926)
   - Images: {{IMAGES: Grundtvigs Kirke Bispebjerg}}
 - **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
   - Maps: {{MAPS: Bispebjerg Torv, København}}
-  - Commons: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; parent categories not checked)
+  - Commons: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: {{IMAGES: På Bjerget Bispebjerg trappegavl}}
 
 #### 12. Nano Banana 3 prompt

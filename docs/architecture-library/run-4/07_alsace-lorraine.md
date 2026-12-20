@@ -86,15 +86,15 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
 
 - **Prévocourt (Moselle)**. The CAUE's model surviving street-village, below the Delme Ridge fought over in November 1944; its own damage is undocumented ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
   - Maps: [Google Maps: Prévocourt, Moselle, France](https://www.google.com/maps/search/?api=1&query=Pr%C3%A9vocourt,+Moselle,+France)
-  - 1940s photos: none verified online. Look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
+  - 1940s photos: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
   - Images: [Google Images: Prévocourt 1944](https://www.google.com/search?tbm=isch&q=Pr%C3%A9vocourt+1944)
 - **Distroff (Moselle)**. The best-described village fight north of Metz, house to house in November 1944 ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)).
   - Maps: [Google Maps: Distroff, Moselle, France](https://www.google.com/maps/search/?api=1&query=Distroff,+Moselle,+France)
-  - 1940s photos: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories)
+  - 1940s photos: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories; 4 dated before 1946, the latest 1944)
   - Images: [Google Images: Distroff 1944](https://www.google.com/search?tbm=isch&q=Distroff+1944)
 - **Dabo (Moselle)**. The forest-valley variant: four villages and about ten hamlets in one forest commune, crossed by French armour on 23 November 1944 ([Wikipedia: Dabo](https://fr.wikipedia.org/wiki/Dabo); [Wikipedia: Libération de Strasbourg](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Strasbourg)).
   - Maps: [Google Maps: Dabo, Moselle, France](https://www.google.com/maps/search/?api=1&query=Dabo,+Moselle,+France)
-  - 1940s photos: none verified online. Look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
+  - 1940s photos: [Commons: Dabo](https://commons.wikimedia.org/wiki/Category:Dabo) (category, 64 files and 13 subcategories; 1 dated before 1946, the latest 1894) · For wartime photographs, look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
   - Images: [Google Images: Dabo 1944](https://www.google.com/search?tbm=isch&q=Dabo+1944)
 
 ### 10. Nano Banana 3 prompt
@@ -201,11 +201,11 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
   - Images: [Google Images: Riquewihr 1944](https://www.google.com/search?tbm=isch&q=Riquewihr+1944)
 - **Ammerschwihr (Haut-Rhin)**. A walled wine town burned in December 1944 and January 1945, with gate, towers, church and fountain left standing (field 7).
   - Maps: [Google Maps: Ammerschwihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Ammerschwihr,+Haut-Rhin,+France)
-  - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; dates not checked, largely post-war)
+  - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; 25 dated before 1946, the latest 1938)
   - Images: [Google Images: Ammerschwihr 1944](https://www.google.com/search?tbm=isch&q=Ammerschwihr+1944)
 - **Bennwihr (Haut-Rhin)**. "Leveled in December 1944", the clearest case of a wine village wiped out ([Wikipedia (en): Bennwihr](https://en.wikipedia.org/wiki/Bennwihr)).
   - Maps: [Google Maps: Bennwihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Bennwihr,+Haut-Rhin,+France)
-  - 1940s photos: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; dates not checked; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files, the first 10 dated 1944; the nearby town)
+  - 1940s photos: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; none dated before 1946; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files; 37 dated before 1946, the latest 1944; the nearby town)
   - Images: [Google Images: Bennwihr 1944](https://www.google.com/search?tbm=isch&q=Bennwihr+1944)
 
 ### 10. Nano Banana 3 prompt
@@ -305,11 +305,11 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
 
 - **Haguenau (Bas-Rhin)**. The town case of fields 2, 3 and 7, on the front line from late January to mid-March 1945 ([Wikipedia: Haguenau](https://fr.wikipedia.org/wiki/Haguenau)).
   - Maps: [Google Maps: Haguenau, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Haguenau,+Bas-Rhin,+France)
-  - 1940s photos: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 96 subcategories; dates not checked) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
+  - 1940s photos: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 98 subcategories; 4 dated before 1946, the latest 1905) · [Commons: History of Haguenau](https://commons.wikimedia.org/wiki/Category:History_of_Haguenau) (subcategory, 31 files, old views by its title) · [Commons: Historical images of Haguenau](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haguenau) (subcategory, 6 files, old views by its title) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
   - Images: [Google Images: Haguenau 1945](https://www.google.com/search?tbm=isch&q=Haguenau+1945)
 - **Hatten (Bas-Rhin)**. The Nordwind village fight, with Maginot blockhouses at its edge (field 7).
   - Maps: [Google Maps: Hatten, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Hatten,+Bas-Rhin,+France)
-  - 1940s photos: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; dates not checked) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
+  - 1940s photos: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; none dated before 1946) · [Commons: Historical images of Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hatten_%28Bas-Rhin%29) (subcategory, 2 files, old views by its title) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
   - Images: [Google Images: Hatten 1945](https://www.google.com/search?tbm=isch&q=Hatten+1945)
 - **Rittershoffen (Bas-Rhin)**. Hatten's twin; one pocked stretch of pink sandstone wall is kept as a relic ([Wikipedia: Rittershoffen](https://fr.wikipedia.org/wiki/Rittershoffen)).
   - Maps: [Google Maps: Rittershoffen, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Rittershoffen,+Bas-Rhin,+France)
@@ -317,7 +317,7 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
   - Images: [Google Images: Rittershoffen 1945](https://www.google.com/search?tbm=isch&q=Rittershoffen+1945)
 - **Hunspach (Bas-Rhin)**. The intact white village, a protected site since 1969, with no war damage recorded ([DREAL: Hunspach](https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/67_drealgrandest_hunspach_web.pdf)).
   - Maps: [Google Maps: Hunspach, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Hunspach,+Bas-Rhin,+France)
-  - 1940s photos: none verified online. Look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
+  - 1940s photos: [Commons: Hunspach](https://commons.wikimedia.org/wiki/Category:Hunspach) (category, 5 files and 21 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Historical images of Hunspach](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hunspach) (subcategory, 7 files, old views by its title) · For wartime photographs, look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
   - Images: [Google Images: Hunspach 1944](https://www.google.com/search?tbm=isch&q=Hunspach+1944)
 
 ### 10. Nano Banana 3 prompt

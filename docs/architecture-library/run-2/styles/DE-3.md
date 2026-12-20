@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Germany | Medium | No |
 
-Data: the `DE-3` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-3` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Four-storey sandstone-and-plaster burgher houses under tall tiled mansards with shed dormers, pedimented windows and oriels, grouped round palaces, galleried pavilions with copper roofs and the bell-shaped stone dome of the Frauenkirche, the stone darkened by a black patina.
@@ -90,15 +90,15 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
   - Images: [Google Images: Dresdner Barock Königstraße Dresden](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+K%C3%B6nigstra%C3%9Fe+Dresden)
 - **Zwinger, Dresden (Saxony)**. Pöppelmann and Permoser's festival court of 1711–1728; burned out in 1945 and restored on its shells between 1945 and 1963, the Kronentor by 1951 and the Wallpavillon by 1963 ([Wikipedia: Zwinger (Dresden)](https://de.wikipedia.org/wiki/Zwinger_(Dresden))).
   - Maps: [Google Maps: Zwinger, Dresden](https://www.google.com/maps/search/?api=1&query=Zwinger,+Dresden)
-  - Commons: [Commons: Kronentor (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Kronentor_%28Zwinger,_Dresden%29) (category, 532 files; 28 dated before 1946, the latest 1942) · [Commons: Wallpavillon (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Wallpavillon_%28Zwinger,_Dresden%29) (category, 273 files; parent categories say destroyed 1945, built again 1964; 11 files dated 1930–1945, the 1945 ones of the ruin) (pick photographs from before 1945)
+  - Commons: [Commons: Kronentor (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Kronentor_%28Zwinger,_Dresden%29) (category, 532 files; 26 of the first 500 dated before 1946, the latest 1942) · [Commons: Wallpavillon (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Wallpavillon_%28Zwinger,_Dresden%29) (category, 273 files; 26 dated before 1946, the latest 1945, among them two of 1945 whose titles name the ruin; parent categories say destroyed 1945, built again 1964) (pick photographs from before 1945)
   - Images: [Google Images: Dresdner Barock Zwinger Kronentor 1930er](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+Zwinger+Kronentor+1930er)
 - **Frauenkirche, Neumarkt, Dresden (Saxony)**. George Bähr's church of 1726–1743 with its stone dome; it collapsed on 15 February 1945, and the church standing today is the 1994–2005 rebuild with 3,539 recovered stones in its walls ([Wikipedia: Frauenkirche (Dresden)](https://de.wikipedia.org/wiki/Frauenkirche_(Dresden))).
   - Maps: [Google Maps: Frauenkirche, Neumarkt, Dresden](https://www.google.com/maps/search/?api=1&query=Frauenkirche,+Neumarkt,+Dresden)
-  - Commons: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
+  - Commons: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; 16 dated before 1946, the latest 1945; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
   - Images: [Google Images: Dresdner Barock Frauenkirche Dresden vor 1945](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+Frauenkirche+Dresden+vor+1945)
 - **Rampische Straße 29, Dresden (Saxony)**. George Haase's burgher house of 1715–1720, the measured type of field 4; burned out in 1945, cleared in 1950–1956 and since rebuilt as a reconstruction on its original cellar ([GHND catalogue](https://archiv.neumarkt-dresden.de/rampische29/downloads/RampischeStrasse29_Bauteilekatalog.pdf)).
   - Maps: [Google Maps: Rampische Straße 29, Dresden](https://www.google.com/maps/search/?api=1&query=Rampische+Stra%C3%9Fe+29,+Dresden)
-  - Commons: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 88 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
+  - Commons: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 87 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
   - Images: [Google Images: Dresdner Barock Rampische Straße Neumarkt Dresden](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+Rampische+Stra%C3%9Fe+Neumarkt+Dresden)
 
 ## 12. Nano Banana 3 prompt

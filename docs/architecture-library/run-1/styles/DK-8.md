@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Denmark | Medium | No |
 
-Data: the `DK-8` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-8` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A brewery quarter of red brick on grey granite whose working parts are dressed as monuments: a copper onion-domed tower carried by four granite elephants, a double-arched clock gate with malting floors above it, a 56 m winding chimney and an Italian palace front on the brewhouse.
@@ -80,19 +80,19 @@ Vilhelm Dahlerup designed the Dipylon, the Elephant Gate, the main brewery and m
 
 - **The Elephant Gate (*Elefantporten*), Ny Carlsberg, Valby, Copenhagen (Capital Region)**. Dahlerup's gate tower of 1901 ([Wikipedia: Elephant Tower](https://en.wikipedia.org/wiki/Elephant_Tower,_Carlsberg)); it stands, and no rebuilding is recorded in the opened sources.
   - Maps: [Google Maps: Elefantporten, Carlsberg, Copenhagen](https://www.google.com/maps/search/?api=1&query=Elefantporten,+Carlsberg,+Copenhagen)
-  - Commons: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
+  - Commons: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files; none dated before 1946) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
   - Images: [Google Images: Carlsberg Elephant Gate Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+Elephant+Gate+Copenhagen)
 - **The Dipylon, Ny Carlsberg, Copenhagen (Capital Region)**. The double gate of 1892, whose clock still works ([Wikipedia: Carlsberg (district)](https://en.wikipedia.org/wiki/Carlsberg_(district))).
   - Maps: [Google Maps: Dipylon, Carlsberg, Copenhagen](https://www.google.com/maps/search/?api=1&query=Dipylon,+Carlsberg,+Copenhagen)
-  - Commons: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files)
+  - Commons: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files; 3 dated before 1946, the latest 1932)
   - Images: [Google Images: Carlsberg Dipylon gate Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+Dipylon+gate+Copenhagen)
 - **The Brewhouse (*Bryghuset*), Ny Carlsberg, Copenhagen (Capital Region)**. Vilhelm Klein's palace-fronted brewhouse of 1901 with the Thor group on its roof ([Wikipedia: Carlsberg (district)](https://en.wikipedia.org/wiki/Carlsberg_(district)); [SLKS: Industriens Minder, Carlsberg](https://slks.dk/fileadmin/user_upload/industriensminder/PDF-guides/04Carlsberg_Kor2.pdf)).
   - Maps: [Google Maps: Ny Carlsberg Bryghus, Copenhagen](https://www.google.com/maps/search/?api=1&query=Ny+Carlsberg+Bryghus,+Copenhagen)
-  - Commons: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory)
+  - Commons: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory; 1 dated before 1946, the latest 1909)
   - Images: [Google Images: Ny Carlsberg Bryghus Copenhagen](https://www.google.com/search?tbm=isch&q=Ny+Carlsberg+Bryghus+Copenhagen)
 - **The winding chimney, Ny Carlsberg, Copenhagen (Capital Region)**. Dahlerup's chimney of 1900, now a listed sculpture ([Wonderful Copenhagen: Carlsberg buildings](https://www.wonderfulcopenhagen.com/wonderful-copenhagen/international-press/buildings-and-landmarks-copenhagens-carlsberg-city-district)).
   - Maps: [Google Maps: Carlsberg snoede skorsten, Copenhagen](https://www.google.com/maps/search/?api=1&query=Carlsberg+snoede+skorsten,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Carlsberg chimney".
+  - Commons: [Commons: Den Snoede Skorsten](https://commons.wikimedia.org/wiki/Category:Den_Snoede_Skorsten) (category, 8 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Carlsberg twisted chimney Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+twisted+chimney+Copenhagen)
 
 ## 12. Nano Banana 3 prompt

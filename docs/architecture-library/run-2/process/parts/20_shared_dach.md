@@ -95,11 +95,11 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
   - Images: {{IMAGES: Inn-Salzach-Stil Stadtplatz Mühldorf am Inn}}
 - **Herzog-Friedrich-Straße, Innsbruck (Tyrol)**. A 300 m arcade street of raised fronts and oriels, from the Ottoburg (No. 1) to the Trautsonhaus (No. 22) and the Golden Roof; damage to single houses in 1943–45 is not documented ([Austria-Forum: Herzog-Friedrich-Straße](https://austria-forum.org/af/AustriaWiki/Herzog-Friedrich-Stra%C3%9Fe)).
   - Maps: {{MAPS: Herzog-Friedrich-Straße, Innsbruck}}
-  - Commons: [Commons: Herzog-Friedrich-Straße (Innsbruck)](https://commons.wikimedia.org/wiki/Category:Herzog-Friedrich-Stra%C3%9Fe_%28Innsbruck%29) (category, 196 files; 10 dated 1839–1945, 5 of them 1930–1945) · [Commons: File:Herzog Friedrich Strasse, ivókút a Trautsonhaus előtt. Fortepan 12515.jpg](https://commons.wikimedia.org/wiki/File:Herzog_Friedrich_Strasse,_iv%C3%B3k%C3%BAt_a_Trautsonhaus_el%C5%91tt._Fortepan_12515.jpg) (dated 1944; its Hungarian title names the drinking fountain before the Trautsonhaus)
+  - Commons: [Commons: Herzog-Friedrich-Straße (Innsbruck)](https://commons.wikimedia.org/wiki/Category:Herzog-Friedrich-Stra%C3%9Fe_%28Innsbruck%29) (category, 196 files; 8 dated before 1946, the latest 1944) · [Commons: File:Herzog Friedrich Strasse, ivókút a Trautsonhaus előtt. Fortepan 12515.jpg](https://commons.wikimedia.org/wiki/File:Herzog_Friedrich_Strasse,_iv%C3%B3k%C3%BAt_a_Trautsonhaus_el%C5%91tt._Fortepan_12515.jpg) (dated 1944; its Hungarian title names the drinking fountain before the Trautsonhaus)
   - Images: {{IMAGES: Herzog-Friedrich-Straße Innsbruck Altstadt Erker}}
 - **Laubengasse, Bozen (South Tyrol, Italy)**. Over 300 m of narrow, unusually deep arcade houses with oriels and stucco, laid east to west against the cold north winds ([Stadt Bozen: Stadtrundgang](https://www.bolzano-bozen.it/images/pdf/bz-rundgang.pdf)).
   - Maps: {{MAPS: Laubengasse, Bozen}}
-  - Commons: [Commons: Via dei Portici (Bolzano)](https://commons.wikimedia.org/wiki/Category:Via_dei_Portici_%28Bolzano%29) (category, 32 files, 32 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Via dei Portici (Bolzano)](https://commons.wikimedia.org/wiki/Category:Via_dei_Portici_%28Bolzano%29) (category, 32 files, 32 subcategories; 1 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: Bozner Lauben Laubengasse Bozen}}
 
 #### 12. Nano Banana 3 prompt
@@ -217,15 +217,15 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 - **Wieskirche, Steingaden (Upper Bavaria)**. The pink-and-white Rococo pilgrimage church, 1744–1754, its interior finished in 1757; no war damage is named ([de.wikipedia: Wieskirche](https://de.wikipedia.org/wiki/Wieskirche)).
   - Maps: {{MAPS: Wieskirche, Steingaden}}
-  - Commons: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Wieskirche Steingaden Rokoko}}
 - **St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald (Bavaria)**. A painted tower of 1746 with octagonal upper stages, in a painted-façade town; no war damage is named ([de.wikipedia: St. Peter und Paul (Mittenwald)](https://de.wikipedia.org/wiki/St._Peter_und_Paul_(Mittenwald))).
   - Maps: {{MAPS: St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald}}
-  - Commons: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; one dated 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
+  - Commons: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; 1 dated before 1946, the latest 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
   - Images: {{IMAGES: St. Peter und Paul Mittenwald Kirchturm}}
 - **Basilika Wilten, Innsbruck (Tyrol)**. A Rococo twin-tower front with double-constricted caps, 1751–1756 ([de.wikipedia: Basilika Wilten](https://de.wikipedia.org/wiki/Basilika_Wilten)); its wartime state is not documented on the pages opened.
   - Maps: {{MAPS: Basilika Wilten, Innsbruck}}
-  - Commons: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated 1839–1945, among them two of 1911) (pick photographs from before 1945)
+  - Commons: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Basilika Wilten Innsbruck Türme}}
 - **Pfarrkirche St. Nikolaus, Tannheim (Tyrol)**. The Tyrolean village type at full size, built in 1725–1729 and renovated in 1990–1997 ([de.wikipedia: Pfarrkirche Tannheim](https://de.wikipedia.org/wiki/Pfarrkirche_Tannheim)).
   - Maps: {{MAPS: Pfarrkirche St. Nikolaus, Tannheim, Tirol}}
@@ -328,15 +328,15 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 - **Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau (Bavaria)**. Zwinck's masterpiece, painted in 1784 ([Brillux](https://www.brillux.com/company/blog/living-picture-books/); [Ammergauer Alpen: Pilatushaus](https://www.ammergauer-alpen.de/en/poi/pilatushaus)); what the painting shows was not recorded on the pages opened.
   - Maps: {{MAPS: Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau}}
-  - Commons: [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; parent categories include Built in Bavaria in 1775; none dated before 1946)
+  - Commons: [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; none dated before 1946; parent categories include Built in Bavaria in 1775)
   - Images: {{IMAGES: Lüftlmalerei Pilatushaus Oberammergau}}
 - **Hornsteinerhaus and Seitzhaus, Mittenwald (Bavaria)**. Two painted corner houses, by Franz Zwinck and Franz Karner, named among Mittenwald's most important fronts, with the Rococo-period fronts of Im Gries 20 and 28/30 nearby ([Mittenwald list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Mittenwald)); their addresses were not recorded.
   - Maps: {{MAPS: Hornsteinerhaus, Mittenwald}}
-  - Commons: [Commons: Lüftlmalerei in Mittenwald](https://commons.wikimedia.org/wiki/Category:L%C3%BCftlmalerei_in_Mittenwald) (category, 23 files, 23 subcategories; none dated before 1946) · [Commons: Ensemble Ballenhausgasse (Mittenwald)](https://commons.wikimedia.org/wiki/Category:Ensemble_Ballenhausgasse_%28Mittenwald%29) (category, 4 files; parent categories include Lüftlmalerei in Mittenwald; dates not checked)
+  - Commons: [Commons: Lüftlmalerei in Mittenwald](https://commons.wikimedia.org/wiki/Category:L%C3%BCftlmalerei_in_Mittenwald) (category, 23 files, 23 subcategories; none dated before 1946) · [Commons: Ensemble Ballenhausgasse (Mittenwald)](https://commons.wikimedia.org/wiki/Category:Ensemble_Ballenhausgasse_%28Mittenwald%29) (category, 4 files; none dated before 1946; parent categories include Lüftlmalerei in Mittenwald)
   - Images: {{IMAGES: Lüftlmalerei Mittenwald Hornsteinerhaus Seitzhaus}}
 - **Grünes Haus, Untermarkt 25, Reutte (Tyrol)**. The Austrian side: a 16th-century house with Johann Jakob Zeiller's late-Baroque painted front of 1779, a museum since 1989 ([Land Tirol: Grünes Haus](https://tirol.gv.at/fileadmin/themen/kunst-kultur/museum/Museen_in_Tirol/Fachartikel_A-Z_2010-2022/Reutte-MuseumGruenesHaus_MdM_12-2017_SG.pdf)).
   - Maps: {{MAPS: Grünes Haus, Untermarkt 25, Reutte}}
-  - Commons: [Commons: Grünes Haus, Reutte](https://commons.wikimedia.org/wiki/Category:Gr%C3%BCnes_Haus,_Reutte) (category, 21 files; parent categories include Johann Jakob Zeiller; none dated before 1946)
+  - Commons: [Commons: Grünes Haus, Reutte](https://commons.wikimedia.org/wiki/Category:Gr%C3%BCnes_Haus,_Reutte) (category, 21 files; none dated before 1946; parent categories include Johann Jakob Zeiller)
   - Images: {{IMAGES: Grünes Haus Reutte Fassadenmalerei}}
 
 #### 12. Nano Banana 3 prompt
@@ -430,11 +430,11 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 - **Gasometer Fichtestraße (Fichtebunker), Berlin-Kreuzberg (Berlin)**. The only surviving brick holder in Berlin, listed in 1991; a bunker inside from 1940–41, with post-war flats set on the roof under the dome in 2007–10 ([de.wikipedia: Fichtebunker](https://de.wikipedia.org/wiki/Fichtebunker); [Ernst & Sohn](https://ernst-und-sohn.de/en/node/2539)).
   - Maps: {{MAPS: Fichtebunker, Fichtestraße, Berlin}}
-  - Commons: [Commons: Gasometer Fichtestraße](https://commons.wikimedia.org/wiki/Category:Gasometer_Fichtestra%C3%9Fe) (category, 23 files; 4 dated 1839–1945, 1 of them 1930–1945) · [Commons: File:Schwedlerkuppel über dem Gasbehälter der städtischen Gasanstalt in der Fichtestraße, Berlin-Kreuzberg.jpg](https://commons.wikimedia.org/wiki/File:Schwedlerkuppel_%C3%BCber_dem_Gasbeh%C3%A4lter_der_st%C3%A4dtischen_Gasanstalt_in_der_Fichtestra%C3%9Fe,_Berlin-Kreuzberg.jpg) (dated 1930; its title names the Schwedler dome over the holder of the municipal gasworks)
+  - Commons: [Commons: Gasometer Fichtestraße](https://commons.wikimedia.org/wiki/Category:Gasometer_Fichtestra%C3%9Fe) (category, 23 files; 4 dated before 1946, the latest 1930) · [Commons: File:Schwedlerkuppel über dem Gasbehälter der städtischen Gasanstalt in der Fichtestraße, Berlin-Kreuzberg.jpg](https://commons.wikimedia.org/wiki/File:Schwedlerkuppel_%C3%BCber_dem_Gasbeh%C3%A4lter_der_st%C3%A4dtischen_Gasanstalt_in_der_Fichtestra%C3%9Fe,_Berlin-Kreuzberg.jpg) (dated 1930; its title names the Schwedler dome over the holder of the municipal gasworks)
   - Images: {{IMAGES: Gasometer Fichtestraße Berlin Schwedlerkuppel}}
 - **Gasometers A to D, Vienna-Simmering (Vienna)**. Four holders of 1896–99; the 1999–2001 conversion kept the brick shells and roof trusses and gutted the interiors ([de.wikipedia: Gasometer (Wien)](https://de.wikipedia.org/wiki/Gasometer_%28Wien%29); [en.wikipedia: Gasometer, Vienna](https://en.wikipedia.org/wiki/Gasometer,_Vienna)); one had been restored in 1988 for the 1989 exhibition "Die ersten 100 Jahre" ([Wien Geschichte Wiki: Gasbehälter Simmering](https://www.geschichtewiki.wien.gv.at/Gasbeh%C3%A4lter_Simmering)).
   - Maps: {{MAPS: Gasometer, Simmering, Wien}}
-  - Commons: [Commons: Gasometer, Vienna](https://commons.wikimedia.org/wiki/Category:Gasometer,_Vienna) (category, 111 files, mostly the converted buildings; 4 dated 1839–1945, none of them 1930–1945) (pick photographs from before 1945) · [Commons: File:Gasometer Simmering 1901.jpg](https://commons.wikimedia.org/wiki/File:Gasometer_Simmering_1901.jpg) (dated 1901)
+  - Commons: [Commons: Gasometer, Vienna](https://commons.wikimedia.org/wiki/Category:Gasometer,_Vienna) (category, 111 files, mostly the converted buildings; 4 dated before 1946, the latest 1909) (pick photographs from before 1945) · [Commons: File:Gasometer Simmering 1901.jpg](https://commons.wikimedia.org/wiki/File:Gasometer_Simmering_1901.jpg) (dated 1901)
   - Images: {{IMAGES: Gasometer Simmering Wien historisch}}
 
 #### 12. Nano Banana 3 prompt
@@ -538,15 +538,15 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 - **Haus zum Ritter, Vordergasse 65, Schaffhausen (canton of Schaffhausen)**. In 1940 the front was Carl Roesch's fresh copy of 1938–39; the ground floor became a shop in 1942 ([de.wikipedia: Haus zum Ritter](https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Schaffhausen))).
   - Maps: {{MAPS: Haus zum Ritter, Vordergasse 65, Schaffhausen}}
-  - Commons: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 4 dated 1839–1945, none 1930–1945) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
+  - Commons: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 3 dated before 1946, the latest 1909) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
   - Images: {{IMAGES: Haus zum Ritter Schaffhausen Fassade}}
 - **Rathaus and Rathausplatz, Stein am Rhein (canton of Schaffhausen)**. Paintings of about 1900 by Häberlin and Schmidt on a timber-framed wall ([Stein am Rhein, 2014](https://www.steinamrhein.ch/public/upload/assets/1235/20141003_Publikation_Sanierung-Rathausfassade_Abschluss.pdf?fp=1)); no Commons category was found for the town's Weisser Adler.
   - Maps: {{MAPS: Rathaus, Rathausplatz, Stein am Rhein}}
-  - Commons: [Commons: Rathaus, Stein am Rhein](https://commons.wikimedia.org/wiki/Category:Rathaus,_Stein_am_Rhein) (category, 41 files; one dated 1908) · [Commons: Rathausplatz (Stein am Rhein)](https://commons.wikimedia.org/wiki/Category:Rathausplatz_%28Stein_am_Rhein%29) (category, 38 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Rathaus, Stein am Rhein](https://commons.wikimedia.org/wiki/Category:Rathaus,_Stein_am_Rhein) (category, 41 files; 1 dated before 1946, the latest 1908) · [Commons: Rathausplatz (Stein am Rhein)](https://commons.wikimedia.org/wiki/Category:Rathausplatz_%28Stein_am_Rhein%29) (category, 38 files; 2 dated before 1946, the latest 1908) (pick photographs from before 1945)
   - Images: {{IMAGES: Stein am Rhein Rathausplatz bemalte Fassaden}}
 - **Altes Rathaus and Maximilianstraße, Lindau (Bavaria)**. The town hall of 1422 with its stepped gable, outside stair and history paintings, and the street's arcades, hoist dormers and oriels ([de.wikipedia: Lindau](https://de.wikipedia.org/wiki/Lindau_(Bodensee))).
   - Maps: {{MAPS: Altes Rathaus, Bismarckplatz, Lindau}}
-  - Commons: [Commons: Altes Rathaus Lindau (Bodensee)](https://commons.wikimedia.org/wiki/Category:Altes_Rathaus_Lindau_%28Bodensee%29) (category, 140 files; 7 dated 1839–1945) · [Commons: File:Kurt Hielscher Deutschland 1924 Lindau Rathaus.jpg](https://commons.wikimedia.org/wiki/File:Kurt_Hielscher_Deutschland_1924_Lindau_Rathaus.jpg) (dated 1924)
+  - Commons: [Commons: Altes Rathaus Lindau (Bodensee)](https://commons.wikimedia.org/wiki/Category:Altes_Rathaus_Lindau_%28Bodensee%29) (category, 140 files; 7 dated before 1946, the latest 1924) · [Commons: File:Kurt Hielscher Deutschland 1924 Lindau Rathaus.jpg](https://commons.wikimedia.org/wiki/File:Kurt_Hielscher_Deutschland_1924_Lindau_Rathaus.jpg) (dated 1924)
   - Images: {{IMAGES: Altes Rathaus Lindau Bodensee}}
 
 #### 12. Nano Banana 3 prompt
@@ -645,19 +645,19 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 - **Kraftwerk Eglisau, Werkstrasse 4, Glattfelden-Rheinsfelden (canton of Zurich)**. The best-documented station; façades repaired in 2005–12 in the original style, but with a new west façade and roof, and weir and weir bridge rebuilt in 1993–94 ([odb.zh.ch](https://odb.zh.ch/odbwiki/mediawiki/files/pdfs/Glattfelden-Inventar_9513_1-festgesetzt_2021.pdf)).
   - Maps: {{MAPS: Kraftwerk Eglisau, Rheinsfelden, Glattfelden}}
-  - Commons: [Commons: Kraftwerk NOK Eglisau – Rheinsfelden](https://commons.wikimedia.org/wiki/Category:Kraftwerk_NOK_Eglisau_%E2%80%93_Rheinsfelden) (category, 89 files; 20 dated 1839–1945, 15 of them 1930–1945) (pick photographs from before 1945) · [Commons: File:ETH-BIB-Elektrizitätswerk Eglisau, Rheinsfelden, Tal-Front vom linken Ufer-Dia 247-10629.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Elektrizit%C3%A4tswerk_Eglisau,_Rheinsfelden,_Tal-Front_vom_linken_Ufer-Dia_247-10629.tif) (dated 1937; its title names the valley front from the left bank)
+  - Commons: [Commons: Kraftwerk NOK Eglisau – Rheinsfelden](https://commons.wikimedia.org/wiki/Category:Kraftwerk_NOK_Eglisau_%E2%80%93_Rheinsfelden) (category, 89 files; 20 dated before 1946, the latest 1937) (pick photographs from before 1945) · [Commons: File:ETH-BIB-Elektrizitätswerk Eglisau, Rheinsfelden, Tal-Front vom linken Ufer-Dia 247-10629.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Elektrizit%C3%A4tswerk_Eglisau,_Rheinsfelden,_Tal-Front_vom_linken_Ufer-Dia_247-10629.tif) (dated 1937; its title names the valley front from the left bank)
   - Images: {{IMAGES: Kraftwerk Eglisau Rheinsfelden historisch}}
 - **Kraftwerk Laufenburg, Laufenburg (Aargau and Baden)**. The binational type, listed in both countries; its turbines were replaced around 1956 and from 1994 ([de.wikipedia: Kraftwerk Laufenburg](https://de.wikipedia.org/wiki/Kraftwerk_Laufenburg)), and its rubble-stone façade is preserved ([naturenergie](https://naturenergie-holding.ch/fileadmin/energiedienst/Dokumente/Stromproduktion/Wasserkraftwerke/ED_Flyer_Wasserkraftwerk-Laufenburg_2017.pdf)).
   - Maps: {{MAPS: Kraftwerk Laufenburg}}
-  - Commons: [Commons: Kraftwerk Laufenburg](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Laufenburg) (category, 38 files; 14 dated 1839–1945, none of them 1930–1945) · [Commons: File:ETH-BIB-Laufenburg, E.W.Laufenburg v. S. O. aus 250 m-Inlandflüge-LBS MH01-005847.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Laufenburg,_E.W.Laufenburg_v._S._O._aus_250_m-Inlandfl%C3%BCge-LBS_MH01-005847.tif) (dated 1929; its title names the works seen from the south-east at 250 m)
+  - Commons: [Commons: Kraftwerk Laufenburg](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Laufenburg) (category, 38 files; 14 dated before 1946, the latest 1929) · [Commons: File:ETH-BIB-Laufenburg, E.W.Laufenburg v. S. O. aus 250 m-Inlandflüge-LBS MH01-005847.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Laufenburg,_E.W.Laufenburg_v._S._O._aus_250_m-Inlandfl%C3%BCge-LBS_MH01-005847.tif) (dated 1929; its title names the works seen from the south-east at 250 m)
   - Images: {{IMAGES: Kraftwerk Laufenburg historisch}}
 - **Kraftwerk Ryburg-Schwörstadt, Schwörstadt (Baden and Aargau)**. The Pfisters' later station, its machine house on the German bank; modernised in 1977–84, so check the hall for post-war changes ([de.wikipedia: Ryburg-Schwörstadt](https://de.wikipedia.org/wiki/Kraftwerk_Ryburg-Schw%C3%B6rstadt)).
   - Maps: {{MAPS: Kraftwerk Ryburg-Schwörstadt}}
-  - Commons: [Commons: Kraftwerk Ryburg-Schwörstadt](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Ryburg-Schw%C3%B6rstadt) (category, 37 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Kraftwerk Ryburg-Schwörstadt](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Ryburg-Schw%C3%B6rstadt) (category, 37 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
   - Images: {{IMAGES: Kraftwerk Ryburg-Schwörstadt}}
 - **Rheinkraftwerk Albbruck-Dogern, Albbruck (Baden and Aargau)**. The canal variant, with its machine house near Albbruck and its weir about 700 m above Leibstadt station; the weir power station of 2007–09 is modern ([de.wikipedia: Albbruck-Dogern](https://de.wikipedia.org/wiki/Kraftwerk_Albbruck-Dogern)).
   - Maps: {{MAPS: Rheinkraftwerk Albbruck-Dogern}}
-  - Commons: [Commons: Albbruck-Dogern](https://commons.wikimedia.org/wiki/Category:Albbruck-Dogern) (category, 30 files, 3 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Albbruck-Dogern](https://commons.wikimedia.org/wiki/Category:Albbruck-Dogern) (category, 30 files, 3 subcategories; 1 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: {{IMAGES: Kraftwerk Albbruck-Dogern}}
 
 #### 12. Nano Banana 3 prompt
@@ -752,19 +752,19 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 - **Guarda, Lower Engadine (Graubünden)**. The 16th-century Haus Guler was photographed in 1946 ([Engadinerhaus in Guarda](https://atom.kulturforschung.ch/uploads/r/institut-f-r-kulturforschung-graub-nden-2/1/2/3/12377590f64903fb9d83c8eb3a9fdb8d85616901d4f38a820611c02c48887a86/Engadinerhaus_in_Guarda.pdf)); the village was under restoration in 1939–45 ([de.wikipedia: Iachen Ulrich Könz](https://de.wikipedia.org/wiki/Iachen_Ulrich_K%C3%B6nz)), so the late 1930s show it unrestored (the notes' reading).
   - Maps: {{MAPS: Guarda, Engadin}}
-  - Commons: [Commons: Guarda, Switzerland](https://commons.wikimedia.org/wiki/Category:Guarda,_Switzerland) (category, 46 files; none dated before 1946) · [Commons: Historical photographs of Guarda](https://commons.wikimedia.org/wiki/Category:Historical_photographs_of_Guarda) (category, 10 files; contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Guarda, Switzerland](https://commons.wikimedia.org/wiki/Category:Guarda,_Switzerland) (category, 46 files; none dated before 1946) · [Commons: Historical photographs of Guarda](https://commons.wikimedia.org/wiki/Category:Historical_photographs_of_Guarda) (category, 10 files; 2 dated before 1946, the latest 1925) (pick photographs from before 1945)
   - Images: {{IMAGES: Guarda Engadin Sgraffito Haus}}
 - **Vnà, Valsot (Graubünden)**. A hillside village of 16th- to 18th-century farmhouses that escaped the burnings of 1621/22 ([ISOS 2305](https://api.isos.bak.admin.ch/ob/2305/doc/ISOS_2305.pdf)).
   - Maps: {{MAPS: Vnà, Valsot}}
-  - Commons: [Commons: Vnà](https://commons.wikimedia.org/wiki/Category:Vn%C3%A0) (category, 121 files; one dated 1934) · [Commons: File:ETH-BIB-Unterengadin von Süden, mit Ramosch, Vna und Fluchthorn im Hintergrund-Inlandflüge-LBS MH01-007965.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Unterengadin_von_S%C3%BCden,_mit_Ramosch,_Vna_und_Fluchthorn_im_Hintergrund-Inlandfl%C3%BCge-LBS_MH01-007965.tif) (dated 1934; its title names the Lower Engadine from the south with Ramosch and Vnà)
+  - Commons: [Commons: Vnà](https://commons.wikimedia.org/wiki/Category:Vn%C3%A0) (category, 121 files; 1 dated before 1946, the latest 1934) · [Commons: File:ETH-BIB-Unterengadin von Süden, mit Ramosch, Vna und Fluchthorn im Hintergrund-Inlandflüge-LBS MH01-007965.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Unterengadin_von_S%C3%BCden,_mit_Ramosch,_Vna_und_Fluchthorn_im_Hintergrund-Inlandfl%C3%BCge-LBS_MH01-007965.tif) (dated 1934; its title names the Lower Engadine from the south with Ramosch and Vnà)
   - Images: {{IMAGES: Vnà Unterengadin Dorf}}
 - **Rechelerhaus, Dorfstraße 7, Ladis (Tyrol)**. "Probably the oldest painted house in the Oberes Gericht", inscribed 1634, with its oven on struts ([Rechelerhaus](https://serfaus-fiss-ladis.at/en/Villages-region/From-A-Z/The-Recherlerhaus_isd_135161)); the Stockerhaus, with its two-storey oriel, is in Ladis by its Commons category name.
   - Maps: {{MAPS: Rechelerhaus, Dorfstraße 7, Ladis}}
-  - Commons: [Commons: Rechelerhaus Ladis](https://commons.wikimedia.org/wiki/Category:Rechelerhaus_Ladis) (category, 4 files; dates not checked) · [Commons: Stockerhaus (Ladis)](https://commons.wikimedia.org/wiki/Category:Stockerhaus_%28Ladis%29) (category, 13 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Rechelerhaus Ladis](https://commons.wikimedia.org/wiki/Category:Rechelerhaus_Ladis) (category, 4 files; none dated before 1946) · [Commons: Stockerhaus (Ladis)](https://commons.wikimedia.org/wiki/Category:Stockerhaus_%28Ladis%29) (category, 13 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Rechelerhaus Ladis}}
 - **Haus Nr. 17, Burgeis (South Tyrol, Italy)**. The Vinschgau side: a late-Gothic farmhouse with attached barn, a pair farm listed in 1978 ([TU Wien thesis: Haus Nr. 17 in Burgeis](https://repositum.tuwien.at/bitstream/20.500.12708/211080/1/Fellin%20Lisa%20-%202025%20-%20Haus%20Nr%2017%20in%20Burgeis%20im%20Vinschgau%20Umnutzung%20eines...pdf)).
   - Maps: {{MAPS: Burgeis, Mals, Vinschgau}}
-  - Commons: [Commons: Burgeis](https://commons.wikimedia.org/wiki/Category:Burgeis) (category, 30 files; one dated 1899) (pick photographs from before 1945)
+  - Commons: [Commons: Burgeis](https://commons.wikimedia.org/wiki/Category:Burgeis) (category, 30 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: {{IMAGES: Burgeis Vinschgau Bauernhaus}}
 
 #### 12. Nano Banana 3 prompt

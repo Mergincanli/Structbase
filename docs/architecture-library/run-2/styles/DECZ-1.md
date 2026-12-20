@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Germany and Czechia | High | No |
 
-Data: the `DECZ-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DECZ-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A long, low house whose log-walled living room stands inside a row of timber posts with curved braces that read as round arches, carrying the upper floor and a steep roof of about 52° clear of the logs.
@@ -81,19 +81,19 @@ Village carpenters built them; no builder's name was found online. One client is
 
 - **Schunkelhaus, Obercunnersdorf (Saxony)**. An original house of 1740 on a slope, noted for its decorated front ([Wikipedia (de)](https://de.wikipedia.org/wiki/Umgebindehaus)); a museum house, by its Commons categories.
   - Maps: [Google Maps: Schunkelhaus, Obercunnersdorf](https://www.google.com/maps/search/?api=1&query=Schunkelhaus,+Obercunnersdorf)
-  - Commons: [Commons: Schunkelhaus in Obercunnersdorf](https://commons.wikimedia.org/wiki/Category:Schunkelhaus_in_Obercunnersdorf) (category, 15 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Schunkelhaus in Obercunnersdorf](https://commons.wikimedia.org/wiki/Category:Schunkelhaus_in_Obercunnersdorf) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Umgebindehaus Schunkelhaus Obercunnersdorf](https://www.google.com/search?tbm=isch&q=Umgebindehaus+Schunkelhaus+Obercunnersdorf)
 - **Hauptstraße 88, Cunewalde (Saxony)**. Built about 1790 and still under its slate cladding of 1888, so the slate is pre-war fabric ([LfD Sachsen 2018](https://www.denkmalpflege.sachsen.de/download/Broschure_Tag_des_offenen_Umgebindehauses_2018_gesamt.pdf)).
   - Maps: [Google Maps: Hauptstraße 88, Cunewalde](https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe+88,+Cunewalde)
-  - Commons: [Commons: Umgebinde in Upper Lusatia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Upper_Lusatia) (regional category of the style, 7 files and 33 subcategories; one file dated 1945 in its metadata) (pick photographs from before 1945)
+  - Commons: [Commons: Umgebinde in Upper Lusatia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Upper_Lusatia) (regional category of the style, 7 files and 33 subcategories; 1 dated before 1946, the latest 1945) (pick photographs from before 1945)
   - Images: [Google Images: Umgebindehaus Cunewalde Hauptstraße 88](https://www.google.com/search?tbm=isch&q=Umgebindehaus+Cunewalde+Hauptstra%C3%9Fe+88)
 - **Šmilovského 879/27, Rumburk (Bohemia, Czechia)**. One of eighteen wooden houses built in 1786–1805 in this street, under repair in 2018 ([LfD Sachsen 2018](https://www.denkmalpflege.sachsen.de/download/Broschure_Tag_des_offenen_Umgebindehauses_2018_gesamt.pdf)).
   - Maps: [Google Maps: Šmilovského 879/27, Rumburk](https://www.google.com/maps/search/?api=1&query=%C5%A0milovsk%C3%A9ho+879%2F27,+Rumburk)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rumburk Šmilovského".
+  - Commons: [Commons: Šmilovského 27 (Rumburk)](https://commons.wikimedia.org/wiki/Category:%C5%A0milovsk%C3%A9ho_27_%28Rumburk%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: podstávkový dům Rumburk](https://www.google.com/search?tbm=isch&q=podst%C3%A1vkov%C3%BD+d%C5%AFm+Rumburk)
 - **Aleja Żytawska 32, Bogatynia (Upper Lusatia, Poland)**. A registered timber Umgebinde house; the register page gives no description ([zabytek.pl](https://zabytek.pl/en/obiekty/bogatynia-dom-przyslupowy-139)).
   - Maps: [Google Maps: Aleja Żytawska 32, Bogatynia](https://www.google.com/maps/search/?api=1&query=Aleja+%C5%BBytawska+32,+Bogatynia)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "dom przysłupowy Bogatynia".
+  - Commons: [Commons: Umgebinde in Bogatynia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Bogatynia) (category, 30 files and 23 subcategories; none dated before 1946) (the town's Umgebinde houses; no category for number 32 turned up; pick photographs from before 1945)
   - Images: [Google Images: dom przysłupowy Bogatynia](https://www.google.com/search?tbm=isch&q=dom+przys%C5%82upowy+Bogatynia)
 
 ## 12. Nano Banana 3 prompt

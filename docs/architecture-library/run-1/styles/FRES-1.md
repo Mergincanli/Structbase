@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | France and Spain | Medium | No |
 
-Data: the `FRES-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FRES-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A broad gable front under a low two-pitched tile roof with deep front eaves: white lime-washed stone below, a red or green painted timber-framed upper floor, and a deep recessed porch.
@@ -73,15 +73,15 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
 
 - **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)).
   - Maps: [Google Maps: Villa Arnaga, Cambo-les-Bains](https://www.google.com/maps/search/?api=1&query=Villa+Arnaga,+Cambo-les-Bains)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Arnaga".
+  - Commons: [Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga) (category, 103 files; 7 dated before 1946, the latest 1922) (pick photographs from before 1945)
   - Images: [Google Images: néo-basque Villa Arnaga Cambo-les-Bains](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Villa+Arnaga+Cambo-les-Bains)
 - **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
   - Maps: [Google Maps: Mairie de Guéthary, Guéthary](https://www.google.com/maps/search/?api=1&query=Mairie+de+Gu%C3%A9thary,+Gu%C3%A9thary)
-  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; Guéthary not checked)
+  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; 1 dated before 1946, the latest 1873; Guéthary not checked)
   - Images: [Google Images: néo-basque Guéthary mairie](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Gu%C3%A9thary+mairie)
 - **Igartubeiti farmhouse, town not stated (Gipuzkoa, Spain)**. A baserri of 1530, now a museum ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
   - Maps: [Google Maps: Igartubeiti, Gipuzkoa](https://www.google.com/maps/search/?api=1&query=Igartubeiti,+Gipuzkoa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Igartubeiti".
+  - Commons: [Commons: Igartubeiti baserria](https://commons.wikimedia.org/wiki/Category:Igartubeiti_baserria) (category, 34 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: caserío Igartubeiti](https://www.google.com/search?tbm=isch&q=caser%C3%ADo+Igartubeiti)
 
 ## 12. Nano Banana 3 prompt

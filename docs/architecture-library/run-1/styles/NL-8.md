@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Netherlands | Medium | No |
 
-Data: the `NL-8` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-8` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A long, austere brick engine hall under a tiled pitched roof, with a boiler house, an open coal store and one tall free-standing chimney, among dikes, quays, basins and storm doors ([ICOMOS evaluation 867: Woudagemaal](https://whc.unesco.org/document/154479); [RM 25772: Woudagemaal](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)).
@@ -86,15 +86,15 @@ The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095
 
 - **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)**. Wouda's complete station of 1916–20, listed with its original engines ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); pre-war fabric, with later boilers and roof tiles.
   - Maps: [Google Maps: Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer](https://www.google.com/maps/search/?api=1&query=Ir.+D.F.+Woudagemaal,+Gemaalweg+1,+Lemmer)
-  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories)
+  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: stoomgemaal Woudagemaal Lemmer](https://www.google.com/search?tbm=isch&q=stoomgemaal+Woudagemaal+Lemmer)
 - **Former steam pumping station, Van Ewijcksvaart 3a, Anna Paulowna (Noord-Holland)**. The small plastered polder station of 1873; it survives, with later changes (field 8) ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
   - Maps: [Google Maps: Van Ewijcksvaart 3a, Anna Paulowna](https://www.google.com/maps/search/?api=1&query=Van+Ewijcksvaart+3a,+Anna+Paulowna)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "stoomgemaal Anna Paulowna".
+  - Commons: none found: no Commons category for this place turned up in a search for "stoomgemaal Anna Paulowna" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stoomgemaal Anna Paulowna Van Ewijcksvaart](https://www.google.com/search?tbm=isch&q=stoomgemaal+Anna+Paulowna+Van+Ewijcksvaart)
 - **Nijkerkergemaal, Zeedijk 6, Nijkerk (Gelderland)**. The Arkemheen polder's paddle-wheel station of 1882–83, a national monument since 1977; later changes are not stated ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
   - Maps: [Google Maps: Nijkerkergemaal, Zeedijk 6, Nijkerk](https://www.google.com/maps/search/?api=1&query=Nijkerkergemaal,+Zeedijk+6,+Nijkerk)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijkerkergemaal".
+  - Commons: none found: no Commons category for this place turned up in a search for "Nijkerkergemaal" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stoomgemaal Nijkerkergemaal Arkemheen](https://www.google.com/search?tbm=isch&q=stoomgemaal+Nijkerkergemaal+Arkemheen)
 
 ## 12. Nano Banana 3 prompt

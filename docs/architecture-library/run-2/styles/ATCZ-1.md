@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: Germany and Austria with Czechia and Hungary | Austria and Czechia | Medium | No |
 
-Data: the `ATCZ-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ATCZ-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Symmetrical rendered state and church buildings, from palace and abbey to barracks and station, washed in ochre-yellow lime, the paler 19th-century fronts with white window bands, cornices and corners.
@@ -82,19 +82,19 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 
 - **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945 (field 8), so check photo dates.
   - Maps: [Google Maps: Schloss Schönbrunn, Wien](https://www.google.com/maps/search/?api=1&query=Schloss+Sch%C3%B6nbrunn,+Wien)
-  - Commons: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated 1839–1945 in their metadata, 3 of them 1936–38) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated before 1946, the latest 1938) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; 24 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Schloss Schönbrunn 1936](https://www.google.com/search?tbm=isch&q=Schloss+Sch%C3%B6nbrunn+1936)
 - **Stift Seitenstetten (Lower Austria)**. The Benedictine abbey of Seitenstetten, the place that names the paler *Seitenstettner Gelb*, worn with white *Faschen* ([Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb)).
   - Maps: [Google Maps: Stift Seitenstetten](https://www.google.com/maps/search/?api=1&query=Stift+Seitenstetten)
-  - Commons: [Commons: Stift Seitenstetten](https://commons.wikimedia.org/wiki/Category:Stift_Seitenstetten) (60 files, 8 subcategories; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Stift Seitenstetten](https://commons.wikimedia.org/wiki/Category:Stift_Seitenstetten) (60 files, 8 subcategories; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: Stift Seitenstetten Fassade](https://www.google.com/search?tbm=isch&q=Stift+Seitenstetten+Fassade)
 - **Josefov, Jaroměř (Bohemia, Czechia)**. The garrison town of 1780–87, a municipal monument reserve since 1971; its façade colours are not documented online ([Wikipedia (de): Josefov](https://de.wikipedia.org/wiki/Josefov_%28Jaroměř%29)).
   - Maps: [Google Maps: Josefov, Jaroměř](https://www.google.com/maps/search/?api=1&query=Josefov,+Jarom%C4%9B%C5%99)
-  - Commons: [Commons: Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Josefov_%28Jarom%C4%9B%C5%99%29) (4 files, 14 subcategories) · [Commons: Military headquarters in Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Military_headquarters_in_Josefov_%28Jarom%C4%9B%C5%99%29) (12 files; a parent category is Austro-Hungarian Army barracks in Josefov (Jaroměř); dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Josefov_%28Jarom%C4%9B%C5%99%29) (4 files, 14 subcategories; 2 dated before 1946, the latest 1898) · [Commons: History of Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:History_of_Josefov_%28Jarom%C4%9B%C5%99%29) (subcategory, 6 files, old views by its title) · [Commons: Military headquarters in Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Military_headquarters_in_Josefov_%28Jarom%C4%9B%C5%99%29) (12 files; none dated before 1946; a parent category is Austro-Hungarian Army barracks in Josefov (Jaroměř)) (pick photographs from before 1945)
   - Images: [Google Images: Josefov pevnost kasárna](https://www.google.com/search?tbm=isch&q=Josefov+pevnost+kas%C3%A1rna)
 - **Provincial Mansion, Ljubljana (Slovenia)**. The Carniolan *Deželni dvorec* of 1899–1902, today the University; restorers found traces of golden-yellow paint from an undated earlier renovation on its turrets ([University of Ljubljana](https://www.uni-lj.si/en/news/2025-02-03-the-provincial-mansion-home-of-the-university-of-ljubljana-to-shine-in-its-restored-historic-appearance)).
   - Maps: [Google Maps: Deželni dvorec, Ljubljana](https://www.google.com/maps/search/?api=1&query=De%C5%BEelni+dvorec,+Ljubljana)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Deželni dvorec Ljubljana".
+  - Commons: [Commons: University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:University_of_Ljubljana_Administration_Building) (category, 10 files and 4 subcategories; none dated before 1946) · [Commons: Historical images of the University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_University_of_Ljubljana_Administration_Building) (subcategory, 18 files, old views by its title) (the Provincial Mansion under its present use; pick photographs from before 1945)
   - Images: [Google Images: Deželni dvorec Ljubljana](https://www.google.com/search?tbm=isch&q=De%C5%BEelni+dvorec+Ljubljana)
 
 ## 12. Nano Banana 3 prompt

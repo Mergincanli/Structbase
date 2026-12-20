@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Country house | Bavaria | Obersalzberg bombed 25 April and burned 4 May 1945; Wässerndorf burned 5 April 1945 | Medium | No |
 
-Data: the `BAV-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BAV-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Country house
 
@@ -86,19 +86,19 @@ For this country-house entry, this field covers the features in the grounds.
 
 - **Obersalzberg, Berchtesgaden (Bavaria)**. Bombed on 25 April 1945, the Berghof burned on 4 May and its shell was blown up in 1952 ([Berghof, Wikipedia](https://en.wikipedia.org/wiki/Berghof_(house))); a private site reproduces US air photographs of March and mid-May 1945, read by their captions only ([Third Reich in Ruins, private site](https://www.thirdreichruins.com/obersalzberg.htm)).
   - Maps: [Google Maps: Obersalzberg, Berchtesgaden, Germany](https://www.google.com/maps/search/?api=1&query=Obersalzberg,+Berchtesgaden,+Germany)
-  - 1940s photos: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files, 2 dated 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories, dates not checked)
+  - 1940s photos: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files; 2 dated before 1946, the latest 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories; 45 dated before 1946, the latest 1945)
   - Images: [Google Images: Obersalzberg 1945](https://www.google.com/search?tbm=isch&q=Obersalzberg+1945)
 - **Garmisch-Partenkirchen villa streets (Bavaria)**. Gernackerstraße 15 (1925) and the Dreitorspitzstraße villas of 1923 to 1933 are the closest documented match to a well-off family's country house ([Garmisch list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Garmisch-Partenkirchen)), in a town handed over undamaged on 29 April 1945 ([Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen)).
   - Maps: [Google Maps: Dreitorspitzstraße, Garmisch-Partenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Dreitorspitzstra%C3%9Fe,+Garmisch-Partenkirchen,+Germany)
-  - 1940s photos: none verified online. Look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
+  - 1940s photos: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) (the town, not its villa streets) · For wartime photographs, look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
   - Images: [Google Images: Garmisch-Partenkirchen 1945](https://www.google.com/search?tbm=isch&q=Garmisch-Partenkirchen+1945)
 - **Schloss Hirschberg am Haarsee (Bavaria)**. The best-described large private house, standing in 1945 and holding Horthy until 1 May ([Hirschberg](https://de.wikipedia.org/wiki/Schloss_Hirschberg_am_Haarsee)).
   - Maps: [Google Maps: Schloss Hirschberg am Haarsee, Weilheim, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Hirschberg+am+Haarsee,+Weilheim,+Germany)
-  - 1940s photos: none verified online. Look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
+  - 1940s photos: [Commons: Schloss Hirschberg am Haarsee](https://commons.wikimedia.org/wiki/Category:Schloss_Hirschberg_am_Haarsee) (category, 13 files; 5 dated before 1946, the latest 1912) · For wartime photographs, look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
   - Images: [Google Images: Schloss Hirschberg Haarsee 1945](https://www.google.com/search?tbm=isch&q=Schloss+Hirschberg+Haarsee+1945)
 - **Schloss Wässerndorf (Bavaria)**. A Franconian four-wing house in a towered ring wall, burned on 5 April 1945 and a ruin today ([Schloss Wässerndorf](https://de.wikipedia.org/wiki/Schloss_W%C3%A4sserndorf)).
   - Maps: [Google Maps: Schloss Wässerndorf, Seinsheim, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+W%C3%A4sserndorf,+Seinsheim,+Germany)
-  - 1940s photos: none verified online. Look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
+  - 1940s photos: [Commons: Schloss Wässerndorf](https://commons.wikimedia.org/wiki/Category:Schloss_W%C3%A4sserndorf) (category, 17 files; 6 dated before 1946, the latest 1911) · For wartime photographs, look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
   - Images: [Google Images: Schloss Wässerndorf 1945](https://www.google.com/search?tbm=isch&q=Schloss+W%C3%A4sserndorf+1945)
 
 ## 10. Nano Banana 3 prompt

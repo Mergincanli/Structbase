@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Low Countries and Germany | Netherlands and Germany | Medium | No |
 
-Data: the `NLDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NLDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** One long roof, plain, half-hipped or hipped, over people, cattle and harvest, with a great basket-arched barn door in the gable end ([de.wikipedia: Niederdeutsches Hallenhaus](https://de.wikipedia.org/wiki/Niederdeutsches_Hallenhaus); [RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
@@ -73,15 +73,15 @@ Low German hall house: German *Niederdeutsches Hallenhaus*, built round a centra
 
 - **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; its date is not given ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
   - Maps: [Google Maps: Nijenhuizerlaan 3, Diepenheim](https://www.google.com/maps/search/?api=1&query=Nijenhuizerlaan+3,+Diepenheim)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijenhuizerlaan Diepenheim".
+  - Commons: none found: no Commons category for this place turned up in a search for "Nijenhuizerlaan Diepenheim" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: hallehuis boerderij Nijenhuizerlaan Diepenheim](https://www.google.com/search?tbm=isch&q=hallehuis+boerderij+Nijenhuizerlaan+Diepenheim)
 - **Butenwall 11, Vreden (North Rhine-Westphalia, Germany)**. A listed monument since 17 October 1986 and now a farmhouse museum, with a two-post frame and collar beams ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
   - Maps: [Google Maps: Butenwall 11, Vreden](https://www.google.com/maps/search/?api=1&query=Butenwall+11,+Vreden)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Butenwall Vreden".
+  - Commons: none found: no Commons category for this place turned up in a search for "Butenwall Vreden" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Hallenhaus Bauernhausmuseum Vreden](https://www.google.com/search?tbm=isch&q=Hallenhaus+Bauernhausmuseum+Vreden)
 - **Kötnerhaus, Museumsdorf Hösseringen (Lower Saxony, Germany)**. A hall house dated 1596, in a museum village ([Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)).
   - Maps: [Google Maps: Museumsdorf Hösseringen, Hösseringen](https://www.google.com/maps/search/?api=1&query=Museumsdorf+H%C3%B6sseringen,+H%C3%B6sseringen)
-  - Commons: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; the museum village, not this house alone)
+  - Commons: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; none dated before 1946; the museum village, not this house alone)
   - Images: [Google Images: Hallenhaus Kötnerhaus Hösseringen](https://www.google.com/search?tbm=isch&q=Hallenhaus+K%C3%B6tnerhaus+H%C3%B6sseringen)
 
 ## 12. Nano Banana 3 prompt

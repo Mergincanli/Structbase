@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: France's northern and eastern borders | France and Germany | High | No |
 
-Data: the `FRDE-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FRDE-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Joined rows of deep two-storey farmhouses in rendered rubble, eaves to the street under low 20–25° hollow-tile roofs, each with a big barn door and an open earth verge in front heaped with manure, firewood and carts.
@@ -79,15 +79,15 @@ Anonymous masons, named with the year on Saarland door lintels ([memotransfront]
 
 - **Street-village, Prévocourt (Moselle, Grand Est)**. The model surviving *village-rue* of the Delme area in the CAUE's study ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
   - Maps: [Google Maps: Prévocourt, Moselle, France](https://www.google.com/maps/search/?api=1&query=Pr%C3%A9vocourt,+Moselle,+France)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Prévocourt".
+  - Commons: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison lorraine usoir Prévocourt](https://www.google.com/search?tbm=isch&q=maison+lorraine+usoir+Pr%C3%A9vocourt)
 - **Maison Lorraine, Hemmersdorf (Saarland)**. A Lorraine house on the German side ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); no street address was found.
   - Maps: [Google Maps: Hemmersdorf, Saarland, Germany](https://www.google.com/maps/search/?api=1&query=Hemmersdorf,+Saarland,+Germany)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hemmersdorf".
+  - Commons: [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Lothringer Haus Hemmersdorf](https://www.google.com/search?tbm=isch&q=Lothringer+Haus+Hemmersdorf)
 - **Row village with usoirs, Lamorteau (Gaume, Belgium)**. Named by the Gaume nature park as a row village with an usoir ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
   - Maps: [Google Maps: Lamorteau, Belgium](https://www.google.com/maps/search/?api=1&query=Lamorteau,+Belgium)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lamorteau".
+  - Commons: [Commons: Lamorteau](https://commons.wikimedia.org/wiki/Category:Lamorteau) (category, 9 files and 1 subcategory; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison lorraine usoir Lamorteau](https://www.google.com/search?tbm=isch&q=maison+lorraine+usoir+Lamorteau)
 
 ## 12. Nano Banana 3 prompt

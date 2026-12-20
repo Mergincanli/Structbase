@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | France | High | No |
 
-Data: the `FR-6` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-6` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Asymmetric villas and apartment blocks of white Euville stone, red brick and dark millstone, with spired and finialled oriels, steep slate gables, horseshoe and basket-handle arches, and iron, glass and ceramic in plant forms; in Paris, Guimard's green cast-iron Métro entrances.
@@ -81,7 +81,7 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
 
 - **Villa Majorelle, 1 rue Louis-Majorelle, Nancy (Lorraine)**. Henri Sauvage's villa of 1901–1902 ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)), its exterior restored in 1999, 2013 and 2016–2017 ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
   - Maps: [Google Maps: Villa Majorelle, 1 rue Louis-Majorelle, Nancy](https://www.google.com/maps/search/?api=1&query=Villa+Majorelle,+1+rue+Louis-Majorelle,+Nancy)
-  - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files)
+  - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files; none dated before 1946) · [Commons: History of the Villa Majorelle](https://commons.wikimedia.org/wiki/Category:History_of_the_Villa_Majorelle) (subcategory, 24 files, old views by its title)
   - Images: [Google Images: Art nouveau École de Nancy Villa Majorelle](https://www.google.com/search?tbm=isch&q=Art+nouveau+%C3%89cole+de+Nancy+Villa+Majorelle)
 - **Maison Huot, 92 quai Claude-le-Lorrain, Nancy (Lorraine)**. Émile André's town house of 1903–1904, with gables and a horseshoe arch in blue enamelled brick ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
   - Maps: [Google Maps: 92 quai Claude-le-Lorrain, Nancy](https://www.google.com/maps/search/?api=1&query=92+quai+Claude-le-Lorrain,+Nancy)
@@ -89,7 +89,7 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
   - Images: [Google Images: Art nouveau Maison Huot quai Claude-le-Lorrain Nancy](https://www.google.com/search?tbm=isch&q=Art+nouveau+Maison+Huot+quai+Claude-le-Lorrain+Nancy)
 - **Porte Dauphine Métro entrance, Paris (Île-de-France)**. An original Type B shelter on its original site ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)), restored by the RATP in 1999 ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)). Flag: the Abbesses shelter was moved from the Hôtel de Ville in 1974, and Châtelet's is a 2000 recreation ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)).
   - Maps: [Google Maps: Porte Dauphine métro station, Paris](https://www.google.com/maps/search/?api=1&query=Porte+Dauphine+m%C3%A9tro+station,+Paris)
-  - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files)
+  - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files; 7 dated before 1946, the latest 1902)
   - Images: [Google Images: Guimard édicule Porte Dauphine](https://www.google.com/search?tbm=isch&q=Guimard+%C3%A9dicule+Porte+Dauphine)
 
 ## 12. Nano Banana 3 prompt

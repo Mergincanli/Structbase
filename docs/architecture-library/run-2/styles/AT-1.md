@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Austria | High | Rank 1 |
 
-Data: the `AT-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `AT-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A continuous four- or five-storey street wall of stone-coloured stucco under a heavy cornice that hides a low roof, richest on the first floor, its big corners rising into towers ([Junker 2018](https://repositum.tuwien.at/bitstream/20.500.12708/6144/2/Junker%20Helmut%20-%202018%20-%20Das%20Gruenderzeithaus%2020%20-%20Technische%20und%20wirtschaftliche...pdf); [Katalog Spätgründerzeit](https://denkmalpflege.tuwien.ac.at/wp-content/uploads/2015/05/Katalog_Sp%C3%A4tgr%C3%BCnderzeit.pdf)).
@@ -82,19 +82,19 @@ Vienna, built to the codes of 1829 to 1883 and the zoning plan of 24 March 1893,
 
 - **Heinrichhof, Opernring 1–5, Vienna (1st district)**. Hansen's block of three rental houses with four corner towers, 1861–63; burnt out on 12 March 1945 and demolished in 1952–54, so nothing original survives ([Wien Geschichte Wiki: Heinrichshof](https://www.geschichtewiki.wien.gv.at/Heinrichshof)).
   - Maps: [Google Maps: Opernring 1, Wien](https://www.google.com/maps/search/?api=1&query=Opernring+1,+Wien)
-  - Commons: [Commons: Heinrichhof](https://commons.wikimedia.org/wiki/Category:Heinrichhof) (category, 9 files, all dated before 1946 in their metadata; parent categories say built 1863, destroyed 1954)
+  - Commons: [Commons: Heinrichhof](https://commons.wikimedia.org/wiki/Category:Heinrichhof) (category, 9 files; 8 dated before 1946, the latest 1945; parent categories say built 1863, destroyed 1954)
   - Images: [Google Images: Ringstraßenstil Heinrichhof Wien](https://www.google.com/search?tbm=isch&q=Ringstra%C3%9Fenstil+Heinrichhof+Wien)
 - **Palais Ephrussi, Dr.-Karl-Lueger-Ring 14 (as the page gives it), Vienna (1st district)**. Hansen's Ring palace of 1872–73, with the owner's salon on the main floor ([Austria-Forum: Ringstraßenpalais](https://austria-forum.org/af/Heimatlexikon/Ringstra%C3%9Fenpalais)); war damage not checked.
   - Maps: [Google Maps: Palais Ephrussi, Wien](https://www.google.com/maps/search/?api=1&query=Palais+Ephrussi,+Wien)
-  - Commons: [Commons: Palais Ephrussi](https://commons.wikimedia.org/wiki/Category:Palais_Ephrussi) (category, 30 files, two dated before 1946; pick photographs from before 1945) · [Commons: File:Palais Ephrussi 1888.jpeg](https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_1888.jpeg) (file, date field 1888)
+  - Commons: [Commons: Palais Ephrussi](https://commons.wikimedia.org/wiki/Category:Palais_Ephrussi) (category, 30 files; 2 dated before 1946, the latest 1915; pick photographs from before 1945) · [Commons: File:Palais Ephrussi 1888.jpeg](https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_1888.jpeg) (file, date field 1888)
   - Images: [Google Images: Ringstraßenpalais Palais Ephrussi Wien](https://www.google.com/search?tbm=isch&q=Ringstra%C3%9Fenpalais+Palais+Ephrussi+Wien)
 - **Schwindgasse, Vienna (4th district, Wieden)**. A street of 1872–83 in which 18 of 20 houses have a half-sunk basement and a raised ground floor: the ordinary rental house at street scale ([Braun 2024](https://repositum.tuwien.at/bitstream/20.500.12708/196379/1/Braun%20Andrea%20-%202024%20-%20Souterrain%20Hochparterre%20-%20Die%20Halbgeschosse%20der...pdf)); war damage not checked.
   - Maps: [Google Maps: Schwindgasse, 1040 Wien](https://www.google.com/maps/search/?api=1&query=Schwindgasse,+1040+Wien)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Schwindgasse".
+  - Commons: [Commons: Schwindgasse, Vienna](https://commons.wikimedia.org/wiki/Category:Schwindgasse,_Vienna) (category, 6 files and 5 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Gründerzeit Zinshaus Schwindgasse Wien](https://www.google.com/search?tbm=isch&q=Gr%C3%BCnderzeit+Zinshaus+Schwindgasse+Wien)
 - **Fellner & Helmer theatre, Brno (Moravia, Czechia)**. The firm's theatre on Brno's ring, built 1881–82 ([Guzdek 2024](https://architektura-urbanizmus.sk/wp-content/uploads/WEB_SCIENTIFIC-STUDY_GUZDEK_AU_58_3-4_2024.pdf)), a Ringstraße-style civic piece outside Austria; war damage not checked.
   - Maps: [Google Maps: Mahenovo divadlo, Brno](https://www.google.com/maps/search/?api=1&query=Mahenovo+divadlo,+Brno)
-  - Commons: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; 6 dated before 1946, the latest 1922; pick photographs from before 1945)
   - Images: [Google Images: Fellner Helmer Theater Mahenovo divadlo Brno](https://www.google.com/search?tbm=isch&q=Fellner+Helmer+Theater+Mahenovo+divadlo+Brno)
 
 ## 12. Nano Banana 3 prompt

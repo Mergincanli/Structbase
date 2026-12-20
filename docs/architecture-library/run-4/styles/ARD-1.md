@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | The Belgian and Luxembourg Ardennes | Bastogne's ring villages, 18 December 1944 to January 1945; the Luxembourg ridge road from 16 December 1944 | Medium | Rank 4 |
 
-Data: the `ARD-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ARD-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -74,7 +74,7 @@ Data: the `ARD-1` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Bastogne (Luxembourg province, Belgium)**. The market town, hub of seven main roads in one source and eleven hard-topped roads in another, besieged in December 1944 ([Willems thesis](https://matheo.uliege.be/bitstream/2268.2/18267/7/M%c3%a9moire_MattiaWillems_s181432.pdf); [en.wikipedia: Battle of the Bulge](https://en.wikipedia.org/wiki/Battle_of_the_Bulge); [en.wikipedia: Siege of Bastogne](https://en.wikipedia.org/wiki/Siege_of_Bastogne)).
   - Maps: [Google Maps: Bastogne, Luxembourg province, Belgium](https://www.google.com/maps/search/?api=1&query=Bastogne,+Luxembourg+province,+Belgium)
-  - 1940s photos: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 7 of the first 10 dated 1944–45) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
+  - 1940s photos: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 27 dated before 1946, the latest 1945) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
   - Images: [Google Images: Bastogne 1944](https://www.google.com/search?tbm=isch&q=Bastogne+1944)
 - **Noville (Luxembourg province, Belgium)**. The crossroads village north of Bastogne, held from 18 to 20 December 1944 by Team Desobry and the 1st Battalion, 506th Parachute Infantry against 2nd Panzer Division ([en.wikipedia: Noville](https://en.wikipedia.org/wiki/Noville,_Bastogne)).
   - Maps: [Google Maps: Noville, Bastogne, Belgium](https://www.google.com/maps/search/?api=1&query=Noville,+Bastogne,+Belgium)
@@ -82,11 +82,11 @@ Data: the `ARD-1` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Noville Bastogne 1944](https://www.google.com/search?tbm=isch&q=Noville+Bastogne+1944)
 - **Foy (Luxembourg province, Belgium)**. The village on the Houffalize road held by the Germans while the Americans held the Bois Jacques beside it; battle marks remain on some houses and the wood's foxholes were listed in 2017 ([fr.wikipedia: Foy](https://fr.wikipedia.org/wiki/Foy_(Bastogne))).
   - Maps: [Google Maps: Foy, Bastogne, Belgium](https://www.google.com/maps/search/?api=1&query=Foy,+Bastogne,+Belgium)
-  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files, dates not checked).
+  - 1940s photos: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files and 2 subcategories; none dated before 1946).
   - Images: [Google Images: Foy Bastogne 1945](https://www.google.com/search?tbm=isch&q=Foy+Bastogne+1945)
 - **Hosingen (Éislek, Luxembourg)**. The Éislek variant: a ridge village on Skyline Drive whose church tower and water tower served as American observation posts ([en.wikipedia: Battle of Hosingen](https://en.wikipedia.org/wiki/Battle_of_Hosingen)).
   - Maps: [Google Maps: Hosingen, Éislek, Luxembourg](https://www.google.com/maps/search/?api=1&query=Hosingen,+%C3%89islek,+Luxembourg)
-  - 1940s photos: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files, all dated 1940s) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
+  - 1940s photos: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files; 4 dated before 1946, the latest 1945) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
   - Images: [Google Images: Hosingen 1944](https://www.google.com/search?tbm=isch&q=Hosingen+1944)
 
 ## 10. Nano Banana 3 prompt

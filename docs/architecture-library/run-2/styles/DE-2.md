@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Germany | Medium | No |
 
-Data: the `DE-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Tall, top-heavy timber-framed fronts in which every storey juts out over the one below on carved brackets, under steep roofs; the Lower Saxon house reads as stacked carved bands, the Franconian–Hessian one as big diagonal brace figures over a stone ground floor.
@@ -83,11 +83,11 @@ Lower Saxony and the Harz towns now in Saxony-Anhalt, with Brunswick, Hildesheim
 
 - **Eickesches Haus, Marktstraße, Einbeck (Lower Saxony)**. The most richly carved front of the type, about 1612, eaves to the street; stabilised in 2002–2006, with no war damage reported, but repainted since 1940 ([Wikipedia: Eickesches Haus](https://de.wikipedia.org/wiki/Eickesches_Haus)).
   - Maps: [Google Maps: Eickesches Haus, Marktstraße, Einbeck](https://www.google.com/maps/search/?api=1&query=Eickesches+Haus,+Marktstra%C3%9Fe,+Einbeck)
-  - Commons: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a 1900 postcard) (pick photographs from before 1945)
+  - Commons: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a postcard of 1900) (pick photographs from before 1945)
   - Images: [Google Images: niedersächsisches Fachwerkhaus Eickesches Haus Einbeck](https://www.google.com/search?tbm=isch&q=nieders%C3%A4chsisches+Fachwerkhaus+Eickesches+Haus+Einbeck)
 - **Brusttuch, Hoher Weg, Goslar (Lower Saxony)**. The carved corner house of 1521–1526 with its steep roof, standing in a town that came through the war intact ([Wikipedia: Brusttuch (Goslar)](https://de.wikipedia.org/wiki/Brusttuch_(Goslar)); [Wikipedia: Goslar](https://de.wikipedia.org/wiki/Goslar)).
   - Maps: [Google Maps: Brusttuch, Goslar](https://www.google.com/maps/search/?api=1&query=Brusttuch,+Goslar)
-  - Commons: [Commons: Brusttuch](https://commons.wikimedia.org/wiki/Category:Brusttuch) (category, 46 files; 8 dated before 1946, the latest 1912) · [Commons: Schnitzarbeiten am Haus Brusttuch](https://commons.wikimedia.org/wiki/Category:Schnitzarbeiten_am_Haus_Brusttuch) (category, 8 files of the carvings)
+  - Commons: [Commons: Brusttuch](https://commons.wikimedia.org/wiki/Category:Brusttuch) (category, 46 files; 5 dated before 1946, the latest 1912) · [Commons: Schnitzarbeiten am Haus Brusttuch](https://commons.wikimedia.org/wiki/Category:Schnitzarbeiten_am_Haus_Brusttuch) (category, 8 files of the carvings; none dated before 1946)
   - Images: [Google Images: Fachwerkhaus Brusttuch Goslar](https://www.google.com/search?tbm=isch&q=Fachwerkhaus+Brusttuch+Goslar)
 - **Rathaus Alsfeld, Marktplatz, Alsfeld (Hesse)**. The Franconian–Hessian civic variant, 1512–1516, on stone arcades; pre-war fabric, but in 1940 only the market-side spires stood, the rear ones being rebuilt in 1967/68 ([Wikipedia: Rathaus Alsfeld](https://de.wikipedia.org/wiki/Rathaus_Alsfeld)).
   - Maps: [Google Maps: Rathaus Alsfeld, Marktplatz, Alsfeld](https://www.google.com/maps/search/?api=1&query=Rathaus+Alsfeld,+Marktplatz,+Alsfeld)
@@ -95,7 +95,7 @@ Lower Saxony and the Harz towns now in Saxony-Anhalt, with Brunswick, Hildesheim
   - Images: [Google Images: hessisches Fachwerk Rathaus Alsfeld](https://www.google.com/search?tbm=isch&q=hessisches+Fachwerk+Rathaus+Alsfeld)
 - **Haus Wertheim, Fahrtor, Frankfurt am Main (Hesse)**. About 1600, jettied timber over a stone ground floor: the only half-timbered house of the old town said to have come through March 1944 unscathed (the Römerberg rows nearby are 1981–1983 reconstructions) ([Wikipedia: Frankfurt-Altstadt](https://de.wikipedia.org/wiki/Frankfurt-Altstadt)).
   - Maps: [Google Maps: Haus Wertheim, Fahrtor, Frankfurt am Main](https://www.google.com/maps/search/?api=1&query=Haus+Wertheim,+Fahrtor,+Frankfurt+am+Main)
-  - Commons: [Commons: Haus Wertheym](https://commons.wikimedia.org/wiki/Category:Haus_Wertheym) (category, 37 files; parent categories include 1600s architecture in Frankfurt am Main) (pick photographs from before 1945)
+  - Commons: [Commons: Haus Wertheym](https://commons.wikimedia.org/wiki/Category:Haus_Wertheym) (category, 37 files; 1 dated before 1946, the latest 1944; parent categories include 1600s architecture in Frankfurt am Main) (pick photographs from before 1945)
   - Images: [Google Images: Frankfurter Fachwerk Haus Wertheim Frankfurt](https://www.google.com/search?tbm=isch&q=Frankfurter+Fachwerk+Haus+Wertheim+Frankfurt)
 
 ## 12. Nano Banana 3 prompt

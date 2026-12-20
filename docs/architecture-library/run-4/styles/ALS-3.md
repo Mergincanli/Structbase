@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village and small town | Alsace-Lorraine | January to March 1945 (Nordwind, the Moder front, the Colmar plain) | Medium | Rank 3 |
 
-Data: the `ALS-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ALS-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village and small town
 
@@ -83,11 +83,11 @@ Data: the `ALS-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Haguenau (Bas-Rhin)**. The town case of fields 2, 3 and 7, on the front line from late January to mid-March 1945 ([Wikipedia: Haguenau](https://fr.wikipedia.org/wiki/Haguenau)).
   - Maps: [Google Maps: Haguenau, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Haguenau,+Bas-Rhin,+France)
-  - 1940s photos: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 96 subcategories; dates not checked) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
+  - 1940s photos: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 98 subcategories; 4 dated before 1946, the latest 1905) · [Commons: History of Haguenau](https://commons.wikimedia.org/wiki/Category:History_of_Haguenau) (subcategory, 31 files, old views by its title) · [Commons: Historical images of Haguenau](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haguenau) (subcategory, 6 files, old views by its title) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
   - Images: [Google Images: Haguenau 1945](https://www.google.com/search?tbm=isch&q=Haguenau+1945)
 - **Hatten (Bas-Rhin)**. The Nordwind village fight, with Maginot blockhouses at its edge (field 7).
   - Maps: [Google Maps: Hatten, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Hatten,+Bas-Rhin,+France)
-  - 1940s photos: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; dates not checked) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
+  - 1940s photos: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; none dated before 1946) · [Commons: Historical images of Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hatten_%28Bas-Rhin%29) (subcategory, 2 files, old views by its title) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
   - Images: [Google Images: Hatten 1945](https://www.google.com/search?tbm=isch&q=Hatten+1945)
 - **Rittershoffen (Bas-Rhin)**. Hatten's twin; one pocked stretch of pink sandstone wall is kept as a relic ([Wikipedia: Rittershoffen](https://fr.wikipedia.org/wiki/Rittershoffen)).
   - Maps: [Google Maps: Rittershoffen, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Rittershoffen,+Bas-Rhin,+France)
@@ -95,7 +95,7 @@ Data: the `ALS-3` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Images: [Google Images: Rittershoffen 1945](https://www.google.com/search?tbm=isch&q=Rittershoffen+1945)
 - **Hunspach (Bas-Rhin)**. The intact white village, a protected site since 1969, with no war damage recorded ([DREAL: Hunspach](https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/67_drealgrandest_hunspach_web.pdf)).
   - Maps: [Google Maps: Hunspach, Bas-Rhin, France](https://www.google.com/maps/search/?api=1&query=Hunspach,+Bas-Rhin,+France)
-  - 1940s photos: none verified online. Look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
+  - 1940s photos: [Commons: Hunspach](https://commons.wikimedia.org/wiki/Category:Hunspach) (category, 5 files and 21 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Historical images of Hunspach](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hunspach) (subcategory, 7 files, old views by its title) · For wartime photographs, look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
   - Images: [Google Images: Hunspach 1944](https://www.google.com/search?tbm=isch&q=Hunspach+1944)
 
 ## 10. Nano Banana 3 prompt

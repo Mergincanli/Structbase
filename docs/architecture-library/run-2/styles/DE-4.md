@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Germany | Medium | Rank 4 |
 
-Data: the `DE-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A continuous five-storey stucco street wall about 22 m high with one eaves line, a tall richly framed first floor, a red pantile roof over a knee wall behind the cornice, carriage arches into deep courtyards, and here and there a Jugendstil front of glazed brick or swirling stucco.
@@ -89,19 +89,19 @@ Berlin and its then separate suburbs, after James Hobrecht's plan, approved on 1
 
 - **Chamissoplatz, Berlin (Kreuzberg)**. Late Imperial stucco tenements that came through the war almost undamaged, round a cobbled square: the best pre-war street fabric ([berlin.de: Chamissoplatz](https://www.berlin.de/sehenswuerdigkeiten/3560574-3558930-chamissoplatz.html)).
   - Maps: [Google Maps: Chamissoplatz, Berlin-Kreuzberg](https://www.google.com/maps/search/?api=1&query=Chamissoplatz,+Berlin-Kreuzberg)
-  - Commons: [Commons: Denkmalensemble Chamissoplatz](https://commons.wikimedia.org/wiki/Category:Denkmalensemble_Chamissoplatz) (category, 129 files; none dated before 1946) · [Commons: Chamissoplatz (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Chamissoplatz_%28Berlin-Kreuzberg%29) (category, 8 files, 5 subcategories)
+  - Commons: [Commons: Denkmalensemble Chamissoplatz](https://commons.wikimedia.org/wiki/Category:Denkmalensemble_Chamissoplatz) (category, 129 files; none dated before 1946) · [Commons: Chamissoplatz (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Chamissoplatz_%28Berlin-Kreuzberg%29) (category, 8 files, 5 subcategories; none dated before 1946)
   - Images: [Google Images: Berliner Mietshaus Chamissoplatz Kreuzberg](https://www.google.com/search?tbm=isch&q=Berliner+Mietshaus+Chamissoplatz+Kreuzberg)
 - **Meyers Hof, Ackerstraße 132/133, Berlin (Wedding)**. The archetype of the deep courtyard block, six courts behind a pilastered front, about 2,000 tenants at its peak; partly bombed and demolished by 1972, so a photograph-only reference ([Kuck 2010](https://preservedstories.com/wp-content/uploads/2013/01/Mietskaserne-1.pdf); [Wikipedia: Meyers Hof](https://de.wikipedia.org/wiki/Meyers_Hof)).
   - Maps: [Google Maps: Ackerstraße 132, Berlin](https://www.google.com/maps/search/?api=1&query=Ackerstra%C3%9Fe+132,+Berlin)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Meyers Hof Ackerstraße".
+  - Commons: none found: no Commons category for this place turned up in a search for "Meyers Hof Ackerstraße" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Mietskaserne Meyers Hof Berlin Wedding](https://www.google.com/search?tbm=isch&q=Mietskaserne+Meyers+Hof+Berlin+Wedding)
 - **Hackesche Höfe, Rosenthaler Straße, Berlin (Mitte)**. Endell's glazed-brick first court of 1905–1907 is original fabric, restored in 1993–1997; the street front, with its neo-Baroque roofline and obelisks, was destroyed in the 1960s and re-created in 1997 ([Wikipedia: Hackesche Höfe](https://de.wikipedia.org/wiki/Hackesche_H%C3%B6fe)).
   - Maps: [Google Maps: Hackesche Höfe, Rosenthaler Straße, Berlin](https://www.google.com/maps/search/?api=1&query=Hackesche+H%C3%B6fe,+Rosenthaler+Stra%C3%9Fe,+Berlin)
-  - Commons: [Commons: Hackesche Höfe](https://commons.wikimedia.org/wiki/Category:Hackesche_H%C3%B6fe) (category, 60 files; parent categories include Art Nouveau architecture in Berlin; 1 file dated before 1946, of 1915) (pick photographs from before 1945)
+  - Commons: [Commons: Hackesche Höfe](https://commons.wikimedia.org/wiki/Category:Hackesche_H%C3%B6fe) (category, 60 files; 1 dated before 1946, the latest 1915; parent categories include Art Nouveau architecture in Berlin) (pick photographs from before 1945)
   - Images: [Google Images: Jugendstil Hackesche Höfe Berlin](https://www.google.com/search?tbm=isch&q=Jugendstil+Hackesche+H%C3%B6fe+Berlin)
 - **Ainmillerstraße 22, Munich (Bavaria)**. The Munich Jugendstil front, 1898, by Helbig and Haiger, with its shop of about 1904; it survives ([muenchenwiki: Ainmillerstraße 22](https://www.muenchenwiki.de/wiki/Ainmillerstra%C3%9Fe_22)).
   - Maps: [Google Maps: Ainmillerstraße 22, München](https://www.google.com/maps/search/?api=1&query=Ainmillerstra%C3%9Fe+22,+M%C3%BCnchen)
-  - Commons: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; the sister front of 1899)
+  - Commons: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; none dated before 1946; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; none dated before 1946; the sister front of 1899)
   - Images: [Google Images: Münchner Jugendstil Ainmillerstraße 22](https://www.google.com/search?tbm=isch&q=M%C3%BCnchner+Jugendstil+Ainmillerstra%C3%9Fe+22)
 
 ## 12. Nano Banana 3 prompt

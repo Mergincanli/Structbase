@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Small town | The Rhineland | Air attacks from October 1944; ground fighting 7–24 March 1945 | Medium | Rank 2 |
 
-Data: the `RHL-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `RHL-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Small town
 
@@ -79,19 +79,19 @@ Data: the `RHL-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Remagen (Rhineland-Palatinate)**. The rendered promenade and railway town at the west end of the bridge, shelled until 17 March 1945 ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)).
   - Maps: [Google Maps: Remagen, Landkreis Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Remagen,+Landkreis+Ahrweiler,+Germany)
-  - 1940s photos: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 8 of the first 10 dated 1940s) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories)
+  - 1940s photos: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 17 dated before 1946, the latest 1945) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories; 41 dated before 1946, the latest 1945)
   - Images: [Google Images: Remagen 1945](https://www.google.com/search?tbm=isch&q=Remagen+1945)
 - **Erpel (Rhineland-Palatinate)**. The best-kept wine-town core, with three-storey half-timbered houses on the market, at the bridge's east end ([Erpel list](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Erpel)).
   - Maps: [Google Maps: Erpel, Landkreis Neuwied, Germany](https://www.google.com/maps/search/?api=1&query=Erpel,+Landkreis+Neuwied,+Germany)
-  - 1940s photos: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; all of the first 10 dated 1940s)
+  - 1940s photos: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; 11 dated before 1946, the latest 1945)
   - Images: [Google Images: Erpel 1945](https://www.google.com/search?tbm=isch&q=Erpel+1945)
 - **Linz am Rhein (Rhineland-Palatinate)**. Three-storey half-timbered houses, partly slate-hung, round the market place ([Linz list](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Linz_am_Rhein)).
   - Maps: [Google Maps: Linz am Rhein, Landkreis Neuwied, Germany](https://www.google.com/maps/search/?api=1&query=Linz+am+Rhein,+Landkreis+Neuwied,+Germany)
-  - 1940s photos: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files, all dated 1941; the town before any damage)
+  - 1940s photos: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files; 9 dated before 1946, the latest 1941; the town before any damage)
   - Images: [Google Images: Linz am Rhein 1945](https://www.google.com/search?tbm=isch&q=Linz+am+Rhein+1945)
 - **Ahrweiler (Rhineland-Palatinate)**. The walled red-wine town of the Ahr, with a four-storey half-timbered house on its market place ([Ahrweiler](https://de.wikipedia.org/wiki/Ahrweiler)).
   - Maps: [Google Maps: Ahrweiler, Bad Neuenahr-Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Ahrweiler,+Bad+Neuenahr-Ahrweiler,+Germany)
-  - 1940s photos: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 5 dated 1930s to 1940s)
+  - 1940s photos: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 6 dated before 1946, the latest 1940)
   - Images: [Google Images: Ahrweiler 1945](https://www.google.com/search?tbm=isch&q=Ahrweiler+1945)
 
 ## 10. Nano Banana 3 prompt

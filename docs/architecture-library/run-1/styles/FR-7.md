@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | France | Medium | Rank 6 |
 
-Data: the `FR-7` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-7` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Narrow concrete town fronts of two to four storeys, rebuilt after 1918 on the old classical lines and painted off-white, salmon or blue, with fluted pilasters, geometric bands, mosaic lettering, oriels and rounded corners, under slate mansards, dormered pitched roofs or flat terraces.
@@ -82,15 +82,15 @@ Towns of the 1914–18 front in Marne, Aisne and Pas-de-Calais. Reims saw the st
 
 - **Ancien magasin "A la Maison Bleue", 22–28 place du Théâtre, Arras (Hauts-de-France)**. Georges Trassoudaine's six-bay corner store, built 1925–1931 in reinforced concrete painted off-white with blue and flesh-toned mouldings, under a slate mansard ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)).
   - Maps: [Google Maps: 22 place du Théâtre, Arras](https://www.google.com/maps/search/?api=1&query=22+place+du+Th%C3%A9%C3%A2tre,+Arras)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Bleue Arras place du Théâtre".
+  - Commons: none found: no Commons category for this place turned up in a search for "Maison Bleue Arras place du Théâtre" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Art déco Maison Bleue place du Théâtre Arras](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Maison+Bleue+place+du+Th%C3%A9%C3%A2tre+Arras)
 - **Immeuble de rapport, 13–15 rue Cérès, Reims (Grand Est)**. Max Sainsaulieu's corner rental block of 1923, at the rue Bertin, with enamelled decoration ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
   - Maps: [Google Maps: 13 rue Cérès, Reims](https://www.google.com/maps/search/?api=1&query=13+rue+C%C3%A9r%C3%A8s,+Reims)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Cérès Reims Art déco".
+  - Commons: [Commons: Rue Cérès (Reims)](https://commons.wikimedia.org/wiki/Category:Rue_C%C3%A9r%C3%A8s_%28Reims%29) (category, 46 files and 5 subcategories; 16 dated before 1946, the latest 1919) (the street, not this building; pick photographs from before 1945)
   - Images: [Google Images: Art déco Reims rue Cérès Sainsaulieu](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Reims+rue+C%C3%A9r%C3%A8s+Sainsaulieu)
 - **Central post office, rue de Lyon, Saint-Quentin (Hauts-de-France)**. René Delannoy's post office of 1929, with a mosaic in the entrance hall ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
   - Maps: [Google Maps: Poste centrale, rue de Lyon, Saint-Quentin](https://www.google.com/maps/search/?api=1&query=Poste+centrale,+rue+de+Lyon,+Saint-Quentin)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Poste Saint-Quentin rue de Lyon".
+  - Commons: none found: no Commons category for this place turned up in a search for "Poste Saint-Quentin rue de Lyon" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Art déco poste rue de Lyon Saint-Quentin](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+poste+rue+de+Lyon+Saint-Quentin)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Austria | Medium | No |
 
-Data: the `AT-5` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `AT-5` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Steep-roofed timber villas with fretwork balconies and verandas, modelled on Swiss and Tyrolean farmhouses, below long palace hotels of brick or concrete with towers, copper onion turrets and timber balconies, on the slopes above the Semmering railway ([NÖ Landeskunde: Semmering](https://noe.gv.at/noe/LandeskundlicheForschung/11-semmering.pdf); [Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel)).
@@ -77,19 +77,19 @@ Semmering, southern Lower Austria by the Styrian border, on the eastern slopes o
 
 - **Südbahnhotel, Semmering (Lower Austria)**. Flattich's brick hotel of 1882 with its tower and onion turrets of 1901–03; its first building became flats in 1974, the hotel closed in 1976, and the roof and services were partly renewed in the early 1990s ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel)).
   - Maps: [Google Maps: Südbahnhotel, Semmering](https://www.google.com/maps/search/?api=1&query=S%C3%BCdbahnhotel,+Semmering)
-  - Commons: [Commons: Südbahnhotel Semmering](https://commons.wikimedia.org/wiki/Category:S%C3%BCdbahnhotel_Semmering) (category, 48 files, four dated before 1946, one of 1939; pick photographs from before 1945) · [Commons: File:Déli Vasút Szálloda (Südbahnhotel) Fortepan 7173.jpg](https://commons.wikimedia.org/wiki/File:D%C3%A9li_Vas%C3%BAt_Sz%C3%A1lloda_%28S%C3%BCdbahnhotel%29_Fortepan_7173.jpg) (file, dated 1939 in its metadata)
+  - Commons: [Commons: Südbahnhotel Semmering](https://commons.wikimedia.org/wiki/Category:S%C3%BCdbahnhotel_Semmering) (category, 48 files; 2 dated before 1946, the latest 1939; pick photographs from before 1945) · [Commons: File:Déli Vasút Szálloda (Südbahnhotel) Fortepan 7173.jpg](https://commons.wikimedia.org/wiki/File:D%C3%A9li_Vas%C3%BAt_Sz%C3%A1lloda_%28S%C3%BCdbahnhotel%29_Fortepan_7173.jpg) (file, dated 1939 in its metadata)
   - Images: [Google Images: Semmeringstil Südbahnhotel Semmering](https://www.google.com/search?tbm=isch&q=Semmeringstil+S%C3%BCdbahnhotel+Semmering)
 - **Hotel Panhans, Semmering (Lower Austria)**. Only the 128 m concrete wing of 1913 is pre-war fabric: the 1888 core was demolished in 1983 ([Wikipedia (de): Hotel Panhans](https://de.wikipedia.org/wiki/Hotel_Panhans)).
   - Maps: [Google Maps: Hotel Panhans, Semmering](https://www.google.com/maps/search/?api=1&query=Hotel+Panhans,+Semmering)
-  - Commons: [Commons: Hotel Panhans](https://commons.wikimedia.org/wiki/Category:Hotel_Panhans) (category, 31 files, four dated before 1946, three of them 1930 to 1945; pick photographs from before 1945) · [Commons: File:Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 18340.jpg](https://commons.wikimedia.org/wiki/File:Hochstrasse,_h%C3%A1tt%C3%A9rben_a_Grandhotel_Panhans._Fortepan_18340.jpg) (file, dated 1939; its Hungarian title names the Hochstrasse with the Grandhotel Panhans behind)
+  - Commons: [Commons: Hotel Panhans](https://commons.wikimedia.org/wiki/Category:Hotel_Panhans) (category, 31 files; 4 dated before 1946, the latest 1939; pick photographs from before 1945) · [Commons: File:Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 18340.jpg](https://commons.wikimedia.org/wiki/File:Hochstrasse,_h%C3%A1tt%C3%A9rben_a_Grandhotel_Panhans._Fortepan_18340.jpg) (file, dated 1939; its Hungarian title names the Hochstrasse with the Grandhotel Panhans behind)
   - Images: [Google Images: Semmeringstil Hotel Panhans Semmering](https://www.google.com/search?tbm=isch&q=Semmeringstil+Hotel+Panhans+Semmering)
 - **Villa Alpenheim, Semmering (Lower Austria)**. A villa of 1900–01 modelled on the Bernese Oberland farmhouse, with steep quarter-hipped roofs and a balcony right round the upper floor ([NÖ Landeskunde: Semmering](https://noe.gv.at/noe/LandeskundlicheForschung/11-semmering.pdf)); war damage not checked.
   - Maps: [Google Maps: Villa Alpenheim, Semmering](https://www.google.com/maps/search/?api=1&query=Villa+Alpenheim,+Semmering)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Alpenheim Semmering".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Alpenheim Semmering" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Semmeringstil Villa Alpenheim Semmering](https://www.google.com/search?tbm=isch&q=Semmeringstil+Villa+Alpenheim+Semmering)
 - **Grand Hotel de l'Europe, Kaiser-Franz-Josef-Straße 14, Bad Gastein (Salzburg)**. A late-historicist hotel of ten floors, 1906–09, renovated in 1982 (the same page also says reopened in 1980) ([Gastein: Grand Hotel de l'Europe](https://www.gastein.com/en/service/gastein-from-a-z/detail/infrastruktur/grand-hotel-de-leurope-bad-gastein/)).
   - Maps: [Google Maps: Kaiser-Franz-Josef-Straße 14, Bad Gastein](https://www.google.com/maps/search/?api=1&query=Kaiser-Franz-Josef-Stra%C3%9Fe+14,+Bad+Gastein)
-  - Commons: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files, none dated before 1946 in their metadata; pick photographs from before 1945)
+  - Commons: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Grand Hotel de l'Europe Bad Gastein historisch](https://www.google.com/search?tbm=isch&q=Grand+Hotel+de+l%27Europe+Bad+Gastein+historisch)
 
 ## 12. Nano Banana 3 prompt

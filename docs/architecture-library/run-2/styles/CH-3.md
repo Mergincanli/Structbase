@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Switzerland | Medium | No |
 
-Data: the `CH-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CH-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A tall timber gable front, fully panelled and painted, glazed with long bands of close-set windows over shutter boxes, its sides armoured in grey shingles and its barn wing set crosswise, under a 25° or 45° shingle roof or a curved village gable.
@@ -77,15 +77,15 @@ Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncerta
 
 - **Dorfplatz, Gais (Appenzell Ausserrhoden)**. The rebuilt square of field 2, with five joined panelled mansard-gabled houses, two curved-gabled manufacturers' houses and two inns; standing ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)).
   - Maps: [Google Maps: Dorfplatz, Gais](https://www.google.com/maps/search/?api=1&query=Dorfplatz,+Gais)
-  - Commons: [Commons: Dorfplatz (Gais AR)](https://commons.wikimedia.org/wiki/Category:Dorfplatz_%28Gais_AR%29) (category, 10 files, 12 subcategories; dates not checked, pick photographs from before 1945) · [Commons: Haus zum Neuen Ochsen, Gais](https://commons.wikimedia.org/wiki/Category:Haus_zum_Neuen_Ochsen,_Gais) (category, 7 files, built 1796 per its parent categories)
+  - Commons: [Commons: Dorfplatz (Gais AR)](https://commons.wikimedia.org/wiki/Category:Dorfplatz_%28Gais_AR%29) (category, 10 files, 12 subcategories; 4 dated before 1946, the latest 1922; pick photographs from before 1945) · [Commons: Haus zum Neuen Ochsen, Gais](https://commons.wikimedia.org/wiki/Category:Haus_zum_Neuen_Ochsen,_Gais) (category, 7 files, built 1796 per its parent categories; none dated before 1946)
   - Images: [Google Images: Appenzellerhaus Dorfplatz Gais geschweifte Giebel](https://www.google.com/search?tbm=isch&q=Appenzellerhaus+Dorfplatz+Gais+geschweifte+Giebel)
 - **Kirchplatz, Heiden (Appenzell Ausserrhoden)**. Three-storey houses of almost equal height under flat hip roofs with strong cornices: the Biedermeier village variant ([ISOS 409](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf)).
   - Maps: [Google Maps: Kirchplatz, Heiden](https://www.google.com/maps/search/?api=1&query=Kirchplatz,+Heiden)
-  - Commons: [Commons: Kirchplatz 1, Heiden](https://commons.wikimedia.org/wiki/Category:Kirchplatz_1,_Heiden) (category, 3 files; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Kirchplatz 1, Heiden](https://commons.wikimedia.org/wiki/Category:Kirchplatz_1,_Heiden) (category, 3 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Heiden Kirchplatz Biedermeier Appenzell](https://www.google.com/search?tbm=isch&q=Heiden+Kirchplatz+Biedermeier+Appenzell)
 - **Farmhouse from Brülisau, Ballenberg Open-Air Museum no. 911 (Appenzell Innerrhoden)**. The Innerrhoden farmhouse of 1754–55, with a barn of 1621; it stood at Rossberg above Brülisau until the early 1980s (the documentation gives both 1980 and 1983–84) ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
   - Maps: [Google Maps: Freilichtmuseum Ballenberg, Hofstetten bei Brienz](https://www.google.com/maps/search/?api=1&query=Freilichtmuseum+Ballenberg,+Hofstetten+bei+Brienz)
-  - Commons: [Commons: Ballenberg 911 – Farmhouse from Brülisau](https://commons.wikimedia.org/wiki/Category:Ballenberg_911_%E2%80%93_Farmhouse_from_Br%C3%BClisau) (category, 3 files, the museum setting; dates not checked; pick photographs from before 1945) · [Commons: Tätschdachhaus](https://commons.wikimedia.org/wiki/Category:T%C3%A4tschdachhaus) (type category, 1 file, 4 subcategories)
+  - Commons: [Commons: Ballenberg 911 – Farmhouse from Brülisau](https://commons.wikimedia.org/wiki/Category:Ballenberg_911_%E2%80%93_Farmhouse_from_Br%C3%BClisau) (category, 3 files, the museum setting; none dated before 1946; pick photographs from before 1945) · [Commons: Tätschdachhaus](https://commons.wikimedia.org/wiki/Category:T%C3%A4tschdachhaus) (type category, 1 file, 4 subcategories; none dated before 1946)
   - Images: [Google Images: Appenzellerhaus Bauernhaus Brülisau](https://www.google.com/search?tbm=isch&q=Appenzellerhaus+Bauernhaus+Br%C3%BClisau)
 
 ## 12. Nano Banana 3 prompt

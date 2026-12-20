@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | Alsace-Lorraine | September to November 1944 (Lorraine campaign, Saverne Gap) | Medium | No |
 
-Data: the `ALS-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ALS-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 3 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -82,15 +82,15 @@ Data: the `ALS-1` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Prévocourt (Moselle)**. The CAUE's model surviving street-village, below the Delme Ridge fought over in November 1944; its own damage is undocumented ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
   - Maps: [Google Maps: Prévocourt, Moselle, France](https://www.google.com/maps/search/?api=1&query=Pr%C3%A9vocourt,+Moselle,+France)
-  - 1940s photos: none verified online. Look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
+  - 1940s photos: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
   - Images: [Google Images: Prévocourt 1944](https://www.google.com/search?tbm=isch&q=Pr%C3%A9vocourt+1944)
 - **Distroff (Moselle)**. The best-described village fight north of Metz, house to house in November 1944 ([Cole, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html)).
   - Maps: [Google Maps: Distroff, Moselle, France](https://www.google.com/maps/search/?api=1&query=Distroff,+Moselle,+France)
-  - 1940s photos: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories)
+  - 1940s photos: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories; 4 dated before 1946, the latest 1944)
   - Images: [Google Images: Distroff 1944](https://www.google.com/search?tbm=isch&q=Distroff+1944)
 - **Dabo (Moselle)**. The forest-valley variant: four villages and about ten hamlets in one forest commune, crossed by French armour on 23 November 1944 ([Wikipedia: Dabo](https://fr.wikipedia.org/wiki/Dabo); [Wikipedia: Libération de Strasbourg](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Strasbourg)).
   - Maps: [Google Maps: Dabo, Moselle, France](https://www.google.com/maps/search/?api=1&query=Dabo,+Moselle,+France)
-  - 1940s photos: none verified online. Look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
+  - 1940s photos: [Commons: Dabo](https://commons.wikimedia.org/wiki/Category:Dabo) (category, 64 files and 13 subcategories; 1 dated before 1946, the latest 1894) · For wartime photographs, look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
   - Images: [Google Images: Dabo 1944](https://www.google.com/search?tbm=isch&q=Dabo+1944)
 
 ## 10. Nano Banana 3 prompt

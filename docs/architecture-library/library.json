@@ -22,6 +22,7 @@
    "entries_word": "styles",
    "count": 57,
    "example_count": 178,
+   "photo_caveat": "Live from Wikimedia Commons. Run 1 checked these categories through the Commons API (file counts, parent categories and the dates in the files' metadata), but nobody has looked at the photos before you, and a category can also hold modern views of rebuilt places.",
    "chapters": [
     {
      "title": "How to read this library",
@@ -86,6 +87,7 @@
    "entries_word": "styles",
    "count": 42,
    "example_count": 144,
+   "photo_caveat": "Live from Wikimedia Commons. Run 2 checked these categories through the Commons API (file counts, parent categories and the dates in the files' metadata), but nobody has looked at the photos before you, and a category can also hold modern views of rebuilt places.",
    "chapters": [
     {
      "title": "How to read this library",
@@ -211,6 +213,7 @@
    "entries_word": "village types",
    "count": 22,
    "example_count": 82,
+   "photo_caveat": "Live from Wikimedia Commons. Run 4 checked these categories and files through the Commons API (file counts, parent categories and the dates in the files' metadata), but nobody has looked at the photos before you, and a village's category mostly holds modern views.",
    "chapters": [
     {
      "title": "How to read this library",

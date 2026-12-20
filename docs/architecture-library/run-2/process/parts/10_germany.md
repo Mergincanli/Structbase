@@ -92,15 +92,15 @@ The walled old town of Nuremberg, Sebald and Lorenz sides, in Middle Franconia (
   - Images: {{IMAGES: Nürnberger Bürgerhaus Fembohaus Nürnberg}}
 - **Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nuremberg (Bavaria)**. About 1420, the stone-and-timber type with a half-hipped roof; it survived severe damage and reopened in 1949 ([Wikipedia: Albrecht-Dürer-Haus](https://de.wikipedia.org/wiki/Albrecht-D%C3%BCrer-Haus)).
   - Maps: {{MAPS: Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nürnberg}}
-  - Commons: [Commons: Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:Albrecht-D%C3%BCrer-Haus) (category, 69 files) · [Commons: History of Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:History_of_Albrecht-D%C3%BCrer-Haus) (category, 44 files, contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:Albrecht-D%C3%BCrer-Haus) (category, 69 files; 3 dated before 1946, the latest 1905) · [Commons: History of Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:History_of_Albrecht-D%C3%BCrer-Haus) (category, 44 files; 33 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: {{IMAGES: Nürnberger Bürgerhaus Albrecht-Dürer-Haus}}
 - **Pilatushaus, Obere Schmiedgasse 64/66, Nuremberg (Bavaria)**. "One of the few surviving burgher houses of the late Gothic", standing in pre-war fabric; the extent of post-war repair is not given ([VU Altstadt Nord, p. 53](https://www.nuernberg.de/imperia/md/qb_altstadt/dokumente/alt_web_vu_nord_.pdf)).
   - Maps: {{MAPS: Pilatushaus, Obere Schmiedgasse 66, Nürnberg}}
-  - Commons: [Commons: Pilatushaus (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28N%C3%BCrnberg%29) (category, 42 files; parent categories include Built in Bavaria in 1489; 3 dated before 1946, the latest 1872)
+  - Commons: [Commons: Pilatushaus (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28N%C3%BCrnberg%29) (category, 42 files; 3 dated before 1946, the latest 1872; parent categories include Built in Bavaria in 1489)
   - Images: {{IMAGES: Nürnberger Bürgerhaus Pilatushaus Nürnberg}}
 - **Nassauer Haus, Karolinenstraße 2, Nuremberg (Bavaria)**. The tower house opposite St Lorenz, 13th century below and about 1433 above; burned out in 1945, its top storey and turrets were rebuilt in 1950–1954 over original lower storeys ([Wikipedia: Nassauer Haus](https://de.wikipedia.org/wiki/Nassauer_Haus)).
   - Maps: {{MAPS: Nassauer Haus, Karolinenstraße 2, Nürnberg}}
-  - Commons: [Commons: History of Nassauer Haus](https://commons.wikimedia.org/wiki/Category:History_of_Nassauer_Haus) (category, 36 files, dates not checked) · [Commons: Nassauer Haus](https://commons.wikimedia.org/wiki/Category:Nassauer_Haus) (category, 58 files) (pick photographs from before 1945)
+  - Commons: [Commons: History of Nassauer Haus](https://commons.wikimedia.org/wiki/Category:History_of_Nassauer_Haus) (category, 36 files; 29 dated before 1946, the latest 1925) · [Commons: Nassauer Haus](https://commons.wikimedia.org/wiki/Category:Nassauer_Haus) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Nassauer Haus Nürnberg Chörlein}}
 
 #### 12. Nano Banana 3 prompt
@@ -206,11 +206,11 @@ Lower Saxony and the Harz towns now in Saxony-Anhalt, with Brunswick, Hildesheim
 
 - **Eickesches Haus, Marktstraße, Einbeck (Lower Saxony)**. The most richly carved front of the type, about 1612, eaves to the street; stabilised in 2002–2006, with no war damage reported, but repainted since 1940 ([Wikipedia: Eickesches Haus](https://de.wikipedia.org/wiki/Eickesches_Haus)).
   - Maps: {{MAPS: Eickesches Haus, Marktstraße, Einbeck}}
-  - Commons: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a 1900 postcard) (pick photographs from before 1945)
+  - Commons: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a postcard of 1900) (pick photographs from before 1945)
   - Images: {{IMAGES: niedersächsisches Fachwerkhaus Eickesches Haus Einbeck}}
 - **Brusttuch, Hoher Weg, Goslar (Lower Saxony)**. The carved corner house of 1521–1526 with its steep roof, standing in a town that came through the war intact ([Wikipedia: Brusttuch (Goslar)](https://de.wikipedia.org/wiki/Brusttuch_(Goslar)); [Wikipedia: Goslar](https://de.wikipedia.org/wiki/Goslar)).
   - Maps: {{MAPS: Brusttuch, Goslar}}
-  - Commons: [Commons: Brusttuch](https://commons.wikimedia.org/wiki/Category:Brusttuch) (category, 46 files; 8 dated before 1946, the latest 1912) · [Commons: Schnitzarbeiten am Haus Brusttuch](https://commons.wikimedia.org/wiki/Category:Schnitzarbeiten_am_Haus_Brusttuch) (category, 8 files of the carvings)
+  - Commons: [Commons: Brusttuch](https://commons.wikimedia.org/wiki/Category:Brusttuch) (category, 46 files; 5 dated before 1946, the latest 1912) · [Commons: Schnitzarbeiten am Haus Brusttuch](https://commons.wikimedia.org/wiki/Category:Schnitzarbeiten_am_Haus_Brusttuch) (category, 8 files of the carvings; none dated before 1946)
   - Images: {{IMAGES: Fachwerkhaus Brusttuch Goslar}}
 - **Rathaus Alsfeld, Marktplatz, Alsfeld (Hesse)**. The Franconian–Hessian civic variant, 1512–1516, on stone arcades; pre-war fabric, but in 1940 only the market-side spires stood, the rear ones being rebuilt in 1967/68 ([Wikipedia: Rathaus Alsfeld](https://de.wikipedia.org/wiki/Rathaus_Alsfeld)).
   - Maps: {{MAPS: Rathaus Alsfeld, Marktplatz, Alsfeld}}
@@ -218,7 +218,7 @@ Lower Saxony and the Harz towns now in Saxony-Anhalt, with Brunswick, Hildesheim
   - Images: {{IMAGES: hessisches Fachwerk Rathaus Alsfeld}}
 - **Haus Wertheim, Fahrtor, Frankfurt am Main (Hesse)**. About 1600, jettied timber over a stone ground floor: the only half-timbered house of the old town said to have come through March 1944 unscathed (the Römerberg rows nearby are 1981–1983 reconstructions) ([Wikipedia: Frankfurt-Altstadt](https://de.wikipedia.org/wiki/Frankfurt-Altstadt)).
   - Maps: {{MAPS: Haus Wertheim, Fahrtor, Frankfurt am Main}}
-  - Commons: [Commons: Haus Wertheym](https://commons.wikimedia.org/wiki/Category:Haus_Wertheym) (category, 37 files; parent categories include 1600s architecture in Frankfurt am Main) (pick photographs from before 1945)
+  - Commons: [Commons: Haus Wertheym](https://commons.wikimedia.org/wiki/Category:Haus_Wertheym) (category, 37 files; 1 dated before 1946, the latest 1944; parent categories include 1600s architecture in Frankfurt am Main) (pick photographs from before 1945)
   - Images: {{IMAGES: Frankfurter Fachwerk Haus Wertheim Frankfurt}}
 
 #### 12. Nano Banana 3 prompt
@@ -337,15 +337,15 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
   - Images: {{IMAGES: Dresdner Barock Königstraße Dresden}}
 - **Zwinger, Dresden (Saxony)**. Pöppelmann and Permoser's festival court of 1711–1728; burned out in 1945 and restored on its shells between 1945 and 1963, the Kronentor by 1951 and the Wallpavillon by 1963 ([Wikipedia: Zwinger (Dresden)](https://de.wikipedia.org/wiki/Zwinger_(Dresden))).
   - Maps: {{MAPS: Zwinger, Dresden}}
-  - Commons: [Commons: Kronentor (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Kronentor_%28Zwinger,_Dresden%29) (category, 532 files; 28 dated before 1946, the latest 1942) · [Commons: Wallpavillon (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Wallpavillon_%28Zwinger,_Dresden%29) (category, 273 files; parent categories say destroyed 1945, built again 1964; 11 files dated 1930–1945, the 1945 ones of the ruin) (pick photographs from before 1945)
+  - Commons: [Commons: Kronentor (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Kronentor_%28Zwinger,_Dresden%29) (category, 532 files; 26 of the first 500 dated before 1946, the latest 1942) · [Commons: Wallpavillon (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Wallpavillon_%28Zwinger,_Dresden%29) (category, 273 files; 26 dated before 1946, the latest 1945, among them two of 1945 whose titles name the ruin; parent categories say destroyed 1945, built again 1964) (pick photographs from before 1945)
   - Images: {{IMAGES: Dresdner Barock Zwinger Kronentor 1930er}}
 - **Frauenkirche, Neumarkt, Dresden (Saxony)**. George Bähr's church of 1726–1743 with its stone dome; it collapsed on 15 February 1945, and the church standing today is the 1994–2005 rebuild with 3,539 recovered stones in its walls ([Wikipedia: Frauenkirche (Dresden)](https://de.wikipedia.org/wiki/Frauenkirche_(Dresden))).
   - Maps: {{MAPS: Frauenkirche, Neumarkt, Dresden}}
-  - Commons: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
+  - Commons: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; 16 dated before 1946, the latest 1945; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
   - Images: {{IMAGES: Dresdner Barock Frauenkirche Dresden vor 1945}}
 - **Rampische Straße 29, Dresden (Saxony)**. George Haase's burgher house of 1715–1720, the measured type of field 4; burned out in 1945, cleared in 1950–1956 and since rebuilt as a reconstruction on its original cellar ([GHND catalogue](https://archiv.neumarkt-dresden.de/rampische29/downloads/RampischeStrasse29_Bauteilekatalog.pdf)).
   - Maps: {{MAPS: Rampische Straße 29, Dresden}}
-  - Commons: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 88 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
+  - Commons: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 87 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
   - Images: {{IMAGES: Dresdner Barock Rampische Straße Neumarkt Dresden}}
 
 #### 12. Nano Banana 3 prompt
@@ -451,19 +451,19 @@ Berlin and its then separate suburbs, after James Hobrecht's plan, approved on 1
 
 - **Chamissoplatz, Berlin (Kreuzberg)**. Late Imperial stucco tenements that came through the war almost undamaged, round a cobbled square: the best pre-war street fabric ([berlin.de: Chamissoplatz](https://www.berlin.de/sehenswuerdigkeiten/3560574-3558930-chamissoplatz.html)).
   - Maps: {{MAPS: Chamissoplatz, Berlin-Kreuzberg}}
-  - Commons: [Commons: Denkmalensemble Chamissoplatz](https://commons.wikimedia.org/wiki/Category:Denkmalensemble_Chamissoplatz) (category, 129 files; none dated before 1946) · [Commons: Chamissoplatz (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Chamissoplatz_%28Berlin-Kreuzberg%29) (category, 8 files, 5 subcategories)
+  - Commons: [Commons: Denkmalensemble Chamissoplatz](https://commons.wikimedia.org/wiki/Category:Denkmalensemble_Chamissoplatz) (category, 129 files; none dated before 1946) · [Commons: Chamissoplatz (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Chamissoplatz_%28Berlin-Kreuzberg%29) (category, 8 files, 5 subcategories; none dated before 1946)
   - Images: {{IMAGES: Berliner Mietshaus Chamissoplatz Kreuzberg}}
 - **Meyers Hof, Ackerstraße 132/133, Berlin (Wedding)**. The archetype of the deep courtyard block, six courts behind a pilastered front, about 2,000 tenants at its peak; partly bombed and demolished by 1972, so a photograph-only reference ([Kuck 2010](https://preservedstories.com/wp-content/uploads/2013/01/Mietskaserne-1.pdf); [Wikipedia: Meyers Hof](https://de.wikipedia.org/wiki/Meyers_Hof)).
   - Maps: {{MAPS: Ackerstraße 132, Berlin}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Meyers Hof Ackerstraße".
+  - Commons: none found: no Commons category for this place turned up in a search for "Meyers Hof Ackerstraße" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Mietskaserne Meyers Hof Berlin Wedding}}
 - **Hackesche Höfe, Rosenthaler Straße, Berlin (Mitte)**. Endell's glazed-brick first court of 1905–1907 is original fabric, restored in 1993–1997; the street front, with its neo-Baroque roofline and obelisks, was destroyed in the 1960s and re-created in 1997 ([Wikipedia: Hackesche Höfe](https://de.wikipedia.org/wiki/Hackesche_H%C3%B6fe)).
   - Maps: {{MAPS: Hackesche Höfe, Rosenthaler Straße, Berlin}}
-  - Commons: [Commons: Hackesche Höfe](https://commons.wikimedia.org/wiki/Category:Hackesche_H%C3%B6fe) (category, 60 files; parent categories include Art Nouveau architecture in Berlin; 1 file dated before 1946, of 1915) (pick photographs from before 1945)
+  - Commons: [Commons: Hackesche Höfe](https://commons.wikimedia.org/wiki/Category:Hackesche_H%C3%B6fe) (category, 60 files; 1 dated before 1946, the latest 1915; parent categories include Art Nouveau architecture in Berlin) (pick photographs from before 1945)
   - Images: {{IMAGES: Jugendstil Hackesche Höfe Berlin}}
 - **Ainmillerstraße 22, Munich (Bavaria)**. The Munich Jugendstil front, 1898, by Helbig and Haiger, with its shop of about 1904; it survives ([muenchenwiki: Ainmillerstraße 22](https://www.muenchenwiki.de/wiki/Ainmillerstra%C3%9Fe_22)).
   - Maps: {{MAPS: Ainmillerstraße 22, München}}
-  - Commons: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; the sister front of 1899)
+  - Commons: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; none dated before 1946; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; none dated before 1946; the sister front of 1899)
   - Images: {{IMAGES: Münchner Jugendstil Ainmillerstraße 22}}
 
 #### 12. Nano Banana 3 prompt
@@ -587,19 +587,19 @@ Mainly the 1920s, alongside the plain *Neues Bauen* but keeping ornament ([Wikip
 
 - **Chilehaus, Fischertwiete, Hamburg (Altstadt)**. The type case of 1922–1924 between Niedernstraße, Burchardstraße, Pumpen, Klingberg and Depenau: bow tip, stepped top, 4.8 million clinkers; it came through the war and was restored in 1991–1993 ([Wikipedia: Chilehaus](https://de.wikipedia.org/wiki/Chilehaus); [Wikipedia (English): Chilehaus](https://en.wikipedia.org/wiki/Chilehaus)).
   - Maps: {{MAPS: Chilehaus, Fischertwiete, Hamburg}}
-  - Commons: [Commons: Chilehaus](https://commons.wikimedia.org/wiki/Category:Chilehaus) (category, 264 files; five dated before 1946, the latest 1927) · [Commons: Kontorhausviertel](https://commons.wikimedia.org/wiki/Category:Kontorhausviertel) (category, 18 files, 23 subcategories) (pick photographs from before 1945)
+  - Commons: [Commons: Chilehaus](https://commons.wikimedia.org/wiki/Category:Chilehaus) (category, 264 files; 5 dated before 1946, the latest 1927) · [Commons: Kontorhausviertel](https://commons.wikimedia.org/wiki/Category:Kontorhausviertel) (category, 18 files, 23 subcategories; 3 dated before 1946, the latest 1916) (pick photographs from before 1945)
   - Images: {{IMAGES: Backsteinexpressionismus Chilehaus Hamburg}}
 - **Sprinkenhof, Altstädter Straße 2, Hamburg (Altstadt)**. The district's largest block by floor area ([ICOMOS 2015](https://whc.unesco.org/document/152744)), with diamond-patterned clinker and Kunstmann's terracotta, its last wing of 1939–1943 (field 2); partly rebuilt in 1999–2002 ([hamburg.de](https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/themen/unesco-welterbe/welterbe-erklaert-kontorhausviertel-105904?view=); [Wikipedia (English): Sprinkenhof](https://en.wikipedia.org/wiki/Sprinkenhof)).
   - Maps: {{MAPS: Sprinkenhof, Altstädter Straße 2, Hamburg}}
-  - Commons: [Commons: Sprinkenhof](https://commons.wikimedia.org/wiki/Category:Sprinkenhof) (category, 15 files; one dated 1930–1945) · [Commons: Sprinkenhof facade decorations by Ludwig Kunstmann](https://commons.wikimedia.org/wiki/Category:Sprinkenhof_facade_decorations_by_Ludwig_Kunstmann) (category, 16 files) (pick photographs from before 1945)
+  - Commons: [Commons: Sprinkenhof](https://commons.wikimedia.org/wiki/Category:Sprinkenhof) (category, 15 files; 1 dated before 1946, the latest 1931) · [Commons: Sprinkenhof facade decorations by Ludwig Kunstmann](https://commons.wikimedia.org/wiki/Category:Sprinkenhof_facade_decorations_by_Ludwig_Kunstmann) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Backsteinexpressionismus Sprinkenhof Hamburg}}
 - **Anzeiger-Hochhaus, Goseriede, Hanover (Lower Saxony)**. The tower variant of 1927–1928: 51 m of dark red clinker, partly gold-glazed, under a green copper dome whose planetarium burned in March 1945 ([Wikipedia: Anzeiger-Hochhaus](https://de.wikipedia.org/wiki/Anzeiger-Hochhaus)).
   - Maps: {{MAPS: Anzeiger-Hochhaus, Goseriede, Hannover}}
-  - Commons: [Commons: Anzeiger-Hochhaus](https://commons.wikimedia.org/wiki/Category:Anzeiger-Hochhaus) (category, 80 files; nine dated before 1946, the latest 1942) (pick photographs from before 1945)
+  - Commons: [Commons: Anzeiger-Hochhaus](https://commons.wikimedia.org/wiki/Category:Anzeiger-Hochhaus) (category, 80 files; 9 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: {{IMAGES: Backsteinexpressionismus Anzeiger-Hochhaus Hannover}}
 - **Kirche am Hohenzollernplatz, Berlin (Wilmersdorf)**. The church variant of 1930–1934, its 66 m tower and pointed concrete arches clad in clinker; burnt out on 22 November 1943 and reconsecrated in 1955 ([Wikipedia: Kirche am Hohenzollernplatz](https://de.wikipedia.org/wiki/Kirche_am_Hohenzollernplatz)).
   - Maps: {{MAPS: Kirche am Hohenzollernplatz, Berlin}}
-  - Commons: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory) (pick photographs from before 1945)
+  - Commons: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
   - Images: {{IMAGES: Backsteinexpressionismus Kirche am Hohenzollernplatz Berlin}}
 
 #### 12. Nano Banana 3 prompt
@@ -710,11 +710,11 @@ Württemberg, centred on Stuttgart's Technische Hochschule, where Paul Schmitthe
 
 - **Stuttgart Hauptbahnhof, Stuttgart (Baden-Württemberg)**. The school's civic signature of 1914–1928, its tower largely original and its halls damaged and repaired ([Wikipedia (English): Stuttgart Hauptbahnhof](https://en.wikipedia.org/wiki/Stuttgart_Hbf)); the 1950 hall roof and the 1952 star are post-war ([Wikipedia: Stuttgart Hauptbahnhof](https://de.wikipedia.org/wiki/Stuttgart_Hauptbahnhof)).
   - Maps: {{MAPS: Stuttgart Hauptbahnhof, Stuttgart}}
-  - Commons: [Commons: Stuttgart Hauptbahnhof](https://commons.wikimedia.org/wiki/Category:Stuttgart_Hauptbahnhof) (category, 28 files, 17 subcategories; seven dated before 1946, the latest 1945) (pick photographs from before 1945)
+  - Commons: [Commons: Stuttgart Hauptbahnhof](https://commons.wikimedia.org/wiki/Category:Stuttgart_Hauptbahnhof) (category, 28 files, 17 subcategories; 7 dated before 1946, the latest 1945) (pick photographs from before 1945)
   - Images: {{IMAGES: Stuttgarter Schule Hauptbahnhof Stuttgart Bonatz}}
 - **Kochenhofsiedlung, Stuttgart (Baden-Württemberg)**. The 1933 timber-house exhibition, 25 houses under saddle roofs built as the counter-model to the Weissenhofsiedlung of 1927; partly destroyed and much altered ([Wikipedia: Kochenhofsiedlung](https://de.wikipedia.org/wiki/Kochenhofsiedlung)).
   - Maps: {{MAPS: Kochenhofsiedlung, Stuttgart}}
-  - Commons: [Commons: Kochenhofsiedlung](https://commons.wikimedia.org/wiki/Category:Kochenhofsiedlung) (category, 13 files) (pick photographs from before 1945)
+  - Commons: [Commons: Kochenhofsiedlung](https://commons.wikimedia.org/wiki/Category:Kochenhofsiedlung) (category, 13 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Heimatschutz Kochenhofsiedlung Stuttgart 1933}}
 - **Mustersiedlung Ramersdorf, Munich (Bavaria)**. The 1934 model settlement of house types with and without knee walls and two row-house types, with the clear heights above ([*Der Baumeister* 1934](https://delibra.bg.polsl.pl//Content/19509/P-270_1934_Heft9.pdf)); its present state was not checked.
   - Maps: {{MAPS: Mustersiedlung Ramersdorf, München}}
@@ -722,7 +722,7 @@ Württemberg, centred on Stuttgart's Technische Hochschule, where Paul Schmitthe
   - Images: {{IMAGES: Mustersiedlung Ramersdorf München 1934}}
 - **Haus der Kunst, Munich (Bavaria)**. The 175 m colonnaded limestone block of 1933–1937, almost undamaged in the war, its south steps reduced in 1971 ([Wikipedia: Haus der Kunst](https://de.wikipedia.org/wiki/Haus_der_Kunst)).
   - Maps: {{MAPS: Haus der Kunst, München}}
-  - Commons: [Commons: Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Haus_der_Kunst_Munich) (category, 98 files; two dated before 1946, of 1940 and 1945; keep every flag, banner and insignia blank) · [Commons: Historical images of Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haus_der_Kunst_Munich) (subcategory, 126 files, contents not checked)
+  - Commons: [Commons: Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Haus_der_Kunst_Munich) (category, 98 files; 2 dated before 1946, the latest 1945; keep every flag, banner and insignia blank) · [Commons: Historical images of Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haus_der_Kunst_Munich) (subcategory, 126 files; 115 dated before 1946, the latest 1938)
   - Images: {{IMAGES: Haus der Kunst München 1937}}
 
 #### 12. Nano Banana 3 prompt
@@ -826,19 +826,19 @@ Hamburg's free port, on a group of narrow islands in the Elbe 1.1 km long ([UNES
 
 - **Block L, Speicherstadt, Hamburg (HafenCity)**. One of the three blocks least damaged in 1943 ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
   - Maps: {{MAPS: Speicherstadt Block L, Hamburg}}
-  - Commons: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, three of them 1942–1943) (pick photographs from before 1945)
+  - Commons: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; none dated before 1946; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, the latest 1943) · [Commons: Historic photographs of Speicherstadt](https://commons.wikimedia.org/wiki/Category:Historic_photographs_of_Speicherstadt) (subcategory, 8 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Speicherstadt Block L Hamburg}}
 - **Block D, Speicherstadt, Hamburg (HafenCity)**. Less damaged, like E and L ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
   - Maps: {{MAPS: Speicherstadt Block D, Hamburg}}
-  - Commons: [Commons: Block D (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_D_%28Speicherstadt%29) (category, 13 files, 2 subcategories; parent categories include Kehrwieder (street in Hamburg)) · [Commons: Kehrwieder (street in Hamburg)](https://commons.wikimedia.org/wiki/Category:Kehrwieder_%28street_in_Hamburg%29) (category, 38 files) (pick photographs from before 1945)
+  - Commons: [Commons: Block D (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_D_%28Speicherstadt%29) (category, 13 files, 2 subcategories; none dated before 1946; parent categories include Kehrwieder (street in Hamburg)) · [Commons: Kehrwieder (street in Hamburg)](https://commons.wikimedia.org/wiki/Category:Kehrwieder_%28street_in_Hamburg%29) (category, 38 files; 14 dated before 1946, the latest 1884) (pick photographs from before 1945)
   - Images: {{IMAGES: Speicherstadt Block D Kehrwieder Hamburg}}
 - **Block E, Speicherstadt, Hamburg (HafenCity)**. The third of the less damaged blocks ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
   - Maps: {{MAPS: Speicherstadt Block E, Hamburg}}
-  - Commons: [Commons: Block E (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_E_%28Speicherstadt%29) (category, 23 files) (pick photographs from before 1945)
+  - Commons: [Commons: Block E (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_E_%28Speicherstadt%29) (category, 23 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: {{IMAGES: Speicherstadt Block E Hamburg}}
 - **Block V, Brooktorkai 11–16, Hamburg (HafenCity)**. An office and warehouse block that keeps its wooden roof structure, windows and decorative façade elements; its inside is being remodelled, so use it for the outside only ([HHLA: Block V](https://hhla.de/en/company/subsidiaries/real-estate/construction-projects/block-v)).
   - Maps: {{MAPS: Brooktorkai 11, Hamburg}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Block V Speicherstadt".
+  - Commons: [Commons: Block V (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_V_%28Speicherstadt%29) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Speicherstadt Block V Brooktorkai Hamburg}}
 
 #### 12. Nano Banana 3 prompt
@@ -944,15 +944,15 @@ The Ruhr, with Essen, Dortmund, Bochum, Gelsenkirchen, Bottrop, Oberhausen and H
   - Images: {{IMAGES: Zeche Zollverein Schacht XII Essen}}
 - **Zeche Zollern II/IV, Dortmund (North Rhine-Westphalia)**. The c. 1900 brick palace pithead at Bövinghausen with its Jugendstil engine hall; its present headframes came from other pits in 1986–1988 ([Wikipedia: Zeche Zollern](https://de.wikipedia.org/wiki/Zeche_Zollern); [baukunst-nrw: Zeche Zollern](https://www.baukunst-nrw.de/en/projects/Zeche-Zollern-Schaechte-IIIV-Dortmund--418.htm)).
   - Maps: {{MAPS: Zeche Zollern, Dortmund-Bövinghausen}}
-  - Commons: [Commons: Zeche Zollern](https://commons.wikimedia.org/wiki/Category:Zeche_Zollern) (category, 32 files, 3 subcategories; one dated before 1946, of 1911) (pick photographs from before 1945)
+  - Commons: [Commons: Zeche Zollern](https://commons.wikimedia.org/wiki/Category:Zeche_Zollern) (category, 32 files, 3 subcategories; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Zeche Zollern Dortmund Maschinenhalle}}
 - **Malakowturm Prosper II, Knappenstraße 34, Bottrop (North Rhine-Westphalia)**. The measured tower of 1875 with battlements and corner towers, rescued from decay from the mid-1990s; its viewing platform of 2013 is modern and it now stands alone ([EGLV](https://www.eglv.de/app/uploads/2021/05/43_Malakoffturm_Bottrop.pdf); [baukunst-nrw: Prosper II](https://baukunst-nrw.de/en/projects/Malakow-Turm-Zeche-Prosper-II--415.htm)).
   - Maps: {{MAPS: Knappenstraße 34, Bottrop}}
-  - Commons: [Commons: Zeche Prosper II](https://commons.wikimedia.org/wiki/Category:Zeche_Prosper_II) (category, 28 files, 9 subcategories) · [Commons: Malakoff towers](https://commons.wikimedia.org/wiki/Category:Malakoff_towers) (category, 24 files, 14 subcategories; a type category beyond the Ruhr, two files dated 1880 and 1889) (pick photographs from before 1945)
+  - Commons: [Commons: Zeche Prosper II](https://commons.wikimedia.org/wiki/Category:Zeche_Prosper_II) (category, 28 files, 9 subcategories; none dated before 1946) · [Commons: Malakoff towers](https://commons.wikimedia.org/wiki/Category:Malakoff_towers) (category, 24 files, 14 subcategories; 2 dated before 1946, the latest 1889; a type category beyond the Ruhr) (pick photographs from before 1945)
   - Images: {{IMAGES: Malakowturm Prosper II Bottrop}}
 - **Zeche Hannover, Günnigfelder Straße 251, Bochum (North Rhine-Westphalia)**. A Malakow tower beside an engine house whose steam winding engine of 1893 is the oldest of its type still in place in the Ruhr; most other buildings went after 1973 ([LWL: Zeche Hannover guide](https://www.lwl.org/wim-download/PDF/Zeche%20Hannover_E_2010.pdf); [baukunst-nrw: Zeche Hannover](https://baukunst-nrw.de/en/projects/Zeche-Hannover-IIIV--402.htm)).
   - Maps: {{MAPS: Günnigfelder Straße 251, Bochum}}
-  - Commons: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; one dated before 1946, of 1892) (pick photographs from before 1945)
+  - Commons: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; 1 dated before 1946, the latest 1892) (pick photographs from before 1945)
   - Images: {{IMAGES: Malakowturm Zeche Hannover Bochum}}
 
 #### 12. Nano Banana 3 prompt

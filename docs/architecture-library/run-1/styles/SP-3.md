@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-3` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `SP-3` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Two 19-storey towers and white stepped housing blocks over a shop plinth, facing an Art Deco town hall of fluted columns under a 65 m square belfry.
@@ -63,11 +63,11 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 - **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991 ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
   - Maps: [Google Maps: Hôtel de ville de Villeurbanne](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+ville+de+Villeurbanne)
-  - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory)
+  - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: [Google Images: Art Deco hôtel de ville Villeurbanne](https://www.google.com/search?tbm=isch&q=Art+Deco+h%C3%B4tel+de+ville+Villeurbanne)
 - **Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. The stepped blocks stand along the avenue in an alternating layout, "implantation alternée" ([Grand Lyon 2019](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2019/20190712_gratte-ciel-centre-ville.pdf)).
   - Maps: [Google Maps: Avenue Henri-Barbusse, Villeurbanne](https://www.google.com/maps/search/?api=1&query=Avenue+Henri-Barbusse,+Villeurbanne)
-  - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories)
+  - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories; 8 dated before 1946, the latest 1934)
   - Images: [Google Images: Gratte-Ciel Villeurbanne 1934](https://www.google.com/search?tbm=isch&q=Gratte-Ciel+Villeurbanne+1934)
 
 ## 12. Nano Banana 3 prompt

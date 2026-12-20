@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Small town and village | Bavaria | 28 March to 20 April 1945: air raids, shelling and burned barns along the Seventh Army's axis | Medium | Rank 5 |
 
-Data: the `BAV-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BAV-1` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Small town and village
 
@@ -81,19 +81,19 @@ Data: the `BAV-1` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Rothenburg ob der Tauber (Bavaria)**. Walls and towers stood without their timber tops after the raid of 31 March 1945, and the town surrendered under a white flag on 17 April; draw from the untouched western part ([Rothenburg, Wikipedia](https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber)).
   - Maps: [Google Maps: Rothenburg ob der Tauber, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Rothenburg+ob+der+Tauber,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files, both dated 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
+  - 1940s photos: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files; 2 dated before 1946, the latest 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
   - Images: [Google Images: Rothenburg ob der Tauber 1945](https://www.google.com/search?tbm=isch&q=Rothenburg+ob+der+Tauber+1945)
 - **Dinkelsbühl (Bavaria)**. Funnel-shaped markets, gate towers, old paving and house-mounted lamps, in a townscape that still matches an engraving of 1643 ([Dinkelsbühl](https://de.wikipedia.org/wiki/Dinkelsb%C3%BChl)). Its April 1945 events were not found.
   - Maps: [Google Maps: Dinkelsbühl, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Dinkelsb%C3%BChl,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 5 of the first 10 dated to the 1930s–40s)
+  - 1940s photos: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 18 dated before 1946, the latest 1941) · [Commons: Postcards of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:Postcards_of_Dinkelsb%C3%BChl) (subcategory, 26 files, old views by its title)
   - Images: [Google Images: Dinkelsbühl 1945](https://www.google.com/search?tbm=isch&q=Dinkelsb%C3%BChl+1945)
 - **Ochsenfurt (Bavaria)**. Narrow half-timbered houses on a long market street in a walled rectangle on the Main; its gate barriers came down on 29 March 1945, and the old town was handed over undamaged after the middle arch of its bridge was blown on 31 March ([Ochsenfurt](https://de.wikipedia.org/wiki/Ochsenfurt)).
   - Maps: [Google Maps: Ochsenfurt, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Ochsenfurt,+Bavaria,+Germany)
-  - 1940s photos: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 4 of the first 10 dated to the 1930s–40s)
+  - 1940s photos: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 9 dated before 1946, the latest 1939)
   - Images: [Google Images: Ochsenfurt 1945](https://www.google.com/search?tbm=isch&q=Ochsenfurt+1945)
 - **Leutershausen (Bavaria)**. An elliptical walled town with a double moat, an S-curved street market and farm villages around it; the destruction of 1945 struck the old town and parts of the walls ([Leutershausen list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Leutershausen)).
   - Maps: [Google Maps: Leutershausen, Bavaria, Germany](https://www.google.com/maps/search/?api=1&query=Leutershausen,+Bavaria,+Germany)
-  - 1940s photos: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
+  - 1940s photos: [Commons: Leutershausen](https://commons.wikimedia.org/wiki/Category:Leutershausen) (category, 23 files and 15 subcategories; 1 dated before 1946, the latest 1918) · [Commons: History of Leutershausen](https://commons.wikimedia.org/wiki/Category:History_of_Leutershausen) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
   - Images: [Google Images: Leutershausen 1945](https://www.google.com/search?tbm=isch&q=Leutershausen+1945)
 
 ## 10. Nano Banana 3 prompt

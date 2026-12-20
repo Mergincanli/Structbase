@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Austria and Switzerland | Medium | No |
 
-Data: the `ATCH-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ATCH-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Massive whitewashed stone farmhouses that hide a log core, house and barn in one block under a low gabled roof, with small funnel windows set slightly off-axis, a great round-arched cart gate, sgraffito round the openings and small oriels facing the village fountain.
@@ -77,19 +77,19 @@ Data: the `ATCH-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 exampl
 
 - **Guarda, Lower Engadine (Graubünden)**. The 16th-century Haus Guler was photographed in 1946 ([Engadinerhaus in Guarda](https://atom.kulturforschung.ch/uploads/r/institut-f-r-kulturforschung-graub-nden-2/1/2/3/12377590f64903fb9d83c8eb3a9fdb8d85616901d4f38a820611c02c48887a86/Engadinerhaus_in_Guarda.pdf)); the village was under restoration in 1939–45 ([de.wikipedia: Iachen Ulrich Könz](https://de.wikipedia.org/wiki/Iachen_Ulrich_K%C3%B6nz)), so the late 1930s show it unrestored (the notes' reading).
   - Maps: [Google Maps: Guarda, Engadin](https://www.google.com/maps/search/?api=1&query=Guarda,+Engadin)
-  - Commons: [Commons: Guarda, Switzerland](https://commons.wikimedia.org/wiki/Category:Guarda,_Switzerland) (category, 46 files; none dated before 1946) · [Commons: Historical photographs of Guarda](https://commons.wikimedia.org/wiki/Category:Historical_photographs_of_Guarda) (category, 10 files; contents not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Guarda, Switzerland](https://commons.wikimedia.org/wiki/Category:Guarda,_Switzerland) (category, 46 files; none dated before 1946) · [Commons: Historical photographs of Guarda](https://commons.wikimedia.org/wiki/Category:Historical_photographs_of_Guarda) (category, 10 files; 2 dated before 1946, the latest 1925) (pick photographs from before 1945)
   - Images: [Google Images: Guarda Engadin Sgraffito Haus](https://www.google.com/search?tbm=isch&q=Guarda+Engadin+Sgraffito+Haus)
 - **Vnà, Valsot (Graubünden)**. A hillside village of 16th- to 18th-century farmhouses that escaped the burnings of 1621/22 ([ISOS 2305](https://api.isos.bak.admin.ch/ob/2305/doc/ISOS_2305.pdf)).
   - Maps: [Google Maps: Vnà, Valsot](https://www.google.com/maps/search/?api=1&query=Vn%C3%A0,+Valsot)
-  - Commons: [Commons: Vnà](https://commons.wikimedia.org/wiki/Category:Vn%C3%A0) (category, 121 files; one dated 1934) · [Commons: File:ETH-BIB-Unterengadin von Süden, mit Ramosch, Vna und Fluchthorn im Hintergrund-Inlandflüge-LBS MH01-007965.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Unterengadin_von_S%C3%BCden,_mit_Ramosch,_Vna_und_Fluchthorn_im_Hintergrund-Inlandfl%C3%BCge-LBS_MH01-007965.tif) (dated 1934; its title names the Lower Engadine from the south with Ramosch and Vnà)
+  - Commons: [Commons: Vnà](https://commons.wikimedia.org/wiki/Category:Vn%C3%A0) (category, 121 files; 1 dated before 1946, the latest 1934) · [Commons: File:ETH-BIB-Unterengadin von Süden, mit Ramosch, Vna und Fluchthorn im Hintergrund-Inlandflüge-LBS MH01-007965.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Unterengadin_von_S%C3%BCden,_mit_Ramosch,_Vna_und_Fluchthorn_im_Hintergrund-Inlandfl%C3%BCge-LBS_MH01-007965.tif) (dated 1934; its title names the Lower Engadine from the south with Ramosch and Vnà)
   - Images: [Google Images: Vnà Unterengadin Dorf](https://www.google.com/search?tbm=isch&q=Vn%C3%A0+Unterengadin+Dorf)
 - **Rechelerhaus, Dorfstraße 7, Ladis (Tyrol)**. "Probably the oldest painted house in the Oberes Gericht", inscribed 1634, with its oven on struts ([Rechelerhaus](https://serfaus-fiss-ladis.at/en/Villages-region/From-A-Z/The-Recherlerhaus_isd_135161)); the Stockerhaus, with its two-storey oriel, is in Ladis by its Commons category name.
   - Maps: [Google Maps: Rechelerhaus, Dorfstraße 7, Ladis](https://www.google.com/maps/search/?api=1&query=Rechelerhaus,+Dorfstra%C3%9Fe+7,+Ladis)
-  - Commons: [Commons: Rechelerhaus Ladis](https://commons.wikimedia.org/wiki/Category:Rechelerhaus_Ladis) (category, 4 files; dates not checked) · [Commons: Stockerhaus (Ladis)](https://commons.wikimedia.org/wiki/Category:Stockerhaus_%28Ladis%29) (category, 13 files; dates not checked) (pick photographs from before 1945)
+  - Commons: [Commons: Rechelerhaus Ladis](https://commons.wikimedia.org/wiki/Category:Rechelerhaus_Ladis) (category, 4 files; none dated before 1946) · [Commons: Stockerhaus (Ladis)](https://commons.wikimedia.org/wiki/Category:Stockerhaus_%28Ladis%29) (category, 13 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rechelerhaus Ladis](https://www.google.com/search?tbm=isch&q=Rechelerhaus+Ladis)
 - **Haus Nr. 17, Burgeis (South Tyrol, Italy)**. The Vinschgau side: a late-Gothic farmhouse with attached barn, a pair farm listed in 1978 ([TU Wien thesis: Haus Nr. 17 in Burgeis](https://repositum.tuwien.at/bitstream/20.500.12708/211080/1/Fellin%20Lisa%20-%202025%20-%20Haus%20Nr%2017%20in%20Burgeis%20im%20Vinschgau%20Umnutzung%20eines...pdf)).
   - Maps: [Google Maps: Burgeis, Mals, Vinschgau](https://www.google.com/maps/search/?api=1&query=Burgeis,+Mals,+Vinschgau)
-  - Commons: [Commons: Burgeis](https://commons.wikimedia.org/wiki/Category:Burgeis) (category, 30 files; one dated 1899) (pick photographs from before 1945)
+  - Commons: [Commons: Burgeis](https://commons.wikimedia.org/wiki/Category:Burgeis) (category, 30 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: [Google Images: Burgeis Vinschgau Bauernhaus](https://www.google.com/search?tbm=isch&q=Burgeis+Vinschgau+Bauernhaus)
 
 ## 12. Nano Banana 3 prompt

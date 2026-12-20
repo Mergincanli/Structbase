@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the southern Alps and the Baltic coast | Germany and Poland | Medium | No |
 
-Data: the `DEPL-2` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DEPL-2` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A white villa of two to four storeys in a garden, its front stacked with wide timber verandas and balconies under triangular gables and a small tower or turret.
@@ -78,15 +78,15 @@ The Wolgaster Actien-Gesellschaft für Holzbearbeitung: Villa Undine and Herings
 
 - **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
   - Maps: [Google Maps: Delbrückstraße 5, Heringsdorf](https://www.google.com/maps/search/?api=1&query=Delbr%C3%BCckstra%C3%9Fe+5,+Heringsdorf)
-  - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files) (pick photographs from before 1945)
+  - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Bäderarchitektur Villa Oechsler Heringsdorf](https://www.google.com/search?tbm=isch&q=B%C3%A4derarchitektur+Villa+Oechsler+Heringsdorf)
 - **Kaiser-Wilhelm-Brücke, Heringsdorf (Usedom)**. The 1893 pier, gone since 1958; its drawings are in the Landesarchiv Greifswald, and today's pier of 1995 stands about 50 m away ([Seebrücke Heringsdorf](https://de.wikipedia.org/wiki/Seebr%C3%BCcke_Heringsdorf)).
   - Maps: [Google Maps: Seebrücke Heringsdorf, Heringsdorf](https://www.google.com/maps/search/?api=1&query=Seebr%C3%BCcke+Heringsdorf,+Heringsdorf)
-  - Commons: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files, 31 dated 1839–1945) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
+  - Commons: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files; 25 dated before 1946, the latest 1929) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
   - Images: [Google Images: Kaiser-Wilhelm-Brücke Heringsdorf 1930](https://www.google.com/search?tbm=isch&q=Kaiser-Wilhelm-Br%C3%BCcke+Heringsdorf+1930)
 - **Villa, ul. Nowowiejska 16, Wisełka (Wolin island, West Pomerania)**. About 1900, on the Polish register with its layout and décor kept ([zabytek.pl](https://zabytek.pl/en/obiekty/wiselka-willa)).
   - Maps: [Google Maps: Nowowiejska 16, Wisełka](https://www.google.com/maps/search/?api=1&query=Nowowiejska+16,+Wise%C5%82ka)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Wisełka willa Nowowiejska 16".
+  - Commons: [Commons: 16 Nowowiejska Street in Wisełka](https://commons.wikimedia.org/wiki/Category:16_Nowowiejska_Street_in_Wise%C5%82ka) (category, 5 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: willa Wisełka Nowowiejska](https://www.google.com/search?tbm=isch&q=willa+Wise%C5%82ka+Nowowiejska)
 
 ## 12. Nano Banana 3 prompt

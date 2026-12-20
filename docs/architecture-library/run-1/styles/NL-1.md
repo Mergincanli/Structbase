@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Netherlands | High | No |
 
-Data: the `NL-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NL-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A slim, tall, deep brick house with its gable to the canal, crowned by one of six dated gable tops and a hoist beam ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house); [Grachtenhuis](https://grachten.museum/en/?p=5673)).
@@ -81,15 +81,15 @@ Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prin
 
 - **Cromhout houses (Cromhouthuizen), Herengracht 364–370, Amsterdam (Noord-Holland)**. Four neck-gabled houses in a row by Vingboons, 1660–62 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
   - Maps: [Google Maps: Herengracht 364, Amsterdam](https://www.google.com/maps/search/?api=1&query=Herengracht+364,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cromhouthuizen".
+  - Commons: [Commons: Herengracht 366, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_366,_Amsterdam) (category, 30 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 368, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_368,_Amsterdam) (category, 11 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 370, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_370,_Amsterdam) (category, 15 files; 5 dated before 1946, the latest 1932) (three of the four houses; no category for number 364 turned up; pick photographs from before 1945)
   - Images: [Google Images: canal house neck gable Cromhouthuizen Amsterdam](https://www.google.com/search?tbm=isch&q=canal+house+neck+gable+Cromhouthuizen+Amsterdam)
 - **Herengracht 168, Amsterdam (Noord-Holland)**. Vingboons' first neck gable; with Nieuwe Herengracht 99 (raised cornice), Oudezijds Voorburgwal 14 (stepped) and Zandhoek 10 (a spout gable on a house) it gives four crowns for one body ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
   - Maps: [Google Maps: Herengracht 168, Amsterdam](https://www.google.com/maps/search/?api=1&query=Herengracht+168,+Amsterdam)
-  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; not specific to this house)
+  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; none dated before 1946; not specific to this house)
   - Images: [Google Images: grachtenpand Herengracht 168 Amsterdam](https://www.google.com/search?tbm=isch&q=grachtenpand+Herengracht+168+Amsterdam)
 - **Leidsegracht 1, Amsterdam (Noord-Holland)**. A four-bay, double-width front of five levels, a 17th-century body under an 18th-century cornice with three balusters; Rijksmonument 3316, dated 1625–50 in one place of its brochure and 1675 in another ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
   - Maps: [Google Maps: Leidsegracht 1, Amsterdam](https://www.google.com/maps/search/?api=1&query=Leidsegracht+1,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Leidsegracht 1".
+  - Commons: [Commons: Leidsegracht 1, Amsterdam](https://commons.wikimedia.org/wiki/Category:Leidsegracht_1,_Amsterdam) (category, 3 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: canal house cornice Leidsegracht 1 Amsterdam](https://www.google.com/search?tbm=isch&q=canal+house+cornice+Leidsegracht+1+Amsterdam)
 
 ## 12. Nano Banana 3 prompt

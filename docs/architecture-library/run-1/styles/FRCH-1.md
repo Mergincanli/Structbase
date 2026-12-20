@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | France and Switzerland | Medium | No |
 
-Data: the `FRCH-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FRCH-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A wide, low, deep-eaved roof of grey shingles or slate, half-hipped in Vaud, over grey log storeys on a rubble-stone base, with fretwork balconies on the gable front.
@@ -76,15 +76,15 @@ The Spring brothers' Geneva firm built over 600 buildings in the canton in 1903�
 
 - **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
   - Maps: [Google Maps: Grand Chalet, Rossinière](https://www.google.com/maps/search/?api=1&query=Grand+Chalet,+Rossini%C3%A8re)
-  - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
+  - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files; 5 dated before 1946, the latest 1899) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
   - Images: [Google Images: chalet Grand Chalet Rossinière](https://www.google.com/search?tbm=isch&q=chalet+Grand+Chalet+Rossini%C3%A8re)
 - **Maison de la Place, Rossinière (Vaud, Switzerland)**. The ordinary village chalet: a double house of 1664, log storeys on a masonry ground floor under a two-pitched shingle roof ([ISOS 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)).
   - Maps: [Google Maps: Maison de la Place, Rossinière](https://www.google.com/maps/search/?api=1&query=Maison+de+la+Place,+Rossini%C3%A8re)
-  - Commons: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
+  - Commons: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file; none dated before 1946) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
   - Images: [Google Images: chalet vaudois Maison de la Place Rossinière](https://www.google.com/search?tbm=isch&q=chalet+vaudois+Maison+de+la+Place+Rossini%C3%A8re)
 - **Henry Jacques Le Même's house-studio, Megève (Haute-Savoie, Auvergne-Rhône-Alpes)**. The interwar resort chalet, 1928–29, at the foot of the Calvaire, listed (*inscrit*) on 12 July 1995; no street address is given ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
   - Maps: [Google Maps: Maison Henry Jacques Le Même, Megève](https://www.google.com/maps/search/?api=1&query=Maison+Henry+Jacques+Le+M%C3%AAme,+Meg%C3%A8ve)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Henry Jacques Le Même Megève".
+  - Commons: [Commons: Henry-Jacques Le Même](https://commons.wikimedia.org/wiki/Category:Henry-Jacques_Le_M%C3%AAme) (category, 1 file and 2 subcategories; none dated before 1946) (the architect's category; the house's own category is empty; pick photographs from before 1945)
   - Images: [Google Images: chalet Henry Jacques Le Même Megève](https://www.google.com/search?tbm=isch&q=chalet+Henry+Jacques+Le+M%C3%AAme+Meg%C3%A8ve)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: France's northern and eastern borders | France and Germany | High | No |
 
-Data: the `FRDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FRDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Steep 40–60° beaver-tail roofs over dark red-brown timber frames braced in lozenges and "Mann" figures, gable-end to the street on red sandstone plinths.
@@ -79,15 +79,15 @@ Old tiles without engobe (a coloured slip) are preferred because they take on pa
 
 - **Maison Pfister, 11 rue des Marchands, Colmar (Haut-Rhin, Grand Est)**. Built 1537: arcaded ground floor, two floors, two attic levels, corner oriel and bulb-capped stair turret; restored in 1909 ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
   - Maps: [Google Maps: Maison Pfister, 11 rue des Marchands, Colmar](https://www.google.com/maps/search/?api=1&query=Maison+Pfister,+11+rue+des+Marchands,+Colmar)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Pfister Colmar".
+  - Commons: [Commons: Maison Pfister (Colmar)](https://commons.wikimedia.org/wiki/Category:Maison_Pfister_%28Colmar%29) (category, 107 files and 4 subcategories; 21 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: maison à colombages Maison Pfister Colmar](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+colombages+Maison+Pfister+Colmar)
 - **Maison Kammerzell, 16 place de la Cathédrale, Strasbourg (Bas-Rhin, Grand Est)**. A 15th-century stone ground floor under carved timber floors of 1589 ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)).
   - Maps: [Google Maps: Maison Kammerzell, 16 place de la Cathédrale, Strasbourg](https://www.google.com/maps/search/?api=1&query=Maison+Kammerzell,+16+place+de+la+Cath%C3%A9drale,+Strasbourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Kammerzell".
+  - Commons: [Commons: Kammerzell House](https://commons.wikimedia.org/wiki/Category:Kammerzell_House) (category, 242 files and 4 subcategories; 6 dated before 1946, the latest 1930) · [Commons: Historical images of Kammerzell House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kammerzell_House) (subcategory, 107 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: maison à colombages Maison Kammerzell Strasbourg](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+colombages+Maison+Kammerzell+Strasbourg)
 - **Oberdorfstraße 16–22 and Engelgasse, Gengenbach (Baden-Württemberg)**. Gable-fronted frame houses on red sandstone; Engelgasse 18 has "fire-trestle" braces (*Feuerböcke*) ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
   - Maps: [Google Maps: Engelgasse 18, Gengenbach](https://www.google.com/maps/search/?api=1&query=Engelgasse+18,+Gengenbach)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gengenbach Engelgasse".
+  - Commons: [Commons: Engelgasse (Gengenbach)](https://commons.wikimedia.org/wiki/Category:Engelgasse_%28Gengenbach%29) (category, 61 files and 16 subcategories; none dated before 1946) (the Engelgasse; no category for Oberdorfstraße 16–22 turned up; pick photographs from before 1945)
   - Images: [Google Images: alemannisches Fachwerkhaus Gengenbach Engelgasse](https://www.google.com/search?tbm=isch&q=alemannisches+Fachwerkhaus+Gengenbach+Engelgasse)
 
 ## 12. Nano Banana 3 prompt

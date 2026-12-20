@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | France | High | No |
 
-Data: the `FR-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Fronts of vertical oak studs and braces with plaster or tile infill, upper floors jettied out over carved corbels, under steep flat-tile or slate roofs that mostly run parallel to the street.
@@ -88,7 +88,7 @@ Upper Normandy (Rouen) and Lower Normandy, above all the Pays d'Auge; framing is
   - Images: [Google Images: maison à pans de bois rue du Gros-Horloge Rouen](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+rue+du+Gros-Horloge+Rouen)
 - **Manoir Desmares, 5 and 7 rue Aristide-Briand, Lisieux (Normandy)**. Late 15th century, jettied with an upper gallery, listed in 2003 as one of the rare Lisieux timber houses left after the 1944 destruction ([POP PA14000035](https://pop.culture.gouv.fr/notice/merimee/PA14000035)).
   - Maps: [Google Maps: Manoir Desmares, 5 rue Aristide-Briand, Lisieux](https://www.google.com/maps/search/?api=1&query=Manoir+Desmares,+5+rue+Aristide-Briand,+Lisieux)
-  - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; style not checked)
+  - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; none dated before 1946; style not checked)
   - Images: [Google Images: maison à pans de bois Manoir Desmares Lisieux](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+Manoir+Desmares+Lisieux)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Small town | The Belgian and Luxembourg Ardennes | Peiper's column, 18–19 December 1944; bombing of the towns, 23 December 1944 to 6 January 1945; Houffalize link-up, 16 January 1945 | Medium | No |
 
-Data: the `ARD-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `ARD-3` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Small town
 
@@ -79,19 +79,19 @@ Data: the `ARD-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Houffalize (Luxembourg province, Belgium)**. The Ourthe crossing town bombed on the night of 5–6 January 1945 until its street pattern was hardly recognisable, and the meeting point of First and Third Armies on 16 January ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage); [MacDonald, ch. II](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-2.html)).
   - Maps: [Google Maps: Houffalize, Luxembourg province, Belgium](https://www.google.com/maps/search/?api=1&query=Houffalize,+Luxembourg+province,+Belgium)
-  - 1940s photos: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; all of the first 10 dated 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
+  - 1940s photos: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; 15 dated before 1946, the latest 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
   - Images: [Google Images: Houffalize 1945](https://www.google.com/search?tbm=isch&q=Houffalize+1945)
 - **Stavelot (Liège province, Belgium)**. The best surviving model for slate-hung and half-timbered town houses round a square ([Stavelot tourist office: town walk](https://tourismestavelot.be/en/node/3140)); its 1944–45 fighting is not described in the pages opened.
   - Maps: [Google Maps: Stavelot, Amblève valley, Belgium](https://www.google.com/maps/search/?api=1&query=Stavelot,+Ambl%C3%A8ve+valley,+Belgium)
-  - 1940s photos: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated before 1946, the latest 1944)
   - Images: [Google Images: Stavelot 1944](https://www.google.com/search?tbm=isch&q=Stavelot+1944)
 - **Malmedy (Liège province, Belgium)**. A half-timbered valley town bombed in error by US aircraft on 23–25 December 1944, losing about half its houses ([Europe Remembers: Malmedy](https://www.europeremembers.com/pois/873/the-bombing-of-malmedy)).
   - Maps: [Google Maps: Malmedy, East Cantons, Belgium](https://www.google.com/maps/search/?api=1&query=Malmedy,+East+Cantons,+Belgium)
-  - 1940s photos: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated before 1946, the latest 1944)
   - Images: [Google Images: Malmedy 1944](https://www.google.com/search?tbm=isch&q=Malmedy+1944)
 - **Wiltz (Éislek, Luxembourg)**. The Luxembourg variant: a tannery town surrounded by 20 December 1944, freed on 21 January 1945 and called the "Cité Martyre" ([Liberation Route: Wiltz](https://www.liberationroute.com/stories/370); [de.wikipedia: Wiltz](https://de.wikipedia.org/wiki/Wiltz)).
   - Maps: [Google Maps: Wiltz, Éislek, Luxembourg](https://www.google.com/maps/search/?api=1&query=Wiltz,+%C3%89islek,+Luxembourg)
-  - 1940s photos: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated 1930s–40s) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
+  - 1940s photos: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated before 1946, the latest 1945) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
   - Images: [Google Images: Wiltz 1945](https://www.google.com/search?tbm=isch&q=Wiltz+1945)
 
 ## 10. Nano Banana 3 prompt

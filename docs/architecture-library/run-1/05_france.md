@@ -89,15 +89,15 @@ The style runs from 1610 to 1661, with Paris and Amiens among its places, and it
 
 - **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
   - Maps: [Google Maps: Place des Vosges, Paris](https://www.google.com/maps/search/?api=1&query=Place+des+Vosges,+Paris)
-  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 237 files and 11 subcategories; parent categories include Louis XIII style and Brick buildings in Paris)
+  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 238 files and 11 subcategories; 6 dated before 1946, the latest 1934; parent categories include Louis XIII style and Brick buildings in Paris) · [Commons: Historical images of Place des Vosges](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Place_des_Vosges) (subcategory, 50 files, old views by its title)
   - Images: [Google Images: brique et pierre Place des Vosges Paris](https://www.google.com/search?tbm=isch&q=brique+et+pierre+Place+des+Vosges+Paris)
 - **4–6 rue Murillo, Paris (Île-de-France)**. A néo-Louis XIII block in stone and red brick by Auguste Tronquois, 1869, three storeys over a ground floor; the street article records no rebuilding ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
   - Maps: [Google Maps: 4 rue Murillo, Paris](https://www.google.com/maps/search/?api=1&query=4+rue+Murillo,+Paris)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Murillo Paris".
+  - Commons: [Commons: Rue Murillo (Paris)](https://commons.wikimedia.org/wiki/Category:Rue_Murillo_%28Paris%29) (category, 23 files and 6 subcategories; 2 dated before 1946, the latest 1932) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: néo-Louis XIII rue Murillo Paris](https://www.google.com/search?tbm=isch&q=n%C3%A9o-Louis+XIII+rue+Murillo+Paris)
 - **Maison des associations, 100 rue de Lille, Tourcoing (Nord)**. Jean-Baptiste Maillard's mansion of 1903 for a textile manufacturer, in cut stone and brick under slate; it survives as the Maison des associations ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
   - Maps: [Google Maps: 100 rue de Lille, Tourcoing](https://www.google.com/maps/search/?api=1&query=100+rue+de+Lille,+Tourcoing)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "100 rue de Lille Tourcoing".
+  - Commons: none found: no Commons category for this place turned up in a search for "100 rue de Lille Tourcoing" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: brique et pierre 100 rue de Lille Tourcoing](https://www.google.com/search?tbm=isch&q=brique+et+pierre+100+rue+de+Lille+Tourcoing)
 
 ### 12. Nano Banana 3 prompt
@@ -201,7 +201,7 @@ Upper Normandy (Rouen) and Lower Normandy, above all the Pays d'Auge; framing is
   - Images: [Google Images: maison à pans de bois rue du Gros-Horloge Rouen](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+rue+du+Gros-Horloge+Rouen)
 - **Manoir Desmares, 5 and 7 rue Aristide-Briand, Lisieux (Normandy)**. Late 15th century, jettied with an upper gallery, listed in 2003 as one of the rare Lisieux timber houses left after the 1944 destruction ([POP PA14000035](https://pop.culture.gouv.fr/notice/merimee/PA14000035)).
   - Maps: [Google Maps: Manoir Desmares, 5 rue Aristide-Briand, Lisieux](https://www.google.com/maps/search/?api=1&query=Manoir+Desmares,+5+rue+Aristide-Briand,+Lisieux)
-  - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; style not checked)
+  - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; none dated before 1946; style not checked)
   - Images: [Google Images: maison à pans de bois Manoir Desmares Lisieux](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+Manoir+Desmares+Lisieux)
 
 ### 12. Nano Banana 3 prompt
@@ -306,11 +306,11 @@ Bouches-du-Rhône, Vaucluse and the Var, on the evidence of their heritage fiche
 
 - **Central street to the church of Saint-Michel, Roussillon (Vaucluse, Provence)**. A perched village in ochre country, its winding main street lined with galleries, shops and 17th- and 18th-century houses ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))); the page does not describe the fronts house by house.
   - Maps: [Google Maps: Église Saint-Michel, Roussillon, Vaucluse](https://www.google.com/maps/search/?api=1&query=%C3%89glise+Saint-Michel,+Roussillon,+Vaucluse)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Roussillon Vaucluse".
+  - Commons: [Commons: Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:Roussillon_%28Vaucluse%29) (category, 60 files and 13 subcategories; none dated before 1946) · [Commons: Postcards of Roussillon](https://commons.wikimedia.org/wiki/Category:Postcards_of_Roussillon) (subcategory, 3 files, old views by its title) · [Commons: Église de Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:%C3%89glise_de_Roussillon_%28Vaucluse%29) (category, 23 files and 1 subcategory; 1 dated before 1946, the latest 1920) (the village and its church; pick photographs from before 1945)
   - Images: [Google Images: Provençal village house Roussillon Vaucluse](https://www.google.com/search?tbm=isch&q=Proven%C3%A7al+village+house+Roussillon+Vaucluse)
 - **Village core, Soleilhas (Alpes-de-Haute-Provence, Provence)**. All 156 houses counted by the regional Inventaire: three or four levels on one-axis fronts, single-pitch canal-tile roofs and one- or two-row *génoises*; many roofs and renders were changed after the mid-20th century, so draw the older tile and lime finish ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
   - Maps: [Google Maps: Soleilhas, Alpes-de-Haute-Provence](https://www.google.com/maps/search/?api=1&query=Soleilhas,+Alpes-de-Haute-Provence)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Soleilhas".
+  - Commons: [Commons: Soleilhas](https://commons.wikimedia.org/wiki/Category:Soleilhas) (category, 5 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison de village Soleilhas](https://www.google.com/search?tbm=isch&q=maison+de+village+Soleilhas)
 
 ### 12. Nano Banana 3 prompt
@@ -409,11 +409,11 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 
 - **106 boulevard Haussmann, Paris (Île-de-France)**. A boulevard block with a dressed-stone front over 80 m long and a roof of zinc, slate and copper; the interior is now offices and the build date is not given ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
   - Maps: [Google Maps: 106 boulevard Haussmann, Paris](https://www.google.com/maps/search/?api=1&query=106+boulevard+Haussmann,+Paris)
-  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files)
+  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files; 1 dated before 1946, the latest 1900)
   - Images: [Google Images: immeuble haussmannien boulevard Haussmann Paris](https://www.google.com/search?tbm=isch&q=immeuble+haussmannien+boulevard+Haussmann+Paris)
 - **Immeuble Félix Potin, 140bis rue de Rennes, Paris (Île-de-France)**. Paul Auscher's ten-storey reinforced-concrete corner block of 1904, with a turret and open campanile and Art Nouveau ground-floor arcades; façades and roofs inscribed as a monument on 15 January 1975 ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
   - Maps: [Google Maps: 140 bis rue de Rennes, Paris](https://www.google.com/maps/search/?api=1&query=140+bis+rue+de+Rennes,+Paris)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Félix Potin rue de Rennes".
+  - Commons: [Commons: Immeuble Félix Potin](https://commons.wikimedia.org/wiki/Category:Immeuble_F%C3%A9lix_Potin) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: immeuble post-haussmannien Félix Potin rue de Rennes Paris](https://www.google.com/search?tbm=isch&q=immeuble+post-haussmannien+F%C3%A9lix+Potin+rue+de+Rennes+Paris)
 
 ### 12. Nano Banana 3 prompt
@@ -527,11 +527,11 @@ The Paris suburbs: Saint-Maur-des-Fossés (Val-de-Marne) has a façade charter f
 
 - **Maison "la Houblonnière", 32 rue Maurice-Berteaux, Andrésy (Île-de-France)**. A house of the first quarter of the 20th century in brick, millstone and rubble with brick quoins, a mechanical-tile gable roof, ceramic decor and wide iron balustrades ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)).
   - Maps: [Google Maps: 32 rue Maurice-Berteaux, Andrésy](https://www.google.com/maps/search/?api=1&query=32+rue+Maurice-Berteaux,+Andr%C3%A9sy)
-  - Commons: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; this house not checked)
+  - Commons: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; 1 dated before 1946, the latest 1923; this house not checked)
   - Images: [Google Images: maison meulière Andrésy rue Maurice-Berteaux](https://www.google.com/search?tbm=isch&q=maison+meuli%C3%A8re+Andr%C3%A9sy+rue+Maurice-Berteaux)
 - **Maison, 41 rue Félix-Faure, Enghien-les-Bains (Île-de-France)**. A brick and millstone house of the first quarter of the 20th century with basement, one storey and attic, a thistle frieze, gable cabochons and an outside stair, inside a protected heritage zone (ZPPAUP) ([POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)).
   - Maps: [Google Maps: 41 rue Félix-Faure, Enghien-les-Bains](https://www.google.com/maps/search/?api=1&query=41+rue+F%C3%A9lix-Faure,+Enghien-les-Bains)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "41 rue Félix-Faure Enghien-les-Bains".
+  - Commons: none found: no Commons category for this place turned up in a search for "41 rue Félix-Faure Enghien-les-Bains" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: pavillon meulière Enghien-les-Bains rue Félix-Faure](https://www.google.com/search?tbm=isch&q=pavillon+meuli%C3%A8re+Enghien-les-Bains+rue+F%C3%A9lix-Faure)
 
 ### 12. Nano Banana 3 prompt
@@ -632,7 +632,7 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
 
 - **Villa Majorelle, 1 rue Louis-Majorelle, Nancy (Lorraine)**. Henri Sauvage's villa of 1901–1902 ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)), its exterior restored in 1999, 2013 and 2016–2017 ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
   - Maps: [Google Maps: Villa Majorelle, 1 rue Louis-Majorelle, Nancy](https://www.google.com/maps/search/?api=1&query=Villa+Majorelle,+1+rue+Louis-Majorelle,+Nancy)
-  - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files)
+  - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files; none dated before 1946) · [Commons: History of the Villa Majorelle](https://commons.wikimedia.org/wiki/Category:History_of_the_Villa_Majorelle) (subcategory, 24 files, old views by its title)
   - Images: [Google Images: Art nouveau École de Nancy Villa Majorelle](https://www.google.com/search?tbm=isch&q=Art+nouveau+%C3%89cole+de+Nancy+Villa+Majorelle)
 - **Maison Huot, 92 quai Claude-le-Lorrain, Nancy (Lorraine)**. Émile André's town house of 1903–1904, with gables and a horseshoe arch in blue enamelled brick ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
   - Maps: [Google Maps: 92 quai Claude-le-Lorrain, Nancy](https://www.google.com/maps/search/?api=1&query=92+quai+Claude-le-Lorrain,+Nancy)
@@ -640,7 +640,7 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
   - Images: [Google Images: Art nouveau Maison Huot quai Claude-le-Lorrain Nancy](https://www.google.com/search?tbm=isch&q=Art+nouveau+Maison+Huot+quai+Claude-le-Lorrain+Nancy)
 - **Porte Dauphine Métro entrance, Paris (Île-de-France)**. An original Type B shelter on its original site ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)), restored by the RATP in 1999 ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)). Flag: the Abbesses shelter was moved from the Hôtel de Ville in 1974, and Châtelet's is a 2000 recreation ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)).
   - Maps: [Google Maps: Porte Dauphine métro station, Paris](https://www.google.com/maps/search/?api=1&query=Porte+Dauphine+m%C3%A9tro+station,+Paris)
-  - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files)
+  - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files; 7 dated before 1946, the latest 1902)
   - Images: [Google Images: Guimard édicule Porte Dauphine](https://www.google.com/search?tbm=isch&q=Guimard+%C3%A9dicule+Porte+Dauphine)
 
 ### 12. Nano Banana 3 prompt
@@ -739,15 +739,15 @@ Towns of the 1914–18 front in Marne, Aisne and Pas-de-Calais. Reims saw the st
 
 - **Ancien magasin "A la Maison Bleue", 22–28 place du Théâtre, Arras (Hauts-de-France)**. Georges Trassoudaine's six-bay corner store, built 1925–1931 in reinforced concrete painted off-white with blue and flesh-toned mouldings, under a slate mansard ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)).
   - Maps: [Google Maps: 22 place du Théâtre, Arras](https://www.google.com/maps/search/?api=1&query=22+place+du+Th%C3%A9%C3%A2tre,+Arras)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Bleue Arras place du Théâtre".
+  - Commons: none found: no Commons category for this place turned up in a search for "Maison Bleue Arras place du Théâtre" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Art déco Maison Bleue place du Théâtre Arras](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Maison+Bleue+place+du+Th%C3%A9%C3%A2tre+Arras)
 - **Immeuble de rapport, 13–15 rue Cérès, Reims (Grand Est)**. Max Sainsaulieu's corner rental block of 1923, at the rue Bertin, with enamelled decoration ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
   - Maps: [Google Maps: 13 rue Cérès, Reims](https://www.google.com/maps/search/?api=1&query=13+rue+C%C3%A9r%C3%A8s,+Reims)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Cérès Reims Art déco".
+  - Commons: [Commons: Rue Cérès (Reims)](https://commons.wikimedia.org/wiki/Category:Rue_C%C3%A9r%C3%A8s_%28Reims%29) (category, 46 files and 5 subcategories; 16 dated before 1946, the latest 1919) (the street, not this building; pick photographs from before 1945)
   - Images: [Google Images: Art déco Reims rue Cérès Sainsaulieu](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Reims+rue+C%C3%A9r%C3%A8s+Sainsaulieu)
 - **Central post office, rue de Lyon, Saint-Quentin (Hauts-de-France)**. René Delannoy's post office of 1929, with a mosaic in the entrance hall ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
   - Maps: [Google Maps: Poste centrale, rue de Lyon, Saint-Quentin](https://www.google.com/maps/search/?api=1&query=Poste+centrale,+rue+de+Lyon,+Saint-Quentin)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Poste Saint-Quentin rue de Lyon".
+  - Commons: none found: no Commons category for this place turned up in a search for "Poste Saint-Quentin rue de Lyon" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Art déco poste rue de Lyon Saint-Quentin](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+poste+rue+de+Lyon+Saint-Quentin)
 
 ### 12. Nano Banana 3 prompt
@@ -848,11 +848,11 @@ Roubaix and Tourcoing (Nord). Motte-Bossut grew in campaigns from 1843 to 1922, 
 
 - **Ancienne filature Motte-Bossut, 78 boulevard du Général-Leclerc, Roubaix (Hauts-de-France)**. The type's model, its fabric mainly of 1862–1900, converted in 1989–1993 into the Archives nationales du monde du travail ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
   - Maps: [Google Maps: 78 boulevard du Général-Leclerc, Roubaix](https://www.google.com/maps/search/?api=1&query=78+boulevard+du+G%C3%A9n%C3%A9ral-Leclerc,+Roubaix)
-  - Commons: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
+  - Commons: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; 1 dated before 1946, the latest 1900; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
   - Images: [Google Images: château d'industrie filature Motte-Bossut Roubaix](https://www.google.com/search?tbm=isch&q=ch%C3%A2teau+d%27industrie+filature+Motte-Bossut+Roubaix)
 - **Ancien tissage Louis Lepoutre, 156 chaussée Pierre-Curie, Tourcoing (Hauts-de-France)**. Marcel Forest's weaving mill of 1921–23 at the corner of the rue Colbert, with its corner water tower; shed, lodge and wall listed in 2000 ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)).
   - Maps: [Google Maps: 156 chaussée Pierre-Curie, Tourcoing](https://www.google.com/maps/search/?api=1&query=156+chauss%C3%A9e+Pierre-Curie,+Tourcoing)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "tissage Lepoutre Tourcoing".
+  - Commons: [Commons: Tissage Louis Lepoutre](https://commons.wikimedia.org/wiki/Category:Tissage_Louis_Lepoutre) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: tissage Lepoutre Tourcoing château d'eau](https://www.google.com/search?tbm=isch&q=tissage+Lepoutre+Tourcoing+ch%C3%A2teau+d%27eau)
 
 ### 12. Nano Banana 3 prompt

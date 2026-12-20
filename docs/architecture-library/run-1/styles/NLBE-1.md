@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Low Countries and Germany | Netherlands and Belgium | Medium | No |
 
-Data: the `NLBE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NLBE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Broad red-brick fronts striped with pale stone bands that run through stone cross windows, under a high, steep roof with its ridge along the street and stepped or scrolled side gables ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf); [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
@@ -74,15 +74,15 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 - **Maison Curtius (Grand Curtius), Quai de Maestricht 13, Liège (Liège, Wallonia)**. Built in 1597–1605 for Jean de Corte, it is the type specimen; its tower was rebuilt in 1904, and the museum speaks of "calcareous stone and bricks" while the inventory mentions only limestone ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02); [Grand Curtius](https://www.grandcurtius.be/en/node/220)).
   - Maps: [Google Maps: Grand Curtius, Quai de Maestricht 13, Liège](https://www.google.com/maps/search/?api=1&query=Grand+Curtius,+Quai+de+Maestricht+13,+Li%C3%A8ge)
-  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, 0 files and 8 subcategories; not specific to this building)
+  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, no files of its own and 8 subcategories; not specific to this building)
   - Images: [Google Images: Mosan Renaissance Maison Curtius Liège](https://www.google.com/search?tbm=isch&q=Mosan+Renaissance+Maison+Curtius+Li%C3%A8ge)
 - **Refugie van Hocht, Boschstraat 69–71, Maastricht (Limburg, Netherlands)**. A marl building dated 1646 by an arms stone, with square stair towers at front and back, the front one under a pyramid roof ([DBNL: Limburg, Maastricht](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php)).
   - Maps: [Google Maps: Boschstraat 69, Maastricht](https://www.google.com/maps/search/?api=1&query=Boschstraat+69,+Maastricht)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Refugie van Hocht".
+  - Commons: [Commons: Refugie van Hocht](https://commons.wikimedia.org/wiki/Category:Refugie_van_Hocht) (category, 23 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Refugie van Hocht Maastricht](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Refugie+van+Hocht+Maastricht)
 - **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A house of about 1695 in Maaseik's protected centre ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
   - Maps: [Google Maps: Markt 46, Maaseik](https://www.google.com/maps/search/?api=1&query=Markt+46,+Maaseik)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Markt Maaseik".
+  - Commons: [Commons: Markt (Maaseik)](https://commons.wikimedia.org/wiki/Category:Markt_%28Maaseik%29) (category, 49 files and 4 subcategories; 8 dated before 1946, the latest 1944) (the square, not this house; pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Markt Maaseik](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Markt+Maaseik)
 
 ## 12. Nano Banana 3 prompt

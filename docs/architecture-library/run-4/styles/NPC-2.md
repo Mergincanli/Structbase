@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Village | Picardy and Nord-Pas-de-Calais | May 1940 (Boulogne, Calais); 17 to 30 September 1944 (Boulogne, Cap Gris-Nez, Calais) | Medium | No |
 
-Data: the `NPC-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `NPC-2` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Village
 
@@ -84,7 +84,7 @@ Late-spring palette (May 1940): fresh green hedges and orchards, white walls, re
 
 - **Wissant (Pas-de-Calais)**. The model village of the Deux Caps fisherman's house ([Deux Caps building guide](https://proreno.fr/storage/media/shares/pdf/00497/040_Construire_renover_2_Caps_Pas-de-Calais.pdf)), fortified by the German navy and liberated on 6 September 1944 ([fr.wikipedia: Wissant](https://fr.wikipedia.org/wiki/Wissant)).
   - Maps: [Google Maps: Wissant, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Wissant,+Pas-de-Calais,+France)
-  - 1940s photos: none verified online. Look up yourself: IWM, search "Wissant 1944"; Library and Archives Canada, Department of National Defence photographs.
+  - 1940s photos: [Commons: Wissant](https://commons.wikimedia.org/wiki/Category:Wissant) (category, 63 files and 9 subcategories; 4 dated before 1946, the latest 1917) · For wartime photographs, look up yourself: IWM, search "Wissant 1944"; Library and Archives Canada, Department of National Defence photographs.
   - Images: [Google Images: Wissant 1944](https://www.google.com/search?tbm=isch&q=Wissant+1944)
 - **Audinghen and Cap Gris-Nez (Pas-de-Calais)**. The farming village behind the Todt battery, destroyed in 1943 and 95% rebuilt, so only the concrete is 1940s fabric; the batteries fell on 29 September 1944 ([fr.wikipedia: Audinghen](https://fr.wikipedia.org/wiki/Audinghen); [Stacey, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html)).
   - Maps: [Google Maps: Audinghen, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Audinghen,+Pas-de-Calais,+France)
@@ -92,11 +92,11 @@ Late-spring palette (May 1940): fresh green hedges and orchards, white walls, re
   - Images: [Google Images: Cap Gris-Nez 1944](https://www.google.com/search?tbm=isch&q=Cap+Gris-Nez+1944)
 - **Mont Lambert, Boulogne (Pas-de-Calais)**. The key fortified height of the Boulogne battle of 17–22 September 1944, about 3 km (2 miles) east of the town centre ([en.wikipedia: Operation Wellhit](https://en.wikipedia.org/wiki/Operation_Wellhit)).
   - Maps: [Google Maps: Mont Lambert, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Mont+Lambert,+Pas-de-Calais,+France)
-  - 1940s photos: [IWM: B 10695, Boulogne Bombing. German fortifications on Mont Lambert](https://www.iwm.org.uk/collections/item/object/205410607) (9 October 1944; caption read only) · [IWM: B 10946, Flame throwers which were placed all around Boulogne Harbour](https://www.iwm.org.uk/collections/item/object/205410839) (14 October 1944; caption read only)
+  - 1940s photos: [Commons: Mont Lambert](https://commons.wikimedia.org/wiki/Category:Mont_Lambert) (category, 3 files; none dated before 1946) (the hill) · [IWM: B 10695, Boulogne Bombing. German fortifications on Mont Lambert](https://www.iwm.org.uk/collections/item/object/205410607) (9 October 1944; caption read only) · [IWM: B 10946, Flame throwers which were placed all around Boulogne Harbour](https://www.iwm.org.uk/collections/item/object/205410839) (14 October 1944; caption read only)
   - Images: [Google Images: Mont Lambert Boulogne 1944](https://www.google.com/search?tbm=isch&q=Mont+Lambert+Boulogne+1944)
 - **Sangatte (Pas-de-Calais)**. The village behind the Lindemann battery, with a labour camp from 1941 and a church of 1868 shelled at the liberation ([fr.wikipedia: Sangatte](https://fr.wikipedia.org/wiki/Sangatte)).
   - Maps: [Google Maps: Sangatte, Pas-de-Calais, France](https://www.google.com/maps/search/?api=1&query=Sangatte,+Pas-de-Calais,+France)
-  - 1940s photos: [Commons: Category:1940 in Pas-de-Calais](https://commons.wikimedia.org/wiki/Category:1940_in_Pas-de-Calais) (34 files, all of the first 10 dated 1940; département-wide, filed under the Calais area, not specific to Sangatte)
+  - 1940s photos: [Commons: Category:1940 in Pas-de-Calais](https://commons.wikimedia.org/wiki/Category:1940_in_Pas-de-Calais) (34 files; 34 dated before 1946, the latest 1940; département-wide, filed under the Calais area, not specific to Sangatte)
   - Images: [Google Images: Sangatte 1944](https://www.google.com/search?tbm=isch&q=Sangatte+1944)
 
 ## 10. Nano Banana 3 prompt

@@ -53,7 +53,16 @@ RUNS = [
          report='run1_report', entries_csv='run1_styles.csv', examples_csv='run1_examples.csv',
          schema='styles', cols=STYLE_COLS, ex_code='style_code',
          entry_word='style', entries_word='styles',
-         countries={'SP-1': ['Belgium'], 'SP-2': ['France'], 'SP-3': ['France'], 'SP-4': ['Denmark']}),
+         countries={'SP-1': ['Belgium'], 'SP-2': ['France'], 'SP-3': ['France'], 'SP-4': ['Denmark']},
+         # Run 1's photo links were checked again through the Commons API on 20 December 2026.
+         commons_note='Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: '
+                      'file counts, parent categories, redirects and the date fields of up to 500 files each; nobody '
+                      'has looked at the photographs yet.',
+         commons_note_none='A search through the Commons API on 20 December 2026 found no Wikimedia Commons category '
+                           'for this entry; each example says what was searched for.',
+         photo_caveat='Live from Wikimedia Commons. Run 1 checked these categories through the Commons API (file '
+                      'counts, parent categories and the dates in the files\' metadata), but nobody has looked at the '
+                      'photos before you, and a category can also hold modern views of rebuilt places.'),
     dict(num=2, folder='run-2', status='Done', date='18 December 2026',
          title='Germany, Austria and Switzerland',
          scope='Building styles of Germany, Austria and Switzerland, the styles they share with each other '
@@ -61,7 +70,16 @@ RUNS = [
          report='run2_report', entries_csv='run2_styles.csv', examples_csv='run2_examples.csv',
          schema='styles', cols=STYLE_COLS, ex_code='style_code',
          entry_word='style', entries_word='styles',
-         countries={'SP-1': ['Germany'], 'SP-2': ['Germany'], 'SP-3': ['Germany'], 'SP-4': ['Switzerland']}),
+         countries={'SP-1': ['Germany'], 'SP-2': ['Germany'], 'SP-3': ['Germany'], 'SP-4': ['Switzerland']},
+         # Run 2's photo links were checked again through the Commons API on 20 December 2026.
+         commons_note='Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: '
+                      'file counts, parent categories, redirects and the date fields of up to 500 files each; nobody '
+                      'has looked at the photographs yet.',
+         commons_note_none='A search through the Commons API on 20 December 2026 found no Wikimedia Commons category '
+                           'for this entry; each example says what was searched for.',
+         photo_caveat='Live from Wikimedia Commons. Run 2 checked these categories through the Commons API (file '
+                      'counts, parent categories and the dates in the files\' metadata), but nobody has looked at the '
+                      'photos before you, and a category can also hold modern views of rebuilt places.'),
     dict(num=3, folder='run-3', status='Done', date='20 December 2026',
          title='Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia',
          scope='Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), '
@@ -95,7 +113,16 @@ RUNS = [
              'Alsace-Lorraine': ['France'],
              'The Rhineland': ['Germany'],
              'Bavaria': ['Germany'],
-         }),
+         },
+         # Run 4's photo links were checked again through the Commons API on 20 December 2026.
+         commons_note='Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: '
+                      'file counts, parent categories, redirects and the date fields of up to 500 files each; nobody '
+                      'has looked at the photographs yet.',
+         commons_note_none='A search through the Commons API on 20 December 2026 found no Wikimedia Commons category '
+                           'for this entry; each example says what was searched for.',
+         photo_caveat='Live from Wikimedia Commons. Run 4 checked these categories and files through the Commons API (file '
+                      'counts, parent categories and the dates in the files\' metadata), but nobody has looked at the '
+                      'photos before you, and a village\'s category mostly holds modern views.'),
 ]
 PLANNED = []
 # (source relative to the research folder, name under process/); '../' means the folder above it
@@ -105,6 +132,14 @@ SHARED = [
     ('runs-1-3-rules.md', 'runs-1-3-rules.md'),
     ('HANDOVER-PROMPT.md', 'handover-prompt.md'),
     ('HANDOVER-RUNS-2-3.md', 'handover-runs-2-3.md'),
+    # the Commons check of 20 December 2026 for Runs 1, 2 and 4 (Run 3's own check is in run-3/process/tools/commons-check/)
+    ('commons-gaps/README.md', 'commons-gaps/README.md'),
+    ('commons-gaps/prep_gaps.py', 'commons-gaps/prep_gaps.py'),
+    ('commons-gaps/tools/gaps_todo.py', 'commons-gaps/gaps_todo.py'),
+    ('commons-gaps/tools/gaps_hits.py', 'commons-gaps/gaps_hits.py'),
+    ('commons-gaps/tools/gaps_update.py', 'commons-gaps/gaps_update.py'),
+    ('commons-gaps/tools/gaps_notes.py', 'commons-gaps/gaps_notes.py'),
+    ('commons-gaps/live/choices.txt', 'commons-gaps/choices.txt'),
 ]
 # scripts kept beside this one and published with it
 TOOLS = ['restore_research.py']
@@ -186,6 +221,11 @@ def promote(lines, by):
             ln = ln[by:]
         out.append(ln)
     return out
+
+
+def has_commons(row):
+    """Whether a CSV row links Wikimedia Commons (Runs 1 to 3: commons_links; Run 4: photo_links_1940s)."""
+    return 'commons.wikimedia.org' in (row.get('commons_links') or row.get('photo_links_1940s') or '')
 
 
 def trim(lines):
@@ -404,8 +444,7 @@ def build_run(run, research, out, manifest):
             n_ex = len(exs)
             commons_note = run.get('commons_note', 'Wikimedia Commons links were checked by caption and metadata '
                                                    'only; nobody has looked at the photographs yet.')
-            if run.get('commons_note_none') and not (row.get('commons_links') or '').strip() \
-                    and not any((e.get('commons_links') or '').strip() for e in exs):
+            if run.get('commons_note_none') and not has_commons(row) and not any(has_commons(e) for e in exs):
                 commons_note = run['commons_note_none']
             lines.append(
                 f"Data: the `{code}` row of [{run['entries_csv']}](../{run['entries_csv']}) and its "
@@ -570,7 +609,7 @@ A reference library of real European building styles and WW2-era village types, 
 
 Open **[index.html](index.html)** in a web browser after downloading or cloning the repo. It shows every entry as a card with live Wikimedia Commons photos, filters by run, country, era, category and confidence, and copies the Nano Banana 3, concept-sheet and Astra prompts with one click. It reads `library-data.js`, which this folder's publish script builds from the CSVs, so it also works when opened straight from disk; the photos need an internet connection.
 
-The photos load from Wikimedia Commons as you browse. Runs 1, 2 and 4 checked them by caption and metadata, and Run 3 only by a title search, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
+The photos load from Wikimedia Commons as you browse. Every run checked them by file counts and the dates in the files' metadata, through the Commons API on 20 December 2026, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
 
 ## How to find things
 
@@ -583,7 +622,7 @@ The photos load from Wikimedia Commons as you browse. Runs 1, 2 and 4 checked th
 ## Rules the data follows
 
 - Every source and photo link points to a page a researcher actually opened, and a script checked this before each release. Google Maps and Google Images links are searches built from names, never coordinates.
-- Wikimedia Commons links were checked through the Commons database. In Runs 1, 2 and 4 that means that each page exists, how many files it holds, and the captions and dates of single files. In Run 3 the browser that reaches Commons went offline during the run, so its categories were found by a title search only, with no file counts or dates read, and Latvia, the shared styles and the spotlights have none yet. Nobody has looked at the photographs themselves.
+- Wikimedia Commons links were checked through the Commons database: that each page exists, how many files it holds, and the captions and dates of single files. On 20 December 2026 a script went over every run again through the Commons API: each category's file count, parent categories and redirects, the date fields of up to 500 files per category, and a search for every example without a Commons link. Run 1 now links a Commons page for 154 of its 178 examples, Run 2 for 137 of 144, Run 3 for 158 of 173 and Run 4 for all 82; the others say what was searched for. Nobody has looked at the photographs themselves.
 - What could not be found online is listed in each run's "Not documented online" chapter, and under each entry, with where to look instead.
 - Runs 1 to 3 cover buildings up to 1939, as they stood in the 1940s: no post-1945 work, no International Style glass boxes, Brutalism or prefab slabs. Run 4 covers villages as they were fought over in 1944–45.
 - Every art prompt keeps flags and insignia blank or blurred.

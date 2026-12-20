@@ -92,9 +92,10 @@ This is Run 1 of the reference library: the most distinctive real building style
 
 ### Links
 
-- **Only opened pages.** Every link to a source or a photo page points to a page that a researcher actually opened. A script checked all 3,549 such links in this document against the researchers' logs of opened pages; none falls outside them.
+- **Only opened pages.** Every link to a source or a photo page points to a page that a researcher actually opened, or that was read through the Wikimedia Commons database. A script checked all 3,629 such links in this document against the logs of opened pages; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from building names or addresses. They were not opened, and the Maps links never use coordinates.
 - **Photo links.** Wikimedia Commons categories and files were checked through the Commons database: that each one exists, how many files and subcategories it holds, its parent categories where these were needed to confirm the building, and for single files the uploader's caption and the capture date. 206 links passed this check, and a few that pointed at the wrong building were dropped. The files checked one by one were mostly taken between 2005 and 2025, so they show today's state; where a file is a historical photograph, the entry says so. Nobody has looked at the photographs themselves, so open one before you rely on it.
+- **Commons check of 20 December 2026.** Every category and file on the photo lines was read again through the Commons API, from a cloud session signed in to Commons. The counts of files and subcategories were refreshed, and each category's note now says how many of its files carry a year before 1946 in their date field, and the latest such year: of the 156 categories whose files were read, 83 hold at least one. Subcategories whose titles mark old views, such as "History of", "Historical images of" or "Postcards of", were added next to their parent, 17 in all. The 83 examples that had no Commons link were searched for: 59 now link a category of the building, its street or its town, chosen by the category's title and parent categories, and the line says when it is the street or the town; for the other 24 no category turned up, and the line says so. The photo lines now link 177 categories and 14 single files. A date field is the uploader's statement, not a check of the picture: a postcard may carry its printing year. **Nobody has looked at the photographs themselves, so open one before you rely on it.** The details are in the run's notes, `commons_verified_2.md`.
 
 ### Confidence, gaps and the kit grid
 
@@ -193,15 +194,15 @@ Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prin
 
 - **Cromhout houses (Cromhouthuizen), Herengracht 364–370, Amsterdam (Noord-Holland)**. Four neck-gabled houses in a row by Vingboons, 1660–62 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
   - Maps: [Google Maps: Herengracht 364, Amsterdam](https://www.google.com/maps/search/?api=1&query=Herengracht+364,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cromhouthuizen".
+  - Commons: [Commons: Herengracht 366, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_366,_Amsterdam) (category, 30 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 368, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_368,_Amsterdam) (category, 11 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 370, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_370,_Amsterdam) (category, 15 files; 5 dated before 1946, the latest 1932) (three of the four houses; no category for number 364 turned up; pick photographs from before 1945)
   - Images: [Google Images: canal house neck gable Cromhouthuizen Amsterdam](https://www.google.com/search?tbm=isch&q=canal+house+neck+gable+Cromhouthuizen+Amsterdam)
 - **Herengracht 168, Amsterdam (Noord-Holland)**. Vingboons' first neck gable; with Nieuwe Herengracht 99 (raised cornice), Oudezijds Voorburgwal 14 (stepped) and Zandhoek 10 (a spout gable on a house) it gives four crowns for one body ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
   - Maps: [Google Maps: Herengracht 168, Amsterdam](https://www.google.com/maps/search/?api=1&query=Herengracht+168,+Amsterdam)
-  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; not specific to this house)
+  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; none dated before 1946; not specific to this house)
   - Images: [Google Images: grachtenpand Herengracht 168 Amsterdam](https://www.google.com/search?tbm=isch&q=grachtenpand+Herengracht+168+Amsterdam)
 - **Leidsegracht 1, Amsterdam (Noord-Holland)**. A four-bay, double-width front of five levels, a 17th-century body under an 18th-century cornice with three balusters; Rijksmonument 3316, dated 1625–50 in one place of its brochure and 1675 in another ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
   - Maps: [Google Maps: Leidsegracht 1, Amsterdam](https://www.google.com/maps/search/?api=1&query=Leidsegracht+1,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Leidsegracht 1".
+  - Commons: [Commons: Leidsegracht 1, Amsterdam](https://commons.wikimedia.org/wiki/Category:Leidsegracht_1,_Amsterdam) (category, 3 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: canal house cornice Leidsegracht 1 Amsterdam](https://www.google.com/search?tbm=isch&q=canal+house+cornice+Leidsegracht+1+Amsterdam)
 
 #### 12. Nano Banana 3 prompt
@@ -311,15 +312,15 @@ The whole country, with regional flavours: many small steps and stone cross wind
 
 - **Vleeshal (meat hall), Grote Markt, Haarlem (Noord-Holland)**. Lieven de Key's meat hall (fields 4 and 5), dated 1601–02 and 1601–04 in different passages of the sources ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
   - Maps: [Google Maps: Vleeshal, Grote Markt, Haarlem](https://www.google.com/maps/search/?api=1&query=Vleeshal,+Grote+Markt,+Haarlem)
-  - Commons: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; parent categories include Lieven de Key and Stepped gables in Haarlem)
+  - Commons: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; 89 dated before 1946, the latest 1939; parent categories include Lieven de Key and Stepped gables in Haarlem)
   - Images: [Google Images: Dutch Renaissance Vleeshal Haarlem](https://www.google.com/search?tbm=isch&q=Dutch+Renaissance+Vleeshal+Haarlem)
 - **Stadhuis (town hall), Breestraat 92, Leiden (Zuid-Holland)**. Mainly De Key's front of 1595–97; the building behind it was rebuilt after the 1929 fire (field 8) ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)).
   - Maps: [Google Maps: Breestraat 92, Leiden](https://www.google.com/maps/search/?api=1&query=Breestraat+92,+Leiden)
-  - Commons: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories)
+  - Commons: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories; 100 dated before 1946, the latest 1942)
   - Images: [Google Images: Dutch Renaissance Stadhuis Leiden](https://www.google.com/search?tbm=isch&q=Dutch+Renaissance+Stadhuis+Leiden)
 - **Amsterdam Centraal, Amsterdam (Noord-Holland)**. Cuypers's revival station, begun in 1881 ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)) or 1882 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)) and opened on 15 October 1889 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)).
   - Maps: [Google Maps: Amsterdam Centraal, Amsterdam](https://www.google.com/maps/search/?api=1&query=Amsterdam+Centraal,+Amsterdam)
-  - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories)
+  - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories; 47 dated before 1946, the latest 1940) · [Commons: History of Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:History_of_Amsterdam_Central_station) (subcategory, 1 file, old views by its title)
   - Images: [Google Images: Neo-Renaissance Amsterdam Centraal station](https://www.google.com/search?tbm=isch&q=Neo-Renaissance+Amsterdam+Centraal+station)
 
 #### 12. Nano Banana 3 prompt
@@ -416,19 +417,19 @@ The Zaanstreek north-west of Amsterdam: Zaandam, Zaandijk, Koog aan de Zaan, Kro
 
 - **Noorderhoofdstraat 74, Krommenie (Noord-Holland)**. A wooden bell gable with a shell motif, dated 1786 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); its later history is not stated in the sources opened.
   - Maps: [Google Maps: Noorderhoofdstraat 74, Krommenie](https://www.google.com/maps/search/?api=1&query=Noorderhoofdstraat+74,+Krommenie)
-  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects)
+  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects; 11 dated before 1946, the latest 1945)
   - Images: [Google Images: Zaanse houtbouw klokgevel Krommenie](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+klokgevel+Krommenie)
 - **Hoogstraat 12, Koog aan de Zaan (Noord-Holland)**. An 18th-century house with a brick cornice front and wooden bell gables behind, Rijksmonument 39926 ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
   - Maps: [Google Maps: Hoogstraat 12, Koog aan de Zaan](https://www.google.com/maps/search/?api=1&query=Hoogstraat+12,+Koog+aan+de+Zaan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hoogstraat 12 Koog aan de Zaan".
+  - Commons: [Commons: Hoogstraat 12, Koog aan de Zaan](https://commons.wikimedia.org/wiki/Category:Hoogstraat_12,_Koog_aan_de_Zaan) (category, 5 files; 1 dated before 1946, the latest 1868) (pick photographs from before 1945)
   - Images: [Google Images: Zaans huis Hoogstraat Koog aan de Zaan](https://www.google.com/search?tbm=isch&q=Zaans+huis+Hoogstraat+Koog+aan+de+Zaan)
 - **Lagedijk 94, Zaandijk (Noord-Holland)**. A late-18th-century house with a carved door frame and fanlight ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); Lagedijk 80 nearby gained a Zaan room in 1830 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
   - Maps: [Google Maps: Lagedijk 94, Zaandijk](https://www.google.com/maps/search/?api=1&query=Lagedijk+94,+Zaandijk)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lagedijk Zaandijk".
+  - Commons: [Commons: Lagedijk, Zaandijk](https://commons.wikimedia.org/wiki/Category:Lagedijk,_Zaandijk) (category, 2 files and 4 subcategories; 2 dated before 1946, the latest 1868) (the street; no category for number 94 turned up; pick photographs from before 1945)
   - Images: [Google Images: Zaanse houtbouw Lagedijk Zaandijk](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+Lagedijk+Zaandijk)
 - **Zaanse Schans, Zaandam (Noord-Holland)**. Period houses and mills moved here in 1961–74, with only two mills on their own sites: right for single buildings, wrong as a 1930s street ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
   - Maps: [Google Maps: Zaanse Schans, Zaandam](https://www.google.com/maps/search/?api=1&query=Zaanse+Schans,+Zaandam)
-  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files)
+  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files; none dated before 1946)
   - Images: [Google Images: Zaanse houtbouw Zaanse Schans](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+Zaanse+Schans)
 
 #### 12. Nano Banana 3 prompt
@@ -524,15 +525,15 @@ Amsterdam's 19th-century rings, De Pijp, the Kinkerstraat and Da Costakade area,
 
 - **Eerste Jacob van Campenstraat 36–38 and Frans Halsstraat 25–27, Amsterdam (Noord-Holland)**. Smit's type front for the style (fields 4 and 5) ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)); no war damage is reported on the pages opened, but later renewal was not checked.
   - Maps: [Google Maps: Eerste Jacob van Campenstraat 36, Amsterdam](https://www.google.com/maps/search/?api=1&query=Eerste+Jacob+van+Campenstraat+36,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Eerste Jacob van Campenstraat".
+  - Commons: [Commons: Eerste Jacob van Campenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Eerste_Jacob_van_Campenstraat,_Amsterdam) (category, 20 files and 1 subcategory; 1 dated before 1946, the latest 1898) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: revolutiebouw Eerste Jacob van Campenstraat Amsterdam](https://www.google.com/search?tbm=isch&q=revolutiebouw+Eerste+Jacob+van+Campenstraat+Amsterdam)
 - **Tweede Jan van der Heijdenstraat 42–56a, Amsterdam (Noord-Holland)**. A dated run of 1889 that the city's 2016 survey counts as surviving 19th-century fabric ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
   - Maps: [Google Maps: Tweede Jan van der Heijdenstraat 42, Amsterdam](https://www.google.com/maps/search/?api=1&query=Tweede+Jan+van+der+Heijdenstraat+42,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Tweede Jan van der Heijdenstraat".
+  - Commons: [Commons: Tweede Jan van der Heijdenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Tweede_Jan_van_der_Heijdenstraat,_Amsterdam) (category, 66 files; 28 dated before 1946, the latest 1920) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: revolutiebouw De Pijp Amsterdam](https://www.google.com/search?tbm=isch&q=revolutiebouw+De+Pijp+Amsterdam)
 - **Gerard Doustraat, Amsterdam (Noord-Holland)**. A 19th-century Pijp shop street, the shopfront variant ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
   - Maps: [Google Maps: Gerard Doustraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Gerard+Doustraat,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gerard Doustraat".
+  - Commons: [Commons: Gerard Doustraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Gerard_Doustraat,_Amsterdam) (category, 59 files and 4 subcategories; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: revolutiebouw Gerard Doustraat Amsterdam](https://www.google.com/search?tbm=isch&q=revolutiebouw+Gerard+Doustraat+Amsterdam)
 
 #### 12. Nano Banana 3 prompt
@@ -631,19 +632,19 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
 
 - **Beurs van Berlage, Damrak 277, Amsterdam (Noord-Holland)**. The rationalist civic block with its clock tower, built 1896–1903 ([Bluffton: Beurs van Berlage](https://homepages.bluffton.edu/~Sullivanm/netherlands/amsterdam/berlage/beurs.html)), completed 1898–1903 by another account ([archiweb: Beurs van Berlage](https://archiweb.cz/en/b/amsterodamska-komoditni-burza-beurs-van-berlage-de-niuewe-beurs-te-amsterdam)); its glazed interior brick was restored in 2017 ([Wienerberger](https://www.wienerberger.nl/en/glazed-bricks/let-berlage-shine-beurs-van-berlage.html)).
   - Maps: [Google Maps: Beurs van Berlage, Damrak 277, Amsterdam](https://www.google.com/maps/search/?api=1&query=Beurs+van+Berlage,+Damrak+277,+Amsterdam)
-  - Commons: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories)
+  - Commons: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories; 19 dated before 1946, the latest 1945) · [Commons: History of the Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:History_of_the_Beurs_van_Berlage) (subcategory, 9 files, old views by its title) · [Commons: Historical images of Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Beurs_van_Berlage) (subcategory, 166 files, old views by its title)
   - Images: [Google Images: Berlage rationalism Beurs van Berlage Amsterdam](https://www.google.com/search?tbm=isch&q=Berlage+rationalism+Beurs+van+Berlage+Amsterdam)
 - **Van Eeghenstraat 68, Amsterdam (Noord-Holland)**. The left half of a double villa by J. Herman, 1900–01, which the register calls transitional architecture with Art Nouveau influence ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
   - Maps: [Google Maps: Van Eeghenstraat 68, Amsterdam](https://www.google.com/maps/search/?api=1&query=Van+Eeghenstraat+68,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Eeghenstraat 68".
+  - Commons: none found: no Commons category for this place turned up in a search for "Van Eeghenstraat 68" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Nieuwe Kunst Van Eeghenstraat Amsterdam](https://www.google.com/search?tbm=isch&q=Nieuwe+Kunst+Van+Eeghenstraat+Amsterdam)
 - **Onnastraat 14, Steenwijk (Overijssel)**. A small house in "eenvoudige art nouveau stijl" (simple Art Nouveau), first stone laid 14 September 1907 ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
   - Maps: [Google Maps: Onnastraat 14, Steenwijk](https://www.google.com/maps/search/?api=1&query=Onnastraat+14,+Steenwijk)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Onnastraat Steenwijk".
+  - Commons: none found: no Commons category for this place turned up in a search for "Onnastraat Steenwijk" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: jugendstil Onnastraat Steenwijk](https://www.google.com/search?tbm=isch&q=jugendstil+Onnastraat+Steenwijk)
 - **Hembrugstraat 342–346, Amsterdam (Noord-Holland)**. A rationalist Patrimonium housing block of 1918–19; architect not named ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
   - Maps: [Google Maps: Hembrugstraat 342, Amsterdam](https://www.google.com/maps/search/?api=1&query=Hembrugstraat+342,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hembrugstraat Amsterdam".
+  - Commons: [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: rationalisme Hembrugstraat Amsterdam](https://www.google.com/search?tbm=isch&q=rationalisme+Hembrugstraat+Amsterdam)
 
 #### 12. Nano Banana 3 prompt
@@ -738,19 +739,19 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
 
 - **Het Schip, Oostzaanstraat 45, Amsterdam (Noord-Holland)**. De Klerk's triangular block with its tower, stepped heights, post office and sculpture, built mainly in brick in 1917–21 ([Getty: Het Schip report](https://getty.edu/foundation/initiatives/current/keeping_it_modern/report_library/het_schip.html)); Rijksmonument 3961 ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)), restored with a 2015 Getty grant ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
   - Maps: [Google Maps: Het Schip, Oostzaanstraat 45, Amsterdam](https://www.google.com/maps/search/?api=1&query=Het+Schip,+Oostzaanstraat+45,+Amsterdam)
-  - Commons: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories)
+  - Commons: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files; 1 dated before 1946, the latest 1917) · [Commons: Het Schip - Historische foto's](https://commons.wikimedia.org/wiki/Category:Het_Schip_-_Historische_foto's) (subcategory, 28 files, old views by its title) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories; 1 dated before 1946, the latest 1920)
   - Images: [Google Images: Amsterdam School Het Schip Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+Het+Schip+Amsterdam)
 - **De Klerk's first Eigen Haard block, Spaarndammerplantsoen, Amsterdam (Noord-Holland)**. His first block on the square, 1913–15, followed by a second in 1916 ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
   - Maps: [Google Maps: Spaarndammerplantsoen, Amsterdam](https://www.google.com/maps/search/?api=1&query=Spaarndammerplantsoen,+Amsterdam)
-  - Commons: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories)
+  - Commons: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories; 2 dated before 1946, the latest 1923)
   - Images: [Google Images: Amsterdam School Spaarndammerplantsoen Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+Spaarndammerplantsoen+Amsterdam)
 - **De Dageraad, Pieter Lodewijk Takstraat, Amsterdam (Noord-Holland)**. Kramer and De Klerk's Plan Zuid housing, 1919/20–23, on the P.L. Takstraat and its side streets ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)).
   - Maps: [Google Maps: Pieter Lodewijk Takstraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Pieter+Lodewijk+Takstraat,+Amsterdam)
-  - Commons: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; parent categories name Michel de Klerk, Piet Kramer and built 1923)
+  - Commons: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; 13 dated before 1946, the latest 1940; parent categories name Michel de Klerk, Piet Kramer and built 1923)
   - Images: [Google Images: Amsterdam School De Dageraad Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+De+Dageraad+Amsterdam)
 - **Scheepvaarthuis, Prins Hendrikkade, Amsterdam (Noord-Holland)**. The office-building version, 1912–16, a brick skin over a concrete frame ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
   - Maps: [Google Maps: Scheepvaarthuis, Prins Hendrikkade, Amsterdam](https://www.google.com/maps/search/?api=1&query=Scheepvaarthuis,+Prins+Hendrikkade,+Amsterdam)
-  - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files)
+  - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files; 24 dated before 1946, the latest 1939)
   - Images: [Google Images: Amsterdam School Scheepvaarthuis Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+Scheepvaarthuis+Amsterdam)
 
 #### 12. Nano Banana 3 prompt
@@ -849,19 +850,19 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
 
 - **Tuindorp Vreewijk, the Brink, Rotterdam (Zuid-Holland)**. The garden village of 1919 onward round its green square ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)); parts were demolished and rebuilt in the 1990s and 2003–04 (field 2), so check which streets keep their original houses.
   - Maps: [Google Maps: Brink, Vreewijk, Rotterdam](https://www.google.com/maps/search/?api=1&query=Brink,+Vreewijk,+Rotterdam)
-  - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; parent categories: Garden cities in the Netherlands, Feijenoord)
+  - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; 1 dated before 1946, the latest 1939; parent categories: Garden cities in the Netherlands, Feijenoord)
   - Images: [Google Images: tuindorp Vreewijk Rotterdam](https://www.google.com/search?tbm=isch&q=tuindorp+Vreewijk+Rotterdam)
 - **De Boogerd, 's Gravenweg 69, Rotterdam (Zuid-Holland)**. Granpré Molière's white-limewashed country house of 1929–30, described as Delft School and protected since 1985 ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
   - Maps: [Google Maps: 's Gravenweg 69, Rotterdam](https://www.google.com/maps/search/?api=1&query=%27s+Gravenweg+69,+Rotterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "De Boogerd Rotterdam".
+  - Commons: [Commons: De Boogerd (Kralingen)](https://commons.wikimedia.org/wiki/Category:De_Boogerd_%28Kralingen%29) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Delftse School De Boogerd Rotterdam](https://www.google.com/search?tbm=isch&q=Delftse+School+De+Boogerd+Rotterdam)
 - **Van Lawick van Pabststraat 33, Arnhem (Gelderland)**. Granpré Molière's 1921 villa, which the register calls traditionalist and a forerunner of the Delft School; Rijksmonument 516944 ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)).
   - Maps: [Google Maps: Van Lawick van Pabststraat 33, Arnhem](https://www.google.com/maps/search/?api=1&query=Van+Lawick+van+Pabststraat+33,+Arnhem)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Lawick van Pabststraat 33".
+  - Commons: [Commons: Van Lawick van Pabststraat 33, Arnhem](https://commons.wikimedia.org/wiki/Category:Van_Lawick_van_Pabststraat_33,_Arnhem) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Granpré Molière villa Arnhem](https://www.google.com/search?tbm=isch&q=Granpr%C3%A9+Moli%C3%A8re+villa+Arnhem)
 - **Monnikendammerplantsoen 29–36, Amsterdam (Noord-Holland)**. A garden-village row with red pantiles, capped chimneys, a gatehouse and green boarding; Rijksmonument 508388, its architect and date not given on the register page, so check that it is pre-1940 ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
   - Maps: [Google Maps: Monnikendammerplantsoen 29, Amsterdam](https://www.google.com/maps/search/?api=1&query=Monnikendammerplantsoen+29,+Amsterdam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Monnikendammerplantsoen".
+  - Commons: [Commons: Monnikendammerplantsoen](https://commons.wikimedia.org/wiki/Category:Monnikendammerplantsoen) (category, 3 files; none dated before 1946) (the square, not these houses; pick photographs from before 1945)
   - Images: [Google Images: tuindorp Monnikendammerplantsoen Amsterdam-Noord](https://www.google.com/search?tbm=isch&q=tuindorp+Monnikendammerplantsoen+Amsterdam-Noord)
 
 #### 12. Nano Banana 3 prompt
@@ -966,15 +967,15 @@ The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095
 
 - **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)**. Wouda's complete station of 1916–20, listed with its original engines ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); pre-war fabric, with later boilers and roof tiles.
   - Maps: [Google Maps: Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer](https://www.google.com/maps/search/?api=1&query=Ir.+D.F.+Woudagemaal,+Gemaalweg+1,+Lemmer)
-  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories)
+  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: stoomgemaal Woudagemaal Lemmer](https://www.google.com/search?tbm=isch&q=stoomgemaal+Woudagemaal+Lemmer)
 - **Former steam pumping station, Van Ewijcksvaart 3a, Anna Paulowna (Noord-Holland)**. The small plastered polder station of 1873; it survives, with later changes (field 8) ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
   - Maps: [Google Maps: Van Ewijcksvaart 3a, Anna Paulowna](https://www.google.com/maps/search/?api=1&query=Van+Ewijcksvaart+3a,+Anna+Paulowna)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "stoomgemaal Anna Paulowna".
+  - Commons: none found: no Commons category for this place turned up in a search for "stoomgemaal Anna Paulowna" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stoomgemaal Anna Paulowna Van Ewijcksvaart](https://www.google.com/search?tbm=isch&q=stoomgemaal+Anna+Paulowna+Van+Ewijcksvaart)
 - **Nijkerkergemaal, Zeedijk 6, Nijkerk (Gelderland)**. The Arkemheen polder's paddle-wheel station of 1882–83, a national monument since 1977; later changes are not stated ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
   - Maps: [Google Maps: Nijkerkergemaal, Zeedijk 6, Nijkerk](https://www.google.com/maps/search/?api=1&query=Nijkerkergemaal,+Zeedijk+6,+Nijkerk)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijkerkergemaal".
+  - Commons: none found: no Commons category for this place turned up in a search for "Nijkerkergemaal" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stoomgemaal Nijkerkergemaal Arkemheen](https://www.google.com/search?tbm=isch&q=stoomgemaal+Nijkerkergemaal+Arkemheen)
 
 #### 12. Nano Banana 3 prompt
@@ -1107,19 +1108,19 @@ Brabantine civic Gothic, *Brabantse gotiek* in Dutch and *gothique brabançon* i
 
 - **Stadhuis, Grote Markt, Leuven (Flemish Brabant)**. The purest reliquary box, 1439–69: original fabric with post-1850 statues, its Second World War bomb damage repaired by 1983 ([Wikipedia: Leuven Town Hall](https://en.wikipedia.org/wiki/Leuven_Town_Hall)).
   - Maps: [Google Maps: Stadhuis, Grote Markt, Leuven](https://www.google.com/maps/search/?api=1&query=Stadhuis,+Grote+Markt,+Leuven)
-  - Commons: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories)
+  - Commons: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories; 22 dated before 1946, the latest 1932)
   - Images: [Google Images: Brabantine Gothic Leuven Town Hall](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+Leuven+Town+Hall)
 - **Hôtel de Ville, Grand-Place 8, Brussels (Brussels-Capital Region)**. The tower piece, begun in 1401, gutted in 1695 and restored in 1840–1902, so most sculpture is 19th-century ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125)).
   - Maps: [Google Maps: Hôtel de Ville, Grand-Place 8, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+Ville,+Grand-Place+8,+Bruxelles)
-  - Commons: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories)
+  - Commons: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories; 2 dated before 1946, the latest 1943) · [Commons: History of the Brussels town hall](https://commons.wikimedia.org/wiki/Category:History_of_the_Brussels_town_hall) (subcategory, 94 files, old views by its title)
   - Images: [Google Images: Brabantine Gothic Hôtel de Ville Bruxelles](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+H%C3%B4tel+de+Ville+Bruxelles)
 - **Belfort and Halle, Markt, Bruges (West Flanders)**. The flat-topped belfry over its courtyard hall, with an octagon of 1483–87 ([Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges)).
   - Maps: [Google Maps: Belfort, Markt, Brugge](https://www.google.com/maps/search/?api=1&query=Belfort,+Markt,+Brugge)
-  - Commons: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories)
+  - Commons: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories; 1 dated before 1946, the latest 1945) · [Commons: Historical images of the Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Brugge) (subcategory, 13 files, old views by its title)
   - Images: [Google Images: Brabantine Gothic belfry Brugge](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+belfry+Brugge)
 - **Belfort and Lakenhalle, Ghent (East Flanders)**. The belfry, begun under master mason Jan van Haelst from 1313, with its cloth hall, all pre-war fabric ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)).
   - Maps: [Google Maps: Belfort van Gent, Gent](https://www.google.com/maps/search/?api=1&query=Belfort+van+Gent,+Gent)
-  - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories)
+  - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories; 2 dated before 1946, the latest 1890) · [Commons: Historical images of the Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Ghent) (subcategory, 8 files, old views by its title)
   - Images: [Google Images: Brabantine Gothic belfry Gent](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+belfry+Gent)
 
 #### 12. Nano Banana 3 prompt
@@ -1229,15 +1230,15 @@ The *trapgevelhuis* is named for its *trapgevel* (stepped gable); its fronts car
 
 - **Gildehuis van de Schoenmakers, Steenstraat 40, Bruges (West Flanders)**. Shoemakers' guild house of 1527–28; original fabric, restored in 1892–93 and 1981–85 ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
   - Maps: [Google Maps: Steenstraat 40, Brugge](https://www.google.com/maps/search/?api=1&query=Steenstraat+40,+Brugge)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Steenstraat 40 Brugge".
+  - Commons: [Commons: Steenstraat 40 (Brugge)](https://commons.wikimedia.org/wiki/Category:Steenstraat_40_%28Brugge%29) (category, 7 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Flemish stepped gable Steenstraat 40 Brugge](https://www.google.com/search?tbm=isch&q=Flemish+stepped+gable+Steenstraat+40+Brugge)
 - **Boterstraat, Ieper (West Flanders)**. A street rebuilt in 1920–25 with copies and free reminiscences of its lost gables ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
   - Maps: [Google Maps: Boterstraat, Ieper](https://www.google.com/maps/search/?api=1&query=Boterstraat,+Ieper)
-  - Commons: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory)
+  - Commons: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory; none dated before 1946)
   - Images: [Google Images: wederopbouwstijl Boterstraat Ieper](https://www.google.com/search?tbm=isch&q=wederopbouwstijl+Boterstraat+Ieper)
 - **Drakenhoflaan 80, Deurne, Antwerp (Antwerp)**. A Neo-Flemish Renaissance single house of 1925 by NV "Bouwkunst", its stepped gable beside a cornice front ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)).
   - Maps: [Google Maps: Drakenhoflaan 80, Deurne, Antwerpen](https://www.google.com/maps/search/?api=1&query=Drakenhoflaan+80,+Deurne,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Drakenhoflaan Deurne".
+  - Commons: [Commons: Drakenhoflaan (Deurne)](https://commons.wikimedia.org/wiki/Category:Drakenhoflaan_%28Deurne%29) (category, 7 files and 2 subcategories; none dated before 1946) (the street, not this house; pick photographs from before 1945)
   - Images: [Google Images: neo-Vlaamse renaissance Drakenhoflaan Deurne](https://www.google.com/search?tbm=isch&q=neo-Vlaamse+renaissance+Drakenhoflaan+Deurne)
 
 #### 12. Nano Banana 3 prompt
@@ -1340,15 +1341,15 @@ The Brussels Baroque guildhouse is the *maison de corporation* (French) or *gild
 
 - **Le Cornet, Grand-Place 6, Brussels (Brussels-Capital Region)**. The boatmen's ship-stern gable, by Pastorana in 1697–1704, restored in 1885–1902 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
   - Maps: [Google Maps: Le Cornet, Grand-Place 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=Le+Cornet,+Grand-Place+6,+Bruxelles)
-  - Commons: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories)
+  - Commons: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories; 6 dated before 1946, the latest 1900)
   - Images: [Google Images: Grand-Place guildhouse Le Cornet Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+guildhouse+Le+Cornet+Bruxelles)
 - **Le Cygne, Grand-Place 9, Brussels (Brussels-Capital Region)**. A Louis XIV front rebuilt after 1695, possibly by Cornelis van Nerven (attribution uncertain), altered in 1720 and restored by Samyn in 1903–04 ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
   - Maps: [Google Maps: Le Cygne, Grand-Place 9, Bruxelles](https://www.google.com/maps/search/?api=1&query=Le+Cygne,+Grand-Place+9,+Bruxelles)
-  - Commons: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories)
+  - Commons: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories; 3 dated before 1946, the latest 1875)
   - Images: [Google Images: Grand-Place guildhouse Le Cygne Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+guildhouse+Le+Cygne+Bruxelles)
 - **House of the Dukes of Brabant, Grand-Place 13–19, Brussels (Brussels-Capital Region)**. One palace front over seven houses by De Bruyn, 1696–98, its restoration completed in 1892 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
   - Maps: [Google Maps: Maison des Ducs de Brabant, Grand-Place, Bruxelles](https://www.google.com/maps/search/?api=1&query=Maison+des+Ducs+de+Brabant,+Grand-Place,+Bruxelles)
-  - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views, dates not checked)
+  - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views; 57 dated before 1946, the latest 1945)
   - Images: [Google Images: Grand-Place Maison des Ducs de Brabant Bruxelles](https://www.google.com/search?tbm=isch&q=Grand-Place+Maison+des+Ducs+de+Brabant+Bruxelles)
 
 #### 12. Nano Banana 3 prompt
@@ -1448,15 +1449,15 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 - **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
   - Maps: [Google Maps: Avenue Jules de Trooz 12, Woluwe-Saint-Pierre](https://www.google.com/maps/search/?api=1&query=Avenue+Jules+de+Trooz+12,+Woluwe-Saint-Pierre)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Avenue Jules de Trooz".
+  - Commons: none found: no Commons category for this place turned up in a search for "Avenue Jules de Trooz" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: maison bourgeoise bel-étage Avenue Jules de Trooz Woluwe-Saint-Pierre](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+bel-%C3%A9tage+Avenue+Jules+de+Trooz+Woluwe-Saint-Pierre)
 - **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
   - Maps: [Google Maps: Rue Jenneval 15, Bruxelles](https://www.google.com/maps/search/?api=1&query=Rue+Jenneval+15,+Bruxelles)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Jenneval".
+  - Commons: none found: no Commons category for this place turned up in a search for "Rue Jenneval" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: maison bourgeoise Rue Jenneval Bruxelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Jenneval+Bruxelles)
 - **Rue Faider, Ixelles (Brussels-Capital Region)**. A street of *maisons bourgeoises* built in 1885–1900 in the Tenbosch quarter ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
   - Maps: [Google Maps: Rue Faider, Ixelles](https://www.google.com/maps/search/?api=1&query=Rue+Faider,+Ixelles)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Faider Ixelles".
+  - Commons: [Commons: Rue Faider/Faiderstraat](https://commons.wikimedia.org/wiki/Category:Rue_Faider/Faiderstraat) (category, 2 files and 2 subcategories; 1 dated before 1946, the latest 1895) (pick photographs from before 1945)
   - Images: [Google Images: maison bourgeoise Rue Faider Ixelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Faider+Ixelles)
 
 #### 12. Nano Banana 3 prompt
@@ -1557,19 +1558,19 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 - **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
   - Maps: [Google Maps: Hôtel Tassel, Rue Paul-Émile Janson 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Tassel,+Rue+Paul-%C3%89mile+Janson+6,+Bruxelles)
-  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files)
+  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files; none dated before 1946)
   - Images: [Google Images: Art Nouveau Hôtel Tassel Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+H%C3%B4tel+Tassel+Bruxelles)
 - **Saint-Cyr House, Square Ambiorix 11, Brussels (Brussels-Capital Region)**. Strauven, 1901–03: the 4 m polychrome-brick front heavy with iron; survived and was restored by 2013 ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
   - Maps: [Google Maps: Maison Saint-Cyr, Square Ambiorix 11, Bruxelles](https://www.google.com/maps/search/?api=1&query=Maison+Saint-Cyr,+Square+Ambiorix+11,+Bruxelles)
-  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files)
+  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files; none dated before 1946)
   - Images: [Google Images: Art Nouveau Maison Saint-Cyr Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Saint-Cyr+Bruxelles)
 - **Hankar House, Rue Defacqz 71, Saint-Gilles (Brussels-Capital Region)**. Hankar's own house of 1893, with its box bay and eaves frieze ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
   - Maps: [Google Maps: Maison Hankar, Rue Defacqz 71, Saint-Gilles](https://www.google.com/maps/search/?api=1&query=Maison+Hankar,+Rue+Defacqz+71,+Saint-Gilles)
-  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files)
+  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files; none dated before 1946)
   - Images: [Google Images: Art Nouveau Maison Hankar Saint-Gilles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Maison+Hankar+Saint-Gilles)
 - **Cauchie House, Rue des Francs 5, Etterbeek (Brussels-Capital Region)**. Paul Cauchie's house-studio of 1905, the sgraffito showcase ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
   - Maps: [Google Maps: Maison Cauchie, Rue des Francs 5, Etterbeek](https://www.google.com/maps/search/?api=1&query=Maison+Cauchie,+Rue+des+Francs+5,+Etterbeek)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Cauchie".
+  - Commons: [Commons: Maison Cauchie](https://commons.wikimedia.org/wiki/Category:Maison_Cauchie) (category, 74 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Art Nouveau sgraffito Maison Cauchie Etterbeek](https://www.google.com/search?tbm=isch&q=Art+Nouveau+sgraffito+Maison+Cauchie+Etterbeek)
 
 #### 12. Nano Banana 3 prompt
@@ -1668,15 +1669,15 @@ The Belgian-coast villa is called *Anglo-Normandische stijl* (Anglo-Norman style
 
 - **Villa Ma Normandie, Koninklijke Baan 9, De Haan (West Flanders)**. Probably of the 1920s: the Anglo-Norman dune house with angled bays, a terrace gateway and a garage in the dune ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
   - Maps: [Google Maps: Koninklijke Baan 9, De Haan](https://www.google.com/maps/search/?api=1&query=Koninklijke+Baan+9,+De+Haan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Ma Normandie De Haan".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Ma Normandie De Haan" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Anglo-Normandische villa Ma Normandie De Haan](https://www.google.com/search?tbm=isch&q=Anglo-Normandische+villa+Ma+Normandie+De+Haan)
 - **Villa La Bonne Auberge, Maria-Hendrikalaan 10, De Haan (West Flanders)**. Inside the protected Concessie, with an overhanging bent saddle roof on modillions ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
   - Maps: [Google Maps: Maria-Hendrikalaan 10, De Haan](https://www.google.com/maps/search/?api=1&query=Maria-Hendrikalaan+10,+De+Haan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Concessie De Haan".
+  - Commons: [Commons: De Haan Concessie](https://commons.wikimedia.org/wiki/Category:De_Haan_Concessie) (category, 15 files and 9 subcategories; none dated before 1946) (the Concessie villa quarter, not this villa; pick photographs from before 1945)
   - Images: [Google Images: cottagestijl villa Concessie De Haan](https://www.google.com/search?tbm=isch&q=cottagestijl+villa+Concessie+De+Haan)
 - **Villa Beaumesnil, Zoutelaan 126, Knokke-Heist (West Flanders)**. Vervalcke's half-timbered villa of 1933 at Het Zoute; the garage and caretaker's house of 1985 are post-war additions ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
   - Maps: [Google Maps: Zoutelaan 126, Knokke-Heist](https://www.google.com/maps/search/?api=1&query=Zoutelaan+126,+Knokke-Heist)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zoutelaan Knokke".
+  - Commons: [Commons: Zoutelaan (Knokke-Heist)](https://commons.wikimedia.org/wiki/Category:Zoutelaan_%28Knokke-Heist%29) (category, 5 files and 1 subcategory; none dated before 1946) (the street, not this villa; pick photographs from before 1945)
   - Images: [Google Images: Normandische stijl villa Het Zoute Knokke](https://www.google.com/search?tbm=isch&q=Normandische+stijl+villa+Het+Zoute+Knokke)
 
 #### 12. Nano Banana 3 prompt
@@ -1768,15 +1769,15 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
 
 - **Jan Van Rijswijcklaan 1–3 and Karel Oomsstraat 2–2A, Antwerp (Antwerp)**. Dens designed the corner block in 1928, and a second permit added the pseudo-mansard during building, late that year ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
   - Maps: [Google Maps: Jan Van Rijswijcklaan 1, Antwerpen](https://www.google.com/maps/search/?api=1&query=Jan+Van+Rijswijcklaan+1,+Antwerpen)
-  - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; not checked for this block)
+  - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; none dated before 1946; not checked for this block)
   - Images: [Google Images: art deco Jan Van Rijswijcklaan 1 Antwerpen](https://www.google.com/search?tbm=isch&q=art+deco+Jan+Van+Rijswijcklaan+1+Antwerpen)
 - **Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles (Brussels-Capital Region)**. Peeters's tower, protected on 14 July 2005, is dated 1938–39 by Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 1937 by the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
   - Maps: [Google Maps: Boulevard Général Jacques 20, Ixelles](https://www.google.com/maps/search/?api=1&query=Boulevard+G%C3%A9n%C3%A9ral+Jacques+20,+Ixelles)
-  - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
+  - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; none dated before 1946; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
   - Images: [Google Images: Résidence de la Cambre art deco Ixelles](https://www.google.com/search?tbm=isch&q=R%C3%A9sidence+de+la+Cambre+art+deco+Ixelles)
 - **Palais de la Folle Chanson, Rond-point de l'Étoile, Ixelles (Brussels-Capital Region)**. Antoine Courtens's block of 1928 ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
   - Maps: [Google Maps: Palais de la Folle Chanson, Ixelles](https://www.google.com/maps/search/?api=1&query=Palais+de+la+Folle+Chanson,+Ixelles)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Palais de la Folle Chanson".
+  - Commons: [Commons: Palais de la Folle Chanson](https://commons.wikimedia.org/wiki/Category:Palais_de_la_Folle_Chanson) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: art deco Palais de la Folle Chanson Ixelles](https://www.google.com/search?tbm=isch&q=art+deco+Palais+de+la+Folle+Chanson+Ixelles)
 
 #### 12. Nano Banana 3 prompt
@@ -1870,19 +1871,19 @@ The Flemish inventory calls these buildings *magazijnen* (warehouses) and *loods
 
 - **Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerp (Antwerp)**. Protected since 2001; openings were later broken through under iron I-beams, and in 2011 the roof and interior were dismantled behind shored-up façades ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
   - Maps: [Google Maps: Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerpen](https://www.google.com/maps/search/?api=1&query=Magazijnen+Montevideo,+Kattendijkdok-Westkaai,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijnen Montevideo".
+  - Commons: [Commons: Magazijnen Montevideo](https://commons.wikimedia.org/wiki/Category:Magazijnen_Montevideo) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: zaagdak Magazijnen Montevideo Antwerpen](https://www.google.com/search?tbm=isch&q=zaagdak+Magazijnen+Montevideo+Antwerpen)
 - **Magazijn Godfried, Godefriduskaai 36, Antwerp (Antwerp)**. Protected since 1994; the roof storey added in its conversion of 2000 should be left off a pre-1940 model ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
   - Maps: [Google Maps: Godefriduskaai 36, Antwerpen](https://www.google.com/maps/search/?api=1&query=Godefriduskaai+36,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijn Godfried".
+  - Commons: [Commons: Magazijn Godfried (Antwerp)](https://commons.wikimedia.org/wiki/Category:Magazijn_Godfried_%28Antwerp%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Magazijn Godfried Godefriduskaai Antwerpen](https://www.google.com/search?tbm=isch&q=Magazijn+Godfried+Godefriduskaai+Antwerpen)
 - **Red Star Line buildings, Rijnkaai 12, 14 and 15A and Montevideostraat 3, Antwerp (Antwerp)**. Shed, customs store and 1920s hall side by side, restored towards their 1922 state from 2005 and opened as a museum on 27 September 2013 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
   - Maps: [Google Maps: Montevideostraat 3, Antwerpen](https://www.google.com/maps/search/?api=1&query=Montevideostraat+3,+Antwerpen)
-  - Commons: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files)
+  - Commons: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files; none dated before 1946)
   - Images: [Google Images: Red Star Line magazijnen Rijnkaai Antwerpen](https://www.google.com/search?tbm=isch&q=Red+Star+Line+magazijnen+Rijnkaai+Antwerpen)
 - **Marnixstraat 30, Antwerp (Antwerp)**. A narrow gable warehouse in anchored brick, with timber only in the cornice, canopy, shutters and windows ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)).
   - Maps: [Google Maps: Marnixstraat 30, Antwerpen](https://www.google.com/maps/search/?api=1&query=Marnixstraat+30,+Antwerpen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Marnixstraat (Antwerpen)".
+  - Commons: none found: no Commons category for this place turned up in a search for "Marnixstraat (Antwerpen)" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: pakhuis Marnixstraat 30 Antwerpen](https://www.google.com/search?tbm=isch&q=pakhuis+Marnixstraat+30+Antwerpen)
 
 #### 12. Nano Banana 3 prompt
@@ -2003,19 +2004,19 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
 
 - **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Chemin de la Corniche, Luxembourg](https://www.google.com/maps/search/?api=1&query=Chemin+de+la+Corniche,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chemin de la Corniche".
+  - Commons: [Commons: Chemin de la Corniche](https://commons.wikimedia.org/wiki/Category:Chemin_de_la_Corniche) (category, 34 files and 1 subcategory; 1 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: [Google Images: Luxembourg old quarters Chemin de la Corniche](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Chemin+de+la+Corniche)
 - **21 rue Munster, Grund, Luxembourg City (Luxembourg)**. A historic house on the Alzette, restored by the City for social rent; its date is not given and its front is newly restored, so check it before use ([Paperjam](https://paperjam.lu/article/trois-maisons-historiques-rest)).
   - Maps: [Google Maps: 21 rue Munster, Luxembourg](https://www.google.com/maps/search/?api=1&query=21+rue+Munster,+Luxembourg)
-  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; not specific to this house)
+  - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; 22 dated before 1946, the latest 1939; not specific to this house)
   - Images: [Google Images: Luxembourg old quarters rue Munster Grund](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+rue+Munster+Grund)
 - **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Casemates du Bock, Montée de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Casemates+du+Bock,+Mont%C3%A9e+de+Clausen,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bock casemates".
+  - Commons: [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
   - Images: [Google Images: Luxembourg fortress Bock casemates Castle Bridge](https://www.google.com/search?tbm=isch&q=Luxembourg+fortress+Bock+casemates+Castle+Bridge)
 - **Grand Ducal Palace, Luxembourg City (Luxembourg)**. The palace in the upper town was restored in 1991–96, so its fronts are a post-war restoration, and the page opened describes no façade ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
   - Maps: [Google Maps: Grand Ducal Palace, Luxembourg](https://www.google.com/maps/search/?api=1&query=Grand+Ducal+Palace,+Luxembourg)
-  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories)
+  - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories; 6 dated before 1946, the latest 1924)
   - Images: [Google Images: Luxembourg old quarters Grand Ducal Palace](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Grand+Ducal+Palace)
 
 #### 12. Nano Banana 3 prompt
@@ -2115,11 +2116,11 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
 
 - **Spuerkeess building, Place de Metz, Luxembourg City (Luxembourg)**. The State Savings Bank, its plans approved on 16 March 1910 and in use from 15 November 1913; no rebuilding is recorded ([Uni Saarland: Sparkasse](https://www.memotransfront.uni-saarland.de/pdf/sparkasse_luxemburg.pdf)).
   - Maps: [Google Maps: Spuerkeess, Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=Spuerkeess,+Place+de+Metz,+Luxembourg)
-  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details)
+  - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory; none dated before 1946) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details; none dated before 1946)
   - Images: [Google Images: Belle Époque Luxembourg Spuerkeess Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Spuerkeess+Place+de+Metz)
 - **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
   - Maps: [Google Maps: 2 Place de Metz, Luxembourg](https://www.google.com/maps/search/?api=1&query=2+Place+de+Metz,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Place de Metz Luxembourg".
+  - Commons: [Commons: Place de Metz](https://commons.wikimedia.org/wiki/Category:Place_de_Metz) (category, 20 files and 5 subcategories; none dated before 1946) (the square, not this building; pick photographs from before 1945)
   - Images: [Google Images: Belle Époque Luxembourg railway administration Place de Metz](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+railway+administration+Place+de+Metz)
 - **Former ARBED headquarters, Avenue de la Liberté, Luxembourg City (Luxembourg)**. The steel company's palace, listed as a national monument on 4 April 2013, bought by the BCEE in 2014 and reopened in July 2016; its house number is not given on the pages opened ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
   - Maps: [Google Maps: ARBED building, Avenue de la Liberté, Luxembourg](https://www.google.com/maps/search/?api=1&query=ARBED+building,+Avenue+de+la+Libert%C3%A9,+Luxembourg)
@@ -2127,7 +2128,7 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Images: [Google Images: Belle Époque Luxembourg ARBED building](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+ARBED+building)
 - **Hotel Molitor, Luxembourg City (Luxembourg)**. The corner-dome hotel; whether the dome's superstructure survived the post-war renovations is not documented, and its relayed house number, 28, is shared with Konditorei Weber and probably wrong ([Uni Saarland: Plateau Bourbon](https://www.memotransfront.uni-saarland.de/pdf/plateau_bourbon.pdf)).
   - Maps: [Google Maps: Hotel Molitor, Luxembourg](https://www.google.com/maps/search/?api=1&query=Hotel+Molitor,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Molitor Luxembourg".
+  - Commons: none found: no Commons category for this place turned up in a search for "Hotel Molitor Luxembourg" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Belle Époque Luxembourg Hotel Molitor](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Luxembourg+Hotel+Molitor)
 
 #### 12. Nano Banana 3 prompt
@@ -2222,15 +2223,15 @@ Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adol
 
 - **Pont Adolphe, Pétrusse valley, Luxembourg City (Luxembourg)**. Séjourné's bridge stands; for the 1930s model the 1903 deck, because it was widened in 1961–62, resurfaced with raised footways in 1976, strengthened with 258 prestressed steel bars in 2003–04 and given a hung cycle deck 154 m long and 4 m wide in 2014–17 ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Wikipedia: Adolphe Bridge](https://en.wikipedia.org/wiki/Adolphe_Bridge)).
   - Maps: [Google Maps: Pont Adolphe, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pont+Adolphe,+Luxembourg)
-  - Commons: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
+  - Commons: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; 1 dated before 1946, the latest 1905; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
   - Images: [Google Images: stone arch bridge Pont Adolphe Luxembourg](https://www.google.com/search?tbm=isch&q=stone+arch+bridge+Pont+Adolphe+Luxembourg)
 - **Passerelle, from the Avenue de la Gare to the Boulevard Franklin D. Roosevelt, Luxembourg City (Luxembourg)**. The long multi-arch viaduct, standing; it received "major improvements" in 2018 that are not described ([Wikipedia: Passerelle](https://en.wikipedia.org/wiki/Passerelle_(Luxembourg))).
   - Maps: [Google Maps: Passerelle, Avenue de la Gare, Luxembourg](https://www.google.com/maps/search/?api=1&query=Passerelle,+Avenue+de+la+Gare,+Luxembourg)
-  - Commons: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory)
+  - Commons: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory; 14 dated before 1946, the latest 1921)
   - Images: [Google Images: stone viaduct Passerelle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+viaduct+Passerelle+Luxembourg)
 - **Pulvermühle viaduct, Alzette valley, Luxembourg City (Luxembourg)**. The railway form of the type; since 2009–15 a concrete-and-steel twin stands beside it on the north-east side and must be left out ([AFGC: Pulvermühle](https://afgc.asso.fr/app/uploads/2014/06/05-Viaduc-Pulvermhule-Luxembourg.pdf)).
   - Maps: [Google Maps: Pulvermühle viaduct, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pulverm%C3%BChle+viaduct,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pulvermühle viaduct".
+  - Commons: none found: no Commons category for this place turned up in a search for "Pulvermühle viaduct" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stone railway viaduct Pulvermühle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+railway+viaduct+Pulverm%C3%BChle+Luxembourg)
 
 #### 12. Nano Banana 3 prompt
@@ -2346,15 +2347,15 @@ The style runs from 1610 to 1661, with Paris and Amiens among its places, and it
 
 - **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
   - Maps: [Google Maps: Place des Vosges, Paris](https://www.google.com/maps/search/?api=1&query=Place+des+Vosges,+Paris)
-  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 237 files and 11 subcategories; parent categories include Louis XIII style and Brick buildings in Paris)
+  - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 238 files and 11 subcategories; 6 dated before 1946, the latest 1934; parent categories include Louis XIII style and Brick buildings in Paris) · [Commons: Historical images of Place des Vosges](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Place_des_Vosges) (subcategory, 50 files, old views by its title)
   - Images: [Google Images: brique et pierre Place des Vosges Paris](https://www.google.com/search?tbm=isch&q=brique+et+pierre+Place+des+Vosges+Paris)
 - **4–6 rue Murillo, Paris (Île-de-France)**. A néo-Louis XIII block in stone and red brick by Auguste Tronquois, 1869, three storeys over a ground floor; the street article records no rebuilding ([Rue Murillo](https://fr.wikipedia.org/wiki/Rue_Murillo)).
   - Maps: [Google Maps: 4 rue Murillo, Paris](https://www.google.com/maps/search/?api=1&query=4+rue+Murillo,+Paris)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Murillo Paris".
+  - Commons: [Commons: Rue Murillo (Paris)](https://commons.wikimedia.org/wiki/Category:Rue_Murillo_%28Paris%29) (category, 23 files and 6 subcategories; 2 dated before 1946, the latest 1932) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: néo-Louis XIII rue Murillo Paris](https://www.google.com/search?tbm=isch&q=n%C3%A9o-Louis+XIII+rue+Murillo+Paris)
 - **Maison des associations, 100 rue de Lille, Tourcoing (Nord)**. Jean-Baptiste Maillard's mansion of 1903 for a textile manufacturer, in cut stone and brick under slate; it survives as the Maison des associations ([POP IA59001950](https://pop.culture.gouv.fr/notice/merimee/IA59001950)).
   - Maps: [Google Maps: 100 rue de Lille, Tourcoing](https://www.google.com/maps/search/?api=1&query=100+rue+de+Lille,+Tourcoing)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "100 rue de Lille Tourcoing".
+  - Commons: none found: no Commons category for this place turned up in a search for "100 rue de Lille Tourcoing" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: brique et pierre 100 rue de Lille Tourcoing](https://www.google.com/search?tbm=isch&q=brique+et+pierre+100+rue+de+Lille+Tourcoing)
 
 #### 12. Nano Banana 3 prompt
@@ -2458,7 +2459,7 @@ Upper Normandy (Rouen) and Lower Normandy, above all the Pays d'Auge; framing is
   - Images: [Google Images: maison à pans de bois rue du Gros-Horloge Rouen](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+rue+du+Gros-Horloge+Rouen)
 - **Manoir Desmares, 5 and 7 rue Aristide-Briand, Lisieux (Normandy)**. Late 15th century, jettied with an upper gallery, listed in 2003 as one of the rare Lisieux timber houses left after the 1944 destruction ([POP PA14000035](https://pop.culture.gouv.fr/notice/merimee/PA14000035)).
   - Maps: [Google Maps: Manoir Desmares, 5 rue Aristide-Briand, Lisieux](https://www.google.com/maps/search/?api=1&query=Manoir+Desmares,+5+rue+Aristide-Briand,+Lisieux)
-  - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; style not checked)
+  - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; none dated before 1946; style not checked)
   - Images: [Google Images: maison à pans de bois Manoir Desmares Lisieux](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+Manoir+Desmares+Lisieux)
 
 #### 12. Nano Banana 3 prompt
@@ -2563,11 +2564,11 @@ Bouches-du-Rhône, Vaucluse and the Var, on the evidence of their heritage fiche
 
 - **Central street to the church of Saint-Michel, Roussillon (Vaucluse, Provence)**. A perched village in ochre country, its winding main street lined with galleries, shops and 17th- and 18th-century houses ([Roussillon](https://fr.wikipedia.org/wiki/Roussillon_(Vaucluse))); the page does not describe the fronts house by house.
   - Maps: [Google Maps: Église Saint-Michel, Roussillon, Vaucluse](https://www.google.com/maps/search/?api=1&query=%C3%89glise+Saint-Michel,+Roussillon,+Vaucluse)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Roussillon Vaucluse".
+  - Commons: [Commons: Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:Roussillon_%28Vaucluse%29) (category, 60 files and 13 subcategories; none dated before 1946) · [Commons: Postcards of Roussillon](https://commons.wikimedia.org/wiki/Category:Postcards_of_Roussillon) (subcategory, 3 files, old views by its title) · [Commons: Église de Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:%C3%89glise_de_Roussillon_%28Vaucluse%29) (category, 23 files and 1 subcategory; 1 dated before 1946, the latest 1920) (the village and its church; pick photographs from before 1945)
   - Images: [Google Images: Provençal village house Roussillon Vaucluse](https://www.google.com/search?tbm=isch&q=Proven%C3%A7al+village+house+Roussillon+Vaucluse)
 - **Village core, Soleilhas (Alpes-de-Haute-Provence, Provence)**. All 156 houses counted by the regional Inventaire: three or four levels on one-axis fronts, single-pitch canal-tile roofs and one- or two-row *génoises*; many roofs and renders were changed after the mid-20th century, so draw the older tile and lime finish ([POP IA04000252](https://pop.culture.gouv.fr/notice/merimee/IA04000252)).
   - Maps: [Google Maps: Soleilhas, Alpes-de-Haute-Provence](https://www.google.com/maps/search/?api=1&query=Soleilhas,+Alpes-de-Haute-Provence)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Soleilhas".
+  - Commons: [Commons: Soleilhas](https://commons.wikimedia.org/wiki/Category:Soleilhas) (category, 5 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison de village Soleilhas](https://www.google.com/search?tbm=isch&q=maison+de+village+Soleilhas)
 
 #### 12. Nano Banana 3 prompt
@@ -2666,11 +2667,11 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 
 - **106 boulevard Haussmann, Paris (Île-de-France)**. A boulevard block with a dressed-stone front over 80 m long and a roof of zinc, slate and copper; the interior is now offices and the build date is not given ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
   - Maps: [Google Maps: 106 boulevard Haussmann, Paris](https://www.google.com/maps/search/?api=1&query=106+boulevard+Haussmann,+Paris)
-  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files)
+  - Commons: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files; 1 dated before 1946, the latest 1900)
   - Images: [Google Images: immeuble haussmannien boulevard Haussmann Paris](https://www.google.com/search?tbm=isch&q=immeuble+haussmannien+boulevard+Haussmann+Paris)
 - **Immeuble Félix Potin, 140bis rue de Rennes, Paris (Île-de-France)**. Paul Auscher's ten-storey reinforced-concrete corner block of 1904, with a turret and open campanile and Art Nouveau ground-floor arcades; façades and roofs inscribed as a monument on 15 January 1975 ([POP PA00088620](https://pop.culture.gouv.fr/notice/merimee/PA00088620)).
   - Maps: [Google Maps: 140 bis rue de Rennes, Paris](https://www.google.com/maps/search/?api=1&query=140+bis+rue+de+Rennes,+Paris)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Félix Potin rue de Rennes".
+  - Commons: [Commons: Immeuble Félix Potin](https://commons.wikimedia.org/wiki/Category:Immeuble_F%C3%A9lix_Potin) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: immeuble post-haussmannien Félix Potin rue de Rennes Paris](https://www.google.com/search?tbm=isch&q=immeuble+post-haussmannien+F%C3%A9lix+Potin+rue+de+Rennes+Paris)
 
 #### 12. Nano Banana 3 prompt
@@ -2784,11 +2785,11 @@ The Paris suburbs: Saint-Maur-des-Fossés (Val-de-Marne) has a façade charter f
 
 - **Maison "la Houblonnière", 32 rue Maurice-Berteaux, Andrésy (Île-de-France)**. A house of the first quarter of the 20th century in brick, millstone and rubble with brick quoins, a mechanical-tile gable roof, ceramic decor and wide iron balustrades ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)).
   - Maps: [Google Maps: 32 rue Maurice-Berteaux, Andrésy](https://www.google.com/maps/search/?api=1&query=32+rue+Maurice-Berteaux,+Andr%C3%A9sy)
-  - Commons: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; this house not checked)
+  - Commons: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; 1 dated before 1946, the latest 1923; this house not checked)
   - Images: [Google Images: maison meulière Andrésy rue Maurice-Berteaux](https://www.google.com/search?tbm=isch&q=maison+meuli%C3%A8re+Andr%C3%A9sy+rue+Maurice-Berteaux)
 - **Maison, 41 rue Félix-Faure, Enghien-les-Bains (Île-de-France)**. A brick and millstone house of the first quarter of the 20th century with basement, one storey and attic, a thistle frieze, gable cabochons and an outside stair, inside a protected heritage zone (ZPPAUP) ([POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)).
   - Maps: [Google Maps: 41 rue Félix-Faure, Enghien-les-Bains](https://www.google.com/maps/search/?api=1&query=41+rue+F%C3%A9lix-Faure,+Enghien-les-Bains)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "41 rue Félix-Faure Enghien-les-Bains".
+  - Commons: none found: no Commons category for this place turned up in a search for "41 rue Félix-Faure Enghien-les-Bains" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: pavillon meulière Enghien-les-Bains rue Félix-Faure](https://www.google.com/search?tbm=isch&q=pavillon+meuli%C3%A8re+Enghien-les-Bains+rue+F%C3%A9lix-Faure)
 
 #### 12. Nano Banana 3 prompt
@@ -2889,7 +2890,7 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
 
 - **Villa Majorelle, 1 rue Louis-Majorelle, Nancy (Lorraine)**. Henri Sauvage's villa of 1901–1902 ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)), its exterior restored in 1999, 2013 and 2016–2017 ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
   - Maps: [Google Maps: Villa Majorelle, 1 rue Louis-Majorelle, Nancy](https://www.google.com/maps/search/?api=1&query=Villa+Majorelle,+1+rue+Louis-Majorelle,+Nancy)
-  - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files)
+  - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files; none dated before 1946) · [Commons: History of the Villa Majorelle](https://commons.wikimedia.org/wiki/Category:History_of_the_Villa_Majorelle) (subcategory, 24 files, old views by its title)
   - Images: [Google Images: Art nouveau École de Nancy Villa Majorelle](https://www.google.com/search?tbm=isch&q=Art+nouveau+%C3%89cole+de+Nancy+Villa+Majorelle)
 - **Maison Huot, 92 quai Claude-le-Lorrain, Nancy (Lorraine)**. Émile André's town house of 1903–1904, with gables and a horseshoe arch in blue enamelled brick ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
   - Maps: [Google Maps: 92 quai Claude-le-Lorrain, Nancy](https://www.google.com/maps/search/?api=1&query=92+quai+Claude-le-Lorrain,+Nancy)
@@ -2897,7 +2898,7 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
   - Images: [Google Images: Art nouveau Maison Huot quai Claude-le-Lorrain Nancy](https://www.google.com/search?tbm=isch&q=Art+nouveau+Maison+Huot+quai+Claude-le-Lorrain+Nancy)
 - **Porte Dauphine Métro entrance, Paris (Île-de-France)**. An original Type B shelter on its original site ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)), restored by the RATP in 1999 ([Cercle Guimard](https://www.lecercleguimard.fr/HG/wp-content/uploads/2010/06/Guimard-repertoire-fonte-1ere-partie-1-6.pdf)). Flag: the Abbesses shelter was moved from the Hôtel de Ville in 1974, and Châtelet's is a 2000 recreation ([Guimard entrances](https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard)).
   - Maps: [Google Maps: Porte Dauphine métro station, Paris](https://www.google.com/maps/search/?api=1&query=Porte+Dauphine+m%C3%A9tro+station,+Paris)
-  - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files)
+  - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files; 7 dated before 1946, the latest 1902)
   - Images: [Google Images: Guimard édicule Porte Dauphine](https://www.google.com/search?tbm=isch&q=Guimard+%C3%A9dicule+Porte+Dauphine)
 
 #### 12. Nano Banana 3 prompt
@@ -2996,15 +2997,15 @@ Towns of the 1914–18 front in Marne, Aisne and Pas-de-Calais. Reims saw the st
 
 - **Ancien magasin "A la Maison Bleue", 22–28 place du Théâtre, Arras (Hauts-de-France)**. Georges Trassoudaine's six-bay corner store, built 1925–1931 in reinforced concrete painted off-white with blue and flesh-toned mouldings, under a slate mansard ([POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)).
   - Maps: [Google Maps: 22 place du Théâtre, Arras](https://www.google.com/maps/search/?api=1&query=22+place+du+Th%C3%A9%C3%A2tre,+Arras)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Bleue Arras place du Théâtre".
+  - Commons: none found: no Commons category for this place turned up in a search for "Maison Bleue Arras place du Théâtre" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Art déco Maison Bleue place du Théâtre Arras](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Maison+Bleue+place+du+Th%C3%A9%C3%A2tre+Arras)
 - **Immeuble de rapport, 13–15 rue Cérès, Reims (Grand Est)**. Max Sainsaulieu's corner rental block of 1923, at the rue Bertin, with enamelled decoration ([Reims PVAP](https://www.grandreims.fr/fileadmin/grandreims/MEDIA/Les_competences/Urbanisme/Reims/Reims_SPR_CV/RMS_PVAP_Reunion_publique_V2_red.pdf)).
   - Maps: [Google Maps: 13 rue Cérès, Reims](https://www.google.com/maps/search/?api=1&query=13+rue+C%C3%A9r%C3%A8s,+Reims)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "rue Cérès Reims Art déco".
+  - Commons: [Commons: Rue Cérès (Reims)](https://commons.wikimedia.org/wiki/Category:Rue_C%C3%A9r%C3%A8s_%28Reims%29) (category, 46 files and 5 subcategories; 16 dated before 1946, the latest 1919) (the street, not this building; pick photographs from before 1945)
   - Images: [Google Images: Art déco Reims rue Cérès Sainsaulieu](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+Reims+rue+C%C3%A9r%C3%A8s+Sainsaulieu)
 - **Central post office, rue de Lyon, Saint-Quentin (Hauts-de-France)**. René Delannoy's post office of 1929, with a mosaic in the entrance hall ([Saint-Quentin](https://fr.wikipedia.org/wiki/Saint-Quentin_(Aisne))).
   - Maps: [Google Maps: Poste centrale, rue de Lyon, Saint-Quentin](https://www.google.com/maps/search/?api=1&query=Poste+centrale,+rue+de+Lyon,+Saint-Quentin)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Poste Saint-Quentin rue de Lyon".
+  - Commons: none found: no Commons category for this place turned up in a search for "Poste Saint-Quentin rue de Lyon" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Art déco poste rue de Lyon Saint-Quentin](https://www.google.com/search?tbm=isch&q=Art+d%C3%A9co+poste+rue+de+Lyon+Saint-Quentin)
 
 #### 12. Nano Banana 3 prompt
@@ -3105,11 +3106,11 @@ Roubaix and Tourcoing (Nord). Motte-Bossut grew in campaigns from 1843 to 1922, 
 
 - **Ancienne filature Motte-Bossut, 78 boulevard du Général-Leclerc, Roubaix (Hauts-de-France)**. The type's model, its fabric mainly of 1862–1900, converted in 1989–1993 into the Archives nationales du monde du travail ([POP IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)).
   - Maps: [Google Maps: 78 boulevard du Général-Leclerc, Roubaix](https://www.google.com/maps/search/?api=1&query=78+boulevard+du+G%C3%A9n%C3%A9ral-Leclerc,+Roubaix)
-  - Commons: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
+  - Commons: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; 1 dated before 1946, the latest 1900; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
   - Images: [Google Images: château d'industrie filature Motte-Bossut Roubaix](https://www.google.com/search?tbm=isch&q=ch%C3%A2teau+d%27industrie+filature+Motte-Bossut+Roubaix)
 - **Ancien tissage Louis Lepoutre, 156 chaussée Pierre-Curie, Tourcoing (Hauts-de-France)**. Marcel Forest's weaving mill of 1921–23 at the corner of the rue Colbert, with its corner water tower; shed, lodge and wall listed in 2000 ([POP PA59000063](https://pop.culture.gouv.fr/notice/merimee/PA59000063)).
   - Maps: [Google Maps: 156 chaussée Pierre-Curie, Tourcoing](https://www.google.com/maps/search/?api=1&query=156+chauss%C3%A9e+Pierre-Curie,+Tourcoing)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "tissage Lepoutre Tourcoing".
+  - Commons: [Commons: Tissage Louis Lepoutre](https://commons.wikimedia.org/wiki/Category:Tissage_Louis_Lepoutre) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: tissage Lepoutre Tourcoing château d'eau](https://www.google.com/search?tbm=isch&q=tissage+Lepoutre+Tourcoing+ch%C3%A2teau+d%27eau)
 
 #### 12. Nano Banana 3 prompt
@@ -3261,19 +3262,19 @@ Christian IV may have designed Rosenborg himself (attribution uncertain) ([lex.d
 
 - **Jens Bangs Stenhus, Østerågade 9, Aalborg (North Jutland)**. A merchant's stone house of 1623–24 in brick with sandstone-framed openings, the most kit-sized example ([SLKS: Renæssance 2006](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarshefte/2006/renaissance06.pdf); [DAC: Renaissance](https://dac.dk/en/magazine/renaissance)); the sources mention no rebuilding.
   - Maps: [Google Maps: Jens Bangs Stenhus, Østerågade 9, Aalborg](https://www.google.com/maps/search/?api=1&query=Jens+Bangs+Stenhus,+%C3%98ster%C3%A5gade+9,+Aalborg)
-  - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files)
+  - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files; 5 dated before 1946, the latest 1909)
   - Images: [Google Images: Christian IV Renaissance Jens Bangs Stenhus Aalborg](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Jens+Bangs+Stenhus+Aalborg)
 - **Rosenborg, Kongens Have, Copenhagen (Capital Region)**. A summer house of 1606, given towers and bay windows in 1613–15 and an east stair tower in 1634 ([lex.dk: Rosenborg Slot](https://lex.dk/Rosenborg_Slot)); its present fabric could not be checked online.
   - Maps: [Google Maps: Rosenborg Slot, Copenhagen](https://www.google.com/maps/search/?api=1&query=Rosenborg+Slot,+Copenhagen)
-  - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files)
+  - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files; 6 dated before 1946, the latest 1922)
   - Images: [Google Images: Christian IV Renaissance Rosenborg Copenhagen](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Rosenborg+Copenhagen)
 - **Børsen, Slotsholmen, Copenhagen (Capital Region)**. Christian IV's exchange of 1619–40, re-faced in 1879–83, so its 1930s look is the re-faced one; it burned on 16 April 2024 and is being rebuilt to about 2029, so use photographs taken before the fire ([Wikipedia: Børsen](https://en.wikipedia.org/wiki/B%C3%B8rsen); [lex.dk: Børsen](https://lex.dk/B%C3%B8rsen)).
   - Maps: [Google Maps: Børsen, Slotsholmen, Copenhagen](https://www.google.com/maps/search/?api=1&query=B%C3%B8rsen,+Slotsholmen,+Copenhagen)
-  - Commons: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; check photo dates) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire)
+  - Commons: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; none dated before 1946) · [Commons: History of Børsen](https://commons.wikimedia.org/wiki/Category:History_of_B%C3%B8rsen) (subcategory, 28 files, old views by its title) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire; none dated before 1946)
   - Images: [Google Images: Christian IV Renaissance Børsen Copenhagen](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+B%C3%B8rsen+Copenhagen)
 - **Stavangergade 4 og 6, Østerbro, Copenhagen (Capital Region)**. A four-storey twin tenement of 1902 and 1907 by Philip Smidth, labelled *Rosenborgstil* ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)); its present state was not relayed.
   - Maps: [Google Maps: Stavangergade 4, Copenhagen](https://www.google.com/maps/search/?api=1&query=Stavangergade+4,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stavangergade".
+  - Commons: [Commons: Stavangergade](https://commons.wikimedia.org/wiki/Category:Stavangergade) (category, 6 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: Rosenborgstil Stavangergade Copenhagen](https://www.google.com/search?tbm=isch&q=Rosenborgstil+Stavangergade+Copenhagen)
 
 #### 12. Nano Banana 3 prompt
@@ -3374,15 +3375,15 @@ Anonymous town carpenters and masons; no builder's name was found online. Houses
 
 - **Vestergade 5, Ærøskøbing (Southern Denmark)**. A listed framed town house of 1778, "et af gadens ældste huse" (one of the street's oldest), in the best-kept one-storey town; Søndergade 33 (1811) nearby keeps three bays and its original *dannebrogsvinduer* ([Ærø Kommune: Bygningsregistrant Ærøskøbing](https://www.aeroekommune.dk/p/lokalplaner%20og%20planlaegning/Files_Lokalplaner-r-sk-bing_Bygningsregistrant-1-.pdf)).
   - Maps: [Google Maps: Vestergade 5, Ærøskøbing](https://www.google.com/maps/search/?api=1&query=Vestergade+5,+%C3%86r%C3%B8sk%C3%B8bing)
-  - Commons: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories)
+  - Commons: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories; 3 dated before 1946, the latest 1900)
   - Images: [Google Images: bindingsværk Vestergade Ærøskøbing](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Vestergade+%C3%86r%C3%B8sk%C3%B8bing)
 - **Weis' Stue, Torvet 2, Ribe (Southern Denmark)**. A framed house in a town whose framed houses date from the 1500s and 1600s and carry Ribe's own carved brackets ([SLKS: Renæssance 2006](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarshefte/2006/renaissance06.pdf); [SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); later alterations were not checked.
   - Maps: [Google Maps: Weis' Stue, Torvet 2, Ribe](https://www.google.com/maps/search/?api=1&query=Weis%27+Stue,+Torvet+2,+Ribe)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Weis' Stue Ribe".
+  - Commons: [Commons: Weis Stue](https://commons.wikimedia.org/wiki/Category:Weis_Stue) (category, 37 files and 1 subcategory; 8 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: bindingsværk Weis' Stue Ribe](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Weis%27+Stue+Ribe)
 - **Storegade 11, Aabenraa (Southern Denmark)**. Two-storey framing of about 1625–50 with large timbers, two short studs (*dokker*) under each rail and doubled diagonal braces in the gable; the town's 1600s framing often had a jettied upper storey on carved brackets ([Aabenraa Kommune: Stilblad G](https://www.aabenraa.dk/media/g3jj1olh/g-bindingsvaerk-og-bulkonstruktionpdf.pdf)).
   - Maps: [Google Maps: Storegade 11, Aabenraa](https://www.google.com/maps/search/?api=1&query=Storegade+11,+Aabenraa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Storegade 11 Aabenraa".
+  - Commons: none found: no Commons category for this place turned up in a search for "Storegade 11 Aabenraa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bindingsværk Storegade Aabenraa](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Storegade+Aabenraa)
 
 #### 12. Nano Banana 3 prompt
@@ -3486,19 +3487,19 @@ Johan Cornelius Krieger drew the generic post-1728 house designs, inspired by Ch
 
 - **Gråbrødretorv 1–9, Copenhagen (Capital Region)**. Among the best-preserved *ildebrandshuse*: five red houses, nos. 5 and 7 altered later, with a large yellow house at no. 11 that lost its gable dormer when it was raised ([lex.dk: ildebrandshus](https://lex.dk/ildebrandshus)).
   - Maps: [Google Maps: Gråbrødretorv, Copenhagen](https://www.google.com/maps/search/?api=1&query=Gr%C3%A5br%C3%B8dretorv,+Copenhagen)
-  - Commons: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories)
+  - Commons: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories; 3 dated before 1946, the latest 1904)
   - Images: [Google Images: ildebrandshus Gråbrødretorv Copenhagen](https://www.google.com/search?tbm=isch&q=ildebrandshus+Gr%C3%A5br%C3%B8dretorv+Copenhagen)
 - **Valkendorfsgade 36, Copenhagen (Capital Region)**. Eight bays, a gabled wall dormer and painted brick; its keystone is dated 1739, though the same page also says the building dates from 1838; raised in 1886, listed in 1918 and restored in 2018 ([Wikiwand: Valkendorfsgade 36](https://wikiwand.com/en/articles/Valkendorfsgade_36)).
   - Maps: [Google Maps: Valkendorfsgade 36, Copenhagen](https://www.google.com/maps/search/?api=1&query=Valkendorfsgade+36,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Valkendorfsgade 36".
+  - Commons: [Commons: Valkendorfsgade 36 (Copenhagen)](https://commons.wikimedia.org/wiki/Category:Valkendorfsgade_36_%28Copenhagen%29) (category, 13 files; 2 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: ildebrandshus Valkendorfsgade 36 Copenhagen](https://www.google.com/search?tbm=isch&q=ildebrandshus+Valkendorfsgade+36+Copenhagen)
 - **Rådhusstræde 7, Copenhagen (Capital Region)**. The post-1795 plastered corner house with a chamfer, built 1797–98 and listed in 1918 ([Wikiwand: Rådhusstræde 7](https://wikiwand.com/en/R%C3%A5dhusstr%C3%A6de_7)).
   - Maps: [Google Maps: Rådhusstræde 7, Copenhagen](https://www.google.com/maps/search/?api=1&query=R%C3%A5dhusstr%C3%A6de+7,+Copenhagen)
-  - Commons: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; style not checked)
+  - Commons: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; none dated before 1946; style not checked)
   - Images: [Google Images: classicist house Rådhusstræde 7 Copenhagen](https://www.google.com/search?tbm=isch&q=classicist+house+R%C3%A5dhusstr%C3%A6de+7+Copenhagen)
 - **Nyhavn 18, Copenhagen (Capital Region)**. A six-bay merchant's house of about 1770, raised to four storeys with a mansard roof in 1846; the recessed fifth floor with a glazed front is post-1959, so leave it out ([Wikipedia: Nyhavn 18](https://en.wikipedia.org/wiki/Nyhavn_18)).
   - Maps: [Google Maps: Nyhavn 18, Copenhagen](https://www.google.com/maps/search/?api=1&query=Nyhavn+18,+Copenhagen)
-  - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files)
+  - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files; 2 dated before 1946, the latest 1909) · [Commons: History of Nyhavn](https://commons.wikimedia.org/wiki/Category:History_of_Nyhavn) (subcategory, 40 files, old views by its title)
   - Images: [Google Images: Nyhavn merchant houses Copenhagen](https://www.google.com/search?tbm=isch&q=Nyhavn+merchant+houses+Copenhagen)
 
 #### 12. Nano Banana 3 prompt
@@ -3598,15 +3599,15 @@ Ulrik Plesner is Skagen's architect: the station (Banegården), the former Skage
 
 - **Michael and Anna Ancher's House, Markvej 2, Skagen (North Jutland)**. Bought in 1884; the family lived in the long, low wing facing the road, and Plesner added a studio in 1913–14 ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)). The studio wing belongs to the red period, so check which wing is limewashed.
   - Maps: [Google Maps: Anchers Hus, Markvej 2, Skagen](https://www.google.com/maps/search/?api=1&query=Anchers+Hus,+Markvej+2,+Skagen)
-  - Commons: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
+  - Commons: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; 1 dated before 1946, the latest 1915; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
   - Images: [Google Images: Skagen yellow house Anchers Hus Skagen](https://www.google.com/search?tbm=isch&q=Skagen+yellow+house+Anchers+Hus+Skagen)
 - **Østerbyvej and Østre Strandvej, Østerby, Skagen (North Jutland)**. Old fishing-quarter streets where yellow, black and red houses stand side by side ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)), in the preserved Østerby ([lex.dk: Skagen](https://lex.dk/Skagen)). The guide page is a weak source; verify each house's colour on site.
   - Maps: [Google Maps: Østerbyvej, Skagen](https://www.google.com/maps/search/?api=1&query=%C3%98sterbyvej,+Skagen)
-  - Commons: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories)
+  - Commons: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories; 1 dated before 1946, the latest 1913) · [Commons: Skagens Museums historiske fotografier](https://commons.wikimedia.org/wiki/Category:Skagens_Museums_historiske_fotografier) (subcategory, 78 files, old views by its title)
   - Images: [Google Images: Skagen yellow houses Østerby Skagen](https://www.google.com/search?tbm=isch&q=Skagen+yellow+houses+%C3%98sterby+Skagen)
 - **Skagen Kirke, Skagen (North Jutland)**. C.F. Hansen's church of 1841, rebuilt by Plesner in 1909–10 with a tall tower and painted yellow ([lex.dk: Skagen](https://lex.dk/Skagen)).
   - Maps: [Google Maps: Skagen Kirke, Skagen](https://www.google.com/maps/search/?api=1&query=Skagen+Kirke,+Skagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Skagen Kirke".
+  - Commons: [Commons: Skagen Kirke](https://commons.wikimedia.org/wiki/Category:Skagen_Kirke) (category, 18 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Skagen yellow Skagen Kirke](https://www.google.com/search?tbm=isch&q=Skagen+yellow+Skagen+Kirke)
 
 #### 12. Nano Banana 3 prompt
@@ -3700,19 +3701,19 @@ The Østerbro survey ties Eugen Jørgensen to Strandboulevarden 35, Philip Smidt
 
 - **Strandboulevarden 35, Østerbro, Copenhagen (Capital Region)**. A five-storey corner block of 1902 by Eugen Jørgensen with an octagonal corner tower, bay windows and black glazed tiles; the survey calls its idiom National Romantic (DK-6) ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Strandboulevarden 35, Copenhagen](https://www.google.com/maps/search/?api=1&query=Strandboulevarden+35,+Copenhagen)
-  - Commons: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; parent categories include Corner buildings in Østerbro)
+  - Commons: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; none dated before 1946; parent categories include Corner buildings in Østerbro)
   - Images: [Google Images: Copenhagen corner tower Strandboulevarden 35](https://www.google.com/search?tbm=isch&q=Copenhagen+corner+tower+Strandboulevarden+35)
 - **Trondhjemsgade 13/15, Østerbro, Copenhagen (Capital Region)**. A four-storey double corner building of 1907 with copper-clad dormers and frontispieces; architect not named ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Trondhjemsgade 13, Copenhagen](https://www.google.com/maps/search/?api=1&query=Trondhjemsgade+13,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Trondhjemsgade".
+  - Commons: [Commons: Trondhjemsgade](https://commons.wikimedia.org/wiki/Category:Trondhjemsgade) (category, 9 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: Copenhagen tenement Trondhjemsgade Østerbro](https://www.google.com/search?tbm=isch&q=Copenhagen+tenement+Trondhjemsgade+%C3%98sterbro)
 - **Sortedam Dossering 93A/95A, Østerbro, Copenhagen (Capital Region)**. A five-storey, nine-bay red brick block of 1902 by A. Bertelsen on a granite basement, with bay windows under black glazed tiles ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Sortedam Dossering 95A, Copenhagen](https://www.google.com/maps/search/?api=1&query=Sortedam+Dossering+95A,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Sortedam Dossering".
+  - Commons: [Commons: Sortedam Dossering 93](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_93) (category, 4 files; none dated before 1946) · [Commons: Sortedam Dossering 95](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_95) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Copenhagen tenement Sortedam Dossering](https://www.google.com/search?tbm=isch&q=Copenhagen+tenement+Sortedam+Dossering)
 - **Søtorvet, Copenhagen (Capital Region)**. Commons files it under Historicist architecture and Housing in Copenhagen and links it to Ferdinand Meldahl, Vilhelm Petersen and Ferdinand Vilhelm Jensen ([Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet)); no page describing it could be opened, so its date, towers and roofs are unconfirmed.
   - Maps: [Google Maps: Søtorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=S%C3%B8torvet,+Copenhagen)
-  - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories)
+  - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories; 6 dated before 1946, the latest 1937)
   - Images: [Google Images: Copenhagen historicist corner Søtorvet](https://www.google.com/search?tbm=isch&q=Copenhagen+historicist+corner+S%C3%B8torvet)
 
 #### 12. Nano Banana 3 prompt
@@ -3810,15 +3811,15 @@ Martin Nyrop won the City Hall competition and Vilhelm Fischer supervised the wo
 
 - **Copenhagen City Hall, Rådhuspladsen, Copenhagen (Capital Region)**. The defining building, by Martin Nyrop, 1892–1905, listed in 1981 ([Wikipedia: Copenhagen City Hall](https://en.wikipedia.org/wiki/Copenhagen_City_Hall); [lex.dk: Københavns Rådhus](https://lex.dk/K%C3%B8benhavns_R%C3%A5dhus)); its tower carries new bricks and tiles from the 2023 repair.
   - Maps: [Google Maps: Københavns Rådhus, Rådhuspladsen, Copenhagen](https://www.google.com/maps/search/?api=1&query=K%C3%B8benhavns+R%C3%A5dhus,+R%C3%A5dhuspladsen,+Copenhagen)
-  - Commons: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files)
+  - Commons: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files; 3 dated before 1946, the latest 1941) · [Commons: History of Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:History_of_Copenhagen_City_Hall) (subcategory, 36 files, old views by its title)
   - Images: [Google Images: National Romanticism Copenhagen City Hall](https://www.google.com/search?tbm=isch&q=National+Romanticism+Copenhagen+City+Hall)
 - **Gefion og Gylfe, Østbanegade 19 and 21, Østerbro, Copenhagen (Capital Region)**. A four-storey National Romantic tenement of 1902 by Philip Smidth, with copper-clad towers and spires and a central portal tower ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Østbanegade 19, Copenhagen](https://www.google.com/maps/search/?api=1&query=%C3%98stbanegade+19,+Copenhagen)
-  - Commons: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; parent categories include Built in Denmark in 1902 and Philip Smidth)
+  - Commons: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; 3 dated before 1946, the latest 1922; parent categories include Built in Denmark in 1902 and Philip Smidth)
   - Images: [Google Images: National Romanticism Gefion og Gylfe Østbanegade](https://www.google.com/search?tbm=isch&q=National+Romanticism+Gefion+og+Gylfe+%C3%98stbanegade)
 - **Villas of the Sygehuskvarteret, Varde (Southern Denmark)**. The villa version, built from the 1890s to the First World War, with carved rafter ends, bargeboards and Viking-symbol gables ([Varde Kommune: Nationalromantik i Sygehuskvarteret](https://vardekommune.dk/wp-content/uploads/2021/08/nationalromantik_sygehuskvarteret.pdf)); no house address was relayed, so pick houses on site.
   - Maps: [Google Maps: Sygehuskvarteret, Varde](https://www.google.com/maps/search/?api=1&query=Sygehuskvarteret,+Varde)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Varde villa".
+  - Commons: none found: no Commons category for this place turned up in a search for "Varde villa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: nationalromantisk villa Varde](https://www.google.com/search?tbm=isch&q=nationalromantisk+villa+Varde)
 
 #### 12. Nano Banana 3 prompt
@@ -3918,19 +3919,19 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
 
 - **Hornbækhus, Borups Allé 10, Copenhagen (Capital Region)**. Kay Fisker's block of 1922–23 between Borups Allé, Åboulevard, Hornbækgade and Skotterupgade, listed in 1983 ([Wikipedia: Hornbækhus](https://en.wikipedia.org/wiki/Hornb%C3%A6khus)); Borups Allé 10 is one doorway, and the listing suggests original fabric (Inference).
   - Maps: [Google Maps: Hornbækhus, Borups Allé 10, Copenhagen](https://www.google.com/maps/search/?api=1&query=Hornb%C3%A6khus,+Borups+All%C3%A9+10,+Copenhagen)
-  - Commons: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files)
+  - Commons: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files; none dated before 1946)
   - Images: [Google Images: Nordic Classicism Hornbækhus Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Hornb%C3%A6khus+Copenhagen)
 - **Ved Classens Have, Classensgade 52–68, Østerbro, Copenhagen (Capital Region)**. The block of 1924–25 in "meget enkel og stram nyklassicisme" (very simple and strict neoclassicism) ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)); later alterations were not checked.
   - Maps: [Google Maps: Classensgade 52, Copenhagen](https://www.google.com/maps/search/?api=1&query=Classensgade+52,+Copenhagen)
-  - Commons: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
+  - Commons: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; none dated before 1946; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
   - Images: [Google Images: Nordic Classicism Ved Classens Have Classensgade](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Ved+Classens+Have+Classensgade)
 - **Politigården, Polititorvet, Copenhagen (Capital Region)**. The civic showpiece: excavation began in August 1918, the foundation stone was laid on 6 November 1920 and the building was inaugurated on 30 March 1924; the main entrance is on Polititorvet, another on Otto Mønsteds Gade, no street number was relayed, and later alterations were not checked ([Københavns Politi: Folder Politigården](https://politi.dk/-/media/mediefiler/kbh/dokumenter/historie/folder-politig%C3%A5rden.pdf)).
   - Maps: [Google Maps: Politigården, Polititorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=Politig%C3%A5rden,+Polititorvet,+Copenhagen)
-  - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters)
+  - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters; 3 dated before 1946, the latest 1924)
   - Images: [Google Images: Nordic Classicism Politigården Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Politig%C3%A5rden+Copenhagen)
 - **Faaborg Museum, Faaborg (Southern Denmark)**. Carl Petersen's museum of 1912–15 ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)); its street address and later alterations were not relayed.
   - Maps: [Google Maps: Faaborg Museum, Faaborg](https://www.google.com/maps/search/?api=1&query=Faaborg+Museum,+Faaborg)
-  - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories)
+  - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
   - Images: [Google Images: Nordic Classicism Faaborg Museum](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Faaborg+Museum)
 
 #### 12. Nano Banana 3 prompt
@@ -4027,19 +4028,19 @@ Vilhelm Dahlerup designed the Dipylon, the Elephant Gate, the main brewery and m
 
 - **The Elephant Gate (*Elefantporten*), Ny Carlsberg, Valby, Copenhagen (Capital Region)**. Dahlerup's gate tower of 1901 ([Wikipedia: Elephant Tower](https://en.wikipedia.org/wiki/Elephant_Tower,_Carlsberg)); it stands, and no rebuilding is recorded in the opened sources.
   - Maps: [Google Maps: Elefantporten, Carlsberg, Copenhagen](https://www.google.com/maps/search/?api=1&query=Elefantporten,+Carlsberg,+Copenhagen)
-  - Commons: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
+  - Commons: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files; none dated before 1946) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
   - Images: [Google Images: Carlsberg Elephant Gate Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+Elephant+Gate+Copenhagen)
 - **The Dipylon, Ny Carlsberg, Copenhagen (Capital Region)**. The double gate of 1892, whose clock still works ([Wikipedia: Carlsberg (district)](https://en.wikipedia.org/wiki/Carlsberg_(district))).
   - Maps: [Google Maps: Dipylon, Carlsberg, Copenhagen](https://www.google.com/maps/search/?api=1&query=Dipylon,+Carlsberg,+Copenhagen)
-  - Commons: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files)
+  - Commons: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files; 3 dated before 1946, the latest 1932)
   - Images: [Google Images: Carlsberg Dipylon gate Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+Dipylon+gate+Copenhagen)
 - **The Brewhouse (*Bryghuset*), Ny Carlsberg, Copenhagen (Capital Region)**. Vilhelm Klein's palace-fronted brewhouse of 1901 with the Thor group on its roof ([Wikipedia: Carlsberg (district)](https://en.wikipedia.org/wiki/Carlsberg_(district)); [SLKS: Industriens Minder, Carlsberg](https://slks.dk/fileadmin/user_upload/industriensminder/PDF-guides/04Carlsberg_Kor2.pdf)).
   - Maps: [Google Maps: Ny Carlsberg Bryghus, Copenhagen](https://www.google.com/maps/search/?api=1&query=Ny+Carlsberg+Bryghus,+Copenhagen)
-  - Commons: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory)
+  - Commons: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory; 1 dated before 1946, the latest 1909)
   - Images: [Google Images: Ny Carlsberg Bryghus Copenhagen](https://www.google.com/search?tbm=isch&q=Ny+Carlsberg+Bryghus+Copenhagen)
 - **The winding chimney, Ny Carlsberg, Copenhagen (Capital Region)**. Dahlerup's chimney of 1900, now a listed sculpture ([Wonderful Copenhagen: Carlsberg buildings](https://www.wonderfulcopenhagen.com/wonderful-copenhagen/international-press/buildings-and-landmarks-copenhagens-carlsberg-city-district)).
   - Maps: [Google Maps: Carlsberg snoede skorsten, Copenhagen](https://www.google.com/maps/search/?api=1&query=Carlsberg+snoede+skorsten,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Carlsberg chimney".
+  - Commons: [Commons: Den Snoede Skorsten](https://commons.wikimedia.org/wiki/Category:Den_Snoede_Skorsten) (category, 8 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Carlsberg twisted chimney Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+twisted+chimney+Copenhagen)
 
 #### 12. Nano Banana 3 prompt
@@ -4161,15 +4162,15 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 - **Maison Curtius (Grand Curtius), Quai de Maestricht 13, Liège (Liège, Wallonia)**. Built in 1597–1605 for Jean de Corte, it is the type specimen; its tower was rebuilt in 1904, and the museum speaks of "calcareous stone and bricks" while the inventory mentions only limestone ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02); [Grand Curtius](https://www.grandcurtius.be/en/node/220)).
   - Maps: [Google Maps: Grand Curtius, Quai de Maestricht 13, Liège](https://www.google.com/maps/search/?api=1&query=Grand+Curtius,+Quai+de+Maestricht+13,+Li%C3%A8ge)
-  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, 0 files and 8 subcategories; not specific to this building)
+  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, no files of its own and 8 subcategories; not specific to this building)
   - Images: [Google Images: Mosan Renaissance Maison Curtius Liège](https://www.google.com/search?tbm=isch&q=Mosan+Renaissance+Maison+Curtius+Li%C3%A8ge)
 - **Refugie van Hocht, Boschstraat 69–71, Maastricht (Limburg, Netherlands)**. A marl building dated 1646 by an arms stone, with square stair towers at front and back, the front one under a pyramid roof ([DBNL: Limburg, Maastricht](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php)).
   - Maps: [Google Maps: Boschstraat 69, Maastricht](https://www.google.com/maps/search/?api=1&query=Boschstraat+69,+Maastricht)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Refugie van Hocht".
+  - Commons: [Commons: Refugie van Hocht](https://commons.wikimedia.org/wiki/Category:Refugie_van_Hocht) (category, 23 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Refugie van Hocht Maastricht](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Refugie+van+Hocht+Maastricht)
 - **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A house of about 1695 in Maaseik's protected centre ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
   - Maps: [Google Maps: Markt 46, Maaseik](https://www.google.com/maps/search/?api=1&query=Markt+46,+Maaseik)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Markt Maaseik".
+  - Commons: [Commons: Markt (Maaseik)](https://commons.wikimedia.org/wiki/Category:Markt_%28Maaseik%29) (category, 49 files and 4 subcategories; 8 dated before 1946, the latest 1944) (the square, not this house; pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Markt Maaseik](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Markt+Maaseik)
 
 #### 12. Nano Banana 3 prompt
@@ -4263,15 +4264,15 @@ Low German hall house: German *Niederdeutsches Hallenhaus*, built round a centra
 
 - **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; its date is not given ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
   - Maps: [Google Maps: Nijenhuizerlaan 3, Diepenheim](https://www.google.com/maps/search/?api=1&query=Nijenhuizerlaan+3,+Diepenheim)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijenhuizerlaan Diepenheim".
+  - Commons: none found: no Commons category for this place turned up in a search for "Nijenhuizerlaan Diepenheim" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: hallehuis boerderij Nijenhuizerlaan Diepenheim](https://www.google.com/search?tbm=isch&q=hallehuis+boerderij+Nijenhuizerlaan+Diepenheim)
 - **Butenwall 11, Vreden (North Rhine-Westphalia, Germany)**. A listed monument since 17 October 1986 and now a farmhouse museum, with a two-post frame and collar beams ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
   - Maps: [Google Maps: Butenwall 11, Vreden](https://www.google.com/maps/search/?api=1&query=Butenwall+11,+Vreden)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Butenwall Vreden".
+  - Commons: none found: no Commons category for this place turned up in a search for "Butenwall Vreden" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Hallenhaus Bauernhausmuseum Vreden](https://www.google.com/search?tbm=isch&q=Hallenhaus+Bauernhausmuseum+Vreden)
 - **Kötnerhaus, Museumsdorf Hösseringen (Lower Saxony, Germany)**. A hall house dated 1596, in a museum village ([Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)).
   - Maps: [Google Maps: Museumsdorf Hösseringen, Hösseringen](https://www.google.com/maps/search/?api=1&query=Museumsdorf+H%C3%B6sseringen,+H%C3%B6sseringen)
-  - Commons: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; the museum village, not this house alone)
+  - Commons: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; none dated before 1946; the museum village, not this house alone)
   - Images: [Google Images: Hallenhaus Kötnerhaus Hösseringen](https://www.google.com/search?tbm=isch&q=Hallenhaus+K%C3%B6tnerhaus+H%C3%B6sseringen)
 
 #### 12. Nano Banana 3 prompt
@@ -4359,15 +4360,15 @@ Gulf house: German *Gulfhaus* or *Gulfhof*, named for the *Gulf*, the storage ba
 
 - **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
   - Maps: [Google Maps: Beneden Westerdiep 89, Veendam](https://www.google.com/maps/search/?api=1&query=Beneden+Westerdiep+89,+Veendam)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Beneden Westerdiep Veendam".
+  - Commons: [Commons: Beneden Westerdiep 89, Veendam](https://commons.wikimedia.org/wiki/Category:Beneden_Westerdiep_89,_Veendam) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oldambtster boerderij Beneden Westerdiep Veendam](https://www.google.com/search?tbm=isch&q=Oldambtster+boerderij+Beneden+Westerdiep+Veendam)
 - **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568 ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
   - Maps: [Google Maps: Gulfhof Rieken, Westerende-Kirchloog](https://www.google.com/maps/search/?api=1&query=Gulfhof+Rieken,+Westerende-Kirchloog)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gulfhof Rieken".
+  - Commons: none found: no Commons category for this place turned up in a search for "Gulfhof Rieken" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Gulfhof Rieken Westerende-Kirchloog](https://www.google.com/search?tbm=isch&q=Gulfhaus+Gulfhof+Rieken+Westerende-Kirchloog)
 - **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored) ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
   - Maps: [Google Maps: Haus Paradies, Nesse, Dornum](https://www.google.com/maps/search/?api=1&query=Haus+Paradies,+Nesse,+Dornum)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Haus Paradies Nesse".
+  - Commons: none found: no Commons category for this place turned up in a search for "Haus Paradies Nesse" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Haus Paradies Nesse](https://www.google.com/search?tbm=isch&q=Gulfhaus+Haus+Paradies+Nesse)
 
 #### 12. Nano Banana 3 prompt
@@ -4455,15 +4456,15 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 - **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
   - Maps: [Google Maps: De Museumfabriek, Enschede](https://www.google.com/maps/search/?api=1&query=De+Museumfabriek,+Enschede)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jannink Enschede".
+  - Commons: [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Twente cotton mill Jannink Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Jannink+Enschede)
 - **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
   - Maps: [Google Maps: Rigtersbleek, Enschede](https://www.google.com/maps/search/?api=1&query=Rigtersbleek,+Enschede)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rigtersbleek".
+  - Commons: none found: no Commons category for this place turned up in a search for "Rigtersbleek" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Twente cotton mill Rigtersbleek Memphis Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Rigtersbleek+Memphis+Enschede)
 - **TextilWerk spinning mill, Bocholt (North Rhine-Westphalia, Germany)**. The Herding spinning mill of 1907 on the river Aa, now the LWL textile museum; whether the museum's weaving hall is original is not stated ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/); [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
   - Maps: [Google Maps: LWL-Museum TextilWerk Spinnerei, Bocholt](https://www.google.com/maps/search/?api=1&query=LWL-Museum+TextilWerk+Spinnerei,+Bocholt)
-  - Commons: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; parent categories not checked)
+  - Commons: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; none dated before 1946; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: [Google Images: cotton mill TextilWerk Bocholt](https://www.google.com/search?tbm=isch&q=cotton+mill+TextilWerk+Bocholt)
 
 #### 12. Nano Banana 3 prompt
@@ -4561,11 +4562,11 @@ Ardennes schist-and-slate house. *Maison ardennaise* and *Eislécker Haus* are t
 
 - **Rue Sainte-Agathe 65, Laforêt (Vresse-sur-Semois, Wallonia, Belgium)**. A three-cell farm with a slate-clad gable, a *faisiaux* roof, brick-framed windows with wooden shutters and two tobacco sheds ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)); later changes are not described.
   - Maps: [Google Maps: Rue Sainte-Agathe 65, Laforêt, Vresse-sur-Semois](https://www.google.com/maps/search/?api=1&query=Rue+Sainte-Agathe+65,+Lafor%C3%AAt,+Vresse-sur-Semois)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Laforêt Vresse-sur-Semois".
+  - Commons: [Commons: Laforêt](https://commons.wikimedia.org/wiki/Category:Lafor%C3%AAt) (category, 16 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Laforêt Vresse-sur-Semois ferme ardennaise schiste](https://www.google.com/search?tbm=isch&q=Lafor%C3%AAt+Vresse-sur-Semois+ferme+ardennaise+schiste)
 - **Bourg-Schweisthal farmstead, Weicherdange (Clervaux, Éislek, Luxembourg)**. A restored Ardennes farmstead; the restoration date is not given ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)).
   - Maps: [Google Maps: Weicherdange, Clervaux, Luxembourg](https://www.google.com/maps/search/?api=1&query=Weicherdange,+Clervaux,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Weicherdange".
+  - Commons: [Commons: Weicherdange](https://commons.wikimedia.org/wiki/Category:Weicherdange) (category, 29 files and 2 subcategories; 2 dated before 1946, the latest 1927) (the village, not this farmstead; pick photographs from before 1945)
   - Images: [Google Images: Weicherdange Eislek farmhouse](https://www.google.com/search?tbm=isch&q=Weicherdange+Eislek+farmhouse)
 - **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945 (field 8); since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
   - Maps: [Google Maps: Houffalize, Belgium](https://www.google.com/maps/search/?api=1&query=Houffalize,+Belgium)
@@ -4665,15 +4666,15 @@ Trier–Saar–Luxembourg rendered farmhouse. The Saarland source calls it the *
 
 - **Neckelshaus, 16 Kierchewee, Septfontaines (Luxembourg)**. Second half of the 18th century, with a lintel dated 1784, an annex of 1770–1840 and a barn (*Ries*) of 1856; on the supplementary inventory since 23 March 2011 ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
   - Maps: [Google Maps: Neckelshaus, 16 Kierchewee, Septfontaines](https://www.google.com/maps/search/?api=1&query=Neckelshaus,+16+Kierchewee,+Septfontaines)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Neckelshaus Septfontaines".
+  - Commons: none found: no Commons category for this place turned up in a search for "Neckelshaus Septfontaines" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Neckelshaus Septfontaines](https://www.google.com/search?tbm=isch&q=Neckelshaus+Septfontaines)
 - **Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)**. A listed classicist *Quereinhaus* of 1843, with two-leaf windows in an orderly grid and wooden barn and stable doors ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
   - Maps: [Google Maps: Hauptstraße 9, Berglicht](https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe+9,+Berglicht)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Berglicht".
+  - Commons: [Commons: Berglicht](https://commons.wikimedia.org/wiki/Category:Berglicht) (category, 7 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Haus Gorges Berglicht Trierer Einhaus](https://www.google.com/search?tbm=isch&q=Haus+Gorges+Berglicht+Trierer+Einhaus)
 - **Altes Bauernhaus, Brunnenstraße 23, Nonnweiler-Otzenhausen (St. Wendel, Saarland, Germany)**. Built 1862, with house, stable and barn under one ridge, an arched barn gateway and original sandstone window parts; a prize-winner in the state farmhouse competition of 2000, it now holds three flats, so the barn has been converted ([KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)).
   - Maps: [Google Maps: Brunnenstraße 23, Nonnweiler-Otzenhausen](https://www.google.com/maps/search/?api=1&query=Brunnenstra%C3%9Fe+23,+Nonnweiler-Otzenhausen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Otzenhausen".
+  - Commons: [Commons: Otzenhausen](https://commons.wikimedia.org/wiki/Category:Otzenhausen) (category, 21 files and 3 subcategories; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Altes Bauernhaus Otzenhausen Brunnenstraße](https://www.google.com/search?tbm=isch&q=Altes+Bauernhaus+Otzenhausen+Brunnenstra%C3%9Fe)
 
 #### 12. Nano Banana 3 prompt
@@ -4782,11 +4783,11 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 - **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687 by Simon Vollant; fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
   - Maps: [Google Maps: Rang du Beauregard, place du Théâtre, Lille](https://www.google.com/maps/search/?api=1&query=Rang+du+Beauregard,+place+du+Th%C3%A9%C3%A2tre,+Lille)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rang du Beauregard".
+  - Commons: [Commons: Rang de Beauregard](https://commons.wikimedia.org/wiki/Category:Rang_de_Beauregard) (category, 13 files and 3 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: style lillois Rang du Beauregard Lille](https://www.google.com/search?tbm=isch&q=style+lillois+Rang+du+Beauregard+Lille)
 - **Vieille Bourse, Grand'Place, Lille (Hauts-de-France)**. Destrée's exchange of 1652–1653, restored in 1989–1998 ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
   - Maps: [Google Maps: Vieille Bourse, Grand'Place, Lille](https://www.google.com/maps/search/?api=1&query=Vieille+Bourse,+Grand%27Place,+Lille)
-  - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille))
+  - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille); 4 dated before 1946, the latest 1918) · [Commons: Postcards of Vieille Bourse (Lille)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vieille_Bourse_%28Lille%29) (subcategory, 16 files, old views by its title)
   - Images: [Google Images: style lillois Vieille Bourse Lille](https://www.google.com/search?tbm=isch&q=style+lillois+Vieille+Bourse+Lille)
 - **36 rue des Jésuites, Tournai (Hainaut)**. The Belgian-side lead: a 17th-century rubble gable behind a rendered 19th-century front ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01)).
   - Maps: [Google Maps: 36 rue des Jésuites, Tournai](https://www.google.com/maps/search/?api=1&query=36+rue+des+J%C3%A9suites,+Tournai)
@@ -4885,15 +4886,15 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
 
 - **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60 ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
   - Maps: [Google Maps: Base 11/19, Loos-en-Gohelle](https://www.google.com/maps/search/?api=1&query=Base+11%2F19,+Loos-en-Gohelle)
-  - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories)
+  - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: chevalement fosse 11/19 Loos-en-Gohelle](https://www.google.com/search?tbm=isch&q=chevalement+fosse+11%2F19+Loos-en-Gohelle)
 - **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
   - Maps: [Google Maps: Cité 2, Lens](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+2,+Lens)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cité 2 Lens".
+  - Commons: [Commons: Cité n° 2 de Lens (Lens)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_n%C2%B0_2_de_Lens_%28Lens%29) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: coron cité 2 Lens](https://www.google.com/search?tbm=isch&q=coron+cit%C3%A9+2+Lens)
 - **Charbonnages du Hasard, 76 rue de Visé, Cheratte (Liège)**. Tower no. 1 and machine hall of 1907 and a workers' estate of 1923 ([AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)) or 1925 ([Hasard de Cheratte](https://en.wikipedia.org/wiki/Coal_mine_of_Hasard_de_Cheratte)); closed in 1977, in ruins by 2016.
   - Maps: [Google Maps: Charbonnage du Hasard, rue de Visé 76, Cheratte](https://www.google.com/maps/search/?api=1&query=Charbonnage+du+Hasard,+rue+de+Vis%C3%A9+76,+Cheratte)
-  - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents, dates not checked) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view)
+  - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents; 1 dated before 1946, the latest 1905) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view; none dated before 1946)
   - Images: [Google Images: charbonnage du Hasard Cheratte](https://www.google.com/search?tbm=isch&q=charbonnage+du+Hasard+Cheratte)
 
 #### 12. Nano Banana 3 prompt
@@ -4990,15 +4991,15 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
 
 - **Metzeschmelz steelworks, Esch-sur-Alzette (Luxembourg)**. Halls of 1871, the long rolling-mill halls, the 1920 water tower and the 1937 cooling tower; leave out the post-1945 buildings ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
   - Maps: [Google Maps: Metzeschmelz, Esch-sur-Alzette](https://www.google.com/maps/search/?api=1&query=Metzeschmelz,+Esch-sur-Alzette)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Metzeschmelz".
+  - Commons: [Commons: Cultural heritage monuments at Metzeschmelz](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_at_Metzeschmelz) (category, 94 files; none dated before 1946) (the works' listed structures; pick photographs from before 1945)
   - Images: [Google Images: Minette steelworks Metzeschmelz Esch-sur-Alzette](https://www.google.com/search?tbm=isch&q=Minette+steelworks+Metzeschmelz+Esch-sur-Alzette)
 - **Uckange steelworks, Parc du haut-fourneau U4, Uckange (Moselle, Grand Est)**. Offices of 1925, boiler house of 1929 and the blower house are interwar; furnace U4 dates from 1932–35 but was altered in 1969 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
   - Maps: [Google Maps: Parc du haut-fourneau U4, Uckange](https://www.google.com/maps/search/?api=1&query=Parc+du+haut-fourneau+U4,+Uckange)
-  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; parent categories not checked)
+  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; 2 dated before 1946, the latest 1920; parent categories not checked)
   - Images: [Google Images: Minette haut-fourneau U4 Uckange](https://www.google.com/search?tbm=isch&q=Minette+haut-fourneau+U4+Uckange)
 - **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
   - Maps: [Google Maps: Cité Waldheim, Hagondange](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Waldheim,+Hagondange)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hagondange".
+  - Commons: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
   - Images: [Google Images: cité ouvrière Hagondange](https://www.google.com/search?tbm=isch&q=cit%C3%A9+ouvri%C3%A8re+Hagondange)
 
 #### 12. Nano Banana 3 prompt
@@ -5096,15 +5097,15 @@ Old tiles without engobe (a coloured slip) are preferred because they take on pa
 
 - **Maison Pfister, 11 rue des Marchands, Colmar (Haut-Rhin, Grand Est)**. Built 1537: arcaded ground floor, two floors, two attic levels, corner oriel and bulb-capped stair turret; restored in 1909 ([Maison Pfister](https://fr.wikipedia.org/wiki/Maison_Pfister)).
   - Maps: [Google Maps: Maison Pfister, 11 rue des Marchands, Colmar](https://www.google.com/maps/search/?api=1&query=Maison+Pfister,+11+rue+des+Marchands,+Colmar)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Pfister Colmar".
+  - Commons: [Commons: Maison Pfister (Colmar)](https://commons.wikimedia.org/wiki/Category:Maison_Pfister_%28Colmar%29) (category, 107 files and 4 subcategories; 21 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: maison à colombages Maison Pfister Colmar](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+colombages+Maison+Pfister+Colmar)
 - **Maison Kammerzell, 16 place de la Cathédrale, Strasbourg (Bas-Rhin, Grand Est)**. A 15th-century stone ground floor under carved timber floors of 1589 ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)).
   - Maps: [Google Maps: Maison Kammerzell, 16 place de la Cathédrale, Strasbourg](https://www.google.com/maps/search/?api=1&query=Maison+Kammerzell,+16+place+de+la+Cath%C3%A9drale,+Strasbourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Kammerzell".
+  - Commons: [Commons: Kammerzell House](https://commons.wikimedia.org/wiki/Category:Kammerzell_House) (category, 242 files and 4 subcategories; 6 dated before 1946, the latest 1930) · [Commons: Historical images of Kammerzell House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kammerzell_House) (subcategory, 107 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: maison à colombages Maison Kammerzell Strasbourg](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+colombages+Maison+Kammerzell+Strasbourg)
 - **Oberdorfstraße 16–22 and Engelgasse, Gengenbach (Baden-Württemberg)**. Gable-fronted frame houses on red sandstone; Engelgasse 18 has "fire-trestle" braces (*Feuerböcke*) ([Ortsanalyse Gengenbach](https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche-denkmalpflege/ortsanalysen/ortsanalyse_gengenbach.pdf)).
   - Maps: [Google Maps: Engelgasse 18, Gengenbach](https://www.google.com/maps/search/?api=1&query=Engelgasse+18,+Gengenbach)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gengenbach Engelgasse".
+  - Commons: [Commons: Engelgasse (Gengenbach)](https://commons.wikimedia.org/wiki/Category:Engelgasse_%28Gengenbach%29) (category, 61 files and 16 subcategories; none dated before 1946) (the Engelgasse; no category for Oberdorfstraße 16–22 turned up; pick photographs from before 1945)
   - Images: [Google Images: alemannisches Fachwerkhaus Gengenbach Engelgasse](https://www.google.com/search?tbm=isch&q=alemannisches+Fachwerkhaus+Gengenbach+Engelgasse)
 
 #### 12. Nano Banana 3 prompt
@@ -5199,19 +5200,19 @@ Not documented online beyond the front gardens and the avenue Foch's green strip
 
 - **Villas at 14–24 avenue Foch, Metz (Moselle, Grand Est)**. Six villas of 1903–1906, among them the Villa Wahn (18) and Villa Lentz (24) ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: 18 avenue Foch, Metz](https://www.google.com/maps/search/?api=1&query=18+avenue+Foch,+Metz)
-  - Commons: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories)
+  - Commons: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories; none dated before 1946)
   - Images: [Google Images: Wilhelmine villas avenue Foch Metz](https://www.google.com/search?tbm=isch&q=Wilhelmine+villas+avenue+Foch+Metz)
 - **10–12 avenue Foch, Metz (Moselle, Grand Est)**. Curjel and Moser's pink sandstone building of 1907, the former Banque impériale according to fr.wikipedia ([fr.wikipedia: Quartier impérial de Metz](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)) but the Chamber of Commerce according to en.wikipedia ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: 10 avenue Foch, Metz](https://www.google.com/maps/search/?api=1&query=10+avenue+Foch,+Metz)
-  - Commons: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories)
+  - Commons: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories; none dated before 1946)
   - Images: [Google Images: Quartier impérial Metz avenue Foch grès rose](https://www.google.com/search?tbm=isch&q=Quartier+imp%C3%A9rial+Metz+avenue+Foch+gr%C3%A8s+rose)
 - **Gare de Metz, place du Général-de-Gaulle, Metz (Moselle, Grand Est)**. Kröger's Rhenish-Romanesque station of 1905–08, with its 1908 water tower ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
   - Maps: [Google Maps: Gare de Metz-Ville, Metz](https://www.google.com/maps/search/?api=1&query=Gare+de+Metz-Ville,+Metz)
-  - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories)
+  - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories; 10 dated before 1946, the latest 1920)
   - Images: [Google Images: Wilhelmine Gare de Metz](https://www.google.com/search?tbm=isch&q=Wilhelmine+Gare+de+Metz)
 - **26 allée de la Robertsau, Strasbourg (Bas-Rhin, Grand Est)**. A block of 1905–09 in German-Baroque historicism, fronts and roofs listed on 6 February 2009 ([POP PA67000082](https://www.pop.culture.gouv.fr/notice/merimee/PA67000082)).
   - Maps: [Google Maps: 26 allée de la Robertsau, Strasbourg](https://www.google.com/maps/search/?api=1&query=26+all%C3%A9e+de+la+Robertsau,+Strasbourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "allée de la Robertsau".
+  - Commons: [Commons: Immeuble au 26, allée de la Robertsau à Strasbourg](https://commons.wikimedia.org/wiki/Category:Immeuble_au_26,_all%C3%A9e_de_la_Robertsau_%C3%A0_Strasbourg) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Neustadt Strasbourg allée de la Robertsau](https://www.google.com/search?tbm=isch&q=Neustadt+Strasbourg+all%C3%A9e+de+la+Robertsau)
 
 #### 12. Nano Banana 3 prompt
@@ -5305,15 +5306,15 @@ Anonymous masons, named with the year on Saarland door lintels ([memotransfront]
 
 - **Street-village, Prévocourt (Moselle, Grand Est)**. The model surviving *village-rue* of the Delme area in the CAUE's study ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
   - Maps: [Google Maps: Prévocourt, Moselle, France](https://www.google.com/maps/search/?api=1&query=Pr%C3%A9vocourt,+Moselle,+France)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Prévocourt".
+  - Commons: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison lorraine usoir Prévocourt](https://www.google.com/search?tbm=isch&q=maison+lorraine+usoir+Pr%C3%A9vocourt)
 - **Maison Lorraine, Hemmersdorf (Saarland)**. A Lorraine house on the German side ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); no street address was found.
   - Maps: [Google Maps: Hemmersdorf, Saarland, Germany](https://www.google.com/maps/search/?api=1&query=Hemmersdorf,+Saarland,+Germany)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hemmersdorf".
+  - Commons: [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Lothringer Haus Hemmersdorf](https://www.google.com/search?tbm=isch&q=Lothringer+Haus+Hemmersdorf)
 - **Row village with usoirs, Lamorteau (Gaume, Belgium)**. Named by the Gaume nature park as a row village with an usoir ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
   - Maps: [Google Maps: Lamorteau, Belgium](https://www.google.com/maps/search/?api=1&query=Lamorteau,+Belgium)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lamorteau".
+  - Commons: [Commons: Lamorteau](https://commons.wikimedia.org/wiki/Category:Lamorteau) (category, 9 files and 1 subcategory; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: [Google Images: maison lorraine usoir Lamorteau](https://www.google.com/search?tbm=isch&q=maison+lorraine+usoir+Lamorteau)
 
 #### 12. Nano Banana 3 prompt
@@ -5427,15 +5428,15 @@ The Spring brothers' Geneva firm built over 600 buildings in the canton in 1903�
 
 - **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
   - Maps: [Google Maps: Grand Chalet, Rossinière](https://www.google.com/maps/search/?api=1&query=Grand+Chalet,+Rossini%C3%A8re)
-  - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
+  - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files; 5 dated before 1946, the latest 1899) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
   - Images: [Google Images: chalet Grand Chalet Rossinière](https://www.google.com/search?tbm=isch&q=chalet+Grand+Chalet+Rossini%C3%A8re)
 - **Maison de la Place, Rossinière (Vaud, Switzerland)**. The ordinary village chalet: a double house of 1664, log storeys on a masonry ground floor under a two-pitched shingle roof ([ISOS 4738](https://api.isos.bak.admin.ch/ob/4738/doc/ISOS_4738.pdf)).
   - Maps: [Google Maps: Maison de la Place, Rossinière](https://www.google.com/maps/search/?api=1&query=Maison+de+la+Place,+Rossini%C3%A8re)
-  - Commons: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
+  - Commons: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file; none dated before 1946) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
   - Images: [Google Images: chalet vaudois Maison de la Place Rossinière](https://www.google.com/search?tbm=isch&q=chalet+vaudois+Maison+de+la+Place+Rossini%C3%A8re)
 - **Henry Jacques Le Même's house-studio, Megève (Haute-Savoie, Auvergne-Rhône-Alpes)**. The interwar resort chalet, 1928–29, at the foot of the Calvaire, listed (*inscrit*) on 12 July 1995; no street address is given ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
   - Maps: [Google Maps: Maison Henry Jacques Le Même, Megève](https://www.google.com/maps/search/?api=1&query=Maison+Henry+Jacques+Le+M%C3%AAme,+Meg%C3%A8ve)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Henry Jacques Le Même Megève".
+  - Commons: [Commons: Henry-Jacques Le Même](https://commons.wikimedia.org/wiki/Category:Henry-Jacques_Le_M%C3%AAme) (category, 1 file and 2 subcategories; none dated before 1946) (the architect's category; the house's own category is empty; pick photographs from before 1945)
   - Images: [Google Images: chalet Henry Jacques Le Même Megève](https://www.google.com/search?tbm=isch&q=chalet+Henry+Jacques+Le+M%C3%AAme+Meg%C3%A8ve)
 
 #### 12. Nano Banana 3 prompt
@@ -5531,15 +5532,15 @@ No architect is named. Nice's World Heritage brochure credits unnamed Italian ar
 
 - **Via Rossi 19, Finale Ligure (Liguria, Italy)**. "Forse il più ricco e scenografico" (perhaps the richest and most theatrical) painted front of Finalmarina; via Rossi 1 pairs "verdino" with light brick red ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)). Repainting dates are not given.
   - Maps: [Google Maps: Via Rossi 19, Finale Ligure](https://www.google.com/maps/search/?api=1&query=Via+Rossi+19,+Finale+Ligure)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Finalmarina via Rossi".
+  - Commons: none found: no Commons category for this place turned up in a search for "Finalmarina via Rossi" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: facciate dipinte Finale Ligure via Rossi](https://www.google.com/search?tbm=isch&q=facciate+dipinte+Finale+Ligure+via+Rossi)
 - **Old Nice around the place du Palais de Justice, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The 1817 front in the palette stands here, its address not given ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
   - Maps: [Google Maps: Place du Palais de Justice, Nice](https://www.google.com/maps/search/?api=1&query=Place+du+Palais+de+Justice,+Nice)
-  - Commons: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
+  - Commons: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files; 1 dated before 1946, the latest 1871) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
   - Images: [Google Images: façades peintes Vieux-Nice](https://www.google.com/search?tbm=isch&q=fa%C3%A7ades+peintes+Vieux-Nice)
 - **Rue Saint-Michel, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The protected old town; the regulation also names place du Marché, quai Bonaparte and the Bastion, without house-by-house descriptions ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
   - Maps: [Google Maps: Rue Saint-Michel, Menton](https://www.google.com/maps/search/?api=1&query=Rue+Saint-Michel,+Menton)
-  - Commons: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files, dates not checked)
+  - Commons: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files; 168 dated before 1946, the latest 1942)
   - Images: [Google Images: vieille ville Menton façades](https://www.google.com/search?tbm=isch&q=vieille+ville+Menton+fa%C3%A7ades)
 
 #### 12. Nano Banana 3 prompt
@@ -5631,15 +5632,15 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
 
 - **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)).
   - Maps: [Google Maps: Villa Arnaga, Cambo-les-Bains](https://www.google.com/maps/search/?api=1&query=Villa+Arnaga,+Cambo-les-Bains)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Arnaga".
+  - Commons: [Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga) (category, 103 files; 7 dated before 1946, the latest 1922) (pick photographs from before 1945)
   - Images: [Google Images: néo-basque Villa Arnaga Cambo-les-Bains](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Villa+Arnaga+Cambo-les-Bains)
 - **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
   - Maps: [Google Maps: Mairie de Guéthary, Guéthary](https://www.google.com/maps/search/?api=1&query=Mairie+de+Gu%C3%A9thary,+Gu%C3%A9thary)
-  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; Guéthary not checked)
+  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; 1 dated before 1946, the latest 1873; Guéthary not checked)
   - Images: [Google Images: néo-basque Guéthary mairie](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Gu%C3%A9thary+mairie)
 - **Igartubeiti farmhouse, town not stated (Gipuzkoa, Spain)**. A baserri of 1530, now a museum ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
   - Maps: [Google Maps: Igartubeiti, Gipuzkoa](https://www.google.com/maps/search/?api=1&query=Igartubeiti,+Gipuzkoa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Igartubeiti".
+  - Commons: [Commons: Igartubeiti baserria](https://commons.wikimedia.org/wiki/Category:Igartubeiti_baserria) (category, 34 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: caserío Igartubeiti](https://www.google.com/search?tbm=isch&q=caser%C3%ADo+Igartubeiti)
 
 #### 12. Nano Banana 3 prompt
@@ -5733,15 +5734,15 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 
 - **Hôtel Negresco, 37 promenade des Anglais, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Opened in January 1913 with 420 rooms; façades and roofs listed in 1975, *classé* on 13 June 2003 ([culture.gouv.fr: Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)).
   - Maps: [Google Maps: Hôtel Negresco, 37 promenade des Anglais, Nice](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Negresco,+37+promenade+des+Anglais,+Nice)
-  - Commons: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
+  - Commons: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files; 4 dated before 1946, the latest 1921) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
   - Images: [Google Images: Belle Époque Hôtel Negresco Nice](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+H%C3%B4tel+Negresco+Nice)
 - **Former Winter Palace, 20B avenue Riviera, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. Albert Tournaire, 1901, 220 rooms, listed on 29 October 1975, now flats ([culture.gouv.fr: Menton, Winter-Palace](https://www.culture.gouv.fr/switchToLanguage/40692/fre-FR)); the Riviera Palace, with its 1910–14 towers, stands at no. 28 ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
   - Maps: [Google Maps: Winter Palace, 20B avenue Riviera, Menton](https://www.google.com/maps/search/?api=1&query=Winter+Palace,+20B+avenue+Riviera,+Menton)
-  - Commons: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
+  - Commons: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; none dated before 1946; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
   - Images: [Google Images: Belle Époque Winter Palace Menton](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+Winter+Palace+Menton)
 - **Hôtel de Paris, Place du Casino, Monte-Carlo (Monaco)**. Built by Dutrou and finished in 1864 with 100 rooms, then "enlarged no less than seven times", dates not given, so its 1930s outline is uncertain ([Historic Hotels Then and Now: Hôtel de Paris](https://historichotelsthenandnow.com/parismontecarlo.html)).
   - Maps: [Google Maps: Hôtel de Paris, Place du Casino, Monaco](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+Paris,+Place+du+Casino,+Monaco)
-  - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
+  - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files; 4 dated before 1946, the latest 1921) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
   - Images: [Google Images: Belle Époque Hôtel de Paris Monte-Carlo](https://www.google.com/search?tbm=isch&q=Belle+%C3%89poque+H%C3%B4tel+de+Paris+Monte-Carlo)
 
 #### 12. Nano Banana 3 prompt
@@ -5834,15 +5835,15 @@ No builders are named. Haus Olesen is named after its last occupant ([museum.de]
 
 - **Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)**. About 1748, a museum since 1951, with a thatched roof, brick arches over the windows and a green front door ([Kommandørgården museum](https://kommandoergaardmuseum.dk/en)).
   - Maps: [Google Maps: Kommandørgården, Juvrevej 60, Rømø](https://www.google.com/maps/search/?api=1&query=Kommand%C3%B8rg%C3%A5rden,+Juvrevej+60,+R%C3%B8m%C3%B8)
-  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories)
+  - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories; none dated before 1946)
   - Images: [Google Images: Kommandørgården Rømø stråtag](https://www.google.com/search?tbm=isch&q=Kommand%C3%B8rg%C3%A5rden+R%C3%B8m%C3%B8+str%C3%A5tag)
 - **Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)**. A red-brick house of 1804 with an *arkengab* and a bay window (*karnap*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
   - Maps: [Google Maps: Sønderbyvej 32, Møgeltønder](https://www.google.com/maps/search/?api=1&query=S%C3%B8nderbyvej+32,+M%C3%B8gelt%C3%B8nder)
-  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories)
+  - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories; 1 dated before 1946, the latest 1920)
   - Images: [Google Images: vestslesvigsk gård arkengab Møgeltønder](https://www.google.com/search?tbm=isch&q=vestslesvigsk+g%C3%A5rd+arkengab+M%C3%B8gelt%C3%B8nder)
 - **Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)**. A captain's house, built in 1739 by the page's text though its heading says "seit 1640" ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
   - Maps: [Google Maps: Altfriesisches Haus, Keitum](https://www.google.com/maps/search/?api=1&query=Altfriesisches+Haus,+Keitum)
-  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
+  - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; 1 dated before 1946, the latest 1882; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
   - Images: [Google Images: Altfriesisches Haus Keitum](https://www.google.com/search?tbm=isch&q=Altfriesisches+Haus+Keitum)
 
 #### 12. Nano Banana 3 prompt
@@ -5930,19 +5931,19 @@ Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikip
 
 - **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
   - Maps: [Google Maps: Stengade 66, Helsingør](https://www.google.com/maps/search/?api=1&query=Stengade+66,+Helsing%C3%B8r)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stengade 66 Helsingør".
+  - Commons: none found: no Commons category for this place turned up in a search for "Stengade 66 Helsingør" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: gotisk kamtakket gavl Stengade Helsingør](https://www.google.com/search?tbm=isch&q=gotisk+kamtakket+gavl+Stengade+Helsing%C3%B8r)
 - **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
   - Maps: [Google Maps: Sandager Kirke, Sandager](https://www.google.com/maps/search/?api=1&query=Sandager+Kirke,+Sandager)
-  - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; parent categories include White churches in Denmark)
+  - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; none dated before 1946; parent categories include White churches in Denmark)
   - Images: [Google Images: Sandager Kirke hvidkalket](https://www.google.com/search?tbm=isch&q=Sandager+Kirke+hvidkalket)
 - **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)).
   - Maps: [Google Maps: Nordertor, Flensburg](https://www.google.com/maps/search/?api=1&query=Nordertor,+Flensburg)
-  - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
+  - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; none dated before 1946; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
   - Images: [Google Images: Nordertor Flensburg Treppengiebel](https://www.google.com/search?tbm=isch&q=Nordertor+Flensburg+Treppengiebel)
 - **Sassenpoort, Sassenstraat 51, Zwolle (Overijssel, Netherlands)**. Begun in 1409, with corner towers and a machicolation; its dormers and neo-Gothic clock spire date from the 1893–98 restoration ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)).
   - Maps: [Google Maps: Sassenpoort, Sassenstraat 51, Zwolle](https://www.google.com/maps/search/?api=1&query=Sassenpoort,+Sassenstraat+51,+Zwolle)
-  - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; parent categories include City gates in Zwolle)
+  - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; 9 dated before 1946, the latest 1945; parent categories include City gates in Zwolle)
   - Images: [Google Images: Sassenpoort Zwolle](https://www.google.com/search?tbm=isch&q=Sassenpoort+Zwolle)
 
 #### 12. Nano Banana 3 prompt
@@ -6033,7 +6034,7 @@ Edwin Clark of Clark, Stansfield and Clark designed it after the Anderton lift; 
 
 - **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)).
   - Maps: [Google Maps: Ascenseur hydraulique n°3, Strépy-Bracquegnies](https://www.google.com/maps/search/?api=1&query=Ascenseur+hydraulique+n%C2%B03,+Str%C3%A9py-Bracquegnies)
-  - Commons: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, 0 files, 4 subcategories)
+  - Commons: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own, 4 subcategories)
   - Images: [Google Images: ascenseur hydraulique canal du Centre Strépy-Bracquegnies](https://www.google.com/search?tbm=isch&q=ascenseur+hydraulique+canal+du+Centre+Str%C3%A9py-Bracquegnies)
 
 #### 12. Nano Banana 3 prompt
@@ -6111,11 +6112,11 @@ The tile works are named above; Louis Brossard remodelled the Château des Toure
 
 - **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
   - Maps: [Google Maps: Hôtel-Dieu, Hospices de Beaune, Beaune](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel-Dieu,+Hospices+de+Beaune,+Beaune)
-  - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; parent categories include Built in France in 1457)
+  - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; 1 dated before 1946, the latest 1909; parent categories include Built in France in 1457) · [Commons: Historical images of Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:Historical_images_of_H%C3%B4tel-Dieu_de_Beaune) (subcategory, 41 files, old views by its title)
   - Images: [Google Images: toits vernissés Hôtel-Dieu Beaune](https://www.google.com/search?tbm=isch&q=toits+verniss%C3%A9s+H%C3%B4tel-Dieu+Beaune)
 - **Château des Tourelles, 2 rue Mercey, Chevigny-en-Valière (Côte-d'Or, Bourgogne-Franche-Comté)**. A small château with one glazed slope; when its tiles were laid is not stated ([Inventaire IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827)).
   - Maps: [Google Maps: 2 rue Mercey, Chevigny-en-Valière](https://www.google.com/maps/search/?api=1&query=2+rue+Mercey,+Chevigny-en-Vali%C3%A8re)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chevigny-en-Valière".
+  - Commons: [Commons: Chevigny-en-Valière](https://commons.wikimedia.org/wiki/Category:Chevigny-en-Vali%C3%A8re) (category, 2 files and 2 subcategories; none dated before 1946) (the village, not the château; pick photographs from before 1945)
   - Images: [Google Images: Château des Tourelles Chevigny-en-Valière](https://www.google.com/search?tbm=isch&q=Ch%C3%A2teau+des+Tourelles+Chevigny-en-Vali%C3%A8re)
 
 #### 12. Nano Banana 3 prompt
@@ -6191,11 +6192,11 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 - **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991 ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
   - Maps: [Google Maps: Hôtel de ville de Villeurbanne](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+ville+de+Villeurbanne)
-  - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory)
+  - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: [Google Images: Art Deco hôtel de ville Villeurbanne](https://www.google.com/search?tbm=isch&q=Art+Deco+h%C3%B4tel+de+ville+Villeurbanne)
 - **Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. The stepped blocks stand along the avenue in an alternating layout, "implantation alternée" ([Grand Lyon 2019](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2019/20190712_gratte-ciel-centre-ville.pdf)).
   - Maps: [Google Maps: Avenue Henri-Barbusse, Villeurbanne](https://www.google.com/maps/search/?api=1&query=Avenue+Henri-Barbusse,+Villeurbanne)
-  - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories)
+  - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories; 8 dated before 1946, the latest 1934)
   - Images: [Google Images: Gratte-Ciel Villeurbanne 1934](https://www.google.com/search?tbm=isch&q=Gratte-Ciel+Villeurbanne+1934)
 
 #### 12. Nano Banana 3 prompt
@@ -6272,11 +6273,11 @@ P.V. Jensen-Klint, completed by Kaare Klint ([Wikipedia](https://en.wikipedia.or
 
 - **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)).
   - Maps: [Google Maps: Grundtvigs Kirke, På Bjerget 14B, København](https://www.google.com/maps/search/?api=1&query=Grundtvigs+Kirke,+P%C3%A5+Bjerget+14B,+K%C3%B8benhavn)
-  - Commons: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory)
+  - Commons: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory; 1 dated before 1946, the latest 1926)
   - Images: [Google Images: Grundtvigs Kirke Bispebjerg](https://www.google.com/search?tbm=isch&q=Grundtvigs+Kirke+Bispebjerg)
 - **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
   - Maps: [Google Maps: Bispebjerg Torv, København](https://www.google.com/maps/search/?api=1&query=Bispebjerg+Torv,+K%C3%B8benhavn)
-  - Commons: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; parent categories not checked)
+  - Commons: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: [Google Images: På Bjerget Bispebjerg trappegavl](https://www.google.com/search?tbm=isch&q=P%C3%A5+Bjerget+Bispebjerg+trappegavl)
 
 #### 12. Nano Banana 3 prompt

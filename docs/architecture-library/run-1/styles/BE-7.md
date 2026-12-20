@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Belgium | Medium | No |
 
-Data: the `BE-7` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-7` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A tall private block of flats in brick and imitation stone over a concrete frame, its front stacked with oriels, corner rotundas and steel-banded balconies, and topped by a stepped, star-shaped or mansard crown.
@@ -79,15 +79,15 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
 
 - **Jan Van Rijswijcklaan 1–3 and Karel Oomsstraat 2–2A, Antwerp (Antwerp)**. Dens designed the corner block in 1928, and a second permit added the pseudo-mansard during building, late that year ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
   - Maps: [Google Maps: Jan Van Rijswijcklaan 1, Antwerpen](https://www.google.com/maps/search/?api=1&query=Jan+Van+Rijswijcklaan+1,+Antwerpen)
-  - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; not checked for this block)
+  - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; none dated before 1946; not checked for this block)
   - Images: [Google Images: art deco Jan Van Rijswijcklaan 1 Antwerpen](https://www.google.com/search?tbm=isch&q=art+deco+Jan+Van+Rijswijcklaan+1+Antwerpen)
 - **Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles (Brussels-Capital Region)**. Peeters's tower, protected on 14 July 2005, is dated 1938–39 by Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 1937 by the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
   - Maps: [Google Maps: Boulevard Général Jacques 20, Ixelles](https://www.google.com/maps/search/?api=1&query=Boulevard+G%C3%A9n%C3%A9ral+Jacques+20,+Ixelles)
-  - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
+  - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; none dated before 1946; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
   - Images: [Google Images: Résidence de la Cambre art deco Ixelles](https://www.google.com/search?tbm=isch&q=R%C3%A9sidence+de+la+Cambre+art+deco+Ixelles)
 - **Palais de la Folle Chanson, Rond-point de l'Étoile, Ixelles (Brussels-Capital Region)**. Antoine Courtens's block of 1928 ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
   - Maps: [Google Maps: Palais de la Folle Chanson, Ixelles](https://www.google.com/maps/search/?api=1&query=Palais+de+la+Folle+Chanson,+Ixelles)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Palais de la Folle Chanson".
+  - Commons: [Commons: Palais de la Folle Chanson](https://commons.wikimedia.org/wiki/Category:Palais_de_la_Folle_Chanson) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: art deco Palais de la Folle Chanson Ixelles](https://www.google.com/search?tbm=isch&q=art+deco+Palais+de+la+Folle+Chanson+Ixelles)
 
 ## 12. Nano Banana 3 prompt

@@ -1,0 +1,94 @@
+# run|code|example key|titles joined by ;;|qualifier|search term   (written 20 Dec 2026, 16:25-16:45 UTC)
+1|NL-1|Cromhout houses|Herengracht 366, Amsterdam;;Herengracht 368, Amsterdam;;Herengracht 370, Amsterdam|three of the four houses; no category for number 364 turned up|
+1|NL-1|Leidsegracht 1, Amsterdam|Leidsegracht 1, Amsterdam||
+1|NL-3|Hoogstraat 12, Koog aan de Zaan|Hoogstraat 12, Koog aan de Zaan||
+1|NL-3|Lagedijk 94, Zaandijk|Lagedijk, Zaandijk|the street; no category for number 94 turned up|
+1|NL-4|Eerste Jacob van Campenstraat 36–38|Eerste Jacob van Campenstraat, Amsterdam|the street, not these houses|
+1|NL-4|Tweede Jan van der Heijdenstraat 42–56a|Tweede Jan van der Heijdenstraat, Amsterdam|the street, not these houses|
+1|NL-4|Gerard Doustraat, Amsterdam|Gerard Doustraat, Amsterdam||
+1|NL-5|Hembrugstraat 342–346|Hembrugstraat, Amsterdam|the street, not these houses|
+1|NL-7|De Boogerd|De Boogerd (Kralingen)||
+1|NL-7|Van Lawick van Pabststraat 33|Van Lawick van Pabststraat 33, Arnhem||
+1|NL-7|Monnikendammerplantsoen 29–36|Monnikendammerplantsoen|the square, not these houses|
+1|BE-2|Gildehuis van de Schoenmakers|Steenstraat 40 (Brugge)||
+1|BE-2|Drakenhoflaan 80|Drakenhoflaan (Deurne)|the street, not this house|
+1|BE-4|Rue Faider, Ixelles|Rue Faider/Faiderstraat||
+1|BE-5|Cauchie House|Maison Cauchie||
+1|BE-6|Villa La Bonne Auberge|De Haan Concessie|the Concessie villa quarter, not this villa|
+1|BE-6|Villa Beaumesnil|Zoutelaan (Knokke-Heist)|the street, not this villa|
+1|BE-7|Palais de la Folle Chanson|Palais de la Folle Chanson||
+1|BE-8|Magazijnen Montevideo|Magazijnen Montevideo||
+1|BE-8|Magazijn Godfried|Magazijn Godfried (Antwerp)||
+1|LU-1|Chemin de la Corniche|Chemin de la Corniche||
+1|LU-1|Bock casemates and Castle Bridge|Bock Casemates|the casemates only|
+1|LU-2|Railway administration, 2 Place de Metz|Place de Metz|the square, not this building|
+1|FR-1|4–6 rue Murillo|Rue Murillo (Paris)|the street, not these houses|
+1|FR-3|Central street to the church of Saint-Michel|Roussillon (Vaucluse);;Église de Roussillon (Vaucluse)|the village and its church|
+1|FR-3|Village core, Soleilhas|Soleilhas|the village|
+1|FR-4|Immeuble Félix Potin|Immeuble Félix Potin||
+1|FR-8|Ancien tissage Louis Lepoutre|Tissage Louis Lepoutre||
+1|DK-1|Stavangergade 4 og 6|Stavangergade|the street, not these houses|
+1|DK-2|Weis' Stue|Weis Stue||
+1|DK-3|Valkendorfsgade 36|Valkendorfsgade 36 (Copenhagen)||
+1|DK-4|Skagen Kirke|Skagen Kirke||
+1|DK-5|Trondhjemsgade 13/15|Trondhjemsgade|the street, not these houses|
+1|DK-5|Sortedam Dossering 93A/95A|Sortedam Dossering 93;;Sortedam Dossering 95||
+1|DK-8|The winding chimney|Den Snoede Skorsten||
+1|NLBE-1|Refugie van Hocht|Refugie van Hocht||
+1|NLBE-1|Apotheek Van Venckenray|Markt (Maaseik)|the square, not this house|
+1|NLDE-2|Beneden Westerdiep 89|Beneden Westerdiep 89, Veendam||
+1|NLDE-3|De Museumfabriek|Fabriekscomplex Jannink||
+1|BELU-1|Rue Sainte-Agathe 65, Laforêt|Laforêt|the village, not this house|
+1|BELU-1|Bourg-Schweisthal farmstead|Weicherdange|the village, not this farmstead|
+1|LUDE-1|Haus Gorges|Berglicht|the village, not this house|
+1|LUDE-1|Altes Bauernhaus, Brunnenstraße 23|Otzenhausen|the village, not this house|
+1|BEFR-1|Rang du Beauregard|Rang de Beauregard||
+1|BEFR-2|Cité 2, Lens|Cité n° 2 de Lens (Lens)||
+1|LUFR-1|Metzeschmelz steelworks|Cultural heritage monuments at Metzeschmelz|the works' listed structures|
+1|LUFR-1|Cité Waldheim, Hagondange|Hagondange|the town; no category for the Cité Waldheim turned up|
+1|FRDE-1|Maison Pfister|Maison Pfister (Colmar)||
+1|FRDE-1|Maison Kammerzell|Kammerzell House||
+1|FRDE-1|Oberdorfstraße 16–22 and Engelgasse|Engelgasse (Gengenbach)|the Engelgasse; no category for Oberdorfstraße 16–22 turned up|
+1|FRDE-2|26 allée de la Robertsau|Immeuble au 26, allée de la Robertsau à Strasbourg||
+1|FRDE-3|Street-village, Prévocourt|Prévocourt|the village|
+1|FRDE-3|Maison Lorraine, Hemmersdorf|Hemmersdorf|the village, not this house|
+1|FRDE-3|Row village with usoirs, Lamorteau|Lamorteau|the village|
+1|FRCH-1|Henry Jacques Le Même's house-studio|Henry-Jacques Le Même|the architect's category; the house's own category is empty|
+1|FRES-1|Villa Arnaga|Villa Arnaga||
+1|FRES-1|Igartubeiti farmhouse|Igartubeiti baserria||
+1|SP-2|Château des Tourelles, 2 rue Mercey|Chevigny-en-Valière|the village, not the château|
+2|DE-7|Block V, Brooktorkai|Block V (Speicherstadt)||
+2|AT-1|Schwindgasse, Vienna|Schwindgasse, Vienna||
+2|CH-7|RhB station Alvaneu|Alvaneu railway station||
+2|DEPL-2|Villa, ul. Nowowiejska 16|16 Nowowiejska Street in Wisełka||
+2|DECZ-1|Šmilovského 879/27|Šmilovského 27 (Rumburk)||
+2|ATCZ-1|Provincial Mansion, Ljubljana|University of Ljubljana Administration Building|the Provincial Mansion under its present use|
+4|NOR-1|Saint-Côme-du-Mont|Saint-Côme-du-Mont||
+4|NOR-2|Tilly-sur-Seulles|Tilly-sur-Seulles||
+4|NOR-3|Orbec|Orbec||
+4|NOR-3|Vimoutiers|Vimoutiers||
+4|NPC-1|Cassel|Cassel||
+4|NPC-1|Hondschoote|Hondschoote||
+4|NPC-2|Wissant|Wissant||
+4|NPC-2|Mont Lambert|Mont Lambert|the hill|
+4|ARD-2|Burg-Reuland|Burg-Reuland|the municipality|
+4|NL-2|Heveadorp|Heveadorp||
+4|ALS-1|Prévocourt|Prévocourt||
+4|ALS-1|Dabo|Dabo||
+4|ALS-3|Hunspach|Hunspach||
+4|RHL-1|Eicherscheid|Eicherscheid (Simmerath)||
+4|RHL-2|Kalkar|Kalkar;;Rathaus Kalkar|the town and its town hall|
+4|RHL-CH|Schloss Rimburg|Schloss Rimburg||
+4|RHL-CH|Schloss Merode|Schloss Merode||
+4|RHL-CH|Schloss Moyland|Exterior of Schloss Moyland|the castle's exterior views|
+4|RHL-CH|Schloss Trips|Schloss Trips||
+4|BAV-1|Leutershausen|Leutershausen||
+4|BAV-2|Lenggries|Lenggries||
+4|BAV-2|Bad Tölz|Bad Tölz||
+4|BAV-2|Garmisch-Partenkirchen (|Garmisch-Partenkirchen||
+4|BAV-3|Burghausen|Burghausen;;Burg Burghausen|the town and its castle|
+4|BAV-CH|Garmisch-Partenkirchen villa streets|Garmisch-Partenkirchen|the town, not its villa streets|Garmisch-Partenkirchen
+4|BAV-CH|Schloss Hirschberg am Haarsee|Schloss Hirschberg am Haarsee||
+4|BAV-CH|Schloss Wässerndorf|Schloss Wässerndorf||
+1|FR-7|Immeuble de rapport, 13–15 rue Cérès|Rue Cérès (Reims)|the street, not this building|
+2|DECZ-1|Aleja Żytawska 32|Umgebinde in Bogatynia|the town's Umgebinde houses; no category for number 32 turned up|

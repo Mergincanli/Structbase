@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: France's northern and eastern borders | Luxembourg and France | Medium | No |
 
-Data: the `LUFR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `LUFR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Rolling-mill halls 280–320 m long, red brick panels in steel frames under skylit gable roofs, beside a green spherical water tank on a lattice tower, a concrete cooling tower and pipelines on lattice posts.
@@ -75,15 +75,15 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
 
 - **Metzeschmelz steelworks, Esch-sur-Alzette (Luxembourg)**. Halls of 1871, the long rolling-mill halls, the 1920 water tower and the 1937 cooling tower; leave out the post-1945 buildings ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
   - Maps: [Google Maps: Metzeschmelz, Esch-sur-Alzette](https://www.google.com/maps/search/?api=1&query=Metzeschmelz,+Esch-sur-Alzette)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Metzeschmelz".
+  - Commons: [Commons: Cultural heritage monuments at Metzeschmelz](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_at_Metzeschmelz) (category, 94 files; none dated before 1946) (the works' listed structures; pick photographs from before 1945)
   - Images: [Google Images: Minette steelworks Metzeschmelz Esch-sur-Alzette](https://www.google.com/search?tbm=isch&q=Minette+steelworks+Metzeschmelz+Esch-sur-Alzette)
 - **Uckange steelworks, Parc du haut-fourneau U4, Uckange (Moselle, Grand Est)**. Offices of 1925, boiler house of 1929 and the blower house are interwar; furnace U4 dates from 1932–35 but was altered in 1969 ([POP PA00135420](https://pop.culture.gouv.fr/notice/merimee/PA00135420)).
   - Maps: [Google Maps: Parc du haut-fourneau U4, Uckange](https://www.google.com/maps/search/?api=1&query=Parc+du+haut-fourneau+U4,+Uckange)
-  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; parent categories not checked)
+  - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; 2 dated before 1946, the latest 1920; parent categories not checked)
   - Images: [Google Images: Minette haut-fourneau U4 Uckange](https://www.google.com/search?tbm=isch&q=Minette+haut-fourneau+U4+Uckange)
 - **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
   - Maps: [Google Maps: Cité Waldheim, Hagondange](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Waldheim,+Hagondange)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hagondange".
+  - Commons: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
   - Images: [Google Images: cité ouvrière Hagondange](https://www.google.com/search?tbm=isch&q=cit%C3%A9+ouvri%C3%A8re+Hagondange)
 
 ## 12. Nano Banana 3 prompt

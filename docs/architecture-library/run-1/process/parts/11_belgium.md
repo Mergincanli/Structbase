@@ -88,19 +88,19 @@ Brabantine civic Gothic, *Brabantse gotiek* in Dutch and *gothique brabançon* i
 
 - **Stadhuis, Grote Markt, Leuven (Flemish Brabant)**. The purest reliquary box, 1439–69: original fabric with post-1850 statues, its Second World War bomb damage repaired by 1983 ([Wikipedia: Leuven Town Hall](https://en.wikipedia.org/wiki/Leuven_Town_Hall)).
   - Maps: {{MAPS: Stadhuis, Grote Markt, Leuven}}
-  - Commons: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories)
+  - Commons: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories; 22 dated before 1946, the latest 1932)
   - Images: {{IMAGES: Brabantine Gothic Leuven Town Hall}}
 - **Hôtel de Ville, Grand-Place 8, Brussels (Brussels-Capital Region)**. The tower piece, begun in 1401, gutted in 1695 and restored in 1840–1902, so most sculpture is 19th-century ([Brussels inventory](https://monument.heritage.brussels/fr/Bruxelles_Pentagone/Grand-Place/8/31125)).
   - Maps: {{MAPS: Hôtel de Ville, Grand-Place 8, Bruxelles}}
-  - Commons: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories)
+  - Commons: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories; 2 dated before 1946, the latest 1943) · [Commons: History of the Brussels town hall](https://commons.wikimedia.org/wiki/Category:History_of_the_Brussels_town_hall) (subcategory, 94 files, old views by its title)
   - Images: {{IMAGES: Brabantine Gothic Hôtel de Ville Bruxelles}}
 - **Belfort and Halle, Markt, Bruges (West Flanders)**. The flat-topped belfry over its courtyard hall, with an octagon of 1483–87 ([Wikipedia: Belfry of Bruges](https://en.wikipedia.org/wiki/Belfry_of_Bruges)).
   - Maps: {{MAPS: Belfort, Markt, Brugge}}
-  - Commons: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories)
+  - Commons: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories; 1 dated before 1946, the latest 1945) · [Commons: Historical images of the Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Brugge) (subcategory, 13 files, old views by its title)
   - Images: {{IMAGES: Brabantine Gothic belfry Brugge}}
 - **Belfort and Lakenhalle, Ghent (East Flanders)**. The belfry, begun under master mason Jan van Haelst from 1313, with its cloth hall, all pre-war fabric ([Wikipedia: Belfry of Ghent](https://en.wikipedia.org/wiki/Belfry_of_Ghent)).
   - Maps: {{MAPS: Belfort van Gent, Gent}}
-  - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories)
+  - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories; 2 dated before 1946, the latest 1890) · [Commons: Historical images of the Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Ghent) (subcategory, 8 files, old views by its title)
   - Images: {{IMAGES: Brabantine Gothic belfry Gent}}
 
 #### 12. Nano Banana 3 prompt
@@ -210,15 +210,15 @@ The *trapgevelhuis* is named for its *trapgevel* (stepped gable); its fronts car
 
 - **Gildehuis van de Schoenmakers, Steenstraat 40, Bruges (West Flanders)**. Shoemakers' guild house of 1527–28; original fabric, restored in 1892–93 and 1981–85 ([Inventaris 29813](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/29813)).
   - Maps: {{MAPS: Steenstraat 40, Brugge}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Steenstraat 40 Brugge".
+  - Commons: [Commons: Steenstraat 40 (Brugge)](https://commons.wikimedia.org/wiki/Category:Steenstraat_40_%28Brugge%29) (category, 7 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Flemish stepped gable Steenstraat 40 Brugge}}
 - **Boterstraat, Ieper (West Flanders)**. A street rebuilt in 1920–25 with copies and free reminiscences of its lost gables ([Inventaris: Boterstraat](https://inventaris.onroerenderfgoed.be/themas/3906)).
   - Maps: {{MAPS: Boterstraat, Ieper}}
-  - Commons: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory)
+  - Commons: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory; none dated before 1946)
   - Images: {{IMAGES: wederopbouwstijl Boterstraat Ieper}}
 - **Drakenhoflaan 80, Deurne, Antwerp (Antwerp)**. A Neo-Flemish Renaissance single house of 1925 by NV "Bouwkunst", its stepped gable beside a cornice front ([Inventaris 11265](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/11265)).
   - Maps: {{MAPS: Drakenhoflaan 80, Deurne, Antwerpen}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Drakenhoflaan Deurne".
+  - Commons: [Commons: Drakenhoflaan (Deurne)](https://commons.wikimedia.org/wiki/Category:Drakenhoflaan_%28Deurne%29) (category, 7 files and 2 subcategories; none dated before 1946) (the street, not this house; pick photographs from before 1945)
   - Images: {{IMAGES: neo-Vlaamse renaissance Drakenhoflaan Deurne}}
 
 #### 12. Nano Banana 3 prompt
@@ -321,15 +321,15 @@ The Brussels Baroque guildhouse is the *maison de corporation* (French) or *gild
 
 - **Le Cornet, Grand-Place 6, Brussels (Brussels-Capital Region)**. The boatmen's ship-stern gable, by Pastorana in 1697–1704, restored in 1885–1902 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
   - Maps: {{MAPS: Le Cornet, Grand-Place 6, Bruxelles}}
-  - Commons: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories)
+  - Commons: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories; 6 dated before 1946, the latest 1900)
   - Images: {{IMAGES: Grand-Place guildhouse Le Cornet Bruxelles}}
 - **Le Cygne, Grand-Place 9, Brussels (Brussels-Capital Region)**. A Louis XIV front rebuilt after 1695, possibly by Cornelis van Nerven (attribution uncertain), altered in 1720 and restored by Samyn in 1903–04 ([Brussels inventory: Le Cygne](https://monument.heritage.brussels/fr/buildings/40020)).
   - Maps: {{MAPS: Le Cygne, Grand-Place 9, Bruxelles}}
-  - Commons: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories)
+  - Commons: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories; 3 dated before 1946, the latest 1875)
   - Images: {{IMAGES: Grand-Place guildhouse Le Cygne Bruxelles}}
 - **House of the Dukes of Brabant, Grand-Place 13–19, Brussels (Brussels-Capital Region)**. One palace front over seven houses by De Bruyn, 1696–98, its restoration completed in 1892 ([Wikipedia: List of houses of the Grand-Place](https://en.wikipedia.org/wiki/List_of_houses_of_the_Grand-Place)).
   - Maps: {{MAPS: Maison des Ducs de Brabant, Grand-Place, Bruxelles}}
-  - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views, dates not checked)
+  - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views; 57 dated before 1946, the latest 1945)
   - Images: {{IMAGES: Grand-Place Maison des Ducs de Brabant Bruxelles}}
 
 #### 12. Nano Banana 3 prompt
@@ -429,15 +429,15 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 - **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
   - Maps: {{MAPS: Avenue Jules de Trooz 12, Woluwe-Saint-Pierre}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Avenue Jules de Trooz".
+  - Commons: none found: no Commons category for this place turned up in a search for "Avenue Jules de Trooz" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: maison bourgeoise bel-étage Avenue Jules de Trooz Woluwe-Saint-Pierre}}
 - **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
   - Maps: {{MAPS: Rue Jenneval 15, Bruxelles}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Jenneval".
+  - Commons: none found: no Commons category for this place turned up in a search for "Rue Jenneval" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: maison bourgeoise Rue Jenneval Bruxelles}}
 - **Rue Faider, Ixelles (Brussels-Capital Region)**. A street of *maisons bourgeoises* built in 1885–1900 in the Tenbosch quarter ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
   - Maps: {{MAPS: Rue Faider, Ixelles}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rue Faider Ixelles".
+  - Commons: [Commons: Rue Faider/Faiderstraat](https://commons.wikimedia.org/wiki/Category:Rue_Faider/Faiderstraat) (category, 2 files and 2 subcategories; 1 dated before 1946, the latest 1895) (pick photographs from before 1945)
   - Images: {{IMAGES: maison bourgeoise Rue Faider Ixelles}}
 
 #### 12. Nano Banana 3 prompt
@@ -538,19 +538,19 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 - **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
   - Maps: {{MAPS: Hôtel Tassel, Rue Paul-Émile Janson 6, Bruxelles}}
-  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files)
+  - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files; none dated before 1946)
   - Images: {{IMAGES: Art Nouveau Hôtel Tassel Bruxelles}}
 - **Saint-Cyr House, Square Ambiorix 11, Brussels (Brussels-Capital Region)**. Strauven, 1901–03: the 4 m polychrome-brick front heavy with iron; survived and was restored by 2013 ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)).
   - Maps: {{MAPS: Maison Saint-Cyr, Square Ambiorix 11, Bruxelles}}
-  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files)
+  - Commons: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files; none dated before 1946)
   - Images: {{IMAGES: Art Nouveau Maison Saint-Cyr Bruxelles}}
 - **Hankar House, Rue Defacqz 71, Saint-Gilles (Brussels-Capital Region)**. Hankar's own house of 1893, with its box bay and eaves frieze ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
   - Maps: {{MAPS: Maison Hankar, Rue Defacqz 71, Saint-Gilles}}
-  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files)
+  - Commons: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files; none dated before 1946)
   - Images: {{IMAGES: Art Nouveau Maison Hankar Saint-Gilles}}
 - **Cauchie House, Rue des Francs 5, Etterbeek (Brussels-Capital Region)**. Paul Cauchie's house-studio of 1905, the sgraffito showcase ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade)).
   - Maps: {{MAPS: Maison Cauchie, Rue des Francs 5, Etterbeek}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maison Cauchie".
+  - Commons: [Commons: Maison Cauchie](https://commons.wikimedia.org/wiki/Category:Maison_Cauchie) (category, 74 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Art Nouveau sgraffito Maison Cauchie Etterbeek}}
 
 #### 12. Nano Banana 3 prompt
@@ -649,15 +649,15 @@ The Belgian-coast villa is called *Anglo-Normandische stijl* (Anglo-Norman style
 
 - **Villa Ma Normandie, Koninklijke Baan 9, De Haan (West Flanders)**. Probably of the 1920s: the Anglo-Norman dune house with angled bays, a terrace gateway and a garage in the dune ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
   - Maps: {{MAPS: Koninklijke Baan 9, De Haan}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Ma Normandie De Haan".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Ma Normandie De Haan" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Anglo-Normandische villa Ma Normandie De Haan}}
 - **Villa La Bonne Auberge, Maria-Hendrikalaan 10, De Haan (West Flanders)**. Inside the protected Concessie, with an overhanging bent saddle roof on modillions ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
   - Maps: {{MAPS: Maria-Hendrikalaan 10, De Haan}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Concessie De Haan".
+  - Commons: [Commons: De Haan Concessie](https://commons.wikimedia.org/wiki/Category:De_Haan_Concessie) (category, 15 files and 9 subcategories; none dated before 1946) (the Concessie villa quarter, not this villa; pick photographs from before 1945)
   - Images: {{IMAGES: cottagestijl villa Concessie De Haan}}
 - **Villa Beaumesnil, Zoutelaan 126, Knokke-Heist (West Flanders)**. Vervalcke's half-timbered villa of 1933 at Het Zoute; the garage and caretaker's house of 1985 are post-war additions ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
   - Maps: {{MAPS: Zoutelaan 126, Knokke-Heist}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zoutelaan Knokke".
+  - Commons: [Commons: Zoutelaan (Knokke-Heist)](https://commons.wikimedia.org/wiki/Category:Zoutelaan_%28Knokke-Heist%29) (category, 5 files and 1 subcategory; none dated before 1946) (the street, not this villa; pick photographs from before 1945)
   - Images: {{IMAGES: Normandische stijl villa Het Zoute Knokke}}
 
 #### 12. Nano Banana 3 prompt
@@ -750,15 +750,15 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
 
 - **Jan Van Rijswijcklaan 1–3 and Karel Oomsstraat 2–2A, Antwerp (Antwerp)**. Dens designed the corner block in 1928, and a second permit added the pseudo-mansard during building, late that year ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
   - Maps: {{MAPS: Jan Van Rijswijcklaan 1, Antwerpen}}
-  - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; not checked for this block)
+  - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; none dated before 1946; not checked for this block)
   - Images: {{IMAGES: art deco Jan Van Rijswijcklaan 1 Antwerpen}}
 - **Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles (Brussels-Capital Region)**. Peeters's tower, protected on 14 July 2005, is dated 1938–39 by Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 1937 by the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
   - Maps: {{MAPS: Boulevard Général Jacques 20, Ixelles}}
-  - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
+  - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; none dated before 1946; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
   - Images: {{IMAGES: Résidence de la Cambre art deco Ixelles}}
 - **Palais de la Folle Chanson, Rond-point de l'Étoile, Ixelles (Brussels-Capital Region)**. Antoine Courtens's block of 1928 ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
   - Maps: {{MAPS: Palais de la Folle Chanson, Ixelles}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Palais de la Folle Chanson".
+  - Commons: [Commons: Palais de la Folle Chanson](https://commons.wikimedia.org/wiki/Category:Palais_de_la_Folle_Chanson) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: art deco Palais de la Folle Chanson Ixelles}}
 
 #### 12. Nano Banana 3 prompt
@@ -852,19 +852,19 @@ The Flemish inventory calls these buildings *magazijnen* (warehouses) and *loods
 
 - **Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerp (Antwerp)**. Protected since 2001; openings were later broken through under iron I-beams, and in 2011 the roof and interior were dismantled behind shored-up façades ([Inventaris 6990: Magazijnen Montevideo](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6990)).
   - Maps: {{MAPS: Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerpen}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijnen Montevideo".
+  - Commons: [Commons: Magazijnen Montevideo](https://commons.wikimedia.org/wiki/Category:Magazijnen_Montevideo) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: zaagdak Magazijnen Montevideo Antwerpen}}
 - **Magazijn Godfried, Godefriduskaai 36, Antwerp (Antwerp)**. Protected since 1994; the roof storey added in its conversion of 2000 should be left off a pre-1940 model ([Inventaris 4957: Magazijn Godfried](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4957)).
   - Maps: {{MAPS: Godefriduskaai 36, Antwerpen}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Magazijn Godfried".
+  - Commons: [Commons: Magazijn Godfried (Antwerp)](https://commons.wikimedia.org/wiki/Category:Magazijn_Godfried_%28Antwerp%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Magazijn Godfried Godefriduskaai Antwerpen}}
 - **Red Star Line buildings, Rijnkaai 12, 14 and 15A and Montevideostraat 3, Antwerp (Antwerp)**. Shed, customs store and 1920s hall side by side, restored towards their 1922 state from 2005 and opened as a museum on 27 September 2013 ([Inventaris 200498: Red Star Line](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/200498)).
   - Maps: {{MAPS: Montevideostraat 3, Antwerpen}}
-  - Commons: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files)
+  - Commons: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files; none dated before 1946)
   - Images: {{IMAGES: Red Star Line magazijnen Rijnkaai Antwerpen}}
 - **Marnixstraat 30, Antwerp (Antwerp)**. A narrow gable warehouse in anchored brick, with timber only in the cornice, canopy, shutters and windows ([Inventaris 7308: Marnixstraat 30](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7308)).
   - Maps: {{MAPS: Marnixstraat 30, Antwerpen}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Marnixstraat (Antwerpen)".
+  - Commons: none found: no Commons category for this place turned up in a search for "Marnixstraat (Antwerpen)" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: pakhuis Marnixstraat 30 Antwerpen}}
 
 #### 12. Nano Banana 3 prompt

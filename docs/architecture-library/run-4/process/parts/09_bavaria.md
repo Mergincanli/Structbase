@@ -84,19 +84,19 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 - **Rothenburg ob der Tauber (Bavaria)**. Walls and towers stood without their timber tops after the raid of 31 March 1945, and the town surrendered under a white flag on 17 April; draw from the untouched western part ([Rothenburg, Wikipedia](https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber)).
   - Maps: {{MAPS: Rothenburg ob der Tauber, Bavaria, Germany}}
-  - 1940s photos: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files, both dated 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
+  - 1940s photos: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files; 2 dated before 1946, the latest 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
   - Images: {{IMAGES: Rothenburg ob der Tauber 1945}}
 - **Dinkelsbühl (Bavaria)**. Funnel-shaped markets, gate towers, old paving and house-mounted lamps, in a townscape that still matches an engraving of 1643 ([Dinkelsbühl](https://de.wikipedia.org/wiki/Dinkelsb%C3%BChl)). Its April 1945 events were not found.
   - Maps: {{MAPS: Dinkelsbühl, Bavaria, Germany}}
-  - 1940s photos: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 5 of the first 10 dated to the 1930s–40s)
+  - 1940s photos: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 18 dated before 1946, the latest 1941) · [Commons: Postcards of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:Postcards_of_Dinkelsb%C3%BChl) (subcategory, 26 files, old views by its title)
   - Images: {{IMAGES: Dinkelsbühl 1945}}
 - **Ochsenfurt (Bavaria)**. Narrow half-timbered houses on a long market street in a walled rectangle on the Main; its gate barriers came down on 29 March 1945, and the old town was handed over undamaged after the middle arch of its bridge was blown on 31 March ([Ochsenfurt](https://de.wikipedia.org/wiki/Ochsenfurt)).
   - Maps: {{MAPS: Ochsenfurt, Bavaria, Germany}}
-  - 1940s photos: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 4 of the first 10 dated to the 1930s–40s)
+  - 1940s photos: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 9 dated before 1946, the latest 1939)
   - Images: {{IMAGES: Ochsenfurt 1945}}
 - **Leutershausen (Bavaria)**. An elliptical walled town with a double moat, an S-curved street market and farm villages around it; the destruction of 1945 struck the old town and parts of the walls ([Leutershausen list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Leutershausen)).
   - Maps: {{MAPS: Leutershausen, Bavaria, Germany}}
-  - 1940s photos: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
+  - 1940s photos: [Commons: Leutershausen](https://commons.wikimedia.org/wiki/Category:Leutershausen) (category, 23 files and 15 subcategories; 1 dated before 1946, the latest 1918) · [Commons: History of Leutershausen](https://commons.wikimedia.org/wiki/Category:History_of_Leutershausen) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
   - Images: {{IMAGES: Leutershausen 1945}}
 
 #### 10. Nano Banana 3 prompt
@@ -214,19 +214,19 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 - **Lenggries (Bavaria)**. The monument list confirms the farmhouse, latticed barns, onion-domed church, wayside cross and shrine ([Lenggries list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_173135.pdf)); US troops passed it by nightfall on 3 May 1945 ([141st Infantry history](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm)).
   - Maps: {{MAPS: Lenggries, Bavaria, Germany}}
-  - 1940s photos: none verified online. Look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
+  - 1940s photos: [Commons: Lenggries](https://commons.wikimedia.org/wiki/Category:Lenggries) (category, 49 files and 15 subcategories; 1 dated before 1946, the latest 1939) · [Commons: History of Lenggries](https://commons.wikimedia.org/wiki/Category:History_of_Lenggries) (subcategory, 11 files, old views by its title) · For wartime photographs, look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
   - Images: {{IMAGES: Lenggries 1945}}
 - **Bad Tölz (Bavaria)**. The type's market town, with a curved street of wide-roofed, painted houses; shelled in its lower market and occupied in the night of 1–2 May 1945 as snow set in ([Bad Tölz list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bad_T%C3%B6lz); [Bad Tölz](https://de.wikipedia.org/wiki/Bad_T%C3%B6lz)).
   - Maps: {{MAPS: Bad Tölz, Bavaria, Germany}}
-  - 1940s photos: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
+  - 1940s photos: [Commons: Bad Tölz](https://commons.wikimedia.org/wiki/Category:Bad_T%C3%B6lz) (category, 57 files and 19 subcategories; 3 dated before 1946, the latest 1900) · [Commons: History of Bad Tölz](https://commons.wikimedia.org/wiki/Category:History_of_Bad_T%C3%B6lz) (subcategory, 32 files, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
   - Images: {{IMAGES: Bad Tölz 1945}}
 - **Garmisch-Partenkirchen (Bavaria)**. Farm village and resort side by side, with parapet-gabled farmhouses, painted Heimatstil fronts and hotels; handed over undamaged on 29 April 1945 ([Ludwigstraße](https://de.wikipedia.org/wiki/Ludwigstra%C3%9Fe_(Garmisch-Partenkirchen)); [Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen)).
   - Maps: {{MAPS: Garmisch-Partenkirchen, Bavaria, Germany}}
-  - 1940s photos: none verified online. Look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
+  - 1940s photos: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) · For wartime photographs, look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
   - Images: {{IMAGES: Garmisch-Partenkirchen 1945}}
 - **Berchtesgaden (Bavaria)**. The pair-farm variant: isolated log pair farms across the valleys around a market town handed over with almost no damage on 4 May 1945 ([LfU: unit 61](https://www.lfu.bayern.de/natur/kulturlandschaft/gliederung/doc/61.pdf); [Berchtesgaden](https://de.wikipedia.org/wiki/Berchtesgaden)).
   - Maps: {{MAPS: Berchtesgaden, Bavaria, Germany}}
-  - 1940s photos: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; all of the first 10 dated 1944)
+  - 1940s photos: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; 16 dated before 1946, the latest 1944)
   - Images: {{IMAGES: Berchtesgaden 1945}}
 
 #### 10. Nano Banana 3 prompt
@@ -330,11 +330,11 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 - **Landsberg am Lech (Bavaria)**. Gate towers, brick gable houses, the Hauptplatz and the stepped weir survive in substance, since the 1945 damage was "relatively slight" ([Stadt Landsberg](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf); [Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf)).
   - Maps: {{MAPS: Landsberg am Lech, Bavaria, Germany}}
-  - 1940s photos: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; mostly modern, dates not checked)
+  - 1940s photos: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; 16 dated before 1946, the latest 1939; mostly modern) · [Commons: History of Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:History_of_Landsberg_am_Lech) (subcategory, 17 files, old views by its title)
   - Images: {{IMAGES: Landsberg am Lech 1945}}
 - **Burghausen (Bavaria)**. The one verified town of the Inn–Salzach variant, with parapet walls hiding trough roofs; no 1945 role was found ([Burghausen: Inn–Salzach style](https://burghausen.de/en/art/art-history/in-salzach-construction/)).
   - Maps: {{MAPS: Burghausen, Bavaria, Germany}}
-  - 1940s photos: none verified online. Look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
+  - 1940s photos: [Commons: Burghausen](https://commons.wikimedia.org/wiki/Category:Burghausen) (category, 99 files and 26 subcategories; 1 dated before 1946, the latest 1862) · [Commons: History of Burghausen](https://commons.wikimedia.org/wiki/Category:History_of_Burghausen) (subcategory, 37 files, old views by its title) · [Commons: Burg Burghausen](https://commons.wikimedia.org/wiki/Category:Burg_Burghausen) (category, 259 files and 17 subcategories; 7 dated before 1946, the latest 1940) (the town and its castle) · For wartime photographs, look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
   - Images: {{IMAGES: Burghausen 1945}}
 
 #### 10. Nano Banana 3 prompt
@@ -438,19 +438,19 @@ For this country-house entry, this field covers the features in the grounds.
 
 - **Obersalzberg, Berchtesgaden (Bavaria)**. Bombed on 25 April 1945, the Berghof burned on 4 May and its shell was blown up in 1952 ([Berghof, Wikipedia](https://en.wikipedia.org/wiki/Berghof_(house))); a private site reproduces US air photographs of March and mid-May 1945, read by their captions only ([Third Reich in Ruins, private site](https://www.thirdreichruins.com/obersalzberg.htm)).
   - Maps: {{MAPS: Obersalzberg, Berchtesgaden, Germany}}
-  - 1940s photos: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files, 2 dated 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories, dates not checked)
+  - 1940s photos: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files; 2 dated before 1946, the latest 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories; 45 dated before 1946, the latest 1945)
   - Images: {{IMAGES: Obersalzberg 1945}}
 - **Garmisch-Partenkirchen villa streets (Bavaria)**. Gernackerstraße 15 (1925) and the Dreitorspitzstraße villas of 1923 to 1933 are the closest documented match to a well-off family's country house ([Garmisch list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Garmisch-Partenkirchen)), in a town handed over undamaged on 29 April 1945 ([Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen)).
   - Maps: {{MAPS: Dreitorspitzstraße, Garmisch-Partenkirchen, Germany}}
-  - 1940s photos: none verified online. Look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
+  - 1940s photos: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) (the town, not its villa streets) · For wartime photographs, look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
   - Images: {{IMAGES: Garmisch-Partenkirchen 1945}}
 - **Schloss Hirschberg am Haarsee (Bavaria)**. The best-described large private house, standing in 1945 and holding Horthy until 1 May ([Hirschberg](https://de.wikipedia.org/wiki/Schloss_Hirschberg_am_Haarsee)).
   - Maps: {{MAPS: Schloss Hirschberg am Haarsee, Weilheim, Germany}}
-  - 1940s photos: none verified online. Look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
+  - 1940s photos: [Commons: Schloss Hirschberg am Haarsee](https://commons.wikimedia.org/wiki/Category:Schloss_Hirschberg_am_Haarsee) (category, 13 files; 5 dated before 1946, the latest 1912) · For wartime photographs, look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
   - Images: {{IMAGES: Schloss Hirschberg Haarsee 1945}}
 - **Schloss Wässerndorf (Bavaria)**. A Franconian four-wing house in a towered ring wall, burned on 5 April 1945 and a ruin today ([Schloss Wässerndorf](https://de.wikipedia.org/wiki/Schloss_W%C3%A4sserndorf)).
   - Maps: {{MAPS: Schloss Wässerndorf, Seinsheim, Germany}}
-  - 1940s photos: none verified online. Look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
+  - 1940s photos: [Commons: Schloss Wässerndorf](https://commons.wikimedia.org/wiki/Category:Schloss_W%C3%A4sserndorf) (category, 17 files; 6 dated before 1946, the latest 1911) · For wartime photographs, look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
   - Images: {{IMAGES: Schloss Wässerndorf 1945}}
 
 #### 10. Nano Banana 3 prompt

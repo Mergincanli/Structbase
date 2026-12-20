@@ -87,19 +87,19 @@ Vienna, built to the codes of 1829 to 1883 and the zoning plan of 24 March 1893,
 
 - **Heinrichhof, Opernring 1–5, Vienna (1st district)**. Hansen's block of three rental houses with four corner towers, 1861–63; burnt out on 12 March 1945 and demolished in 1952–54, so nothing original survives ([Wien Geschichte Wiki: Heinrichshof](https://www.geschichtewiki.wien.gv.at/Heinrichshof)).
   - Maps: {{MAPS: Opernring 1, Wien}}
-  - Commons: [Commons: Heinrichhof](https://commons.wikimedia.org/wiki/Category:Heinrichhof) (category, 9 files, all dated before 1946 in their metadata; parent categories say built 1863, destroyed 1954)
+  - Commons: [Commons: Heinrichhof](https://commons.wikimedia.org/wiki/Category:Heinrichhof) (category, 9 files; 8 dated before 1946, the latest 1945; parent categories say built 1863, destroyed 1954)
   - Images: {{IMAGES: Ringstraßenstil Heinrichhof Wien}}
 - **Palais Ephrussi, Dr.-Karl-Lueger-Ring 14 (as the page gives it), Vienna (1st district)**. Hansen's Ring palace of 1872–73, with the owner's salon on the main floor ([Austria-Forum: Ringstraßenpalais](https://austria-forum.org/af/Heimatlexikon/Ringstra%C3%9Fenpalais)); war damage not checked.
   - Maps: {{MAPS: Palais Ephrussi, Wien}}
-  - Commons: [Commons: Palais Ephrussi](https://commons.wikimedia.org/wiki/Category:Palais_Ephrussi) (category, 30 files, two dated before 1946; pick photographs from before 1945) · [Commons: File:Palais Ephrussi 1888.jpeg](https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_1888.jpeg) (file, date field 1888)
+  - Commons: [Commons: Palais Ephrussi](https://commons.wikimedia.org/wiki/Category:Palais_Ephrussi) (category, 30 files; 2 dated before 1946, the latest 1915; pick photographs from before 1945) · [Commons: File:Palais Ephrussi 1888.jpeg](https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_1888.jpeg) (file, date field 1888)
   - Images: {{IMAGES: Ringstraßenpalais Palais Ephrussi Wien}}
 - **Schwindgasse, Vienna (4th district, Wieden)**. A street of 1872–83 in which 18 of 20 houses have a half-sunk basement and a raised ground floor: the ordinary rental house at street scale ([Braun 2024](https://repositum.tuwien.at/bitstream/20.500.12708/196379/1/Braun%20Andrea%20-%202024%20-%20Souterrain%20Hochparterre%20-%20Die%20Halbgeschosse%20der...pdf)); war damage not checked.
   - Maps: {{MAPS: Schwindgasse, 1040 Wien}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Schwindgasse".
+  - Commons: [Commons: Schwindgasse, Vienna](https://commons.wikimedia.org/wiki/Category:Schwindgasse,_Vienna) (category, 6 files and 5 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Gründerzeit Zinshaus Schwindgasse Wien}}
 - **Fellner & Helmer theatre, Brno (Moravia, Czechia)**. The firm's theatre on Brno's ring, built 1881–82 ([Guzdek 2024](https://architektura-urbanizmus.sk/wp-content/uploads/WEB_SCIENTIFIC-STUDY_GUZDEK_AU_58_3-4_2024.pdf)), a Ringstraße-style civic piece outside Austria; war damage not checked.
   - Maps: {{MAPS: Mahenovo divadlo, Brno}}
-  - Commons: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; 6 dated before 1946, the latest 1922; pick photographs from before 1945)
   - Images: {{IMAGES: Fellner Helmer Theater Mahenovo divadlo Brno}}
 
 #### 12. Nano Banana 3 prompt
@@ -204,19 +204,19 @@ Vienna, about 1897 to 1914: the Secession building of 1898 ([Secession: The buil
 
 - **Majolikahaus and Medaillonhaus, Linke Wienzeile 40 and 38, Vienna (6th district, Mariahilf)**. Wagner's two apartment houses of 1898–99, one tiled and one gilt ([Wikipedia: Linke Wienzeile Buildings](https://en.wikipedia.org/wiki/Linke_Wienzeile_Buildings)); No. 40 was restored in 1949–51 and 1977–80 ([Bezirksmuseum Mariahilf: Linke Wienzeile 40](https://bezirksmuseum.at/wp-content/uploads/2024/05/linke_wienzeile_40.pdf)).
   - Maps: {{MAPS: Linke Wienzeile 40, Wien}}
-  - Commons: [Commons: Majolikahaus](https://commons.wikimedia.org/wiki/Category:Majolikahaus) (category, 123 files, one dated before 1946, of 1899) · [Commons: Linke Wienzeile 38](https://commons.wikimedia.org/wiki/Category:Linke_Wienzeile_38) (category, 141 files, none dated before 1946)
+  - Commons: [Commons: Majolikahaus](https://commons.wikimedia.org/wiki/Category:Majolikahaus) (category, 123 files; 1 dated before 1946, the latest 1899) · [Commons: Linke Wienzeile 38](https://commons.wikimedia.org/wiki/Category:Linke_Wienzeile_38) (category, 141 files; none dated before 1946)
   - Images: {{IMAGES: Wiener Secession Majolikahaus Linke Wienzeile Wien}}
 - **Postsparkasse, Georg-Coch-Platz 2, Vienna (1st district)**. Wagner's bank of 1904–06, extended 1910–12, a concrete block under a bolted marble skin ([Wikipedia: Austrian Postal Savings Bank](https://en.wikipedia.org/wiki/Austrian_Postal_Savings_Bank)); war damage not checked.
   - Maps: {{MAPS: Georg-Coch-Platz 2, Wien}}
-  - Commons: [Commons: Österreichische Postsparkasse (building by Otto Wagner)](https://commons.wikimedia.org/wiki/Category:%C3%96sterreichische_Postsparkasse_%28building_by_Otto_Wagner%29) (category, 78 files, none dated before 1946) · [Commons: Historical plans of the Oesterreichische Postsparkasse](https://commons.wikimedia.org/wiki/Category:Historical_plans_of_the_Oesterreichische_Postsparkasse) (subcategory, 7 files, contents not checked)
+  - Commons: [Commons: Österreichische Postsparkasse (building by Otto Wagner)](https://commons.wikimedia.org/wiki/Category:%C3%96sterreichische_Postsparkasse_%28building_by_Otto_Wagner%29) (category, 78 files; none dated before 1946) · [Commons: Historical plans of the Oesterreichische Postsparkasse](https://commons.wikimedia.org/wiki/Category:Historical_plans_of_the_Oesterreichische_Postsparkasse) (subcategory, 7 files; 7 dated before 1946, the latest 1904)
   - Images: {{IMAGES: Wagnerschule Postsparkasse Wien}}
 - **Secession building, Friedrichstraße, Vienna (1st district)**. Olbrich's exhibition hall of 1898; bombed and burnt in 1945, its décor recreated in 1963 ([Secession: The building](https://secession.at/building)).
   - Maps: {{MAPS: Secession, Friedrichstraße, Wien}}
-  - Commons: [Commons: Secession Hall (Austria)](https://commons.wikimedia.org/wiki/Category:Secession_Hall_%28Austria%29) (category, 152 files, five dated before 1946, the latest 1918; pick photographs from before 1945)
+  - Commons: [Commons: Secession Hall (Austria)](https://commons.wikimedia.org/wiki/Category:Secession_Hall_%28Austria%29) (category, 152 files; 5 dated before 1946, the latest 1918; pick photographs from before 1945)
   - Images: {{IMAGES: Wiener Secession Gebäude Olbrich Wien}}
 - **Hauptmann House, Prešernov trg 1, Ljubljana (Slovenia)**. The Ljubljana pointer: a house of 1873 refaced by Koch in 1904 in the Viennese Secession style with green, blue and red geometric tiles ([Visit Ljubljana: Hauptmann House](https://visitljubljana.com/en/poi/hauptmann-house)); war damage not documented.
   - Maps: {{MAPS: Prešernov trg 1, Ljubljana}}
-  - Commons: [Commons: Hauptmann House](https://commons.wikimedia.org/wiki/Category:Hauptmann_House) (category, 84 files) · [Commons: Historical images of the Hauptmann House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hauptmann_House) (category, 12 files, dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Hauptmann House](https://commons.wikimedia.org/wiki/Category:Hauptmann_House) (category, 84 files; none dated before 1946) · [Commons: Historical images of the Hauptmann House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hauptmann_House) (category, 12 files; 11 dated before 1946, the latest 1934; pick photographs from before 1945)
   - Images: {{IMAGES: secesija Hauptmannova hiša Ljubljana}}
 
 #### 12. Nano Banana 3 prompt
@@ -316,15 +316,15 @@ Vienna, 1919 to 1934. The Social Democrats won the city council on 4 May 1919, a
 
 - **Karl-Marx-Hof (the Heiligenstädter Hof from 1935), Heiligenstädter Straße 82–92, Vienna (19th district, Döbling)**. Ehn's superblock of 1927–30 ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)); bomb damage of 1945 repaired in the 1950s (field 8).
   - Maps: {{MAPS: Karl-Marx-Hof, Heiligenstädter Straße 82, Wien}}
-  - Commons: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files, two dated before 1946, of 1899 and about 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
+  - Commons: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files; 2 dated before 1946, the latest 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
   - Images: {{IMAGES: Gemeindebau Karl-Marx-Hof Wien}}
 - **Reumannhof, Margaretengürtel 100–110, Vienna (5th district, Margareten)**. Gessner's symmetrical superblock of 1924–26 ([Wien Geschichte Wiki: Reumannhof](https://www.geschichtewiki.wien.gv.at/Reumannhof)); damage of 1945 not checked.
   - Maps: {{MAPS: Margaretengürtel 100, Wien}}
-  - Commons: [Commons: Reumannhof](https://commons.wikimedia.org/wiki/Category:Reumannhof) (category, 28 files, none dated before 1946 in their metadata)
+  - Commons: [Commons: Reumannhof](https://commons.wikimedia.org/wiki/Category:Reumannhof) (category, 28 files; none dated before 1946)
   - Images: {{IMAGES: Gemeindebau Reumannhof Margaretengürtel Wien}}
 - **Rabenhof, Rabengasse and Baumgasse, Vienna (3rd district, Landstraße)**. Schmid and Aichinger's court of 1925–28 ([Wien Geschichte Wiki: Rabenhof](https://www.geschichtewiki.wien.gv.at/Rabenhof)), at Rabengasse 1–9 and 2–12 and Baumgasse 37–41 by the city's plate ([City of Vienna plate: Rabenhof](https://www.digital.wienbibliothek.at/download/pdf/2581112.pdf)), not Baumgasse 29–41 as round 1 had it; restored in 1947–50.
   - Maps: {{MAPS: Rabenhof, Rabengasse, Wien}}
-  - Commons: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files, none dated before 1946 in their metadata; pick photographs from before 1945)
+  - Commons: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Gemeindebau Rabenhof Wien}}
 
 #### 12. Nano Banana 3 prompt
@@ -416,19 +416,19 @@ Upper and Lower Austria, above all the Linz, Wels, Steyr and Amstetten area; the
 
 - **Zehetnergut, Gemering, St. Florian (Upper Austria)**. Called the largest four-sided farm in Upper Austria; an image credit gives a rebuilding of 1867 ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)); war damage not checked.
   - Maps: {{MAPS: Zehetnergut, Gemering, St. Florian}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zehetnergut".
+  - Commons: none found: no Commons category for this place turned up in a search for "Zehetnergut" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Vierkanthof Zehetnergut St. Florian}}
 - **Maier in der Hilm, St. Valentin (Lower Austria)**. A large farm with 21 window axes and 2,750 m² of built area ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)); war damage not checked.
   - Maps: {{MAPS: Maier in der Hilm, St. Valentin}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maier in der Hilm".
+  - Commons: none found: no Commons category for this place turned up in a search for "Maier in der Hilm" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Vierkanter Maier in der Hilm St. Valentin}}
 - **Vierkanthof Oberweitrag 13, Altenberg bei Linz (Upper Austria)**. A listed farm, known here only from its Commons category under the heritage monuments of Altenberg bei Linz ([Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13)); date and war history not checked.
   - Maps: {{MAPS: Oberweitrag 13, Altenberg bei Linz}}
-  - Commons: [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) (category, 3 files, dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) (category, 3 files; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Vierkanthof Oberweitrag Altenberg bei Linz}}
 - **Vierkanthof from St. Ulrich bei Steyr (Schwarzmaier-Hof), Österreichisches Freilichtmuseum, Stübing (Styria)**. A complete two-storey farm, moved for a reservoir after 1966 and re-erected: museum fabric, not the farm in place; the museum dates it 1577/1892 in one line and to the 18th century in its text ([Museum Joanneum: Vierkanthof](https://www.museum-joanneum.at/en/open-air-museum/discover/museum-grounds/valley-of-stories/oberoesterreich/vierkanthof); [Lipp 1971](https://www.zobodat.at/pdf/JOM_116b_0092.pdf)).
   - Maps: {{MAPS: Österreichisches Freilichtmuseum Stübing}}
-  - Commons: [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr) (category, 31 files, filed under Buildings in Österreichisches Freilichtmuseum; dates not checked, pick photographs from before 1945) · [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria) (type category, 45 files, none dated before 1946)
+  - Commons: [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr) (category, 31 files, filed under Buildings in Österreichisches Freilichtmuseum; none dated before 1946; pick photographs from before 1945) · [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria) (type category, 45 files; none dated before 1946)
   - Images: {{IMAGES: Vierkanthof St. Ulrich bei Steyr Stübing}}
 
 #### 12. Nano Banana 3 prompt
@@ -520,19 +520,19 @@ Semmering, southern Lower Austria by the Styrian border, on the eastern slopes o
 
 - **Südbahnhotel, Semmering (Lower Austria)**. Flattich's brick hotel of 1882 with its tower and onion turrets of 1901–03; its first building became flats in 1974, the hotel closed in 1976, and the roof and services were partly renewed in the early 1990s ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel)).
   - Maps: {{MAPS: Südbahnhotel, Semmering}}
-  - Commons: [Commons: Südbahnhotel Semmering](https://commons.wikimedia.org/wiki/Category:S%C3%BCdbahnhotel_Semmering) (category, 48 files, four dated before 1946, one of 1939; pick photographs from before 1945) · [Commons: File:Déli Vasút Szálloda (Südbahnhotel) Fortepan 7173.jpg](https://commons.wikimedia.org/wiki/File:D%C3%A9li_Vas%C3%BAt_Sz%C3%A1lloda_%28S%C3%BCdbahnhotel%29_Fortepan_7173.jpg) (file, dated 1939 in its metadata)
+  - Commons: [Commons: Südbahnhotel Semmering](https://commons.wikimedia.org/wiki/Category:S%C3%BCdbahnhotel_Semmering) (category, 48 files; 2 dated before 1946, the latest 1939; pick photographs from before 1945) · [Commons: File:Déli Vasút Szálloda (Südbahnhotel) Fortepan 7173.jpg](https://commons.wikimedia.org/wiki/File:D%C3%A9li_Vas%C3%BAt_Sz%C3%A1lloda_%28S%C3%BCdbahnhotel%29_Fortepan_7173.jpg) (file, dated 1939 in its metadata)
   - Images: {{IMAGES: Semmeringstil Südbahnhotel Semmering}}
 - **Hotel Panhans, Semmering (Lower Austria)**. Only the 128 m concrete wing of 1913 is pre-war fabric: the 1888 core was demolished in 1983 ([Wikipedia (de): Hotel Panhans](https://de.wikipedia.org/wiki/Hotel_Panhans)).
   - Maps: {{MAPS: Hotel Panhans, Semmering}}
-  - Commons: [Commons: Hotel Panhans](https://commons.wikimedia.org/wiki/Category:Hotel_Panhans) (category, 31 files, four dated before 1946, three of them 1930 to 1945; pick photographs from before 1945) · [Commons: File:Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 18340.jpg](https://commons.wikimedia.org/wiki/File:Hochstrasse,_h%C3%A1tt%C3%A9rben_a_Grandhotel_Panhans._Fortepan_18340.jpg) (file, dated 1939; its Hungarian title names the Hochstrasse with the Grandhotel Panhans behind)
+  - Commons: [Commons: Hotel Panhans](https://commons.wikimedia.org/wiki/Category:Hotel_Panhans) (category, 31 files; 4 dated before 1946, the latest 1939; pick photographs from before 1945) · [Commons: File:Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 18340.jpg](https://commons.wikimedia.org/wiki/File:Hochstrasse,_h%C3%A1tt%C3%A9rben_a_Grandhotel_Panhans._Fortepan_18340.jpg) (file, dated 1939; its Hungarian title names the Hochstrasse with the Grandhotel Panhans behind)
   - Images: {{IMAGES: Semmeringstil Hotel Panhans Semmering}}
 - **Villa Alpenheim, Semmering (Lower Austria)**. A villa of 1900–01 modelled on the Bernese Oberland farmhouse, with steep quarter-hipped roofs and a balcony right round the upper floor ([NÖ Landeskunde: Semmering](https://noe.gv.at/noe/LandeskundlicheForschung/11-semmering.pdf)); war damage not checked.
   - Maps: {{MAPS: Villa Alpenheim, Semmering}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Alpenheim Semmering".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Alpenheim Semmering" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Semmeringstil Villa Alpenheim Semmering}}
 - **Grand Hotel de l'Europe, Kaiser-Franz-Josef-Straße 14, Bad Gastein (Salzburg)**. A late-historicist hotel of ten floors, 1906–09, renovated in 1982 (the same page also says reopened in 1980) ([Gastein: Grand Hotel de l'Europe](https://www.gastein.com/en/service/gastein-from-a-z/detail/infrastruktur/grand-hotel-de-leurope-bad-gastein/)).
   - Maps: {{MAPS: Kaiser-Franz-Josef-Straße 14, Bad Gastein}}
-  - Commons: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files, none dated before 1946 in their metadata; pick photographs from before 1945)
+  - Commons: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Grand Hotel de l'Europe Bad Gastein historisch}}
 
 #### 12. Nano Banana 3 prompt
@@ -621,19 +621,19 @@ Vienna. The Gürtel line and the Vorortelinie were built in 1892–98, the Wient
 
 - **Stadtbahn arches on the Gürtel, Vienna (Gürtel line)**. The line between the Wientalbrücke and the Nußdorfer Straße, partly raised and partly in cutting ([Wien Geschichte Wiki: Gürtel](https://www.geschichtewiki.wien.gv.at/G%C3%BCrtel)); a 1999 city film calls the arched viaduct "das längste Bauwerk Wiens" at 11 km and dates the EU-funded renewal of the arches from 1995 ([urbanplus: Bögen in die Zukunft](https://www.urbanplus.at/wp-content/uploads/2024/05/filmbeschreibung_boegen-in-die-zukunft.pdf)), with glazed infills from 1998 ([austria-architects: Stadtbahn Arches](https://www.austria-architects.com/en/projects/view/stadtbahn-arches)).
   - Maps: {{MAPS: Stadtbahnbögen, Lerchenfelder Gürtel, Wien}}
-  - Commons: [Commons: Vienna Stadtbahn arches](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_arches) (category, 49 files, one dated before 1946, a 1905 plate named "Ansicht der Viaduktstrecke"; pick photographs from before 1945) · [Commons: Wiener Stadtbahn](https://commons.wikimedia.org/wiki/Category:Wiener_Stadtbahn) (umbrella category, 44 files, 25 dated before 1946, among them files named "Stadtbahn 1928" and "Stadtbahn 1939")
+  - Commons: [Commons: Vienna Stadtbahn arches](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_arches) (category, 49 files; 1 dated before 1946, a 1905 plate named "Ansicht der Viaduktstrecke"; pick photographs from before 1945) · [Commons: Wiener Stadtbahn](https://commons.wikimedia.org/wiki/Category:Wiener_Stadtbahn) (umbrella category, 44 files; 25 dated before 1946, the latest 1939, among them files named "Stadtbahn 1928" and "Stadtbahn 1939") · [Commons: Wiener Stadtbahn um 1900](https://commons.wikimedia.org/wiki/Category:Wiener_Stadtbahn_um_1900) (subcategory, 11 files, old views by its title)
   - Images: {{IMAGES: Otto Wagner Stadtbahnbögen Gürtel Wien}}
 - **Alser Straße station, Gürtel, Vienna (9th district, Alsergrund)**. A typical elevated Gürtel station and one of the few listed ([Wien Geschichte Wiki: Stadtbahn](https://www.geschichtewiki.wien.gv.at/Stadtbahn); [Biel 2022, p. 73](https://repositum.tuwien.at/bitstream/20.500.12708/136071/1/Biel%20Markus%20-%202022%20-%20Otto%20Wagners%20Stadtbahn%20-%20ein%20zentraler%20Impulsgeber%20fuer%20den...pdf)); war damage not checked.
   - Maps: {{MAPS: U-Bahn-Station Alser Straße, Wien}}
-  - Commons: [Commons: Alser Straße metro station](https://commons.wikimedia.org/wiki/Category:Alser_Stra%C3%9Fe_metro_station) (category, 39 files, dates not checked; pick photographs from before 1945) · [Commons: Vienna Stadtbahn station Alser Straße](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_station_Alser_Stra%C3%9Fe) (subcategory, 10 files, dates not checked)
+  - Commons: [Commons: Alser Straße metro station](https://commons.wikimedia.org/wiki/Category:Alser_Stra%C3%9Fe_metro_station) (category, 39 files; none dated before 1946; pick photographs from before 1945) · [Commons: Vienna Stadtbahn station Alser Straße](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_station_Alser_Stra%C3%9Fe) (subcategory, 10 files; 2 dated before 1946, the latest 1925)
   - Images: {{IMAGES: Otto Wagner Stadtbahn Station Alser Straße}}
 - **Hofpavillon, Hietzing, Vienna (13th district, Hietzing)**. Wagner's court pavilion on the Wiental line, one of the few listed stations ([Wien Geschichte Wiki: Stadtbahn](https://www.geschichtewiki.wien.gv.at/Stadtbahn); [Biel 2022, p. 73](https://repositum.tuwien.at/bitstream/20.500.12708/136071/1/Biel%20Markus%20-%202022%20-%20Otto%20Wagners%20Stadtbahn%20-%20ein%20zentraler%20Impulsgeber%20fuer%20den...pdf)), filed on Commons under Built in Vienna in 1898; war damage not checked.
   - Maps: {{MAPS: Hofpavillon Hietzing, Wien}}
-  - Commons: [Commons: Hofpavillon Hietzing](https://commons.wikimedia.org/wiki/Category:Hofpavillon_Hietzing) (category, 146 files, two dated before 1946, of 1899 and 1905) · [Commons: File:Hofpavillion Hietzing 1899.jpg](https://commons.wikimedia.org/wiki/File:Hofpavillion_Hietzing_1899.jpg) (file, dated 1899 in its metadata)
+  - Commons: [Commons: Hofpavillon Hietzing](https://commons.wikimedia.org/wiki/Category:Hofpavillon_Hietzing) (category, 146 files; 2 dated before 1946, the latest 1905) · [Commons: File:Hofpavillion Hietzing 1899.jpg](https://commons.wikimedia.org/wiki/File:Hofpavillion_Hietzing_1899.jpg) (file, dated 1899 in its metadata)
   - Images: {{IMAGES: Otto Wagner Hofpavillon Hietzing}}
 - **Hernals station, Vorortelinie, Vienna (17th district, Hernals)**. A station of the rougher suburban line, restored towards its original beige look ([Biel 2022, p. 54](https://repositum.tuwien.at/bitstream/20.500.12708/136071/1/Biel%20Markus%20-%202022%20-%20Otto%20Wagners%20Stadtbahn%20-%20ein%20zentraler%20Impulsgeber%20fuer%20den...pdf)).
   - Maps: {{MAPS: Bahnhof Wien Hernals}}
-  - Commons: [Commons: Bahnhof Wien Hernals](https://commons.wikimedia.org/wiki/Category:Bahnhof_Wien_Hernals) (category, 178 files, one dated before 1946, of 1896; pick photographs from before 1945) · [Commons: File:Bahnhof Hernals Wien Museum Online Sammlung 208026.jpg](https://commons.wikimedia.org/wiki/File:Bahnhof_Hernals_Wien_Museum_Online_Sammlung_208026.jpg) (file, dated 1896 in its metadata)
+  - Commons: [Commons: Bahnhof Wien Hernals](https://commons.wikimedia.org/wiki/Category:Bahnhof_Wien_Hernals) (category, 178 files; 1 dated before 1946, the latest 1896; pick photographs from before 1945) · [Commons: File:Bahnhof Hernals Wien Museum Online Sammlung 208026.jpg](https://commons.wikimedia.org/wiki/File:Bahnhof_Hernals_Wien_Museum_Online_Sammlung_208026.jpg) (file, dated 1896 in its metadata)
   - Images: {{IMAGES: Otto Wagner Stadtbahn Bahnhof Hernals}}
 
 #### 12. Nano Banana 3 prompt

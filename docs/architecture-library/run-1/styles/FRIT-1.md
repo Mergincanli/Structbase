@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | France and Italy | Medium | No |
 
-Data: the `FRIT-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FRIT-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Flat rendered house fronts in ochres, Genoa pinks and soft greens under shallow canal-tile roofs, dressed with painted window frames, painted rustication and painted false windows and shutters.
@@ -74,15 +74,15 @@ No architect is named. Nice's World Heritage brochure credits unnamed Italian ar
 
 - **Via Rossi 19, Finale Ligure (Liguria, Italy)**. "Forse il più ricco e scenografico" (perhaps the richest and most theatrical) painted front of Finalmarina; via Rossi 1 pairs "verdino" with light brick red ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)). Repainting dates are not given.
   - Maps: [Google Maps: Via Rossi 19, Finale Ligure](https://www.google.com/maps/search/?api=1&query=Via+Rossi+19,+Finale+Ligure)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Finalmarina via Rossi".
+  - Commons: none found: no Commons category for this place turned up in a search for "Finalmarina via Rossi" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: facciate dipinte Finale Ligure via Rossi](https://www.google.com/search?tbm=isch&q=facciate+dipinte+Finale+Ligure+via+Rossi)
 - **Old Nice around the place du Palais de Justice, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The 1817 front in the palette stands here, its address not given ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
   - Maps: [Google Maps: Place du Palais de Justice, Nice](https://www.google.com/maps/search/?api=1&query=Place+du+Palais+de+Justice,+Nice)
-  - Commons: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
+  - Commons: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files; 1 dated before 1946, the latest 1871) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
   - Images: [Google Images: façades peintes Vieux-Nice](https://www.google.com/search?tbm=isch&q=fa%C3%A7ades+peintes+Vieux-Nice)
 - **Rue Saint-Michel, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The protected old town; the regulation also names place du Marché, quai Bonaparte and the Bastion, without house-by-house descriptions ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
   - Maps: [Google Maps: Rue Saint-Michel, Menton](https://www.google.com/maps/search/?api=1&query=Rue+Saint-Michel,+Menton)
-  - Commons: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files, dates not checked)
+  - Commons: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files; 168 dated before 1946, the latest 1942)
   - Images: [Google Images: vieille ville Menton façades](https://www.google.com/search?tbm=isch&q=vieille+ville+Menton+fa%C3%A7ades)
 
 ## 12. Nano Banana 3 prompt

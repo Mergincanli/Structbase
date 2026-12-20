@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Austria | Medium | Rank 9 |
 
-Data: the `AT-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `AT-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Ordinary Viennese block masses wearing a new skin, floral majolica tiles, gilt stucco medallions or bolted marble slabs, crowned by gilded domes and roof figures against the sky ([Wikipedia: Linke Wienzeile Buildings](https://en.wikipedia.org/wiki/Linke_Wienzeile_Buildings); [Secession: The building](https://secession.at/building)).
@@ -80,19 +80,19 @@ Vienna, about 1897 to 1914: the Secession building of 1898 ([Secession: The buil
 
 - **Majolikahaus and Medaillonhaus, Linke Wienzeile 40 and 38, Vienna (6th district, Mariahilf)**. Wagner's two apartment houses of 1898–99, one tiled and one gilt ([Wikipedia: Linke Wienzeile Buildings](https://en.wikipedia.org/wiki/Linke_Wienzeile_Buildings)); No. 40 was restored in 1949–51 and 1977–80 ([Bezirksmuseum Mariahilf: Linke Wienzeile 40](https://bezirksmuseum.at/wp-content/uploads/2024/05/linke_wienzeile_40.pdf)).
   - Maps: [Google Maps: Linke Wienzeile 40, Wien](https://www.google.com/maps/search/?api=1&query=Linke+Wienzeile+40,+Wien)
-  - Commons: [Commons: Majolikahaus](https://commons.wikimedia.org/wiki/Category:Majolikahaus) (category, 123 files, one dated before 1946, of 1899) · [Commons: Linke Wienzeile 38](https://commons.wikimedia.org/wiki/Category:Linke_Wienzeile_38) (category, 141 files, none dated before 1946)
+  - Commons: [Commons: Majolikahaus](https://commons.wikimedia.org/wiki/Category:Majolikahaus) (category, 123 files; 1 dated before 1946, the latest 1899) · [Commons: Linke Wienzeile 38](https://commons.wikimedia.org/wiki/Category:Linke_Wienzeile_38) (category, 141 files; none dated before 1946)
   - Images: [Google Images: Wiener Secession Majolikahaus Linke Wienzeile Wien](https://www.google.com/search?tbm=isch&q=Wiener+Secession+Majolikahaus+Linke+Wienzeile+Wien)
 - **Postsparkasse, Georg-Coch-Platz 2, Vienna (1st district)**. Wagner's bank of 1904–06, extended 1910–12, a concrete block under a bolted marble skin ([Wikipedia: Austrian Postal Savings Bank](https://en.wikipedia.org/wiki/Austrian_Postal_Savings_Bank)); war damage not checked.
   - Maps: [Google Maps: Georg-Coch-Platz 2, Wien](https://www.google.com/maps/search/?api=1&query=Georg-Coch-Platz+2,+Wien)
-  - Commons: [Commons: Österreichische Postsparkasse (building by Otto Wagner)](https://commons.wikimedia.org/wiki/Category:%C3%96sterreichische_Postsparkasse_%28building_by_Otto_Wagner%29) (category, 78 files, none dated before 1946) · [Commons: Historical plans of the Oesterreichische Postsparkasse](https://commons.wikimedia.org/wiki/Category:Historical_plans_of_the_Oesterreichische_Postsparkasse) (subcategory, 7 files, contents not checked)
+  - Commons: [Commons: Österreichische Postsparkasse (building by Otto Wagner)](https://commons.wikimedia.org/wiki/Category:%C3%96sterreichische_Postsparkasse_%28building_by_Otto_Wagner%29) (category, 78 files; none dated before 1946) · [Commons: Historical plans of the Oesterreichische Postsparkasse](https://commons.wikimedia.org/wiki/Category:Historical_plans_of_the_Oesterreichische_Postsparkasse) (subcategory, 7 files; 7 dated before 1946, the latest 1904)
   - Images: [Google Images: Wagnerschule Postsparkasse Wien](https://www.google.com/search?tbm=isch&q=Wagnerschule+Postsparkasse+Wien)
 - **Secession building, Friedrichstraße, Vienna (1st district)**. Olbrich's exhibition hall of 1898; bombed and burnt in 1945, its décor recreated in 1963 ([Secession: The building](https://secession.at/building)).
   - Maps: [Google Maps: Secession, Friedrichstraße, Wien](https://www.google.com/maps/search/?api=1&query=Secession,+Friedrichstra%C3%9Fe,+Wien)
-  - Commons: [Commons: Secession Hall (Austria)](https://commons.wikimedia.org/wiki/Category:Secession_Hall_%28Austria%29) (category, 152 files, five dated before 1946, the latest 1918; pick photographs from before 1945)
+  - Commons: [Commons: Secession Hall (Austria)](https://commons.wikimedia.org/wiki/Category:Secession_Hall_%28Austria%29) (category, 152 files; 5 dated before 1946, the latest 1918; pick photographs from before 1945)
   - Images: [Google Images: Wiener Secession Gebäude Olbrich Wien](https://www.google.com/search?tbm=isch&q=Wiener+Secession+Geb%C3%A4ude+Olbrich+Wien)
 - **Hauptmann House, Prešernov trg 1, Ljubljana (Slovenia)**. The Ljubljana pointer: a house of 1873 refaced by Koch in 1904 in the Viennese Secession style with green, blue and red geometric tiles ([Visit Ljubljana: Hauptmann House](https://visitljubljana.com/en/poi/hauptmann-house)); war damage not documented.
   - Maps: [Google Maps: Prešernov trg 1, Ljubljana](https://www.google.com/maps/search/?api=1&query=Pre%C5%A1ernov+trg+1,+Ljubljana)
-  - Commons: [Commons: Hauptmann House](https://commons.wikimedia.org/wiki/Category:Hauptmann_House) (category, 84 files) · [Commons: Historical images of the Hauptmann House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hauptmann_House) (category, 12 files, dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Hauptmann House](https://commons.wikimedia.org/wiki/Category:Hauptmann_House) (category, 84 files; none dated before 1946) · [Commons: Historical images of the Hauptmann House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hauptmann_House) (category, 12 files; 11 dated before 1946, the latest 1934; pick photographs from before 1945)
   - Images: [Google Images: secesija Hauptmannova hiša Ljubljana](https://www.google.com/search?tbm=isch&q=secesija+Hauptmannova+hi%C5%A1a+Ljubljana)
 
 ## 12. Nano Banana 3 prompt

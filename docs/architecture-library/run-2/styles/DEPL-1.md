@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: the southern Alps and the Baltic coast | Germany and Poland | Medium | Rank 6 |
 
-Data: the `DEPL-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DEPL-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A symmetrical red-brick post office or station of two or three storeys, with projecting bays, glazed-brick friezes, pinnacles and a corner or clock tower above a high stone plinth.
@@ -74,15 +74,15 @@ Carl Schwatlo with Wilhelm Tuckermann, and J. W. Schwedler for the iron dome: th
 
 - **Former Prussian Royal Post, Stettin (Szczecin, West Pomerania)**. Between the Port Gate and the Royal Bastion, still a post office ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)).
   - Maps: [Google Maps: Former Prussian Royal Post, Szczecin](https://www.google.com/maps/search/?api=1&query=Former+Prussian+Royal+Post,+Szczecin)
-  - Commons: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; check it is this building) (pick photographs from before 1945)
+  - Commons: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; none dated before 1946; check it is this building) (pick photographs from before 1945)
   - Images: [Google Images: Prussian red-brick post office Szczecin](https://www.google.com/search?tbm=isch&q=Prussian+red-brick+post+office+Szczecin)
 - **Main station, Danzig (Gdańsk Główny, Pomerania)**. Restored after 1945 and in 2017–2023, so not clean pre-war fabric ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
   - Maps: [Google Maps: Gdańsk Główny, Gdańsk](https://www.google.com/maps/search/?api=1&query=Gda%C5%84sk+G%C5%82%C3%B3wny,+Gda%C5%84sk)
-  - Commons: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 115 files) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
+  - Commons: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 117 files; 7 dated before 1946, the latest 1914) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
   - Images: [Google Images: Danzig Hauptbahnhof red brick station](https://www.google.com/search?tbm=isch&q=Danzig+Hauptbahnhof+red+brick+station)
 - **Postfuhramt, Oranienburger Straße, Berlin-Mitte (Berlin)**. The yellow-clinker variant in North Italian early Renaissance dress ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)).
   - Maps: [Google Maps: Postfuhramt, Oranienburger Straße, Berlin](https://www.google.com/maps/search/?api=1&query=Postfuhramt,+Oranienburger+Stra%C3%9Fe,+Berlin)
-  - Commons: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files, 16 dated 1839–1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
+  - Commons: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files; 16 dated before 1946, the latest 1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
   - Images: [Google Images: Postfuhramt Berlin](https://www.google.com/search?tbm=isch&q=Postfuhramt+Berlin)
 
 ## 12. Nano Banana 3 prompt

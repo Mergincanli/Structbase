@@ -85,15 +85,15 @@ Hans Gieng carved most fountain figures in the 1540s, and Niklaus Hebler and Lud
 
 - **Gerechtigkeitsgasse, Bern (canton of Bern)**. Fronts of 1531, 1703, 1743 and 1764 side by side over one arcade, with the Gerechtigkeitsbrunnen in the axis; the street escaped a 1954 demolition plan and stands ([en.wikipedia: Gerechtigkeitsgasse](https://en.wikipedia.org/wiki/Gerechtigkeitsgasse)).
   - Maps: {{MAPS: Gerechtigkeitsgasse, Bern}}
-  - Commons: [Commons: Gerechtigkeitsgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Gerechtigkeitsgasse_%28Bern%29) (category, 246 files, 13 dated 1930–1945; pick photographs from before 1945) · [Commons: Gerechtigkeitsgasse 79, Zunfthaus zum Distelzwang II](https://commons.wikimedia.org/wiki/File:Stadtarchiv-Bern_SAB_1038_16_3_360-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-II_01.06.1945.jpg) (file dated 1 June 1945)
+  - Commons: [Commons: Gerechtigkeitsgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Gerechtigkeitsgasse_%28Bern%29) (category, 246 files; 15 dated before 1946, the latest 1945; pick photographs from before 1945) · [Commons: Gerechtigkeitsgasse 79, Zunfthaus zum Distelzwang II](https://commons.wikimedia.org/wiki/File:Stadtarchiv-Bern_SAB_1038_16_3_360-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-II_01.06.1945.jpg) (file dated 1 June 1945)
   - Images: {{IMAGES: Bern Lauben Gerechtigkeitsgasse}}
 - **Kramgasse, Bern (canton of Bern)**. The merchants' street under the Zytglogge ([en.wikipedia: Old City of Bern](https://en.wikipedia.org/wiki/Old_City_of_Bern)); Kramgasse 5 and 20 are the city's model shopfronts ([Bern sheet 08](https://www.bern.ch/themen/planen-und-bauen/baubewilligung/unesco-managementplan-praxisblaetter-architektur/praxisblaetter-architektur-unesco-managementplan/08_Praxisblatt_Lauben_und_Schaufenster.pdf/at_download/file)).
   - Maps: {{MAPS: Kramgasse, Bern}}
-  - Commons: [Commons: Kramgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Kramgasse_%28Bern%29) (category, 272 files, 9 dated 1930–1945; pick photographs from before 1945)
+  - Commons: [Commons: Kramgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Kramgasse_%28Bern%29) (category, 272 files; 15 dated before 1946, the latest 1945; pick photographs from before 1945)
   - Images: {{IMAGES: Bern Kramgasse Lauben Sandstein}}
 - **Spitalgasse 36 and 38, Bern (canton of Bern)**. Two Baroque sandstone fronts of 1736–40 ([Bern inventory](https://bkm-bauinv.bern.ch/gruppen/obere-altstadt.pdf)).
   - Maps: {{MAPS: Spitalgasse 36, Bern}}
-  - Commons: [Commons: Häuser Spitalgasse 36 38, Bern](https://commons.wikimedia.org/wiki/Category:H%C3%A4user_Spitalgasse_36_38,_Bern) (category, 5 files; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Häuser Spitalgasse 36 38, Bern](https://commons.wikimedia.org/wiki/Category:H%C3%A4user_Spitalgasse_36_38,_Bern) (category, 5 files; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Bern Spitalgasse Barock Sandsteinfassade}}
 
 #### 12. Nano Banana 3 prompt
@@ -198,15 +198,15 @@ Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) (
 
 - **Hofgruppe Brandösch, Trub (Emmental, canton of Bern)**. A whole farm group in place: the dated farmhouses of field 2, a *Stöckli* and a double granary of 1851 ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
   - Maps: {{MAPS: Brandösch, Trub}}
-  - Commons: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; dates not checked)
+  - Commons: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; none dated before 1946; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; none dated before 1946)
   - Images: {{IMAGES: Bernese farmhouse Ründi Brandösch Trub}}
 - **Farmhouse from Ostermundigen, Ballenberg Open-Air Museum no. 331, Hofstetten bei Brienz (canton of Bern)**. The grey-painted wealthy type of 1797 with the gable arch, moved here after the 1940s ([Ballenberg 331](https://ballenberg.ch/en/331/)).
   - Maps: {{MAPS: Freilichtmuseum Ballenberg, Hofstetten bei Brienz}}
-  - Commons: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Ballenberg 331 Bauernhaus Ostermundigen}}
 - **Farmhouse "Bären" from Rapperswil, Ballenberg no. 311 (canton of Bern)**. The tiled, quarter-hipped lowland variant of about 1795; it stood at Hauptstrasse 64, Rapperswil, until February 1974 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)).
   - Maps: {{MAPS: Freilichtmuseum Ballenberg, Hofstetten bei Brienz}}
-  - Commons: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Ballenberg 311 Bauernhaus Rapperswil}}
 
 #### 12. Nano Banana 3 prompt
@@ -299,15 +299,15 @@ Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncerta
 
 - **Dorfplatz, Gais (Appenzell Ausserrhoden)**. The rebuilt square of field 2, with five joined panelled mansard-gabled houses, two curved-gabled manufacturers' houses and two inns; standing ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)).
   - Maps: {{MAPS: Dorfplatz, Gais}}
-  - Commons: [Commons: Dorfplatz (Gais AR)](https://commons.wikimedia.org/wiki/Category:Dorfplatz_%28Gais_AR%29) (category, 10 files, 12 subcategories; dates not checked, pick photographs from before 1945) · [Commons: Haus zum Neuen Ochsen, Gais](https://commons.wikimedia.org/wiki/Category:Haus_zum_Neuen_Ochsen,_Gais) (category, 7 files, built 1796 per its parent categories)
+  - Commons: [Commons: Dorfplatz (Gais AR)](https://commons.wikimedia.org/wiki/Category:Dorfplatz_%28Gais_AR%29) (category, 10 files, 12 subcategories; 4 dated before 1946, the latest 1922; pick photographs from before 1945) · [Commons: Haus zum Neuen Ochsen, Gais](https://commons.wikimedia.org/wiki/Category:Haus_zum_Neuen_Ochsen,_Gais) (category, 7 files, built 1796 per its parent categories; none dated before 1946)
   - Images: {{IMAGES: Appenzellerhaus Dorfplatz Gais geschweifte Giebel}}
 - **Kirchplatz, Heiden (Appenzell Ausserrhoden)**. Three-storey houses of almost equal height under flat hip roofs with strong cornices: the Biedermeier village variant ([ISOS 409](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf)).
   - Maps: {{MAPS: Kirchplatz, Heiden}}
-  - Commons: [Commons: Kirchplatz 1, Heiden](https://commons.wikimedia.org/wiki/Category:Kirchplatz_1,_Heiden) (category, 3 files; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Kirchplatz 1, Heiden](https://commons.wikimedia.org/wiki/Category:Kirchplatz_1,_Heiden) (category, 3 files; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Heiden Kirchplatz Biedermeier Appenzell}}
 - **Farmhouse from Brülisau, Ballenberg Open-Air Museum no. 911 (Appenzell Innerrhoden)**. The Innerrhoden farmhouse of 1754–55, with a barn of 1621; it stood at Rossberg above Brülisau until the early 1980s (the documentation gives both 1980 and 1983–84) ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
   - Maps: {{MAPS: Freilichtmuseum Ballenberg, Hofstetten bei Brienz}}
-  - Commons: [Commons: Ballenberg 911 – Farmhouse from Brülisau](https://commons.wikimedia.org/wiki/Category:Ballenberg_911_%E2%80%93_Farmhouse_from_Br%C3%BClisau) (category, 3 files, the museum setting; dates not checked; pick photographs from before 1945) · [Commons: Tätschdachhaus](https://commons.wikimedia.org/wiki/Category:T%C3%A4tschdachhaus) (type category, 1 file, 4 subcategories)
+  - Commons: [Commons: Ballenberg 911 – Farmhouse from Brülisau](https://commons.wikimedia.org/wiki/Category:Ballenberg_911_%E2%80%93_Farmhouse_from_Br%C3%BClisau) (category, 3 files, the museum setting; none dated before 1946; pick photographs from before 1945) · [Commons: Tätschdachhaus](https://commons.wikimedia.org/wiki/Category:T%C3%A4tschdachhaus) (type category, 1 file, 4 subcategories; none dated before 1946)
   - Images: {{IMAGES: Appenzellerhaus Bauernhaus Brülisau}}
 
 #### 12. Nano Banana 3 prompt
@@ -407,19 +407,19 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
 
 - **Grand Hotel National, Lucerne (canton of Lucerne)**. The lake-front palace built for the 1870 season, with additions of 1897 to 1910; it stands, but its front was stripped in 1957–58 ([en.wikipedia: Grand Hotel National](https://en.wikipedia.org/wiki/Grand_Hotel_National)).
   - Maps: {{MAPS: Grand Hotel National, Luzern}}
-  - Commons: [Commons: Grand Hotel National (Luzern)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_National_%28Luzern%29) (category, 18 files; pick photographs from before 1945) · [Commons: Lucerne in the 1930s](https://commons.wikimedia.org/wiki/Category:Lucerne_in_the_1930s) (decade category, 14 files, contents not checked)
+  - Commons: [Commons: Grand Hotel National (Luzern)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_National_%28Luzern%29) (category, 18 files; 2 dated before 1946, the latest 1904; pick photographs from before 1945) · [Commons: Lucerne in the 1930s](https://commons.wikimedia.org/wiki/Category:Lucerne_in_the_1930s) (decade category, 14 files; 14 dated before 1946, the latest 1933)
   - Images: {{IMAGES: Grand Hotel National Luzern historisch}}
 - **Suvretta House, St. Moritz (Graubünden)**. Karl Koller's palace of 1911–12, the reference silhouette of stepped roof, curved gable and twin round towers; it stands ([Graubünden heritage record](https://portacultura.gr.ch/api/records/building-163/export)).
   - Maps: {{MAPS: Suvretta House, St. Moritz}}
-  - Commons: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files, 15 dated 1839–1945, the latest 1923)
+  - Commons: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files; 15 dated before 1946, the latest 1923)
   - Images: {{IMAGES: Suvretta House St. Moritz 1920}}
 - **Le Montreux Palace, Grand-Rue 100, Montreux (Vaud)**. An east wing of 1864 and a five-block west wing of 1904–06, recast by Jost in a neo-Baroque manner ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); it stands.
   - Maps: {{MAPS: Grand-Rue 100, Montreux}}
-  - Commons: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
+  - Commons: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; 3 dated before 1946, the latest 1911; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
   - Images: {{IMAGES: Montreux Palace Belle Époque}}
 - **Grandhotel Giessbach, Brienz (canton of Bern)**. Davinet's five-storey palace of 1875 above its own funicular; through the war years it had "a difficult time" and reopened in 1949 after a total renovation ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)).
   - Maps: {{MAPS: Grandhotel Giessbach, Brienz}}
-  - Commons: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files, 13 dated 1839–1945, the latest 1925; pick photographs from before 1945)
+  - Commons: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files; 12 dated before 1946, the latest 1925; pick photographs from before 1945)
   - Images: {{IMAGES: Grandhotel Giessbach historisch}}
 
 #### 12. Nano Banana 3 prompt
@@ -516,15 +516,15 @@ Moïse Perret-Gentil (the plan for La Chaux-de-Fonds) and the engineer Charles-H
 
 - **Rue Jaquet-Droz 23, La Chaux-de-Fonds (canton of Neuchâtel)**. The Espace de l'urbanisme horloger on one of the parallel strips ([BFH](https://www.bfh.ch/de/aktuell/storys/2024/la-chaux-de-fonds-grosse-flexibilitaet/)), in a town whose pre-1930 fabric is largely unaltered ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1302.pdf)).
   - Maps: {{MAPS: Rue Jaquet-Droz 23, La Chaux-de-Fonds}}
-  - Commons: [Commons: Rue Jaquet-Droz (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Jaquet-Droz_%28La_Chaux-de-Fonds%29) (category, 1 file, 1 subcategory) · [Commons: La Chaux-de-Fonds/Le Locle Watchmaking Town Planning](https://commons.wikimedia.org/wiki/Category:La_Chaux-de-Fonds/Le_Locle_Watchmaking_Town_Planning) (World Heritage umbrella, 2 subcategories; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Rue Jaquet-Droz (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Jaquet-Droz_%28La_Chaux-de-Fonds%29) (category, 1 file, 1 subcategory; none dated before 1946) · [Commons: La Chaux-de-Fonds/Le Locle Watchmaking Town Planning](https://commons.wikimedia.org/wiki/Category:La_Chaux-de-Fonds/Le_Locle_Watchmaking_Town_Planning) (World Heritage umbrella, 2 subcategories; pick photographs from before 1945)
   - Images: {{IMAGES: urbanisme horloger La Chaux-de-Fonds rue}}
 - **Rue du Progrès, La Chaux-de-Fonds (canton of Neuchâtel)**. A strip street with the back lane of Nos. 65A–89A behind it ([BFH](https://www.bfh.ch/de/aktuell/storys/2024/la-chaux-de-fonds-grosse-flexibilitaet/)).
   - Maps: {{MAPS: Rue du Progrès, La Chaux-de-Fonds}}
-  - Commons: [Commons: Rue du Progrès (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_du_Progr%C3%A8s_%28La_Chaux-de-Fonds%29) (category, 9 files, 5 subcategories; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Rue du Progrès (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_du_Progr%C3%A8s_%28La_Chaux-de-Fonds%29) (category, 9 files, 5 subcategories; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Rue du Progrès La Chaux-de-Fonds}}
 - **Angelus factory, Rue Alexis-Marie-Piaget 12–14, Le Locle (canton of Neuchâtel)**. Crivelli's factory of 1905 with its open workshop floor; converted in 2016, when its windows were replaced at the same sizes ([EPFL brief](https://infoscience.epfl.ch/record/289394/files/2021_059_husi_enonce_enonce_01.pdf?version=1)).
   - Maps: {{MAPS: Rue Alexis-Marie-Piaget 12, Le Locle}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Angelus Le Locle".
+  - Commons: none found: no Commons category for this place turned up in a search for "Angelus Le Locle" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: fabrique Angelus Le Locle}}
 
 #### 12. Nano Banana 3 prompt
@@ -616,19 +616,19 @@ Karl Moser (Badischer Bahnhof) ([de.wikipedia: Basel Badischer Bahnhof](https://
 
 - **Badischer Bahnhof, Basel (Basel-Stadt)**. Karl Moser's station of 1910–13, which the HLS says was modelled on Helsinki ([HLS](https://hls-dhs-dss.ch/de/articles/011186/)), in yellowish sandstone with its domed hall, tower wing and five-hall shed, a heritage site of national significance; it stands ([de.wikipedia: Basel Badischer Bahnhof](https://de.wikipedia.org/wiki/Basel_Badischer_Bahnhof); [en.wikipedia: Basel Badischer Bahnhof](https://en.wikipedia.org/wiki/Basel_Badischer_Bahnhof)).
   - Maps: {{MAPS: Basel Badischer Bahnhof, Basel}}
-  - Commons: [Commons: Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:Basel_Badischer_Bahnhof) (category, 180 files, 5 subcategories; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:Basel_Badischer_Bahnhof) (category, 180 files, 5 subcategories; 4 dated before 1946, the latest 1935; pick photographs from before 1945) · [Commons: History of Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:History_of_Basel_Badischer_Bahnhof) (subcategory, 75 files, old views by its title)
   - Images: {{IMAGES: Badischer Bahnhof Basel Karl Moser 1913}}
 - **Villa Fallet, La Chaux-de-Fonds (canton of Neuchâtel)**. Built in 1906–07 to Jeanneret's design by L'Eplattenier's pupils, the *Style Sapin* house; bought by the town in 2022 ([fr.wikipedia: Villa Fallet](https://fr.wikipedia.org/wiki/Villa_Fallet)).
   - Maps: {{MAPS: Villa Fallet, La Chaux-de-Fonds}}
-  - Commons: [Commons: Villa Fallet](https://commons.wikimedia.org/wiki/Category:Villa_Fallet) (category, 19 files; dates not checked; pick photographs from before 1945) · [Commons: Heimatstil architecture](https://commons.wikimedia.org/wiki/Category:Heimatstil_architecture) (style category, 14 files, 4 subcategories)
+  - Commons: [Commons: Villa Fallet](https://commons.wikimedia.org/wiki/Category:Villa_Fallet) (category, 19 files; 1 dated before 1946, the latest 1906; pick photographs from before 1945) · [Commons: Heimatstil architecture](https://commons.wikimedia.org/wiki/Category:Heimatstil_architecture) (style category, 14 files, 4 subcategories; 2 dated before 1946, the latest 1911)
   - Images: {{IMAGES: Villa Fallet Style Sapin}}
 - **Crematorium, La Chaux-de-Fonds (canton of Neuchâtel)**. The *Style Sapin* crematorium of 1909–12 ([fr.wikipedia: Style sapin](https://fr.wikipedia.org/wiki/Style_sapin)).
   - Maps: {{MAPS: Crématoire, La Chaux-de-Fonds}}
-  - Commons: [Commons: Crematorium (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Crematorium_%28La_Chaux-de-Fonds%29) (category, 15 files, 2 subcategories, built 1910 per its parent categories; dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Crematorium (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Crematorium_%28La_Chaux-de-Fonds%29) (category, 15 files, 2 subcategories, built 1910 per its parent categories; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Crématoire La Chaux-de-Fonds Style Sapin}}
 - **Schulanlage Drei Linden, Schulstrasse 26a and 26b, Neftenbach (canton of Zurich)**. A gym of 1908 and a school of 1908–09 under a bell-cast hipped roof; the inventory calls it the step "from historicism to reform architecture", so treat it as a transitional school of the *Heimatstil* years ([Neftenbach inventory](https://odb.zh.ch/odbwiki/mediawiki/files/pdfs/Neftenbach-Inventar_6855_1-festgesetzt_2024.pdf)).
   - Maps: {{MAPS: Schulstrasse 26a, Neftenbach}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Schulhaus Drei Linden Neftenbach".
+  - Commons: none found: no Commons category for this place turned up in a search for "Schulhaus Drei Linden Neftenbach" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Schulhaus Drei Linden Neftenbach}}
 
 #### 12. Nano Banana 3 prompt
@@ -721,15 +721,15 @@ Müller & Zeerleder (builders) and the engineer Alexander Acatos for the Landwas
 
 - **Landwasserviadukt, Filisur (Graubünden)**. Built in 1901–02 on the Albula line, a listed cultural property (KGS 03009 and 10499) ([de.wikipedia: Landwasserviadukt](https://de.wikipedia.org/wiki/Landwasserviadukt)), at Dorfstrasse ([Portacultura GR](https://portacultura.gr.ch/api/records/building-329/export)).
   - Maps: {{MAPS: Landwasserviadukt, Filisur}}
-  - Commons: [Commons: Landwasserviadukt](https://commons.wikimedia.org/wiki/Category:Landwasserviadukt) (category, 153 files; 5 dated 1839–1945; pick photographs from before 1945) · [Commons: ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Filisur,_Albula,_Landwasserviadukt_v._W._aus_2500_m-Inlandfl%C3%BCge-LBS_MH01-005571.tif) (dated 1928; an aerial view by its title)
+  - Commons: [Commons: Landwasserviadukt](https://commons.wikimedia.org/wiki/Category:Landwasserviadukt) (category, 153 files; 5 dated before 1946, the latest 1928; pick photographs from before 1945) · [Commons: ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Filisur,_Albula,_Landwasserviadukt_v._W._aus_2500_m-Inlandfl%C3%BCge-LBS_MH01-005571.tif) (dated 1928; an aerial view by its title)
   - Images: {{IMAGES: Landwasserviadukt Filisur 1930}}
 - **RhB station Alvaneu (Graubünden)**. A small Albula station, now a holiday let of Swiss Heritage's *Ferien im Baudenkmal*, its outside repaired in 2020 ([Ferien im Baudenkmal](https://ferienimbaudenkmal.ch/wp-content/uploads/2022/08/2208_FiB_Medienmitteilung_RhB-Station-Alvaneu-d_.pdf)).
   - Maps: {{MAPS: Bahnhof Alvaneu}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bahnhof Alvaneu".
+  - Commons: [Commons: Alvaneu railway station](https://commons.wikimedia.org/wiki/Category:Alvaneu_railway_station) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: RhB Station Alvaneu}}
 - **Gotthard tunnel north portal, Göschenen (Uri)**. The portal of 1882, before its 1957 twin ([de.wikipedia: Gotthardtunnel](https://de.wikipedia.org/wiki/Gotthardtunnel)).
   - Maps: {{MAPS: Gotthardtunnel Nordportal, Göschenen}}
-  - Commons: [Commons: Gotthard rail tunnel - northern portal](https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel_-_northern_portal) (category, 30 files; 9 dated 1839–1945; pick photographs from before 1945) · [Commons: SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff](https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff) (dated 1905; the north portal with an express train, by its title)
+  - Commons: [Commons: Gotthard rail tunnel - northern portal](https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel_-_northern_portal) (category, 31 files; 10 dated before 1946, the latest 1908; pick photographs from before 1945) · [Commons: SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff](https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff) (dated 1905; the north portal with an express train, by its title)
   - Images: {{IMAGES: Gotthardtunnel Nordportal Göschenen 1930}}
 
 #### 12. Nano Banana 3 prompt

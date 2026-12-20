@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | France | Medium | No |
 
-Data: the `FR-5` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `FR-5` row of [run1_styles.csv](../run1_styles.csv) and its 2 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A detached two-level suburban house of rough, pitted millstone rubble with brick quoins and surrounds, set on a raised basement with an outside stair, under a gable-fronted roof of interlocking tiles with a carved overhang, behind a low wall with railings.
@@ -86,11 +86,11 @@ The Paris suburbs: Saint-Maur-des-Fossés (Val-de-Marne) has a façade charter f
 
 - **Maison "la Houblonnière", 32 rue Maurice-Berteaux, Andrésy (Île-de-France)**. A house of the first quarter of the 20th century in brick, millstone and rubble with brick quoins, a mechanical-tile gable roof, ceramic decor and wide iron balustrades ([POP IA78002107](https://www.pop.culture.gouv.fr/notice/merimee/IA78002107)).
   - Maps: [Google Maps: 32 rue Maurice-Berteaux, Andrésy](https://www.google.com/maps/search/?api=1&query=32+rue+Maurice-Berteaux,+Andr%C3%A9sy)
-  - Commons: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; this house not checked)
+  - Commons: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; 1 dated before 1946, the latest 1923; this house not checked)
   - Images: [Google Images: maison meulière Andrésy rue Maurice-Berteaux](https://www.google.com/search?tbm=isch&q=maison+meuli%C3%A8re+Andr%C3%A9sy+rue+Maurice-Berteaux)
 - **Maison, 41 rue Félix-Faure, Enghien-les-Bains (Île-de-France)**. A brick and millstone house of the first quarter of the 20th century with basement, one storey and attic, a thistle frieze, gable cabochons and an outside stair, inside a protected heritage zone (ZPPAUP) ([POP IA95000282](https://pop.culture.gouv.fr/notice/merimee/IA95000282)).
   - Maps: [Google Maps: 41 rue Félix-Faure, Enghien-les-Bains](https://www.google.com/maps/search/?api=1&query=41+rue+F%C3%A9lix-Faure,+Enghien-les-Bains)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "41 rue Félix-Faure Enghien-les-Bains".
+  - Commons: none found: no Commons category for this place turned up in a search for "41 rue Félix-Faure Enghien-les-Bains" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: pavillon meulière Enghien-les-Bains rue Félix-Faure](https://www.google.com/search?tbm=isch&q=pavillon+meuli%C3%A8re+Enghien-les-Bains+rue+F%C3%A9lix-Faure)
 
 ## 12. Nano Banana 3 prompt

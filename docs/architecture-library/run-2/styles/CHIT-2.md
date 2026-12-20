@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: the southern Alps and the Baltic coast | Switzerland and Italy | Low | No |
 
-Data: the `CHIT-2` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CHIT-2` row of [run2_styles.csv](../run2_styles.csv) and its 2 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A market square walled by three- and four-storey palazzi standing on stone arcades of mismatched arches, a civic tower above the roofs and river-pebble paving in front.
@@ -73,11 +73,11 @@ Giuseppe Pioda and Domenico Fontana (fields 4 and 6) ([it.wikipedia: Piazza Gran
 
 - **Piazza Grande, Locarno (Ticino)**. Arcaded fronts altered or rebuilt between the 16th and the 20th century ([it.wikipedia: Piazza Grande](https://it.wikipedia.org/wiki/Piazza_Grande_(Locarno))) on a porticoed line documented from the 16th century ([ISOS 3965](https://www4.ti.ch/fileadmin/DFE/DR-SL-COMMESSE/4439/016_ISOS_3965.pdf.pdf)).
   - Maps: [Google Maps: Piazza Grande, Locarno](https://www.google.com/maps/search/?api=1&query=Piazza+Grande,+Locarno)
-  - Commons: [Commons: Piazza Grande (Locarno)](https://commons.wikimedia.org/wiki/Category:Piazza_Grande_%28Locarno%29) (category, 72 files, 3 subcategories) (pick photographs from before 1945)
+  - Commons: [Commons: Piazza Grande (Locarno)](https://commons.wikimedia.org/wiki/Category:Piazza_Grande_%28Locarno%29) (category, 72 files, 3 subcategories; 9 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: portici Piazza Grande Locarno](https://www.google.com/search?tbm=isch&q=portici+Piazza+Grande+Locarno)
 - **Piazza Mercato, Domodossola (Piedmont, Italy)**. A trapezoid of 15th-century arcades, open since its town hall was pulled down in 1805 for Napoleon's Simplon road ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)); italia.it calls it a "pentagonal square" ([italia.it: Domodossola market square](https://www.italia.it/en/piedmont/domodossola/market-square-domodossola)).
   - Maps: [Google Maps: Piazza Mercato, Domodossola](https://www.google.com/maps/search/?api=1&query=Piazza+Mercato,+Domodossola)
-  - Commons: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files, none dated before 1946)
+  - Commons: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files; none dated before 1946)
   - Images: [Google Images: portici Piazza Mercato Domodossola](https://www.google.com/search?tbm=isch&q=portici+Piazza+Mercato+Domodossola)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Germany | Medium | No |
 
-Data: the `DE-6` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DE-6` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Two faces of the 1920s and 1930s: small timber or rendered houses under steep tiled saddle roofs with almost no overhang, and long flat-roofed civic blocks faced in rough or smooth limestone, marked by a square tower, huge round arches or a colossal colonnade.
@@ -87,11 +87,11 @@ Württemberg, centred on Stuttgart's Technische Hochschule, where Paul Schmitthe
 
 - **Stuttgart Hauptbahnhof, Stuttgart (Baden-Württemberg)**. The school's civic signature of 1914–1928, its tower largely original and its halls damaged and repaired ([Wikipedia (English): Stuttgart Hauptbahnhof](https://en.wikipedia.org/wiki/Stuttgart_Hbf)); the 1950 hall roof and the 1952 star are post-war ([Wikipedia: Stuttgart Hauptbahnhof](https://de.wikipedia.org/wiki/Stuttgart_Hauptbahnhof)).
   - Maps: [Google Maps: Stuttgart Hauptbahnhof, Stuttgart](https://www.google.com/maps/search/?api=1&query=Stuttgart+Hauptbahnhof,+Stuttgart)
-  - Commons: [Commons: Stuttgart Hauptbahnhof](https://commons.wikimedia.org/wiki/Category:Stuttgart_Hauptbahnhof) (category, 28 files, 17 subcategories; seven dated before 1946, the latest 1945) (pick photographs from before 1945)
+  - Commons: [Commons: Stuttgart Hauptbahnhof](https://commons.wikimedia.org/wiki/Category:Stuttgart_Hauptbahnhof) (category, 28 files, 17 subcategories; 7 dated before 1946, the latest 1945) (pick photographs from before 1945)
   - Images: [Google Images: Stuttgarter Schule Hauptbahnhof Stuttgart Bonatz](https://www.google.com/search?tbm=isch&q=Stuttgarter+Schule+Hauptbahnhof+Stuttgart+Bonatz)
 - **Kochenhofsiedlung, Stuttgart (Baden-Württemberg)**. The 1933 timber-house exhibition, 25 houses under saddle roofs built as the counter-model to the Weissenhofsiedlung of 1927; partly destroyed and much altered ([Wikipedia: Kochenhofsiedlung](https://de.wikipedia.org/wiki/Kochenhofsiedlung)).
   - Maps: [Google Maps: Kochenhofsiedlung, Stuttgart](https://www.google.com/maps/search/?api=1&query=Kochenhofsiedlung,+Stuttgart)
-  - Commons: [Commons: Kochenhofsiedlung](https://commons.wikimedia.org/wiki/Category:Kochenhofsiedlung) (category, 13 files) (pick photographs from before 1945)
+  - Commons: [Commons: Kochenhofsiedlung](https://commons.wikimedia.org/wiki/Category:Kochenhofsiedlung) (category, 13 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Heimatschutz Kochenhofsiedlung Stuttgart 1933](https://www.google.com/search?tbm=isch&q=Heimatschutz+Kochenhofsiedlung+Stuttgart+1933)
 - **Mustersiedlung Ramersdorf, Munich (Bavaria)**. The 1934 model settlement of house types with and without knee walls and two row-house types, with the clear heights above ([*Der Baumeister* 1934](https://delibra.bg.polsl.pl//Content/19509/P-270_1934_Heft9.pdf)); its present state was not checked.
   - Maps: [Google Maps: Mustersiedlung Ramersdorf, München](https://www.google.com/maps/search/?api=1&query=Mustersiedlung+Ramersdorf,+M%C3%BCnchen)
@@ -99,7 +99,7 @@ Württemberg, centred on Stuttgart's Technische Hochschule, where Paul Schmitthe
   - Images: [Google Images: Mustersiedlung Ramersdorf München 1934](https://www.google.com/search?tbm=isch&q=Mustersiedlung+Ramersdorf+M%C3%BCnchen+1934)
 - **Haus der Kunst, Munich (Bavaria)**. The 175 m colonnaded limestone block of 1933–1937, almost undamaged in the war, its south steps reduced in 1971 ([Wikipedia: Haus der Kunst](https://de.wikipedia.org/wiki/Haus_der_Kunst)).
   - Maps: [Google Maps: Haus der Kunst, München](https://www.google.com/maps/search/?api=1&query=Haus+der+Kunst,+M%C3%BCnchen)
-  - Commons: [Commons: Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Haus_der_Kunst_Munich) (category, 98 files; two dated before 1946, of 1940 and 1945; keep every flag, banner and insignia blank) · [Commons: Historical images of Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haus_der_Kunst_Munich) (subcategory, 126 files, contents not checked)
+  - Commons: [Commons: Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Haus_der_Kunst_Munich) (category, 98 files; 2 dated before 1946, the latest 1945; keep every flag, banner and insignia blank) · [Commons: Historical images of Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haus_der_Kunst_Munich) (subcategory, 126 files; 115 dated before 1946, the latest 1938)
   - Images: [Google Images: Haus der Kunst München 1937](https://www.google.com/search?tbm=isch&q=Haus+der+Kunst+M%C3%BCnchen+1937)
 
 ## 12. Nano Banana 3 prompt

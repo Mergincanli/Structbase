@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Denmark and Germany | Medium | No |
 
-Data: the `DKDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DKDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Steep roofs behind brick stepped gables cut with tall pointed blind niches, from Danish and Hanseatic town houses and gates to whitewashed village churches with stepped-gable towers.
@@ -72,19 +72,19 @@ Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikip
 
 - **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
   - Maps: [Google Maps: Stengade 66, Helsingør](https://www.google.com/maps/search/?api=1&query=Stengade+66,+Helsing%C3%B8r)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stengade 66 Helsingør".
+  - Commons: none found: no Commons category for this place turned up in a search for "Stengade 66 Helsingør" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: gotisk kamtakket gavl Stengade Helsingør](https://www.google.com/search?tbm=isch&q=gotisk+kamtakket+gavl+Stengade+Helsing%C3%B8r)
 - **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
   - Maps: [Google Maps: Sandager Kirke, Sandager](https://www.google.com/maps/search/?api=1&query=Sandager+Kirke,+Sandager)
-  - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; parent categories include White churches in Denmark)
+  - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; none dated before 1946; parent categories include White churches in Denmark)
   - Images: [Google Images: Sandager Kirke hvidkalket](https://www.google.com/search?tbm=isch&q=Sandager+Kirke+hvidkalket)
 - **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)).
   - Maps: [Google Maps: Nordertor, Flensburg](https://www.google.com/maps/search/?api=1&query=Nordertor,+Flensburg)
-  - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
+  - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; none dated before 1946; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
   - Images: [Google Images: Nordertor Flensburg Treppengiebel](https://www.google.com/search?tbm=isch&q=Nordertor+Flensburg+Treppengiebel)
 - **Sassenpoort, Sassenstraat 51, Zwolle (Overijssel, Netherlands)**. Begun in 1409, with corner towers and a machicolation; its dormers and neo-Gothic clock spire date from the 1893–98 restoration ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)).
   - Maps: [Google Maps: Sassenpoort, Sassenstraat 51, Zwolle](https://www.google.com/maps/search/?api=1&query=Sassenpoort,+Sassenstraat+51,+Zwolle)
-  - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; parent categories include City gates in Zwolle)
+  - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; 9 dated before 1946, the latest 1945; parent categories include City gates in Zwolle)
   - Images: [Google Images: Sassenpoort Zwolle](https://www.google.com/search?tbm=isch&q=Sassenpoort+Zwolle)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Switzerland | Medium | No |
 
-Data: the `CH-6` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `CH-6` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Schools, stations, villas and power houses of 1905 to 1914 built like enlarged Swiss regional houses: big projecting or bell-cast hipped roofs, hewn-stone bases, carved wood, oriels, small-paned windows, and in La Chaux-de-Fonds fir trees and pine cones worked into every surface.
@@ -78,19 +78,19 @@ Karl Moser (Badischer Bahnhof) ([de.wikipedia: Basel Badischer Bahnhof](https://
 
 - **Badischer Bahnhof, Basel (Basel-Stadt)**. Karl Moser's station of 1910–13, which the HLS says was modelled on Helsinki ([HLS](https://hls-dhs-dss.ch/de/articles/011186/)), in yellowish sandstone with its domed hall, tower wing and five-hall shed, a heritage site of national significance; it stands ([de.wikipedia: Basel Badischer Bahnhof](https://de.wikipedia.org/wiki/Basel_Badischer_Bahnhof); [en.wikipedia: Basel Badischer Bahnhof](https://en.wikipedia.org/wiki/Basel_Badischer_Bahnhof)).
   - Maps: [Google Maps: Basel Badischer Bahnhof, Basel](https://www.google.com/maps/search/?api=1&query=Basel+Badischer+Bahnhof,+Basel)
-  - Commons: [Commons: Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:Basel_Badischer_Bahnhof) (category, 180 files, 5 subcategories; dates not checked, pick photographs from before 1945)
+  - Commons: [Commons: Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:Basel_Badischer_Bahnhof) (category, 180 files, 5 subcategories; 4 dated before 1946, the latest 1935; pick photographs from before 1945) · [Commons: History of Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:History_of_Basel_Badischer_Bahnhof) (subcategory, 75 files, old views by its title)
   - Images: [Google Images: Badischer Bahnhof Basel Karl Moser 1913](https://www.google.com/search?tbm=isch&q=Badischer+Bahnhof+Basel+Karl+Moser+1913)
 - **Villa Fallet, La Chaux-de-Fonds (canton of Neuchâtel)**. Built in 1906–07 to Jeanneret's design by L'Eplattenier's pupils, the *Style Sapin* house; bought by the town in 2022 ([fr.wikipedia: Villa Fallet](https://fr.wikipedia.org/wiki/Villa_Fallet)).
   - Maps: [Google Maps: Villa Fallet, La Chaux-de-Fonds](https://www.google.com/maps/search/?api=1&query=Villa+Fallet,+La+Chaux-de-Fonds)
-  - Commons: [Commons: Villa Fallet](https://commons.wikimedia.org/wiki/Category:Villa_Fallet) (category, 19 files; dates not checked; pick photographs from before 1945) · [Commons: Heimatstil architecture](https://commons.wikimedia.org/wiki/Category:Heimatstil_architecture) (style category, 14 files, 4 subcategories)
+  - Commons: [Commons: Villa Fallet](https://commons.wikimedia.org/wiki/Category:Villa_Fallet) (category, 19 files; 1 dated before 1946, the latest 1906; pick photographs from before 1945) · [Commons: Heimatstil architecture](https://commons.wikimedia.org/wiki/Category:Heimatstil_architecture) (style category, 14 files, 4 subcategories; 2 dated before 1946, the latest 1911)
   - Images: [Google Images: Villa Fallet Style Sapin](https://www.google.com/search?tbm=isch&q=Villa+Fallet+Style+Sapin)
 - **Crematorium, La Chaux-de-Fonds (canton of Neuchâtel)**. The *Style Sapin* crematorium of 1909–12 ([fr.wikipedia: Style sapin](https://fr.wikipedia.org/wiki/Style_sapin)).
   - Maps: [Google Maps: Crématoire, La Chaux-de-Fonds](https://www.google.com/maps/search/?api=1&query=Cr%C3%A9matoire,+La+Chaux-de-Fonds)
-  - Commons: [Commons: Crematorium (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Crematorium_%28La_Chaux-de-Fonds%29) (category, 15 files, 2 subcategories, built 1910 per its parent categories; dates not checked; pick photographs from before 1945)
+  - Commons: [Commons: Crematorium (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Crematorium_%28La_Chaux-de-Fonds%29) (category, 15 files, 2 subcategories, built 1910 per its parent categories; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Crématoire La Chaux-de-Fonds Style Sapin](https://www.google.com/search?tbm=isch&q=Cr%C3%A9matoire+La+Chaux-de-Fonds+Style+Sapin)
 - **Schulanlage Drei Linden, Schulstrasse 26a and 26b, Neftenbach (canton of Zurich)**. A gym of 1908 and a school of 1908–09 under a bell-cast hipped roof; the inventory calls it the step "from historicism to reform architecture", so treat it as a transitional school of the *Heimatstil* years ([Neftenbach inventory](https://odb.zh.ch/odbwiki/mediawiki/files/pdfs/Neftenbach-Inventar_6855_1-festgesetzt_2024.pdf)).
   - Maps: [Google Maps: Schulstrasse 26a, Neftenbach](https://www.google.com/maps/search/?api=1&query=Schulstrasse+26a,+Neftenbach)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Schulhaus Drei Linden Neftenbach".
+  - Commons: none found: no Commons category for this place turned up in a search for "Schulhaus Drei Linden Neftenbach" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Schulhaus Drei Linden Neftenbach](https://www.google.com/search?tbm=isch&q=Schulhaus+Drei+Linden+Neftenbach)
 
 ## 12. Nano Banana 3 prompt

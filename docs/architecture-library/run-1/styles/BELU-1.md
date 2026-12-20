@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Low Countries and Germany | Belgium and Luxembourg | Medium | No |
 
-Data: the `BELU-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BELU-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Long farms and houses of flat blue to grey schist rubble, bare or washed white, under a plain slate roof, with pale stone surrounds, small upright windows and slate-hung weather walls ([RGBSR, art. 426](https://www.stoumont.be/wp-content/uploads/2024/03/reglement-general-sur-les-batisses-en-site-rural.pdf); [GSB: schist heritage of Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf)).
@@ -78,11 +78,11 @@ Ardennes schist-and-slate house. *Maison ardennaise* and *Eislécker Haus* are t
 
 - **Rue Sainte-Agathe 65, Laforêt (Vresse-sur-Semois, Wallonia, Belgium)**. A three-cell farm with a slate-clad gable, a *faisiaux* roof, brick-framed windows with wooden shutters and two tobacco sheds ([Laforêt heritage trail](https://beauxvillages.be/wp-content/uploads/2021/12/MPBVW_Laforet_Parcours_Patrimoine.pdf)); later changes are not described.
   - Maps: [Google Maps: Rue Sainte-Agathe 65, Laforêt, Vresse-sur-Semois](https://www.google.com/maps/search/?api=1&query=Rue+Sainte-Agathe+65,+Lafor%C3%AAt,+Vresse-sur-Semois)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Laforêt Vresse-sur-Semois".
+  - Commons: [Commons: Laforêt](https://commons.wikimedia.org/wiki/Category:Lafor%C3%AAt) (category, 16 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Laforêt Vresse-sur-Semois ferme ardennaise schiste](https://www.google.com/search?tbm=isch&q=Lafor%C3%AAt+Vresse-sur-Semois+ferme+ardennaise+schiste)
 - **Bourg-Schweisthal farmstead, Weicherdange (Clervaux, Éislek, Luxembourg)**. A restored Ardennes farmstead; the restoration date is not given ([Bauler: Zeugen alter Dorfarchitektur](https://www.luxroots.org/docs/Bauler/ZeugenAlterDorfarchitektur.pdf)).
   - Maps: [Google Maps: Weicherdange, Clervaux, Luxembourg](https://www.google.com/maps/search/?api=1&query=Weicherdange,+Clervaux,+Luxembourg)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Weicherdange".
+  - Commons: [Commons: Weicherdange](https://commons.wikimedia.org/wiki/Category:Weicherdange) (category, 29 files and 2 subcategories; 2 dated before 1946, the latest 1927) (the village, not this farmstead; pick photographs from before 1945)
   - Images: [Google Images: Weicherdange Eislek farmhouse](https://www.google.com/search?tbm=isch&q=Weicherdange+Eislek+farmhouse)
 - **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945 (field 8); since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
   - Maps: [Google Maps: Houffalize, Belgium](https://www.google.com/maps/search/?api=1&query=Houffalize,+Belgium)

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Denmark | Medium | No |
 
-Data: the `DK-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `DK-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Low, dense rows of one- and one-and-a-half-storey houses whose painted timber grid sits almost flush with limewashed panels in white, ochre or red, under steep red pantile roofs with white-limed edges and gable dormers.
@@ -81,15 +81,15 @@ Anonymous town carpenters and masons; no builder's name was found online. Houses
 
 - **Vestergade 5, Ærøskøbing (Southern Denmark)**. A listed framed town house of 1778, "et af gadens ældste huse" (one of the street's oldest), in the best-kept one-storey town; Søndergade 33 (1811) nearby keeps three bays and its original *dannebrogsvinduer* ([Ærø Kommune: Bygningsregistrant Ærøskøbing](https://www.aeroekommune.dk/p/lokalplaner%20og%20planlaegning/Files_Lokalplaner-r-sk-bing_Bygningsregistrant-1-.pdf)).
   - Maps: [Google Maps: Vestergade 5, Ærøskøbing](https://www.google.com/maps/search/?api=1&query=Vestergade+5,+%C3%86r%C3%B8sk%C3%B8bing)
-  - Commons: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories)
+  - Commons: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories; 3 dated before 1946, the latest 1900)
   - Images: [Google Images: bindingsværk Vestergade Ærøskøbing](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Vestergade+%C3%86r%C3%B8sk%C3%B8bing)
 - **Weis' Stue, Torvet 2, Ribe (Southern Denmark)**. A framed house in a town whose framed houses date from the 1500s and 1600s and carry Ribe's own carved brackets ([SLKS: Renæssance 2006](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarshefte/2006/renaissance06.pdf); [SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); later alterations were not checked.
   - Maps: [Google Maps: Weis' Stue, Torvet 2, Ribe](https://www.google.com/maps/search/?api=1&query=Weis%27+Stue,+Torvet+2,+Ribe)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Weis' Stue Ribe".
+  - Commons: [Commons: Weis Stue](https://commons.wikimedia.org/wiki/Category:Weis_Stue) (category, 37 files and 1 subcategory; 8 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: bindingsværk Weis' Stue Ribe](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Weis%27+Stue+Ribe)
 - **Storegade 11, Aabenraa (Southern Denmark)**. Two-storey framing of about 1625–50 with large timbers, two short studs (*dokker*) under each rail and doubled diagonal braces in the gable; the town's 1600s framing often had a jettied upper storey on carved brackets ([Aabenraa Kommune: Stilblad G](https://www.aabenraa.dk/media/g3jj1olh/g-bindingsvaerk-og-bulkonstruktionpdf.pdf)).
   - Maps: [Google Maps: Storegade 11, Aabenraa](https://www.google.com/maps/search/?api=1&query=Storegade+11,+Aabenraa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Storegade 11 Aabenraa".
+  - Commons: none found: no Commons category for this place turned up in a search for "Storegade 11 Aabenraa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bindingsværk Storegade Aabenraa](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Storegade+Aabenraa)
 
 ## 12. Nano Banana 3 prompt

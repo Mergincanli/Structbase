@@ -92,19 +92,19 @@ Christian IV may have designed Rosenborg himself (attribution uncertain) ([lex.d
 
 - **Jens Bangs Stenhus, Østerågade 9, Aalborg (North Jutland)**. A merchant's stone house of 1623–24 in brick with sandstone-framed openings, the most kit-sized example ([SLKS: Renæssance 2006](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarshefte/2006/renaissance06.pdf); [DAC: Renaissance](https://dac.dk/en/magazine/renaissance)); the sources mention no rebuilding.
   - Maps: [Google Maps: Jens Bangs Stenhus, Østerågade 9, Aalborg](https://www.google.com/maps/search/?api=1&query=Jens+Bangs+Stenhus,+%C3%98ster%C3%A5gade+9,+Aalborg)
-  - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files)
+  - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files; 5 dated before 1946, the latest 1909)
   - Images: [Google Images: Christian IV Renaissance Jens Bangs Stenhus Aalborg](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Jens+Bangs+Stenhus+Aalborg)
 - **Rosenborg, Kongens Have, Copenhagen (Capital Region)**. A summer house of 1606, given towers and bay windows in 1613–15 and an east stair tower in 1634 ([lex.dk: Rosenborg Slot](https://lex.dk/Rosenborg_Slot)); its present fabric could not be checked online.
   - Maps: [Google Maps: Rosenborg Slot, Copenhagen](https://www.google.com/maps/search/?api=1&query=Rosenborg+Slot,+Copenhagen)
-  - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files)
+  - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files; 6 dated before 1946, the latest 1922)
   - Images: [Google Images: Christian IV Renaissance Rosenborg Copenhagen](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Rosenborg+Copenhagen)
 - **Børsen, Slotsholmen, Copenhagen (Capital Region)**. Christian IV's exchange of 1619–40, re-faced in 1879–83, so its 1930s look is the re-faced one; it burned on 16 April 2024 and is being rebuilt to about 2029, so use photographs taken before the fire ([Wikipedia: Børsen](https://en.wikipedia.org/wiki/B%C3%B8rsen); [lex.dk: Børsen](https://lex.dk/B%C3%B8rsen)).
   - Maps: [Google Maps: Børsen, Slotsholmen, Copenhagen](https://www.google.com/maps/search/?api=1&query=B%C3%B8rsen,+Slotsholmen,+Copenhagen)
-  - Commons: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; check photo dates) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire)
+  - Commons: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; none dated before 1946) · [Commons: History of Børsen](https://commons.wikimedia.org/wiki/Category:History_of_B%C3%B8rsen) (subcategory, 28 files, old views by its title) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire; none dated before 1946)
   - Images: [Google Images: Christian IV Renaissance Børsen Copenhagen](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+B%C3%B8rsen+Copenhagen)
 - **Stavangergade 4 og 6, Østerbro, Copenhagen (Capital Region)**. A four-storey twin tenement of 1902 and 1907 by Philip Smidth, labelled *Rosenborgstil* ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)); its present state was not relayed.
   - Maps: [Google Maps: Stavangergade 4, Copenhagen](https://www.google.com/maps/search/?api=1&query=Stavangergade+4,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stavangergade".
+  - Commons: [Commons: Stavangergade](https://commons.wikimedia.org/wiki/Category:Stavangergade) (category, 6 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: Rosenborgstil Stavangergade Copenhagen](https://www.google.com/search?tbm=isch&q=Rosenborgstil+Stavangergade+Copenhagen)
 
 ### 12. Nano Banana 3 prompt
@@ -205,15 +205,15 @@ Anonymous town carpenters and masons; no builder's name was found online. Houses
 
 - **Vestergade 5, Ærøskøbing (Southern Denmark)**. A listed framed town house of 1778, "et af gadens ældste huse" (one of the street's oldest), in the best-kept one-storey town; Søndergade 33 (1811) nearby keeps three bays and its original *dannebrogsvinduer* ([Ærø Kommune: Bygningsregistrant Ærøskøbing](https://www.aeroekommune.dk/p/lokalplaner%20og%20planlaegning/Files_Lokalplaner-r-sk-bing_Bygningsregistrant-1-.pdf)).
   - Maps: [Google Maps: Vestergade 5, Ærøskøbing](https://www.google.com/maps/search/?api=1&query=Vestergade+5,+%C3%86r%C3%B8sk%C3%B8bing)
-  - Commons: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories)
+  - Commons: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories; 3 dated before 1946, the latest 1900)
   - Images: [Google Images: bindingsværk Vestergade Ærøskøbing](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Vestergade+%C3%86r%C3%B8sk%C3%B8bing)
 - **Weis' Stue, Torvet 2, Ribe (Southern Denmark)**. A framed house in a town whose framed houses date from the 1500s and 1600s and carry Ribe's own carved brackets ([SLKS: Renæssance 2006](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarshefte/2006/renaissance06.pdf); [SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); later alterations were not checked.
   - Maps: [Google Maps: Weis' Stue, Torvet 2, Ribe](https://www.google.com/maps/search/?api=1&query=Weis%27+Stue,+Torvet+2,+Ribe)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Weis' Stue Ribe".
+  - Commons: [Commons: Weis Stue](https://commons.wikimedia.org/wiki/Category:Weis_Stue) (category, 37 files and 1 subcategory; 8 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: bindingsværk Weis' Stue Ribe](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Weis%27+Stue+Ribe)
 - **Storegade 11, Aabenraa (Southern Denmark)**. Two-storey framing of about 1625–50 with large timbers, two short studs (*dokker*) under each rail and doubled diagonal braces in the gable; the town's 1600s framing often had a jettied upper storey on carved brackets ([Aabenraa Kommune: Stilblad G](https://www.aabenraa.dk/media/g3jj1olh/g-bindingsvaerk-og-bulkonstruktionpdf.pdf)).
   - Maps: [Google Maps: Storegade 11, Aabenraa](https://www.google.com/maps/search/?api=1&query=Storegade+11,+Aabenraa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Storegade 11 Aabenraa".
+  - Commons: none found: no Commons category for this place turned up in a search for "Storegade 11 Aabenraa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bindingsværk Storegade Aabenraa](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Storegade+Aabenraa)
 
 ### 12. Nano Banana 3 prompt
@@ -317,19 +317,19 @@ Johan Cornelius Krieger drew the generic post-1728 house designs, inspired by Ch
 
 - **Gråbrødretorv 1–9, Copenhagen (Capital Region)**. Among the best-preserved *ildebrandshuse*: five red houses, nos. 5 and 7 altered later, with a large yellow house at no. 11 that lost its gable dormer when it was raised ([lex.dk: ildebrandshus](https://lex.dk/ildebrandshus)).
   - Maps: [Google Maps: Gråbrødretorv, Copenhagen](https://www.google.com/maps/search/?api=1&query=Gr%C3%A5br%C3%B8dretorv,+Copenhagen)
-  - Commons: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories)
+  - Commons: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories; 3 dated before 1946, the latest 1904)
   - Images: [Google Images: ildebrandshus Gråbrødretorv Copenhagen](https://www.google.com/search?tbm=isch&q=ildebrandshus+Gr%C3%A5br%C3%B8dretorv+Copenhagen)
 - **Valkendorfsgade 36, Copenhagen (Capital Region)**. Eight bays, a gabled wall dormer and painted brick; its keystone is dated 1739, though the same page also says the building dates from 1838; raised in 1886, listed in 1918 and restored in 2018 ([Wikiwand: Valkendorfsgade 36](https://wikiwand.com/en/articles/Valkendorfsgade_36)).
   - Maps: [Google Maps: Valkendorfsgade 36, Copenhagen](https://www.google.com/maps/search/?api=1&query=Valkendorfsgade+36,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Valkendorfsgade 36".
+  - Commons: [Commons: Valkendorfsgade 36 (Copenhagen)](https://commons.wikimedia.org/wiki/Category:Valkendorfsgade_36_%28Copenhagen%29) (category, 13 files; 2 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: ildebrandshus Valkendorfsgade 36 Copenhagen](https://www.google.com/search?tbm=isch&q=ildebrandshus+Valkendorfsgade+36+Copenhagen)
 - **Rådhusstræde 7, Copenhagen (Capital Region)**. The post-1795 plastered corner house with a chamfer, built 1797–98 and listed in 1918 ([Wikiwand: Rådhusstræde 7](https://wikiwand.com/en/R%C3%A5dhusstr%C3%A6de_7)).
   - Maps: [Google Maps: Rådhusstræde 7, Copenhagen](https://www.google.com/maps/search/?api=1&query=R%C3%A5dhusstr%C3%A6de+7,+Copenhagen)
-  - Commons: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; style not checked)
+  - Commons: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; none dated before 1946; style not checked)
   - Images: [Google Images: classicist house Rådhusstræde 7 Copenhagen](https://www.google.com/search?tbm=isch&q=classicist+house+R%C3%A5dhusstr%C3%A6de+7+Copenhagen)
 - **Nyhavn 18, Copenhagen (Capital Region)**. A six-bay merchant's house of about 1770, raised to four storeys with a mansard roof in 1846; the recessed fifth floor with a glazed front is post-1959, so leave it out ([Wikipedia: Nyhavn 18](https://en.wikipedia.org/wiki/Nyhavn_18)).
   - Maps: [Google Maps: Nyhavn 18, Copenhagen](https://www.google.com/maps/search/?api=1&query=Nyhavn+18,+Copenhagen)
-  - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files)
+  - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files; 2 dated before 1946, the latest 1909) · [Commons: History of Nyhavn](https://commons.wikimedia.org/wiki/Category:History_of_Nyhavn) (subcategory, 40 files, old views by its title)
   - Images: [Google Images: Nyhavn merchant houses Copenhagen](https://www.google.com/search?tbm=isch&q=Nyhavn+merchant+houses+Copenhagen)
 
 ### 12. Nano Banana 3 prompt
@@ -429,15 +429,15 @@ Ulrik Plesner is Skagen's architect: the station (Banegården), the former Skage
 
 - **Michael and Anna Ancher's House, Markvej 2, Skagen (North Jutland)**. Bought in 1884; the family lived in the long, low wing facing the road, and Plesner added a studio in 1913–14 ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)). The studio wing belongs to the red period, so check which wing is limewashed.
   - Maps: [Google Maps: Anchers Hus, Markvej 2, Skagen](https://www.google.com/maps/search/?api=1&query=Anchers+Hus,+Markvej+2,+Skagen)
-  - Commons: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
+  - Commons: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; 1 dated before 1946, the latest 1915; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
   - Images: [Google Images: Skagen yellow house Anchers Hus Skagen](https://www.google.com/search?tbm=isch&q=Skagen+yellow+house+Anchers+Hus+Skagen)
 - **Østerbyvej and Østre Strandvej, Østerby, Skagen (North Jutland)**. Old fishing-quarter streets where yellow, black and red houses stand side by side ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)), in the preserved Østerby ([lex.dk: Skagen](https://lex.dk/Skagen)). The guide page is a weak source; verify each house's colour on site.
   - Maps: [Google Maps: Østerbyvej, Skagen](https://www.google.com/maps/search/?api=1&query=%C3%98sterbyvej,+Skagen)
-  - Commons: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories)
+  - Commons: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories; 1 dated before 1946, the latest 1913) · [Commons: Skagens Museums historiske fotografier](https://commons.wikimedia.org/wiki/Category:Skagens_Museums_historiske_fotografier) (subcategory, 78 files, old views by its title)
   - Images: [Google Images: Skagen yellow houses Østerby Skagen](https://www.google.com/search?tbm=isch&q=Skagen+yellow+houses+%C3%98sterby+Skagen)
 - **Skagen Kirke, Skagen (North Jutland)**. C.F. Hansen's church of 1841, rebuilt by Plesner in 1909–10 with a tall tower and painted yellow ([lex.dk: Skagen](https://lex.dk/Skagen)).
   - Maps: [Google Maps: Skagen Kirke, Skagen](https://www.google.com/maps/search/?api=1&query=Skagen+Kirke,+Skagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Skagen Kirke".
+  - Commons: [Commons: Skagen Kirke](https://commons.wikimedia.org/wiki/Category:Skagen_Kirke) (category, 18 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Skagen yellow Skagen Kirke](https://www.google.com/search?tbm=isch&q=Skagen+yellow+Skagen+Kirke)
 
 ### 12. Nano Banana 3 prompt
@@ -531,19 +531,19 @@ The Østerbro survey ties Eugen Jørgensen to Strandboulevarden 35, Philip Smidt
 
 - **Strandboulevarden 35, Østerbro, Copenhagen (Capital Region)**. A five-storey corner block of 1902 by Eugen Jørgensen with an octagonal corner tower, bay windows and black glazed tiles; the survey calls its idiom National Romantic (DK-6) ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Strandboulevarden 35, Copenhagen](https://www.google.com/maps/search/?api=1&query=Strandboulevarden+35,+Copenhagen)
-  - Commons: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; parent categories include Corner buildings in Østerbro)
+  - Commons: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; none dated before 1946; parent categories include Corner buildings in Østerbro)
   - Images: [Google Images: Copenhagen corner tower Strandboulevarden 35](https://www.google.com/search?tbm=isch&q=Copenhagen+corner+tower+Strandboulevarden+35)
 - **Trondhjemsgade 13/15, Østerbro, Copenhagen (Capital Region)**. A four-storey double corner building of 1907 with copper-clad dormers and frontispieces; architect not named ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Trondhjemsgade 13, Copenhagen](https://www.google.com/maps/search/?api=1&query=Trondhjemsgade+13,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Trondhjemsgade".
+  - Commons: [Commons: Trondhjemsgade](https://commons.wikimedia.org/wiki/Category:Trondhjemsgade) (category, 9 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: Copenhagen tenement Trondhjemsgade Østerbro](https://www.google.com/search?tbm=isch&q=Copenhagen+tenement+Trondhjemsgade+%C3%98sterbro)
 - **Sortedam Dossering 93A/95A, Østerbro, Copenhagen (Capital Region)**. A five-storey, nine-bay red brick block of 1902 by A. Bertelsen on a granite basement, with bay windows under black glazed tiles ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Sortedam Dossering 95A, Copenhagen](https://www.google.com/maps/search/?api=1&query=Sortedam+Dossering+95A,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Sortedam Dossering".
+  - Commons: [Commons: Sortedam Dossering 93](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_93) (category, 4 files; none dated before 1946) · [Commons: Sortedam Dossering 95](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_95) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Copenhagen tenement Sortedam Dossering](https://www.google.com/search?tbm=isch&q=Copenhagen+tenement+Sortedam+Dossering)
 - **Søtorvet, Copenhagen (Capital Region)**. Commons files it under Historicist architecture and Housing in Copenhagen and links it to Ferdinand Meldahl, Vilhelm Petersen and Ferdinand Vilhelm Jensen ([Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet)); no page describing it could be opened, so its date, towers and roofs are unconfirmed.
   - Maps: [Google Maps: Søtorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=S%C3%B8torvet,+Copenhagen)
-  - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories)
+  - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories; 6 dated before 1946, the latest 1937)
   - Images: [Google Images: Copenhagen historicist corner Søtorvet](https://www.google.com/search?tbm=isch&q=Copenhagen+historicist+corner+S%C3%B8torvet)
 
 ### 12. Nano Banana 3 prompt
@@ -641,15 +641,15 @@ Martin Nyrop won the City Hall competition and Vilhelm Fischer supervised the wo
 
 - **Copenhagen City Hall, Rådhuspladsen, Copenhagen (Capital Region)**. The defining building, by Martin Nyrop, 1892–1905, listed in 1981 ([Wikipedia: Copenhagen City Hall](https://en.wikipedia.org/wiki/Copenhagen_City_Hall); [lex.dk: Københavns Rådhus](https://lex.dk/K%C3%B8benhavns_R%C3%A5dhus)); its tower carries new bricks and tiles from the 2023 repair.
   - Maps: [Google Maps: Københavns Rådhus, Rådhuspladsen, Copenhagen](https://www.google.com/maps/search/?api=1&query=K%C3%B8benhavns+R%C3%A5dhus,+R%C3%A5dhuspladsen,+Copenhagen)
-  - Commons: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files)
+  - Commons: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files; 3 dated before 1946, the latest 1941) · [Commons: History of Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:History_of_Copenhagen_City_Hall) (subcategory, 36 files, old views by its title)
   - Images: [Google Images: National Romanticism Copenhagen City Hall](https://www.google.com/search?tbm=isch&q=National+Romanticism+Copenhagen+City+Hall)
 - **Gefion og Gylfe, Østbanegade 19 and 21, Østerbro, Copenhagen (Capital Region)**. A four-storey National Romantic tenement of 1902 by Philip Smidth, with copper-clad towers and spires and a central portal tower ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)).
   - Maps: [Google Maps: Østbanegade 19, Copenhagen](https://www.google.com/maps/search/?api=1&query=%C3%98stbanegade+19,+Copenhagen)
-  - Commons: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; parent categories include Built in Denmark in 1902 and Philip Smidth)
+  - Commons: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; 3 dated before 1946, the latest 1922; parent categories include Built in Denmark in 1902 and Philip Smidth)
   - Images: [Google Images: National Romanticism Gefion og Gylfe Østbanegade](https://www.google.com/search?tbm=isch&q=National+Romanticism+Gefion+og+Gylfe+%C3%98stbanegade)
 - **Villas of the Sygehuskvarteret, Varde (Southern Denmark)**. The villa version, built from the 1890s to the First World War, with carved rafter ends, bargeboards and Viking-symbol gables ([Varde Kommune: Nationalromantik i Sygehuskvarteret](https://vardekommune.dk/wp-content/uploads/2021/08/nationalromantik_sygehuskvarteret.pdf)); no house address was relayed, so pick houses on site.
   - Maps: [Google Maps: Sygehuskvarteret, Varde](https://www.google.com/maps/search/?api=1&query=Sygehuskvarteret,+Varde)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Varde villa".
+  - Commons: none found: no Commons category for this place turned up in a search for "Varde villa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: nationalromantisk villa Varde](https://www.google.com/search?tbm=isch&q=nationalromantisk+villa+Varde)
 
 ### 12. Nano Banana 3 prompt
@@ -749,19 +749,19 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
 
 - **Hornbækhus, Borups Allé 10, Copenhagen (Capital Region)**. Kay Fisker's block of 1922–23 between Borups Allé, Åboulevard, Hornbækgade and Skotterupgade, listed in 1983 ([Wikipedia: Hornbækhus](https://en.wikipedia.org/wiki/Hornb%C3%A6khus)); Borups Allé 10 is one doorway, and the listing suggests original fabric (Inference).
   - Maps: [Google Maps: Hornbækhus, Borups Allé 10, Copenhagen](https://www.google.com/maps/search/?api=1&query=Hornb%C3%A6khus,+Borups+All%C3%A9+10,+Copenhagen)
-  - Commons: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files)
+  - Commons: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files; none dated before 1946)
   - Images: [Google Images: Nordic Classicism Hornbækhus Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Hornb%C3%A6khus+Copenhagen)
 - **Ved Classens Have, Classensgade 52–68, Østerbro, Copenhagen (Capital Region)**. The block of 1924–25 in "meget enkel og stram nyklassicisme" (very simple and strict neoclassicism) ([SLKS: Etagehuse rapport](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/tema/etagehuse/rapport.pdf)); later alterations were not checked.
   - Maps: [Google Maps: Classensgade 52, Copenhagen](https://www.google.com/maps/search/?api=1&query=Classensgade+52,+Copenhagen)
-  - Commons: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
+  - Commons: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; none dated before 1946; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
   - Images: [Google Images: Nordic Classicism Ved Classens Have Classensgade](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Ved+Classens+Have+Classensgade)
 - **Politigården, Polititorvet, Copenhagen (Capital Region)**. The civic showpiece: excavation began in August 1918, the foundation stone was laid on 6 November 1920 and the building was inaugurated on 30 March 1924; the main entrance is on Polititorvet, another on Otto Mønsteds Gade, no street number was relayed, and later alterations were not checked ([Københavns Politi: Folder Politigården](https://politi.dk/-/media/mediefiler/kbh/dokumenter/historie/folder-politig%C3%A5rden.pdf)).
   - Maps: [Google Maps: Politigården, Polititorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=Politig%C3%A5rden,+Polititorvet,+Copenhagen)
-  - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters)
+  - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters; 3 dated before 1946, the latest 1924)
   - Images: [Google Images: Nordic Classicism Politigården Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Politig%C3%A5rden+Copenhagen)
 - **Faaborg Museum, Faaborg (Southern Denmark)**. Carl Petersen's museum of 1912–15 ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)); its street address and later alterations were not relayed.
   - Maps: [Google Maps: Faaborg Museum, Faaborg](https://www.google.com/maps/search/?api=1&query=Faaborg+Museum,+Faaborg)
-  - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories)
+  - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
   - Images: [Google Images: Nordic Classicism Faaborg Museum](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Faaborg+Museum)
 
 ### 12. Nano Banana 3 prompt
@@ -858,19 +858,19 @@ Vilhelm Dahlerup designed the Dipylon, the Elephant Gate, the main brewery and m
 
 - **The Elephant Gate (*Elefantporten*), Ny Carlsberg, Valby, Copenhagen (Capital Region)**. Dahlerup's gate tower of 1901 ([Wikipedia: Elephant Tower](https://en.wikipedia.org/wiki/Elephant_Tower,_Carlsberg)); it stands, and no rebuilding is recorded in the opened sources.
   - Maps: [Google Maps: Elefantporten, Carlsberg, Copenhagen](https://www.google.com/maps/search/?api=1&query=Elefantporten,+Carlsberg,+Copenhagen)
-  - Commons: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
+  - Commons: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files; none dated before 1946) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
   - Images: [Google Images: Carlsberg Elephant Gate Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+Elephant+Gate+Copenhagen)
 - **The Dipylon, Ny Carlsberg, Copenhagen (Capital Region)**. The double gate of 1892, whose clock still works ([Wikipedia: Carlsberg (district)](https://en.wikipedia.org/wiki/Carlsberg_(district))).
   - Maps: [Google Maps: Dipylon, Carlsberg, Copenhagen](https://www.google.com/maps/search/?api=1&query=Dipylon,+Carlsberg,+Copenhagen)
-  - Commons: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files)
+  - Commons: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files; 3 dated before 1946, the latest 1932)
   - Images: [Google Images: Carlsberg Dipylon gate Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+Dipylon+gate+Copenhagen)
 - **The Brewhouse (*Bryghuset*), Ny Carlsberg, Copenhagen (Capital Region)**. Vilhelm Klein's palace-fronted brewhouse of 1901 with the Thor group on its roof ([Wikipedia: Carlsberg (district)](https://en.wikipedia.org/wiki/Carlsberg_(district)); [SLKS: Industriens Minder, Carlsberg](https://slks.dk/fileadmin/user_upload/industriensminder/PDF-guides/04Carlsberg_Kor2.pdf)).
   - Maps: [Google Maps: Ny Carlsberg Bryghus, Copenhagen](https://www.google.com/maps/search/?api=1&query=Ny+Carlsberg+Bryghus,+Copenhagen)
-  - Commons: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory)
+  - Commons: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory; 1 dated before 1946, the latest 1909)
   - Images: [Google Images: Ny Carlsberg Bryghus Copenhagen](https://www.google.com/search?tbm=isch&q=Ny+Carlsberg+Bryghus+Copenhagen)
 - **The winding chimney, Ny Carlsberg, Copenhagen (Capital Region)**. Dahlerup's chimney of 1900, now a listed sculpture ([Wonderful Copenhagen: Carlsberg buildings](https://www.wonderfulcopenhagen.com/wonderful-copenhagen/international-press/buildings-and-landmarks-copenhagens-carlsberg-city-district)).
   - Maps: [Google Maps: Carlsberg snoede skorsten, Copenhagen](https://www.google.com/maps/search/?api=1&query=Carlsberg+snoede+skorsten,+Copenhagen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Carlsberg chimney".
+  - Commons: [Commons: Den Snoede Skorsten](https://commons.wikimedia.org/wiki/Category:Den_Snoede_Skorsten) (category, 8 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Carlsberg twisted chimney Copenhagen](https://www.google.com/search?tbm=isch&q=Carlsberg+twisted+chimney+Copenhagen)
 
 ### 12. Nano Banana 3 prompt

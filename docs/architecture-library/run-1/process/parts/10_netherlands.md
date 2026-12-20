@@ -89,15 +89,15 @@ Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prin
 
 - **Cromhout houses (Cromhouthuizen), Herengracht 364–370, Amsterdam (Noord-Holland)**. Four neck-gabled houses in a row by Vingboons, 1660–62 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
   - Maps: {{MAPS: Herengracht 364, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cromhouthuizen".
+  - Commons: [Commons: Herengracht 366, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_366,_Amsterdam) (category, 30 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 368, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_368,_Amsterdam) (category, 11 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 370, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_370,_Amsterdam) (category, 15 files; 5 dated before 1946, the latest 1932) (three of the four houses; no category for number 364 turned up; pick photographs from before 1945)
   - Images: {{IMAGES: canal house neck gable Cromhouthuizen Amsterdam}}
 - **Herengracht 168, Amsterdam (Noord-Holland)**. Vingboons' first neck gable; with Nieuwe Herengracht 99 (raised cornice), Oudezijds Voorburgwal 14 (stepped) and Zandhoek 10 (a spout gable on a house) it gives four crowns for one body ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
   - Maps: {{MAPS: Herengracht 168, Amsterdam}}
-  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; not specific to this house)
+  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; none dated before 1946; not specific to this house)
   - Images: {{IMAGES: grachtenpand Herengracht 168 Amsterdam}}
 - **Leidsegracht 1, Amsterdam (Noord-Holland)**. A four-bay, double-width front of five levels, a 17th-century body under an 18th-century cornice with three balusters; Rijksmonument 3316, dated 1625–50 in one place of its brochure and 1675 in another ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
   - Maps: {{MAPS: Leidsegracht 1, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Leidsegracht 1".
+  - Commons: [Commons: Leidsegracht 1, Amsterdam](https://commons.wikimedia.org/wiki/Category:Leidsegracht_1,_Amsterdam) (category, 3 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: canal house cornice Leidsegracht 1 Amsterdam}}
 
 #### 12. Nano Banana 3 prompt
@@ -207,15 +207,15 @@ The whole country, with regional flavours: many small steps and stone cross wind
 
 - **Vleeshal (meat hall), Grote Markt, Haarlem (Noord-Holland)**. Lieven de Key's meat hall (fields 4 and 5), dated 1601–02 and 1601–04 in different passages of the sources ([Duizend jaar bouwen, DBNL](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0035.php); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)); no war damage is reported on the pages opened.
   - Maps: {{MAPS: Vleeshal, Grote Markt, Haarlem}}
-  - Commons: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; parent categories include Lieven de Key and Stepped gables in Haarlem)
+  - Commons: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; 89 dated before 1946, the latest 1939; parent categories include Lieven de Key and Stepped gables in Haarlem)
   - Images: {{IMAGES: Dutch Renaissance Vleeshal Haarlem}}
 - **Stadhuis (town hall), Breestraat 92, Leiden (Zuid-Holland)**. Mainly De Key's front of 1595–97; the building behind it was rebuilt after the 1929 fire (field 8) ([RM 24647](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/24647)).
   - Maps: {{MAPS: Breestraat 92, Leiden}}
-  - Commons: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories)
+  - Commons: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories; 100 dated before 1946, the latest 1942)
   - Images: {{IMAGES: Dutch Renaissance Stadhuis Leiden}}
 - **Amsterdam Centraal, Amsterdam (Noord-Holland)**. Cuypers's revival station, begun in 1881 ([ERNiE](https://ernie.uva.nl/viewer.p/21/56/object/122-160756)) or 1882 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)) and opened on 15 October 1889 ([Amsterdam Centraal station, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_Centraal_station)).
   - Maps: {{MAPS: Amsterdam Centraal, Amsterdam}}
-  - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories)
+  - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories; 47 dated before 1946, the latest 1940) · [Commons: History of Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:History_of_Amsterdam_Central_station) (subcategory, 1 file, old views by its title)
   - Images: {{IMAGES: Neo-Renaissance Amsterdam Centraal station}}
 
 #### 12. Nano Banana 3 prompt
@@ -312,19 +312,19 @@ The Zaanstreek north-west of Amsterdam: Zaandam, Zaandijk, Koog aan de Zaan, Kro
 
 - **Noorderhoofdstraat 74, Krommenie (Noord-Holland)**. A wooden bell gable with a shell motif, dated 1786 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); its later history is not stated in the sources opened.
   - Maps: {{MAPS: Noorderhoofdstraat 74, Krommenie}}
-  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects)
+  - Commons: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects; 11 dated before 1946, the latest 1945)
   - Images: {{IMAGES: Zaanse houtbouw klokgevel Krommenie}}
 - **Hoogstraat 12, Koog aan de Zaan (Noord-Holland)**. An 18th-century house with a brick cornice front and wooden bell gables behind, Rijksmonument 39926 ([RM 39926](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/39926)).
   - Maps: {{MAPS: Hoogstraat 12, Koog aan de Zaan}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hoogstraat 12 Koog aan de Zaan".
+  - Commons: [Commons: Hoogstraat 12, Koog aan de Zaan](https://commons.wikimedia.org/wiki/Category:Hoogstraat_12,_Koog_aan_de_Zaan) (category, 5 files; 1 dated before 1946, the latest 1868) (pick photographs from before 1945)
   - Images: {{IMAGES: Zaans huis Hoogstraat Koog aan de Zaan}}
 - **Lagedijk 94, Zaandijk (Noord-Holland)**. A late-18th-century house with a carved door frame and fanlight ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf)); Lagedijk 80 nearby gained a Zaan room in 1830 ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php)).
   - Maps: {{MAPS: Lagedijk 94, Zaandijk}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Lagedijk Zaandijk".
+  - Commons: [Commons: Lagedijk, Zaandijk](https://commons.wikimedia.org/wiki/Category:Lagedijk,_Zaandijk) (category, 2 files and 4 subcategories; 2 dated before 1946, the latest 1868) (the street; no category for number 94 turned up; pick photographs from before 1945)
   - Images: {{IMAGES: Zaanse houtbouw Lagedijk Zaandijk}}
 - **Zaanse Schans, Zaandam (Noord-Holland)**. Period houses and mills moved here in 1961–74, with only two mills on their own sites: right for single buildings, wrong as a 1930s street ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
   - Maps: {{MAPS: Zaanse Schans, Zaandam}}
-  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files)
+  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files; none dated before 1946)
   - Images: {{IMAGES: Zaanse houtbouw Zaanse Schans}}
 
 #### 12. Nano Banana 3 prompt
@@ -420,15 +420,15 @@ Amsterdam's 19th-century rings, De Pijp, the Kinkerstraat and Da Costakade area,
 
 - **Eerste Jacob van Campenstraat 36–38 and Frans Halsstraat 25–27, Amsterdam (Noord-Holland)**. Smit's type front for the style (fields 4 and 5) ([Smit 2012](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15)); no war damage is reported on the pages opened, but later renewal was not checked.
   - Maps: {{MAPS: Eerste Jacob van Campenstraat 36, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Eerste Jacob van Campenstraat".
+  - Commons: [Commons: Eerste Jacob van Campenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Eerste_Jacob_van_Campenstraat,_Amsterdam) (category, 20 files and 1 subcategory; 1 dated before 1946, the latest 1898) (the street, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: revolutiebouw Eerste Jacob van Campenstraat Amsterdam}}
 - **Tweede Jan van der Heijdenstraat 42–56a, Amsterdam (Noord-Holland)**. A dated run of 1889 that the city's 2016 survey counts as surviving 19th-century fabric ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
   - Maps: {{MAPS: Tweede Jan van der Heijdenstraat 42, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Tweede Jan van der Heijdenstraat".
+  - Commons: [Commons: Tweede Jan van der Heijdenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Tweede_Jan_van_der_Heijdenstraat,_Amsterdam) (category, 66 files; 28 dated before 1946, the latest 1920) (the street, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: revolutiebouw De Pijp Amsterdam}}
 - **Gerard Doustraat, Amsterdam (Noord-Holland)**. A 19th-century Pijp shop street, the shopfront variant ([CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
   - Maps: {{MAPS: Gerard Doustraat, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Gerard Doustraat".
+  - Commons: [Commons: Gerard Doustraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Gerard_Doustraat,_Amsterdam) (category, 59 files and 4 subcategories; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: {{IMAGES: revolutiebouw Gerard Doustraat Amsterdam}}
 
 #### 12. Nano Banana 3 prompt
@@ -527,19 +527,19 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
 
 - **Beurs van Berlage, Damrak 277, Amsterdam (Noord-Holland)**. The rationalist civic block with its clock tower, built 1896–1903 ([Bluffton: Beurs van Berlage](https://homepages.bluffton.edu/~Sullivanm/netherlands/amsterdam/berlage/beurs.html)), completed 1898–1903 by another account ([archiweb: Beurs van Berlage](https://archiweb.cz/en/b/amsterodamska-komoditni-burza-beurs-van-berlage-de-niuewe-beurs-te-amsterdam)); its glazed interior brick was restored in 2017 ([Wienerberger](https://www.wienerberger.nl/en/glazed-bricks/let-berlage-shine-beurs-van-berlage.html)).
   - Maps: {{MAPS: Beurs van Berlage, Damrak 277, Amsterdam}}
-  - Commons: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories)
+  - Commons: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories; 19 dated before 1946, the latest 1945) · [Commons: History of the Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:History_of_the_Beurs_van_Berlage) (subcategory, 9 files, old views by its title) · [Commons: Historical images of Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Beurs_van_Berlage) (subcategory, 166 files, old views by its title)
   - Images: {{IMAGES: Berlage rationalism Beurs van Berlage Amsterdam}}
 - **Van Eeghenstraat 68, Amsterdam (Noord-Holland)**. The left half of a double villa by J. Herman, 1900–01, which the register calls transitional architecture with Art Nouveau influence ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
   - Maps: {{MAPS: Van Eeghenstraat 68, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Eeghenstraat 68".
+  - Commons: none found: no Commons category for this place turned up in a search for "Van Eeghenstraat 68" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Nieuwe Kunst Van Eeghenstraat Amsterdam}}
 - **Onnastraat 14, Steenwijk (Overijssel)**. A small house in "eenvoudige art nouveau stijl" (simple Art Nouveau), first stone laid 14 September 1907 ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
   - Maps: {{MAPS: Onnastraat 14, Steenwijk}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Onnastraat Steenwijk".
+  - Commons: none found: no Commons category for this place turned up in a search for "Onnastraat Steenwijk" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: jugendstil Onnastraat Steenwijk}}
 - **Hembrugstraat 342–346, Amsterdam (Noord-Holland)**. A rationalist Patrimonium housing block of 1918–19; architect not named ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
   - Maps: {{MAPS: Hembrugstraat 342, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hembrugstraat Amsterdam".
+  - Commons: [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: rationalisme Hembrugstraat Amsterdam}}
 
 #### 12. Nano Banana 3 prompt
@@ -634,19 +634,19 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
 
 - **Het Schip, Oostzaanstraat 45, Amsterdam (Noord-Holland)**. De Klerk's triangular block with its tower, stepped heights, post office and sculpture, built mainly in brick in 1917–21 ([Getty: Het Schip report](https://getty.edu/foundation/initiatives/current/keeping_it_modern/report_library/het_schip.html)); Rijksmonument 3961 ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)), restored with a 2015 Getty grant ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
   - Maps: {{MAPS: Het Schip, Oostzaanstraat 45, Amsterdam}}
-  - Commons: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories)
+  - Commons: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files; 1 dated before 1946, the latest 1917) · [Commons: Het Schip - Historische foto's](https://commons.wikimedia.org/wiki/Category:Het_Schip_-_Historische_foto's) (subcategory, 28 files, old views by its title) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories; 1 dated before 1946, the latest 1920)
   - Images: {{IMAGES: Amsterdam School Het Schip Amsterdam}}
 - **De Klerk's first Eigen Haard block, Spaarndammerplantsoen, Amsterdam (Noord-Holland)**. His first block on the square, 1913–15, followed by a second in 1916 ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)).
   - Maps: {{MAPS: Spaarndammerplantsoen, Amsterdam}}
-  - Commons: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories)
+  - Commons: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories; 2 dated before 1946, the latest 1923)
   - Images: {{IMAGES: Amsterdam School Spaarndammerplantsoen Amsterdam}}
 - **De Dageraad, Pieter Lodewijk Takstraat, Amsterdam (Noord-Holland)**. Kramer and De Klerk's Plan Zuid housing, 1919/20–23, on the P.L. Takstraat and its side streets ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)).
   - Maps: {{MAPS: Pieter Lodewijk Takstraat, Amsterdam}}
-  - Commons: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; parent categories name Michel de Klerk, Piet Kramer and built 1923)
+  - Commons: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; 13 dated before 1946, the latest 1940; parent categories name Michel de Klerk, Piet Kramer and built 1923)
   - Images: {{IMAGES: Amsterdam School De Dageraad Amsterdam}}
 - **Scheepvaarthuis, Prins Hendrikkade, Amsterdam (Noord-Holland)**. The office-building version, 1912–16, a brick skin over a concrete frame ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
   - Maps: {{MAPS: Scheepvaarthuis, Prins Hendrikkade, Amsterdam}}
-  - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files)
+  - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files; 24 dated before 1946, the latest 1939)
   - Images: {{IMAGES: Amsterdam School Scheepvaarthuis Amsterdam}}
 
 #### 12. Nano Banana 3 prompt
@@ -745,19 +745,19 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
 
 - **Tuindorp Vreewijk, the Brink, Rotterdam (Zuid-Holland)**. The garden village of 1919 onward round its green square ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)); parts were demolished and rebuilt in the 1990s and 2003–04 (field 2), so check which streets keep their original houses.
   - Maps: {{MAPS: Brink, Vreewijk, Rotterdam}}
-  - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; parent categories: Garden cities in the Netherlands, Feijenoord)
+  - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; 1 dated before 1946, the latest 1939; parent categories: Garden cities in the Netherlands, Feijenoord)
   - Images: {{IMAGES: tuindorp Vreewijk Rotterdam}}
 - **De Boogerd, 's Gravenweg 69, Rotterdam (Zuid-Holland)**. Granpré Molière's white-limewashed country house of 1929–30, described as Delft School and protected since 1985 ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
   - Maps: {{MAPS: 's Gravenweg 69, Rotterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "De Boogerd Rotterdam".
+  - Commons: [Commons: De Boogerd (Kralingen)](https://commons.wikimedia.org/wiki/Category:De_Boogerd_%28Kralingen%29) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Delftse School De Boogerd Rotterdam}}
 - **Van Lawick van Pabststraat 33, Arnhem (Gelderland)**. Granpré Molière's 1921 villa, which the register calls traditionalist and a forerunner of the Delft School; Rijksmonument 516944 ([RM 516944](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/516944)).
   - Maps: {{MAPS: Van Lawick van Pabststraat 33, Arnhem}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Van Lawick van Pabststraat 33".
+  - Commons: [Commons: Van Lawick van Pabststraat 33, Arnhem](https://commons.wikimedia.org/wiki/Category:Van_Lawick_van_Pabststraat_33,_Arnhem) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Granpré Molière villa Arnhem}}
 - **Monnikendammerplantsoen 29–36, Amsterdam (Noord-Holland)**. A garden-village row with red pantiles, capped chimneys, a gatehouse and green boarding; Rijksmonument 508388, its architect and date not given on the register page, so check that it is pre-1940 ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
   - Maps: {{MAPS: Monnikendammerplantsoen 29, Amsterdam}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Monnikendammerplantsoen".
+  - Commons: [Commons: Monnikendammerplantsoen](https://commons.wikimedia.org/wiki/Category:Monnikendammerplantsoen) (category, 3 files; none dated before 1946) (the square, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: tuindorp Monnikendammerplantsoen Amsterdam-Noord}}
 
 #### 12. Nano Banana 3 prompt
@@ -862,15 +862,15 @@ The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095
 
 - **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)**. Wouda's complete station of 1916–20, listed with its original engines ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); pre-war fabric, with later boilers and roof tiles.
   - Maps: {{MAPS: Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer}}
-  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories)
+  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories; none dated before 1946)
   - Images: {{IMAGES: stoomgemaal Woudagemaal Lemmer}}
 - **Former steam pumping station, Van Ewijcksvaart 3a, Anna Paulowna (Noord-Holland)**. The small plastered polder station of 1873; it survives, with later changes (field 8) ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
   - Maps: {{MAPS: Van Ewijcksvaart 3a, Anna Paulowna}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "stoomgemaal Anna Paulowna".
+  - Commons: none found: no Commons category for this place turned up in a search for "stoomgemaal Anna Paulowna" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: stoomgemaal Anna Paulowna Van Ewijcksvaart}}
 - **Nijkerkergemaal, Zeedijk 6, Nijkerk (Gelderland)**. The Arkemheen polder's paddle-wheel station of 1882–83, a national monument since 1977; later changes are not stated ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
   - Maps: {{MAPS: Nijkerkergemaal, Zeedijk 6, Nijkerk}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Nijkerkergemaal".
+  - Commons: none found: no Commons category for this place turned up in a search for "Nijkerkergemaal" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: stoomgemaal Nijkerkergemaal Arkemheen}}
 
 #### 12. Nano Banana 3 prompt

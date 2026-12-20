@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Belgium | Medium | No |
 
-Data: the `BE-6` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `BE-6` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A free-standing seaside villa in a garden, under a busy roofscape of half-hipped, bent and catslide roofs with deep eaves and tall chimneys, with half-timbered gables over brick or white render and full-height angled bay windows.
@@ -81,15 +81,15 @@ The Belgian-coast villa is called *Anglo-Normandische stijl* (Anglo-Norman style
 
 - **Villa Ma Normandie, Koninklijke Baan 9, De Haan (West Flanders)**. Probably of the 1920s: the Anglo-Norman dune house with angled bays, a terrace gateway and a garage in the dune ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
   - Maps: [Google Maps: Koninklijke Baan 9, De Haan](https://www.google.com/maps/search/?api=1&query=Koninklijke+Baan+9,+De+Haan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Ma Normandie De Haan".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Ma Normandie De Haan" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Anglo-Normandische villa Ma Normandie De Haan](https://www.google.com/search?tbm=isch&q=Anglo-Normandische+villa+Ma+Normandie+De+Haan)
 - **Villa La Bonne Auberge, Maria-Hendrikalaan 10, De Haan (West Flanders)**. Inside the protected Concessie, with an overhanging bent saddle roof on modillions ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
   - Maps: [Google Maps: Maria-Hendrikalaan 10, De Haan](https://www.google.com/maps/search/?api=1&query=Maria-Hendrikalaan+10,+De+Haan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Concessie De Haan".
+  - Commons: [Commons: De Haan Concessie](https://commons.wikimedia.org/wiki/Category:De_Haan_Concessie) (category, 15 files and 9 subcategories; none dated before 1946) (the Concessie villa quarter, not this villa; pick photographs from before 1945)
   - Images: [Google Images: cottagestijl villa Concessie De Haan](https://www.google.com/search?tbm=isch&q=cottagestijl+villa+Concessie+De+Haan)
 - **Villa Beaumesnil, Zoutelaan 126, Knokke-Heist (West Flanders)**. Vervalcke's half-timbered villa of 1933 at Het Zoute; the garage and caretaker's house of 1985 are post-war additions ([Inventaris 59018: Villa Beaumesnil](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/59018)).
   - Maps: [Google Maps: Zoutelaan 126, Knokke-Heist](https://www.google.com/maps/search/?api=1&query=Zoutelaan+126,+Knokke-Heist)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zoutelaan Knokke".
+  - Commons: [Commons: Zoutelaan (Knokke-Heist)](https://commons.wikimedia.org/wiki/Category:Zoutelaan_%28Knokke-Heist%29) (category, 5 files and 1 subcategory; none dated before 1946) (the street, not this villa; pick photographs from before 1945)
   - Images: [Google Images: Normandische stijl villa Het Zoute Knokke](https://www.google.com/search?tbm=isch&q=Normandische+stijl+villa+Het+Zoute+Knokke)
 
 ## 12. Nano Banana 3 prompt

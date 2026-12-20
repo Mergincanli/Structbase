@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Low Countries and Germany | Luxembourg and Germany | Medium | No |
 
-Data: the `LUDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Wikimedia Commons links were checked by caption and metadata only; nobody has looked at the photographs yet.
+Data: the `LUDE-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** House, byre and barn in one long two-storey block under a single steep ridge roof, its rubble walls rendered off-white, with sandstone surrounds round upright windows, a dated front door and a round-arched barn gate ([Uni Saarland: Bauernhaustypen](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf); [KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)).
@@ -78,15 +78,15 @@ Trier–Saar–Luxembourg rendered farmhouse. The Saarland source calls it the *
 
 - **Neckelshaus, 16 Kierchewee, Septfontaines (Luxembourg)**. Second half of the 18th century, with a lintel dated 1784, an annex of 1770–1840 and a barn (*Ries*) of 1856; on the supplementary inventory since 23 March 2011 ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
   - Maps: [Google Maps: Neckelshaus, 16 Kierchewee, Septfontaines](https://www.google.com/maps/search/?api=1&query=Neckelshaus,+16+Kierchewee,+Septfontaines)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Neckelshaus Septfontaines".
+  - Commons: none found: no Commons category for this place turned up in a search for "Neckelshaus Septfontaines" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Neckelshaus Septfontaines](https://www.google.com/search?tbm=isch&q=Neckelshaus+Septfontaines)
 - **Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)**. A listed classicist *Quereinhaus* of 1843, with two-leaf windows in an orderly grid and wooden barn and stable doors ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
   - Maps: [Google Maps: Hauptstraße 9, Berglicht](https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe+9,+Berglicht)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Berglicht".
+  - Commons: [Commons: Berglicht](https://commons.wikimedia.org/wiki/Category:Berglicht) (category, 7 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Haus Gorges Berglicht Trierer Einhaus](https://www.google.com/search?tbm=isch&q=Haus+Gorges+Berglicht+Trierer+Einhaus)
 - **Altes Bauernhaus, Brunnenstraße 23, Nonnweiler-Otzenhausen (St. Wendel, Saarland, Germany)**. Built 1862, with house, stable and barn under one ridge, an arched barn gateway and original sandstone window parts; a prize-winner in the state farmhouse competition of 2000, it now holds three flats, so the barn has been converted ([KuLaDig: Altes Bauernhaus, Otzenhausen](https://www.kuladig.de/Objektansicht/Drucken/KLD-252659)).
   - Maps: [Google Maps: Brunnenstraße 23, Nonnweiler-Otzenhausen](https://www.google.com/maps/search/?api=1&query=Brunnenstra%C3%9Fe+23,+Nonnweiler-Otzenhausen)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Otzenhausen".
+  - Commons: [Commons: Otzenhausen](https://commons.wikimedia.org/wiki/Category:Otzenhausen) (category, 21 files and 3 subcategories; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: [Google Images: Altes Bauernhaus Otzenhausen Brunnenstraße](https://www.google.com/search?tbm=isch&q=Altes+Bauernhaus+Otzenhausen+Brunnenstra%C3%9Fe)
 
 ## 12. Nano Banana 3 prompt
