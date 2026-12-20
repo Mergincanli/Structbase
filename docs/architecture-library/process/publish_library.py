@@ -62,6 +62,22 @@ RUNS = [
          schema='styles', cols=STYLE_COLS, ex_code='style_code',
          entry_word='style', entries_word='styles',
          countries={'SP-1': ['Germany'], 'SP-2': ['Germany'], 'SP-3': ['Germany'], 'SP-4': ['Switzerland']}),
+    dict(num=3, folder='run-3', status='Done', date='20 December 2026',
+         title='Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia',
+         scope='Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), '
+               'the styles they share with each other, and four local spotlights.',
+         report='run3_report', entries_csv='run3_styles.csv', examples_csv='run3_examples.csv',
+         schema='styles', cols=STYLE_COLS, ex_code='style_code',
+         entry_word='style', entries_word='styles',
+         countries={'SP-1': ['Poland'], 'SP-2': ['Czechia'], 'SP-3': ['Latvia'], 'SP-4': ['Poland', 'Slovakia']},
+         # The browser that reaches Commons went offline during Run 3, after the title search.
+         commons_note='Its Wikimedia Commons categories were found by a title search only: their file counts, '
+                      'parent categories and photo dates were not read, and nobody has looked at the photographs yet.',
+         commons_note_none='No Wikimedia Commons category was searched for this entry yet, because the browser that '
+                           'reaches Commons went offline during the run; each example names a Commons search to make.',
+         photo_caveat='Live from Wikimedia Commons. Run 3 found these categories by a title search only: their file '
+                      'counts, parent categories and photo dates were not read, so nobody has looked at the photos '
+                      'before you, and a category can also hold modern views of rebuilt places.'),
     dict(num=4, folder='run-4', status='Done', date='16 December 2026',
          title='WW2 Western Front villages, 1944–45',
          scope='Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, '
@@ -80,9 +96,7 @@ RUNS = [
              'Bavaria': ['Germany'],
          }),
 ]
-PLANNED = [
-    dict(num=3, status='Next', title='Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia'),
-]
+PLANNED = []
 # (source relative to the research folder, name under process/); '../' means the folder above it
 SHARED = [
     ('../README.md', 'original-plan.md'),
@@ -387,11 +401,15 @@ def build_run(run, research, out, manifest):
             lines += ['| ' + ' | '.join(head) + ' |', '| ' + ' | '.join('---' for _ in head) + ' |',
                       '| ' + ' | '.join(md_cell(v) for v in vals) + ' |', '']
             n_ex = len(exs)
+            commons_note = run.get('commons_note', 'Wikimedia Commons links were checked by caption and metadata '
+                                                   'only; nobody has looked at the photographs yet.')
+            if run.get('commons_note_none') and not (row.get('commons_links') or '').strip() \
+                    and not any((e.get('commons_links') or '').strip() for e in exs):
+                commons_note = run['commons_note_none']
             lines.append(
                 f"Data: the `{code}` row of [{run['entries_csv']}](../{run['entries_csv']}) and its "
                 f"{n_ex} example {'place' if n_ex == 1 else 'places'} in "
-                f"[{run['examples_csv']}](../{run['examples_csv']}). Wikimedia Commons links were checked "
-                f"by caption and metadata only; nobody has looked at the photographs yet.")
+                f"[{run['examples_csv']}](../{run['examples_csv']}). {commons_note}")
             lines.append('')
             lines += trim(body[1:])
             for section, blines in blocks.get(code, []):
@@ -516,6 +534,7 @@ The report's own title is "{title}".
         'entries': f"{run['folder']}/{run['entries_csv']}", 'examples': f"{run['folder']}/{run['examples_csv']}",
         'entry_word': run['entry_word'], 'entries_word': run['entries_word'],
         'count': len(rows), 'example_count': len(examples),
+        **({'photo_caveat': run['photo_caveat']} if run.get('photo_caveat') else {}),
         'chapters': [{'title': c['title'], 'file': f"{run['folder']}/{c['file']}"} for c in chapters],
     })
     return problems, len(rows), len(examples)
@@ -538,7 +557,7 @@ def library_readme(counts):
 
 # Architecture library
 
-A reference library of real European building styles and WW2-era village types, researched for a hand-painted "living comic" game set in an alt-history dieselpunk Europe. Each entry says how a style or village type looked in the 1940s, closely enough to draw it and to build it as a modular kit on a 400 × 350 cm grid, and links to real places, to checked Wikimedia Commons pages and to its sources.
+A reference library of real European building styles and WW2-era village types, researched for a hand-painted "living comic" game set in an alt-history dieselpunk Europe. Each entry says how a style or village type looked in the 1940s, closely enough to draw it and to build it as a modular kit on a 400 × 350 cm grid, and links to real places, to Wikimedia Commons pages and to its sources.
 
 ## Runs
 
@@ -550,7 +569,7 @@ A reference library of real European building styles and WW2-era village types, 
 
 Open **[index.html](index.html)** in a web browser after downloading or cloning the repo. It shows every entry as a card with live Wikimedia Commons photos, filters by run, country, era, category and confidence, and copies the Nano Banana 3, concept-sheet and Astra prompts with one click. It reads `library-data.js`, which this folder's publish script builds from the CSVs, so it also works when opened straight from disk; the photos need an internet connection.
 
-The photos load from Wikimedia Commons as you browse. Until now they were checked by caption and metadata only, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
+The photos load from Wikimedia Commons as you browse. Runs 1, 2 and 4 checked them by caption and metadata, and Run 3 only by a title search, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
 
 ## How to find things
 
@@ -563,7 +582,7 @@ The photos load from Wikimedia Commons as you browse. Until now they were checke
 ## Rules the data follows
 
 - Every source and photo link points to a page a researcher actually opened, and a script checked this before each release. Google Maps and Google Images links are searches built from names, never coordinates.
-- Wikimedia Commons links were checked through the Commons database: that each page exists, how many files it holds, and the captions and dates of single files. Nobody has looked at the photographs themselves.
+- Wikimedia Commons links were checked through the Commons database. In Runs 1, 2 and 4 that means that each page exists, how many files it holds, and the captions and dates of single files. In Run 3 the browser that reaches Commons went offline during the run, so its categories were found by a title search only, with no file counts or dates read, and Latvia, the shared styles and the spotlights have none yet. Nobody has looked at the photographs themselves.
 - What could not be found online is listed in each run's "Not documented online" chapter, and under each entry, with where to look instead.
 - Runs 1 to 3 cover buildings up to 1939, as they stood in the 1940s: no post-1945 work, no International Style glass boxes, Brutalism or prefab slabs. Run 4 covers villages as they were fought over in 1944–45.
 - Every art prompt keeps flags and insignia blank or blurred.

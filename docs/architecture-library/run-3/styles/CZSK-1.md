@@ -1,0 +1,127 @@
+[Architecture library](../../README.md) › [Run 3](../README.md) › [Shared styles: Poland, Czechia, Slovakia and Hungary](../09_shared-poland-czechia-slovakia-hungary.md) › CZSK-1
+
+# CZSK-1 · Dušan Jurkovič's folk-inspired Secession (Czech *lidová secese*, German *Volksjugendstil*; no Slovak term found)
+
+| Category | Country or group | Shared by | Confidence | Build first |
+| --- | --- | --- | --- | --- |
+| Expressive 1870–1939 | Shared styles: Poland, Czechia, Slovakia and Hungary | Czechia and Slovakia | Medium | No |
+
+Data: the `CZSK-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+
+**Category:** Expressive 1870–1939
+**At a glance:** Timber lodges and spa houses that borrow Wallachian and Slovak farmhouse forms for public buildings: shingled roofs and shingle-clad walls, carvings, gables, cranked dormers and balconies, sometimes over a brick ground floor, painted red and off-white with dark red-brown framing.
+
+## 1. Name and local term
+
+ArchiWeb calls Jurkovič "the main representative of Art Nouveau architecture inspired by folk building traditions" and "the poet of wood" ([ArchiWeb: Jurkovič, poet of wood](https://www.archiweb.cz/en/n/home/slovensky-architekt-jurkovic-basnik-dreva)), and Luhačovice describes his style as "combining folk architecture with Viennese Art Nouveau" ([Luhačovice: Jurkovič buildings](https://new2.luhacovice.cz/en/jurkovicovy-stavby)). The Czech *lidová secese* (folk Secession) is used of his spa house in Luhačovice ([kudyznudy: Jurkovičův dům](https://www.kudyznudy.cz/aktivity/lazensky-hotel-jurkovicuv-dum-v-luhacovicich)) and the German *Volksjugendstil* in a Goethe-Institut title on the Libušín lodge ([Goethe-Institut: Libušín](https://www.goethe.de/prj/jad/de/kul/21878787.html)); no Slovak term was found. Style, not building type: one recipe dresses mountain inns, spa houses, villas, a bank, a community hall, chapels, a covered bridge and war cemeteries (field 3). It is largely one architect's work, so Musti may prefer it as a spotlight.
+
+## 2. Regions and period
+
+- **Czechia, the core.** In Moravia the lodges Libušín and Maměnka at Pustevny on Radhošť, 1897–99, and Jurkovič's own villa in Brno, 1906 ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)); the Luhačovice spa buildings of 1902–03, "twelve buildings" with eight surviving as monuments by the spa town's count ([Luhačovice](https://new2.luhacovice.cz/en/jurkovicovy-stavby)) or 14 buildings and the general plan by VisitCzechia's ([VisitCzechia: in Jurkovič's footsteps](https://www.visitczechia.com/en-US/News/2018/07/n-dusan-jurkovic-footsteps-architecture)); in East Bohemia the chateau and garden at Nové Město nad Metují, 1909–15 (same source).
+- **Slovakia.** The Spolkový dom (community hall) in Skalica, 1905 ([Wikipedia: Skalica Culture House](https://en.wikipedia.org/wiki/Skalica_Culture_House)); Štefánik's tomb at Bradlo, 1924–28 ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)); the Lomnický štít cableway with four station buildings, built from 1936 and finished in 1940 ([TMR: 120 years of Grandhotel Praha](https://www.tmrhotels.com/grandhotel-praha/en/120-years-of-Grandhotel-Prague/)).
+- **Poland, the third side.** About 35 war cemeteries of 1915 near Gorlice in western Galicia, mostly drawing on Lemko folk art and carpentry ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)).
+
+## 3. Building types
+
+- **Mountain inns.** Libušín and Maměnka at Pustevny ([ArchiWeb](https://www.archiweb.cz/en/n/home/slovensky-architekt-jurkovic-basnik-dreva)).
+- **Spa houses and villas.** Luhačovice has spa houses, villas, a hydrotherapy institute, an inhalatorium and a tennis pavilion by him ([Luhačovice](https://new2.luhacovice.cz/en/jurkovicovy-stavby)); Jurkovičův dům is a former mill he rebuilt in 1902 as a spa house with lodging and baths ([kudyznudy](https://www.kudyznudy.cz/aktivity/lazensky-hotel-jurkovicuv-dum-v-luhacovicich)). The spa setting itself, colonnades and spring pavilions in a park, is Run 2's ATCZ-3.
+- **Civic and sacred.** Skalica's hall, built for the Catholic Circle (*Katolícky kruh*) ([TASR: Skalica](https://www.teraz.sk/trnavsky-kraj/putovanie-historiou-v-skalici-venuju-a/701309-clanok.html)); a savings bank in Vsetín and the Stations of the Cross on Svatý Hostýn ([ArchiWeb](https://www.archiweb.cz/en/n/home/slovensky-architekt-jurkovic-basnik-dreva)), whose chapels are "wooden and distinctly decorated" ([VisitCzechia](https://www.visitczechia.com/en-US/News/2018/07/n-dusan-jurkovic-footsteps-architecture)).
+- **Bridge and memorials.** A covered wooden bridge at Nové Město nad Metují (same source); the war cemeteries and the tomb of field 2.
+
+## 4. Silhouette and roof
+
+- **Shingle all over.** At Libušín "the roofs are covered with wooden shingles" and shingles also clad the façades ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)).
+- **Broken roofscape.** Chaloupka at Luhačovice has "the brick ground floor with a rustic timber superstructure with balconies and a roof with cranked dormers and gables" ([VisitCzechia](https://www.visitczechia.com/en-US/News/2018/07/n-dusan-jurkovic-footsteps-architecture)).
+- **Log or frame.** VisitCzechia calls the Pustevny lodges "Art Nouveau log houses" (same source), while the Goethe-Institut calls Libušín a half-timbered building (*Fachwerkbau*), "wooden through and through" ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)); unresolved, so check photographs before modelling logs.
+- **Pitch.** Not documented online.
+
+## 5. Facade
+
+- **Pustevny colours.** Maměnka, before its recent repainting, was "red and white, with dark phenol-red framing" ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)); Libušín was restored to its 1925 scheme, the red less intense and the white with a slight ochre tint, found by scraping paint layers ([ArchiWeb: Libušín's colours](https://archiweb.cz/en/n/home/libusin-bude-po-obnove-mirne-jinak-barevny-nez-pred-pozarem)).
+- **Oil paint.** Traditional oil paints throughout, and window frames painted only on their visible faces ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)).
+- **Mosaic and ceramics.** The style shows "distinct colours, mosaic and ceramic elements" ([VisitCzechia](https://www.visitczechia.com/en-US/News/2018/07/n-dusan-jurkovic-footsteps-architecture)); Skalica's façade materials and mosaic are not described online.
+- **Render.** The Brno villa's outer walls are cork plates plastered with cement ([ArchiWeb](https://www.archiweb.cz/en/n/home/slovensky-architekt-jurkovic-basnik-dreva)).
+
+**Palette:** red, off-white with a slight ochre tint and dark red-brown (phenol-red) framing at Pustevny, the 1925 scheme being the nearest documented state to 1940 (sources above); grey weathered shingles (reading of the sources).
+
+## 6. Signature details
+
+- **Carvings that vary.** The Pustevny lodges differ "in their colors and motifs of carvings" ([ArchiWeb](https://www.archiweb.cz/en/n/home/slovensky-architekt-jurkovic-basnik-dreva)) and carry "rich décor typical for Wallachia" ([VisitCzechia](https://www.visitczechia.com/en-US/News/2018/07/n-dusan-jurkovic-footsteps-architecture)).
+- **Hand-made interiors.** Hand-made ornament on the dining-hall ceilings and walls at Libušín ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)).
+- **Lemko carpentry.** The Galician cemeteries borrow the timber forms of the Lemko churches, spotlight SP-4 ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)).
+
+**Street furniture:** Not documented online for this style.
+
+## 7. Typical proportions
+
+No measured dimensions were found online for this style: no storey height, bay width, window size or roof pitch for Pustevny, Luhačovice or Skalica. Measure Maměnka at Pustevny and Jurkovičův dům in Luhačovice, or look in the Wallachian Open-Air Museum's restoration records for Libušín.
+
+**Kit fit:** with no figures, start the brick ground floor of the Luhačovice type on the standard 350 cm storey and 400 cm bay as an assumption, and size the shingled timber storey, balconies and dormers from photographs.
+
+## 8. Damaged and ruined look
+
+- **War record.** No damage of 1939–45 is documented at Pustevny, Luhačovice or Skalica.
+- **Libušín's fire.** In March 2014 the structure was 85 % damaged and the interior 90 % ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)); about 7 % of the original fabric went back into the rebuilding ([ArchiWeb: Libušín's colours](https://archiweb.cz/en/n/home/libusin-bude-po-obnove-mirne-jinak-barevny-nez-pred-pozarem)), finished in 2020 (Goethe-Institut). Today's Libušín is about 93 % new (estimate: 100 − 7).
+- **Earlier loss.** The Slovácká búda at Luhačovice burned in 2002 ([ArchiWeb](https://www.archiweb.cz/en/n/home/slovensky-architekt-jurkovic-basnik-dreva)).
+- **Cemeteries in 1940.** Renovation of the wooden war cemeteries began only in the late 1980s ([Ruszała: West Galician war cemeteries](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0aa3ba86-cb06-400a-ac71-1cfcdedbe245/c/RuszalaK_ZachodniogalicyjskieCmentarze.pdf)), so in 1940 their timber was about 25 years old and weathered (reading of the source).
+- **Under the surface.** Reading of the sources: a burnt lodge leaves its masonry base and a few charred posts; spalled render on the Brno villa would show cork plates.
+
+## 9. Weathering and vegetation
+
+- **Not documented online.** Reading of the sources: shingles turn grey and take moss in the wet Beskydy, and oil-painted ornament flakes.
+
+## 10. Architects and builders
+
+Dušan Jurkovič designed them; the Skalica hall was Pavel Blaho's idea ([Wikipedia: Skalica Culture House](https://en.wikipedia.org/wiki/Skalica_Culture_House)). In Slovakia Jurkovič also supervised the 1921–27 rebuilding of Čičmany, the painted log village of SK-3, with František Faulhamer as state supervisor ([Pamiatkový úrad SR: Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)); in Galicia he designed cemetery district No. I at Żmigród ([Ruszała](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0aa3ba86-cb06-400a-ac71-1cfcdedbe245/c/RuszalaK_ZachodniogalicyjskieCmentarze.pdf)).
+
+## 11. Real examples
+
+- **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild (field 8).
+  - Maps: [Google Maps: Maměnka, Pustevny](https://www.google.com/maps/search/?api=1&query=Mam%C4%9Bnka,+Pustevny)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maměnka Pustevny".
+  - Images: [Google Images: Jurkovič folk Secession Maměnka Pustevny](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+folk+Secession+Mam%C4%9Bnka+Pustevny)
+- **Jurkovičův dům, Lázeňské náměstí 109, Luhačovice (Moravia, Czechia)**. The mill Jurkovič rebuilt in 1902, a national cultural monument; an undated "extensive reconstruction" kept its folk-Secession character ([kudyznudy](https://www.kudyznudy.cz/aktivity/lazensky-hotel-jurkovicuv-dum-v-luhacovicich)).
+  - Maps: [Google Maps: Lázeňské náměstí 109, Luhačovice](https://www.google.com/maps/search/?api=1&query=L%C3%A1ze%C5%88sk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+109,+Luha%C4%8Dovice)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jurkovičův dům Luhačovice".
+  - Images: [Google Images: lidová secese Jurkovičův dům Luhačovice](https://www.google.com/search?tbm=isch&q=lidov%C3%A1+secese+Jurkovi%C4%8D%C5%AFv+d%C5%AFm+Luha%C4%8Dovice)
+- **Spolkový dom, Skalica (Záhorie, Slovakia)**. The 1905 hall, a Secession building inspired by "Slovak and Moravian folk architecture" ([Wikipedia: Skalica Culture House](https://en.wikipedia.org/wiki/Skalica_Culture_House)).
+  - Maps: [Google Maps: Spolkový dom, Skalica](https://www.google.com/maps/search/?api=1&query=Spolkov%C3%BD+dom,+Skalica)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Skalica Culture House".
+  - Images: [Google Images: Jurkovič Spolkový dom Skalica](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+Spolkov%C3%BD+dom+Skalica)
+- **War cemetery no. 11, Wola Cieklińska (western Galicia, Poland)**. One of the 1915 cemeteries in Lemko-inspired carpentry ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)); its wooden parts may be renewals of the late 1980s or later ([Ruszała](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0aa3ba86-cb06-400a-ac71-1cfcdedbe245/c/RuszalaK_ZachodniogalicyjskieCmentarze.pdf)).
+  - Maps: [Google Maps: Cmentarz wojenny nr 11, Wola Cieklińska](https://www.google.com/maps/search/?api=1&query=Cmentarz+wojenny+nr+11,+Wola+Ciekli%C5%84ska)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cmentarz wojenny nr 11 Wola Cieklińska".
+  - Images: [Google Images: Jurkovič war cemetery Wola Cieklińska](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+war+cemetery+Wola+Ciekli%C5%84ska)
+
+## 12. Nano Banana 3 prompt
+
+> The two timber mountain lodges Maměnka and Libušín at Pustevny on Radhošť in Moravian Wallachia, as they stood in the late 1930s, before wartime damage. Draw Dušan Jurkovič's folk-Secession lodges side by side, built wholly of local timber; roofs covered in wooden shingles; upper walls clad in wooden shingles too; exposed framing painted dark red-brown against red and off-white panels, the white with a slight ochre tint; carved and painted ornament in Wallachian folk motifs that differs from one lodge to the other; window frames painted on their outer faces only; a traditional oil-paint finish. Leave out the rebuilt Libušín of 2020, ski lifts and modern signs, and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Goethe-Institut: Volksjugendstil, die Baude Libušín](https://www.goethe.de/prj/jad/de/kul/21878787.html): *Fachwerkbau* in local timber, shingled roofs and walls, oil paints, window frames, Maměnka's colours, the 2014 fire losses, reopening in 2020.
+- [ArchiWeb: Libušín will be slightly differently coloured after its restoration](https://archiweb.cz/en/n/home/libusin-bude-po-obnove-mirne-jinak-barevny-nez-pred-pozarem): the 1925 colour scheme, about 7 % original fabric reused.
+- [ArchiWeb: Slovak architect Jurkovič, poet of wood](https://www.archiweb.cz/en/n/home/slovensky-architekt-jurkovic-basnik-dreva): style description, Pustevny carvings and colours, works list, Brno villa's cork walls, Slovácká búda fire.
+- [VisitCzechia: in Dušan Jurkovič's footsteps](https://www.visitczechia.com/en-US/News/2018/07/n-dusan-jurkovic-footsteps-architecture): Pustevny as log houses, Chaloupka's brick base and timber upper part, colours, mosaic and ceramics, Luhačovice count, Nové Město, Svatý Hostýn.
+- [Luhačovice: Jurkovič's buildings](https://new2.luhacovice.cz/en/jurkovicovy-stavby): twelve buildings of 1902–03, eight surviving, building types.
+- [kudyznudy: Lázeňský hotel Jurkovičův dům](https://www.kudyznudy.cz/aktivity/lazensky-hotel-jurkovicuv-dum-v-luhacovicich): *lidová secese*, the 1902 mill conversion, address, monument status.
+- [Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D): dated works, the Galician cemeteries and their Lemko sources (Wikipedia).
+- [Wikipedia: Skalica Culture House](https://en.wikipedia.org/wiki/Skalica_Culture_House): 1905, folk inspiration, Pavel Blaho (Wikipedia).
+- [TASR: Skalica](https://www.teraz.sk/trnavsky-kraj/putovanie-historiou-v-skalici-venuju-a/701309-clanok.html): the hall built for the Catholic Circle.
+- [TMR: 120 years of Grandhotel Praha](https://www.tmrhotels.com/grandhotel-praha/en/120-years-of-Grandhotel-Prague/): the Lomnický štít cableway, 1936–40.
+- [Ruszała: West Galician war cemeteries](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0aa3ba86-cb06-400a-ac71-1cfcdedbe245/c/RuszalaK_ZachodniogalicyjskieCmentarze.pdf): interwar care, renovation from the late 1980s, district No. I.
+- [Pamiatkový úrad SR: Čičmany protection principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf): Jurkovič's supervision of the 1921–27 rebuilding.
+
+## 14. Confidence
+
+**Confidence: Medium.** Buildings, dates, the folk-plus-Secession recipe and Pustevny's colours are documented on the Czech side, with a few dated works in Slovakia and Poland; no storey height, bay, window size or roof pitch is documented, Skalica's façade is undescribed, and whether the Pustevny lodges are log or framed is unresolved.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Jurkovič in figures (CZSK-1): storeys, bay widths, window sizes and roof pitches at Pustevny, Luhačovice and Skalica, and whether the Pustevny lodges are log or framed.** Look in the Wallachian Open-Air Museum's restoration documentation for Libušín and the Luhačovice spa archive, or measure Maměnka and Jurkovičův dům.
+- **Skalica's Spolkový dom (CZSK-1): its façade materials and its mosaic (subject, designer, colours).** Look in the Záhorie Museum in Skalica, and in Dulla (2002) and Bořutová (2014) on Jurkovič.
+- **The Galician war cemeteries (CZSK-1): which ones are Jurkovič's, their materials, and their state in 1939–45.** Look in RIHA Journal 0173 (2017) on the Krakau war cemeteries (closed to the fetch tool), A. Martyka's paper on a cemetery chapel, and the cemetery offices in Gorlice and Jasło.
+
+More gaps that apply here: [Not documented online › Poland, Czechia, Slovakia and Hungary](../13_not-documented-online.md#poland-czechia-slovakia-and-hungary).

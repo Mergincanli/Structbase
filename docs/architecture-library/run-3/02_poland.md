@@ -1,0 +1,969 @@
+[Architecture library](../README.md) › [Run 3](README.md) › Poland
+
+# Poland
+
+Poland's eight styles run from the Renaissance market square to the coal-field housing estate. Two are urban or civic: the attic-crowned, arcaded town house of Lesser Poland and Zamość (PL-1) and the tall gabled burgher house of Danzig, today's Gdańsk (PL-2). Two are regional or vernacular: the arcaded timber farmhouse of the Vistula delta (PL-3) and the white manor house under its broken roof, with its interwar suburban revival (PL-4). Three are expressive styles of 1870 to 1939: Zakopane's carved log villas (PL-5), Kraków's Young Poland Secession with Talowski's dark-brick houses (PL-6) and Warsaw's interwar stone-faced classicism and Art Deco (PL-7). One is industrial: the red-brick miners' quarter of Nikiszowiec in Upper Silesia (PL-8). Kraków and Zamość came through the war largely standing, while Danzig and Warsaw did not, so several examples below are post-war rebuilds and are flagged where they appear. Run 2 already covers the Prussian red-brick post offices, stations and schools of Gdańsk and Wrocław (DEPL-1), the Baltic resort villas of Sopot (DEPL-2) and Warsaw's Baroque (DE-3).
+
+| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
+|---|---|---|---|---|---|
+| PL-1 | Polish attic town house with market-square arcades | Urban or civic | A flat, comb-like ornamental parapet hides the roof above plastered fronts, on Zamość's square over white round-arched arcades | Not documented online; plots about 9 and 13 m wide | Medium |
+| PL-2 | Gdańsk (Danzig) gabled burgher house with front terraces | Urban or civic | Tall, narrow two- or three-axis brick fronts, each under its own stepped, scrolled or pedimented gable, over raised stone front terraces | Not documented online | Medium |
+| PL-3 | Vistula delta arcaded house | Regional or vernacular | A long farmhouse whose arcade of carved wooden columns, at the gable end or as a cross wing, carries an overhanging upper room | Arcade storey 200 to 300 cm, lower than 350 cm | Medium |
+| PL-4 | Polish manor house and the interwar manor revival | Regional or vernacular | A low, wide, white one-storey house with a columned, pedimented porch under a big broken roof | Not documented online (one storey) | Medium |
+| PL-5 | Zakopane style | Expressive 1870–1939 | A log villa on a high stone plinth under steep, deep-eaved shingled roofs, its attic rooms under their own small roofs | Not documented online; plinths 50 to 400 cm | Medium |
+| PL-6 | Kraków's Young Poland Secession and Talowski's clinker-brick houses | Expressive 1870–1939 | Dark clinker-brick fronts with white stone trim, turrets, crenellations and small gables, and a globe-topped Secession corner tower | Not documented online (three storeys at Pod Pająkiem) | Medium |
+| PL-7 | Warsaw's interwar reduced classicism and Art Deco | Expressive 1870–1939 | Stone-faced blocks with a grid of flat pilaster strips and a high attic band, and one 66 m steel-framed tower | About 390 cm in the Prudential tower (estimate) | Medium |
+| PL-8 | Upper Silesian closed-quarter miners' estate | Industrial or infrastructure 1870–1939 | Three-storey red-brick blocks closed round courtyards, linked by arched passages, with red-painted window reveals | Not documented online (three storeys) | Medium |
+
+## PL-1 · Polish Renaissance and Mannerist attic town house with market-square arcades (*attyka polska*, *podcienia*)
+
+**Category:** Urban or civic
+**At a glance:** A flat, comb-like skyline: a tall ornamental parapet of niches, pilasters and obelisk pinnacles hides the roof above plastered fronts, which on Zamość's square stand on white round-arched arcades.
+
+### 1. Name and local term
+
+English: Polish Renaissance (Mannerist) attic house. The *attyka* (attic) is "a wall above the cornice" that hides a low roof ([ZPE: Mannerism in Polish architecture](https://zpe.gov.pl/a/D26W99SUg)); the *attyka polska* ("Polish parapet") is "ornamented with blind arcades, aedicules, pilasters, pedestals, pediments, pyramids, etc." ([encyclopedia.com: Polish parapet](https://encyclopedia.com/literature-and-arts/art-and-architecture/architecture/polish-parapet)). The houses are *kamienice* (masonry town houses) in the register ([zabytek.pl: Pod Aniołem, Zamość](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-aniolem-pod-lwami-pod-swie)), which calls one crown a "comb attic" ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)); *podcienia* (arcades) is the style list's term, as the opened records say only "arcade". Kazimierz Dolny's houses are also called the "Lublin type" ([Wikipedia: Mannerist architecture and sculpture in Poland](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)).
+
+Style, not building type: the parapet crowns burgher houses, town halls, Kraków's Cloth Hall, palaces and the side fronts of Gdańsk's Great Armoury ([encyclopedia.com](https://encyclopedia.com/literature-and-arts/art-and-architecture/architecture/polish-parapet); [zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)). For the attic towns of Spiš and Šariš, see SK-1: round 2 made them a second archetype, as one typology sets the Slovak toothed attic apart from the Polish one ([Zapadenko 2020](https://science.lpnu.ua/node/24826)), but both can share one crown kit piece with a Polish and a Spiš skin.
+
+### 2. Regions and period
+
+Lesser Poland and the Lublin region (Kraków, Kazimierz Dolny, Lublin, Zamość), with outliers in Poznań and in Chełmno on the lower Vistula, built from the mid-16th to the mid-17th century: Poznań town hall 1550–67, Chełmno town hall 1567–72, Kazimierz Dolny's Przybyła houses 1615 ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)). The Cloth Hall's parapet is dated 1555–58 in Curl's dictionary ([encyclopedia.com](https://encyclopedia.com/literature-and-arts/art-and-architecture/architecture/polish-parapet)) but 1556–60 by ZPE ([ZPE](https://zpe.gov.pl/a/D26W99SUg)).
+
+As it stood in 1940: Zamość escaped the war's destruction ([UNESCO: Old City of Zamość](https://whc.unesco.org/en/list/564)), but its Armenian houses had no parapets. Rudomiczowska's was dismantled after 1850 and Pod Małżeństwem's before 1887, and T. Zaremba's restoration of 1937–38 renewed the fronts without the crowns, which date from 1979–89 ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze); [zabytek.pl: Pod Małżeństwem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie)); round 1's record for Pod Aniołem dates its removal earlier, to 1752–75 ([zabytek.pl: Pod Aniołem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-aniolem-pod-lwami-pod-swie)). The town hall, its front reconstructed in 1937, was the German *Kommandantur* under the occupation; whether its attic stood in 1940 is not recorded ([zabytek.pl: Zamość town hall](https://zabytek.pl/en/obiekty/zamosc-ratusz)). In Kazimierz Dolny, Celejowska's parapet, restored in the 1920s, stood ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)).
+
+### 3. Building types
+
+- **Burgher house:** arcaded and three storeys over a basement on Zamość's square ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze)).
+- **Town hall:** Chełmno's horizontal attic is "embellished with volutes"; Poznań's "roofs were covered with attics" ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)).
+- **Cloth hall:** Kraków's Sukiennice, rebuilt 1556–60 ([ZPE](https://zpe.gov.pl/a/D26W99SUg)).
+- **Granaries, palaces, synagogue:** about 60 granaries in early 17th-century Kazimierz Dolny, palaces with "richly embellished" attics, Zamość's synagogue of 1610–20 ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)).
+- **Arsenal:** the side fronts of Gdańsk's Great Armoury ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+
+### 4. Silhouette and roof
+
+- **Roof out of sight:** behind the parapet sits a butterfly roof on a timber truss (Celejowska) ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)), a gable roof in copper sheet as recorded today (Rudomiczowska, Pod Małżeństwem) ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze)) or a "low, four-sloped metal roof" (Zamość town hall) ([zabytek.pl: Zamość town hall](https://zabytek.pl/en/obiekty/zamosc-ratusz)). One crown piece must screen all three.
+- **Why it is there:** in Kraków the wall kept fire from spreading between neighbouring roofs ([ZPE](https://zpe.gov.pl/a/D26W99SUg)).
+- **Skyline:** a mostly horizontal crown ([Wikipedia (German): Attika](https://de.wikipedia.org/wiki/Attika_%28Architektur%29)), topped at Kazimierz by an openwork crest (*ażurowy grzebień*) of small gables and pinnacles (*sterczyny*) ([ZPE](https://zpe.gov.pl/a/D26W99SUg)).
+- **Town hall tower:** 52 m and six storeys, square below and octagonal above the parapet, with a spire, lantern, sphere and weathervane ([zabytek.pl: Zamość town hall](https://zabytek.pl/en/obiekty/zamosc-ratusz)); about 8.7 m a stage with the spire (estimate: 52 ÷ 6), so not a grid piece.
+- **Zamość in 1940:** estimate from field 2: the Armenian fronts ended at a cornice, the roof in view.
+
+### 5. Facade
+
+- **Walls:** brick under plaster in Zamość; limestone under plaster at Celejowska, though the record's material field says brick ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)).
+- **Arcade:** three semicircular arches with foliate keystones, a groin vault behind, the arcade painted white ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze)).
+- **Storeys and axes:** three storeys over a basement, three axes on the ground floor and four above (Rudomiczowska, Pod Małżeństwem); two storeys at Celejowska (sources above).
+- **Windows and doors:** rectangular windows in "lavish" stone surrounds, casements of two lights of three panes each, a round-arched entrance (Celejowska) ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)); a sandstone door surround with a transom light (Rudomiczowska) (source above).
+- **Friezes:** triglyph-and-metope friezes and egg-and-dart cornices (Rudomiczowska), friezes with "oriental motifs" (Pod Małżeństwem), stucco string courses and bas-reliefs (Pod Aniołem) (sources above).
+
+**Palette:** white arcades; the wall colours on record are the schemes of 1979–89 and 2007 (brownish-yellow at Rudomiczowska, brownish-red at Pod Aniołem, a sapphire "meant to echo the original" at Pod Małżeństwem); the 1937–38 colours are not documented online.
+
+### 6. Signature details
+
+- **Parapet vocabulary:** blind arcades, aedicules, pilasters, pedestals, pediments and "pyramids" ([encyclopedia.com](https://encyclopedia.com/literature-and-arts/art-and-architecture/architecture/polish-parapet)).
+- **Celejowska's crown:** a base of "conch-like niches separated by Ionic pilasters", then arcaded niches with statues of saints, Christ and the Virgin, griffins, gargoyles and "obelisk-like pinnacles" ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)), with folk motifs of "basilisks, dragons, birds" ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)).
+- **Przybyła houses:** shell niches, balustrades with statues and the openwork crest ([ZPE](https://zpe.gov.pl/a/D26W99SUg)).
+- **Zamość reliefs:** the Archangel Gabriel with a lily, lions and a dragon on Pod Aniołem ([zabytek.pl: Pod Aniołem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-aniolem-pod-lwami-pod-swie)); a married couple between the second-floor windows of Pod Małżeństwem ([zabytek.pl: Pod Małżeństwem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie)).
+- **Fan stair:** the town hall's two stone arms on five arches, the middle arch taller, added 1767–70 ([zabytek.pl: Zamość town hall](https://zabytek.pl/en/obiekty/zamosc-ratusz)).
+
+**Street furniture:** Not documented online for this style.
+
+### 7. Typical proportions
+
+- **Square:** Zamość's Great Market Square measures 102 × 102 m (1.04 ha) ([Historical Atlas of Polish Towns: Zamość](https://atlasmiast.umk.pl/pliki/zamosc/AHMP_Zamosc_3.3.pdf)).
+- **Plots and streets:** frontages of "2 pręty (~9 m)" on the east–west sides and "3 pręty (~13 m)" on the north–south sides (which sides are meant is not explained in the relay); streets about 9 m wide (same source).
+- **Axis spacing:** four upper axes in 9 to 13 m give 225 to 325 cm (estimate: 900 ÷ 4; 1,300 ÷ 4), narrower than a 400 cm bay.
+- **Not documented:** storey and ceiling heights, arch spans and heights, parapet height.
+
+**Kit fit:** no storey height is documented, so the 350 cm storey cannot be checked. Neither plot is a whole number of 400 cm bays, so (estimate) arcade bays of 300 and 433 cm (900 ÷ 3; 1,300 ÷ 3) would let three arches fill either plot, with separate four-axis upper modules and a crown piece of a height still to be measured.
+
+### 8. Damaged and ruined look
+
+- **Under the plaster:** limestone or brick walls, brick barrel vaults with lunettes below, timber beam ceilings above and a timber truss behind the parapet ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)).
+- **Recorded damage:** Celejowska was "set on fire by Russian troops" in 1915 (same source).
+- **Reused parapet stones:** Pod Małżeństwem's dismantled parapet went into the masonry of its raised second storey ([zabytek.pl: Pod Małżeństwem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie)), so a broken upper wall can show carved stones bedded in later brick (estimate).
+- **What fails first:** not documented; estimate: the thin parapet falls first, leaving a ragged top edge; the vaulted arcades last longest.
+
+### 9. Weathering and vegetation
+
+- **Not documented online:** estimate from the materials: today's copper-sheet roofs turn green (their 1940 covering is not documented), and the flat ledges of a stone parapet are where soot and lichen gather first.
+
+### 10. Architects and builders
+
+- **Bernardo Morando:** Zamość's plan and its town hall of 1591 ([UNESCO](https://whc.unesco.org/en/list/564); [zabytek.pl: Zamość town hall](https://zabytek.pl/en/obiekty/zamosc-ratusz)).
+- **Jan Jaroszewicz and Jan Wolff:** raised the town hall and its tower and lengthened the arcades, 1636–51 (same record).
+- **Jan Maria Padovano and Santi Gucci:** Kraków's Cloth Hall, 1556–60 ([ZPE](https://zpe.gov.pl/a/D26W99SUg)).
+- **Giovanni Battista di Quadro:** Poznań town hall ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)).
+- **Tomasz Pryliński:** the Cloth Hall's renovation, finished in 1879 ([Wikipedia: Kraków Cloth Hall](https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall)).
+- **Pre-war restorers:** Jan Koszczyc-Witkiewicz at Celejowska in the 1920s; T. Zaremba in Zamość in 1937–38, on the town hall front with J. Juszczyk (zabytek.pl records above).
+- **Patrons, not builders:** the merchants Mikołaj and Krzysztof Przybyło (spelt Przybyła elsewhere) ([ZPE](https://zpe.gov.pl/a/D26W99SUg)).
+
+### 11. Real examples
+
+- **The Przybyła brothers' houses, Rynek 12 and 13, Kazimierz Dolny (Lublin region)**. "Pod św. Mikołajem" and "Pod św. Krzysztofem", stone houses of 1615 whose crests are the only Polish parapets here documented as original; their 1939–45 history is unchecked ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [zabytek.pl: Pod św. Krzysztofem](https://zabytek.pl/en/obiekty/g-232211)).
+  - Maps: [Google Maps: Kamienica pod św. Krzysztofem, Rynek 13, Kazimierz Dolny](https://www.google.com/maps/search/?api=1&query=Kamienica+pod+%C5%9Bw.+Krzysztofem,+Rynek+13,+Kazimierz+Dolny)
+  - Commons: [Commons: Przybyła brothers tenement houses in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Przyby%C5%82a_brothers_tenement_houses_in_Kazimierz_Dolny) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Polish attic parapet Przybyła houses Kazimierz Dolny](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Przyby%C5%82a+houses+Kazimierz+Dolny)
+- **Kamienica Celejowska, Kazimierz Dolny (Lublin region)**. Built before 1635, the style's best-documented crown; restored in the 1920s, it stood with its parapet in 1940 ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)).
+  - Maps: [Google Maps: Kamienica Celejowska, Kazimierz Dolny](https://www.google.com/maps/search/?api=1&query=Kamienica+Celejowska,+Kazimierz+Dolny)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kamienica Celejowska Kazimierz Dolny".
+  - Images: [Google Images: Polish attic parapet Kamienica Celejowska Kazimierz Dolny](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Kamienica+Celejowska+Kazimierz+Dolny)
+- **Rudomiczowska and Pod Małżeństwem, ul. Ormiańska 28 and 24, Zamość (Lublin region)**. Arcaded Armenian houses on the Great Market Square, without parapets in 1940; today's crowns were rebuilt in 1979–89 ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze); [zabytek.pl: Pod Małżeństwem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie)).
+  - Maps: [Google Maps: Kamienica Rudomiczowska, Ormiańska 28, Zamość](https://www.google.com/maps/search/?api=1&query=Kamienica+Rudomiczowska,+Ormia%C5%84ska+28,+Zamo%C5%9B%C4%87)
+  - Commons: [Commons: Rynek Wielki, Zamość](https://commons.wikimedia.org/wiki/Category:Rynek_Wielki,_Zamo%C5%9B%C4%87) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: arcaded Armenian houses Rynek Wielki Zamość](https://www.google.com/search?tbm=isch&q=arcaded+Armenian+houses+Rynek+Wielki+Zamo%C5%9B%C4%87)
+- **Sukiennice (Cloth Hall), Rynek Główny, Kraków (Lesser Poland)**. The civic showpiece: a market hall rebuilt under a parapet in 1556–60 and renovated by 1879 ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [Wikipedia: Kraków Cloth Hall](https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall)); its own wartime state is not described, but Kraków's centre took only scattered bomb damage in January 1945 ([IPN Przystanek Historia: From crime to mythology](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html)).
+  - Maps: [Google Maps: Sukiennice, Rynek Główny, Kraków](https://www.google.com/maps/search/?api=1&query=Sukiennice,+Rynek+G%C5%82%C3%B3wny,+Krak%C3%B3w)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Sukiennice Kraków".
+  - Images: [Google Images: Polish attic parapet Sukiennice Kraków](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Sukiennice+Krak%C3%B3w)
+
+### 12. Nano Banana 3 prompt
+
+> Two Renaissance burgher houses of 1615 side by side on the market square of Kazimierz Dolny, Poland, as they stood in the late 1930s, before wartime damage. Draw: two-storey plastered stone fronts whose roofs are completely hidden behind a tall, flat-topped ornamental parapet; on the parapet a row of shell-shaped niches between Ionic pilasters, saints' statues standing in arched niches above, griffins and gargoyles, and an openwork crest of small gables and obelisk pinnacles against the sky; relief bands of dragons, basilisks and birds; rectangular windows in heavy carved stone surrounds with small-pane casements; a round-arched stone doorway. Leave out post-war paint schemes, café umbrellas, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [zabytek.pl: Kamienica Celejowska, Kazimierz Dolny](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1): butterfly roof, parapet ornament, walls, windows, damage history, 1920s restoration.
+- [zabytek.pl: Kamienica Rudomiczowska, Zamość](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze): parapet dismantled after 1850, restorations of 1937 and 1979–89, arcade, axes, colours, roof.
+- [zabytek.pl: Pod Małżeństwem, Zamość](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie): parapet removed before 1887 and reused, 1937–38 restoration, friezes, relief, colour.
+- [zabytek.pl: Pod Aniołem, Zamość](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-aniolem-pod-lwami-pod-swie): parapet removed 1752–75, reliefs, colour, the term *kamienica*.
+- [zabytek.pl: Zamość town hall](https://zabytek.pl/en/obiekty/zamosc-ratusz): building history, tower, roof, fan stair, 1937 front, occupation use.
+- [zabytek.pl: Pod św. Krzysztofem, Kazimierz Dolny](https://zabytek.pl/en/obiekty/g-232211): the Przybyła houses at Rynek 12 and 13, stone.
+- [zabytek.pl: Great Armoury, Gdańsk](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia): the parapet on an arsenal.
+- [ZPE: Mannerism in Polish architecture](https://zpe.gov.pl/a/D26W99SUg): the attic's definition and fire role, the Cloth Hall's builders and dates, the Przybyło houses' crest and patrons.
+- [Historical Atlas of Polish Towns: Zamość, sheet 3.3](https://atlasmiast.umk.pl/pliki/zamosc/AHMP_Zamosc_3.3.pdf): founding date, square, plot and street widths.
+- [UNESCO: Old City of Zamość](https://whc.unesco.org/en/list/564): plan, arcaded houses, wartime survival, Morando.
+- [encyclopedia.com: Polish parapet (Curl's dictionary)](https://encyclopedia.com/literature-and-arts/art-and-architecture/architecture/polish-parapet): definition, ornament, dated examples.
+- [Wikipedia: Mannerist architecture and sculpture in Poland](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland): regions, dates, building types, folk motifs, Poznań's architect.
+- [Wikipedia (German): Attika (Architektur)](https://de.wikipedia.org/wiki/Attika_%28Architektur%29): the horizontal crown and its reach.
+- [Wikipedia: Kraków Cloth Hall](https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall): Pryliński's renovation.
+- [IPN Przystanek Historia: From crime to mythology](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html): Kraków in January 1945.
+- [Zapadenko 2020 (abstract)](https://science.lpnu.ua/node/24826): the Slovak toothed attic set apart from the Polish one.
+
+### 14. Confidence
+
+**Confidence: Medium.** The parapet's forms, the roofs behind it and Zamość's state in 1940 are solid from register records; storey heights, arch sizes, parapet heights and the colours of the 1930s are not documented online, and the wartime state of the Przybyła houses and the Cloth Hall is unchecked.
+
+## PL-2 · Gdańsk (Danzig) gabled burgher house with front terraces (*dom gdański*, *przedproże*; German *Danziger Bürgerhaus*, *Beischlag*)
+
+**Category:** Urban or civic
+**At a glance:** A continuous wall of tall, narrow brick fronts, two or three windows wide, each under its own gable (stepped, scrolled or pedimented) and each stepping out onto the street over a raised stone terrace with carved balustrades.
+
+### 1. Name and local term
+
+English: Danzig burgher house. *Dom gdański* and *Danziger Bürgerhaus* are the paired Polish and German titles of the research volume on the type ([Kizik et al.: Das Danziger Bürgerhaus](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)). The front terrace is the German *Beischlag*, "a raised, terrace-like front structure" on the street side, usually railed and as wide as the front ([Wikipedia (German): Beischlag (Gebäude)](https://de.wikipedia.org/wiki/Beischlag_%28Geb%C3%A4ude%29)), and the Polish *przedproże* (plural *przedproża*) ([Friedrich: the texture of rebuilt Gdańsk](https://sztuka.historia.ug.edu.pl/upload/files/311/14_friedrich.pdf)).
+
+Style, not building type: the gabled front and its terrace run through burgher houses with their rear houses and side wings, and the gable vocabulary dresses the Great Armoury, whose west front is "a row of four tenement-house facades" ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)). For Riga's Hanseatic merchant houses and warehouses, see LV-1, which points back here. For the Gothic stepped gable with pointed blind niches, see Run 1's DKDE-2: Danzig's own look is the later Netherlandish Mannerist and Baroque gable plus the terrace.
+
+### 2. Regions and period
+
+Danzig's Main Town (*Rechtstadt*); the *Beischlag* spread from the 14th century "mainly in the Baltic region", also to Elbing (Elbląg) and Thorn (Toruń) ([Wikipedia (German): Beischlag (Gebäude)](https://de.wikipedia.org/wiki/Beischlag_%28Geb%C3%A4ude%29)). Gables are dated from the Gothic period to about 1840 ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)). Danzig was a Free City until 1939 and has been Polish Gdańsk since 1945. Fronts were still being restored in the 1930s: Chlebnicka 36 in the early 1930s and Garbary 1 in 1940 ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
+
+Destroyed and rebuilt: in the fighting of March 1945 the city was "almost completely" destroyed ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)), about 90% of the centre ([Kurzacz 2023](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1)). The Main Town was rebuilt from 1949, the Royal Route (Długa, Długi Targ) from 1952 (same source) and ul. Mariacka in the 1960s ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)). Every example below is a rebuild.
+
+### 3. Building types
+
+- **Burgher house:** a front house, a rear house (from the mid-15th century) and side wings; early rental flats reached by outside galleries or stairs ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
+- **Arsenal:** the Great Armoury, 1600–05, four gabled house fronts in one ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+- **Gates and fountain:** the Green Gate (1564–68), the Golden Gate (1612–14) and Neptune's Fountain (1617) ([Wikipedia: Mannerist architecture and sculpture in Poland](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)).
+- **Meat stalls:** their gable faced Mariacka and was destroyed in 1945 ([Politechnika Gdańska: terrace panels from the meat stalls](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku)).
+
+### 4. Silhouette and roof
+
+- **Gable to the street:** "high and narrow façades" under high saddle roofs ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)); pitch not documented.
+- **Gable kit, dated:** Gothic triangular, stepped and attic gables; Renaissance curved gables with pilasters (Jopengasse 46, 1559); late-16th-century curved gables with strapwork (the Great Armoury); auricular ornament from the 1640s; Palladian fronts from the 1680s (Langer Markt 3, 17, 20); volute gables from 1697; curved gables without volutes, 1706; Classicist fronts with an attic about 1800 (Langgasse 63); and from about 1790 to the 1840s a triangular pediment with a half-round window (same source).
+- **Statues on the skyline:** the Golden House is crowned by Cleopatra, Oedipus, Achilles and Antigone ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)).
+- **Armoury roofs:** four tiled gable roofs and octagonal towers with copper-clad domes, spires and flag-shaped weathervanes ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+
+### 5. Facade
+
+- **Width and height:** Gothic-era fronts of three or two window axes; late-16th-century houses with three storeys below the gable ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
+- **Materials:** brick, plastered brick, sandstone and limestone ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)); at the Armoury brick with "painted and gilt stone" and round-arched portals with rusticated quoins ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+- **As painted about 1600:** Anton Möller's *Tribute Money* shows brick with white stone window frames, friezes and gable ornaments, plastered fronts in grey or cream, window frames "largely ochre", red-painted grilles on basement windows and windows of six, eight or nine panes ([Darecka 2017](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-37d533ab-25ad-42a4-977b-47d5762fc939/c/DareckaK_DetaleArchitektury.pdf)).
+- **Ground floor:** the door opens into the *Diele*, a tall hall with wooden galleries ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
+
+**Palette:** red-brown brick, white or grey-white sandstone trim, plaster in grey, cream or blue-grey, ochre window joinery and red basement grilles (reading of the sources: Möller's painting and the historic colours in [Friedrich](https://sztuka.historia.ug.edu.pl/upload/files/311/14_friedrich.pdf); the 1930s colours themselves are not documented online).
+
+### 6. Signature details
+
+- **The terrace:** wood, stone, wrought iron and, in 1820–40, cast iron; stone balustrades with figural or openwork panels. Removal was ordered in 1868: of 603 terraces recorded in the historic centre only 135 were left in the 1935 inventory ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)), so by 1939 most streets had lost them and Frauengasse (ul. Mariacka) was the showpiece (estimate from the count and [Wikipedia (German): Beischlag (Gebäude)](https://de.wikipedia.org/wiki/Beischlag_%28Geb%C3%A4ude%29)).
+- **Balustrade panels:** late-17th-century sandstone openwork panels carved with bulls and a ram's head, between posts carved with hanging fruit, flowers and leaves ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku)); cheek slabs (*płyty policzkowe*) at the sides of raised terraces ([Darecka 2017](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-37d533ab-25ad-42a4-977b-47d5762fc939/c/DareckaK_DetaleArchitektury.pdf)).
+- **Gargoyle spouts:** stone *rzygacze*, with the terraces the two signature pieces of Mariacka ([UG Projekt Miejski: Ulica Mariacka](https://projektmiejski.ug.edu.pl/wp-content/uploads/2013/03/Ulica-Mariacka.pdf)).
+- **The *Diele* inside:** galleries from the 17th century and 18th-century mezzanines across two or three window axes ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
+
+**Street furniture:** the terraces were the Main Town's street furniture, with gargoyle spouts, red basement grilles (sources above) and Neptune's Fountain on the Long Market ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)); 1930s lamps, kiosks and signs are not documented online.
+
+### 7. Typical proportions
+
+- **Axes and storeys:** two or three window axes; three storeys below the gable ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
+- **Depth:** 14 to 20 m, more on patrician plots ([Kurzacz 2023](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1)).
+- **Block cover:** up to 100% built over before 1945 ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
+- **Armoury:** 40 × 60 m, two storeys over a basement ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+- **Not documented:** plot widths, *Diele* and storey heights, roof pitch, terrace depth, height and steps.
+
+**Kit fit:** storey heights cannot be checked. Estimate: a front of two or three axes is narrower than two 400 cm bays, so a narrow 300 to 350 cm bay variant is needed; a depth of 14 to 20 m is 3½ to 5 bays (1,400 ÷ 400; 2,000 ÷ 400), a front house, courtyard and rear house; the tall *Diele* needs a ground-floor piece taller than 350 cm, its height to be measured; the terrace is a separate street piece about one bay wide.
+
+### 8. Damaged and ruined look
+
+- **What was underneath:** masonry fronts between brick fire walls (*Brandmauern*), early houses of timber or skeleton frame, plastered or stuccoed ceilings ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
+- **Armoury, 1945:** interiors "destroyed and gutted by fire", only the outer walls standing, the tower domes and some gables lost ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+- **Golden House, 1945:** Wikipedia says all but the façade was destroyed ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)), while Stankiewicz says the façade was rebuilt from every stone recovered, "not without mistakes" ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
+- **Ruined street:** the ruins still stood in 1946 ([Kurzacz 2023](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1)); estimate: rows of freestanding fire walls and stone-trimmed fronts with empty windows, gable tops broken off, the *Diele* open to the sky and terrace balustrades fallen into the street.
+
+### 9. Weathering and vegetation
+
+- **Not documented online:** estimate from the materials: soot on brick and sandstone, worn gilding, and green patina on the Armoury's copper-clad tower domes.
+
+### 10. Architects and builders
+
+- **Anthonis van Obbergen and Hans Vredeman de Vries (attribution uncertain), with Hans Strakowski:** the Great Armoury, 1600–05 ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+- **Abraham van den Blocke:** the Golden House, 1609–18, and Neptune's Fountain; **Johann Vogt of Rostock:** the Golden House statues; **Jan Strakowski:** the Golden Gate; **Regnier van Amsterdam:** the Green Gate ([Wikipedia: Mannerist architecture](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland)).
+- **Restorers of the 1930s:** Volmar (Garbary 1 in 1940; Mariacka 12's terrace) and W. Zirwitz (Chlebnicka 36) ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
+- **Post-war, for reading today's photographs:** Stanisław Michel rebuilt one Mariacka house "anew" with half-timbering that was "a product of his imagination" ([UG Projekt Miejski](https://projektmiejski.ug.edu.pl/wp-content/uploads/2013/03/Ulica-Mariacka.pdf)); Zdzisław Bara designed Mariacka's decoration ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
+
+### 11. Real examples
+
+- **Złota Kamienica (Golden House), Długi Targ 41/42, Gdańsk (Pomerania)**. Abraham van den Blocke's front of 1609–18 with statues on the skyline; the house was rebuilt in 1950–55 behind a façade that either survived or was reassembled from its stones (see field 8) ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)).
+  - Maps: [Google Maps: Złota Kamienica, Długi Targ 41, Gdańsk](https://www.google.com/maps/search/?api=1&query=Z%C5%82ota+Kamienica,+D%C5%82ugi+Targ+41,+Gda%C5%84sk)
+  - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Danzig gabled burgher house Złota Kamienica Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+gabled+burgher+house+Z%C5%82ota+Kamienica+Gda%C5%84sk)
+- **Wielka Zbrojownia (Great Armoury), Gdańsk (Pomerania)**. Four gabled house fronts in brick and gilt stone, 1600–05; the outer walls survived 1945, the roofs and interiors were rebuilt in 1947–51 and the gable masonry in 1957–66 ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
+  - Maps: [Google Maps: Wielka Zbrojownia, Gdańsk](https://www.google.com/maps/search/?api=1&query=Wielka+Zbrojownia,+Gda%C5%84sk)
+  - Commons: [Commons: Wielka Zbrojownia w Gdańsku](https://commons.wikimedia.org/wiki/Category:Wielka_Zbrojownia_w_Gda%C5%84sku) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Danzig Mannerist gables Great Armoury Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+Mannerist+gables+Great+Armoury+Gda%C5%84sk)
+- **Frauengasse (ul. Mariacka), Gdańsk (Pomerania)**. The street where the terraces were kept, rebuilt in the 1960s: Mariacka 12's terrace was rebuilt with original fragments ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)), while Mariacka 52, probably without a terrace in 1945, got balustrade panels moved from the meat stalls ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku)).
+  - Maps: [Google Maps: ulica Mariacka, Gdańsk](https://www.google.com/maps/search/?api=1&query=ulica+Mariacka,+Gda%C5%84sk)
+  - Commons: [Commons: Mariacka Street in Gdańsk](https://commons.wikimedia.org/wiki/Category:Mariacka_Street_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Danzig Beischlag terraces Mariacka Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+Beischlag+terraces+Mariacka+Gda%C5%84sk)
+
+### 12. Nano Banana 3 prompt
+
+> A short row of burgher houses on Frauengasse (today's ul. Mariacka) in Danzig, as it stood in the late 1930s, before wartime damage. Draw: tall, narrow brick fronts two or three windows wide, each under its own high gable facing the street, one stepped, one scrolled with volutes, one a triangular pediment with a half-round window; white sandstone window frames, friezes and gable ornaments; one plastered front in blue-grey; small-pane windows with ochre frames; red-painted grilles over basement windows; in front of each house a raised stone terrace with openwork sandstone balustrade panels carved with bulls between posts carved with hanging fruit, and slab cheeks at the sides; stone gargoyle spouts. Leave out post-war rebuilt half-timbering, café tables and modern shop signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Kizik et al.: Das Danziger Bürgerhaus](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf): the terms, dated gable types, axes, the *Diele*, terrace materials and counts, construction, 1945 destruction.
+- [Stankiewicz 1979, Ochrona Zabytków](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf): rebuild dates, reused fragments, 1930s restorers, block cover, post-war architects.
+- [zabytek.pl: Great Armoury, Gdańsk](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia): fronts, roofs, towers, materials, size, 1945 damage and rebuild dates, architects.
+- [Politechnika Gdańska: terrace panels from the meat stalls](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku): carved balustrade panels and posts, Mariacka 52's moved balustrade.
+- [Darecka 2017, Wiadomości Konserwatorskie](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-37d533ab-25ad-42a4-977b-47d5762fc939/c/DareckaK_DetaleArchitektury.pdf): colours and glazing in Möller's painting, cheek slabs.
+- [Kurzacz 2023, TU Delft](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1): house depth, 90% destruction, rebuild sequence.
+- [Friedrich: the texture of rebuilt Gdańsk](https://sztuka.historia.ug.edu.pl/upload/files/311/14_friedrich.pdf): the term *przedproża*, historic colours.
+- [UG Projekt Miejski: Ulica Mariacka](https://projektmiejski.ug.edu.pl/wp-content/uploads/2013/03/Ulica-Mariacka.pdf): gargoyle spouts and terraces, Michel's invented rebuild.
+- [Wikipedia (German): Beischlag (Gebäude)](https://de.wikipedia.org/wiki/Beischlag_%28Geb%C3%A4ude%29): definition, spread, Frauengasse.
+- [Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House): Golden House dates, statues, 1945 loss and rebuild.
+- [Wikipedia: Mannerist architecture and sculpture in Poland](https://en.wikipedia.org/wiki/Mannerist_architecture_and_sculpture_in_Poland): materials, gates, fountain, architects.
+
+### 14. Confidence
+
+**Confidence: Medium.** The gable sequence, the terraces and the 1945 losses are well sourced; no plot width, storey height, roof pitch or terrace size was found, the 1930s colours are inferred from a painting of about 1600, and every example is a post-war rebuild.
+
+## PL-3 · Vistula delta arcaded house (*dom podcieniowy*; German *Vorlaubenhaus*)
+
+**Category:** Regional or vernacular
+**At a glance:** A long farmhouse under a high roof, with an arcade of carved wooden columns, at the gable end or as a cross wing under its own gable, carrying an overhanging timber-framed upper room.
+
+### 1. Name and local term
+
+English: Vistula delta (Żuławy) arcaded house. Polish *dom podcieniowy*, the arcade a *podcień*: *podcień szczytowy* at the gable end, *podcień połaciowy* under an extension of the roof; the half-timbered room over it is the *wystawka* ([muratordom: Żuławskie domy podcieniowe](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)). German *Vorlaubenhaus*, the arcade a *Vorlaube* ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus)). Also called the Mennonite house in Commons titles.
+
+Style, not building type: the arcaded front with its upper room appears on farmhouses, an inn and a school ([zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
+
+### 2. Regions and period
+
+The Vistula delta (Żuławy Gdańskie, Wielkie Żuławy Malborskie, Małe Żuławy Elbląskie) and the Elbląg upland, settled from the 13th century by colonists from Holland and northern Germany, Mennonites and Dutch settlers among those named; the houses took shape in the 17th and 18th centuries and the oldest survivors are 18th-century ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)). They were built until the mid-19th century ([zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)); dated examples run from about 1650 to 1803 ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus)). Its villages kept a German population until 1945; after the war almost all of it was expelled and Poles resettled the delta ([Wikipedia: Vistula Fens](https://en.wikipedia.org/wiki/Vistula_Fens)). 52% of the houses were lost in the 20th century, decay speeding up after the war with the population exchange and tenants' neglect ([Politechnika Gdańska: arcade posts](https://pub.pg.edu.pl/en/download/142718-wplyw-stanu-zachowania-materialu-konstrukcyjnego-na-nosnosc-zabytkowych-drewnianych-slupow-w-zulawsk)). The surviving houses stood in 1940, though house-by-house checks are missing.
+
+### 3. Building types
+
+- **Farmhouse:** dwelling and farm under one roof (*budynek mieszkalno-gospodarczy*) ([zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
+- **Inn and school:** an 18th-century inn (*karczma*) at Jegłownik and a school at Zwierzno (same source).
+
+### 4. Silhouette and roof
+
+- **Plan types:** gable-end arcade, L-shaped and T-shaped, the T "the most common"; also arcades under a roof extension, recessed arcades and two-storey houses ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+- **The cross gable:** the arcade has its own gable ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus)); at Przemysław its ridge runs at right angles to the main ridge ([zabytek.pl: Przemysław](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy)).
+- **Upper room:** the half-timbered *wystawka* served first as a granary, later as a reception room ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+- **Roofs:** gabled, half-hipped or sometimes mansard, with decorated eaves (same source); Orłowo's high roof over two storeys has two levels of collar beams and pantiles ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)). Pitch and the 1930s covering across the delta (thatch or tile) are not documented online.
+
+### 5. Facade
+
+- **Walls:** log or timber frame, with brick ground floors in the 19th century ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+- **Orłowo:** a log ground floor on a brick foundation, timber frame with brick infill above, a frieze of small yellow bricks; the arcade rises through two storeys over the central three of seven window axes ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)).
+- **Przemysław:** corner-notched logs with exposed corner joints, the arcade's upper part half-timbered with yellow Dutch brick, the east wall plastered below and vertically boarded above ([zabytek.pl: Przemysław](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy)).
+- **Brick houses:** Złotowo's original render is red, coloured in the mass, with inlaid oak doors and brass fittings ([zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
+
+**Palette:** dark timber frame with yellow brick infill on the upper room, red pantile roofs, red render on brick houses (reading of the sources above; timber paint colours are not documented online).
+
+### 6. Signature details
+
+- **Column arcade:** posts in Tuscan, Ionic, Composite or Corinthian style, with bases, capitals, entasis and volutes, carved with arches, festoons and curtains (Osice, Balewo); Koszwały's arcade of 1792 stands on wooden arches ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+- **Named columns:** "bulging Ionic columns" at Zwierzno ([zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)); stylised Ionic capitals "typical of Loewen" at Orłowo ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)); six posts braced at ground level at Przemysław ([zabytek.pl: Przemysław](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy)).
+- **Inside, for an enterable ruin:** a great hall with a tiled floor and an octagonal gallery (Miłocin, Steblewo), a black kitchen and stoves of Dutch landscape tiles ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+
+**Street furniture:** Not documented online for this style.
+
+### 7. Typical proportions
+
+All from seven measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/142718-wplyw-stanu-zachowania-materialu-konstrukcyjnego-na-nosnosc-zabytkowych-drewnianych-slupow-w-zulawsk)), except where noted:
+- **Post height:** 200, 215, 230, 250, 250, 260 and 285 cm.
+- **Post section:** round, 14 to 17.5 cm in radius (about 28 to 35 cm across), or rectangular, 28 × 30 and 28 × 32.5 cm.
+- **Posts per arcade:** up to nine (type I), six or four (type III); round 1's magazine gave three to eight ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+- **Arcade wing:** walls 2.50 to 3.00 m high; gables 5.00 to 6.25 m high.
+- **Not documented:** roof pitch, post spacing, arcade depth.
+
+**Kit fit:** the arcade storey (200 to 300 cm) is lower than 350 cm, so it needs a short storey variant of about 250 cm; the arcade gable is about 1½ to 1¾ kit storeys high (estimate: 500 ÷ 350 ≈ 1.4; 625 ÷ 350 ≈ 1.8); posts about 30 cm thick are slimmer than the 40 cm wall; at Orłowo the arcade fills three of seven axes, so about three of seven bays if one axis is one bay (estimate, as post spacing is unmeasured).
+
+### 8. Damaged and ruined look
+
+- **Under the surface:** log walls or a timber frame with brick infill, on brick foundations; brick ground floors on later houses (sources in field 5).
+- **Post decay:** rot and losses at the post bases, cracks and insect damage ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/142718-wplyw-stanu-zachowania-materialu-konstrukcyjnego-na-nosnosc-zabytkowych-drewnianych-slupow-w-zulawsk)).
+- **Recorded failures:** Orłowo was leaning out of plumb by 2012 ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)); a fire in 2014 destroyed Złotowo's roof truss and arcade ([zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
+- **War:** the flooding of the delta in 1945 and its effect on the houses are not documented online; estimate for a ruin: infill knocked out of the half-timber grid, leaning posts and a heavy truss sagging over the arcade.
+
+### 9. Weathering and vegetation
+
+- **Green film:** recorded on the posts of the measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/142718-wplyw-stanu-zachowania-materialu-konstrukcyjnego-na-nosnosc-zabytkowych-drewnianych-slupow-w-zulawsk)).
+- **Orchards:** the houses stand among orchards ([zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
+- **Estimate:** silver-grey, split timber on the weather sides and moss on the north roof slope (not documented online).
+
+### 10. Architects and builders
+
+- **Peter Loewen, master builder:** Orłowo (1802, for Cornelius Froese) ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)) and Marynowy (1803) ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus)).
+- **Georg Pöck:** Klecie, about 1750 (same source).
+
+### 11. Real examples
+
+- **Arcaded house, ul. Żuławska 66, Orłowo (gmina Nowy Dwór Gdański, Vistula delta)**. Peter Loewen's house of 1802, with a two-storey column arcade and pantiles; its weatherboarding and side-gable windows were replaced before 1945 and its arcade conserved in 1959 ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)).
+  - Maps: [Google Maps: Żuławska 66, Orłowo, Nowy Dwór Gdański](https://www.google.com/maps/search/?api=1&query=%C5%BBu%C5%82awska+66,+Or%C5%82owo,+Nowy+Dw%C3%B3r+Gda%C5%84ski)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Orłowo dom podcieniowy".
+  - Images: [Google Images: Żuławy arcaded house Orłowo dom podcieniowy](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Or%C5%82owo+dom+podcieniowy)
+- **Klecie 4, Klecie (Vistula delta)**. One of the oldest, built about 1750 by Georg Pöck, with a large, richly carved arcade and rich half-timbering ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus); [zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
+  - Maps: [Google Maps: Klecie 4, Klecie](https://www.google.com/maps/search/?api=1&query=Klecie+4,+Klecie)
+  - Commons: [Commons: Mennonite house in Klecie](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Klecie) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Żuławy arcaded house Klecie](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Klecie)
+- **Trutnowy 4, Trutnowy (Vistula delta)**. Built 1720–26, with a great hall and gallery inside ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+  - Maps: [Google Maps: Trutnowy 4, Trutnowy](https://www.google.com/maps/search/?api=1&query=Trutnowy+4,+Trutnowy)
+  - Commons: [Commons: Mennonite house in Trutnowy](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Trutnowy) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Żuławy arcaded house Trutnowy](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Trutnowy)
+- **Przemysław 4, Przemysław (gmina Stegna, Vistula delta)**. A log house of 1789 whose half-timbered, yellow-brick arcade wing was probably added a few years later; restored in 1960 and after 2000 ([zabytek.pl: Przemysław](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy)).
+  - Maps: [Google Maps: Przemysław 4, Przemysław](https://www.google.com/maps/search/?api=1&query=Przemys%C5%82aw+4,+Przemys%C5%82aw)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Przemysław dom podcieniowy".
+  - Images: [Google Images: Żuławy arcaded house Przemysław](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Przemys%C5%82aw)
+
+### 12. Nano Banana 3 prompt
+
+> One arcaded farmhouse at Orłowo in the Vistula delta, near Danzig, as it stood in the late 1930s, before wartime damage. Draw: a long two-storey house under a high gable roof of red pantiles; at the front a two-storey arcade over the middle three of seven window axes, on carved wooden columns with stylised Ionic capitals; above the arcade an upper room of dark timber framing with yellow brick infill, under its own cross gable; a log ground floor on a low brick foundation; a frieze of small yellow bricks; small-pane windows; an orchard round the house. Leave out plastic windows, concrete foundations and modern farm machinery. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Politechnika Gdańska: arcade posts of the Żuławy houses](https://pub.pg.edu.pl/en/download/142718-wplyw-stanu-zachowania-materialu-konstrukcyjnego-na-nosnosc-zabytkowych-drewnianych-slupow-w-zulawsk): post heights, sections and counts, wing heights, decay, 20th-century losses.
+- [zabytek.pl: Orłowo arcaded house](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631): date, builder, roof, walls, arcade, later history.
+- [zabytek.pl: Przemysław arcaded house](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy): log walls, yellow brick infill, cross gable, braced posts.
+- [zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach): building types, dates, Złotowo's render and fire, Zwierzno's columns, orchards.
+- [muratordom: Żuławskie domy podcieniowe](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html): terms, plan types, roofs, walls, columns, interiors, Trutnowy.
+- [Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus): term, cross gable, dated examples, Loewen and Pöck.
+- [Wikipedia: Vistula Fens](https://en.wikipedia.org/wiki/Vistula_Fens): post-war expulsion and resettlement.
+
+### 14. Confidence
+
+**Confidence: Medium.** The arcade, its posts and the upper room are well described, with measured post and gable heights; roof pitch, post spacing, the 1930s roof covering and timber colours are not documented online, and no house was checked against a dated pre-war photograph.
+
+## PL-4 · Polish manor house, with the interwar manor revival (*dwór*, *dworek*, *styl dworkowy*)
+
+**Category:** Regional or vernacular
+**At a glance:** A low, wide, white one-storey house under a big broken or hipped roof, with a columned porch or pedimented portico on its central axis: a country seat that became the suburban villa of interwar Poland.
+
+### 1. Name and local term
+
+English: Polish manor house. *Dwór* and *dworek*: from the 19th century *dwór* meant the richer residences and *dworek* the modest homes of the provincial gentry; the early roof was "the 'broken Polish roof'" (*łamany dach polski*, the style list's term); the 20th-century revival is the *dworek* style, *styl narodowy* or *styl dworkowy* ([Wikipedia (via Wikiwand): Manor houses of Polish nobility](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)). The porch is the *ganek* ([KUL repository: "Dwór" w mieście](https://repozytorium.kul.pl/handle/20.500.12153/1813)).
+
+Style, not building type: the look covers the manor house with its annexe, granary, stable and coach house ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski)) and, after 1918, single-family villas, public buildings and garden districts ([KUL repository](https://repozytorium.kul.pl/handle/20.500.12153/1813)).
+
+### 2. Regions and period
+
+The whole of the old Polish–Lithuanian Commonwealth, from the Renaissance to the Second Republic. Early manors were mostly wooden; Renaissance masonry ones were rectangular with corner chambers and a porch; mansard roofs came with the Baroque, and Classicist porches turned into porticos with pediments; in the 19th century the type came to be seen as "native", and the *dworek*-style villa was "popular in the Second Polish Republic" ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)). The architectural competitions at Opinogóra (1908) and Niegowić (1913) helped spread the revival ([KUL repository](https://repozytorium.kul.pl/handle/20.500.12153/1813)).
+
+As it stood in 1940: "tens of thousands existed before WWII"; a decree of 1944 nationalised most of them and "just over 2,000 remain" ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)), so the 1940 countryside held at least ten times as many as today (estimate from those figures).
+
+### 3. Building types
+
+- **Country seat:** the manor house with a kitchen-and-servants annexe, granary, stable and coach house (Łopuszna) ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski)).
+- **Suburban villa:** Milusin at Sulejówek, 1921–23, "in the manor-house style" ([gov.pl: Willa Milusin](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii)); Lublin's villas "in manor-house form" on ul. Ogrodowa, ul. Rayskiego and ul. Beliniaków ([KUL repository](https://repozytorium.kul.pl/handle/20.500.12153/1813)).
+- **Public buildings and garden districts:** the revival also dressed public buildings and garden districts such as Lublin's Dziesiąta, with more modestly detailed houses (same source).
+
+### 4. Silhouette and roof
+
+- **Broken roof:** the *dach łamany* splits each slope into two or more distinct parts, the lower much steeper than the upper (the mansard is its commonest form), covered with tile or sheet metal ([muratordom: roof types](https://muratordom.pl/budowa/dach/dachy-dwuspadowe-i-dachy-wielopolaciowe-tradycyjne-konstrukcje-dachowe-aa-SEDE-hy1s-w9FM.html)); early manors had it in shakes ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)).
+- **Half-hipped variant:** shingled manors under half-hipped roofs (*naczółkowy*) ([muratordom: roof types](https://muratordom.pl/budowa/dach/dachy-dwuspadowe-i-dachy-wielopolaciowe-tradycyjne-konstrukcje-dachowe-aa-SEDE-hy1s-w9FM.html)).
+- **Two examples:** Łopuszna has "a multi-pitched roof with shingles" over one level ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski)); Bronów (1902) a gabled main roof, a mansard over the attic under its own small cross roof and a triangular gable over the south annexe ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
+- **Pitch:** no angle is documented online; estimate: a roof about as tall as the wall or taller.
+
+### 5. Facade
+
+- **Łopuszna:** log walls "plastered and whitewashed" in 1892, a symmetrical plan and a "five-axial" front "with six-piece windows" ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski)).
+- **Bronów:** field-stone foundations and brick walls partly in timber, plastered inside and out; one storey with a usable attic, partly cellared; two and a half rooms deep with an enfilade; four rectangular windows on the main front ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
+- **Corner chambers:** *alkierze* on early houses, replaced by projecting bays in the Baroque ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)).
+
+**Palette:** whitewashed or plastered walls under shingle, tile or sheet-metal roofs (reading of the sources above; no paint colours or roof colours are documented online).
+
+### 6. Signature details
+
+- **Porch with a shaped gable:** Łopuszna's storied porch has a "wavy" gable on round wooden columns added in 1892 ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski)).
+- **Flat-roofed porch:** Bronów's square porch is reached by steps and has a flat roof with a balustrade ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
+- **Portico with pediment:** the Classicist manor's porch on columns under a triangular pediment ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)).
+- **Revival signatures:** Baroque broken pediments and classicising column porches (*ganki kolumnowe*) ([KUL repository](https://repozytorium.kul.pl/handle/20.500.12153/1813)).
+- **Humble end of the range:** Bronów's earlier larch house was "low, thatched", with four small front windows ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
+
+**Street furniture:** Not documented online for this style.
+
+### 7. Typical proportions
+
+- **Axes and depth:** five window axes (Łopuszna) ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski)); two and a half rooms deep (Bronów) ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)); the smallest manors had two to four rooms ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)).
+- **Not documented:** storey and ceiling heights, plan sizes, roof pitches, porch column counts and heights, for any named manor.
+
+**Kit fit:** no measured figure exists, so as a starting estimate use one 350 cm storey under a roof piece at least as tall, and one window axis per 400 cm bay (a five-axis front of five bays); check both against a measured manor before building.
+
+### 8. Damaged and ruined look
+
+- **Under the plaster:** log walls (Łopuszna); field stone, brick and timber under a rafter-and-purlin roof truss (Bronów) (sources in field 5).
+- **Documented losses:** confiscation after the 19th-century uprisings and nationalisation in 1944 left many in poor condition ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)); Milusin was seized by the Germans and used by the Wehrmacht in the occupation, but stands unchanged since 1923 ([gov.pl: Willa Milusin](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii); [whitemad: Willa Milusin](https://www.whitemad.pl/en/willa-milusin-the-heart-of-polish-history-in-sulejowek/)).
+- **Ruin estimate:** no war damage is described for any manor; a burnt wooden manor would leave its stone plinth, brick chimney stacks and charred log ends behind cracked lime plaster; a masonry one a white brick shell with its porch columns standing.
+
+### 9. Weathering and vegetation
+
+- **Parkland:** Bronów stands "in an extensive park" ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
+- **Estimate:** greyed whitewash with damp marks at the plinth and moss on shingles (not documented online).
+
+### 10. Architects and builders
+
+- **Romuald Lisicki:** Łopuszna, 1787–90 ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski)).
+- **Artur Dzierzbicki:** Bronów, 1902 ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
+- **Kazimierz Skórewicz:** Milusin, Sulejówek, 1921–23 ([gov.pl: Willa Milusin](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii)).
+- **Ignacy Kędzierski:** twin-school designs for ul. Lipowa, Lublin, never built ([KUL repository](https://repozytorium.kul.pl/handle/20.500.12153/1813)).
+- **Łukasz Opaliński:** his treatise of 1659 on building manors, *Krótka nauka budownicza dworów* ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)).
+
+### 11. Real examples
+
+- **Łopuszna manor (Museum of Gentry Culture), Łopuszna (Podhale, Lesser Poland)**. A log manor of 1787–90, whitewashed and given round porch columns in 1892, under a shingled roof that Wikipedia calls a mansard ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski); [Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)); its wartime history is not documented online.
+  - Maps: [Google Maps: Dwór w Łopusznej, Łopuszna](https://www.google.com/maps/search/?api=1&query=Dw%C3%B3r+w+%C5%81opusznej,+%C5%81opuszna)
+  - Commons: [Commons: Łopuszna Manor House](https://commons.wikimedia.org/wiki/Category:%C5%81opuszna_Manor_House) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Polish manor house dwór Łopuszna](https://www.google.com/search?tbm=isch&q=Polish+manor+house+dw%C3%B3r+%C5%81opuszna)
+- **Bronów manor, Bronów 6 (gmina Wartkowice, Łódź region)**. Artur Dzierzbicki's masonry manor of 1902, with a mansard attic and a flat-roofed porch, built to replace a thatched larch house ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
+  - Maps: [Google Maps: Dwór Bronów 6, Bronów, Wartkowice](https://www.google.com/maps/search/?api=1&query=Dw%C3%B3r+Bron%C3%B3w+6,+Bron%C3%B3w,+Wartkowice)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bronów dwór".
+  - Images: [Google Images: Polish manor house dwór Bronów](https://www.google.com/search?tbm=isch&q=Polish+manor+house+dw%C3%B3r+Bron%C3%B3w)
+- **Milusin, Sulejówek (Masovia)**. Kazimierz Skórewicz's manor-style villa of 1921–23, unchanged since 1923 and now the Józef Piłsudski Museum; no opened source describes its storeys, roof, porch or colours ([gov.pl: Willa Milusin](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii); [Muzeum Józefa Piłsudskiego: brochure](https://muzeumpilsudski.pl/wp-content/uploads/2024/08/Muzeum-Jozefa-Pilsudskiego-w-Sulejowku-broszura-informacyjna-2021-2024.pdf)).
+  - Maps: [Google Maps: Willa Milusin, Sulejówek](https://www.google.com/maps/search/?api=1&query=Willa+Milusin,+Sulej%C3%B3wek)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Milusin Sulejówek".
+  - Images: [Google Images: styl dworkowy villa Milusin Sulejówek](https://www.google.com/search?tbm=isch&q=styl+dworkowy+villa+Milusin+Sulej%C3%B3wek)
+- **Żelazowa Wola (Masovia)**. Chopin's birthplace, one of the minor outbuildings of a manor, now the Chopin museum in a park; its 1930s state is not documented online ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility); [Wikipedia: Żelazowa Wola](https://en.wikipedia.org/wiki/%C5%BBelazowa_Wola)).
+  - Maps: [Google Maps: Chopin's birthplace manor, Żelazowa Wola](https://www.google.com/maps/search/?api=1&query=Chopin%27s+birthplace+manor,+%C5%BBelazowa+Wola)
+  - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Polish manor house Żelazowa Wola](https://www.google.com/search?tbm=isch&q=Polish+manor+house+%C5%BBelazowa+Wola)
+
+### 12. Nano Banana 3 prompt
+
+> The manor house at Łopuszna in Podhale, southern Poland, as it stood in the late 1930s, before wartime damage. Draw: a low, wide, one-storey house whose log walls are plastered and whitewashed; a big shingled mansard roof broken into a steep lower and a flatter upper slope; a symmetrical five-window front with small-pane windows; on the central axis a porch with an upper storey, carried on round wooden columns and topped by a wavy-edged gable; a low kitchen annexe and a granary nearby in the grounds. Leave out museum signs, parked cars and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [zabytek.pl: Łopuszna manor complex](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski): date, builder, walls, roof, front, porch, outbuildings.
+- [zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor): date, architect, walls, roof, porch, plan, earlier thatched house, park.
+- [Wikipedia (via Wikiwand): Manor houses of Polish nobility](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility): terms, development, roofs, corner chambers, numbers before and after the war, Opaliński.
+- [KUL repository: "Dwór" w mieście (2015)](https://repozytorium.kul.pl/handle/20.500.12153/1813): the interwar revival, its signatures, Lublin examples, Kędzierski.
+- [muratordom: roof types](https://muratordom.pl/budowa/dach/dachy-dwuspadowe-i-dachy-wielopolaciowe-tradycyjne-konstrukcje-dachowe-aa-SEDE-hy1s-w9FM.html): the broken and half-hipped roofs.
+- [gov.pl: Willa Milusin pomnikiem historii](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii): Skórewicz, dates, wartime and later use, unchanged state.
+- [whitemad: Willa Milusin](https://www.whitemad.pl/en/willa-milusin-the-heart-of-polish-history-in-sulejowek/): Wehrmacht use.
+- [Muzeum Józefa Piłsudskiego: brochure 2021–2024](https://muzeumpilsudski.pl/wp-content/uploads/2024/08/Muzeum-Jozefa-Pilsudskiego-w-Sulejowku-broszura-informacyjna-2021-2024.pdf): Milusin's building and the museum.
+- [Wikipedia: Żelazowa Wola](https://en.wikipedia.org/wiki/%C5%BBelazowa_Wola): the museum in an annex of the family home, in a park.
+
+### 14. Confidence
+
+**Confidence: Medium.** The silhouette, roof types and porch forms are sourced from register records; no roof angle, storey height or plan size was found for any manor, colours beyond whitewash are undocumented, and the interwar revival rests on one study's abstract and one undescribed villa.
+
+## PL-5 · Zakopane style (*styl zakopiański*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** A log villa on a high stone plinth under steep, deep-eaved shingled roofs, its attic rooms under their own small roofs, with big verandas and carved highland woodwork: timber National Romanticism from the Tatra foothills.
+
+### 1. Name and local term
+
+English: Zakopane Style, created by Stanisław Witkiewicz ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)); Polish *styl zakopiański* ([Bosz: Styl zakopiański Stanisława Witkiewicza, book excerpt](https://bosz.com.pl/wp-content/uploads/2025/04/Styl-zakopianski-Stanislawa-Witkiewicza-fragment-ksiazki.pdf)). It took the Goral (highlander) village house, Chochołów's among others, as its model and added Polish manor and Art Nouveau elements ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)); for the Goral log house itself, see PLSK-1.
+
+Style, not building type: the same log body, plinth, roofs and carving dress villas, chapels, a museum, hotels, railway stations, a sanatorium and even city tenements (field 3).
+
+### 2. Regions and period
+
+Zakopane, in Podhale below the Tatras. The first building was Villa Koliba, 1892–94 ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)); its dates are given as 1892–93 by the Tatra Museum ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363)) and 1892–94 by the regional tourist board ([visitmalopolska: Koliba, history](https://visitmalopolska.pl/en_GB/-/zakopane-willa-koliba-historia-obiektu)), so building in 1892–93 and fitting-out into 1894. The usual cut-off is 1914 ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)), with a peak in the early 20th century ([Stefański: Secesja w architekturze polskiej](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)). It spread to villas in Wisła, Konstancin-Jeziorna and Anin, to railway stations and to tenements in Warsaw and Łódź ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)). It replaced Zakopane's earlier "Swiss style" of two-storey, asymmetrical villas with board cladding (*szalunek*), verandas and turrets ([Bosz](https://bosz.com.pl/wp-content/uploads/2025/04/Styl-zakopianski-Stanislawa-Witkiewicza-fragment-ksiazki.pdf)).
+
+As it stood in 1940: the named villas came through the occupation intact (field 8), so pre-war fabric survives, with two changes before 1940: Koliba's large west wing of 1901 ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363)) and Oksza's roof rebuilt in the 1920s ([Ochrona Zabytków: Ślady ukryte w harmonii stylu zakopiańskiego](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)).
+
+### 3. Building types
+
+- **Villa:** Koliba, Pod Jedlami, Oksza (field 11).
+- **Chapel:** Jaszczurówka; St John the Baptist on Krupówki; the Korniłowicz chapel at Bystre ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)).
+- **Museum, hotel and sanatorium in masonry:** the Tatra Museum (1913–22), Dworzec Tatrzański, the Grand Hotel Stamary and the Military Sanatorium at Kościelisko (same source).
+- **Railway station and tenement:** Czesław Domaniewski's stations; ul. Chmielna 30 in Warsaw and the "Beneath the Góral" tenement in Łódź (same source).
+
+### 4. Silhouette and roof
+
+- **Stacked roofs:** "high, square stone underpinning", "steep, shingled roofs", "attics covered with separate roofs" and "huge verandas" ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)).
+- **Koliba:** log walls, high plinths, a "half-gable roof" (*półszczytowy dach*) and decorative terraces and porches ([Ochrona Zabytków: Ślady ukryte](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)); probably a half-hipped gable over a boarded upper gable (a reading, not documented; check on a photograph).
+- **Eaves:** Podhale roofs have prominent eaves, "sometimes up to 1.2 m" ([muratordom: roof types](https://muratordom.pl/budowa/dach/dachy-dwuspadowe-i-dachy-wielopolaciowe-tradycyjne-konstrukcje-dachowe-aa-SEDE-hy1s-w9FM.html)); no roof angle is documented online.
+- **Chapel tower:** Jaszczurówka has a "soaring silhouette", a high granite plinth and a "shingled gable roof with a characteristic, lofty tower" ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)), with wooden stairs, galleries and a square turret with a cross ([visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem)).
+- **Slope castle:** Pod Jedlami's mass is likened to "a Romanesque castle and a medieval manor" ([chylak.com: The House Under the Firs](https://chylak.com/eu/en/zurnal/dom-pod-jedlami)).
+- **Against its cousins:** Run 2's CH-6 and AT-5 and Run 1's FRCH-1 are board-clad or plastered chalets and resort villas; this one shows bare horizontal logs on a tall stone plinth under steeper roofs (reading of the sources above).
+
+### 5. Facade
+
+- **Walls:** wood is the main material ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)); the Goral model shows its construction openly, with carefully worked log faces (*płazy*) and "subtle" carving ([Bosz](https://bosz.com.pl/wp-content/uploads/2025/04/Styl-zakopianski-Stanislawa-Witkiewicza-fragment-ksiazki.pdf)).
+- **Storeys:** one log storey and a lived-in roof storey at Koliba ([Wikipedia: Museum of Zakopane Style at Villa Koliba](https://en.wikipedia.org/wiki/Museum_of_Zakopane_Style_at_Villa_Koliba)).
+- **Openings:** Oksza has semicircular windows, a balcony of openwork-cut boards and a later terrace-arcade on a stone plinth ([Ochrona Zabytków: Ślady ukryte](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)); Jaszczurówka has arched upper windows ([visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem)).
+- **Timber:** the villas' species is not documented online; the Goral houses on the Slovak side used spruce, fir for outbuildings, with "fishtail" corner notches ([pamiatky.sk: Ždiar research](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Zdiar/0101-Zdiar-u-hi-vyskum.pdf)).
+
+**Palette:** natural log walls on grey stone plinths under shingle roofs (reading of the sources; no wood, joinery or paint colours are documented online).
+
+### 6. Signature details
+
+- **Goral door:** Koliba's front door is modelled on Goral doors, studded with "carefully planed pegs", with an iron handle shaped like a highlander's axe (*ciupaga*) ([Bosz](https://bosz.com.pl/wp-content/uploads/2025/04/Styl-zakopianski-Stanislawa-Witkiewicza-fragment-ksiazki.pdf)).
+- **Bell grilles:** Koliba's twin windows carry a grille of stylised bells (same source).
+- **Rising sun:** the "rising sun" motif tops the Jaszczurówka chapel ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)) and was borrowed for the gable of Kraków's Pod Globusem (PL-6) ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)).
+- **Carving:** "opulent wood carving decoration" ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)); furniture from the Zakopane woodcarving school, founded in 1887 ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)).
+- **Not yet documented:** the crossed gable-board ends (*śparogi*) and ridge crests (see "Not documented online").
+
+**Street furniture:** Not documented online for this style.
+
+### 7. Typical proportions
+
+- **Plinth:** Pod Jedlami's stone base is "four meters on the east side, and only half a meter on the west side" of its slope ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami)).
+- **Eaves:** up to 1.2 m (field 4).
+- **Doors, Goral model (proxy):** Podhale house doors measured 132 to 162 cm high and 85 to 116 cm wide, with posts 44 to 50 cm wide ([Matlakowski: Budownictwo ludowe na Podhalu](https://delibra.bg.polsl.pl//Content/24144/BCPS_26029_1948_Budownictwo-ludowe-n.pdf)).
+- **Not documented:** storey heights, log sizes, roof pitch, plan sizes.
+
+**Kit fit:** storey height is unmeasured, so start from one 350 cm log storey and a roof storey; the plinth needs pieces from 50 cm up to a full 400 cm on slopes, taller than one kit storey (from Pod Jedlami's figures), plus a deep-eave piece of 100 to 120 cm; a Goral-type door is lower and wider than a town door, with very broad posts.
+
+### 8. Damaged and ruined look
+
+- **Wartime record:** Koliba was the Hitlerjugend's seat in the occupation and "survived the period without damage" ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363)); Oksza came through "without major damage" ([Ochrona Zabytków: Ślady ukryte](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)); Pod Jedlami "survived World War Two unscathed" ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami)).
+- **Fire:** the villa Zofiówka (1895–96) "burned in 1946" ([Bosz](https://bosz.com.pl/wp-content/uploads/2025/04/Styl-zakopianski-Stanislawa-Witkiewicza-fragment-ksiazki.pdf)).
+- **Ruin estimate:** a damaged look has to be built from the construction, not from a recorded event: fire strips the shingles first, chars the log ends and corner joints and leaves the stone plinth and chimneys standing; a breach shows log cross-sections and the plinth's rubble core.
+
+### 9. Weathering and vegetation
+
+- **Firs:** Pod Jedlami means "The House Under the Firs" ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami)).
+- **Estimate:** silver-grey logs on the sunny sides and moss and lichen on north-facing shingles (not documented online).
+
+### 10. Architects and builders
+
+- **Stanisław Witkiewicz:** the style's creator; Koliba, Pod Jedlami, Oksza ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)).
+- **Koliba's team:** master carpenter Maciej Gąsienica Józkowy; log builders (*budarze*) Jasiek Stachoń, Staszek Bobak and Klimek Bachleda; carvers Wojciech Brzega and Józef Kaspruś Stoch ([visitmalopolska: Koliba, history](https://visitmalopolska.pl/en_GB/-/zakopane-willa-koliba-historia-obiektu)).
+- **Wojciech Roj:** led the team that built Pod Jedlami ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami)); **Aurelian Blacha:** supervised the highland carpenters of the Jaszczurówka chapel ([visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem)).
+- **Followers:** Jan Witkiewicz-Koszyc, Władysław Matlakowski, Walery Eliasz-Radzikowski, Franciszek Mączyński, Czesław Domaniewski (stations) and Jan Starowicz (the Łódź tenement) ([Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style)).
+
+### 11. Real examples
+
+- **Willa Koliba, ul. Kościeliska 18, Zakopane (Podhale)**. The first building of the style, 1892–94, with the west wing of 1901; undamaged in the war, now the Museum of Zakopane Style ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363); [zabytek.pl: Koliba](https://zabytek.pl/en/obiekty/zakopane-willa-koliba)).
+  - Maps: [Google Maps: Willa Koliba, Kościeliska 18, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Koliba,+Ko%C5%9Bcieliska+18,+Zakopane)
+  - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Zakopane style Willa Koliba](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Koliba)
+- **Willa Pod Jedlami, Droga na Koziniec 1, Zakopane (Podhale)**. Built 1896–97 for Jan Gwalbert Pawlikowski, the tall-plinth variant on a slope, unscathed in the war ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami); [Ochrona Zabytków 1998: the Otwock style](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
+  - Maps: [Google Maps: Willa Pod Jedlami, Droga na Koziniec 1, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Pod+Jedlami,+Droga+na+Koziniec+1,+Zakopane)
+  - Commons: [Commons: Villa Pod Jedlami in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Pod_Jedlami_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Zakopane style Willa Pod Jedlami](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Pod+Jedlami)
+- **Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane (Podhale)**. The chapel with the lofty tower, built 1904–07 for the Uznański family ([visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem)); the regional villas page gives 1904–08 ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)) and the 1998 article 1908 ([Ochrona Zabytków 1998](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
+  - Maps: [Google Maps: Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane](https://www.google.com/maps/search/?api=1&query=Kaplica+Naj%C5%9Bwi%C4%99tszego+Serca+Pana+Jezusa,+Jaszczur%C3%B3wka+38,+Zakopane)
+  - Commons: [Commons: Sacred Heart chapel in Zakopane Jaszczurówka](https://commons.wikimedia.org/wiki/Category:Sacred_Heart_chapel_in_Zakopane_Jaszczur%C3%B3wka) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Zakopane style chapel Jaszczurówka](https://www.google.com/search?tbm=isch&q=Zakopane+style+chapel+Jaszczur%C3%B3wka)
+- **Willa Oksza, ul. Zamoyskiego, Zakopane (Podhale)**. Built 1895–96, the third villa of the style; its roof was rebuilt in the 1920s, so its 1940 roofline is not Witkiewicz's ([Ochrona Zabytków: Ślady ukryte](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)).
+  - Maps: [Google Maps: Willa Oksza, Zamoyskiego, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Oksza,+Zamoyskiego,+Zakopane)
+  - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Zakopane style Willa Oksza](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Oksza)
+
+### 12. Nano Banana 3 prompt
+
+> Villa Koliba on ul. Kościeliska in Zakopane, in the Tatra foothills of southern Poland, as it stood in the late 1930s, before wartime damage. Draw: one storey of bare, carefully hewn horizontal logs with notched corners, on a high square stone plinth; steep shingled roofs with deep eaves; a lived-in roof storey with small attic rooms under their own separate roofs; decorative terraces and porches; a larger later wing on the west side; a low, wide front door studded with rows of planed wooden pegs, with an iron handle shaped like a highlander's axe; twin windows with a grille of stylised bells; rich carved woodwork. Leave out museum signs, parked cars and souvenir stalls. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Wikipedia: Zakopane Style](https://en.wikipedia.org/wiki/Zakopane_Style): creator, model, period, spread, building types, followers.
+- [Bosz: Styl zakopiański Stanisława Witkiewicza (book excerpt)](https://bosz.com.pl/wp-content/uploads/2025/04/Styl-zakopianski-Stanislawa-Witkiewicza-fragment-ksiazki.pdf): Koliba's door and windows, log faces, the earlier Swiss style, Zofiówka's fire.
+- [Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363): dates, the 1901 wing, wartime use without damage.
+- [visitmalopolska: Koliba, history](https://visitmalopolska.pl/en_GB/-/zakopane-willa-koliba-historia-obiektu): dates and named builders.
+- [visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim): plinths, roofs, verandas, carving, the chapel's tower and sun motif.
+- [visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem): address, dates, builder, plinth, galleries, turret.
+- [chylak.com: The House Under the Firs](https://chylak.com/eu/en/zurnal/dom-pod-jedlami): Pod Jedlami's plinth, builder, mass, wartime survival.
+- [Ochrona Zabytków: Ślady ukryte w harmonii stylu zakopiańskiego](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf): Koliba's walls and roof, Oksza's dates, windows, roof rebuild and wartime state.
+- [Ochrona Zabytków 1998: the Otwock style](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf): dates of Pod Jedlami and Jaszczurówka.
+- [Wikipedia: Museum of Zakopane Style at Villa Koliba](https://en.wikipedia.org/wiki/Museum_of_Zakopane_Style_at_Villa_Koliba): Koliba's rooms by floor.
+- [muratordom: roof types](https://muratordom.pl/budowa/dach/dachy-dwuspadowe-i-dachy-wielopolaciowe-tradycyjne-konstrukcje-dachowe-aa-SEDE-hy1s-w9FM.html): Podhale eaves.
+- [Matlakowski: Budownictwo ludowe na Podhalu](https://delibra.bg.polsl.pl//Content/24144/BCPS_26029_1948_Budownictwo-ludowe-n.pdf): measured Podhale doors.
+- [pamiatky.sk: Ždiar urban-historical research](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Zdiar/0101-Zdiar-u-hi-vyskum.pdf): Goral timber and corner joints.
+- [Stefański: Secesja w architekturze polskiej](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf): peak years, the sun motif at Pod Globusem.
+- [zabytek.pl: Willa Koliba](https://zabytek.pl/en/obiekty/zakopane-willa-koliba): address and listing.
+
+### 14. Confidence
+
+**Confidence: Medium.** Silhouette, builders, dates and the villas' wartime survival are well sourced; storey heights, roof pitch, log sizes, colours and the carved gable vocabulary are not documented online, and door sizes come from the Goral houses as a proxy.
+
+## PL-6 · Kraków's Young Poland Secession and Talowski's clinker-brick houses (*Młoda Polska*, *secesja krakowska*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** Two Kraków skins: Talowski's picturesque fronts of bare dark clinker brick with white stone trim, crenellations, little gables and corner turrets, and the Secession of about 1900, with a globe-topped corner tower and a temple-like art pavilion ringed by a relief frieze.
+
+### 1. Name and local term
+
+English: Kraków Secession, or Young Poland architecture. *Secesja* is the Polish word for the Secession ([Stefański: Secesja w architekturze polskiej](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)); *Młoda Polska* (Young Poland) is the style list's term for the period. Teodor Talowski's work is an eclecticism "with strong connections with historicism and Art Nouveau", and he is called "the Polish Gaudi" ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski)). His brick is over-fired brick (*zendrówka*) with glazed bosses (*guzy*) at his villa in Bochnia ([Sołtysik 2012, Przestrzeń i Forma](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
+
+Style, not building type: one entry with two variants, Talowski's brick of the late 1880s and the Secession of about 1898 to 1910, across apartment houses, a villa, an exhibition pavilion, a theatre, a chamber of commerce, churches, manors and a railway viaduct (field 3).
+
+### 2. Regions and period
+
+Kraków, from Talowski's first houses of 1887 to about 1910, the Secession "fading before 1910" ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)); his Kraków tenements date "mainly from 1885–1895" ([Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)). Pointers outside Kraków: Łódź's Secession (the Kindermann villa, 1903) ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)); for Vienna's Secession, see Run 2's AT-2, against which Kraków mixes bare brick and stone, keeps classical orders and borrows Zakopane motifs (reading of the sources in fields 4 to 6).
+
+As it stood in 1940: German troops entered on 6 September 1939, the mayor asking them to stop shooting at a defenceless city ([Wikipedia: History of Kraków](https://en.wikipedia.org/wiki/History_of_Krak%C3%B3w)), so the buildings stood as built; in January 1945 Soviet bombs damaged houses on Bracka Street and near the Main Square, the heaviest damage falling in the south of the city and "far less than in Warsaw" ([IPN Przystanek Historia: From crime to mythology](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html)).
+
+### 3. Building types
+
+- **Apartment house (*kamienica*):** Talowski's row on ul. Retoryka and Pod Pająkiem; Pod Globusem ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
+- **Villa:** Talowski's "Pod Kozłem" in Bochnia, 1895, given an extra storey in the 1930s ([Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
+- **Civic and cultural:** the art society's exhibition pavilion, the Stary Teatr and the Chamber of Industry and Commerce ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)).
+- **Infrastructure, churches, manors:** Talowski's Lubicz Street viaduct, the electric works, a hospital, over 70 churches and the manors at Michałowice and Cianowice ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski)).
+
+### 4. Silhouette and roof
+
+- **Talowski's skyline:** Pod Pająkiem's flat front is "topped with crenellation and a parapet with two gables", with a polygonal corner turret under a tented sheet-metal roof, a bay window under a tiled roof and a main roof of ceramic tiles on a timber queen-post truss ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
+- **Globe tower:** Pod Globusem has a "corner tower with an illuminated clock and an openwork globe on its top" ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)) and a gable with the Zakopane sun motif ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)).
+- **Art pavilion:** the Palace of Art is a rectangular pavilion with two projecting bays (*ryzality*) on its long sides, its main hall lit by "a glazed mansard roof" ([Gellner 2015, Krzysztofory](https://muzeumkrakowa.pl/plik-do-pobrania/567)), "inspired by ancient Greek grand temples" ([krakow-info: Palace of Art](https://www.krakow-info.com/ArtPalac.htm)); round 1's dome is not confirmed by any source.
+
+### 5. Facade
+
+- **Bare brick:** Pod Pająkiem is "not plastered": "dark-red clinker brick", "nearly vitrified brick" and ordinary brick, with "white stone details", three storeys, two wings and an asymmetrical front ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
+- **Dark brown:** the original colour of Pod Śpiewającą Żabą's front is "dark brown" ([Radio Kraków: Pod Śpiewającą Żabą](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/)).
+- **Bochnia variant:** over-fired brick with glazed bosses and cast-stone portals and gables ([Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
+- **Secession fronts:** Pod Globusem has brick details and stained-glass windows with industrial motifs ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)); the Palace of Art keeps classical pilasters and columns under a gable over its main entrance ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)).
+
+**Palette:** dark-red to dark-brown clinker brick with white stone trim and a few glossy glazed accents for Talowski (sources above); green, yellow and red with brass in Mehoffer's hall at Pod Globusem ([whitemad](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)); the Palace of Art's colours are not documented online.
+
+### 6. Signature details
+
+- **Named houses with mottoes:** "Festina Lente" (Retoryka 7), "Długo myśl, prędko czyń" ("think long, act fast", Retoryka 15), "Pod Śpiewającą Żabą" ("under the singing frog", Retoryka 1), "Pod Osłem" ("under the donkey", Retoryka 9) and "Pod Smokiem" ("under the dragon", Smoleńsk 18) ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski)).
+- **Pod Pająkiem's emblems:** a round opening with a spider on its web, a sun relief and sundial, the date 1889 in the gable with a sun between the digits, the signature "Fecit Theodorus Talowski" with a winged dragon, a Latin motto and a winged solar disc ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
+- **Sculpted Secession:** Jacek Malczewski's relief frieze round the Palace of Art, an Apollo head over its entrance and busts of painters in niches ([krakow-info](https://www.krakow-info.com/ArtPalac.htm)); Konstanty Laszczka's portal reliefs and a metal sailing ship at Pod Globusem ([whitemad](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
+
+**Street furniture:** Not documented online for this style; the nearest thing is Pod Globusem's illuminated corner clock ([whitemad](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
+
+### 7. Typical proportions
+
+- **Storeys:** three at Pod Pająkiem, its rooms "two- and one-bay" ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
+- **Not documented:** storey and ceiling heights, bay widths, window sizes and brick formats for every building, and the Palace of Art's dimensions.
+
+**Kit fit:** with no measured figure, model Pod Pająkiem as three kit storeys under a crenellated parapet band with two small gables and a separate corner turret (estimate), and measure a Retoryka front before fixing bay widths.
+
+### 8. Damaged and ruined look
+
+- **Through-brick walls:** Talowski's fronts are fair-faced brick, so damage exposes more of the same dark brick, with the white stone trim knocked off; the tiled roof sits on a timber queen-post truss ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
+- **January 1945:** "many houses bombed and destroyed" on Bracka Street and rubble and glass round the Main Square, by one diarist's account ([IPN Przystanek Historia](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html)); estimate: a 1945 Kraków scene shows scattered bomb damage and broken glass, not a ruined city.
+- **Lost bronze:** the Mickiewicz statue on the Main Square was taken for scrap ([Wikipedia: History of Kraków](https://en.wikipedia.org/wiki/History_of_Krak%C3%B3w)).
+
+### 9. Weathering and vegetation
+
+- **Vines:** Pod Pająkiem has "channels for growing white grapes on the façade" ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
+- **Estimate:** soot on the clinker and the white stone; a glossy dark surface where the brick is vitrified (not documented online).
+
+### 10. Architects and builders
+
+- **Teodor Talowski:** trained under Karl König in Vienna and Julian Zachariewicz in Lviv; Pod Pająkiem and the Retoryka row ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski)).
+- **Franciszek Mączyński:** won the Palace of Art competition of 1898 ([Gellner 2015](https://muzeumkrakowa.pl/plik-do-pobrania/567)); with **Tadeusz Stryjeński**, Pod Globusem ([whitemad](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
+- **Ludwik Wojtyczka:** remodelled the Czynciel house by St Mary's ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)).
+- **Artists:** Jacek Malczewski (frieze), Konstanty Laszczka (reliefs) and Józef Mehoffer (Pod Globusem's hall) (sources above).
+
+### 11. Real examples
+
+- **Kamienica Pod Pająkiem, ul. Karmelicka 35 at ul. Batorego, Kraków (Lesser Poland)**. Talowski's corner house of 1887–90, dated 1889 on its gable: crenellations, turret, clinker and white stone ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem); [Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
+  - Maps: [Google Maps: Kamienica Pod Pająkiem, Karmelicka 35, Kraków](https://www.google.com/maps/search/?api=1&query=Kamienica+Pod+Paj%C4%85kiem,+Karmelicka+35,+Krak%C3%B3w)
+  - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Talowski clinker brick Pod Pająkiem Kraków](https://www.google.com/search?tbm=isch&q=Talowski+clinker+brick+Pod+Paj%C4%85kiem+Krak%C3%B3w)
+- **Talowski's row, ul. Retoryka 1, 7, 9 and 15, Kraków (Lesser Poland)**. Named houses of 1887–91, Festina Lente (No. 7, 1887) to Pod Osłem (No. 9, 1891); No. 1, Pod Śpiewającą Żabą, was dark brown ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [Radio Kraków](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/)).
+  - Maps: [Google Maps: Retoryka 7, Kraków](https://www.google.com/maps/search/?api=1&query=Retoryka+7,+Krak%C3%B3w)
+  - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (categories found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Talowski houses Retoryka Kraków](https://www.google.com/search?tbm=isch&q=Talowski+houses+Retoryka+Krak%C3%B3w)
+- **Dom Pod Globusem, ul. Basztowa 11 at ul. Długa, Kraków (Lesser Poland)**. Stryjeński and Mączyński's Secession corner house of 1904–06 with its clock-and-globe tower ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
+  - Maps: [Google Maps: Dom Pod Globusem, Basztowa 11, Kraków](https://www.google.com/maps/search/?api=1&query=Dom+Pod+Globusem,+Basztowa+11,+Krak%C3%B3w)
+  - Commons: [Commons: Dom pod Globusem w Krakowie](https://commons.wikimedia.org/wiki/Category:Dom_pod_Globusem_w_Krakowie) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Kraków Secession Dom Pod Globusem](https://www.google.com/search?tbm=isch&q=Krak%C3%B3w+Secession+Dom+Pod+Globusem)
+- **Pałac Sztuki, plac Szczepański 4, Kraków (Lesser Poland)**. Mączyński's art pavilion, opened on 11 May 1901; Wyspiański's bust was set in the centre of the west front only in 1957, so a 1940 view lacks it there ([Gellner 2015](https://muzeumkrakowa.pl/plik-do-pobrania/567)).
+  - Maps: [Google Maps: Pałac Sztuki, plac Szczepański 4, Kraków](https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Sztuki,+plac+Szczepa%C5%84ski+4,+Krak%C3%B3w)
+  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category found by title search; interior only, by its title; pick photographs from before 1945)
+  - Images: [Google Images: Kraków Secession Pałac Sztuki](https://www.google.com/search?tbm=isch&q=Krak%C3%B3w+Secession+Pa%C5%82ac+Sztuki)
+
+### 12. Nano Banana 3 prompt
+
+> The corner apartment house Pod Pająkiem at ul. Karmelicka and ul. Batorego in Kraków, Poland, as it stood in the late 1930s, before wartime damage. Draw: a three-storey corner block of bare dark-red clinker and nearly vitrified brick, trimmed with white stone; an asymmetrical front ending in a crenellated parapet with two small gables; a polygonal corner turret under a tented sheet-metal roof; a bay window under its own little tiled roof; a round opening holding a carved spider on its web; a sun relief with a sundial; the date 1889 in the gable with a sun between the digits; a winged dragon beside a carved signature; grapevines trained up the front; a ceramic-tile main roof. Leave out modern shopfronts, graffiti and stickers, and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [zabytek.pl: Kamienica Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem): bricks, stone, roofs, turret, emblems, vines, storeys.
+- [Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski): his training, houses, mottoes, dates and other works.
+- [Sołtysik 2012, Przestrzeń i Forma](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf): Talowski's dates, over-fired brick and glazed bosses, the Bochnia villa.
+- [Radio Kraków: Pod Śpiewającą Żabą](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/): the original dark-brown front.
+- [whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/): tower, clock, globe, glass, reliefs, hall colours, architects.
+- [Gellner 2015, Krzysztofory (Museum of Kraków)](https://muzeumkrakowa.pl/plik-do-pobrania/567): Palace of Art competition, plan, glazed mansard, opening, busts.
+- [krakow-info: Palace of Art](https://www.krakow-info.com/ArtPalac.htm): frieze, Apollo head, busts in niches, temple model.
+- [Stefański: Secesja w architekturze polskiej](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf): the term, period, building types, Zakopane sun gable, Łódź pointer.
+- [IPN Przystanek Historia: From crime to mythology](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html): Kraków in January 1945.
+- [Wikipedia: History of Kraków](https://en.wikipedia.org/wiki/History_of_Krak%C3%B3w): the German entry in 1939, the Mickiewicz statue.
+
+### 14. Confidence
+
+**Confidence: Medium.** Talowski's brick variant is solid from one detailed register record and two papers; the Secession variant rests on two buildings, the Palace of Art's materials and colours are not documented, and no storey height, bay width or brick format was found.
+
+## PL-7 · Warsaw's interwar reduced classicism and Art Deco, as before 1944 (*klasycyzm redukcyjny*)
+
+**Category:** Expressive 1870–1939
+**At a glance:** Flat-topped, stone-faced office and ministry blocks gridded by flat pilaster strips over a rusticated base, crowned by a high attic band, with black-granite porticoes, and one 66 m steel-framed Art Deco tower above them.
+
+### 1. Name and local term
+
+English: Warsaw's interwar reduced classicism and Art Deco. The ministry on Aleja Szucha is "klasycyzm redukcyjny" (reduced classicism) outside and Art Deco inside ([gov.pl: Historia gmachu przy al. J. Ch. Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); a historian also uses "a classicising version of modernism", "the style of 1937" (*styl 1937 r.*) and "soft functionalism" ([Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); BGK is a work of the "Warsaw school of architecture", combining constructivism and classicism ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)); the Prudential is Art Deco ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)). Treated here as architecture only.
+
+Style, not building type: the same stone grid dresses ministries, a state bank, a chamber of commerce and an office tower with flats (field 3). For Germany's stone-built interwar traditionalism, see Run 2's DE-6; Warsaw's version is light sandstone with flat pilaster grids, black-granite porticoes and a steel-framed tower (reading of the sources below). Riga's 1930s civic buildings are the same kit in another stone (see Latvia's considered list).
+
+### 2. Regions and period
+
+Warsaw, 1925 to 1939: the Szucha ministry, sketched in 1925 and built in 1927–30 ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); BGK, 1928–31 ([Warsaw Insider: BGK](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential, 1931–33 by Wikipedia ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)) or 1931–34 by its restoration report ([baunetz: Prudential Warschau](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)); the Chamber of Industry and Commerce, 1933–34 and 1938–39 ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+
+War years: from 1 October 1939 the Szucha building was held by the German security police ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)) as the Gestapo's headquarters, with a prison on the ground floor and in the basement, and it came through the war unchanged ([gov.pl: Gmach MEiN pomnikiem historii](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)); BGK "survived WWII" ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential was wrecked in 1944 (field 8); the Chamber's exhibition wing is gone, replaced by a post-war annexe ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+
+### 3. Building types
+
+- **Ministry:** al. Szucha 25, with a portico seen from the street and the courtyard ([zabytek.pl: former Ministry WRiOP](https://zabytek.pl/en/obiekty/warszawa-gmach-dawnego-Ministerstwa-WRiOP)).
+- **State bank:** BGK, its ground-floor halls divided by columns ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
+- **Chamber of commerce:** offices on floors 2 to 4 and exhibition halls ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Office tower with flats:** the Prudential insurance building, luxury flats above ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+
+### 4. Silhouette and roof
+
+- **Three-part front:** "rusticated plinth, central giant order, high attic-like crown" at the Chamber of Industry and Commerce ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); estimate: flat roofs out of sight behind the crown.
+- **The tower:** the Prudential rises 66 m in 17 storeys above ground ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)), "18-story" in Wikipedia's text, with a radio antenna added in 1936 ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+- **Vertical stress:** on the Prudential, vertical recesses and horizontal bands stress the height ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
+
+### 5. Facade
+
+- **Stone where it shows:** the Chamber is clad in stone on its two street fronts only, the rest in *terrazyt*, a textured render; its walls are "a light shade of sandstone" ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Pilaster grid:** flat pilaster strips (*lizeny*) in varied rhythms (same source).
+- **Entrance:** a recessed portico with doubled pilasters on the curved street line, its columns of "polished black granite" (same source).
+- **Steel-frame front:** the Prudential's steel skeleton sets a fixed façade grid, each window bay split into "four equal vertical window areas" ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
+
+**Palette:** light sandstone, polished black granite, textured render on the back walls ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); inside, brown Racławice, dark Dębnik and light Zalas marble with alabaster (same source) and BGK's multicoloured stucco ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
+
+### 6. Signature details
+
+- **Reliefs and lettering:** Józef Below's two allegorical bas-reliefs over the Chamber's entrance, one showing a worker, and a lettered frieze with the institution's name on the entablature ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Art Deco interiors:** Wojciech Jastrzębowski's rooms in the Szucha ministry ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)).
+- **Warsaw lineage:** the reduced forms recall Warsaw's own classicists, Aigner, Corazzi and Kubicki ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+
+**Street furniture:** about 1930 shop names were painted straight onto the walls, as "Broń i amunicja" ("arms and ammunition") on a corner of ul. Bednarska; a newspaper booth stood outside the Hotel Europejski from after 1915; railings and fences were removed in the occupation ([State Archive in Warsaw: Krakowskie Przedmieście](https://1939.warszawa.ap.gov.pl/container/publikacje/KrakowskiePrzedmiescie.pdf)). Gas lamps were lit from 1856 ([warszawa19115: gas lamps](https://warszawa19115.pl/en/-/latarnie-gazowe)) and electric lamps were chosen from a 1933 catalogue of the A. Marciniak works, whose form is not documented online ([se.pl: lamps of 1933](https://www.se.pl/warszawa/na-warszawskie-ulice-wracaja-latarnie-z-1933-roku-i-wiadomo-juz-gdzie-sie-pojawia-aa-htmm-2ZYJ-h5Wx.html)).
+
+### 7. Typical proportions
+
+- **Prudential:** 66 m in 17 storeys above ground; eight transverse and three longitudinal structural axes, the longitudinal spacing in a 2:3 ratio; four window units a bay ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
+- **Not documented:** storey heights, pier spacing and stone types for BGK, Szucha 25 and the Chamber.
+
+**Kit fit:** the Prudential averages about 390 cm a storey (estimate: 6,600 ÷ 17 ≈ 388, if the 66 m leaves out the antenna), taller than the 350 cm grid, so it needs a 390 cm storey variant; its long front is eight bays, and a 400 cm bay would hold four window units of about 100 cm (estimate; the bay width is not documented).
+
+### 8. Damaged and ruined look
+
+- **Prudential, 1944:** "hit by approximately 1,000 artillery shells, including a 2-tonne Karl-Gerät mortar shell", it was left with "only the steel framework standing", bent sideways but upright ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+- **What lies under the stone:** the Prudential's steel frame by Stefan Bryła and Wenczesław Poniż took 2 million bricks, 2,000 t of concrete and 1,500 t of steel (same source); estimate for the others: a steel or concrete frame with brick infill behind thin stone facing.
+- **Undamaged survivors:** Szucha 25 and BGK (field 2).
+
+### 9. Weathering and vegetation
+
+- **Not documented online:** estimate from the materials: soot streaks under cornices on the light sandstone, while polished black granite stays dark and glossy.
+
+### 10. Architects and builders
+
+- **Zdzisław Mączeński:** professor of architecture and head of the ministry's school-building department; Szucha 25 and the Chamber of Industry and Commerce ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii); [Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Rudolf Świerczyński:** BGK ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/)).
+- **Marcin Weinfeld:** the Prudential, with Stefan Bryła and Wenczesław Poniż for its frame ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+- **Artists:** Józef Below (the Chamber's reliefs) and Wojciech Jastrzębowski with a group of young artists (the ministry's interiors) (sources above).
+
+### 11. Real examples
+
+- **Former Ministry of Religious Denominations and Public Enlightenment, al. J. Ch. Szucha 25, Warsaw (Masovia)**. Mączeński's reduced-classicist block of 1927–30, which came through the war unchanged ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)).
+  - Maps: [Google Maps: Aleja Szucha 25, Warszawa](https://www.google.com/maps/search/?api=1&query=Aleja+Szucha+25,+Warszawa)
+  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category found by title search, for the avenue, not the building; pick photographs from before 1945)
+  - Images: [Google Images: Warsaw reduced classicism Szucha 25](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Szucha+25)
+- **Bank Gospodarstwa Krajowego, Warsaw (Masovia)**. Świerczyński's bank of 1928–31, a "Warsaw school" building that survived the war ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/); [JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
+  - Maps: [Google Maps: Bank Gospodarstwa Krajowego, Warszawa](https://www.google.com/maps/search/?api=1&query=Bank+Gospodarstwa+Krajowego,+Warszawa)
+  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Warsaw interwar classicism BGK building](https://www.google.com/search?tbm=isch&q=Warsaw+interwar+classicism+BGK+building)
+- **Former Chamber of Industry and Commerce, ul. Wiejska at ul. Senacka, Warsaw (Masovia)**. The best-described front of the style, 1933–34 and 1938–39; its exhibition wing was replaced after the war ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+  - Maps: [Google Maps: Izba Przemysłowo-Handlowa, Wiejska, Warszawa](https://www.google.com/maps/search/?api=1&query=Izba+Przemys%C5%82owo-Handlowa,+Wiejska,+Warszawa)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Izba Przemysłowo-Handlowa Warszawa Wiejska".
+  - Images: [Google Images: Warsaw reduced classicism Izba Przemysłowo-Handlowa Wiejska](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Izba+Przemys%C5%82owo-Handlowa+Wiejska)
+- **Prudential, Warsaw (Masovia)**. Weinfeld's Art Deco tower of 1931–33, wrecked in 1944, rebuilt as the Hotel Warszawa by 1954 and given back its pre-war front by 2018: use photographs from 1933 to 1939 only ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+  - Maps: [Google Maps: Prudential, Warszawa](https://www.google.com/maps/search/?api=1&query=Prudential,+Warszawa)
+  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (categories found by title search, the second titled for the war years; pick photographs from before 1945)
+  - Images: [Google Images: Warsaw Art Deco Prudential tower](https://www.google.com/search?tbm=isch&q=Warsaw+Art+Deco+Prudential+tower)
+
+### 12. Nano Banana 3 prompt
+
+> The Chamber of Industry and Commerce on ul. Wiejska in Warsaw, Poland, as it stood in the late 1930s, before wartime damage. Draw: a flat-topped office block whose street fronts are faced in light sandstone over a rusticated plinth; a central giant order of flat pilaster strips in varied rhythms; a high attic-like crown band hiding the roof; a recessed entrance portico with doubled pilasters, following a curved street line, its columns of polished black granite; two allegorical bas-reliefs over the entrance, one showing a worker; a lettered frieze on the entablature, its letters blurred; textured render on the side walls. Leave out the post-war annexe, modern glass doors and parked cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf): the Chamber of Industry and Commerce: dates, terms, front, stone, granite, pilasters, reliefs, marbles, lineage.
+- [baunetz: Prudential Warschau](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf): height, storeys, grid, window bays, dates.
+- [Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House): style, dates, frame, antenna, 1944 damage, rebuilding.
+- [gov.pl: Historia gmachu przy al. J. Ch. Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25): style terms, dates, interiors.
+- [gov.pl: Gmach MEiN pomnikiem historii](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii): wartime use, unchanged state, Mączeński, Jastrzębowski.
+- [zabytek.pl: former Ministry WRiOP](https://zabytek.pl/en/obiekty/warszawa-gmach-dawnego-Ministerstwa-WRiOP): the portico (photo captions).
+- [JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html): the Warsaw school, halls, stone and stucco.
+- [Warsaw Insider: BGK](https://warsawinsider.pl/renovation-for-architectural-icon/): architect, dates, wartime survival.
+- [State Archive in Warsaw: Krakowskie Przedmieście](https://1939.warszawa.ap.gov.pl/container/publikacje/KrakowskiePrzedmiescie.pdf): painted wall sign, newspaper booth, railings removed.
+- [warszawa19115: gas lamps](https://warszawa19115.pl/en/-/latarnie-gazowe): gas lighting from 1856.
+- [se.pl: lamps of 1933](https://www.se.pl/warszawa/na-warszawskie-ulice-wracaja-latarnie-z-1933-roku-i-wiadomo-juz-gdzie-sie-pojawia-aa-htmm-2ZYJ-h5Wx.html): the 1933 Marciniak lamp catalogue.
+
+### 14. Confidence
+
+**Confidence: Medium.** One front (the Chamber) is documented in detail and the Prudential has figures; storey heights, pier spacing and stones for the other buildings are not documented online, and the pre-1944 Prudential survives only in photographs.
+
+## PL-8 · Upper Silesian closed-quarter miners' estate: Nikiszowiec, with Giszowiec as its cottage variant (*familok*, *osiedle robotnicze*)
+
+**Category:** Industrial or infrastructure 1870–1939
+**At a glance:** Three-storey blocks of raw red brick closed into polygons round working yards, linked by arched bridges over the streets, every window framed in mining red, round a long square with a domed church.
+
+### 1. Name and local term
+
+English: Upper Silesian closed-quarter miners' estate. The houses are *familoki* (singular *familok*) ([Murator: the colours of Silesian familok windows](https://muratordom.pl/budowa/okna/nikisz-ma-czerwone-okna-kaufhaus-zielone-od-czego-zaleza-kolory-okien-slaskich-familokow-aa-kvZN-wnde-axmc.html)), "specialized multi-family residences" ([Wikipedia: Nikiszowiec](https://en.wikipedia.org/wiki/Nikiszowiec)); the estate is an *osiedle robotnicze* (workers' estate) ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec)). Local words: *przewiązki*, the passages linking blocks ([slaskie.travel: Nikiszowiec](https://slaskie.travel/poi/1715)); *plecionki*, brick laid in patterns ([Oleś, Quart 49](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)); *piekarnioki*, the yard bread stoves ([Katowice folder: Nikiszowiec and Giszowiec](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)). German name: *Nickischschacht* ([Wikipedia (German): Nikiszowiec](https://de.wikipedia.org/wiki/Nikiszowiec)).
+
+Style, not building type: the archetype is built around the colliery housing estate, and one raw-brick dress covers the blocks, church, inn, post office, bath house, laundry, schools and shops ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf); [Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)). It earns its slot as the run's red-brick industrial town that stands in pre-war fabric. For pitheads, use Run 2's DE-8 and Run 1's BEFR-2.
+
+### 2. Regions and period
+
+The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by the Giesche concern ([slaskie.travel](https://slaskie.travel/poi/1715)), with colour cousins in Ruda Śląska (the "Kaufhaus" colony) and Siemianowice (the Laura colony) ([Murator](https://muratordom.pl/budowa/okna/nikisz-ma-czerwone-okna-kaufhaus-zielone-od-czego-zaleza-kolory-okien-slaskich-familokow-aa-kvZN-wnde-axmc.html)). Nikiszowiec's dates differ: "between 1908 and 1912", first block in use in 1911 ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec)); two stages, 1908–15 and 1920–24, church finished 1927 ([katowice.eu: Nikiszowiec](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)); 1908–18 ([slaskie.travel](https://slaskie.travel/poi/1715)); 1911–19 ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)). Read together, the estate was complete by 1939. Giszowiec dates from 1906–10 ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)), its layout 1907–14 in the register ([zabytek.pl: Giszowiec layout](https://zabytek.pl/pl/obiekty/g-246974)).
+
+### 3. Building types
+
+- **Housing blocks:** "mostly three-storey", in nine quarters ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+- **Public buildings:** an inn, post office, bath house, laundry with a mangle room, offices, a preschool and two schools, with shops in arcades on the church square (same source); a restaurant and a police station on Plac Wyzwolenia ([slaskie.travel](https://slaskie.travel/poi/1715)).
+- **Yard buildings:** bread ovens, pigsties and storerooms (same source).
+- **Cottage estate:** Giszowiec housed 600 worker and 36 clerical families, with five lodging houses for single men ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)), an inn, three schools, three shops, a bakery and a post office ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)).
+- **Mine and railway:** the Carmer, Nikisch and Wilson shafts and the "Balkan Express" narrow-gauge line of 1914–77 ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+
+### 4. Silhouette and roof
+
+- **Closed quarters:** nine closed, ring-shaped quarters on a straight street grid, dominated by St Anne's church ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)); blocks "built into polygons, with spacious yards", linked by "characteristic gateways" ([katowice.eu](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)).
+- **Street bridges:** six passages over the streets "supported by arcades" ([whitemad: Nikiszowiec](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)).
+- **Landmark:** St Anne's is Neo-Baroque "with a dome roof" ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)) on the long Plac Wyzwolenia ([slaskie.travel](https://slaskie.travel/poi/1715)).
+- **Block roofs:** form, pitch and covering are not documented online; the nearest proxy, the Rymer colony at Rybnik-Niedobczyce (1909–13), has "high, steep, tiled mansard roofs" ([Gryglewska, Ochrona Zabytków 1990](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1990-tom-43-numer-1-168/ochrona_zabytkow-r1990-t43-n1_168-s15-22.pdf)).
+- **Giszowiec:** a rectangle with a central square and five radiating streets of single-storey, whitewashed houses with shingle roofs ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)); the city folder says "mostly one or two storeys", roofs and windows drawn from village cottages ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+
+### 5. Facade
+
+- **Brick:** "red face brick" ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)), raw and unplastered, church included ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)), with "glazed brick details" ([whitemad](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)) and "glazed facing tiles" ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec)).
+- **Red reveals:** window openings "coated with red paint", "the color of the mining state" ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+- **Window shapes:** narrower and wider, semicircular and square, some oval or hexagonal ([Murator](https://muratordom.pl/budowa/okna/nikisz-ma-czerwone-okna-kaufhaus-zielone-od-czego-zaleza-kolory-okien-slaskich-familokow-aa-kvZN-wnde-axmc.html)), and "shallow bay windows of various shape" ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec)).
+- **No two alike:** "each stairway entry, gate, jutty, and window framing" has its own design ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+
+**Palette:** red face brick, red-painted reveals and frames, white net curtains; green frames and shutters mark the steelworks colonies instead ([Murator](https://muratordom.pl/budowa/okna/nikisz-ma-czerwone-okna-kaufhaus-zielone-od-czego-zaleza-kolory-okien-slaskich-familokow-aa-kvZN-wnde-axmc.html)); whitewash and shingle at Giszowiec ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)); no paint names were found.
+
+### 6. Signature details
+
+- **Brick ornament:** patterned brickwork (*plecionki*), gabled portals, bay windows on corbels and cornices with dentil or arcade friezes ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)).
+- **Mining red:** the paint is said to have come from the mine canteen and to have been the paint used to mark tunnels ([Murator](https://muratordom.pl/budowa/okna/nikisz-ma-czerwone-okna-kaufhaus-zielone-od-czego-zaleza-kolory-okien-slaskich-familokow-aa-kvZN-wnde-axmc.html)).
+- **Period windows:** today's rules in Ruda Śląska keep the arched lintels and glazing divisions and ban between-glass bars (same source), so the originals were multi-pane timber windows with true glazing bars (estimate).
+- **Working yards:** the yard ovens, sheds and stables were torn down in the 1970s and landscaped ([katowice.eu](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)), so a 1930s yard is a working yard, not a lawn.
+- **Square pieces:** shop arcades on the church square and a mosaic on the post office ([slaskie.travel](https://slaskie.travel/poi/1715)).
+
+**Street furniture:** Giszowiec had water pumps "every 100 m" ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)); nothing else is documented online.
+
+### 7. Typical proportions
+
+- **Estate:** about 20 ha, planned for about 5,000 people ([slaskie.travel](https://slaskie.travel/poi/1715)); "some 1000 residences", a "standard residential tenement" of 165 flats, a typical flat "c. 63 m2" of two rooms and a kitchen, and a 4.4 ha park ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec)).
+- **Block area:** "an average of 1300 m2" (same source) (doubtful figure, check: 165 flats of 63 m² on three storeys would need about 3,500 m² of footprint, 165 × 63 ÷ 3).
+- **Storeys:** three ([whitemad](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)).
+- **Not documented:** storey height, window sizes, axis spacing, block dimensions, brick format, roof pitch.
+
+**Kit fit:** three kit storeys plus a roof (estimate, unmeasured); about 110 flats a quarter (estimate: 1,000 ÷ 9); the varied window shapes become swap-in window pieces on a standard 400 cm bay. Measure one block before modelling.
+
+### 8. Damaged and ruined look
+
+- **Under the surface:** raw brick right through, so there is no render to spall: damage shows more red brick, broken red reveals and timber frames (estimate from [Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)); floors and roof structure are not documented.
+- **1939–45:** no war damage is documented; four of St Anne's five bells were taken for the Wehrmacht, and miners were drafted and replaced by prisoners of war ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+- **Post-war loss:** "grievous changes" in the 1970s by dismantling outbuildings ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec)); at Giszowiec only about a third of the buildings survived the 1970s, the rest replaced by large-panel blocks ([Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)).
+
+### 9. Weathering and vegetation
+
+- **Gardens:** Giszowiec's houses had large gardens ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+- **Durable red:** the red paint was valued for lasting ([Murator](https://muratordom.pl/budowa/okna/nikisz-ma-czerwone-okna-kaufhaus-zielone-od-czego-zaleza-kolory-okien-slaskich-familokow-aa-kvZN-wnde-axmc.html)); estimate: coal-basin soot darkens the brick while the reveals stay brighter.
+
+### 10. Architects and builders
+
+- **Emil and Georg Zillmann of Charlottenburg:** designed both estates and the church for the Giesche concern; cousins in the city folder ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)), brothers on the city's web page ([katowice.eu](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)); church in [zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec).
+- **Georg Schneider:** St Anne's stained glass ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf)).
+
+### 11. Real examples
+
+- **Plac Wyzwolenia, Nikiszowiec, Katowice (Upper Silesia)**. The long square with St Anne's church and the arcaded shops, framed by the quarters, in pre-war fabric; a Monument of History since 14 January 2011 ([slaskie.travel](https://slaskie.travel/poi/1715); [whitemad](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)).
+  - Maps: [Google Maps: Plac Wyzwolenia, Katowice](https://www.google.com/maps/search/?api=1&query=Plac+Wyzwolenia,+Katowice)
+  - Commons: [Commons: Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Nikiszowiec familoki Plac Wyzwolenia Katowice](https://www.google.com/search?tbm=isch&q=Nikiszowiec+familoki+Plac+Wyzwolenia+Katowice)
+- **The housing quarters of Nikiszowiec, Katowice (Upper Silesia)**. Nine closed brick quarters of about 1908–24 with red reveals and street bridges; their yard buildings were cleared in the 1970s ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec); [katowice.eu](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)).
+  - Maps: [Google Maps: Nikiszowiec, Katowice](https://www.google.com/maps/search/?api=1&query=Nikiszowiec,+Katowice)
+  - Commons: [Commons: Workers' houses in Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Workers'_houses_in_Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Nikiszowiec red window reveals brick familok](https://www.google.com/search?tbm=isch&q=Nikiszowiec+red+window+reveals+brick+familok)
+- **Giszowiec, Plac Pod Lipami, Katowice (Upper Silesia)**. The cottage variant of 1906–10 round its square; only about a third survives ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf); [Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)).
+  - Maps: [Google Maps: Plac Pod Lipami, Katowice](https://www.google.com/maps/search/?api=1&query=Plac+Pod+Lipami,+Katowice)
+  - Commons: [Commons: Giszowiec](https://commons.wikimedia.org/wiki/Category:Giszowiec) · [Commons: Urban layout of Giszowiec housing estate](https://commons.wikimedia.org/wiki/Category:Urban_layout_of_Giszowiec_housing_estate) (categories found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Giszowiec miners' cottages Katowice](https://www.google.com/search?tbm=isch&q=Giszowiec+miners%27+cottages+Katowice)
+- **Królowa Luiza mine, Zabrze (Upper Silesia)**. Pithead context for the estate: the Carnall shaft zone, the chain bath house (*Łaźnia Łańcuszkowa*) and a working steam engine of 1915 ([Szlak Zabytków Techniki: Królowa Luiza](https://zabytkitechniki.pl/poi/1703/sztolnia-krolowa-luiza-strefa-carnall-dz)).
+  - Maps: [Google Maps: Królowa Luiza, Zabrze](https://www.google.com/maps/search/?api=1&query=Kr%C3%B3lowa+Luiza,+Zabrze)
+  - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Królowa Luiza mine Zabrze](https://www.google.com/search?tbm=isch&q=Kr%C3%B3lowa+Luiza+mine+Zabrze)
+
+### 12. Nano Banana 3 prompt
+
+> A street corner in the miners' estate of Nikiszowiec in Katowice, Upper Silesia, as it stood in the late 1930s, before wartime damage. Draw: three-storey blocks of raw red face brick closed into polygons round a yard; a passage on arches bridging the street between two blocks; window reveals and frames painted bright red, with white net curtains; windows of mixed shapes: round-headed, square, oval, hexagonal; shallow bay windows on brick corbels; patterned brickwork and glazed brick accents; a gabled brick portal at each stairway door; cornices with small arcade friezes; through a gateway, a yard with bread ovens, sheds and pigsties; beyond, the domed brick church on the long square. Leave out lawns and playgrounds in the yards, plastic windows and parked cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### 13. Sources
+
+- [zabytek.pl: Nikiszowiec workers' estate](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec): dates, flats, block area, bay windows, glazed tiles, red frames, street arcades, park, 1970s losses, architects.
+- [Katowice folder: Nikiszowiec and Giszowiec (English)](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf): quarters, storeys, brick, red reveals, public buildings, shafts, Giszowiec, wartime notes, architects.
+- [Oleś, Quart 49](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf): closed quarters, raw brick, *plecionki*, portals, bays, friezes, Giszowiec's cottages and losses.
+- [katowice.eu: Nikiszowiec](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx): polygons, gateways, two building stages, church, yard clearance.
+- [whitemad: Nikiszowiec](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/): three storeys, six street passages, glazed brick, red reveals, Monument of History date.
+- [slaskie.travel: Nikiszowiec](https://slaskie.travel/poi/1715): area, population, passages, square, yard buildings, mosaic.
+- [Murator: the colours of Silesian familok windows](https://muratordom.pl/budowa/okna/nikisz-ma-czerwone-okna-kaufhaus-zielone-od-czego-zaleza-kolory-okien-slaskich-familokow-aa-kvZN-wnde-axmc.html): red and green joinery, window shapes, heritage rules.
+- [Gryglewska, Ochrona Zabytków 1990](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1990-tom-43-numer-1-168/ochrona_zabytkow-r1990-t43-n1_168-s15-22.pdf): regional roof proxy.
+- [zabytek.pl: Giszowiec layout](https://zabytek.pl/pl/obiekty/g-246974): Giszowiec's dates.
+- [Wikipedia: Nikiszowiec](https://en.wikipedia.org/wiki/Nikiszowiec): the familok gloss.
+- [Wikipedia (German): Nikiszowiec](https://de.wikipedia.org/wiki/Nikiszowiec): the German name.
+- [Szlak Zabytków Techniki: Królowa Luiza](https://zabytkitechniki.pl/poi/1703/sztolnia-krolowa-luiza-strefa-carnall-dz): the Zabrze mine.
+
+### 14. Confidence
+
+**Confidence: Medium.** Layout, brick, window colour, building types and dates (with their conflicts) are well sourced; roof form, storey height, window sizes and axis spacing are not documented online, and the block-area figure is doubtful.
+
+## Considered and not given a slot: Poland
+
+**Łódź–Żyrardów textile company town (could be swapped in).** The mill block is the cousin of Run 1's Roubaix "industrial castle" (FR-8) and Twente cotton mill (NLDE-3): Scheibler's "castle-like" cotton mill at Księży Młyn in Łódź is 207 m long ([Wikipedia: Księży Młyn](https://en.wikipedia.org/wiki/Ksi%C4%99%C5%BCy_M%C5%82yn_%28%C5%81%C3%B3d%C5%BA%29); [lodz.travel: Księży Młyn](https://lodz.travel/en/tourism/what-to-see/ksiezy-mlyn/)), and Poznański's five-storey spinning mill of 1877–78, in unplastered red brick, is entered through a "triumphal arch-like gate" ([Wikipedia: Manufaktura](https://en.wikipedia.org/wiki/Manufaktura)). A swap would add the company-town pieces: that gate, the owner's palace beside the works, twin workers' houses, and Żyrardów's free-standing two-storey brick houses with low gable roofs ([zabytek.pl: Żyrardów](https://zabytek.pl/en/obiekty/zyrardow-zyrardow-xix-wieczna-osada-fabryczna-2)).
+
+**Gdynia's maritime modernism and Warsaw Neoclassicism (not researched).** Gdynia's interwar port town was set aside as a borderline case: the one source fetched for it turned out to be about Warsaw, so nothing about its look is sourced. Warsaw's Neoclassicism was not researched either; the only thread is that the 1930s Chamber of Industry and Commerce (PL-7) drew on "Aigner, Corazzi and Kubicki" ([Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)). Both are leads for a later round.
+
+**Warsaw's apartment houses of 1870 to 1914 (look-alikes of AT-1 and DE-4).** Warsaw's eclectic and Art Nouveau apartment houses (*kamienice*) of the city centre and Marszałkowska street share their silhouette with Run 2's Viennese Ringstraße and Gründerzeit apartment house (AT-1) and Berlin tenement block (DE-4), so they were not researched as a style of their own: build them from those kits, and check their wartime fate street by street, which the notes do not cover.
+
+**Toruń's Gothic houses (Run 1's DKDE-2).** Toruń's brick gabled burgher houses are the type of Run 1's Brick Gothic with stepped gables (DKDE-2), so they get no entry here. For a raised terrace in front, use PL-2's *przedproże*: Thorn (Toruń) is among the Baltic towns the terrace spread to, though the one documented there, at the Dambski palace, is a reconstruction ([Wikipedia (German): Beischlag (Gebäude)](https://de.wikipedia.org/wiki/Beischlag_%28Geb%C3%A4ude%29)). Their wartime state is not covered by the notes.
+
+**Poznań's Imperial District (Run 1's FRDE-2 and Run 2's DEPL-1).** Poznań's (Posen's) Imperial District (*Dzielnica Cesarska*) is the same Wilhelmine imperial quarter as Metz's in Run 1's FRDE-2, and its post offices and schools belong to the Prussian red-brick public building of Run 2's DEPL-1. A subject shared with Germany belongs to Run 2, so it was not researched here: build it from those two kits.
+
+**Warsaw Baroque (Run 2's DE-3).** Warsaw's Baroque palaces and churches of the Saxon kings belong to Run 2's Dresden Baroque (DE-3), which already names Warsaw as a place the style reached. They were not researched again here; build them from DE-3's kit and remember that much of Warsaw's centre was destroyed in 1944 and rebuilt, so pre-1944 photographs are the only reference.
+
+**Sopot (Run 2's DEPL-2).** Sopot's (Zoppot's) resort villas belong to Run 2's Baltic seaside-resort villa (DEPL-2), the white villa stacked with timber verandas from Heiligendamm to Swinemünde. They were not researched here; Sopot can stand in that kit as a Polish-side example, as round 1 suggested.
+
+**Wooden Gothic churches of Lesser Poland (a building type).** UNESCO lists six in southern Lesser Poland as the oldest and best preserved: horizontal log walls under "tall shingled roofs covering both the nave and the chancel", post-and-beam towers added at the west end (except at Lipnica Murowana), arcades called *soboty* round the body, and a narrower chancel ending in a three-sided apse ([UNESCO: Wooden Churches of Southern Małopolska](https://whc.unesco.org/en/list/1053)). They are a building type, not a style: a signature piece for a village set. The run's wooden-church spotlight is SP-4, the Lemko church.
+
+---
+
+Previous: [How to read this library](01_how-to-read-this-library.md) · Next: [Czechia](03_czechia.md)

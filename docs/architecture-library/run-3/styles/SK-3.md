@@ -1,0 +1,121 @@
+[Architecture library](../../README.md) › [Run 3](../README.md) › [Slovakia](../04_slovakia.md) › SK-3
+
+# SK-3 · Central Slovak log village of Liptov and Orava, with Čičmany's painted log houses (*zrubový dom*, *čičmanský dom*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Regional or vernacular | Slovakia | Medium | No |
+
+Data: the `SK-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** A street of one-storey log houses standing gable-on to the street on narrow plots, under shingle roofs with clipped gable ends, their clay-coated logs washed white, blue or yellow; at Čičmany the logs stay dark and carry dense white geometric patterns.
+
+## 1. Name and local term
+
+Central Slovak log village. The Monuments Board files it under the *zrubový dom karpatského typu* (Carpathian-type log house), which includes "the Slovak house in Liptov, Turiec and Spiš", the *oravský dom* (Orava house) and the *čičmanský dom* (Čičmany house) ([Pamiatkový úrad SR: Ľudové staviteľstvo](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf)). Style, not building type: farmhouses, barns, woodsheds, the belfry and the school share the log walls and shingle roofs. Čičmany is the same kit with a painted skin, a decal variant. The Goral house of Ždiar and Osturňa, with blue joint lines and ornamented window frames, is PLSK-1.
+
+## 2. Regions and period
+
+Central Slovakia, documented at Vlkolínec and Čičmany, both folk-architecture reserves since 1977 ([UNESCO: Vlkolínec](https://whc.unesco.org/en/list/622); [Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)). Vlkolínec's houses are of the 19th century, its belfry of 1770 and its church of 1875 ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); farm no. 9012 is dated 1860 ([vlkolinec.sk: farm no. 9012](https://www.vlkolinec.sk/en/?p=5493)). Čičmany in 1940 was freshly rebuilt: after the fire of 1921, 66 houses and 29 outbuildings stood by the end of 1927 ([Pamiatkový úrad SR: Čičmany protection principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)), and Raden's house followed in 1934 ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)).
+
+## 3. Building types
+
+- **Farmhouse.** On the street front of a narrow plot, stables, outbuildings and barns behind, more than half with three rooms ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); at Čičmany a living room, hall and chamber (*izba, pitvor, komora*), the hall later a kitchen ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+- **Barn.** At farm 9012 attached on the east: stone foundation, two-winged gate, walls part log and part plank, protected by four rows of shingles ([vlkolinec.sk: farm no. 9012](https://www.vlkolinec.sk/en/?p=5493)).
+- **Village set.** A wooden belfry, a church, a school and a shop ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf); [UNESCO](https://whc.unesco.org/en/list/622)); hay barns in the strip fields ([UNESCO](https://whc.unesco.org/en/list/622)).
+
+## 4. Silhouette and roof
+
+- **Street of gables.** Houses on the street fronts of narrow plots, entered from long yards shared by several houses ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); a canalised stream through a village of about 4.9 ha ([UNESCO](https://whc.unesco.org/en/list/622)); at Čičmany the houses stand gable to the street on Hlavná and Mierisova ulica ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+- **Roof.** "Pitched and semi-hipped", originally of wooden shingles ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); at 9007 and 9012 a shingled saddle roof with clipped ("angled") gable ends and a roof window at the top of the front gable ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521); [vlkolinec.sk: 9012](https://www.vlkolinec.sk/en/?p=5493)). Čičmany adds hipped roofs (*valbová*) on its two-storey houses, the half-hip (*polvalba*) and a skirt roof below the gable (*podlomenica*) ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+- **Gable top.** Boards set vertically, with a semicircle (*polkružie*) and peg (*kolík*), a cross brace and carved bargeboards (*ostrešnice*) (same source); the same half-circle and peg crown house 9007 ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521)).
+- **Orava variant.** On the Polish side of Orava, the Pawlaczek farmstead has a hip roof "partly covered with straw", an upper loft room (*wyżka*) and a porch cut into the front (*przedwysce*) ([visitmalopolska: Pawlaczek farmstead](https://visitmalopolska.pl/-/zagroda-pawlaczek-muzeum-orawski-park-etnograficzny)); the Slovak Orava house is not documented online.
+
+## 5. Facade
+
+- **Walls.** Logs on stone footings, "coated with clay and then whitewashed or painted blue" ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); hewn logs coated cream-yellow over a red-painted stone plinth at 9012 ([vlkolinec.sk: 9012](https://www.vlkolinec.sk/en/?p=5493)); yellow at 9007 ([vlkolinec.sk: house no. 9007](https://www.vlkolinec.sk/en/?p=5521)).
+- **Joints and corners.** Corners mostly dovetailed (*rybinový spoj*) or half-lapped with projecting log ends; joints packed with wood, moss or clay and finished with clay, lime wash or a board; paints of lime, pigment or linseed oil ([Ľudové staviteľstvo](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf)).
+- **Openings.** Double four-panel windows in wooden frames; a double plank door under a roof extension, with wooden gutters on wooden hooks ([vlkolinec.sk: 9012](https://www.vlkolinec.sk/en/?p=5493)); at Čičmany low, wide single-leaf doors, later panelled, and outward-opening casements, two on the gable side and two on the yard side ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+- **Čičmany skin.** Dark-brown logs with white patterns ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)), kept as "a naturally dark matt wood surface" ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+
+**Palette:** white, blue, yellow and cream-yellow washes over clay, a red-painted stone plinth, wooden shingles (sources above); at Čičmany dark-brown logs with white lime patterns, earlier a white clay that gave "a white-and-yellow tone" ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)).
+
+## 6. Signature details
+
+- **Čičmany motifs.** *Výkrutky* (spirals), *dlabky* (three-tipped twigs like bird tracks), waves, crosses, three-leaf motifs and zigzags, first on corners, the base and round doors and windows, later along whole logs, each log with its own pattern ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)). After 1921 the motifs came from local embroidery: diamonds, hearts, a reclining S and circles, with crosses or heart-and-circle motifs on the corners; the front, entrance side, gable and some rear walls are painted, outbuildings never ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+- **Belfry.** The free-standing wooden belfry of 1770 ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)).
+
+**Street furniture:** plank fences between yard and street ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521)) and the canalised stream down the village ([UNESCO](https://whc.unesco.org/en/list/622)); no lamps, signs or benches are documented online.
+
+## 7. Typical proportions
+
+- **Čičmany type plans (1923).** Type I, a living part 5 m wide and 12.5 m long, 23 m in all with stable and barn; Types II and III, 6 × 12 m, Type II with three upstairs chambers and a gallery (*pavlač*) in the gable, Type III with a gallery along one side ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+- **Today's rule (proxy).** New houses at Čičmany: roof pitch about 45°, height up to 7 m, about 6 × 12 m, one storey plus attic, a straight-ridged shingle saddle roof (same source).
+- **Shingles.** 50–70 cm long and 5–15 cm wide ([Ľudové staviteľstvo](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf)).
+- **Not documented online.** Vlkolínec's room sizes, wall and room heights, log sizes and roof pitch (its 1990 protection principles are an image-only scan).
+
+**Kit fit:** estimates: the gable front of 5 to 6 m is 1¼ to 1½ bays (500 ÷ 400; 600 ÷ 400), so it needs a 1½-bay gable piece; the 12 to 12.5 m living part is 3 bays deep, and a house with stable and barn runs about 6 bays in one line (2,300 ÷ 400 ≈ 5.75). One low log storey fits under the 350 cm kit storey, and a 7 m ridge puts the roof about one more kit storey above it (700 − 350 = 350). Use 45° as the default pitch. Čičmany needs only a pattern decal set (one strip per log course, corner blocks, window frames) on the same meshes.
+
+## 8. Damaged and ruined look
+
+- **Vlkolínec.** "Parts of the northern end of the village were destroyed by fire in World War II and have not been rebuilt" ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)).
+- **Čičmany burned.** The first fire, which took the village centre, 45 families' homes and the school, is dated 1905 ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)) or 1907 ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)); the second, on the night of 8 October 1921, destroyed 49 houses and almost all the lower end; on 6 April 1945 German troops burned the village (same source). The 1945 losses were 25 houses and 10 building plots ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)) or, in a 1947 state report, 143 objects destroyed and 32 repaired ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)); the larger count probably includes outbuildings (round-2 reading).
+- **Under the colour.** Logs under a clay coat on stone footings ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)), with brick sections and brick chimneys ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521)). Estimate: a burned house leaves its footing, chimney and charred bottom logs; a shelled one sheds its clay coat in patches; at Čičmany fire blackens the logs and takes the pattern with it.
+
+## 9. Weathering and vegetation
+
+- **Roofs first.** "Many roofs are in poor condition" and are renewed with new wooden shingles (a 1993 state) ([ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)).
+- **Repainted patterns.** Čičmany's patterns were renewed by repainting, white clay giving a yellowish tone and lime "a more intensive contrast" ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)). Estimate: weathered silver-grey shingles with moss on north pitches, and lime wash chalking off the foot of the walls.
+
+## 10. Architects and builders
+
+Vlkolínec's houses are the work of anonymous village carpenters. At Čičmany the state supplied timber after 1921 on condition that houses followed the local style; Dušan Jurkovič supervised the rebuilding, František Faulhamer was the state supervisor, and the architects Merganc and Klimeš drew the 1923 type plans ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)); round 1's source said only that Jurkovič "enthusiastically contributed" ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)). The patterns were painted by the village women with straw brushes (same source).
+
+## 11. Real examples
+
+- **Farm no. 9012, Vlkolínec (central Slovakia)**. Built in 1860 at the southern end of the village and listed as monument no. 2840/1-2: hewn logs coated cream-yellow over a red plinth, with its barn attached ([vlkolinec.sk: 9012](https://www.vlkolinec.sk/en/?p=5493)); 19th-century fabric.
+  - Maps: [Google Maps: Vlkolínec 9012, Vlkolínec](https://www.google.com/maps/search/?api=1&query=Vlkol%C3%ADnec+9012,+Vlkol%C3%ADnec)
+  - Commons: [Commons: Vlkolínec](https://commons.wikimedia.org/wiki/Category:Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Vlkolínec log house Slovakia](https://www.google.com/search?tbm=isch&q=Vlkol%C3%ADnec+log+house+Slovakia)
+- **House no. 9007 and the belfry, Vlkolínec (central Slovakia)**. A yellow log house with a shingled saddle roof and clipped gable ends beside the wooden belfry of 1770 ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521); [ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); its memorial plaque to villagers killed in the 1944 Uprising is later: leave it out.
+  - Maps: [Google Maps: Vlkolínec 9007, Vlkolínec](https://www.google.com/maps/search/?api=1&query=Vlkol%C3%ADnec+9007,+Vlkol%C3%ADnec)
+  - Commons: [Commons: Bell tower, Vlkolínec](https://commons.wikimedia.org/wiki/Category:Bell_tower,_Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Vlkolínec belfry log houses](https://www.google.com/search?tbm=isch&q=Vlkol%C3%ADnec+belfry+log+houses)
+- **Hlavná ulica and Mierisova ulica, Čičmany (central Slovakia)**. The village of the 1921–27 rebuilding; houses no. 42, 44 and 216 keep pre-1921 upper chambers and nos. 48 and 126 were two-storey, but which survived the burning of 6 April 1945 is not stated ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
+  - Maps: [Google Maps: Hlavná ulica, Čičmany](https://www.google.com/maps/search/?api=1&query=Hlavn%C3%A1+ulica,+%C4%8Ci%C4%8Dmany)
+  - Commons: [Commons: Čičmany](https://commons.wikimedia.org/wiki/Category:%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945) · [Commons: Views of Čičmany](https://commons.wikimedia.org/wiki/Category:Views_of_%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Čičmany painted log houses](https://www.google.com/search?tbm=isch&q=%C4%8Ci%C4%8Dmany+painted+log+houses)
+- **Raden's house (Radenov dom), Čičmany (central Slovakia)**. Built in 1934 ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)); its fate in 1945 is not stated.
+  - Maps: [Google Maps: Radenov dom, Čičmany](https://www.google.com/maps/search/?api=1&query=Radenov+dom,+%C4%8Ci%C4%8Dmany)
+  - Commons: [Commons: Radenov dom v Čičmanoch](https://commons.wikimedia.org/wiki/Category:Radenov_dom_v_%C4%8Ci%C4%8Dmanoch) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Radenov dom Čičmany](https://www.google.com/search?tbm=isch&q=Radenov+dom+%C4%8Ci%C4%8Dmany)
+
+## 12. Nano Banana 3 prompt
+
+> The street of Vlkolínec, a log village in central Slovakia, beside its wooden belfry, as it stood in the late 1930s, before wartime damage. Draw one-storey log houses gable-on to the street on narrow plots, on stone footings, their logs clay-coated and washed white, blue or yellow, one cream-yellow over a red-painted plinth. Give them shingle saddle roofs with clipped gable ends and a half-circle ornament with a peg at each gable top. Add double four-panel windows, a plank door under a roof extension with wooden gutters on wooden hooks, brick chimneys, plank fences, log barns behind, the free-standing belfry and a canalised stream. Leave out plastic windows, modern roofing and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [ICOMOS 1993: Vlkolínec (evaluation, PDF)](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf): clay-coated log walls, colours, roofs, plans, plots, belfry, war fire, roof condition.
+- [UNESCO: Vlkolínec](https://whc.unesco.org/en/list/622): reserve, size, stream, buildings.
+- [Pamiatkový úrad SR: Čičmany protection principles (PDF)](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf): type plans, roofs, gables, openings, ornament after 1921, fires of 1907, 1921 and 1945, the rebuilding and its makers, today's building rules.
+- [Pamiatkový úrad SR: Ľudové staviteľstvo (methodology, PDF)](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf): house types, joints, caulking, paints, shingles, clay tiles.
+- [vlkolinec.sk: farm no. 9012](https://www.vlkolinec.sk/en/?p=5493): the 1860 farm, its walls, plinth, roof, door, gutters, barn and listing.
+- [vlkolinec.sk: house no. 9007](https://www.vlkolinec.sk/en/?p=5521): the yellow house, its roof and gable top, its fence, the belfry beside it.
+- [Slovenský národopis: Danglová 2013 (PDF)](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf): Čičmany's motifs, paints, fires, houses and painters.
+- [visitmalopolska: Pawlaczek farmstead](https://visitmalopolska.pl/-/zagroda-pawlaczek-muzeum-orawski-park-etnograficzny): the Orava variant.
+
+## 14. Confidence
+
+**Confidence: Medium.** Wall build-up, colours, roof forms, plans, plot layout, Čičmany's ornament and type plans and the war fires are documented by ICOMOS, the Monuments Board and two dated house records; Vlkolínec's dimensions, wall heights, log sizes and real roof pitch are not documented online, and the Slovak Orava house is known only from its Polish neighbour.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Vlkolínec's room sizes, wall and room heights, log sizes and roof pitch (SK-3).** The 1990 protection principles at pamiatky.sk are an image-only scan: read them by eye; also the other vlkolinec.sk house pages and the UNESCO nomination file for list 622.
+- **The Slovak Orava house (SK-3).** The Podbiel principles are an image-only scan. Look at the Orava Museum in Dolný Kubín and the Museum of the Orava Village at Zuberec–Brestová.
+- **Čičmany (SK-3): the first fire (1905 or 1907), the 1945 losses (25 houses or 143 objects), which numbered houses survived 1945, and the 1923 type plans.** Look in the Monuments Board's regional office in Žilina and the Považské múzeum, which runs Raden's house.
+
+More gaps that apply here: [Not documented online › Slovakia](../13_not-documented-online.md#slovakia).

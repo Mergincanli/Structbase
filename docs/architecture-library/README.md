@@ -2,7 +2,7 @@
 
 # Architecture library
 
-A reference library of real European building styles and WW2-era village types, researched for a hand-painted "living comic" game set in an alt-history dieselpunk Europe. Each entry says how a style or village type looked in the 1940s, closely enough to draw it and to build it as a modular kit on a 400 × 350 cm grid, and links to real places, to checked Wikimedia Commons pages and to its sources.
+A reference library of real European building styles and WW2-era village types, researched for a hand-painted "living comic" game set in an alt-history dieselpunk Europe. Each entry says how a style or village type looked in the 1940s, closely enough to draw it and to build it as a modular kit on a 400 × 350 cm grid, and links to real places, to Wikimedia Commons pages and to its sources.
 
 ## Runs
 
@@ -10,14 +10,14 @@ A reference library of real European building styles and WW2-era village types, 
 | --- | --- | --- | --- | --- |
 | 1 | Netherlands, Belgium, Luxembourg, France and Denmark | Done, 17 December 2026 | 57 styles, 178 example places | [run-1/](run-1/README.md) |
 | 2 | Germany, Austria and Switzerland | Done, 18 December 2026 | 42 styles, 144 example places | [run-2/](run-2/README.md) |
-| 3 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia | Next | | |
+| 3 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia | Done, 20 December 2026 | 46 styles, 173 example places | [run-3/](run-3/README.md) |
 | 4 | WW2 Western Front villages, 1944–45 | Done, 16 December 2026 | 22 village types, 82 example places | [run-4/](run-4/README.md) |
 
 ## Visual browser
 
 Open **[index.html](index.html)** in a web browser after downloading or cloning the repo. It shows every entry as a card with live Wikimedia Commons photos, filters by run, country, era, category and confidence, and copies the Nano Banana 3, concept-sheet and Astra prompts with one click. It reads `library-data.js`, which this folder's publish script builds from the CSVs, so it also works when opened straight from disk; the photos need an internet connection.
 
-The photos load from Wikimedia Commons as you browse. Until now they were checked by caption and metadata only, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
+The photos load from Wikimedia Commons as you browse. Runs 1, 2 and 4 checked them by caption and metadata, and Run 3 only by a title search, so nobody has looked at them yet: judge each one yourself, and remember that a Commons category can also hold modern photographs of rebuilt places.
 
 ## How to find things
 
@@ -30,7 +30,7 @@ The photos load from Wikimedia Commons as you browse. Until now they were checke
 ## Rules the data follows
 
 - Every source and photo link points to a page a researcher actually opened, and a script checked this before each release. Google Maps and Google Images links are searches built from names, never coordinates.
-- Wikimedia Commons links were checked through the Commons database: that each page exists, how many files it holds, and the captions and dates of single files. Nobody has looked at the photographs themselves.
+- Wikimedia Commons links were checked through the Commons database. In Runs 1, 2 and 4 that means that each page exists, how many files it holds, and the captions and dates of single files. In Run 3 the browser that reaches Commons went offline during the run, so its categories were found by a title search only, with no file counts or dates read, and Latvia, the shared styles and the spotlights have none yet. Nobody has looked at the photographs themselves.
 - What could not be found online is listed in each run's "Not documented online" chapter, and under each entry, with where to look instead.
 - Runs 1 to 3 cover buildings up to 1939, as they stood in the 1940s: no post-1945 work, no International Style glass boxes, Brutalism or prefab slabs. Run 4 covers villages as they were fought over in 1944–45.
 - Every art prompt keeps flags and insignia blank or blurred.

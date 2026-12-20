@@ -1,0 +1,125 @@
+[Architecture library](../../README.md) › [Run 3](../README.md) › [Czechia](../03_czechia.md) › CZ-6
+
+# CZ-6 · Rondocubism (*rondokubismus*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Expressive 1870–1939 | Czechia | Medium | No |
+
+Data: the `CZ-6` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+
+**Category:** Expressive 1870–1939
+**At a glance:** Flat-fronted bank and office palaces on the street line whose stone fronts swell with heavy arcs, cylindrical pilasters and circles in red and white, with battlemented towers on the Adria Palace.
+
+## 1. Name and local term
+
+Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovakia ([Wikipedia: Rondocubism](https://en.wikipedia.org/wiki/Rondocubism)). Style, not building type: it fronts a bank, office and insurance palaces, a radio house, a crematorium, an anatomy institute, a boarding school, a villa and a newspaper kiosk (same source; [prague.eu: Prague's Cubist architecture](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)). It shares architects with Cubism (CZ-5) but no kit pieces: Cubism folds the wall into facets, while Rondocubism keeps the wall flat and adds arcs, cylinders and colour (reading of the sources).
+
+## 2. Regions and period
+
+- **Period and places.** After the First World War, until functionalism replaced it in the mid-1920s; its listed works date from 1921 to 1929, in Prague, Pardubice, Bratislava and Uzhhorod ([Wikipedia: Rondocubism](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Key dates.** Legiobanka was designed in 1921 and the bank moved in in 1923 ([Wikipedia: Legiobanka](https://en.wikipedia.org/wiki/Legiobanka)); the Adria Palace was built in 1922–25 ([archiweb: Adria Palace](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta)); the Pardubice crematorium in 1921–23, with its first cremation on 28 September 1923 ([Wikipedia: Pardubice Crematorium](https://en.wikipedia.org/wiki/Pardubice_Crematorium); [Novinky: crematorium at 100](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)). In the early 1940s these were buildings 15 to 20 years old (reading of the sources).
+- **Neighbours by 1940.** Legiobanka's second building next door, Na Poříčí 26, was rebuilt in 1937–38 by František Marek in a functionalist manner (Wikipedia: Legiobanka; [archiweb: Legiobanka](https://www.archiweb.cz/en/b/legiobanka)).
+
+## 3. Building types
+
+- **Bank palaces.** Legiobanka, with a three-nave banking hall in its courtyard ([archiweb: Legiobanka](https://www.archiweb.cz/en/b/legiobanka)), and Gočár's Anglobanka ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Insurance palace.** The Adria Palace, commissioned in 1922 by the Riunione Adriatica di Sicurtà of Trieste, with a shopping passage and a café ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)).
+- **Radio house.** Radiopalác, Vinohradská 40 ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **First Czech crematorium.** Pardubice, the first Czech crematorium ([Wikipedia: Pardubice Crematorium](https://en.wikipedia.org/wiki/Pardubice_Crematorium)).
+
+## 4. Silhouette and roof
+
+- **Flat block, relief front.** Legiobanka has five storeys and an attic: a front block with a right-hand wing and a rear cross wing, set back so that the pavement is wider, and in the courtyard a ground-floor banking hall under a skylit three-part vault ([archiweb](https://www.archiweb.cz/en/b/legiobanka)). Reading of the sources: the roofline stays plain and the relief of the front does the work.
+- **Battlemented towers.** The Adria Palace is "monumental" and *šestipatrová* ("six-floored"), on a trapezoidal plan with two courtyards, and its towers are "crowned with battlements" (*korunované cimbuřím*) ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)). Reading of the source: the crenellated tower crown is the style's one roofline piece.
+- **"Slavic cottage".** The Pardubice crematorium has two storeys, a triangular gable with a round stained-glass window, a monumental stair of 24 steps with two statues, and a gallery with a terrace and colonnade round it; Janák called it a *slovanská chalupa*, a "Slavic cottage" ([Novinky: crematorium](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)).
+
+## 5. Facade
+
+- **Arcs and cylinders.** Legiobanka's five-bay front has "weighty arcs and cylindrical pilasters" in "a blend of red and white stone", chosen to echo the national colours ([pragitecture: Bank of Legions](https://pragitecture.eu/na-porici-104624-bank-of-legions)).
+- **Round forms, much colour.** Semicircles, circles and ovals, with "a striking wealth of colour and profusion of ornaments, probably derived from folklore sources" ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Rounds and prisms.** The Adria Palace and Radiopalác mix "rounded and prismatic elements" ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+
+**Palette:** red and white stone at Legiobanka, its stone types not documented ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions)); sandstone for the frieze ([archiweb](https://www.archiweb.cz/en/b/legiobanka)) and metal for the Adria's roof group; red and white named as typical of the style in general, not as the Adria's colours ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); deep blue with bands of stars inside the crematorium hall ([Novinky: crematorium](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)); the Adria's cladding and the crematorium's outside colours are not documented (reading of the sources).
+
+## 6. Signature details
+
+- **Figures on the pillars.** Jan Štursa made four sculptures of legionaries on the pillars of Legiobanka's main entrance ([archiweb](https://www.archiweb.cz/en/b/legiobanka)), one for each front the legions fought on ([Wikipedia: Legiobanka](https://en.wikipedia.org/wiki/Legiobanka)); above them runs Otto Gutfreund's sandstone relief frieze on the second-floor parapet (same sources), showing the legionaries' return ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions)). Round 1 read the pragitecture page as four large reliefs; archiweb and Wikipedia show four figures on the entrance pillars. Keep these military subjects generic in art.
+- **Roof and door sculpture.** At the Adria's Jungmannova entrance stand Karel Dvořák's allegories of a sailor with a ship and a peasant woman reaper; over the café terrace stands Štursa's metal group *Adria – Seafaring*, "over three tonnes" ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)).
+- **Adria's skylit passage.** The Adria's passage from Jungmannova to Národní has a skylit hall open to a glazed circular gallery, a mosaic floor of insured mishaps such as a burning house, and a zodiac clock (same source).
+
+**Street furniture:** a Rondocubist wooden tobacco and newspaper kiosk of the First Republic in Vrchlického sady, at the corner of Bolzanova and Opletalova ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+
+## 7. Typical proportions
+
+- **Legiobanka's storeys and bays.** Five storeys and an attic ([archiweb](https://www.archiweb.cz/en/b/legiobanka)) over five bays ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions)); the bay width is not documented.
+- **Adria Palace.** *Šestipatrová* ([Novinky](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)), which in the Czech count may mean six floors above the ground floor; either way it is taller than the four floors above the ground floor that Prague's 1886 code allowed for houses (CZ-4, field 7) (reading of the sources).
+- **Crematorium's two storeys.** Two storeys and a 24-step stair ([Novinky: crematorium](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)).
+- **Not documented.** Bay widths, storey heights and tower heights.
+
+**Kit fit:** a five-bay bank block of five kit storeys plus an attic piece; with no measured storey or bay, borrow CZ-4's taller Prague storey set of about 400–450 cm (estimate) and check the bay on Na Poříčí; add a crenellated tower crown for the Adria.
+
+## 8. Damaged and ruined look
+
+- **Concrete behind stone.** Legiobanka was built by F. Troníček with the Nekvasil concrete company ([archiweb](https://www.archiweb.cz/en/b/legiobanka)); the researcher's reading: stone cladding and relief panels would split off a concrete or brick core.
+- **No war damage.** No damage of 1939–45 is documented for these buildings.
+- **Later changes.** Legiobanka became a state bank after 1948; its reconstruction of 1992–94 demolished courtyard additions, added a six-storey office block and rebuilt the theatre as Archa, restoring the original ornaments, railings, grilles, doors and floors (archiweb). The Adria was adapted for theatre use in 1958–59 ([archiweb: Adria](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta)), and the crematorium gained an annex with new furnaces in the 1990s ([Novinky: crematorium](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)).
+
+## 9. Weathering and vegetation
+
+- **Not documented online.** The researcher's estimate: soot would grey the white stone first and flatten the red and white contrast.
+
+## 10. Architects and builders
+
+- **Josef Gočár.** Legiobanka, 1921–23, and the Anglobanka ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Pavel Janák.** The Adria's Rondocubist façade on Josef Zasche's design ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487); [archiweb: Adria](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta)); the Pardubice crematorium with František Kysela, and a villa in Hodkovičky ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Other architects.** Machoň, Alois Dryák (Radiopalác), Šilinger (Bratislava), Krupka, and Dušan Jurkovič with his Legiodomy (same source); Jurkovič's earlier folk Secession is the shared entry CZSK-1.
+- **Sculptors and glass.** Jan Štursa, Otto Gutfreund, Karel Dvořák, Anýž and Bohumil Kafka ([archiweb: Adria](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta)); Kysela's stained glass over the Legiobanka hall ([archiweb: Legiobanka](https://www.archiweb.cz/en/b/legiobanka)).
+
+## 11. Real examples
+
+- **Legiobanka (Bank of the Czechoslovak Legions), Na Poříčí 1046/24, Prague (Bohemia)**. Gočár's bank of 1921–23, five bays of arcs and cylinders in red and white stone with Štursa's figures and Gutfreund's frieze ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions); [archiweb](https://www.archiweb.cz/en/b/legiobanka)); standing, reconstructed in 1992–94 and now part of the Archa Palace ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+  - Maps: [Google Maps: Legiobanka, Na Poříčí 24, Praha](https://www.google.com/maps/search/?api=1&query=Legiobanka,+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+24,+Praha)
+  - Commons: [Commons: Bank of the Czechoslovak Legions, Prague](https://commons.wikimedia.org/wiki/Category:Bank_of_the_Czechoslovak_Legions,_Prague) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Rondocubism Legiobanka Na Poříčí Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Legiobanka+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+Prague)
+- **Palác Adria (Adria Palace), Jungmannova 31 at Národní třída, Prague (Bohemia)**. Zasche and Janák's insurance palace of 1922–25, with battlemented towers and Štursa's metal group ([archiweb](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta); [Novinky](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); standing, adapted for a theatre in 1958–59.
+  - Maps: [Google Maps: Palác Adria, Jungmannova 31, Praha](https://www.google.com/maps/search/?api=1&query=Pal%C3%A1c+Adria,+Jungmannova+31,+Praha)
+  - Commons: [Commons: Palác Adria](https://commons.wikimedia.org/wiki/Category:Pal%C3%A1c_Adria) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Rondocubism Adria Palace Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Adria+Palace+Prague)
+- **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+  - Maps: [Google Maps: Radiopalác, Vinohradská 40, Praha](https://www.google.com/maps/search/?api=1&query=Radiopal%C3%A1c,+Vinohradsk%C3%A1+40,+Praha)
+  - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Rondocubism Radiopalác Vinohradská Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Radiopal%C3%A1c+Vinohradsk%C3%A1+Prague)
+- **Crematorium, Pardubice (Bohemia)**. Janák's crematorium of 1921–23, the first in the Czech lands, a "Slavic cottage" with a gable and a round window over a 24-step stair ([Wikipedia](https://en.wikipedia.org/wiki/Pardubice_Crematorium); [Novinky](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)); standing, a national cultural monument since 2010.
+  - Maps: [Google Maps: Krematorium Pardubice, Pardubice](https://www.google.com/maps/search/?api=1&query=Krematorium+Pardubice,+Pardubice)
+  - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Rondocubism crematorium Pardubice](https://www.google.com/search?tbm=isch&q=Rondocubism+crematorium+Pardubice)
+
+## 12. Nano Banana 3 prompt
+
+> Na Poříčí street in Prague's New Town, with the Legiobanka bank, as it stood in the late 1930s, before wartime damage. Draw a five-storey bank block with an attic, five bays wide and set back to widen the pavement, its flat front built up of heavy arcs and cylindrical pilasters in red and white stone under a plain roofline. Run a sandstone relief frieze of generic figures along the second-floor parapet, and set four generic sculpted figures on the entrance pillars, with no badges or emblems. Add a small wooden Rondocubist newspaper kiosk, a gas lamp and a pink and blue mosaic pavement. Leave out the 1990s office additions, modern signs and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [archiweb: Legiobanka](https://www.archiweb.cz/en/b/legiobanka): storeys, wings, banking hall, Štursa's figures, Gutfreund's sandstone frieze, builders, the 1937–38 neighbour, the 1992–94 reconstruction.
+- [pragitecture: Na Poříčí 1046/24, Bank of Legions](https://pragitecture.eu/na-porici-104624-bank-of-legions): five bays, arcs, cylindrical pilasters, red and white stone, the frieze's subject.
+- [Wikipedia: Legiobanka](https://en.wikipedia.org/wiki/Legiobanka): design and opening dates, the four figures, the neighbouring building.
+- [Wikipedia: Rondocubism](https://en.wikipedia.org/wiki/Rondocubism): period, places, round forms and colour, building types, architects.
+- [Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487): storeys, plan, battlemented towers, sculpture, passage, Janák's façade.
+- [archiweb: Adria Palace](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta): address, dates, architects, sculptors, the 1958–59 adaptation.
+- [Novinky: the Pardubice crematorium at 100](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900): competition and dates, gable, round window, stair, starred vault, later annex.
+- [Wikipedia: Pardubice Crematorium](https://en.wikipedia.org/wiki/Pardubice_Crematorium): 1921–23, the first Czech crematorium, the 2010 listing.
+- [prague.eu: Prague's Cubist architecture is like no other in the world](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world): Adria and Radiopalác forms, Legiobanka today, the Rondocubist kiosk.
+
+## 14. Confidence
+
+**Confidence: Medium.** The forms, dates, builders and sculpture of three key buildings are sourced; stone types, bay widths, storey heights and outside colours beyond Legiobanka are not.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **CZ-6 stone and colours:** Legiobanka's red and white stone types and bay width; the Adria Palace's cladding stone, colours and tower heights; the Pardubice crematorium's outside colours and dimensions. Look at Hnídková, "Rondocubism versus National Style", RIHA Journal 0011 (blocked to the research tool; try a browser), and archiweb's news on the crematorium's repairs and the Charles University thesis on it (both seen, not opened).
+- **War damage of 1945:** what the raid of 14 February 1945 and the May uprising did to the buildings of CZ-2, CZ-4, CZ-5 and CZ-6 beyond those named in the entries, and the day of the Old Town Hall fire. Look at the Prague City Archives and dated photographs.
+
+More gaps that apply here: [Not documented online › Czechia](../13_not-documented-online.md#czechia).

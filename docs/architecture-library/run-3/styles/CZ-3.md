@@ -1,0 +1,125 @@
+[Architecture library](../../README.md) › [Run 3](../README.md) › [Czechia](../03_czechia.md) › CZ-3
+
+# CZ-3 · South Bohemian folk Baroque farmstead (*jihočeské selské baroko*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Regional or vernacular | Czechia | Medium | No |
+
+Data: the `CZ-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+
+**Category:** Regional or vernacular
+**At a glance:** Low single-storey farmhouses and taller granaries stand gable-end to a long village green, each farm showing the green two scrolled and painted stucco show gables joined by a wall with a big gate.
+
+## 1. Name and local term
+
+South Bohemian folk Baroque. Czech *selské baroko* ("peasant Baroque"), also *lidové baroko* ("folk Baroque"): a 19th-century folk building style that borrows Baroque and Classicist ornament but counts as a style of its own ([Wikipedia (cs): Selské baroko](https://cs.wikipedia.org/wiki/Selské_baroko)); the gables of the mason Jakub Bursa are called *bursovky* ([archiweb: Jakub Bursa](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)). Style, not building type: the same show gable fronts farmhouses, granaries, gates, chapels, a forge and an inn (archiweb; [NPÚ České Budějovice](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)).
+
+## 2. Regions and period
+
+- **Main areas.** Mainly the Soběslav and Zbudov Blata and the Písek, Vodňany and Třeboň areas, with village heritage reserves at Holašovice, Malé Chrášťany, Mazelov, Plástovice, Vodice u Lhenic and Záboří ([Wikipedia (cs)](https://cs.wikipedia.org/wiki/Selské_baroko)).
+- **Period and peak.** Oldest examples of the 1820s, peak about the 1860s (same source); Bursa stopped making gables about 1862 ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)); Holašovice's dated gables are of 1857, 1861 and 1863 ([ICOMOS: Holašovice](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)).
+- **People in the 1930s.** Holašovice was German-speaking from 1530, settled from Bavaria and Austria; in 1914 all its 163 inhabitants spoke German, and most were expelled after 1946 ([Wikipedia (de): Holašovice](https://de.wikipedia.org/wiki/Holašovice)). Reading of the source: the early-1940s village was lived in and whole.
+
+## 3. Building types
+
+- **Farmhouse plan.** One storey and an attic: two rooms, a hall divided by the attic stair, and a "black kitchen" ([ICOMOS: Holašovice](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)).
+- **Granary, cow-house, barn.** A granary with an attic larder (No. 3); a long cow-house with two vaulted rooms, its wing dated 1861, and a stone barn of the late 19th century that replaced a timber one (No. 8) (same source).
+- **Retirement cottage.** The *výměnek*, at Plástovice ([Kudy z nudy: Plástovice](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
+- **Village chapel.** Holašovice's has a "tall, bell-shaped facade", a gable roof hipped at one end and a lantern turret on four pillars holding a bell ([UNESCO: Holašovice](https://whc.unesco.org/en/list/861)).
+- **Village smithy.** Single storey under a saddle roof, moved to the middle of the green in 1885, its arched opening now closed ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)).
+
+## 4. Silhouette and roof
+
+- **Farms round a green.** Holašovice has about 120 buildings round an "elongated village square", 23 of its farmsteads protected monuments ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the green holds a chapel, a cross, a forge and a small fish-pond, nearly every farm is U-shaped round a yard, and the gables face the green ([UNESCO](https://whc.unesco.org/en/list/861)). Round 1 set UNESCO's 23 farmsteads against German Wikipedia's 17 ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)); ICOMOS's 23 protected farmsteads among about 120 buildings settles it.
+- **Two gables and a gate.** No. 3 is "a three-sided group with a double-gabled front", with a large entrance gate and a smaller gate in the wall, and No. 15 has an arched entrance gate (ICOMOS); reading of the source: a farm's street front is two gable ends, the low house and the taller granary or stable wing, joined by a gate wall. A renovated farmstead at Soběslav closes its court with a front wall and "a large wooden gate" ([Dům a byt: Soběslav farmstead](https://www.dumabyt.cz/rubriky/rekonstrukce/rekonstrukce-jihoceskeho-statku-z-19-stoleti_28014.html)).
+- **Saddle roofs, thatch.** Saddle roofs over the attic (Dům a byt); thatch (*doškami*) on houses and farm buildings at Plástovice ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)); neither the ICOMOS evaluation nor UNESCO's dossier page names a covering or a pitch for Holašovice ([UNESCO document 154465](https://whc.unesco.org/document/154465)).
+
+## 5. Facade
+
+- **Masonry houses.** By the cadastre of 1827 Holašovice's farmsteads were masonry, "not timber-framed, except for the barns" ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); at Plástovice the buildings were mostly wooden before the stone gables came ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)), and in the Prachatice foothills masonry gradually replaced wood ([NPÚ](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)).
+- **Dated gables.** At No. 3 both gables have "Baroque voluted curves and stucco pilaster strips", the granary's dated 1857 and the farmhouse's 1863 (ICOMOS).
+- **Varied gable colours.** The gables and stucco "usually show the year the house was founded plus decorative elements, all painted in varied colours" ([UNESCO](https://whc.unesco.org/en/list/861)); Vodice and Třešňový Újezdec have "colourful façades" (*pestrobarevné fasády*) (NPÚ).
+- **Plain variant.** No. 15's Baroque gables were replaced by plainer triangular ones in an undated alteration (ICOMOS).
+
+**Palette:** "varied colours" on gables and stucco, with no paint named ([UNESCO](https://whc.unesco.org/en/list/861); [NPÚ](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)); yellow on one farmstead, a 2020 renovation ([Dům a byt](https://www.dumabyt.cz/rubriky/rekonstrukce/rekonstrukce-jihoceskeho-statku-z-19-stoleti_28014.html)); the named colours of the 1930s are not documented (reading of the sources).
+
+## 6. Signature details
+
+- **Show gable (*štít*).** Volutes, semicircular tops on pilasters, bulbous columns, shell crowns, figurative and ornamental stucco reliefs, trees with cones and inscriptions, with windows the translated source calls "bass-like" ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)); the volute is an Archimedean spiral, and the style ignores classical rules of support and load ([Wikipedia (cs)](https://cs.wikipedia.org/wiki/Selské_baroko)).
+- **Date and name panels.** The founding year on the gable ([UNESCO](https://whc.unesco.org/en/list/861)); Bursa wrote his own and the farmer's names and religious motifs ([NPÚ](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)), with misspelt sayings such as "Today, it is served for money, tomorrow for free" (archiweb).
+- **Gate (*brána*).** Bursa's decorated gate at Předslavice (NPÚ), with "gable extensions above the entrances" (archiweb).
+- **Borrowed grandeur.** Ornament copied from manor buildings in Bohemia and Austria (UNESCO), as a show of wealth (NPÚ).
+
+**Street furniture:** the green itself, with its chapel, cross, forge and small fish-pond ([UNESCO](https://whc.unesco.org/en/list/861)); fences, lamps and paving are not documented online.
+
+## 7. Typical proportions
+
+- **Storey count.** The farmhouse has one storey and an attic, the granary two storeys (No. 3) or three (No. 8) ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the Soběslav farmstead is *jednopodlažní* (single-storey) with a saddle roof and attic ([Dům a byt](https://www.dumabyt.cz/rubriky/rekonstrukce/rekonstrukce-jihoceskeho-statku-z-19-stoleti_28014.html)).
+- **Not documented.** Gable width and height, gate span, wall thickness, room heights and roof pitch.
+
+**Kit fit:** the farmhouse is one storey under its gable, which should fit one 350 cm storey, though no height was measured; granary wings take two or three kit storeys; a house of two rooms, hall and kitchen runs about three or four 400 cm bays back from the gable (estimate from the plan); one 400 cm bay is probably too narrow for a gable end (estimate), so measure a gable on the green at Holašovice or Plástovice.
+
+## 8. Damaged and ruined look
+
+- **Granary conversions.** Some granaries and barns became retirement dwellings "before and after WWII", with "substantial reconstruction" ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); reading of the source: the early-1940s village had a few converted granaries, but its main gables stood.
+- **Post-war decay.** After 1946 farms stood empty and the village "increasingly fell into ruin"; it was restored after 1990, with the forge rebuilt ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)).
+- **Stone behind stucco.** Stone gables on once-wooden houses (field 5); reading of the sources: damage shows rubble stone and brick behind the stucco, and timber roof frames behind the gable.
+- **No war damage.** No damage of 1939–45 is documented.
+
+## 9. Weathering and vegetation
+
+- **Not documented online.** The researcher's estimate: colour-wash flaking off the stucco, and damp at the plinth near the village pond.
+
+## 10. Architects and builders
+
+- **Jakub Bursa (1813–1884).** Master mason and stuccoist of Vlachovo Březí, with gables at Libotyně, Dolní Nakvasovice, Předslavice, Jiřetice, Miloňovice and Bušanovice ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka); [NPÚ](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)).
+- **Local master masons.** Plástovice's gables, by unnamed local masons ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
+- **Alois Terš (1910–1987).** Documented many of the buildings ([Wikipedia (cs)](https://cs.wikipedia.org/wiki/Selské_baroko)).
+
+## 11. Real examples
+
+- **Farmstead No. 3, Holašovice (South Bohemia)**. The type case: a double-gabled front with a big and a small gate, the granary gable dated 1857 and the farmhouse gable 1863 ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the village was restored after 1990, so some fabric is renewed ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)).
+  - Maps: [Google Maps: Holašovice 3, Holašovice](https://www.google.com/maps/search/?api=1&query=Hola%C5%A1ovice+3,+Hola%C5%A1ovice)
+  - Commons: [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: selské baroko Holašovice farmstead gable](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Hola%C5%A1ovice+farmstead+gable)
+- **Plástovice (South Bohemia)**. A village of stone, richly decorated and painted gables on once-wooden, thatched farms, a heritage reserve since 1995 ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
+  - Maps: [Google Maps: Plástovice, České Budějovice District](https://www.google.com/maps/search/?api=1&query=Pl%C3%A1stovice,+%C4%8Cesk%C3%A9+Bud%C4%9Bjovice+District)
+  - Commons: [Commons: Plástovice](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice) (category found by title search; pick photographs from before 1945) · [Commons: Plástovice čp. 14](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice_%C4%8Dp._14) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: selské baroko Plástovice gables](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Pl%C3%A1stovice+gables)
+- **Dolní Nakvasovice (Prachatice District)**. Bursa's most mature gables, with paintings, sayings and stucco reliefs ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)).
+  - Maps: [Google Maps: Dolní Nakvasovice, Prachatice District](https://www.google.com/maps/search/?api=1&query=Doln%C3%AD+Nakvasovice,+Prachatice+District)
+  - Commons: [Commons: Dolní Nakvasovice](https://commons.wikimedia.org/wiki/Category:Doln%C3%AD_Nakvasovice) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: selské baroko Bursa gable Dolní Nakvasovice](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Bursa+gable+Doln%C3%AD+Nakvasovice)
+- **Předslavice (Strakonice District)**. Bursa's decorated farm gate, today the entrance to the museum of rural life ([NPÚ](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)).
+  - Maps: [Google Maps: Předslavice, Strakonice District](https://www.google.com/maps/search/?api=1&query=P%C5%99edslavice,+Strakonice+District)
+  - Commons: [Commons: Předslavice](https://commons.wikimedia.org/wiki/Category:P%C5%99edslavice) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: selské baroko Bursa gate Předslavice](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Bursa+gate+P%C5%99edslavice)
+
+## 12. Nano Banana 3 prompt
+
+> The long village green of Holašovice in South Bohemia, as it stood in the late 1930s, before wartime damage. Draw farmsteads turned gable-end to the green, each a low single-storey farmhouse and a taller granary, their two stucco show gables joined by a wall with a large arched wooden gate and a small door. Make each gable a Baroque front of scrolled volutes, pilaster strips, a semicircular top with a shell, stucco reliefs and a painted date panel such as 1857, colour-washed in varied colours, under saddle roofs. On the green put a chapel with a bell-shaped front and a lantern turret on four pillars, a wayside cross, a single-storey forge with an arched opening and a small fish-pond. Leave out post-war repaints, tractors and satellite dishes. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [ICOMOS: Holašovice, advisory body evaluation](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf): about 120 buildings and 23 protected farmsteads, farmsteads 3, 8 and 15, dated gables, the smithy, masonry by 1827, wartime conversions.
+- [UNESCO: Holašovice Historical Village](https://whc.unesco.org/en/list/861): the green, U-shaped farms, gables to the green in varied colours, chapel and forge, borrowed manor ornament.
+- [UNESCO: Holašovice document 154465](https://whc.unesco.org/document/154465): no covering or pitch recorded.
+- [NPÚ České Budějovice: lidová architektura](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF): Bursa's gables and gate at Předslavice, colourful façades, masonry replacing wood.
+- [archiweb: Jakub Bursa](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka): Bursa's life, works and gable vocabulary.
+- [Wikipedia (cs): Selské baroko](https://cs.wikipedia.org/wiki/Selské_baroko): the definition, area, period, reserves and Alois Terš.
+- [Wikipedia (de): Holašovice](https://de.wikipedia.org/wiki/Holašovice): the German-speaking village, its expulsion, decay and restoration.
+- [Kudy z nudy: Plástovice](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels): stone painted gables on wooden, thatched farms, local masons, the 1995 reserve.
+- [Dům a byt: renovated South Bohemian farmstead](https://www.dumabyt.cz/rubriky/rekonstrukce/rekonstrukce-jihoceskeho-statku-z-19-stoleti_28014.html): single storey, saddle roof, gate wall, yellow front (one building).
+
+## 14. Confidence
+
+**Confidence: Medium.** The village form, the farmstead plan, the gable vocabulary, the dates and the builders are well sourced; gable sizes, roof pitch and 1940s covering, wall thickness and named colours are not.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **CZ-3 farmsteads:** gable width and height, gate span, wall thickness, roof pitch, the roof covering of the 1930s and 1940s (thatch or tile) and named gable colours. Look at the full Holašovice nomination dossier, the NPÚ office in České Budějovice, Kamila Eliášová's thesis on a *selské baroko* farmstead, the book chapter "Selské baroko ve světle stavebních plánů" (building plans should carry dimensions), Alois Terš's documentation and the museum at Předslavice; or measure on the green at Holašovice or Plástovice.
+
+More gaps that apply here: [Not documented online › Czechia](../13_not-documented-online.md#czechia).

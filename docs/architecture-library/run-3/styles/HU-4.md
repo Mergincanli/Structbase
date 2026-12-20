@@ -1,0 +1,129 @@
+[Architecture library](../../README.md) › [Run 3](../README.md) › [Hungary](../05_hungary.md) › HU-4
+
+# HU-4 · Transylvanian National Romanticism of Kós and Zrumeczky: the Budapest Zoo and the Wekerle estate (*Wekerletelep*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Expressive 1870–1939 | Hungary | Medium | No |
+
+Data: the `HU-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+
+**Category:** Expressive 1870–1939
+**At a glance:** High roofs and high gables over rustic stone plinths, carved timber balconies and beam ends, a four-turreted timber tower borrowed from Transylvanian village churches, and gate arches that carry houses over the street round a radial garden-city square.
+
+## 1. Name and local term
+
+The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrumeczky. No Hungarian name for the style was found on any page opened: the City Archives say the Zoo buildings "draw primarily on Székely vernacular architecture" ([Kós archive: Zoo](https://kos.bparchiv.hu/en/node/15)) and that the Bird House tower recalls "the Reformed churches of Kalotaszeg" ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)); the Wekerle estate (*Wekerletelep*) followed the "Transylvanian style" ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)). Style, not building type: the same roofs, stone plinths, timber and gate arches dress zoo pavilions, garden-city houses, flats over shops, schools and gates. Its cousins in earlier runs, Run 1's Danish National Romanticism (DK-6) and Run 2's Heimatschutz (DE-6) and Swiss Heimatstil (CH-6), draw on Nordic brick or Alpine houses, not on Székely and Kalotaszeg forms.
+
+## 2. Regions and period
+
+- **Budapest Zoo.** Rebuilt 1907–1912 ([Kós archive: Zoo](https://kos.bparchiv.hu/en/node/15)); the Bird House built 1909–1910 ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)), the Bison House 1909–1910 ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens)), the castle ruin 1909–1912 ([Kós archive: Castle ruins](https://kos.bparchiv.hu/en/topics/castle-ruins-budapest-municipal-zoological-and-botanical-gardens)).
+- **Wekerle estate: dates differ.** Begun in 1908 and abandoned in 1925 ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)), "1908–1925" ([welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)), or housing built from 1909 to 1926 ([Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65)). The central square was built 1912–1914, with a second phase in 1926 ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+- **Not yet Budapest.** The estate lay in the town of Kispest, which joined Budapest only in 1950, and its square was Fő tér from 1910 to 1946 ([welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)): in a 1940s scene it is a suburb's main square.
+- **Source region.** Transylvania, now in Romania, outside every run; Kós's Székely National Museum at Sepsiszentgyörgy (Sfântu Gheorghe) is listed among his related works ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+
+## 3. Building types
+
+- **Zoo pavilions.** Bird, bison and buffalo, ostrich, monkey, giraffe and other houses, a dairy canteen and an artificial castle ruin ([Kós archive: Zoo](https://kos.bparchiv.hu/en/node/15)).
+- **Garden-city houses.** One-storey houses of two to four flats on the small streets, two-storey houses of six to twelve flats on the wider ones, villas for headmasters and doctors, schools and kindergartens (1911–1914) and police barracks (1912) ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)); "semi-detached bungalows" in groups of two and, more often, four ([Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22)).
+- **Square houses with shops.** Taller buildings on the main square ([Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22)), one with a shop behind a stone door surround ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+
+## 4. Silhouette and roof
+
+- **High roofs.** "High roofs and generous wooden structures, such as staircases" ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)); high gables on the western front of Kós's square houses ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+- **Houses over the street.** Buildings 2 and 3 are joined by a bridge under a gable roof, a gate-like arch spans Hungária Road, and buildings 10–11 arch over another street ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+- **Four-turreted tower.** The Bird House's timber tower, whose double structure lights the entrance hall from above, rises over open steel cages: "the four-turreted tower recalls the characteristic solution of the Reformed churches of Kalotaszeg" ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
+- **Log and shingle.** The Bison House is "characterised by extensive use of natural stone, timber logs and shingles" ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens)).
+- **Radial plan.** A round square with a park and a small knoll and "spider web" streets ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)), eight roads leading into it ([welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)), after "the arrangement of medieval Transylvanian cities" ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+- **Not documented online.** The Wekerle roof covering, pitches and colours.
+
+## 5. Facade
+
+- **Stone and timber.** Kós's square houses stand on a rustic stone base along the whole front, with stone-clad triangular pediments over the side gateways, a closed balcony of carved timber on building 2 and a projecting wooden balcony on building 3 ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)); "expressive and elegant wooden ornamentation" ([Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65)).
+- **Storeys.** One or two ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)).
+- **Not documented online.** Wall finish (render or brick), colours, window and door sizes.
+
+**Palette:** not documented online beyond materials: rustic stone, timber logs and shingles ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens)); the Bird House's beam ends were painted, colours not given ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
+
+## 6. Signature details
+
+- **Carved timber.** Carved and painted rafter and beam ends, black-painted ornamental steel plates at the beam joints (now lost), hand-made door handles and hinges, bird carvings, mosaic inlays and stained glass ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
+- **Gates.** Kós's east main gate and Zrumeczky's west gate to the square ([welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)), the eastern one of wood ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)).
+- **Ironwork.** Wrought-iron railings to Kós's designs on the staircases and gallery corridors ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+- **Folly.** The Zoo's artificial castle ruin stands on an artificial hill that "blocked the railway from sight" ([Kós archive: Castle ruins](https://kos.bparchiv.hu/en/topics/castle-ruins-budapest-municipal-zoological-and-botanical-gardens)).
+
+**Street furniture:** shop signs that "harmonize with the architecture" and "stately trees" round the square ([Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65)); about 50,000 trees planted, plus four fruit trees per flat ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)).
+
+## 7. Typical proportions
+
+- **Estate.** 1,007 houses with 4,412 flats ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)), for more than 20,000 people ([Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65)).
+- **Designs and plots.** 48 standard designs on plots of 70–80 square fathoms (*négyszögöl*) ([Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22)); estimate: 252–288 m² (1 négyszögöl = 3.597 m²), per building or per flat unclear.
+- **Not documented online.** Storey heights, bay widths, roof pitches and window sizes.
+
+**Kit fit:** No storey height is documented online; for one- and two-storey houses keep the 350 cm storey and 400 cm bay until measured on the estate. New pieces: a rustic stone plinth strip, a tall roof with a high gable, a carved timber balcony, a gate-arch bridge spanning a street, a four-turreted timber tower, and a log-and-shingle pavilion on a stone footing; two- and four-house groups for the bungalow streets.
+
+## 8. Damaged and ruined look
+
+- **The Zoo, 1944–45.** Bombs from September 1944; on 10–13 January 1945 the front line ran through the Zoo, blowing in the Palm House roof, breaking the Monkey House roof, damaging the Tiger House walls and **burning the Bison House**; the Zoo reopened on 1 May 1945 ([welovebudapest: the Zoo in the war](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/)).
+- **Rebuilt, not original.** The Bison House was demolished after the war and "reconstructed in 2010, using the original designs" ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens)); other pavilions were rebuilt in the 1990s from preserved plans ([Kós archive: Zoo](https://kos.bparchiv.hu/en/node/15)); the Bird House has "partially destroyed segmented beams" (undated), and its cages, "originally enclosed only with wire mesh", were walled in during the 1980s ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
+- **Wekerle.** War damage not documented; later "reconstruction jobs, built-in attics, extensions and outbuildings" disfigure it ([Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22)), the square's attics converted in the early 1990s ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and)).
+- **Ruin kit (estimate).** Charred log walls on stone footings with the shingles burnt off; timber towers and balconies fallen; carved beam ends charred; stone plinths standing; open steel cages twisted.
+
+## 9. Weathering and vegetation
+
+- **Not documented online.** Estimate: trees planted from 1908 would be 15 to 30 years old by the late 1930s and frame the houses; weathered timber and shingles to be checked on dated photographs.
+
+## 10. Architects and builders
+
+- **Károly Kós.** Led the Wekerle building from 1908 to 1913, followed by Zoltán Tornallyay ([welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)); designed the square, winning it with a sketch "chalked on a slate" ([Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22)).
+- **Dezső Zrumeczky.** Co-planner of the Zoo buildings ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)) and of the Bison House with Gyula Végh and Kornél Neuschloss ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens)).
+- **Wekerle architects.** Lajos Schodits, Béla Eberling, Gyula Wälder and Dénes Györgyi on the square, from an idea of József Fleischl ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)); Antal Palóczi's plan made symmetrical by Ottmár Győry's office ([Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22)); the church by Béla Heintz ([welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)).
+
+## 11. Real examples
+
+- **Bird House (Madárház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. The type piece for the tower and the timber, by Kós with Zrumeczky, 1909–1910; renovated with alterations in the 1980s, in 1999 and in 2010–2011 ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
+  - Maps: [Google Maps: Madárház, Budapest Zoo, Állatkerti körút, Budapest](https://www.google.com/maps/search/?api=1&query=Mad%C3%A1rh%C3%A1z,+Budapest+Zoo,+%C3%81llatkerti+k%C3%B6r%C3%BAt,+Budapest)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Kós Károly Madárház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+Mad%C3%A1rh%C3%A1z+Budapest+Zoo)
+- **Bison House (Bölényház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. Stone, logs and shingles, 1909–1910; burnt in January 1945, demolished, and rebuilt in 2010 from the original designs ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens); [welovebudapest: the Zoo in the war](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/)): today's building is a copy.
+  - Maps: [Google Maps: Bölényház, Budapest Zoo, Budapest](https://www.google.com/maps/search/?api=1&query=B%C3%B6l%C3%A9nyh%C3%A1z,+Budapest+Zoo,+Budapest)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Kós Károly Bölényház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+B%C3%B6l%C3%A9nyh%C3%A1z+Budapest+Zoo)
+- **Kós Károly tér (Fő tér until 1946), Wekerletelep, Kispest (Budapest, Hungary)**. Kós's square houses of 1912–1914 with the bridge, the gate arch over Hungária Road and the two gates; attics converted in the 1990s ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and); [welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)).
+  - Maps: [Google Maps: Kós Károly tér, Budapest](https://www.google.com/maps/search/?api=1&query=K%C3%B3s+K%C3%A1roly+t%C3%A9r,+Budapest)
+  - Commons: [Commons: Kós Károly tér (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r_%28Budapest%29) · [Commons: Kós Károly tér, 7 (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r,_7_%28Budapest%29) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Wekerletelep Kós Károly tér kapu](https://www.google.com/search?tbm=isch&q=Wekerletelep+K%C3%B3s+K%C3%A1roly+t%C3%A9r+kapu)
+- **Wekerle streets between Nagykőrösi út, Határ út, Ady Endre út and Bercsényi utca, Kispest (Budapest, Hungary)**. The one- and two-storey houses of 1908–1925 ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)).
+  - Maps: [Google Maps: Wekerletelep, Budapest](https://www.google.com/maps/search/?api=1&query=Wekerletelep,+Budapest)
+  - Commons: [Commons: Wekerletelep](https://commons.wikimedia.org/wiki/Category:Wekerletelep) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Wekerletelep houses Kispest](https://www.google.com/search?tbm=isch&q=Wekerletelep+houses+Kispest)
+
+## 12. Nano Banana 3 prompt
+
+> The round main square of the Wekerle estate in Kispest, then called Fő tér, on the edge of Budapest, as it stood in the late 1930s, before wartime damage. Draw: two-storey houses with high roofs and high gables round a circular park with a small knoll and trees; a rustic stone base along the fronts; stone-clad triangular pediments over the side gateways; a closed balcony of carved timber on one house, a projecting wooden balcony on the next; two houses joined by a bridge under a gable roof; a gate-like arch carrying a house over a street; carved timber ornament; wrought-iron railings; a shop door in a stone surround; radial streets of one-storey twin houses leading away. Leave out converted attic windows, modern extensions and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Budapest City Archives, Kós Károly virtual archive: Wekerle central square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and): square houses, stone base, gables, balconies, bridge, arches, railings, shop, dates, 1990s attics.
+- [Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16): tower, timber details, alterations.
+- [Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens): materials, architects, demolition, 2010 rebuild.
+- [Kós archive: Zoo](https://kos.bparchiv.hu/en/node/15) and [Castle ruins](https://kos.bparchiv.hu/en/topics/castle-ruins-budapest-municipal-zoological-and-botanical-gardens): Zoo dates, pavilions, Székely sources, 1990s rebuilds, castle folly.
+- [Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep): dates, house types, high roofs, radial plan, numbers, trees, architects.
+- [welovebudapest 2023: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/): Kispest, Fő tér, gates, leaders of the works, church.
+- [welovebudapest 2024: the Zoo in the Second World War](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/): damage of September 1944 and January 1945.
+- [Our Budapest series: Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22): bungalow groups, plots, 48 designs, plan history, later disfigurement.
+- [Our Budapest series: Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65): wooden ornament, trees, shop signs, population.
+- [Wikimedia Commons: Károly Kós](https://commons.wikimedia.org/wiki/Category:K%C3%A1roly_K%C3%B3s): a further category to browse (title only).
+
+## 14. Confidence
+
+**Confidence: Medium.** Forms, motifs, dates, architects and the Zoo's war damage are documented by the City Archives' Kós archive, Wikipedia and two Our Budapest books; the Wekerle roof covering, wall finish, colours and every dimension are not documented online, and the best-known Zoo pavilion, the Bison House, is a 2010 copy.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **HU-4 Wekerle and Zoo:** roof covering (shingle or tile), wall finish, colours, window sizes, every dimension, the estate's war damage and the Bird House's fate in 1944–45. Look at Ferkai's *Housing Estates* (the pages after printed p. 21), Faurest's *Ten Spaces*, the Kispest design guide, the City Archives' book *Károly Kós: The Early Years* and the Hungarian pages of its Kós archive.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+
+More gaps that apply here: [Not documented online › Hungary](../13_not-documented-online.md#hungary).

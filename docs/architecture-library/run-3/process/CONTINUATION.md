@@ -1,0 +1,49 @@
+# Continuation after Run 3 (written 20 December 2026, about 03:30 UTC)
+
+## Where things stand
+- **Run 3 delivered** (20 Dec, about 03:40 UTC, 04:40 in Amsterdam). Claude Doc "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia": https://claude.ai/artifact/HwJj6kuRqMmjzj3bSEHkKj (doc id `89274e5b-6d5e-4985-a49c-7f63fb5ae7ba`; one tab, file `173a10d2-0da1`, body node `3116de39-1b26` imported from `run3_report.docx`; the birth title node `5d69a4ab-b551` is stored out of view). The import dropped one comment part, the empty one pandoc writes; headings, tables and links came through, down to the closing chapter.
+- Files in this folder: `run3_report.md` and `.docx` (121,421 words; 3,103 checked links in the report; `check_links.py` on the build found 3,449 URLs, none outside the opened logs and no Google link in the wrong form), `run3_styles.csv` (46 rows, 34 columns) and `run3_examples.csv` (173 rows), both with exactly Run 1's columns, `parts/` (00_method, 10–16 countries, 20–21 shared, 30 spotlights, 40 finish, `run3_digest.md`), `notes/` (nine round-1 files, nine round-2 `*_r2.md`, `commons_search_hits.md`, `commons_verified.md`, `prior_opened_links.md`), `tools/`, `run3_plan.md` (status log) and `run3_style_list.md` (the fixed list).
+- 46 entries: Poland 8, Czechia 6, Slovakia 4, Hungary 7, Slovenia 2, Croatia 3, Latvia 4, 8 shared (PLSK-1, CZSK-1 and 2, SKHU-1, HUHR-1, SIHR-1 to 3) and 4 spotlights (SP-1 Wrocław's Centennial Hall, SP-2 Prague's Industrial Palace before its 2008 fire, SP-3 Riga Central Market, SP-4 the Lemko wooden church). Categories: regional or vernacular 12, urban or civic 9, expressive 15, industrial 10. Confidence: High for CZSK-2, Low for SK-2, HU-5 and HR-2, Medium for the other 42.
+- Ten to build first: 1 CZSK-2 Baťa company town, 2 HU-1 Budapest gallery-courtyard apartment house, 3 CZ-4 Prague Art Nouveau, 4 LV-3 Riga Art Nouveau apartment house, 5 PL-8 Nikiszowiec miners' estate, 6 PL-6 Kraków's Young Poland and Talowski's clinker-brick houses, 7 HU-6 Budapest iron-and-steel hall behind a masonry front, 8 HUHR-1 MÁV state-railway station, 9 PL-7 Warsaw's interwar reduced classicism and Art Deco, 10 HR-3 Rijeka port warehouse.
+- Sources: 600 distinct opened pages, 518 of them cited, on 216 sites. Round 1: 143 searches and 346 fetches; round 2: 179 searches and 342 fetches; 76 pages are logged as failed or empty. Commons: a category title search only (next section): 172 categories found for PL to HR, 134 of them used, no single files. **Nobody has looked at any photograph yet.**
+- Published to the repo under `docs/architecture-library/run-3/` (see "Publishing" below).
+- **All four runs of the original plan are now delivered. Paused until Musti says what is next.**
+
+## Commons: unfinished, to do when the built-in browser is back
+The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 December, partway through the first of Run 2's two Commons steps, and was still offline when the run ended. So:
+1. Done: a category title search (Commons API, `list=search` in the category namespace, every word as an `intitle:` term) for PL, CZ, SK, HU, SI and HR: 172 hits in `notes/commons_verified.md`, each marked "file count not read", with "Do not use" and "Not found" lists.
+2. Not done: the same search for LV-1 to LV-4, the eight shared styles, the four spotlights and the names in the COMMONS CANDIDATES section of each `*_r2.md`. Their Commons lines read "none verified", with a search to make.
+3. Not done: file counts (`prop=categoryinfo`), parent categories and redirects for every hit, and the pre-1946 photo-date scan that Run 2 made with `run-2/tools/run2_commons_dates.py`.
+4. Then: rebuild `commons_verified.md` with `tools/run3_commons_build.py` (its DATA block is `code|title|what`), update the Commons lines of the chapters and examples (a writer pass or a script), rebuild with `run3_build.py`, run `check_links.py`, import the new .docx into the Doc (a new tab), republish, and change `commons_note`, `commons_note_none` and `photo_caveat` for Run 3 in `publish_library.py`.
+- How: the browser pane needs the Claude desktop app open on the MSI. Use same-origin `fetch` calls to the Commons API from a commons.wikimedia.org tab; set `window.setTimeout` to fire at once, and run the calls one at a time.
+
+## Decisions made in Run 3
+- Musti, 19 December 2026 (decision card, "Own entries, with pointers"): no Gdańsk–Riga shared style; PL-2 and LV-1 point to each other.
+- After round 2 (20 Dec, 01:36 UTC): CZ-7, the Czech sugar refinery, moved to the considered list, because its 1870–1914 brick look is documented only through the Slovak proxy Sládkovičovo. No LV-5: Riga's 1930s civic style reads as PL-7's kit in another stone. PL-1 and SK-1 are two archetypes that may share one crown kit piece. SK-2 stays at Low. HU-5, HU-7 and HR-3 stay. HUHR-1 carries two skins, rendered (Zagreb, Rijeka) and brick (Karlovac, Osijek).
+- Caps not filled where the looks are not distinct: Czechia 6, Hungary 7, Slovakia 4, Latvia 4, Croatia 3, Slovenia 2. No entry for PL–CZ, HU–SI or a second HU–HR style; the reasons are in the method chapter and `run3_style_list.md`.
+- No Run 3 entry covers a sawtooth factory or a green copper corner roof. The finish points to Run 1's NLDE-3, BE-8, FR-8 and DK-5 and Run 2's DE-5 for those, and labels the copper mansard a designer's choice.
+- The writers ran over their word targets (Poland 16,211 words, Czechia 14,264, Slovakia 9,355, Hungary 16,408, Slovenia 5,864, Croatia 7,592, Latvia 10,253, shared north 9,196, shared south 9,992, spotlights 4,563, finish 12,407), as in Runs 1 and 2, and that was accepted.
+- `run3_build.py` keeps the next pair's bold heading (such as "**Czechia and Slovakia**") out of the last entry's confidence cell. Run 1's and Run 2's published CSVs still carry it at the end of nine and five `f14_confidence` cells (for example Run 2's DEAT-4 ends with "**Germany and Switzerland**"). Fixing them means rebuilding those runs with the same change: ask Musti first.
+- `publish_library.py` now takes a Commons note per run (`commons_note`, `commons_note_none`, `photo_caveat`), so Run 3's entry pages, the browser's photo panel and the library README say that its categories were found by a title search only.
+
+## Flagged for Musti to look up
+- The report's last chapter, "Not documented online: things to research on the street yourself", has 135 bullet points in ten groups. The common gaps: measured storey heights (most entries keep 350 cm as a placeholder), roof pitches, bay widths, the colours buildings wore in the 1930s, and the wartime state of several examples.
+- Sources the research could not read or did not try, good for dated photographs and records: the Fortepan photo archive, the Polish National Digital Archive, polska-org.pl, fotopolska.eu, the Czech heritage catalogue (pamatkovykatalog.cz) and Latvia's heritage register (mantojums.lv, which returns only a script shell to the research tools).
+- Every Commons link is a category found by its title only. Check the pictures before using them as reference.
+
+## Tool notes from Run 3
+- The fetch tool could not open the Polish, Czech, Slovak, Hungarian and Slovene Wikipedias by direct URL (url_not_found); the Latvian one failed on its only try. The English Wikipedia opens only with the exact title. Also unreadable: mantojums.lv (JavaScript shell), the RIHA Journal and digi.ub.uni-heidelberg.de (bot check), digilib.phil.muni.cz (CAPTCHA), and one TU Wien thesis on Budapest courtyards (client_error twice).
+- Round sizes that fit the shared limits: nine researchers per round, with 17 to 24 searches and 32 to 44 fetches each in round 1 and 20 and 38 each in round 2.
+
+## Timings in Run 3 (UTC; Amsterdam is one hour later)
+19 Dec 23:45 Musti wrote "continue with run 3". 20 Dec: plan, brief and prompts 00:00; round 1 with nine researchers 00:01–00:30; list fixed 00:40; Commons title search about 00:40–00:49 (browser offline at 00:49); round-2 brief 00:55; round 2 with nine researchers 01:09–01:31; list updated 01:36; eight chapter writers 01:40–02:19; digest 02:20; finish writer 02:20–03:06; method chapter, build, link check and pandoc 03:12–03:14; Word import 03:20; publishing after that.
+
+## START HERE: after Run 3
+1. Read project memory (`structbase-library.md`) and this note. All four runs of the original plan (`docs/architecture-library/process/original-plan.md`) are delivered. The plan's next steps (curating the links, concept sheets for Musti's picks, kits by Astra) are Musti's own; this project is the Structbase library only.
+2. If Musti asks for the Commons follow-up, work through "Commons: unfinished" above.
+3. For anything else, such as a new run or corrections to earlier runs, ask Musti first.
+4. Working folder: `/mnt/project-files/structbase/`. If it is gone, rebuild it with `docs/architecture-library/process/restore_research.py`, which restores every `run-*` folder.
+
+## Publishing
+- Run 3's dict is in RUNS in `docs/architecture-library/process/publish_library.py`, and PLANNED is empty. To republish: `python3 docs/architecture-library/process/publish_library.py <repo> --research /mnt/project-files/structbase/research` until it ends with "no problems found", update the root README table by hand, and commit.
+- Run 3 was committed on this project's session branch `claude/project-thread-pcazxl`, opened as a draft pull request (link below once it exists), and then pushed to main as for Run 2. The pull request is opened under Musti's own GitHub account, so it is assigned to Musti instead of carrying a review request, which GitHub refuses.

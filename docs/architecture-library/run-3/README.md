@@ -1,0 +1,84 @@
+[Architecture library](../README.md) › Run 3
+
+# Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
+
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 46 styles and 173 example places.
+
+The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
+
+## What is in this folder
+
+- **Chapters**, one Markdown file each, numbered in report order (listed below).
+- **[run3_styles.csv](run3_styles.csv)**: one row per style, one column per field, with the Google Maps, Wikimedia Commons, Google Images and source links in columns of their own and the build-first prompts in the last columns.
+- **[run3_examples.csv](run3_examples.csv)**: one row per real example place, with its links.
+- **[styles/](styles/)**: one file per style, named by its code. Each holds the whole entry, its build-first prompts if it has them, and the gaps the research could not fill for it.
+- **[full-report/](full-report/)**: the whole report as one Markdown file and as a Word file.
+- **[research-notes/](research-notes/)**: the researchers' raw notes, each ending with its log of the pages actually opened.
+- **[process/](process/)**: the plan, briefs, prompts, build scripts, chapter drafts and continuation notes that produced this run.
+
+## Chapters
+
+1. [How to read this library](01_how-to-read-this-library.md)
+2. [Poland](02_poland.md)
+3. [Czechia](03_czechia.md)
+4. [Slovakia](04_slovakia.md)
+5. [Hungary](05_hungary.md)
+6. [Slovenia](06_slovenia.md)
+7. [Croatia](07_croatia.md)
+8. [Latvia](08_latvia.md)
+9. [Shared styles: Poland, Czechia, Slovakia and Hungary](09_shared-poland-czechia-slovakia-hungary.md)
+10. [Shared styles: Hungary, Croatia and Slovenia](10_shared-hungary-croatia-slovenia.md)
+11. [Local spotlights](11_local-spotlights.md)
+12. [Finish: from styles to kits](12_finish.md)
+13. [Not documented online: things to research on the street yourself](13_not-documented-online.md)
+
+## Entries
+
+| Code | Name | Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- | --- | --- |
+| [PL-1](styles/PL-1.md) | Polish Renaissance and Mannerist attic town house with market-square arcades (*attyka polska*, *podcienia*) | Urban or civic | Poland | Medium |  |
+| [PL-2](styles/PL-2.md) | Gdańsk (Danzig) gabled burgher house with front terraces (*dom gdański*, *przedproże*; German *Danziger Bürgerhaus*, *Beischlag*) | Urban or civic | Poland | Medium |  |
+| [PL-3](styles/PL-3.md) | Vistula delta arcaded house (*dom podcieniowy*; German *Vorlaubenhaus*) | Regional or vernacular | Poland | Medium |  |
+| [PL-4](styles/PL-4.md) | Polish manor house, with the interwar manor revival (*dwór*, *dworek*, *styl dworkowy*) | Regional or vernacular | Poland | Medium |  |
+| [PL-5](styles/PL-5.md) | Zakopane style (*styl zakopiański*) | Expressive 1870–1939 | Poland | Medium |  |
+| [PL-6](styles/PL-6.md) | Kraków's Young Poland Secession and Talowski's clinker-brick houses (*Młoda Polska*, *secesja krakowska*) | Expressive 1870–1939 | Poland | Medium | 6 |
+| [PL-7](styles/PL-7.md) | Warsaw's interwar reduced classicism and Art Deco, as before 1944 (*klasycyzm redukcyjny*) | Expressive 1870–1939 | Poland | Medium | 9 |
+| [PL-8](styles/PL-8.md) | Upper Silesian closed-quarter miners' estate: Nikiszowiec, with Giszowiec as its cottage variant (*familok*, *osiedle robotnicze*) | Industrial or infrastructure 1870–1939 | Poland | Medium | 5 |
+| [CZ-1](styles/CZ-1.md) | Bohemian–Moravian Renaissance sgraffito town house (*renesanční měšťanský dům se sgrafity*) | Urban or civic | Czechia | Medium |  |
+| [CZ-2](styles/CZ-2.md) | Prague Baroque (*pražské baroko*, *domovní znamení*) | Urban or civic | Czechia | Medium |  |
+| [CZ-3](styles/CZ-3.md) | South Bohemian folk Baroque farmstead (*jihočeské selské baroko*) | Regional or vernacular | Czechia | Medium |  |
+| [CZ-4](styles/CZ-4.md) | Prague Art Nouveau (*pražská secese*) | Expressive 1870–1939 | Czechia | Medium | 3 |
+| [CZ-5](styles/CZ-5.md) | Czech Cubism (*český kubismus*) | Expressive 1870–1939 | Czechia | Medium |  |
+| [CZ-6](styles/CZ-6.md) | Rondocubism (*rondokubismus*) | Expressive 1870–1939 | Czechia | Medium |  |
+| [SK-1](styles/SK-1.md) | East Slovak (Spiš and Šariš) Renaissance attic town (*atikový štít*, *štítková atika*, *kaštieľ*) | Urban or civic | Slovakia | Medium |  |
+| [SK-2](styles/SK-2.md) | Central Slovak mining town on its caldera slopes (*meštiansky dom*, *pavlač*, *kalvária*) | Urban or civic | Slovakia | Low |  |
+| [SK-3](styles/SK-3.md) | Central Slovak log village of Liptov and Orava, with Čičmany's painted log houses (*zrubový dom*, *čičmanský dom*) | Regional or vernacular | Slovakia | Medium |  |
+| [SK-4](styles/SK-4.md) | Gemer stone-and-brick blast-furnace house (*vysoká pec*, *huta*) | Industrial or infrastructure 1870–1939 | Slovakia | Medium |  |
+| [HU-1](styles/HU-1.md) | Budapest gallery-courtyard apartment house (*bérház*, *gangos ház*, *függőfolyosó*) | Urban or civic | Hungary | Medium | 2 |
+| [HU-2](styles/HU-2.md) | Great Plain earth-walled house with columned porch (*alföldi háztípus*, *oszloptornácos lakóház*) | Regional or vernacular | Hungary | Medium |  |
+| [HU-3](styles/HU-3.md) | Lechner's Hungarian Secession with Zsolnay ceramics (Zsolnay *pirogránit* and *majolika*) | Expressive 1870–1939 | Hungary | Medium |  |
+| [HU-4](styles/HU-4.md) | Transylvanian National Romanticism of Kós and Zrumeczky: the Budapest Zoo and the Wekerle estate (*Wekerletelep*) | Expressive 1870–1939 | Hungary | Medium |  |
+| [HU-5](styles/HU-5.md) | Interwar brick civic ensemble of the Klebelsberg programme: Szeged's Dóm tér (*Dóm tér*, *Fogadalmi templom*) | Expressive 1870–1939 | Hungary | Low |  |
+| [HU-6](styles/HU-6.md) | Budapest iron-and-steel hall behind a historicist masonry front (*vásárcsarnok*, *pályaudvar*) | Industrial or infrastructure 1870–1939 | Hungary | Medium | 7 |
+| [HU-7](styles/HU-7.md) | Zielinski reinforced-concrete water tower (*vasbeton víztorony*) | Industrial or infrastructure 1870–1939 | Hungary | Medium |  |
+| [SI-1](styles/SI-1.md) | Upper Carniolan Alpine farmstead with the roofed double hayrack (*toplar*, *kozolec*) | Regional or vernacular | Slovenia | Medium |  |
+| [SI-2](styles/SI-2.md) | Plečnik's interwar Ljubljana (*Plečnikova Ljubljana*) | Expressive 1870–1939 | Slovenia | Medium |  |
+| [HR-1](styles/HR-1.md) | Posavina oak-plank house, with the Zagorje *hiža* (*posavska kuća*) | Regional or vernacular | Croatia | Medium |  |
+| [HR-2](styles/HR-2.md) | Early hydroelectric station: Ozalj's *Munjara*, Jaruga, Miljacka (*hidroelektrana*; *munjara*) | Industrial or infrastructure 1870–1939 | Croatia | Low |  |
+| [HR-3](styles/HR-3.md) | Fiume (Rijeka) historicist port warehouse (*lučko skladište*, plural *lučka skladišta*) | Industrial or infrastructure 1870–1939 | Croatia | Medium | 10 |
+| [LV-1](styles/LV-1.md) | Riga Old Town gabled merchant house and warehouse, as before June 1941 (*Vecrīga*) | Urban or civic | Latvia | Medium |  |
+| [LV-2](styles/LV-2.md) | Riga and Jūrmala wooden architecture (*koka apbūve*) | Regional or vernacular | Latvia | Medium |  |
+| [LV-3](styles/LV-3.md) | Riga eclectic-decorative and perpendicular Art Nouveau apartment house (*jūgendstils*) | Expressive 1870–1939 | Latvia | Medium | 4 |
+| [LV-4](styles/LV-4.md) | Latvian National Romantic Art Nouveau (*nacionālais romantisms*) | Expressive 1870–1939 | Latvia | Medium |  |
+| [PLSK-1](styles/PLSK-1.md) | Goral highland log house (Polish *chałupa góralska*, Slovak *goralský dom*, *ždiarsky dom*) | Regional or vernacular | Shared styles: Poland, Czechia, Slovakia and Hungary | Medium |  |
+| [CZSK-1](styles/CZSK-1.md) | Dušan Jurkovič's folk-inspired Secession (Czech *lidová secese*, German *Volksjugendstil*; no Slovak term found) | Expressive 1870–1939 | Shared styles: Poland, Czechia, Slovakia and Hungary | Medium |  |
+| [CZSK-2](styles/CZSK-2.md) | Baťa company town (Czech *Baťovy závody*, Slovak *Baťovany*; Polish *Stara Kolonia* at Chełmek) | Industrial or infrastructure 1870–1939 | Shared styles: Poland, Czechia, Slovakia and Hungary | High | 1 |
+| [SKHU-1](styles/SKHU-1.md) | Upper Hungarian (Palóc) whitewashed porch house (Slovak *gánok* for the porch; Hungarian *északi háztípus*, *palóc háztípus*) | Regional or vernacular | Shared styles: Poland, Czechia, Slovakia and Hungary | Medium |  |
+| [HUHR-1](styles/HUHR-1.md) | MÁV state-railway station of the Pfaff era (Hungarian *felvételi épület*, Croatian *kolodvor*, Slovak *stanica*) | Industrial or infrastructure 1870–1939 | Shared styles: Hungary, Croatia and Slovenia | Medium | 8 |
+| [SIHR-1](styles/SIHR-1.md) | Venetian Adriatic stone town (Slovene *loža*, Croatian *balatura* and *škure*) | Urban or civic | Shared styles: Hungary, Croatia and Slovenia | Medium |  |
+| [SIHR-2](styles/SIHR-2.md) | Karst and Istrian stone house, hill village and dry-stone field hut (Slovene *kraška hiša*, Croatian *kažun* and *bunja*) | Regional or vernacular | Shared styles: Hungary, Croatia and Slovenia | Medium |  |
+| [SIHR-3](styles/SIHR-3.md) | Habsburg Adriatic resort villa and hotel (German *Luftkurort*, Croatian *lođa* and *trijem*) | Expressive 1870–1939 | Shared styles: Hungary, Croatia and Slovenia | Medium |  |
+| [SP-1](styles/SP-1.md) | Wrocław's (Breslau's) Centennial Hall (Polish *Hala Stulecia*, German *Jahrhunderthalle*) | Expressive 1870–1939 | Local spotlights | Medium |  |
+| [SP-2](styles/SP-2.md) | Prague's Industrial Palace of 1891, before the 2008 fire (*Průmyslový palác*) | Industrial or infrastructure 1870–1939 | Local spotlights | Medium |  |
+| [SP-3](styles/SP-3.md) | Riga Central Market in its Zeppelin-hangar pavilions (*Rīgas Centrāltirgus*) | Industrial or infrastructure 1870–1939 | Local spotlights | Medium |  |
+| [SP-4](styles/SP-4.md) | Lemko wooden church of the north-western type (Polish *cerkiew łemkowska*, Slovak *drevený chrám*) | Regional or vernacular | Local spotlights | Medium |  |

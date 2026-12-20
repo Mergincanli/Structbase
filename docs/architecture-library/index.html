@@ -683,7 +683,7 @@ function openEntry(key, push = true) {
     ${lead}
     <section>
       <h3 class="sec">Photos</h3>
-      <p class="caveat">Live from Wikimedia Commons. The research checked these links by caption and metadata only, so nobody has looked at the photos before you: a category can also hold modern views of rebuilt places.</p>
+      <p class="caveat">${esc(e.runInfo.photo_caveat || 'Live from Wikimedia Commons. The research checked these links by caption and metadata only, so nobody has looked at the photos before you: a category can also hold modern views of rebuilt places.')}</p>
       <div id="dPhotos"><p class="pmsg">${e.photoSources.length ? 'Loading photos…' : 'The research found no Commons page it could verify for this entry.' + (e.examples.some(x => x.search) ? ' Each real example below has the Commons search the researchers suggested; its results are not checked.' : '')}</p></div>
     </section>
     <section>

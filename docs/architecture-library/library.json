@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-20",
  "github": "https://github.com/Mergincanli/Structbase/blob/main/docs/architecture-library/",
  "eras": [
   "Before 1700",
@@ -130,6 +130,75 @@
    ]
   },
   {
+   "run": 3,
+   "title": "Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia",
+   "status": "Done",
+   "date": "20 December 2026",
+   "schema": "styles",
+   "folder": "run-3",
+   "entries": "run-3/run3_styles.csv",
+   "examples": "run-3/run3_examples.csv",
+   "entry_word": "style",
+   "entries_word": "styles",
+   "count": 46,
+   "example_count": 173,
+   "photo_caveat": "Live from Wikimedia Commons. Run 3 found these categories by a title search only: their file counts, parent categories and photo dates were not read, so nobody has looked at the photos before you, and a category can also hold modern views of rebuilt places.",
+   "chapters": [
+    {
+     "title": "How to read this library",
+     "file": "run-3/01_how-to-read-this-library.md"
+    },
+    {
+     "title": "Poland",
+     "file": "run-3/02_poland.md"
+    },
+    {
+     "title": "Czechia",
+     "file": "run-3/03_czechia.md"
+    },
+    {
+     "title": "Slovakia",
+     "file": "run-3/04_slovakia.md"
+    },
+    {
+     "title": "Hungary",
+     "file": "run-3/05_hungary.md"
+    },
+    {
+     "title": "Slovenia",
+     "file": "run-3/06_slovenia.md"
+    },
+    {
+     "title": "Croatia",
+     "file": "run-3/07_croatia.md"
+    },
+    {
+     "title": "Latvia",
+     "file": "run-3/08_latvia.md"
+    },
+    {
+     "title": "Shared styles: Poland, Czechia, Slovakia and Hungary",
+     "file": "run-3/09_shared-poland-czechia-slovakia-hungary.md"
+    },
+    {
+     "title": "Shared styles: Hungary, Croatia and Slovenia",
+     "file": "run-3/10_shared-hungary-croatia-slovenia.md"
+    },
+    {
+     "title": "Local spotlights",
+     "file": "run-3/11_local-spotlights.md"
+    },
+    {
+     "title": "Finish: from styles to kits",
+     "file": "run-3/12_finish.md"
+    },
+    {
+     "title": "Not documented online: things to research on the street yourself",
+     "file": "run-3/13_not-documented-online.md"
+    }
+   ]
+  },
+  {
    "run": 4,
    "title": "WW2 Western Front villages, 1944–45",
    "status": "Done",
@@ -194,13 +263,7 @@
    ]
   }
  ],
- "planned": [
-  {
-   "num": 3,
-   "status": "Next",
-   "title": "Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia"
-  }
- ],
+ "planned": [],
  "derived": {
   "1:NL-1": {
    "countries": [
@@ -1874,6 +1937,768 @@
    "chapter": "Local spotlights",
    "chapter_file": "run-2/08_local-spotlights.md",
    "file": "run-2/styles/SP-4.md"
+  },
+  "3:PL-1": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1550,
+    1937
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-1.md"
+  },
+  "3:PL-2": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1300,
+    1939
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-2.md"
+  },
+  "3:PL-3": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1200,
+    1939
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-3.md"
+  },
+  "3:PL-4": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1800,
+    1913
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-4.md"
+  },
+  "3:PL-5": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1892,
+    1933
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-5.md"
+  },
+  "3:PL-6": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1885,
+    1939
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-6.md"
+  },
+  "3:PL-7": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1925,
+    1939
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-7.md"
+  },
+  "3:PL-8": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1906,
+    1939
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Poland",
+   "chapter_file": "run-3/02_poland.md",
+   "file": "run-3/styles/PL-8.md"
+  },
+  "3:CZ-1": {
+   "countries": [
+    "Czechia"
+   ],
+   "years": [
+    1386,
+    1938
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Czechia",
+   "chapter_file": "run-3/03_czechia.md",
+   "file": "run-3/styles/CZ-1.md"
+  },
+  "3:CZ-2": {
+   "countries": [
+    "Czechia"
+   ],
+   "years": [
+    1703,
+    1770
+   ],
+   "eras": [
+    "1700–1869"
+   ],
+   "chapter": "Czechia",
+   "chapter_file": "run-3/03_czechia.md",
+   "file": "run-3/styles/CZ-2.md"
+  },
+  "3:CZ-3": {
+   "countries": [
+    "Czechia"
+   ],
+   "years": [
+    1530,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Czechia",
+   "chapter_file": "run-3/03_czechia.md",
+   "file": "run-3/styles/CZ-3.md"
+  },
+  "3:CZ-4": {
+   "countries": [
+    "Czechia"
+   ],
+   "years": [
+    1900,
+    1913
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Czechia",
+   "chapter_file": "run-3/03_czechia.md",
+   "file": "run-3/styles/CZ-4.md"
+  },
+  "3:CZ-5": {
+   "countries": [
+    "Czechia"
+   ],
+   "years": [
+    1910,
+    1920
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Czechia",
+   "chapter_file": "run-3/03_czechia.md",
+   "file": "run-3/styles/CZ-5.md"
+  },
+  "3:CZ-6": {
+   "countries": [
+    "Czechia"
+   ],
+   "years": [
+    1920,
+    1937
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Czechia",
+   "chapter_file": "run-3/03_czechia.md",
+   "file": "run-3/styles/CZ-6.md"
+  },
+  "3:SK-1": {
+   "countries": [
+    "Slovakia"
+   ],
+   "years": [
+    1633,
+    1922
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Slovakia",
+   "chapter_file": "run-3/04_slovakia.md",
+   "file": "run-3/styles/SK-1.md"
+  },
+  "3:SK-2": {
+   "countries": [
+    "Slovakia"
+   ],
+   "years": [
+    1400,
+    1932
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Slovakia",
+   "chapter_file": "run-3/04_slovakia.md",
+   "file": "run-3/styles/SK-2.md"
+  },
+  "3:SK-3": {
+   "countries": [
+    "Slovakia"
+   ],
+   "years": [
+    1770,
+    1934
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Slovakia",
+   "chapter_file": "run-3/04_slovakia.md",
+   "file": "run-3/styles/SK-3.md"
+  },
+  "3:SK-4": {
+   "countries": [
+    "Slovakia"
+   ],
+   "years": [
+    1843,
+    1938
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Slovakia",
+   "chapter_file": "run-3/04_slovakia.md",
+   "file": "run-3/styles/SK-4.md"
+  },
+  "3:HU-1": {
+   "countries": [
+    "Hungary"
+   ],
+   "years": [
+    1870,
+    1934
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Hungary",
+   "chapter_file": "run-3/05_hungary.md",
+   "file": "run-3/styles/HU-1.md"
+  },
+  "3:HU-2": {
+   "countries": [
+    "Hungary"
+   ],
+   "years": [
+    1500,
+    1939
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Hungary",
+   "chapter_file": "run-3/05_hungary.md",
+   "file": "run-3/styles/HU-2.md"
+  },
+  "3:HU-3": {
+   "countries": [
+    "Hungary"
+   ],
+   "years": [
+    1886,
+    1913
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Hungary",
+   "chapter_file": "run-3/05_hungary.md",
+   "file": "run-3/styles/HU-3.md"
+  },
+  "3:HU-4": {
+   "countries": [
+    "Hungary"
+   ],
+   "years": [
+    1907,
+    1926
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Hungary",
+   "chapter_file": "run-3/05_hungary.md",
+   "file": "run-3/styles/HU-4.md"
+  },
+  "3:HU-5": {
+   "countries": [
+    "Hungary"
+   ],
+   "years": [
+    1879,
+    1932
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Hungary",
+   "chapter_file": "run-3/05_hungary.md",
+   "file": "run-3/styles/HU-5.md"
+  },
+  "3:HU-6": {
+   "countries": [
+    "Hungary"
+   ],
+   "years": [
+    1874,
+    1902
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Hungary",
+   "chapter_file": "run-3/05_hungary.md",
+   "file": "run-3/styles/HU-6.md"
+  },
+  "3:HU-7": {
+   "countries": [
+    "Hungary"
+   ],
+   "years": [
+    1903,
+    1913
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Hungary",
+   "chapter_file": "run-3/05_hungary.md",
+   "file": "run-3/styles/HU-7.md"
+  },
+  "3:SI-1": {
+   "countries": [
+    "Slovenia"
+   ],
+   "years": [
+    1689,
+    1933
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Slovenia",
+   "chapter_file": "run-3/06_slovenia.md",
+   "file": "run-3/styles/SI-1.md"
+  },
+  "3:SI-2": {
+   "countries": [
+    "Slovenia"
+   ],
+   "years": [
+    1925,
+    1937
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Slovenia",
+   "chapter_file": "run-3/06_slovenia.md",
+   "file": "run-3/styles/SI-2.md"
+  },
+  "3:HR-1": {
+   "countries": [
+    "Croatia"
+   ],
+   "years": [
+    1900,
+    1933
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Croatia",
+   "chapter_file": "run-3/07_croatia.md",
+   "file": "run-3/styles/HR-1.md"
+  },
+  "3:HR-2": {
+   "countries": [
+    "Croatia"
+   ],
+   "years": [
+    1894,
+    1914
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Croatia",
+   "chapter_file": "run-3/07_croatia.md",
+   "file": "run-3/styles/HR-2.md"
+  },
+  "3:HR-3": {
+   "countries": [
+    "Croatia"
+   ],
+   "years": [
+    1881,
+    1938
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Croatia",
+   "chapter_file": "run-3/07_croatia.md",
+   "file": "run-3/styles/HR-3.md"
+  },
+  "3:LV-1": {
+   "countries": [
+    "Latvia"
+   ],
+   "years": [
+    1200,
+    1930
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Latvia",
+   "chapter_file": "run-3/08_latvia.md",
+   "file": "run-3/styles/LV-1.md"
+  },
+  "3:LV-2": {
+   "countries": [
+    "Latvia"
+   ],
+   "years": [
+    1600,
+    1939
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Latvia",
+   "chapter_file": "run-3/08_latvia.md",
+   "file": "run-3/styles/LV-2.md"
+  },
+  "3:LV-3": {
+   "countries": [
+    "Latvia"
+   ],
+   "years": [
+    1899,
+    1913
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Latvia",
+   "chapter_file": "run-3/08_latvia.md",
+   "file": "run-3/styles/LV-3.md"
+  },
+  "3:LV-4": {
+   "countries": [
+    "Latvia"
+   ],
+   "years": [
+    1905,
+    1911
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Latvia",
+   "chapter_file": "run-3/08_latvia.md",
+   "file": "run-3/styles/LV-4.md"
+  },
+  "3:PLSK-1": {
+   "countries": [
+    "Poland",
+    "Slovakia"
+   ],
+   "years": [
+    1590,
+    1939
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Poland, Czechia, Slovakia and Hungary",
+   "chapter_file": "run-3/09_shared-poland-czechia-slovakia-hungary.md",
+   "file": "run-3/styles/PLSK-1.md"
+  },
+  "3:CZSK-1": {
+   "countries": [
+    "Czechia",
+    "Slovakia"
+   ],
+   "years": [
+    1897,
+    1936
+   ],
+   "eras": [
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Poland, Czechia, Slovakia and Hungary",
+   "chapter_file": "run-3/09_shared-poland-czechia-slovakia-hungary.md",
+   "file": "run-3/styles/CZSK-1.md"
+  },
+  "3:CZSK-2": {
+   "countries": [
+    "Czechia",
+    "Slovakia"
+   ],
+   "years": [
+    1924,
+    1939
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Poland, Czechia, Slovakia and Hungary",
+   "chapter_file": "run-3/09_shared-poland-czechia-slovakia-hungary.md",
+   "file": "run-3/styles/CZSK-2.md"
+  },
+  "3:SKHU-1": {
+   "countries": [
+    "Slovakia",
+    "Hungary"
+   ],
+   "years": [
+    1800,
+    1938
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Poland, Czechia, Slovakia and Hungary",
+   "chapter_file": "run-3/09_shared-poland-czechia-slovakia-hungary.md",
+   "file": "run-3/styles/SKHU-1.md"
+  },
+  "3:HUHR-1": {
+   "countries": [
+    "Hungary",
+    "Croatia"
+   ],
+   "years": [
+    1876,
+    1910
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Shared styles: Hungary, Croatia and Slovenia",
+   "chapter_file": "run-3/10_shared-hungary-croatia-slovenia.md",
+   "file": "run-3/styles/HUHR-1.md"
+  },
+  "3:SIHR-1": {
+   "countries": [
+    "Slovenia",
+    "Croatia"
+   ],
+   "years": [
+    1283,
+    1918
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Hungary, Croatia and Slovenia",
+   "chapter_file": "run-3/10_shared-hungary-croatia-slovenia.md",
+   "file": "run-3/styles/SIHR-1.md"
+  },
+  "3:SIHR-2": {
+   "countries": [
+    "Slovenia",
+    "Croatia"
+   ],
+   "years": [
+    1400,
+    1933
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Hungary, Croatia and Slovenia",
+   "chapter_file": "run-3/10_shared-hungary-croatia-slovenia.md",
+   "file": "run-3/styles/SIHR-2.md"
+  },
+  "3:SIHR-3": {
+   "countries": [
+    "Slovenia",
+    "Croatia"
+   ],
+   "years": [
+    1844,
+    1930
+   ],
+   "eras": [
+    "1700–1869",
+    "1870–1913",
+    "1914–1939"
+   ],
+   "chapter": "Shared styles: Hungary, Croatia and Slovenia",
+   "chapter_file": "run-3/10_shared-hungary-croatia-slovenia.md",
+   "file": "run-3/styles/SIHR-3.md"
+  },
+  "3:SP-1": {
+   "countries": [
+    "Poland"
+   ],
+   "years": [
+    1910,
+    1911
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-3/11_local-spotlights.md",
+   "file": "run-3/styles/SP-1.md"
+  },
+  "3:SP-2": {
+   "countries": [
+    "Czechia"
+   ],
+   "years": [
+    1891,
+    1891
+   ],
+   "eras": [
+    "1870–1913"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-3/11_local-spotlights.md",
+   "file": "run-3/styles/SP-2.md"
+  },
+  "3:SP-3": {
+   "countries": [
+    "Latvia"
+   ],
+   "years": [
+    1922,
+    1930
+   ],
+   "eras": [
+    "1914–1939"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-3/11_local-spotlights.md",
+   "file": "run-3/styles/SP-3.md"
+  },
+  "3:SP-4": {
+   "countries": [
+    "Poland",
+    "Slovakia"
+   ],
+   "years": [
+    1600,
+    1813
+   ],
+   "eras": [
+    "Before 1700",
+    "1700–1869"
+   ],
+   "chapter": "Local spotlights",
+   "chapter_file": "run-3/11_local-spotlights.md",
+   "file": "run-3/styles/SP-4.md"
   },
   "4:NOR-1": {
    "countries": [

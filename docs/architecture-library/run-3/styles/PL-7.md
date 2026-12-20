@@ -1,0 +1,177 @@
+[Architecture library](../../README.md) › [Run 3](../README.md) › [Poland](../02_poland.md) › PL-7
+
+# PL-7 · Warsaw's interwar reduced classicism and Art Deco, as before 1944 (*klasycyzm redukcyjny*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Expressive 1870–1939 | Poland | Medium | Rank 9 |
+
+Data: the `PL-7` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+
+**Category:** Expressive 1870–1939
+**At a glance:** Flat-topped, stone-faced office and ministry blocks gridded by flat pilaster strips over a rusticated base, crowned by a high attic band, with black-granite porticoes, and one 66 m steel-framed Art Deco tower above them.
+
+## 1. Name and local term
+
+English: Warsaw's interwar reduced classicism and Art Deco. The ministry on Aleja Szucha is "klasycyzm redukcyjny" (reduced classicism) outside and Art Deco inside ([gov.pl: Historia gmachu przy al. J. Ch. Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); a historian also uses "a classicising version of modernism", "the style of 1937" (*styl 1937 r.*) and "soft functionalism" ([Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); BGK is a work of the "Warsaw school of architecture", combining constructivism and classicism ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)); the Prudential is Art Deco ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)). Treated here as architecture only.
+
+Style, not building type: the same stone grid dresses ministries, a state bank, a chamber of commerce and an office tower with flats (field 3). For Germany's stone-built interwar traditionalism, see Run 2's DE-6; Warsaw's version is light sandstone with flat pilaster grids, black-granite porticoes and a steel-framed tower (reading of the sources below). Riga's 1930s civic buildings are the same kit in another stone (see Latvia's considered list).
+
+## 2. Regions and period
+
+Warsaw, 1925 to 1939: the Szucha ministry, sketched in 1925 and built in 1927–30 ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); BGK, 1928–31 ([Warsaw Insider: BGK](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential, 1931–33 by Wikipedia ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)) or 1931–34 by its restoration report ([baunetz: Prudential Warschau](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)); the Chamber of Industry and Commerce, 1933–34 and 1938–39 ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+
+War years: from 1 October 1939 the Szucha building was held by the German security police ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)) as the Gestapo's headquarters, with a prison on the ground floor and in the basement, and it came through the war unchanged ([gov.pl: Gmach MEiN pomnikiem historii](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)); BGK "survived WWII" ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential was wrecked in 1944 (field 8); the Chamber's exhibition wing is gone, replaced by a post-war annexe ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+
+## 3. Building types
+
+- **Ministry:** al. Szucha 25, with a portico seen from the street and the courtyard ([zabytek.pl: former Ministry WRiOP](https://zabytek.pl/en/obiekty/warszawa-gmach-dawnego-Ministerstwa-WRiOP)).
+- **State bank:** BGK, its ground-floor halls divided by columns ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
+- **Chamber of commerce:** offices on floors 2 to 4 and exhibition halls ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Office tower with flats:** the Prudential insurance building, luxury flats above ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+
+## 4. Silhouette and roof
+
+- **Three-part front:** "rusticated plinth, central giant order, high attic-like crown" at the Chamber of Industry and Commerce ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); estimate: flat roofs out of sight behind the crown.
+- **The tower:** the Prudential rises 66 m in 17 storeys above ground ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)), "18-story" in Wikipedia's text, with a radio antenna added in 1936 ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+- **Vertical stress:** on the Prudential, vertical recesses and horizontal bands stress the height ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
+
+## 5. Facade
+
+- **Stone where it shows:** the Chamber is clad in stone on its two street fronts only, the rest in *terrazyt*, a textured render; its walls are "a light shade of sandstone" ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Pilaster grid:** flat pilaster strips (*lizeny*) in varied rhythms (same source).
+- **Entrance:** a recessed portico with doubled pilasters on the curved street line, its columns of "polished black granite" (same source).
+- **Steel-frame front:** the Prudential's steel skeleton sets a fixed façade grid, each window bay split into "four equal vertical window areas" ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
+
+**Palette:** light sandstone, polished black granite, textured render on the back walls ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); inside, brown Racławice, dark Dębnik and light Zalas marble with alabaster (same source) and BGK's multicoloured stucco ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
+
+## 6. Signature details
+
+- **Reliefs and lettering:** Józef Below's two allegorical bas-reliefs over the Chamber's entrance, one showing a worker, and a lettered frieze with the institution's name on the entablature ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Art Deco interiors:** Wojciech Jastrzębowski's rooms in the Szucha ministry ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)).
+- **Warsaw lineage:** the reduced forms recall Warsaw's own classicists, Aigner, Corazzi and Kubicki ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+
+**Street furniture:** about 1930 shop names were painted straight onto the walls, as "Broń i amunicja" ("arms and ammunition") on a corner of ul. Bednarska; a newspaper booth stood outside the Hotel Europejski from after 1915; railings and fences were removed in the occupation ([State Archive in Warsaw: Krakowskie Przedmieście](https://1939.warszawa.ap.gov.pl/container/publikacje/KrakowskiePrzedmiescie.pdf)). Gas lamps were lit from 1856 ([warszawa19115: gas lamps](https://warszawa19115.pl/en/-/latarnie-gazowe)) and electric lamps were chosen from a 1933 catalogue of the A. Marciniak works, whose form is not documented online ([se.pl: lamps of 1933](https://www.se.pl/warszawa/na-warszawskie-ulice-wracaja-latarnie-z-1933-roku-i-wiadomo-juz-gdzie-sie-pojawia-aa-htmm-2ZYJ-h5Wx.html)).
+
+## 7. Typical proportions
+
+- **Prudential:** 66 m in 17 storeys above ground; eight transverse and three longitudinal structural axes, the longitudinal spacing in a 2:3 ratio; four window units a bay ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
+- **Not documented:** storey heights, pier spacing and stone types for BGK, Szucha 25 and the Chamber.
+
+**Kit fit:** the Prudential averages about 390 cm a storey (estimate: 6,600 ÷ 17 ≈ 388, if the 66 m leaves out the antenna), taller than the 350 cm grid, so it needs a 390 cm storey variant; its long front is eight bays, and a 400 cm bay would hold four window units of about 100 cm (estimate; the bay width is not documented).
+
+## 8. Damaged and ruined look
+
+- **Prudential, 1944:** "hit by approximately 1,000 artillery shells, including a 2-tonne Karl-Gerät mortar shell", it was left with "only the steel framework standing", bent sideways but upright ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+- **What lies under the stone:** the Prudential's steel frame by Stefan Bryła and Wenczesław Poniż took 2 million bricks, 2,000 t of concrete and 1,500 t of steel (same source); estimate for the others: a steel or concrete frame with brick infill behind thin stone facing.
+- **Undamaged survivors:** Szucha 25 and BGK (field 2).
+
+## 9. Weathering and vegetation
+
+- **Not documented online:** estimate from the materials: soot streaks under cornices on the light sandstone, while polished black granite stays dark and glossy.
+
+## 10. Architects and builders
+
+- **Zdzisław Mączeński:** professor of architecture and head of the ministry's school-building department; Szucha 25 and the Chamber of Industry and Commerce ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii); [Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Rudolf Świerczyński:** BGK ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/)).
+- **Marcin Weinfeld:** the Prudential, with Stefan Bryła and Wenczesław Poniż for its frame ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+- **Artists:** Józef Below (the Chamber's reliefs) and Wojciech Jastrzębowski with a group of young artists (the ministry's interiors) (sources above).
+
+## 11. Real examples
+
+- **Former Ministry of Religious Denominations and Public Enlightenment, al. J. Ch. Szucha 25, Warsaw (Masovia)**. Mączeński's reduced-classicist block of 1927–30, which came through the war unchanged ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)).
+  - Maps: [Google Maps: Aleja Szucha 25, Warszawa](https://www.google.com/maps/search/?api=1&query=Aleja+Szucha+25,+Warszawa)
+  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category found by title search, for the avenue, not the building; pick photographs from before 1945)
+  - Images: [Google Images: Warsaw reduced classicism Szucha 25](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Szucha+25)
+- **Bank Gospodarstwa Krajowego, Warsaw (Masovia)**. Świerczyński's bank of 1928–31, a "Warsaw school" building that survived the war ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/); [JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
+  - Maps: [Google Maps: Bank Gospodarstwa Krajowego, Warszawa](https://www.google.com/maps/search/?api=1&query=Bank+Gospodarstwa+Krajowego,+Warszawa)
+  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category found by title search; pick photographs from before 1945)
+  - Images: [Google Images: Warsaw interwar classicism BGK building](https://www.google.com/search?tbm=isch&q=Warsaw+interwar+classicism+BGK+building)
+- **Former Chamber of Industry and Commerce, ul. Wiejska at ul. Senacka, Warsaw (Masovia)**. The best-described front of the style, 1933–34 and 1938–39; its exhibition wing was replaced after the war ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+  - Maps: [Google Maps: Izba Przemysłowo-Handlowa, Wiejska, Warszawa](https://www.google.com/maps/search/?api=1&query=Izba+Przemys%C5%82owo-Handlowa,+Wiejska,+Warszawa)
+  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Izba Przemysłowo-Handlowa Warszawa Wiejska".
+  - Images: [Google Images: Warsaw reduced classicism Izba Przemysłowo-Handlowa Wiejska](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Izba+Przemys%C5%82owo-Handlowa+Wiejska)
+- **Prudential, Warsaw (Masovia)**. Weinfeld's Art Deco tower of 1931–33, wrecked in 1944, rebuilt as the Hotel Warszawa by 1954 and given back its pre-war front by 2018: use photographs from 1933 to 1939 only ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
+  - Maps: [Google Maps: Prudential, Warszawa](https://www.google.com/maps/search/?api=1&query=Prudential,+Warszawa)
+  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (categories found by title search, the second titled for the war years; pick photographs from before 1945)
+  - Images: [Google Images: Warsaw Art Deco Prudential tower](https://www.google.com/search?tbm=isch&q=Warsaw+Art+Deco+Prudential+tower)
+
+## 12. Nano Banana 3 prompt
+
+> The Chamber of Industry and Commerce on ul. Wiejska in Warsaw, Poland, as it stood in the late 1930s, before wartime damage. Draw: a flat-topped office block whose street fronts are faced in light sandstone over a rusticated plinth; a central giant order of flat pilaster strips in varied rhythms; a high attic-like crown band hiding the roof; a recessed entrance portico with doubled pilasters, following a curved street line, its columns of polished black granite; two allegorical bas-reliefs over the entrance, one showing a worker; a lettered frieze on the entablature, its letters blurred; textured render on the side walls. Leave out the post-war annexe, modern glass doors and parked cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf): the Chamber of Industry and Commerce: dates, terms, front, stone, granite, pilasters, reliefs, marbles, lineage.
+- [baunetz: Prudential Warschau](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf): height, storeys, grid, window bays, dates.
+- [Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House): style, dates, frame, antenna, 1944 damage, rebuilding.
+- [gov.pl: Historia gmachu przy al. J. Ch. Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25): style terms, dates, interiors.
+- [gov.pl: Gmach MEiN pomnikiem historii](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii): wartime use, unchanged state, Mączeński, Jastrzębowski.
+- [zabytek.pl: former Ministry WRiOP](https://zabytek.pl/en/obiekty/warszawa-gmach-dawnego-Ministerstwa-WRiOP): the portico (photo captions).
+- [JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html): the Warsaw school, halls, stone and stucco.
+- [Warsaw Insider: BGK](https://warsawinsider.pl/renovation-for-architectural-icon/): architect, dates, wartime survival.
+- [State Archive in Warsaw: Krakowskie Przedmieście](https://1939.warszawa.ap.gov.pl/container/publikacje/KrakowskiePrzedmiescie.pdf): painted wall sign, newspaper booth, railings removed.
+- [warszawa19115: gas lamps](https://warszawa19115.pl/en/-/latarnie-gazowe): gas lighting from 1856.
+- [se.pl: lamps of 1933](https://www.se.pl/warszawa/na-warszawskie-ulice-wracaja-latarnie-z-1933-roku-i-wiadomo-juz-gdzie-sie-pojawia-aa-htmm-2ZYJ-h5Wx.html): the 1933 Marciniak lamp catalogue.
+
+## 14. Confidence
+
+**Confidence: Medium.** One front (the Chamber) is documented in detail and the Prudential has figures; storey heights, pier spacing and stones for the other buildings are not documented online, and the pre-1944 Prudential survives only in photographs.
+
+## From the finish chapter: Concept-sheet and kit prompts for the ten
+
+### Nano Banana 3 concept sheet
+
+> One kit sheet on cream paper in a thin ink frame: title "Warsaw Interwar Civic Block Kit" top left, a 0 to 10 m scale bar bottom left, a small plain-clothed figure for scale. Part one, intact, Warsaw in the late 1930s: a corner block faced in light sandstone, with a rusticated plinth, flat pilasters rising as a giant order and a high crown hiding the flat roof; a recessed portico of polished black granite columns on the curved street line, two bas-reliefs and a blank lettered frieze over the entrance; rendered side walls; drawn beside it, a 17-storey steel-framed tower with vertical recesses and horizontal bands, four tall windows to a bay, a radio mast on top. Part two, damaged: stone facing cracked off, windows blown out, soot under the cornices. Part three, the enterable ruin: the tower stripped to its steel frame, bent but upright, beside the block's gutted shell, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: plinth, pilaster wall, crown band, granite column, relief panel, render wall, tower bay, steel frame bay. Leave out the 1954 hotel front, post-war wings and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### Astra kit prompt
+
+```text
+Build a modular Blender kit for Unreal Engine 5.9 of Warsaw's interwar reduced classicism and Art Deco (klasycyzm redukcyjny), as it stood before 1944: the former Chamber of Industry and Commerce on ul. Wiejska at ul. Senacka, the ministry at al. J. Ch. Szucha 25, Bank Gospodarstwa Krajowego and the Prudential tower. It must assemble into a stone-faced civic block of plinth, giant order and crown, and a 17-storey steel-framed tower.
+
+Reference: the buildings in the late 1930s
+- Walls: light sandstone on the street fronts only, the rest in terrazyt, a textured render; flat pilaster strips (lizeny) in varied rhythms; behind the stone a steel or concrete frame with brick infill (estimate).
+- Roof: flat roofs out of sight behind a high attic-like crown (estimate); the Prudential rises 66 m in 17 storeys above ground, with a radio antenna from 1936.
+- Openings: the Prudential's steel skeleton sets a fixed grid, each window bay split into four equal vertical window areas; other window sizes are not documented.
+- Forms: rusticated plinth, central giant order, high attic-like crown; a recessed portico with doubled pilasters on the curved street line; at the Prudential eight transverse and three longitudinal structural axes, the longitudinal spacing in a 2:3 ratio, with vertical recesses and horizontal bands.
+- Signature details: columns of polished black granite; two allegorical bas-reliefs over the entrance, one showing a worker; a lettered frieze with the institution's name (keep it illegible).
+- Street: about 1930 shop names painted straight onto the walls; a newspaper booth outside the Hotel Europejski; gas lamps (the electric lamps' form is not documented); railings removed during the occupation.
+- Wartime damage look: in 1944 the Prudential took about 1,000 shells, one a 2-tonne Karl-Gerät shell, and was left with only its steel frame standing, bent sideways but upright; Szucha 25 and BGK came through unchanged.
+- Leave out: the Hotel Warszawa front of 1954, the Chamber's post-war exhibition wing, modern signs; Szucha 25's occupation years get no flags, banners or insignia.
+
+Pieces. Each piece has intact, damaged and ruined versions; walls are 1 bay by 1 storey unless stated. Damaged means cracked and fallen stone facing and blown-out windows; ruined means a bare frame with the infill knocked out and floors fallen.
+1. Rusticated plinth wall.
+2. Pilaster wall: two rhythms.
+3. Giant-order wall: pilasters through two storeys.
+4. Crown band: straight and corner.
+5. Recessed portico bay: doubled pilasters; curved version.
+6. Black granite column.
+7. Bas-relief panel and blank lettered frieze.
+8. Render wall: terrazyt, for side and back walls.
+9. Tower window bay: four window units of about 100 cm (estimate), 390 cm high.
+10. Tower recess strip and horizontal band.
+11. Tower corner.
+12. Tower top with antenna mast.
+13. Steel frame bay: bare columns and beams; bent version.
+14. Floor slab: concrete.
+15. Street pieces: painted-name wall panel (blurred), newspaper booth, gas lamp.
+16. Rubble: stone facing, brick and twisted steel.
+
+Kit rules
+400 cm bays, 350 cm storeys, 40 cm walls, pivot at the bottom-left corner. Walls are built one storey at a time, solid, with painted inside faces. Doors and windows are real openings, with closed versions as optional separate pieces. Damage variants use the same pieces. Collision uses Unreal UCX boxes. Triangle budgets: under 500 for plain walls, pillars and slabs; under 3,000 for window, door and ruined walls; under 1,500 for rubble. Foliage is alpha-cut cards. Use a shared atlas at about 5 px per cm. Deliver an audit table, the .blend, one FBX per piece and the atlas PNG. If the style's real storeys are much taller than 350 cm, say so and suggest a taller storey variant.
+
+Storey height
+The Prudential averages about 390 cm a storey (estimate: 6,600 ÷ 17 ≈ 388 cm, if the 66 m leaves out the antenna), taller than the 350 cm grid, so build a 390 cm storey variant for the tower; its long front is eight bays, and a 400 cm bay holds four window units of about 100 cm (estimate; the bay width is not documented). Storey heights and pier spacing of the stone blocks are not documented: keep 350 cm there until measured.
+
+Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: light sandstone, polished black granite, textured render on the back walls, soot streaks under cornices (estimate); any sign, flag, banner, eagle or insignia on a texture stays blank or illegible.
+```
+
+Sources: see PL-7, fields 2, 4, 5, 6, 7, 8, 9 and 11.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **PL-7 Warsaw:** storey heights, pier spacing, stone types and colours of BGK, Szucha 25 and the Chamber of Industry and Commerce, and the Sejm's damage in 1939 and 1944. Look at the Monument of History file for Szucha 25 (a PDF linked from zabytek.pl), the Muzeum Warszawy and pre-1944 photographs.
+
+More gaps that apply here: [Not documented online › Poland](../13_not-documented-online.md#poland).
