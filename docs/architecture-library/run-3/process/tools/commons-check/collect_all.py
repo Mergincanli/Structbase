@@ -59,8 +59,11 @@ for rnd in (1, 2):
         break
     extra = os.path.join(out, f"info_extra{rnd}.txt")
     job("info", new, extra)
+    known = {f[0] for f in lines(os.path.join(out, "info.txt"))}
     with open(os.path.join(out, "info.txt"), "a", encoding="utf-8") as fh:
-        fh.write(open(extra, encoding="utf-8").read())
+        for f in lines(extra):
+            if f[0] not in known:
+                fh.write("|".join(f) + "\n")
 
 # step 5: dates for every existing category with files
 cats = []

@@ -14,6 +14,16 @@ only commons.wikimedia.org. A thread running on it reaches the Commons API from 
 3. Copy the outputs (`info.txt`, `search.txt`, `files.txt`, `dates.txt`, `log.txt`) to `live/` in this folder.
 4. Go on from "Choosing" below (steps 5, 6, 8 to 11); step 7's dates are already in `dates.txt`.
 
+Rate limit (found 20 Dec 2026, 14:00 UTC): since March 2026 Wikimedia limits anonymous API requests, and the cloud
+machine shares its address with many users, so the first cloud run got HTTP 429 after 200 info lines
+(`live/info_cloud_partial.txt`, `live/log_cloud_429.txt`). The scripts now wait out 429 and 503 as Retry-After asks
+(`COMMONS_MAX_WAIT` seconds per request, default 3600) and resume: a rerun keeps the lines already in the output files
+and retries only the rest, so copy `live/info_cloud_partial.txt` to `<out dir>/info.txt` before the first rerun.
+Signed-in requests get Wikimedia's higher limit: with `COMMONS_BOT_USER` and `COMMONS_BOT_PASSWORD` set (a bot password
+made by Musti at Special:BotPasswords on Commons, basic rights only, stored as environment variables of the cloud
+environment) every request is made signed in; the password goes only in the login request's POST body. Tested offline
+with `test_resume_auth.py`.
+
 Everything here was built and tested offline (`node test_mock.js` runs the browser script against a mock API).
 Work lists come from `prep_todo.py` and sit in `work/`: 244 category titles to check (`browser_titles.json`),
 111 search terms (`browser_terms.json`: the 79 "none verified" examples plus the round-2 search terms) and
