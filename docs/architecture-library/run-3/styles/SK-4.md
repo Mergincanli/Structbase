@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Slovakia | Medium | No |
 
-Data: the `SK-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `SK-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A tall masonry block, vaulted stone below, brick above and half-timbered at the top, joined by a short timber footbridge to a squat stone furnace with an open breast: an ironworks cold since 1903–07 and decaying by the 1940s.
@@ -75,19 +75,19 @@ No architect is named. Count Karol Andrássy built the Vlachovo works in 1843 an
 
 - **Huta Etelka, Nižnoslanská Baňa 73, Nižná Slaná (Gemer)**. Furnace and four-floor dressing house of 1867–1907, measured in 2022–23; only the furnace building survives, behind a fence, and the non-profit Barbora has aimed since 2014 to restore it to its 1910 state ([Košice Region: Huta Etelka](https://www.kosiceregion.com/en/poi/huta-etelka/); [Region Gemer: Huta Etelka](https://regiongemer.sk/en/explore/huta-etelka-in-nizna-slana)).
   - Maps: [Google Maps: Nižnoslanská Baňa 73, Nižná Slaná](https://www.google.com/maps/search/?api=1&query=Ni%C5%BEnoslansk%C3%A1+Ba%C5%88a+73,+Ni%C5%BEn%C3%A1+Slan%C3%A1)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Huta Etelka".
+  - Commons: [Commons: Etelka huta](https://commons.wikimedia.org/wiki/Category:Etelka_huta) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Huta Etelka Nižná Slaná blast furnace](https://www.google.com/search?tbm=isch&q=Huta+Etelka+Ni%C5%BEn%C3%A1+Slan%C3%A1+blast+furnace)
 - **Huta Karol, Dobšinská Píla, Vlachovo (Gemer)**. The three-storey furnace house of 1870, on the state monument register as no. Vs 2484 and managed by the Slovak Technical Museum; awaiting reconstruction and closed ([Region Gemer: Huta Karol](https://www.regiongemer.sk/en/explore/blast-furnace-huta-karol/); [Košice Region: Huta Karol](https://www.kosiceregion.com/en/poi/huta-karol/)).
   - Maps: [Google Maps: Huta Karol, Dobšinská Píla, Vlachovo](https://www.google.com/maps/search/?api=1&query=Huta+Karol,+Dob%C5%A1insk%C3%A1+P%C3%ADla,+Vlachovo)
-  - Commons: [Commons: Vlachovo](https://commons.wikimedia.org/wiki/Category:Vlachovo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vlachovo](https://commons.wikimedia.org/wiki/Category:Vlachovo) (category, 13 files; 1 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: [Google Images: Huta Karol Vlachovo vysoká pec](https://www.google.com/search?tbm=isch&q=Huta+Karol+Vlachovo+vysok%C3%A1+pec)
 - **Blast furnace at Červeňany, Sirk (Gemer)**. A quarry-stone furnace of 1871–1903 ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)), "a perfect example of advanced metallurgical technology in Gemer in the 19th century" ([Region Gemer: Iron Road](https://www.regiongemer.sk/en/explore/iron-road/)); its form is not described.
   - Maps: [Google Maps: Vysoká pec Červeňany, Sirk](https://www.google.com/maps/search/?api=1&query=Vysok%C3%A1+pec+%C4%8Cerve%C5%88any,+Sirk)
-  - Commons: [Commons: Červeňany](https://commons.wikimedia.org/wiki/Category:%C4%8Cerve%C5%88any) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Červeňany](https://commons.wikimedia.org/wiki/Category:%C4%8Cerve%C5%88any) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: vysoká pec Červeňany Sirk](https://www.google.com/search?tbm=isch&q=vysok%C3%A1+pec+%C4%8Cerve%C5%88any+Sirk)
 - **Likier, Hnúšťa (Gemer)**. A coke-furnace works of the late 19th century, closed in the early 1920s, whose surviving buildings a chemical factory reused ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)).
   - Maps: [Google Maps: Likier, Hnúšťa](https://www.google.com/maps/search/?api=1&query=Likier,+Hn%C3%BA%C5%A1%C5%A5a)
-  - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category, 2 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Likier Hnúšťa vysoké pece](https://www.google.com/search?tbm=isch&q=Likier+Hn%C3%BA%C5%A1%C5%A5a+vysok%C3%A9+pece)
 
 ## 12. Nano Banana 3 prompt

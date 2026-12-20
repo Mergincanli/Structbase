@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Slovenia | Medium | No |
 
-Data: the `SI-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `SI-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A wood-and-stone farmhouse beside the *toplar*, a long open timber frame of 4–5 m bays in which two hay racks share one 45° board roof with fully boarded gables ([FEAL e-atlas: hay-making structures in Slovenia](https://www.feal-future.org/eatlas/sk/node/52); [Bohinj book: Od stoga do kozolca](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
@@ -82,19 +82,19 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
 
 - **The double hayracks (*toplarji*) below Studor v Bohinju, Bohinj (Gorenjska)**. The listed group that defines the type, standing in place below the village ([Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju)); no build dates are given.
   - Maps: [Google Maps: Toplarji, Studor v Bohinju](https://www.google.com/maps/search/?api=1&query=Toplarji,+Studor+v+Bohinju)
-  - Commons: [Commons: Hayracks in Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Studor_v_Bohinju) (category found by title search; pick photographs from before 1945) · [Commons: Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Studor_v_Bohinju) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Hayracks in Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Studor_v_Bohinju) (category, 9 files; none dated before 1946) · [Commons: Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Studor_v_Bohinju) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: toplar kozolec Studor v Bohinju](https://www.google.com/search?tbm=isch&q=toplar+kozolec+Studor+v+Bohinju)
 - **Oplen House (*Oplenova hiša*), Studor 16, Studor v Bohinju (Gorenjska)**. The farmhouse half: an early 20th-century Bohinj house of wood and stone, a museum since 1991, run by the Gorenjska Museum since 1997 ([culture.si: Oplen House](https://culture.gov.si/en/Oplen_House); [Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju)).
   - Maps: [Google Maps: Oplenova hiša, Studor 16, Studor v Bohinju](https://www.google.com/maps/search/?api=1&query=Oplenova+hi%C5%A1a,+Studor+16,+Studor+v+Bohinju)
-  - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oplenova hiša Studor v Bohinju](https://www.google.com/search?tbm=isch&q=Oplenova+hi%C5%A1a+Studor+v+Bohinju)
 - **Double hayrack at Ravne, Bohinjska Bistrica (Gorenjska)**. The measured, dated rack of fields 6 and 7: two bays with two tails, fully boarded gables and a board roof ([Bohinj book](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
   - Maps: [Google Maps: Ravne, Bohinjska Bistrica](https://www.google.com/maps/search/?api=1&query=Ravne,+Bohinjska+Bistrica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "kozolec Ravne Bohinj".
+  - Commons: none found: no Commons category for this place turned up in a search for "kozolec Ravne Bohinj" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: toplar Ravne Bohinjska Bistrica](https://www.google.com/search?tbm=isch&q=toplar+Ravne+Bohinjska+Bistrica)
 - **Liznjek Homestead (*Liznjekova domačija*), Kranjska Gora (Gorenjska)**. An Upper Sava valley farmhouse with its main beam carved 1781 and a front fresco, thoroughly renovated in 1983, so prefer older views ([Sloveniana: Liznjek Homestead](https://thezaurus.org/indexa2aa.html)); the street address is not given.
   - Maps: [Google Maps: Liznjekova domačija, Kranjska Gora](https://www.google.com/maps/search/?api=1&query=Liznjekova+doma%C4%8Dija,+Kranjska+Gora)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Liznjek Homestead".
+  - Commons: none found: no Commons category for this place turned up in a search for "Liznjek Homestead" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Liznjekova domačija Kranjska Gora](https://www.google.com/search?tbm=isch&q=Liznjekova+doma%C4%8Dija+Kranjska+Gora)
 
 ## 12. Nano Banana 3 prompt
@@ -112,7 +112,7 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
 - [Sloveniana: Liznjek Homestead](https://thezaurus.org/indexa2aa.html): the Kranjska Gora house, its dates, stable, fresco and carved balconies.
 - [culture.si: Oplen House](https://culture.gov.si/en/Oplen_House): the Bohinj farmhouse, its materials, rooms and farm buildings.
 - [Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju): the listed hayrack group and the Oplen House (Wikipedia).
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Roofed double hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Roofed_double_hayracks_in_Slovenia), [Commons: Kozolec](https://commons.wikimedia.org/wiki/Category:Kozolec), [Commons: Hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Slovenia), [Commons: Historical images of farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Historical_images_of_farmhouses_in_Slovenia), [Commons: Farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Farmhouses_in_Slovenia), [Commons: Land of Hayracks](https://commons.wikimedia.org/wiki/Category:Land_of_Hayracks) (the Šentrupert museum, built in 2010–13, so its racks were assembled there by the Wikipedia: Hayrack page) and [Commons: Simončič Hayrack](https://commons.wikimedia.org/wiki/Category:Simon%C4%8Di%C4%8D_Hayrack) ("the largest in the country" by the same page, which gives no place).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Roofed double hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Roofed_double_hayracks_in_Slovenia) (222 files and 4 subcategories), [Commons: Hayracks](https://commons.wikimedia.org/wiki/Category:Hayracks) (1 file; the old title Kozolec points here), [Commons: Hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Slovenia) (45 files and 5 subcategories), [Commons: Historical images of farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Historical_images_of_farmhouses_in_Slovenia) (131 files and 1 subcategory), [Commons: Farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Farmhouses_in_Slovenia) (142 files and 9 subcategories), [Commons: Land of Hayracks](https://commons.wikimedia.org/wiki/Category:Land_of_Hayracks) (8 files and 1 subcategory; the Šentrupert museum, built in 2010–13, so its racks were assembled there by the Wikipedia: Hayrack page) and [Commons: Simončič Hayrack](https://commons.wikimedia.org/wiki/Category:Simon%C4%8Di%C4%8D_Hayrack) (3 files; "the largest in the country" by the same page, which gives no place).
 
 ## 14. Confidence
 

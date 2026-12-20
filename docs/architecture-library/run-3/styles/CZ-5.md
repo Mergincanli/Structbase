@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Czechia | Medium | No |
 
-Data: the `CZ-5` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `CZ-5` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Rendered town houses and villas whose fronts fold into prisms, diagonal planes and crystal facets, with faceted bay windows, polygonal gables and broken crown cornices.
@@ -82,19 +82,19 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
 
 - **Dům U Černé Matky Boží (House of the Black Madonna), Celetná 569/34, Prague (Bohemia)**. Gočár's department store of 1911–12 on an Old Town corner, with faceted bays and the Baroque Madonna ([Wikipedia](https://en.wikipedia.org/wiki/House_of_the_Black_Madonna); archiweb gives the address as [Ovocný trh 19](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)); standing, its original state reconstructed in 1993–94.
   - Maps: [Google Maps: Dům U Černé Matky Boží, Celetná 34, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+%C4%8Cern%C3%A9+Matky+Bo%C5%BE%C3%AD,+Celetn%C3%A1+34,+Praha)
-  - Commons: [Commons: House of the Black Madonna](https://commons.wikimedia.org/wiki/Category:House_of_the_Black_Madonna) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House of the Black Madonna](https://commons.wikimedia.org/wiki/Category:House_of_the_Black_Madonna) (category, 55 files; 3 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism House of the Black Madonna Prague](https://www.google.com/search?tbm=isch&q=Czech+Cubism+House+of+the+Black+Madonna+Prague)
 - **Hodek house, Neklanova 98/30, Prague (Bohemia)**. A rental house of 1913–14 on the Vyšehrad slope, with diagonal surfaces, lozenges, a corner loggia and a corner pillar ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek); [pragitecture](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)).
   - Maps: [Google Maps: Neklanova 98/30, Praha](https://www.google.com/maps/search/?api=1&query=Neklanova+98%2F30,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Neklanova 30".
+  - Commons: [Commons: Cubist house Vyšehrad č. p. 98](https://commons.wikimedia.org/wiki/Category:Cubist_house_Vy%C5%A1ehrad_%C4%8D._p._98) (category, 33 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Hodek house Neklanova Vyšehrad](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Hodek+house+Neklanova+Vy%C5%A1ehrad)
 - **Kovařovic villa, Libušina 49/3, Prague (Bohemia)**. Chochol's villa of 1912–13, in white lime plaster, with its polygonal projection and Cubist fence ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); standing, its garden restored in 1995 ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
   - Maps: [Google Maps: Kovařovicova vila, Libušina 3, Praha](https://www.google.com/maps/search/?api=1&query=Kova%C5%99ovicova+vila,+Libu%C5%A1ina+3,+Praha)
-  - Commons: [Commons: Kovařovicova vila](https://commons.wikimedia.org/wiki/Category:Kova%C5%99ovicova_vila) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Kovařovicova vila](https://commons.wikimedia.org/wiki/Category:Kova%C5%99ovicova_vila) (category, 41 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Kovařovic villa Vyšehrad](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Kova%C5%99ovic+villa+Vy%C5%A1ehrad)
 - **Diamant, corner of Spálená and Lazarská, Prague (Bohemia)**. A rental house of 1912–13 with two corner oriels and a Cubist aedicule on the street ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
   - Maps: [Google Maps: Dům Diamant, Spálená, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+Diamant,+Sp%C3%A1len%C3%A1,+Praha)
-  - Commons: [Commons: Diamant House (Prague)](https://commons.wikimedia.org/wiki/Category:Diamant_House_%28Prague%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Diamant House (Prague)](https://commons.wikimedia.org/wiki/Category:Diamant_House_%28Prague%29) (category, 39 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Diamant house Spálená Prague](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Diamant+house+Sp%C3%A1len%C3%A1+Prague)
 
 ## 12. Nano Banana 3 prompt

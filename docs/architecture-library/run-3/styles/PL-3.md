@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Poland | Medium | No |
 
-Data: the `PL-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A long farmhouse under a high roof, with an arcade of carved wooden columns, at the gable end or as a cross wing under its own gable, carrying an overhanging timber-framed upper room.
@@ -83,19 +83,19 @@ All from seven measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en
 
 - **Arcaded house, ul. Żuławska 66, Orłowo (gmina Nowy Dwór Gdański, Vistula delta)**. Peter Loewen's house of 1802, with a two-storey column arcade and pantiles; its weatherboarding and side-gable windows were replaced before 1945 and its arcade conserved in 1959 ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)).
   - Maps: [Google Maps: Żuławska 66, Orłowo, Nowy Dwór Gdański](https://www.google.com/maps/search/?api=1&query=%C5%BBu%C5%82awska+66,+Or%C5%82owo,+Nowy+Dw%C3%B3r+Gda%C5%84ski)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Orłowo dom podcieniowy".
+  - Commons: [Commons: Orłowo (Pomeranian Voivodeship)](https://commons.wikimedia.org/wiki/Category:Or%C5%82owo_%28Pomeranian_Voivodeship%29) (category, 17 files; none dated before 1946) (for the village, not the house; pick photographs from before 1945)
   - Images: [Google Images: Żuławy arcaded house Orłowo dom podcieniowy](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Or%C5%82owo+dom+podcieniowy)
 - **Klecie 4, Klecie (Vistula delta)**. One of the oldest, built about 1750 by Georg Pöck, with a large, richly carved arcade and rich half-timbering ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus); [zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
   - Maps: [Google Maps: Klecie 4, Klecie](https://www.google.com/maps/search/?api=1&query=Klecie+4,+Klecie)
-  - Commons: [Commons: Mennonite house in Klecie](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Klecie) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mennonite house in Klecie](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Klecie) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Żuławy arcaded house Klecie](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Klecie)
 - **Trutnowy 4, Trutnowy (Vistula delta)**. Built 1720–26, with a great hall and gallery inside ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
   - Maps: [Google Maps: Trutnowy 4, Trutnowy](https://www.google.com/maps/search/?api=1&query=Trutnowy+4,+Trutnowy)
-  - Commons: [Commons: Mennonite house in Trutnowy](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Trutnowy) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mennonite house in Trutnowy](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Trutnowy) (category, 29 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Żuławy arcaded house Trutnowy](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Trutnowy)
 - **Przemysław 4, Przemysław (gmina Stegna, Vistula delta)**. A log house of 1789 whose half-timbered, yellow-brick arcade wing was probably added a few years later; restored in 1960 and after 2000 ([zabytek.pl: Przemysław](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy)).
   - Maps: [Google Maps: Przemysław 4, Przemysław](https://www.google.com/maps/search/?api=1&query=Przemys%C5%82aw+4,+Przemys%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Przemysław dom podcieniowy".
+  - Commons: none found: no Commons category for this place turned up in a search for "Przemysław dom podcieniowy" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Żuławy arcaded house Przemysław](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Przemys%C5%82aw)
 
 ## 12. Nano Banana 3 prompt
@@ -121,5 +121,6 @@ All from seven measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en
 What the research could not find for this entry, and where to look instead:
 
 - **PL-3 Vistula delta:** roof pitch, post spacing, arcade depth, the 1930s roof covering (thatch or tile), timber colours, the 1945 flooding of the delta, and whether Marynowy's two recorded houses are one. Look at the Żuławy Museum in Nowy Dwór Gdański and the record cards behind the zabytek.pl entries; measure at Orłowo or Klecie.
+- **Commons categories still to find by hand:** the Przemysław arcaded house (PL-3) and the former Chamber of Industry and Commerce in Warsaw (PL-7) have no Commons category; the Orłowo house is linked only through its village, Szucha 25 through its avenue and the Palace of Art through its interior. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 More gaps that apply here: [Not documented online › Poland](../13_not-documented-online.md#poland).

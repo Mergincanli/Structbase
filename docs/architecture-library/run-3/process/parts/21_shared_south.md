@@ -88,19 +88,19 @@ The Hungarian State Railways (MÁV) station of 1876–1910, above all Ferenc Pfa
 
 - **Zagreb Glavni kolodvor, Zagreb (Croatia)**. Pfaff's symmetrical front of 1891–92, the rendered skin at full length ([Damjanović and Brajković 2023](https://hrcak.srce.hr/file/451139)); standing, but its front was partly restored in 1981 and rebuilt in 1986–87 and 2006 ([Wikipedia: Zagreb Glavni kolodvor](https://en.wikipedia.org/wiki/Zagreb_Glavni_kolodvor)).
   - Maps: {{MAPS: Zagreb Glavni kolodvor, Zagreb}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zagreb Glavni train station".
+  - Commons: [Commons: Zagreb Glavni train station](https://commons.wikimedia.org/wiki/Category:Zagreb_Glavni_train_station) (category, 112 files; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
   - Images: {{IMAGES: MÁV railway station Pfaff Zagreb Glavni kolodvor}}
 - **Rijeka railway station, Krešimirova ulica, Rijeka (Croatia)**. Fiume's single-storey rendered front with its raised centre, in use from 1891; partly destroyed at an undocumented date and listed today ([Rijeka Heritage](https://rijekaheritage.org/en/kj/kolodvor); [Wikipedia: Rijeka railway station](https://en.wikipedia.org/wiki/Rijeka_railway_station)).
   - Maps: {{MAPS: Rijeka railway station, Krešimirova ulica, Rijeka}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rijeka railway station".
+  - Commons: [Commons: Rijeka railway station](https://commons.wikimedia.org/wiki/Category:Rijeka_railway_station) (category, 47 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: MÁV railway station Pfaff Rijeka}}
 - **Pécs railway station, Pécs (Hungary)**. The 1898 front faced in yellow pyrogranite ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)), 168 m long, extended in 1943, restored and reopened on 21 October 2015 ([Wikipedia (hu, via Wikiwand)](https://wikiwand.com/hu/P%C3%A9cs_vas%C3%BAt%C3%A1llom%C3%A1s)).
   - Maps: {{MAPS: Pécs vasútállomás, Pécs}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pécs railway station".
+  - Commons: [Commons: Station building of Pécs railway station](https://commons.wikimedia.org/wiki/Category:Station_building_of_P%C3%A9cs_railway_station) (category, 24 files; 3 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: {{IMAGES: MÁV railway station Pfaff Pécs}}
 - **Bratislava hlavná stanica, Bratislava (Slovakia)**. Pfaff's station of 1905 ([Wikipedia: Ferenc Pfaff](https://en.wikipedia.org/wiki/Ferenc_Pfaff)), now "erősen elrejtették" (heavily hidden): its eclectic features were removed around 1960 (doubtful figure, check) and a forecourt was added in 1987 ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)), so today's front is not the 1940s one.
   - Maps: {{MAPS: Bratislava hlavná stanica, Bratislava}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bratislava hlavná stanica".
+  - Commons: [Commons: Bratislava hlavná stanica (Station old building)](https://commons.wikimedia.org/wiki/Category:Bratislava_hlavn%C3%A1_stanica_%28Station_old_building%29) (category, 2 files; none dated before 1946) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (subcategory, 7 files, old views by its title) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (category, 7 files; 6 dated before 1946, the latest 1904) (pick photographs from before 1945)
   - Images: {{IMAGES: MÁV railway station Pfaff Bratislava hlavná stanica}}
 
 #### 12. Nano Banana 3 prompt
@@ -212,19 +212,19 @@ The Venetian stone town of the Istrian coast, with the Dalmatian towns and Dubro
 
 - **Tartini Square, the Venetian House and St George's church, Piran (Slovenia)**. The square of 1894, the Venetian Gothic house (*Benečanka*, register EŠD 514) and the 46.45 m campanile on the hill (EŠD 7188) ([eVRD expert basis, Piran 2008](https://situla.gov.si/SZ/eVRD_SZ_Piran_2008_02_00.pdf); [Portorož–Piran: St George's bell tower](https://www.portoroz.si/en/objects/st-georges-church-bell-tower/)); no war damage was found.
   - Maps: {{MAPS: Tartini Square, Piran}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "St. George's Parish Church (Piran)".
+  - Commons: [Commons: St. George's Parish Church (Piran)](https://commons.wikimedia.org/wiki/Category:St._George's_Parish_Church_%28Piran%29) (category, 80 files; none dated before 1946) · [Commons: Historical images of St. George's Parish Church (Piran)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_St._George's_Parish_Church_%28Piran%29) (subcategory, 4 files, old views by its title) (St George's church only; pick photographs from before 1945)
   - Images: {{IMAGES: Venetian Adriatic stone town Piran Tartini Square}}
 - **Church of St Euphemia and Balbi's Arch, Rovinj (Croatia)**. The Baroque hilltop church of 1725–36 with its 61 m copy of St Mark's campanile ([Frommer's: St Euphemia](https://frommers.com/destinations/rovinj/attractions/st-euphemia-church)), and the arch of 1680 below ([Wikipedia: Rovinj](https://en.wikipedia.org/wiki/Rovinj)).
   - Maps: {{MAPS: Church of St Euphemia, Rovinj}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "St. Euphemia Rovinj".
+  - Commons: [Commons: Cathedral of St. Euphemia in Rovinj](https://commons.wikimedia.org/wiki/Category:Cathedral_of_St._Euphemia_in_Rovinj) (category, 127 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Venetian Adriatic stone town Rovinj St Euphemia}}
 - **Town loggia and Ćipiko palaces, Trogir (Croatia)**. The Dalmatian variant: the loggia renovated in 1892 and stripped of its lion field in 1932, beside the 15th-century palaces ([Wikipedia: Trogir](https://en.wikipedia.org/wiki/Trogir)).
   - Maps: {{MAPS: Town Loggia, Trogir}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Trogir loggia".
+  - Commons: [Commons: Loggia (Trogir)](https://commons.wikimedia.org/wiki/Category:Loggia_%28Trogir%29) (category, 56 files; 5 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: {{IMAGES: Venetian Adriatic stone town Trogir loggia}}
 - **The Placa (Stradun), Dubrovnik (Croatia)**. The uniform rows of arched shop fronts built after 1667 ([Zelić 2018](https://hrcak.srce.hr/file/302691)); shelled in 1991–92 and mostly repaired since ([Wikipedia: Stradun](https://en.wikipedia.org/wiki/Stradun_(street))).
   - Maps: {{MAPS: Stradun, Dubrovnik}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stradun Dubrovnik".
+  - Commons: [Commons: Stradun](https://commons.wikimedia.org/wiki/Category:Stradun) (category, 166 files; 1 dated before 1946, the latest 1901) (pick photographs from before 1945)
   - Images: {{IMAGES: Venetian Adriatic stone town Dubrovnik Stradun}}
 
 #### 12. Nano Banana 3 prompt
@@ -340,19 +340,19 @@ Slovene *kraška hiša* ([ZVKDS: Karst house handbook](https://zvkds.si/wp-conte
 
 - **Škratelj Homestead (*Škrateljnova domačija*), Kraška cesta 26, Divača (Karst, Slovenia)**. "The peak of the spontaneous folk architecture in the region", its *borjač* "a well-preserved monument of 17th-century Karst architecture"; a museum since 1998 ([Culture.si: Škratelj Homestead](https://culture.gov.si/en/%C5%A0kratelj_Homestead)).
   - Maps: {{MAPS: Škratelj Homestead, Kraška cesta 26, Divača}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Škratelj Homestead".
+  - Commons: none found: no Commons category for this place turned up in a search for "Škratelj Homestead" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Karst stone house Divača Škratelj Homestead}}
 - **The Karst House (*Kraška hiša*), Štanjel (Karst, Slovenia)**. Dry-built stone under a stone-slab roof, rough stone window frames upstairs, thought to be 14th- or 15th-century ([Houses in Slovenia](https://www2.arnes.si/~jjakon/HGH/houses/Houses%20in%20Slovenia_2.pdf)).
   - Maps: {{MAPS: Kraška hiša, Štanjel}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Štanjel".
+  - Commons: [Commons: Štanjel](https://commons.wikimedia.org/wiki/Category:%C5%A0tanjel) (category, 15 files; none dated before 1946) · [Commons: History of Štanjel](https://commons.wikimedia.org/wiki/Category:History_of_%C5%A0tanjel) (subcategory, 1 file, old views by its title) (for the village, not the Karst House; pick photographs from before 1945)
   - Images: {{IMAGES: Karst stone house Štanjel}}
 - **Motovun (Istria, Croatia)**. The walled hill town, with its west gate, 17th-century loggia, town cistern and houses on the slopes of Gradiciol and Borgo ([Istra: Urban Cores](https://www.istra.hr/downloadf/Istra_Urban-Cores_EN-IT.pdf); [Istrian building heritage](https://www.istra-istria.hr/media/filer_public/de/5c/de5c2ea7-5d5c-4af5-9234-de9696ddd72d/istarska_graditeljska_bastina_-_il_patrimonio_edile_istriano.pdf)).
   - Maps: {{MAPS: Motovun, Istria}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Motovun".
+  - Commons: [Commons: Motovun](https://commons.wikimedia.org/wiki/Category:Motovun) (category, 119 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Istrian hill town Motovun}}
 - **The *kažuni* round Vodnjan (Istria, Croatia)**. Most of Istria's round dry-stone field huts stand around Vodnjan, which has a *kažun* park ([Istra: Ancient Istrian kažuni](https://www.istra.hr/en/experience/green-istria/ancient-istrian-kazuni)).
   - Maps: {{MAPS: Kažun park, Vodnjan}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kažun".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kažun" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Istrian kažun dry-stone hut Vodnjan}}
 
 #### 12. Nano Banana 3 prompt
@@ -460,19 +460,19 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
 
 - **Villa Angiolina and Angiolina Park, Opatija (Croatia)**. Built in 1844, bought by the railway company in 1882 and restored in 2001 ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija); [Marjanović 2023](https://repositum.tuwien.at/bitstream/20.500.12708/189397/1/Marjanovic%20Ines%20-%202023%20-%20Die%20Entwicklung%20der%20Architektur%20in%20Opatija%20Die%20Villa.pdf)).
   - Maps: {{MAPS: Villa Angiolina, Opatija}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Angiolina".
+  - Commons: [Commons: Villa Angiolina, Opatija](https://commons.wikimedia.org/wiki/Category:Villa_Angiolina,_Opatija) (category, 13 files; 1 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: {{IMAGES: Habsburg Adriatic resort Opatija Villa Angiolina}}
 - **Hotel Kvarner and Villa Amalia, Opatija (Croatia)**. The first hotel, of 1884, with its Crystal Hall of 1913 ([Liburnia](https://www.liburnia.hr/cms_media/web/Heritage-Collection/Heritage_Collection.pdf)), and its annex of 1890, raised in 1930 ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija)).
   - Maps: {{MAPS: Hotel Kvarner, Opatija}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Kvarner Opatija".
+  - Commons: [Commons: Hotel Kvarner, Opatija](https://commons.wikimedia.org/wiki/Category:Hotel_Kvarner,_Opatija) (category, 26 files; 2 dated before 1946, the latest 1913) (pick photographs from before 1945)
   - Images: {{IMAGES: Habsburg Adriatic resort Opatija Hotel Kvarner}}
 - **Villa Santa Maria and Villa Frappart, Ulica Viktora Cara Emina 7 and 5, Lovran (Croatia)**. Carl Seidl's brick, stone and marble villas of 1895 and 1894–1904 ([Hrčak: full text](https://hrcak.srce.hr/file/218658)).
   - Maps: {{MAPS: Ulica Viktora Cara Emina 7, Lovran}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Frappart".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Frappart" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Lovran Villa Santa Maria Villa Frappart}}
 - **Palace Hotel, Portorož (Slovenia)**. Eustacchio's hotel of 1908–12, a monument since 1983, protected with its park (EŠD 562 and 7886); closed in 1990, it reopened in 2008 with a new interior behind the kept exterior ([Wikipedia: Hotel Palace Portorož](https://en.wikipedia.org/wiki/Hotel_Palace_Portoro%C5%BE); [eVRD expert basis, Piran 2008](https://situla.gov.si/SZ/eVRD_SZ_Piran_2008_02_00.pdf)).
   - Maps: {{MAPS: Hotel Palace, Portorož}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Palace Portorož".
+  - Commons: [Commons: Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (category, 36 files; 2 dated before 1946, the latest 1930) · [Commons: Postcards of Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (subcategory, 52 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Portorož Palace Hotel historic}}
 
 #### 12. Nano Banana 3 prompt
@@ -519,4 +519,4 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
 - **SIHR-3 the villas.** Render colours, storey heights and the figures of the 1899 building plan. Look in the Croatian Museum of Tourism, or measure the Lovran villas on the street.
 - **Period names and borders.** The pages opened give no Italian names for the Karst villages, the Istrian hill towns or Lovran, and do not date the interwar border on the Karst or at Fiume; check a historical atlas before labelling a 1940 street.
 - **Street furniture.** Lamps, benches, kiosks and signs of the 1930s promenades, squares and station forecourts, including the lamps of Split and Dubrovnik. Look in dated photographs (captions only) and the town museums.
-- **Register numbers and Commons.** Only the EŠD numbers in Piran's 2008 expert basis (Piran's old town and the Portorož Palace) were found: the Slovenian eVRD application fails and the Croatian Registar kulturnih dobara needs JavaScript, so browse both by hand. Commons was not searched for this chapter; check the search names in each field 11, and a Komen category named on the English Wikipedia page, before use.
+- **Register numbers and Commons.** Only the EŠD numbers in Piran's 2008 expert basis (Piran's old town and the Portorož Palace) were found: the Slovenian eVRD application fails and the Croatian Registar kulturnih dobara needs JavaScript, so browse both by hand. Commons was searched through its API on 20 December 2026: the Škratelj Homestead, the *kažuni* round Vodnjan and the villas Santa Maria and Frappart in Opatija have no category, and the Karst House is linked only through Štanjel's village category.

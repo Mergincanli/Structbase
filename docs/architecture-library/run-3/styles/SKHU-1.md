@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Poland, Czechia, Slovakia and Hungary | Slovakia and Hungary | Medium | No |
 
-Data: the `SKHU-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SKHU-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A one-storey whitewashed house with its gable to the village street, its front lined with timber or stone porch posts under the overhanging roof, and a steep roof of straw thatch or tile, often with a small lower half-hip over a carved board gable.
@@ -77,19 +77,19 @@ Anonymous village builders. The board gables were made by carpenters from Kozár
 
 - **Old Village of Hollókő and its Village Museum, Kossuth utca 82 (Nógrád, Hungary)**. A one-street village rebuilt after 1909 and standing in 1940; the museum house has been open since 1964 ([Geopark: Hollókő](https://www.nogradgeopark.eu/en/sights/holloko)). Counts conflict: 55 residential buildings ([UNESCO: Hollókő](https://whc.unesco.org/en/list/401)), "126 houses and farm buildings" ([ICOMOS evaluation 401](https://whc.unesco.org/archive/advisory_body_evaluation/401.pdf)), or 67 or 56 protected buildings ([Geopark: Hollókő](https://www.nogradgeopark.eu/en/sights/holloko)).
   - Maps: [Google Maps: Kossuth utca 82, Hollókő](https://www.google.com/maps/search/?api=1&query=Kossuth+utca+82,+Holl%C3%B3k%C5%91)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hollókő".
+  - Commons: [Commons: Protected part of Hollókő](https://commons.wikimedia.org/wiki/Category:Protected_part_of_Holl%C3%B3k%C5%91) (category, 122 files; none dated before 1946) (the protected old village; pick photographs from before 1945)
   - Images: [Google Images: Palóc house Hollókő](https://www.google.com/search?tbm=isch&q=Pal%C3%B3c+house+Holl%C3%B3k%C5%91)
 - **Herencsény (Nógrád, Hungary)**. A village with notable board gables and preserved three-part houses ([Geopark ethnography](https://www.bnpi.hu/msite/194/neprajzi-ertekek-a-novohrad-nograd-geopark-magyar-oldalanak-keleti-reszen.pdf)); which houses predate 1940 is not documented.
   - Maps: [Google Maps: Herencsény](https://www.google.com/maps/search/?api=1&query=Herencs%C3%A9ny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Herencsény".
+  - Commons: [Commons: Herencsény](https://commons.wikimedia.org/wiki/Category:Herencs%C3%A9ny) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: deszkaoromzat Herencsény](https://www.google.com/search?tbm=isch&q=deszkaoromzat+Herencs%C3%A9ny)
 - **Palóc Museum yard, Balassagyarmat (Nógrád, Hungary)**. A moved house from Bocsárlapujtő, a barn from Litke and a press from Patvarc (same source): good for details, not for street context.
   - Maps: [Google Maps: Palóc Múzeum, Balassagyarmat](https://www.google.com/maps/search/?api=1&query=Pal%C3%B3c+M%C3%BAzeum,+Balassagyarmat)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Palóc Museum Balassagyarmat".
+  - Commons: [Commons: Palóc Museum](https://commons.wikimedia.org/wiki/Category:Pal%C3%B3c_Museum) (category, 30 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: palóc ház Balassagyarmat skanzen](https://www.google.com/search?tbm=isch&q=pal%C3%B3c+h%C3%A1z+Balassagyarmat+skanzen)
 - **Parish house, Polichno (Novohrad, Slovakia)**. Named only in a caption, with its *gánok* ([Ľudové staviteľstvo](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf)); the weakest example, standing for the Slovak side until a village is checked on the ground.
   - Maps: [Google Maps: Polichno, okres Lučenec](https://www.google.com/maps/search/?api=1&query=Polichno,+okres+Lu%C4%8Denec)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Polichno".
+  - Commons: [Commons: Polichno, Slovakia](https://commons.wikimedia.org/wiki/Category:Polichno,_Slovakia) (category, 27 files; none dated before 1946) (for the village, not the parish house; pick photographs from before 1945)
   - Images: [Google Images: gánok Polichno Novohrad](https://www.google.com/search?tbm=isch&q=g%C3%A1nok+Polichno+Novohrad)
 
 ## 12. Nano Banana 3 prompt

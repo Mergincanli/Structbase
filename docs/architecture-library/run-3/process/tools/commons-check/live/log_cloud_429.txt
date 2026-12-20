@@ -1,0 +1,42 @@
+13:54:59 UTC start
+13:54:59 UTC info: 244 items -> info.txt
+13:55:36 UTC Traceback (most recent call last):
+  File "/root/cc/commons-check/commons_api.py", line 195, in <module>
+    JOBS[sys.argv[1]](items, emit)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 87, in info
+    pages, ex = get_all({"prop": "categoryinfo|categories", "clshow": "!hidden", "cllimit": "max", "redirects": "1", "titles": "|".join(batch)})
+                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 52, in get_all
+    j = get({**params, **cont})
+  File "/root/cc/commons-check/commons_api.py", line 47, in get
+    raise RuntimeError(last or "failed")
+RuntimeError: HTTP 429
+13:57:20 UTC start
+13:57:20 UTC info: 244 items -> info.txt
+13:57:47 UTC Traceback (most recent call last):
+  File "/root/cc/commons-check/commons_api.py", line 195, in <module>
+    JOBS[sys.argv[1]](items, emit)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 87, in info
+    pages, ex = get_all({"prop": "categoryinfo|categories", "clshow": "!hidden", "cllimit": "max", "redirects": "1", "titles": "|".join(batch)})
+                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 52, in get_all
+    j = get({**params, **cont})
+  File "/root/cc/commons-check/commons_api.py", line 47, in get
+    raise RuntimeError(last or "failed")
+RuntimeError: HTTP 429
+14:02:10 UTC start
+14:02:10 UTC info: 244 items -> info.txt
+14:02:37 UTC Traceback (most recent call last):
+  File "/root/cc/commons-check/commons_api.py", line 195, in <module>
+    JOBS[sys.argv[1]](items, emit)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 87, in info
+    pages, ex = get_all({"prop": "categoryinfo|categories", "clshow": "!hidden", "cllimit": "max", "redirects": "1", "titles": "|".join(batch)})
+                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 52, in get_all
+    j = get({**params, **cont})
+  File "/root/cc/commons-check/commons_api.py", line 47, in get
+    raise RuntimeError(last or "failed")
+RuntimeError: HTTP 429

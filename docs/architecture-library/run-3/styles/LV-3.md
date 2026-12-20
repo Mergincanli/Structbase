@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Latvia | Medium | Rank 4 |
 
-Data: the `LV-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `LV-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A five- or six-storey masonry street wall under a 21.3 m height cap, either crowded with masks, heads, mythical animals and odd-shaped windows under crowning attic pieces, or striped upright by multi-storey bay windows and vertical mouldings.
@@ -85,19 +85,19 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 - **Alberta iela 4, Riga (Latvia)**. Eisenstein, 1904: the eclectic front at its most legible (fields 4 to 6); standing, renovated in 2007 ([Riga Art Nouveau Centre: Alberta iela 4](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta04)).
   - Maps: [Google Maps: Alberta iela 4, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+4,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 4 Riga".
+  - Commons: [Commons: Alberta iela 4 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_4_%28Riga%29) (category, 93 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 4](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+4)
 - **Alberta iela 2, Riga (Latvia)**. Eisenstein, 1906: the crowded version of the eclectic front (fields 4 to 6); standing, its façade restored after 2020 ([RNP: Alberta iela 2 façade](https://rnp.lv/en/facade-renovation-and-restoration-works-for-the-apartment-building-at-alberta-iela-2-riga/)).
   - Maps: [Google Maps: Alberta iela 2, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+2,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 2 Riga".
+  - Commons: [Commons: Alberta iela 2 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_2_%28Riga%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 2](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+2)
 - **Alberta iela 1, Riga (Latvia)**. Scheel and Scheffel, 1901: the measured house, five storeys over a semi-basement with 3.40 m ceilings; standing, being redeveloped as flats ([Cityreal: Alberta 1](https://www.cityreal.lv/en/new-projects/projekts/alberta-1/?no_cache=1)).
   - Maps: [Google Maps: Alberta iela 1, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+1,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela Riga".
+  - Commons: [Commons: Alberta iela 1 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_1_%28Riga%29) (category, 14 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 1](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+1)
 - **Stabu iela 19, Riga (Latvia)**. Alksnis, 1908: a perpendicular front, restored after its 1987 fire without its ethnographic friezes (field 8) ([Riga Art Nouveau Centre: Stabu iela 19](https://jugendstils.riga.lv/eng/JugendstilsRiga/stabu19)), so use photographs from before 1987 for the full front.
   - Maps: [Google Maps: Stabu iela 19, Rīga](https://www.google.com/maps/search/?api=1&query=Stabu+iela+19,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stabu iela 19 Riga".
+  - Commons: none found: no Commons category for this place turned up in a search for "Stabu iela 19 Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Riga perpendicular Art Nouveau Stabu iela 19](https://www.google.com/search?tbm=isch&q=Riga+perpendicular+Art+Nouveau+Stabu+iela+19)
 
 ## 12. Nano Banana 3 prompt

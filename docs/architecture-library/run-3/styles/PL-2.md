@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Poland | Medium | No |
 
-Data: the `PL-2` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-2` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A continuous wall of tall, narrow brick fronts, two or three windows wide, each under its own gable (stepped, scrolled or pedimented) and each stepping out onto the street over a raised stone terrace with carved balustrades.
@@ -87,15 +87,15 @@ Destroyed and rebuilt: in the fighting of March 1945 the city was "almost comple
 
 - **Złota Kamienica (Golden House), Długi Targ 41/42, Gdańsk (Pomerania)**. Abraham van den Blocke's front of 1609–18 with statues on the skyline; the house was rebuilt in 1950–55 behind a façade that either survived or was reassembled from its stones (see field 8) ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)).
   - Maps: [Google Maps: Złota Kamienica, Długi Targ 41, Gdańsk](https://www.google.com/maps/search/?api=1&query=Z%C5%82ota+Kamienica,+D%C5%82ugi+Targ+41,+Gda%C5%84sk)
-  - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category, 62 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Danzig gabled burgher house Złota Kamienica Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+gabled+burgher+house+Z%C5%82ota+Kamienica+Gda%C5%84sk)
 - **Wielka Zbrojownia (Great Armoury), Gdańsk (Pomerania)**. Four gabled house fronts in brick and gilt stone, 1600–05; the outer walls survived 1945, the roofs and interiors were rebuilt in 1947–51 and the gable masonry in 1957–66 ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
   - Maps: [Google Maps: Wielka Zbrojownia, Gdańsk](https://www.google.com/maps/search/?api=1&query=Wielka+Zbrojownia,+Gda%C5%84sk)
-  - Commons: [Commons: Wielka Zbrojownia w Gdańsku](https://commons.wikimedia.org/wiki/Category:Wielka_Zbrojownia_w_Gda%C5%84sku) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Great Armoury in Gdańsk](https://commons.wikimedia.org/wiki/Category:Great_Armoury_in_Gda%C5%84sk) (category, 175 files; 8 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: [Google Images: Danzig Mannerist gables Great Armoury Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+Mannerist+gables+Great+Armoury+Gda%C5%84sk)
 - **Frauengasse (ul. Mariacka), Gdańsk (Pomerania)**. The street where the terraces were kept, rebuilt in the 1960s: Mariacka 12's terrace was rebuilt with original fragments ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)), while Mariacka 52, probably without a terrace in 1945, got balustrade panels moved from the meat stalls ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku)).
   - Maps: [Google Maps: ulica Mariacka, Gdańsk](https://www.google.com/maps/search/?api=1&query=ulica+Mariacka,+Gda%C5%84sk)
-  - Commons: [Commons: Mariacka Street in Gdańsk](https://commons.wikimedia.org/wiki/Category:Mariacka_Street_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mariacka Street in Gdańsk](https://commons.wikimedia.org/wiki/Category:Mariacka_Street_in_Gda%C5%84sk) (category, 163 files; 10 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Danzig Beischlag terraces Mariacka Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+Beischlag+terraces+Mariacka+Gda%C5%84sk)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Slovakia | Medium | No |
 
-Data: the `SK-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `SK-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Two-storey rendered stone houses round a long, flat square, each crowned by its own high, toothed attic gable in sgraffito, with a free-standing arcaded town hall and square belfries ending in a gable attic.
@@ -80,19 +80,19 @@ Spiš (Levoča, Kežmarok, Spišská Sobota, Podolínec, Spišská Belá) and Š
 
 - **Old Town Hall, Námestie Majstra Pavla, Levoča (Spiš)**. Gothic, given two tiers of arcades in 1615 and its belfry in 1656–61, rebuilt in 1893–95 ([Wikipedia: Old Town Hall, Levoča](https://en.wikipedia.org/wiki/Old_Town_Hall,_Levo%C4%8Da)); standing, on a square whose houses keep "a good degree of authenticity" ([ICOMOS 2009](https://whc.unesco.org/archive/advisory_body_evaluation/620bis.pdf)).
   - Maps: [Google Maps: Old Town Hall, Námestie Majstra Pavla, Levoča](https://www.google.com/maps/search/?api=1&query=Old+Town+Hall,+N%C3%A1mestie+Majstra+Pavla,+Levo%C4%8Da)
-  - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category, 108 files; 2 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Spiš Renaissance attic town Levoča town hall](https://www.google.com/search?tbm=isch&q=Spi%C5%A1+Renaissance+attic+town+Levo%C4%8Da+town+hall)
 - **Thurzo House, Námestie Majstra Pavla 7, Levoča (Spiš)**. Two 15th-century houses joined into one, with sgraffito of 1904 showing the Thurzó arms above the windows and the Csáky arms below; the page does not describe its attic ([hunektar.sk](https://hunektar.sk/en/records/locsei-thurzo-haz)).
   - Maps: [Google Maps: Námestie Majstra Pavla 7, Levoča](https://www.google.com/maps/search/?api=1&query=N%C3%A1mestie+Majstra+Pavla+7,+Levo%C4%8Da)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Thurzo House Levoča".
+  - Commons: [Commons: Thurzo House (Levoča)](https://commons.wikimedia.org/wiki/Category:Thurzo_House_%28Levo%C4%8Da%29) (category, 36 files; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Thurzov dom Levoča sgrafito](https://www.google.com/search?tbm=isch&q=Thurzov+dom+Levo%C4%8Da+sgrafito)
 - **Radničné námestie, Bardejov (Šariš)**. 46 narrow-fronted houses round the town hall of 1505–09, with "an extremely high level of authenticity", the roofs rebuilt after 19th-century fires being the doubtful part ([ICOMOS 2000](https://whc.unesco.org/archive/advisory_body_evaluation/973.pdf)).
   - Maps: [Google Maps: Radničné námestie, Bardejov](https://www.google.com/maps/search/?api=1&query=Radni%C4%8Dn%C3%A9+n%C3%A1mestie,+Bardejov)
-  - Commons: [Commons: Radničné námestie (Bardejov)](https://commons.wikimedia.org/wiki/Category:Radni%C4%8Dn%C3%A9_n%C3%A1mestie_%28Bardejov%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radničné námestie (Bardejov)](https://commons.wikimedia.org/wiki/Category:Radni%C4%8Dn%C3%A9_n%C3%A1mestie_%28Bardejov%29) (category, 324 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Bardejov Radničné námestie Renaissance houses](https://www.google.com/search?tbm=isch&q=Bardejov+Radni%C4%8Dn%C3%A9+n%C3%A1mestie+Renaissance+houses)
 - **Sobotské námestie, Spišská Sobota (Spiš)**. The small-town version: a funnel-shaped square of mostly 16th- and 17th-century houses with the belfry of 1598 ([PSK](https://psk.sk/files/KRAJ/publikacie/tatry-4-seasons/produktova-pubikacia_architektura.pdf); [Wikipedia (de): Spišská Sobota](https://de.wikipedia.org/wiki/Spi%C5%A1sk%C3%A1_Sobota)).
   - Maps: [Google Maps: Sobotské námestie, Spišská Sobota](https://www.google.com/maps/search/?api=1&query=Sobotsk%C3%A9+n%C3%A1mestie,+Spi%C5%A1sk%C3%A1+Sobota)
-  - Commons: [Commons: Spišská Sobota](https://commons.wikimedia.org/wiki/Category:Spi%C5%A1sk%C3%A1_Sobota) (category found by title search; pick photographs from before 1945) · [Commons: Bell tower (Spišská Sobota)](https://commons.wikimedia.org/wiki/Category:Bell_tower_%28Spi%C5%A1sk%C3%A1_Sobota%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Spišská Sobota](https://commons.wikimedia.org/wiki/Category:Spi%C5%A1sk%C3%A1_Sobota) (category, 16 files; none dated before 1946) · [Commons: Bell tower (Spišská Sobota)](https://commons.wikimedia.org/wiki/Category:Bell_tower_%28Spi%C5%A1sk%C3%A1_Sobota%29) (category, 22 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Spišská Sobota Renaissance belfry square](https://www.google.com/search?tbm=isch&q=Spi%C5%A1sk%C3%A1+Sobota+Renaissance+belfry+square)
 
 ## 12. Nano Banana 3 prompt

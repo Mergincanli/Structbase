@@ -19,7 +19,7 @@ These are the things the research looked for and could not find on any page it c
 - **Street furniture of the 1930s in every Polish town:** lamp forms and colours (the 1933 catalogue of the A. Marciniak works in Warsaw is the thing to find), advertising pillars, kiosks, post boxes, street-name plates, tram poles and paving. Look at the Narodowe Archiwum Cyfrowe, polska-org.pl and fotopolska.eu photo captions and the Muzeum Warszawy.
 - **Gdynia's interwar modernism:** everything; Koseski's article in *Kwartalnik Architektury i Urbanistyki* 2/2016 was seen but not opened.
 - **The Polish Wikipedia** (attyka, styl zakopiański, dwór, dom podcieniowy, przedproże, secesja krakowska) could not be opened by the research tools; a check in a normal browser would fill several gaps at once.
-- **Commons categories still to find by hand:** Kamienica Celejowska, the Palace of Art's exterior, Szucha 25, the Orłowo and Przemysław arcaded houses, Bronów manor and Milusin were not found as verified categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** the Przemysław arcaded house (PL-3) and the former Chamber of Industry and Commerce in Warsaw (PL-7) have no Commons category; the Orłowo house is linked only through its village, Szucha 25 through its avenue and the Palace of Art through its interior. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 ## Czechia
 
@@ -40,7 +40,7 @@ These are the things the research looked for and could not find on any page it c
 - **The other considered styles:** everything on the Slovácko painted house and the Wallachian log house (look at the Wallachian Open-Air Museum in Rožnov and the Slovácko Museum's booklet on folk buildings of the Uherské Hradiště region, seen, not opened); archiweb's pages on Hradec Králové's railway directorate and the J. K. Tyl grammar school, and the "Salon republiky" brochure (all seen, not opened), for Gočár's town; the colours of the Wiehl House murals; Santini's Kladruby and Sedlec.
 - **Czech terms to confirm:** *národní sloh* for Rondocubism (a researcher's memory) and *česká novorenesance* (not confirmed by an opened page). Look at the Czech Wikipedia in a normal browser.
 - **Sources the research tools could not use:** the Czech Wikipedia (most articles failed) and the Památkový katalog (pamatkovykatalog.cz, not tried). A check in a normal browser would fill several gaps at once.
-- **Commons categories to find by hand:** U Zlatého jelena (Tomášská 4), Dům U Nováků, Hotel Paříž and the Hodek house (Neklanova 30) have no verified category, and the Fanta building has two categories under one name; the dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories:** U Zlatého jelena (Tomášská 4), Dům U Nováků, Hotel Paříž and the Hodek house (Neklanova 30) were found by a search through the Commons API on 20 December 2026, and the Fanta building's two names are one category (the short title points to the long one). File counts, redirects and photo dates of every category in this chapter were read the same day.
 
 ## Slovakia
 
@@ -77,7 +77,7 @@ These are the things the research looked for and could not find on any page it c
 - **Budapest street furniture of the 1930s:** tram livery, poles and span wires, kiosks, post boxes, street-name and house-number plates, paving and shop signs. Look at the BKV history page, villamosok.hu, the welovebudapest Fortepan tram gallery, Holló's *Budapest's Public Works* in the Our Budapest series, the Budapest City Archives and Fortepan captions.
 - **Weathering in 1930s Budapest:** soot on stucco and yellow brick, and the state of the glazed roofs. Look at dated Fortepan photographs.
 - **Leads not researched:** Győr's corner balconies (count, dates and addresses: Győr's monument records and the *Arrabona* journal on Hungaricana), the interwar neo-Baroque civic buildings such as Debrecen's university main building (the University of Debrecen's building history), and the candidates above.
-- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no Commons category (the category of the water tower in Népliget is a brick tower of the 1890s by Mihály Kajlinger, by its parent categories, not the Kőbánya one), and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 ## Slovenia
 
@@ -86,7 +86,7 @@ These are the things the research looked for and could not find on any page it c
 - **SI-1, war years.** What happened to Gorenjska farmsteads and hayracks in 1941–45 was not looked up. Look in the Gorenjska Museum and in local histories.
 - **SI-2, Plečnik in figures.** The NUK's storeys, heights and front length; the market colonnade's column count and spacing; the number and form of the Triple Bridge lamps; the size of the Žale gate and chapels; the dates of the embankments and terraces. Look in the UNESCO nomination dossier (World Heritage list no. 1643, documents page), the ZRC SAZU monograph on the NUK and MGML's Plečnik House, or measure on site.
 - **SI-2, colours and dates.** No paint colour is named for any work, and the completion dates of Žale (1940 or 1942) and the market (1942 or 1944) conflict. Look in MGML's Plečnik House and the Ljubljana City Archive.
-- **SI-2, Bogojina.** The date, look and attribution of the church at Bogojina in Prekmurje were not researched; a title search found the Commons category [Commons: Church of the Ascension of Christ (Bogojina)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Ascension_of_Christ_%28Bogojina%29).
+- **SI-2, Bogojina.** The date, look and attribution of the church at Bogojina in Prekmurje were not researched; its Commons category is [Commons: Church of the Ascension of Christ (Bogojina)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Ascension_of_Christ_%28Bogojina%29) (5 files).
 - **Street furniture.** Ljubljana's 1930s trams (lines, colours, poles), post boxes, street-name plates, advertising columns and kiosks other than Plečnik's, and the form and number of his lamps. Look in the later parts of RTV SLO's street-lighting series, the Ljubljana City Archive, the Slovenian Railway Museum and dated photographs (captions only).
 - **Register numbers.** The Slovenian heritage register (eVRD) did not open for any example: browse it by hand.
 - **Considered candidates.** The Cooperative Bank's completion date, painter and named colours; the Nebotičnik's façade colours; the Idrija house's roof pitch and storey count. Look on visitljubljana.com and archiweb.cz (seen in results, not opened) and at the Idrija Municipal Museum.
@@ -124,7 +124,7 @@ These are the things the research looked for and could not find on any page it c
 - **Latvian terms:** *koka apbūve*, *nacionālais romantisms* and *spīķeris* were not confirmed on any opened page. Check with the Riga Art Nouveau Centre or a Latvian architectural glossary.
 - **Considered candidates:** the Palace of Justice's column count and height, storeys, roof and colours (*Latvijas Architektūra* no. 10/11, 1939, on periodika.lv; the Supreme Court's virtual tour; measure on Brīvības bulvāris); the farmstead's granary and barn construction (measure at the Ethnographic Open-Air Museum); Ķegums's look and any war damage (the energy museum at Ķegums); Karosta's naval buildings (the Liepāja museum); the Spīķeri's number, storeys and gables (measure on site).
 - **Other towns:** Liepāja, Ventspils, Daugavpils, Jelgava and Cēsis were not researched as settings.
-- **Commons:** no Commons search was made for Latvia (the browser went offline), so every Commons line in this chapter reads "none verified".
+- **Commons:** a search through the Commons API on 20 December 2026 found a category for most Latvian examples, some only for the street, as their lines say; the Peitavas iela warehouse, the Bulduri boarding house and Stabu iela 19 have none. File counts, redirects and photo dates were read the same day.
 
 ## Poland, Czechia, Slovakia and Hungary
 
@@ -158,7 +158,7 @@ These are the things the research looked for and could not find on any page it c
 - **SIHR-3 the villas.** Render colours, storey heights and the figures of the 1899 building plan. Look in the Croatian Museum of Tourism, or measure the Lovran villas on the street.
 - **Period names and borders.** The pages opened give no Italian names for the Karst villages, the Istrian hill towns or Lovran, and do not date the interwar border on the Karst or at Fiume; check a historical atlas before labelling a 1940 street.
 - **Street furniture.** Lamps, benches, kiosks and signs of the 1930s promenades, squares and station forecourts, including the lamps of Split and Dubrovnik. Look in dated photographs (captions only) and the town museums.
-- **Register numbers and Commons.** Only the EŠD numbers in Piran's 2008 expert basis (Piran's old town and the Portorož Palace) were found: the Slovenian eVRD application fails and the Croatian Registar kulturnih dobara needs JavaScript, so browse both by hand. Commons was not searched for this chapter; check the search names in each field 11, and a Komen category named on the English Wikipedia page, before use.
+- **Register numbers and Commons.** Only the EŠD numbers in Piran's 2008 expert basis (Piran's old town and the Portorož Palace) were found: the Slovenian eVRD application fails and the Croatian Registar kulturnih dobara needs JavaScript, so browse both by hand. Commons was searched through its API on 20 December 2026: the Škratelj Homestead, the *kažuni* round Vodnjan and the villas Santa Maria and Frappart in Opatija have no category, and the Karst House is linked only through Štanjel's village category.
 
 ## local spotlights
 
@@ -166,7 +166,7 @@ These are the things the research looked for and could not find on any page it c
 - **SP-2 the masonry and render colour, whether the old-bronze steel paint dates from 1891, whether the machine hall of about 134 × 50 m belonged to the palace, and the palace's use and state in 1939–45.** Look in *Staletá Praha* 2019/1, article 1, and the 2020s restoration records of Výstaviště Praha.
 - **SP-3 the length of each pavilion, the arch profile, the frame spacing, the end fronts' design and colours, the first roof covering and any damage in 1941 or 1944.** Look in the restoration files of the Latvian heritage board and Rīgas nami, measure the lengths on a map, and read 1930s photograph captions for the roof.
 - **SP-4 the lengths of the three units, the sizes of Bodružal and Ladomirová, dated 1930s exterior paint, whether the measured heights include the crosses, and any front-line damage in 1944.** Look at digitalunesco.pl's measured plans, the UNESCO nomination dossiers for lists 1273 and 1424, the Šariš Museum in Bardejov and the Museum of Folk Architecture in Sanok.
-- **Commons for all four spotlights.** Not searched. Names from the notes to try: "Centennial Hall (Wrocław)", "Four Domes Pavilion, Wrocław", "Saint Paraskevi Orthodox church in Kwiatoń", "Temple of St Nicholas, Bodružal" and "Wooden churches in the Slovak region of the Carpathian Mountains"; for SP-2 and SP-3 search "Průmyslový palác" and "Riga Central Market".
+- **Commons for all four spotlights.** Searched through the Commons API on 20 December 2026: every spotlight example now links a category (the former milk pavilion in Riga only through its street), with file counts and photo dates read the same day.
 - **Weathering and street furniture.** No source describes soot, rust, staining or moss on any of the four; the only street furniture found is Riga's interwar kiosks, without shapes or colours. Use dated 1930s photographs.
 
 ---

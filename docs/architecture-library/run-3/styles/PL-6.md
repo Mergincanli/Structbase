@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Poland | Medium | Rank 6 |
 
-Data: the `PL-6` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-6` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Two Kraków skins: Talowski's picturesque fronts of bare dark clinker brick with white stone trim, crenellations, little gables and corner turrets, and the Secession of about 1900, with a globe-topped corner tower and a temple-like art pavilion ringed by a relief frieze.
@@ -82,19 +82,19 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
 
 - **Kamienica Pod Pająkiem, ul. Karmelicka 35 at ul. Batorego, Kraków (Lesser Poland)**. Talowski's corner house of 1887–90, dated 1889 on its gable: crenellations, turret, clinker and white stone ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem); [Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
   - Maps: [Google Maps: Kamienica Pod Pająkiem, Karmelicka 35, Kraków](https://www.google.com/maps/search/?api=1&query=Kamienica+Pod+Paj%C4%85kiem,+Karmelicka+35,+Krak%C3%B3w)
-  - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category, 87 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Talowski clinker brick Pod Pająkiem Kraków](https://www.google.com/search?tbm=isch&q=Talowski+clinker+brick+Pod+Paj%C4%85kiem+Krak%C3%B3w)
 - **Talowski's row, ul. Retoryka 1, 7, 9 and 15, Kraków (Lesser Poland)**. Named houses of 1887–91, Festina Lente (No. 7, 1887) to Pod Osłem (No. 9, 1891); No. 1, Pod Śpiewającą Żabą, was dark brown ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [Radio Kraków](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/)).
   - Maps: [Google Maps: Retoryka 7, Kraków](https://www.google.com/maps/search/?api=1&query=Retoryka+7,+Krak%C3%B3w)
-  - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (categories found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) (category, 26 files; none dated before 1946) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (category, 24 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Talowski houses Retoryka Kraków](https://www.google.com/search?tbm=isch&q=Talowski+houses+Retoryka+Krak%C3%B3w)
 - **Dom Pod Globusem, ul. Basztowa 11 at ul. Długa, Kraków (Lesser Poland)**. Stryjeński and Mączyński's Secession corner house of 1904–06 with its clock-and-globe tower ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
   - Maps: [Google Maps: Dom Pod Globusem, Basztowa 11, Kraków](https://www.google.com/maps/search/?api=1&query=Dom+Pod+Globusem,+Basztowa+11,+Krak%C3%B3w)
-  - Commons: [Commons: Dom pod Globusem w Krakowie](https://commons.wikimedia.org/wiki/Category:Dom_pod_Globusem_w_Krakowie) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House under the Globe in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_Globe_in_Krak%C3%B3w) (category, 108 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kraków Secession Dom Pod Globusem](https://www.google.com/search?tbm=isch&q=Krak%C3%B3w+Secession+Dom+Pod+Globusem)
 - **Pałac Sztuki, plac Szczepański 4, Kraków (Lesser Poland)**. Mączyński's art pavilion, opened on 11 May 1901; Wyspiański's bust was set in the centre of the west front only in 1957, so a 1940 view lacks it there ([Gellner 2015](https://muzeumkrakowa.pl/plik-do-pobrania/567)).
   - Maps: [Google Maps: Pałac Sztuki, plac Szczepański 4, Kraków](https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Sztuki,+plac+Szczepa%C5%84ski+4,+Krak%C3%B3w)
-  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category found by title search; interior only, by its title; pick photographs from before 1945)
+  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category of 1 subcategory, no files of its own) (interior only, by its title; pick photographs from before 1945)
   - Images: [Google Images: Kraków Secession Pałac Sztuki](https://www.google.com/search?tbm=isch&q=Krak%C3%B3w+Secession+Pa%C5%82ac+Sztuki)
 
 ## 12. Nano Banana 3 prompt

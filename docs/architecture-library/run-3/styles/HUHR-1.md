@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: Hungary, Croatia and Slovenia | Hungary and Croatia | Medium | Rank 8 |
 
-Data: the `HUHR-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `HUHR-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A long, symmetrical palace of a station, one storey with a raised centre and end pavilions, dressed either in render and stucco ornament (Zagreb, Rijeka) or in fair brick of yellow, red or red and white (Karlovac, Osijek, the Hungarian stations).
@@ -83,19 +83,19 @@ The Hungarian State Railways (MÁV) station of 1876–1910, above all Ferenc Pfa
 
 - **Zagreb Glavni kolodvor, Zagreb (Croatia)**. Pfaff's symmetrical front of 1891–92, the rendered skin at full length ([Damjanović and Brajković 2023](https://hrcak.srce.hr/file/451139)); standing, but its front was partly restored in 1981 and rebuilt in 1986–87 and 2006 ([Wikipedia: Zagreb Glavni kolodvor](https://en.wikipedia.org/wiki/Zagreb_Glavni_kolodvor)).
   - Maps: [Google Maps: Zagreb Glavni kolodvor, Zagreb](https://www.google.com/maps/search/?api=1&query=Zagreb+Glavni+kolodvor,+Zagreb)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zagreb Glavni train station".
+  - Commons: [Commons: Zagreb Glavni train station](https://commons.wikimedia.org/wiki/Category:Zagreb_Glavni_train_station) (category, 112 files; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Zagreb Glavni kolodvor](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+Zagreb+Glavni+kolodvor)
 - **Rijeka railway station, Krešimirova ulica, Rijeka (Croatia)**. Fiume's single-storey rendered front with its raised centre, in use from 1891; partly destroyed at an undocumented date and listed today ([Rijeka Heritage](https://rijekaheritage.org/en/kj/kolodvor); [Wikipedia: Rijeka railway station](https://en.wikipedia.org/wiki/Rijeka_railway_station)).
   - Maps: [Google Maps: Rijeka railway station, Krešimirova ulica, Rijeka](https://www.google.com/maps/search/?api=1&query=Rijeka+railway+station,+Kre%C5%A1imirova+ulica,+Rijeka)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rijeka railway station".
+  - Commons: [Commons: Rijeka railway station](https://commons.wikimedia.org/wiki/Category:Rijeka_railway_station) (category, 47 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Rijeka](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+Rijeka)
 - **Pécs railway station, Pécs (Hungary)**. The 1898 front faced in yellow pyrogranite ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)), 168 m long, extended in 1943, restored and reopened on 21 October 2015 ([Wikipedia (hu, via Wikiwand)](https://wikiwand.com/hu/P%C3%A9cs_vas%C3%BAt%C3%A1llom%C3%A1s)).
   - Maps: [Google Maps: Pécs vasútállomás, Pécs](https://www.google.com/maps/search/?api=1&query=P%C3%A9cs+vas%C3%BAt%C3%A1llom%C3%A1s,+P%C3%A9cs)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pécs railway station".
+  - Commons: [Commons: Station building of Pécs railway station](https://commons.wikimedia.org/wiki/Category:Station_building_of_P%C3%A9cs_railway_station) (category, 24 files; 3 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Pécs](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+P%C3%A9cs)
 - **Bratislava hlavná stanica, Bratislava (Slovakia)**. Pfaff's station of 1905 ([Wikipedia: Ferenc Pfaff](https://en.wikipedia.org/wiki/Ferenc_Pfaff)), now "erősen elrejtették" (heavily hidden): its eclectic features were removed around 1960 (doubtful figure, check) and a forecourt was added in 1987 ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)), so today's front is not the 1940s one.
   - Maps: [Google Maps: Bratislava hlavná stanica, Bratislava](https://www.google.com/maps/search/?api=1&query=Bratislava+hlavn%C3%A1+stanica,+Bratislava)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bratislava hlavná stanica".
+  - Commons: [Commons: Bratislava hlavná stanica (Station old building)](https://commons.wikimedia.org/wiki/Category:Bratislava_hlavn%C3%A1_stanica_%28Station_old_building%29) (category, 2 files; none dated before 1946) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (subcategory, 7 files, old views by its title) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (category, 7 files; 6 dated before 1946, the latest 1904) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Bratislava hlavná stanica](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+Bratislava+hlavn%C3%A1+stanica)
 
 ## 12. Nano Banana 3 prompt

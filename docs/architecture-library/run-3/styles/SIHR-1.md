@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: Hungary, Croatia and Slovenia | Slovenia and Croatia | Medium | No |
 
-Data: the `SIHR-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SIHR-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A compact walled town of tall rendered stone houses under red roofs on a peninsula or former island, pinned by a free-standing campanile copied from St Mark's in Venice, with an arcaded loggia on the main square.
@@ -90,19 +90,19 @@ The Venetian stone town of the Istrian coast, with the Dalmatian towns and Dubro
 
 - **Tartini Square, the Venetian House and St George's church, Piran (Slovenia)**. The square of 1894, the Venetian Gothic house (*Benečanka*, register EŠD 514) and the 46.45 m campanile on the hill (EŠD 7188) ([eVRD expert basis, Piran 2008](https://situla.gov.si/SZ/eVRD_SZ_Piran_2008_02_00.pdf); [Portorož–Piran: St George's bell tower](https://www.portoroz.si/en/objects/st-georges-church-bell-tower/)); no war damage was found.
   - Maps: [Google Maps: Tartini Square, Piran](https://www.google.com/maps/search/?api=1&query=Tartini+Square,+Piran)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "St. George's Parish Church (Piran)".
+  - Commons: [Commons: St. George's Parish Church (Piran)](https://commons.wikimedia.org/wiki/Category:St._George's_Parish_Church_%28Piran%29) (category, 80 files; none dated before 1946) · [Commons: Historical images of St. George's Parish Church (Piran)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_St._George's_Parish_Church_%28Piran%29) (subcategory, 4 files, old views by its title) (St George's church only; pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Piran Tartini Square](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Piran+Tartini+Square)
 - **Church of St Euphemia and Balbi's Arch, Rovinj (Croatia)**. The Baroque hilltop church of 1725–36 with its 61 m copy of St Mark's campanile ([Frommer's: St Euphemia](https://frommers.com/destinations/rovinj/attractions/st-euphemia-church)), and the arch of 1680 below ([Wikipedia: Rovinj](https://en.wikipedia.org/wiki/Rovinj)).
   - Maps: [Google Maps: Church of St Euphemia, Rovinj](https://www.google.com/maps/search/?api=1&query=Church+of+St+Euphemia,+Rovinj)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "St. Euphemia Rovinj".
+  - Commons: [Commons: Cathedral of St. Euphemia in Rovinj](https://commons.wikimedia.org/wiki/Category:Cathedral_of_St._Euphemia_in_Rovinj) (category, 127 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Rovinj St Euphemia](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Rovinj+St+Euphemia)
 - **Town loggia and Ćipiko palaces, Trogir (Croatia)**. The Dalmatian variant: the loggia renovated in 1892 and stripped of its lion field in 1932, beside the 15th-century palaces ([Wikipedia: Trogir](https://en.wikipedia.org/wiki/Trogir)).
   - Maps: [Google Maps: Town Loggia, Trogir](https://www.google.com/maps/search/?api=1&query=Town+Loggia,+Trogir)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Trogir loggia".
+  - Commons: [Commons: Loggia (Trogir)](https://commons.wikimedia.org/wiki/Category:Loggia_%28Trogir%29) (category, 56 files; 5 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Trogir loggia](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Trogir+loggia)
 - **The Placa (Stradun), Dubrovnik (Croatia)**. The uniform rows of arched shop fronts built after 1667 ([Zelić 2018](https://hrcak.srce.hr/file/302691)); shelled in 1991–92 and mostly repaired since ([Wikipedia: Stradun](https://en.wikipedia.org/wiki/Stradun_(street))).
   - Maps: [Google Maps: Stradun, Dubrovnik](https://www.google.com/maps/search/?api=1&query=Stradun,+Dubrovnik)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stradun Dubrovnik".
+  - Commons: [Commons: Stradun](https://commons.wikimedia.org/wiki/Category:Stradun) (category, 166 files; 1 dated before 1946, the latest 1901) (pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Dubrovnik Stradun](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Dubrovnik+Stradun)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Croatia | Medium | Rank 10 |
 
-Data: the `HR-3` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HR-3` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Long multi-storey warehouses on the quays, where "projecting avant-corps and tall pilasters rise to the roof attic and end in pyramidal tops" ([Rijeka Heritage: Port warehouses](https://rijekaheritage.org/en/kj/luckaskladista1315)), over iron and early concrete frames, with rail tracks running into the ground floor and crane-loading balconies on the sea side ([Rijeka Heritage: Warehouse no. 17](https://rijekaheritage.org/en/kj/luckoskladiste14); [Rijeka Heritage: Metropolis](https://rijekaheritage.org/en/kj/metropolis)).
@@ -88,15 +88,15 @@ Fiume (Rijeka) port warehouse of 1881–1913. Croatian *lučko skladište* (port
 
 - **Warehouses 12 and 13, Budapest wharf, Fiume (Rijeka, Croatia)**. The pilastered pair of 1893–98, No. 13 of 1897 and its mouldings repeated on No. 12, "categorised as cultural heritage" ([Rijeka Heritage: Port warehouses](https://rijekaheritage.org/en/kj/luckaskladista1315)); the page's title says "13 and 15", its text and Golob's thesis "12 and 13" ([Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view)). None of the three examples has a Commons category of its own, so the lines below give harbour-wide ones.
   - Maps: [Google Maps: Budimpeštansko pristanište, Rijeka](https://www.google.com/maps/search/?api=1&query=Budimpe%C5%A1tansko+pristani%C5%A1te,+Rijeka)
-  - Commons: [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (category, 29 files; 18 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: [Google Images: lučka skladišta 12 13 Rijeka](https://www.google.com/search?tbm=isch&q=lu%C4%8Dka+skladi%C5%A1ta+12+13+Rijeka)
 - **Warehouse 17, Visin pier (*Visinov gat*, formerly Molo Maria Valeria), Fiume (Rijeka, Croatia)**. Pfaff's concrete warehouse of 1906–09, listed and still in port use ([Rijeka Heritage: Warehouse no. 17](https://rijekaheritage.org/en/kj/luckoskladiste14); [Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view))
   - Maps: [Google Maps: Skladište 17, Visinov gat, Rijeka](https://www.google.com/maps/search/?api=1&query=Skladi%C5%A1te+17,+Visinov+gat,+Rijeka)
-  - Commons: [Commons: Port of Rijeka](https://commons.wikimedia.org/wiki/Category:Port_of_Rijeka) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category, 151 files; 1 dated before 1946, the latest 1903) · [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (subcategory, 29 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: lučko skladište 17 Rijeka](https://www.google.com/search?tbm=isch&q=lu%C4%8Dko+skladi%C5%A1te+17+Rijeka)
 - **Metropolis complex, warehouses 18–22, Prague wharf (*Praško pristanište*), Fiume (Rijeka, Croatia)**. Five Secession warehouses of 1909–13, under conservation protection and neglected ([Rijeka Heritage: Metropolis](https://rijekaheritage.org/en/kj/metropolis); [Novi list](https://www.novilist.hr/?p=386613))
   - Maps: [Google Maps: Metropolis, Praško pristanište, Rijeka](https://www.google.com/maps/search/?api=1&query=Metropolis,+Pra%C5%A1ko+pristani%C5%A1te,+Rijeka)
-  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category, 151 files; 1 dated before 1946, the latest 1903) · [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (subcategory, 29 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: skladišta Metropolis Rijeka](https://www.google.com/search?tbm=isch&q=skladi%C5%A1ta+Metropolis+Rijeka)
 
 ## 12. Nano Banana 3 prompt

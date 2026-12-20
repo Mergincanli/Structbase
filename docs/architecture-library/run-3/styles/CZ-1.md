@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Czechia | Medium | No |
 
-Data: the `CZ-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `CZ-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Narrow two-storey houses stand shoulder to shoulder round a market square over a continuous arcade, each showing the square its own decorated show gable, with some fronts scratched all over in grey-black and white.
@@ -86,19 +86,19 @@ Bohemian and Moravian Renaissance burgher house with sgraffito and show gables. 
 
 - **Náměstí Zachariáše z Hradce, Telč (Vysočina)**. The long triangular square of arcaded burgher houses with gables of three periods, rebuilt house by house after 1530 ([UNESCO: Telč](https://whc.unesco.org/en/list/621); [Kudy z nudy](https://www.kudyznudy.cz/aktivity/namesti-zachariase-z-hradce-v-telci-renesancni-p)); No. 61, dated 1555, has the swallow-tailed gable, but its sgraffito lay under plaster until 1952 ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)).
   - Maps: [Google Maps: Náměstí Zachariáše z Hradce, Telč](https://www.google.com/maps/search/?api=1&query=N%C3%A1m%C4%9Bst%C3%AD+Zachari%C3%A1%C5%A1e+z+Hradce,+Tel%C4%8D)
-  - Commons: [Commons: Náměstí Zachariáše z Hradce](https://commons.wikimedia.org/wiki/Category:N%C3%A1m%C4%9Bst%C3%AD_Zachari%C3%A1%C5%A1e_z_Hradce) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Náměstí Zachariáše z Hradce](https://commons.wikimedia.org/wiki/Category:N%C3%A1m%C4%9Bst%C3%AD_Zachari%C3%A1%C5%A1e_z_Hradce) (category, 441 files; 1 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: Renaissance sgraffito gables Telč Náměstí Zachariáše z Hradce](https://www.google.com/search?tbm=isch&q=Renaissance+sgraffito+gables+Tel%C4%8D+N%C3%A1m%C4%9Bst%C3%AD+Zachari%C3%A1%C5%A1e+z+Hradce)
 - **House No. 522, Horní náměstí, Slavonice (South Bohemia)**. Dated 1547, with a full-width upper-floor oriel on corbels and figural sgraffito ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)), in a town that was German-speaking in the 1930s ([Wikipedia (de): Slavonice](https://de.wikipedia.org/wiki/Slavonice)); no page opened confirms an arcade.
   - Maps: [Google Maps: Horní náměstí 522, Slavonice](https://www.google.com/maps/search/?api=1&query=Horn%C3%AD+n%C3%A1m%C4%9Bst%C3%AD+522,+Slavonice)
-  - Commons: [Commons: Slavonice](https://commons.wikimedia.org/wiki/Category:Slavonice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Slavonice](https://commons.wikimedia.org/wiki/Category:Slavonice) (category, 5 files; none dated before 1946) · [Commons: History of Slavonice](https://commons.wikimedia.org/wiki/Category:History_of_Slavonice) (subcategory, 1 file, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Renaissance sgraffito house Slavonice Horní náměstí](https://www.google.com/search?tbm=isch&q=Renaissance+sgraffito+house+Slavonice+Horn%C3%AD+n%C3%A1m%C4%9Bst%C3%AD)
 - **Knížecí dům (Prince's House), Prachatice (South Bohemia)**. Its wall in a short blind alley by the town hall carries biblical, battle, hunting and allegorical scenes with German captions that run round the corner, while its newer front on the square is nearly plain ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)).
   - Maps: [Google Maps: Knížecí dům, Prachatice](https://www.google.com/maps/search/?api=1&query=Kn%C3%AD%C5%BEec%C3%AD+d%C5%AFm,+Prachatice)
-  - Commons: [Commons: Knížecí dům (Prachatice)](https://commons.wikimedia.org/wiki/Category:Kn%C3%AD%C5%BEec%C3%AD_d%C5%AFm_%28Prachatice%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Knížecí dům (Prachatice)](https://commons.wikimedia.org/wiki/Category:Kn%C3%AD%C5%BEec%C3%AD_d%C5%AFm_%28Prachatice%29) (category, 41 files; 2 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: [Google Images: sgraffito Knížecí dům Prachatice](https://www.google.com/search?tbm=isch&q=sgraffito+Kn%C3%AD%C5%BEec%C3%AD+d%C5%AFm+Prachatice)
 - **Dům U Minuty (House At the Minute), Staroměstské náměstí, Prague (Bohemia)**. A late Gothic house remodelled in the Renaissance, with biblical and mythological scenes of about 1600 on both fronts to the square, uncovered in the 1920s and so visible in the 1940s ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)).
   - Maps: [Google Maps: Dům U Minuty, Staroměstské náměstí, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+Minuty,+Starom%C4%9Bstsk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD,+Praha)
-  - Commons: [Commons: Dům U Minuty](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Minuty) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dům U Minuty](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Minuty) (category, 84 files; 1 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: sgraffito Dům U Minuty Prague](https://www.google.com/search?tbm=isch&q=sgraffito+D%C5%AFm+U+Minuty+Prague)
 
 ## 12. Nano Banana 3 prompt

@@ -92,19 +92,19 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 - **The Three Brothers, Mazā Pils iela 17, 19 and 21, Riga (Latvia)**. The defining group of three gable types (field 4); standing, but No. 17 was restored in 1955–57, so its present surface is post-war ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
   - Maps: [Google Maps: Mazā Pils iela 17, Rīga](https://www.google.com/maps/search/?api=1&query=Maz%C4%81+Pils+iela+17,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Three Brothers Riga".
+  - Commons: [Commons: Three Brothers (Riga)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Riga%29) (category, 95 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga gabled house Three Brothers Mazā Pils iela](https://www.google.com/search?tbm=isch&q=Old+Riga+gabled+house+Three+Brothers+Maz%C4%81+Pils+iela)
 - **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7); its date is uncertain (the survey says "1750", probably a typo), a 1960s floor layer is noted and no war damage is recorded ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
   - Maps: [Google Maps: Peitavas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Peitavas+iela+10,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Peitavas iela Riga".
+  - Commons: none found: no Commons category for this place turned up in a search for "Peitavas iela Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Old Riga warehouse Peitavas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Peitavas+iela)
 - **Houses and warehouses, Vecpilsētas iela 8a, 10, 11, 13/15 and 17 and Alksnāja iela 10, Riga (Latvia)**. State monument No. 6575, of the 16th to 20th centuries, standing ([valoda.ailab.lv: Vecpilsētas iela 10](https://valoda.ailab.lv/kultura/riga/content/vecpil10.htm); [Latvijas Vēstnesis](https://www.vestnesis.lv/ta/id/345528)); one warehouse was converted in 2001 ([ermakvagus.com](https://ermakvagus.com/Europe/Latvia/riga/old_warehouses_riga.html)), so check which fronts are original.
   - Maps: [Google Maps: Vecpilsētas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Vecpils%C4%93tas+iela+10,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Vecpilsētas iela Riga".
+  - Commons: [Commons: Vecpilsētas iela (Riga)](https://commons.wikimedia.org/wiki/Category:Vecpils%C4%93tas_iela_%28Riga%29) (category, 55 files; none dated before 1946) (for the street, not the single houses; pick photographs from before 1945)
   - Images: [Google Images: Old Riga warehouse Vecpilsētas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Vecpils%C4%93tas+iela)
 - **House of the Blackheads, Town Hall Square, Riga (Latvia)**. The merchants' hall of 1334 with its Mannerist front; ruined on 29 June 1941, its remains demolished on 23 May 1948, and today's building a rebuild of 1996–2000 whose only original part is the cellar ([Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga))). Use photographs from before June 1941 for the intact look and from 1941–44 for the propped shell.
   - Maps: [Google Maps: House of the Blackheads, Rīga](https://www.google.com/maps/search/?api=1&query=House+of+the+Blackheads,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "House of the Blackheads Riga".
+  - Commons: [Commons: House of Blackheads (Riga)](https://commons.wikimedia.org/wiki/Category:House_of_Blackheads_%28Riga%29) (category, 264 files; 6 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga House of the Blackheads before 1941](https://www.google.com/search?tbm=isch&q=Old+Riga+House+of+the+Blackheads+before+1941)
 
 ### 12. Nano Banana 3 prompt
@@ -212,19 +212,19 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 
 - **Kalnciema iela, Āgenskalns, Riga (Latvia)**. The typical street: its wooden houses form one of Riga's five state-protected urban monuments; standing, but restored from 2006, so its surfaces are renewed ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/); [Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)).
   - Maps: [Google Maps: Kalnciema iela, Rīga](https://www.google.com/maps/search/?api=1&query=Kalnciema+iela,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kalnciema iela Riga".
+  - Commons: [Commons: Kalnciema iela (Riga)](https://commons.wikimedia.org/wiki/Category:Kalnciema_iela_%28Riga%29) (category, 104 files; 1 dated before 1946, the latest 1898) (pick photographs from before 1945)
   - Images: [Google Images: Riga wooden architecture Kalnciema iela](https://www.google.com/search?tbm=isch&q=Riga+wooden+architecture+Kalnciema+iela)
 - **Hartmanis manor, Kalnciema iela 28/30, Riga (Latvia)**. The suburban-manor variant (fields 4 to 6), the oldest part with its mansard roof ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)); its present condition was not checked.
   - Maps: [Google Maps: Kalnciema iela 28, Rīga](https://www.google.com/maps/search/?api=1&query=Kalnciema+iela+28,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hartmanis Manor Riga".
+  - Commons: [Commons: Hartmanis Manor](https://commons.wikimedia.org/wiki/Category:Hartmanis_Manor) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga wooden manor Hartmanis Kalnciema iela](https://www.google.com/search?tbm=isch&q=Riga+wooden+manor+Hartmanis+Kalnciema+iela)
 - **Villa, Pilsoņu iela 8, Majori, Jūrmala (Latvia)**. "A 1908 villa with a symmetrical composition and two towers", listed today among historic villas to stay in ([Visit Jūrmala: stay in historic wooden villas](https://visitjurmala.lv/en/whats-on/season-news/stay-in-historic-wooden-villas-in-jurmala/)). The dated tower villa.
   - Maps: [Google Maps: Pilsoņu iela 8, Jūrmala](https://www.google.com/maps/search/?api=1&query=Pilso%C5%86u+iela+8,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pilsoņu iela Jūrmala".
+  - Commons: [Commons: Pilsoņu iela (Jūrmala)](https://commons.wikimedia.org/wiki/Category:Pilso%C5%86u_iela_%28J%C5%ABrmala%29) (category, 14 files; none dated before 1946) (for the street, not the villa; pick photographs from before 1945)
   - Images: [Google Images: Jūrmala wooden villa Pilsoņu iela](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+wooden+villa+Pilso%C5%86u+iela)
 - **Boarding house, Rēzeknes pulka iela 20 k-1, Bulduri, Jūrmala (Latvia)**. "A 1926 wooden boarding house with towers and an asymmetrical composition", the interwar form of the resort villa (same source).
   - Maps: [Google Maps: Rēzeknes pulka iela 20, Jūrmala](https://www.google.com/maps/search/?api=1&query=R%C4%93zeknes+pulka+iela+20,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bulduri wooden architecture".
+  - Commons: none found: no Commons category for this place turned up in a search for "Bulduri wooden architecture" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Jūrmala wooden boarding house Bulduri](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+wooden+boarding+house+Bulduri)
 
 ### 12. Nano Banana 3 prompt
@@ -327,19 +327,19 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 - **Alberta iela 4, Riga (Latvia)**. Eisenstein, 1904: the eclectic front at its most legible (fields 4 to 6); standing, renovated in 2007 ([Riga Art Nouveau Centre: Alberta iela 4](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta04)).
   - Maps: [Google Maps: Alberta iela 4, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+4,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 4 Riga".
+  - Commons: [Commons: Alberta iela 4 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_4_%28Riga%29) (category, 93 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 4](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+4)
 - **Alberta iela 2, Riga (Latvia)**. Eisenstein, 1906: the crowded version of the eclectic front (fields 4 to 6); standing, its façade restored after 2020 ([RNP: Alberta iela 2 façade](https://rnp.lv/en/facade-renovation-and-restoration-works-for-the-apartment-building-at-alberta-iela-2-riga/)).
   - Maps: [Google Maps: Alberta iela 2, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+2,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 2 Riga".
+  - Commons: [Commons: Alberta iela 2 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_2_%28Riga%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 2](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+2)
 - **Alberta iela 1, Riga (Latvia)**. Scheel and Scheffel, 1901: the measured house, five storeys over a semi-basement with 3.40 m ceilings; standing, being redeveloped as flats ([Cityreal: Alberta 1](https://www.cityreal.lv/en/new-projects/projekts/alberta-1/?no_cache=1)).
   - Maps: [Google Maps: Alberta iela 1, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+1,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela Riga".
+  - Commons: [Commons: Alberta iela 1 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_1_%28Riga%29) (category, 14 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 1](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+1)
 - **Stabu iela 19, Riga (Latvia)**. Alksnis, 1908: a perpendicular front, restored after its 1987 fire without its ethnographic friezes (field 8) ([Riga Art Nouveau Centre: Stabu iela 19](https://jugendstils.riga.lv/eng/JugendstilsRiga/stabu19)), so use photographs from before 1987 for the full front.
   - Maps: [Google Maps: Stabu iela 19, Rīga](https://www.google.com/maps/search/?api=1&query=Stabu+iela+19,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stabu iela 19 Riga".
+  - Commons: none found: no Commons category for this place turned up in a search for "Stabu iela 19 Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Riga perpendicular Art Nouveau Stabu iela 19](https://www.google.com/search?tbm=isch&q=Riga+perpendicular+Art+Nouveau+Stabu+iela+19)
 
 ### 12. Nano Banana 3 prompt
@@ -446,19 +446,19 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 - **Alberta iela 11, Riga (Latvia)**. Laube, 1908, an apartment house the Centre calls "one of the masterpieces of National Romanticism", with the materials, colour, portal and sun bays of fields 5 and 6; standing ([Riga Art Nouveau Centre: Alberta iela 11](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta11/)).
   - Maps: [Google Maps: Alberta iela 11, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+11,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 11 Riga".
+  - Commons: [Commons: Alberta iela 11 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_11_%28Riga%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga National Romanticism Alberta iela 11](https://www.google.com/search?tbm=isch&q=Riga+National+Romanticism+Alberta+iela+11)
 - **Brīvības iela 47, at the corner of Lāčplēša iela, Riga (Latvia)**. Laube, 1909, the best silhouette example (field 4); standing, restored in 2001 ([Riga Art Nouveau Centre: Brīvības iela 47](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas047)).
   - Maps: [Google Maps: Brīvības iela 47, Rīga](https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+47,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Brīvības iela 47 Riga".
+  - Commons: [Commons: Brīvības iela, 47 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_47_%28Riga%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga National Romanticism Brīvības iela 47](https://www.google.com/search?tbm=isch&q=Riga+National+Romanticism+Br%C4%ABv%C4%ABbas+iela+47)
 - **Alberta iela 12, Riga (Latvia)**. Pēkšēns with Laube; the Riga Art Nouveau Museum since April 2009, so its interior can be visited ([Wikipedia: Albert Street, Riga](https://en.wikipedia.org/wiki/Albert_Street,_Riga)). The page calls it Art Nouveau, not National Romantic: check the trend before using it.
   - Maps: [Google Maps: Alberta iela 12, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+12,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Riga Art Nouveau Museum".
+  - Commons: [Commons: Alberta iela 12 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_12_%28Riga%29) (category, 40 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Museum Alberta iela 12](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Museum+Alberta+iela+12)
 - **Edinburgas prospekts and Dzintaru prospekts, Majori and Dzintari, Jūrmala (Latvia)**. National Romantic family villas in timber; the page gives no single address ([Visit Jūrmala: Majori route](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/the-majori-route)).
   - Maps: [Google Maps: Edinburgas prospekts, Jūrmala](https://www.google.com/maps/search/?api=1&query=Edinburgas+prospekts,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Edinburgas prospekts Jūrmala".
+  - Commons: [Commons: Edinburgas prospekts](https://commons.wikimedia.org/wiki/Category:Edinburgas_prospekts) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jūrmala National Romantic villa Edinburgas prospekts](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+National+Romantic+villa+Edinburgas+prospekts)
 
 ### 12. Nano Banana 3 prompt

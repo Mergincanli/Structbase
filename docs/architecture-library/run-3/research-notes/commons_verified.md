@@ -1,4 +1,6 @@
-# Wikimedia Commons categories found for Run 3 (search hits; not fully checked)
+# Wikimedia Commons categories found for Run 3 (first check: search hits)
+
+**A second check followed on 20 December 2026, about 14:00 to 14:55 UTC: file counts, parent categories, redirects, searches for every example without a category and the date fields of up to 500 files per category. Its notes and link log are in `commons_verified_2.md`; the report's Commons lines come from that second check.**
 
 Found on 20 December 2026, about 00:40 to 00:49 UTC, through the live Wikimedia Commons API (api.php, list=search in the category namespace, every word of a name as an `intitle:` term), run in the built-in browser of Musti's Claude desktop app, because the container cannot reach Commons. **Only this first step was done.** The browser went offline at 00:49 UTC, before the second step that Run 2 made (file counts, parent categories, redirects and photo dates). So each line below says only that a category with this exact title exists on Commons, and what the title and the notes say it is. Nobody has looked at any photograph.
 

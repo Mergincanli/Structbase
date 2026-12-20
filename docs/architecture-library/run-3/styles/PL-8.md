@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Poland | Medium | Rank 5 |
 
-Data: the `PL-8` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-8` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Three-storey blocks of raw red brick closed into polygons round working yards, linked by arched bridges over the streets, every window framed in mining red, round a long square with a domed church.
@@ -85,19 +85,19 @@ The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by t
 
 - **Plac Wyzwolenia, Nikiszowiec, Katowice (Upper Silesia)**. The long square with St Anne's church and the arcaded shops, framed by the quarters, in pre-war fabric; a Monument of History since 14 January 2011 ([slaskie.travel](https://slaskie.travel/poi/1715); [whitemad](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)).
   - Maps: [Google Maps: Plac Wyzwolenia, Katowice](https://www.google.com/maps/search/?api=1&query=Plac+Wyzwolenia,+Katowice)
-  - Commons: [Commons: Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Nikiszowiec) (category, 678 files; 2 of the first 500 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: [Google Images: Nikiszowiec familoki Plac Wyzwolenia Katowice](https://www.google.com/search?tbm=isch&q=Nikiszowiec+familoki+Plac+Wyzwolenia+Katowice)
 - **The housing quarters of Nikiszowiec, Katowice (Upper Silesia)**. Nine closed brick quarters of about 1908–24 with red reveals and street bridges; their yard buildings were cleared in the 1970s ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec); [katowice.eu](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)).
   - Maps: [Google Maps: Nikiszowiec, Katowice](https://www.google.com/maps/search/?api=1&query=Nikiszowiec,+Katowice)
-  - Commons: [Commons: Workers' houses in Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Workers'_houses_in_Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Workers' houses in Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Workers'_houses_in_Nikiszowiec) (category, 85 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Nikiszowiec red window reveals brick familok](https://www.google.com/search?tbm=isch&q=Nikiszowiec+red+window+reveals+brick+familok)
 - **Giszowiec, Plac Pod Lipami, Katowice (Upper Silesia)**. The cottage variant of 1906–10 round its square; only about a third survives ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf); [Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)).
   - Maps: [Google Maps: Plac Pod Lipami, Katowice](https://www.google.com/maps/search/?api=1&query=Plac+Pod+Lipami,+Katowice)
-  - Commons: [Commons: Giszowiec](https://commons.wikimedia.org/wiki/Category:Giszowiec) · [Commons: Urban layout of Giszowiec housing estate](https://commons.wikimedia.org/wiki/Category:Urban_layout_of_Giszowiec_housing_estate) (categories found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Giszowiec](https://commons.wikimedia.org/wiki/Category:Giszowiec) (category, 9 files; none dated before 1946) · [Commons: History of Giszowiec (Katowice)](https://commons.wikimedia.org/wiki/Category:History_of_Giszowiec_%28Katowice%29) (subcategory, 12 files, old views by its title) · [Commons: Urban layout of Giszowiec housing estate](https://commons.wikimedia.org/wiki/Category:Urban_layout_of_Giszowiec_housing_estate) (category of 22 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: Giszowiec miners' cottages Katowice](https://www.google.com/search?tbm=isch&q=Giszowiec+miners%27+cottages+Katowice)
 - **Królowa Luiza mine, Zabrze (Upper Silesia)**. Pithead context for the estate: the Carnall shaft zone, the chain bath house (*Łaźnia Łańcuszkowa*) and a working steam engine of 1915 ([Szlak Zabytków Techniki: Królowa Luiza](https://zabytkitechniki.pl/poi/1703/sztolnia-krolowa-luiza-strefa-carnall-dz)).
   - Maps: [Google Maps: Królowa Luiza, Zabrze](https://www.google.com/maps/search/?api=1&query=Kr%C3%B3lowa+Luiza,+Zabrze)
-  - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category, 35 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Królowa Luiza mine Zabrze](https://www.google.com/search?tbm=isch&q=Kr%C3%B3lowa+Luiza+mine+Zabrze)
 
 ## 12. Nano Banana 3 prompt

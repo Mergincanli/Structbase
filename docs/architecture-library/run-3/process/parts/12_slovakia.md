@@ -83,19 +83,19 @@ Spiš (Levoča, Kežmarok, Spišská Sobota, Podolínec, Spišská Belá) and Š
 
 - **Old Town Hall, Námestie Majstra Pavla, Levoča (Spiš)**. Gothic, given two tiers of arcades in 1615 and its belfry in 1656–61, rebuilt in 1893–95 ([Wikipedia: Old Town Hall, Levoča](https://en.wikipedia.org/wiki/Old_Town_Hall,_Levo%C4%8Da)); standing, on a square whose houses keep "a good degree of authenticity" ([ICOMOS 2009](https://whc.unesco.org/archive/advisory_body_evaluation/620bis.pdf)).
   - Maps: {{MAPS: Old Town Hall, Námestie Majstra Pavla, Levoča}}
-  - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category, 108 files; 2 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Spiš Renaissance attic town Levoča town hall}}
 - **Thurzo House, Námestie Majstra Pavla 7, Levoča (Spiš)**. Two 15th-century houses joined into one, with sgraffito of 1904 showing the Thurzó arms above the windows and the Csáky arms below; the page does not describe its attic ([hunektar.sk](https://hunektar.sk/en/records/locsei-thurzo-haz)).
   - Maps: {{MAPS: Námestie Majstra Pavla 7, Levoča}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Thurzo House Levoča".
+  - Commons: [Commons: Thurzo House (Levoča)](https://commons.wikimedia.org/wiki/Category:Thurzo_House_%28Levo%C4%8Da%29) (category, 36 files; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Thurzov dom Levoča sgrafito}}
 - **Radničné námestie, Bardejov (Šariš)**. 46 narrow-fronted houses round the town hall of 1505–09, with "an extremely high level of authenticity", the roofs rebuilt after 19th-century fires being the doubtful part ([ICOMOS 2000](https://whc.unesco.org/archive/advisory_body_evaluation/973.pdf)).
   - Maps: {{MAPS: Radničné námestie, Bardejov}}
-  - Commons: [Commons: Radničné námestie (Bardejov)](https://commons.wikimedia.org/wiki/Category:Radni%C4%8Dn%C3%A9_n%C3%A1mestie_%28Bardejov%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radničné námestie (Bardejov)](https://commons.wikimedia.org/wiki/Category:Radni%C4%8Dn%C3%A9_n%C3%A1mestie_%28Bardejov%29) (category, 324 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Bardejov Radničné námestie Renaissance houses}}
 - **Sobotské námestie, Spišská Sobota (Spiš)**. The small-town version: a funnel-shaped square of mostly 16th- and 17th-century houses with the belfry of 1598 ([PSK](https://psk.sk/files/KRAJ/publikacie/tatry-4-seasons/produktova-pubikacia_architektura.pdf); [Wikipedia (de): Spišská Sobota](https://de.wikipedia.org/wiki/Spi%C5%A1sk%C3%A1_Sobota)).
   - Maps: {{MAPS: Sobotské námestie, Spišská Sobota}}
-  - Commons: [Commons: Spišská Sobota](https://commons.wikimedia.org/wiki/Category:Spi%C5%A1sk%C3%A1_Sobota) (category found by title search; pick photographs from before 1945) · [Commons: Bell tower (Spišská Sobota)](https://commons.wikimedia.org/wiki/Category:Bell_tower_%28Spi%C5%A1sk%C3%A1_Sobota%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Spišská Sobota](https://commons.wikimedia.org/wiki/Category:Spi%C5%A1sk%C3%A1_Sobota) (category, 16 files; none dated before 1946) · [Commons: Bell tower (Spišská Sobota)](https://commons.wikimedia.org/wiki/Category:Bell_tower_%28Spi%C5%A1sk%C3%A1_Sobota%29) (category, 22 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Spišská Sobota Renaissance belfry square}}
 
 #### 12. Nano Banana 3 prompt
@@ -197,19 +197,19 @@ The burgher houses are anonymous. Dionýz Stanetti designed both Holy Trinity co
 
 - **Trojičné námestie, Banská Štiavnica (central Slovakia)**. The planned 16th-century sloping square with its Holy Trinity column of 1759–64 ([Nomination 1993](https://whc.unesco.org/archive/advisory_body_evaluation/618.pdf); [infoglobe](https://www.infoglobe.cz/en/traveller-guide/sk-marian-columns-stone-witnesses-of-victory-over-epidemics-iv)); pre-1940 fabric, restored after 1970.
   - Maps: {{MAPS: Trojičné námestie, Banská Štiavnica}}
-  - Commons: [Commons: Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Bansk%C3%A1_%C5%A0tiavnica) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Bansk%C3%A1_%C5%A0tiavnica) (category, 21 files; none dated before 1946) · [Commons: History of Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:History_of_Bansk%C3%A1_%C5%A0tiavnica) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Banská Štiavnica Trojičné námestie mining town}}
 - **Old Castle (Starý zámok), Banská Štiavnica (central Slovakia)**. A Renaissance castle built against the Turks, renovated from 1932 ([Nomination 1993](https://whc.unesco.org/archive/advisory_body_evaluation/618.pdf)); standing.
   - Maps: {{MAPS: Starý zámok, Banská Štiavnica}}
-  - Commons: [Commons: Starý zámok, Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Star%C3%BD_z%C3%A1mok,_Bansk%C3%A1_%C5%A0tiavnica) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Old Castle (Banská Štiavnica)](https://commons.wikimedia.org/wiki/Category:Old_Castle_%28Bansk%C3%A1_%C5%A0tiavnica%29) (category, 43 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Starý zámok Banská Štiavnica}}
 - **Kalvária on Ostrý vrch, Banská Štiavnica (central Slovakia)**. Three churches and 22 chapels of 1744–51 on a volcanic hill; damaged in 1945 and largely restored since, in 1953 onwards, 1978–81 and 2008–18 ([Wikipedia: Kalvária](https://en.wikipedia.org/wiki/Kalv%C3%A1ria_Bansk%C3%A1_%C5%A0tiavnica)), so today's chapels are mostly restoration work.
   - Maps: {{MAPS: Kalvária, Banská Štiavnica}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kalvária Banská Štiavnica".
+  - Commons: [Commons: Calvary hill in Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Calvary_hill_in_Bansk%C3%A1_%C5%A0tiavnica) (category, 89 files; 7 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: Kalvária Banská Štiavnica Baroque Calvary}}
 - **Štefánikovo námestie, Kremnica (central Slovakia)**. The square with its Holy Trinity column of 1765–72 ([infoglobe](https://www.infoglobe.cz/en/traveller-guide/sk-marian-columns-stone-witnesses-of-victory-over-epidemics-iv)) under the castle and St Catherine's ([Wikipedia: Kremnica](https://en.wikipedia.org/wiki/Kremnica)); the square's name is from the town's tourist site ([visitkremnica.com](https://www.visitkremnica.com/en/burghers-houses-on-stefaniks-square/)). No war damage is recorded.
   - Maps: {{MAPS: Štefánikovo námestie, Kremnica}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Štefánikovo námestie Kremnica".
+  - Commons: [Commons: Štefánik square in Kremnica](https://commons.wikimedia.org/wiki/Category:%C5%A0tef%C3%A1nik_square_in_Kremnica) (category, 68 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Kremnica Štefánikovo námestie burgher houses}}
 
 #### 12. Nano Banana 3 prompt
@@ -304,19 +304,19 @@ Vlkolínec's houses are the work of anonymous village carpenters. At Čičmany t
 
 - **Farm no. 9012, Vlkolínec (central Slovakia)**. Built in 1860 at the southern end of the village and listed as monument no. 2840/1-2: hewn logs coated cream-yellow over a red plinth, with its barn attached ([vlkolinec.sk: 9012](https://www.vlkolinec.sk/en/?p=5493)); 19th-century fabric.
   - Maps: {{MAPS: Vlkolínec 9012, Vlkolínec}}
-  - Commons: [Commons: Vlkolínec](https://commons.wikimedia.org/wiki/Category:Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vlkolínec](https://commons.wikimedia.org/wiki/Category:Vlkol%C3%ADnec) (category, 206 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: {{IMAGES: Vlkolínec log house Slovakia}}
 - **House no. 9007 and the belfry, Vlkolínec (central Slovakia)**. A yellow log house with a shingled saddle roof and clipped gable ends beside the wooden belfry of 1770 ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521); [ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); its memorial plaque to villagers killed in the 1944 Uprising is later: leave it out.
   - Maps: {{MAPS: Vlkolínec 9007, Vlkolínec}}
-  - Commons: [Commons: Bell tower, Vlkolínec](https://commons.wikimedia.org/wiki/Category:Bell_tower,_Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bell tower, Vlkolínec](https://commons.wikimedia.org/wiki/Category:Bell_tower,_Vlkol%C3%ADnec) (category, 9 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Vlkolínec belfry log houses}}
 - **Hlavná ulica and Mierisova ulica, Čičmany (central Slovakia)**. The village of the 1921–27 rebuilding; houses no. 42, 44 and 216 keep pre-1921 upper chambers and nos. 48 and 126 were two-storey, but which survived the burning of 6 April 1945 is not stated ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
   - Maps: {{MAPS: Hlavná ulica, Čičmany}}
-  - Commons: [Commons: Čičmany](https://commons.wikimedia.org/wiki/Category:%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945) · [Commons: Views of Čičmany](https://commons.wikimedia.org/wiki/Category:Views_of_%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Čičmany](https://commons.wikimedia.org/wiki/Category:%C4%8Ci%C4%8Dmany) (category, 62 files; none dated before 1946) · [Commons: Views of Čičmany](https://commons.wikimedia.org/wiki/Category:Views_of_%C4%8Ci%C4%8Dmany) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Čičmany painted log houses}}
 - **Raden's house (Radenov dom), Čičmany (central Slovakia)**. Built in 1934 ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)); its fate in 1945 is not stated.
   - Maps: {{MAPS: Radenov dom, Čičmany}}
-  - Commons: [Commons: Radenov dom v Čičmanoch](https://commons.wikimedia.org/wiki/Category:Radenov_dom_v_%C4%8Ci%C4%8Dmanoch) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radenov dom v Čičmanoch](https://commons.wikimedia.org/wiki/Category:Radenov_dom_v_%C4%8Ci%C4%8Dmanoch) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Radenov dom Čičmany}}
 
 #### 12. Nano Banana 3 prompt
@@ -407,19 +407,19 @@ No architect is named. Count Karol Andrássy built the Vlachovo works in 1843 an
 
 - **Huta Etelka, Nižnoslanská Baňa 73, Nižná Slaná (Gemer)**. Furnace and four-floor dressing house of 1867–1907, measured in 2022–23; only the furnace building survives, behind a fence, and the non-profit Barbora has aimed since 2014 to restore it to its 1910 state ([Košice Region: Huta Etelka](https://www.kosiceregion.com/en/poi/huta-etelka/); [Region Gemer: Huta Etelka](https://regiongemer.sk/en/explore/huta-etelka-in-nizna-slana)).
   - Maps: {{MAPS: Nižnoslanská Baňa 73, Nižná Slaná}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Huta Etelka".
+  - Commons: [Commons: Etelka huta](https://commons.wikimedia.org/wiki/Category:Etelka_huta) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Huta Etelka Nižná Slaná blast furnace}}
 - **Huta Karol, Dobšinská Píla, Vlachovo (Gemer)**. The three-storey furnace house of 1870, on the state monument register as no. Vs 2484 and managed by the Slovak Technical Museum; awaiting reconstruction and closed ([Region Gemer: Huta Karol](https://www.regiongemer.sk/en/explore/blast-furnace-huta-karol/); [Košice Region: Huta Karol](https://www.kosiceregion.com/en/poi/huta-karol/)).
   - Maps: {{MAPS: Huta Karol, Dobšinská Píla, Vlachovo}}
-  - Commons: [Commons: Vlachovo](https://commons.wikimedia.org/wiki/Category:Vlachovo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vlachovo](https://commons.wikimedia.org/wiki/Category:Vlachovo) (category, 13 files; 1 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: {{IMAGES: Huta Karol Vlachovo vysoká pec}}
 - **Blast furnace at Červeňany, Sirk (Gemer)**. A quarry-stone furnace of 1871–1903 ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)), "a perfect example of advanced metallurgical technology in Gemer in the 19th century" ([Region Gemer: Iron Road](https://www.regiongemer.sk/en/explore/iron-road/)); its form is not described.
   - Maps: {{MAPS: Vysoká pec Červeňany, Sirk}}
-  - Commons: [Commons: Červeňany](https://commons.wikimedia.org/wiki/Category:%C4%8Cerve%C5%88any) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Červeňany](https://commons.wikimedia.org/wiki/Category:%C4%8Cerve%C5%88any) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: vysoká pec Červeňany Sirk}}
 - **Likier, Hnúšťa (Gemer)**. A coke-furnace works of the late 19th century, closed in the early 1920s, whose surviving buildings a chemical factory reused ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)).
   - Maps: {{MAPS: Likier, Hnúšťa}}
-  - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category, 2 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: {{IMAGES: Likier Hnúšťa vysoké pece}}
 
 #### 12. Nano Banana 3 prompt

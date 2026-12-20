@@ -70,11 +70,11 @@ Max Berg (architect); Günther Trauer and Heinrich Müller-Breslau (structure); 
 
 - **Centennial Hall, Wrocław (Lower Silesia)**. The hall, a World Heritage site ([UNESCO](https://whc.unesco.org/en/list/1165)).
   - Maps: [Google Maps: Hala Stulecia, Wrocław](https://www.google.com/maps/search/?api=1&query=Hala+Stulecia,+Wroc%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Centennial Hall (Wrocław)".
+  - Commons: [Commons: Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Centennial_Hall_%28Wroc%C5%82aw%29) (category, 22 files; 2 dated before 1946, the latest 1918) · [Commons: Historical images of Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Centennial_Hall_%28Wroc%C5%82aw%29) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Jahrhunderthalle Breslau 1913](https://www.google.com/search?tbm=isch&q=Jahrhunderthalle+Breslau+1913)
 - **Four Domes Pavilion and pergola, Wrocław (Lower Silesia)**. Poelzig's work of 1912; no dimensions documented online ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1165.pdf)).
   - Maps: [Google Maps: Four Domes Pavilion, Wrocław](https://www.google.com/maps/search/?api=1&query=Four+Domes+Pavilion,+Wroc%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Four Domes Pavilion, Wrocław".
+  - Commons: [Commons: Four Domes Pavilion, Wrocław](https://commons.wikimedia.org/wiki/Category:Four_Domes_Pavilion,_Wroc%C5%82aw) (category, 105 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Vierkuppel-Pavillon Pergola Jahrhunderthalle Breslau](https://www.google.com/search?tbm=isch&q=Vierkuppel-Pavillon+Pergola+Jahrhunderthalle+Breslau)
 
 ### 12. Nano Banana 3 prompt
@@ -152,11 +152,11 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 
 - **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)).
   - Maps: [Google Maps: Průmyslový palác, Výstaviště, Praha](https://www.google.com/maps/search/?api=1&query=Pr%C5%AFmyslov%C3%BD+pal%C3%A1c,+V%C3%BDstavi%C5%A1t%C4%9B,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Průmyslový palác".
+  - Commons: [Commons: Průmyslový palác](https://commons.wikimedia.org/wiki/Category:Pr%C5%AFmyslov%C3%BD_pal%C3%A1c) (category, 84 files; 4 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Průmyslový palác 1891 Praha](https://www.google.com/search?tbm=isch&q=Pr%C5%AFmyslov%C3%BD+pal%C3%A1c+1891+Praha)
 - **Křižík's light fountain, Výstaviště, Prague (Bohemia)**. Of 1891, rebuilt in the 1920s ([en.wikipedia: Výstaviště Praha](https://en.wikipedia.org/wiki/V%C3%BDstavi%C5%A1t%C4%9B_Praha)).
   - Maps: [Google Maps: Křižík fountain, Výstaviště, Praha](https://www.google.com/maps/search/?api=1&query=K%C5%99i%C5%BE%C3%ADk+fountain,+V%C3%BDstavi%C5%A1t%C4%9B,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Křižík fountain".
+  - Commons: [Commons: Křižíkova fontána](https://commons.wikimedia.org/wiki/Category:K%C5%99i%C5%BE%C3%ADkova_font%C3%A1na) (category, 27 files; 2 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: [Google Images: Křižík fountain Výstaviště Praha 1930s](https://www.google.com/search?tbm=isch&q=K%C5%99i%C5%BE%C3%ADk+fountain+V%C3%BDstavi%C5%A1t%C4%9B+Praha+1930s)
 
 ### 12. Nano Banana 3 prompt
@@ -236,11 +236,11 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 
 - **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998 ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
   - Maps: [Google Maps: Rīgas Centrāltirgus, Rīga](https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Centr%C4%81ltirgus,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Riga Central Market".
+  - Commons: [Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga) (category, 22 files; 1 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: [Google Images: Rīgas Centrāltirgus 1930s paviljoni](https://www.google.com/search?tbm=isch&q=R%C4%ABgas+Centr%C4%81ltirgus+1930s+paviljoni)
 - **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)).
   - Maps: [Google Maps: Centrāltirgus iela 3, Rīga](https://www.google.com/maps/search/?api=1&query=Centr%C4%81ltirgus+iela+3,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rīgas Centrāltirgus".
+  - Commons: [Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela) (category, 25 files; none dated before 1946) (for the street, not the pavilion; pick photographs from before 1945)
   - Images: [Google Images: Centrāltirgus piena paviljons](https://www.google.com/search?tbm=isch&q=Centr%C4%81ltirgus+piena+paviljons)
 
 ### 12. Nano Banana 3 prompt
@@ -323,15 +323,15 @@ Village carpenters, unnamed in every source opened; Ryszard Brykowski defined th
 
 - **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)).
   - Maps: [Google Maps: St Paraskeva church, Kwiatoń](https://www.google.com/maps/search/?api=1&query=St+Paraskeva+church,+Kwiato%C5%84)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Saint Paraskevi Orthodox church in Kwiatoń".
+  - Commons: [Commons: Saint Paraskevi Orthodox church in Kwiatoń](https://commons.wikimedia.org/wiki/Category:Saint_Paraskevi_Orthodox_church_in_Kwiato%C5%84) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: cerkiew Kwiatoń](https://www.google.com/search?tbm=isch&q=cerkiew+Kwiato%C5%84)
 - **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)).
   - Maps: [Google Maps: St Nicholas church, Bodružal](https://www.google.com/maps/search/?api=1&query=St+Nicholas+church,+Bodru%C5%BEal)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Temple of St Nicholas, Bodružal".
+  - Commons: [Commons: Temple of St Nicholas, Bodružal](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Nicholas,_Bodru%C5%BEal) (category, 59 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Bodružal drevený chrám](https://www.google.com/search?tbm=isch&q=Bodru%C5%BEal+dreven%C3%BD+chr%C3%A1m)
 - **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
   - Maps: [Google Maps: St Michael the Archangel church, Ladomirová](https://www.google.com/maps/search/?api=1&query=St+Michael+the+Archangel+church,+Ladomirov%C3%A1)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Ladomirová wooden church".
+  - Commons: [Commons: Temple of St Michael, Ladomirová](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Michael,_Ladomirov%C3%A1) (category, 32 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Ladomirová drevený chrám](https://www.google.com/search?tbm=isch&q=Ladomirov%C3%A1+dreven%C3%BD+chr%C3%A1m)
 
 ### 12. Nano Banana 3 prompt

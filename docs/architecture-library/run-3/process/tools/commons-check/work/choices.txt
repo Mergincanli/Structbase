@@ -1,0 +1,66 @@
+# code|example key (start of the example name)|titles joined by ;;|qualifier|search term
+# Part 1: "none verified" examples whose search found the building or the place (20 Dec 2026, from search.txt and info.txt)
+PL-3|Arcaded house, ul. Żuławska 66|Orłowo (Pomeranian Voivodeship)|for the village, not the house|
+PL-1|Kamienica Celejowska|Celej tenement house in Kazimierz Dolny||
+PL-1|Sukiennice (Cloth Hall)|Sukiennice||
+PL-4|Bronów manor|Manor in Bronów||
+PL-4|Milusin, Sulejówek|Milusin Manor in Sulejówek||
+CZ-2|Dům U Zlatého jelena|Dům U Zlatého jelena (Tomášská)||
+CZ-4|Dům U Nováků|Dům U Nováků||
+CZ-4|Hotel Paříž|Hotel Paříž (Prague)||
+CZ-5|Hodek house|Cubist house Vyšehrad č. p. 98||
+SK-1|Thurzo House|Thurzo House (Levoča)||
+SK-2|Kalvária on Ostrý vrch|Calvary hill in Banská Štiavnica||
+SK-2|Štefánikovo námestie, Kremnica|Štefánik square in Kremnica||
+SK-4|Huta Etelka|Etelka huta||
+SI-2|Plečnik's Žale|Žale||
+LV-1|The Three Brothers|Three Brothers (Riga)||
+LV-1|Houses and warehouses, Vecpilsētas|Vecpilsētas iela (Riga)|for the street, not the single houses|
+LV-1|House of the Blackheads|House of Blackheads (Riga)||
+LV-2|Kalnciema iela, Āgenskalns|Kalnciema iela (Riga)||
+LV-2|Hartmanis manor|Hartmanis Manor||
+LV-2|Villa, Pilsoņu iela 8|Pilsoņu iela (Jūrmala)|for the street, not the villa|
+LV-3|Alberta iela 4,|Alberta iela 4 (Riga)||
+LV-3|Alberta iela 2,|Alberta iela 2 (Riga)||
+LV-3|Alberta iela 1,|Alberta iela 1 (Riga)||
+LV-4|Alberta iela 11|Alberta iela 11 (Riga)||
+LV-4|Brīvības iela 47|Brīvības iela, 47 (Riga)||
+LV-4|Alberta iela 12|Alberta iela 12 (Riga)||
+LV-4|Edinburgas prospekts|Edinburgas prospekts||
+PLSK-1|Chochołów village street|Wooden architecture in Chochołów||
+PLSK-1|Bafia cottage|Chochołów Uprising Museum in Chochołów||
+PLSK-1|Ždiar, Horný koniec|Ždiar||
+PLSK-1|Osturňa|Pamiatková rezervácia ľudovej architektúry (Osturňa)||
+CZSK-1|Maměnka, Pustevny|Maměnka||
+CZSK-1|Jurkovičův dům|Jurkovičův dům (Luhačovice)||
+CZSK-1|Spolkový dom, Skalica|Spolkový dom, Skalica||
+CZSK-1|War cemetery no. 11|World War I Cemetery nr 11 in Wola Cieklińska||
+CZSK-2|Baťa factory area and Building No. 21|Svit Zlín;;Baťův mrakodrap||
+CZSK-2|Baťa works and Námestie práce|Partizánske|for the town, not the works|
+CZSK-2|Stara Kolonia, Chełmek|Chełmek|for the town, not Stara Kolonia|
+SKHU-1|Old Village of Hollókő|Protected part of Hollókő|the protected old village|
+SKHU-1|Herencsény|Herencsény||
+SKHU-1|Palóc Museum yard|Palóc Museum||
+SKHU-1|Parish house, Polichno|Polichno, Slovakia|for the village, not the parish house|
+HUHR-1|Zagreb Glavni kolodvor|Zagreb Glavni train station||
+HUHR-1|Rijeka railway station|Rijeka railway station||
+HUHR-1|Pécs railway station|Station building of Pécs railway station||
+HUHR-1|Bratislava hlavná stanica|Bratislava hlavná stanica (Station old building);;Historical images of Bratislava hlavná stanica||
+SIHR-1|Tartini Square|St. George's Parish Church (Piran)|St George's church only|
+SIHR-1|Church of St Euphemia|Cathedral of St. Euphemia in Rovinj||
+SIHR-1|Town loggia and Ćipiko|Loggia (Trogir)||
+SIHR-1|The Placa (Stradun)|Stradun||
+SIHR-2|The Karst House|Štanjel|for the village, not the Karst House|
+SIHR-2|Motovun|Motovun||
+SIHR-3|Villa Angiolina|Villa Angiolina, Opatija||
+SIHR-3|Hotel Kvarner|Hotel Kvarner, Opatija||
+SIHR-3|Palace Hotel, Portorož|Kempinski Palace Hotel (Portorož)||
+SP-1|Centennial Hall|Centennial Hall (Wrocław)||
+SP-1|Four Domes Pavilion|Four Domes Pavilion, Wrocław||
+SP-2|Industrial Palace|Průmyslový palác||
+SP-2|Křižík's light fountain|Křižíkova fontána||
+SP-3|Riga Central Market|Central Market hall in Riga||
+SP-3|Former milk pavilion|Centrāltirgus iela|for the street, not the pavilion|
+SP-4|Church of St Paraskeva|Saint Paraskevi Orthodox church in Kwiatoń||
+SP-4|Church of St Nicholas, Bodružal|Temple of St Nicholas, Bodružal||
+SP-4|Church of St Michael the Archangel, Ladomirová|Temple of St Michael, Ladomirová||

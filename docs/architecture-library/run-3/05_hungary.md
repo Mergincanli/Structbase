@@ -95,19 +95,19 @@ Budapest gallery-courtyard apartment house: Hungarian *bérház* (rental apartme
 
 - **Kazinczy utca 14 (Szimpla Kert), Budapest (District VII, Hungary)**. A gallery house named in the BME study; a ruin bar since about 2000–2002, so today's courtyard is dressed; build date and war damage not found ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)).
   - Maps: [Google Maps: Kazinczy utca 14, Budapest](https://www.google.com/maps/search/?api=1&query=Kazinczy+utca+14,+Budapest)
-  - Commons: [Commons: Szimpla Kert](https://commons.wikimedia.org/wiki/Category:Szimpla_Kert) · [Commons: Kazinczy utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Kazinczy_utca_%28Budapest_7%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Szimpla Kert](https://commons.wikimedia.org/wiki/Category:Szimpla_Kert) (category, 35 files; none dated before 1946) · [Commons: Kazinczy utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Kazinczy_utca_%28Budapest_7%29) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Kazinczy utca 14](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Kazinczy+utca+14)
 - **Akácfa utca 51 ("Fogas ház"), Budapest (District VII, Hungary)**. A gallery house in the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)); build date and war damage not documented.
   - Maps: [Google Maps: Akácfa utca 51, Budapest](https://www.google.com/maps/search/?api=1&query=Ak%C3%A1cfa+utca+51,+Budapest)
-  - Commons: [Commons: Akácfa utca, Budapest](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_utca,_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Akácfa utca, Budapest](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_utca,_Budapest) (category, 18 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Akácfa utca 51](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Ak%C3%A1cfa+utca+51)
 - **Dob utca 29 and Klauzál utca 7, Budapest (District VII, Hungary)**. Two more gallery houses from the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)); build dates and war damage not documented.
   - Maps: [Google Maps: Dob utca 29, Budapest](https://www.google.com/maps/search/?api=1&query=Dob+utca+29,+Budapest)
-  - Commons: [Commons: Dob utca, Budapest](https://commons.wikimedia.org/wiki/Category:Dob_utca,_Budapest) · [Commons: Klauzál utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_utca_%28Budapest_7%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dob utca, Budapest](https://commons.wikimedia.org/wiki/Category:Dob_utca,_Budapest) (category, 25 files; 1 dated before 1946, the latest 1900) · [Commons: Klauzál utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_utca_%28Budapest_7%29) (category, 13 files; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Dob utca 29](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Dob+utca+29)
 - **Szentkirályi utca 6, Budapest (Hungary)**. A three-storey house of 1897 with two courtyards and two staircases, whose rear flats were split and given bathrooms in 1934; whether it has galleries is not stated ([City Archives: housing](https://habitation.archivportal.hu/en/node/1257)).
   - Maps: [Google Maps: Szentkirályi utca 6, Budapest](https://www.google.com/maps/search/?api=1&query=Szentkir%C3%A1lyi+utca+6,+Budapest)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Szentkirályi utca 6 Budapest".
+  - Commons: none found: no Commons category for this place turned up in a search for "Szentkirályi utca 6 Budapest" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bérház Budapest Szentkirályi utca 6](https://www.google.com/search?tbm=isch&q=b%C3%A9rh%C3%A1z+Budapest+Szentkir%C3%A1lyi+utca+6)
 
 ### 12. Nano Banana 3 prompt
@@ -216,19 +216,19 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 
 - **József Attila utca 39, Mezőberény (Békés county, Hungary)**. In 2000 "the town's only remaining reed-roofed" old-type peasant house ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked.
   - Maps: [Google Maps: József Attila utca 39, Mezőberény](https://www.google.com/maps/search/?api=1&query=J%C3%B3zsef+Attila+utca+39,+Mez%C5%91ber%C3%A9ny)
-  - Commons: [Commons: Vernacular architecture of Hungary by county](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary_by_county) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vernacular architecture of Hungary by county](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary_by_county) (category of 17 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: alföldi ház nádtető Mezőberény](https://www.google.com/search?tbm=isch&q=alf%C3%B6ldi+h%C3%A1z+n%C3%A1dtet%C5%91+Mez%C5%91ber%C3%A9ny)
 - **Deák Ferenc utca 79, Mezőberény (Békés county, Hungary)**. A folk-classicist house dated 1868, the plastered-gable market-town variant ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked.
   - Maps: [Google Maps: Deák Ferenc utca 79, Mezőberény](https://www.google.com/maps/search/?api=1&query=De%C3%A1k+Ferenc+utca+79,+Mez%C5%91ber%C3%A9ny)
-  - Commons: [Commons: Vernacular architecture of Hungary](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vernacular architecture of Hungary](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary) (category, 22 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: népi klasszicista ház Mezőberény](https://www.google.com/search?tbm=isch&q=n%C3%A9pi+klasszicista+h%C3%A1z+Mez%C5%91ber%C3%A9ny)
 - **Farmstead VI-10, Skanzen open-air museum, Szentendre (Hungary)**. A Nagykunság-type *tanya*, an adobe house of 1906 and stable under reed, reconstructed in the museum from László Vargha's survey of the late 1930s ([Skanzen guide 2007](https://library.hungaricana.hu/en/view/ORSZ_SKAN_Sk_2007_Kiallitasvezeto_angol/?pg=81)): a museum reconstruction, not a farm in place.
   - Maps: [Google Maps: Skanzen open-air museum, Szentendre](https://www.google.com/maps/search/?api=1&query=Skanzen+open-air+museum,+Szentendre)
-  - Commons: [Commons: Open air museums in Hungary](https://commons.wikimedia.org/wiki/Category:Open_air_museums_in_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Open air museums in Hungary](https://commons.wikimedia.org/wiki/Category:Open_air_museums_in_Hungary) (category, 9 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: alföldi tanya Skanzen Szentendre](https://www.google.com/search?tbm=isch&q=alf%C3%B6ldi+tanya+Skanzen+Szentendre)
 - **House with a columned porch, Tiszabábolna (Hungary)**. The ethnographic lexicon's photograph of an *oszloptornácos lakóház* ([Magyar Néprajzi Lexikon](https://mek.oszk.hu/02100/02115/html/3-911.html)); no address is given.
   - Maps: [Google Maps: Tiszabábolna, Hungary](https://www.google.com/maps/search/?api=1&query=Tiszab%C3%A1bolna,+Hungary)
-  - Commons: [Commons: Tiszabábolna](https://commons.wikimedia.org/wiki/Category:Tiszab%C3%A1bolna) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Tiszabábolna](https://commons.wikimedia.org/wiki/Category:Tiszab%C3%A1bolna) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: oszloptornácos ház Tiszabábolna](https://www.google.com/search?tbm=isch&q=oszloptorn%C3%A1cos+h%C3%A1z+Tiszab%C3%A1bolna)
 
 ### 12. Nano Banana 3 prompt
@@ -336,19 +336,19 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 
 - **Museum of Applied Arts (Iparművészeti Múzeum), Üllői út 33–37, Budapest (District IX, Hungary)**. The type piece: built 1891–1896 and opened on 20 November 1897 ([IMM: building record](https://collections.imm.hu/szecesszios-epiteszet/iparmuveszeti-muzeum-budapest-ulloi-ut-33-37-/115)); damaged in the war and restored by 1949, closed since 2017 ([welovebudapest: the Museum's history](https://welovebudapest.com/cikk/2026/07/26/iparmuveszeti-muzeum-tortenete-lechner-odon/)).
   - Maps: [Google Maps: Iparművészeti Múzeum, Üllői út 33-37, Budapest](https://www.google.com/maps/search/?api=1&query=Iparm%C5%B1v%C3%A9szeti+M%C3%BAzeum,+%C3%9Cll%C5%91i+%C3%BAt+33-37,+Budapest)
-  - Commons: [Commons: Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Budapest_Museum_of_Applied_Arts) · [Commons: Exterior of the Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Budapest_Museum_of_Applied_Arts) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Budapest_Museum_of_Applied_Arts) (category, 97 files; 4 dated before 1946, the latest 1915) · [Commons: Exterior of the Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Budapest_Museum_of_Applied_Arts) (category, 70 files; 5 dated before 1946, the latest 1945) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Zsolnay roof Iparművészeti Múzeum Budapest](https://www.google.com/search?tbm=isch&q=Lechner+Zsolnay+roof+Iparm%C5%B1v%C3%A9szeti+M%C3%BAzeum+Budapest)
 - **Former Postal Savings Bank, Hold utca 4, Budapest (District V, Hungary)**. The style on an ordinary street block, opened in 1901 and now the Hungarian State Treasury ([Wikipedia: Postal Savings Bank](https://en.wikipedia.org/wiki/Hungarian_Postal_Savings_Bank)), built in 12 months after a tender of 1899 with 61 entries ([welovebudapest: Postal Savings Bank](https://welovebudapest.com/en/article/2021/03/25/sights-culture-hidden-budapest-the-secret-history-of-the-royal-postal-savings-bank)).
   - Maps: [Google Maps: Hold utca 4, Budapest](https://www.google.com/maps/search/?api=1&query=Hold+utca+4,+Budapest)
-  - Commons: [Commons: Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Postal_Savings_Bank_Budapest) · [Commons: Roof of the Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Roof_of_the_Postal_Savings_Bank_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Postal_Savings_Bank_Budapest) (category, 69 files; 2 dated before 1946, the latest 1939) · [Commons: Roof of the Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Roof_of_the_Postal_Savings_Bank_Budapest) (category, 17 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Postatakarékpénztár roof Budapest](https://www.google.com/search?tbm=isch&q=Lechner+Postatakar%C3%A9kp%C3%A9nzt%C3%A1r+roof+Budapest)
 - **Geological Institute, Stefánia út, Budapest (District XIV, Hungary)**. Built 1896–1899 ([Wikipedia: Lechner](https://en.wikipedia.org/wiki/%C3%96d%C3%B6n_Lechner)), untouched in the Second World War and renovated in 1967–68 ([Nemes 1993](https://www.mek.oszk.hu/18200/18215/18215.pdf)): the best-preserved pre-1940 fabric of the group.
   - Maps: [Google Maps: Földtani Intézet, Stefánia út, Budapest](https://www.google.com/maps/search/?api=1&query=F%C3%B6ldtani+Int%C3%A9zet,+Stef%C3%A1nia+%C3%BAt,+Budapest)
-  - Commons: [Commons: Geological Institute of Hungary](https://commons.wikimedia.org/wiki/Category:Geological_Institute_of_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Geological Institute of Hungary](https://commons.wikimedia.org/wiki/Category:Geological_Institute_of_Hungary) (category, 173 files; 5 dated before 1946, the latest 1943) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Földtani Intézet Budapest](https://www.google.com/search?tbm=isch&q=Lechner+F%C3%B6ldtani+Int%C3%A9zet+Budapest)
 - **Blue Church (Church of St Elizabeth), Bratislava (Slovakia)**. Lechner's late work across today's border, dated 1907–1913 or 1905 (field 2) ([Wikipedia: Lechner](https://en.wikipedia.org/wiki/%C3%96d%C3%B6n_Lechner); [Wikipedia: Architecture of Slovakia](https://en.wikipedia.org/wiki/Architecture_of_Slovakia)); its look was not researched in either round, so check it before drawing.
   - Maps: [Google Maps: Blue Church, Bratislava](https://www.google.com/maps/search/?api=1&query=Blue+Church,+Bratislava)
-  - Commons: [Commons: Blue Church (Bratislava)](https://commons.wikimedia.org/wiki/Category:Blue_Church_%28Bratislava%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Blue Church (Bratislava)](https://commons.wikimedia.org/wiki/Category:Blue_Church_%28Bratislava%29) (category, 226 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Blue Church Bratislava](https://www.google.com/search?tbm=isch&q=Lechner+Blue+Church+Bratislava)
 
 ### 12. Nano Banana 3 prompt
@@ -371,7 +371,7 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 - [Kecskemét: The City Hall](https://kecskemet.hu/en/a-varoshaza) and [economx 2023: Kecskemét City Hall renovated](https://www.economx.hu/belfold/2023/06/09/ez-a-haz-a-karpat-medence-legszebb-szecesszios-ikonja-atadtak-a-felujitott-varoshazat-kecskemeten-772423/): dates, roof, ceramics, renovation figures, carillon.
 - [Ars Decorativa 30: Hajtó 2016, p. 118](https://library.hungaricana.hu/en/view/ArsDecorativa_30_2016/?pg=118) and [p. 120](https://library.hungaricana.hu/en/view/ArsDecorativa_30_2016/?pg=120): Zsolnay firm, finial colours.
 - [Wikipedia: Architecture of Slovakia](https://en.wikipedia.org/wiki/Architecture_of_Slovakia): Blue Church and Gamča dates.
-- [Wikimedia Commons: Buildings by Ödön Lechner](https://commons.wikimedia.org/wiki/Category:Buildings_by_%C3%96d%C3%B6n_Lechner): a further category to browse (title only).
+- [Wikimedia Commons: Buildings by Ödön Lechner](https://commons.wikimedia.org/wiki/Category:Buildings_by_%C3%96d%C3%B6n_Lechner): a further category to browse (8 files and 21 subcategories, read through the Commons API on 20 December 2026).
 
 ### 14. Confidence
 
@@ -454,19 +454,19 @@ The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrume
 
 - **Bird House (Madárház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. The type piece for the tower and the timber, by Kós with Zrumeczky, 1909–1910; renovated with alterations in the 1980s, in 1999 and in 2010–2011 ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
   - Maps: [Google Maps: Madárház, Budapest Zoo, Állatkerti körút, Budapest](https://www.google.com/maps/search/?api=1&query=Mad%C3%A1rh%C3%A1z,+Budapest+Zoo,+%C3%81llatkerti+k%C3%B6r%C3%BAt,+Budapest)
-  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category, 135 files; 1 dated before 1946, the latest 1914) · [Commons: Historical images of the Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Budapest_Zoo) (subcategory, 79 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Kós Károly Madárház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+Mad%C3%A1rh%C3%A1z+Budapest+Zoo)
 - **Bison House (Bölényház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. Stone, logs and shingles, 1909–1910; burnt in January 1945, demolished, and rebuilt in 2010 from the original designs ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens); [welovebudapest: the Zoo in the war](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/)): today's building is a copy.
   - Maps: [Google Maps: Bölényház, Budapest Zoo, Budapest](https://www.google.com/maps/search/?api=1&query=B%C3%B6l%C3%A9nyh%C3%A1z,+Budapest+Zoo,+Budapest)
-  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category, 135 files; 1 dated before 1946, the latest 1914) · [Commons: Historical images of the Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Budapest_Zoo) (subcategory, 79 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Kós Károly Bölényház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+B%C3%B6l%C3%A9nyh%C3%A1z+Budapest+Zoo)
 - **Kós Károly tér (Fő tér until 1946), Wekerletelep, Kispest (Budapest, Hungary)**. Kós's square houses of 1912–1914 with the bridge, the gate arch over Hungária Road and the two gates; attics converted in the 1990s ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and); [welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)).
   - Maps: [Google Maps: Kós Károly tér, Budapest](https://www.google.com/maps/search/?api=1&query=K%C3%B3s+K%C3%A1roly+t%C3%A9r,+Budapest)
-  - Commons: [Commons: Kós Károly tér (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r_%28Budapest%29) · [Commons: Kós Károly tér, 7 (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r,_7_%28Budapest%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Kós Károly tér (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r_%28Budapest%29) (category, 3 files; none dated before 1946) · [Commons: Kós Károly tér, 7 (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r,_7_%28Budapest%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Wekerletelep Kós Károly tér kapu](https://www.google.com/search?tbm=isch&q=Wekerletelep+K%C3%B3s+K%C3%A1roly+t%C3%A9r+kapu)
 - **Wekerle streets between Nagykőrösi út, Határ út, Ady Endre út and Bercsényi utca, Kispest (Budapest, Hungary)**. The one- and two-storey houses of 1908–1925 ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)).
   - Maps: [Google Maps: Wekerletelep, Budapest](https://www.google.com/maps/search/?api=1&query=Wekerletelep,+Budapest)
-  - Commons: [Commons: Wekerletelep](https://commons.wikimedia.org/wiki/Category:Wekerletelep) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Wekerletelep](https://commons.wikimedia.org/wiki/Category:Wekerletelep) (category, 42 files; 1 dated before 1946, the latest 1928) (pick photographs from before 1945)
   - Images: [Google Images: Wekerletelep houses Kispest](https://www.google.com/search?tbm=isch&q=Wekerletelep+houses+Kispest)
 
 ### 12. Nano Banana 3 prompt
@@ -484,7 +484,7 @@ The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrume
 - [welovebudapest 2024: the Zoo in the Second World War](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/): damage of September 1944 and January 1945.
 - [Our Budapest series: Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22): bungalow groups, plots, 48 designs, plan history, later disfigurement.
 - [Our Budapest series: Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65): wooden ornament, trees, shop signs, population.
-- [Wikimedia Commons: Károly Kós](https://commons.wikimedia.org/wiki/Category:K%C3%A1roly_K%C3%B3s): a further category to browse (title only).
+- [Wikimedia Commons: Károly Kós](https://commons.wikimedia.org/wiki/Category:K%C3%A1roly_K%C3%B3s): a further category to browse (12 files and 4 subcategories, read through the Commons API on 20 December 2026).
 
 ### 14. Confidence
 
@@ -566,19 +566,19 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 
 - **Dóm tér, Szeged (Hungary)**. The closed square with its statue arcade and ranges, inaugurated on 23–26 October 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you)); its state in 1944–45 is not documented.
   - Maps: [Google Maps: Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category, 22 files; 2 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Dóm tér 1930s](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+1930s)
 - **Votive Church (Fogadalmi templom), Dóm tér, Szeged (Hungary)**. Foerk's twin-towered brick church, 1913–1930 ([Ybl Journal 2019](https://ybljournal.uni-obuda.hu/index.php/JBE/article/download/65/60/212); [Wikipedia: Votive Church](https://en.wikipedia.org/wiki/Votive_Church,_Szeged)).
   - Maps: [Google Maps: Fogadalmi templom, Szeged](https://www.google.com/maps/search/?api=1&query=Fogadalmi+templom,+Szeged)
-  - Commons: [Commons: Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Szeged_cathedral) · [Commons: Views of Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Views_of_Szeged_cathedral) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Szeged_cathedral) (category, 116 files; 3 dated before 1946, the latest 1942) · [Commons: Views of Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Views_of_Szeged_cathedral) (category, 18 files; 1 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Fogadalmi templom brick](https://www.google.com/search?tbm=isch&q=Szeged+Fogadalmi+templom+brick)
 - **University ranges, east and south sides of Dóm tér, Szeged (Hungary)**. Rerrich's clinker-faced Romanesque ranges, built 1926–1929 and handed over in October 1930 ([Kiss 2014](https://journals.lib.pte.hu/index.php/paaa/article/download/3848/3570/7439)).
   - Maps: [Google Maps: University buildings, Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=University+buildings,+D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: [Commons: University building in Dóm Square, Szeged](https://commons.wikimedia.org/wiki/Category:University_building_in_D%C3%B3m_Square,_Szeged) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: University building in Dóm Square, Szeged](https://commons.wikimedia.org/wiki/Category:University_building_in_D%C3%B3m_Square,_Szeged) (category, 52 files; 1 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Dóm tér university Rerrich](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+university+Rerrich)
 - **Diocesan buildings, west side of Dóm tér, Szeged (Hungary)**. The bishop's palace, seminary and Saint Imre College, completed in 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you); [szegedtourism: Dóm tér](https://szegedtourism.hu/?p=313647)).
   - Maps: [Google Maps: Püspöki palota, Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=P%C3%BCsp%C3%B6ki+palota,+D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bishop's Palace Szeged".
+  - Commons: none found: no Commons category for this place turned up in a search for "Bishop's Palace Szeged" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Szeged Dóm tér bishop's palace](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+bishop%27s+palace)
 
 ### 12. Nano Banana 3 prompt
@@ -596,7 +596,7 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 - [Wikipedia: Dóm Square](https://en.wikipedia.org/wiki/D%C3%B3m_Square): size, Dömötör Tower, paving, 1929–1932 dates.
 - [Hungaricana: Fodor 2010, the war in Csongrád](https://library.hungaricana.hu/en/view/MEGY_CSON_EK_SHST_13/?pg=264): searched for war damage; nothing on Szeged.
 - [Építés – Építészettudomány: Lovra 2025](https://real.mtak.hu/229748/1/096-article-p299.pdf): Miskolc pointer.
-- [Wikimedia Commons: Dömötör tower](https://commons.wikimedia.org/wiki/Category:D%C3%B6m%C3%B6t%C3%B6r_tower): a further category to browse (title only).
+- [Wikimedia Commons: Dömötör tower](https://commons.wikimedia.org/wiki/Category:D%C3%B6m%C3%B6t%C3%B6r_tower): a further category to browse (35 files, read through the Commons API on 20 December 2026).
 
 ### 14. Confidence
 
@@ -682,19 +682,19 @@ Budapest iron-and-steel hall behind a historicist masonry front, in two variants
 
 - **Central Market Hall (Központi Vásárcsarnok), Fővám tér 1–3, Budapest (District IX, Hungary)**. The type's anchor, closed in 1991 and restored by 1994 ([piaconline: history](https://piaconline.hu/nagycsarnok/a-nagycsarnok-tortenete); [Bácsi, budapest100](https://budapest100.hu/wp-content/uploads/2017/01/F%C5%91v%C3%A1m-t%C3%A9ri-V%C3%A1s%C3%A1rcsarnok-B%C3%A1csi-Kinga.pdf)), or in 1991–97 ([Wikipedia: Great Market Hall](https://en.wikipedia.org/wiki/Great_Market_Hall_(Budapest))); a photograph of 1903 is held as inventory KF_8_911 at the Hungarian Museum of Trade and Catering ([museum-digital record](https://bu.hu.museum-digital.org/pdf/object/21872.pdf?lang=en)).
   - Maps: [Google Maps: Központi Vásárcsarnok, Fővám tér 1-3, Budapest](https://www.google.com/maps/search/?api=1&query=K%C3%B6zponti+V%C3%A1s%C3%A1rcsarnok,+F%C5%91v%C3%A1m+t%C3%A9r+1-3,+Budapest)
-  - Commons: [Commons: Grand Market Hall, Budapest (main facade)](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest_%28main_facade%29) · [Commons: Historical images of Fővám tér](https://commons.wikimedia.org/wiki/Category:Historical_images_of_F%C5%91v%C3%A1m_t%C3%A9r) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Grand Market Hall, Budapest (main facade)](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest_%28main_facade%29) (category, 67 files; 2 dated before 1946, the latest 1899) · [Commons: Historical images of Fővám tér](https://commons.wikimedia.org/wiki/Category:Historical_images_of_F%C5%91v%C3%A1m_t%C3%A9r) (category, 4 files; 2 dated before 1946, the latest 1940) · [Commons: Historical images of Fővám tér by György Klösz](https://commons.wikimedia.org/wiki/Category:Historical_images_of_F%C5%91v%C3%A1m_t%C3%A9r_by_Gy%C3%B6rgy_Kl%C3%B6sz) (subcategory, 8 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Központi Vásárcsarnok Budapest Zsolnay roof](https://www.google.com/search?tbm=isch&q=K%C3%B6zponti+V%C3%A1s%C3%A1rcsarnok+Budapest+Zsolnay+roof)
 - **Nyugati station (Budapest-Nyugati pályaudvar), Nyugati tér, Budapest (Hungary)**. The glass-fronted terminus; part of its iron dates from the 1975–1979 rebuild (field 9) ([welovebudapest: Nyugati (English)](https://welovebudapest.com/en/article/2017/1/2/the-shining-history-of-budapest-s-nyugati-railway-station)).
   - Maps: [Google Maps: Budapest-Nyugati pályaudvar, Budapest](https://www.google.com/maps/search/?api=1&query=Budapest-Nyugati+p%C3%A1lyaudvar,+Budapest)
-  - Commons: [Commons: Historical images of Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar) · [Commons: Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Nyugati_p%C3%A1lyaudvar) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Historical images of Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar) (category, 44 files; 17 dated before 1946, the latest 1941) · [Commons: Historical images of Budapest-Nyugati pályaudvar by György Klösz](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar_by_Gy%C3%B6rgy_Kl%C3%B6sz) (subcategory, 9 files, old views by its title) · [Commons: Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Nyugati_p%C3%A1lyaudvar) (category, 447 files; 1 dated before 1946, the latest 1897) · [Commons: Historical images of Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar) (subcategory, 44 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Nyugati pályaudvar Budapest 1930s](https://www.google.com/search?tbm=isch&q=Nyugati+p%C3%A1lyaudvar+Budapest+1930s)
 - **Keleti station (Budapest-Keleti pályaudvar), Budapest (Hungary)**. The statue-fronted terminus, listed in 1988 and given a new roof and slab by 2004 ([welovebudapest: Keleti](https://welovebudapest.com/2016/10/25/meg-medence-is-allt-elotte-a-keleti-palyaudvar-tortenete/)).
   - Maps: [Google Maps: Budapest-Keleti pályaudvar, Budapest](https://www.google.com/maps/search/?api=1&query=Budapest-Keleti+p%C3%A1lyaudvar,+Budapest)
-  - Commons: [Commons: Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Keleti_p%C3%A1lyaudvar) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Keleti_p%C3%A1lyaudvar) (category, 247 files; 3 dated before 1946, the latest 1937) · [Commons: Historical images of Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Keleti_p%C3%A1lyaudvar) (subcategory, 42 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Keleti pályaudvar Budapest 1930s](https://www.google.com/search?tbm=isch&q=Keleti+p%C3%A1lyaudvar+Budapest+1930s)
 - **Klauzál tér Market Hall, Budapest (Hungary)**. One of the four smaller district halls of 1897 ([Szablyár 2010](https://library.hungaricana.hu/hu/view/VaroshazaKiado_0013/?pg=51)); its materials are not documented online.
   - Maps: [Google Maps: Klauzál Square Market Hall, Budapest](https://www.google.com/maps/search/?api=1&query=Klauz%C3%A1l+Square+Market+Hall,+Budapest)
-  - Commons: [Commons: Klauzál Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_Market_Hall,_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Klauzál Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_Market_Hall,_Budapest) (category, 27 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Klauzál téri vásárcsarnok Budapest](https://www.google.com/search?tbm=isch&q=Klauz%C3%A1l+t%C3%A9ri+v%C3%A1s%C3%A1rcsarnok+Budapest)
 
 ### 12. Nano Banana 3 prompt
@@ -716,9 +716,9 @@ Budapest iron-and-steel hall behind a historicist masonry front, in two variants
 - [Wikipedia: Budapest-Keleti railway station](https://en.wikipedia.org/wiki/Budapest-Keleti_railway_station): dates, architects, statues, style.
 - [Hungarian Museum of Trade and Catering via museum-digital: photograph KF_8_911](https://bu.hu.museum-digital.org/pdf/object/21872.pdf?lang=en): address and the 1903 photograph.
 - [visithungary: Budapest roofs of a thousand colours](https://visithungary.com/articles/budapest-roofs-of-a-thousand-colours): no colours for the Market Hall roof.
-- [Wikimedia Commons: Grand Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest): a further category to browse (title only).
-- [Wikimedia Commons: Hold Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Hold_Market_Hall,_Budapest): a further category to browse (title only).
-- [Wikimedia Commons: Rákóczi Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:R%C3%A1k%C3%B3czi_Market_Hall,_Budapest): a further category to browse (title only).
+- [Wikimedia Commons: Grand Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest): a further category to browse (101 files and 3 subcategories, read through the Commons API on 20 December 2026).
+- [Wikimedia Commons: Hold Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Hold_Market_Hall,_Budapest): a further category to browse (51 files, read through the Commons API on 20 December 2026).
+- [Wikimedia Commons: Rákóczi Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:R%C3%A1k%C3%B3czi_Market_Hall,_Budapest): a further category to browse (21 files and 1 subcategory, read through the Commons API on 20 December 2026).
 
 ### 14. Confidence
 
@@ -809,19 +809,19 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 
 - **Szeged water tower, Szent István tér, Szeged (Hungary)**. The best-documented of the four and the subject of the prompt in field 12 ([Szeged Waterworks](https://szegedivizmu.hu/en/our-company/the-history-of-water-supply-in-szeged/the-history-of-the-water-tower-in-szent-istvan-square)).
   - Maps: [Google Maps: Víztorony, Szent István tér, Szeged](https://www.google.com/maps/search/?api=1&query=V%C3%ADztorony,+Szent+Istv%C3%A1n+t%C3%A9r,+Szeged)
-  - Commons: [Commons: Water tower in Szeged by Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szeged_by_Szil%C3%A1rd_Zielinski) · [Commons: Szent István tér (Szeged)](https://commons.wikimedia.org/wiki/Category:Szent_Istv%C3%A1n_t%C3%A9r_%28Szeged%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water tower in Szeged by Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szeged_by_Szil%C3%A1rd_Zielinski) (category, 44 files; none dated before 1946) · [Commons: Szent István tér (Szeged)](https://commons.wikimedia.org/wiki/Category:Szent_Istv%C3%A1n_t%C3%A9r_%28Szeged%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: szegedi víztorony Szent István tér Zielinski](https://www.google.com/search?tbm=isch&q=szegedi+v%C3%ADztorony+Szent+Istv%C3%A1n+t%C3%A9r+Zielinski)
 - **Margaret Island water tower (Margitszigeti víztorony), Margitsziget, Budapest (Hungary)**. The tallest of the four; it has since lost its tank walls, so use views from before 1945 for its top ([Szablyár 2007](https://library.hungaricana.hu/en/view/VaroshazaKiado_0004/?pg=71); [Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)).
   - Maps: [Google Maps: Margitszigeti víztorony, Budapest](https://www.google.com/maps/search/?api=1&query=Margitszigeti+v%C3%ADztorony,+Budapest)
-  - Commons: [Commons: Water tower (Margaret Island)](https://commons.wikimedia.org/wiki/Category:Water_tower_%28Margaret_Island%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water tower (Margaret Island)](https://commons.wikimedia.org/wiki/Category:Water_tower_%28Margaret_Island%29) (category, 38 files; 5 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: [Google Images: Margitszigeti víztorony régi fotó](https://www.google.com/search?tbm=isch&q=Margitszigeti+v%C3%ADztorony+r%C3%A9gi+fot%C3%B3)
 - **Eötvös út water tower, Szabadság-hegy, Budapest (Hungary)**. The smallest of the four, the type on splayed legs ([Bertók 2007, p. 99](https://library.hungaricana.hu/en/view/VizugyiKonyvek_019/?pg=99); [Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)).
   - Maps: [Google Maps: víztorony, Eötvös út, Szabadság-hegy, Budapest](https://www.google.com/maps/search/?api=1&query=v%C3%ADztorony,+E%C3%B6tv%C3%B6s+%C3%BAt,+Szabads%C3%A1g-hegy,+Budapest)
-  - Commons: [Commons: Water towers in Budapest](https://commons.wikimedia.org/wiki/Category:Water_towers_in_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water towers in Budapest](https://commons.wikimedia.org/wiki/Category:Water_towers_in_Budapest) (category, 52 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Eötvös út víztorony Szabadság-hegy](https://www.google.com/search?tbm=isch&q=E%C3%B6tv%C3%B6s+%C3%BAt+v%C3%ADztorony+Szabads%C3%A1g-hegy)
 - **Kőbánya water tower, Kőbánya, Budapest (Hungary)**. The lost first tower of the group, standing through the 1940s (field 8) ([Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)); its exact site is not documented online.
   - Maps: [Google Maps: Kőbánya, Budapest](https://www.google.com/maps/search/?api=1&query=K%C5%91b%C3%A1nya,+Budapest)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kőbánya víztorony".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kőbánya víztorony" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: kőbányai víztorony 1903](https://www.google.com/search?tbm=isch&q=k%C5%91b%C3%A1nyai+v%C3%ADztorony+1903)
 
 ### 12. Nano Banana 3 prompt
@@ -837,8 +837,8 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 - [Hungaricana: Bertók 2007, p. 99](https://library.hungaricana.hu/en/view/VizugyiKonyvek_019/?pg=99): Eötvös út's date, height, tank and designer.
 - [Hungaricana: Szablyár 2007, Sky-high, p. 71](https://library.hungaricana.hu/en/view/VaroshazaKiado_0004/?pg=71): Margaret Island's height, section, tank, columns, slab and park.
 - [Hungaricana: Kiss 1993, Industrial Monuments, p. 52](https://library.hungaricana.hu/en/view/VaroshazaKiado_0063/?pg=52): look-out role, Hennebique method, tank height and wall, completion, the relayed tank demolition.
-- [Wikimedia Commons: Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Szil%C3%A1rd_Zielinski): a further category to browse (title only).
-- [Wikimedia Commons: Concrete water towers in Hungary](https://commons.wikimedia.org/wiki/Category:Concrete_water_towers_in_Hungary): a further category to browse (title only).
+- [Wikimedia Commons: Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Szil%C3%A1rd_Zielinski): a further category to browse (9 files and 8 subcategories, read through the Commons API on 20 December 2026).
+- [Wikimedia Commons: Concrete water towers in Hungary](https://commons.wikimedia.org/wiki/Category:Concrete_water_towers_in_Hungary): a further category to browse (13 files and 25 subcategories, read through the Commons API on 20 December 2026).
 
 ### 14. Confidence
 

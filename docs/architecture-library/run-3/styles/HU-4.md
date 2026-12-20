@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Hungary | Medium | No |
 
-Data: the `HU-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HU-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** High roofs and high gables over rustic stone plinths, carved timber balconies and beam ends, a four-turreted timber tower borrowed from Transylvanian village churches, and gate arches that carry houses over the street round a radial garden-city square.
@@ -83,19 +83,19 @@ The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrume
 
 - **Bird House (Madárház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. The type piece for the tower and the timber, by Kós with Zrumeczky, 1909–1910; renovated with alterations in the 1980s, in 1999 and in 2010–2011 ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
   - Maps: [Google Maps: Madárház, Budapest Zoo, Állatkerti körút, Budapest](https://www.google.com/maps/search/?api=1&query=Mad%C3%A1rh%C3%A1z,+Budapest+Zoo,+%C3%81llatkerti+k%C3%B6r%C3%BAt,+Budapest)
-  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category, 135 files; 1 dated before 1946, the latest 1914) · [Commons: Historical images of the Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Budapest_Zoo) (subcategory, 79 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Kós Károly Madárház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+Mad%C3%A1rh%C3%A1z+Budapest+Zoo)
 - **Bison House (Bölényház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. Stone, logs and shingles, 1909–1910; burnt in January 1945, demolished, and rebuilt in 2010 from the original designs ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens); [welovebudapest: the Zoo in the war](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/)): today's building is a copy.
   - Maps: [Google Maps: Bölényház, Budapest Zoo, Budapest](https://www.google.com/maps/search/?api=1&query=B%C3%B6l%C3%A9nyh%C3%A1z,+Budapest+Zoo,+Budapest)
-  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category, 135 files; 1 dated before 1946, the latest 1914) · [Commons: Historical images of the Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Budapest_Zoo) (subcategory, 79 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Kós Károly Bölényház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+B%C3%B6l%C3%A9nyh%C3%A1z+Budapest+Zoo)
 - **Kós Károly tér (Fő tér until 1946), Wekerletelep, Kispest (Budapest, Hungary)**. Kós's square houses of 1912–1914 with the bridge, the gate arch over Hungária Road and the two gates; attics converted in the 1990s ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and); [welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)).
   - Maps: [Google Maps: Kós Károly tér, Budapest](https://www.google.com/maps/search/?api=1&query=K%C3%B3s+K%C3%A1roly+t%C3%A9r,+Budapest)
-  - Commons: [Commons: Kós Károly tér (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r_%28Budapest%29) · [Commons: Kós Károly tér, 7 (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r,_7_%28Budapest%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Kós Károly tér (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r_%28Budapest%29) (category, 3 files; none dated before 1946) · [Commons: Kós Károly tér, 7 (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r,_7_%28Budapest%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Wekerletelep Kós Károly tér kapu](https://www.google.com/search?tbm=isch&q=Wekerletelep+K%C3%B3s+K%C3%A1roly+t%C3%A9r+kapu)
 - **Wekerle streets between Nagykőrösi út, Határ út, Ady Endre út and Bercsényi utca, Kispest (Budapest, Hungary)**. The one- and two-storey houses of 1908–1925 ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)).
   - Maps: [Google Maps: Wekerletelep, Budapest](https://www.google.com/maps/search/?api=1&query=Wekerletelep,+Budapest)
-  - Commons: [Commons: Wekerletelep](https://commons.wikimedia.org/wiki/Category:Wekerletelep) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Wekerletelep](https://commons.wikimedia.org/wiki/Category:Wekerletelep) (category, 42 files; 1 dated before 1946, the latest 1928) (pick photographs from before 1945)
   - Images: [Google Images: Wekerletelep houses Kispest](https://www.google.com/search?tbm=isch&q=Wekerletelep+houses+Kispest)
 
 ## 12. Nano Banana 3 prompt
@@ -113,7 +113,7 @@ The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrume
 - [welovebudapest 2024: the Zoo in the Second World War](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/): damage of September 1944 and January 1945.
 - [Our Budapest series: Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22): bungalow groups, plots, 48 designs, plan history, later disfigurement.
 - [Our Budapest series: Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65): wooden ornament, trees, shop signs, population.
-- [Wikimedia Commons: Károly Kós](https://commons.wikimedia.org/wiki/Category:K%C3%A1roly_K%C3%B3s): a further category to browse (title only).
+- [Wikimedia Commons: Károly Kós](https://commons.wikimedia.org/wiki/Category:K%C3%A1roly_K%C3%B3s): a further category to browse (12 files and 4 subcategories, read through the Commons API on 20 December 2026).
 
 ## 14. Confidence
 
@@ -124,6 +124,6 @@ The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrume
 What the research could not find for this entry, and where to look instead:
 
 - **HU-4 Wekerle and Zoo:** roof covering (shingle or tile), wall finish, colours, window sizes, every dimension, the estate's war damage and the Bird House's fate in 1944–45. Look at Ferkai's *Housing Estates* (the pages after printed p. 21), Faurest's *Ten Spaces*, the Kispest design guide, the City Archives' book *Károly Kós: The Early Years* and the Hungarian pages of its Kós archive.
-- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no Commons category (the category of the water tower in Népliget is a brick tower of the 1890s by Mihály Kajlinger, by its parent categories, not the Kőbánya one), and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 More gaps that apply here: [Not documented online › Hungary](../13_not-documented-online.md#hungary).

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Poland | Medium | No |
 
-Data: the `PL-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A low, wide, white one-storey house under a big broken or hipped roof, with a columned porch or pedimented portico on its central axis: a country seat that became the suburban villa of interwar Poland.
@@ -84,19 +84,19 @@ As it stood in 1940: "tens of thousands existed before WWII"; a decree of 1944 n
 
 - **Łopuszna manor (Museum of Gentry Culture), Łopuszna (Podhale, Lesser Poland)**. A log manor of 1787–90, whitewashed and given round porch columns in 1892, under a shingled roof that Wikipedia calls a mansard ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski); [Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)); its wartime history is not documented online.
   - Maps: [Google Maps: Dwór w Łopusznej, Łopuszna](https://www.google.com/maps/search/?api=1&query=Dw%C3%B3r+w+%C5%81opusznej,+%C5%81opuszna)
-  - Commons: [Commons: Łopuszna Manor House](https://commons.wikimedia.org/wiki/Category:%C5%81opuszna_Manor_House) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Łopuszna Manor House](https://commons.wikimedia.org/wiki/Category:%C5%81opuszna_Manor_House) (category, 52 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Polish manor house dwór Łopuszna](https://www.google.com/search?tbm=isch&q=Polish+manor+house+dw%C3%B3r+%C5%81opuszna)
 - **Bronów manor, Bronów 6 (gmina Wartkowice, Łódź region)**. Artur Dzierzbicki's masonry manor of 1902, with a mansard attic and a flat-roofed porch, built to replace a thatched larch house ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
   - Maps: [Google Maps: Dwór Bronów 6, Bronów, Wartkowice](https://www.google.com/maps/search/?api=1&query=Dw%C3%B3r+Bron%C3%B3w+6,+Bron%C3%B3w,+Wartkowice)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bronów dwór".
+  - Commons: [Commons: Manor in Bronów](https://commons.wikimedia.org/wiki/Category:Manor_in_Bron%C3%B3w) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Polish manor house dwór Bronów](https://www.google.com/search?tbm=isch&q=Polish+manor+house+dw%C3%B3r+Bron%C3%B3w)
 - **Milusin, Sulejówek (Masovia)**. Kazimierz Skórewicz's manor-style villa of 1921–23, unchanged since 1923 and now the Józef Piłsudski Museum; no opened source describes its storeys, roof, porch or colours ([gov.pl: Willa Milusin](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii); [Muzeum Józefa Piłsudskiego: brochure](https://muzeumpilsudski.pl/wp-content/uploads/2024/08/Muzeum-Jozefa-Pilsudskiego-w-Sulejowku-broszura-informacyjna-2021-2024.pdf)).
   - Maps: [Google Maps: Willa Milusin, Sulejówek](https://www.google.com/maps/search/?api=1&query=Willa+Milusin,+Sulej%C3%B3wek)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Milusin Sulejówek".
+  - Commons: [Commons: Milusin Manor in Sulejówek](https://commons.wikimedia.org/wiki/Category:Milusin_Manor_in_Sulej%C3%B3wek) (category, 46 files; 19 dated before 1946, the latest 1926) (pick photographs from before 1945)
   - Images: [Google Images: styl dworkowy villa Milusin Sulejówek](https://www.google.com/search?tbm=isch&q=styl+dworkowy+villa+Milusin+Sulej%C3%B3wek)
 - **Żelazowa Wola (Masovia)**. Chopin's birthplace, one of the minor outbuildings of a manor, now the Chopin museum in a park; its 1930s state is not documented online ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility); [Wikipedia: Żelazowa Wola](https://en.wikipedia.org/wiki/%C5%BBelazowa_Wola)).
   - Maps: [Google Maps: Chopin's birthplace manor, Żelazowa Wola](https://www.google.com/maps/search/?api=1&query=Chopin%27s+birthplace+manor,+%C5%BBelazowa+Wola)
-  - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category, 86 files; 1 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Polish manor house Żelazowa Wola](https://www.google.com/search?tbm=isch&q=Polish+manor+house+%C5%BBelazowa+Wola)
 
 ## 12. Nano Banana 3 prompt

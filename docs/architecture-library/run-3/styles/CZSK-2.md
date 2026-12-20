@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: Poland, Czechia, Slovakia and Hungary | Czechia and Slovakia | High | Rank 1 |
 
-Data: the `CZSK-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `CZSK-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Flat-roofed factory blocks of three to five storeys on a visible grid of concrete columns 6.15 m apart, every bay filled with unplastered red brick and wide steel windows, beside streets of two-storey red-brick house cubes in hedged gardens.
@@ -78,19 +78,19 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
 
 - **Baťa factory area and Building No. 21, Zlín (Moravia, Czechia)**. Numbered blocks of the 1927 system and the headquarters of 1937–38, now the regional authority; the eastern part was bombed in 1944 and partly rebuilt after the war ([Modernism in Architecture](https://modernism-in-architecture.org/buildings/batas-plants/)).
   - Maps: [Google Maps: Baťa Building 21, Zlín](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5a+Building+21,+Zl%C3%ADn)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Baťa factory Zlín".
+  - Commons: [Commons: Svit Zlín](https://commons.wikimedia.org/wiki/Category:Svit_Zl%C3%ADn) (category, 7 files; none dated before 1946) · [Commons: Bata Building No. 21](https://commons.wikimedia.org/wiki/Category:Bata_Building_No._21) (category, 106 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Baťa factory Zlín 1930s](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+factory+Zl%C3%ADn+1930s)
 - **Zálešná housing estate, Zlín (Moravia, Czechia)**. Built in 1925–30 ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)), with gabled roofs on its brick houses ([Zlín guide](https://zlin.eu/file/66b0c50a8b152915b730fa13)).
   - Maps: [Google Maps: Zálešná, Zlín](https://www.google.com/maps/search/?api=1&query=Z%C3%A1le%C5%A1n%C3%A1,+Zl%C3%ADn)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Baťa houses Zlín".
+  - Commons: none found: no Commons category for this place turned up in a search for "Baťa houses Zlín" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: baťovské domky Zálešná Zlín](https://www.google.com/search?tbm=isch&q=ba%C5%A5ovsk%C3%A9+domky+Z%C3%A1le%C5%A1n%C3%A1+Zl%C3%ADn)
 - **Baťa works and Námestie práce, Partizánske (Slovakia)**. Factories 40, 41, 60 and 61 and the town of 1938–43, "a well-preserved and highly liveable instance of an original Baťa Company garden city" ([Register architektúry: Partizánske](https://register-architektury.sk/en/objekt/250-batove-zavody)).
   - Maps: [Google Maps: Baťove závody, Partizánske](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5ove+z%C3%A1vody,+Partiz%C3%A1nske)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Partizánske".
+  - Commons: [Commons: Partizánske](https://commons.wikimedia.org/wiki/Category:Partiz%C3%A1nske) (category, 16 files; none dated before 1946) (for the town, not the works; pick photographs from before 1945)
   - Images: [Google Images: Baťa company town Partizánske](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+company+town+Partiz%C3%A1nske)
 - **Stara Kolonia, Chełmek (Lesser Poland, Poland)**. Sixteen unplastered red-brick houses of the 1930s, the manager's villa (now Dom Rencisty) and the former office on Plac Kilińskiego ([Chełmek](https://moksir.chelmek.pl/wp-content/uploads/2019/01/dziedzictwo-baty-chelmek-prawie-jak-czeski-zlin.pdf)).
   - Maps: [Google Maps: Plac Kilińskiego, Chełmek](https://www.google.com/maps/search/?api=1&query=Plac+Kili%C5%84skiego,+Che%C5%82mek)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chełmek".
+  - Commons: [Commons: Chełmek](https://commons.wikimedia.org/wiki/Category:Che%C5%82mek) (category, 38 files; none dated before 1946) (for the town, not Stara Kolonia; pick photographs from before 1945)
   - Images: [Google Images: Bata Stara Kolonia Chełmek](https://www.google.com/search?tbm=isch&q=Bata+Stara+Kolonia+Che%C5%82mek)
 
 ## 12. Nano Banana 3 prompt

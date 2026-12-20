@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Slovakia | Medium | No |
 
-Data: the `SK-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `SK-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A street of one-storey log houses standing gable-on to the street on narrow plots, under shingle roofs with clipped gable ends, their clay-coated logs washed white, blue or yellow; at Čičmany the logs stay dark and carry dense white geometric patterns.
@@ -76,19 +76,19 @@ Vlkolínec's houses are the work of anonymous village carpenters. At Čičmany t
 
 - **Farm no. 9012, Vlkolínec (central Slovakia)**. Built in 1860 at the southern end of the village and listed as monument no. 2840/1-2: hewn logs coated cream-yellow over a red plinth, with its barn attached ([vlkolinec.sk: 9012](https://www.vlkolinec.sk/en/?p=5493)); 19th-century fabric.
   - Maps: [Google Maps: Vlkolínec 9012, Vlkolínec](https://www.google.com/maps/search/?api=1&query=Vlkol%C3%ADnec+9012,+Vlkol%C3%ADnec)
-  - Commons: [Commons: Vlkolínec](https://commons.wikimedia.org/wiki/Category:Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vlkolínec](https://commons.wikimedia.org/wiki/Category:Vlkol%C3%ADnec) (category, 206 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: [Google Images: Vlkolínec log house Slovakia](https://www.google.com/search?tbm=isch&q=Vlkol%C3%ADnec+log+house+Slovakia)
 - **House no. 9007 and the belfry, Vlkolínec (central Slovakia)**. A yellow log house with a shingled saddle roof and clipped gable ends beside the wooden belfry of 1770 ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521); [ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); its memorial plaque to villagers killed in the 1944 Uprising is later: leave it out.
   - Maps: [Google Maps: Vlkolínec 9007, Vlkolínec](https://www.google.com/maps/search/?api=1&query=Vlkol%C3%ADnec+9007,+Vlkol%C3%ADnec)
-  - Commons: [Commons: Bell tower, Vlkolínec](https://commons.wikimedia.org/wiki/Category:Bell_tower,_Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bell tower, Vlkolínec](https://commons.wikimedia.org/wiki/Category:Bell_tower,_Vlkol%C3%ADnec) (category, 9 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Vlkolínec belfry log houses](https://www.google.com/search?tbm=isch&q=Vlkol%C3%ADnec+belfry+log+houses)
 - **Hlavná ulica and Mierisova ulica, Čičmany (central Slovakia)**. The village of the 1921–27 rebuilding; houses no. 42, 44 and 216 keep pre-1921 upper chambers and nos. 48 and 126 were two-storey, but which survived the burning of 6 April 1945 is not stated ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
   - Maps: [Google Maps: Hlavná ulica, Čičmany](https://www.google.com/maps/search/?api=1&query=Hlavn%C3%A1+ulica,+%C4%8Ci%C4%8Dmany)
-  - Commons: [Commons: Čičmany](https://commons.wikimedia.org/wiki/Category:%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945) · [Commons: Views of Čičmany](https://commons.wikimedia.org/wiki/Category:Views_of_%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Čičmany](https://commons.wikimedia.org/wiki/Category:%C4%8Ci%C4%8Dmany) (category, 62 files; none dated before 1946) · [Commons: Views of Čičmany](https://commons.wikimedia.org/wiki/Category:Views_of_%C4%8Ci%C4%8Dmany) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Čičmany painted log houses](https://www.google.com/search?tbm=isch&q=%C4%8Ci%C4%8Dmany+painted+log+houses)
 - **Raden's house (Radenov dom), Čičmany (central Slovakia)**. Built in 1934 ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)); its fate in 1945 is not stated.
   - Maps: [Google Maps: Radenov dom, Čičmany](https://www.google.com/maps/search/?api=1&query=Radenov+dom,+%C4%8Ci%C4%8Dmany)
-  - Commons: [Commons: Radenov dom v Čičmanoch](https://commons.wikimedia.org/wiki/Category:Radenov_dom_v_%C4%8Ci%C4%8Dmanoch) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radenov dom v Čičmanoch](https://commons.wikimedia.org/wiki/Category:Radenov_dom_v_%C4%8Ci%C4%8Dmanoch) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Radenov dom Čičmany](https://www.google.com/search?tbm=isch&q=Radenov+dom+%C4%8Ci%C4%8Dmany)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Hungary, Croatia and Slovenia | Slovenia and Croatia | Medium | No |
 
-Data: the `SIHR-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SIHR-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Two-storey rubble-stone farmhouses in rows round walled yards behind arched stone gateways, under low canal-tile or steep stone-slab roofs with tall closed chimneys, in Karst villages and walled Istrian hill towns, with round dry-stone huts in the fields.
@@ -90,19 +90,19 @@ Slovene *kraška hiša* ([ZVKDS: Karst house handbook](https://zvkds.si/wp-conte
 
 - **Škratelj Homestead (*Škrateljnova domačija*), Kraška cesta 26, Divača (Karst, Slovenia)**. "The peak of the spontaneous folk architecture in the region", its *borjač* "a well-preserved monument of 17th-century Karst architecture"; a museum since 1998 ([Culture.si: Škratelj Homestead](https://culture.gov.si/en/%C5%A0kratelj_Homestead)).
   - Maps: [Google Maps: Škratelj Homestead, Kraška cesta 26, Divača](https://www.google.com/maps/search/?api=1&query=%C5%A0kratelj+Homestead,+Kra%C5%A1ka+cesta+26,+Diva%C4%8Da)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Škratelj Homestead".
+  - Commons: none found: no Commons category for this place turned up in a search for "Škratelj Homestead" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Karst stone house Divača Škratelj Homestead](https://www.google.com/search?tbm=isch&q=Karst+stone+house+Diva%C4%8Da+%C5%A0kratelj+Homestead)
 - **The Karst House (*Kraška hiša*), Štanjel (Karst, Slovenia)**. Dry-built stone under a stone-slab roof, rough stone window frames upstairs, thought to be 14th- or 15th-century ([Houses in Slovenia](https://www2.arnes.si/~jjakon/HGH/houses/Houses%20in%20Slovenia_2.pdf)).
   - Maps: [Google Maps: Kraška hiša, Štanjel](https://www.google.com/maps/search/?api=1&query=Kra%C5%A1ka+hi%C5%A1a,+%C5%A0tanjel)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Štanjel".
+  - Commons: [Commons: Štanjel](https://commons.wikimedia.org/wiki/Category:%C5%A0tanjel) (category, 15 files; none dated before 1946) · [Commons: History of Štanjel](https://commons.wikimedia.org/wiki/Category:History_of_%C5%A0tanjel) (subcategory, 1 file, old views by its title) (for the village, not the Karst House; pick photographs from before 1945)
   - Images: [Google Images: Karst stone house Štanjel](https://www.google.com/search?tbm=isch&q=Karst+stone+house+%C5%A0tanjel)
 - **Motovun (Istria, Croatia)**. The walled hill town, with its west gate, 17th-century loggia, town cistern and houses on the slopes of Gradiciol and Borgo ([Istra: Urban Cores](https://www.istra.hr/downloadf/Istra_Urban-Cores_EN-IT.pdf); [Istrian building heritage](https://www.istra-istria.hr/media/filer_public/de/5c/de5c2ea7-5d5c-4af5-9234-de9696ddd72d/istarska_graditeljska_bastina_-_il_patrimonio_edile_istriano.pdf)).
   - Maps: [Google Maps: Motovun, Istria](https://www.google.com/maps/search/?api=1&query=Motovun,+Istria)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Motovun".
+  - Commons: [Commons: Motovun](https://commons.wikimedia.org/wiki/Category:Motovun) (category, 119 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Istrian hill town Motovun](https://www.google.com/search?tbm=isch&q=Istrian+hill+town+Motovun)
 - **The *kažuni* round Vodnjan (Istria, Croatia)**. Most of Istria's round dry-stone field huts stand around Vodnjan, which has a *kažun* park ([Istra: Ancient Istrian kažuni](https://www.istra.hr/en/experience/green-istria/ancient-istrian-kazuni)).
   - Maps: [Google Maps: Kažun park, Vodnjan](https://www.google.com/maps/search/?api=1&query=Ka%C5%BEun+park,+Vodnjan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kažun".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kažun" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Istrian kažun dry-stone hut Vodnjan](https://www.google.com/search?tbm=isch&q=Istrian+ka%C5%BEun+dry-stone+hut+Vodnjan)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Czechia | Medium | No |
 
-Data: the `CZ-6` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `CZ-6` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Flat-fronted bank and office palaces on the street line whose stone fronts swell with heavy arcs, cylindrical pilasters and circles in red and white, with battlemented towers on the Adria Palace.
@@ -80,19 +80,19 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 - **Legiobanka (Bank of the Czechoslovak Legions), Na Poříčí 1046/24, Prague (Bohemia)**. Gočár's bank of 1921–23, five bays of arcs and cylinders in red and white stone with Štursa's figures and Gutfreund's frieze ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions); [archiweb](https://www.archiweb.cz/en/b/legiobanka)); standing, reconstructed in 1992–94 and now part of the Archa Palace ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
   - Maps: [Google Maps: Legiobanka, Na Poříčí 24, Praha](https://www.google.com/maps/search/?api=1&query=Legiobanka,+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+24,+Praha)
-  - Commons: [Commons: Bank of the Czechoslovak Legions, Prague](https://commons.wikimedia.org/wiki/Category:Bank_of_the_Czechoslovak_Legions,_Prague) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bank of the Czechoslovak Legions, Prague](https://commons.wikimedia.org/wiki/Category:Bank_of_the_Czechoslovak_Legions,_Prague) (category, 75 files; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Legiobanka Na Poříčí Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Legiobanka+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+Prague)
 - **Palác Adria (Adria Palace), Jungmannova 31 at Národní třída, Prague (Bohemia)**. Zasche and Janák's insurance palace of 1922–25, with battlemented towers and Štursa's metal group ([archiweb](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta); [Novinky](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); standing, adapted for a theatre in 1958–59.
   - Maps: [Google Maps: Palác Adria, Jungmannova 31, Praha](https://www.google.com/maps/search/?api=1&query=Pal%C3%A1c+Adria,+Jungmannova+31,+Praha)
-  - Commons: [Commons: Palác Adria](https://commons.wikimedia.org/wiki/Category:Pal%C3%A1c_Adria) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Adria Palace (Prague)](https://commons.wikimedia.org/wiki/Category:Adria_Palace_%28Prague%29) (category, 64 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Adria Palace Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Adria+Palace+Prague)
 - **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
   - Maps: [Google Maps: Radiopalác, Vinohradská 40, Praha](https://www.google.com/maps/search/?api=1&query=Radiopal%C3%A1c,+Vinohradsk%C3%A1+40,+Praha)
-  - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category, 15 files; 2 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Radiopalác Vinohradská Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Radiopal%C3%A1c+Vinohradsk%C3%A1+Prague)
 - **Crematorium, Pardubice (Bohemia)**. Janák's crematorium of 1921–23, the first in the Czech lands, a "Slavic cottage" with a gable and a round window over a 24-step stair ([Wikipedia](https://en.wikipedia.org/wiki/Pardubice_Crematorium); [Novinky](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)); standing, a national cultural monument since 2010.
   - Maps: [Google Maps: Krematorium Pardubice, Pardubice](https://www.google.com/maps/search/?api=1&query=Krematorium+Pardubice,+Pardubice)
-  - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category, 25 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism crematorium Pardubice](https://www.google.com/search?tbm=isch&q=Rondocubism+crematorium+Pardubice)
 
 ## 12. Nano Banana 3 prompt

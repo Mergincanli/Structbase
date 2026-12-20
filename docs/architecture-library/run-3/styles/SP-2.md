@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-2` row of [run3_styles.csv](../run3_styles.csv) and its 2 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SP-2` row of [run3_styles.csv](../run3_styles.csv) and its 2 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A 238 m steel-and-glass exhibition palace: a glazed hall under a crowned dome and a 51 m clock tower, with masonry corner pylons and long wings.
@@ -65,11 +65,11 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 
 - **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)).
   - Maps: [Google Maps: Průmyslový palác, Výstaviště, Praha](https://www.google.com/maps/search/?api=1&query=Pr%C5%AFmyslov%C3%BD+pal%C3%A1c,+V%C3%BDstavi%C5%A1t%C4%9B,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Průmyslový palác".
+  - Commons: [Commons: Průmyslový palác](https://commons.wikimedia.org/wiki/Category:Pr%C5%AFmyslov%C3%BD_pal%C3%A1c) (category, 84 files; 4 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Průmyslový palác 1891 Praha](https://www.google.com/search?tbm=isch&q=Pr%C5%AFmyslov%C3%BD+pal%C3%A1c+1891+Praha)
 - **Křižík's light fountain, Výstaviště, Prague (Bohemia)**. Of 1891, rebuilt in the 1920s ([en.wikipedia: Výstaviště Praha](https://en.wikipedia.org/wiki/V%C3%BDstavi%C5%A1t%C4%9B_Praha)).
   - Maps: [Google Maps: Křižík fountain, Výstaviště, Praha](https://www.google.com/maps/search/?api=1&query=K%C5%99i%C5%BE%C3%ADk+fountain,+V%C3%BDstavi%C5%A1t%C4%9B,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Křižík fountain".
+  - Commons: [Commons: Křižíkova fontána](https://commons.wikimedia.org/wiki/Category:K%C5%99i%C5%BE%C3%ADkova_font%C3%A1na) (category, 27 files; 2 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: [Google Images: Křižík fountain Výstaviště Praha 1930s](https://www.google.com/search?tbm=isch&q=K%C5%99i%C5%BE%C3%ADk+fountain+V%C3%BDstavi%C5%A1t%C4%9B+Praha+1930s)
 
 ## 12. Nano Banana 3 prompt
@@ -94,6 +94,5 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 What the research could not find for this entry, and where to look instead:
 
 - **SP-2 the masonry and render colour, whether the old-bronze steel paint dates from 1891, whether the machine hall of about 134 × 50 m belonged to the palace, and the palace's use and state in 1939–45.** Look in *Staletá Praha* 2019/1, article 1, and the 2020s restoration records of Výstaviště Praha.
-- **Commons for all four spotlights.** Not searched. Names from the notes to try: "Centennial Hall (Wrocław)", "Four Domes Pavilion, Wrocław", "Saint Paraskevi Orthodox church in Kwiatoń", "Temple of St Nicholas, Bodružal" and "Wooden churches in the Slovak region of the Carpathian Mountains"; for SP-2 and SP-3 search "Průmyslový palác" and "Riga Central Market".
 
 More gaps that apply here: [Not documented online › local spotlights](../13_not-documented-online.md#local-spotlights).

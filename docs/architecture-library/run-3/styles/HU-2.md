@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Hungary | Medium | No |
 
-Data: the `HU-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HU-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A long, low, whitewashed earth house set gable-end to the street under a tall reed-thatched roof, its straight or half-hipped gable dressed with sunburst boards or plaster, and a porch on wooden or round brick columns down its long side.
@@ -86,19 +86,19 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 
 - **József Attila utca 39, Mezőberény (Békés county, Hungary)**. In 2000 "the town's only remaining reed-roofed" old-type peasant house ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked.
   - Maps: [Google Maps: József Attila utca 39, Mezőberény](https://www.google.com/maps/search/?api=1&query=J%C3%B3zsef+Attila+utca+39,+Mez%C5%91ber%C3%A9ny)
-  - Commons: [Commons: Vernacular architecture of Hungary by county](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary_by_county) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vernacular architecture of Hungary by county](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary_by_county) (category of 17 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: alföldi ház nádtető Mezőberény](https://www.google.com/search?tbm=isch&q=alf%C3%B6ldi+h%C3%A1z+n%C3%A1dtet%C5%91+Mez%C5%91ber%C3%A9ny)
 - **Deák Ferenc utca 79, Mezőberény (Békés county, Hungary)**. A folk-classicist house dated 1868, the plastered-gable market-town variant ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked.
   - Maps: [Google Maps: Deák Ferenc utca 79, Mezőberény](https://www.google.com/maps/search/?api=1&query=De%C3%A1k+Ferenc+utca+79,+Mez%C5%91ber%C3%A9ny)
-  - Commons: [Commons: Vernacular architecture of Hungary](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vernacular architecture of Hungary](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary) (category, 22 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: népi klasszicista ház Mezőberény](https://www.google.com/search?tbm=isch&q=n%C3%A9pi+klasszicista+h%C3%A1z+Mez%C5%91ber%C3%A9ny)
 - **Farmstead VI-10, Skanzen open-air museum, Szentendre (Hungary)**. A Nagykunság-type *tanya*, an adobe house of 1906 and stable under reed, reconstructed in the museum from László Vargha's survey of the late 1930s ([Skanzen guide 2007](https://library.hungaricana.hu/en/view/ORSZ_SKAN_Sk_2007_Kiallitasvezeto_angol/?pg=81)): a museum reconstruction, not a farm in place.
   - Maps: [Google Maps: Skanzen open-air museum, Szentendre](https://www.google.com/maps/search/?api=1&query=Skanzen+open-air+museum,+Szentendre)
-  - Commons: [Commons: Open air museums in Hungary](https://commons.wikimedia.org/wiki/Category:Open_air_museums_in_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Open air museums in Hungary](https://commons.wikimedia.org/wiki/Category:Open_air_museums_in_Hungary) (category, 9 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: alföldi tanya Skanzen Szentendre](https://www.google.com/search?tbm=isch&q=alf%C3%B6ldi+tanya+Skanzen+Szentendre)
 - **House with a columned porch, Tiszabábolna (Hungary)**. The ethnographic lexicon's photograph of an *oszloptornácos lakóház* ([Magyar Néprajzi Lexikon](https://mek.oszk.hu/02100/02115/html/3-911.html)); no address is given.
   - Maps: [Google Maps: Tiszabábolna, Hungary](https://www.google.com/maps/search/?api=1&query=Tiszab%C3%A1bolna,+Hungary)
-  - Commons: [Commons: Tiszabábolna](https://commons.wikimedia.org/wiki/Category:Tiszab%C3%A1bolna) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Tiszabábolna](https://commons.wikimedia.org/wiki/Category:Tiszab%C3%A1bolna) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: oszloptornácos ház Tiszabábolna](https://www.google.com/search?tbm=isch&q=oszloptorn%C3%A1cos+h%C3%A1z+Tiszab%C3%A1bolna)
 
 ## 12. Nano Banana 3 prompt
@@ -128,6 +128,6 @@ What the research could not find for this entry, and where to look instead:
 - **HU-2 dimensions and colours:** roof pitch, eaves height, wall thickness, porch-column spacing, porch depth, whitewash and plinth colours. Measure the Great Plain units at the Szentendre open-air museum (the Mezőberény house from Korona utca 10 and farmstead VI-10), and read Csete's full article, Barabás and Gilyén's handbook, *Magyar Néprajz* IV (pp. 45–147 and 149) and the *Ház és Ember* yearbooks 6 and 7.
 - **HU-2 walls:** whether rammed earth or adobe lies east or west of the Tisza, where *Magyar Néprajz* IV and Balassa–Ortutay disagree. Read both texts directly.
 - **HU-2 examples:** which of the Mezőberény houses surveyed in 2000 still stand. Check on the street in Mezőberény.
-- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no Commons category (the category of the water tower in Népliget is a brick tower of the 1890s by Mihály Kajlinger, by its parent categories, not the Kőbánya one), and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 More gaps that apply here: [Not documented online › Hungary](../13_not-documented-online.md#hungary).

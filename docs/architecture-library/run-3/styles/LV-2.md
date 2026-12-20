@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Latvia | Medium | No |
 
-Data: the `LV-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `LV-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Low timber houses of one or two storeys with classical trim, shutters and attic windows along Riga's suburban streets, log manors under tall mansard roofs, and two-storey resort villas in Jūrmala bristling with towers, verandas and gables.
@@ -86,19 +86,19 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 
 - **Kalnciema iela, Āgenskalns, Riga (Latvia)**. The typical street: its wooden houses form one of Riga's five state-protected urban monuments; standing, but restored from 2006, so its surfaces are renewed ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/); [Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)).
   - Maps: [Google Maps: Kalnciema iela, Rīga](https://www.google.com/maps/search/?api=1&query=Kalnciema+iela,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kalnciema iela Riga".
+  - Commons: [Commons: Kalnciema iela (Riga)](https://commons.wikimedia.org/wiki/Category:Kalnciema_iela_%28Riga%29) (category, 104 files; 1 dated before 1946, the latest 1898) (pick photographs from before 1945)
   - Images: [Google Images: Riga wooden architecture Kalnciema iela](https://www.google.com/search?tbm=isch&q=Riga+wooden+architecture+Kalnciema+iela)
 - **Hartmanis manor, Kalnciema iela 28/30, Riga (Latvia)**. The suburban-manor variant (fields 4 to 6), the oldest part with its mansard roof ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)); its present condition was not checked.
   - Maps: [Google Maps: Kalnciema iela 28, Rīga](https://www.google.com/maps/search/?api=1&query=Kalnciema+iela+28,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hartmanis Manor Riga".
+  - Commons: [Commons: Hartmanis Manor](https://commons.wikimedia.org/wiki/Category:Hartmanis_Manor) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga wooden manor Hartmanis Kalnciema iela](https://www.google.com/search?tbm=isch&q=Riga+wooden+manor+Hartmanis+Kalnciema+iela)
 - **Villa, Pilsoņu iela 8, Majori, Jūrmala (Latvia)**. "A 1908 villa with a symmetrical composition and two towers", listed today among historic villas to stay in ([Visit Jūrmala: stay in historic wooden villas](https://visitjurmala.lv/en/whats-on/season-news/stay-in-historic-wooden-villas-in-jurmala/)). The dated tower villa.
   - Maps: [Google Maps: Pilsoņu iela 8, Jūrmala](https://www.google.com/maps/search/?api=1&query=Pilso%C5%86u+iela+8,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pilsoņu iela Jūrmala".
+  - Commons: [Commons: Pilsoņu iela (Jūrmala)](https://commons.wikimedia.org/wiki/Category:Pilso%C5%86u_iela_%28J%C5%ABrmala%29) (category, 14 files; none dated before 1946) (for the street, not the villa; pick photographs from before 1945)
   - Images: [Google Images: Jūrmala wooden villa Pilsoņu iela](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+wooden+villa+Pilso%C5%86u+iela)
 - **Boarding house, Rēzeknes pulka iela 20 k-1, Bulduri, Jūrmala (Latvia)**. "A 1926 wooden boarding house with towers and an asymmetrical composition", the interwar form of the resort villa (same source).
   - Maps: [Google Maps: Rēzeknes pulka iela 20, Jūrmala](https://www.google.com/maps/search/?api=1&query=R%C4%93zeknes+pulka+iela+20,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bulduri wooden architecture".
+  - Commons: none found: no Commons category for this place turned up in a search for "Bulduri wooden architecture" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Jūrmala wooden boarding house Bulduri](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+wooden+boarding+house+Bulduri)
 
 ## 12. Nano Banana 3 prompt

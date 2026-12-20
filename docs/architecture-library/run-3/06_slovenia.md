@@ -85,19 +85,19 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
 
 - **The double hayracks (*toplarji*) below Studor v Bohinju, Bohinj (Gorenjska)**. The listed group that defines the type, standing in place below the village ([Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju)); no build dates are given.
   - Maps: [Google Maps: Toplarji, Studor v Bohinju](https://www.google.com/maps/search/?api=1&query=Toplarji,+Studor+v+Bohinju)
-  - Commons: [Commons: Hayracks in Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Studor_v_Bohinju) (category found by title search; pick photographs from before 1945) · [Commons: Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Studor_v_Bohinju) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Hayracks in Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Studor_v_Bohinju) (category, 9 files; none dated before 1946) · [Commons: Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Studor_v_Bohinju) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: toplar kozolec Studor v Bohinju](https://www.google.com/search?tbm=isch&q=toplar+kozolec+Studor+v+Bohinju)
 - **Oplen House (*Oplenova hiša*), Studor 16, Studor v Bohinju (Gorenjska)**. The farmhouse half: an early 20th-century Bohinj house of wood and stone, a museum since 1991, run by the Gorenjska Museum since 1997 ([culture.si: Oplen House](https://culture.gov.si/en/Oplen_House); [Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju)).
   - Maps: [Google Maps: Oplenova hiša, Studor 16, Studor v Bohinju](https://www.google.com/maps/search/?api=1&query=Oplenova+hi%C5%A1a,+Studor+16,+Studor+v+Bohinju)
-  - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oplenova hiša Studor v Bohinju](https://www.google.com/search?tbm=isch&q=Oplenova+hi%C5%A1a+Studor+v+Bohinju)
 - **Double hayrack at Ravne, Bohinjska Bistrica (Gorenjska)**. The measured, dated rack of fields 6 and 7: two bays with two tails, fully boarded gables and a board roof ([Bohinj book](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
   - Maps: [Google Maps: Ravne, Bohinjska Bistrica](https://www.google.com/maps/search/?api=1&query=Ravne,+Bohinjska+Bistrica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "kozolec Ravne Bohinj".
+  - Commons: none found: no Commons category for this place turned up in a search for "kozolec Ravne Bohinj" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: toplar Ravne Bohinjska Bistrica](https://www.google.com/search?tbm=isch&q=toplar+Ravne+Bohinjska+Bistrica)
 - **Liznjek Homestead (*Liznjekova domačija*), Kranjska Gora (Gorenjska)**. An Upper Sava valley farmhouse with its main beam carved 1781 and a front fresco, thoroughly renovated in 1983, so prefer older views ([Sloveniana: Liznjek Homestead](https://thezaurus.org/indexa2aa.html)); the street address is not given.
   - Maps: [Google Maps: Liznjekova domačija, Kranjska Gora](https://www.google.com/maps/search/?api=1&query=Liznjekova+doma%C4%8Dija,+Kranjska+Gora)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Liznjek Homestead".
+  - Commons: none found: no Commons category for this place turned up in a search for "Liznjek Homestead" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Liznjekova domačija Kranjska Gora](https://www.google.com/search?tbm=isch&q=Liznjekova+doma%C4%8Dija+Kranjska+Gora)
 
 ### 12. Nano Banana 3 prompt
@@ -115,7 +115,7 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
 - [Sloveniana: Liznjek Homestead](https://thezaurus.org/indexa2aa.html): the Kranjska Gora house, its dates, stable, fresco and carved balconies.
 - [culture.si: Oplen House](https://culture.gov.si/en/Oplen_House): the Bohinj farmhouse, its materials, rooms and farm buildings.
 - [Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju): the listed hayrack group and the Oplen House (Wikipedia).
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Roofed double hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Roofed_double_hayracks_in_Slovenia), [Commons: Kozolec](https://commons.wikimedia.org/wiki/Category:Kozolec), [Commons: Hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Slovenia), [Commons: Historical images of farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Historical_images_of_farmhouses_in_Slovenia), [Commons: Farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Farmhouses_in_Slovenia), [Commons: Land of Hayracks](https://commons.wikimedia.org/wiki/Category:Land_of_Hayracks) (the Šentrupert museum, built in 2010–13, so its racks were assembled there by the Wikipedia: Hayrack page) and [Commons: Simončič Hayrack](https://commons.wikimedia.org/wiki/Category:Simon%C4%8Di%C4%8D_Hayrack) ("the largest in the country" by the same page, which gives no place).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Roofed double hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Roofed_double_hayracks_in_Slovenia) (222 files and 4 subcategories), [Commons: Hayracks](https://commons.wikimedia.org/wiki/Category:Hayracks) (1 file; the old title Kozolec points here), [Commons: Hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Slovenia) (45 files and 5 subcategories), [Commons: Historical images of farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Historical_images_of_farmhouses_in_Slovenia) (131 files and 1 subcategory), [Commons: Farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Farmhouses_in_Slovenia) (142 files and 9 subcategories), [Commons: Land of Hayracks](https://commons.wikimedia.org/wiki/Category:Land_of_Hayracks) (8 files and 1 subcategory; the Šentrupert museum, built in 2010–13, so its racks were assembled there by the Wikipedia: Hayrack page) and [Commons: Simončič Hayrack](https://commons.wikimedia.org/wiki/Category:Simon%C4%8Di%C4%8D_Hayrack) (3 files; "the largest in the country" by the same page, which gives no place).
 
 ### 14. Confidence
 
@@ -202,19 +202,19 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
 
 - **Triple Bridge (*Tromostovje*), Ljubljana**. The defining piece, Plečnik's two footbridges of 1931–32 fanned beside Picco's arch; it stands, renovated in 1992 ([Wikipedia: Triple Bridge](https://en.wikipedia.org/wiki/Triple_Bridge)).
   - Maps: [Google Maps: Tromostovje, Ljubljana](https://www.google.com/maps/search/?api=1&query=Tromostovje,+Ljubljana)
-  - Commons: [Commons: Triple Bridge](https://commons.wikimedia.org/wiki/Category:Triple_Bridge) (category found by title search; pick photographs from before 1945) · [Commons: History of the Triple Bridge](https://commons.wikimedia.org/wiki/Category:History_of_the_Triple_Bridge) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Triple Bridge](https://commons.wikimedia.org/wiki/Category:Triple_Bridge) (category, 51 files; 1 dated before 1946, the latest 1942) · [Commons: History of the Triple Bridge](https://commons.wikimedia.org/wiki/Category:History_of_the_Triple_Bridge) (category of 3 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik Tromostovje Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+Tromostovje+Ljubljana)
 - **National and University Library (NUK), between Turjaška, Gosposka and Vegova ulica, Ljubljana**. The brick-and-stone palazzo of 1936–41, burnt inside in 1944 (field 8); its cellar was strengthened against earthquakes in 2000 ([Wikipedia: National and University Library of Slovenia](https://en.wikipedia.org/wiki/National_and_University_Library_of_Slovenia)).
   - Maps: [Google Maps: Narodna in univerzitetna knjižnica, Turjaška ulica, Ljubljana](https://www.google.com/maps/search/?api=1&query=Narodna+in+univerzitetna+knji%C5%BEnica,+Turja%C5%A1ka+ulica,+Ljubljana)
-  - Commons: [Commons: National and University Library of Slovenia](https://commons.wikimedia.org/wiki/Category:National_and_University_Library_of_Slovenia) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: National and University Library of Slovenia](https://commons.wikimedia.org/wiki/Category:National_and_University_Library_of_Slovenia) (category, 34 files; 16 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik NUK Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+NUK+Ljubljana)
 - **Central Market colonnade on the Ljubljanica beside the Triple Bridge, Ljubljana**. The two-level riverside hall, built from 1940 (field 2), whose fish market has an entrance from the Triple Bridge ([Kongres Magazine](https://kongres-magazine.eu/2017/08/joze-plecnik-market-halls-1939-1942/)); the street name is not given.
   - Maps: [Google Maps: Plečnikova tržnica, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikova+tr%C5%BEnica,+Ljubljana)
-  - Commons: [Commons: Ljubljana Central Market](https://commons.wikimedia.org/wiki/Category:Ljubljana_Central_Market) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Arch. Plečnik's Marketplace](https://commons.wikimedia.org/wiki/Category:Arch._Ple%C4%8Dnik's_Marketplace) (category, 37 files; 2 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik tržnica kolonada Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+tr%C5%BEnica+kolonada+Ljubljana)
 - **Plečnik's Žale (Garden of All Saints), Ljubljana**. The cemetery's propylaeum and chapels, UNESCO component 1643-007 ([Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design)), in place by 1940 or 1942 (field 2); the street address is not given.
   - Maps: [Google Maps: Plečnikove Žale, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikove+%C5%BDale,+Ljubljana)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Žale Plečnik".
+  - Commons: [Commons: Žale](https://commons.wikimedia.org/wiki/Category:%C5%BDale) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik Žale propylaeum Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+%C5%BDale+propylaeum+Ljubljana)
 
 ### 12. Nano Banana 3 prompt
@@ -238,7 +238,7 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
 - [City of Ljubljana: Plečnikova Ljubljana (PDF)](https://www.ljubljana.si/assets/Uploads/Plecnikova-Ljubljana.pdf): Slovene names of the works.
 - [Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design): the UNESCO name and component numbers (Wikipedia).
 - [RTV SLO: 270 years of street lighting in Ljubljana, part 1](https://www.rtvslo.si/kultura/dediscina/270-let-osvetljevanja-ljubljanskih-ulic-1-del/573992): gas street lamps from 1861.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Cobblers' Bridge](https://commons.wikimedia.org/wiki/Category:Cobblers'_Bridge), [Commons: Bridges by Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Bridges_by_Jo%C5%BEe_Ple%C4%8Dnik) and [Commons: Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Jo%C5%BEe_Ple%C4%8Dnik).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Cobblers' Bridge](https://commons.wikimedia.org/wiki/Category:Cobblers'_Bridge) (42 files), [Commons: Bridges by Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Bridges_by_Jo%C5%BEe_Ple%C4%8Dnik) (no files of its own, 4 subcategories) and [Commons: Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Jo%C5%BEe_Ple%C4%8Dnik) (16 files and 10 subcategories).
 
 ### 14. Confidence
 

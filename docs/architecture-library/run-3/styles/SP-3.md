@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-3` row of [run3_styles.csv](../run3_styles.csv) and its 2 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SP-3` row of [run3_styles.csv](../run3_styles.csv) and its 2 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Five long arched halls made from the tops of First World War airship hangars, four side by side and one crosswise, on brick walls with Neoclassical and Art Deco end fronts.
@@ -66,11 +66,11 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 
 - **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998 ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
   - Maps: [Google Maps: Rīgas Centrāltirgus, Rīga](https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Centr%C4%81ltirgus,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Riga Central Market".
+  - Commons: [Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga) (category, 22 files; 1 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: [Google Images: Rīgas Centrāltirgus 1930s paviljoni](https://www.google.com/search?tbm=isch&q=R%C4%ABgas+Centr%C4%81ltirgus+1930s+paviljoni)
 - **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)).
   - Maps: [Google Maps: Centrāltirgus iela 3, Rīga](https://www.google.com/maps/search/?api=1&query=Centr%C4%81ltirgus+iela+3,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rīgas Centrāltirgus".
+  - Commons: [Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela) (category, 25 files; none dated before 1946) (for the street, not the pavilion; pick photographs from before 1945)
   - Images: [Google Images: Centrāltirgus piena paviljons](https://www.google.com/search?tbm=isch&q=Centr%C4%81ltirgus+piena+paviljons)
 
 ## 12. Nano Banana 3 prompt
@@ -97,6 +97,5 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 What the research could not find for this entry, and where to look instead:
 
 - **SP-3 the length of each pavilion, the arch profile, the frame spacing, the end fronts' design and colours, the first roof covering and any damage in 1941 or 1944.** Look in the restoration files of the Latvian heritage board and Rīgas nami, measure the lengths on a map, and read 1930s photograph captions for the roof.
-- **Commons for all four spotlights.** Not searched. Names from the notes to try: "Centennial Hall (Wrocław)", "Four Domes Pavilion, Wrocław", "Saint Paraskevi Orthodox church in Kwiatoń", "Temple of St Nicholas, Bodružal" and "Wooden churches in the Slovak region of the Carpathian Mountains"; for SP-2 and SP-3 search "Průmyslový palác" and "Riga Central Market".
 
 More gaps that apply here: [Not documented online › local spotlights](../13_not-documented-online.md#local-spotlights).

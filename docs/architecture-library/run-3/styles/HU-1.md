@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Hungary | Medium | Rank 2 |
 
-Data: the `HU-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HU-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A stucco street wall of three to five storeys hiding a closed courtyard, ringed on every upper floor by open galleries on stone or steel consoles, onto which the doors of the small back flats open.
@@ -87,19 +87,19 @@ Budapest gallery-courtyard apartment house: Hungarian *bérház* (rental apartme
 
 - **Kazinczy utca 14 (Szimpla Kert), Budapest (District VII, Hungary)**. A gallery house named in the BME study; a ruin bar since about 2000–2002, so today's courtyard is dressed; build date and war damage not found ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)).
   - Maps: [Google Maps: Kazinczy utca 14, Budapest](https://www.google.com/maps/search/?api=1&query=Kazinczy+utca+14,+Budapest)
-  - Commons: [Commons: Szimpla Kert](https://commons.wikimedia.org/wiki/Category:Szimpla_Kert) · [Commons: Kazinczy utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Kazinczy_utca_%28Budapest_7%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Szimpla Kert](https://commons.wikimedia.org/wiki/Category:Szimpla_Kert) (category, 35 files; none dated before 1946) · [Commons: Kazinczy utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Kazinczy_utca_%28Budapest_7%29) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Kazinczy utca 14](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Kazinczy+utca+14)
 - **Akácfa utca 51 ("Fogas ház"), Budapest (District VII, Hungary)**. A gallery house in the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)); build date and war damage not documented.
   - Maps: [Google Maps: Akácfa utca 51, Budapest](https://www.google.com/maps/search/?api=1&query=Ak%C3%A1cfa+utca+51,+Budapest)
-  - Commons: [Commons: Akácfa utca, Budapest](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_utca,_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Akácfa utca, Budapest](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_utca,_Budapest) (category, 18 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Akácfa utca 51](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Ak%C3%A1cfa+utca+51)
 - **Dob utca 29 and Klauzál utca 7, Budapest (District VII, Hungary)**. Two more gallery houses from the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)); build dates and war damage not documented.
   - Maps: [Google Maps: Dob utca 29, Budapest](https://www.google.com/maps/search/?api=1&query=Dob+utca+29,+Budapest)
-  - Commons: [Commons: Dob utca, Budapest](https://commons.wikimedia.org/wiki/Category:Dob_utca,_Budapest) · [Commons: Klauzál utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_utca_%28Budapest_7%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dob utca, Budapest](https://commons.wikimedia.org/wiki/Category:Dob_utca,_Budapest) (category, 25 files; 1 dated before 1946, the latest 1900) · [Commons: Klauzál utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_utca_%28Budapest_7%29) (category, 13 files; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Dob utca 29](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Dob+utca+29)
 - **Szentkirályi utca 6, Budapest (Hungary)**. A three-storey house of 1897 with two courtyards and two staircases, whose rear flats were split and given bathrooms in 1934; whether it has galleries is not stated ([City Archives: housing](https://habitation.archivportal.hu/en/node/1257)).
   - Maps: [Google Maps: Szentkirályi utca 6, Budapest](https://www.google.com/maps/search/?api=1&query=Szentkir%C3%A1lyi+utca+6,+Budapest)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Szentkirályi utca 6 Budapest".
+  - Commons: none found: no Commons category for this place turned up in a search for "Szentkirályi utca 6 Budapest" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bérház Budapest Szentkirályi utca 6](https://www.google.com/search?tbm=isch&q=b%C3%A9rh%C3%A1z+Budapest+Szentkir%C3%A1lyi+utca+6)
 
 ## 12. Nano Banana 3 prompt
@@ -186,6 +186,6 @@ What the research could not find for this entry, and where to look instead:
 - **HU-1 galleries:** depth, slab thickness, console spacing and railing height. Look at BFL drawings, dated Fortepan photographs, the drawings and other chapters of the BME lecture on stairs and galleries, and the Ferencváros gallery-renovation papers.
 - **HU-1 roofs, corner domes and façade colours of 1870–1914 houses.** Look at dated Fortepan photographs, the Andrássy út UNESCO nomination and the district design guides (*Településképi Arculati Kézikönyv*) of Józsefváros and Ferencváros.
 - **The siege in figures and house by house:** Gosztonyi's "18,000 houses" against Wikipedia's "more than 80 percent", and the fate of each HU-1 example. Look at the Budapest statistical publications of 1945–46 and *Tanulmányok Budapest Múltjából* 26 and 29.
-- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no Commons category (the category of the water tower in Népliget is a brick tower of the 1890s by Mihály Kajlinger, by its parent categories, not the Kőbánya one), and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 More gaps that apply here: [Not documented online › Hungary](../13_not-documented-online.md#hungary).

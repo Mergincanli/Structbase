@@ -1,0 +1,62 @@
+14:02:10 UTC start
+14:02:10 UTC info: 244 items -> info.txt
+14:02:37 UTC Traceback (most recent call last):
+  File "/root/cc/commons-check/commons_api.py", line 195, in <module>
+    JOBS[sys.argv[1]](items, emit)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 87, in info
+    pages, ex = get_all({"prop": "categoryinfo|categories", "clshow": "!hidden", "cllimit": "max", "redirects": "1", "titles": "|".join(batch)})
+                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/cc/commons-check/commons_api.py", line 52, in get_all
+    j = get({**params, **cont})
+  File "/root/cc/commons-check/commons_api.py", line 47, in get
+    raise RuntimeError(last or "failed")
+RuntimeError: HTTP 429
+14:12:18 UTC start
+14:12:18 UTC info: 244 items -> info.txt
+14:13:05 UTC info: 244 items (200 kept from an earlier run), 244 lines -> live/info.txt
+14:12:19 UTC HTTP 429: waiting 9 s (Retry-After 1; 0.2 min on this request so far)
+14:12:28 UTC HTTP 429: waiting 36 s (Retry-After 32; 0.8 min on this request so far)
+14:13:05 UTC search: 111 items -> search.txt
+14:26:04 UTC search: 111 items (0 kept from an earlier run), 111 lines -> live/search.txt
+14:13:08 UTC HTTP 429: waiting 54 s (Retry-After 52; 0.9 min on this request so far)
+14:14:06 UTC HTTP 429: waiting 59 s (Retry-After 54; 1.0 min on this request so far)
+14:15:08 UTC HTTP 429: waiting 56 s (Retry-After 52; 0.9 min on this request so far)
+14:16:05 UTC HTTP 429: waiting 55 s (Retry-After 55; 0.9 min on this request so far)
+14:17:05 UTC HTTP 429: waiting 56 s (Retry-After 55; 0.9 min on this request so far)
+14:18:07 UTC HTTP 429: waiting 54 s (Retry-After 53; 0.9 min on this request so far)
+14:19:03 UTC HTTP 429: waiting 59 s (Retry-After 57; 1.0 min on this request so far)
+14:20:06 UTC HTTP 429: waiting 58 s (Retry-After 54; 1.0 min on this request so far)
+14:21:06 UTC HTTP 429: waiting 57 s (Retry-After 54; 0.9 min on this request so far)
+14:22:05 UTC HTTP 429: waiting 56 s (Retry-After 55; 0.9 min on this request so far)
+14:23:07 UTC HTTP 429: waiting 53 s (Retry-After 53; 0.9 min on this request so far)
+14:24:08 UTC HTTP 429: waiting 56 s (Retry-After 52; 0.9 min on this request so far)
+14:25:08 UTC HTTP 429: waiting 54 s (Retry-After 52; 0.9 min on this request so far)
+14:26:04 UTC files: 14 items -> files.txt
+14:26:04 UTC files: 14 items (0 kept from an earlier run), 14 lines -> live/files.txt
+14:26:04 UTC info: 247 items -> info_extra1.txt
+14:26:07 UTC info: 247 items (0 kept from an earlier run), 247 lines -> live/info_extra1.txt
+14:26:07 UTC info: 3 items -> info_extra2.txt
+14:27:04 UTC info: 3 items (0 kept from an earlier run), 3 lines -> live/info_extra2.txt
+14:26:07 UTC HTTP 429: waiting 57 s (Retry-After 53; 1.0 min on this request so far)
+14:27:04 UTC dates: 444 items -> dates.txt
+14:42:03 UTC start
+14:42:03 UTC info: 250 items -> info.txt
+14:42:12 UTC info: 250 items (244 kept from an earlier run), 500 lines -> live/info.txt
+14:42:03 UTC HTTP 429: waiting 8 s (Retry-After 1; 0.1 min on this request so far)
+14:42:12 UTC signed in with the bot password
+14:42:12 UTC search: 111 items -> search.txt
+14:42:21 UTC search: 111 items (111 kept from an earlier run), 111 lines -> live/search.txt
+14:42:12 UTC HTTP 429: waiting 8 s (Retry-After 1; 0.1 min on this request so far)
+14:42:21 UTC signed in with the bot password
+14:42:21 UTC files: 14 items -> files.txt
+14:42:30 UTC files: 14 items (14 kept from an earlier run), 14 lines -> live/files.txt
+14:42:21 UTC HTTP 429: waiting 8 s (Retry-After 1; 0.1 min on this request so far)
+14:42:30 UTC signed in with the bot password
+14:42:30 UTC info: 1 items -> info_extra1.txt
+14:42:31 UTC info: 1 items (0 kept from an earlier run), 1 lines -> live/info_extra1.txt
+14:42:31 UTC signed in with the bot password
+14:42:31 UTC dates: 450 items -> dates.txt
+14:55:11 UTC dates: 450 items (29 kept from an earlier run), 450 lines -> live/dates.txt
+14:42:32 UTC signed in with the bot password
+14:55:11 UTC done

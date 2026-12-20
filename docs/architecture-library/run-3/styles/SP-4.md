@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Local spotlights | Medium | No |
 
-Data: the `SP-4` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SP-4` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A small log church in three near-square units under shingled roofs that climb westwards to a slanting-walled tower, each top an onion dome with an iron cross, inside a shingle-roofed fence.
@@ -67,15 +67,15 @@ Village carpenters, unnamed in every source opened; Ryszard Brykowski defined th
 
 - **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)).
   - Maps: [Google Maps: St Paraskeva church, Kwiatoń](https://www.google.com/maps/search/?api=1&query=St+Paraskeva+church,+Kwiato%C5%84)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Saint Paraskevi Orthodox church in Kwiatoń".
+  - Commons: [Commons: Saint Paraskevi Orthodox church in Kwiatoń](https://commons.wikimedia.org/wiki/Category:Saint_Paraskevi_Orthodox_church_in_Kwiato%C5%84) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: cerkiew Kwiatoń](https://www.google.com/search?tbm=isch&q=cerkiew+Kwiato%C5%84)
 - **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)).
   - Maps: [Google Maps: St Nicholas church, Bodružal](https://www.google.com/maps/search/?api=1&query=St+Nicholas+church,+Bodru%C5%BEal)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Temple of St Nicholas, Bodružal".
+  - Commons: [Commons: Temple of St Nicholas, Bodružal](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Nicholas,_Bodru%C5%BEal) (category, 59 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Bodružal drevený chrám](https://www.google.com/search?tbm=isch&q=Bodru%C5%BEal+dreven%C3%BD+chr%C3%A1m)
 - **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
   - Maps: [Google Maps: St Michael the Archangel church, Ladomirová](https://www.google.com/maps/search/?api=1&query=St+Michael+the+Archangel+church,+Ladomirov%C3%A1)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Ladomirová wooden church".
+  - Commons: [Commons: Temple of St Michael, Ladomirová](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Michael,_Ladomirov%C3%A1) (category, 32 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Ladomirová drevený chrám](https://www.google.com/search?tbm=isch&q=Ladomirov%C3%A1+dreven%C3%BD+chr%C3%A1m)
 
 ## 12. Nano Banana 3 prompt

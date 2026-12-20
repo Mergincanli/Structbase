@@ -68,11 +68,11 @@ Max Berg (architect); Günther Trauer and Heinrich Müller-Breslau (structure); 
 
 - **Centennial Hall, Wrocław (Lower Silesia)**. The hall, a World Heritage site ([UNESCO](https://whc.unesco.org/en/list/1165)).
   - Maps: {{MAPS: Hala Stulecia, Wrocław}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Centennial Hall (Wrocław)".
+  - Commons: [Commons: Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Centennial_Hall_%28Wroc%C5%82aw%29) (category, 22 files; 2 dated before 1946, the latest 1918) · [Commons: Historical images of Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Centennial_Hall_%28Wroc%C5%82aw%29) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Jahrhunderthalle Breslau 1913}}
 - **Four Domes Pavilion and pergola, Wrocław (Lower Silesia)**. Poelzig's work of 1912; no dimensions documented online ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1165.pdf)).
   - Maps: {{MAPS: Four Domes Pavilion, Wrocław}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Four Domes Pavilion, Wrocław".
+  - Commons: [Commons: Four Domes Pavilion, Wrocław](https://commons.wikimedia.org/wiki/Category:Four_Domes_Pavilion,_Wroc%C5%82aw) (category, 105 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Vierkuppel-Pavillon Pergola Jahrhunderthalle Breslau}}
 
 #### 12. Nano Banana 3 prompt
@@ -150,11 +150,11 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 
 - **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)).
   - Maps: {{MAPS: Průmyslový palác, Výstaviště, Praha}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Průmyslový palác".
+  - Commons: [Commons: Průmyslový palác](https://commons.wikimedia.org/wiki/Category:Pr%C5%AFmyslov%C3%BD_pal%C3%A1c) (category, 84 files; 4 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: {{IMAGES: Průmyslový palác 1891 Praha}}
 - **Křižík's light fountain, Výstaviště, Prague (Bohemia)**. Of 1891, rebuilt in the 1920s ([en.wikipedia: Výstaviště Praha](https://en.wikipedia.org/wiki/V%C3%BDstavi%C5%A1t%C4%9B_Praha)).
   - Maps: {{MAPS: Křižík fountain, Výstaviště, Praha}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Křižík fountain".
+  - Commons: [Commons: Křižíkova fontána](https://commons.wikimedia.org/wiki/Category:K%C5%99i%C5%BE%C3%ADkova_font%C3%A1na) (category, 27 files; 2 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: {{IMAGES: Křižík fountain Výstaviště Praha 1930s}}
 
 #### 12. Nano Banana 3 prompt
@@ -234,11 +234,11 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 
 - **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998 ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
   - Maps: {{MAPS: Rīgas Centrāltirgus, Rīga}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Riga Central Market".
+  - Commons: [Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga) (category, 22 files; 1 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: {{IMAGES: Rīgas Centrāltirgus 1930s paviljoni}}
 - **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)).
   - Maps: {{MAPS: Centrāltirgus iela 3, Rīga}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rīgas Centrāltirgus".
+  - Commons: [Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela) (category, 25 files; none dated before 1946) (for the street, not the pavilion; pick photographs from before 1945)
   - Images: {{IMAGES: Centrāltirgus piena paviljons}}
 
 #### 12. Nano Banana 3 prompt
@@ -321,15 +321,15 @@ Village carpenters, unnamed in every source opened; Ryszard Brykowski defined th
 
 - **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)).
   - Maps: {{MAPS: St Paraskeva church, Kwiatoń}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Saint Paraskevi Orthodox church in Kwiatoń".
+  - Commons: [Commons: Saint Paraskevi Orthodox church in Kwiatoń](https://commons.wikimedia.org/wiki/Category:Saint_Paraskevi_Orthodox_church_in_Kwiato%C5%84) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: cerkiew Kwiatoń}}
 - **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)).
   - Maps: {{MAPS: St Nicholas church, Bodružal}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Temple of St Nicholas, Bodružal".
+  - Commons: [Commons: Temple of St Nicholas, Bodružal](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Nicholas,_Bodru%C5%BEal) (category, 59 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: {{IMAGES: Bodružal drevený chrám}}
 - **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
   - Maps: {{MAPS: St Michael the Archangel church, Ladomirová}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Ladomirová wooden church".
+  - Commons: [Commons: Temple of St Michael, Ladomirová](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Michael,_Ladomirov%C3%A1) (category, 32 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: {{IMAGES: Ladomirová drevený chrám}}
 
 #### 12. Nano Banana 3 prompt
@@ -360,5 +360,5 @@ Village carpenters, unnamed in every source opened; Ryszard Brykowski defined th
 - **SP-2 the masonry and render colour, whether the old-bronze steel paint dates from 1891, whether the machine hall of about 134 × 50 m belonged to the palace, and the palace's use and state in 1939–45.** Look in *Staletá Praha* 2019/1, article 1, and the 2020s restoration records of Výstaviště Praha.
 - **SP-3 the length of each pavilion, the arch profile, the frame spacing, the end fronts' design and colours, the first roof covering and any damage in 1941 or 1944.** Look in the restoration files of the Latvian heritage board and Rīgas nami, measure the lengths on a map, and read 1930s photograph captions for the roof.
 - **SP-4 the lengths of the three units, the sizes of Bodružal and Ladomirová, dated 1930s exterior paint, whether the measured heights include the crosses, and any front-line damage in 1944.** Look at digitalunesco.pl's measured plans, the UNESCO nomination dossiers for lists 1273 and 1424, the Šariš Museum in Bardejov and the Museum of Folk Architecture in Sanok.
-- **Commons for all four spotlights.** Not searched. Names from the notes to try: "Centennial Hall (Wrocław)", "Four Domes Pavilion, Wrocław", "Saint Paraskevi Orthodox church in Kwiatoń", "Temple of St Nicholas, Bodružal" and "Wooden churches in the Slovak region of the Carpathian Mountains"; for SP-2 and SP-3 search "Průmyslový palác" and "Riga Central Market".
+- **Commons for all four spotlights.** Searched through the Commons API on 20 December 2026: every spotlight example now links a category (the former milk pavilion in Riga only through its street), with file counts and photo dates read the same day.
 - **Weathering and street furniture.** No source describes soot, rust, staining or moss on any of the four; the only street furniture found is Riga's interwar kiosks, without shapes or colours. Use dated 1930s photographs.

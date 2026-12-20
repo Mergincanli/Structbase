@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-1` row of [run3_styles.csv](../run3_styles.csv) and its 2 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SP-1` row of [run3_styles.csv](../run3_styles.csv) and its 2 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Max Berg's bare-concrete hall of 1911–13: a round base opened by four great arches on a quatrefoil plan, under a stepped, ribbed dome ringed by nine window tiers, in an exhibition park with a concrete pergola.
@@ -65,11 +65,11 @@ Max Berg (architect); Günther Trauer and Heinrich Müller-Breslau (structure); 
 
 - **Centennial Hall, Wrocław (Lower Silesia)**. The hall, a World Heritage site ([UNESCO](https://whc.unesco.org/en/list/1165)).
   - Maps: [Google Maps: Hala Stulecia, Wrocław](https://www.google.com/maps/search/?api=1&query=Hala+Stulecia,+Wroc%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Centennial Hall (Wrocław)".
+  - Commons: [Commons: Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Centennial_Hall_%28Wroc%C5%82aw%29) (category, 22 files; 2 dated before 1946, the latest 1918) · [Commons: Historical images of Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Centennial_Hall_%28Wroc%C5%82aw%29) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Jahrhunderthalle Breslau 1913](https://www.google.com/search?tbm=isch&q=Jahrhunderthalle+Breslau+1913)
 - **Four Domes Pavilion and pergola, Wrocław (Lower Silesia)**. Poelzig's work of 1912; no dimensions documented online ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1165.pdf)).
   - Maps: [Google Maps: Four Domes Pavilion, Wrocław](https://www.google.com/maps/search/?api=1&query=Four+Domes+Pavilion,+Wroc%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Four Domes Pavilion, Wrocław".
+  - Commons: [Commons: Four Domes Pavilion, Wrocław](https://commons.wikimedia.org/wiki/Category:Four_Domes_Pavilion,_Wroc%C5%82aw) (category, 105 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Vierkuppel-Pavillon Pergola Jahrhunderthalle Breslau](https://www.google.com/search?tbm=isch&q=Vierkuppel-Pavillon+Pergola+Jahrhunderthalle+Breslau)
 
 ## 12. Nano Banana 3 prompt

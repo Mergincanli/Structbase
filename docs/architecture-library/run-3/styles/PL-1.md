@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Poland | Medium | No |
 
-Data: the `PL-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A flat, comb-like skyline: a tall ornamental parapet of niches, pilasters and obelisk pinnacles hides the roof above plastered fronts, which on Zamość's square stand on white round-arched arcades.
@@ -93,19 +93,19 @@ As it stood in 1940: Zamość escaped the war's destruction ([UNESCO: Old City o
 
 - **The Przybyła brothers' houses, Rynek 12 and 13, Kazimierz Dolny (Lublin region)**. "Pod św. Mikołajem" and "Pod św. Krzysztofem", stone houses of 1615 whose crests are the only Polish parapets here documented as original; their 1939–45 history is unchecked ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [zabytek.pl: Pod św. Krzysztofem](https://zabytek.pl/en/obiekty/g-232211)).
   - Maps: [Google Maps: Kamienica pod św. Krzysztofem, Rynek 13, Kazimierz Dolny](https://www.google.com/maps/search/?api=1&query=Kamienica+pod+%C5%9Bw.+Krzysztofem,+Rynek+13,+Kazimierz+Dolny)
-  - Commons: [Commons: Przybyła brothers tenement houses in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Przyby%C5%82a_brothers_tenement_houses_in_Kazimierz_Dolny) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Przybyła brothers tenement houses in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Przyby%C5%82a_brothers_tenement_houses_in_Kazimierz_Dolny) (category, 53 files; 13 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Polish attic parapet Przybyła houses Kazimierz Dolny](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Przyby%C5%82a+houses+Kazimierz+Dolny)
 - **Kamienica Celejowska, Kazimierz Dolny (Lublin region)**. Built before 1635, the style's best-documented crown; restored in the 1920s, it stood with its parapet in 1940 ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)).
   - Maps: [Google Maps: Kamienica Celejowska, Kazimierz Dolny](https://www.google.com/maps/search/?api=1&query=Kamienica+Celejowska,+Kazimierz+Dolny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kamienica Celejowska Kazimierz Dolny".
+  - Commons: [Commons: Celej tenement house in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Celej_tenement_house_in_Kazimierz_Dolny) (category, 22 files; 4 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Polish attic parapet Kamienica Celejowska Kazimierz Dolny](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Kamienica+Celejowska+Kazimierz+Dolny)
 - **Rudomiczowska and Pod Małżeństwem, ul. Ormiańska 28 and 24, Zamość (Lublin region)**. Arcaded Armenian houses on the Great Market Square, without parapets in 1940; today's crowns were rebuilt in 1979–89 ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze); [zabytek.pl: Pod Małżeństwem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie)).
   - Maps: [Google Maps: Kamienica Rudomiczowska, Ormiańska 28, Zamość](https://www.google.com/maps/search/?api=1&query=Kamienica+Rudomiczowska,+Ormia%C5%84ska+28,+Zamo%C5%9B%C4%87)
-  - Commons: [Commons: Rynek Wielki, Zamość](https://commons.wikimedia.org/wiki/Category:Rynek_Wielki,_Zamo%C5%9B%C4%87) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Great Market, Zamość](https://commons.wikimedia.org/wiki/Category:Great_Market,_Zamo%C5%9B%C4%87) (category, 43 files; 5 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: [Google Images: arcaded Armenian houses Rynek Wielki Zamość](https://www.google.com/search?tbm=isch&q=arcaded+Armenian+houses+Rynek+Wielki+Zamo%C5%9B%C4%87)
 - **Sukiennice (Cloth Hall), Rynek Główny, Kraków (Lesser Poland)**. The civic showpiece: a market hall rebuilt under a parapet in 1556–60 and renovated by 1879 ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [Wikipedia: Kraków Cloth Hall](https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall)); its own wartime state is not described, but Kraków's centre took only scattered bomb damage in January 1945 ([IPN Przystanek Historia: From crime to mythology](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html)).
   - Maps: [Google Maps: Sukiennice, Rynek Główny, Kraków](https://www.google.com/maps/search/?api=1&query=Sukiennice,+Rynek+G%C5%82%C3%B3wny,+Krak%C3%B3w)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Sukiennice Kraków".
+  - Commons: [Commons: Sukiennice](https://commons.wikimedia.org/wiki/Category:Sukiennice) (category, 50 files; 2 dated before 1946, the latest 1910) · [Commons: Historical images of Sukiennice in Kraków](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Sukiennice_in_Krak%C3%B3w) (subcategory, 53 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Polish attic parapet Sukiennice Kraków](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Sukiennice+Krak%C3%B3w)
 
 ## 12. Nano Banana 3 prompt

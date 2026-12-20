@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Slovakia | Low | No |
 
-Data: the `SK-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `SK-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A compact stone town stacked on the steep slopes of a collapsed volcano, its burgher houses merged into rows round a sloping square with a Baroque Holy Trinity column, under two castles and a hill of Calvary chapels.
@@ -76,19 +76,19 @@ The burgher houses are anonymous. Dionýz Stanetti designed both Holy Trinity co
 
 - **Trojičné námestie, Banská Štiavnica (central Slovakia)**. The planned 16th-century sloping square with its Holy Trinity column of 1759–64 ([Nomination 1993](https://whc.unesco.org/archive/advisory_body_evaluation/618.pdf); [infoglobe](https://www.infoglobe.cz/en/traveller-guide/sk-marian-columns-stone-witnesses-of-victory-over-epidemics-iv)); pre-1940 fabric, restored after 1970.
   - Maps: [Google Maps: Trojičné námestie, Banská Štiavnica](https://www.google.com/maps/search/?api=1&query=Troji%C4%8Dn%C3%A9+n%C3%A1mestie,+Bansk%C3%A1+%C5%A0tiavnica)
-  - Commons: [Commons: Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Bansk%C3%A1_%C5%A0tiavnica) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Bansk%C3%A1_%C5%A0tiavnica) (category, 21 files; none dated before 1946) · [Commons: History of Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:History_of_Bansk%C3%A1_%C5%A0tiavnica) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Banská Štiavnica Trojičné námestie mining town](https://www.google.com/search?tbm=isch&q=Bansk%C3%A1+%C5%A0tiavnica+Troji%C4%8Dn%C3%A9+n%C3%A1mestie+mining+town)
 - **Old Castle (Starý zámok), Banská Štiavnica (central Slovakia)**. A Renaissance castle built against the Turks, renovated from 1932 ([Nomination 1993](https://whc.unesco.org/archive/advisory_body_evaluation/618.pdf)); standing.
   - Maps: [Google Maps: Starý zámok, Banská Štiavnica](https://www.google.com/maps/search/?api=1&query=Star%C3%BD+z%C3%A1mok,+Bansk%C3%A1+%C5%A0tiavnica)
-  - Commons: [Commons: Starý zámok, Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Star%C3%BD_z%C3%A1mok,_Bansk%C3%A1_%C5%A0tiavnica) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Old Castle (Banská Štiavnica)](https://commons.wikimedia.org/wiki/Category:Old_Castle_%28Bansk%C3%A1_%C5%A0tiavnica%29) (category, 43 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Starý zámok Banská Štiavnica](https://www.google.com/search?tbm=isch&q=Star%C3%BD+z%C3%A1mok+Bansk%C3%A1+%C5%A0tiavnica)
 - **Kalvária on Ostrý vrch, Banská Štiavnica (central Slovakia)**. Three churches and 22 chapels of 1744–51 on a volcanic hill; damaged in 1945 and largely restored since, in 1953 onwards, 1978–81 and 2008–18 ([Wikipedia: Kalvária](https://en.wikipedia.org/wiki/Kalv%C3%A1ria_Bansk%C3%A1_%C5%A0tiavnica)), so today's chapels are mostly restoration work.
   - Maps: [Google Maps: Kalvária, Banská Štiavnica](https://www.google.com/maps/search/?api=1&query=Kalv%C3%A1ria,+Bansk%C3%A1+%C5%A0tiavnica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kalvária Banská Štiavnica".
+  - Commons: [Commons: Calvary hill in Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Calvary_hill_in_Bansk%C3%A1_%C5%A0tiavnica) (category, 89 files; 7 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Kalvária Banská Štiavnica Baroque Calvary](https://www.google.com/search?tbm=isch&q=Kalv%C3%A1ria+Bansk%C3%A1+%C5%A0tiavnica+Baroque+Calvary)
 - **Štefánikovo námestie, Kremnica (central Slovakia)**. The square with its Holy Trinity column of 1765–72 ([infoglobe](https://www.infoglobe.cz/en/traveller-guide/sk-marian-columns-stone-witnesses-of-victory-over-epidemics-iv)) under the castle and St Catherine's ([Wikipedia: Kremnica](https://en.wikipedia.org/wiki/Kremnica)); the square's name is from the town's tourist site ([visitkremnica.com](https://www.visitkremnica.com/en/burghers-houses-on-stefaniks-square/)). No war damage is recorded.
   - Maps: [Google Maps: Štefánikovo námestie, Kremnica](https://www.google.com/maps/search/?api=1&query=%C5%A0tef%C3%A1nikovo+n%C3%A1mestie,+Kremnica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Štefánikovo námestie Kremnica".
+  - Commons: [Commons: Štefánik square in Kremnica](https://commons.wikimedia.org/wiki/Category:%C5%A0tef%C3%A1nik_square_in_Kremnica) (category, 68 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kremnica Štefánikovo námestie burgher houses](https://www.google.com/search?tbm=isch&q=Kremnica+%C5%A0tef%C3%A1nikovo+n%C3%A1mestie+burgher+houses)
 
 ## 12. Nano Banana 3 prompt

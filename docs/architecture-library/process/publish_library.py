@@ -70,14 +70,15 @@ RUNS = [
          schema='styles', cols=STYLE_COLS, ex_code='style_code',
          entry_word='style', entries_word='styles',
          countries={'SP-1': ['Poland'], 'SP-2': ['Czechia'], 'SP-3': ['Latvia'], 'SP-4': ['Poland', 'Slovakia']},
-         # The browser that reaches Commons went offline during Run 3, after the title search.
-         commons_note='Its Wikimedia Commons categories were found by a title search only: their file counts, '
-                      'parent categories and photo dates were not read, and nobody has looked at the photographs yet.',
-         commons_note_none='No Wikimedia Commons category was searched for this entry yet, because the browser that '
-                           'reaches Commons went offline during the run; each example names a Commons search to make.',
-         photo_caveat='Live from Wikimedia Commons. Run 3 found these categories by a title search only: their file '
-                      'counts, parent categories and photo dates were not read, so nobody has looked at the photos '
-                      'before you, and a category can also hold modern views of rebuilt places.'),
+         # Run 3's Commons check was finished through the Commons API on 20 December 2026.
+         commons_note='Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: '
+                      'file counts, parent categories, redirects and the date fields of up to 500 files each; nobody '
+                      'has looked at the photographs yet.',
+         commons_note_none='A search through the Commons API on 20 December 2026 found no Wikimedia Commons category '
+                           'for this entry; each example says what was searched for.',
+         photo_caveat='Live from Wikimedia Commons. Run 3 checked these categories through the Commons API (file '
+                      'counts, parent categories and the dates in the files\' metadata), but nobody has looked at the '
+                      'photos before you, and a category can also hold modern views of rebuilt places.'),
     dict(num=4, folder='run-4', status='Done', date='16 December 2026',
          title='WW2 Western Front villages, 1944–45',
          scope='Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, '

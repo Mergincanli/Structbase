@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Hungary | Medium | No |
 
-Data: the `HU-7` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HU-7` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A slender reinforced-concrete stem, 33 to 55 m tall, of free-standing posts round a central shaft, carrying a thin-walled cylindrical tank with a look-out on top: an open-framed vertical landmark, not a solid brick drum.
@@ -91,19 +91,19 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 
 - **Szeged water tower, Szent István tér, Szeged (Hungary)**. The best-documented of the four and the subject of the prompt in field 12 ([Szeged Waterworks](https://szegedivizmu.hu/en/our-company/the-history-of-water-supply-in-szeged/the-history-of-the-water-tower-in-szent-istvan-square)).
   - Maps: [Google Maps: Víztorony, Szent István tér, Szeged](https://www.google.com/maps/search/?api=1&query=V%C3%ADztorony,+Szent+Istv%C3%A1n+t%C3%A9r,+Szeged)
-  - Commons: [Commons: Water tower in Szeged by Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szeged_by_Szil%C3%A1rd_Zielinski) · [Commons: Szent István tér (Szeged)](https://commons.wikimedia.org/wiki/Category:Szent_Istv%C3%A1n_t%C3%A9r_%28Szeged%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water tower in Szeged by Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szeged_by_Szil%C3%A1rd_Zielinski) (category, 44 files; none dated before 1946) · [Commons: Szent István tér (Szeged)](https://commons.wikimedia.org/wiki/Category:Szent_Istv%C3%A1n_t%C3%A9r_%28Szeged%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: szegedi víztorony Szent István tér Zielinski](https://www.google.com/search?tbm=isch&q=szegedi+v%C3%ADztorony+Szent+Istv%C3%A1n+t%C3%A9r+Zielinski)
 - **Margaret Island water tower (Margitszigeti víztorony), Margitsziget, Budapest (Hungary)**. The tallest of the four; it has since lost its tank walls, so use views from before 1945 for its top ([Szablyár 2007](https://library.hungaricana.hu/en/view/VaroshazaKiado_0004/?pg=71); [Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)).
   - Maps: [Google Maps: Margitszigeti víztorony, Budapest](https://www.google.com/maps/search/?api=1&query=Margitszigeti+v%C3%ADztorony,+Budapest)
-  - Commons: [Commons: Water tower (Margaret Island)](https://commons.wikimedia.org/wiki/Category:Water_tower_%28Margaret_Island%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water tower (Margaret Island)](https://commons.wikimedia.org/wiki/Category:Water_tower_%28Margaret_Island%29) (category, 38 files; 5 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: [Google Images: Margitszigeti víztorony régi fotó](https://www.google.com/search?tbm=isch&q=Margitszigeti+v%C3%ADztorony+r%C3%A9gi+fot%C3%B3)
 - **Eötvös út water tower, Szabadság-hegy, Budapest (Hungary)**. The smallest of the four, the type on splayed legs ([Bertók 2007, p. 99](https://library.hungaricana.hu/en/view/VizugyiKonyvek_019/?pg=99); [Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)).
   - Maps: [Google Maps: víztorony, Eötvös út, Szabadság-hegy, Budapest](https://www.google.com/maps/search/?api=1&query=v%C3%ADztorony,+E%C3%B6tv%C3%B6s+%C3%BAt,+Szabads%C3%A1g-hegy,+Budapest)
-  - Commons: [Commons: Water towers in Budapest](https://commons.wikimedia.org/wiki/Category:Water_towers_in_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water towers in Budapest](https://commons.wikimedia.org/wiki/Category:Water_towers_in_Budapest) (category, 52 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Eötvös út víztorony Szabadság-hegy](https://www.google.com/search?tbm=isch&q=E%C3%B6tv%C3%B6s+%C3%BAt+v%C3%ADztorony+Szabads%C3%A1g-hegy)
 - **Kőbánya water tower, Kőbánya, Budapest (Hungary)**. The lost first tower of the group, standing through the 1940s (field 8) ([Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)); its exact site is not documented online.
   - Maps: [Google Maps: Kőbánya, Budapest](https://www.google.com/maps/search/?api=1&query=K%C5%91b%C3%A1nya,+Budapest)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kőbánya víztorony".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kőbánya víztorony" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: kőbányai víztorony 1903](https://www.google.com/search?tbm=isch&q=k%C5%91b%C3%A1nyai+v%C3%ADztorony+1903)
 
 ## 12. Nano Banana 3 prompt
@@ -119,8 +119,8 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 - [Hungaricana: Bertók 2007, p. 99](https://library.hungaricana.hu/en/view/VizugyiKonyvek_019/?pg=99): Eötvös út's date, height, tank and designer.
 - [Hungaricana: Szablyár 2007, Sky-high, p. 71](https://library.hungaricana.hu/en/view/VaroshazaKiado_0004/?pg=71): Margaret Island's height, section, tank, columns, slab and park.
 - [Hungaricana: Kiss 1993, Industrial Monuments, p. 52](https://library.hungaricana.hu/en/view/VaroshazaKiado_0063/?pg=52): look-out role, Hennebique method, tank height and wall, completion, the relayed tank demolition.
-- [Wikimedia Commons: Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Szil%C3%A1rd_Zielinski): a further category to browse (title only).
-- [Wikimedia Commons: Concrete water towers in Hungary](https://commons.wikimedia.org/wiki/Category:Concrete_water_towers_in_Hungary): a further category to browse (title only).
+- [Wikimedia Commons: Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Szil%C3%A1rd_Zielinski): a further category to browse (9 files and 8 subcategories, read through the Commons API on 20 December 2026).
+- [Wikimedia Commons: Concrete water towers in Hungary](https://commons.wikimedia.org/wiki/Category:Concrete_water_towers_in_Hungary): a further category to browse (13 files and 25 subcategories, read through the Commons API on 20 December 2026).
 
 ## 14. Confidence
 
@@ -131,6 +131,6 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 What the research could not find for this entry, and where to look instead:
 
 - **HU-7 water towers:** colours and surface finish, pillar cross-sections, footprints, Szeged's pillar layout, when Margaret Island's tank walls came off, Eötvös út's date (1912 or 1913) and district, and Kőbánya's site. Look at Bertók's *Víztornyok Magyarországon* (2007), p. 97 and the pages after p. 99, the drawings in the full 2010 Periodica Polytechnica paper, and the Budapest waterworks (Fővárosi Vízművek) archive.
-- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no Commons category (the category of the water tower in Népliget is a brick tower of the 1890s by Mihály Kajlinger, by its parent categories, not the Kőbánya one), and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 More gaps that apply here: [Not documented online › Hungary](../13_not-documented-online.md#hungary).

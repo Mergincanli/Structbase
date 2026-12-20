@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Croatia | Low | No |
 
-Data: the `HR-2` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HR-2` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A small powerhouse set on a river waterfall, either dressed as a castle, like Ozalj's "stone-like building like a castle or a fort" on the Kupa ([croatia2go: Munjara](https://croatia2go.com/?p=3725)), or left as a plain brick machine hall, like Jaruga II at the Krka falls ([Holjevac and Kuzle 2019](https://hrcak.srce.hr/file/346624)).
@@ -85,15 +85,15 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
 
 - **Munjara, Ozalj (Kupa, central Croatia)**. The castle-like station of 1908 on the river below the Old Town, still working and "the protected monument of culture" ([croatia2go](https://croatia2go.com/?p=3725)); a photograph, "Power Station, Ozalj" of the Museum of Arts and Crafts, Zagreb (inventory 10287, date not given), is on Europeana under CC BY-SA 4.0 ([Europeana](https://www.europeana.eu/en/item/378/https___repozitorij_muo_hr__pr_i_id_10287)).
   - Maps: [Google Maps: Hidroelektrana Ozalj, Ozalj](https://www.google.com/maps/search/?api=1&query=Hidroelektrana+Ozalj,+Ozalj)
-  - Commons: [Commons: Ozalj Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Ozalj_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (category, 21 files; 2 dated before 1946, the latest 1909) (pick photographs from before 1945)
   - Images: [Google Images: Munjara Ozalj hidroelektrana](https://www.google.com/search?tbm=isch&q=Munjara+Ozalj+hidroelektrana)
 - **Jaruga II and the foundations of Jaruga I, Skradinski buk (Krka National Park, Dalmatia)**. The brick hall, renewed in 1916, 1937, 1970 and 1995 and still working ([Holjevac and Kuzle 2019](https://hrcak.srce.hr/file/346624)), refurbished again in 2003 ([Wikipedia: Jaruga](https://en.wikipedia.org/wiki/Jaruga_Hydroelectric_Power_Plant)); beside it the 1895 plant, whose plan is on a geodetic map of 1904–10, excavated from 2006 and conserved for display ([NP Krka](https://npkrka.hr/en_us/kulturna-bastina/industrijska-bastina/hidroelektrana-krka/)).
   - Maps: [Google Maps: Hidroelektrana Jaruga, Skradinski buk](https://www.google.com/maps/search/?api=1&query=Hidroelektrana+Jaruga,+Skradinski+buk)
-  - Commons: [Commons: Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Jaruga_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945) · [Commons: Old Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Old_Jaruga_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Jaruga_Hydroelectric_Power_Plant) (category, 7 files; 2 dated before 1946, the latest 1903) · [Commons: Old Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Old_Jaruga_Hydroelectric_Power_Plant) (category, 25 files; 9 dated before 1946, the latest 1903) (pick photographs from before 1945)
   - Images: [Google Images: hidroelektrana Jaruga Skradinski buk](https://www.google.com/search?tbm=isch&q=hidroelektrana+Jaruga+Skradinski+buk)
 - **Miljacka, below Knin (Krka, Dalmatia)**. The high-head diversion station of 1903–07 (field 3), whose powerhouse is not described online; it worked on "temporarily occupied territory" in 1991–95 and was renovated by 1997 ([Renewable Energy World](https://www.renewableenergyworld.com/energy-business/energy-finance/hydro-review-miljacka-a-century-old-beauty-still-at-full-power/)).
   - Maps: [Google Maps: Hidroelektrana Miljacka, Knin](https://www.google.com/maps/search/?api=1&query=Hidroelektrana+Miljacka,+Knin)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Miljacka Hydroelectric Power Plant".
+  - Commons: none found: no Commons category for this place turned up in a search for "Miljacka Hydroelectric Power Plant" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: hidroelektrana Miljacka Krka](https://www.google.com/search?tbm=isch&q=hidroelektrana+Miljacka+Krka)
 
 ## 12. Nano Banana 3 prompt
@@ -116,7 +116,7 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
 - [HEP: HEP's four centennial ladies](https://hep.hr/hep-s-four-centennial-ladies/3048): the four stations, Jaruga I until 1914.
 - [Miletić-Čakširan and Čakširan 2011 (Hrčak PDF)](https://hrcak.srce.hr/file/173713): Sisak's "Munjara" of 1907.
 - [Narodne novine 115/2010: register extract](https://narodne-novine.nn.hr/clanci/sluzbeni/2010_10_115_3019.html): Zagreb's former city *Munjara*; no entry for Ozalj.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (check that it is Ozalj's, since Sisak and Zagreb had a *Munjara* too) · [Commons: Skradinski buk](https://commons.wikimedia.org/wiki/Category:Skradinski_buk) (the falls beside Jaruga).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (21 files; its parent categories include Ozalj, so it is Ozalj's station; Sisak and Zagreb had a *Munjara* too) · [Commons: Skradinski buk](https://commons.wikimedia.org/wiki/Category:Skradinski_buk) (310 files and 2 subcategories; the falls beside Jaruga).
 
 ## 14. Confidence
 

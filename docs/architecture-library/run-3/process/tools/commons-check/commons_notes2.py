@@ -108,8 +108,10 @@ def main(work, todo_path, hits1_path, parts, span, out_path):
 
     L, log = [], []
     L.append(f"\n# Second Commons check (20 December 2026, {span})\n")
-    L.append("Checked through the live Wikimedia Commons API in the built-in browser of Musti's desktop app (same-origin calls from a "
-             "commons.wikimedia.org tab, one at a time), because the research tools cannot open Commons. This finishes what the "
+    L.append("Checked through the live Wikimedia Commons API by `collect_all.py` and `commons_api.py` (in `tools/commons-check/`), run in a "
+             "cloud session whose network allows commons.wikimedia.org: read-only requests, one at a time, signed in with a bot "
+             "password from 14:42 UTC because Wikimedia's limit on anonymous requests answered HTTP 429 before that; the research "
+             "tools themselves cannot open Commons. This finishes what the "
              "browser's going offline at 00:49 UTC interrupted: (1) file and subcategory counts (`prop=categoryinfo`) and the non-hidden "
              "parent categories of every category in the first part, of the categories named in the round-2 notes and of every "
              "category the report links; (2) the page text of empty categories, to find soft-redirect targets; (3) a category search "

@@ -87,19 +87,19 @@ Village carpenters built them; one is named, Koisa, who built a Chochołów cott
 
 - **Chochołów village street, Podhale (Lesser Poland, Poland)**. Almost 50 households registered together as a historic layout, gables to the road; no damage is recorded, so the street stood in 1940 much as listed ([zabytek.pl: Chochołów](https://zabytek.pl/en/obiekty/chocholow-wies)).
   - Maps: [Google Maps: Chochołów, gmina Czarny Dunajec](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w,+gmina+Czarny+Dunajec)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chochołów".
+  - Commons: [Commons: Wooden architecture in Chochołów](https://commons.wikimedia.org/wiki/Category:Wooden_architecture_in_Chocho%C5%82%C3%B3w) (category, 12 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Goral log house Chochołów](https://www.google.com/search?tbm=isch&q=Goral+log+house+Chocho%C5%82%C3%B3w)
 - **Bafia cottage, Chochołów 75 (Lesser Poland, Poland)**. Crossbeam carved 1798, house rebuilt 1889, now the Chochołów Uprising Museum of the Tatra Museum ([zabytek.pl](https://zabytek.pl/en/obiekty/chocholow-wies); [visitmalopolska](https://visitmalopolska.pl/en/obiekt/-/poi/chocholow-zespol-budownictwa-ludowego)).
   - Maps: [Google Maps: Chochołów 75, Chochołów](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w+75,+Chocho%C5%82%C3%B3w)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chochołów Uprising Museum".
+  - Commons: [Commons: Chochołów Uprising Museum in Chochołów](https://commons.wikimedia.org/wiki/Category:Chocho%C5%82%C3%B3w_Uprising_Museum_in_Chocho%C5%82%C3%B3w) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: chałupa góralska Chochołów Bafia](https://www.google.com/search?tbm=isch&q=cha%C5%82upa+g%C3%B3ralska+Chocho%C5%82%C3%B3w+Bafia)
 - **Ždiar, Horný koniec and Bachledova dolina (Spiš, Slovakia)**. Reserve areas of single-storey houses in closed yards facing south ([Ždiar research](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Zdiar/0101-Zdiar-u-hi-vyskum.pdf)); the Múzeum Ždiarsky dom shows the painted skin ([slovakia.travel: Ždiar](https://slovakia.travel/en/zdiar)). Which houses predate 1940 is not documented.
   - Maps: [Google Maps: Múzeum Ždiarsky dom, Ždiar](https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum+%C5%BDdiarsky+dom,+%C5%BDdiar)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Ždiar".
+  - Commons: [Commons: Ždiar](https://commons.wikimedia.org/wiki/Category:%C5%BDdiar) (category, 5 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: ždiarsky dom Ždiar](https://www.google.com/search?tbm=isch&q=%C5%BEdiarsky+dom+%C5%BDdiar)
 - **Osturňa (Spiš, Slovakia)**. 157 structures in monument reserves, the farmsteads strung along about 9 km of brook ([slovakia.travel: Osturňa](https://slovakia.travel/en/osturna)).
   - Maps: [Google Maps: Osturňa](https://www.google.com/maps/search/?api=1&query=Ostur%C5%88a)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Osturňa".
+  - Commons: [Commons: Pamiatková rezervácia ľudovej architektúry (Osturňa)](https://commons.wikimedia.org/wiki/Category:Pamiatkov%C3%A1_rezerv%C3%A1cia_%C4%BEudovej_architekt%C3%BAry_%28Ostur%C5%88a%29) (category, 135 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: goralský dom Osturňa](https://www.google.com/search?tbm=isch&q=goralsk%C3%BD+dom+Ostur%C5%88a)
 
 ### 12. Nano Banana 3 prompt
@@ -199,19 +199,19 @@ Dušan Jurkovič designed them; the Skalica hall was Pavel Blaho's idea ([Wikipe
 
 - **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild (field 8).
   - Maps: [Google Maps: Maměnka, Pustevny](https://www.google.com/maps/search/?api=1&query=Mam%C4%9Bnka,+Pustevny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maměnka Pustevny".
+  - Commons: [Commons: Maměnka](https://commons.wikimedia.org/wiki/Category:Mam%C4%9Bnka) (category, 65 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič folk Secession Maměnka Pustevny](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+folk+Secession+Mam%C4%9Bnka+Pustevny)
 - **Jurkovičův dům, Lázeňské náměstí 109, Luhačovice (Moravia, Czechia)**. The mill Jurkovič rebuilt in 1902, a national cultural monument; an undated "extensive reconstruction" kept its folk-Secession character ([kudyznudy](https://www.kudyznudy.cz/aktivity/lazensky-hotel-jurkovicuv-dum-v-luhacovicich)).
   - Maps: [Google Maps: Lázeňské náměstí 109, Luhačovice](https://www.google.com/maps/search/?api=1&query=L%C3%A1ze%C5%88sk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+109,+Luha%C4%8Dovice)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jurkovičův dům Luhačovice".
+  - Commons: [Commons: Jurkovičův dům (Luhačovice)](https://commons.wikimedia.org/wiki/Category:Jurkovi%C4%8D%C5%AFv_d%C5%AFm_%28Luha%C4%8Dovice%29) (category, 91 files; 1 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: lidová secese Jurkovičův dům Luhačovice](https://www.google.com/search?tbm=isch&q=lidov%C3%A1+secese+Jurkovi%C4%8D%C5%AFv+d%C5%AFm+Luha%C4%8Dovice)
 - **Spolkový dom, Skalica (Záhorie, Slovakia)**. The 1905 hall, a Secession building inspired by "Slovak and Moravian folk architecture" ([Wikipedia: Skalica Culture House](https://en.wikipedia.org/wiki/Skalica_Culture_House)).
   - Maps: [Google Maps: Spolkový dom, Skalica](https://www.google.com/maps/search/?api=1&query=Spolkov%C3%BD+dom,+Skalica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Skalica Culture House".
+  - Commons: [Commons: Spolkový dom, Skalica](https://commons.wikimedia.org/wiki/Category:Spolkov%C3%BD_dom,_Skalica) (category, 12 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič Spolkový dom Skalica](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+Spolkov%C3%BD+dom+Skalica)
 - **War cemetery no. 11, Wola Cieklińska (western Galicia, Poland)**. One of the 1915 cemeteries in Lemko-inspired carpentry ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)); its wooden parts may be renewals of the late 1980s or later ([Ruszała](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0aa3ba86-cb06-400a-ac71-1cfcdedbe245/c/RuszalaK_ZachodniogalicyjskieCmentarze.pdf)).
   - Maps: [Google Maps: Cmentarz wojenny nr 11, Wola Cieklińska](https://www.google.com/maps/search/?api=1&query=Cmentarz+wojenny+nr+11,+Wola+Ciekli%C5%84ska)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cmentarz wojenny nr 11 Wola Cieklińska".
+  - Commons: [Commons: World War I Cemetery nr 11 in Wola Cieklińska](https://commons.wikimedia.org/wiki/Category:World_War_I_Cemetery_nr_11_in_Wola_Ciekli%C5%84ska) (category, 42 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič war cemetery Wola Cieklińska](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+war+cemetery+Wola+Ciekli%C5%84ska)
 
 ### 12. Nano Banana 3 prompt
@@ -309,19 +309,19 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
 
 - **Baťa factory area and Building No. 21, Zlín (Moravia, Czechia)**. Numbered blocks of the 1927 system and the headquarters of 1937–38, now the regional authority; the eastern part was bombed in 1944 and partly rebuilt after the war ([Modernism in Architecture](https://modernism-in-architecture.org/buildings/batas-plants/)).
   - Maps: [Google Maps: Baťa Building 21, Zlín](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5a+Building+21,+Zl%C3%ADn)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Baťa factory Zlín".
+  - Commons: [Commons: Svit Zlín](https://commons.wikimedia.org/wiki/Category:Svit_Zl%C3%ADn) (category, 7 files; none dated before 1946) · [Commons: Bata Building No. 21](https://commons.wikimedia.org/wiki/Category:Bata_Building_No._21) (category, 106 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Baťa factory Zlín 1930s](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+factory+Zl%C3%ADn+1930s)
 - **Zálešná housing estate, Zlín (Moravia, Czechia)**. Built in 1925–30 ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)), with gabled roofs on its brick houses ([Zlín guide](https://zlin.eu/file/66b0c50a8b152915b730fa13)).
   - Maps: [Google Maps: Zálešná, Zlín](https://www.google.com/maps/search/?api=1&query=Z%C3%A1le%C5%A1n%C3%A1,+Zl%C3%ADn)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Baťa houses Zlín".
+  - Commons: none found: no Commons category for this place turned up in a search for "Baťa houses Zlín" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: baťovské domky Zálešná Zlín](https://www.google.com/search?tbm=isch&q=ba%C5%A5ovsk%C3%A9+domky+Z%C3%A1le%C5%A1n%C3%A1+Zl%C3%ADn)
 - **Baťa works and Námestie práce, Partizánske (Slovakia)**. Factories 40, 41, 60 and 61 and the town of 1938–43, "a well-preserved and highly liveable instance of an original Baťa Company garden city" ([Register architektúry: Partizánske](https://register-architektury.sk/en/objekt/250-batove-zavody)).
   - Maps: [Google Maps: Baťove závody, Partizánske](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5ove+z%C3%A1vody,+Partiz%C3%A1nske)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Partizánske".
+  - Commons: [Commons: Partizánske](https://commons.wikimedia.org/wiki/Category:Partiz%C3%A1nske) (category, 16 files; none dated before 1946) (for the town, not the works; pick photographs from before 1945)
   - Images: [Google Images: Baťa company town Partizánske](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+company+town+Partiz%C3%A1nske)
 - **Stara Kolonia, Chełmek (Lesser Poland, Poland)**. Sixteen unplastered red-brick houses of the 1930s, the manager's villa (now Dom Rencisty) and the former office on Plac Kilińskiego ([Chełmek](https://moksir.chelmek.pl/wp-content/uploads/2019/01/dziedzictwo-baty-chelmek-prawie-jak-czeski-zlin.pdf)).
   - Maps: [Google Maps: Plac Kilińskiego, Chełmek](https://www.google.com/maps/search/?api=1&query=Plac+Kili%C5%84skiego,+Che%C5%82mek)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chełmek".
+  - Commons: [Commons: Chełmek](https://commons.wikimedia.org/wiki/Category:Che%C5%82mek) (category, 38 files; none dated before 1946) (for the town, not Stara Kolonia; pick photographs from before 1945)
   - Images: [Google Images: Bata Stara Kolonia Chełmek](https://www.google.com/search?tbm=isch&q=Bata+Stara+Kolonia+Che%C5%82mek)
 
 ### 12. Nano Banana 3 prompt
@@ -416,19 +416,19 @@ Anonymous village builders. The board gables were made by carpenters from Kozár
 
 - **Old Village of Hollókő and its Village Museum, Kossuth utca 82 (Nógrád, Hungary)**. A one-street village rebuilt after 1909 and standing in 1940; the museum house has been open since 1964 ([Geopark: Hollókő](https://www.nogradgeopark.eu/en/sights/holloko)). Counts conflict: 55 residential buildings ([UNESCO: Hollókő](https://whc.unesco.org/en/list/401)), "126 houses and farm buildings" ([ICOMOS evaluation 401](https://whc.unesco.org/archive/advisory_body_evaluation/401.pdf)), or 67 or 56 protected buildings ([Geopark: Hollókő](https://www.nogradgeopark.eu/en/sights/holloko)).
   - Maps: [Google Maps: Kossuth utca 82, Hollókő](https://www.google.com/maps/search/?api=1&query=Kossuth+utca+82,+Holl%C3%B3k%C5%91)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hollókő".
+  - Commons: [Commons: Protected part of Hollókő](https://commons.wikimedia.org/wiki/Category:Protected_part_of_Holl%C3%B3k%C5%91) (category, 122 files; none dated before 1946) (the protected old village; pick photographs from before 1945)
   - Images: [Google Images: Palóc house Hollókő](https://www.google.com/search?tbm=isch&q=Pal%C3%B3c+house+Holl%C3%B3k%C5%91)
 - **Herencsény (Nógrád, Hungary)**. A village with notable board gables and preserved three-part houses ([Geopark ethnography](https://www.bnpi.hu/msite/194/neprajzi-ertekek-a-novohrad-nograd-geopark-magyar-oldalanak-keleti-reszen.pdf)); which houses predate 1940 is not documented.
   - Maps: [Google Maps: Herencsény](https://www.google.com/maps/search/?api=1&query=Herencs%C3%A9ny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Herencsény".
+  - Commons: [Commons: Herencsény](https://commons.wikimedia.org/wiki/Category:Herencs%C3%A9ny) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: deszkaoromzat Herencsény](https://www.google.com/search?tbm=isch&q=deszkaoromzat+Herencs%C3%A9ny)
 - **Palóc Museum yard, Balassagyarmat (Nógrád, Hungary)**. A moved house from Bocsárlapujtő, a barn from Litke and a press from Patvarc (same source): good for details, not for street context.
   - Maps: [Google Maps: Palóc Múzeum, Balassagyarmat](https://www.google.com/maps/search/?api=1&query=Pal%C3%B3c+M%C3%BAzeum,+Balassagyarmat)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Palóc Museum Balassagyarmat".
+  - Commons: [Commons: Palóc Museum](https://commons.wikimedia.org/wiki/Category:Pal%C3%B3c_Museum) (category, 30 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: palóc ház Balassagyarmat skanzen](https://www.google.com/search?tbm=isch&q=pal%C3%B3c+h%C3%A1z+Balassagyarmat+skanzen)
 - **Parish house, Polichno (Novohrad, Slovakia)**. Named only in a caption, with its *gánok* ([Ľudové staviteľstvo](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf)); the weakest example, standing for the Slovak side until a village is checked on the ground.
   - Maps: [Google Maps: Polichno, okres Lučenec](https://www.google.com/maps/search/?api=1&query=Polichno,+okres+Lu%C4%8Denec)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Polichno".
+  - Commons: [Commons: Polichno, Slovakia](https://commons.wikimedia.org/wiki/Category:Polichno,_Slovakia) (category, 27 files; none dated before 1946) (for the village, not the parish house; pick photographs from before 1945)
   - Images: [Google Images: gánok Polichno Novohrad](https://www.google.com/search?tbm=isch&q=g%C3%A1nok+Polichno+Novohrad)
 
 ### 12. Nano Banana 3 prompt

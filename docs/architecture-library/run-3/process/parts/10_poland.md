@@ -100,19 +100,19 @@ As it stood in 1940: Zamość escaped the war's destruction ([UNESCO: Old City o
 
 - **The Przybyła brothers' houses, Rynek 12 and 13, Kazimierz Dolny (Lublin region)**. "Pod św. Mikołajem" and "Pod św. Krzysztofem", stone houses of 1615 whose crests are the only Polish parapets here documented as original; their 1939–45 history is unchecked ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [zabytek.pl: Pod św. Krzysztofem](https://zabytek.pl/en/obiekty/g-232211)).
   - Maps: {{MAPS: Kamienica pod św. Krzysztofem, Rynek 13, Kazimierz Dolny}}
-  - Commons: [Commons: Przybyła brothers tenement houses in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Przyby%C5%82a_brothers_tenement_houses_in_Kazimierz_Dolny) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Przybyła brothers tenement houses in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Przyby%C5%82a_brothers_tenement_houses_in_Kazimierz_Dolny) (category, 53 files; 13 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish attic parapet Przybyła houses Kazimierz Dolny}}
 - **Kamienica Celejowska, Kazimierz Dolny (Lublin region)**. Built before 1635, the style's best-documented crown; restored in the 1920s, it stood with its parapet in 1940 ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)).
   - Maps: {{MAPS: Kamienica Celejowska, Kazimierz Dolny}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kamienica Celejowska Kazimierz Dolny".
+  - Commons: [Commons: Celej tenement house in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Celej_tenement_house_in_Kazimierz_Dolny) (category, 22 files; 4 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish attic parapet Kamienica Celejowska Kazimierz Dolny}}
 - **Rudomiczowska and Pod Małżeństwem, ul. Ormiańska 28 and 24, Zamość (Lublin region)**. Arcaded Armenian houses on the Great Market Square, without parapets in 1940; today's crowns were rebuilt in 1979–89 ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze); [zabytek.pl: Pod Małżeństwem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie)).
   - Maps: {{MAPS: Kamienica Rudomiczowska, Ormiańska 28, Zamość}}
-  - Commons: [Commons: Rynek Wielki, Zamość](https://commons.wikimedia.org/wiki/Category:Rynek_Wielki,_Zamo%C5%9B%C4%87) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Great Market, Zamość](https://commons.wikimedia.org/wiki/Category:Great_Market,_Zamo%C5%9B%C4%87) (category, 43 files; 5 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: {{IMAGES: arcaded Armenian houses Rynek Wielki Zamość}}
 - **Sukiennice (Cloth Hall), Rynek Główny, Kraków (Lesser Poland)**. The civic showpiece: a market hall rebuilt under a parapet in 1556–60 and renovated by 1879 ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [Wikipedia: Kraków Cloth Hall](https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall)); its own wartime state is not described, but Kraków's centre took only scattered bomb damage in January 1945 ([IPN Przystanek Historia: From crime to mythology](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html)).
   - Maps: {{MAPS: Sukiennice, Rynek Główny, Kraków}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Sukiennice Kraków".
+  - Commons: [Commons: Sukiennice](https://commons.wikimedia.org/wiki/Category:Sukiennice) (category, 50 files; 2 dated before 1946, the latest 1910) · [Commons: Historical images of Sukiennice in Kraków](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Sukiennice_in_Krak%C3%B3w) (subcategory, 53 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish attic parapet Sukiennice Kraków}}
 
 #### 12. Nano Banana 3 prompt
@@ -223,15 +223,15 @@ Destroyed and rebuilt: in the fighting of March 1945 the city was "almost comple
 
 - **Złota Kamienica (Golden House), Długi Targ 41/42, Gdańsk (Pomerania)**. Abraham van den Blocke's front of 1609–18 with statues on the skyline; the house was rebuilt in 1950–55 behind a façade that either survived or was reassembled from its stones (see field 8) ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)).
   - Maps: {{MAPS: Złota Kamienica, Długi Targ 41, Gdańsk}}
-  - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category, 62 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Danzig gabled burgher house Złota Kamienica Gdańsk}}
 - **Wielka Zbrojownia (Great Armoury), Gdańsk (Pomerania)**. Four gabled house fronts in brick and gilt stone, 1600–05; the outer walls survived 1945, the roofs and interiors were rebuilt in 1947–51 and the gable masonry in 1957–66 ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
   - Maps: {{MAPS: Wielka Zbrojownia, Gdańsk}}
-  - Commons: [Commons: Wielka Zbrojownia w Gdańsku](https://commons.wikimedia.org/wiki/Category:Wielka_Zbrojownia_w_Gda%C5%84sku) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Great Armoury in Gdańsk](https://commons.wikimedia.org/wiki/Category:Great_Armoury_in_Gda%C5%84sk) (category, 175 files; 8 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: {{IMAGES: Danzig Mannerist gables Great Armoury Gdańsk}}
 - **Frauengasse (ul. Mariacka), Gdańsk (Pomerania)**. The street where the terraces were kept, rebuilt in the 1960s: Mariacka 12's terrace was rebuilt with original fragments ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)), while Mariacka 52, probably without a terrace in 1945, got balustrade panels moved from the meat stalls ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku)).
   - Maps: {{MAPS: ulica Mariacka, Gdańsk}}
-  - Commons: [Commons: Mariacka Street in Gdańsk](https://commons.wikimedia.org/wiki/Category:Mariacka_Street_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mariacka Street in Gdańsk](https://commons.wikimedia.org/wiki/Category:Mariacka_Street_in_Gda%C5%84sk) (category, 163 files; 10 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: Danzig Beischlag terraces Mariacka Gdańsk}}
 
 #### 12. Nano Banana 3 prompt
@@ -333,19 +333,19 @@ All from seven measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en
 
 - **Arcaded house, ul. Żuławska 66, Orłowo (gmina Nowy Dwór Gdański, Vistula delta)**. Peter Loewen's house of 1802, with a two-storey column arcade and pantiles; its weatherboarding and side-gable windows were replaced before 1945 and its arcade conserved in 1959 ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)).
   - Maps: {{MAPS: Żuławska 66, Orłowo, Nowy Dwór Gdański}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Orłowo dom podcieniowy".
+  - Commons: [Commons: Orłowo (Pomeranian Voivodeship)](https://commons.wikimedia.org/wiki/Category:Or%C5%82owo_%28Pomeranian_Voivodeship%29) (category, 17 files; none dated before 1946) (for the village, not the house; pick photographs from before 1945)
   - Images: {{IMAGES: Żuławy arcaded house Orłowo dom podcieniowy}}
 - **Klecie 4, Klecie (Vistula delta)**. One of the oldest, built about 1750 by Georg Pöck, with a large, richly carved arcade and rich half-timbering ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus); [zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
   - Maps: {{MAPS: Klecie 4, Klecie}}
-  - Commons: [Commons: Mennonite house in Klecie](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Klecie) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mennonite house in Klecie](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Klecie) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Żuławy arcaded house Klecie}}
 - **Trutnowy 4, Trutnowy (Vistula delta)**. Built 1720–26, with a great hall and gallery inside ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
   - Maps: {{MAPS: Trutnowy 4, Trutnowy}}
-  - Commons: [Commons: Mennonite house in Trutnowy](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Trutnowy) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mennonite house in Trutnowy](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Trutnowy) (category, 29 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Żuławy arcaded house Trutnowy}}
 - **Przemysław 4, Przemysław (gmina Stegna, Vistula delta)**. A log house of 1789 whose half-timbered, yellow-brick arcade wing was probably added a few years later; restored in 1960 and after 2000 ([zabytek.pl: Przemysław](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy)).
   - Maps: {{MAPS: Przemysław 4, Przemysław}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Przemysław dom podcieniowy".
+  - Commons: none found: no Commons category for this place turned up in a search for "Przemysław dom podcieniowy" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Żuławy arcaded house Przemysław}}
 
 #### 12. Nano Banana 3 prompt
@@ -444,19 +444,19 @@ As it stood in 1940: "tens of thousands existed before WWII"; a decree of 1944 n
 
 - **Łopuszna manor (Museum of Gentry Culture), Łopuszna (Podhale, Lesser Poland)**. A log manor of 1787–90, whitewashed and given round porch columns in 1892, under a shingled roof that Wikipedia calls a mansard ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski); [Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)); its wartime history is not documented online.
   - Maps: {{MAPS: Dwór w Łopusznej, Łopuszna}}
-  - Commons: [Commons: Łopuszna Manor House](https://commons.wikimedia.org/wiki/Category:%C5%81opuszna_Manor_House) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Łopuszna Manor House](https://commons.wikimedia.org/wiki/Category:%C5%81opuszna_Manor_House) (category, 52 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish manor house dwór Łopuszna}}
 - **Bronów manor, Bronów 6 (gmina Wartkowice, Łódź region)**. Artur Dzierzbicki's masonry manor of 1902, with a mansard attic and a flat-roofed porch, built to replace a thatched larch house ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
   - Maps: {{MAPS: Dwór Bronów 6, Bronów, Wartkowice}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bronów dwór".
+  - Commons: [Commons: Manor in Bronów](https://commons.wikimedia.org/wiki/Category:Manor_in_Bron%C3%B3w) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish manor house dwór Bronów}}
 - **Milusin, Sulejówek (Masovia)**. Kazimierz Skórewicz's manor-style villa of 1921–23, unchanged since 1923 and now the Józef Piłsudski Museum; no opened source describes its storeys, roof, porch or colours ([gov.pl: Willa Milusin](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii); [Muzeum Józefa Piłsudskiego: brochure](https://muzeumpilsudski.pl/wp-content/uploads/2024/08/Muzeum-Jozefa-Pilsudskiego-w-Sulejowku-broszura-informacyjna-2021-2024.pdf)).
   - Maps: {{MAPS: Willa Milusin, Sulejówek}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Milusin Sulejówek".
+  - Commons: [Commons: Milusin Manor in Sulejówek](https://commons.wikimedia.org/wiki/Category:Milusin_Manor_in_Sulej%C3%B3wek) (category, 46 files; 19 dated before 1946, the latest 1926) (pick photographs from before 1945)
   - Images: {{IMAGES: styl dworkowy villa Milusin Sulejówek}}
 - **Żelazowa Wola (Masovia)**. Chopin's birthplace, one of the minor outbuildings of a manor, now the Chopin museum in a park; its 1930s state is not documented online ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility); [Wikipedia: Żelazowa Wola](https://en.wikipedia.org/wiki/%C5%BBelazowa_Wola)).
   - Maps: {{MAPS: Chopin's birthplace manor, Żelazowa Wola}}
-  - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category, 86 files; 1 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish manor house Żelazowa Wola}}
 
 #### 12. Nano Banana 3 prompt
@@ -562,19 +562,19 @@ As it stood in 1940: the named villas came through the occupation intact (field 
 
 - **Willa Koliba, ul. Kościeliska 18, Zakopane (Podhale)**. The first building of the style, 1892–94, with the west wing of 1901; undamaged in the war, now the Museum of Zakopane Style ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363); [zabytek.pl: Koliba](https://zabytek.pl/en/obiekty/zakopane-willa-koliba)).
   - Maps: {{MAPS: Willa Koliba, Kościeliska 18, Zakopane}}
-  - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category, 41 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Zakopane style Willa Koliba}}
 - **Willa Pod Jedlami, Droga na Koziniec 1, Zakopane (Podhale)**. Built 1896–97 for Jan Gwalbert Pawlikowski, the tall-plinth variant on a slope, unscathed in the war ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami); [Ochrona Zabytków 1998: the Otwock style](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
   - Maps: {{MAPS: Willa Pod Jedlami, Droga na Koziniec 1, Zakopane}}
-  - Commons: [Commons: Villa Pod Jedlami in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Pod_Jedlami_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Pod Jedlami in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Pod_Jedlami_in_Zakopane) (category, 36 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: {{IMAGES: Zakopane style Willa Pod Jedlami}}
 - **Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane (Podhale)**. The chapel with the lofty tower, built 1904–07 for the Uznański family ([visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem)); the regional villas page gives 1904–08 ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)) and the 1998 article 1908 ([Ochrona Zabytków 1998](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
   - Maps: {{MAPS: Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane}}
-  - Commons: [Commons: Sacred Heart chapel in Zakopane Jaszczurówka](https://commons.wikimedia.org/wiki/Category:Sacred_Heart_chapel_in_Zakopane_Jaszczur%C3%B3wka) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Sacred Heart chapel in Zakopane Jaszczurówka](https://commons.wikimedia.org/wiki/Category:Sacred_Heart_chapel_in_Zakopane_Jaszczur%C3%B3wka) (category, 72 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Zakopane style chapel Jaszczurówka}}
 - **Willa Oksza, ul. Zamoyskiego, Zakopane (Podhale)**. Built 1895–96, the third villa of the style; its roof was rebuilt in the 1920s, so its 1940 roofline is not Witkiewicz's ([Ochrona Zabytków: Ślady ukryte](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)).
   - Maps: {{MAPS: Willa Oksza, Zamoyskiego, Zakopane}}
-  - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category, 43 files; 12 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: {{IMAGES: Zakopane style Willa Oksza}}
 
 #### 12. Nano Banana 3 prompt
@@ -679,19 +679,19 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
 
 - **Kamienica Pod Pająkiem, ul. Karmelicka 35 at ul. Batorego, Kraków (Lesser Poland)**. Talowski's corner house of 1887–90, dated 1889 on its gable: crenellations, turret, clinker and white stone ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem); [Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
   - Maps: {{MAPS: Kamienica Pod Pająkiem, Karmelicka 35, Kraków}}
-  - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category, 87 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Talowski clinker brick Pod Pająkiem Kraków}}
 - **Talowski's row, ul. Retoryka 1, 7, 9 and 15, Kraków (Lesser Poland)**. Named houses of 1887–91, Festina Lente (No. 7, 1887) to Pod Osłem (No. 9, 1891); No. 1, Pod Śpiewającą Żabą, was dark brown ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [Radio Kraków](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/)).
   - Maps: {{MAPS: Retoryka 7, Kraków}}
-  - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (categories found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) (category, 26 files; none dated before 1946) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (category, 24 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Talowski houses Retoryka Kraków}}
 - **Dom Pod Globusem, ul. Basztowa 11 at ul. Długa, Kraków (Lesser Poland)**. Stryjeński and Mączyński's Secession corner house of 1904–06 with its clock-and-globe tower ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
   - Maps: {{MAPS: Dom Pod Globusem, Basztowa 11, Kraków}}
-  - Commons: [Commons: Dom pod Globusem w Krakowie](https://commons.wikimedia.org/wiki/Category:Dom_pod_Globusem_w_Krakowie) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House under the Globe in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_Globe_in_Krak%C3%B3w) (category, 108 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Kraków Secession Dom Pod Globusem}}
 - **Pałac Sztuki, plac Szczepański 4, Kraków (Lesser Poland)**. Mączyński's art pavilion, opened on 11 May 1901; Wyspiański's bust was set in the centre of the west front only in 1957, so a 1940 view lacks it there ([Gellner 2015](https://muzeumkrakowa.pl/plik-do-pobrania/567)).
   - Maps: {{MAPS: Pałac Sztuki, plac Szczepański 4, Kraków}}
-  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category found by title search; interior only, by its title; pick photographs from before 1945)
+  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category of 1 subcategory, no files of its own) (interior only, by its title; pick photographs from before 1945)
   - Images: {{IMAGES: Kraków Secession Pałac Sztuki}}
 
 #### 12. Nano Banana 3 prompt
@@ -790,19 +790,19 @@ War years: from 1 October 1939 the Szucha building was held by the German securi
 
 - **Former Ministry of Religious Denominations and Public Enlightenment, al. J. Ch. Szucha 25, Warsaw (Masovia)**. Mączeński's reduced-classicist block of 1927–30, which came through the war unchanged ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)).
   - Maps: {{MAPS: Aleja Szucha 25, Warszawa}}
-  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category found by title search, for the avenue, not the building; pick photographs from before 1945)
+  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category, 12 files; none dated before 1946) (for the avenue, not the building; pick photographs from before 1945)
   - Images: {{IMAGES: Warsaw reduced classicism Szucha 25}}
 - **Bank Gospodarstwa Krajowego, Warsaw (Masovia)**. Świerczyński's bank of 1928–31, a "Warsaw school" building that survived the war ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/); [JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
   - Maps: {{MAPS: Bank Gospodarstwa Krajowego, Warszawa}}
-  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category, 53 files; 12 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: {{IMAGES: Warsaw interwar classicism BGK building}}
 - **Former Chamber of Industry and Commerce, ul. Wiejska at ul. Senacka, Warsaw (Masovia)**. The best-described front of the style, 1933–34 and 1938–39; its exhibition wing was replaced after the war ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
   - Maps: {{MAPS: Izba Przemysłowo-Handlowa, Wiejska, Warszawa}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Izba Przemysłowo-Handlowa Warszawa Wiejska".
+  - Commons: none found: no Commons category for this place turned up in a search for "Izba Przemysłowo-Handlowa Warszawa Wiejska" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Warsaw reduced classicism Izba Przemysłowo-Handlowa Wiejska}}
 - **Prudential, Warsaw (Masovia)**. Weinfeld's Art Deco tower of 1931–33, wrecked in 1944, rebuilt as the Hotel Warszawa by 1954 and given back its pre-war front by 2018: use photographs from 1933 to 1939 only ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
   - Maps: {{MAPS: Prudential, Warszawa}}
-  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (categories found by title search, the second titled for the war years; pick photographs from before 1945)
+  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) (category, 77 files; 22 dated before 1946, the latest 1945) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (subcategory, 17 files, old views by its title) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (category, 17 files; 17 dated before 1946, the latest 1945) (the second titled for the war years; pick photographs from before 1945)
   - Images: {{IMAGES: Warsaw Art Deco Prudential tower}}
 
 #### 12. Nano Banana 3 prompt
@@ -906,19 +906,19 @@ The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by t
 
 - **Plac Wyzwolenia, Nikiszowiec, Katowice (Upper Silesia)**. The long square with St Anne's church and the arcaded shops, framed by the quarters, in pre-war fabric; a Monument of History since 14 January 2011 ([slaskie.travel](https://slaskie.travel/poi/1715); [whitemad](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)).
   - Maps: {{MAPS: Plac Wyzwolenia, Katowice}}
-  - Commons: [Commons: Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Nikiszowiec) (category, 678 files; 2 of the first 500 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: {{IMAGES: Nikiszowiec familoki Plac Wyzwolenia Katowice}}
 - **The housing quarters of Nikiszowiec, Katowice (Upper Silesia)**. Nine closed brick quarters of about 1908–24 with red reveals and street bridges; their yard buildings were cleared in the 1970s ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec); [katowice.eu](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)).
   - Maps: {{MAPS: Nikiszowiec, Katowice}}
-  - Commons: [Commons: Workers' houses in Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Workers'_houses_in_Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Workers' houses in Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Workers'_houses_in_Nikiszowiec) (category, 85 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Nikiszowiec red window reveals brick familok}}
 - **Giszowiec, Plac Pod Lipami, Katowice (Upper Silesia)**. The cottage variant of 1906–10 round its square; only about a third survives ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf); [Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)).
   - Maps: {{MAPS: Plac Pod Lipami, Katowice}}
-  - Commons: [Commons: Giszowiec](https://commons.wikimedia.org/wiki/Category:Giszowiec) · [Commons: Urban layout of Giszowiec housing estate](https://commons.wikimedia.org/wiki/Category:Urban_layout_of_Giszowiec_housing_estate) (categories found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Giszowiec](https://commons.wikimedia.org/wiki/Category:Giszowiec) (category, 9 files; none dated before 1946) · [Commons: History of Giszowiec (Katowice)](https://commons.wikimedia.org/wiki/Category:History_of_Giszowiec_%28Katowice%29) (subcategory, 12 files, old views by its title) · [Commons: Urban layout of Giszowiec housing estate](https://commons.wikimedia.org/wiki/Category:Urban_layout_of_Giszowiec_housing_estate) (category of 22 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: {{IMAGES: Giszowiec miners' cottages Katowice}}
 - **Królowa Luiza mine, Zabrze (Upper Silesia)**. Pithead context for the estate: the Carnall shaft zone, the chain bath house (*Łaźnia Łańcuszkowa*) and a working steam engine of 1915 ([Szlak Zabytków Techniki: Królowa Luiza](https://zabytkitechniki.pl/poi/1703/sztolnia-krolowa-luiza-strefa-carnall-dz)).
   - Maps: {{MAPS: Królowa Luiza, Zabrze}}
-  - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category, 35 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Królowa Luiza mine Zabrze}}
 
 #### 12. Nano Banana 3 prompt
@@ -977,4 +977,4 @@ The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by t
 - **Street furniture of the 1930s in every Polish town:** lamp forms and colours (the 1933 catalogue of the A. Marciniak works in Warsaw is the thing to find), advertising pillars, kiosks, post boxes, street-name plates, tram poles and paving. Look at the Narodowe Archiwum Cyfrowe, polska-org.pl and fotopolska.eu photo captions and the Muzeum Warszawy.
 - **Gdynia's interwar modernism:** everything; Koseski's article in *Kwartalnik Architektury i Urbanistyki* 2/2016 was seen but not opened.
 - **The Polish Wikipedia** (attyka, styl zakopiański, dwór, dom podcieniowy, przedproże, secesja krakowska) could not be opened by the research tools; a check in a normal browser would fill several gaps at once.
-- **Commons categories still to find by hand:** Kamienica Celejowska, the Palace of Art's exterior, Szucha 25, the Orłowo and Przemysław arcaded houses, Bronów manor and Milusin were not found as verified categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** the Przemysław arcaded house (PL-3) and the former Chamber of Industry and Commerce in Warsaw (PL-7) have no Commons category; the Orłowo house is linked only through its village, Szucha 25 through its avenue and the Palace of Art through its interior. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.

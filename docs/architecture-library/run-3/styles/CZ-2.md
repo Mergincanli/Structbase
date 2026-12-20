@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Czechia | Medium | No |
 
-Data: the `CZ-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `CZ-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A big copper dome on a drum beside a tall belfry rises over rendered palaces and low burgher houses, each front centred on a projecting bay with stone portals and a carved or painted house sign.
@@ -80,19 +80,19 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
 
 - **St Nicholas Church (sv. Mikuláš), Malostranské náměstí, Prague (Bohemia)**. The dome and belfry that dominate Malá Strana, built 1703–1756 ([Wikipedia](https://en.wikipedia.org/wiki/St._Nicholas_Church_(Malá_Strana))); no war damage is documented.
   - Maps: [Google Maps: Kostel svatého Mikuláše, Malostranské náměstí, Praha](https://www.google.com/maps/search/?api=1&query=Kostel+svat%C3%A9ho+Mikul%C3%A1%C5%A1e,+Malostransk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD,+Praha)
-  - Commons: [Commons: Church of Saint Nicholas in Malá Strana](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Nicholas_in_Mal%C3%A1_Strana) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Church of Saint Nicholas in Malá Strana](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Nicholas_in_Mal%C3%A1_Strana) (category, 130 files; 8 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque St Nicholas Malá Strana dome](https://www.google.com/search?tbm=isch&q=Prague+Baroque+St+Nicholas+Mal%C3%A1+Strana+dome)
 - **Dům U Zlatého jelena, Tomášská 26/4, Prague (Bohemia)**. A Malá Strana burgher house with a mansard, paired portals and a figure sign, rebuilt from 1723; a listed monument since 1958 and standing, its ground floor altered mainly in 1951 ([Dientzenhofer houses](https://www.dientzenhofers.cz/en/domy/estates/detail/29-praha-dum-u-zlateho-jelena)).
   - Maps: [Google Maps: Tomášská 26/4, Praha](https://www.google.com/maps/search/?api=1&query=Tom%C3%A1%C5%A1sk%C3%A1+26%2F4,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Tomášská 4".
+  - Commons: [Commons: Dům U Zlatého jelena (Tomášská)](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Zlat%C3%A9ho_jelena_%28Tom%C3%A1%C5%A1sk%C3%A1%29) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque house U Zlatého jelena Tomášská](https://www.google.com/search?tbm=isch&q=Prague+Baroque+house+U+Zlat%C3%A9ho+jelena+Tom%C3%A1%C5%A1sk%C3%A1)
 - **Nerudova, Malá Strana, Prague (Bohemia)**. A street of burgher houses and palaces with signs such as U Červeného lva ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)).
   - Maps: [Google Maps: Nerudova, Praha](https://www.google.com/maps/search/?api=1&query=Nerudova,+Praha)
-  - Commons: [Commons: Nerudova (Prague)](https://commons.wikimedia.org/wiki/Category:Nerudova_%28Prague%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Nerudova (Prague)](https://commons.wikimedia.org/wiki/Category:Nerudova_%28Prague%29) (category, 268 files; 1 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque house signs Nerudova](https://www.google.com/search?tbm=isch&q=Prague+Baroque+house+signs+Nerudova)
 - **U Tří pštrosů, by the Malá Strana bridge tower, Prague (Bohemia)**. A house named for its painted sign of three ostriches ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)).
   - Maps: [Google Maps: Dům U Tří pštrosů, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+T%C5%99%C3%AD+p%C5%A1tros%C5%AF,+Praha)
-  - Commons: [Commons: U tří pštrosů](https://commons.wikimedia.org/wiki/Category:U_t%C5%99%C3%AD_p%C5%A1tros%C5%AF) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: U tří pštrosů](https://commons.wikimedia.org/wiki/Category:U_t%C5%99%C3%AD_p%C5%A1tros%C5%AF) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque house sign U Tří pštrosů](https://www.google.com/search?tbm=isch&q=Prague+Baroque+house+sign+U+T%C5%99%C3%AD+p%C5%A1tros%C5%AF)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Slovenia | Medium | No |
 
-Data: the `SI-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `SI-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A pale-grey classical river city made by one architect between the wars: bridges fanned across the Ljubljanica with baluster runs, orbs, pyramids and lamp columns, terraced banks, a two-level market colonnade rising out of the water and a palazzo library of brick studded with stone ([Visit Ljubljana: Plečnik's architecture brochure](https://www.visitljubljana.com/assets/Dokumenti-PDF/Tiskovine-EN/2024-SLO-ANG-Brosura-Plecnikova-arhitektura.pdf); [Wikipedia: Triple Bridge](https://en.wikipedia.org/wiki/Triple_Bridge); [Wikipedia: Ljubljana Central Market](https://en.wikipedia.org/wiki/Ljubljana_Central_Market)).
@@ -87,19 +87,19 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
 
 - **Triple Bridge (*Tromostovje*), Ljubljana**. The defining piece, Plečnik's two footbridges of 1931–32 fanned beside Picco's arch; it stands, renovated in 1992 ([Wikipedia: Triple Bridge](https://en.wikipedia.org/wiki/Triple_Bridge)).
   - Maps: [Google Maps: Tromostovje, Ljubljana](https://www.google.com/maps/search/?api=1&query=Tromostovje,+Ljubljana)
-  - Commons: [Commons: Triple Bridge](https://commons.wikimedia.org/wiki/Category:Triple_Bridge) (category found by title search; pick photographs from before 1945) · [Commons: History of the Triple Bridge](https://commons.wikimedia.org/wiki/Category:History_of_the_Triple_Bridge) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Triple Bridge](https://commons.wikimedia.org/wiki/Category:Triple_Bridge) (category, 51 files; 1 dated before 1946, the latest 1942) · [Commons: History of the Triple Bridge](https://commons.wikimedia.org/wiki/Category:History_of_the_Triple_Bridge) (category of 3 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik Tromostovje Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+Tromostovje+Ljubljana)
 - **National and University Library (NUK), between Turjaška, Gosposka and Vegova ulica, Ljubljana**. The brick-and-stone palazzo of 1936–41, burnt inside in 1944 (field 8); its cellar was strengthened against earthquakes in 2000 ([Wikipedia: National and University Library of Slovenia](https://en.wikipedia.org/wiki/National_and_University_Library_of_Slovenia)).
   - Maps: [Google Maps: Narodna in univerzitetna knjižnica, Turjaška ulica, Ljubljana](https://www.google.com/maps/search/?api=1&query=Narodna+in+univerzitetna+knji%C5%BEnica,+Turja%C5%A1ka+ulica,+Ljubljana)
-  - Commons: [Commons: National and University Library of Slovenia](https://commons.wikimedia.org/wiki/Category:National_and_University_Library_of_Slovenia) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: National and University Library of Slovenia](https://commons.wikimedia.org/wiki/Category:National_and_University_Library_of_Slovenia) (category, 34 files; 16 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik NUK Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+NUK+Ljubljana)
 - **Central Market colonnade on the Ljubljanica beside the Triple Bridge, Ljubljana**. The two-level riverside hall, built from 1940 (field 2), whose fish market has an entrance from the Triple Bridge ([Kongres Magazine](https://kongres-magazine.eu/2017/08/joze-plecnik-market-halls-1939-1942/)); the street name is not given.
   - Maps: [Google Maps: Plečnikova tržnica, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikova+tr%C5%BEnica,+Ljubljana)
-  - Commons: [Commons: Ljubljana Central Market](https://commons.wikimedia.org/wiki/Category:Ljubljana_Central_Market) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Arch. Plečnik's Marketplace](https://commons.wikimedia.org/wiki/Category:Arch._Ple%C4%8Dnik's_Marketplace) (category, 37 files; 2 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik tržnica kolonada Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+tr%C5%BEnica+kolonada+Ljubljana)
 - **Plečnik's Žale (Garden of All Saints), Ljubljana**. The cemetery's propylaeum and chapels, UNESCO component 1643-007 ([Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design)), in place by 1940 or 1942 (field 2); the street address is not given.
   - Maps: [Google Maps: Plečnikove Žale, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikove+%C5%BDale,+Ljubljana)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Žale Plečnik".
+  - Commons: [Commons: Žale](https://commons.wikimedia.org/wiki/Category:%C5%BDale) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik Žale propylaeum Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+%C5%BDale+propylaeum+Ljubljana)
 
 ## 12. Nano Banana 3 prompt
@@ -123,7 +123,7 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
 - [City of Ljubljana: Plečnikova Ljubljana (PDF)](https://www.ljubljana.si/assets/Uploads/Plecnikova-Ljubljana.pdf): Slovene names of the works.
 - [Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design): the UNESCO name and component numbers (Wikipedia).
 - [RTV SLO: 270 years of street lighting in Ljubljana, part 1](https://www.rtvslo.si/kultura/dediscina/270-let-osvetljevanja-ljubljanskih-ulic-1-del/573992): gas street lamps from 1861.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Cobblers' Bridge](https://commons.wikimedia.org/wiki/Category:Cobblers'_Bridge), [Commons: Bridges by Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Bridges_by_Jo%C5%BEe_Ple%C4%8Dnik) and [Commons: Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Jo%C5%BEe_Ple%C4%8Dnik).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Cobblers' Bridge](https://commons.wikimedia.org/wiki/Category:Cobblers'_Bridge) (42 files), [Commons: Bridges by Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Bridges_by_Jo%C5%BEe_Ple%C4%8Dnik) (no files of its own, 4 subcategories) and [Commons: Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Jo%C5%BEe_Ple%C4%8Dnik) (16 files and 10 subcategories).
 
 ## 14. Confidence
 
@@ -135,6 +135,6 @@ What the research could not find for this entry, and where to look instead:
 
 - **SI-2, Plečnik in figures.** The NUK's storeys, heights and front length; the market colonnade's column count and spacing; the number and form of the Triple Bridge lamps; the size of the Žale gate and chapels; the dates of the embankments and terraces. Look in the UNESCO nomination dossier (World Heritage list no. 1643, documents page), the ZRC SAZU monograph on the NUK and MGML's Plečnik House, or measure on site.
 - **SI-2, colours and dates.** No paint colour is named for any work, and the completion dates of Žale (1940 or 1942) and the market (1942 or 1944) conflict. Look in MGML's Plečnik House and the Ljubljana City Archive.
-- **SI-2, Bogojina.** The date, look and attribution of the church at Bogojina in Prekmurje were not researched; a title search found the Commons category [Commons: Church of the Ascension of Christ (Bogojina)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Ascension_of_Christ_%28Bogojina%29).
+- **SI-2, Bogojina.** The date, look and attribution of the church at Bogojina in Prekmurje were not researched; its Commons category is [Commons: Church of the Ascension of Christ (Bogojina)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Ascension_of_Christ_%28Bogojina%29) (5 files).
 
 More gaps that apply here: [Not documented online › Slovenia](../13_not-documented-online.md#slovenia).

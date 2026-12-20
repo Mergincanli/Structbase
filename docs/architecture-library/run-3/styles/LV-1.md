@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Latvia | Medium | No |
 
-Data: the `LV-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `LV-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Narrow gable-fronted houses side by side, each crowned differently (Gothic crow-steps, a Dutch Mannerist outline, a slim Baroque gable), next to plain brick-gabled warehouses with cargo doors under clay pantiles.
@@ -87,19 +87,19 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 - **The Three Brothers, Mazā Pils iela 17, 19 and 21, Riga (Latvia)**. The defining group of three gable types (field 4); standing, but No. 17 was restored in 1955–57, so its present surface is post-war ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
   - Maps: [Google Maps: Mazā Pils iela 17, Rīga](https://www.google.com/maps/search/?api=1&query=Maz%C4%81+Pils+iela+17,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Three Brothers Riga".
+  - Commons: [Commons: Three Brothers (Riga)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Riga%29) (category, 95 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga gabled house Three Brothers Mazā Pils iela](https://www.google.com/search?tbm=isch&q=Old+Riga+gabled+house+Three+Brothers+Maz%C4%81+Pils+iela)
 - **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7); its date is uncertain (the survey says "1750", probably a typo), a 1960s floor layer is noted and no war damage is recorded ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
   - Maps: [Google Maps: Peitavas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Peitavas+iela+10,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Peitavas iela Riga".
+  - Commons: none found: no Commons category for this place turned up in a search for "Peitavas iela Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Old Riga warehouse Peitavas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Peitavas+iela)
 - **Houses and warehouses, Vecpilsētas iela 8a, 10, 11, 13/15 and 17 and Alksnāja iela 10, Riga (Latvia)**. State monument No. 6575, of the 16th to 20th centuries, standing ([valoda.ailab.lv: Vecpilsētas iela 10](https://valoda.ailab.lv/kultura/riga/content/vecpil10.htm); [Latvijas Vēstnesis](https://www.vestnesis.lv/ta/id/345528)); one warehouse was converted in 2001 ([ermakvagus.com](https://ermakvagus.com/Europe/Latvia/riga/old_warehouses_riga.html)), so check which fronts are original.
   - Maps: [Google Maps: Vecpilsētas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Vecpils%C4%93tas+iela+10,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Vecpilsētas iela Riga".
+  - Commons: [Commons: Vecpilsētas iela (Riga)](https://commons.wikimedia.org/wiki/Category:Vecpils%C4%93tas_iela_%28Riga%29) (category, 55 files; none dated before 1946) (for the street, not the single houses; pick photographs from before 1945)
   - Images: [Google Images: Old Riga warehouse Vecpilsētas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Vecpils%C4%93tas+iela)
 - **House of the Blackheads, Town Hall Square, Riga (Latvia)**. The merchants' hall of 1334 with its Mannerist front; ruined on 29 June 1941, its remains demolished on 23 May 1948, and today's building a rebuild of 1996–2000 whose only original part is the cellar ([Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga))). Use photographs from before June 1941 for the intact look and from 1941–44 for the propped shell.
   - Maps: [Google Maps: House of the Blackheads, Rīga](https://www.google.com/maps/search/?api=1&query=House+of+the+Blackheads,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "House of the Blackheads Riga".
+  - Commons: [Commons: House of Blackheads (Riga)](https://commons.wikimedia.org/wiki/Category:House_of_Blackheads_%28Riga%29) (category, 264 files; 6 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga House of the Blackheads before 1941](https://www.google.com/search?tbm=isch&q=Old+Riga+House+of+the+Blackheads+before+1941)
 
 ## 12. Nano Banana 3 prompt

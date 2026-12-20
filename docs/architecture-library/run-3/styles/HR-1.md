@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Croatia | Medium | No |
 
-Data: the `HR-1` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HR-1` row of [run3_styles.csv](../run3_styles.csv) and its 3 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Silver-grey houses of horizontal oak planks with projecting corner joints, one or two storeys under steep 45–60° roofs of tile, boards or straw, with a covered gallery and an outside stair along the yard front ([Ministry of Culture: Posavina house handbook](https://min-kulture.gov.hr/posavska-tradicijska-drvena-kuca/6525); [Posavina handbook, pp. 9–16](https://mints.gov.hr/UserDocsImages//arhiva//b-prirucnik-9-16.pdf)).
@@ -83,15 +83,15 @@ Posavina traditional wooden house (*posavska tradicijska drvena kuća*), with th
 
 - **Krapje, Lonjsko polje (Sisak-Moslavina County)**. The best-kept Posavina village, declared a village of architectural heritage in 1995 ([European Heritage Days: Krapje](https://www.europeanheritagedays.com/Event/EVENT-Krapje-a-village-of-architectural-heritage)) and surveyed for the restoration handbook ([Posavina house handbook](https://min-kulture.gov.hr/posavska-tradicijska-drvena-kuca/6525)); no house is dated in the sources.
   - Maps: [Google Maps: Krapje, Jasenovac](https://www.google.com/maps/search/?api=1&query=Krapje,+Jasenovac)
-  - Commons: [Commons: Krapje, Jasenovac](https://commons.wikimedia.org/wiki/Category:Krapje,_Jasenovac) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Krapje, Jasenovac](https://commons.wikimedia.org/wiki/Category:Krapje,_Jasenovac) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: posavska kuća Krapje](https://www.google.com/search?tbm=isch&q=posavska+ku%C4%87a+Krapje)
 - **Čigoč, Lonjsko polje (Sisak-Moslavina County)**. A second handbook village of plank houses ([Posavina house handbook](https://min-kulture.gov.hr/posavska-tradicijska-drvena-kuca/6525)); no house is dated in the sources.
   - Maps: [Google Maps: Čigoč, Lonjsko polje](https://www.google.com/maps/search/?api=1&query=%C4%8Cigo%C4%8D,+Lonjsko+polje)
-  - Commons: [Commons: Čigoč](https://commons.wikimedia.org/wiki/Category:%C4%8Cigo%C4%8D) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Čigoč](https://commons.wikimedia.org/wiki/Category:%C4%8Cigo%C4%8D) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: posavska kuća Čigoč](https://www.google.com/search?tbm=isch&q=posavska+ku%C4%87a+%C4%8Cigo%C4%8D)
 - **Staro selo museum, Kumrovec (Hrvatsko Zagorje)**. The Zagorje variant: about 30 houses and farm buildings of the late 19th and early 20th centuries, including the Broz family farm ([Staro selo museum: About](https://www.mss.mhz.hr/en/stranica/o-muzeju)), with examples from the 1930s ([Staro selo museum: Zagorje](https://www.mss.mhz.hr/en/clanak/tradicijska-arhitektura-hrvatskog-zagorja)); whether every building stands on its original plot is not stated.
   - Maps: [Google Maps: Staro selo, Kumrovec](https://www.google.com/maps/search/?api=1&query=Staro+selo,+Kumrovec)
-  - Commons: [Commons: Open air museum Staro selo, Kumrovec](https://commons.wikimedia.org/wiki/Category:Open_air_museum_Staro_selo,_Kumrovec) (category found by title search; pick photographs from before 1945) · [Commons: Kumrovec](https://commons.wikimedia.org/wiki/Category:Kumrovec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Open air museum Staro selo, Kumrovec](https://commons.wikimedia.org/wiki/Category:Open_air_museum_Staro_selo,_Kumrovec) (category, 116 files; none dated before 1946) · [Commons: Kumrovec](https://commons.wikimedia.org/wiki/Category:Kumrovec) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: zagorska hiža Kumrovec Staro selo](https://www.google.com/search?tbm=isch&q=zagorska+hi%C5%BEa+Kumrovec+Staro+selo)
 
 ## 12. Nano Banana 3 prompt
@@ -106,7 +106,7 @@ Posavina traditional wooden house (*posavska tradicijska drvena kuća*), with th
 - [Staro selo museum: Traditional architecture of Hrvatsko Zagorje](https://www.mss.mhz.hr/en/clanak/tradicijska-arhitektura-hrvatskog-zagorja): the Zagorje *hiža*, its roofs, cellars, joints and farm buildings (Kumrovec museum).
 - [Staro selo museum: About](https://www.mss.mhz.hr/en/stranica/o-muzeju): the museum's buildings and workshops.
 - [European Heritage Days: Krapje](https://www.europeanheritagedays.com/Event/EVENT-Krapje-a-village-of-architectural-heritage): Krapje's heritage status of 1995.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Wooden houses in Croatia](https://commons.wikimedia.org/wiki/Category:Wooden_houses_in_Croatia).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Wooden houses in Croatia](https://commons.wikimedia.org/wiki/Category:Wooden_houses_in_Croatia) (18 files and 1 subcategory).
 
 ## 14. Confidence
 

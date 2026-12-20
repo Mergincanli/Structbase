@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Poland | Medium | Rank 9 |
 
-Data: the `PL-7` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-7` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Flat-topped, stone-faced office and ministry blocks gridded by flat pilaster strips over a rusticated base, crowned by a high attic band, with black-granite porticoes, and one 66 m steel-framed Art Deco tower above them.
@@ -81,19 +81,19 @@ War years: from 1 October 1939 the Szucha building was held by the German securi
 
 - **Former Ministry of Religious Denominations and Public Enlightenment, al. J. Ch. Szucha 25, Warsaw (Masovia)**. Mączeński's reduced-classicist block of 1927–30, which came through the war unchanged ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)).
   - Maps: [Google Maps: Aleja Szucha 25, Warszawa](https://www.google.com/maps/search/?api=1&query=Aleja+Szucha+25,+Warszawa)
-  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category found by title search, for the avenue, not the building; pick photographs from before 1945)
+  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category, 12 files; none dated before 1946) (for the avenue, not the building; pick photographs from before 1945)
   - Images: [Google Images: Warsaw reduced classicism Szucha 25](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Szucha+25)
 - **Bank Gospodarstwa Krajowego, Warsaw (Masovia)**. Świerczyński's bank of 1928–31, a "Warsaw school" building that survived the war ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/); [JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
   - Maps: [Google Maps: Bank Gospodarstwa Krajowego, Warszawa](https://www.google.com/maps/search/?api=1&query=Bank+Gospodarstwa+Krajowego,+Warszawa)
-  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category, 53 files; 12 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Warsaw interwar classicism BGK building](https://www.google.com/search?tbm=isch&q=Warsaw+interwar+classicism+BGK+building)
 - **Former Chamber of Industry and Commerce, ul. Wiejska at ul. Senacka, Warsaw (Masovia)**. The best-described front of the style, 1933–34 and 1938–39; its exhibition wing was replaced after the war ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
   - Maps: [Google Maps: Izba Przemysłowo-Handlowa, Wiejska, Warszawa](https://www.google.com/maps/search/?api=1&query=Izba+Przemys%C5%82owo-Handlowa,+Wiejska,+Warszawa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Izba Przemysłowo-Handlowa Warszawa Wiejska".
+  - Commons: none found: no Commons category for this place turned up in a search for "Izba Przemysłowo-Handlowa Warszawa Wiejska" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Warsaw reduced classicism Izba Przemysłowo-Handlowa Wiejska](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Izba+Przemys%C5%82owo-Handlowa+Wiejska)
 - **Prudential, Warsaw (Masovia)**. Weinfeld's Art Deco tower of 1931–33, wrecked in 1944, rebuilt as the Hotel Warszawa by 1954 and given back its pre-war front by 2018: use photographs from 1933 to 1939 only ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
   - Maps: [Google Maps: Prudential, Warszawa](https://www.google.com/maps/search/?api=1&query=Prudential,+Warszawa)
-  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (categories found by title search, the second titled for the war years; pick photographs from before 1945)
+  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) (category, 77 files; 22 dated before 1946, the latest 1945) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (subcategory, 17 files, old views by its title) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (category, 17 files; 17 dated before 1946, the latest 1945) (the second titled for the war years; pick photographs from before 1945)
   - Images: [Google Images: Warsaw Art Deco Prudential tower](https://www.google.com/search?tbm=isch&q=Warsaw+Art+Deco+Prudential+tower)
 
 ## 12. Nano Banana 3 prompt
@@ -173,5 +173,6 @@ Sources: see PL-7, fields 2, 4, 5, 6, 7, 8, 9 and 11.
 What the research could not find for this entry, and where to look instead:
 
 - **PL-7 Warsaw:** storey heights, pier spacing, stone types and colours of BGK, Szucha 25 and the Chamber of Industry and Commerce, and the Sejm's damage in 1939 and 1944. Look at the Monument of History file for Szucha 25 (a PDF linked from zabytek.pl), the Muzeum Warszawy and pre-1944 photographs.
+- **Commons categories still to find by hand:** the Przemysław arcaded house (PL-3) and the former Chamber of Industry and Commerce in Warsaw (PL-7) have no Commons category; the Orłowo house is linked only through its village, Szucha 25 through its avenue and the Palace of Art through its interior. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 More gaps that apply here: [Not documented online › Poland](../13_not-documented-online.md#poland).

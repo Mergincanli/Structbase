@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Expressive 1870–1939 | Shared styles: Poland, Czechia, Slovakia and Hungary | Czechia and Slovakia | Medium | No |
 
-Data: the `CZSK-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `CZSK-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Timber lodges and spa houses that borrow Wallachian and Slovak farmhouse forms for public buildings: shingled roofs and shingle-clad walls, carvings, gables, cranked dormers and balconies, sometimes over a brick ground floor, painted red and off-white with dark red-brown framing.
@@ -78,19 +78,19 @@ Dušan Jurkovič designed them; the Skalica hall was Pavel Blaho's idea ([Wikipe
 
 - **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild (field 8).
   - Maps: [Google Maps: Maměnka, Pustevny](https://www.google.com/maps/search/?api=1&query=Mam%C4%9Bnka,+Pustevny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maměnka Pustevny".
+  - Commons: [Commons: Maměnka](https://commons.wikimedia.org/wiki/Category:Mam%C4%9Bnka) (category, 65 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič folk Secession Maměnka Pustevny](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+folk+Secession+Mam%C4%9Bnka+Pustevny)
 - **Jurkovičův dům, Lázeňské náměstí 109, Luhačovice (Moravia, Czechia)**. The mill Jurkovič rebuilt in 1902, a national cultural monument; an undated "extensive reconstruction" kept its folk-Secession character ([kudyznudy](https://www.kudyznudy.cz/aktivity/lazensky-hotel-jurkovicuv-dum-v-luhacovicich)).
   - Maps: [Google Maps: Lázeňské náměstí 109, Luhačovice](https://www.google.com/maps/search/?api=1&query=L%C3%A1ze%C5%88sk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+109,+Luha%C4%8Dovice)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jurkovičův dům Luhačovice".
+  - Commons: [Commons: Jurkovičův dům (Luhačovice)](https://commons.wikimedia.org/wiki/Category:Jurkovi%C4%8D%C5%AFv_d%C5%AFm_%28Luha%C4%8Dovice%29) (category, 91 files; 1 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: lidová secese Jurkovičův dům Luhačovice](https://www.google.com/search?tbm=isch&q=lidov%C3%A1+secese+Jurkovi%C4%8D%C5%AFv+d%C5%AFm+Luha%C4%8Dovice)
 - **Spolkový dom, Skalica (Záhorie, Slovakia)**. The 1905 hall, a Secession building inspired by "Slovak and Moravian folk architecture" ([Wikipedia: Skalica Culture House](https://en.wikipedia.org/wiki/Skalica_Culture_House)).
   - Maps: [Google Maps: Spolkový dom, Skalica](https://www.google.com/maps/search/?api=1&query=Spolkov%C3%BD+dom,+Skalica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Skalica Culture House".
+  - Commons: [Commons: Spolkový dom, Skalica](https://commons.wikimedia.org/wiki/Category:Spolkov%C3%BD_dom,_Skalica) (category, 12 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič Spolkový dom Skalica](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+Spolkov%C3%BD+dom+Skalica)
 - **War cemetery no. 11, Wola Cieklińska (western Galicia, Poland)**. One of the 1915 cemeteries in Lemko-inspired carpentry ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)); its wooden parts may be renewals of the late 1980s or later ([Ruszała](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0aa3ba86-cb06-400a-ac71-1cfcdedbe245/c/RuszalaK_ZachodniogalicyjskieCmentarze.pdf)).
   - Maps: [Google Maps: Cmentarz wojenny nr 11, Wola Cieklińska](https://www.google.com/maps/search/?api=1&query=Cmentarz+wojenny+nr+11,+Wola+Ciekli%C5%84ska)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cmentarz wojenny nr 11 Wola Cieklińska".
+  - Commons: [Commons: World War I Cemetery nr 11 in Wola Cieklińska](https://commons.wikimedia.org/wiki/Category:World_War_I_Cemetery_nr_11_in_Wola_Ciekli%C5%84ska) (category, 42 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič war cemetery Wola Cieklińska](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+war+cemetery+Wola+Ciekli%C5%84ska)
 
 ## 12. Nano Banana 3 prompt

@@ -85,9 +85,9 @@ This is Run 3 of the reference library: the most distinctive real building style
 
 ### Links
 
-- **Only opened pages.** Every link to a source points to a page that a researcher actually opened, and every Wikimedia Commons link points to a category whose exact title was found in the Commons database. A script checked all 3,103 such links in this document against the logs of opened pages; none falls outside them.
+- **Only opened pages.** Every link to a source points to a page that a researcher actually opened, and every Wikimedia Commons link points to a category whose exact title was found in the Commons database. A script checked all 3,187 such links in this document against the logs of opened pages; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from building names or addresses. They were not opened, and the Maps links never use coordinates.
-- **Photo links: checked less than in Run 2.** The research tools cannot open Wikimedia Commons, so Commons is checked through its database in the built-in browser of Musti's desktop app. That browser went offline at 00:49 UTC (01:49 in Amsterdam) on 20 December, after the first of Run 2's two steps. What was done: a title search for the categories of the Polish, Czech, Slovak, Hungarian, Slovene and Croatian entries, which found 172 categories; this report uses 134 of them. What was not done: reading how many files each category holds, its parent categories and redirects, and the dates and captions of single files. So this report links no single files, and no photograph in it is dated. The Latvian entries, the eight shared styles and the four spotlights have no Commons link at all: their Commons lines read "none verified", with a name to search for. Titles that were found but that no notes file ties to the style were left out (among them Uphagen's House in Gdańsk and the Teleki Market Hall in Budapest), and so were the sugar-factory categories once CZ-7 left the list. Most categories mix old and new photographs, so the entries say "pick photographs from before 1945". **Nobody has looked at the photographs themselves, so open one before you rely on it.**
+- **Photo links: checked through the Commons API.** The research tools cannot open Wikimedia Commons, so Commons was checked through its database, the Commons API, in two steps. Early on 20 December a title search in the built-in browser of Musti's desktop app found 172 categories for the Polish, Czech, Slovak, Hungarian, Slovene and Croatian entries before that browser went offline. Between 14:00 and 14:55 UTC the same day a script in a cloud session finished the check: it read the file count, parent categories and redirects of every category in this report, searched Commons for every example that had no category (the Latvian entries, the shared styles and the spotlights included), and read the date field of up to 500 files in each of 450 categories: 19,829 files, of which 777, in 151 categories, carry a date from 1839 to 1945. The entries now link 158 of their 173 examples to a category; the other 15 say what was searched for. Each Commons line gives the category's file count and how many of its files are dated before 1946, with the latest such year, plus any subcategory of old views by its title. Such a date is the file's own metadata, not a look at the picture, and the report links no single files. Titles that were found but that no notes file ties to the style were left out (among them Uphagen's House in Gdańsk and the Teleki Market Hall in Budapest), and so were the sugar-factory categories once CZ-7 left the list. Most categories mix old and new photographs, so the entries say "pick photographs from before 1945". **Nobody has looked at the photographs themselves, so open one before you rely on it.**
 
 ### Confidence, gaps and the kit grid
 
@@ -198,19 +198,19 @@ As it stood in 1940: Zamość escaped the war's destruction ([UNESCO: Old City o
 
 - **The Przybyła brothers' houses, Rynek 12 and 13, Kazimierz Dolny (Lublin region)**. "Pod św. Mikołajem" and "Pod św. Krzysztofem", stone houses of 1615 whose crests are the only Polish parapets here documented as original; their 1939–45 history is unchecked ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [zabytek.pl: Pod św. Krzysztofem](https://zabytek.pl/en/obiekty/g-232211)).
   - Maps: [Google Maps: Kamienica pod św. Krzysztofem, Rynek 13, Kazimierz Dolny](https://www.google.com/maps/search/?api=1&query=Kamienica+pod+%C5%9Bw.+Krzysztofem,+Rynek+13,+Kazimierz+Dolny)
-  - Commons: [Commons: Przybyła brothers tenement houses in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Przyby%C5%82a_brothers_tenement_houses_in_Kazimierz_Dolny) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Przybyła brothers tenement houses in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Przyby%C5%82a_brothers_tenement_houses_in_Kazimierz_Dolny) (category, 53 files; 13 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Polish attic parapet Przybyła houses Kazimierz Dolny](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Przyby%C5%82a+houses+Kazimierz+Dolny)
 - **Kamienica Celejowska, Kazimierz Dolny (Lublin region)**. Built before 1635, the style's best-documented crown; restored in the 1920s, it stood with its parapet in 1940 ([zabytek.pl: Celejowska](https://zabytek.pl/en/obiekty/kazimierz-dolny-kamienica-tzw-celejowska-ob-muzeum?setlang=1)).
   - Maps: [Google Maps: Kamienica Celejowska, Kazimierz Dolny](https://www.google.com/maps/search/?api=1&query=Kamienica+Celejowska,+Kazimierz+Dolny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kamienica Celejowska Kazimierz Dolny".
+  - Commons: [Commons: Celej tenement house in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Celej_tenement_house_in_Kazimierz_Dolny) (category, 22 files; 4 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Polish attic parapet Kamienica Celejowska Kazimierz Dolny](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Kamienica+Celejowska+Kazimierz+Dolny)
 - **Rudomiczowska and Pod Małżeństwem, ul. Ormiańska 28 and 24, Zamość (Lublin region)**. Arcaded Armenian houses on the Great Market Square, without parapets in 1940; today's crowns were rebuilt in 1979–89 ([zabytek.pl: Rudomiczowska](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-rudomiczowska-ob-siedziba-muze); [zabytek.pl: Pod Małżeństwem](https://zabytek.pl/en/obiekty/zamosc-kamienica-mieszczanska-pod-malzenstwem-szafirowa-arie)).
   - Maps: [Google Maps: Kamienica Rudomiczowska, Ormiańska 28, Zamość](https://www.google.com/maps/search/?api=1&query=Kamienica+Rudomiczowska,+Ormia%C5%84ska+28,+Zamo%C5%9B%C4%87)
-  - Commons: [Commons: Rynek Wielki, Zamość](https://commons.wikimedia.org/wiki/Category:Rynek_Wielki,_Zamo%C5%9B%C4%87) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Great Market, Zamość](https://commons.wikimedia.org/wiki/Category:Great_Market,_Zamo%C5%9B%C4%87) (category, 43 files; 5 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: [Google Images: arcaded Armenian houses Rynek Wielki Zamość](https://www.google.com/search?tbm=isch&q=arcaded+Armenian+houses+Rynek+Wielki+Zamo%C5%9B%C4%87)
 - **Sukiennice (Cloth Hall), Rynek Główny, Kraków (Lesser Poland)**. The civic showpiece: a market hall rebuilt under a parapet in 1556–60 and renovated by 1879 ([ZPE](https://zpe.gov.pl/a/D26W99SUg); [Wikipedia: Kraków Cloth Hall](https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall)); its own wartime state is not described, but Kraków's centre took only scattered bomb damage in January 1945 ([IPN Przystanek Historia: From crime to mythology](https://przystanekhistoria.pl/pa2/tematy/english-content/47503,From-crime-to-mythology.html)).
   - Maps: [Google Maps: Sukiennice, Rynek Główny, Kraków](https://www.google.com/maps/search/?api=1&query=Sukiennice,+Rynek+G%C5%82%C3%B3wny,+Krak%C3%B3w)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Sukiennice Kraków".
+  - Commons: [Commons: Sukiennice](https://commons.wikimedia.org/wiki/Category:Sukiennice) (category, 50 files; 2 dated before 1946, the latest 1910) · [Commons: Historical images of Sukiennice in Kraków](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Sukiennice_in_Krak%C3%B3w) (subcategory, 53 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Polish attic parapet Sukiennice Kraków](https://www.google.com/search?tbm=isch&q=Polish+attic+parapet+Sukiennice+Krak%C3%B3w)
 
 #### 12. Nano Banana 3 prompt
@@ -321,15 +321,15 @@ Destroyed and rebuilt: in the fighting of March 1945 the city was "almost comple
 
 - **Złota Kamienica (Golden House), Długi Targ 41/42, Gdańsk (Pomerania)**. Abraham van den Blocke's front of 1609–18 with statues on the skyline; the house was rebuilt in 1950–55 behind a façade that either survived or was reassembled from its stones (see field 8) ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)).
   - Maps: [Google Maps: Złota Kamienica, Długi Targ 41, Gdańsk](https://www.google.com/maps/search/?api=1&query=Z%C5%82ota+Kamienica,+D%C5%82ugi+Targ+41,+Gda%C5%84sk)
-  - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category, 62 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Danzig gabled burgher house Złota Kamienica Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+gabled+burgher+house+Z%C5%82ota+Kamienica+Gda%C5%84sk)
 - **Wielka Zbrojownia (Great Armoury), Gdańsk (Pomerania)**. Four gabled house fronts in brick and gilt stone, 1600–05; the outer walls survived 1945, the roofs and interiors were rebuilt in 1947–51 and the gable masonry in 1957–66 ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
   - Maps: [Google Maps: Wielka Zbrojownia, Gdańsk](https://www.google.com/maps/search/?api=1&query=Wielka+Zbrojownia,+Gda%C5%84sk)
-  - Commons: [Commons: Wielka Zbrojownia w Gdańsku](https://commons.wikimedia.org/wiki/Category:Wielka_Zbrojownia_w_Gda%C5%84sku) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Great Armoury in Gdańsk](https://commons.wikimedia.org/wiki/Category:Great_Armoury_in_Gda%C5%84sk) (category, 175 files; 8 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: [Google Images: Danzig Mannerist gables Great Armoury Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+Mannerist+gables+Great+Armoury+Gda%C5%84sk)
 - **Frauengasse (ul. Mariacka), Gdańsk (Pomerania)**. The street where the terraces were kept, rebuilt in the 1960s: Mariacka 12's terrace was rebuilt with original fragments ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)), while Mariacka 52, probably without a terrace in 1945, got balustrade panels moved from the meat stalls ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku)).
   - Maps: [Google Maps: ulica Mariacka, Gdańsk](https://www.google.com/maps/search/?api=1&query=ulica+Mariacka,+Gda%C5%84sk)
-  - Commons: [Commons: Mariacka Street in Gdańsk](https://commons.wikimedia.org/wiki/Category:Mariacka_Street_in_Gda%C5%84sk) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mariacka Street in Gdańsk](https://commons.wikimedia.org/wiki/Category:Mariacka_Street_in_Gda%C5%84sk) (category, 163 files; 10 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Danzig Beischlag terraces Mariacka Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+Beischlag+terraces+Mariacka+Gda%C5%84sk)
 
 #### 12. Nano Banana 3 prompt
@@ -431,19 +431,19 @@ All from seven measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en
 
 - **Arcaded house, ul. Żuławska 66, Orłowo (gmina Nowy Dwór Gdański, Vistula delta)**. Peter Loewen's house of 1802, with a two-storey column arcade and pantiles; its weatherboarding and side-gable windows were replaced before 1945 and its arcade conserved in 1959 ([zabytek.pl: Orłowo](https://zabytek.pl/en/obiekty/orlowo-dom-podcieniowy-23631)).
   - Maps: [Google Maps: Żuławska 66, Orłowo, Nowy Dwór Gdański](https://www.google.com/maps/search/?api=1&query=%C5%BBu%C5%82awska+66,+Or%C5%82owo,+Nowy+Dw%C3%B3r+Gda%C5%84ski)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Orłowo dom podcieniowy".
+  - Commons: [Commons: Orłowo (Pomeranian Voivodeship)](https://commons.wikimedia.org/wiki/Category:Or%C5%82owo_%28Pomeranian_Voivodeship%29) (category, 17 files; none dated before 1946) (for the village, not the house; pick photographs from before 1945)
   - Images: [Google Images: Żuławy arcaded house Orłowo dom podcieniowy](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Or%C5%82owo+dom+podcieniowy)
 - **Klecie 4, Klecie (Vistula delta)**. One of the oldest, built about 1750 by Georg Pöck, with a large, richly carved arcade and rich half-timbering ([Wikipedia (German): Vorlaubenhaus](https://de.wikipedia.org/wiki/Vorlaubenhaus); [zabytek.pl: Żuławy timber route](https://zabytek.pl/pl/wycieczki/architektura-drewniana-na-uawach)).
   - Maps: [Google Maps: Klecie 4, Klecie](https://www.google.com/maps/search/?api=1&query=Klecie+4,+Klecie)
-  - Commons: [Commons: Mennonite house in Klecie](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Klecie) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mennonite house in Klecie](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Klecie) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Żuławy arcaded house Klecie](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Klecie)
 - **Trutnowy 4, Trutnowy (Vistula delta)**. Built 1720–26, with a great hall and gallery inside ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
   - Maps: [Google Maps: Trutnowy 4, Trutnowy](https://www.google.com/maps/search/?api=1&query=Trutnowy+4,+Trutnowy)
-  - Commons: [Commons: Mennonite house in Trutnowy](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Trutnowy) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Mennonite house in Trutnowy](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Trutnowy) (category, 29 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Żuławy arcaded house Trutnowy](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Trutnowy)
 - **Przemysław 4, Przemysław (gmina Stegna, Vistula delta)**. A log house of 1789 whose half-timbered, yellow-brick arcade wing was probably added a few years later; restored in 1960 and after 2000 ([zabytek.pl: Przemysław](https://zabytek.pl/en/obiekty/przemyslaw-dom-podcieniowy)).
   - Maps: [Google Maps: Przemysław 4, Przemysław](https://www.google.com/maps/search/?api=1&query=Przemys%C5%82aw+4,+Przemys%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Przemysław dom podcieniowy".
+  - Commons: none found: no Commons category for this place turned up in a search for "Przemysław dom podcieniowy" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Żuławy arcaded house Przemysław](https://www.google.com/search?tbm=isch&q=%C5%BBu%C5%82awy+arcaded+house+Przemys%C5%82aw)
 
 #### 12. Nano Banana 3 prompt
@@ -542,19 +542,19 @@ As it stood in 1940: "tens of thousands existed before WWII"; a decree of 1944 n
 
 - **Łopuszna manor (Museum of Gentry Culture), Łopuszna (Podhale, Lesser Poland)**. A log manor of 1787–90, whitewashed and given round porch columns in 1892, under a shingled roof that Wikipedia calls a mansard ([zabytek.pl: Łopuszna manor](https://zabytek.pl/en/obiekty/lopuszna-zespol-dworski); [Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility)); its wartime history is not documented online.
   - Maps: [Google Maps: Dwór w Łopusznej, Łopuszna](https://www.google.com/maps/search/?api=1&query=Dw%C3%B3r+w+%C5%81opusznej,+%C5%81opuszna)
-  - Commons: [Commons: Łopuszna Manor House](https://commons.wikimedia.org/wiki/Category:%C5%81opuszna_Manor_House) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Łopuszna Manor House](https://commons.wikimedia.org/wiki/Category:%C5%81opuszna_Manor_House) (category, 52 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Polish manor house dwór Łopuszna](https://www.google.com/search?tbm=isch&q=Polish+manor+house+dw%C3%B3r+%C5%81opuszna)
 - **Bronów manor, Bronów 6 (gmina Wartkowice, Łódź region)**. Artur Dzierzbicki's masonry manor of 1902, with a mansard attic and a flat-roofed porch, built to replace a thatched larch house ([zabytek.pl: Bronów manor](https://zabytek.pl/pl/obiekty/bronow-dwor)).
   - Maps: [Google Maps: Dwór Bronów 6, Bronów, Wartkowice](https://www.google.com/maps/search/?api=1&query=Dw%C3%B3r+Bron%C3%B3w+6,+Bron%C3%B3w,+Wartkowice)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bronów dwór".
+  - Commons: [Commons: Manor in Bronów](https://commons.wikimedia.org/wiki/Category:Manor_in_Bron%C3%B3w) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Polish manor house dwór Bronów](https://www.google.com/search?tbm=isch&q=Polish+manor+house+dw%C3%B3r+Bron%C3%B3w)
 - **Milusin, Sulejówek (Masovia)**. Kazimierz Skórewicz's manor-style villa of 1921–23, unchanged since 1923 and now the Józef Piłsudski Museum; no opened source describes its storeys, roof, porch or colours ([gov.pl: Willa Milusin](https://www.gov.pl/web/kultura/willa-milusin-pomnikiem-historii); [Muzeum Józefa Piłsudskiego: brochure](https://muzeumpilsudski.pl/wp-content/uploads/2024/08/Muzeum-Jozefa-Pilsudskiego-w-Sulejowku-broszura-informacyjna-2021-2024.pdf)).
   - Maps: [Google Maps: Willa Milusin, Sulejówek](https://www.google.com/maps/search/?api=1&query=Willa+Milusin,+Sulej%C3%B3wek)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Milusin Sulejówek".
+  - Commons: [Commons: Milusin Manor in Sulejówek](https://commons.wikimedia.org/wiki/Category:Milusin_Manor_in_Sulej%C3%B3wek) (category, 46 files; 19 dated before 1946, the latest 1926) (pick photographs from before 1945)
   - Images: [Google Images: styl dworkowy villa Milusin Sulejówek](https://www.google.com/search?tbm=isch&q=styl+dworkowy+villa+Milusin+Sulej%C3%B3wek)
 - **Żelazowa Wola (Masovia)**. Chopin's birthplace, one of the minor outbuildings of a manor, now the Chopin museum in a park; its 1930s state is not documented online ([Wikipedia (via Wikiwand)](https://wikiwand.com/en/articles/Manor_houses_of_Polish_nobility); [Wikipedia: Żelazowa Wola](https://en.wikipedia.org/wiki/%C5%BBelazowa_Wola)).
   - Maps: [Google Maps: Chopin's birthplace manor, Żelazowa Wola](https://www.google.com/maps/search/?api=1&query=Chopin%27s+birthplace+manor,+%C5%BBelazowa+Wola)
-  - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category, 86 files; 1 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Polish manor house Żelazowa Wola](https://www.google.com/search?tbm=isch&q=Polish+manor+house+%C5%BBelazowa+Wola)
 
 #### 12. Nano Banana 3 prompt
@@ -660,19 +660,19 @@ As it stood in 1940: the named villas came through the occupation intact (field 
 
 - **Willa Koliba, ul. Kościeliska 18, Zakopane (Podhale)**. The first building of the style, 1892–94, with the west wing of 1901; undamaged in the war, now the Museum of Zakopane Style ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363); [zabytek.pl: Koliba](https://zabytek.pl/en/obiekty/zakopane-willa-koliba)).
   - Maps: [Google Maps: Willa Koliba, Kościeliska 18, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Koliba,+Ko%C5%9Bcieliska+18,+Zakopane)
-  - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category, 41 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Koliba](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Koliba)
 - **Willa Pod Jedlami, Droga na Koziniec 1, Zakopane (Podhale)**. Built 1896–97 for Jan Gwalbert Pawlikowski, the tall-plinth variant on a slope, unscathed in the war ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami); [Ochrona Zabytków 1998: the Otwock style](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
   - Maps: [Google Maps: Willa Pod Jedlami, Droga na Koziniec 1, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Pod+Jedlami,+Droga+na+Koziniec+1,+Zakopane)
-  - Commons: [Commons: Villa Pod Jedlami in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Pod_Jedlami_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Pod Jedlami in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Pod_Jedlami_in_Zakopane) (category, 36 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Pod Jedlami](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Pod+Jedlami)
 - **Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane (Podhale)**. The chapel with the lofty tower, built 1904–07 for the Uznański family ([visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem)); the regional villas page gives 1904–08 ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)) and the 1998 article 1908 ([Ochrona Zabytków 1998](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
   - Maps: [Google Maps: Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane](https://www.google.com/maps/search/?api=1&query=Kaplica+Naj%C5%9Bwi%C4%99tszego+Serca+Pana+Jezusa,+Jaszczur%C3%B3wka+38,+Zakopane)
-  - Commons: [Commons: Sacred Heart chapel in Zakopane Jaszczurówka](https://commons.wikimedia.org/wiki/Category:Sacred_Heart_chapel_in_Zakopane_Jaszczur%C3%B3wka) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Sacred Heart chapel in Zakopane Jaszczurówka](https://commons.wikimedia.org/wiki/Category:Sacred_Heart_chapel_in_Zakopane_Jaszczur%C3%B3wka) (category, 72 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style chapel Jaszczurówka](https://www.google.com/search?tbm=isch&q=Zakopane+style+chapel+Jaszczur%C3%B3wka)
 - **Willa Oksza, ul. Zamoyskiego, Zakopane (Podhale)**. Built 1895–96, the third villa of the style; its roof was rebuilt in the 1920s, so its 1940 roofline is not Witkiewicz's ([Ochrona Zabytków: Ślady ukryte](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)).
   - Maps: [Google Maps: Willa Oksza, Zamoyskiego, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Oksza,+Zamoyskiego,+Zakopane)
-  - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category, 43 files; 12 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Oksza](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Oksza)
 
 #### 12. Nano Banana 3 prompt
@@ -777,19 +777,19 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
 
 - **Kamienica Pod Pająkiem, ul. Karmelicka 35 at ul. Batorego, Kraków (Lesser Poland)**. Talowski's corner house of 1887–90, dated 1889 on its gable: crenellations, turret, clinker and white stone ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem); [Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
   - Maps: [Google Maps: Kamienica Pod Pająkiem, Karmelicka 35, Kraków](https://www.google.com/maps/search/?api=1&query=Kamienica+Pod+Paj%C4%85kiem,+Karmelicka+35,+Krak%C3%B3w)
-  - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category, 87 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Talowski clinker brick Pod Pająkiem Kraków](https://www.google.com/search?tbm=isch&q=Talowski+clinker+brick+Pod+Paj%C4%85kiem+Krak%C3%B3w)
 - **Talowski's row, ul. Retoryka 1, 7, 9 and 15, Kraków (Lesser Poland)**. Named houses of 1887–91, Festina Lente (No. 7, 1887) to Pod Osłem (No. 9, 1891); No. 1, Pod Śpiewającą Żabą, was dark brown ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [Radio Kraków](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/)).
   - Maps: [Google Maps: Retoryka 7, Kraków](https://www.google.com/maps/search/?api=1&query=Retoryka+7,+Krak%C3%B3w)
-  - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (categories found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) (category, 26 files; none dated before 1946) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (category, 24 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Talowski houses Retoryka Kraków](https://www.google.com/search?tbm=isch&q=Talowski+houses+Retoryka+Krak%C3%B3w)
 - **Dom Pod Globusem, ul. Basztowa 11 at ul. Długa, Kraków (Lesser Poland)**. Stryjeński and Mączyński's Secession corner house of 1904–06 with its clock-and-globe tower ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)).
   - Maps: [Google Maps: Dom Pod Globusem, Basztowa 11, Kraków](https://www.google.com/maps/search/?api=1&query=Dom+Pod+Globusem,+Basztowa+11,+Krak%C3%B3w)
-  - Commons: [Commons: Dom pod Globusem w Krakowie](https://commons.wikimedia.org/wiki/Category:Dom_pod_Globusem_w_Krakowie) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House under the Globe in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_Globe_in_Krak%C3%B3w) (category, 108 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kraków Secession Dom Pod Globusem](https://www.google.com/search?tbm=isch&q=Krak%C3%B3w+Secession+Dom+Pod+Globusem)
 - **Pałac Sztuki, plac Szczepański 4, Kraków (Lesser Poland)**. Mączyński's art pavilion, opened on 11 May 1901; Wyspiański's bust was set in the centre of the west front only in 1957, so a 1940 view lacks it there ([Gellner 2015](https://muzeumkrakowa.pl/plik-do-pobrania/567)).
   - Maps: [Google Maps: Pałac Sztuki, plac Szczepański 4, Kraków](https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Sztuki,+plac+Szczepa%C5%84ski+4,+Krak%C3%B3w)
-  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category found by title search; interior only, by its title; pick photographs from before 1945)
+  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category of 1 subcategory, no files of its own) (interior only, by its title; pick photographs from before 1945)
   - Images: [Google Images: Kraków Secession Pałac Sztuki](https://www.google.com/search?tbm=isch&q=Krak%C3%B3w+Secession+Pa%C5%82ac+Sztuki)
 
 #### 12. Nano Banana 3 prompt
@@ -888,19 +888,19 @@ War years: from 1 October 1939 the Szucha building was held by the German securi
 
 - **Former Ministry of Religious Denominations and Public Enlightenment, al. J. Ch. Szucha 25, Warsaw (Masovia)**. Mączeński's reduced-classicist block of 1927–30, which came through the war unchanged ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)).
   - Maps: [Google Maps: Aleja Szucha 25, Warszawa](https://www.google.com/maps/search/?api=1&query=Aleja+Szucha+25,+Warszawa)
-  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category found by title search, for the avenue, not the building; pick photographs from before 1945)
+  - Commons: [Commons: Aleja Szucha in Warsaw](https://commons.wikimedia.org/wiki/Category:Aleja_Szucha_in_Warsaw) (category, 12 files; none dated before 1946) (for the avenue, not the building; pick photographs from before 1945)
   - Images: [Google Images: Warsaw reduced classicism Szucha 25](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Szucha+25)
 - **Bank Gospodarstwa Krajowego, Warsaw (Masovia)**. Świerczyński's bank of 1928–31, a "Warsaw school" building that survived the war ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/); [JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
   - Maps: [Google Maps: Bank Gospodarstwa Krajowego, Warszawa](https://www.google.com/maps/search/?api=1&query=Bank+Gospodarstwa+Krajowego,+Warszawa)
-  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category, 53 files; 12 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Warsaw interwar classicism BGK building](https://www.google.com/search?tbm=isch&q=Warsaw+interwar+classicism+BGK+building)
 - **Former Chamber of Industry and Commerce, ul. Wiejska at ul. Senacka, Warsaw (Masovia)**. The best-described front of the style, 1933–34 and 1938–39; its exhibition wing was replaced after the war ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
   - Maps: [Google Maps: Izba Przemysłowo-Handlowa, Wiejska, Warszawa](https://www.google.com/maps/search/?api=1&query=Izba+Przemys%C5%82owo-Handlowa,+Wiejska,+Warszawa)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Izba Przemysłowo-Handlowa Warszawa Wiejska".
+  - Commons: none found: no Commons category for this place turned up in a search for "Izba Przemysłowo-Handlowa Warszawa Wiejska" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Warsaw reduced classicism Izba Przemysłowo-Handlowa Wiejska](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Izba+Przemys%C5%82owo-Handlowa+Wiejska)
 - **Prudential, Warsaw (Masovia)**. Weinfeld's Art Deco tower of 1931–33, wrecked in 1944, rebuilt as the Hotel Warszawa by 1954 and given back its pre-war front by 2018: use photographs from 1933 to 1939 only ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
   - Maps: [Google Maps: Prudential, Warszawa](https://www.google.com/maps/search/?api=1&query=Prudential,+Warszawa)
-  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (categories found by title search, the second titled for the war years; pick photographs from before 1945)
+  - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) (category, 77 files; 22 dated before 1946, the latest 1945) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (subcategory, 17 files, old views by its title) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (category, 17 files; 17 dated before 1946, the latest 1945) (the second titled for the war years; pick photographs from before 1945)
   - Images: [Google Images: Warsaw Art Deco Prudential tower](https://www.google.com/search?tbm=isch&q=Warsaw+Art+Deco+Prudential+tower)
 
 #### 12. Nano Banana 3 prompt
@@ -1004,19 +1004,19 @@ The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by t
 
 - **Plac Wyzwolenia, Nikiszowiec, Katowice (Upper Silesia)**. The long square with St Anne's church and the arcaded shops, framed by the quarters, in pre-war fabric; a Monument of History since 14 January 2011 ([slaskie.travel](https://slaskie.travel/poi/1715); [whitemad](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)).
   - Maps: [Google Maps: Plac Wyzwolenia, Katowice](https://www.google.com/maps/search/?api=1&query=Plac+Wyzwolenia,+Katowice)
-  - Commons: [Commons: Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Nikiszowiec) (category, 678 files; 2 of the first 500 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: [Google Images: Nikiszowiec familoki Plac Wyzwolenia Katowice](https://www.google.com/search?tbm=isch&q=Nikiszowiec+familoki+Plac+Wyzwolenia+Katowice)
 - **The housing quarters of Nikiszowiec, Katowice (Upper Silesia)**. Nine closed brick quarters of about 1908–24 with red reveals and street bridges; their yard buildings were cleared in the 1970s ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec); [katowice.eu](https://katowice.eu/en/Strony/NIKISZOWIEC---OR-THE--NIKISZ.aspx)).
   - Maps: [Google Maps: Nikiszowiec, Katowice](https://www.google.com/maps/search/?api=1&query=Nikiszowiec,+Katowice)
-  - Commons: [Commons: Workers' houses in Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Workers'_houses_in_Nikiszowiec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Workers' houses in Nikiszowiec](https://commons.wikimedia.org/wiki/Category:Workers'_houses_in_Nikiszowiec) (category, 85 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Nikiszowiec red window reveals brick familok](https://www.google.com/search?tbm=isch&q=Nikiszowiec+red+window+reveals+brick+familok)
 - **Giszowiec, Plac Pod Lipami, Katowice (Upper Silesia)**. The cottage variant of 1906–10 round its square; only about a third survives ([Katowice folder](https://katowice.eu/Foldery%20o%20miecie/English/Katowice_Nikiszowiec-Giszowiec_folder_eng.pdf); [Oleś](https://quart.uni.wroc.pl/pdf/49/Quart49_04_Oles.pdf)).
   - Maps: [Google Maps: Plac Pod Lipami, Katowice](https://www.google.com/maps/search/?api=1&query=Plac+Pod+Lipami,+Katowice)
-  - Commons: [Commons: Giszowiec](https://commons.wikimedia.org/wiki/Category:Giszowiec) · [Commons: Urban layout of Giszowiec housing estate](https://commons.wikimedia.org/wiki/Category:Urban_layout_of_Giszowiec_housing_estate) (categories found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Giszowiec](https://commons.wikimedia.org/wiki/Category:Giszowiec) (category, 9 files; none dated before 1946) · [Commons: History of Giszowiec (Katowice)](https://commons.wikimedia.org/wiki/Category:History_of_Giszowiec_%28Katowice%29) (subcategory, 12 files, old views by its title) · [Commons: Urban layout of Giszowiec housing estate](https://commons.wikimedia.org/wiki/Category:Urban_layout_of_Giszowiec_housing_estate) (category of 22 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: Giszowiec miners' cottages Katowice](https://www.google.com/search?tbm=isch&q=Giszowiec+miners%27+cottages+Katowice)
 - **Królowa Luiza mine, Zabrze (Upper Silesia)**. Pithead context for the estate: the Carnall shaft zone, the chain bath house (*Łaźnia Łańcuszkowa*) and a working steam engine of 1915 ([Szlak Zabytków Techniki: Królowa Luiza](https://zabytkitechniki.pl/poi/1703/sztolnia-krolowa-luiza-strefa-carnall-dz)).
   - Maps: [Google Maps: Królowa Luiza, Zabrze](https://www.google.com/maps/search/?api=1&query=Kr%C3%B3lowa+Luiza,+Zabrze)
-  - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category, 35 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Królowa Luiza mine Zabrze](https://www.google.com/search?tbm=isch&q=Kr%C3%B3lowa+Luiza+mine+Zabrze)
 
 #### 12. Nano Banana 3 prompt
@@ -1153,19 +1153,19 @@ Bohemian and Moravian Renaissance burgher house with sgraffito and show gables. 
 
 - **Náměstí Zachariáše z Hradce, Telč (Vysočina)**. The long triangular square of arcaded burgher houses with gables of three periods, rebuilt house by house after 1530 ([UNESCO: Telč](https://whc.unesco.org/en/list/621); [Kudy z nudy](https://www.kudyznudy.cz/aktivity/namesti-zachariase-z-hradce-v-telci-renesancni-p)); No. 61, dated 1555, has the swallow-tailed gable, but its sgraffito lay under plaster until 1952 ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)).
   - Maps: [Google Maps: Náměstí Zachariáše z Hradce, Telč](https://www.google.com/maps/search/?api=1&query=N%C3%A1m%C4%9Bst%C3%AD+Zachari%C3%A1%C5%A1e+z+Hradce,+Tel%C4%8D)
-  - Commons: [Commons: Náměstí Zachariáše z Hradce](https://commons.wikimedia.org/wiki/Category:N%C3%A1m%C4%9Bst%C3%AD_Zachari%C3%A1%C5%A1e_z_Hradce) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Náměstí Zachariáše z Hradce](https://commons.wikimedia.org/wiki/Category:N%C3%A1m%C4%9Bst%C3%AD_Zachari%C3%A1%C5%A1e_z_Hradce) (category, 441 files; 1 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: Renaissance sgraffito gables Telč Náměstí Zachariáše z Hradce](https://www.google.com/search?tbm=isch&q=Renaissance+sgraffito+gables+Tel%C4%8D+N%C3%A1m%C4%9Bst%C3%AD+Zachari%C3%A1%C5%A1e+z+Hradce)
 - **House No. 522, Horní náměstí, Slavonice (South Bohemia)**. Dated 1547, with a full-width upper-floor oriel on corbels and figural sgraffito ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)), in a town that was German-speaking in the 1930s ([Wikipedia (de): Slavonice](https://de.wikipedia.org/wiki/Slavonice)); no page opened confirms an arcade.
   - Maps: [Google Maps: Horní náměstí 522, Slavonice](https://www.google.com/maps/search/?api=1&query=Horn%C3%AD+n%C3%A1m%C4%9Bst%C3%AD+522,+Slavonice)
-  - Commons: [Commons: Slavonice](https://commons.wikimedia.org/wiki/Category:Slavonice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Slavonice](https://commons.wikimedia.org/wiki/Category:Slavonice) (category, 5 files; none dated before 1946) · [Commons: History of Slavonice](https://commons.wikimedia.org/wiki/Category:History_of_Slavonice) (subcategory, 1 file, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Renaissance sgraffito house Slavonice Horní náměstí](https://www.google.com/search?tbm=isch&q=Renaissance+sgraffito+house+Slavonice+Horn%C3%AD+n%C3%A1m%C4%9Bst%C3%AD)
 - **Knížecí dům (Prince's House), Prachatice (South Bohemia)**. Its wall in a short blind alley by the town hall carries biblical, battle, hunting and allegorical scenes with German captions that run round the corner, while its newer front on the square is nearly plain ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)).
   - Maps: [Google Maps: Knížecí dům, Prachatice](https://www.google.com/maps/search/?api=1&query=Kn%C3%AD%C5%BEec%C3%AD+d%C5%AFm,+Prachatice)
-  - Commons: [Commons: Knížecí dům (Prachatice)](https://commons.wikimedia.org/wiki/Category:Kn%C3%AD%C5%BEec%C3%AD_d%C5%AFm_%28Prachatice%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Knížecí dům (Prachatice)](https://commons.wikimedia.org/wiki/Category:Kn%C3%AD%C5%BEec%C3%AD_d%C5%AFm_%28Prachatice%29) (category, 41 files; 2 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: [Google Images: sgraffito Knížecí dům Prachatice](https://www.google.com/search?tbm=isch&q=sgraffito+Kn%C3%AD%C5%BEec%C3%AD+d%C5%AFm+Prachatice)
 - **Dům U Minuty (House At the Minute), Staroměstské náměstí, Prague (Bohemia)**. A late Gothic house remodelled in the Renaissance, with biblical and mythological scenes of about 1600 on both fronts to the square, uncovered in the 1920s and so visible in the 1940s ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/magazin-architektura-nejkrasnejsi-domy-s-renesancnimi-sgrafity-jsou-jako-pokryte-komiksy-228380)).
   - Maps: [Google Maps: Dům U Minuty, Staroměstské náměstí, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+Minuty,+Starom%C4%9Bstsk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD,+Praha)
-  - Commons: [Commons: Dům U Minuty](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Minuty) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dům U Minuty](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Minuty) (category, 84 files; 1 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: sgraffito Dům U Minuty Prague](https://www.google.com/search?tbm=isch&q=sgraffito+D%C5%AFm+U+Minuty+Prague)
 
 #### 12. Nano Banana 3 prompt
@@ -1260,19 +1260,19 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
 
 - **St Nicholas Church (sv. Mikuláš), Malostranské náměstí, Prague (Bohemia)**. The dome and belfry that dominate Malá Strana, built 1703–1756 ([Wikipedia](https://en.wikipedia.org/wiki/St._Nicholas_Church_(Malá_Strana))); no war damage is documented.
   - Maps: [Google Maps: Kostel svatého Mikuláše, Malostranské náměstí, Praha](https://www.google.com/maps/search/?api=1&query=Kostel+svat%C3%A9ho+Mikul%C3%A1%C5%A1e,+Malostransk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD,+Praha)
-  - Commons: [Commons: Church of Saint Nicholas in Malá Strana](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Nicholas_in_Mal%C3%A1_Strana) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Church of Saint Nicholas in Malá Strana](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Nicholas_in_Mal%C3%A1_Strana) (category, 130 files; 8 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque St Nicholas Malá Strana dome](https://www.google.com/search?tbm=isch&q=Prague+Baroque+St+Nicholas+Mal%C3%A1+Strana+dome)
 - **Dům U Zlatého jelena, Tomášská 26/4, Prague (Bohemia)**. A Malá Strana burgher house with a mansard, paired portals and a figure sign, rebuilt from 1723; a listed monument since 1958 and standing, its ground floor altered mainly in 1951 ([Dientzenhofer houses](https://www.dientzenhofers.cz/en/domy/estates/detail/29-praha-dum-u-zlateho-jelena)).
   - Maps: [Google Maps: Tomášská 26/4, Praha](https://www.google.com/maps/search/?api=1&query=Tom%C3%A1%C5%A1sk%C3%A1+26%2F4,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Tomášská 4".
+  - Commons: [Commons: Dům U Zlatého jelena (Tomášská)](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Zlat%C3%A9ho_jelena_%28Tom%C3%A1%C5%A1sk%C3%A1%29) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque house U Zlatého jelena Tomášská](https://www.google.com/search?tbm=isch&q=Prague+Baroque+house+U+Zlat%C3%A9ho+jelena+Tom%C3%A1%C5%A1sk%C3%A1)
 - **Nerudova, Malá Strana, Prague (Bohemia)**. A street of burgher houses and palaces with signs such as U Červeného lva ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)).
   - Maps: [Google Maps: Nerudova, Praha](https://www.google.com/maps/search/?api=1&query=Nerudova,+Praha)
-  - Commons: [Commons: Nerudova (Prague)](https://commons.wikimedia.org/wiki/Category:Nerudova_%28Prague%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Nerudova (Prague)](https://commons.wikimedia.org/wiki/Category:Nerudova_%28Prague%29) (category, 268 files; 1 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque house signs Nerudova](https://www.google.com/search?tbm=isch&q=Prague+Baroque+house+signs+Nerudova)
 - **U Tří pštrosů, by the Malá Strana bridge tower, Prague (Bohemia)**. A house named for its painted sign of three ostriches ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)).
   - Maps: [Google Maps: Dům U Tří pštrosů, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+T%C5%99%C3%AD+p%C5%A1tros%C5%AF,+Praha)
-  - Commons: [Commons: U tří pštrosů](https://commons.wikimedia.org/wiki/Category:U_t%C5%99%C3%AD_p%C5%A1tros%C5%AF) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: U tří pštrosů](https://commons.wikimedia.org/wiki/Category:U_t%C5%99%C3%AD_p%C5%A1tros%C5%AF) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Baroque house sign U Tří pštrosů](https://www.google.com/search?tbm=isch&q=Prague+Baroque+house+sign+U+T%C5%99%C3%AD+p%C5%A1tros%C5%AF)
 
 #### 12. Nano Banana 3 prompt
@@ -1374,19 +1374,19 @@ South Bohemian folk Baroque. Czech *selské baroko* ("peasant Baroque"), also *l
 
 - **Farmstead No. 3, Holašovice (South Bohemia)**. The type case: a double-gabled front with a big and a small gate, the granary gable dated 1857 and the farmhouse gable 1863 ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the village was restored after 1990, so some fabric is renewed ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)).
   - Maps: [Google Maps: Holašovice 3, Holašovice](https://www.google.com/maps/search/?api=1&query=Hola%C5%A1ovice+3,+Hola%C5%A1ovice)
-  - Commons: [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category, 80 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Holašovice farmstead gable](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Hola%C5%A1ovice+farmstead+gable)
 - **Plástovice (South Bohemia)**. A village of stone, richly decorated and painted gables on once-wooden, thatched farms, a heritage reserve since 1995 ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
   - Maps: [Google Maps: Plástovice, České Budějovice District](https://www.google.com/maps/search/?api=1&query=Pl%C3%A1stovice,+%C4%8Cesk%C3%A9+Bud%C4%9Bjovice+District)
-  - Commons: [Commons: Plástovice](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice) (category found by title search; pick photographs from before 1945) · [Commons: Plástovice čp. 14](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice_%C4%8Dp._14) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Plástovice](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice) (category, 10 files; none dated before 1946) · [Commons: Plástovice čp. 14](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice_%C4%8Dp._14) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Plástovice gables](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Pl%C3%A1stovice+gables)
 - **Dolní Nakvasovice (Prachatice District)**. Bursa's most mature gables, with paintings, sayings and stucco reliefs ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)).
   - Maps: [Google Maps: Dolní Nakvasovice, Prachatice District](https://www.google.com/maps/search/?api=1&query=Doln%C3%AD+Nakvasovice,+Prachatice+District)
-  - Commons: [Commons: Dolní Nakvasovice](https://commons.wikimedia.org/wiki/Category:Doln%C3%AD_Nakvasovice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dolní Nakvasovice](https://commons.wikimedia.org/wiki/Category:Doln%C3%AD_Nakvasovice) (category, 27 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Bursa gable Dolní Nakvasovice](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Bursa+gable+Doln%C3%AD+Nakvasovice)
 - **Předslavice (Strakonice District)**. Bursa's decorated farm gate, today the entrance to the museum of rural life ([NPÚ](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)).
   - Maps: [Google Maps: Předslavice, Strakonice District](https://www.google.com/maps/search/?api=1&query=P%C5%99edslavice,+Strakonice+District)
-  - Commons: [Commons: Předslavice](https://commons.wikimedia.org/wiki/Category:P%C5%99edslavice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Předslavice](https://commons.wikimedia.org/wiki/Category:P%C5%99edslavice) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Bursa gate Předslavice](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Bursa+gate+P%C5%99edslavice)
 
 #### 12. Nano Banana 3 prompt
@@ -1487,19 +1487,19 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 - **Obecní dům (Municipal House), náměstí Republiky 5, Prague (Bohemia)**. Polívka and Balšánek's civic house with the mosaic arch, the dome and Šaloun's groups ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); standing, renovated in 1994–97 ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))).
   - Maps: [Google Maps: Obecní dům, náměstí Republiky 5, Praha](https://www.google.com/maps/search/?api=1&query=Obecn%C3%AD+d%C5%AFm,+n%C3%A1m%C4%9Bst%C3%AD+Republiky+5,+Praha)
-  - Commons: [Commons: Municipal House (Prague)](https://commons.wikimedia.org/wiki/Category:Municipal_House_%28Prague%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Municipal House (Prague)](https://commons.wikimedia.org/wiki/Category:Municipal_House_%28Prague%29) (category, 197 files; 9 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Obecní dům](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Obecn%C3%AD+d%C5%AFm)
 - **Fantova budova, Praha hlavní nádraží, Prague (Bohemia)**. Josef Fanta's station building of 1901–09, its dome crowned with statues of Czech cities, the steel shed behind ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)); standing, renovated from December 2006 ([Wikipedia (de): Praha hlavní nádraží](https://de.wikipedia.org/wiki/Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD)).
   - Maps: [Google Maps: Fantova budova, Praha hlavní nádraží, Praha](https://www.google.com/maps/search/?api=1&query=Fantova+budova,+Praha+hlavn%C3%AD+n%C3%A1dra%C5%BE%C3%AD,+Praha)
-  - Commons: [Commons: Fantova budova (Praha hlavní nádraží)](https://commons.wikimedia.org/wiki/Category:Fantova_budova_%28Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Fantova budova (Praha hlavní nádraží)](https://commons.wikimedia.org/wiki/Category:Fantova_budova_%28Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD%29) (category, 282 files; 19 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Fanta building main station](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Fanta+building+main+station)
 - **Dům U Nováků, Vodičkova, Prague (Bohemia)**. Polívka's department store of 1901–04, with its granite base, Preisler's mosaic and broken-pediment corner gables ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)); the house number is not confirmed by a page opened.
   - Maps: [Google Maps: Dům U Nováků, Vodičkova, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+Nov%C3%A1k%C5%AF,+Vodi%C4%8Dkova,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Dům U Nováků".
+  - Commons: [Commons: Dům U Nováků](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Nov%C3%A1k%C5%AF) (category, 44 files; 1 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau U Nováků Vodičkova mosaic](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+U+Nov%C3%A1k%C5%AF+Vodi%C4%8Dkova+mosaic)
 - **Hotel Paříž, U Obecního domu 1, Prague (Bohemia)**. Vejrych and Pfeiffer's hotel, opened in 1904, "a neo-Gothic building" with Art Nouveau details, listed in 1984 ([Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)); [prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
   - Maps: [Google Maps: Hotel Paříž, U Obecního domu 1, Praha](https://www.google.com/maps/search/?api=1&query=Hotel+Pa%C5%99%C3%AD%C5%BE,+U+Obecn%C3%ADho+domu+1,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Paříž".
+  - Commons: [Commons: Hotel Paříž (Prague)](https://commons.wikimedia.org/wiki/Category:Hotel_Pa%C5%99%C3%AD%C5%BE_%28Prague%29) (category, 38 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Hotel Paříž](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Hotel+Pa%C5%99%C3%AD%C5%BE)
 
 #### 12. Nano Banana 3 prompt
@@ -1604,19 +1604,19 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
 
 - **Dům U Černé Matky Boží (House of the Black Madonna), Celetná 569/34, Prague (Bohemia)**. Gočár's department store of 1911–12 on an Old Town corner, with faceted bays and the Baroque Madonna ([Wikipedia](https://en.wikipedia.org/wiki/House_of_the_Black_Madonna); archiweb gives the address as [Ovocný trh 19](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)); standing, its original state reconstructed in 1993–94.
   - Maps: [Google Maps: Dům U Černé Matky Boží, Celetná 34, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+%C4%8Cern%C3%A9+Matky+Bo%C5%BE%C3%AD,+Celetn%C3%A1+34,+Praha)
-  - Commons: [Commons: House of the Black Madonna](https://commons.wikimedia.org/wiki/Category:House_of_the_Black_Madonna) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: House of the Black Madonna](https://commons.wikimedia.org/wiki/Category:House_of_the_Black_Madonna) (category, 55 files; 3 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism House of the Black Madonna Prague](https://www.google.com/search?tbm=isch&q=Czech+Cubism+House+of+the+Black+Madonna+Prague)
 - **Hodek house, Neklanova 98/30, Prague (Bohemia)**. A rental house of 1913–14 on the Vyšehrad slope, with diagonal surfaces, lozenges, a corner loggia and a corner pillar ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek); [pragitecture](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)).
   - Maps: [Google Maps: Neklanova 98/30, Praha](https://www.google.com/maps/search/?api=1&query=Neklanova+98%2F30,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Neklanova 30".
+  - Commons: [Commons: Cubist house Vyšehrad č. p. 98](https://commons.wikimedia.org/wiki/Category:Cubist_house_Vy%C5%A1ehrad_%C4%8D._p._98) (category, 33 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Hodek house Neklanova Vyšehrad](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Hodek+house+Neklanova+Vy%C5%A1ehrad)
 - **Kovařovic villa, Libušina 49/3, Prague (Bohemia)**. Chochol's villa of 1912–13, in white lime plaster, with its polygonal projection and Cubist fence ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); standing, its garden restored in 1995 ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
   - Maps: [Google Maps: Kovařovicova vila, Libušina 3, Praha](https://www.google.com/maps/search/?api=1&query=Kova%C5%99ovicova+vila,+Libu%C5%A1ina+3,+Praha)
-  - Commons: [Commons: Kovařovicova vila](https://commons.wikimedia.org/wiki/Category:Kova%C5%99ovicova_vila) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Kovařovicova vila](https://commons.wikimedia.org/wiki/Category:Kova%C5%99ovicova_vila) (category, 41 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Kovařovic villa Vyšehrad](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Kova%C5%99ovic+villa+Vy%C5%A1ehrad)
 - **Diamant, corner of Spálená and Lazarská, Prague (Bohemia)**. A rental house of 1912–13 with two corner oriels and a Cubist aedicule on the street ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
   - Maps: [Google Maps: Dům Diamant, Spálená, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+Diamant,+Sp%C3%A1len%C3%A1,+Praha)
-  - Commons: [Commons: Diamant House (Prague)](https://commons.wikimedia.org/wiki/Category:Diamant_House_%28Prague%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Diamant House (Prague)](https://commons.wikimedia.org/wiki/Category:Diamant_House_%28Prague%29) (category, 39 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Diamant house Spálená Prague](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Diamant+house+Sp%C3%A1len%C3%A1+Prague)
 
 #### 12. Nano Banana 3 prompt
@@ -1715,19 +1715,19 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 - **Legiobanka (Bank of the Czechoslovak Legions), Na Poříčí 1046/24, Prague (Bohemia)**. Gočár's bank of 1921–23, five bays of arcs and cylinders in red and white stone with Štursa's figures and Gutfreund's frieze ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions); [archiweb](https://www.archiweb.cz/en/b/legiobanka)); standing, reconstructed in 1992–94 and now part of the Archa Palace ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
   - Maps: [Google Maps: Legiobanka, Na Poříčí 24, Praha](https://www.google.com/maps/search/?api=1&query=Legiobanka,+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+24,+Praha)
-  - Commons: [Commons: Bank of the Czechoslovak Legions, Prague](https://commons.wikimedia.org/wiki/Category:Bank_of_the_Czechoslovak_Legions,_Prague) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bank of the Czechoslovak Legions, Prague](https://commons.wikimedia.org/wiki/Category:Bank_of_the_Czechoslovak_Legions,_Prague) (category, 75 files; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Legiobanka Na Poříčí Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Legiobanka+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+Prague)
 - **Palác Adria (Adria Palace), Jungmannova 31 at Národní třída, Prague (Bohemia)**. Zasche and Janák's insurance palace of 1922–25, with battlemented towers and Štursa's metal group ([archiweb](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta); [Novinky](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); standing, adapted for a theatre in 1958–59.
   - Maps: [Google Maps: Palác Adria, Jungmannova 31, Praha](https://www.google.com/maps/search/?api=1&query=Pal%C3%A1c+Adria,+Jungmannova+31,+Praha)
-  - Commons: [Commons: Palác Adria](https://commons.wikimedia.org/wiki/Category:Pal%C3%A1c_Adria) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Adria Palace (Prague)](https://commons.wikimedia.org/wiki/Category:Adria_Palace_%28Prague%29) (category, 64 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Adria Palace Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Adria+Palace+Prague)
 - **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
   - Maps: [Google Maps: Radiopalác, Vinohradská 40, Praha](https://www.google.com/maps/search/?api=1&query=Radiopal%C3%A1c,+Vinohradsk%C3%A1+40,+Praha)
-  - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category, 15 files; 2 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Radiopalác Vinohradská Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Radiopal%C3%A1c+Vinohradsk%C3%A1+Prague)
 - **Crematorium, Pardubice (Bohemia)**. Janák's crematorium of 1921–23, the first in the Czech lands, a "Slavic cottage" with a gable and a round window over a 24-step stair ([Wikipedia](https://en.wikipedia.org/wiki/Pardubice_Crematorium); [Novinky](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)); standing, a national cultural monument since 2010.
   - Maps: [Google Maps: Krematorium Pardubice, Pardubice](https://www.google.com/maps/search/?api=1&query=Krematorium+Pardubice,+Pardubice)
-  - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category, 25 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism crematorium Pardubice](https://www.google.com/search?tbm=isch&q=Rondocubism+crematorium+Pardubice)
 
 #### 12. Nano Banana 3 prompt
@@ -1851,19 +1851,19 @@ Spiš (Levoča, Kežmarok, Spišská Sobota, Podolínec, Spišská Belá) and Š
 
 - **Old Town Hall, Námestie Majstra Pavla, Levoča (Spiš)**. Gothic, given two tiers of arcades in 1615 and its belfry in 1656–61, rebuilt in 1893–95 ([Wikipedia: Old Town Hall, Levoča](https://en.wikipedia.org/wiki/Old_Town_Hall,_Levo%C4%8Da)); standing, on a square whose houses keep "a good degree of authenticity" ([ICOMOS 2009](https://whc.unesco.org/archive/advisory_body_evaluation/620bis.pdf)).
   - Maps: [Google Maps: Old Town Hall, Námestie Majstra Pavla, Levoča](https://www.google.com/maps/search/?api=1&query=Old+Town+Hall,+N%C3%A1mestie+Majstra+Pavla,+Levo%C4%8Da)
-  - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category, 108 files; 2 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Spiš Renaissance attic town Levoča town hall](https://www.google.com/search?tbm=isch&q=Spi%C5%A1+Renaissance+attic+town+Levo%C4%8Da+town+hall)
 - **Thurzo House, Námestie Majstra Pavla 7, Levoča (Spiš)**. Two 15th-century houses joined into one, with sgraffito of 1904 showing the Thurzó arms above the windows and the Csáky arms below; the page does not describe its attic ([hunektar.sk](https://hunektar.sk/en/records/locsei-thurzo-haz)).
   - Maps: [Google Maps: Námestie Majstra Pavla 7, Levoča](https://www.google.com/maps/search/?api=1&query=N%C3%A1mestie+Majstra+Pavla+7,+Levo%C4%8Da)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Thurzo House Levoča".
+  - Commons: [Commons: Thurzo House (Levoča)](https://commons.wikimedia.org/wiki/Category:Thurzo_House_%28Levo%C4%8Da%29) (category, 36 files; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Thurzov dom Levoča sgrafito](https://www.google.com/search?tbm=isch&q=Thurzov+dom+Levo%C4%8Da+sgrafito)
 - **Radničné námestie, Bardejov (Šariš)**. 46 narrow-fronted houses round the town hall of 1505–09, with "an extremely high level of authenticity", the roofs rebuilt after 19th-century fires being the doubtful part ([ICOMOS 2000](https://whc.unesco.org/archive/advisory_body_evaluation/973.pdf)).
   - Maps: [Google Maps: Radničné námestie, Bardejov](https://www.google.com/maps/search/?api=1&query=Radni%C4%8Dn%C3%A9+n%C3%A1mestie,+Bardejov)
-  - Commons: [Commons: Radničné námestie (Bardejov)](https://commons.wikimedia.org/wiki/Category:Radni%C4%8Dn%C3%A9_n%C3%A1mestie_%28Bardejov%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radničné námestie (Bardejov)](https://commons.wikimedia.org/wiki/Category:Radni%C4%8Dn%C3%A9_n%C3%A1mestie_%28Bardejov%29) (category, 324 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Bardejov Radničné námestie Renaissance houses](https://www.google.com/search?tbm=isch&q=Bardejov+Radni%C4%8Dn%C3%A9+n%C3%A1mestie+Renaissance+houses)
 - **Sobotské námestie, Spišská Sobota (Spiš)**. The small-town version: a funnel-shaped square of mostly 16th- and 17th-century houses with the belfry of 1598 ([PSK](https://psk.sk/files/KRAJ/publikacie/tatry-4-seasons/produktova-pubikacia_architektura.pdf); [Wikipedia (de): Spišská Sobota](https://de.wikipedia.org/wiki/Spi%C5%A1sk%C3%A1_Sobota)).
   - Maps: [Google Maps: Sobotské námestie, Spišská Sobota](https://www.google.com/maps/search/?api=1&query=Sobotsk%C3%A9+n%C3%A1mestie,+Spi%C5%A1sk%C3%A1+Sobota)
-  - Commons: [Commons: Spišská Sobota](https://commons.wikimedia.org/wiki/Category:Spi%C5%A1sk%C3%A1_Sobota) (category found by title search; pick photographs from before 1945) · [Commons: Bell tower (Spišská Sobota)](https://commons.wikimedia.org/wiki/Category:Bell_tower_%28Spi%C5%A1sk%C3%A1_Sobota%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Spišská Sobota](https://commons.wikimedia.org/wiki/Category:Spi%C5%A1sk%C3%A1_Sobota) (category, 16 files; none dated before 1946) · [Commons: Bell tower (Spišská Sobota)](https://commons.wikimedia.org/wiki/Category:Bell_tower_%28Spi%C5%A1sk%C3%A1_Sobota%29) (category, 22 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Spišská Sobota Renaissance belfry square](https://www.google.com/search?tbm=isch&q=Spi%C5%A1sk%C3%A1+Sobota+Renaissance+belfry+square)
 
 #### 12. Nano Banana 3 prompt
@@ -1965,19 +1965,19 @@ The burgher houses are anonymous. Dionýz Stanetti designed both Holy Trinity co
 
 - **Trojičné námestie, Banská Štiavnica (central Slovakia)**. The planned 16th-century sloping square with its Holy Trinity column of 1759–64 ([Nomination 1993](https://whc.unesco.org/archive/advisory_body_evaluation/618.pdf); [infoglobe](https://www.infoglobe.cz/en/traveller-guide/sk-marian-columns-stone-witnesses-of-victory-over-epidemics-iv)); pre-1940 fabric, restored after 1970.
   - Maps: [Google Maps: Trojičné námestie, Banská Štiavnica](https://www.google.com/maps/search/?api=1&query=Troji%C4%8Dn%C3%A9+n%C3%A1mestie,+Bansk%C3%A1+%C5%A0tiavnica)
-  - Commons: [Commons: Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Bansk%C3%A1_%C5%A0tiavnica) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Bansk%C3%A1_%C5%A0tiavnica) (category, 21 files; none dated before 1946) · [Commons: History of Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:History_of_Bansk%C3%A1_%C5%A0tiavnica) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Banská Štiavnica Trojičné námestie mining town](https://www.google.com/search?tbm=isch&q=Bansk%C3%A1+%C5%A0tiavnica+Troji%C4%8Dn%C3%A9+n%C3%A1mestie+mining+town)
 - **Old Castle (Starý zámok), Banská Štiavnica (central Slovakia)**. A Renaissance castle built against the Turks, renovated from 1932 ([Nomination 1993](https://whc.unesco.org/archive/advisory_body_evaluation/618.pdf)); standing.
   - Maps: [Google Maps: Starý zámok, Banská Štiavnica](https://www.google.com/maps/search/?api=1&query=Star%C3%BD+z%C3%A1mok,+Bansk%C3%A1+%C5%A0tiavnica)
-  - Commons: [Commons: Starý zámok, Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Star%C3%BD_z%C3%A1mok,_Bansk%C3%A1_%C5%A0tiavnica) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Old Castle (Banská Štiavnica)](https://commons.wikimedia.org/wiki/Category:Old_Castle_%28Bansk%C3%A1_%C5%A0tiavnica%29) (category, 43 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Starý zámok Banská Štiavnica](https://www.google.com/search?tbm=isch&q=Star%C3%BD+z%C3%A1mok+Bansk%C3%A1+%C5%A0tiavnica)
 - **Kalvária on Ostrý vrch, Banská Štiavnica (central Slovakia)**. Three churches and 22 chapels of 1744–51 on a volcanic hill; damaged in 1945 and largely restored since, in 1953 onwards, 1978–81 and 2008–18 ([Wikipedia: Kalvária](https://en.wikipedia.org/wiki/Kalv%C3%A1ria_Bansk%C3%A1_%C5%A0tiavnica)), so today's chapels are mostly restoration work.
   - Maps: [Google Maps: Kalvária, Banská Štiavnica](https://www.google.com/maps/search/?api=1&query=Kalv%C3%A1ria,+Bansk%C3%A1+%C5%A0tiavnica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kalvária Banská Štiavnica".
+  - Commons: [Commons: Calvary hill in Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Calvary_hill_in_Bansk%C3%A1_%C5%A0tiavnica) (category, 89 files; 7 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Kalvária Banská Štiavnica Baroque Calvary](https://www.google.com/search?tbm=isch&q=Kalv%C3%A1ria+Bansk%C3%A1+%C5%A0tiavnica+Baroque+Calvary)
 - **Štefánikovo námestie, Kremnica (central Slovakia)**. The square with its Holy Trinity column of 1765–72 ([infoglobe](https://www.infoglobe.cz/en/traveller-guide/sk-marian-columns-stone-witnesses-of-victory-over-epidemics-iv)) under the castle and St Catherine's ([Wikipedia: Kremnica](https://en.wikipedia.org/wiki/Kremnica)); the square's name is from the town's tourist site ([visitkremnica.com](https://www.visitkremnica.com/en/burghers-houses-on-stefaniks-square/)). No war damage is recorded.
   - Maps: [Google Maps: Štefánikovo námestie, Kremnica](https://www.google.com/maps/search/?api=1&query=%C5%A0tef%C3%A1nikovo+n%C3%A1mestie,+Kremnica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Štefánikovo námestie Kremnica".
+  - Commons: [Commons: Štefánik square in Kremnica](https://commons.wikimedia.org/wiki/Category:%C5%A0tef%C3%A1nik_square_in_Kremnica) (category, 68 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kremnica Štefánikovo námestie burgher houses](https://www.google.com/search?tbm=isch&q=Kremnica+%C5%A0tef%C3%A1nikovo+n%C3%A1mestie+burgher+houses)
 
 #### 12. Nano Banana 3 prompt
@@ -2072,19 +2072,19 @@ Vlkolínec's houses are the work of anonymous village carpenters. At Čičmany t
 
 - **Farm no. 9012, Vlkolínec (central Slovakia)**. Built in 1860 at the southern end of the village and listed as monument no. 2840/1-2: hewn logs coated cream-yellow over a red plinth, with its barn attached ([vlkolinec.sk: 9012](https://www.vlkolinec.sk/en/?p=5493)); 19th-century fabric.
   - Maps: [Google Maps: Vlkolínec 9012, Vlkolínec](https://www.google.com/maps/search/?api=1&query=Vlkol%C3%ADnec+9012,+Vlkol%C3%ADnec)
-  - Commons: [Commons: Vlkolínec](https://commons.wikimedia.org/wiki/Category:Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vlkolínec](https://commons.wikimedia.org/wiki/Category:Vlkol%C3%ADnec) (category, 206 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: [Google Images: Vlkolínec log house Slovakia](https://www.google.com/search?tbm=isch&q=Vlkol%C3%ADnec+log+house+Slovakia)
 - **House no. 9007 and the belfry, Vlkolínec (central Slovakia)**. A yellow log house with a shingled saddle roof and clipped gable ends beside the wooden belfry of 1770 ([vlkolinec.sk: 9007](https://www.vlkolinec.sk/en/?p=5521); [ICOMOS 1993](https://whc.unesco.org/archive/advisory_body_evaluation/622.pdf)); its memorial plaque to villagers killed in the 1944 Uprising is later: leave it out.
   - Maps: [Google Maps: Vlkolínec 9007, Vlkolínec](https://www.google.com/maps/search/?api=1&query=Vlkol%C3%ADnec+9007,+Vlkol%C3%ADnec)
-  - Commons: [Commons: Bell tower, Vlkolínec](https://commons.wikimedia.org/wiki/Category:Bell_tower,_Vlkol%C3%ADnec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Bell tower, Vlkolínec](https://commons.wikimedia.org/wiki/Category:Bell_tower,_Vlkol%C3%ADnec) (category, 9 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Vlkolínec belfry log houses](https://www.google.com/search?tbm=isch&q=Vlkol%C3%ADnec+belfry+log+houses)
 - **Hlavná ulica and Mierisova ulica, Čičmany (central Slovakia)**. The village of the 1921–27 rebuilding; houses no. 42, 44 and 216 keep pre-1921 upper chambers and nos. 48 and 126 were two-storey, but which survived the burning of 6 April 1945 is not stated ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)).
   - Maps: [Google Maps: Hlavná ulica, Čičmany](https://www.google.com/maps/search/?api=1&query=Hlavn%C3%A1+ulica,+%C4%8Ci%C4%8Dmany)
-  - Commons: [Commons: Čičmany](https://commons.wikimedia.org/wiki/Category:%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945) · [Commons: Views of Čičmany](https://commons.wikimedia.org/wiki/Category:Views_of_%C4%8Ci%C4%8Dmany) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Čičmany](https://commons.wikimedia.org/wiki/Category:%C4%8Ci%C4%8Dmany) (category, 62 files; none dated before 1946) · [Commons: Views of Čičmany](https://commons.wikimedia.org/wiki/Category:Views_of_%C4%8Ci%C4%8Dmany) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Čičmany painted log houses](https://www.google.com/search?tbm=isch&q=%C4%8Ci%C4%8Dmany+painted+log+houses)
 - **Raden's house (Radenov dom), Čičmany (central Slovakia)**. Built in 1934 ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)); its fate in 1945 is not stated.
   - Maps: [Google Maps: Radenov dom, Čičmany](https://www.google.com/maps/search/?api=1&query=Radenov+dom,+%C4%8Ci%C4%8Dmany)
-  - Commons: [Commons: Radenov dom v Čičmanoch](https://commons.wikimedia.org/wiki/Category:Radenov_dom_v_%C4%8Ci%C4%8Dmanoch) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Radenov dom v Čičmanoch](https://commons.wikimedia.org/wiki/Category:Radenov_dom_v_%C4%8Ci%C4%8Dmanoch) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Radenov dom Čičmany](https://www.google.com/search?tbm=isch&q=Radenov+dom+%C4%8Ci%C4%8Dmany)
 
 #### 12. Nano Banana 3 prompt
@@ -2175,19 +2175,19 @@ No architect is named. Count Karol Andrássy built the Vlachovo works in 1843 an
 
 - **Huta Etelka, Nižnoslanská Baňa 73, Nižná Slaná (Gemer)**. Furnace and four-floor dressing house of 1867–1907, measured in 2022–23; only the furnace building survives, behind a fence, and the non-profit Barbora has aimed since 2014 to restore it to its 1910 state ([Košice Region: Huta Etelka](https://www.kosiceregion.com/en/poi/huta-etelka/); [Region Gemer: Huta Etelka](https://regiongemer.sk/en/explore/huta-etelka-in-nizna-slana)).
   - Maps: [Google Maps: Nižnoslanská Baňa 73, Nižná Slaná](https://www.google.com/maps/search/?api=1&query=Ni%C5%BEnoslansk%C3%A1+Ba%C5%88a+73,+Ni%C5%BEn%C3%A1+Slan%C3%A1)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Huta Etelka".
+  - Commons: [Commons: Etelka huta](https://commons.wikimedia.org/wiki/Category:Etelka_huta) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Huta Etelka Nižná Slaná blast furnace](https://www.google.com/search?tbm=isch&q=Huta+Etelka+Ni%C5%BEn%C3%A1+Slan%C3%A1+blast+furnace)
 - **Huta Karol, Dobšinská Píla, Vlachovo (Gemer)**. The three-storey furnace house of 1870, on the state monument register as no. Vs 2484 and managed by the Slovak Technical Museum; awaiting reconstruction and closed ([Region Gemer: Huta Karol](https://www.regiongemer.sk/en/explore/blast-furnace-huta-karol/); [Košice Region: Huta Karol](https://www.kosiceregion.com/en/poi/huta-karol/)).
   - Maps: [Google Maps: Huta Karol, Dobšinská Píla, Vlachovo](https://www.google.com/maps/search/?api=1&query=Huta+Karol,+Dob%C5%A1insk%C3%A1+P%C3%ADla,+Vlachovo)
-  - Commons: [Commons: Vlachovo](https://commons.wikimedia.org/wiki/Category:Vlachovo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vlachovo](https://commons.wikimedia.org/wiki/Category:Vlachovo) (category, 13 files; 1 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: [Google Images: Huta Karol Vlachovo vysoká pec](https://www.google.com/search?tbm=isch&q=Huta+Karol+Vlachovo+vysok%C3%A1+pec)
 - **Blast furnace at Červeňany, Sirk (Gemer)**. A quarry-stone furnace of 1871–1903 ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)), "a perfect example of advanced metallurgical technology in Gemer in the 19th century" ([Region Gemer: Iron Road](https://www.regiongemer.sk/en/explore/iron-road/)); its form is not described.
   - Maps: [Google Maps: Vysoká pec Červeňany, Sirk](https://www.google.com/maps/search/?api=1&query=Vysok%C3%A1+pec+%C4%8Cerve%C5%88any,+Sirk)
-  - Commons: [Commons: Červeňany](https://commons.wikimedia.org/wiki/Category:%C4%8Cerve%C5%88any) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Červeňany](https://commons.wikimedia.org/wiki/Category:%C4%8Cerve%C5%88any) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: vysoká pec Červeňany Sirk](https://www.google.com/search?tbm=isch&q=vysok%C3%A1+pec+%C4%8Cerve%C5%88any+Sirk)
 - **Likier, Hnúšťa (Gemer)**. A coke-furnace works of the late 19th century, closed in the early 1920s, whose surviving buildings a chemical factory reused ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)).
   - Maps: [Google Maps: Likier, Hnúšťa](https://www.google.com/maps/search/?api=1&query=Likier,+Hn%C3%BA%C5%A1%C5%A5a)
-  - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category, 2 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Likier Hnúšťa vysoké pece](https://www.google.com/search?tbm=isch&q=Likier+Hn%C3%BA%C5%A1%C5%A5a+vysok%C3%A9+pece)
 
 #### 12. Nano Banana 3 prompt
@@ -2320,19 +2320,19 @@ Budapest gallery-courtyard apartment house: Hungarian *bérház* (rental apartme
 
 - **Kazinczy utca 14 (Szimpla Kert), Budapest (District VII, Hungary)**. A gallery house named in the BME study; a ruin bar since about 2000–2002, so today's courtyard is dressed; build date and war damage not found ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)).
   - Maps: [Google Maps: Kazinczy utca 14, Budapest](https://www.google.com/maps/search/?api=1&query=Kazinczy+utca+14,+Budapest)
-  - Commons: [Commons: Szimpla Kert](https://commons.wikimedia.org/wiki/Category:Szimpla_Kert) · [Commons: Kazinczy utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Kazinczy_utca_%28Budapest_7%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Szimpla Kert](https://commons.wikimedia.org/wiki/Category:Szimpla_Kert) (category, 35 files; none dated before 1946) · [Commons: Kazinczy utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Kazinczy_utca_%28Budapest_7%29) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Kazinczy utca 14](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Kazinczy+utca+14)
 - **Akácfa utca 51 ("Fogas ház"), Budapest (District VII, Hungary)**. A gallery house in the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)); build date and war damage not documented.
   - Maps: [Google Maps: Akácfa utca 51, Budapest](https://www.google.com/maps/search/?api=1&query=Ak%C3%A1cfa+utca+51,+Budapest)
-  - Commons: [Commons: Akácfa utca, Budapest](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_utca,_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Akácfa utca, Budapest](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_utca,_Budapest) (category, 18 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Akácfa utca 51](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Ak%C3%A1cfa+utca+51)
 - **Dob utca 29 and Klauzál utca 7, Budapest (District VII, Hungary)**. Two more gallery houses from the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)); build dates and war damage not documented.
   - Maps: [Google Maps: Dob utca 29, Budapest](https://www.google.com/maps/search/?api=1&query=Dob+utca+29,+Budapest)
-  - Commons: [Commons: Dob utca, Budapest](https://commons.wikimedia.org/wiki/Category:Dob_utca,_Budapest) · [Commons: Klauzál utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_utca_%28Budapest_7%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dob utca, Budapest](https://commons.wikimedia.org/wiki/Category:Dob_utca,_Budapest) (category, 25 files; 1 dated before 1946, the latest 1900) · [Commons: Klauzál utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_utca_%28Budapest_7%29) (category, 13 files; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: gangos ház Budapest Dob utca 29](https://www.google.com/search?tbm=isch&q=gangos+h%C3%A1z+Budapest+Dob+utca+29)
 - **Szentkirályi utca 6, Budapest (Hungary)**. A three-storey house of 1897 with two courtyards and two staircases, whose rear flats were split and given bathrooms in 1934; whether it has galleries is not stated ([City Archives: housing](https://habitation.archivportal.hu/en/node/1257)).
   - Maps: [Google Maps: Szentkirályi utca 6, Budapest](https://www.google.com/maps/search/?api=1&query=Szentkir%C3%A1lyi+utca+6,+Budapest)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Szentkirályi utca 6 Budapest".
+  - Commons: none found: no Commons category for this place turned up in a search for "Szentkirályi utca 6 Budapest" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bérház Budapest Szentkirályi utca 6](https://www.google.com/search?tbm=isch&q=b%C3%A9rh%C3%A1z+Budapest+Szentkir%C3%A1lyi+utca+6)
 
 #### 12. Nano Banana 3 prompt
@@ -2441,19 +2441,19 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 
 - **József Attila utca 39, Mezőberény (Békés county, Hungary)**. In 2000 "the town's only remaining reed-roofed" old-type peasant house ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked.
   - Maps: [Google Maps: József Attila utca 39, Mezőberény](https://www.google.com/maps/search/?api=1&query=J%C3%B3zsef+Attila+utca+39,+Mez%C5%91ber%C3%A9ny)
-  - Commons: [Commons: Vernacular architecture of Hungary by county](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary_by_county) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vernacular architecture of Hungary by county](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary_by_county) (category of 17 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: alföldi ház nádtető Mezőberény](https://www.google.com/search?tbm=isch&q=alf%C3%B6ldi+h%C3%A1z+n%C3%A1dtet%C5%91+Mez%C5%91ber%C3%A9ny)
 - **Deák Ferenc utca 79, Mezőberény (Békés county, Hungary)**. A folk-classicist house dated 1868, the plastered-gable market-town variant ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked.
   - Maps: [Google Maps: Deák Ferenc utca 79, Mezőberény](https://www.google.com/maps/search/?api=1&query=De%C3%A1k+Ferenc+utca+79,+Mez%C5%91ber%C3%A9ny)
-  - Commons: [Commons: Vernacular architecture of Hungary](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Vernacular architecture of Hungary](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary) (category, 22 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: népi klasszicista ház Mezőberény](https://www.google.com/search?tbm=isch&q=n%C3%A9pi+klasszicista+h%C3%A1z+Mez%C5%91ber%C3%A9ny)
 - **Farmstead VI-10, Skanzen open-air museum, Szentendre (Hungary)**. A Nagykunság-type *tanya*, an adobe house of 1906 and stable under reed, reconstructed in the museum from László Vargha's survey of the late 1930s ([Skanzen guide 2007](https://library.hungaricana.hu/en/view/ORSZ_SKAN_Sk_2007_Kiallitasvezeto_angol/?pg=81)): a museum reconstruction, not a farm in place.
   - Maps: [Google Maps: Skanzen open-air museum, Szentendre](https://www.google.com/maps/search/?api=1&query=Skanzen+open-air+museum,+Szentendre)
-  - Commons: [Commons: Open air museums in Hungary](https://commons.wikimedia.org/wiki/Category:Open_air_museums_in_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Open air museums in Hungary](https://commons.wikimedia.org/wiki/Category:Open_air_museums_in_Hungary) (category, 9 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: alföldi tanya Skanzen Szentendre](https://www.google.com/search?tbm=isch&q=alf%C3%B6ldi+tanya+Skanzen+Szentendre)
 - **House with a columned porch, Tiszabábolna (Hungary)**. The ethnographic lexicon's photograph of an *oszloptornácos lakóház* ([Magyar Néprajzi Lexikon](https://mek.oszk.hu/02100/02115/html/3-911.html)); no address is given.
   - Maps: [Google Maps: Tiszabábolna, Hungary](https://www.google.com/maps/search/?api=1&query=Tiszab%C3%A1bolna,+Hungary)
-  - Commons: [Commons: Tiszabábolna](https://commons.wikimedia.org/wiki/Category:Tiszab%C3%A1bolna) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Tiszabábolna](https://commons.wikimedia.org/wiki/Category:Tiszab%C3%A1bolna) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: oszloptornácos ház Tiszabábolna](https://www.google.com/search?tbm=isch&q=oszloptorn%C3%A1cos+h%C3%A1z+Tiszab%C3%A1bolna)
 
 #### 12. Nano Banana 3 prompt
@@ -2561,19 +2561,19 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 
 - **Museum of Applied Arts (Iparművészeti Múzeum), Üllői út 33–37, Budapest (District IX, Hungary)**. The type piece: built 1891–1896 and opened on 20 November 1897 ([IMM: building record](https://collections.imm.hu/szecesszios-epiteszet/iparmuveszeti-muzeum-budapest-ulloi-ut-33-37-/115)); damaged in the war and restored by 1949, closed since 2017 ([welovebudapest: the Museum's history](https://welovebudapest.com/cikk/2026/07/26/iparmuveszeti-muzeum-tortenete-lechner-odon/)).
   - Maps: [Google Maps: Iparművészeti Múzeum, Üllői út 33-37, Budapest](https://www.google.com/maps/search/?api=1&query=Iparm%C5%B1v%C3%A9szeti+M%C3%BAzeum,+%C3%9Cll%C5%91i+%C3%BAt+33-37,+Budapest)
-  - Commons: [Commons: Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Budapest_Museum_of_Applied_Arts) · [Commons: Exterior of the Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Budapest_Museum_of_Applied_Arts) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Budapest_Museum_of_Applied_Arts) (category, 97 files; 4 dated before 1946, the latest 1915) · [Commons: Exterior of the Budapest Museum of Applied Arts](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Budapest_Museum_of_Applied_Arts) (category, 70 files; 5 dated before 1946, the latest 1945) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Zsolnay roof Iparművészeti Múzeum Budapest](https://www.google.com/search?tbm=isch&q=Lechner+Zsolnay+roof+Iparm%C5%B1v%C3%A9szeti+M%C3%BAzeum+Budapest)
 - **Former Postal Savings Bank, Hold utca 4, Budapest (District V, Hungary)**. The style on an ordinary street block, opened in 1901 and now the Hungarian State Treasury ([Wikipedia: Postal Savings Bank](https://en.wikipedia.org/wiki/Hungarian_Postal_Savings_Bank)), built in 12 months after a tender of 1899 with 61 entries ([welovebudapest: Postal Savings Bank](https://welovebudapest.com/en/article/2021/03/25/sights-culture-hidden-budapest-the-secret-history-of-the-royal-postal-savings-bank)).
   - Maps: [Google Maps: Hold utca 4, Budapest](https://www.google.com/maps/search/?api=1&query=Hold+utca+4,+Budapest)
-  - Commons: [Commons: Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Postal_Savings_Bank_Budapest) · [Commons: Roof of the Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Roof_of_the_Postal_Savings_Bank_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Postal_Savings_Bank_Budapest) (category, 69 files; 2 dated before 1946, the latest 1939) · [Commons: Roof of the Postal Savings Bank Budapest](https://commons.wikimedia.org/wiki/Category:Roof_of_the_Postal_Savings_Bank_Budapest) (category, 17 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Postatakarékpénztár roof Budapest](https://www.google.com/search?tbm=isch&q=Lechner+Postatakar%C3%A9kp%C3%A9nzt%C3%A1r+roof+Budapest)
 - **Geological Institute, Stefánia út, Budapest (District XIV, Hungary)**. Built 1896–1899 ([Wikipedia: Lechner](https://en.wikipedia.org/wiki/%C3%96d%C3%B6n_Lechner)), untouched in the Second World War and renovated in 1967–68 ([Nemes 1993](https://www.mek.oszk.hu/18200/18215/18215.pdf)): the best-preserved pre-1940 fabric of the group.
   - Maps: [Google Maps: Földtani Intézet, Stefánia út, Budapest](https://www.google.com/maps/search/?api=1&query=F%C3%B6ldtani+Int%C3%A9zet,+Stef%C3%A1nia+%C3%BAt,+Budapest)
-  - Commons: [Commons: Geological Institute of Hungary](https://commons.wikimedia.org/wiki/Category:Geological_Institute_of_Hungary) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Geological Institute of Hungary](https://commons.wikimedia.org/wiki/Category:Geological_Institute_of_Hungary) (category, 173 files; 5 dated before 1946, the latest 1943) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Földtani Intézet Budapest](https://www.google.com/search?tbm=isch&q=Lechner+F%C3%B6ldtani+Int%C3%A9zet+Budapest)
 - **Blue Church (Church of St Elizabeth), Bratislava (Slovakia)**. Lechner's late work across today's border, dated 1907–1913 or 1905 (field 2) ([Wikipedia: Lechner](https://en.wikipedia.org/wiki/%C3%96d%C3%B6n_Lechner); [Wikipedia: Architecture of Slovakia](https://en.wikipedia.org/wiki/Architecture_of_Slovakia)); its look was not researched in either round, so check it before drawing.
   - Maps: [Google Maps: Blue Church, Bratislava](https://www.google.com/maps/search/?api=1&query=Blue+Church,+Bratislava)
-  - Commons: [Commons: Blue Church (Bratislava)](https://commons.wikimedia.org/wiki/Category:Blue_Church_%28Bratislava%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Blue Church (Bratislava)](https://commons.wikimedia.org/wiki/Category:Blue_Church_%28Bratislava%29) (category, 226 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Blue Church Bratislava](https://www.google.com/search?tbm=isch&q=Lechner+Blue+Church+Bratislava)
 
 #### 12. Nano Banana 3 prompt
@@ -2596,7 +2596,7 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 - [Kecskemét: The City Hall](https://kecskemet.hu/en/a-varoshaza) and [economx 2023: Kecskemét City Hall renovated](https://www.economx.hu/belfold/2023/06/09/ez-a-haz-a-karpat-medence-legszebb-szecesszios-ikonja-atadtak-a-felujitott-varoshazat-kecskemeten-772423/): dates, roof, ceramics, renovation figures, carillon.
 - [Ars Decorativa 30: Hajtó 2016, p. 118](https://library.hungaricana.hu/en/view/ArsDecorativa_30_2016/?pg=118) and [p. 120](https://library.hungaricana.hu/en/view/ArsDecorativa_30_2016/?pg=120): Zsolnay firm, finial colours.
 - [Wikipedia: Architecture of Slovakia](https://en.wikipedia.org/wiki/Architecture_of_Slovakia): Blue Church and Gamča dates.
-- [Wikimedia Commons: Buildings by Ödön Lechner](https://commons.wikimedia.org/wiki/Category:Buildings_by_%C3%96d%C3%B6n_Lechner): a further category to browse (title only).
+- [Wikimedia Commons: Buildings by Ödön Lechner](https://commons.wikimedia.org/wiki/Category:Buildings_by_%C3%96d%C3%B6n_Lechner): a further category to browse (8 files and 21 subcategories, read through the Commons API on 20 December 2026).
 
 #### 14. Confidence
 
@@ -2679,19 +2679,19 @@ The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrume
 
 - **Bird House (Madárház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. The type piece for the tower and the timber, by Kós with Zrumeczky, 1909–1910; renovated with alterations in the 1980s, in 1999 and in 2010–2011 ([Kós archive: Bird House](https://kos.bparchiv.hu/en/node/16)).
   - Maps: [Google Maps: Madárház, Budapest Zoo, Állatkerti körút, Budapest](https://www.google.com/maps/search/?api=1&query=Mad%C3%A1rh%C3%A1z,+Budapest+Zoo,+%C3%81llatkerti+k%C3%B6r%C3%BAt,+Budapest)
-  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category, 135 files; 1 dated before 1946, the latest 1914) · [Commons: Historical images of the Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Budapest_Zoo) (subcategory, 79 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Kós Károly Madárház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+Mad%C3%A1rh%C3%A1z+Budapest+Zoo)
 - **Bison House (Bölényház), Budapest Zoo, Állatkerti körút, Budapest (Hungary)**. Stone, logs and shingles, 1909–1910; burnt in January 1945, demolished, and rebuilt in 2010 from the original designs ([Kós archive: Bison House](https://kos.bparchiv.hu/en/topics/bison-and-buffalo-house-budapest-municipal-zoological-and-botanical-gardens); [welovebudapest: the Zoo in the war](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/)): today's building is a copy.
   - Maps: [Google Maps: Bölényház, Budapest Zoo, Budapest](https://www.google.com/maps/search/?api=1&query=B%C3%B6l%C3%A9nyh%C3%A1z,+Budapest+Zoo,+Budapest)
-  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Budapest_Zoo) (category, 135 files; 1 dated before 1946, the latest 1914) · [Commons: Historical images of the Budapest Zoo](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Budapest_Zoo) (subcategory, 79 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Kós Károly Bölényház Budapest Zoo](https://www.google.com/search?tbm=isch&q=K%C3%B3s+K%C3%A1roly+B%C3%B6l%C3%A9nyh%C3%A1z+Budapest+Zoo)
 - **Kós Károly tér (Fő tér until 1946), Wekerletelep, Kispest (Budapest, Hungary)**. Kós's square houses of 1912–1914 with the bridge, the gate arch over Hungária Road and the two gates; attics converted in the 1990s ([Kós archive: Wekerle square](https://kos.bparchiv.hu/en/topics/wekerle-workers-and-officials-housing-estate-central-square-master-plan-two-apartments-and); [welovebudapest: Kós Károly tér](https://welovebudapest.com/cikk/2023/02/22/latnivalok-es-kultura-wekerle-telep-kos-karoly-ter-tortenete/)).
   - Maps: [Google Maps: Kós Károly tér, Budapest](https://www.google.com/maps/search/?api=1&query=K%C3%B3s+K%C3%A1roly+t%C3%A9r,+Budapest)
-  - Commons: [Commons: Kós Károly tér (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r_%28Budapest%29) · [Commons: Kós Károly tér, 7 (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r,_7_%28Budapest%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Kós Károly tér (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r_%28Budapest%29) (category, 3 files; none dated before 1946) · [Commons: Kós Károly tér, 7 (Budapest)](https://commons.wikimedia.org/wiki/Category:K%C3%B3s_K%C3%A1roly_t%C3%A9r,_7_%28Budapest%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Wekerletelep Kós Károly tér kapu](https://www.google.com/search?tbm=isch&q=Wekerletelep+K%C3%B3s+K%C3%A1roly+t%C3%A9r+kapu)
 - **Wekerle streets between Nagykőrösi út, Határ út, Ady Endre út and Bercsényi utca, Kispest (Budapest, Hungary)**. The one- and two-storey houses of 1908–1925 ([Wikipedia: Wekerletelep](https://en.wikipedia.org/wiki/Wekerletelep)).
   - Maps: [Google Maps: Wekerletelep, Budapest](https://www.google.com/maps/search/?api=1&query=Wekerletelep,+Budapest)
-  - Commons: [Commons: Wekerletelep](https://commons.wikimedia.org/wiki/Category:Wekerletelep) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Wekerletelep](https://commons.wikimedia.org/wiki/Category:Wekerletelep) (category, 42 files; 1 dated before 1946, the latest 1928) (pick photographs from before 1945)
   - Images: [Google Images: Wekerletelep houses Kispest](https://www.google.com/search?tbm=isch&q=Wekerletelep+houses+Kispest)
 
 #### 12. Nano Banana 3 prompt
@@ -2709,7 +2709,7 @@ The Transylvanian-inspired National Romanticism of Károly Kós and Dezső Zrume
 - [welovebudapest 2024: the Zoo in the Second World War](https://welovebudapest.com/cikk/2024/04/17/budapest-fovarosi-allatkert-masodik-vilaghaboru-bombazas-allatok-sorsa-ostrom/): damage of September 1944 and January 1945.
 - [Our Budapest series: Ferkai 2005, Housing Estates](https://library.hungaricana.hu/en/view/VaroshazaKiado_0008/?pg=22): bungalow groups, plots, 48 designs, plan history, later disfigurement.
 - [Our Budapest series: Faurest 2010, Ten Spaces](https://library.hungaricana.hu/en/view/VaroshazaKiado_0006/?pg=65): wooden ornament, trees, shop signs, population.
-- [Wikimedia Commons: Károly Kós](https://commons.wikimedia.org/wiki/Category:K%C3%A1roly_K%C3%B3s): a further category to browse (title only).
+- [Wikimedia Commons: Károly Kós](https://commons.wikimedia.org/wiki/Category:K%C3%A1roly_K%C3%B3s): a further category to browse (12 files and 4 subcategories, read through the Commons API on 20 December 2026).
 
 #### 14. Confidence
 
@@ -2791,19 +2791,19 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 
 - **Dóm tér, Szeged (Hungary)**. The closed square with its statue arcade and ranges, inaugurated on 23–26 October 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you)); its state in 1944–45 is not documented.
   - Maps: [Google Maps: Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category, 22 files; 2 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Dóm tér 1930s](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+1930s)
 - **Votive Church (Fogadalmi templom), Dóm tér, Szeged (Hungary)**. Foerk's twin-towered brick church, 1913–1930 ([Ybl Journal 2019](https://ybljournal.uni-obuda.hu/index.php/JBE/article/download/65/60/212); [Wikipedia: Votive Church](https://en.wikipedia.org/wiki/Votive_Church,_Szeged)).
   - Maps: [Google Maps: Fogadalmi templom, Szeged](https://www.google.com/maps/search/?api=1&query=Fogadalmi+templom,+Szeged)
-  - Commons: [Commons: Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Szeged_cathedral) · [Commons: Views of Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Views_of_Szeged_cathedral) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Szeged_cathedral) (category, 116 files; 3 dated before 1946, the latest 1942) · [Commons: Views of Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Views_of_Szeged_cathedral) (category, 18 files; 1 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Fogadalmi templom brick](https://www.google.com/search?tbm=isch&q=Szeged+Fogadalmi+templom+brick)
 - **University ranges, east and south sides of Dóm tér, Szeged (Hungary)**. Rerrich's clinker-faced Romanesque ranges, built 1926–1929 and handed over in October 1930 ([Kiss 2014](https://journals.lib.pte.hu/index.php/paaa/article/download/3848/3570/7439)).
   - Maps: [Google Maps: University buildings, Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=University+buildings,+D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: [Commons: University building in Dóm Square, Szeged](https://commons.wikimedia.org/wiki/Category:University_building_in_D%C3%B3m_Square,_Szeged) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: University building in Dóm Square, Szeged](https://commons.wikimedia.org/wiki/Category:University_building_in_D%C3%B3m_Square,_Szeged) (category, 52 files; 1 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Dóm tér university Rerrich](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+university+Rerrich)
 - **Diocesan buildings, west side of Dóm tér, Szeged (Hungary)**. The bishop's palace, seminary and Saint Imre College, completed in 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you); [szegedtourism: Dóm tér](https://szegedtourism.hu/?p=313647)).
   - Maps: [Google Maps: Püspöki palota, Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=P%C3%BCsp%C3%B6ki+palota,+D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bishop's Palace Szeged".
+  - Commons: none found: no Commons category for this place turned up in a search for "Bishop's Palace Szeged" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Szeged Dóm tér bishop's palace](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+bishop%27s+palace)
 
 #### 12. Nano Banana 3 prompt
@@ -2821,7 +2821,7 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 - [Wikipedia: Dóm Square](https://en.wikipedia.org/wiki/D%C3%B3m_Square): size, Dömötör Tower, paving, 1929–1932 dates.
 - [Hungaricana: Fodor 2010, the war in Csongrád](https://library.hungaricana.hu/en/view/MEGY_CSON_EK_SHST_13/?pg=264): searched for war damage; nothing on Szeged.
 - [Építés – Építészettudomány: Lovra 2025](https://real.mtak.hu/229748/1/096-article-p299.pdf): Miskolc pointer.
-- [Wikimedia Commons: Dömötör tower](https://commons.wikimedia.org/wiki/Category:D%C3%B6m%C3%B6t%C3%B6r_tower): a further category to browse (title only).
+- [Wikimedia Commons: Dömötör tower](https://commons.wikimedia.org/wiki/Category:D%C3%B6m%C3%B6t%C3%B6r_tower): a further category to browse (35 files, read through the Commons API on 20 December 2026).
 
 #### 14. Confidence
 
@@ -2907,19 +2907,19 @@ Budapest iron-and-steel hall behind a historicist masonry front, in two variants
 
 - **Central Market Hall (Központi Vásárcsarnok), Fővám tér 1–3, Budapest (District IX, Hungary)**. The type's anchor, closed in 1991 and restored by 1994 ([piaconline: history](https://piaconline.hu/nagycsarnok/a-nagycsarnok-tortenete); [Bácsi, budapest100](https://budapest100.hu/wp-content/uploads/2017/01/F%C5%91v%C3%A1m-t%C3%A9ri-V%C3%A1s%C3%A1rcsarnok-B%C3%A1csi-Kinga.pdf)), or in 1991–97 ([Wikipedia: Great Market Hall](https://en.wikipedia.org/wiki/Great_Market_Hall_(Budapest))); a photograph of 1903 is held as inventory KF_8_911 at the Hungarian Museum of Trade and Catering ([museum-digital record](https://bu.hu.museum-digital.org/pdf/object/21872.pdf?lang=en)).
   - Maps: [Google Maps: Központi Vásárcsarnok, Fővám tér 1-3, Budapest](https://www.google.com/maps/search/?api=1&query=K%C3%B6zponti+V%C3%A1s%C3%A1rcsarnok,+F%C5%91v%C3%A1m+t%C3%A9r+1-3,+Budapest)
-  - Commons: [Commons: Grand Market Hall, Budapest (main facade)](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest_%28main_facade%29) · [Commons: Historical images of Fővám tér](https://commons.wikimedia.org/wiki/Category:Historical_images_of_F%C5%91v%C3%A1m_t%C3%A9r) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Grand Market Hall, Budapest (main facade)](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest_%28main_facade%29) (category, 67 files; 2 dated before 1946, the latest 1899) · [Commons: Historical images of Fővám tér](https://commons.wikimedia.org/wiki/Category:Historical_images_of_F%C5%91v%C3%A1m_t%C3%A9r) (category, 4 files; 2 dated before 1946, the latest 1940) · [Commons: Historical images of Fővám tér by György Klösz](https://commons.wikimedia.org/wiki/Category:Historical_images_of_F%C5%91v%C3%A1m_t%C3%A9r_by_Gy%C3%B6rgy_Kl%C3%B6sz) (subcategory, 8 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Központi Vásárcsarnok Budapest Zsolnay roof](https://www.google.com/search?tbm=isch&q=K%C3%B6zponti+V%C3%A1s%C3%A1rcsarnok+Budapest+Zsolnay+roof)
 - **Nyugati station (Budapest-Nyugati pályaudvar), Nyugati tér, Budapest (Hungary)**. The glass-fronted terminus; part of its iron dates from the 1975–1979 rebuild (field 9) ([welovebudapest: Nyugati (English)](https://welovebudapest.com/en/article/2017/1/2/the-shining-history-of-budapest-s-nyugati-railway-station)).
   - Maps: [Google Maps: Budapest-Nyugati pályaudvar, Budapest](https://www.google.com/maps/search/?api=1&query=Budapest-Nyugati+p%C3%A1lyaudvar,+Budapest)
-  - Commons: [Commons: Historical images of Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar) · [Commons: Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Nyugati_p%C3%A1lyaudvar) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Historical images of Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar) (category, 44 files; 17 dated before 1946, the latest 1941) · [Commons: Historical images of Budapest-Nyugati pályaudvar by György Klösz](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar_by_Gy%C3%B6rgy_Kl%C3%B6sz) (subcategory, 9 files, old views by its title) · [Commons: Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Nyugati_p%C3%A1lyaudvar) (category, 447 files; 1 dated before 1946, the latest 1897) · [Commons: Historical images of Budapest-Nyugati pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Nyugati_p%C3%A1lyaudvar) (subcategory, 44 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Nyugati pályaudvar Budapest 1930s](https://www.google.com/search?tbm=isch&q=Nyugati+p%C3%A1lyaudvar+Budapest+1930s)
 - **Keleti station (Budapest-Keleti pályaudvar), Budapest (Hungary)**. The statue-fronted terminus, listed in 1988 and given a new roof and slab by 2004 ([welovebudapest: Keleti](https://welovebudapest.com/2016/10/25/meg-medence-is-allt-elotte-a-keleti-palyaudvar-tortenete/)).
   - Maps: [Google Maps: Budapest-Keleti pályaudvar, Budapest](https://www.google.com/maps/search/?api=1&query=Budapest-Keleti+p%C3%A1lyaudvar,+Budapest)
-  - Commons: [Commons: Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Keleti_p%C3%A1lyaudvar) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Keleti_p%C3%A1lyaudvar) (category, 247 files; 3 dated before 1946, the latest 1937) · [Commons: Historical images of Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Keleti_p%C3%A1lyaudvar) (subcategory, 42 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Keleti pályaudvar Budapest 1930s](https://www.google.com/search?tbm=isch&q=Keleti+p%C3%A1lyaudvar+Budapest+1930s)
 - **Klauzál tér Market Hall, Budapest (Hungary)**. One of the four smaller district halls of 1897 ([Szablyár 2010](https://library.hungaricana.hu/hu/view/VaroshazaKiado_0013/?pg=51)); its materials are not documented online.
   - Maps: [Google Maps: Klauzál Square Market Hall, Budapest](https://www.google.com/maps/search/?api=1&query=Klauz%C3%A1l+Square+Market+Hall,+Budapest)
-  - Commons: [Commons: Klauzál Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_Market_Hall,_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Klauzál Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_Market_Hall,_Budapest) (category, 27 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Klauzál téri vásárcsarnok Budapest](https://www.google.com/search?tbm=isch&q=Klauz%C3%A1l+t%C3%A9ri+v%C3%A1s%C3%A1rcsarnok+Budapest)
 
 #### 12. Nano Banana 3 prompt
@@ -2941,9 +2941,9 @@ Budapest iron-and-steel hall behind a historicist masonry front, in two variants
 - [Wikipedia: Budapest-Keleti railway station](https://en.wikipedia.org/wiki/Budapest-Keleti_railway_station): dates, architects, statues, style.
 - [Hungarian Museum of Trade and Catering via museum-digital: photograph KF_8_911](https://bu.hu.museum-digital.org/pdf/object/21872.pdf?lang=en): address and the 1903 photograph.
 - [visithungary: Budapest roofs of a thousand colours](https://visithungary.com/articles/budapest-roofs-of-a-thousand-colours): no colours for the Market Hall roof.
-- [Wikimedia Commons: Grand Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest): a further category to browse (title only).
-- [Wikimedia Commons: Hold Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Hold_Market_Hall,_Budapest): a further category to browse (title only).
-- [Wikimedia Commons: Rákóczi Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:R%C3%A1k%C3%B3czi_Market_Hall,_Budapest): a further category to browse (title only).
+- [Wikimedia Commons: Grand Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Grand_Market_Hall,_Budapest): a further category to browse (101 files and 3 subcategories, read through the Commons API on 20 December 2026).
+- [Wikimedia Commons: Hold Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Hold_Market_Hall,_Budapest): a further category to browse (51 files, read through the Commons API on 20 December 2026).
+- [Wikimedia Commons: Rákóczi Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:R%C3%A1k%C3%B3czi_Market_Hall,_Budapest): a further category to browse (21 files and 1 subcategory, read through the Commons API on 20 December 2026).
 
 #### 14. Confidence
 
@@ -3034,19 +3034,19 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 
 - **Szeged water tower, Szent István tér, Szeged (Hungary)**. The best-documented of the four and the subject of the prompt in field 12 ([Szeged Waterworks](https://szegedivizmu.hu/en/our-company/the-history-of-water-supply-in-szeged/the-history-of-the-water-tower-in-szent-istvan-square)).
   - Maps: [Google Maps: Víztorony, Szent István tér, Szeged](https://www.google.com/maps/search/?api=1&query=V%C3%ADztorony,+Szent+Istv%C3%A1n+t%C3%A9r,+Szeged)
-  - Commons: [Commons: Water tower in Szeged by Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szeged_by_Szil%C3%A1rd_Zielinski) · [Commons: Szent István tér (Szeged)](https://commons.wikimedia.org/wiki/Category:Szent_Istv%C3%A1n_t%C3%A9r_%28Szeged%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water tower in Szeged by Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szeged_by_Szil%C3%A1rd_Zielinski) (category, 44 files; none dated before 1946) · [Commons: Szent István tér (Szeged)](https://commons.wikimedia.org/wiki/Category:Szent_Istv%C3%A1n_t%C3%A9r_%28Szeged%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: szegedi víztorony Szent István tér Zielinski](https://www.google.com/search?tbm=isch&q=szegedi+v%C3%ADztorony+Szent+Istv%C3%A1n+t%C3%A9r+Zielinski)
 - **Margaret Island water tower (Margitszigeti víztorony), Margitsziget, Budapest (Hungary)**. The tallest of the four; it has since lost its tank walls, so use views from before 1945 for its top ([Szablyár 2007](https://library.hungaricana.hu/en/view/VaroshazaKiado_0004/?pg=71); [Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)).
   - Maps: [Google Maps: Margitszigeti víztorony, Budapest](https://www.google.com/maps/search/?api=1&query=Margitszigeti+v%C3%ADztorony,+Budapest)
-  - Commons: [Commons: Water tower (Margaret Island)](https://commons.wikimedia.org/wiki/Category:Water_tower_%28Margaret_Island%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water tower (Margaret Island)](https://commons.wikimedia.org/wiki/Category:Water_tower_%28Margaret_Island%29) (category, 38 files; 5 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: [Google Images: Margitszigeti víztorony régi fotó](https://www.google.com/search?tbm=isch&q=Margitszigeti+v%C3%ADztorony+r%C3%A9gi+fot%C3%B3)
 - **Eötvös út water tower, Szabadság-hegy, Budapest (Hungary)**. The smallest of the four, the type on splayed legs ([Bertók 2007, p. 99](https://library.hungaricana.hu/en/view/VizugyiKonyvek_019/?pg=99); [Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)).
   - Maps: [Google Maps: víztorony, Eötvös út, Szabadság-hegy, Budapest](https://www.google.com/maps/search/?api=1&query=v%C3%ADztorony,+E%C3%B6tv%C3%B6s+%C3%BAt,+Szabads%C3%A1g-hegy,+Budapest)
-  - Commons: [Commons: Water towers in Budapest](https://commons.wikimedia.org/wiki/Category:Water_towers_in_Budapest) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Water towers in Budapest](https://commons.wikimedia.org/wiki/Category:Water_towers_in_Budapest) (category, 52 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: [Google Images: Eötvös út víztorony Szabadság-hegy](https://www.google.com/search?tbm=isch&q=E%C3%B6tv%C3%B6s+%C3%BAt+v%C3%ADztorony+Szabads%C3%A1g-hegy)
 - **Kőbánya water tower, Kőbánya, Budapest (Hungary)**. The lost first tower of the group, standing through the 1940s (field 8) ([Periodica Polytechnica 2010](https://pp.bme.hu/ci/article/download/509/266/4564)); its exact site is not documented online.
   - Maps: [Google Maps: Kőbánya, Budapest](https://www.google.com/maps/search/?api=1&query=K%C5%91b%C3%A1nya,+Budapest)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kőbánya víztorony".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kőbánya víztorony" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: kőbányai víztorony 1903](https://www.google.com/search?tbm=isch&q=k%C5%91b%C3%A1nyai+v%C3%ADztorony+1903)
 
 #### 12. Nano Banana 3 prompt
@@ -3062,8 +3062,8 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 - [Hungaricana: Bertók 2007, p. 99](https://library.hungaricana.hu/en/view/VizugyiKonyvek_019/?pg=99): Eötvös út's date, height, tank and designer.
 - [Hungaricana: Szablyár 2007, Sky-high, p. 71](https://library.hungaricana.hu/en/view/VaroshazaKiado_0004/?pg=71): Margaret Island's height, section, tank, columns, slab and park.
 - [Hungaricana: Kiss 1993, Industrial Monuments, p. 52](https://library.hungaricana.hu/en/view/VaroshazaKiado_0063/?pg=52): look-out role, Hennebique method, tank height and wall, completion, the relayed tank demolition.
-- [Wikimedia Commons: Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Szil%C3%A1rd_Zielinski): a further category to browse (title only).
-- [Wikimedia Commons: Concrete water towers in Hungary](https://commons.wikimedia.org/wiki/Category:Concrete_water_towers_in_Hungary): a further category to browse (title only).
+- [Wikimedia Commons: Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Szil%C3%A1rd_Zielinski): a further category to browse (9 files and 8 subcategories, read through the Commons API on 20 December 2026).
+- [Wikimedia Commons: Concrete water towers in Hungary](https://commons.wikimedia.org/wiki/Category:Concrete_water_towers_in_Hungary): a further category to browse (13 files and 25 subcategories, read through the Commons API on 20 December 2026).
 
 #### 14. Confidence
 
@@ -3168,19 +3168,19 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
 
 - **The double hayracks (*toplarji*) below Studor v Bohinju, Bohinj (Gorenjska)**. The listed group that defines the type, standing in place below the village ([Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju)); no build dates are given.
   - Maps: [Google Maps: Toplarji, Studor v Bohinju](https://www.google.com/maps/search/?api=1&query=Toplarji,+Studor+v+Bohinju)
-  - Commons: [Commons: Hayracks in Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Studor_v_Bohinju) (category found by title search; pick photographs from before 1945) · [Commons: Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Studor_v_Bohinju) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Hayracks in Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Studor_v_Bohinju) (category, 9 files; none dated before 1946) · [Commons: Studor v Bohinju](https://commons.wikimedia.org/wiki/Category:Studor_v_Bohinju) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: toplar kozolec Studor v Bohinju](https://www.google.com/search?tbm=isch&q=toplar+kozolec+Studor+v+Bohinju)
 - **Oplen House (*Oplenova hiša*), Studor 16, Studor v Bohinju (Gorenjska)**. The farmhouse half: an early 20th-century Bohinj house of wood and stone, a museum since 1991, run by the Gorenjska Museum since 1997 ([culture.si: Oplen House](https://culture.gov.si/en/Oplen_House); [Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju)).
   - Maps: [Google Maps: Oplenova hiša, Studor 16, Studor v Bohinju](https://www.google.com/maps/search/?api=1&query=Oplenova+hi%C5%A1a,+Studor+16,+Studor+v+Bohinju)
-  - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oplenova hiša Studor v Bohinju](https://www.google.com/search?tbm=isch&q=Oplenova+hi%C5%A1a+Studor+v+Bohinju)
 - **Double hayrack at Ravne, Bohinjska Bistrica (Gorenjska)**. The measured, dated rack of fields 6 and 7: two bays with two tails, fully boarded gables and a board roof ([Bohinj book](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
   - Maps: [Google Maps: Ravne, Bohinjska Bistrica](https://www.google.com/maps/search/?api=1&query=Ravne,+Bohinjska+Bistrica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "kozolec Ravne Bohinj".
+  - Commons: none found: no Commons category for this place turned up in a search for "kozolec Ravne Bohinj" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: toplar Ravne Bohinjska Bistrica](https://www.google.com/search?tbm=isch&q=toplar+Ravne+Bohinjska+Bistrica)
 - **Liznjek Homestead (*Liznjekova domačija*), Kranjska Gora (Gorenjska)**. An Upper Sava valley farmhouse with its main beam carved 1781 and a front fresco, thoroughly renovated in 1983, so prefer older views ([Sloveniana: Liznjek Homestead](https://thezaurus.org/indexa2aa.html)); the street address is not given.
   - Maps: [Google Maps: Liznjekova domačija, Kranjska Gora](https://www.google.com/maps/search/?api=1&query=Liznjekova+doma%C4%8Dija,+Kranjska+Gora)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Liznjek Homestead".
+  - Commons: none found: no Commons category for this place turned up in a search for "Liznjek Homestead" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Liznjekova domačija Kranjska Gora](https://www.google.com/search?tbm=isch&q=Liznjekova+doma%C4%8Dija+Kranjska+Gora)
 
 #### 12. Nano Banana 3 prompt
@@ -3198,7 +3198,7 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
 - [Sloveniana: Liznjek Homestead](https://thezaurus.org/indexa2aa.html): the Kranjska Gora house, its dates, stable, fresco and carved balconies.
 - [culture.si: Oplen House](https://culture.gov.si/en/Oplen_House): the Bohinj farmhouse, its materials, rooms and farm buildings.
 - [Wikipedia: Studor v Bohinju](https://en.wikipedia.org/wiki/Studor_v_Bohinju): the listed hayrack group and the Oplen House (Wikipedia).
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Roofed double hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Roofed_double_hayracks_in_Slovenia), [Commons: Kozolec](https://commons.wikimedia.org/wiki/Category:Kozolec), [Commons: Hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Slovenia), [Commons: Historical images of farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Historical_images_of_farmhouses_in_Slovenia), [Commons: Farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Farmhouses_in_Slovenia), [Commons: Land of Hayracks](https://commons.wikimedia.org/wiki/Category:Land_of_Hayracks) (the Šentrupert museum, built in 2010–13, so its racks were assembled there by the Wikipedia: Hayrack page) and [Commons: Simončič Hayrack](https://commons.wikimedia.org/wiki/Category:Simon%C4%8Di%C4%8D_Hayrack) ("the largest in the country" by the same page, which gives no place).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Roofed double hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Roofed_double_hayracks_in_Slovenia) (222 files and 4 subcategories), [Commons: Hayracks](https://commons.wikimedia.org/wiki/Category:Hayracks) (1 file; the old title Kozolec points here), [Commons: Hayracks in Slovenia](https://commons.wikimedia.org/wiki/Category:Hayracks_in_Slovenia) (45 files and 5 subcategories), [Commons: Historical images of farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Historical_images_of_farmhouses_in_Slovenia) (131 files and 1 subcategory), [Commons: Farmhouses in Slovenia](https://commons.wikimedia.org/wiki/Category:Farmhouses_in_Slovenia) (142 files and 9 subcategories), [Commons: Land of Hayracks](https://commons.wikimedia.org/wiki/Category:Land_of_Hayracks) (8 files and 1 subcategory; the Šentrupert museum, built in 2010–13, so its racks were assembled there by the Wikipedia: Hayrack page) and [Commons: Simončič Hayrack](https://commons.wikimedia.org/wiki/Category:Simon%C4%8Di%C4%8D_Hayrack) (3 files; "the largest in the country" by the same page, which gives no place).
 
 #### 14. Confidence
 
@@ -3285,19 +3285,19 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
 
 - **Triple Bridge (*Tromostovje*), Ljubljana**. The defining piece, Plečnik's two footbridges of 1931–32 fanned beside Picco's arch; it stands, renovated in 1992 ([Wikipedia: Triple Bridge](https://en.wikipedia.org/wiki/Triple_Bridge)).
   - Maps: [Google Maps: Tromostovje, Ljubljana](https://www.google.com/maps/search/?api=1&query=Tromostovje,+Ljubljana)
-  - Commons: [Commons: Triple Bridge](https://commons.wikimedia.org/wiki/Category:Triple_Bridge) (category found by title search; pick photographs from before 1945) · [Commons: History of the Triple Bridge](https://commons.wikimedia.org/wiki/Category:History_of_the_Triple_Bridge) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Triple Bridge](https://commons.wikimedia.org/wiki/Category:Triple_Bridge) (category, 51 files; 1 dated before 1946, the latest 1942) · [Commons: History of the Triple Bridge](https://commons.wikimedia.org/wiki/Category:History_of_the_Triple_Bridge) (category of 3 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik Tromostovje Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+Tromostovje+Ljubljana)
 - **National and University Library (NUK), between Turjaška, Gosposka and Vegova ulica, Ljubljana**. The brick-and-stone palazzo of 1936–41, burnt inside in 1944 (field 8); its cellar was strengthened against earthquakes in 2000 ([Wikipedia: National and University Library of Slovenia](https://en.wikipedia.org/wiki/National_and_University_Library_of_Slovenia)).
   - Maps: [Google Maps: Narodna in univerzitetna knjižnica, Turjaška ulica, Ljubljana](https://www.google.com/maps/search/?api=1&query=Narodna+in+univerzitetna+knji%C5%BEnica,+Turja%C5%A1ka+ulica,+Ljubljana)
-  - Commons: [Commons: National and University Library of Slovenia](https://commons.wikimedia.org/wiki/Category:National_and_University_Library_of_Slovenia) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: National and University Library of Slovenia](https://commons.wikimedia.org/wiki/Category:National_and_University_Library_of_Slovenia) (category, 34 files; 16 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik NUK Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+NUK+Ljubljana)
 - **Central Market colonnade on the Ljubljanica beside the Triple Bridge, Ljubljana**. The two-level riverside hall, built from 1940 (field 2), whose fish market has an entrance from the Triple Bridge ([Kongres Magazine](https://kongres-magazine.eu/2017/08/joze-plecnik-market-halls-1939-1942/)); the street name is not given.
   - Maps: [Google Maps: Plečnikova tržnica, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikova+tr%C5%BEnica,+Ljubljana)
-  - Commons: [Commons: Ljubljana Central Market](https://commons.wikimedia.org/wiki/Category:Ljubljana_Central_Market) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Arch. Plečnik's Marketplace](https://commons.wikimedia.org/wiki/Category:Arch._Ple%C4%8Dnik's_Marketplace) (category, 37 files; 2 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik tržnica kolonada Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+tr%C5%BEnica+kolonada+Ljubljana)
 - **Plečnik's Žale (Garden of All Saints), Ljubljana**. The cemetery's propylaeum and chapels, UNESCO component 1643-007 ([Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design)), in place by 1940 or 1942 (field 2); the street address is not given.
   - Maps: [Google Maps: Plečnikove Žale, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikove+%C5%BDale,+Ljubljana)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Žale Plečnik".
+  - Commons: [Commons: Žale](https://commons.wikimedia.org/wiki/Category:%C5%BDale) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik Žale propylaeum Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+%C5%BDale+propylaeum+Ljubljana)
 
 #### 12. Nano Banana 3 prompt
@@ -3321,7 +3321,7 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
 - [City of Ljubljana: Plečnikova Ljubljana (PDF)](https://www.ljubljana.si/assets/Uploads/Plecnikova-Ljubljana.pdf): Slovene names of the works.
 - [Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design): the UNESCO name and component numbers (Wikipedia).
 - [RTV SLO: 270 years of street lighting in Ljubljana, part 1](https://www.rtvslo.si/kultura/dediscina/270-let-osvetljevanja-ljubljanskih-ulic-1-del/573992): gas street lamps from 1861.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Cobblers' Bridge](https://commons.wikimedia.org/wiki/Category:Cobblers'_Bridge), [Commons: Bridges by Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Bridges_by_Jo%C5%BEe_Ple%C4%8Dnik) and [Commons: Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Jo%C5%BEe_Ple%C4%8Dnik).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Cobblers' Bridge](https://commons.wikimedia.org/wiki/Category:Cobblers'_Bridge) (42 files), [Commons: Bridges by Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Bridges_by_Jo%C5%BEe_Ple%C4%8Dnik) (no files of its own, 4 subcategories) and [Commons: Jože Plečnik](https://commons.wikimedia.org/wiki/Category:Jo%C5%BEe_Ple%C4%8Dnik) (16 files and 10 subcategories).
 
 #### 14. Confidence
 
@@ -3428,15 +3428,15 @@ Posavina traditional wooden house (*posavska tradicijska drvena kuća*), with th
 
 - **Krapje, Lonjsko polje (Sisak-Moslavina County)**. The best-kept Posavina village, declared a village of architectural heritage in 1995 ([European Heritage Days: Krapje](https://www.europeanheritagedays.com/Event/EVENT-Krapje-a-village-of-architectural-heritage)) and surveyed for the restoration handbook ([Posavina house handbook](https://min-kulture.gov.hr/posavska-tradicijska-drvena-kuca/6525)); no house is dated in the sources.
   - Maps: [Google Maps: Krapje, Jasenovac](https://www.google.com/maps/search/?api=1&query=Krapje,+Jasenovac)
-  - Commons: [Commons: Krapje, Jasenovac](https://commons.wikimedia.org/wiki/Category:Krapje,_Jasenovac) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Krapje, Jasenovac](https://commons.wikimedia.org/wiki/Category:Krapje,_Jasenovac) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: posavska kuća Krapje](https://www.google.com/search?tbm=isch&q=posavska+ku%C4%87a+Krapje)
 - **Čigoč, Lonjsko polje (Sisak-Moslavina County)**. A second handbook village of plank houses ([Posavina house handbook](https://min-kulture.gov.hr/posavska-tradicijska-drvena-kuca/6525)); no house is dated in the sources.
   - Maps: [Google Maps: Čigoč, Lonjsko polje](https://www.google.com/maps/search/?api=1&query=%C4%8Cigo%C4%8D,+Lonjsko+polje)
-  - Commons: [Commons: Čigoč](https://commons.wikimedia.org/wiki/Category:%C4%8Cigo%C4%8D) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Čigoč](https://commons.wikimedia.org/wiki/Category:%C4%8Cigo%C4%8D) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: posavska kuća Čigoč](https://www.google.com/search?tbm=isch&q=posavska+ku%C4%87a+%C4%8Cigo%C4%8D)
 - **Staro selo museum, Kumrovec (Hrvatsko Zagorje)**. The Zagorje variant: about 30 houses and farm buildings of the late 19th and early 20th centuries, including the Broz family farm ([Staro selo museum: About](https://www.mss.mhz.hr/en/stranica/o-muzeju)), with examples from the 1930s ([Staro selo museum: Zagorje](https://www.mss.mhz.hr/en/clanak/tradicijska-arhitektura-hrvatskog-zagorja)); whether every building stands on its original plot is not stated.
   - Maps: [Google Maps: Staro selo, Kumrovec](https://www.google.com/maps/search/?api=1&query=Staro+selo,+Kumrovec)
-  - Commons: [Commons: Open air museum Staro selo, Kumrovec](https://commons.wikimedia.org/wiki/Category:Open_air_museum_Staro_selo,_Kumrovec) (category found by title search; pick photographs from before 1945) · [Commons: Kumrovec](https://commons.wikimedia.org/wiki/Category:Kumrovec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Open air museum Staro selo, Kumrovec](https://commons.wikimedia.org/wiki/Category:Open_air_museum_Staro_selo,_Kumrovec) (category, 116 files; none dated before 1946) · [Commons: Kumrovec](https://commons.wikimedia.org/wiki/Category:Kumrovec) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: zagorska hiža Kumrovec Staro selo](https://www.google.com/search?tbm=isch&q=zagorska+hi%C5%BEa+Kumrovec+Staro+selo)
 
 #### 12. Nano Banana 3 prompt
@@ -3451,7 +3451,7 @@ Posavina traditional wooden house (*posavska tradicijska drvena kuća*), with th
 - [Staro selo museum: Traditional architecture of Hrvatsko Zagorje](https://www.mss.mhz.hr/en/clanak/tradicijska-arhitektura-hrvatskog-zagorja): the Zagorje *hiža*, its roofs, cellars, joints and farm buildings (Kumrovec museum).
 - [Staro selo museum: About](https://www.mss.mhz.hr/en/stranica/o-muzeju): the museum's buildings and workshops.
 - [European Heritage Days: Krapje](https://www.europeanheritagedays.com/Event/EVENT-Krapje-a-village-of-architectural-heritage): Krapje's heritage status of 1995.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Wooden houses in Croatia](https://commons.wikimedia.org/wiki/Category:Wooden_houses_in_Croatia).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Wooden houses in Croatia](https://commons.wikimedia.org/wiki/Category:Wooden_houses_in_Croatia) (18 files and 1 subcategory).
 
 #### 14. Confidence
 
@@ -3536,15 +3536,15 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
 
 - **Munjara, Ozalj (Kupa, central Croatia)**. The castle-like station of 1908 on the river below the Old Town, still working and "the protected monument of culture" ([croatia2go](https://croatia2go.com/?p=3725)); a photograph, "Power Station, Ozalj" of the Museum of Arts and Crafts, Zagreb (inventory 10287, date not given), is on Europeana under CC BY-SA 4.0 ([Europeana](https://www.europeana.eu/en/item/378/https___repozitorij_muo_hr__pr_i_id_10287)).
   - Maps: [Google Maps: Hidroelektrana Ozalj, Ozalj](https://www.google.com/maps/search/?api=1&query=Hidroelektrana+Ozalj,+Ozalj)
-  - Commons: [Commons: Ozalj Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Ozalj_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (category, 21 files; 2 dated before 1946, the latest 1909) (pick photographs from before 1945)
   - Images: [Google Images: Munjara Ozalj hidroelektrana](https://www.google.com/search?tbm=isch&q=Munjara+Ozalj+hidroelektrana)
 - **Jaruga II and the foundations of Jaruga I, Skradinski buk (Krka National Park, Dalmatia)**. The brick hall, renewed in 1916, 1937, 1970 and 1995 and still working ([Holjevac and Kuzle 2019](https://hrcak.srce.hr/file/346624)), refurbished again in 2003 ([Wikipedia: Jaruga](https://en.wikipedia.org/wiki/Jaruga_Hydroelectric_Power_Plant)); beside it the 1895 plant, whose plan is on a geodetic map of 1904–10, excavated from 2006 and conserved for display ([NP Krka](https://npkrka.hr/en_us/kulturna-bastina/industrijska-bastina/hidroelektrana-krka/)).
   - Maps: [Google Maps: Hidroelektrana Jaruga, Skradinski buk](https://www.google.com/maps/search/?api=1&query=Hidroelektrana+Jaruga,+Skradinski+buk)
-  - Commons: [Commons: Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Jaruga_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945) · [Commons: Old Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Old_Jaruga_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Jaruga_Hydroelectric_Power_Plant) (category, 7 files; 2 dated before 1946, the latest 1903) · [Commons: Old Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Old_Jaruga_Hydroelectric_Power_Plant) (category, 25 files; 9 dated before 1946, the latest 1903) (pick photographs from before 1945)
   - Images: [Google Images: hidroelektrana Jaruga Skradinski buk](https://www.google.com/search?tbm=isch&q=hidroelektrana+Jaruga+Skradinski+buk)
 - **Miljacka, below Knin (Krka, Dalmatia)**. The high-head diversion station of 1903–07 (field 3), whose powerhouse is not described online; it worked on "temporarily occupied territory" in 1991–95 and was renovated by 1997 ([Renewable Energy World](https://www.renewableenergyworld.com/energy-business/energy-finance/hydro-review-miljacka-a-century-old-beauty-still-at-full-power/)).
   - Maps: [Google Maps: Hidroelektrana Miljacka, Knin](https://www.google.com/maps/search/?api=1&query=Hidroelektrana+Miljacka,+Knin)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Miljacka Hydroelectric Power Plant".
+  - Commons: none found: no Commons category for this place turned up in a search for "Miljacka Hydroelectric Power Plant" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: hidroelektrana Miljacka Krka](https://www.google.com/search?tbm=isch&q=hidroelektrana+Miljacka+Krka)
 
 #### 12. Nano Banana 3 prompt
@@ -3567,7 +3567,7 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
 - [HEP: HEP's four centennial ladies](https://hep.hr/hep-s-four-centennial-ladies/3048): the four stations, Jaruga I until 1914.
 - [Miletić-Čakširan and Čakširan 2011 (Hrčak PDF)](https://hrcak.srce.hr/file/173713): Sisak's "Munjara" of 1907.
 - [Narodne novine 115/2010: register extract](https://narodne-novine.nn.hr/clanci/sluzbeni/2010_10_115_3019.html): Zagreb's former city *Munjara*; no entry for Ozalj.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (check that it is Ozalj's, since Sisak and Zagreb had a *Munjara* too) · [Commons: Skradinski buk](https://commons.wikimedia.org/wiki/Category:Skradinski_buk) (the falls beside Jaruga).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (21 files; its parent categories include Ozalj, so it is Ozalj's station; Sisak and Zagreb had a *Munjara* too) · [Commons: Skradinski buk](https://commons.wikimedia.org/wiki/Category:Skradinski_buk) (310 files and 2 subcategories; the falls beside Jaruga).
 
 #### 14. Confidence
 
@@ -3655,15 +3655,15 @@ Fiume (Rijeka) port warehouse of 1881–1913. Croatian *lučko skladište* (port
 
 - **Warehouses 12 and 13, Budapest wharf, Fiume (Rijeka, Croatia)**. The pilastered pair of 1893–98, No. 13 of 1897 and its mouldings repeated on No. 12, "categorised as cultural heritage" ([Rijeka Heritage: Port warehouses](https://rijekaheritage.org/en/kj/luckaskladista1315)); the page's title says "13 and 15", its text and Golob's thesis "12 and 13" ([Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view)). None of the three examples has a Commons category of its own, so the lines below give harbour-wide ones.
   - Maps: [Google Maps: Budimpeštansko pristanište, Rijeka](https://www.google.com/maps/search/?api=1&query=Budimpe%C5%A1tansko+pristani%C5%A1te,+Rijeka)
-  - Commons: [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (category, 29 files; 18 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: [Google Images: lučka skladišta 12 13 Rijeka](https://www.google.com/search?tbm=isch&q=lu%C4%8Dka+skladi%C5%A1ta+12+13+Rijeka)
 - **Warehouse 17, Visin pier (*Visinov gat*, formerly Molo Maria Valeria), Fiume (Rijeka, Croatia)**. Pfaff's concrete warehouse of 1906–09, listed and still in port use ([Rijeka Heritage: Warehouse no. 17](https://rijekaheritage.org/en/kj/luckoskladiste14); [Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view))
   - Maps: [Google Maps: Skladište 17, Visinov gat, Rijeka](https://www.google.com/maps/search/?api=1&query=Skladi%C5%A1te+17,+Visinov+gat,+Rijeka)
-  - Commons: [Commons: Port of Rijeka](https://commons.wikimedia.org/wiki/Category:Port_of_Rijeka) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category, 151 files; 1 dated before 1946, the latest 1903) · [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (subcategory, 29 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: lučko skladište 17 Rijeka](https://www.google.com/search?tbm=isch&q=lu%C4%8Dko+skladi%C5%A1te+17+Rijeka)
 - **Metropolis complex, warehouses 18–22, Prague wharf (*Praško pristanište*), Fiume (Rijeka, Croatia)**. Five Secession warehouses of 1909–13, under conservation protection and neglected ([Rijeka Heritage: Metropolis](https://rijekaheritage.org/en/kj/metropolis); [Novi list](https://www.novilist.hr/?p=386613))
   - Maps: [Google Maps: Metropolis, Praško pristanište, Rijeka](https://www.google.com/maps/search/?api=1&query=Metropolis,+Pra%C5%A1ko+pristani%C5%A1te,+Rijeka)
-  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category, 151 files; 1 dated before 1946, the latest 1903) · [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (subcategory, 29 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: skladišta Metropolis Rijeka](https://www.google.com/search?tbm=isch&q=skladi%C5%A1ta+Metropolis+Rijeka)
 
 #### 12. Nano Banana 3 prompt
@@ -3789,19 +3789,19 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 - **The Three Brothers, Mazā Pils iela 17, 19 and 21, Riga (Latvia)**. The defining group of three gable types (field 4); standing, but No. 17 was restored in 1955–57, so its present surface is post-war ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
   - Maps: [Google Maps: Mazā Pils iela 17, Rīga](https://www.google.com/maps/search/?api=1&query=Maz%C4%81+Pils+iela+17,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Three Brothers Riga".
+  - Commons: [Commons: Three Brothers (Riga)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Riga%29) (category, 95 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga gabled house Three Brothers Mazā Pils iela](https://www.google.com/search?tbm=isch&q=Old+Riga+gabled+house+Three+Brothers+Maz%C4%81+Pils+iela)
 - **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7); its date is uncertain (the survey says "1750", probably a typo), a 1960s floor layer is noted and no war damage is recorded ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
   - Maps: [Google Maps: Peitavas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Peitavas+iela+10,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Peitavas iela Riga".
+  - Commons: none found: no Commons category for this place turned up in a search for "Peitavas iela Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Old Riga warehouse Peitavas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Peitavas+iela)
 - **Houses and warehouses, Vecpilsētas iela 8a, 10, 11, 13/15 and 17 and Alksnāja iela 10, Riga (Latvia)**. State monument No. 6575, of the 16th to 20th centuries, standing ([valoda.ailab.lv: Vecpilsētas iela 10](https://valoda.ailab.lv/kultura/riga/content/vecpil10.htm); [Latvijas Vēstnesis](https://www.vestnesis.lv/ta/id/345528)); one warehouse was converted in 2001 ([ermakvagus.com](https://ermakvagus.com/Europe/Latvia/riga/old_warehouses_riga.html)), so check which fronts are original.
   - Maps: [Google Maps: Vecpilsētas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Vecpils%C4%93tas+iela+10,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Vecpilsētas iela Riga".
+  - Commons: [Commons: Vecpilsētas iela (Riga)](https://commons.wikimedia.org/wiki/Category:Vecpils%C4%93tas_iela_%28Riga%29) (category, 55 files; none dated before 1946) (for the street, not the single houses; pick photographs from before 1945)
   - Images: [Google Images: Old Riga warehouse Vecpilsētas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Vecpils%C4%93tas+iela)
 - **House of the Blackheads, Town Hall Square, Riga (Latvia)**. The merchants' hall of 1334 with its Mannerist front; ruined on 29 June 1941, its remains demolished on 23 May 1948, and today's building a rebuild of 1996–2000 whose only original part is the cellar ([Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga))). Use photographs from before June 1941 for the intact look and from 1941–44 for the propped shell.
   - Maps: [Google Maps: House of the Blackheads, Rīga](https://www.google.com/maps/search/?api=1&query=House+of+the+Blackheads,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "House of the Blackheads Riga".
+  - Commons: [Commons: House of Blackheads (Riga)](https://commons.wikimedia.org/wiki/Category:House_of_Blackheads_%28Riga%29) (category, 264 files; 6 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga House of the Blackheads before 1941](https://www.google.com/search?tbm=isch&q=Old+Riga+House+of+the+Blackheads+before+1941)
 
 #### 12. Nano Banana 3 prompt
@@ -3909,19 +3909,19 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 
 - **Kalnciema iela, Āgenskalns, Riga (Latvia)**. The typical street: its wooden houses form one of Riga's five state-protected urban monuments; standing, but restored from 2006, so its surfaces are renewed ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/); [Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)).
   - Maps: [Google Maps: Kalnciema iela, Rīga](https://www.google.com/maps/search/?api=1&query=Kalnciema+iela,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kalnciema iela Riga".
+  - Commons: [Commons: Kalnciema iela (Riga)](https://commons.wikimedia.org/wiki/Category:Kalnciema_iela_%28Riga%29) (category, 104 files; 1 dated before 1946, the latest 1898) (pick photographs from before 1945)
   - Images: [Google Images: Riga wooden architecture Kalnciema iela](https://www.google.com/search?tbm=isch&q=Riga+wooden+architecture+Kalnciema+iela)
 - **Hartmanis manor, Kalnciema iela 28/30, Riga (Latvia)**. The suburban-manor variant (fields 4 to 6), the oldest part with its mansard roof ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)); its present condition was not checked.
   - Maps: [Google Maps: Kalnciema iela 28, Rīga](https://www.google.com/maps/search/?api=1&query=Kalnciema+iela+28,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hartmanis Manor Riga".
+  - Commons: [Commons: Hartmanis Manor](https://commons.wikimedia.org/wiki/Category:Hartmanis_Manor) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga wooden manor Hartmanis Kalnciema iela](https://www.google.com/search?tbm=isch&q=Riga+wooden+manor+Hartmanis+Kalnciema+iela)
 - **Villa, Pilsoņu iela 8, Majori, Jūrmala (Latvia)**. "A 1908 villa with a symmetrical composition and two towers", listed today among historic villas to stay in ([Visit Jūrmala: stay in historic wooden villas](https://visitjurmala.lv/en/whats-on/season-news/stay-in-historic-wooden-villas-in-jurmala/)). The dated tower villa.
   - Maps: [Google Maps: Pilsoņu iela 8, Jūrmala](https://www.google.com/maps/search/?api=1&query=Pilso%C5%86u+iela+8,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pilsoņu iela Jūrmala".
+  - Commons: [Commons: Pilsoņu iela (Jūrmala)](https://commons.wikimedia.org/wiki/Category:Pilso%C5%86u_iela_%28J%C5%ABrmala%29) (category, 14 files; none dated before 1946) (for the street, not the villa; pick photographs from before 1945)
   - Images: [Google Images: Jūrmala wooden villa Pilsoņu iela](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+wooden+villa+Pilso%C5%86u+iela)
 - **Boarding house, Rēzeknes pulka iela 20 k-1, Bulduri, Jūrmala (Latvia)**. "A 1926 wooden boarding house with towers and an asymmetrical composition", the interwar form of the resort villa (same source).
   - Maps: [Google Maps: Rēzeknes pulka iela 20, Jūrmala](https://www.google.com/maps/search/?api=1&query=R%C4%93zeknes+pulka+iela+20,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bulduri wooden architecture".
+  - Commons: none found: no Commons category for this place turned up in a search for "Bulduri wooden architecture" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Jūrmala wooden boarding house Bulduri](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+wooden+boarding+house+Bulduri)
 
 #### 12. Nano Banana 3 prompt
@@ -4024,19 +4024,19 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 - **Alberta iela 4, Riga (Latvia)**. Eisenstein, 1904: the eclectic front at its most legible (fields 4 to 6); standing, renovated in 2007 ([Riga Art Nouveau Centre: Alberta iela 4](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta04)).
   - Maps: [Google Maps: Alberta iela 4, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+4,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 4 Riga".
+  - Commons: [Commons: Alberta iela 4 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_4_%28Riga%29) (category, 93 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 4](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+4)
 - **Alberta iela 2, Riga (Latvia)**. Eisenstein, 1906: the crowded version of the eclectic front (fields 4 to 6); standing, its façade restored after 2020 ([RNP: Alberta iela 2 façade](https://rnp.lv/en/facade-renovation-and-restoration-works-for-the-apartment-building-at-alberta-iela-2-riga/)).
   - Maps: [Google Maps: Alberta iela 2, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+2,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 2 Riga".
+  - Commons: [Commons: Alberta iela 2 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_2_%28Riga%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 2](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+2)
 - **Alberta iela 1, Riga (Latvia)**. Scheel and Scheffel, 1901: the measured house, five storeys over a semi-basement with 3.40 m ceilings; standing, being redeveloped as flats ([Cityreal: Alberta 1](https://www.cityreal.lv/en/new-projects/projekts/alberta-1/?no_cache=1)).
   - Maps: [Google Maps: Alberta iela 1, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+1,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela Riga".
+  - Commons: [Commons: Alberta iela 1 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_1_%28Riga%29) (category, 14 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Alberta iela 1](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Alberta+iela+1)
 - **Stabu iela 19, Riga (Latvia)**. Alksnis, 1908: a perpendicular front, restored after its 1987 fire without its ethnographic friezes (field 8) ([Riga Art Nouveau Centre: Stabu iela 19](https://jugendstils.riga.lv/eng/JugendstilsRiga/stabu19)), so use photographs from before 1987 for the full front.
   - Maps: [Google Maps: Stabu iela 19, Rīga](https://www.google.com/maps/search/?api=1&query=Stabu+iela+19,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stabu iela 19 Riga".
+  - Commons: none found: no Commons category for this place turned up in a search for "Stabu iela 19 Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Riga perpendicular Art Nouveau Stabu iela 19](https://www.google.com/search?tbm=isch&q=Riga+perpendicular+Art+Nouveau+Stabu+iela+19)
 
 #### 12. Nano Banana 3 prompt
@@ -4143,19 +4143,19 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 - **Alberta iela 11, Riga (Latvia)**. Laube, 1908, an apartment house the Centre calls "one of the masterpieces of National Romanticism", with the materials, colour, portal and sun bays of fields 5 and 6; standing ([Riga Art Nouveau Centre: Alberta iela 11](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta11/)).
   - Maps: [Google Maps: Alberta iela 11, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+11,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 11 Riga".
+  - Commons: [Commons: Alberta iela 11 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_11_%28Riga%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga National Romanticism Alberta iela 11](https://www.google.com/search?tbm=isch&q=Riga+National+Romanticism+Alberta+iela+11)
 - **Brīvības iela 47, at the corner of Lāčplēša iela, Riga (Latvia)**. Laube, 1909, the best silhouette example (field 4); standing, restored in 2001 ([Riga Art Nouveau Centre: Brīvības iela 47](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas047)).
   - Maps: [Google Maps: Brīvības iela 47, Rīga](https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+47,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Brīvības iela 47 Riga".
+  - Commons: [Commons: Brīvības iela, 47 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_47_%28Riga%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga National Romanticism Brīvības iela 47](https://www.google.com/search?tbm=isch&q=Riga+National+Romanticism+Br%C4%ABv%C4%ABbas+iela+47)
 - **Alberta iela 12, Riga (Latvia)**. Pēkšēns with Laube; the Riga Art Nouveau Museum since April 2009, so its interior can be visited ([Wikipedia: Albert Street, Riga](https://en.wikipedia.org/wiki/Albert_Street,_Riga)). The page calls it Art Nouveau, not National Romantic: check the trend before using it.
   - Maps: [Google Maps: Alberta iela 12, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+12,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Riga Art Nouveau Museum".
+  - Commons: [Commons: Alberta iela 12 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_12_%28Riga%29) (category, 40 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Museum Alberta iela 12](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Museum+Alberta+iela+12)
 - **Edinburgas prospekts and Dzintaru prospekts, Majori and Dzintari, Jūrmala (Latvia)**. National Romantic family villas in timber; the page gives no single address ([Visit Jūrmala: Majori route](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/the-majori-route)).
   - Maps: [Google Maps: Edinburgas prospekts, Jūrmala](https://www.google.com/maps/search/?api=1&query=Edinburgas+prospekts,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Edinburgas prospekts Jūrmala".
+  - Commons: [Commons: Edinburgas prospekts](https://commons.wikimedia.org/wiki/Category:Edinburgas_prospekts) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jūrmala National Romantic villa Edinburgas prospekts](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+National+Romantic+villa+Edinburgas+prospekts)
 
 #### 12. Nano Banana 3 prompt
@@ -4282,19 +4282,19 @@ Village carpenters built them; one is named, Koisa, who built a Chochołów cott
 
 - **Chochołów village street, Podhale (Lesser Poland, Poland)**. Almost 50 households registered together as a historic layout, gables to the road; no damage is recorded, so the street stood in 1940 much as listed ([zabytek.pl: Chochołów](https://zabytek.pl/en/obiekty/chocholow-wies)).
   - Maps: [Google Maps: Chochołów, gmina Czarny Dunajec](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w,+gmina+Czarny+Dunajec)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chochołów".
+  - Commons: [Commons: Wooden architecture in Chochołów](https://commons.wikimedia.org/wiki/Category:Wooden_architecture_in_Chocho%C5%82%C3%B3w) (category, 12 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Goral log house Chochołów](https://www.google.com/search?tbm=isch&q=Goral+log+house+Chocho%C5%82%C3%B3w)
 - **Bafia cottage, Chochołów 75 (Lesser Poland, Poland)**. Crossbeam carved 1798, house rebuilt 1889, now the Chochołów Uprising Museum of the Tatra Museum ([zabytek.pl](https://zabytek.pl/en/obiekty/chocholow-wies); [visitmalopolska](https://visitmalopolska.pl/en/obiekt/-/poi/chocholow-zespol-budownictwa-ludowego)).
   - Maps: [Google Maps: Chochołów 75, Chochołów](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w+75,+Chocho%C5%82%C3%B3w)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chochołów Uprising Museum".
+  - Commons: [Commons: Chochołów Uprising Museum in Chochołów](https://commons.wikimedia.org/wiki/Category:Chocho%C5%82%C3%B3w_Uprising_Museum_in_Chocho%C5%82%C3%B3w) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: chałupa góralska Chochołów Bafia](https://www.google.com/search?tbm=isch&q=cha%C5%82upa+g%C3%B3ralska+Chocho%C5%82%C3%B3w+Bafia)
 - **Ždiar, Horný koniec and Bachledova dolina (Spiš, Slovakia)**. Reserve areas of single-storey houses in closed yards facing south ([Ždiar research](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Zdiar/0101-Zdiar-u-hi-vyskum.pdf)); the Múzeum Ždiarsky dom shows the painted skin ([slovakia.travel: Ždiar](https://slovakia.travel/en/zdiar)). Which houses predate 1940 is not documented.
   - Maps: [Google Maps: Múzeum Ždiarsky dom, Ždiar](https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum+%C5%BDdiarsky+dom,+%C5%BDdiar)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Ždiar".
+  - Commons: [Commons: Ždiar](https://commons.wikimedia.org/wiki/Category:%C5%BDdiar) (category, 5 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: ždiarsky dom Ždiar](https://www.google.com/search?tbm=isch&q=%C5%BEdiarsky+dom+%C5%BDdiar)
 - **Osturňa (Spiš, Slovakia)**. 157 structures in monument reserves, the farmsteads strung along about 9 km of brook ([slovakia.travel: Osturňa](https://slovakia.travel/en/osturna)).
   - Maps: [Google Maps: Osturňa](https://www.google.com/maps/search/?api=1&query=Ostur%C5%88a)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Osturňa".
+  - Commons: [Commons: Pamiatková rezervácia ľudovej architektúry (Osturňa)](https://commons.wikimedia.org/wiki/Category:Pamiatkov%C3%A1_rezerv%C3%A1cia_%C4%BEudovej_architekt%C3%BAry_%28Ostur%C5%88a%29) (category, 135 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: goralský dom Osturňa](https://www.google.com/search?tbm=isch&q=goralsk%C3%BD+dom+Ostur%C5%88a)
 
 #### 12. Nano Banana 3 prompt
@@ -4394,19 +4394,19 @@ Dušan Jurkovič designed them; the Skalica hall was Pavel Blaho's idea ([Wikipe
 
 - **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild (field 8).
   - Maps: [Google Maps: Maměnka, Pustevny](https://www.google.com/maps/search/?api=1&query=Mam%C4%9Bnka,+Pustevny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Maměnka Pustevny".
+  - Commons: [Commons: Maměnka](https://commons.wikimedia.org/wiki/Category:Mam%C4%9Bnka) (category, 65 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič folk Secession Maměnka Pustevny](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+folk+Secession+Mam%C4%9Bnka+Pustevny)
 - **Jurkovičův dům, Lázeňské náměstí 109, Luhačovice (Moravia, Czechia)**. The mill Jurkovič rebuilt in 1902, a national cultural monument; an undated "extensive reconstruction" kept its folk-Secession character ([kudyznudy](https://www.kudyznudy.cz/aktivity/lazensky-hotel-jurkovicuv-dum-v-luhacovicich)).
   - Maps: [Google Maps: Lázeňské náměstí 109, Luhačovice](https://www.google.com/maps/search/?api=1&query=L%C3%A1ze%C5%88sk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+109,+Luha%C4%8Dovice)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Jurkovičův dům Luhačovice".
+  - Commons: [Commons: Jurkovičův dům (Luhačovice)](https://commons.wikimedia.org/wiki/Category:Jurkovi%C4%8D%C5%AFv_d%C5%AFm_%28Luha%C4%8Dovice%29) (category, 91 files; 1 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: lidová secese Jurkovičův dům Luhačovice](https://www.google.com/search?tbm=isch&q=lidov%C3%A1+secese+Jurkovi%C4%8D%C5%AFv+d%C5%AFm+Luha%C4%8Dovice)
 - **Spolkový dom, Skalica (Záhorie, Slovakia)**. The 1905 hall, a Secession building inspired by "Slovak and Moravian folk architecture" ([Wikipedia: Skalica Culture House](https://en.wikipedia.org/wiki/Skalica_Culture_House)).
   - Maps: [Google Maps: Spolkový dom, Skalica](https://www.google.com/maps/search/?api=1&query=Spolkov%C3%BD+dom,+Skalica)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Skalica Culture House".
+  - Commons: [Commons: Spolkový dom, Skalica](https://commons.wikimedia.org/wiki/Category:Spolkov%C3%BD_dom,_Skalica) (category, 12 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič Spolkový dom Skalica](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+Spolkov%C3%BD+dom+Skalica)
 - **War cemetery no. 11, Wola Cieklińska (western Galicia, Poland)**. One of the 1915 cemeteries in Lemko-inspired carpentry ([Wikipedia: Dušan Jurkovič](https://en.wikipedia.org/wiki/Du%C5%A1an_Jurkovi%C4%8D)); its wooden parts may be renewals of the late 1980s or later ([Ruszała](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0aa3ba86-cb06-400a-ac71-1cfcdedbe245/c/RuszalaK_ZachodniogalicyjskieCmentarze.pdf)).
   - Maps: [Google Maps: Cmentarz wojenny nr 11, Wola Cieklińska](https://www.google.com/maps/search/?api=1&query=Cmentarz+wojenny+nr+11,+Wola+Ciekli%C5%84ska)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Cmentarz wojenny nr 11 Wola Cieklińska".
+  - Commons: [Commons: World War I Cemetery nr 11 in Wola Cieklińska](https://commons.wikimedia.org/wiki/Category:World_War_I_Cemetery_nr_11_in_Wola_Ciekli%C5%84ska) (category, 42 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič war cemetery Wola Cieklińska](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+war+cemetery+Wola+Ciekli%C5%84ska)
 
 #### 12. Nano Banana 3 prompt
@@ -4504,19 +4504,19 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
 
 - **Baťa factory area and Building No. 21, Zlín (Moravia, Czechia)**. Numbered blocks of the 1927 system and the headquarters of 1937–38, now the regional authority; the eastern part was bombed in 1944 and partly rebuilt after the war ([Modernism in Architecture](https://modernism-in-architecture.org/buildings/batas-plants/)).
   - Maps: [Google Maps: Baťa Building 21, Zlín](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5a+Building+21,+Zl%C3%ADn)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Baťa factory Zlín".
+  - Commons: [Commons: Svit Zlín](https://commons.wikimedia.org/wiki/Category:Svit_Zl%C3%ADn) (category, 7 files; none dated before 1946) · [Commons: Bata Building No. 21](https://commons.wikimedia.org/wiki/Category:Bata_Building_No._21) (category, 106 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Baťa factory Zlín 1930s](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+factory+Zl%C3%ADn+1930s)
 - **Zálešná housing estate, Zlín (Moravia, Czechia)**. Built in 1925–30 ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)), with gabled roofs on its brick houses ([Zlín guide](https://zlin.eu/file/66b0c50a8b152915b730fa13)).
   - Maps: [Google Maps: Zálešná, Zlín](https://www.google.com/maps/search/?api=1&query=Z%C3%A1le%C5%A1n%C3%A1,+Zl%C3%ADn)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Baťa houses Zlín".
+  - Commons: none found: no Commons category for this place turned up in a search for "Baťa houses Zlín" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: baťovské domky Zálešná Zlín](https://www.google.com/search?tbm=isch&q=ba%C5%A5ovsk%C3%A9+domky+Z%C3%A1le%C5%A1n%C3%A1+Zl%C3%ADn)
 - **Baťa works and Námestie práce, Partizánske (Slovakia)**. Factories 40, 41, 60 and 61 and the town of 1938–43, "a well-preserved and highly liveable instance of an original Baťa Company garden city" ([Register architektúry: Partizánske](https://register-architektury.sk/en/objekt/250-batove-zavody)).
   - Maps: [Google Maps: Baťove závody, Partizánske](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5ove+z%C3%A1vody,+Partiz%C3%A1nske)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Partizánske".
+  - Commons: [Commons: Partizánske](https://commons.wikimedia.org/wiki/Category:Partiz%C3%A1nske) (category, 16 files; none dated before 1946) (for the town, not the works; pick photographs from before 1945)
   - Images: [Google Images: Baťa company town Partizánske](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+company+town+Partiz%C3%A1nske)
 - **Stara Kolonia, Chełmek (Lesser Poland, Poland)**. Sixteen unplastered red-brick houses of the 1930s, the manager's villa (now Dom Rencisty) and the former office on Plac Kilińskiego ([Chełmek](https://moksir.chelmek.pl/wp-content/uploads/2019/01/dziedzictwo-baty-chelmek-prawie-jak-czeski-zlin.pdf)).
   - Maps: [Google Maps: Plac Kilińskiego, Chełmek](https://www.google.com/maps/search/?api=1&query=Plac+Kili%C5%84skiego,+Che%C5%82mek)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chełmek".
+  - Commons: [Commons: Chełmek](https://commons.wikimedia.org/wiki/Category:Che%C5%82mek) (category, 38 files; none dated before 1946) (for the town, not Stara Kolonia; pick photographs from before 1945)
   - Images: [Google Images: Bata Stara Kolonia Chełmek](https://www.google.com/search?tbm=isch&q=Bata+Stara+Kolonia+Che%C5%82mek)
 
 #### 12. Nano Banana 3 prompt
@@ -4611,19 +4611,19 @@ Anonymous village builders. The board gables were made by carpenters from Kozár
 
 - **Old Village of Hollókő and its Village Museum, Kossuth utca 82 (Nógrád, Hungary)**. A one-street village rebuilt after 1909 and standing in 1940; the museum house has been open since 1964 ([Geopark: Hollókő](https://www.nogradgeopark.eu/en/sights/holloko)). Counts conflict: 55 residential buildings ([UNESCO: Hollókő](https://whc.unesco.org/en/list/401)), "126 houses and farm buildings" ([ICOMOS evaluation 401](https://whc.unesco.org/archive/advisory_body_evaluation/401.pdf)), or 67 or 56 protected buildings ([Geopark: Hollókő](https://www.nogradgeopark.eu/en/sights/holloko)).
   - Maps: [Google Maps: Kossuth utca 82, Hollókő](https://www.google.com/maps/search/?api=1&query=Kossuth+utca+82,+Holl%C3%B3k%C5%91)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hollókő".
+  - Commons: [Commons: Protected part of Hollókő](https://commons.wikimedia.org/wiki/Category:Protected_part_of_Holl%C3%B3k%C5%91) (category, 122 files; none dated before 1946) (the protected old village; pick photographs from before 1945)
   - Images: [Google Images: Palóc house Hollókő](https://www.google.com/search?tbm=isch&q=Pal%C3%B3c+house+Holl%C3%B3k%C5%91)
 - **Herencsény (Nógrád, Hungary)**. A village with notable board gables and preserved three-part houses ([Geopark ethnography](https://www.bnpi.hu/msite/194/neprajzi-ertekek-a-novohrad-nograd-geopark-magyar-oldalanak-keleti-reszen.pdf)); which houses predate 1940 is not documented.
   - Maps: [Google Maps: Herencsény](https://www.google.com/maps/search/?api=1&query=Herencs%C3%A9ny)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Herencsény".
+  - Commons: [Commons: Herencsény](https://commons.wikimedia.org/wiki/Category:Herencs%C3%A9ny) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: deszkaoromzat Herencsény](https://www.google.com/search?tbm=isch&q=deszkaoromzat+Herencs%C3%A9ny)
 - **Palóc Museum yard, Balassagyarmat (Nógrád, Hungary)**. A moved house from Bocsárlapujtő, a barn from Litke and a press from Patvarc (same source): good for details, not for street context.
   - Maps: [Google Maps: Palóc Múzeum, Balassagyarmat](https://www.google.com/maps/search/?api=1&query=Pal%C3%B3c+M%C3%BAzeum,+Balassagyarmat)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Palóc Museum Balassagyarmat".
+  - Commons: [Commons: Palóc Museum](https://commons.wikimedia.org/wiki/Category:Pal%C3%B3c_Museum) (category, 30 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: palóc ház Balassagyarmat skanzen](https://www.google.com/search?tbm=isch&q=pal%C3%B3c+h%C3%A1z+Balassagyarmat+skanzen)
 - **Parish house, Polichno (Novohrad, Slovakia)**. Named only in a caption, with its *gánok* ([Ľudové staviteľstvo](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf)); the weakest example, standing for the Slovak side until a village is checked on the ground.
   - Maps: [Google Maps: Polichno, okres Lučenec](https://www.google.com/maps/search/?api=1&query=Polichno,+okres+Lu%C4%8Denec)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Polichno".
+  - Commons: [Commons: Polichno, Slovakia](https://commons.wikimedia.org/wiki/Category:Polichno,_Slovakia) (category, 27 files; none dated before 1946) (for the village, not the parish house; pick photographs from before 1945)
   - Images: [Google Images: gánok Polichno Novohrad](https://www.google.com/search?tbm=isch&q=g%C3%A1nok+Polichno+Novohrad)
 
 #### 12. Nano Banana 3 prompt
@@ -4746,19 +4746,19 @@ The Hungarian State Railways (MÁV) station of 1876–1910, above all Ferenc Pfa
 
 - **Zagreb Glavni kolodvor, Zagreb (Croatia)**. Pfaff's symmetrical front of 1891–92, the rendered skin at full length ([Damjanović and Brajković 2023](https://hrcak.srce.hr/file/451139)); standing, but its front was partly restored in 1981 and rebuilt in 1986–87 and 2006 ([Wikipedia: Zagreb Glavni kolodvor](https://en.wikipedia.org/wiki/Zagreb_Glavni_kolodvor)).
   - Maps: [Google Maps: Zagreb Glavni kolodvor, Zagreb](https://www.google.com/maps/search/?api=1&query=Zagreb+Glavni+kolodvor,+Zagreb)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Zagreb Glavni train station".
+  - Commons: [Commons: Zagreb Glavni train station](https://commons.wikimedia.org/wiki/Category:Zagreb_Glavni_train_station) (category, 112 files; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Zagreb Glavni kolodvor](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+Zagreb+Glavni+kolodvor)
 - **Rijeka railway station, Krešimirova ulica, Rijeka (Croatia)**. Fiume's single-storey rendered front with its raised centre, in use from 1891; partly destroyed at an undocumented date and listed today ([Rijeka Heritage](https://rijekaheritage.org/en/kj/kolodvor); [Wikipedia: Rijeka railway station](https://en.wikipedia.org/wiki/Rijeka_railway_station)).
   - Maps: [Google Maps: Rijeka railway station, Krešimirova ulica, Rijeka](https://www.google.com/maps/search/?api=1&query=Rijeka+railway+station,+Kre%C5%A1imirova+ulica,+Rijeka)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rijeka railway station".
+  - Commons: [Commons: Rijeka railway station](https://commons.wikimedia.org/wiki/Category:Rijeka_railway_station) (category, 47 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Rijeka](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+Rijeka)
 - **Pécs railway station, Pécs (Hungary)**. The 1898 front faced in yellow pyrogranite ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)), 168 m long, extended in 1943, restored and reopened on 21 October 2015 ([Wikipedia (hu, via Wikiwand)](https://wikiwand.com/hu/P%C3%A9cs_vas%C3%BAt%C3%A1llom%C3%A1s)).
   - Maps: [Google Maps: Pécs vasútállomás, Pécs](https://www.google.com/maps/search/?api=1&query=P%C3%A9cs+vas%C3%BAt%C3%A1llom%C3%A1s,+P%C3%A9cs)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Pécs railway station".
+  - Commons: [Commons: Station building of Pécs railway station](https://commons.wikimedia.org/wiki/Category:Station_building_of_P%C3%A9cs_railway_station) (category, 24 files; 3 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Pécs](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+P%C3%A9cs)
 - **Bratislava hlavná stanica, Bratislava (Slovakia)**. Pfaff's station of 1905 ([Wikipedia: Ferenc Pfaff](https://en.wikipedia.org/wiki/Ferenc_Pfaff)), now "erősen elrejtették" (heavily hidden): its eclectic features were removed around 1960 (doubtful figure, check) and a forecourt was added in 1987 ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)), so today's front is not the 1940s one.
   - Maps: [Google Maps: Bratislava hlavná stanica, Bratislava](https://www.google.com/maps/search/?api=1&query=Bratislava+hlavn%C3%A1+stanica,+Bratislava)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bratislava hlavná stanica".
+  - Commons: [Commons: Bratislava hlavná stanica (Station old building)](https://commons.wikimedia.org/wiki/Category:Bratislava_hlavn%C3%A1_stanica_%28Station_old_building%29) (category, 2 files; none dated before 1946) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (subcategory, 7 files, old views by its title) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (category, 7 files; 6 dated before 1946, the latest 1904) (pick photographs from before 1945)
   - Images: [Google Images: MÁV railway station Pfaff Bratislava hlavná stanica](https://www.google.com/search?tbm=isch&q=M%C3%81V+railway+station+Pfaff+Bratislava+hlavn%C3%A1+stanica)
 
 #### 12. Nano Banana 3 prompt
@@ -4870,19 +4870,19 @@ The Venetian stone town of the Istrian coast, with the Dalmatian towns and Dubro
 
 - **Tartini Square, the Venetian House and St George's church, Piran (Slovenia)**. The square of 1894, the Venetian Gothic house (*Benečanka*, register EŠD 514) and the 46.45 m campanile on the hill (EŠD 7188) ([eVRD expert basis, Piran 2008](https://situla.gov.si/SZ/eVRD_SZ_Piran_2008_02_00.pdf); [Portorož–Piran: St George's bell tower](https://www.portoroz.si/en/objects/st-georges-church-bell-tower/)); no war damage was found.
   - Maps: [Google Maps: Tartini Square, Piran](https://www.google.com/maps/search/?api=1&query=Tartini+Square,+Piran)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "St. George's Parish Church (Piran)".
+  - Commons: [Commons: St. George's Parish Church (Piran)](https://commons.wikimedia.org/wiki/Category:St._George's_Parish_Church_%28Piran%29) (category, 80 files; none dated before 1946) · [Commons: Historical images of St. George's Parish Church (Piran)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_St._George's_Parish_Church_%28Piran%29) (subcategory, 4 files, old views by its title) (St George's church only; pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Piran Tartini Square](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Piran+Tartini+Square)
 - **Church of St Euphemia and Balbi's Arch, Rovinj (Croatia)**. The Baroque hilltop church of 1725–36 with its 61 m copy of St Mark's campanile ([Frommer's: St Euphemia](https://frommers.com/destinations/rovinj/attractions/st-euphemia-church)), and the arch of 1680 below ([Wikipedia: Rovinj](https://en.wikipedia.org/wiki/Rovinj)).
   - Maps: [Google Maps: Church of St Euphemia, Rovinj](https://www.google.com/maps/search/?api=1&query=Church+of+St+Euphemia,+Rovinj)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "St. Euphemia Rovinj".
+  - Commons: [Commons: Cathedral of St. Euphemia in Rovinj](https://commons.wikimedia.org/wiki/Category:Cathedral_of_St._Euphemia_in_Rovinj) (category, 127 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Rovinj St Euphemia](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Rovinj+St+Euphemia)
 - **Town loggia and Ćipiko palaces, Trogir (Croatia)**. The Dalmatian variant: the loggia renovated in 1892 and stripped of its lion field in 1932, beside the 15th-century palaces ([Wikipedia: Trogir](https://en.wikipedia.org/wiki/Trogir)).
   - Maps: [Google Maps: Town Loggia, Trogir](https://www.google.com/maps/search/?api=1&query=Town+Loggia,+Trogir)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Trogir loggia".
+  - Commons: [Commons: Loggia (Trogir)](https://commons.wikimedia.org/wiki/Category:Loggia_%28Trogir%29) (category, 56 files; 5 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Trogir loggia](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Trogir+loggia)
 - **The Placa (Stradun), Dubrovnik (Croatia)**. The uniform rows of arched shop fronts built after 1667 ([Zelić 2018](https://hrcak.srce.hr/file/302691)); shelled in 1991–92 and mostly repaired since ([Wikipedia: Stradun](https://en.wikipedia.org/wiki/Stradun_(street))).
   - Maps: [Google Maps: Stradun, Dubrovnik](https://www.google.com/maps/search/?api=1&query=Stradun,+Dubrovnik)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Stradun Dubrovnik".
+  - Commons: [Commons: Stradun](https://commons.wikimedia.org/wiki/Category:Stradun) (category, 166 files; 1 dated before 1946, the latest 1901) (pick photographs from before 1945)
   - Images: [Google Images: Venetian Adriatic stone town Dubrovnik Stradun](https://www.google.com/search?tbm=isch&q=Venetian+Adriatic+stone+town+Dubrovnik+Stradun)
 
 #### 12. Nano Banana 3 prompt
@@ -4998,19 +4998,19 @@ Slovene *kraška hiša* ([ZVKDS: Karst house handbook](https://zvkds.si/wp-conte
 
 - **Škratelj Homestead (*Škrateljnova domačija*), Kraška cesta 26, Divača (Karst, Slovenia)**. "The peak of the spontaneous folk architecture in the region", its *borjač* "a well-preserved monument of 17th-century Karst architecture"; a museum since 1998 ([Culture.si: Škratelj Homestead](https://culture.gov.si/en/%C5%A0kratelj_Homestead)).
   - Maps: [Google Maps: Škratelj Homestead, Kraška cesta 26, Divača](https://www.google.com/maps/search/?api=1&query=%C5%A0kratelj+Homestead,+Kra%C5%A1ka+cesta+26,+Diva%C4%8Da)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Škratelj Homestead".
+  - Commons: none found: no Commons category for this place turned up in a search for "Škratelj Homestead" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Karst stone house Divača Škratelj Homestead](https://www.google.com/search?tbm=isch&q=Karst+stone+house+Diva%C4%8Da+%C5%A0kratelj+Homestead)
 - **The Karst House (*Kraška hiša*), Štanjel (Karst, Slovenia)**. Dry-built stone under a stone-slab roof, rough stone window frames upstairs, thought to be 14th- or 15th-century ([Houses in Slovenia](https://www2.arnes.si/~jjakon/HGH/houses/Houses%20in%20Slovenia_2.pdf)).
   - Maps: [Google Maps: Kraška hiša, Štanjel](https://www.google.com/maps/search/?api=1&query=Kra%C5%A1ka+hi%C5%A1a,+%C5%A0tanjel)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Štanjel".
+  - Commons: [Commons: Štanjel](https://commons.wikimedia.org/wiki/Category:%C5%A0tanjel) (category, 15 files; none dated before 1946) · [Commons: History of Štanjel](https://commons.wikimedia.org/wiki/Category:History_of_%C5%A0tanjel) (subcategory, 1 file, old views by its title) (for the village, not the Karst House; pick photographs from before 1945)
   - Images: [Google Images: Karst stone house Štanjel](https://www.google.com/search?tbm=isch&q=Karst+stone+house+%C5%A0tanjel)
 - **Motovun (Istria, Croatia)**. The walled hill town, with its west gate, 17th-century loggia, town cistern and houses on the slopes of Gradiciol and Borgo ([Istra: Urban Cores](https://www.istra.hr/downloadf/Istra_Urban-Cores_EN-IT.pdf); [Istrian building heritage](https://www.istra-istria.hr/media/filer_public/de/5c/de5c2ea7-5d5c-4af5-9234-de9696ddd72d/istarska_graditeljska_bastina_-_il_patrimonio_edile_istriano.pdf)).
   - Maps: [Google Maps: Motovun, Istria](https://www.google.com/maps/search/?api=1&query=Motovun,+Istria)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Motovun".
+  - Commons: [Commons: Motovun](https://commons.wikimedia.org/wiki/Category:Motovun) (category, 119 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Istrian hill town Motovun](https://www.google.com/search?tbm=isch&q=Istrian+hill+town+Motovun)
 - **The *kažuni* round Vodnjan (Istria, Croatia)**. Most of Istria's round dry-stone field huts stand around Vodnjan, which has a *kažun* park ([Istra: Ancient Istrian kažuni](https://www.istra.hr/en/experience/green-istria/ancient-istrian-kazuni)).
   - Maps: [Google Maps: Kažun park, Vodnjan](https://www.google.com/maps/search/?api=1&query=Ka%C5%BEun+park,+Vodnjan)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Kažun".
+  - Commons: none found: no Commons category for this place turned up in a search for "Kažun" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Istrian kažun dry-stone hut Vodnjan](https://www.google.com/search?tbm=isch&q=Istrian+ka%C5%BEun+dry-stone+hut+Vodnjan)
 
 #### 12. Nano Banana 3 prompt
@@ -5118,19 +5118,19 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
 
 - **Villa Angiolina and Angiolina Park, Opatija (Croatia)**. Built in 1844, bought by the railway company in 1882 and restored in 2001 ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija); [Marjanović 2023](https://repositum.tuwien.at/bitstream/20.500.12708/189397/1/Marjanovic%20Ines%20-%202023%20-%20Die%20Entwicklung%20der%20Architektur%20in%20Opatija%20Die%20Villa.pdf)).
   - Maps: [Google Maps: Villa Angiolina, Opatija](https://www.google.com/maps/search/?api=1&query=Villa+Angiolina,+Opatija)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Angiolina".
+  - Commons: [Commons: Villa Angiolina, Opatija](https://commons.wikimedia.org/wiki/Category:Villa_Angiolina,_Opatija) (category, 13 files; 1 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: [Google Images: Habsburg Adriatic resort Opatija Villa Angiolina](https://www.google.com/search?tbm=isch&q=Habsburg+Adriatic+resort+Opatija+Villa+Angiolina)
 - **Hotel Kvarner and Villa Amalia, Opatija (Croatia)**. The first hotel, of 1884, with its Crystal Hall of 1913 ([Liburnia](https://www.liburnia.hr/cms_media/web/Heritage-Collection/Heritage_Collection.pdf)), and its annex of 1890, raised in 1930 ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija)).
   - Maps: [Google Maps: Hotel Kvarner, Opatija](https://www.google.com/maps/search/?api=1&query=Hotel+Kvarner,+Opatija)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Kvarner Opatija".
+  - Commons: [Commons: Hotel Kvarner, Opatija](https://commons.wikimedia.org/wiki/Category:Hotel_Kvarner,_Opatija) (category, 26 files; 2 dated before 1946, the latest 1913) (pick photographs from before 1945)
   - Images: [Google Images: Habsburg Adriatic resort Opatija Hotel Kvarner](https://www.google.com/search?tbm=isch&q=Habsburg+Adriatic+resort+Opatija+Hotel+Kvarner)
 - **Villa Santa Maria and Villa Frappart, Ulica Viktora Cara Emina 7 and 5, Lovran (Croatia)**. Carl Seidl's brick, stone and marble villas of 1895 and 1894–1904 ([Hrčak: full text](https://hrcak.srce.hr/file/218658)).
   - Maps: [Google Maps: Ulica Viktora Cara Emina 7, Lovran](https://www.google.com/maps/search/?api=1&query=Ulica+Viktora+Cara+Emina+7,+Lovran)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Frappart".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Frappart" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Lovran Villa Santa Maria Villa Frappart](https://www.google.com/search?tbm=isch&q=Lovran+Villa+Santa+Maria+Villa+Frappart)
 - **Palace Hotel, Portorož (Slovenia)**. Eustacchio's hotel of 1908–12, a monument since 1983, protected with its park (EŠD 562 and 7886); closed in 1990, it reopened in 2008 with a new interior behind the kept exterior ([Wikipedia: Hotel Palace Portorož](https://en.wikipedia.org/wiki/Hotel_Palace_Portoro%C5%BE); [eVRD expert basis, Piran 2008](https://situla.gov.si/SZ/eVRD_SZ_Piran_2008_02_00.pdf)).
   - Maps: [Google Maps: Hotel Palace, Portorož](https://www.google.com/maps/search/?api=1&query=Hotel+Palace,+Portoro%C5%BE)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Palace Portorož".
+  - Commons: [Commons: Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (category, 36 files; 2 dated before 1946, the latest 1930) · [Commons: Postcards of Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (subcategory, 52 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Portorož Palace Hotel historic](https://www.google.com/search?tbm=isch&q=Portoro%C5%BE+Palace+Hotel+historic)
 
 #### 12. Nano Banana 3 prompt
@@ -5232,11 +5232,11 @@ Max Berg (architect); Günther Trauer and Heinrich Müller-Breslau (structure); 
 
 - **Centennial Hall, Wrocław (Lower Silesia)**. The hall, a World Heritage site ([UNESCO](https://whc.unesco.org/en/list/1165)).
   - Maps: [Google Maps: Hala Stulecia, Wrocław](https://www.google.com/maps/search/?api=1&query=Hala+Stulecia,+Wroc%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Centennial Hall (Wrocław)".
+  - Commons: [Commons: Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Centennial_Hall_%28Wroc%C5%82aw%29) (category, 22 files; 2 dated before 1946, the latest 1918) · [Commons: Historical images of Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Centennial_Hall_%28Wroc%C5%82aw%29) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Jahrhunderthalle Breslau 1913](https://www.google.com/search?tbm=isch&q=Jahrhunderthalle+Breslau+1913)
 - **Four Domes Pavilion and pergola, Wrocław (Lower Silesia)**. Poelzig's work of 1912; no dimensions documented online ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1165.pdf)).
   - Maps: [Google Maps: Four Domes Pavilion, Wrocław](https://www.google.com/maps/search/?api=1&query=Four+Domes+Pavilion,+Wroc%C5%82aw)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Four Domes Pavilion, Wrocław".
+  - Commons: [Commons: Four Domes Pavilion, Wrocław](https://commons.wikimedia.org/wiki/Category:Four_Domes_Pavilion,_Wroc%C5%82aw) (category, 105 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Vierkuppel-Pavillon Pergola Jahrhunderthalle Breslau](https://www.google.com/search?tbm=isch&q=Vierkuppel-Pavillon+Pergola+Jahrhunderthalle+Breslau)
 
 #### 12. Nano Banana 3 prompt
@@ -5314,11 +5314,11 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 
 - **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)).
   - Maps: [Google Maps: Průmyslový palác, Výstaviště, Praha](https://www.google.com/maps/search/?api=1&query=Pr%C5%AFmyslov%C3%BD+pal%C3%A1c,+V%C3%BDstavi%C5%A1t%C4%9B,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Průmyslový palác".
+  - Commons: [Commons: Průmyslový palác](https://commons.wikimedia.org/wiki/Category:Pr%C5%AFmyslov%C3%BD_pal%C3%A1c) (category, 84 files; 4 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Průmyslový palác 1891 Praha](https://www.google.com/search?tbm=isch&q=Pr%C5%AFmyslov%C3%BD+pal%C3%A1c+1891+Praha)
 - **Křižík's light fountain, Výstaviště, Prague (Bohemia)**. Of 1891, rebuilt in the 1920s ([en.wikipedia: Výstaviště Praha](https://en.wikipedia.org/wiki/V%C3%BDstavi%C5%A1t%C4%9B_Praha)).
   - Maps: [Google Maps: Křižík fountain, Výstaviště, Praha](https://www.google.com/maps/search/?api=1&query=K%C5%99i%C5%BE%C3%ADk+fountain,+V%C3%BDstavi%C5%A1t%C4%9B,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Křižík fountain".
+  - Commons: [Commons: Křižíkova fontána](https://commons.wikimedia.org/wiki/Category:K%C5%99i%C5%BE%C3%ADkova_font%C3%A1na) (category, 27 files; 2 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: [Google Images: Křižík fountain Výstaviště Praha 1930s](https://www.google.com/search?tbm=isch&q=K%C5%99i%C5%BE%C3%ADk+fountain+V%C3%BDstavi%C5%A1t%C4%9B+Praha+1930s)
 
 #### 12. Nano Banana 3 prompt
@@ -5398,11 +5398,11 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 
 - **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998 ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
   - Maps: [Google Maps: Rīgas Centrāltirgus, Rīga](https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Centr%C4%81ltirgus,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Riga Central Market".
+  - Commons: [Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga) (category, 22 files; 1 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: [Google Images: Rīgas Centrāltirgus 1930s paviljoni](https://www.google.com/search?tbm=isch&q=R%C4%ABgas+Centr%C4%81ltirgus+1930s+paviljoni)
 - **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)).
   - Maps: [Google Maps: Centrāltirgus iela 3, Rīga](https://www.google.com/maps/search/?api=1&query=Centr%C4%81ltirgus+iela+3,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Rīgas Centrāltirgus".
+  - Commons: [Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela) (category, 25 files; none dated before 1946) (for the street, not the pavilion; pick photographs from before 1945)
   - Images: [Google Images: Centrāltirgus piena paviljons](https://www.google.com/search?tbm=isch&q=Centr%C4%81ltirgus+piena+paviljons)
 
 #### 12. Nano Banana 3 prompt
@@ -5485,15 +5485,15 @@ Village carpenters, unnamed in every source opened; Ryszard Brykowski defined th
 
 - **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)).
   - Maps: [Google Maps: St Paraskeva church, Kwiatoń](https://www.google.com/maps/search/?api=1&query=St+Paraskeva+church,+Kwiato%C5%84)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Saint Paraskevi Orthodox church in Kwiatoń".
+  - Commons: [Commons: Saint Paraskevi Orthodox church in Kwiatoń](https://commons.wikimedia.org/wiki/Category:Saint_Paraskevi_Orthodox_church_in_Kwiato%C5%84) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: cerkiew Kwiatoń](https://www.google.com/search?tbm=isch&q=cerkiew+Kwiato%C5%84)
 - **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)).
   - Maps: [Google Maps: St Nicholas church, Bodružal](https://www.google.com/maps/search/?api=1&query=St+Nicholas+church,+Bodru%C5%BEal)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Temple of St Nicholas, Bodružal".
+  - Commons: [Commons: Temple of St Nicholas, Bodružal](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Nicholas,_Bodru%C5%BEal) (category, 59 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Bodružal drevený chrám](https://www.google.com/search?tbm=isch&q=Bodru%C5%BEal+dreven%C3%BD+chr%C3%A1m)
 - **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
   - Maps: [Google Maps: St Michael the Archangel church, Ladomirová](https://www.google.com/maps/search/?api=1&query=St+Michael+the+Archangel+church,+Ladomirov%C3%A1)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Ladomirová wooden church".
+  - Commons: [Commons: Temple of St Michael, Ladomirová](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Michael,_Ladomirov%C3%A1) (category, 32 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Ladomirová drevený chrám](https://www.google.com/search?tbm=isch&q=Ladomirov%C3%A1+dreven%C3%BD+chr%C3%A1m)
 
 #### 12. Nano Banana 3 prompt
@@ -6084,7 +6084,7 @@ These are the things the research looked for and could not find on any page it c
 - **Street furniture of the 1930s in every Polish town:** lamp forms and colours (the 1933 catalogue of the A. Marciniak works in Warsaw is the thing to find), advertising pillars, kiosks, post boxes, street-name plates, tram poles and paving. Look at the Narodowe Archiwum Cyfrowe, polska-org.pl and fotopolska.eu photo captions and the Muzeum Warszawy.
 - **Gdynia's interwar modernism:** everything; Koseski's article in *Kwartalnik Architektury i Urbanistyki* 2/2016 was seen but not opened.
 - **The Polish Wikipedia** (attyka, styl zakopiański, dwór, dom podcieniowy, przedproże, secesja krakowska) could not be opened by the research tools; a check in a normal browser would fill several gaps at once.
-- **Commons categories still to find by hand:** Kamienica Celejowska, the Palace of Art's exterior, Szucha 25, the Orłowo and Przemysław arcaded houses, Bronów manor and Milusin were not found as verified categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** the Przemysław arcaded house (PL-3) and the former Chamber of Industry and Commerce in Warsaw (PL-7) have no Commons category; the Orłowo house is linked only through its village, Szucha 25 through its avenue and the Palace of Art through its interior. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 ### Czechia
 
@@ -6105,7 +6105,7 @@ These are the things the research looked for and could not find on any page it c
 - **The other considered styles:** everything on the Slovácko painted house and the Wallachian log house (look at the Wallachian Open-Air Museum in Rožnov and the Slovácko Museum's booklet on folk buildings of the Uherské Hradiště region, seen, not opened); archiweb's pages on Hradec Králové's railway directorate and the J. K. Tyl grammar school, and the "Salon republiky" brochure (all seen, not opened), for Gočár's town; the colours of the Wiehl House murals; Santini's Kladruby and Sedlec.
 - **Czech terms to confirm:** *národní sloh* for Rondocubism (a researcher's memory) and *česká novorenesance* (not confirmed by an opened page). Look at the Czech Wikipedia in a normal browser.
 - **Sources the research tools could not use:** the Czech Wikipedia (most articles failed) and the Památkový katalog (pamatkovykatalog.cz, not tried). A check in a normal browser would fill several gaps at once.
-- **Commons categories to find by hand:** U Zlatého jelena (Tomášská 4), Dům U Nováků, Hotel Paříž and the Hodek house (Neklanova 30) have no verified category, and the Fanta building has two categories under one name; the dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories:** U Zlatého jelena (Tomášská 4), Dům U Nováků, Hotel Paříž and the Hodek house (Neklanova 30) were found by a search through the Commons API on 20 December 2026, and the Fanta building's two names are one category (the short title points to the long one). File counts, redirects and photo dates of every category in this chapter were read the same day.
 
 ### Slovakia
 
@@ -6142,7 +6142,7 @@ These are the things the research looked for and could not find on any page it c
 - **Budapest street furniture of the 1930s:** tram livery, poles and span wires, kiosks, post boxes, street-name and house-number plates, paving and shop signs. Look at the BKV history page, villamosok.hu, the welovebudapest Fortepan tram gallery, Holló's *Budapest's Public Works* in the Our Budapest series, the Budapest City Archives and Fortepan captions.
 - **Weathering in 1930s Budapest:** soot on stucco and yellow brick, and the state of the glazed roofs. Look at dated Fortepan photographs.
 - **Leads not researched:** Győr's corner balconies (count, dates and addresses: Győr's monument records and the *Arrabona* journal on Hungaricana), the interwar neo-Baroque civic buildings such as Debrecen's university main building (the University of Debrecen's building history), and the candidates above.
-- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no Commons category (the category of the water tower in Népliget is a brick tower of the 1890s by Mihály Kajlinger, by its parent categories, not the Kőbánya one), and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 ### Slovenia
 
@@ -6151,7 +6151,7 @@ These are the things the research looked for and could not find on any page it c
 - **SI-1, war years.** What happened to Gorenjska farmsteads and hayracks in 1941–45 was not looked up. Look in the Gorenjska Museum and in local histories.
 - **SI-2, Plečnik in figures.** The NUK's storeys, heights and front length; the market colonnade's column count and spacing; the number and form of the Triple Bridge lamps; the size of the Žale gate and chapels; the dates of the embankments and terraces. Look in the UNESCO nomination dossier (World Heritage list no. 1643, documents page), the ZRC SAZU monograph on the NUK and MGML's Plečnik House, or measure on site.
 - **SI-2, colours and dates.** No paint colour is named for any work, and the completion dates of Žale (1940 or 1942) and the market (1942 or 1944) conflict. Look in MGML's Plečnik House and the Ljubljana City Archive.
-- **SI-2, Bogojina.** The date, look and attribution of the church at Bogojina in Prekmurje were not researched; a title search found the Commons category [Commons: Church of the Ascension of Christ (Bogojina)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Ascension_of_Christ_%28Bogojina%29).
+- **SI-2, Bogojina.** The date, look and attribution of the church at Bogojina in Prekmurje were not researched; its Commons category is [Commons: Church of the Ascension of Christ (Bogojina)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Ascension_of_Christ_%28Bogojina%29) (5 files).
 - **Street furniture.** Ljubljana's 1930s trams (lines, colours, poles), post boxes, street-name plates, advertising columns and kiosks other than Plečnik's, and the form and number of his lamps. Look in the later parts of RTV SLO's street-lighting series, the Ljubljana City Archive, the Slovenian Railway Museum and dated photographs (captions only).
 - **Register numbers.** The Slovenian heritage register (eVRD) did not open for any example: browse it by hand.
 - **Considered candidates.** The Cooperative Bank's completion date, painter and named colours; the Nebotičnik's façade colours; the Idrija house's roof pitch and storey count. Look on visitljubljana.com and archiweb.cz (seen in results, not opened) and at the Idrija Municipal Museum.
@@ -6189,7 +6189,7 @@ These are the things the research looked for and could not find on any page it c
 - **Latvian terms:** *koka apbūve*, *nacionālais romantisms* and *spīķeris* were not confirmed on any opened page. Check with the Riga Art Nouveau Centre or a Latvian architectural glossary.
 - **Considered candidates:** the Palace of Justice's column count and height, storeys, roof and colours (*Latvijas Architektūra* no. 10/11, 1939, on periodika.lv; the Supreme Court's virtual tour; measure on Brīvības bulvāris); the farmstead's granary and barn construction (measure at the Ethnographic Open-Air Museum); Ķegums's look and any war damage (the energy museum at Ķegums); Karosta's naval buildings (the Liepāja museum); the Spīķeri's number, storeys and gables (measure on site).
 - **Other towns:** Liepāja, Ventspils, Daugavpils, Jelgava and Cēsis were not researched as settings.
-- **Commons:** no Commons search was made for Latvia (the browser went offline), so every Commons line in this chapter reads "none verified".
+- **Commons:** a search through the Commons API on 20 December 2026 found a category for most Latvian examples, some only for the street, as their lines say; the Peitavas iela warehouse, the Bulduri boarding house and Stabu iela 19 have none. File counts, redirects and photo dates were read the same day.
 
 ### Poland, Czechia, Slovakia and Hungary
 
@@ -6223,7 +6223,7 @@ These are the things the research looked for and could not find on any page it c
 - **SIHR-3 the villas.** Render colours, storey heights and the figures of the 1899 building plan. Look in the Croatian Museum of Tourism, or measure the Lovran villas on the street.
 - **Period names and borders.** The pages opened give no Italian names for the Karst villages, the Istrian hill towns or Lovran, and do not date the interwar border on the Karst or at Fiume; check a historical atlas before labelling a 1940 street.
 - **Street furniture.** Lamps, benches, kiosks and signs of the 1930s promenades, squares and station forecourts, including the lamps of Split and Dubrovnik. Look in dated photographs (captions only) and the town museums.
-- **Register numbers and Commons.** Only the EŠD numbers in Piran's 2008 expert basis (Piran's old town and the Portorož Palace) were found: the Slovenian eVRD application fails and the Croatian Registar kulturnih dobara needs JavaScript, so browse both by hand. Commons was not searched for this chapter; check the search names in each field 11, and a Komen category named on the English Wikipedia page, before use.
+- **Register numbers and Commons.** Only the EŠD numbers in Piran's 2008 expert basis (Piran's old town and the Portorož Palace) were found: the Slovenian eVRD application fails and the Croatian Registar kulturnih dobara needs JavaScript, so browse both by hand. Commons was searched through its API on 20 December 2026: the Škratelj Homestead, the *kažuni* round Vodnjan and the villas Santa Maria and Frappart in Opatija have no category, and the Karst House is linked only through Štanjel's village category.
 
 ### local spotlights
 
@@ -6231,5 +6231,5 @@ These are the things the research looked for and could not find on any page it c
 - **SP-2 the masonry and render colour, whether the old-bronze steel paint dates from 1891, whether the machine hall of about 134 × 50 m belonged to the palace, and the palace's use and state in 1939–45.** Look in *Staletá Praha* 2019/1, article 1, and the 2020s restoration records of Výstaviště Praha.
 - **SP-3 the length of each pavilion, the arch profile, the frame spacing, the end fronts' design and colours, the first roof covering and any damage in 1941 or 1944.** Look in the restoration files of the Latvian heritage board and Rīgas nami, measure the lengths on a map, and read 1930s photograph captions for the roof.
 - **SP-4 the lengths of the three units, the sizes of Bodružal and Ladomirová, dated 1930s exterior paint, whether the measured heights include the crosses, and any front-line damage in 1944.** Look at digitalunesco.pl's measured plans, the UNESCO nomination dossiers for lists 1273 and 1424, the Šariš Museum in Bardejov and the Museum of Folk Architecture in Sanok.
-- **Commons for all four spotlights.** Not searched. Names from the notes to try: "Centennial Hall (Wrocław)", "Four Domes Pavilion, Wrocław", "Saint Paraskevi Orthodox church in Kwiatoń", "Temple of St Nicholas, Bodružal" and "Wooden churches in the Slovak region of the Carpathian Mountains"; for SP-2 and SP-3 search "Průmyslový palác" and "Riga Central Market".
+- **Commons for all four spotlights.** Searched through the Commons API on 20 December 2026: every spotlight example now links a category (the former milk pavilion in Riga only through its street), with file counts and photo dates read the same day.
 - **Weathering and street furniture.** No source describes soot, rust, staining or moss on any of the four; the only street furniture found is Riga's interwar kiosks, without shapes or colours. Use dated 1930s photographs.

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Latvia | Medium | No |
 
-Data: the `LV-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `LV-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A solid, "castle-shaped" apartment block in dark grey textured render and natural stone, its skyline broken by steep roof planes, high gables and a cone-shaped corner, with folk-ornament portals and tapered window heads.
@@ -81,19 +81,19 @@ Data: the `LV-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example 
 
 - **Alberta iela 11, Riga (Latvia)**. Laube, 1908, an apartment house the Centre calls "one of the masterpieces of National Romanticism", with the materials, colour, portal and sun bays of fields 5 and 6; standing ([Riga Art Nouveau Centre: Alberta iela 11](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta11/)).
   - Maps: [Google Maps: Alberta iela 11, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+11,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Alberta iela 11 Riga".
+  - Commons: [Commons: Alberta iela 11 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_11_%28Riga%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga National Romanticism Alberta iela 11](https://www.google.com/search?tbm=isch&q=Riga+National+Romanticism+Alberta+iela+11)
 - **Brīvības iela 47, at the corner of Lāčplēša iela, Riga (Latvia)**. Laube, 1909, the best silhouette example (field 4); standing, restored in 2001 ([Riga Art Nouveau Centre: Brīvības iela 47](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas047)).
   - Maps: [Google Maps: Brīvības iela 47, Rīga](https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+47,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Brīvības iela 47 Riga".
+  - Commons: [Commons: Brīvības iela, 47 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_47_%28Riga%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga National Romanticism Brīvības iela 47](https://www.google.com/search?tbm=isch&q=Riga+National+Romanticism+Br%C4%ABv%C4%ABbas+iela+47)
 - **Alberta iela 12, Riga (Latvia)**. Pēkšēns with Laube; the Riga Art Nouveau Museum since April 2009, so its interior can be visited ([Wikipedia: Albert Street, Riga](https://en.wikipedia.org/wiki/Albert_Street,_Riga)). The page calls it Art Nouveau, not National Romantic: check the trend before using it.
   - Maps: [Google Maps: Alberta iela 12, Rīga](https://www.google.com/maps/search/?api=1&query=Alberta+iela+12,+R%C4%ABga)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Riga Art Nouveau Museum".
+  - Commons: [Commons: Alberta iela 12 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_12_%28Riga%29) (category, 40 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Riga Art Nouveau Museum Alberta iela 12](https://www.google.com/search?tbm=isch&q=Riga+Art+Nouveau+Museum+Alberta+iela+12)
 - **Edinburgas prospekts and Dzintaru prospekts, Majori and Dzintari, Jūrmala (Latvia)**. National Romantic family villas in timber; the page gives no single address ([Visit Jūrmala: Majori route](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/the-majori-route)).
   - Maps: [Google Maps: Edinburgas prospekts, Jūrmala](https://www.google.com/maps/search/?api=1&query=Edinburgas+prospekts,+J%C5%ABrmala)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Edinburgas prospekts Jūrmala".
+  - Commons: [Commons: Edinburgas prospekts](https://commons.wikimedia.org/wiki/Category:Edinburgas_prospekts) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jūrmala National Romantic villa Edinburgas prospekts](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+National+Romantic+villa+Edinburgas+prospekts)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Poland | Medium | No |
 
-Data: the `PL-5` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `PL-5` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A log villa on a high stone plinth under steep, deep-eaved shingled roofs, its attic rooms under their own small roofs, with big verandas and carved highland woodwork: timber National Romanticism from the Tatra foothills.
@@ -89,19 +89,19 @@ As it stood in 1940: the named villas came through the occupation intact (field 
 
 - **Willa Koliba, ul. Kościeliska 18, Zakopane (Podhale)**. The first building of the style, 1892–94, with the west wing of 1901; undamaged in the war, now the Museum of Zakopane Style ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363); [zabytek.pl: Koliba](https://zabytek.pl/en/obiekty/zakopane-willa-koliba)).
   - Maps: [Google Maps: Willa Koliba, Kościeliska 18, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Koliba,+Ko%C5%9Bcieliska+18,+Zakopane)
-  - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category, 41 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Koliba](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Koliba)
 - **Willa Pod Jedlami, Droga na Koziniec 1, Zakopane (Podhale)**. Built 1896–97 for Jan Gwalbert Pawlikowski, the tall-plinth variant on a slope, unscathed in the war ([chylak.com](https://chylak.com/eu/en/zurnal/dom-pod-jedlami); [Ochrona Zabytków 1998: the Otwock style](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
   - Maps: [Google Maps: Willa Pod Jedlami, Droga na Koziniec 1, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Pod+Jedlami,+Droga+na+Koziniec+1,+Zakopane)
-  - Commons: [Commons: Villa Pod Jedlami in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Pod_Jedlami_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Pod Jedlami in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Pod_Jedlami_in_Zakopane) (category, 36 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Pod Jedlami](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Pod+Jedlami)
 - **Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane (Podhale)**. The chapel with the lofty tower, built 1904–07 for the Uznański family ([visitmalopolska: Jaszczurówka chapel](https://visitmalopolska.pl/en/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem)); the regional villas page gives 1904–08 ([visitmalopolska: Zakopane villas](https://visitmalopolska.pl/en/obiekt/-/poi/zakopane-wille-w-stylu-zakopianskim)) and the 1998 article 1908 ([Ochrona Zabytków 1998](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-83b1d5f0-746e-4c33-86b2-f9694c6209f4/c/Ochrona_Zabytkow-r1998-t51-n4__203_-s361-369.pdf)).
   - Maps: [Google Maps: Kaplica Najświętszego Serca Pana Jezusa, Jaszczurówka 38, Zakopane](https://www.google.com/maps/search/?api=1&query=Kaplica+Naj%C5%9Bwi%C4%99tszego+Serca+Pana+Jezusa,+Jaszczur%C3%B3wka+38,+Zakopane)
-  - Commons: [Commons: Sacred Heart chapel in Zakopane Jaszczurówka](https://commons.wikimedia.org/wiki/Category:Sacred_Heart_chapel_in_Zakopane_Jaszczur%C3%B3wka) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Sacred Heart chapel in Zakopane Jaszczurówka](https://commons.wikimedia.org/wiki/Category:Sacred_Heart_chapel_in_Zakopane_Jaszczur%C3%B3wka) (category, 72 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style chapel Jaszczurówka](https://www.google.com/search?tbm=isch&q=Zakopane+style+chapel+Jaszczur%C3%B3wka)
 - **Willa Oksza, ul. Zamoyskiego, Zakopane (Podhale)**. Built 1895–96, the third villa of the style; its roof was rebuilt in the 1920s, so its 1940 roofline is not Witkiewicz's ([Ochrona Zabytków: Ślady ukryte](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-2a081e3a-db3e-4d0f-b9ab-631993785691/c/Slady-ukryte-w-harmonii-stylu-zakopianskiego.pdf)).
   - Maps: [Google Maps: Willa Oksza, Zamoyskiego, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Oksza,+Zamoyskiego,+Zakopane)
-  - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category, 43 files; 12 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Oksza](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Oksza)
 
 ## 12. Nano Banana 3 prompt

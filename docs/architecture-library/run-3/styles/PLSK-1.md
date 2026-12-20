@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Poland, Czechia, Slovakia and Hungary | Poland and Slovakia | Medium | No |
 
-Data: the `PLSK-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `PLSK-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A one-storey log house under a tall shingled saddle roof with a carved finial on the gable: pale, scrubbed logs in a tight row with gables to the road in Polish Podhale, logs striped with blue- or white-washed joints and painted window surrounds round a closed yard at Ždiar in Slovak Spiš.
@@ -80,19 +80,19 @@ Village carpenters built them; one is named, Koisa, who built a Chochołów cott
 
 - **Chochołów village street, Podhale (Lesser Poland, Poland)**. Almost 50 households registered together as a historic layout, gables to the road; no damage is recorded, so the street stood in 1940 much as listed ([zabytek.pl: Chochołów](https://zabytek.pl/en/obiekty/chocholow-wies)).
   - Maps: [Google Maps: Chochołów, gmina Czarny Dunajec](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w,+gmina+Czarny+Dunajec)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chochołów".
+  - Commons: [Commons: Wooden architecture in Chochołów](https://commons.wikimedia.org/wiki/Category:Wooden_architecture_in_Chocho%C5%82%C3%B3w) (category, 12 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Goral log house Chochołów](https://www.google.com/search?tbm=isch&q=Goral+log+house+Chocho%C5%82%C3%B3w)
 - **Bafia cottage, Chochołów 75 (Lesser Poland, Poland)**. Crossbeam carved 1798, house rebuilt 1889, now the Chochołów Uprising Museum of the Tatra Museum ([zabytek.pl](https://zabytek.pl/en/obiekty/chocholow-wies); [visitmalopolska](https://visitmalopolska.pl/en/obiekt/-/poi/chocholow-zespol-budownictwa-ludowego)).
   - Maps: [Google Maps: Chochołów 75, Chochołów](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w+75,+Chocho%C5%82%C3%B3w)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Chochołów Uprising Museum".
+  - Commons: [Commons: Chochołów Uprising Museum in Chochołów](https://commons.wikimedia.org/wiki/Category:Chocho%C5%82%C3%B3w_Uprising_Museum_in_Chocho%C5%82%C3%B3w) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: chałupa góralska Chochołów Bafia](https://www.google.com/search?tbm=isch&q=cha%C5%82upa+g%C3%B3ralska+Chocho%C5%82%C3%B3w+Bafia)
 - **Ždiar, Horný koniec and Bachledova dolina (Spiš, Slovakia)**. Reserve areas of single-storey houses in closed yards facing south ([Ždiar research](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Zdiar/0101-Zdiar-u-hi-vyskum.pdf)); the Múzeum Ždiarsky dom shows the painted skin ([slovakia.travel: Ždiar](https://slovakia.travel/en/zdiar)). Which houses predate 1940 is not documented.
   - Maps: [Google Maps: Múzeum Ždiarsky dom, Ždiar](https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum+%C5%BDdiarsky+dom,+%C5%BDdiar)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Ždiar".
+  - Commons: [Commons: Ždiar](https://commons.wikimedia.org/wiki/Category:%C5%BDdiar) (category, 5 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: ždiarsky dom Ždiar](https://www.google.com/search?tbm=isch&q=%C5%BEdiarsky+dom+%C5%BDdiar)
 - **Osturňa (Spiš, Slovakia)**. 157 structures in monument reserves, the farmsteads strung along about 9 km of brook ([slovakia.travel: Osturňa](https://slovakia.travel/en/osturna)).
   - Maps: [Google Maps: Osturňa](https://www.google.com/maps/search/?api=1&query=Ostur%C5%88a)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Osturňa".
+  - Commons: [Commons: Pamiatková rezervácia ľudovej architektúry (Osturňa)](https://commons.wikimedia.org/wiki/Category:Pamiatkov%C3%A1_rezerv%C3%A1cia_%C4%BEudovej_architekt%C3%BAry_%28Ostur%C5%88a%29) (category, 135 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: goralský dom Osturňa](https://www.google.com/search?tbm=isch&q=goralsk%C3%BD+dom+Ostur%C5%88a)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Czechia | Medium | No |
 
-Data: the `CZ-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `CZ-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Low single-storey farmhouses and taller granaries stand gable-end to a long village green, each farm showing the green two scrolled and painted stucco show gables joined by a wall with a big gate.
@@ -81,19 +81,19 @@ South Bohemian folk Baroque. Czech *selské baroko* ("peasant Baroque"), also *l
 
 - **Farmstead No. 3, Holašovice (South Bohemia)**. The type case: a double-gabled front with a big and a small gate, the granary gable dated 1857 and the farmhouse gable 1863 ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the village was restored after 1990, so some fabric is renewed ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)).
   - Maps: [Google Maps: Holašovice 3, Holašovice](https://www.google.com/maps/search/?api=1&query=Hola%C5%A1ovice+3,+Hola%C5%A1ovice)
-  - Commons: [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category, 80 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Holašovice farmstead gable](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Hola%C5%A1ovice+farmstead+gable)
 - **Plástovice (South Bohemia)**. A village of stone, richly decorated and painted gables on once-wooden, thatched farms, a heritage reserve since 1995 ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
   - Maps: [Google Maps: Plástovice, České Budějovice District](https://www.google.com/maps/search/?api=1&query=Pl%C3%A1stovice,+%C4%8Cesk%C3%A9+Bud%C4%9Bjovice+District)
-  - Commons: [Commons: Plástovice](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice) (category found by title search; pick photographs from before 1945) · [Commons: Plástovice čp. 14](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice_%C4%8Dp._14) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Plástovice](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice) (category, 10 files; none dated before 1946) · [Commons: Plástovice čp. 14](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice_%C4%8Dp._14) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Plástovice gables](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Pl%C3%A1stovice+gables)
 - **Dolní Nakvasovice (Prachatice District)**. Bursa's most mature gables, with paintings, sayings and stucco reliefs ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)).
   - Maps: [Google Maps: Dolní Nakvasovice, Prachatice District](https://www.google.com/maps/search/?api=1&query=Doln%C3%AD+Nakvasovice,+Prachatice+District)
-  - Commons: [Commons: Dolní Nakvasovice](https://commons.wikimedia.org/wiki/Category:Doln%C3%AD_Nakvasovice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dolní Nakvasovice](https://commons.wikimedia.org/wiki/Category:Doln%C3%AD_Nakvasovice) (category, 27 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Bursa gable Dolní Nakvasovice](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Bursa+gable+Doln%C3%AD+Nakvasovice)
 - **Předslavice (Strakonice District)**. Bursa's decorated farm gate, today the entrance to the museum of rural life ([NPÚ](https://npu.cz/uop/ceske-budejovice/zpravy/2020/lidova_architektura_neb.PDF)).
   - Maps: [Google Maps: Předslavice, Strakonice District](https://www.google.com/maps/search/?api=1&query=P%C5%99edslavice,+Strakonice+District)
-  - Commons: [Commons: Předslavice](https://commons.wikimedia.org/wiki/Category:P%C5%99edslavice) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Předslavice](https://commons.wikimedia.org/wiki/Category:P%C5%99edslavice) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: selské baroko Bursa gate Předslavice](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Bursa+gate+P%C5%99edslavice)
 
 ## 12. Nano Banana 3 prompt

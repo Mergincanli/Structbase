@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Hungary | Low | No |
 
-Data: the `HU-5` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `HU-5` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A vast closed square walled by Romanesque ranges of two and three upper floors in dense clinker brick, with an arcade of statues, and in the middle a twin-towered, domed brick church in the Lombard manner rising 81 or 91 m.
@@ -82,19 +82,19 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 
 - **Dóm tér, Szeged (Hungary)**. The closed square with its statue arcade and ranges, inaugurated on 23–26 October 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you)); its state in 1944–45 is not documented.
   - Maps: [Google Maps: Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category, 22 files; 2 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Dóm tér 1930s](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+1930s)
 - **Votive Church (Fogadalmi templom), Dóm tér, Szeged (Hungary)**. Foerk's twin-towered brick church, 1913–1930 ([Ybl Journal 2019](https://ybljournal.uni-obuda.hu/index.php/JBE/article/download/65/60/212); [Wikipedia: Votive Church](https://en.wikipedia.org/wiki/Votive_Church,_Szeged)).
   - Maps: [Google Maps: Fogadalmi templom, Szeged](https://www.google.com/maps/search/?api=1&query=Fogadalmi+templom,+Szeged)
-  - Commons: [Commons: Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Szeged_cathedral) · [Commons: Views of Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Views_of_Szeged_cathedral) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Szeged_cathedral) (category, 116 files; 3 dated before 1946, the latest 1942) · [Commons: Views of Szeged cathedral](https://commons.wikimedia.org/wiki/Category:Views_of_Szeged_cathedral) (category, 18 files; 1 dated before 1946, the latest 1942) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Fogadalmi templom brick](https://www.google.com/search?tbm=isch&q=Szeged+Fogadalmi+templom+brick)
 - **University ranges, east and south sides of Dóm tér, Szeged (Hungary)**. Rerrich's clinker-faced Romanesque ranges, built 1926–1929 and handed over in October 1930 ([Kiss 2014](https://journals.lib.pte.hu/index.php/paaa/article/download/3848/3570/7439)).
   - Maps: [Google Maps: University buildings, Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=University+buildings,+D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: [Commons: University building in Dóm Square, Szeged](https://commons.wikimedia.org/wiki/Category:University_building_in_D%C3%B3m_Square,_Szeged) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: University building in Dóm Square, Szeged](https://commons.wikimedia.org/wiki/Category:University_building_in_D%C3%B3m_Square,_Szeged) (category, 52 files; 1 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Dóm tér university Rerrich](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+university+Rerrich)
 - **Diocesan buildings, west side of Dóm tér, Szeged (Hungary)**. The bishop's palace, seminary and Saint Imre College, completed in 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you); [szegedtourism: Dóm tér](https://szegedtourism.hu/?p=313647)).
   - Maps: [Google Maps: Püspöki palota, Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=P%C3%BCsp%C3%B6ki+palota,+D%C3%B3m+t%C3%A9r,+Szeged)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Bishop's Palace Szeged".
+  - Commons: none found: no Commons category for this place turned up in a search for "Bishop's Palace Szeged" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Szeged Dóm tér bishop's palace](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+bishop%27s+palace)
 
 ## 12. Nano Banana 3 prompt
@@ -112,7 +112,7 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 - [Wikipedia: Dóm Square](https://en.wikipedia.org/wiki/D%C3%B3m_Square): size, Dömötör Tower, paving, 1929–1932 dates.
 - [Hungaricana: Fodor 2010, the war in Csongrád](https://library.hungaricana.hu/en/view/MEGY_CSON_EK_SHST_13/?pg=264): searched for war damage; nothing on Szeged.
 - [Építés – Építészettudomány: Lovra 2025](https://real.mtak.hu/229748/1/096-article-p299.pdf): Miskolc pointer.
-- [Wikimedia Commons: Dömötör tower](https://commons.wikimedia.org/wiki/Category:D%C3%B6m%C3%B6t%C3%B6r_tower): a further category to browse (title only).
+- [Wikimedia Commons: Dömötör tower](https://commons.wikimedia.org/wiki/Category:D%C3%B6m%C3%B6t%C3%B6r_tower): a further category to browse (35 files, read through the Commons API on 20 December 2026).
 
 ## 14. Confidence
 
@@ -123,6 +123,6 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 What the research could not find for this entry, and where to look instead:
 
 - **HU-5 Dóm tér:** brick colour, arcade count and span, storey heights, roofs, the square's state in 1944–45, and whether the towers are 91 m or 81 m. Look at Szeged's Móra Ferenc Museum, the University of Szeged's building history, the Rerrich literature, muemlekem.hu records and dated postcards on Hungaricana.
-- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no verified category, and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories; dates and file counts of every Commons category in this chapter were not read.
+- **Commons categories still to find by hand:** Szentkirályi utca 6 (HU-1), the bishop's palace in Szeged (HU-5) and the Kőbánya water tower (HU-7) have no Commons category (the category of the water tower in Népliget is a brick tower of the 1890s by Mihály Kajlinger, by its parent categories, not the Kőbánya one), and the Bird House (HU-4) and the Mezőberény houses (HU-2) have only umbrella categories. File counts, redirects and photo dates of every category in this chapter were read through the Commons API on 20 December 2026.
 
 More gaps that apply here: [Not documented online › Hungary](../13_not-documented-online.md#hungary).

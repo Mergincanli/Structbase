@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Expressive 1870–1939 | Shared styles: Hungary, Croatia and Slovenia | Slovenia and Croatia | Medium | No |
 
-Data: the `SIHR-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). No Wikimedia Commons category was searched for this entry yet, because the browser that reaches Commons went offline during the run; each example names a Commons search to make.
+Data: the `SIHR-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Detached villas of render, brick and stone with loggias, towers and Venetian Gothic or Secession ornament in terraced sea gardens, and long palace hotels facing a seaside promenade.
@@ -89,19 +89,19 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
 
 - **Villa Angiolina and Angiolina Park, Opatija (Croatia)**. Built in 1844, bought by the railway company in 1882 and restored in 2001 ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija); [Marjanović 2023](https://repositum.tuwien.at/bitstream/20.500.12708/189397/1/Marjanovic%20Ines%20-%202023%20-%20Die%20Entwicklung%20der%20Architektur%20in%20Opatija%20Die%20Villa.pdf)).
   - Maps: [Google Maps: Villa Angiolina, Opatija](https://www.google.com/maps/search/?api=1&query=Villa+Angiolina,+Opatija)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Angiolina".
+  - Commons: [Commons: Villa Angiolina, Opatija](https://commons.wikimedia.org/wiki/Category:Villa_Angiolina,_Opatija) (category, 13 files; 1 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: [Google Images: Habsburg Adriatic resort Opatija Villa Angiolina](https://www.google.com/search?tbm=isch&q=Habsburg+Adriatic+resort+Opatija+Villa+Angiolina)
 - **Hotel Kvarner and Villa Amalia, Opatija (Croatia)**. The first hotel, of 1884, with its Crystal Hall of 1913 ([Liburnia](https://www.liburnia.hr/cms_media/web/Heritage-Collection/Heritage_Collection.pdf)), and its annex of 1890, raised in 1930 ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija)).
   - Maps: [Google Maps: Hotel Kvarner, Opatija](https://www.google.com/maps/search/?api=1&query=Hotel+Kvarner,+Opatija)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Kvarner Opatija".
+  - Commons: [Commons: Hotel Kvarner, Opatija](https://commons.wikimedia.org/wiki/Category:Hotel_Kvarner,_Opatija) (category, 26 files; 2 dated before 1946, the latest 1913) (pick photographs from before 1945)
   - Images: [Google Images: Habsburg Adriatic resort Opatija Hotel Kvarner](https://www.google.com/search?tbm=isch&q=Habsburg+Adriatic+resort+Opatija+Hotel+Kvarner)
 - **Villa Santa Maria and Villa Frappart, Ulica Viktora Cara Emina 7 and 5, Lovran (Croatia)**. Carl Seidl's brick, stone and marble villas of 1895 and 1894–1904 ([Hrčak: full text](https://hrcak.srce.hr/file/218658)).
   - Maps: [Google Maps: Ulica Viktora Cara Emina 7, Lovran](https://www.google.com/maps/search/?api=1&query=Ulica+Viktora+Cara+Emina+7,+Lovran)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Villa Frappart".
+  - Commons: none found: no Commons category for this place turned up in a search for "Villa Frappart" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Lovran Villa Santa Maria Villa Frappart](https://www.google.com/search?tbm=isch&q=Lovran+Villa+Santa+Maria+Villa+Frappart)
 - **Palace Hotel, Portorož (Slovenia)**. Eustacchio's hotel of 1908–12, a monument since 1983, protected with its park (EŠD 562 and 7886); closed in 1990, it reopened in 2008 with a new interior behind the kept exterior ([Wikipedia: Hotel Palace Portorož](https://en.wikipedia.org/wiki/Hotel_Palace_Portoro%C5%BE); [eVRD expert basis, Piran 2008](https://situla.gov.si/SZ/eVRD_SZ_Piran_2008_02_00.pdf)).
   - Maps: [Google Maps: Hotel Palace, Portorož](https://www.google.com/maps/search/?api=1&query=Hotel+Palace,+Portoro%C5%BE)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Palace Portorož".
+  - Commons: [Commons: Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (category, 36 files; 2 dated before 1946, the latest 1930) · [Commons: Postcards of Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (subcategory, 52 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Portorož Palace Hotel historic](https://www.google.com/search?tbm=isch&q=Portoro%C5%BE+Palace+Hotel+historic)
 
 ## 12. Nano Banana 3 prompt

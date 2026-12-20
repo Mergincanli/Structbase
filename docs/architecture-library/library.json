@@ -142,7 +142,7 @@
    "entries_word": "styles",
    "count": 46,
    "example_count": 173,
-   "photo_caveat": "Live from Wikimedia Commons. Run 3 found these categories by a title search only: their file counts, parent categories and photo dates were not read, so nobody has looked at the photos before you, and a category can also hold modern views of rebuilt places.",
+   "photo_caveat": "Live from Wikimedia Commons. Run 3 checked these categories through the Commons API (file counts, parent categories and the dates in the files' metadata), but nobody has looked at the photos before you, and a category can also hold modern views of rebuilt places.",
    "chapters": [
     {
      "title": "How to read this library",

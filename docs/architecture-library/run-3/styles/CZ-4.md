@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Czechia | Medium | Rank 3 |
 
-Data: the `CZ-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were found by a title search only: their file counts, parent categories and photo dates were not read, and nobody has looked at the photographs yet.
+Data: the `CZ-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Big corner and civic blocks crowned with domes, broken-pediment gables and statue groups, their fronts carrying huge glass mosaics above granite-clad shop floors.
@@ -84,19 +84,19 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 - **Obecní dům (Municipal House), náměstí Republiky 5, Prague (Bohemia)**. Polívka and Balšánek's civic house with the mosaic arch, the dome and Šaloun's groups ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); standing, renovated in 1994–97 ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))).
   - Maps: [Google Maps: Obecní dům, náměstí Republiky 5, Praha](https://www.google.com/maps/search/?api=1&query=Obecn%C3%AD+d%C5%AFm,+n%C3%A1m%C4%9Bst%C3%AD+Republiky+5,+Praha)
-  - Commons: [Commons: Municipal House (Prague)](https://commons.wikimedia.org/wiki/Category:Municipal_House_%28Prague%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Municipal House (Prague)](https://commons.wikimedia.org/wiki/Category:Municipal_House_%28Prague%29) (category, 197 files; 9 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Obecní dům](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Obecn%C3%AD+d%C5%AFm)
 - **Fantova budova, Praha hlavní nádraží, Prague (Bohemia)**. Josef Fanta's station building of 1901–09, its dome crowned with statues of Czech cities, the steel shed behind ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)); standing, renovated from December 2006 ([Wikipedia (de): Praha hlavní nádraží](https://de.wikipedia.org/wiki/Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD)).
   - Maps: [Google Maps: Fantova budova, Praha hlavní nádraží, Praha](https://www.google.com/maps/search/?api=1&query=Fantova+budova,+Praha+hlavn%C3%AD+n%C3%A1dra%C5%BE%C3%AD,+Praha)
-  - Commons: [Commons: Fantova budova (Praha hlavní nádraží)](https://commons.wikimedia.org/wiki/Category:Fantova_budova_%28Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD%29) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Fantova budova (Praha hlavní nádraží)](https://commons.wikimedia.org/wiki/Category:Fantova_budova_%28Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD%29) (category, 282 files; 19 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Fanta building main station](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Fanta+building+main+station)
 - **Dům U Nováků, Vodičkova, Prague (Bohemia)**. Polívka's department store of 1901–04, with its granite base, Preisler's mosaic and broken-pediment corner gables ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)); the house number is not confirmed by a page opened.
   - Maps: [Google Maps: Dům U Nováků, Vodičkova, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+Nov%C3%A1k%C5%AF,+Vodi%C4%8Dkova,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Dům U Nováků".
+  - Commons: [Commons: Dům U Nováků](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Nov%C3%A1k%C5%AF) (category, 44 files; 1 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau U Nováků Vodičkova mosaic](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+U+Nov%C3%A1k%C5%AF+Vodi%C4%8Dkova+mosaic)
 - **Hotel Paříž, U Obecního domu 1, Prague (Bohemia)**. Vejrych and Pfeiffer's hotel, opened in 1904, "a neo-Gothic building" with Art Nouveau details, listed in 1984 ([Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)); [prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
   - Maps: [Google Maps: Hotel Paříž, U Obecního domu 1, Praha](https://www.google.com/maps/search/?api=1&query=Hotel+Pa%C5%99%C3%AD%C5%BE,+U+Obecn%C3%ADho+domu+1,+Praha)
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Hotel Paříž".
+  - Commons: [Commons: Hotel Paříž (Prague)](https://commons.wikimedia.org/wiki/Category:Hotel_Pa%C5%99%C3%AD%C5%BE_%28Prague%29) (category, 38 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Hotel Paříž](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Hotel+Pa%C5%99%C3%AD%C5%BE)
 
 ## 12. Nano Banana 3 prompt

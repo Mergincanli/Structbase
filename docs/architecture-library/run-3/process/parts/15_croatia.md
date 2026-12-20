@@ -85,15 +85,15 @@ Posavina traditional wooden house (*posavska tradicijska drvena kuća*), with th
 
 - **Krapje, Lonjsko polje (Sisak-Moslavina County)**. The best-kept Posavina village, declared a village of architectural heritage in 1995 ([European Heritage Days: Krapje](https://www.europeanheritagedays.com/Event/EVENT-Krapje-a-village-of-architectural-heritage)) and surveyed for the restoration handbook ([Posavina house handbook](https://min-kulture.gov.hr/posavska-tradicijska-drvena-kuca/6525)); no house is dated in the sources.
   - Maps: {{MAPS: Krapje, Jasenovac}}
-  - Commons: [Commons: Krapje, Jasenovac](https://commons.wikimedia.org/wiki/Category:Krapje,_Jasenovac) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Krapje, Jasenovac](https://commons.wikimedia.org/wiki/Category:Krapje,_Jasenovac) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: posavska kuća Krapje}}
 - **Čigoč, Lonjsko polje (Sisak-Moslavina County)**. A second handbook village of plank houses ([Posavina house handbook](https://min-kulture.gov.hr/posavska-tradicijska-drvena-kuca/6525)); no house is dated in the sources.
   - Maps: {{MAPS: Čigoč, Lonjsko polje}}
-  - Commons: [Commons: Čigoč](https://commons.wikimedia.org/wiki/Category:%C4%8Cigo%C4%8D) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Čigoč](https://commons.wikimedia.org/wiki/Category:%C4%8Cigo%C4%8D) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: posavska kuća Čigoč}}
 - **Staro selo museum, Kumrovec (Hrvatsko Zagorje)**. The Zagorje variant: about 30 houses and farm buildings of the late 19th and early 20th centuries, including the Broz family farm ([Staro selo museum: About](https://www.mss.mhz.hr/en/stranica/o-muzeju)), with examples from the 1930s ([Staro selo museum: Zagorje](https://www.mss.mhz.hr/en/clanak/tradicijska-arhitektura-hrvatskog-zagorja)); whether every building stands on its original plot is not stated.
   - Maps: {{MAPS: Staro selo, Kumrovec}}
-  - Commons: [Commons: Open air museum Staro selo, Kumrovec](https://commons.wikimedia.org/wiki/Category:Open_air_museum_Staro_selo,_Kumrovec) (category found by title search; pick photographs from before 1945) · [Commons: Kumrovec](https://commons.wikimedia.org/wiki/Category:Kumrovec) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Open air museum Staro selo, Kumrovec](https://commons.wikimedia.org/wiki/Category:Open_air_museum_Staro_selo,_Kumrovec) (category, 116 files; none dated before 1946) · [Commons: Kumrovec](https://commons.wikimedia.org/wiki/Category:Kumrovec) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: zagorska hiža Kumrovec Staro selo}}
 
 #### 12. Nano Banana 3 prompt
@@ -108,7 +108,7 @@ Posavina traditional wooden house (*posavska tradicijska drvena kuća*), with th
 - [Staro selo museum: Traditional architecture of Hrvatsko Zagorje](https://www.mss.mhz.hr/en/clanak/tradicijska-arhitektura-hrvatskog-zagorja): the Zagorje *hiža*, its roofs, cellars, joints and farm buildings (Kumrovec museum).
 - [Staro selo museum: About](https://www.mss.mhz.hr/en/stranica/o-muzeju): the museum's buildings and workshops.
 - [European Heritage Days: Krapje](https://www.europeanheritagedays.com/Event/EVENT-Krapje-a-village-of-architectural-heritage): Krapje's heritage status of 1995.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Wooden houses in Croatia](https://commons.wikimedia.org/wiki/Category:Wooden_houses_in_Croatia).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Wooden houses in Croatia](https://commons.wikimedia.org/wiki/Category:Wooden_houses_in_Croatia) (18 files and 1 subcategory).
 
 #### 14. Confidence
 
@@ -193,15 +193,15 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
 
 - **Munjara, Ozalj (Kupa, central Croatia)**. The castle-like station of 1908 on the river below the Old Town, still working and "the protected monument of culture" ([croatia2go](https://croatia2go.com/?p=3725)); a photograph, "Power Station, Ozalj" of the Museum of Arts and Crafts, Zagreb (inventory 10287, date not given), is on Europeana under CC BY-SA 4.0 ([Europeana](https://www.europeana.eu/en/item/378/https___repozitorij_muo_hr__pr_i_id_10287)).
   - Maps: {{MAPS: Hidroelektrana Ozalj, Ozalj}}
-  - Commons: [Commons: Ozalj Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Ozalj_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (category, 21 files; 2 dated before 1946, the latest 1909) (pick photographs from before 1945)
   - Images: {{IMAGES: Munjara Ozalj hidroelektrana}}
 - **Jaruga II and the foundations of Jaruga I, Skradinski buk (Krka National Park, Dalmatia)**. The brick hall, renewed in 1916, 1937, 1970 and 1995 and still working ([Holjevac and Kuzle 2019](https://hrcak.srce.hr/file/346624)), refurbished again in 2003 ([Wikipedia: Jaruga](https://en.wikipedia.org/wiki/Jaruga_Hydroelectric_Power_Plant)); beside it the 1895 plant, whose plan is on a geodetic map of 1904–10, excavated from 2006 and conserved for display ([NP Krka](https://npkrka.hr/en_us/kulturna-bastina/industrijska-bastina/hidroelektrana-krka/)).
   - Maps: {{MAPS: Hidroelektrana Jaruga, Skradinski buk}}
-  - Commons: [Commons: Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Jaruga_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945) · [Commons: Old Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Old_Jaruga_Hydroelectric_Power_Plant) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Jaruga_Hydroelectric_Power_Plant) (category, 7 files; 2 dated before 1946, the latest 1903) · [Commons: Old Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Old_Jaruga_Hydroelectric_Power_Plant) (category, 25 files; 9 dated before 1946, the latest 1903) (pick photographs from before 1945)
   - Images: {{IMAGES: hidroelektrana Jaruga Skradinski buk}}
 - **Miljacka, below Knin (Krka, Dalmatia)**. The high-head diversion station of 1903–07 (field 3), whose powerhouse is not described online; it worked on "temporarily occupied territory" in 1991–95 and was renovated by 1997 ([Renewable Energy World](https://www.renewableenergyworld.com/energy-business/energy-finance/hydro-review-miljacka-a-century-old-beauty-still-at-full-power/)).
   - Maps: {{MAPS: Hidroelektrana Miljacka, Knin}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Miljacka Hydroelectric Power Plant".
+  - Commons: none found: no Commons category for this place turned up in a search for "Miljacka Hydroelectric Power Plant" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: hidroelektrana Miljacka Krka}}
 
 #### 12. Nano Banana 3 prompt
@@ -224,7 +224,7 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
 - [HEP: HEP's four centennial ladies](https://hep.hr/hep-s-four-centennial-ladies/3048): the four stations, Jaruga I until 1914.
 - [Miletić-Čakširan and Čakširan 2011 (Hrčak PDF)](https://hrcak.srce.hr/file/173713): Sisak's "Munjara" of 1907.
 - [Narodne novine 115/2010: register extract](https://narodne-novine.nn.hr/clanci/sluzbeni/2010_10_115_3019.html): Zagreb's former city *Munjara*; no entry for Ozalj.
-- More Commons categories for this style, found by title search only (nobody has looked at the photographs): [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (check that it is Ozalj's, since Sisak and Zagreb had a *Munjara* too) · [Commons: Skradinski buk](https://commons.wikimedia.org/wiki/Category:Skradinski_buk) (the falls beside Jaruga).
+- More Commons categories for this style, checked through the Commons API on 20 December 2026, file counts in brackets (nobody has looked at the photographs): [Commons: Munjara](https://commons.wikimedia.org/wiki/Category:Munjara) (21 files; its parent categories include Ozalj, so it is Ozalj's station; Sisak and Zagreb had a *Munjara* too) · [Commons: Skradinski buk](https://commons.wikimedia.org/wiki/Category:Skradinski_buk) (310 files and 2 subcategories; the falls beside Jaruga).
 
 #### 14. Confidence
 
@@ -312,15 +312,15 @@ Fiume (Rijeka) port warehouse of 1881–1913. Croatian *lučko skladište* (port
 
 - **Warehouses 12 and 13, Budapest wharf, Fiume (Rijeka, Croatia)**. The pilastered pair of 1893–98, No. 13 of 1897 and its mouldings repeated on No. 12, "categorised as cultural heritage" ([Rijeka Heritage: Port warehouses](https://rijekaheritage.org/en/kj/luckaskladista1315)); the page's title says "13 and 15", its text and Golob's thesis "12 and 13" ([Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view)). None of the three examples has a Commons category of its own, so the lines below give harbour-wide ones.
   - Maps: {{MAPS: Budimpeštansko pristanište, Rijeka}}
-  - Commons: [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (category, 29 files; 18 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: {{IMAGES: lučka skladišta 12 13 Rijeka}}
 - **Warehouse 17, Visin pier (*Visinov gat*, formerly Molo Maria Valeria), Fiume (Rijeka, Croatia)**. Pfaff's concrete warehouse of 1906–09, listed and still in port use ([Rijeka Heritage: Warehouse no. 17](https://rijekaheritage.org/en/kj/luckoskladiste14); [Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view))
   - Maps: {{MAPS: Skladište 17, Visinov gat, Rijeka}}
-  - Commons: [Commons: Port of Rijeka](https://commons.wikimedia.org/wiki/Category:Port_of_Rijeka) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category, 151 files; 1 dated before 1946, the latest 1903) · [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (subcategory, 29 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: lučko skladište 17 Rijeka}}
 - **Metropolis complex, warehouses 18–22, Prague wharf (*Praško pristanište*), Fiume (Rijeka, Croatia)**. Five Secession warehouses of 1909–13, under conservation protection and neglected ([Rijeka Heritage: Metropolis](https://rijekaheritage.org/en/kj/metropolis); [Novi list](https://www.novilist.hr/?p=386613))
   - Maps: {{MAPS: Metropolis, Praško pristanište, Rijeka}}
-  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category found by title search; pick photographs from before 1945)
+  - Commons: [Commons: Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Rijeka_harbour) (category, 151 files; 1 dated before 1946, the latest 1903) · [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (subcategory, 29 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: skladišta Metropolis Rijeka}}
 
 #### 12. Nano Banana 3 prompt

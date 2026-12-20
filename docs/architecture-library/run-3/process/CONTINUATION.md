@@ -1,4 +1,10 @@
-# Continuation after Run 3 (written 20 December 2026, about 03:20 UTC)
+# Continuation after Run 3 (written 20 December 2026, about 03:20 UTC; Commons check finished about 15:10 UTC)
+
+## Commons check: finished (20 December 2026)
+- Musti wrote "Continue" (09:06 UTC) and "Continue your work, once you're done push it to main" (12:43 UTC). The built-in browser froze whenever its pane was hidden, so Musti approved a personal cloud environment, "Structbase library (Commons access)" (`env_01MEipkgQeashPJVEvi74NXC`), selected it for the project's new threads, and later set its network to full.
+- Wikimedia has limited anonymous API requests since March 2026 and the cloud address is shared, so the first cloud run got HTTP 429. The scripts now wait out Retry-After, resume, and sign in with a bot password: Musti made a Commons account and a bot password and stored it as `COMMONS_BOT_USER` and `COMMONS_BOT_PASSWORD` in that environment's variables. Helper threads on that environment ran `tools/commons-check/collect_all.py` (14:00–14:55 UTC; signed in from 14:42); its raw output is in `tools/commons-check/live/` (info 501 lines, search 111, files 14, dates 450).
+- Result: 158 of 173 examples link a Commons category (64 choices in `tools/commons-check/work/choices.txt`); 15 stay "none found". Each line gives the file count and how many files are dated before 1946 (19,829 files read in 450 categories; 777 dated 1839–1945, in 151 categories). The chapter bullets, Hungary's "(title only)" lines, the Slovene and Croatian "found by title search only" lines, Bogojina and the method chapter were updated (`manual_edits.py`, `chapter_bullets.py`). Notes and link log: `notes/commons_verified_2.md` (822 opened links). Rebuilt report: 123,225 words; `check_links.py` found 3,533 URLs, none outside the opened logs. The Claude Doc's tab now shows the new import (body node `de64132a-6cac`; the old body is stored out of view). Published with PR https://github.com/Mergincanli/Structbase/pull/3.
+- The section below, "Commons: unfinished", is history now.
 
 ## Where things stand
 - **Run 3 delivered** (20 Dec, about 03:25 UTC, 04:25 in Amsterdam). Claude Doc "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia": https://claude.ai/artifact/HwJj6kuRqMmjzj3bSEHkKj (doc id `89274e5b-6d5e-4985-a49c-7f63fb5ae7ba`; one tab, file `173a10d2-0da1`, body node `3116de39-1b26` imported from `run3_report.docx`; the birth title node `5d69a4ab-b551` is stored out of view). The import dropped one comment part, the empty one pandoc writes; headings, tables and links came through, down to the closing chapter.
@@ -9,13 +15,14 @@
 - Published to the repo under `docs/architecture-library/run-3/` (see "Publishing" below).
 - **All four runs of the original plan are now delivered. Paused until Musti says what is next.**
 
-## Commons: unfinished, to do when the built-in browser is back
+## Commons: unfinished, to do when the built-in browser is back (done on 20 December; see above)
 The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 December, partway through the first of Run 2's two Commons steps, and was still offline when the run ended. So:
 1. Done: a category title search (Commons API, `list=search` in the category namespace, every word as an `intitle:` term) for PL, CZ, SK, HU, SI and HR: 172 hits in `notes/commons_verified.md`, each marked "file count not read", with "Do not use" and "Not found" lists.
 2. Not done: the same search for LV-1 to LV-4, the eight shared styles, the four spotlights and the names in the COMMONS CANDIDATES section of each `*_r2.md`. Their Commons lines read "none verified", with a search to make.
 3. Not done: file counts (`prop=categoryinfo`), parent categories and redirects for every hit, and the pre-1946 photo-date scan that Run 2 made with `run-2/tools/run2_commons_dates.py`.
 4. Then: rebuild `commons_verified.md` with `tools/run3_commons_build.py` (its DATA block is `code|title|what`), update the Commons lines of the chapters and examples (a writer pass or a script), rebuild with `run3_build.py`, run `check_links.py`, import the new .docx into the Doc (a new tab), republish, and change `commons_note`, `commons_note_none` and `photo_caveat` for Run 3 in `publish_library.py`.
 - How: the browser pane needs the Claude desktop app open on the MSI. Use same-origin `fetch` calls to the Commons API from a commons.wikimedia.org tab; set `window.setTimeout` to fire at once, and run the calls one at a time.
+- Prepared on 20 Dec, 09:10–09:20 UTC, after Musti wrote "Continue" (09:06 UTC) while the browser was still offline: `tools/commons-check/` holds the browser script (`commons_api.js`, tested offline against a mock API with `test_mock.js`), the work lists (`prep_todo.py`, `todo_candidates.txt`, `work/todo.json` and the three `work/browser_*.json` arrays: 244 categories to check, 111 searches, 14 single files), the line updater (`commons_update.py`) and the notes builder (`commons_notes2.py`). **Start with `tools/commons-check/RUNSHEET.md`.**
 
 ## Decisions made in Run 3
 - Musti, 19 December 2026 (decision card, "Own entries, with pointers"): no Gdańsk–Riga shared style; PL-2 and LV-1 point to each other.
