@@ -1,0 +1,532 @@
+# Proposed photo lines, Run 1
+
+- **NL-1 Cromhout houses (Cromhouthuizen), Herengracht 364–370, Amsterdam (Noord-Holland)** (10_netherlands.md:92)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Cromhouthuizen".
+  - new: [Commons: Herengracht 366, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_366,_Amsterdam) (category, 30 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 368, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_368,_Amsterdam) (category, 11 files; 2 dated before 1946, the latest 1880) · [Commons: Herengracht 370, Amsterdam](https://commons.wikimedia.org/wiki/Category:Herengracht_370,_Amsterdam) (category, 15 files; 5 dated before 1946, the latest 1932) (three of the four houses; no category for number 364 turned up; pick photographs from before 1945)
+- **NL-1 Herengracht 168, Amsterdam (Noord-Holland)** (10_netherlands.md:96)
+  - old: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; not specific to this house)
+  - new: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; none dated before 1946; not specific to this house)
+- **NL-1 Leidsegracht 1, Amsterdam (Noord-Holland)** (10_netherlands.md:100)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Leidsegracht 1".
+  - new: [Commons: Leidsegracht 1, Amsterdam](https://commons.wikimedia.org/wiki/Category:Leidsegracht_1,_Amsterdam) (category, 3 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
+- **NL-2 Vleeshal (meat hall), Grote Markt, Haarlem (Noord-Holland)** (10_netherlands.md:210)
+  - old: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; parent categories include Lieven de Key and Stepped gables in Haarlem)
+  - new: [Commons: Vleeshal, Haarlem](https://commons.wikimedia.org/wiki/Category:Vleeshal,_Haarlem) (category, 240 files and 3 subcategories; 89 dated before 1946, the latest 1939; parent categories include Lieven de Key and Stepped gables in Haarlem)
+- **NL-2 Stadhuis (town hall), Breestraat 92, Leiden (Zuid-Holland)** (10_netherlands.md:214)
+  - old: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories)
+  - new: [Commons: Stadhuis Leiden](https://commons.wikimedia.org/wiki/Category:Stadhuis_Leiden) (category, 272 files and 5 subcategories; 100 dated before 1946, the latest 1942)
+- **NL-2 Amsterdam Centraal, Amsterdam (Noord-Holland)** (10_netherlands.md:218)
+  - old: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories)
+  - new: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories; 47 dated before 1946, the latest 1940) · [Commons: History of Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:History_of_Amsterdam_Central_station) (subcategory, 1 file, old views by its title)
+- **NL-3 Noorderhoofdstraat 74, Krommenie (Noord-Holland)** (10_netherlands.md:315)
+  - old: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects)
+  - new: [Commons: Krommenie](https://commons.wikimedia.org/wiki/Category:Krommenie) (place category, 107 files and 13 subcategories, mixed subjects; 11 dated before 1946, the latest 1945)
+- **NL-3 Hoogstraat 12, Koog aan de Zaan (Noord-Holland)** (10_netherlands.md:319)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Hoogstraat 12 Koog aan de Zaan".
+  - new: [Commons: Hoogstraat 12, Koog aan de Zaan](https://commons.wikimedia.org/wiki/Category:Hoogstraat_12,_Koog_aan_de_Zaan) (category, 5 files; 1 dated before 1946, the latest 1868) (pick photographs from before 1945)
+- **NL-3 Lagedijk 94, Zaandijk (Noord-Holland)** (10_netherlands.md:323)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Lagedijk Zaandijk".
+  - new: [Commons: Lagedijk, Zaandijk](https://commons.wikimedia.org/wiki/Category:Lagedijk,_Zaandijk) (category, 2 files and 4 subcategories; 2 dated before 1946, the latest 1868) (the street; no category for number 94 turned up; pick photographs from before 1945)
+- **NL-3 Zaanse Schans, Zaandam (Noord-Holland)** (10_netherlands.md:327)
+  - old: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files)
+  - new: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files; none dated before 1946)
+- **NL-4 Eerste Jacob van Campenstraat 36–38 and Frans Halsstraat 25–27, Amsterdam (Noord-Holland)** (10_netherlands.md:423)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Eerste Jacob van Campenstraat".
+  - new: [Commons: Eerste Jacob van Campenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Eerste_Jacob_van_Campenstraat,_Amsterdam) (category, 20 files and 1 subcategory; 1 dated before 1946, the latest 1898) (the street, not these houses; pick photographs from before 1945)
+- **NL-4 Tweede Jan van der Heijdenstraat 42–56a, Amsterdam (Noord-Holland)** (10_netherlands.md:427)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Tweede Jan van der Heijdenstraat".
+  - new: [Commons: Tweede Jan van der Heijdenstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Tweede_Jan_van_der_Heijdenstraat,_Amsterdam) (category, 66 files; 28 dated before 1946, the latest 1920) (the street, not these houses; pick photographs from before 1945)
+- **NL-4 Gerard Doustraat, Amsterdam (Noord-Holland)** (10_netherlands.md:431)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Gerard Doustraat".
+  - new: [Commons: Gerard Doustraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Gerard_Doustraat,_Amsterdam) (category, 59 files and 4 subcategories; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
+- **NL-5 Beurs van Berlage, Damrak 277, Amsterdam (Noord-Holland)** (10_netherlands.md:530)
+  - old: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories)
+  - new: [Commons: Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Beurs_van_Berlage) (category, 244 files and 5 subcategories; 19 dated before 1946, the latest 1945) · [Commons: History of the Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:History_of_the_Beurs_van_Berlage) (subcategory, 9 files, old views by its title) · [Commons: Historical images of Beurs van Berlage](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Beurs_van_Berlage) (subcategory, 166 files, old views by its title)
+- **NL-5 Van Eeghenstraat 68, Amsterdam (Noord-Holland)** (10_netherlands.md:534)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Van Eeghenstraat 68".
+  - new: none found: no Commons category for this place turned up in a search for "Van Eeghenstraat 68" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NL-5 Onnastraat 14, Steenwijk (Overijssel)** (10_netherlands.md:538)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Onnastraat Steenwijk".
+  - new: none found: no Commons category for this place turned up in a search for "Onnastraat Steenwijk" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NL-5 Hembrugstraat 342–346, Amsterdam (Noord-Holland)** (10_netherlands.md:542)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Hembrugstraat Amsterdam".
+  - new: [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
+- **NL-6 Het Schip, Oostzaanstraat 45, Amsterdam (Noord-Holland)** (10_netherlands.md:637)
+  - old: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories)
+  - new: [Commons: Het Schip](https://commons.wikimedia.org/wiki/Category:Het_Schip) (category, 108 files; 1 dated before 1946, the latest 1917) · [Commons: Het Schip - Historische foto's](https://commons.wikimedia.org/wiki/Category:Het_Schip_-_Historische_foto's) (subcategory, 28 files, old views by its title) · [Commons: Spaarndammerbuurt](https://commons.wikimedia.org/wiki/Category:Spaarndammerbuurt) (neighbourhood category, 32 files and 13 subcategories; 1 dated before 1946, the latest 1920)
+- **NL-6 De Klerk's first Eigen Haard block, Spaarndammerplantsoen, Amsterdam (Noord-Holland)** (10_netherlands.md:641)
+  - old: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories)
+  - new: [Commons: Woningen - Houses "Eigen Haard"](https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_%286828945457%29.jpg) (file; caption: houses "Eigen Haard", Spaarndammerplantsoen, 1913, architect M. de Klerk, a historical photograph from the first half of the 20th century) · [Commons: Eigen Haard (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Eigen_Haard_%28Amsterdam%29) (housing-association category, 9 files and 3 subcategories; 2 dated before 1946, the latest 1923)
+- **NL-6 De Dageraad, Pieter Lodewijk Takstraat, Amsterdam (Noord-Holland)** (10_netherlands.md:645)
+  - old: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; parent categories name Michel de Klerk, Piet Kramer and built 1923)
+  - new: [Commons: De Dageraad](https://commons.wikimedia.org/wiki/Category:De_Dageraad) (category, 55 files and 3 subcategories; 13 dated before 1946, the latest 1940; parent categories name Michel de Klerk, Piet Kramer and built 1923)
+- **NL-6 Scheepvaarthuis, Prins Hendrikkade, Amsterdam (Noord-Holland)** (10_netherlands.md:649)
+  - old: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files)
+  - new: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files; 24 dated before 1946, the latest 1939)
+- **NL-7 Tuindorp Vreewijk, the Brink, Rotterdam (Zuid-Holland)** (10_netherlands.md:748)
+  - old: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; parent categories: Garden cities in the Netherlands, Feijenoord)
+  - new: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; 1 dated before 1946, the latest 1939; parent categories: Garden cities in the Netherlands, Feijenoord)
+- **NL-7 De Boogerd, 's Gravenweg 69, Rotterdam (Zuid-Holland)** (10_netherlands.md:752)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "De Boogerd Rotterdam".
+  - new: [Commons: De Boogerd (Kralingen)](https://commons.wikimedia.org/wiki/Category:De_Boogerd_%28Kralingen%29) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
+- **NL-7 Van Lawick van Pabststraat 33, Arnhem (Gelderland)** (10_netherlands.md:756)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Van Lawick van Pabststraat 33".
+  - new: [Commons: Van Lawick van Pabststraat 33, Arnhem](https://commons.wikimedia.org/wiki/Category:Van_Lawick_van_Pabststraat_33,_Arnhem) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
+- **NL-7 Monnikendammerplantsoen 29–36, Amsterdam (Noord-Holland)** (10_netherlands.md:760)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Monnikendammerplantsoen".
+  - new: [Commons: Monnikendammerplantsoen](https://commons.wikimedia.org/wiki/Category:Monnikendammerplantsoen) (category, 3 files; none dated before 1946) (the square, not these houses; pick photographs from before 1945)
+- **NL-8 Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)** (10_netherlands.md:865)
+  - old: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories)
+  - new: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories; none dated before 1946)
+- **NL-8 Former steam pumping station, Van Ewijcksvaart 3a, Anna Paulowna (Noord-Holland)** (10_netherlands.md:869)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "stoomgemaal Anna Paulowna".
+  - new: none found: no Commons category for this place turned up in a search for "stoomgemaal Anna Paulowna" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NL-8 Nijkerkergemaal, Zeedijk 6, Nijkerk (Gelderland)** (10_netherlands.md:873)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Nijkerkergemaal".
+  - new: none found: no Commons category for this place turned up in a search for "Nijkerkergemaal" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **BE-1 Stadhuis, Grote Markt, Leuven (Flemish Brabant)** (11_belgium.md:91)
+  - old: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories)
+  - new: [Commons: Category:Town hall of Leuven](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Leuven) (category, 198 files, 5 subcategories; 22 dated before 1946, the latest 1932)
+- **BE-1 Hôtel de Ville, Grand-Place 8, Brussels (Brussels-Capital Region)** (11_belgium.md:95)
+  - old: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories)
+  - new: [Commons: Category:Brussels town hall](https://commons.wikimedia.org/wiki/Category:Brussels_town_hall) (category, 8 files, 9 subcategories; 2 dated before 1946, the latest 1943) · [Commons: History of the Brussels town hall](https://commons.wikimedia.org/wiki/Category:History_of_the_Brussels_town_hall) (subcategory, 94 files, old views by its title)
+- **BE-1 Belfort and Halle, Markt, Bruges (West Flanders)** (11_belgium.md:99)
+  - old: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories)
+  - new: [Commons: Category:Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Belfry_of_Brugge) (category, 330 files, 12 subcategories; 1 dated before 1946, the latest 1945) · [Commons: Historical images of the Belfry of Brugge](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Brugge) (subcategory, 13 files, old views by its title)
+- **BE-1 Belfort and Lakenhalle, Ghent (East Flanders)** (11_belgium.md:103)
+  - old: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories)
+  - new: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories; 2 dated before 1946, the latest 1890) · [Commons: Historical images of the Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Ghent) (subcategory, 8 files, old views by its title)
+- **BE-2 Gildehuis van de Schoenmakers, Steenstraat 40, Bruges (West Flanders)** (11_belgium.md:213)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Steenstraat 40 Brugge".
+  - new: [Commons: Steenstraat 40 (Brugge)](https://commons.wikimedia.org/wiki/Category:Steenstraat_40_%28Brugge%29) (category, 7 files; none dated before 1946) (pick photographs from before 1945)
+- **BE-2 Boterstraat, Ieper (West Flanders)** (11_belgium.md:217)
+  - old: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory)
+  - new: [Commons: Category:Boterstraat (Ieper)](https://commons.wikimedia.org/wiki/Category:Boterstraat_%28Ieper%29) (street category, 1 file, 1 subcategory; none dated before 1946)
+- **BE-2 Drakenhoflaan 80, Deurne, Antwerp (Antwerp)** (11_belgium.md:221)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Drakenhoflaan Deurne".
+  - new: [Commons: Drakenhoflaan (Deurne)](https://commons.wikimedia.org/wiki/Category:Drakenhoflaan_%28Deurne%29) (category, 7 files and 2 subcategories; none dated before 1946) (the street, not this house; pick photographs from before 1945)
+- **BE-3 Le Cornet, Grand-Place 6, Brussels (Brussels-Capital Region)** (11_belgium.md:324)
+  - old: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories)
+  - new: [Commons: Category:Grand Place 1-7, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_1-7,_Brussels) (category, 162 files, 6 subcategories; 6 dated before 1946, the latest 1900)
+- **BE-3 Le Cygne, Grand-Place 9, Brussels (Brussels-Capital Region)** (11_belgium.md:328)
+  - old: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories)
+  - new: [Commons: Category:Grand Place 8-12, Brussels](https://commons.wikimedia.org/wiki/Category:Grand_Place_8-12,_Brussels) (category, 78 files, 5 subcategories; 3 dated before 1946, the latest 1875)
+- **BE-3 House of the Dukes of Brabant, Grand-Place 13–19, Brussels (Brussels-Capital Region)** (11_belgium.md:332)
+  - old: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views, dates not checked)
+  - new: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views; 57 dated before 1946, the latest 1945)
+- **BE-4 Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)** (11_belgium.md:432)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Avenue Jules de Trooz".
+  - new: none found: no Commons category for this place turned up in a search for "Avenue Jules de Trooz" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **BE-4 Rue Jenneval 15, Brussels (Brussels-Capital Region)** (11_belgium.md:436)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Rue Jenneval".
+  - new: none found: no Commons category for this place turned up in a search for "Rue Jenneval" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **BE-4 Rue Faider, Ixelles (Brussels-Capital Region)** (11_belgium.md:440)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Rue Faider Ixelles".
+  - new: [Commons: Rue Faider/Faiderstraat](https://commons.wikimedia.org/wiki/Category:Rue_Faider/Faiderstraat) (category, 2 files and 2 subcategories; 1 dated before 1946, the latest 1895) (pick photographs from before 1945)
+- **BE-5 Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)** (11_belgium.md:541)
+  - old: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files)
+  - new: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files; none dated before 1946)
+- **BE-5 Saint-Cyr House, Square Ambiorix 11, Brussels (Brussels-Capital Region)** (11_belgium.md:545)
+  - old: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files)
+  - new: [Commons: Category:Hotel Saint-Cyr](https://commons.wikimedia.org/wiki/Category:Hotel_Saint-Cyr) (category, 42 files; none dated before 1946)
+- **BE-5 Hankar House, Rue Defacqz 71, Saint-Gilles (Brussels-Capital Region)** (11_belgium.md:549)
+  - old: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files)
+  - new: [Commons: Category:Maison Hankar](https://commons.wikimedia.org/wiki/Category:Maison_Hankar) (category, 7 files; none dated before 1946)
+- **BE-5 Cauchie House, Rue des Francs 5, Etterbeek (Brussels-Capital Region)** (11_belgium.md:553)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Maison Cauchie".
+  - new: [Commons: Maison Cauchie](https://commons.wikimedia.org/wiki/Category:Maison_Cauchie) (category, 74 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
+- **BE-6 Villa Ma Normandie, Koninklijke Baan 9, De Haan (West Flanders)** (11_belgium.md:652)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Villa Ma Normandie De Haan".
+  - new: none found: no Commons category for this place turned up in a search for "Villa Ma Normandie De Haan" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **BE-6 Villa La Bonne Auberge, Maria-Hendrikalaan 10, De Haan (West Flanders)** (11_belgium.md:656)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Concessie De Haan".
+  - new: [Commons: De Haan Concessie](https://commons.wikimedia.org/wiki/Category:De_Haan_Concessie) (category, 15 files and 9 subcategories; none dated before 1946) (the Concessie villa quarter, not this villa; pick photographs from before 1945)
+- **BE-6 Villa Beaumesnil, Zoutelaan 126, Knokke-Heist (West Flanders)** (11_belgium.md:660)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Zoutelaan Knokke".
+  - new: [Commons: Zoutelaan (Knokke-Heist)](https://commons.wikimedia.org/wiki/Category:Zoutelaan_%28Knokke-Heist%29) (category, 5 files and 1 subcategory; none dated before 1946) (the street, not this villa; pick photographs from before 1945)
+- **BE-7 Jan Van Rijswijcklaan 1–3 and Karel Oomsstraat 2–2A, Antwerp (Antwerp)** (11_belgium.md:753)
+  - old: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; not checked for this block)
+  - new: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; none dated before 1946; not checked for this block)
+- **BE-7 Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles (Brussels-Capital Region)** (11_belgium.md:757)
+  - old: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
+  - new: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; none dated before 1946; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
+- **BE-7 Palais de la Folle Chanson, Rond-point de l'Étoile, Ixelles (Brussels-Capital Region)** (11_belgium.md:761)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Palais de la Folle Chanson".
+  - new: [Commons: Palais de la Folle Chanson](https://commons.wikimedia.org/wiki/Category:Palais_de_la_Folle_Chanson) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
+- **BE-8 Magazijnen Montevideo, Kattendijkdok-Westkaai, Antwerp (Antwerp)** (11_belgium.md:855)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Magazijnen Montevideo".
+  - new: [Commons: Magazijnen Montevideo](https://commons.wikimedia.org/wiki/Category:Magazijnen_Montevideo) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
+- **BE-8 Magazijn Godfried, Godefriduskaai 36, Antwerp (Antwerp)** (11_belgium.md:859)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Magazijn Godfried".
+  - new: [Commons: Magazijn Godfried (Antwerp)](https://commons.wikimedia.org/wiki/Category:Magazijn_Godfried_%28Antwerp%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
+- **BE-8 Red Star Line buildings, Rijnkaai 12, 14 and 15A and Montevideostraat 3, Antwerp (Antwerp)** (11_belgium.md:863)
+  - old: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files)
+  - new: [Commons: Category:Red Star Line Museum](https://commons.wikimedia.org/wiki/Category:Red_Star_Line_Museum) (29 files; none dated before 1946)
+- **BE-8 Marnixstraat 30, Antwerp (Antwerp)** (11_belgium.md:867)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Marnixstraat (Antwerpen)".
+  - new: none found: no Commons category for this place turned up in a search for "Marnixstraat (Antwerpen)" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **LU-1 Chemin de la Corniche, Luxembourg City (Luxembourg)** (12_luxembourg.md:87)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Chemin de la Corniche".
+  - new: [Commons: Chemin de la Corniche](https://commons.wikimedia.org/wiki/Category:Chemin_de_la_Corniche) (category, 34 files and 1 subcategory; 1 dated before 1946, the latest 1917) (pick photographs from before 1945)
+- **LU-1 21 rue Munster, Grund, Luxembourg City (Luxembourg)** (12_luxembourg.md:91)
+  - old: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; not specific to this house)
+  - new: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; 22 dated before 1946, the latest 1939; not specific to this house)
+- **LU-1 Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)** (12_luxembourg.md:95)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Bock casemates".
+  - new: [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
+- **LU-1 Grand Ducal Palace, Luxembourg City (Luxembourg)** (12_luxembourg.md:99)
+  - old: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories)
+  - new: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories; 6 dated before 1946, the latest 1924)
+- **LU-2 Spuerkeess building, Place de Metz, Luxembourg City (Luxembourg)** (12_luxembourg.md:199)
+  - old: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details)
+  - new: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory; none dated before 1946) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details; none dated before 1946)
+- **LU-2 Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)** (12_luxembourg.md:203)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Place de Metz Luxembourg".
+  - new: [Commons: Place de Metz](https://commons.wikimedia.org/wiki/Category:Place_de_Metz) (category, 20 files and 5 subcategories; none dated before 1946) (the square, not this building; pick photographs from before 1945)
+- **LU-2 Hotel Molitor, Luxembourg City (Luxembourg)** (12_luxembourg.md:211)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Hotel Molitor Luxembourg".
+  - new: none found: no Commons category for this place turned up in a search for "Hotel Molitor Luxembourg" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **LU-3 Pont Adolphe, Pétrusse valley, Luxembourg City (Luxembourg)** (12_luxembourg.md:306)
+  - old: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
+  - new: [Commons: Adolphe Bridge](https://commons.wikimedia.org/wiki/Category:Adolphe_Bridge) (category, 134 files and 5 subcategories; 1 dated before 1946, the latest 1905; parent categories include Bridges completed in 1903, Paul Séjourné and Stone arch bridges in Luxembourg)
+- **LU-3 Passerelle, from the Avenue de la Gare to the Boulevard Franklin D. Roosevelt, Luxembourg City (Luxembourg)** (12_luxembourg.md:310)
+  - old: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory)
+  - new: [Commons: Pont Viaduc/Passerelle (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Pont_Viaduc/Passerelle_%28Luxembourg%29) (category, 88 files and 1 subcategory; 14 dated before 1946, the latest 1921)
+- **LU-3 Pulvermühle viaduct, Alzette valley, Luxembourg City (Luxembourg)** (12_luxembourg.md:314)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Pulvermühle viaduct".
+  - new: none found: no Commons category for this place turned up in a search for "Pulvermühle viaduct" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **FR-1 Place des Vosges, Paris (Île-de-France)** (13_france.md:90)
+  - old: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 237 files and 11 subcategories; parent categories include Louis XIII style and Brick buildings in Paris)
+  - new: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 238 files and 11 subcategories; 6 dated before 1946, the latest 1934; parent categories include Louis XIII style and Brick buildings in Paris) · [Commons: Historical images of Place des Vosges](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Place_des_Vosges) (subcategory, 50 files, old views by its title)
+- **FR-1 4–6 rue Murillo, Paris (Île-de-France)** (13_france.md:94)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "rue Murillo Paris".
+  - new: [Commons: Rue Murillo (Paris)](https://commons.wikimedia.org/wiki/Category:Rue_Murillo_%28Paris%29) (category, 23 files and 6 subcategories; 2 dated before 1946, the latest 1932) (the street, not these houses; pick photographs from before 1945)
+- **FR-1 Maison des associations, 100 rue de Lille, Tourcoing (Nord)** (13_france.md:98)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "100 rue de Lille Tourcoing".
+  - new: none found: no Commons category for this place turned up in a search for "100 rue de Lille Tourcoing" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **FR-2 Manoir Desmares, 5 and 7 rue Aristide-Briand, Lisieux (Normandy)** (13_france.md:202)
+  - old: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; style not checked)
+  - new: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; none dated before 1946; style not checked)
+- **FR-3 Central street to the church of Saint-Michel, Roussillon (Vaucluse, Provence)** (13_france.md:307)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Roussillon Vaucluse".
+  - new: [Commons: Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:Roussillon_%28Vaucluse%29) (category, 60 files and 13 subcategories; none dated before 1946) · [Commons: Postcards of Roussillon](https://commons.wikimedia.org/wiki/Category:Postcards_of_Roussillon) (subcategory, 3 files, old views by its title) · [Commons: Église de Roussillon (Vaucluse)](https://commons.wikimedia.org/wiki/Category:%C3%89glise_de_Roussillon_%28Vaucluse%29) (category, 23 files and 1 subcategory; 1 dated before 1946, the latest 1920) (the village and its church; pick photographs from before 1945)
+- **FR-3 Village core, Soleilhas (Alpes-de-Haute-Provence, Provence)** (13_france.md:311)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Soleilhas".
+  - new: [Commons: Soleilhas](https://commons.wikimedia.org/wiki/Category:Soleilhas) (category, 5 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
+- **FR-4 106 boulevard Haussmann, Paris (Île-de-France)** (13_france.md:410)
+  - old: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files)
+  - new: [Commons: File:Blv-haussmann-lafayette.jpg](https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg) (file; caption: boulevard Haussmann seen from the roof of the Galeries Lafayette, photo November 2005) · [Commons: Category:Haussmannian architecture in Paris](https://commons.wikimedia.org/wiki/Category:Haussmannian_architecture_in_Paris) (category, 107 files; 1 dated before 1946, the latest 1900)
+- **FR-4 Immeuble Félix Potin, 140bis rue de Rennes, Paris (Île-de-France)** (13_france.md:414)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Félix Potin rue de Rennes".
+  - new: [Commons: Immeuble Félix Potin](https://commons.wikimedia.org/wiki/Category:Immeuble_F%C3%A9lix_Potin) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
+- **FR-5 Maison "la Houblonnière", 32 rue Maurice-Berteaux, Andrésy (Île-de-France)** (13_france.md:528)
+  - old: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; this house not checked)
+  - new: [Commons: Category:Meulière](https://commons.wikimedia.org/wiki/Category:Meuli%C3%A8re) (category of millstone stone and buildings in general, 160 files; 1 dated before 1946, the latest 1923; this house not checked)
+- **FR-5 Maison, 41 rue Félix-Faure, Enghien-les-Bains (Île-de-France)** (13_france.md:532)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "41 rue Félix-Faure Enghien-les-Bains".
+  - new: none found: no Commons category for this place turned up in a search for "41 rue Félix-Faure Enghien-les-Bains" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **FR-6 Villa Majorelle, 1 rue Louis-Majorelle, Nancy (Lorraine)** (13_france.md:633)
+  - old: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files)
+  - new: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files; none dated before 1946) · [Commons: History of the Villa Majorelle](https://commons.wikimedia.org/wiki/Category:History_of_the_Villa_Majorelle) (subcategory, 24 files, old views by its title)
+- **FR-6 Porte Dauphine Métro entrance, Paris (Île-de-France)** (13_france.md:641)
+  - old: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files)
+  - new: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files; 7 dated before 1946, the latest 1902)
+- **FR-7 Ancien magasin "A la Maison Bleue", 22–28 place du Théâtre, Arras (Hauts-de-France)** (13_france.md:740)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Maison Bleue Arras place du Théâtre".
+  - new: none found: no Commons category for this place turned up in a search for "Maison Bleue Arras place du Théâtre" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **FR-7 Immeuble de rapport, 13–15 rue Cérès, Reims (Grand Est)** (13_france.md:744)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "rue Cérès Reims Art déco".
+  - new: [Commons: Rue Cérès (Reims)](https://commons.wikimedia.org/wiki/Category:Rue_C%C3%A9r%C3%A8s_%28Reims%29) (category, 46 files and 5 subcategories; 16 dated before 1946, the latest 1919) (the street, not this building; pick photographs from before 1945)
+- **FR-7 Central post office, rue de Lyon, Saint-Quentin (Hauts-de-France)** (13_france.md:748)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Poste Saint-Quentin rue de Lyon".
+  - new: none found: no Commons category for this place turned up in a search for "Poste Saint-Quentin rue de Lyon" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **FR-8 Ancienne filature Motte-Bossut, 78 boulevard du Général-Leclerc, Roubaix (Hauts-de-France)** (13_france.md:849)
+  - old: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
+  - new: [Commons: Category:Centre des archives du monde du travail de Roubaix](https://commons.wikimedia.org/wiki/Category:Centre_des_archives_du_monde_du_travail_de_Roubaix) (category, 12 files; 1 dated before 1946, the latest 1900; parent categories include Former factories in Roubaix and Motte family; that it shows the former mill is an inference)
+- **FR-8 Ancien tissage Louis Lepoutre, 156 chaussée Pierre-Curie, Tourcoing (Hauts-de-France)** (13_france.md:853)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "tissage Lepoutre Tourcoing".
+  - new: [Commons: Tissage Louis Lepoutre](https://commons.wikimedia.org/wiki/Category:Tissage_Louis_Lepoutre) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
+- **DK-1 Jens Bangs Stenhus, Østerågade 9, Aalborg (North Jutland)** (14_denmark.md:93)
+  - old: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files)
+  - new: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files; 5 dated before 1946, the latest 1909)
+- **DK-1 Rosenborg, Kongens Have, Copenhagen (Capital Region)** (14_denmark.md:97)
+  - old: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files)
+  - new: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files; 6 dated before 1946, the latest 1922)
+- **DK-1 Børsen, Slotsholmen, Copenhagen (Capital Region)** (14_denmark.md:101)
+  - old: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; check photo dates) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire)
+  - new: [Commons: Category:Børsen](https://commons.wikimedia.org/wiki/Category:B%C3%B8rsen) (category, 61 files; none dated before 1946) · [Commons: History of Børsen](https://commons.wikimedia.org/wiki/Category:History_of_B%C3%B8rsen) (subcategory, 28 files, old views by its title) · [Commons: Category:2024 Børsen fire](https://commons.wikimedia.org/wiki/Category:2024_B%C3%B8rsen_fire) (category, 97 files of the 2024 fire; none dated before 1946)
+- **DK-1 Stavangergade 4 og 6, Østerbro, Copenhagen (Capital Region)** (14_denmark.md:105)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Stavangergade".
+  - new: [Commons: Stavangergade](https://commons.wikimedia.org/wiki/Category:Stavangergade) (category, 6 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
+- **DK-2 Vestergade 5, Ærøskøbing (Southern Denmark)** (14_denmark.md:206)
+  - old: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories)
+  - new: [Commons: Category:Ærøskøbing](https://commons.wikimedia.org/wiki/Category:%C3%86r%C3%B8sk%C3%B8bing) (place category, 32 files, 5 subcategories; 3 dated before 1946, the latest 1900)
+- **DK-2 Weis' Stue, Torvet 2, Ribe (Southern Denmark)** (14_denmark.md:210)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Weis' Stue Ribe".
+  - new: [Commons: Weis Stue](https://commons.wikimedia.org/wiki/Category:Weis_Stue) (category, 37 files and 1 subcategory; 8 dated before 1946, the latest 1936) (pick photographs from before 1945)
+- **DK-2 Storegade 11, Aabenraa (Southern Denmark)** (14_denmark.md:214)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Storegade 11 Aabenraa".
+  - new: none found: no Commons category for this place turned up in a search for "Storegade 11 Aabenraa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **DK-3 Gråbrødretorv 1–9, Copenhagen (Capital Region)** (14_denmark.md:318)
+  - old: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories)
+  - new: [Commons: Category:Gråbrødretorv](https://commons.wikimedia.org/wiki/Category:Gr%C3%A5br%C3%B8dretorv) (category, 32 files, 16 subcategories; 3 dated before 1946, the latest 1904)
+- **DK-3 Valkendorfsgade 36, Copenhagen (Capital Region)** (14_denmark.md:322)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Valkendorfsgade 36".
+  - new: [Commons: Valkendorfsgade 36 (Copenhagen)](https://commons.wikimedia.org/wiki/Category:Valkendorfsgade_36_%28Copenhagen%29) (category, 13 files; 2 dated before 1946, the latest 1900) (pick photographs from before 1945)
+- **DK-3 Rådhusstræde 7, Copenhagen (Capital Region)** (14_denmark.md:326)
+  - old: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; style not checked)
+  - new: [Commons: Category:Rådhusstræde 7](https://commons.wikimedia.org/wiki/Category:R%C3%A5dhusstr%C3%A6de_7) (category, 5 files; none dated before 1946; style not checked)
+- **DK-3 Nyhavn 18, Copenhagen (Capital Region)** (14_denmark.md:330)
+  - old: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files)
+  - new: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files; 2 dated before 1946, the latest 1909) · [Commons: History of Nyhavn](https://commons.wikimedia.org/wiki/Category:History_of_Nyhavn) (subcategory, 40 files, old views by its title)
+- **DK-4 Michael and Anna Ancher's House, Markvej 2, Skagen (North Jutland)** (14_denmark.md:430)
+  - old: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
+  - new: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; 1 dated before 1946, the latest 1915; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
+- **DK-4 Østerbyvej and Østre Strandvej, Østerby, Skagen (North Jutland)** (14_denmark.md:434)
+  - old: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories)
+  - new: [Commons: Category:Skagen](https://commons.wikimedia.org/wiki/Category:Skagen) (place category, 9 files, 20 subcategories; 1 dated before 1946, the latest 1913) · [Commons: Skagens Museums historiske fotografier](https://commons.wikimedia.org/wiki/Category:Skagens_Museums_historiske_fotografier) (subcategory, 78 files, old views by its title)
+- **DK-4 Skagen Kirke, Skagen (North Jutland)** (14_denmark.md:438)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Skagen Kirke".
+  - new: [Commons: Skagen Kirke](https://commons.wikimedia.org/wiki/Category:Skagen_Kirke) (category, 18 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
+- **DK-5 Strandboulevarden 35, Østerbro, Copenhagen (Capital Region)** (14_denmark.md:532)
+  - old: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; parent categories include Corner buildings in Østerbro)
+  - new: [Commons: Category:Strandboulevarden 35](https://commons.wikimedia.org/wiki/Category:Strandboulevarden_35) (category, 6 files; none dated before 1946; parent categories include Corner buildings in Østerbro)
+- **DK-5 Trondhjemsgade 13/15, Østerbro, Copenhagen (Capital Region)** (14_denmark.md:536)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Trondhjemsgade".
+  - new: [Commons: Trondhjemsgade](https://commons.wikimedia.org/wiki/Category:Trondhjemsgade) (category, 9 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
+- **DK-5 Sortedam Dossering 93A/95A, Østerbro, Copenhagen (Capital Region)** (14_denmark.md:540)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Sortedam Dossering".
+  - new: [Commons: Sortedam Dossering 93](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_93) (category, 4 files; none dated before 1946) · [Commons: Sortedam Dossering 95](https://commons.wikimedia.org/wiki/Category:Sortedam_Dossering_95) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
+- **DK-5 Søtorvet, Copenhagen (Capital Region)** (14_denmark.md:544)
+  - old: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories)
+  - new: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories; 6 dated before 1946, the latest 1937)
+- **DK-6 Copenhagen City Hall, Rådhuspladsen, Copenhagen (Capital Region)** (14_denmark.md:642)
+  - old: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files)
+  - new: [Commons: Category:Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:Copenhagen_City_Hall) (category, 60 files; 3 dated before 1946, the latest 1941) · [Commons: History of Copenhagen City Hall](https://commons.wikimedia.org/wiki/Category:History_of_Copenhagen_City_Hall) (subcategory, 36 files, old views by its title)
+- **DK-6 Gefion og Gylfe, Østbanegade 19 and 21, Østerbro, Copenhagen (Capital Region)** (14_denmark.md:646)
+  - old: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; parent categories include Built in Denmark in 1902 and Philip Smidth)
+  - new: [Commons: Category:Gefion og Gylfe](https://commons.wikimedia.org/wiki/Category:Gefion_og_Gylfe) (category, 22 files; 3 dated before 1946, the latest 1922; parent categories include Built in Denmark in 1902 and Philip Smidth)
+- **DK-6 Villas of the Sygehuskvarteret, Varde (Southern Denmark)** (14_denmark.md:650)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Varde villa".
+  - new: none found: no Commons category for this place turned up in a search for "Varde villa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **DK-7 Hornbækhus, Borups Allé 10, Copenhagen (Capital Region)** (14_denmark.md:751)
+  - old: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files)
+  - new: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files; none dated before 1946)
+- **DK-7 Ved Classens Have, Classensgade 52–68, Østerbro, Copenhagen (Capital Region)** (14_denmark.md:755)
+  - old: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
+  - new: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; none dated before 1946; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
+- **DK-7 Politigården, Polititorvet, Copenhagen (Capital Region)** (14_denmark.md:759)
+  - old: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters)
+  - new: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters; 3 dated before 1946, the latest 1924)
+- **DK-7 Faaborg Museum, Faaborg (Southern Denmark)** (14_denmark.md:763)
+  - old: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories)
+  - new: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
+- **DK-8 The Elephant Gate (*Elefantporten*), Ny Carlsberg, Valby, Copenhagen (Capital Region)** (14_denmark.md:860)
+  - old: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
+  - new: [Commons: Category:Elefantporten, Carlsberg](https://commons.wikimedia.org/wiki/Category:Elefantporten,_Carlsberg) (category, 50 files; none dated before 1946) · [Commons: File:Elefantporten Ny Carlsberg.jpg](https://commons.wikimedia.org/wiki/File:Elefantporten_Ny_Carlsberg.jpg) (caption: the Elephant Gate, Vilhelm Dahlerup, 1901, Bornholm granite; photo of 3 June 2007)
+- **DK-8 The Dipylon, Ny Carlsberg, Copenhagen (Capital Region)** (14_denmark.md:864)
+  - old: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files)
+  - new: [Commons: Category:Dipylon, Carlsberg](https://commons.wikimedia.org/wiki/Category:Dipylon,_Carlsberg) (category, 28 files; 3 dated before 1946, the latest 1932)
+- **DK-8 The Brewhouse (*Bryghuset*), Ny Carlsberg, Copenhagen (Capital Region)** (14_denmark.md:868)
+  - old: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory)
+  - new: [Commons: Category:Ny Carlsberg Bryghus](https://commons.wikimedia.org/wiki/Category:Ny_Carlsberg_Bryghus) (category, 6 files, 1 subcategory; 1 dated before 1946, the latest 1909)
+- **DK-8 The winding chimney, Ny Carlsberg, Copenhagen (Capital Region)** (14_denmark.md:872)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Carlsberg chimney".
+  - new: [Commons: Den Snoede Skorsten](https://commons.wikimedia.org/wiki/Category:Den_Snoede_Skorsten) (category, 8 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
+- **NLBE-1 Maison Curtius (Grand Curtius), Quai de Maestricht 13, Liège (Liège, Wallonia)** (20_shared_low_countries_germany.md:84)
+  - old: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, 0 files and 8 subcategories; not specific to this building)
+  - new: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, no files of its own and 8 subcategories; not specific to this building)
+- **NLBE-1 Refugie van Hocht, Boschstraat 69–71, Maastricht (Limburg, Netherlands)** (20_shared_low_countries_germany.md:88)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Refugie van Hocht".
+  - new: [Commons: Refugie van Hocht](https://commons.wikimedia.org/wiki/Category:Refugie_van_Hocht) (category, 23 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
+- **NLBE-1 Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)** (20_shared_low_countries_germany.md:92)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Markt Maaseik".
+  - new: [Commons: Markt (Maaseik)](https://commons.wikimedia.org/wiki/Category:Markt_%28Maaseik%29) (category, 49 files and 4 subcategories; 8 dated before 1946, the latest 1944) (the square, not this house; pick photographs from before 1945)
+- **NLDE-1 Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)** (20_shared_low_countries_germany.md:186)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Nijenhuizerlaan Diepenheim".
+  - new: none found: no Commons category for this place turned up in a search for "Nijenhuizerlaan Diepenheim" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NLDE-1 Butenwall 11, Vreden (North Rhine-Westphalia, Germany)** (20_shared_low_countries_germany.md:190)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Butenwall Vreden".
+  - new: none found: no Commons category for this place turned up in a search for "Butenwall Vreden" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NLDE-1 Kötnerhaus, Museumsdorf Hösseringen (Lower Saxony, Germany)** (20_shared_low_countries_germany.md:194)
+  - old: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; the museum village, not this house alone)
+  - new: [Commons: Museumsdorf Hösseringen](https://commons.wikimedia.org/wiki/Category:Museumsdorf_H%C3%B6sseringen) (category, 61 files and 2 subcategories; none dated before 1946; the museum village, not this house alone)
+- **NLDE-2 Beneden Westerdiep 89, Veendam (Groningen, Netherlands)** (20_shared_low_countries_germany.md:282)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Beneden Westerdiep Veendam".
+  - new: [Commons: Beneden Westerdiep 89, Veendam](https://commons.wikimedia.org/wiki/Category:Beneden_Westerdiep_89,_Veendam) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
+- **NLDE-2 Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)** (20_shared_low_countries_germany.md:286)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Gulfhof Rieken".
+  - new: none found: no Commons category for this place turned up in a search for "Gulfhof Rieken" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NLDE-2 Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)** (20_shared_low_countries_germany.md:290)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Haus Paradies Nesse".
+  - new: none found: no Commons category for this place turned up in a search for "Haus Paradies Nesse" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NLDE-3 De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)** (20_shared_low_countries_germany.md:378)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Jannink Enschede".
+  - new: [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
+- **NLDE-3 Rigtersbleek, Enschede (Overijssel, Netherlands)** (20_shared_low_countries_germany.md:382)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Rigtersbleek".
+  - new: none found: no Commons category for this place turned up in a search for "Rigtersbleek" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **NLDE-3 TextilWerk spinning mill, Bocholt (North Rhine-Westphalia, Germany)** (20_shared_low_countries_germany.md:386)
+  - old: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; parent categories not checked)
+  - new: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; none dated before 1946; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; none dated before 1946; parent categories not checked)
+- **BELU-1 Rue Sainte-Agathe 65, Laforêt (Vresse-sur-Semois, Wallonia, Belgium)** (20_shared_low_countries_germany.md:484)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Laforêt Vresse-sur-Semois".
+  - new: [Commons: Laforêt](https://commons.wikimedia.org/wiki/Category:Lafor%C3%AAt) (category, 16 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
+- **BELU-1 Bourg-Schweisthal farmstead, Weicherdange (Clervaux, Éislek, Luxembourg)** (20_shared_low_countries_germany.md:488)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Weicherdange".
+  - new: [Commons: Weicherdange](https://commons.wikimedia.org/wiki/Category:Weicherdange) (category, 29 files and 2 subcategories; 2 dated before 1946, the latest 1927) (the village, not this farmstead; pick photographs from before 1945)
+- **LUDE-1 Neckelshaus, 16 Kierchewee, Septfontaines (Luxembourg)** (20_shared_low_countries_germany.md:588)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Neckelshaus Septfontaines".
+  - new: none found: no Commons category for this place turned up in a search for "Neckelshaus Septfontaines" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **LUDE-1 Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)** (20_shared_low_countries_germany.md:592)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Berglicht".
+  - new: [Commons: Berglicht](https://commons.wikimedia.org/wiki/Category:Berglicht) (category, 7 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
+- **LUDE-1 Altes Bauernhaus, Brunnenstraße 23, Nonnweiler-Otzenhausen (St. Wendel, Saarland, Germany)** (20_shared_low_countries_germany.md:596)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Otzenhausen".
+  - new: [Commons: Otzenhausen](https://commons.wikimedia.org/wiki/Category:Otzenhausen) (category, 21 files and 3 subcategories; none dated before 1946) (the village, not this house; pick photographs from before 1945)
+- **BEFR-1 Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)** (21_shared_france_north_east.md:87)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Rang du Beauregard".
+  - new: [Commons: Rang de Beauregard](https://commons.wikimedia.org/wiki/Category:Rang_de_Beauregard) (category, 13 files and 3 subcategories; none dated before 1946) (pick photographs from before 1945)
+- **BEFR-1 Vieille Bourse, Grand'Place, Lille (Hauts-de-France)** (21_shared_france_north_east.md:91)
+  - old: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille))
+  - new: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille); 4 dated before 1946, the latest 1918) · [Commons: Postcards of Vieille Bourse (Lille)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vieille_Bourse_%28Lille%29) (subcategory, 16 files, old views by its title)
+- **BEFR-2 Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)** (21_shared_france_north_east.md:190)
+  - old: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories)
+  - new: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
+- **BEFR-2 Cité 2, Lens (Hauts-de-France)** (21_shared_france_north_east.md:194)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Cité 2 Lens".
+  - new: [Commons: Cité n° 2 de Lens (Lens)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_n%C2%B0_2_de_Lens_%28Lens%29) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
+- **BEFR-2 Charbonnages du Hasard, 76 rue de Visé, Cheratte (Liège)** (21_shared_france_north_east.md:198)
+  - old: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents, dates not checked) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view)
+  - new: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents; 1 dated before 1946, the latest 1905) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view; none dated before 1946)
+- **LUFR-1 Metzeschmelz steelworks, Esch-sur-Alzette (Luxembourg)** (21_shared_france_north_east.md:295)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Metzeschmelz".
+  - new: [Commons: Cultural heritage monuments at Metzeschmelz](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_at_Metzeschmelz) (category, 94 files; none dated before 1946) (the works' listed structures; pick photographs from before 1945)
+- **LUFR-1 Uckange steelworks, Parc du haut-fourneau U4, Uckange (Moselle, Grand Est)** (21_shared_france_north_east.md:299)
+  - old: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; parent categories not checked)
+  - new: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; 2 dated before 1946, the latest 1920; parent categories not checked)
+- **LUFR-1 Cité Waldheim, Hagondange (Moselle, Grand Est)** (21_shared_france_north_east.md:303)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Hagondange".
+  - new: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
+- **FRDE-1 Maison Pfister, 11 rue des Marchands, Colmar (Haut-Rhin, Grand Est)** (21_shared_france_north_east.md:401)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Maison Pfister Colmar".
+  - new: [Commons: Maison Pfister (Colmar)](https://commons.wikimedia.org/wiki/Category:Maison_Pfister_%28Colmar%29) (category, 107 files and 4 subcategories; 21 dated before 1946, the latest 1944) (pick photographs from before 1945)
+- **FRDE-1 Maison Kammerzell, 16 place de la Cathédrale, Strasbourg (Bas-Rhin, Grand Est)** (21_shared_france_north_east.md:405)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Maison Kammerzell".
+  - new: [Commons: Kammerzell House](https://commons.wikimedia.org/wiki/Category:Kammerzell_House) (category, 242 files and 4 subcategories; 6 dated before 1946, the latest 1930) · [Commons: Historical images of Kammerzell House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kammerzell_House) (subcategory, 107 files, old views by its title) (pick photographs from before 1945)
+- **FRDE-1 Oberdorfstraße 16–22 and Engelgasse, Gengenbach (Baden-Württemberg)** (21_shared_france_north_east.md:409)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Gengenbach Engelgasse".
+  - new: [Commons: Engelgasse (Gengenbach)](https://commons.wikimedia.org/wiki/Category:Engelgasse_%28Gengenbach%29) (category, 61 files and 16 subcategories; none dated before 1946) (the Engelgasse; no category for Oberdorfstraße 16–22 turned up; pick photographs from before 1945)
+- **FRDE-2 Villas at 14–24 avenue Foch, Metz (Moselle, Grand Est)** (21_shared_france_north_east.md:504)
+  - old: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories)
+  - new: [Commons: Category:Avenue Foch (Metz)](https://commons.wikimedia.org/wiki/Category:Avenue_Foch_%28Metz%29) (category, 15 files and 25 subcategories; none dated before 1946)
+- **FRDE-2 10–12 avenue Foch, Metz (Moselle, Grand Est)** (21_shared_france_north_east.md:508)
+  - old: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories)
+  - new: [Commons: Category:Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories; none dated before 1946)
+- **FRDE-2 Gare de Metz, place du Général-de-Gaulle, Metz (Moselle, Grand Est)** (21_shared_france_north_east.md:512)
+  - old: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories)
+  - new: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories; 10 dated before 1946, the latest 1920)
+- **FRDE-2 26 allée de la Robertsau, Strasbourg (Bas-Rhin, Grand Est)** (21_shared_france_north_east.md:516)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "allée de la Robertsau".
+  - new: [Commons: Immeuble au 26, allée de la Robertsau à Strasbourg](https://commons.wikimedia.org/wiki/Category:Immeuble_au_26,_all%C3%A9e_de_la_Robertsau_%C3%A0_Strasbourg) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
+- **FRDE-3 Street-village, Prévocourt (Moselle, Grand Est)** (21_shared_france_north_east.md:610)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Prévocourt".
+  - new: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
+- **FRDE-3 Maison Lorraine, Hemmersdorf (Saarland)** (21_shared_france_north_east.md:614)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Hemmersdorf".
+  - new: [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939) (the village, not this house; pick photographs from before 1945)
+- **FRDE-3 Row village with usoirs, Lamorteau (Gaume, Belgium)** (21_shared_france_north_east.md:618)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Lamorteau".
+  - new: [Commons: Lamorteau](https://commons.wikimedia.org/wiki/Category:Lamorteau) (category, 9 files and 1 subcategory; none dated before 1946) (the village; pick photographs from before 1945)
+- **FRCH-1 Grand Chalet, Rossinière (Vaud, Switzerland)** (22_shared_south_and_north.md:86)
+  - old: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
+  - new: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files; 5 dated before 1946, the latest 1899) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
+- **FRCH-1 Maison de la Place, Rossinière (Vaud, Switzerland)** (22_shared_south_and_north.md:90)
+  - old: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
+  - new: [Commons: Category:Rossinière - Maison de la place](https://commons.wikimedia.org/wiki/Category:Rossini%C3%A8re_-_Maison_de_la_place) (category, 1 file; none dated before 1946) · [Commons: File:Rossinière - Maison de la place.jpg](https://commons.wikimedia.org/wiki/File:Rossini%C3%A8re_-_Maison_de_la_place.jpg) (file; caption "Rossinière, Maison de la place", photo 4 September 2011)
+- **FRCH-1 Henry Jacques Le Même's house-studio, Megève (Haute-Savoie, Auvergne-Rhône-Alpes)** (22_shared_south_and_north.md:94)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Henry Jacques Le Même Megève".
+  - new: [Commons: Henry-Jacques Le Même](https://commons.wikimedia.org/wiki/Category:Henry-Jacques_Le_M%C3%AAme) (category, 1 file and 2 subcategories; none dated before 1946) (the architect's category; the house's own category is empty; pick photographs from before 1945)
+- **FRIT-1 Via Rossi 19, Finale Ligure (Liguria, Italy)** (22_shared_south_and_north.md:191)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Finalmarina via Rossi".
+  - new: none found: no Commons category for this place turned up in a search for "Finalmarina via Rossi" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **FRIT-1 Old Nice around the place du Palais de Justice, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)** (22_shared_south_and_north.md:195)
+  - old: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
+  - new: [Commons: Category:Quartier du Vieux-Nice](https://commons.wikimedia.org/wiki/Category:Quartier_du_Vieux-Nice) (category, 88 files; 1 dated before 1946, the latest 1871) · [Commons: File:Nice-clocher-place-rue-Prefecture.jpg](https://commons.wikimedia.org/wiki/File:Nice-clocher-place-rue-Prefecture.jpg) (file; caption: the clock tower beside the Caserne Rusca and the place du Palais de Justice, Old Nice; photo 3 May 2006)
+- **FRIT-1 Rue Saint-Michel, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)** (22_shared_south_and_north.md:199)
+  - old: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files, dates not checked)
+  - new: [Commons: Category:Historical images of Menton](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Menton) (category, 181 files; 168 dated before 1946, the latest 1942)
+- **FRES-1 Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)** (22_shared_south_and_north.md:291)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Villa Arnaga".
+  - new: [Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga) (category, 103 files; 7 dated before 1946, the latest 1922) (pick photographs from before 1945)
+- **FRES-1 Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)** (22_shared_south_and_north.md:295)
+  - old: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; Guéthary not checked)
+  - new: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; 1 dated before 1946, the latest 1873; Guéthary not checked)
+- **FRES-1 Igartubeiti farmhouse, town not stated (Gipuzkoa, Spain)** (22_shared_south_and_north.md:299)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Igartubeiti".
+  - new: [Commons: Igartubeiti baserria](https://commons.wikimedia.org/wiki/Category:Igartubeiti_baserria) (category, 34 files; none dated before 1946) (pick photographs from before 1945)
+- **FRMC-1 Hôtel Negresco, 37 promenade des Anglais, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)** (22_shared_south_and_north.md:393)
+  - old: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
+  - new: [Commons: Category:Hôtel Négresco (Nice)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_N%C3%A9gresco_%28Nice%29) (category, 82 files; 4 dated before 1946, the latest 1921) · [Commons: File:Negresco.JPG](https://commons.wikimedia.org/wiki/File:Negresco.JPG) (file; no caption or date in its metadata)
+- **FRMC-1 Former Winter Palace, 20B avenue Riviera, Menton (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)** (22_shared_south_and_north.md:397)
+  - old: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
+  - new: [Commons: Category:Hôtel Winter Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Winter_Palace) (category, 1 file; none dated before 1946; parent categories include Avenue Riviera (Menton) and Albert Tournaire) · [Commons: File:Menton - Hôtel Winter Palace depuis l'avenue général Leclerc.jpg](https://commons.wikimedia.org/wiki/File:Menton_-_H%C3%B4tel_Winter_Palace_depuis_l'avenue_g%C3%A9n%C3%A9ral_Leclerc.jpg) (file; caption "Hôtel Winter-Palace", photo 25 August 2014)
+- **FRMC-1 Hôtel de Paris, Place du Casino, Monte-Carlo (Monaco)** (22_shared_south_and_north.md:401)
+  - old: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
+  - new: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files; 4 dated before 1946, the latest 1921) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
+- **DKDE-1 Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)** (22_shared_south_and_north.md:494)
+  - old: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories)
+  - new: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories; none dated before 1946)
+- **DKDE-1 Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)** (22_shared_south_and_north.md:498)
+  - old: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories)
+  - new: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories; 1 dated before 1946, the latest 1920)
+- **DKDE-1 Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)** (22_shared_south_and_north.md:502)
+  - old: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
+  - new: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; 1 dated before 1946, the latest 1882; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
+- **DKDE-2 Stengade 66, Helsingør (Capital Region of Denmark)** (22_shared_south_and_north.md:590)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Stengade 66 Helsingør".
+  - new: none found: no Commons category for this place turned up in a search for "Stengade 66 Helsingør" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **DKDE-2 Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)** (22_shared_south_and_north.md:594)
+  - old: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; parent categories include White churches in Denmark)
+  - new: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; none dated before 1946; parent categories include White churches in Denmark)
+- **DKDE-2 Nordertor, Flensburg (Schleswig-Holstein, Germany)** (22_shared_south_and_north.md:598)
+  - old: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
+  - new: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; none dated before 1946; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
+- **DKDE-2 Sassenpoort, Sassenstraat 51, Zwolle (Overijssel, Netherlands)** (22_shared_south_and_north.md:602)
+  - old: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; parent categories include City gates in Zwolle)
+  - new: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; 9 dated before 1946, the latest 1945; parent categories include City gates in Zwolle)
+- **SP-1 Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)** (30_spotlights.md:69)
+  - old: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, 0 files, 4 subcategories)
+  - new: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own, 4 subcategories)
+- **SP-2 Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)** (30_spotlights.md:147)
+  - old: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; parent categories include Built in France in 1457)
+  - new: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; 1 dated before 1946, the latest 1909; parent categories include Built in France in 1457) · [Commons: Historical images of Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:Historical_images_of_H%C3%B4tel-Dieu_de_Beaune) (subcategory, 41 files, old views by its title)
+- **SP-2 Château des Tourelles, 2 rue Mercey, Chevigny-en-Valière (Côte-d'Or, Bourgogne-Franche-Comté)** (30_spotlights.md:151)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Chevigny-en-Valière".
+  - new: [Commons: Chevigny-en-Valière](https://commons.wikimedia.org/wiki/Category:Chevigny-en-Vali%C3%A8re) (category, 2 files and 2 subcategories; none dated before 1946) (the village, not the château; pick photographs from before 1945)
+- **SP-3 Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)** (30_spotlights.md:227)
+  - old: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory)
+  - new: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
+- **SP-3 Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)** (30_spotlights.md:231)
+  - old: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories)
+  - new: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories; 8 dated before 1946, the latest 1934)
+- **SP-4 Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)** (30_spotlights.md:308)
+  - old: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory)
+  - new: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory; 1 dated before 1946, the latest 1926)
+- **SP-4 På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)** (30_spotlights.md:312)
+  - old: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; parent categories not checked)
+  - new: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; none dated before 1946; parent categories not checked)
+
+# Problems
+
+- 1|BE-3|House of the Dukes of Brabant, Grand-Place 13–19, Brussels (Brussels-Capital Region): Houses on the Grand-Place/Grote Markt has no date scan
+- 1|FR-2|Rue du Gros-Horloge, Rouen (Normandy): Timber framing in France by municipality has no date scan
+- 1|NLBE-1|Maison Curtius (Grand Curtius), Quai de Maestricht 13, Liège (Liège, Wallonia): Mosan Renaissance has no date scan
+- 1|SP-1|Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia): Canal du Centre (Belgium) has no date scan
+
+# Old date notes replaced by the scan
+
+- dates not checked
+- check photo dates
+- dates not checked
+- dates not checked

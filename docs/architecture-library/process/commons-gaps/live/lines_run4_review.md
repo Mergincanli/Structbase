@@ -1,0 +1,234 @@
+# Proposed photo lines, Run 4
+
+- **NOR-1 Saint-Côme-du-Mont (Manche)** (03_normandy.md:90)
+  - old: [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
+  - new: [Commons: Saint-Côme-du-Mont](https://commons.wikimedia.org/wiki/Category:Saint-C%C3%B4me-du-Mont) (category, 20 files and 9 subcategories; none dated before 1946) · [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
+- **NOR-1 Carentan (Manche)** (03_normandy.md:94)
+  - old: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 7 of the first 10 dated 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
+  - new: [Commons: Category:Battle of Carentan](https://commons.wikimedia.org/wiki/Category:Battle_of_Carentan) (category with 24 files; 18 dated before 1946, the latest 1944) · [Commons: American tank in Carentan](https://commons.wikimedia.org/wiki/File:American_tank_in_Carentan.jpg) (file dated 18 June 1944) · [National WWII Museum: American soldiers in the streets of Carentan](https://ww2online.org/node/82901) (Signal Corps photograph ETO-HQ-44-5124, 14 June 1944)
+- **NOR-1 Villers-Bocage (Calvados)** (03_normandy.md:98)
+  - old: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 9 of the first 10 dated June 1944)
+  - new: [Commons: Category:Battle of Villers-Bocage](https://commons.wikimedia.org/wiki/Category:Battle_of_Villers-Bocage) (category with 29 files; 27 dated before 1946, the latest 1944)
+- **NOR-2 Tilly-sur-Seulles (Calvados)** (03_normandy.md:224)
+  - old: [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
+  - new: [Commons: Tilly-sur-Seulles](https://commons.wikimedia.org/wiki/Category:Tilly-sur-Seulles) (category, 13 files and 7 subcategories; 9 dated before 1946, the latest 1944) · [IWM: film A70 52-2, capture of Tilly-sur-Seulles](https://www.iwm.org.uk/collections/item/object/1060019463) (catalogue record of a film of 18 June 1944; shot list only, film not viewable online)
+- **NOR-3 Orbec (Calvados)** (03_normandy.md:350)
+  - old: none verified online. Look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
+  - new: [Commons: Orbec](https://commons.wikimedia.org/wiki/Category:Orbec) (category, 16 files and 3 subcategories; 2 dated before 1946, the latest 1920) · For wartime photographs, look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
+- **NOR-3 Lisieux (Calvados)** (03_normandy.md:354)
+  - old: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; all of the first 10 dated 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
+  - new: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; 11 dated before 1946, the latest 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later)
+- **NOR-3 Vimoutiers (Orne)** (03_normandy.md:362)
+  - old: none verified online. Look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
+  - new: [Commons: Vimoutiers](https://commons.wikimedia.org/wiki/Category:Vimoutiers) (category, 30 files and 8 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Postcards of Vimoutiers](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vimoutiers) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: Library and Archives Canada army photographs of August 1944 and the Archives de l'Orne, search "Vimoutiers 1944".
+- **NPC-1 Cassel (Nord)** (04_picardy_npdc.md:87)
+  - old: [140th Field Regiment RA 1940: Cassel aftermath, 30th May 1940 onwards](https://140th-field-regiment-ra-1940.co.uk/?p=820) (regimental-history page, not an archive; captions of German photographs of Cassel's squares, one dated 30 May 1940; images not viewed)
+  - new: [Commons: Cassel](https://commons.wikimedia.org/wiki/Category:Cassel) (category, 104 files and 16 subcategories; 16 dated before 1946, the latest 1928) · [Commons: Postcards of Cassel](https://commons.wikimedia.org/wiki/Category:Postcards_of_Cassel) (subcategory, 19 files, old views by its title) · [140th Field Regiment RA 1940: Cassel aftermath, 30th May 1940 onwards](https://140th-field-regiment-ra-1940.co.uk/?p=820) (regimental-history page, not an archive; captions of German photographs of Cassel's squares, one dated 30 May 1940; images not viewed)
+- **NPC-1 Hondschoote (Nord)** (04_picardy_npdc.md:91)
+  - old: none verified online. Look up yourself: Commons category "Hondschoote" (found in a search, never opened); IWM series F (France, 1940).
+  - new: [Commons: Hondschoote](https://commons.wikimedia.org/wiki/Category:Hondschoote) (category, 28 files and 7 subcategories; 2 dated before 1946, the latest 1890) · For wartime photographs, look up yourself: IWM series F (France, 1940).
+- **NPC-2 Wissant (Pas-de-Calais)** (04_picardy_npdc.md:212)
+  - old: none verified online. Look up yourself: IWM, search "Wissant 1944"; Library and Archives Canada, Department of National Defence photographs.
+  - new: [Commons: Wissant](https://commons.wikimedia.org/wiki/Category:Wissant) (category, 63 files and 9 subcategories; 4 dated before 1946, the latest 1917) · For wartime photographs, look up yourself: IWM, search "Wissant 1944"; Library and Archives Canada, Department of National Defence photographs.
+- **NPC-2 Mont Lambert, Boulogne (Pas-de-Calais)** (04_picardy_npdc.md:220)
+  - old: [IWM: B 10695, Boulogne Bombing. German fortifications on Mont Lambert](https://www.iwm.org.uk/collections/item/object/205410607) (9 October 1944; caption read only) · [IWM: B 10946, Flame throwers which were placed all around Boulogne Harbour](https://www.iwm.org.uk/collections/item/object/205410839) (14 October 1944; caption read only)
+  - new: [Commons: Mont Lambert](https://commons.wikimedia.org/wiki/Category:Mont_Lambert) (category, 3 files; none dated before 1946) (the hill) · [IWM: B 10695, Boulogne Bombing. German fortifications on Mont Lambert](https://www.iwm.org.uk/collections/item/object/205410607) (9 October 1944; caption read only) · [IWM: B 10946, Flame throwers which were placed all around Boulogne Harbour](https://www.iwm.org.uk/collections/item/object/205410839) (14 October 1944; caption read only)
+- **NPC-2 Sangatte (Pas-de-Calais)** (04_picardy_npdc.md:224)
+  - old: [Commons: Category:1940 in Pas-de-Calais](https://commons.wikimedia.org/wiki/Category:1940_in_Pas-de-Calais) (34 files, all of the first 10 dated 1940; département-wide, filed under the Calais area, not specific to Sangatte)
+  - new: [Commons: Category:1940 in Pas-de-Calais](https://commons.wikimedia.org/wiki/Category:1940_in_Pas-de-Calais) (34 files; 34 dated before 1946, the latest 1940; département-wide, filed under the Calais area, not specific to Sangatte)
+- **ARD-1 Bastogne (Luxembourg province, Belgium)** (05_ardennes.md:79)
+  - old: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 7 of the first 10 dated 1944–45) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
+  - new: [Commons: Category:Battle of the Bulge in Bastogne](https://commons.wikimedia.org/wiki/Category:Battle_of_the_Bulge_in_Bastogne) (category with 63 files; 27 dated before 1946, the latest 1945) · [NARA: The Unwritten Record](https://unwritten-record.blogs.archives.gov/?p=12028) (blog post with 17 Signal Corps photos captioned 24–27 December 1944, mostly Bastogne)
+- **ARD-1 Foy (Luxembourg province, Belgium)** (05_ardennes.md:87)
+  - old: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files, dates not checked).
+  - new: none verified online. Look up yourself: NARA record group 111-SC and the Bastogne War Museum, search "Foy Belgium 1945"; the Commons category [Bois Jacques](https://commons.wikimedia.org/wiki/Category:Bois_Jacques) holds modern photos of the foxholes (26 files and 2 subcategories; none dated before 1946).
+- **ARD-1 Hosingen (Éislek, Luxembourg)** (05_ardennes.md:91)
+  - old: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files, all dated 1940s) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
+  - new: [Commons: Category:History of Hosingen](https://commons.wikimedia.org/wiki/Category:History_of_Hosingen) (category with 4 files; 4 dated before 1946, the latest 1945) · [Commons: German Flakpanzer IV Möbelwagen at Hosingen](https://commons.wikimedia.org/wiki/File:German_Flakpanzer_IV_M%C3%B6belwagen_at_Hosingen,_Luxembourg,_in_February_1945_%28342-FH-3A19950-D56218AC%29.jpg) (file dated February 1945)
+- **ARD-2 St. Vith (Liège province, Belgium)** (05_ardennes.md:215)
+  - old: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 9 of the first 10 dated 1944–45) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
+  - new: [Commons: Category:Sankt-Vith in World War II](https://commons.wikimedia.org/wiki/Category:Sankt-Vith_in_World_War_II) (category with 21 files; 20 dated before 1946, the latest 1945) · [Truman Library: American Soldiers in St. Vith, Belgium](https://trumanlibrary.gov/photograph-records/63-522) (record dated 24 January 1945; described as soldiers moving through snow-covered ruined buildings)
+- **ARD-2 Burg-Reuland (Liège province, Belgium)** (05_ardennes.md:227)
+  - old: none verified online. Look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
+  - new: [Commons: Burg-Reuland](https://commons.wikimedia.org/wiki/Category:Burg-Reuland) (category, 5 files and 35 subcategories; none dated before 1946) (the municipality) · For wartime photographs, look up yourself: the Geschichtsverein "Zwischen Venn und Schneifel" in St. Vith and NARA record group 111-SC, search "Burg Reuland 1945".
+- **ARD-3 Houffalize (Luxembourg province, Belgium)** (05_ardennes.md:340)
+  - old: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; all of the first 10 dated 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
+  - new: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; 15 dated before 1946, the latest 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
+- **ARD-3 Stavelot (Liège province, Belgium)** (05_ardennes.md:344)
+  - old: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated 1944)
+  - new: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated before 1946, the latest 1944)
+- **ARD-3 Malmedy (Liège province, Belgium)** (05_ardennes.md:348)
+  - old: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated 1944)
+  - new: [Commons: Category:1944 in Malmedy](https://commons.wikimedia.org/wiki/Category:1944_in_Malmedy) (category with 5 files; 4 dated before 1946, the latest 1944)
+- **ARD-3 Wiltz (Éislek, Luxembourg)** (05_ardennes.md:352)
+  - old: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated 1930s–40s) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
+  - new: [Commons: Category:History of Wiltz](https://commons.wikimedia.org/wiki/Category:History_of_Wiltz) (category with 8 files; 7 dated before 1946, the latest 1945) · [Commons: Patrol of 26th Division near Wiltz, 11 January 1945](https://commons.wikimedia.org/wiki/File:SC_374829_-_Patrol_of_26th_Division_walks_cautiously_through_the_woods_near_Wiltz,_looking_for_signs_of_enemy_in_the_area._11_January,_1945._%2852144405629%29.jpg) (Signal Corps file dated 11 January 1945)
+- **NL-1 Driel (Gelderland)** (06_netherlands.md:75)
+  - old: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; dates not checked)
+  - new: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
+- **NL-2 Oosterbeek (Gelderland)** (06_netherlands.md:196)
+  - old: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 9 of the first 10 dated 1944)
+  - new: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 20 dated before 1946, the latest 1944)
+- **NL-2 Heveadorp (Gelderland)** (06_netherlands.md:204)
+  - old: none verified online. Look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
+  - new: [Commons: Heveadorp](https://commons.wikimedia.org/wiki/Category:Heveadorp) (category, 17 files and 7 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
+- **NL-2 Arnhem bridge quarter (Gelderland)** (06_netherlands.md:208)
+  - old: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 8 of the first 10 dated 1945)
+  - new: [Commons: Category:Battle of Arnhem](https://commons.wikimedia.org/wiki/Category:Battle_of_Arnhem) (126 files, 13 subcategories; 106 dated before 1946, the latest 1945) · [Commons: Category:Liberation of Arnhem](https://commons.wikimedia.org/wiki/Category:Liberation_of_Arnhem) (32 files; 30 dated before 1946, the latest 1945)
+- **NL-3 Son (Noord-Brabant)** (06_netherlands.md:319)
+  - old: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; dates not checked)
+  - new: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946)
+- **NL-3 Overloon (Noord-Brabant)** (06_netherlands.md:323)
+  - old: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 9 of the first 10 dated 1944)
+  - new: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 10 dated before 1946, the latest 1945)
+- **NL-3 Venray (Limburg)** (06_netherlands.md:327)
+  - old: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; all of the first 10 dated 1944)
+  - new: [Commons: Category:Liberation of Venray](https://commons.wikimedia.org/wiki/Category:Liberation_of_Venray) (28 files; 28 dated before 1946, the latest 1945)
+- **ALS-1 Prévocourt (Moselle)** (07_alsace_lorraine.md:87)
+  - old: none verified online. Look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
+  - new: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Archives départementales de la Moselle (Metz), postcards and war-damage files.
+- **ALS-1 Distroff (Moselle)** (07_alsace_lorraine.md:91)
+  - old: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories)
+  - new: [Hyperwar: The Lorraine Campaign, ch. VIII](https://ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-8.html) (prints a 1944 photograph captioned "DISTROFF"; caption read, image not viewed) · [Commons: Category:Lorraine Campaign](https://commons.wikimedia.org/wiki/Category:Lorraine_Campaign) (regional battle category, 11 files and 2 subcategories; 4 dated before 1946, the latest 1944)
+- **ALS-1 Dabo (Moselle)** (07_alsace_lorraine.md:95)
+  - old: none verified online. Look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
+  - new: [Commons: Dabo](https://commons.wikimedia.org/wiki/Category:Dabo) (category, 64 files and 13 subcategories; 1 dated before 1946, the latest 1894) · For wartime photographs, look up yourself: ECPAD ImagesDéfense, search "Dabo 1944".
+- **ALS-2 Ammerschwihr (Haut-Rhin)** (07_alsace_lorraine.md:202)
+  - old: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; dates not checked, largely post-war)
+  - new: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; 25 dated before 1946, the latest 1938)
+- **ALS-2 Bennwihr (Haut-Rhin)** (07_alsace_lorraine.md:206)
+  - old: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; dates not checked; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files, the first 10 dated 1944; the nearby town)
+  - new: [Commons: Category:Bennwihr](https://commons.wikimedia.org/wiki/Category:Bennwihr) (place category, 12 files and 7 subcategories; none dated before 1946; the village is post-war) · [Commons: Category:1944 in Colmar](https://commons.wikimedia.org/wiki/Category:1944_in_Colmar) (37 files; 37 dated before 1946, the latest 1944; the nearby town)
+- **ALS-3 Haguenau (Bas-Rhin)** (07_alsace_lorraine.md:306)
+  - old: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 96 subcategories; dates not checked) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
+  - new: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 98 subcategories; 4 dated before 1946, the latest 1905) · [Commons: History of Haguenau](https://commons.wikimedia.org/wiki/Category:History_of_Haguenau) (subcategory, 31 files, old views by its title) · [Commons: Historical images of Haguenau](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haguenau) (subcategory, 6 files, old views by its title) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
+- **ALS-3 Hatten (Bas-Rhin)** (07_alsace_lorraine.md:310)
+  - old: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; dates not checked) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
+  - new: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; none dated before 1946) · [Commons: Historical images of Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hatten_%28Bas-Rhin%29) (subcategory, 2 files, old views by its title) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
+- **ALS-3 Hunspach (Bas-Rhin)** (07_alsace_lorraine.md:318)
+  - old: none verified online. Look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
+  - new: [Commons: Hunspach](https://commons.wikimedia.org/wiki/Category:Hunspach) (category, 5 files and 21 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Historical images of Hunspach](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hunspach) (subcategory, 7 files, old views by its title) · For wartime photographs, look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
+- **RHL-1 Vossenack (North Rhine-Westphalia)** (08_rhineland.md:79)
+  - old: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 3 of the first 10 dated 1944–45)
+  - new: [Commons: SC 334972, infantrymen near Vossenack](https://commons.wikimedia.org/wiki/File:SC_334972_-_Infantrymen_moving_through_Hurtgen_Forest_near_Vossenack,_Germany._2_November,_1944._%2852233509325%29.jpg) (file dated 2 November 1944, US Signal Corps) · [Commons: Battle of Hürtgen Forest](https://commons.wikimedia.org/wiki/Category:Battle_of_H%C3%BCrtgen_Forest) (category with 50 files; 19 dated before 1946, the latest 1945)
+- **RHL-1 Eicherscheid (North Rhine-Westphalia)** (08_rhineland.md:83)
+  - old: none verified online. Look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
+  - new: [Commons: Eicherscheid (Simmerath)](https://commons.wikimedia.org/wiki/Category:Eicherscheid_%28Simmerath%29) (category, 104 files and 12 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Bildarchiv Foto Marburg and the LVR photo collections, search "Eicherscheid".
+- **RHL-1 Höfen (North Rhine-Westphalia)** (08_rhineland.md:87)
+  - old: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files, 4 dated to the 1940s; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
+  - new: [Commons: Monschau in the 1940s](https://commons.wikimedia.org/wiki/Category:Monschau_in_the_1940s) (category with 5 files; 4 dated before 1946, the latest 1944; Monschau town, not Höfen) · [Commons: Monschau Kontrolle, 1944](https://commons.wikimedia.org/wiki/File:Rhineland_Campaign_1944_Monschau_Kontrolle.jpg) (file dated 1944; a checkpoint in Monschau)
+- **RHL-2 Goch (North Rhine-Westphalia)** (08_rhineland.md:193)
+  - old: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; all of the first 10 dated 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; Reichswald, Kleve and Goch, February 1945)
+  - new: [Commons: February 1945 in Goch](https://commons.wikimedia.org/wiki/Category:February_1945_in_Goch) (category with 17 files; 17 dated before 1946, the latest 1945) · [Commons: Operation Veritable](https://commons.wikimedia.org/wiki/Category:Operation_Veritable) (category with 78 files; 75 dated before 1946, the latest 1945; Reichswald, Kleve and Goch, February 1945)
+- **RHL-2 Kalkar (North Rhine-Westphalia)** (08_rhineland.md:197)
+  - old: none verified online. Look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
+  - new: [Commons: Kalkar](https://commons.wikimedia.org/wiki/Category:Kalkar) (category, 5 files and 14 subcategories; none dated before 1946) · [Commons: History of Kalkar](https://commons.wikimedia.org/wiki/Category:History_of_Kalkar) (subcategory, 21 files, old views by its title) · [Commons: Rathaus Kalkar](https://commons.wikimedia.org/wiki/Category:Rathaus_Kalkar) (category, 47 files; 5 dated before 1946, the latest 1915) (the town and its town hall) · For wartime photographs, look up yourself: Imperial War Museums B and BU series, search "Kalkar 1945".
+- **RHL-3 Remagen (Rhineland-Palatinate)** (08_rhineland.md:300)
+  - old: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 8 of the first 10 dated 1940s) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories)
+  - new: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 17 dated before 1946, the latest 1945) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories; 41 dated before 1946, the latest 1945)
+- **RHL-3 Erpel (Rhineland-Palatinate)** (08_rhineland.md:304)
+  - old: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; all of the first 10 dated 1940s)
+  - new: [Commons: Erpel in the 1940s](https://commons.wikimedia.org/wiki/Category:Erpel_in_the_1940s) (category with 12 files; 11 dated before 1946, the latest 1945)
+- **RHL-3 Linz am Rhein (Rhineland-Palatinate)** (08_rhineland.md:308)
+  - old: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files, all dated 1941; the town before any damage)
+  - new: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files; 9 dated before 1946, the latest 1941; the town before any damage)
+- **RHL-3 Ahrweiler (Rhineland-Palatinate)** (08_rhineland.md:312)
+  - old: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 5 dated 1930s to 1940s)
+  - new: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 6 dated before 1946, the latest 1940)
+- **RHL-CH Schloss Rimburg (North Rhine-Westphalia)** (08_rhineland.md:424)
+  - old: none verified online. Look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
+  - new: [Commons: Schloss Rimburg](https://commons.wikimedia.org/wiki/Category:Schloss_Rimburg) (category, 31 files; none dated before 1946) · For wartime photographs, look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
+- **RHL-CH Schloss Merode (North Rhine-Westphalia)** (08_rhineland.md:428)
+  - old: [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
+  - new: [Commons: Schloss Merode](https://commons.wikimedia.org/wiki/Category:Schloss_Merode) (category, 32 files; 7 dated before 1946, the latest 1915) · [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
+- **RHL-CH Schloss Moyland (North Rhine-Westphalia)** (08_rhineland.md:432)
+  - old: none verified online. Look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
+  - new: [Commons: Exterior of Schloss Moyland](https://commons.wikimedia.org/wiki/Category:Exterior_of_Schloss_Moyland) (category, 80 files; 2 dated before 1946, the latest 1909) (the castle's exterior views) · For wartime photographs, look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
+- **RHL-CH Schloss Trips (North Rhine-Westphalia)** (08_rhineland.md:436)
+  - old: none verified online. Look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
+  - new: [Commons: Schloss Trips](https://commons.wikimedia.org/wiki/Category:Schloss_Trips) (category, 36 files and 1 subcategory; 9 dated before 1946, the latest 1916) · For wartime photographs, look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
+- **BAV-1 Rothenburg ob der Tauber (Bavaria)** (09_bavaria.md:87)
+  - old: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files, both dated 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
+  - new: [Commons: Category:1945 in Rothenburg ob der Tauber](https://commons.wikimedia.org/wiki/Category:1945_in_Rothenburg_ob_der_Tauber) (category with 2 files; 2 dated before 1946, the latest 1945) · [Commons: Rothenburg ob der Tauber Bomben Zerstörung Weltkrieg 1945](https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Bomben_Zerst%C3%B6rung_Weltkrieg_1945.jpg) (file dated about 1945; bomb destruction in Rothenburg)
+- **BAV-1 Dinkelsbühl (Bavaria)** (09_bavaria.md:91)
+  - old: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 5 of the first 10 dated to the 1930s–40s)
+  - new: [Commons: Category:History of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:History_of_Dinkelsb%C3%BChl) (category with 29 files; 18 dated before 1946, the latest 1941) · [Commons: Postcards of Dinkelsbühl](https://commons.wikimedia.org/wiki/Category:Postcards_of_Dinkelsb%C3%BChl) (subcategory, 26 files, old views by its title)
+- **BAV-1 Ochsenfurt (Bavaria)** (09_bavaria.md:95)
+  - old: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 4 of the first 10 dated to the 1930s–40s)
+  - new: [Commons: Category:History of Ochsenfurt](https://commons.wikimedia.org/wiki/Category:History_of_Ochsenfurt) (category with 14 files; 9 dated before 1946, the latest 1939)
+- **BAV-1 Leutershausen (Bavaria)** (09_bavaria.md:99)
+  - old: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
+  - new: [Commons: Leutershausen](https://commons.wikimedia.org/wiki/Category:Leutershausen) (category, 23 files and 15 subcategories; 1 dated before 1946, the latest 1918) · [Commons: History of Leutershausen](https://commons.wikimedia.org/wiki/Category:History_of_Leutershausen) (subcategory, 1 file, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Leutershausen 1945".
+- **BAV-2 Lenggries (Bavaria)** (09_bavaria.md:217)
+  - old: none verified online. Look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
+  - new: [Commons: Lenggries](https://commons.wikimedia.org/wiki/Category:Lenggries) (category, 49 files and 15 subcategories; 1 dated before 1946, the latest 1939) · [Commons: History of Lenggries](https://commons.wikimedia.org/wiki/Category:History_of_Lenggries) (subcategory, 11 files, old views by its title) · For wartime photographs, look up yourself: bavarikon photo collections and the Freilichtmuseum Glentleiten, search "Lenggries".
+- **BAV-2 Bad Tölz (Bavaria)** (09_bavaria.md:221)
+  - old: none verified online. Look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
+  - new: [Commons: Bad Tölz](https://commons.wikimedia.org/wiki/Category:Bad_T%C3%B6lz) (category, 57 files and 19 subcategories; 3 dated before 1946, the latest 1900) · [Commons: History of Bad Tölz](https://commons.wikimedia.org/wiki/Category:History_of_Bad_T%C3%B6lz) (subcategory, 32 files, old views by its title) · For wartime photographs, look up yourself: US Signal Corps photographs at the US National Archives (record group 111-SC), search "Bad Tölz 1945".
+- **BAV-2 Garmisch-Partenkirchen (Bavaria)** (09_bavaria.md:225)
+  - old: none verified online. Look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
+  - new: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) · For wartime photographs, look up yourself: the University of Innsbruck "Kriegsende 1945" story on a US platoon at Garmisch-Partenkirchen (found in search, not opened) and the Marktarchiv Garmisch-Partenkirchen.
+- **BAV-2 Berchtesgaden (Bavaria)** (09_bavaria.md:229)
+  - old: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; all of the first 10 dated 1944)
+  - new: [Commons: Category:1944 in Berchtesgaden](https://commons.wikimedia.org/wiki/Category:1944_in_Berchtesgaden) (category with 16 files; 16 dated before 1946, the latest 1944)
+- **BAV-3 Landsberg am Lech (Bavaria)** (09_bavaria.md:333)
+  - old: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; mostly modern, dates not checked)
+  - new: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; 16 dated before 1946, the latest 1939; mostly modern) · [Commons: History of Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:History_of_Landsberg_am_Lech) (subcategory, 17 files, old views by its title)
+- **BAV-3 Burghausen (Bavaria)** (09_bavaria.md:337)
+  - old: none verified online. Look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
+  - new: [Commons: Burghausen](https://commons.wikimedia.org/wiki/Category:Burghausen) (category, 99 files and 26 subcategories; 1 dated before 1946, the latest 1862) · [Commons: History of Burghausen](https://commons.wikimedia.org/wiki/Category:History_of_Burghausen) (subcategory, 37 files, old views by its title) · [Commons: Burg Burghausen](https://commons.wikimedia.org/wiki/Category:Burg_Burghausen) (category, 259 files and 17 subcategories; 7 dated before 1946, the latest 1940) (the town and its castle) · For wartime photographs, look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
+- **BAV-CH Obersalzberg, Berchtesgaden (Bavaria)** (09_bavaria.md:441)
+  - old: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files, 2 dated 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories, dates not checked)
+  - new: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files; 2 dated before 1946, the latest 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories; 45 dated before 1946, the latest 1945)
+- **BAV-CH Garmisch-Partenkirchen villa streets (Bavaria)** (09_bavaria.md:445)
+  - old: none verified online. Look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
+  - new: [Commons: Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:Garmisch-Partenkirchen) (category, 61 files and 29 subcategories; 6 dated before 1946, the latest 1935) · [Commons: History of Garmisch-Partenkirchen](https://commons.wikimedia.org/wiki/Category:History_of_Garmisch-Partenkirchen) (subcategory, 25 files, old views by its title) (the town, not its villa streets) · For wartime photographs, look up yourself: the Marktarchiv Garmisch-Partenkirchen and US Signal Corps photographs at the US National Archives (record group 111-SC).
+- **BAV-CH Schloss Hirschberg am Haarsee (Bavaria)** (09_bavaria.md:449)
+  - old: none verified online. Look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
+  - new: [Commons: Schloss Hirschberg am Haarsee](https://commons.wikimedia.org/wiki/Category:Schloss_Hirschberg_am_Haarsee) (category, 13 files; 5 dated before 1946, the latest 1912) · For wartime photographs, look up yourself: bavarikon and the Bildarchiv Foto Marburg, search "Hirschberg Haarsee".
+- **BAV-CH Schloss Wässerndorf (Bavaria)** (09_bavaria.md:453)
+  - old: none verified online. Look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
+  - new: [Commons: Schloss Wässerndorf](https://commons.wikimedia.org/wiki/Category:Schloss_W%C3%A4sserndorf) (category, 17 files; 6 dated before 1946, the latest 1911) · For wartime photographs, look up yourself: a Sonntagsblatt article and a Burgenwelt sheet on the castle, both found but not opened.
+
+# Problems
+
+
+
+# Old date notes replaced by the scan
+
+- 7 of the first 10 dated 1944
+- 9 of the first 10 dated June 1944
+- all of the first 10 dated 1944
+- all of the first 10 dated 1940
+- 7 of the first 10 dated 1944–45
+- all dated 1940s
+- 9 of the first 10 dated 1944–45
+- all of the first 10 dated 1945
+- 4 dated 1944
+- 4 dated 1944
+- 7 dated 1930s–40s
+- dates not checked
+- 9 of the first 10 dated 1944
+- 8 of the first 10 dated 1945
+- dates not checked
+- 9 of the first 10 dated 1944
+- all of the first 10 dated 1944
+- dates not checked
+- dates not checked
+- the first 10 dated 1944
+- dates not checked
+- dates not checked
+- 3 of the first 10 dated 1944–45
+- 4 dated to the 1940s
+- all of the first 10 dated 1945
+- 8 of the first 10 dated 1940s
+- all of the first 10 dated 1940s
+- all dated 1941
+- 5 dated 1930s to 1940s
+- both dated 1945
+- 5 of the first 10 dated to the 1930s–40s
+- 4 of the first 10 dated to the 1930s–40s
+- all of the first 10 dated 1944
+- dates not checked
+- 2 dated 1945
+- dates not checked

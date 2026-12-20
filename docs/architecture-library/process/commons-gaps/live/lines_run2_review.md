@@ -1,0 +1,550 @@
+# Proposed photo lines, Run 2
+
+- **DE-1 Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nuremberg (Bavaria)** (10_germany.md:95)
+  - old: [Commons: Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:Albrecht-D%C3%BCrer-Haus) (category, 69 files) · [Commons: History of Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:History_of_Albrecht-D%C3%BCrer-Haus) (category, 44 files, contents not checked) (pick photographs from before 1945)
+  - new: [Commons: Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:Albrecht-D%C3%BCrer-Haus) (category, 69 files; 3 dated before 1946, the latest 1905) · [Commons: History of Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:History_of_Albrecht-D%C3%BCrer-Haus) (category, 44 files; 33 dated before 1946, the latest 1944) (pick photographs from before 1945)
+- **DE-1 Pilatushaus, Obere Schmiedgasse 64/66, Nuremberg (Bavaria)** (10_germany.md:99)
+  - old: [Commons: Pilatushaus (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28N%C3%BCrnberg%29) (category, 42 files; parent categories include Built in Bavaria in 1489; 3 dated before 1946, the latest 1872)
+  - new: [Commons: Pilatushaus (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28N%C3%BCrnberg%29) (category, 42 files; 3 dated before 1946, the latest 1872; parent categories include Built in Bavaria in 1489)
+- **DE-1 Nassauer Haus, Karolinenstraße 2, Nuremberg (Bavaria)** (10_germany.md:103)
+  - old: [Commons: History of Nassauer Haus](https://commons.wikimedia.org/wiki/Category:History_of_Nassauer_Haus) (category, 36 files, dates not checked) · [Commons: Nassauer Haus](https://commons.wikimedia.org/wiki/Category:Nassauer_Haus) (category, 58 files) (pick photographs from before 1945)
+  - new: [Commons: History of Nassauer Haus](https://commons.wikimedia.org/wiki/Category:History_of_Nassauer_Haus) (category, 36 files; 29 dated before 1946, the latest 1925) · [Commons: Nassauer Haus](https://commons.wikimedia.org/wiki/Category:Nassauer_Haus) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
+- **DE-2 Eickesches Haus, Marktstraße, Einbeck (Lower Saxony)** (10_germany.md:209)
+  - old: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a 1900 postcard) (pick photographs from before 1945)
+  - new: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a postcard of 1900) (pick photographs from before 1945)
+- **DE-2 Brusttuch, Hoher Weg, Goslar (Lower Saxony)** (10_germany.md:213)
+  - old: [Commons: Brusttuch](https://commons.wikimedia.org/wiki/Category:Brusttuch) (category, 46 files; 8 dated before 1946, the latest 1912) · [Commons: Schnitzarbeiten am Haus Brusttuch](https://commons.wikimedia.org/wiki/Category:Schnitzarbeiten_am_Haus_Brusttuch) (category, 8 files of the carvings)
+  - new: [Commons: Brusttuch](https://commons.wikimedia.org/wiki/Category:Brusttuch) (category, 46 files; 5 dated before 1946, the latest 1912) · [Commons: Schnitzarbeiten am Haus Brusttuch](https://commons.wikimedia.org/wiki/Category:Schnitzarbeiten_am_Haus_Brusttuch) (category, 8 files of the carvings; none dated before 1946)
+- **DE-2 Haus Wertheim, Fahrtor, Frankfurt am Main (Hesse)** (10_germany.md:221)
+  - old: [Commons: Haus Wertheym](https://commons.wikimedia.org/wiki/Category:Haus_Wertheym) (category, 37 files; parent categories include 1600s architecture in Frankfurt am Main) (pick photographs from before 1945)
+  - new: [Commons: Haus Wertheym](https://commons.wikimedia.org/wiki/Category:Haus_Wertheym) (category, 37 files; 1 dated before 1946, the latest 1944; parent categories include 1600s architecture in Frankfurt am Main) (pick photographs from before 1945)
+- **DE-3 Zwinger, Dresden (Saxony)** (10_germany.md:340)
+  - old: [Commons: Kronentor (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Kronentor_%28Zwinger,_Dresden%29) (category, 532 files; 28 dated before 1946, the latest 1942) · [Commons: Wallpavillon (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Wallpavillon_%28Zwinger,_Dresden%29) (category, 273 files; parent categories say destroyed 1945, built again 1964; 11 files dated 1930–1945, the 1945 ones of the ruin) (pick photographs from before 1945)
+  - new: [Commons: Kronentor (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Kronentor_%28Zwinger,_Dresden%29) (category, 532 files; 26 of the first 500 dated before 1946, the latest 1942) · [Commons: Wallpavillon (Zwinger, Dresden)](https://commons.wikimedia.org/wiki/Category:Wallpavillon_%28Zwinger,_Dresden%29) (category, 273 files; 26 dated before 1946, the latest 1945, among them two of 1945 whose titles name the ruin; parent categories say destroyed 1945, built again 1964) (pick photographs from before 1945)
+- **DE-3 Frauenkirche, Neumarkt, Dresden (Saxony)** (10_germany.md:344)
+  - old: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
+  - new: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; 16 dated before 1946, the latest 1945; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
+- **DE-3 Rampische Straße 29, Dresden (Saxony)** (10_germany.md:348)
+  - old: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 88 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
+  - new: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 87 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
+- **DE-4 Chamissoplatz, Berlin (Kreuzberg)** (10_germany.md:454)
+  - old: [Commons: Denkmalensemble Chamissoplatz](https://commons.wikimedia.org/wiki/Category:Denkmalensemble_Chamissoplatz) (category, 129 files; none dated before 1946) · [Commons: Chamissoplatz (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Chamissoplatz_%28Berlin-Kreuzberg%29) (category, 8 files, 5 subcategories)
+  - new: [Commons: Denkmalensemble Chamissoplatz](https://commons.wikimedia.org/wiki/Category:Denkmalensemble_Chamissoplatz) (category, 129 files; none dated before 1946) · [Commons: Chamissoplatz (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Chamissoplatz_%28Berlin-Kreuzberg%29) (category, 8 files, 5 subcategories; none dated before 1946)
+- **DE-4 Meyers Hof, Ackerstraße 132/133, Berlin (Wedding)** (10_germany.md:458)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Meyers Hof Ackerstraße".
+  - new: none found: no Commons category for this place turned up in a search for "Meyers Hof Ackerstraße" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **DE-4 Hackesche Höfe, Rosenthaler Straße, Berlin (Mitte)** (10_germany.md:462)
+  - old: [Commons: Hackesche Höfe](https://commons.wikimedia.org/wiki/Category:Hackesche_H%C3%B6fe) (category, 60 files; parent categories include Art Nouveau architecture in Berlin; 1 file dated before 1946, of 1915) (pick photographs from before 1945)
+  - new: [Commons: Hackesche Höfe](https://commons.wikimedia.org/wiki/Category:Hackesche_H%C3%B6fe) (category, 60 files; 1 dated before 1946, the latest 1915; parent categories include Art Nouveau architecture in Berlin) (pick photographs from before 1945)
+- **DE-4 Ainmillerstraße 22, Munich (Bavaria)** (10_germany.md:466)
+  - old: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; the sister front of 1899)
+  - new: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; none dated before 1946; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; none dated before 1946; the sister front of 1899)
+- **DE-5 Chilehaus, Fischertwiete, Hamburg (Altstadt)** (10_germany.md:590)
+  - old: [Commons: Chilehaus](https://commons.wikimedia.org/wiki/Category:Chilehaus) (category, 264 files; five dated before 1946, the latest 1927) · [Commons: Kontorhausviertel](https://commons.wikimedia.org/wiki/Category:Kontorhausviertel) (category, 18 files, 23 subcategories) (pick photographs from before 1945)
+  - new: [Commons: Chilehaus](https://commons.wikimedia.org/wiki/Category:Chilehaus) (category, 264 files; 5 dated before 1946, the latest 1927) · [Commons: Kontorhausviertel](https://commons.wikimedia.org/wiki/Category:Kontorhausviertel) (category, 18 files, 23 subcategories; 3 dated before 1946, the latest 1916) (pick photographs from before 1945)
+- **DE-5 Sprinkenhof, Altstädter Straße 2, Hamburg (Altstadt)** (10_germany.md:594)
+  - old: [Commons: Sprinkenhof](https://commons.wikimedia.org/wiki/Category:Sprinkenhof) (category, 15 files; one dated 1930–1945) · [Commons: Sprinkenhof facade decorations by Ludwig Kunstmann](https://commons.wikimedia.org/wiki/Category:Sprinkenhof_facade_decorations_by_Ludwig_Kunstmann) (category, 16 files) (pick photographs from before 1945)
+  - new: [Commons: Sprinkenhof](https://commons.wikimedia.org/wiki/Category:Sprinkenhof) (category, 15 files; 1 dated before 1946, the latest 1931) · [Commons: Sprinkenhof facade decorations by Ludwig Kunstmann](https://commons.wikimedia.org/wiki/Category:Sprinkenhof_facade_decorations_by_Ludwig_Kunstmann) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
+- **DE-5 Anzeiger-Hochhaus, Goseriede, Hanover (Lower Saxony)** (10_germany.md:598)
+  - old: [Commons: Anzeiger-Hochhaus](https://commons.wikimedia.org/wiki/Category:Anzeiger-Hochhaus) (category, 80 files; nine dated before 1946, the latest 1942) (pick photographs from before 1945)
+  - new: [Commons: Anzeiger-Hochhaus](https://commons.wikimedia.org/wiki/Category:Anzeiger-Hochhaus) (category, 80 files; 9 dated before 1946, the latest 1942) (pick photographs from before 1945)
+- **DE-5 Kirche am Hohenzollernplatz, Berlin (Wilmersdorf)** (10_germany.md:602)
+  - old: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory) (pick photographs from before 1945)
+  - new: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
+- **DE-6 Stuttgart Hauptbahnhof, Stuttgart (Baden-Württemberg)** (10_germany.md:713)
+  - old: [Commons: Stuttgart Hauptbahnhof](https://commons.wikimedia.org/wiki/Category:Stuttgart_Hauptbahnhof) (category, 28 files, 17 subcategories; seven dated before 1946, the latest 1945) (pick photographs from before 1945)
+  - new: [Commons: Stuttgart Hauptbahnhof](https://commons.wikimedia.org/wiki/Category:Stuttgart_Hauptbahnhof) (category, 28 files, 17 subcategories; 7 dated before 1946, the latest 1945) (pick photographs from before 1945)
+- **DE-6 Kochenhofsiedlung, Stuttgart (Baden-Württemberg)** (10_germany.md:717)
+  - old: [Commons: Kochenhofsiedlung](https://commons.wikimedia.org/wiki/Category:Kochenhofsiedlung) (category, 13 files) (pick photographs from before 1945)
+  - new: [Commons: Kochenhofsiedlung](https://commons.wikimedia.org/wiki/Category:Kochenhofsiedlung) (category, 13 files; none dated before 1946) (pick photographs from before 1945)
+- **DE-6 Haus der Kunst, Munich (Bavaria)** (10_germany.md:725)
+  - old: [Commons: Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Haus_der_Kunst_Munich) (category, 98 files; two dated before 1946, of 1940 and 1945; keep every flag, banner and insignia blank) · [Commons: Historical images of Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haus_der_Kunst_Munich) (subcategory, 126 files, contents not checked)
+  - new: [Commons: Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Haus_der_Kunst_Munich) (category, 98 files; 2 dated before 1946, the latest 1945; keep every flag, banner and insignia blank) · [Commons: Historical images of Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haus_der_Kunst_Munich) (subcategory, 126 files; 115 dated before 1946, the latest 1938)
+- **DE-7 Block L, Speicherstadt, Hamburg (HafenCity)** (10_germany.md:829)
+  - old: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, three of them 1942–1943) (pick photographs from before 1945)
+  - new: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; none dated before 1946; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, the latest 1943) · [Commons: Historic photographs of Speicherstadt](https://commons.wikimedia.org/wiki/Category:Historic_photographs_of_Speicherstadt) (subcategory, 8 files, old views by its title) (pick photographs from before 1945)
+- **DE-7 Block D, Speicherstadt, Hamburg (HafenCity)** (10_germany.md:833)
+  - old: [Commons: Block D (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_D_%28Speicherstadt%29) (category, 13 files, 2 subcategories; parent categories include Kehrwieder (street in Hamburg)) · [Commons: Kehrwieder (street in Hamburg)](https://commons.wikimedia.org/wiki/Category:Kehrwieder_%28street_in_Hamburg%29) (category, 38 files) (pick photographs from before 1945)
+  - new: [Commons: Block D (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_D_%28Speicherstadt%29) (category, 13 files, 2 subcategories; none dated before 1946; parent categories include Kehrwieder (street in Hamburg)) · [Commons: Kehrwieder (street in Hamburg)](https://commons.wikimedia.org/wiki/Category:Kehrwieder_%28street_in_Hamburg%29) (category, 38 files; 14 dated before 1946, the latest 1884) (pick photographs from before 1945)
+- **DE-7 Block E, Speicherstadt, Hamburg (HafenCity)** (10_germany.md:837)
+  - old: [Commons: Block E (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_E_%28Speicherstadt%29) (category, 23 files) (pick photographs from before 1945)
+  - new: [Commons: Block E (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_E_%28Speicherstadt%29) (category, 23 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
+- **DE-7 Block V, Brooktorkai 11–16, Hamburg (HafenCity)** (10_germany.md:841)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Block V Speicherstadt".
+  - new: [Commons: Block V (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_V_%28Speicherstadt%29) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
+- **DE-8 Zeche Zollern II/IV, Dortmund (North Rhine-Westphalia)** (10_germany.md:947)
+  - old: [Commons: Zeche Zollern](https://commons.wikimedia.org/wiki/Category:Zeche_Zollern) (category, 32 files, 3 subcategories; one dated before 1946, of 1911) (pick photographs from before 1945)
+  - new: [Commons: Zeche Zollern](https://commons.wikimedia.org/wiki/Category:Zeche_Zollern) (category, 32 files, 3 subcategories; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
+- **DE-8 Malakowturm Prosper II, Knappenstraße 34, Bottrop (North Rhine-Westphalia)** (10_germany.md:951)
+  - old: [Commons: Zeche Prosper II](https://commons.wikimedia.org/wiki/Category:Zeche_Prosper_II) (category, 28 files, 9 subcategories) · [Commons: Malakoff towers](https://commons.wikimedia.org/wiki/Category:Malakoff_towers) (category, 24 files, 14 subcategories; a type category beyond the Ruhr, two files dated 1880 and 1889) (pick photographs from before 1945)
+  - new: [Commons: Zeche Prosper II](https://commons.wikimedia.org/wiki/Category:Zeche_Prosper_II) (category, 28 files, 9 subcategories; none dated before 1946) · [Commons: Malakoff towers](https://commons.wikimedia.org/wiki/Category:Malakoff_towers) (category, 24 files, 14 subcategories; 2 dated before 1946, the latest 1889; a type category beyond the Ruhr) (pick photographs from before 1945)
+- **DE-8 Zeche Hannover, Günnigfelder Straße 251, Bochum (North Rhine-Westphalia)** (10_germany.md:955)
+  - old: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; one dated before 1946, of 1892) (pick photographs from before 1945)
+  - new: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; 1 dated before 1946, the latest 1892) (pick photographs from before 1945)
+- **AT-1 Heinrichhof, Opernring 1–5, Vienna (1st district)** (11_austria.md:90)
+  - old: [Commons: Heinrichhof](https://commons.wikimedia.org/wiki/Category:Heinrichhof) (category, 9 files, all dated before 1946 in their metadata; parent categories say built 1863, destroyed 1954)
+  - new: [Commons: Heinrichhof](https://commons.wikimedia.org/wiki/Category:Heinrichhof) (category, 9 files; 8 dated before 1946, the latest 1945; parent categories say built 1863, destroyed 1954)
+- **AT-1 Palais Ephrussi, Dr.-Karl-Lueger-Ring 14 (as the page gives it), Vienna (1st district)** (11_austria.md:94)
+  - old: [Commons: Palais Ephrussi](https://commons.wikimedia.org/wiki/Category:Palais_Ephrussi) (category, 30 files, two dated before 1946; pick photographs from before 1945) · [Commons: File:Palais Ephrussi 1888.jpeg](https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_1888.jpeg) (file, date field 1888)
+  - new: [Commons: Palais Ephrussi](https://commons.wikimedia.org/wiki/Category:Palais_Ephrussi) (category, 30 files; 2 dated before 1946, the latest 1915; pick photographs from before 1945) · [Commons: File:Palais Ephrussi 1888.jpeg](https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_1888.jpeg) (file, date field 1888)
+- **AT-1 Schwindgasse, Vienna (4th district, Wieden)** (11_austria.md:98)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Schwindgasse".
+  - new: [Commons: Schwindgasse, Vienna](https://commons.wikimedia.org/wiki/Category:Schwindgasse,_Vienna) (category, 6 files and 5 subcategories; none dated before 1946) (pick photographs from before 1945)
+- **AT-1 Fellner & Helmer theatre, Brno (Moravia, Czechia)** (11_austria.md:102)
+  - old: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; dates not checked, pick photographs from before 1945)
+  - new: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; 6 dated before 1946, the latest 1922; pick photographs from before 1945)
+- **AT-2 Majolikahaus and Medaillonhaus, Linke Wienzeile 40 and 38, Vienna (6th district, Mariahilf)** (11_austria.md:207)
+  - old: [Commons: Majolikahaus](https://commons.wikimedia.org/wiki/Category:Majolikahaus) (category, 123 files, one dated before 1946, of 1899) · [Commons: Linke Wienzeile 38](https://commons.wikimedia.org/wiki/Category:Linke_Wienzeile_38) (category, 141 files, none dated before 1946)
+  - new: [Commons: Majolikahaus](https://commons.wikimedia.org/wiki/Category:Majolikahaus) (category, 123 files; 1 dated before 1946, the latest 1899) · [Commons: Linke Wienzeile 38](https://commons.wikimedia.org/wiki/Category:Linke_Wienzeile_38) (category, 141 files; none dated before 1946)
+- **AT-2 Postsparkasse, Georg-Coch-Platz 2, Vienna (1st district)** (11_austria.md:211)
+  - old: [Commons: Österreichische Postsparkasse (building by Otto Wagner)](https://commons.wikimedia.org/wiki/Category:%C3%96sterreichische_Postsparkasse_%28building_by_Otto_Wagner%29) (category, 78 files, none dated before 1946) · [Commons: Historical plans of the Oesterreichische Postsparkasse](https://commons.wikimedia.org/wiki/Category:Historical_plans_of_the_Oesterreichische_Postsparkasse) (subcategory, 7 files, contents not checked)
+  - new: [Commons: Österreichische Postsparkasse (building by Otto Wagner)](https://commons.wikimedia.org/wiki/Category:%C3%96sterreichische_Postsparkasse_%28building_by_Otto_Wagner%29) (category, 78 files; none dated before 1946) · [Commons: Historical plans of the Oesterreichische Postsparkasse](https://commons.wikimedia.org/wiki/Category:Historical_plans_of_the_Oesterreichische_Postsparkasse) (subcategory, 7 files; 7 dated before 1946, the latest 1904)
+- **AT-2 Secession building, Friedrichstraße, Vienna (1st district)** (11_austria.md:215)
+  - old: [Commons: Secession Hall (Austria)](https://commons.wikimedia.org/wiki/Category:Secession_Hall_%28Austria%29) (category, 152 files, five dated before 1946, the latest 1918; pick photographs from before 1945)
+  - new: [Commons: Secession Hall (Austria)](https://commons.wikimedia.org/wiki/Category:Secession_Hall_%28Austria%29) (category, 152 files; 5 dated before 1946, the latest 1918; pick photographs from before 1945)
+- **AT-2 Hauptmann House, Prešernov trg 1, Ljubljana (Slovenia)** (11_austria.md:219)
+  - old: [Commons: Hauptmann House](https://commons.wikimedia.org/wiki/Category:Hauptmann_House) (category, 84 files) · [Commons: Historical images of the Hauptmann House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hauptmann_House) (category, 12 files, dates not checked; pick photographs from before 1945)
+  - new: [Commons: Hauptmann House](https://commons.wikimedia.org/wiki/Category:Hauptmann_House) (category, 84 files; none dated before 1946) · [Commons: Historical images of the Hauptmann House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hauptmann_House) (category, 12 files; 11 dated before 1946, the latest 1934; pick photographs from before 1945)
+- **AT-3 Karl-Marx-Hof (the Heiligenstädter Hof from 1935), Heiligenstädter Straße 82–92, Vienna (19th district, Döbling)** (11_austria.md:319)
+  - old: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files, two dated before 1946, of 1899 and about 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
+  - new: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files; 2 dated before 1946, the latest 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
+- **AT-3 Reumannhof, Margaretengürtel 100–110, Vienna (5th district, Margareten)** (11_austria.md:323)
+  - old: [Commons: Reumannhof](https://commons.wikimedia.org/wiki/Category:Reumannhof) (category, 28 files, none dated before 1946 in their metadata)
+  - new: [Commons: Reumannhof](https://commons.wikimedia.org/wiki/Category:Reumannhof) (category, 28 files; none dated before 1946)
+- **AT-3 Rabenhof, Rabengasse and Baumgasse, Vienna (3rd district, Landstraße)** (11_austria.md:327)
+  - old: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files, none dated before 1946 in their metadata; pick photographs from before 1945)
+  - new: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files; none dated before 1946; pick photographs from before 1945)
+- **AT-4 Zehetnergut, Gemering, St. Florian (Upper Austria)** (11_austria.md:419)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Zehetnergut".
+  - new: none found: no Commons category for this place turned up in a search for "Zehetnergut" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **AT-4 Maier in der Hilm, St. Valentin (Lower Austria)** (11_austria.md:423)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Maier in der Hilm".
+  - new: none found: no Commons category for this place turned up in a search for "Maier in der Hilm" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **AT-4 Vierkanthof Oberweitrag 13, Altenberg bei Linz (Upper Austria)** (11_austria.md:427)
+  - old: [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) (category, 3 files, dates not checked; pick photographs from before 1945)
+  - new: [Commons: Vierkanthof Oberweitrag 13](https://commons.wikimedia.org/wiki/Category:Vierkanthof_Oberweitrag_13) (category, 3 files; none dated before 1946; pick photographs from before 1945)
+- **AT-4 Vierkanthof from St. Ulrich bei Steyr (Schwarzmaier-Hof), Österreichisches Freilichtmuseum, Stübing (Styria)** (11_austria.md:431)
+  - old: [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr) (category, 31 files, filed under Buildings in Österreichisches Freilichtmuseum; dates not checked, pick photographs from before 1945) · [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria) (type category, 45 files, none dated before 1946)
+  - new: [Commons: Vierkanthof aus St. Ulrich bei Steyr](https://commons.wikimedia.org/wiki/Category:Vierkanthof_aus_St._Ulrich_bei_Steyr) (category, 31 files, filed under Buildings in Österreichisches Freilichtmuseum; none dated before 1946; pick photographs from before 1945) · [Commons: Vierkanter in Austria](https://commons.wikimedia.org/wiki/Category:Vierkanter_in_Austria) (type category, 45 files; none dated before 1946)
+- **AT-5 Südbahnhotel, Semmering (Lower Austria)** (11_austria.md:523)
+  - old: [Commons: Südbahnhotel Semmering](https://commons.wikimedia.org/wiki/Category:S%C3%BCdbahnhotel_Semmering) (category, 48 files, four dated before 1946, one of 1939; pick photographs from before 1945) · [Commons: File:Déli Vasút Szálloda (Südbahnhotel) Fortepan 7173.jpg](https://commons.wikimedia.org/wiki/File:D%C3%A9li_Vas%C3%BAt_Sz%C3%A1lloda_%28S%C3%BCdbahnhotel%29_Fortepan_7173.jpg) (file, dated 1939 in its metadata)
+  - new: [Commons: Südbahnhotel Semmering](https://commons.wikimedia.org/wiki/Category:S%C3%BCdbahnhotel_Semmering) (category, 48 files; 2 dated before 1946, the latest 1939; pick photographs from before 1945) · [Commons: File:Déli Vasút Szálloda (Südbahnhotel) Fortepan 7173.jpg](https://commons.wikimedia.org/wiki/File:D%C3%A9li_Vas%C3%BAt_Sz%C3%A1lloda_%28S%C3%BCdbahnhotel%29_Fortepan_7173.jpg) (file, dated 1939 in its metadata)
+- **AT-5 Hotel Panhans, Semmering (Lower Austria)** (11_austria.md:527)
+  - old: [Commons: Hotel Panhans](https://commons.wikimedia.org/wiki/Category:Hotel_Panhans) (category, 31 files, four dated before 1946, three of them 1930 to 1945; pick photographs from before 1945) · [Commons: File:Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 18340.jpg](https://commons.wikimedia.org/wiki/File:Hochstrasse,_h%C3%A1tt%C3%A9rben_a_Grandhotel_Panhans._Fortepan_18340.jpg) (file, dated 1939; its Hungarian title names the Hochstrasse with the Grandhotel Panhans behind)
+  - new: [Commons: Hotel Panhans](https://commons.wikimedia.org/wiki/Category:Hotel_Panhans) (category, 31 files; 4 dated before 1946, the latest 1939; pick photographs from before 1945) · [Commons: File:Hochstrasse, háttérben a Grandhotel Panhans. Fortepan 18340.jpg](https://commons.wikimedia.org/wiki/File:Hochstrasse,_h%C3%A1tt%C3%A9rben_a_Grandhotel_Panhans._Fortepan_18340.jpg) (file, dated 1939; its Hungarian title names the Hochstrasse with the Grandhotel Panhans behind)
+- **AT-5 Villa Alpenheim, Semmering (Lower Austria)** (11_austria.md:531)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Villa Alpenheim Semmering".
+  - new: none found: no Commons category for this place turned up in a search for "Villa Alpenheim Semmering" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **AT-5 Grand Hotel de l'Europe, Kaiser-Franz-Josef-Straße 14, Bad Gastein (Salzburg)** (11_austria.md:535)
+  - old: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files, none dated before 1946 in their metadata; pick photographs from before 1945)
+  - new: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files; none dated before 1946; pick photographs from before 1945)
+- **AT-6 Stadtbahn arches on the Gürtel, Vienna (Gürtel line)** (11_austria.md:624)
+  - old: [Commons: Vienna Stadtbahn arches](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_arches) (category, 49 files, one dated before 1946, a 1905 plate named "Ansicht der Viaduktstrecke"; pick photographs from before 1945) · [Commons: Wiener Stadtbahn](https://commons.wikimedia.org/wiki/Category:Wiener_Stadtbahn) (umbrella category, 44 files, 25 dated before 1946, among them files named "Stadtbahn 1928" and "Stadtbahn 1939")
+  - new: [Commons: Vienna Stadtbahn arches](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_arches) (category, 49 files; 1 dated before 1946, a 1905 plate named "Ansicht der Viaduktstrecke"; pick photographs from before 1945) · [Commons: Wiener Stadtbahn](https://commons.wikimedia.org/wiki/Category:Wiener_Stadtbahn) (umbrella category, 44 files; 25 dated before 1946, the latest 1939, among them files named "Stadtbahn 1928" and "Stadtbahn 1939") · [Commons: Wiener Stadtbahn um 1900](https://commons.wikimedia.org/wiki/Category:Wiener_Stadtbahn_um_1900) (subcategory, 11 files, old views by its title)
+- **AT-6 Alser Straße station, Gürtel, Vienna (9th district, Alsergrund)** (11_austria.md:628)
+  - old: [Commons: Alser Straße metro station](https://commons.wikimedia.org/wiki/Category:Alser_Stra%C3%9Fe_metro_station) (category, 39 files, dates not checked; pick photographs from before 1945) · [Commons: Vienna Stadtbahn station Alser Straße](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_station_Alser_Stra%C3%9Fe) (subcategory, 10 files, dates not checked)
+  - new: [Commons: Alser Straße metro station](https://commons.wikimedia.org/wiki/Category:Alser_Stra%C3%9Fe_metro_station) (category, 39 files; none dated before 1946; pick photographs from before 1945) · [Commons: Vienna Stadtbahn station Alser Straße](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_station_Alser_Stra%C3%9Fe) (subcategory, 10 files; 2 dated before 1946, the latest 1925)
+- **AT-6 Hofpavillon, Hietzing, Vienna (13th district, Hietzing)** (11_austria.md:632)
+  - old: [Commons: Hofpavillon Hietzing](https://commons.wikimedia.org/wiki/Category:Hofpavillon_Hietzing) (category, 146 files, two dated before 1946, of 1899 and 1905) · [Commons: File:Hofpavillion Hietzing 1899.jpg](https://commons.wikimedia.org/wiki/File:Hofpavillion_Hietzing_1899.jpg) (file, dated 1899 in its metadata)
+  - new: [Commons: Hofpavillon Hietzing](https://commons.wikimedia.org/wiki/Category:Hofpavillon_Hietzing) (category, 146 files; 2 dated before 1946, the latest 1905) · [Commons: File:Hofpavillion Hietzing 1899.jpg](https://commons.wikimedia.org/wiki/File:Hofpavillion_Hietzing_1899.jpg) (file, dated 1899 in its metadata)
+- **AT-6 Hernals station, Vorortelinie, Vienna (17th district, Hernals)** (11_austria.md:636)
+  - old: [Commons: Bahnhof Wien Hernals](https://commons.wikimedia.org/wiki/Category:Bahnhof_Wien_Hernals) (category, 178 files, one dated before 1946, of 1896; pick photographs from before 1945) · [Commons: File:Bahnhof Hernals Wien Museum Online Sammlung 208026.jpg](https://commons.wikimedia.org/wiki/File:Bahnhof_Hernals_Wien_Museum_Online_Sammlung_208026.jpg) (file, dated 1896 in its metadata)
+  - new: [Commons: Bahnhof Wien Hernals](https://commons.wikimedia.org/wiki/Category:Bahnhof_Wien_Hernals) (category, 178 files; 1 dated before 1946, the latest 1896; pick photographs from before 1945) · [Commons: File:Bahnhof Hernals Wien Museum Online Sammlung 208026.jpg](https://commons.wikimedia.org/wiki/File:Bahnhof_Hernals_Wien_Museum_Online_Sammlung_208026.jpg) (file, dated 1896 in its metadata)
+- **CH-1 Gerechtigkeitsgasse, Bern (canton of Bern)** (12_switzerland.md:88)
+  - old: [Commons: Gerechtigkeitsgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Gerechtigkeitsgasse_%28Bern%29) (category, 246 files, 13 dated 1930–1945; pick photographs from before 1945) · [Commons: Gerechtigkeitsgasse 79, Zunfthaus zum Distelzwang II](https://commons.wikimedia.org/wiki/File:Stadtarchiv-Bern_SAB_1038_16_3_360-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-II_01.06.1945.jpg) (file dated 1 June 1945)
+  - new: [Commons: Gerechtigkeitsgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Gerechtigkeitsgasse_%28Bern%29) (category, 246 files; 15 dated before 1946, the latest 1945; pick photographs from before 1945) · [Commons: Gerechtigkeitsgasse 79, Zunfthaus zum Distelzwang II](https://commons.wikimedia.org/wiki/File:Stadtarchiv-Bern_SAB_1038_16_3_360-Gerechtigkeitsgasse-79,-Zunfthaus-zum-Distelzwang-II_01.06.1945.jpg) (file dated 1 June 1945)
+- **CH-1 Kramgasse, Bern (canton of Bern)** (12_switzerland.md:92)
+  - old: [Commons: Kramgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Kramgasse_%28Bern%29) (category, 272 files, 9 dated 1930–1945; pick photographs from before 1945)
+  - new: [Commons: Kramgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Kramgasse_%28Bern%29) (category, 272 files; 15 dated before 1946, the latest 1945; pick photographs from before 1945)
+- **CH-1 Spitalgasse 36 and 38, Bern (canton of Bern)** (12_switzerland.md:96)
+  - old: [Commons: Häuser Spitalgasse 36 38, Bern](https://commons.wikimedia.org/wiki/Category:H%C3%A4user_Spitalgasse_36_38,_Bern) (category, 5 files; dates not checked, pick photographs from before 1945)
+  - new: [Commons: Häuser Spitalgasse 36 38, Bern](https://commons.wikimedia.org/wiki/Category:H%C3%A4user_Spitalgasse_36_38,_Bern) (category, 5 files; none dated before 1946; pick photographs from before 1945)
+- **CH-2 Hofgruppe Brandösch, Trub (Emmental, canton of Bern)** (12_switzerland.md:201)
+  - old: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; dates not checked)
+  - new: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; none dated before 1946; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; none dated before 1946)
+- **CH-2 Farmhouse from Ostermundigen, Ballenberg Open-Air Museum no. 331, Hofstetten bei Brienz (canton of Bern)** (12_switzerland.md:205)
+  - old: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - new: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; none dated before 1946; pick photographs from before 1945)
+- **CH-2 Farmhouse "Bären" from Rapperswil, Ballenberg no. 311 (canton of Bern)** (12_switzerland.md:209)
+  - old: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; dates not checked; pick photographs from before 1945)
+  - new: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; none dated before 1946; pick photographs from before 1945)
+- **CH-3 Dorfplatz, Gais (Appenzell Ausserrhoden)** (12_switzerland.md:302)
+  - old: [Commons: Dorfplatz (Gais AR)](https://commons.wikimedia.org/wiki/Category:Dorfplatz_%28Gais_AR%29) (category, 10 files, 12 subcategories; dates not checked, pick photographs from before 1945) · [Commons: Haus zum Neuen Ochsen, Gais](https://commons.wikimedia.org/wiki/Category:Haus_zum_Neuen_Ochsen,_Gais) (category, 7 files, built 1796 per its parent categories)
+  - new: [Commons: Dorfplatz (Gais AR)](https://commons.wikimedia.org/wiki/Category:Dorfplatz_%28Gais_AR%29) (category, 10 files, 12 subcategories; 4 dated before 1946, the latest 1922; pick photographs from before 1945) · [Commons: Haus zum Neuen Ochsen, Gais](https://commons.wikimedia.org/wiki/Category:Haus_zum_Neuen_Ochsen,_Gais) (category, 7 files, built 1796 per its parent categories; none dated before 1946)
+- **CH-3 Kirchplatz, Heiden (Appenzell Ausserrhoden)** (12_switzerland.md:306)
+  - old: [Commons: Kirchplatz 1, Heiden](https://commons.wikimedia.org/wiki/Category:Kirchplatz_1,_Heiden) (category, 3 files; dates not checked, pick photographs from before 1945)
+  - new: [Commons: Kirchplatz 1, Heiden](https://commons.wikimedia.org/wiki/Category:Kirchplatz_1,_Heiden) (category, 3 files; none dated before 1946; pick photographs from before 1945)
+- **CH-3 Farmhouse from Brülisau, Ballenberg Open-Air Museum no. 911 (Appenzell Innerrhoden)** (12_switzerland.md:310)
+  - old: [Commons: Ballenberg 911 – Farmhouse from Brülisau](https://commons.wikimedia.org/wiki/Category:Ballenberg_911_%E2%80%93_Farmhouse_from_Br%C3%BClisau) (category, 3 files, the museum setting; dates not checked; pick photographs from before 1945) · [Commons: Tätschdachhaus](https://commons.wikimedia.org/wiki/Category:T%C3%A4tschdachhaus) (type category, 1 file, 4 subcategories)
+  - new: [Commons: Ballenberg 911 – Farmhouse from Brülisau](https://commons.wikimedia.org/wiki/Category:Ballenberg_911_%E2%80%93_Farmhouse_from_Br%C3%BClisau) (category, 3 files, the museum setting; none dated before 1946; pick photographs from before 1945) · [Commons: Tätschdachhaus](https://commons.wikimedia.org/wiki/Category:T%C3%A4tschdachhaus) (type category, 1 file, 4 subcategories; none dated before 1946)
+- **CH-4 Grand Hotel National, Lucerne (canton of Lucerne)** (12_switzerland.md:410)
+  - old: [Commons: Grand Hotel National (Luzern)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_National_%28Luzern%29) (category, 18 files; pick photographs from before 1945) · [Commons: Lucerne in the 1930s](https://commons.wikimedia.org/wiki/Category:Lucerne_in_the_1930s) (decade category, 14 files, contents not checked)
+  - new: [Commons: Grand Hotel National (Luzern)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_National_%28Luzern%29) (category, 18 files; 2 dated before 1946, the latest 1904; pick photographs from before 1945) · [Commons: Lucerne in the 1930s](https://commons.wikimedia.org/wiki/Category:Lucerne_in_the_1930s) (decade category, 14 files; 14 dated before 1946, the latest 1933)
+- **CH-4 Suvretta House, St. Moritz (Graubünden)** (12_switzerland.md:414)
+  - old: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files, 15 dated 1839–1945, the latest 1923)
+  - new: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files; 15 dated before 1946, the latest 1923)
+- **CH-4 Le Montreux Palace, Grand-Rue 100, Montreux (Vaud)** (12_switzerland.md:418)
+  - old: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
+  - new: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; 3 dated before 1946, the latest 1911; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
+- **CH-4 Grandhotel Giessbach, Brienz (canton of Bern)** (12_switzerland.md:422)
+  - old: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files, 13 dated 1839–1945, the latest 1925; pick photographs from before 1945)
+  - new: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files; 12 dated before 1946, the latest 1925; pick photographs from before 1945)
+- **CH-5 Rue Jaquet-Droz 23, La Chaux-de-Fonds (canton of Neuchâtel)** (12_switzerland.md:519)
+  - old: [Commons: Rue Jaquet-Droz (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Jaquet-Droz_%28La_Chaux-de-Fonds%29) (category, 1 file, 1 subcategory) · [Commons: La Chaux-de-Fonds/Le Locle Watchmaking Town Planning](https://commons.wikimedia.org/wiki/Category:La_Chaux-de-Fonds/Le_Locle_Watchmaking_Town_Planning) (World Heritage umbrella, 2 subcategories; dates not checked, pick photographs from before 1945)
+  - new: [Commons: Rue Jaquet-Droz (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Jaquet-Droz_%28La_Chaux-de-Fonds%29) (category, 1 file, 1 subcategory; none dated before 1946) · [Commons: La Chaux-de-Fonds/Le Locle Watchmaking Town Planning](https://commons.wikimedia.org/wiki/Category:La_Chaux-de-Fonds/Le_Locle_Watchmaking_Town_Planning) (World Heritage umbrella, 2 subcategories; pick photographs from before 1945)
+- **CH-5 Rue du Progrès, La Chaux-de-Fonds (canton of Neuchâtel)** (12_switzerland.md:523)
+  - old: [Commons: Rue du Progrès (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_du_Progr%C3%A8s_%28La_Chaux-de-Fonds%29) (category, 9 files, 5 subcategories; dates not checked, pick photographs from before 1945)
+  - new: [Commons: Rue du Progrès (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_du_Progr%C3%A8s_%28La_Chaux-de-Fonds%29) (category, 9 files, 5 subcategories; none dated before 1946; pick photographs from before 1945)
+- **CH-5 Angelus factory, Rue Alexis-Marie-Piaget 12–14, Le Locle (canton of Neuchâtel)** (12_switzerland.md:527)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Angelus Le Locle".
+  - new: none found: no Commons category for this place turned up in a search for "Angelus Le Locle" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **CH-6 Badischer Bahnhof, Basel (Basel-Stadt)** (12_switzerland.md:619)
+  - old: [Commons: Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:Basel_Badischer_Bahnhof) (category, 180 files, 5 subcategories; dates not checked, pick photographs from before 1945)
+  - new: [Commons: Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:Basel_Badischer_Bahnhof) (category, 180 files, 5 subcategories; 4 dated before 1946, the latest 1935; pick photographs from before 1945) · [Commons: History of Basel Badischer Bahnhof](https://commons.wikimedia.org/wiki/Category:History_of_Basel_Badischer_Bahnhof) (subcategory, 75 files, old views by its title)
+- **CH-6 Villa Fallet, La Chaux-de-Fonds (canton of Neuchâtel)** (12_switzerland.md:623)
+  - old: [Commons: Villa Fallet](https://commons.wikimedia.org/wiki/Category:Villa_Fallet) (category, 19 files; dates not checked; pick photographs from before 1945) · [Commons: Heimatstil architecture](https://commons.wikimedia.org/wiki/Category:Heimatstil_architecture) (style category, 14 files, 4 subcategories)
+  - new: [Commons: Villa Fallet](https://commons.wikimedia.org/wiki/Category:Villa_Fallet) (category, 19 files; 1 dated before 1946, the latest 1906; pick photographs from before 1945) · [Commons: Heimatstil architecture](https://commons.wikimedia.org/wiki/Category:Heimatstil_architecture) (style category, 14 files, 4 subcategories; 2 dated before 1946, the latest 1911)
+- **CH-6 Crematorium, La Chaux-de-Fonds (canton of Neuchâtel)** (12_switzerland.md:627)
+  - old: [Commons: Crematorium (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Crematorium_%28La_Chaux-de-Fonds%29) (category, 15 files, 2 subcategories, built 1910 per its parent categories; dates not checked; pick photographs from before 1945)
+  - new: [Commons: Crematorium (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Crematorium_%28La_Chaux-de-Fonds%29) (category, 15 files, 2 subcategories, built 1910 per its parent categories; none dated before 1946; pick photographs from before 1945)
+- **CH-6 Schulanlage Drei Linden, Schulstrasse 26a and 26b, Neftenbach (canton of Zurich)** (12_switzerland.md:631)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Schulhaus Drei Linden Neftenbach".
+  - new: none found: no Commons category for this place turned up in a search for "Schulhaus Drei Linden Neftenbach" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **CH-7 Landwasserviadukt, Filisur (Graubünden)** (12_switzerland.md:724)
+  - old: [Commons: Landwasserviadukt](https://commons.wikimedia.org/wiki/Category:Landwasserviadukt) (category, 153 files; 5 dated 1839–1945; pick photographs from before 1945) · [Commons: ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Filisur,_Albula,_Landwasserviadukt_v._W._aus_2500_m-Inlandfl%C3%BCge-LBS_MH01-005571.tif) (dated 1928; an aerial view by its title)
+  - new: [Commons: Landwasserviadukt](https://commons.wikimedia.org/wiki/Category:Landwasserviadukt) (category, 153 files; 5 dated before 1946, the latest 1928; pick photographs from before 1945) · [Commons: ETH-BIB-Filisur, Albula, Landwasserviadukt v. W. aus 2500 m-Inlandflüge-LBS MH01-005571.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Filisur,_Albula,_Landwasserviadukt_v._W._aus_2500_m-Inlandfl%C3%BCge-LBS_MH01-005571.tif) (dated 1928; an aerial view by its title)
+- **CH-7 RhB station Alvaneu (Graubünden)** (12_switzerland.md:728)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Bahnhof Alvaneu".
+  - new: [Commons: Alvaneu railway station](https://commons.wikimedia.org/wiki/Category:Alvaneu_railway_station) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
+- **CH-7 Gotthard tunnel north portal, Göschenen (Uri)** (12_switzerland.md:732)
+  - old: [Commons: Gotthard rail tunnel - northern portal](https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel_-_northern_portal) (category, 30 files; 9 dated 1839–1945; pick photographs from before 1945) · [Commons: SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff](https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff) (dated 1905; the north portal with an express train, by its title)
+  - new: [Commons: Gotthard rail tunnel - northern portal](https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel_-_northern_portal) (category, 31 files; 10 dated before 1946, the latest 1908; pick photographs from before 1945) · [Commons: SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff](https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff) (dated 1905; the north portal with an express train, by its title)
+- **DEAT-1 Herzog-Friedrich-Straße, Innsbruck (Tyrol)** (20_shared_dach.md:98)
+  - old: [Commons: Herzog-Friedrich-Straße (Innsbruck)](https://commons.wikimedia.org/wiki/Category:Herzog-Friedrich-Stra%C3%9Fe_%28Innsbruck%29) (category, 196 files; 10 dated 1839–1945, 5 of them 1930–1945) · [Commons: File:Herzog Friedrich Strasse, ivókút a Trautsonhaus előtt. Fortepan 12515.jpg](https://commons.wikimedia.org/wiki/File:Herzog_Friedrich_Strasse,_iv%C3%B3k%C3%BAt_a_Trautsonhaus_el%C5%91tt._Fortepan_12515.jpg) (dated 1944; its Hungarian title names the drinking fountain before the Trautsonhaus)
+  - new: [Commons: Herzog-Friedrich-Straße (Innsbruck)](https://commons.wikimedia.org/wiki/Category:Herzog-Friedrich-Stra%C3%9Fe_%28Innsbruck%29) (category, 196 files; 8 dated before 1946, the latest 1944) · [Commons: File:Herzog Friedrich Strasse, ivókút a Trautsonhaus előtt. Fortepan 12515.jpg](https://commons.wikimedia.org/wiki/File:Herzog_Friedrich_Strasse,_iv%C3%B3k%C3%BAt_a_Trautsonhaus_el%C5%91tt._Fortepan_12515.jpg) (dated 1944; its Hungarian title names the drinking fountain before the Trautsonhaus)
+- **DEAT-1 Laubengasse, Bozen (South Tyrol, Italy)** (20_shared_dach.md:102)
+  - old: [Commons: Via dei Portici (Bolzano)](https://commons.wikimedia.org/wiki/Category:Via_dei_Portici_%28Bolzano%29) (category, 32 files, 32 subcategories; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Via dei Portici (Bolzano)](https://commons.wikimedia.org/wiki/Category:Via_dei_Portici_%28Bolzano%29) (category, 32 files, 32 subcategories; 1 dated before 1946, the latest 1930) (pick photographs from before 1945)
+- **DEAT-2 Wieskirche, Steingaden (Upper Bavaria)** (20_shared_dach.md:220)
+  - old: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; none dated before 1946) (pick photographs from before 1945)
+- **DEAT-2 St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald (Bavaria)** (20_shared_dach.md:224)
+  - old: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; one dated 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
+  - new: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; 1 dated before 1946, the latest 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
+- **DEAT-2 Basilika Wilten, Innsbruck (Tyrol)** (20_shared_dach.md:228)
+  - old: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated 1839–1945, among them two of 1911) (pick photographs from before 1945)
+  - new: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated before 1946, the latest 1911) (pick photographs from before 1945)
+- **DEAT-3 Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau (Bavaria)** (20_shared_dach.md:331)
+  - old: [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; parent categories include Built in Bavaria in 1775; none dated before 1946)
+  - new: [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; none dated before 1946; parent categories include Built in Bavaria in 1775)
+- **DEAT-3 Hornsteinerhaus and Seitzhaus, Mittenwald (Bavaria)** (20_shared_dach.md:335)
+  - old: [Commons: Lüftlmalerei in Mittenwald](https://commons.wikimedia.org/wiki/Category:L%C3%BCftlmalerei_in_Mittenwald) (category, 23 files, 23 subcategories; none dated before 1946) · [Commons: Ensemble Ballenhausgasse (Mittenwald)](https://commons.wikimedia.org/wiki/Category:Ensemble_Ballenhausgasse_%28Mittenwald%29) (category, 4 files; parent categories include Lüftlmalerei in Mittenwald; dates not checked)
+  - new: [Commons: Lüftlmalerei in Mittenwald](https://commons.wikimedia.org/wiki/Category:L%C3%BCftlmalerei_in_Mittenwald) (category, 23 files, 23 subcategories; none dated before 1946) · [Commons: Ensemble Ballenhausgasse (Mittenwald)](https://commons.wikimedia.org/wiki/Category:Ensemble_Ballenhausgasse_%28Mittenwald%29) (category, 4 files; none dated before 1946; parent categories include Lüftlmalerei in Mittenwald)
+- **DEAT-3 Grünes Haus, Untermarkt 25, Reutte (Tyrol)** (20_shared_dach.md:339)
+  - old: [Commons: Grünes Haus, Reutte](https://commons.wikimedia.org/wiki/Category:Gr%C3%BCnes_Haus,_Reutte) (category, 21 files; parent categories include Johann Jakob Zeiller; none dated before 1946)
+  - new: [Commons: Grünes Haus, Reutte](https://commons.wikimedia.org/wiki/Category:Gr%C3%BCnes_Haus,_Reutte) (category, 21 files; none dated before 1946; parent categories include Johann Jakob Zeiller)
+- **DEAT-4 Gasometer Fichtestraße (Fichtebunker), Berlin-Kreuzberg (Berlin)** (20_shared_dach.md:433)
+  - old: [Commons: Gasometer Fichtestraße](https://commons.wikimedia.org/wiki/Category:Gasometer_Fichtestra%C3%9Fe) (category, 23 files; 4 dated 1839–1945, 1 of them 1930–1945) · [Commons: File:Schwedlerkuppel über dem Gasbehälter der städtischen Gasanstalt in der Fichtestraße, Berlin-Kreuzberg.jpg](https://commons.wikimedia.org/wiki/File:Schwedlerkuppel_%C3%BCber_dem_Gasbeh%C3%A4lter_der_st%C3%A4dtischen_Gasanstalt_in_der_Fichtestra%C3%9Fe,_Berlin-Kreuzberg.jpg) (dated 1930; its title names the Schwedler dome over the holder of the municipal gasworks)
+  - new: [Commons: Gasometer Fichtestraße](https://commons.wikimedia.org/wiki/Category:Gasometer_Fichtestra%C3%9Fe) (category, 23 files; 4 dated before 1946, the latest 1930) · [Commons: File:Schwedlerkuppel über dem Gasbehälter der städtischen Gasanstalt in der Fichtestraße, Berlin-Kreuzberg.jpg](https://commons.wikimedia.org/wiki/File:Schwedlerkuppel_%C3%BCber_dem_Gasbeh%C3%A4lter_der_st%C3%A4dtischen_Gasanstalt_in_der_Fichtestra%C3%9Fe,_Berlin-Kreuzberg.jpg) (dated 1930; its title names the Schwedler dome over the holder of the municipal gasworks)
+- **DEAT-4 Gasometers A to D, Vienna-Simmering (Vienna)** (20_shared_dach.md:437)
+  - old: [Commons: Gasometer, Vienna](https://commons.wikimedia.org/wiki/Category:Gasometer,_Vienna) (category, 111 files, mostly the converted buildings; 4 dated 1839–1945, none of them 1930–1945) (pick photographs from before 1945) · [Commons: File:Gasometer Simmering 1901.jpg](https://commons.wikimedia.org/wiki/File:Gasometer_Simmering_1901.jpg) (dated 1901)
+  - new: [Commons: Gasometer, Vienna](https://commons.wikimedia.org/wiki/Category:Gasometer,_Vienna) (category, 111 files, mostly the converted buildings; 4 dated before 1946, the latest 1909) (pick photographs from before 1945) · [Commons: File:Gasometer Simmering 1901.jpg](https://commons.wikimedia.org/wiki/File:Gasometer_Simmering_1901.jpg) (dated 1901)
+- **DECH-1 Haus zum Ritter, Vordergasse 65, Schaffhausen (canton of Schaffhausen)** (20_shared_dach.md:541)
+  - old: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 4 dated 1839–1945, none 1930–1945) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
+  - new: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 3 dated before 1946, the latest 1909) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
+- **DECH-1 Rathaus and Rathausplatz, Stein am Rhein (canton of Schaffhausen)** (20_shared_dach.md:545)
+  - old: [Commons: Rathaus, Stein am Rhein](https://commons.wikimedia.org/wiki/Category:Rathaus,_Stein_am_Rhein) (category, 41 files; one dated 1908) · [Commons: Rathausplatz (Stein am Rhein)](https://commons.wikimedia.org/wiki/Category:Rathausplatz_%28Stein_am_Rhein%29) (category, 38 files; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Rathaus, Stein am Rhein](https://commons.wikimedia.org/wiki/Category:Rathaus,_Stein_am_Rhein) (category, 41 files; 1 dated before 1946, the latest 1908) · [Commons: Rathausplatz (Stein am Rhein)](https://commons.wikimedia.org/wiki/Category:Rathausplatz_%28Stein_am_Rhein%29) (category, 38 files; 2 dated before 1946, the latest 1908) (pick photographs from before 1945)
+- **DECH-1 Altes Rathaus and Maximilianstraße, Lindau (Bavaria)** (20_shared_dach.md:549)
+  - old: [Commons: Altes Rathaus Lindau (Bodensee)](https://commons.wikimedia.org/wiki/Category:Altes_Rathaus_Lindau_%28Bodensee%29) (category, 140 files; 7 dated 1839–1945) · [Commons: File:Kurt Hielscher Deutschland 1924 Lindau Rathaus.jpg](https://commons.wikimedia.org/wiki/File:Kurt_Hielscher_Deutschland_1924_Lindau_Rathaus.jpg) (dated 1924)
+  - new: [Commons: Altes Rathaus Lindau (Bodensee)](https://commons.wikimedia.org/wiki/Category:Altes_Rathaus_Lindau_%28Bodensee%29) (category, 140 files; 7 dated before 1946, the latest 1924) · [Commons: File:Kurt Hielscher Deutschland 1924 Lindau Rathaus.jpg](https://commons.wikimedia.org/wiki/File:Kurt_Hielscher_Deutschland_1924_Lindau_Rathaus.jpg) (dated 1924)
+- **DECH-2 Kraftwerk Eglisau, Werkstrasse 4, Glattfelden-Rheinsfelden (canton of Zurich)** (20_shared_dach.md:648)
+  - old: [Commons: Kraftwerk NOK Eglisau – Rheinsfelden](https://commons.wikimedia.org/wiki/Category:Kraftwerk_NOK_Eglisau_%E2%80%93_Rheinsfelden) (category, 89 files; 20 dated 1839–1945, 15 of them 1930–1945) (pick photographs from before 1945) · [Commons: File:ETH-BIB-Elektrizitätswerk Eglisau, Rheinsfelden, Tal-Front vom linken Ufer-Dia 247-10629.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Elektrizit%C3%A4tswerk_Eglisau,_Rheinsfelden,_Tal-Front_vom_linken_Ufer-Dia_247-10629.tif) (dated 1937; its title names the valley front from the left bank)
+  - new: [Commons: Kraftwerk NOK Eglisau – Rheinsfelden](https://commons.wikimedia.org/wiki/Category:Kraftwerk_NOK_Eglisau_%E2%80%93_Rheinsfelden) (category, 89 files; 20 dated before 1946, the latest 1937) (pick photographs from before 1945) · [Commons: File:ETH-BIB-Elektrizitätswerk Eglisau, Rheinsfelden, Tal-Front vom linken Ufer-Dia 247-10629.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Elektrizit%C3%A4tswerk_Eglisau,_Rheinsfelden,_Tal-Front_vom_linken_Ufer-Dia_247-10629.tif) (dated 1937; its title names the valley front from the left bank)
+- **DECH-2 Kraftwerk Laufenburg, Laufenburg (Aargau and Baden)** (20_shared_dach.md:652)
+  - old: [Commons: Kraftwerk Laufenburg](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Laufenburg) (category, 38 files; 14 dated 1839–1945, none of them 1930–1945) · [Commons: File:ETH-BIB-Laufenburg, E.W.Laufenburg v. S. O. aus 250 m-Inlandflüge-LBS MH01-005847.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Laufenburg,_E.W.Laufenburg_v._S._O._aus_250_m-Inlandfl%C3%BCge-LBS_MH01-005847.tif) (dated 1929; its title names the works seen from the south-east at 250 m)
+  - new: [Commons: Kraftwerk Laufenburg](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Laufenburg) (category, 38 files; 14 dated before 1946, the latest 1929) · [Commons: File:ETH-BIB-Laufenburg, E.W.Laufenburg v. S. O. aus 250 m-Inlandflüge-LBS MH01-005847.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Laufenburg,_E.W.Laufenburg_v._S._O._aus_250_m-Inlandfl%C3%BCge-LBS_MH01-005847.tif) (dated 1929; its title names the works seen from the south-east at 250 m)
+- **DECH-2 Kraftwerk Ryburg-Schwörstadt, Schwörstadt (Baden and Aargau)** (20_shared_dach.md:656)
+  - old: [Commons: Kraftwerk Ryburg-Schwörstadt](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Ryburg-Schw%C3%B6rstadt) (category, 37 files; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Kraftwerk Ryburg-Schwörstadt](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Ryburg-Schw%C3%B6rstadt) (category, 37 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
+- **DECH-2 Rheinkraftwerk Albbruck-Dogern, Albbruck (Baden and Aargau)** (20_shared_dach.md:660)
+  - old: [Commons: Albbruck-Dogern](https://commons.wikimedia.org/wiki/Category:Albbruck-Dogern) (category, 30 files, 3 subcategories; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Albbruck-Dogern](https://commons.wikimedia.org/wiki/Category:Albbruck-Dogern) (category, 30 files, 3 subcategories; 1 dated before 1946, the latest 1932) (pick photographs from before 1945)
+- **ATCH-1 Guarda, Lower Engadine (Graubünden)** (20_shared_dach.md:755)
+  - old: [Commons: Guarda, Switzerland](https://commons.wikimedia.org/wiki/Category:Guarda,_Switzerland) (category, 46 files; none dated before 1946) · [Commons: Historical photographs of Guarda](https://commons.wikimedia.org/wiki/Category:Historical_photographs_of_Guarda) (category, 10 files; contents not checked) (pick photographs from before 1945)
+  - new: [Commons: Guarda, Switzerland](https://commons.wikimedia.org/wiki/Category:Guarda,_Switzerland) (category, 46 files; none dated before 1946) · [Commons: Historical photographs of Guarda](https://commons.wikimedia.org/wiki/Category:Historical_photographs_of_Guarda) (category, 10 files; 2 dated before 1946, the latest 1925) (pick photographs from before 1945)
+- **ATCH-1 Vnà, Valsot (Graubünden)** (20_shared_dach.md:759)
+  - old: [Commons: Vnà](https://commons.wikimedia.org/wiki/Category:Vn%C3%A0) (category, 121 files; one dated 1934) · [Commons: File:ETH-BIB-Unterengadin von Süden, mit Ramosch, Vna und Fluchthorn im Hintergrund-Inlandflüge-LBS MH01-007965.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Unterengadin_von_S%C3%BCden,_mit_Ramosch,_Vna_und_Fluchthorn_im_Hintergrund-Inlandfl%C3%BCge-LBS_MH01-007965.tif) (dated 1934; its title names the Lower Engadine from the south with Ramosch and Vnà)
+  - new: [Commons: Vnà](https://commons.wikimedia.org/wiki/Category:Vn%C3%A0) (category, 121 files; 1 dated before 1946, the latest 1934) · [Commons: File:ETH-BIB-Unterengadin von Süden, mit Ramosch, Vna und Fluchthorn im Hintergrund-Inlandflüge-LBS MH01-007965.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Unterengadin_von_S%C3%BCden,_mit_Ramosch,_Vna_und_Fluchthorn_im_Hintergrund-Inlandfl%C3%BCge-LBS_MH01-007965.tif) (dated 1934; its title names the Lower Engadine from the south with Ramosch and Vnà)
+- **ATCH-1 Rechelerhaus, Dorfstraße 7, Ladis (Tyrol)** (20_shared_dach.md:763)
+  - old: [Commons: Rechelerhaus Ladis](https://commons.wikimedia.org/wiki/Category:Rechelerhaus_Ladis) (category, 4 files; dates not checked) · [Commons: Stockerhaus (Ladis)](https://commons.wikimedia.org/wiki/Category:Stockerhaus_%28Ladis%29) (category, 13 files; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Rechelerhaus Ladis](https://commons.wikimedia.org/wiki/Category:Rechelerhaus_Ladis) (category, 4 files; none dated before 1946) · [Commons: Stockerhaus (Ladis)](https://commons.wikimedia.org/wiki/Category:Stockerhaus_%28Ladis%29) (category, 13 files; none dated before 1946) (pick photographs from before 1945)
+- **ATCH-1 Haus Nr. 17, Burgeis (South Tyrol, Italy)** (20_shared_dach.md:767)
+  - old: [Commons: Burgeis](https://commons.wikimedia.org/wiki/Category:Burgeis) (category, 30 files; one dated 1899) (pick photographs from before 1945)
+  - new: [Commons: Burgeis](https://commons.wikimedia.org/wiki/Category:Burgeis) (category, 30 files; 1 dated before 1946, the latest 1899) (pick photographs from before 1945)
+- **CHIT-1 Linescio, Valle Maggia (Ticino)** (21_shared_south_and_baltic.md:81)
+  - old: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files) (pick photographs from before 1945)
+  - new: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
+- **CHIT-1 Sonogno, Valle Verzasca (Ticino)** (21_shared_south_and_baltic.md:85)
+  - old: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; some dated 1934) (pick photographs from before 1945)
+  - new: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; 5 dated before 1946, the latest 1934) (pick photographs from before 1945)
+- **CHIT-1 Via Briona, Domodossola (Piedmont, Italy)** (21_shared_south_and_baltic.md:89)
+  - old: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects) (pick photographs from before 1945)
+  - new: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects; none dated before 1946) · [Commons: Historical images of Domodossola](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Domodossola) (subcategory, 24 files, old views by its title) · [Commons: History of Domodossola](https://commons.wikimedia.org/wiki/Category:History_of_Domodossola) (subcategory, 5 files, old views by its title) (pick photographs from before 1945)
+- **CHIT-2 Piazza Grande, Locarno (Ticino)** (21_shared_south_and_baltic.md:180)
+  - old: [Commons: Piazza Grande (Locarno)](https://commons.wikimedia.org/wiki/Category:Piazza_Grande_%28Locarno%29) (category, 72 files, 3 subcategories) (pick photographs from before 1945)
+  - new: [Commons: Piazza Grande (Locarno)](https://commons.wikimedia.org/wiki/Category:Piazza_Grande_%28Locarno%29) (category, 72 files, 3 subcategories; 9 dated before 1946, the latest 1939) (pick photographs from before 1945)
+- **CHIT-2 Piazza Mercato, Domodossola (Piedmont, Italy)** (21_shared_south_and_baltic.md:184)
+  - old: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files, none dated before 1946)
+  - new: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files; none dated before 1946)
+- **DEPL-1 Former Prussian Royal Post, Stettin (Szczecin, West Pomerania)** (21_shared_south_and_baltic.md:273)
+  - old: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; check it is this building) (pick photographs from before 1945)
+  - new: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; none dated before 1946; check it is this building) (pick photographs from before 1945)
+- **DEPL-1 Main station, Danzig (Gdańsk Główny, Pomerania)** (21_shared_south_and_baltic.md:277)
+  - old: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 115 files) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
+  - new: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 117 files; 7 dated before 1946, the latest 1914) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
+- **DEPL-1 Postfuhramt, Oranienburger Straße, Berlin-Mitte (Berlin)** (21_shared_south_and_baltic.md:281)
+  - old: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files, 16 dated 1839–1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
+  - new: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files; 16 dated before 1946, the latest 1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
+- **DEPL-2 Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)** (21_shared_south_and_baltic.md:378)
+  - old: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files) (pick photographs from before 1945)
+  - new: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
+- **DEPL-2 Kaiser-Wilhelm-Brücke, Heringsdorf (Usedom)** (21_shared_south_and_baltic.md:382)
+  - old: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files, 31 dated 1839–1945) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
+  - new: [Commons: Kaiser-Wilhelm-Brücke (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Kaiser-Wilhelm-Br%C3%BCcke_%28Heringsdorf%29) (category, 43 files; 25 dated before 1946, the latest 1929) · [Commons: Usedom- Unter der Landungsbrücke in Heringsdorf - LABW - Staatsarchiv Freiburg W 134 Nr. 008005A.jpg](https://commons.wikimedia.org/wiki/File:Usedom-_Unter_der_Landungsbr%C3%BCcke_in_Heringsdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008005A.jpg) (dated 1929 in its metadata)
+- **DEPL-2 Villa, ul. Nowowiejska 16, Wisełka (Wolin island, West Pomerania)** (21_shared_south_and_baltic.md:386)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Wisełka willa Nowowiejska 16".
+  - new: [Commons: 16 Nowowiejska Street in Wisełka](https://commons.wikimedia.org/wiki/Category:16_Nowowiejska_Street_in_Wise%C5%82ka) (category, 5 files; none dated before 1946) (pick photographs from before 1945)
+- **DECZ-1 Schunkelhaus, Obercunnersdorf (Saxony)** (22_shared_central_europe.md:91)
+  - old: [Commons: Schunkelhaus in Obercunnersdorf](https://commons.wikimedia.org/wiki/Category:Schunkelhaus_in_Obercunnersdorf) (category, 15 files; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Schunkelhaus in Obercunnersdorf](https://commons.wikimedia.org/wiki/Category:Schunkelhaus_in_Obercunnersdorf) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
+- **DECZ-1 Hauptstraße 88, Cunewalde (Saxony)** (22_shared_central_europe.md:95)
+  - old: [Commons: Umgebinde in Upper Lusatia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Upper_Lusatia) (regional category of the style, 7 files and 33 subcategories; one file dated 1945 in its metadata) (pick photographs from before 1945)
+  - new: [Commons: Umgebinde in Upper Lusatia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Upper_Lusatia) (regional category of the style, 7 files and 33 subcategories; 1 dated before 1946, the latest 1945) (pick photographs from before 1945)
+- **DECZ-1 Šmilovského 879/27, Rumburk (Bohemia, Czechia)** (22_shared_central_europe.md:99)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Rumburk Šmilovského".
+  - new: [Commons: Šmilovského 27 (Rumburk)](https://commons.wikimedia.org/wiki/Category:%C5%A0milovsk%C3%A9ho_27_%28Rumburk%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
+- **DECZ-1 Aleja Żytawska 32, Bogatynia (Upper Lusatia, Poland)** (22_shared_central_europe.md:103)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "dom przysłupowy Bogatynia".
+  - new: [Commons: Umgebinde in Bogatynia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Bogatynia) (category, 30 files and 23 subcategories; none dated before 1946) (the town's Umgebinde houses; no category for number 32 turned up; pick photographs from before 1945)
+- **DECZ-2 Milíkov No. 18, Milíkov (Cheb district, Czechia)** (22_shared_central_europe.md:206)
+  - old: [Commons: Milíkov (Cheb District)](https://commons.wikimedia.org/wiki/Category:Mil%C3%ADkov_%28Cheb_District%29) (village category, 28 files and 10 subcategories; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Milíkov (Cheb District)](https://commons.wikimedia.org/wiki/Category:Mil%C3%ADkov_%28Cheb_District%29) (village category, 28 files and 10 subcategories; none dated before 1946) (pick photographs from before 1945)
+- **DECZ-2 Doubrava, Lipová (Cheb district, Czechia)** (22_shared_central_europe.md:210)
+  - old: [Commons: Doubrava (Lipová)](https://commons.wikimedia.org/wiki/Category:Doubrava_%28Lipov%C3%A1%29) (31 files and 4 subcategories; a parent category is Timber framed buildings in Cheb District; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Doubrava (Lipová)](https://commons.wikimedia.org/wiki/Category:Doubrava_%28Lipov%C3%A1%29) (31 files and 4 subcategories; none dated before 1946; a parent category is Timber framed buildings in Cheb District) (pick photographs from before 1945)
+- **DECZ-2 Marktplatz 8, Neualbenreuth (Bad Neualbenreuth) (Upper Palatinate, Bavaria)** (22_shared_central_europe.md:214)
+  - old: [Commons: Cultural heritage monuments in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Bad_Neualbenreuth) (24 files, 8 subcategories; dates not checked) · [Commons: Buildings in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Buildings_in_Bad_Neualbenreuth) (45 files; none dated before 1946) (pick photographs from before 1945)
+  - new: [Commons: Cultural heritage monuments in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Bad_Neualbenreuth) (24 files, 8 subcategories; none dated before 1946) · [Commons: Buildings in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Buildings_in_Bad_Neualbenreuth) (45 files; none dated before 1946) (pick photographs from before 1945)
+- **DECZ-2 Špalíček, Eger (Cheb) (Bohemia, Czechia)** (22_shared_central_europe.md:218)
+  - old: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; none dated before 1946) (pick photographs from before 1945)
+- **ATCZ-1 Schönbrunn Palace and the Gloriette, Vienna (Austria)** (22_shared_central_europe.md:318)
+  - old: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated 1839–1945 in their metadata, 3 of them 1936–38) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated before 1946, the latest 1938) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; 24 dated before 1946, the latest 1939) (pick photographs from before 1945)
+- **ATCZ-1 Stift Seitenstetten (Lower Austria)** (22_shared_central_europe.md:322)
+  - old: [Commons: Stift Seitenstetten](https://commons.wikimedia.org/wiki/Category:Stift_Seitenstetten) (60 files, 8 subcategories; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Stift Seitenstetten](https://commons.wikimedia.org/wiki/Category:Stift_Seitenstetten) (60 files, 8 subcategories; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
+- **ATCZ-1 Josefov, Jaroměř (Bohemia, Czechia)** (22_shared_central_europe.md:326)
+  - old: [Commons: Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Josefov_%28Jarom%C4%9B%C5%99%29) (4 files, 14 subcategories) · [Commons: Military headquarters in Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Military_headquarters_in_Josefov_%28Jarom%C4%9B%C5%99%29) (12 files; a parent category is Austro-Hungarian Army barracks in Josefov (Jaroměř); dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Josefov_%28Jarom%C4%9B%C5%99%29) (4 files, 14 subcategories; 2 dated before 1946, the latest 1898) · [Commons: History of Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:History_of_Josefov_%28Jarom%C4%9B%C5%99%29) (subcategory, 6 files, old views by its title) · [Commons: Military headquarters in Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Military_headquarters_in_Josefov_%28Jarom%C4%9B%C5%99%29) (12 files; none dated before 1946; a parent category is Austro-Hungarian Army barracks in Josefov (Jaroměř)) (pick photographs from before 1945)
+- **ATCZ-1 Provincial Mansion, Ljubljana (Slovenia)** (22_shared_central_europe.md:330)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Deželni dvorec Ljubljana".
+  - new: [Commons: University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:University_of_Ljubljana_Administration_Building) (category, 10 files and 4 subcategories; none dated before 1946) · [Commons: Historical images of the University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_University_of_Ljubljana_Administration_Building) (subcategory, 18 files, old views by its title) (the Provincial Mansion under its present use; pick photographs from before 1945)
+- **ATCZ-2 Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)** (22_shared_central_europe.md:430)
+  - old: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; none dated before 1946) (pick photographs from before 1945)
+- **ATCZ-2 Untere Kellergasse, Hadres (Weinviertel, Lower Austria)** (22_shared_central_europe.md:434)
+  - old: none verified. Look up yourself: search Wikimedia Commons for "Kellergasse Hadres".
+  - new: none found: no Commons category for this place turned up in a search for "Kellergasse Hadres" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+- **ATCZ-2 Kellerviertel, Heiligenbrunn (Burgenland)** (22_shared_central_europe.md:438)
+  - old: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; none dated before 1946) (pick photographs from before 1945)
+- **ATCZ-2 Plže, Petrov (South Moravia, Czechia)** (22_shared_central_europe.md:442)
+  - old: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; a parent category is Kellergasse in the Czech Republic; dates not checked) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
+  - new: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; none dated before 1946; a parent category is Kellergasse in the Czech Republic) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
+- **ATCZ-3 Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)** (22_shared_central_europe.md:548)
+  - old: [Commons: Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (142 files; 1 dated before 1946, from 1890) · [Commons: Historical images of Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (105 files; contents not checked) (pick photographs from before 1945)
+  - new: [Commons: Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (142 files; none dated before 1946) · [Commons: Historical images of Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (105 files; 97 dated before 1946, the latest 1944) (pick photographs from before 1945)
+- **ATCZ-3 Main Colonnade, Marienbad (Mariánské Lázně) (West Bohemia, Czechia)** (22_shared_central_europe.md:552)
+  - old: [Commons: Lázeňská kolonáda (Mariánské Lázně)](https://commons.wikimedia.org/wiki/Category:L%C3%A1ze%C5%88sk%C3%A1_kolon%C3%A1da_%28Mari%C3%A1nsk%C3%A9_L%C3%A1zn%C4%9B%29) (173 files; 19 dated 1839–1945, none 1930–45) · [Commons: 17645-Marienbad-1914-Kreuzbrunnen-Kolonnade](https://commons.wikimedia.org/wiki/File:17645-Marienbad-1914-Kreuzbrunnen-Kolonnade-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1914 in its metadata, not checked against the picture) (pick photographs from before 1945)
+  - new: [Commons: Lázeňská kolonáda (Mariánské Lázně)](https://commons.wikimedia.org/wiki/Category:L%C3%A1ze%C5%88sk%C3%A1_kolon%C3%A1da_%28Mari%C3%A1nsk%C3%A9_L%C3%A1zn%C4%9B%29) (173 files; 18 dated before 1946, the latest 1927) · [Commons: 17645-Marienbad-1914-Kreuzbrunnen-Kolonnade](https://commons.wikimedia.org/wiki/File:17645-Marienbad-1914-Kreuzbrunnen-Kolonnade-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1914 in its metadata, not checked against the picture) (pick photographs from before 1945)
+- **ATCZ-3 Grandhotel Pupp, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)** (22_shared_central_europe.md:556)
+  - old: [Commons: Grandhotel Pupp](https://commons.wikimedia.org/wiki/Category:Grandhotel_Pupp) (158 files; 70 dated 1839–1945, 18 of them 1930–45; some files are from a 2006 film shoot) · [Commons: 28067-Karlsbad-1944-Hotel Pupp](https://commons.wikimedia.org/wiki/File:28067-Karlsbad-1944-Hotel_Pupp-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1944 in its metadata, not checked against the picture)
+  - new: [Commons: Grandhotel Pupp](https://commons.wikimedia.org/wiki/Category:Grandhotel_Pupp) (158 files; 67 dated before 1946, the latest 1944; some files are from a 2006 film shoot) · [Commons: 28067-Karlsbad-1944-Hotel Pupp](https://commons.wikimedia.org/wiki/File:28067-Karlsbad-1944-Hotel_Pupp-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1944 in its metadata, not checked against the picture)
+- **ATCZ-3 Trinkhalle, Bad Ischl (Upper Austria)** (22_shared_central_europe.md:560)
+  - old: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; one dated before 1946) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
+  - new: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; 1 dated before 1946, the latest 1845) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
+- **ATHU-1 Pinkagasse 22, Oberwart (Burgenland)** (22_shared_central_europe.md:665)
+  - old: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; none dated before 1946; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland) (pick photographs from before 1945)
+- **ATHU-1 Unterwart (Alsóőr) No. 20 (Burgenland)** (22_shared_central_europe.md:669)
+  - old: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; none dated before 1946; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects) (pick photographs from before 1945)
+- **ATHU-1 Heimathaus, Mörbisch am See (Burgenland)** (22_shared_central_europe.md:673)
+  - old: [Commons: Mörbisch am See](https://commons.wikimedia.org/wiki/Category:M%C3%B6rbisch_am_See) (65 files, 6 subcategories; village category, mixed subjects; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Mörbisch am See](https://commons.wikimedia.org/wiki/Category:M%C3%B6rbisch_am_See) (65 files, 6 subcategories; 1 dated before 1946, the latest 1873; village category, mixed subjects) (pick photographs from before 1945)
+- **ATHU-1 Szalafő-Pityerszer Nos. 1, 3 and 12, Szalafő (Őrség, Hungary)** (22_shared_central_europe.md:677)
+  - old: [Commons: Szalafő](https://commons.wikimedia.org/wiki/Category:Szalaf%C5%91) (29 files, 3 subcategories; village category, mixed subjects; dates not checked) (pick photographs from before 1945)
+  - new: [Commons: Szalafő](https://commons.wikimedia.org/wiki/Category:Szalaf%C5%91) (29 files, 3 subcategories; none dated before 1946; village category, mixed subjects) (pick photographs from before 1945)
+- **SP-1 Werther Brücke station, Barmen, Wuppertal (North Rhine-Westphalia)** (30_spotlights.md:72)
+  - old: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files, contents not checked) (pick photographs from before 1945)
+  - new: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files; none dated before 1946) (pick photographs from before 1945)
+- **SP-1 River section, Oberbarmen to Sonnborner Straße, Wuppertal (North Rhine-Westphalia)** (30_spotlights.md:76)
+  - old: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, contents not checked) (pick photographs from before 1945)
+  - new: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, 8 files and 9 subcategories; none dated before 1946) (pick photographs from before 1945)
+- **SP-2 Böttcherstraße, Bremen-Mitte (Bremen)** (30_spotlights.md:154)
+  - old: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files, none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, contents not checked)
+  - new: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files; none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, 2 files and 10 subcategories; 1 dated before 1946, the latest 1939)
+- **SP-2 Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)** (30_spotlights.md:158)
+  - old: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
+  - new: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files; 1 dated before 1946, the latest 1934) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
+- **SP-3 Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)** (30_spotlights.md:238)
+  - old: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
+  - new: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
+- **SP-3 Haus Behrens, Mathildenhöhe, Darmstadt (Hesse)** (30_spotlights.md:242)
+  - old: [Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt) (category, 32 files, 6 dated 1839–1945) · [Commons: Haus Behrens Pläne DKD 1901 02.jpg](https://commons.wikimedia.org/wiki/File:Haus_Behrens_Pl%C3%A4ne_DKD_1901_02.jpg) (plans published in 1901)
+  - new: [Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt) (category, 32 files; 6 dated before 1946, the latest 1931) · [Commons: Haus Behrens Pläne DKD 1901 02.jpg](https://commons.wikimedia.org/wiki/File:Haus_Behrens_Pl%C3%A4ne_DKD_1901_02.jpg) (plans published in 1901)
+- **SP-4 Kapellbrücke and Wasserturm, Lucerne (Lucerne)** (30_spotlights.md:324)
+  - old: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files, contents not checked) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
+  - new: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files; 32 dated before 1946, the latest 1933) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
+- **SP-4 Spreuerbrücke, Lucerne (Lucerne)** (30_spotlights.md:328)
+  - old: [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files, 21 dated 1839–1945) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata)
+  - new: [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files; 21 dated before 1946, the latest 1935) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata)
+
+# Problems
+
+- 2|CH-5|Rue Jaquet-Droz 23, La Chaux-de-Fonds (canton of Neuchâtel): La Chaux-de-Fonds/Le Locle Watchmaking Town Planning has no date scan
+
+# Old date notes replaced by the scan
+
+- 3 dated before 1946, the latest 1906
+- contents not checked
+- 3 dated before 1946, the latest 1872
+- dates not checked
+- 1 dated before 1946, a 1900 postcard
+- 8 dated before 1946, the latest 1912
+- 9 dated before 1946, the latest 1874
+- 4 dated before 1946, the latest 1913
+- 28 dated before 1946, the latest 1942
+- 11 files dated 1930–1945, the 1945 ones of the ruin
+- 6 dated before 1946, the latest 1935
+- none dated before 1946
+- 1 file dated before 1946, of 1915
+- five dated before 1946, the latest 1927
+- one dated 1930–1945
+- nine dated before 1946, the latest 1942
+- seven dated before 1946, the latest 1945
+- none dated before 1946
+- two dated before 1946, of 1940 and 1945
+- contents not checked
+- 16 dated before 1946, three of them 1942–1943
+- none of the first 500 dated before 1946
+- one dated before 1946, of 1911
+- two files dated 1880 and 1889
+- one dated before 1946, of 1892
+- all dated before 1946 in their metadata
+- two dated before 1946
+- dates not checked
+- one dated before 1946, of 1899
+- none dated before 1946
+- none dated before 1946
+- contents not checked
+- five dated before 1946, the latest 1918
+- dates not checked
+- two dated before 1946, of 1899 and about 1930
+- none dated before 1946 in their metadata
+- none dated before 1946 in their metadata
+- dates not checked
+- dates not checked
+- none dated before 1946
+- four dated before 1946, one of 1939
+- four dated before 1946, three of them 1930 to 1945
+- none dated before 1946 in their metadata
+- one dated before 1946, a 1905 plate named "Ansicht der Viaduktstrecke"
+- 25 dated before 1946, among them files named "Stadtbahn 1928" and "Stadtbahn 1939"
+- dates not checked
+- dates not checked
+- two dated before 1946, of 1899 and 1905
+- one dated before 1946, of 1896
+- 13 dated 1930–1945
+- 9 dated 1930–1945
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- contents not checked
+- 15 dated 1839–1945, the latest 1923
+- 13 dated 1839–1945, the latest 1925
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- 5 dated 1839–1945
+- 9 dated 1839–1945
+- none dated before 1946, so for shape only
+- 10 dated 1839–1945, 5 of them 1930–1945
+- dates not checked
+- dates not checked
+- one dated 1938
+- 5 dated 1839–1945, among them two of 1911
+- none dated before 1946
+- none dated before 1946
+- none dated before 1946
+- dates not checked
+- none dated before 1946
+- 4 dated 1839–1945, 1 of them 1930–1945
+- 4 dated 1839–1945, none of them 1930–1945
+- 4 dated 1839–1945, none 1930–1945
+- one dated 1908
+- dates not checked
+- 7 dated 1839–1945
+- 20 dated 1839–1945, 15 of them 1930–1945
+- 14 dated 1839–1945, none of them 1930–1945
+- dates not checked
+- dates not checked
+- none dated before 1946
+- contents not checked
+- one dated 1934
+- dates not checked
+- dates not checked
+- one dated 1899
+- some dated 1934
+- none dated before 1946
+- 16 dated 1839–1945
+- 31 dated 1839–1945
+- dates not checked
+- one file dated 1945 in its metadata
+- dates not checked
+- dates not checked
+- dates not checked
+- none dated before 1946
+- dates not checked
+- 11 dated 1839–1945 in their metadata, 3 of them 1936–38
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- none dated before 1946
+- 1 dated before 1946, from 1890
+- contents not checked
+- 19 dated 1839–1945, none 1930–45
+- 70 dated 1839–1945, 18 of them 1930–45
+- one dated before 1946
+- dates not checked
+- dates not checked
+- dates not checked
+- dates not checked
+- contents not checked
+- contents not checked
+- none dated before 1946
+- contents not checked
+- 6 dated 1839–1945
+- contents not checked
+- 21 dated 1839–1945

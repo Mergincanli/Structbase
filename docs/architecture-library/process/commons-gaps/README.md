@@ -28,7 +28,8 @@ now that all four runs are done"). Done the same day; published with all four ru
   outside the opened logs. Builds: "no problems found".
 - Nobody has looked at any photograph. A date field is the uploader's statement.
 
-## Tools (in `tools/`, also published under `process/commons-gaps/` in the repo)
+## Tools (in `tools/`, also published under `process/commons-gaps/` in the repo, with `choices.txt` and, in
+`live/`, the helper's raw output and the review of old and new lines)
 - `prep_gaps.py LIBRARY_DIR WORK`: the work lists from the published CSVs, in `collect_all.py`'s input format.
 - `gaps_todo.py RUN PARTS OUT.json`: every example's photo line (Runs 1 and 2 "Commons:", Run 4 "1940s photos:").
 - `gaps_hits.py`: prints the search hits for choosing (`work/hits.md`).

@@ -140,6 +140,15 @@ SHARED = [
     ('commons-gaps/tools/gaps_update.py', 'commons-gaps/gaps_update.py'),
     ('commons-gaps/tools/gaps_notes.py', 'commons-gaps/gaps_notes.py'),
     ('commons-gaps/live/choices.txt', 'commons-gaps/choices.txt'),
+    # the helper's raw output and the old and new photo lines, for checking
+    ('commons-gaps/live/info.txt', 'commons-gaps/live/info.txt'),
+    ('commons-gaps/live/search.txt', 'commons-gaps/live/search.txt'),
+    ('commons-gaps/live/files.txt', 'commons-gaps/live/files.txt'),
+    ('commons-gaps/live/dates.txt', 'commons-gaps/live/dates.txt'),
+    ('commons-gaps/live/log.txt', 'commons-gaps/live/log.txt'),
+    ('commons-gaps/live/lines_run1_review.md', 'commons-gaps/live/lines_run1_review.md'),
+    ('commons-gaps/live/lines_run2_review.md', 'commons-gaps/live/lines_run2_review.md'),
+    ('commons-gaps/live/lines_run4_review.md', 'commons-gaps/live/lines_run4_review.md'),
 ]
 # scripts kept beside this one and published with it
 TOOLS = ['restore_research.py']

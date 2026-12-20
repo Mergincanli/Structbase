@@ -1,0 +1,122 @@
+Cromhouthuizen|loose|Bijbels Museum@@50@@2^^Herengracht 370, Amsterdam@@15@@0^^Herengracht 368, Amsterdam@@11@@0^^Herengracht 362, Amsterdam@@13@@0^^Herengracht 366, Amsterdam@@30@@0
+Leidsegracht 1|intitle|Leidsegracht 1, Amsterdam@@3@@0
+Hoogstraat 12 Koog aan de Zaan|intitle|Hoogstraat 12, Koog aan de Zaan@@5@@0
+Lagedijk Zaandijk|intitle|Lagedijk, Zaandijk@@2@@4^^Lagedijk 39, Zaandijk@@18@@1^^Lagedijk 13, Zaandijk@@2@@0^^Lagedijk 52, Zaandijk@@14@@0^^Lagedijk 48, Zaandijk@@17@@0^^Lagedijk 156, Zaandijk@@3@@0^^Lagedijk 56, Zaandijk@@11@@0^^Lagedijk 146, Zaandijk@@2@@0^^Lagedijk 92, Zaandijk@@6@@0^^Lagedijk 114, Zaandijk@@11@@0
+Eerste Jacob van Campenstraat|intitle|Eerste Jacob van Campenstraat, Amsterdam@@20@@1^^Eerste Jacob van Campenstraat 59, Amsterdam@@1@@0^^Eerste Jacob van Campenstraat@@0@@0
+Tweede Jan van der Heijdenstraat|intitle|Tweede Jan van der Heijdenstraat, Amsterdam@@66@@0^^Tweede Jan van der Heijdenstraat@@0@@0
+Gerard Doustraat|intitle|Gerard Doustraat, Amsterdam@@59@@4^^Gerard Doustraat 220, Amsterdam@@3@@1^^Gerard Doustraat 183, Amsterdam@@5@@0
+Van Eeghenstraat 68|none|
+Onnastraat Steenwijk|intitle|Onnastraat 12, Steenwijk@@6@@0
+Hembrugstraat Amsterdam|intitle|Hembrugstraat, Amsterdam@@37@@2
+De Boogerd Rotterdam|loose|De Boogerd (Kralingen)@@4@@0
+Van Lawick van Pabststraat 33|intitle|Van Lawick van Pabststraat 33, Arnhem@@2@@0
+Monnikendammerplantsoen|intitle|Monnikendammerplantsoen@@3@@0
+stoomgemaal Anna Paulowna|none|
+Nijkerkergemaal|none|
+Steenstraat 40 Brugge|intitle|Steenstraat 40 (Brugge)@@7@@0
+Drakenhoflaan Deurne|intitle|Drakenhoflaan (Deurne)@@7@@2
+Avenue Jules de Trooz|loose|Avenue de la Reine/Koninginnelaan, Brussels@@9@@2^^Rue François Gay/François Gaystraat@@4@@0^^Monument au Travail@@20@@0^^Quai des Usines/Werkhuizenkaai@@2@@1^^Rue des Palais/Paleizenstraat, Schaerbeek@@4@@3
+Rue Jenneval|none|
+Rue Faider Ixelles|loose|Rue Faider/Faiderstraat@@2@@2^^Rue Defacqz/Defacqzstraat@@3@@3^^Rue du Bailli/Baljuwstraat@@13@@1^^Royal Skating, Saint-Gilles@@3@@0^^Maison Beukman@@12@@0
+Maison Cauchie|intitle|Maison Cauchie@@74@@1^^Interior of Maison Cauchie@@36@@0
+Villa Ma Normandie De Haan|none|
+Concessie De Haan|intitle|De Haan Concessie@@15@@9
+Zoutelaan Knokke|intitle|Zoutelaan (Knokke-Heist)@@5@@1
+Palais de la Folle Chanson|intitle|Palais de la Folle Chanson@@23@@0
+Magazijnen Montevideo|intitle|Magazijnen Montevideo@@8@@0
+Magazijn Godfried|intitle|Magazijn Godfried (Antwerp)@@11@@0
+Marnixstraat (Antwerpen)|none|
+Chemin de la Corniche|intitle|Chemin de la Corniche@@34@@1^^Remarkable sycamore on Chemin de la Corniche@@2@@0^^Alpes Maritimes. Chemin dans les oliviers, montant vers la corniche, au-dessus de Villefranche - (photogr.) A. S(alles) - btv1b53208307s@@3@@0
+Bock casemates|intitle|Bock Casemates@@105@@1^^Views from Bock Casemates@@22@@0
+Place de Metz Luxembourg|loose|Place de Metz (Luxtram)@@17@@0^^Place de Metz@@20@@5^^Paräisser Plaz / Place de Paris (Luxtram)@@12@@0^^Gare de Metz@@18@@7^^Spuerkeess Building (Place de Metz)@@120@@1
+Hotel Molitor Luxembourg|none|
+Pulvermühle viaduct|loose|Biisserbréck@@40@@0
+rue Murillo Paris|intitle|Rue Murillo (Paris)@@23@@6^^8 rue Murillo, Paris@@3@@0^^Street signs of Rue Murillo (Paris)@@4@@0
+100 rue de Lille Tourcoing|none|
+Roussillon Vaucluse|intitle|Roussillon (Vaucluse)@@60@@13^^Église de Roussillon (Vaucluse)@@23@@1^^Mairie de Roussillon (Vaucluse)@@13@@0^^Fonts baptismaux de l'église de Roussillon (Vaucluse)@@7@@0^^Maps of Roussillon (Vaucluse)@@4@@0^^Transport in Roussillon (Vaucluse)@@0@@1^^Economy of Roussillon (Vaucluse)@@22@@1^^Art in Roussillon (Vaucluse)@@4@@0^^Landscapes of Roussillon (Vaucluse)@@12@@0^^Buildings in Roussillon (Vaucluse)@@49@@4
+Soleilhas|intitle|Soleilhas@@5@@2^^Town hall of Soleilhas@@1@@0^^Église paroissiale de Soleilhas@@1@@0^^Maps of Soleilhas@@3@@0^^Buildings in Soleilhas@@4@@2
+Félix Potin rue de Rennes|loose|Félix Potin@@55@@5^^Immeuble Félix Potin@@58@@0^^140bis rue de Rennes, Paris@@0@@0^^140 bis rue de Rennes, Paris@@0@@0
+41 rue Félix-Faure Enghien-les-Bains|none|
+Maison Bleue Arras place du Théâtre|none|
+rue Cérès Reims Art déco|loose|Hôtel des Postes de Reims@@24@@0^^Comptoir de l'Industrie (Reims)@@17@@0
+Poste Saint-Quentin rue de Lyon|loose|Rue de l'Église@@1@@0
+tissage Lepoutre Tourcoing|loose|Tissage Louis Lepoutre@@3@@0
+Stavangergade|intitle|Stavangergade@@6@@0
+Weis' Stue Ribe|loose|Weis Stue@@37@@1^^Interior of Weis Stue@@10@@0^^Overdammen 1 (Ribe)@@18@@0^^Torvet 2 (Ribe)@@0@@0
+Storegade 11 Aabenraa|loose|Rådhusgade (Aabenraa)@@3@@0
+Valkendorfsgade 36|intitle|Valkendorfsgade 36 (Copenhagen)@@13@@0
+Skagen Kirke|intitle|Skagen Kirke@@18@@1^^Den tilsandede kirke (Skagen)@@51@@0^^Skagen Kirke - interiors@@16@@0
+Trondhjemsgade|intitle|Trondhjemsgade@@9@@0
+Sortedam Dossering|intitle|Sortedam Dossering@@70@@5^^Andelsboligforeningen Sortedam Dossering 59 A-K@@11@@0^^Sortedam Dossering 87@@3@@0^^Sortedam Dossering 95@@1@@0^^Sortedam Dossering 93@@4@@0
+Varde villa|loose|Jugendhuset (Varde)@@3@@0^^Kaptensgatan 18@@2@@0
+Carlsberg chimney|loose|Den Snoede Skorsten@@8@@0
+Refugie van Hocht|intitle|Refugie van Hocht@@23@@0
+Markt Maaseik|intitle|Markt Maaseik@@0@@0^^Markt (Maaseik)@@49@@4
+Nijenhuizerlaan Diepenheim|loose|Nijenhuis, Diepenheim@@63@@1
+Butenwall Vreden|none|
+Beneden Westerdiep Veendam|intitle|Beneden Westerdiep 89, Veendam@@3@@0
+Gulfhof Rieken|none|
+Haus Paradies Nesse|none|
+Jannink Enschede|loose|Gerhard Jannink@@0@@1^^Hendrik Engbert Jannink@@1@@0^^Gerrit Jannink@@5@@0^^Gerhard Jannink & Zonen@@1@@2^^Fabriekscomplex Jannink@@19@@0
+Rigtersbleek|none|
+Laforêt Vresse-sur-Semois|loose|Laforêt@@16@@1^^Pont de Claies (Laforêt)@@2@@0
+Weicherdange|intitle|Weicherdange@@29@@2^^Église Saint-Vincent-Martyr (Weicherdange)@@12@@0^^Births in Weicherdange@@0@@1
+Neckelshaus Septfontaines|none|
+Berglicht|intitle|Berglicht@@7@@1^^St. Mariä Geburt (Berglicht)@@2@@1^^Cultural heritage monuments in Berglicht@@0@@1^^Interior of St. Mariä Geburt (Berglicht)@@11@@1^^Pipe organ of St. Mariä Geburt (Berglicht)@@12@@0
+Otzenhausen|intitle|Otzenhausen@@21@@3^^Europäische Akademie Otzenhausen EAO@@36@@0^^Ringwall von Otzenhausen@@52@@0^^Landschaftsschutzgebiet Westlich Otzenhausen@@0@@0^^FFH-Gebiet westlich Otzenhausen@@0@@0^^St. Valentin (Otzenhausen)@@12@@1^^Interior of St. Valentin (Otzenhausen)@@5@@1^^Pipe organ of St. Valentin (Otzenhausen)@@3@@0
+Rang du Beauregard|intitle|Rang du Beauregard@@0@@0
+Cité 2 Lens|intitle|Cité n° 2 de Lens (Lens)@@20@@0^^Écoles des cités de la fosse n° 2 - 2 bis des mines de Lens@@2@@0^^Cités de la fosse n° 2 - 2 bis des mines de Lens@@0@@2
+Metzeschmelz|intitle|Metzeschmelz (Quartier)@@1@@0^^Cultural heritage monuments at Metzeschmelz@@94@@0
+Hagondange|intitle|Hagondange@@1@@6^^Town hall of Hagondange@@7@@0^^Jewish cemetery in Hagondange@@1@@0^^War memorial of Hagondange@@3@@0^^Cemetery of Hagondange@@9@@2^^Temple de l'église réformée d'Alsace-Lorraine de Hagondange@@1@@0^^Ligne de Saint-Hilaire-au-Temple à Hagondange@@3@@14^^Maps of Hagondange@@3@@0^^Vehicles in Hagondange@@3@@0^^Society of Hagondange@@2@@0
+Maison Pfister Colmar|intitle|Maison Pfister (Colmar)@@107@@4^^Oriel of maison Pfister (Colmar)@@14@@0^^Details of maison Pfister (Colmar)@@22@@0^^Maison Pfister in art (Colmar)@@7@@0^^Paintings on maison Pfister (Colmar)@@29@@0
+Maison Kammerzell|intitle|Kammerzell House@@242@@4^^Maison Kammerzell@@0@@0^^Interiors of Maison Kammerzell@@16@@0^^Sculptures of maison Kammerzell (Strasbourg)@@100@@0^^Restaurant de la Maison Kammerzell de l'Exposition Universelle (1900)@@4@@0^^Sculptures maison Kammerzell@@0@@0
+Gengenbach Engelgasse|intitle|Engelgasse (Gengenbach)@@61@@16^^Engelgasse 14 (Gengenbach)@@4@@0^^Engelgasse 5 (Gengenbach)@@2@@0^^Engelgasse 11 (Gengenbach)@@6@@0^^Engelgasse 21 (Gengenbach)@@1@@0^^Engelgasse 10 (Gengenbach)@@1@@0^^Engelgasse 13 (Gengenbach)@@9@@0^^Engelgasse 19 (Gengenbach)@@6@@0^^Engelgasse 9 (Gengenbach)@@4@@0^^Engelgasse 2 (Gengenbach)@@3@@0
+allée de la Robertsau|intitle|Allée de la Robertsau@@0@@0^^Allée de la Robertsau (Strasbourg)@@17@@11^^Immeuble au 26, allée de la Robertsau à Strasbourg@@4@@0^^Immeuble au 56, allée de la Robertsau à Strasbourg@@33@@0^^Immeuble au 37, allée de la Robertsau à Strasbourg@@4@@0^^Immeuble, 75 allée de la Robertsau, Strasbourg@@3@@1^^Immeuble, 52 allée de la Robertsau, Strasbourg@@8@@0^^Villa, 39 allée de la Robertsau, Strasbourg@@6@@0^^Maison, 41 allée de la Robertsau, Strasbourg@@8@@0^^Villa, 20 allée de la Robertsau, Strasbourg@@10@@0
+Prévocourt|intitle|Prévocourt@@2@@2^^Église Saint-Jean-Baptiste de Prévocourt@@1@@0^^Maps of Prévocourt@@3@@0^^Buildings in Prévocourt@@0@@1
+Hemmersdorf|intitle|Hemmersdorf@@20@@6^^Bahnhof Hemmersdorf@@4@@0^^St. Konrad (Hemmersdorf)@@6@@1^^St. Nikolaus (Hemmersdorf)@@13@@1^^Wayside crosses in Hemmersdorf@@22@@0^^Cultural heritage monuments in Hemmersdorf@@10@@2^^Marienkapelle (Hemmersdorf)@@2@@0^^Interior of St. Nikolaus (Hemmersdorf)@@4@@1^^Interior of St. Konrad (Hemmersdorf)@@14@@1^^Pipe organ of St. Konrad (Hemmersdorf)@@4@@0
+Lamorteau|intitle|Lamorteau@@9@@1^^Lamorteau train station@@5@@0
+Henry Jacques Le Même Megève|loose|Maison de Monsieur Henri-Jacques Le Même@@0@@0^^Église Saint-Jean-Baptiste de Megève@@119@@0^^Henry-Jacques Le Même@@1@@2
+Finalmarina via Rossi|none|
+Villa Arnaga|intitle|Villa Arnaga@@103@@0
+Igartubeiti|intitle|Igartubeiti baserria@@34@@0
+Stengade 66 Helsingør|none|
+Chevigny-en-Valière|intitle|Chevigny-en-Valière@@2@@2^^Maps of Chevigny-en-Valière@@3@@0^^Buildings in Chevigny-en-Valière@@1@@0
+Meyers Hof Ackerstraße|none|
+Block V Speicherstadt|intitle|Block V (Speicherstadt)@@16@@0
+Schwindgasse|intitle|Schwindgasse, Vienna@@6@@5^^Schwindgasse 7@@11@@0^^Schwindgasse 5@@5@@0^^Gedenktafel für Hugo Wolf (Wien, Schwindgasse 3)@@4@@0
+Zehetnergut|none|
+Maier in der Hilm|none|
+Villa Alpenheim Semmering|none|
+Angelus Le Locle|none|
+Schulhaus Drei Linden Neftenbach|none|
+Bahnhof Alvaneu|loose|Alvaneu railway station@@4@@0^^Surava railway station@@15@@0^^Filisur railway station@@58@@0
+Wisełka willa Nowowiejska 16|loose|16 Nowowiejska Street in Wisełka@@5@@0
+Rumburk Šmilovského|intitle|Šmilovského 15 (Rumburk)@@2@@0^^Šmilovského (Rumburk)@@8@@18^^Šmilovského 8 (Rumburk)@@3@@0^^Šmilovského 11 (Rumburk)@@1@@0^^Šmilovského 23 (Rumburk)@@3@@0^^Šmilovského 4 (Rumburk)@@2@@0^^Šmilovského 21 (Rumburk)@@2@@0^^Šmilovského 7 (Rumburk)@@3@@0^^Šmilovského 27 (Rumburk)@@6@@0^^Šmilovského 17 (Rumburk)@@4@@0
+dom przysłupowy Bogatynia|loose|2 Bohaterów Warszawy Square in Bogatynia@@4@@0^^1 Maja 37 (Bogatynia)@@5@@0^^Turowska 5 (Bogatynia)@@2@@0^^Ulica Spółdzielcza 1@@2@@0^^Ulica Spółdzielcza 4@@1@@0
+Deželni dvorec Ljubljana|intitle|Deželni dvorec, Ljubljana@@0@@0
+Kellergasse Hadres|none|
+Saint-Côme-du-Mont|intitle|Saint-Côme-du-Mont@@20@@9^^War memorial of Saint-Côme-du-Mont@@5@@0^^Église Saint-Côme-Saint-Damien de Saint-Côme-du-Mont@@0@@3^^Manoir de Haubourg (Saint-Côme-du-Mont)@@4@@0^^Art in Saint-Côme-du-Mont@@0@@1^^Culture of Saint-Côme-du-Mont@@0@@1^^Reliefs in Saint-Côme-du-Mont@@1@@1^^Statues in Saint-Côme-du-Mont@@0@@1^^Sculptures in Saint-Côme-du-Mont@@0@@3^^Reliefs in église Saint-Côme-Saint-Damien de Saint-Côme-du-Mont@@11@@0
+Tilly-sur-Seulles|intitle|Tilly-sur-Seulles@@13@@7^^Tilly-sur-Seulles War Cemetery@@27@@0^^Chapelle Notre-Dame-du-Val de Tilly-sur-Seulles@@3@@0^^War memorial of Tilly-sur-Seulles@@3@@0^^Église Saint-Pierre de Tilly-sur-Seulles@@32@@0^^Chapelle Notre-Dame du Rosaire de Tilly-sur-Seulles@@7@@0^^Maps of Tilly-sur-Seulles@@3@@0^^Buildings in Tilly-sur-Seulles@@0@@5^^Château de Tilly-sur-Seulles@@7@@0^^Insignia wall in Tilly-sur-Seulles@@7@@0
+Orbec|intitle|Orbec@@16@@3^^Le Petit Moulin (Orbec)@@1@@0^^Town hall of Orbec@@2@@0^^Tree of Jesse on stained-glass window of Notre-Dame (Orbec)@@1@@0^^Maps of Orbec@@3@@0^^Buildings in Orbec@@11@@8
+Vimoutiers|intitle|Vimoutiers@@30@@8^^Rue de Vimoutiers (Paris)@@7@@3^^Vimoutiers Tiger Tank@@69@@0^^Église Notre-Dame de Vimoutiers@@11@@0^^Couvent des Bénédictines de Vimoutiers@@1@@0^^Maps of Vimoutiers@@3@@0^^Postcards of Vimoutiers@@1@@0^^Coats of arms of Vimoutiers@@8@@0^^Street signs of Rue de Vimoutiers (Paris)@@4@@0^^Église Saint-Denis de Vimoutiers (Le Pont de Vie)@@4@@0
+Cassel|intitle|Cassel@@104@@16^^Vincent Cassel@@25@@1^^Cassel (surname)@@4@@38^^Leif Cassel@@3@@0^^Gustav Cassel@@7@@0^^Arne Cassel@@2@@0^^Felix Cassel@@0@@0^^Ernest Cassel@@15@@4^^Carl Gustaf Cassel@@2@@2^^Viktor Cassel@@1@@0
+Hondschoote|intitle|Hondschoote@@28@@7^^Battle of Hondschoote@@19@@0^^Noordmeulen (Hondschoote)@@2@@0^^Église Saint-Vaast (Hondschoote)@@18@@1^^Chapelle Saint-Augustin de Hondschoote@@1@@0^^Chemin de fer de Hondschoote à Bray-Dunes@@1@@6^^Moulin de la Victoire (Hondschoote)@@8@@0^^Chemin de fer de Hazebrouck à Bergues et Hondschoote@@4@@9^^Maps of Hondschoote@@4@@0^^Deaths in Hondschoote@@0@@1
+Wissant|intitle|Wissant@@63@@9^^Wissant (surname)@@0@@3^^Pauline Wissant@@2@@0^^Charles Wissant@@2@@0^^Town hall of Wissant@@2@@0^^École de Wissant@@1@@21^^Baie de Wissant@@56@@0^^Head of Pierre de Wissant by Auguste Rodin@@4@@7^^War memorial of Wissant@@2@@0^^Église Saint-Nicolas de Wissant@@9@@0
+Mont Lambert Boulogne|loose|Église de Mont Lambert@@1@@0^^Mont Lambert@@3@@0
+Burg-Reuland|intitle|Burg-Reuland@@5@@35^^Haus Burg-Reuland 143 (Reuland)@@4@@0^^Lascheid (Burg-Reuland)@@2@@0^^Bracht (Burg-Reuland)@@2@@1^^Castles in Burg-Reuland@@1@@3^^Schloss Oberhausen (Burg-Reuland)@@4@@0^^Auel (Burg-Reuland)@@2@@0^^Oberhausen (Burg-Reuland)@@6@@1^^Alster (Burg-Reuland)@@7@@3^^Cultural heritage monuments in Burg-Reuland@@1@@26
+Heveadorp|intitle|Heveadorp@@17@@7^^Oorlogsmonument Heveadorp@@2@@0^^Middenlaan, Heveadorp@@4@@0^^Noorderlaan, Heveadorp@@3@@0^^Dunolaan, Heveadorp@@17@@0^^Gemeentelijke monumenten in Heveadorp@@30@@0
+Dabo|intitle|Dabo@@64@@13^^Astan Dabo@@5@@0^^Mouhamadou Dabo@@7@@0^^Elhadj Dabo@@5@@0^^Dabo (surname)@@0@@8^^Diaguely Dabo@@5@@0^^Ousmane Dabo@@5@@0^^Leon Dabo@@3@@2^^Mouhamed Dabo@@30@@0^^Dabo, Mali@@1@@0
+Hunspach|intitle|Hunspach@@5@@21^^1830s timber framing in Hunspach@@1@@0^^1790s timber framing in Hunspach@@1@@0^^1760s timber framing in Hunspach@@0@@1^^1720s timber framing in Hunspach@@0@@1^^1710s timber framing in Hunspach@@2@@0^^Images by Gerd Eichmann/Frankreich/Hunspach@@32@@1^^1780s timber framing in Hunspach@@1@@0^^18th-century timber framing in Hunspach@@2@@6^^19th-century timber framing in Hunspach@@1@@3
+Eicherscheid|intitle|Eicherscheid (Simmerath)@@104@@12^^Eicherscheid (Bad Münstereifel)@@5@@10^^St. Brigida (Eicherscheid)@@6@@0^^St. Lucia (Eicherscheid)@@19@@1^^Landschaftsschutzgebiet Hochflächen zwischen Simmerath und Eicherscheid@@0@@0^^Kutschenturnier EIcherscheid, 2013@@16@@0^^Dorflinde Eicherscheid@@5@@0^^Kriegerdenkmal Eicherscheid (Simmerath)@@4@@0^^Wegekreuz Triftweg (Eicherscheid)@@3@@0^^Brigidastraße 10 (Eicherscheid)@@1@@0
+Kalkar|intitle|Kalkar@@5@@14^^Rathaus Kalkar@@47@@0^^Rheinuferstraße (Kalkar)@@53@@2^^1974 in Kalkar@@0@@1^^1981 in Kalkar@@0@@1^^1979 in Kalkar@@0@@2^^1985 in Kalkar@@1@@1^^1977 in Kalkar@@4@@1^^2005 in Kalkar@@0@@1^^1746 in Kalkar@@2@@0
+Schloss Rimburg|intitle|Schloss Rimburg@@31@@0
+Schloss Merode|intitle|Schloss Merode@@32@@0^^Landschaftsschutzgebiet Parkanlage Schloss Merode@@0@@0^^Landschaftschutzgebiet Parkanlage Schloß Merode@@0@@0
+Schloss Moyland|intitle|Schloss Moyland@@0@@5^^Land-Golf-Club Schloss Moyland@@20@@0^^Exterior of Schloss Moyland@@80@@0^^Interior of Schloss Moyland@@33@@0^^Skulpturenpark Schloss Moyland@@65@@1^^Mausoleum (Schloss Moyland)@@10@@0^^Gardens of Schloss Moyland@@64@@1
+Schloss Trips|intitle|Schloss Trips@@36@@1
+Leutershausen|intitle|Leutershausen@@23@@15^^SG Leutershausen@@4@@1^^1995 in Leutershausen@@1@@0^^July 2016 in Leutershausen@@3@@0^^2007 in Leutershausen@@1@@0^^Steinberg (Leutershausen)@@3@@0^^Hinterholz (Leutershausen)@@3@@0^^Neunkirchen bei Leutershausen@@3@@1^^Erlbach (Leutershausen)@@4@@0^^Winden (Leutershausen)@@4@@0
+Lenggries|intitle|Lenggries@@49@@15^^Bahnhof Lenggries@@21@@0^^Bahnstrecke Holzkirchen–Lenggries@@5@@4^^Rathaus Lenggries@@7@@0^^Heimatmuseum Lenggries@@15@@0^^Friedhofskapelle (Lenggries)@@30@@1^^Tiermuseum Lenggries@@7@@0^^Kraftwerk Lenggries-Fleck@@3@@0^^Wegscheid (Lenggries)@@15@@2^^Kyreinweg 1 (Lenggries)@@2@@0
+Bad Tölz|intitle|Bad Tölz@@57@@19^^Taximuseum Bad Tölz@@1@@0^^EC Bad Tölz@@0@@2^^Rehgraben Bad Tölz@@7@@0^^Kurhaus (Bad Tölz)@@4@@0^^Landkreis Bad Tölz@@1@@0^^Waldfriedhof Bad Tölz@@15@@1^^Eisstadion Bad Tölz@@5@@1^^Junkerschule Bad Tölz@@16@@0^^Kriegerdenkmal (Bad Tölz)@@11@@0
+Garmisch-Partenkirchen|intitle|Garmisch-Partenkirchen@@61@@29^^1814 in Garmisch-Partenkirchen@@2@@0^^1826 in Garmisch-Partenkirchen@@1@@0^^1936 in Garmisch-Partenkirchen@@0@@2^^1815 in Garmisch-Partenkirchen@@2@@0^^1978 in Garmisch-Partenkirchen@@0@@1^^1935 in Garmisch-Partenkirchen@@3@@0^^1942 in Garmisch-Partenkirchen@@1@@0^^1861 in Garmisch-Partenkirchen@@4@@0^^1960 in Garmisch-Partenkirchen@@0@@1
+Burghausen|intitle|Burghausen@@99@@26^^Burghausen (Leipzig)@@22@@2^^Bahnhof Burghausen@@42@@0^^Burg Burghausen@@259@@17^^Stadtbibliothek Burghausen@@4@@0^^Rosa 'Burghausen'@@20@@0^^SV Wacker Burghausen@@1@@3^^Hammerschmiede Burghausen@@3@@0^^Von Burghausen (surname)@@0@@1^^Burghausen (Münnerstadt)@@2@@5
+Schloss Hirschberg am Haarsee|intitle|Schloss Hirschberg am Haarsee@@13@@0
+Schloss Wässerndorf|intitle|Schloss Wässerndorf@@17@@0

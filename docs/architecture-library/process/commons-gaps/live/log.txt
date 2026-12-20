@@ -1,0 +1,35 @@
+16:00:35 UTC start
+16:00:35 UTC info: 302 items -> info.txt
+16:00:39 UTC info: 302 items (0 kept from an earlier run), 302 lines -> out/info.txt
+16:00:36 UTC signed in with the bot password
+16:00:39 UTC search: 122 items -> search.txt
+16:01:41 UTC search: 122 items (0 kept from an earlier run), 122 lines -> out/search.txt
+16:00:40 UTC signed in with the bot password
+16:01:41 UTC files: 77 items -> files.txt
+16:01:46 UTC files: 77 items (0 kept from an earlier run), 77 lines -> out/files.txt
+16:01:42 UTC signed in with the bot password
+16:01:46 UTC info: 292 items -> info_extra1.txt
+16:01:51 UTC info: 292 items (0 kept from an earlier run), 292 lines -> out/info_extra1.txt
+16:01:47 UTC signed in with the bot password
+16:01:51 UTC info: 2 items -> info_extra2.txt
+16:01:51 UTC info: 2 items (0 kept from an earlier run), 2 lines -> out/info_extra2.txt
+16:01:51 UTC signed in with the bot password
+16:01:51 UTC dates: 559 items -> dates.txt
+16:18:53 UTC dates: 559 items (0 kept from an earlier run), 559 lines -> out/dates.txt
+16:01:52 UTC signed in with the bot password
+16:18:53 UTC done
+16:22:01 UTC start
+16:22:01 UTC info: 306 items -> info.txt
+16:22:02 UTC info: 306 items (302 kept from an earlier run), 600 lines -> out/info.txt
+16:22:02 UTC signed in with the bot password
+16:22:02 UTC search: 122 items -> search.txt
+16:22:03 UTC search: 122 items (122 kept from an earlier run), 122 lines -> out/search.txt
+16:22:03 UTC signed in with the bot password
+16:22:03 UTC files: 77 items -> files.txt
+16:22:04 UTC files: 77 items (77 kept from an earlier run), 77 lines -> out/files.txt
+16:22:04 UTC signed in with the bot password
+16:22:04 UTC dates: 562 items -> dates.txt
+16:22:20 UTC dates: 562 items (559 kept from an earlier run), 562 lines -> out/dates.txt
+16:22:04 UTC HTTP 429: waiting 9 s (Retry-After 1; 0.2 min on this request so far)
+16:22:14 UTC signed in with the bot password
+16:22:20 UTC done
