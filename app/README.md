@@ -23,6 +23,7 @@ The build stops if a row would be dropped or could not go on the map. It prints 
 | `names.json` | Short names for cards, where the research name is long |
 | `places.json` | Towns the gazetteer does not know, or knows twice |
 | `regions.json` | Country colours and label positions, names of border regions, front zones, the buildings on the overview |
+| `unsaid.json` | Remarks about the AI prompts that the pages leave out |
 | `drawings.json` | One line per entry that describes its inked building, such as `row n=3 s=4 roof=neck wall=brick top=tile` |
 
 An entry without a line in `drawings.json` is drawn from the words in its silhouette and façade text.
@@ -52,7 +53,13 @@ npm run e2e        # clicks through the build on a desktop and a phone (after np
 
 ## Secret options
 
-Press `]` on any page. The menu holds switches that visitors do not need; for now the prompt bar on the style sheets, which is off by default. Each browser remembers its own choice. The menu is `src/ui/Secret.tsx`, the values live in `src/store.ts`.
+Press `]` on any page. The menu holds one switch, **AI prompts**, off by default and remembered per browser. While it is off, a visitor meets nothing about them:
+
+- no prompt bar on the sheets, no prompt buttons on the moodboard, no prompts in its exports
+- no links to the research files on GitHub, because those files hold the prompts
+- no remarks about a prompt inside the research text; `config/unsaid.json` lists the words the build leaves out, and the build says so when a new run needs more
+
+The prompts sit in `public/data/prompts/`, which the browser only asks for once the switch is on. This hides them, it does not protect them: the repository is public. The menu is `src/ui/Secret.tsx`.
 
 ## Credits
 

@@ -53,18 +53,25 @@ describe('the built data', () => {
   test('passes links and prompts through unchanged', () => {
     for (const run of runs) for (const e of site.index.entries.filter((x) => x.run === run.run)) {
       const d = site.read(`entry/${e.id}.json`);
+      const prompts = site.read(`prompts/${e.id}.json`);
       const row = run.entries.find((r) => (r.code ?? r.id) === e.code);
       const examples = run.examples.filter((r) => (r.style_code ?? r.type_id) === e.code);
       assert.deepEqual(d.examples.map((x) => x.m).sort(), examples.map((x) => x.google_maps_link).sort(), e.id);
       const written = { nano: row.f12_nano_banana_prompt ?? row.f10_nano_banana_prompt, concept: row.concept_sheet_prompt, astra: row.astra_kit_prompt };
-      for (const [key, text] of Object.entries(written)) assert.equal(squash(d.prompts[key]), squash(text), `${e.id} ${key}`);
+      for (const [key, text] of Object.entries(written)) assert.equal(squash(prompts[key]), squash(text), `${e.id} ${key}`);
     }
   });
 
   test('has 35 build-first picks, each with all three prompts', () => {
     const picks = site.index.entries.filter((e) => e.rank);
     assert.equal(picks.length, 35);
-    for (const p of picks) assert.ok(Object.values(site.read(`entry/${p.id}.json`).prompts).every((t) => t.length > 100), p.id);
+    for (const p of picks) assert.ok(Object.values(site.read(`prompts/${p.id}.json`)).every((t) => t.length > 100), p.id);
+  });
+
+  test('says nothing about AI prompts outside their own files', () => {
+    for (const name of ['index.json', 'map.json', 'search.json', ...site.index.entries.map((e) => `entry/${e.id}.json`)]) {
+      assert.doesNotMatch(readFileSync(join(site.out, name), 'utf8'), /\bprompts?\b|nano banana|concept[- ]sheet/i, name);
+    }
   });
 
   test('gives villages their own sections', () => {

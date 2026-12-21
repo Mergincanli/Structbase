@@ -29,8 +29,8 @@ export const test = base.extend<{ quiet: string[] }>({
 });
 export { expect };
 
-/** Switches the prompt bar on, as the secret options do. */
-export const withPrompts = (page: Page) => page.addInitScript(() => localStorage.setItem('structbase:prompt-bar', 'true'));
+/** Switches the AI prompts on, as the secret options do. */
+export const withPrompts = (page: Page) => page.addInitScript(() => localStorage.setItem('structbase:ai-prompts', 'true'));
 
 export const settled = (page: Page) => expect(page.locator('.stage.ready')).toBeVisible();
 /** No page may be wider than its window. */

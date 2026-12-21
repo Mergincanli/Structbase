@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'preact/hooks';
-import { promptBar } from '../store';
+import { aiPrompts } from '../store';
 import { Icon } from './icons';
 
 const isTyping = (e: KeyboardEvent) => e.target instanceof Element && !!e.target.closest('input:not([type=checkbox]), textarea, select, [contenteditable]');
@@ -7,7 +7,7 @@ const isTyping = (e: KeyboardEvent) => e.target instanceof Element && !!e.target
 /** The secret options: the ] key opens and closes them, and nothing on the page mentions it. */
 export function SecretOptions() {
   const box = useRef<HTMLDialogElement>(null);
-  const bar = promptBar.use();
+  const prompts = aiPrompts.use();
   useEffect(() => {
     const press = (e: KeyboardEvent) => {
       if (e.key !== ']' || e.repeat || isTyping(e)) return;
@@ -24,8 +24,8 @@ export function SecretOptions() {
           <button type="button" class="round" aria-label="Close" onClick={() => box.current?.close()}><Icon name="close" /></button>
         </header>
         <label class="switch">
-          <input type="checkbox" role="switch" autofocus checked={bar} onChange={(e) => promptBar.set(e.currentTarget.checked)} />
-          <i /><span><b>Prompt bar</b><small>“Copy a prompt” on every style sheet</small></span>
+          <input type="checkbox" role="switch" autofocus checked={prompts} onChange={(e) => aiPrompts.set(e.currentTarget.checked)} />
+          <i /><span><b>AI prompts</b><small>On style sheets, the moodboard and its exports, plus the GitHub links</small></span>
         </label>
         <p><kbd>]</kbd> opens and closes this menu</p>
       </div>

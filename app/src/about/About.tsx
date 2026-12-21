@@ -1,12 +1,14 @@
 import '../styles/about.css';
 import type { Index } from '../data';
 import { href } from '../router';
+import { aiPrompts } from '../store';
 import { Drawing, useTitle } from '../ui/bits';
 
 const REPO = 'https://github.com/Mergincanli/Structbase';
 
 export function About({ index }: { index: Index }) {
   useTitle('About');
+  const prompts = aiPrompts.use(); // the research files hold them too
   const total = index.runs.reduce((n, r) => ({ entries: n.entries + r.entries, examples: n.examples + r.examples }), { entries: 0, examples: 0 });
   const photos = index.entries.filter((e) => e.ph).length;
   return (
@@ -14,7 +16,7 @@ export function About({ index }: { index: Index }) {
       <header class="about-head">
         <div>
           <h1>A field guide to building Europe</h1>
-          <p>{total.entries} building styles and village types, {total.examples} real places to look at, and prompts that turn them into game art for Shamble Frontlines.</p>
+          <p>{total.entries} building styles and village types, {total.examples} real places to look at, gathered as references for the game Shamble Frontlines.</p>
         </div>
         <div class="about-row">{['r1-nl-1', 'r2-de-1', 'r3-pl-1', 'r4-nor-1'].filter((id) => index.entries.some((e) => e.id === id)).map((id) => <Drawing key={id} id={id} eager />)}</div>
       </header>
@@ -36,7 +38,7 @@ export function About({ index }: { index: Index }) {
             <tr key={r.run}><td><a href={href.catalog(`?run=${r.run}`)}>Run {r.run}</a></td><td>{r.title}</td><td class="num">{r.entries}</td><td class="num">{r.examples}</td><td>{r.date}</td></tr>
           ))}</tbody>
         </table>
-        <p>Every line comes from the <a href={`${REPO}/tree/main/docs/architecture-library`}>research files on GitHub</a>. The app shows them and changes nothing in them.</p>
+        <p>Every line comes from {prompts ? <a href={`${REPO}/tree/main/docs/architecture-library`}>the research files on GitHub</a> : 'these runs'}. The Research tab of each sheet lists its sources.</p>
       </section>
 
       <section class="notes">

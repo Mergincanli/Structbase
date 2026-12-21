@@ -49,13 +49,14 @@ export interface Detail {
   palette: { list?: Swatch[]; seasons?: { season: string; list: Swatch[] }[]; h: string };
   furniture?: { b: string[]; h: string };
   kit: { line: string; h: string };
-  prompts: { nano: string; concept: string; astra: string };
   examples: Example[];
   sources: { u: string; l: string; n?: string }[];
   remarks: string[];
   confidence: { level: string; h: string };
   file: string;
 }
+/** The AI prompts of an entry, in a file of their own that loads only when the secret options ask for it. */
+export interface Prompts { nano: string; concept: string; astra: string }
 export interface SearchData { words: string; hits: string; examples: [entry: number, example: number, name: string, area: string][] }
 
 export const BASE = import.meta.env.BASE_URL;
@@ -81,6 +82,7 @@ export function load<T>(name: string): Promise<T> {
 
 export const loadSearch = () => load<SearchData>('search.json');
 export const loadEntry = (id: string) => load<Detail>(`entry/${id}.json`);
+export const loadPrompts = (id: string) => load<Prompts>(`prompts/${id}.json`);
 export const drawingUrl = (id: string) => dataUrl(`draw/${id}.svg`);
 
 export interface Loaded<T> { data?: T; error?: boolean; retry: () => void }

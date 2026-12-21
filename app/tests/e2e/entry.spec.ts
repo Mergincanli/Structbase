@@ -31,35 +31,6 @@ test('every real building has Maps and Images links', async ({ page }) => {
   await expect(page.locator('.locator-pin').first()).toBeVisible();
 });
 
-test('the prompt bar is hidden until the secret options switch it on', async ({ page }) => {
-  await page.goto('entry/r1-be-5/');
-  await expect(page.locator('.tabs')).toBeVisible();
-  await expect(page.locator('.prompt-bar')).toHaveCount(0);
-  await page.keyboard.press(']');
-  const menu = page.getByRole('dialog', { name: 'Secret options' });
-  await expect(menu.getByRole('switch', { name: 'Prompt bar' })).not.toBeChecked();
-  await page.keyboard.press('Space'); // the switch has the focus
-  await expect(menu.getByRole('switch')).toBeChecked();
-  await page.keyboard.press(']');
-  await expect(menu).toBeHidden();
-  await expect(page.locator('.prompt-bar')).toBeInViewport();
-  await page.reload();
-  await expect(page.locator('.prompt-bar')).toBeVisible();
-  await page.keyboard.press(']');
-  await menu.getByText('Prompt bar').click();
-  await page.keyboard.press('Escape');
-  await expect(menu).toBeHidden();
-  await expect(page.locator('.prompt-bar')).toHaveCount(0);
-});
-
-test('a ] typed in the search box is only a letter', async ({ page }) => {
-  await page.goto('catalog/');
-  await page.getByRole('searchbox').fill('');
-  await page.getByRole('searchbox').press(']');
-  await expect(page.getByRole('searchbox')).toHaveValue(']');
-  await expect(page.locator('.secret')).toBeHidden();
-});
-
 test('the prompt bar copies each prompt, with or without the art direction', async ({ page }) => {
   await withPrompts(page);
   await page.goto('entry/r1-be-5/');

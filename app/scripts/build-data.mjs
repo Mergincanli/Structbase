@@ -31,6 +31,7 @@ const config = (name) => JSON.parse(readFileSync(join(APP, 'config', name), 'utf
 const names = config('names.json').short;
 const regionsConfig = config('regions.json');
 const drawings = config('drawings.json');
+const unsaid = config('unsaid.json');
 const photoFile = join(APP, 'data', 'photos.json');
 const photos = existsSync(photoFile) ? JSON.parse(readFileSync(photoFile, 'utf8')) : {};
 
@@ -48,7 +49,17 @@ const CATEGORIES = [
 
 // ---------------------------------------------------------------- read
 
-const runs = readRuns();
+/** Remarks about the AI prompts stay out of the pages: visitors do not see the prompts. The CSVs keep them. */
+function withoutPromptTalk(row) {
+  return Object.fromEntries(Object.entries(row).map(([key, cell]) => {
+    if (/prompt/.test(key) || !cell) return [key, cell];
+    const text = unsaid.reduce((t, words) => t.replaceAll(words, ''), cell.replaceAll('\r\n', '\n'));
+    if (/\bprompts?\b/i.test(text)) warn(`${row.code ?? row.id ?? row.style_code ?? row.type_id}, ${key}: visitors will read about a prompt; add those words to config/unsaid.json`);
+    return [key, text];
+  }));
+}
+
+const runs = readRuns().map((run) => ({ ...run, entries: run.entries.map(withoutPromptTalk), examples: run.examples.map(withoutPromptTalk) }));
 const manifest = readManifest();
 const byName = gazetteer();
 const rows = [];
@@ -266,10 +277,6 @@ function detail(r) {
     sections, palette,
     ...(r.village ? {} : { furniture: { b: splitList(row.street_furniture), h: html(row.street_furniture) } }),
     kit: { line: r.village ? brief(kitText, 160) : plain(row.real_storey_vs_350cm), h: html(kitText) },
-    prompts: {
-      nano: (r.village ? row.f10_nano_banana_prompt : row.f12_nano_banana_prompt).trim(),
-      concept: row.concept_sheet_prompt.trim(), astra: row.astra_kit_prompt.trim(),
-    },
     examples,
     sources, remarks: remarks.map(html),
     confidence: { level: plain(row.confidence), h: confidence ? html(confidence[2].trim()) : '' },
@@ -291,13 +298,17 @@ function splitList(text) {
 // ---------------------------------------------------------------- write
 
 rmSync(OUT, { recursive: true, force: true });
-for (const dir of ['', 'entry', 'draw']) mkdirSync(join(OUT, dir), { recursive: true });
+for (const dir of ['', 'entry', 'prompts', 'draw']) mkdirSync(join(OUT, dir), { recursive: true });
 const write = (name, data) => { const text = typeof data === 'string' ? data : JSON.stringify(data); writeFileSync(join(OUT, name), text); return text; };
 
 let photoCount = 0;
 const cards = rows.map((r) => {
   const d = detail(r);
   write(`entry/${r.id}.json`, d);
+  write(`prompts/${r.id}.json`, { // apart, so that nobody loads them unasked
+    nano: (r.village ? r.row.f10_nano_banana_prompt : r.row.f12_nano_banana_prompt).trim(),
+    concept: r.row.concept_sheet_prompt.trim(), astra: r.row.astra_kit_prompt.trim(),
+  });
   const spec = drawings[r.key] ?? autoDrawing(r.village ? { ...r.row, village: true } : r.row);
   if (!drawings[r.key]) warn(`${r.key}: drawn from keywords; add a description to config/drawings.json for a better likeness`);
   write(`draw/${r.id}.svg`, draw(spec, r.key));
