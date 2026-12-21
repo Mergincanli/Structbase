@@ -465,6 +465,30 @@ Berlin and its then separate suburbs, after James Hobrecht's plan, approved on 1
   - Maps: {{MAPS: Ainmillerstraße 22, München}}
   - Commons: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; none dated before 1946; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; none dated before 1946; the sister front of 1899)
   - Images: {{IMAGES: Münchner Jugendstil Ainmillerstraße 22}}
+- **Riehmers Hofgarten, Yorckstraße, Berlin (Berlin-Kreuzberg)**. The better-off courtyard: a middle-class block of 1891–92 by Wilhelm Riehmer and Otto Mrosk, entered through an arch held up by giants, its inner fronts as richly stuccoed as the street ones ([Wikipedia (de): Riehmers Hofgarten](https://de.wikipedia.org/wiki/Riehmers_Hofgarten)).
+  - Maps: {{MAPS: Riehmers Hofgarten, Yorckstraße, Berlin}}
+  - Commons: [Commons: Riehmers Hofgarten](https://commons.wikimedia.org/wiki/Category:Riehmers_Hofgarten) (category, 33 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Riehmers Hofgarten Yorckstraße Berlin Hof}}
+- **Stadtbad Oderberger Straße, Berlin (Berlin-Prenzlauer Berg)**. The public baths wedged into a tenement row: Ludwig Hoffmann's front of 1899–1902, altered inside in 1936 and shut from 1986, when it was photographed in decay ([Wikipedia (de): Stadtbad Oderberger Straße](https://de.wikipedia.org/wiki/Stadtbad_Oderberger_Stra%C3%9Fe)).
+  - Maps: {{MAPS: Stadtbad Oderberger Straße, Berlin}}
+  - Commons: [Commons: Stadtbad Oderberger Straße](https://commons.wikimedia.org/wiki/Category:Stadtbad_Oderberger_Stra%C3%9Fe) (category, 13 files; 1 dated before 1946, the latest 1903) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadtbad Oderberger Straße Berlin Fassade}}
+- **Kollwitzplatz, Berlin (Berlin-Prenzlauer Berg)**. The square of corner houses, called Wörther Platz until after the war: the streets round it were filled with tenements between 1873 and 1891, and bombs destroyed five of its eleven corner houses in 1943–1945 and badly damaged four more ([Wikipedia (de): Kollwitzplatz](https://de.wikipedia.org/wiki/Kollwitzplatz)).
+  - Maps: {{MAPS: Kollwitzplatz, Berlin}}
+  - Commons: [Commons: Ensemble Kollwitzplatz (Berlin-Prenzlauer Berg)](https://commons.wikimedia.org/wiki/Category:Ensemble_Kollwitzplatz_%28Berlin-Prenzlauer_Berg%29) (category, 38 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kollwitzplatz Wörther Platz Berlin Mietshäuser}}
+- **Oranienstraße, Berlin (Berlin-Kreuzberg)**. The shop street with workshops behind: no. 6 pairs a tenement of 1875 with a factory courtyard of 1898; the stretch west of Moritzplatz was wrecked in the war and is post-war building, so stay east of it ([Wikipedia (de): Oranienstraße](https://de.wikipedia.org/wiki/Oranienstra%C3%9Fe)).
+  - Maps: {{MAPS: Oranienstraße, Kreuzberg, Berlin}}
+  - Commons: [Commons: Oranienstraße (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Oranienstra%C3%9Fe_%28Berlin-Kreuzberg%29) (category, 121 files and 20 subcategories; 10 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Oranienstraße Kreuzberg Altbau Ladenfront}}
+- **Haus Cumberland, Kurfürstendamm 193–194, Berlin (Berlin-Charlottenburg)**. The grand late end: Robert Leibnitz's block of 1911–12, planned as a boarding palace with shops below and three courtyards in a row running 180 metres deep ([Wikipedia (de): Haus Cumberland](https://de.wikipedia.org/wiki/Haus_Cumberland)).
+  - Maps: {{MAPS: Haus Cumberland, Kurfürstendamm 193, Berlin}}
+  - Commons: [Commons: Haus Cumberland](https://commons.wikimedia.org/wiki/Category:Haus_Cumberland) (category, 26 files; 1 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Haus Cumberland Kurfürstendamm Berlin}}
+- **Bismarckstraße, Görlitz (Saxony)**. The worn state in another city: corner tenements with flaking stucco, old shop signs and boarded shopfronts, in a town the Second World War left almost untouched and whose large districts of this period still stand south of the old town ([Wikipedia (de): Görlitz](https://de.wikipedia.org/wiki/G%C3%B6rlitz)).
+  - Maps: {{MAPS: Bismarckstraße, Görlitz}}
+  - Commons: [Commons: Bismarckstraße (Görlitz)](https://commons.wikimedia.org/wiki/Category:Bismarckstra%C3%9Fe_%28G%C3%B6rlitz%29) (category, 32 files and 6 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Bismarckstraße Görlitz Gründerzeit unsaniert}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -601,6 +625,30 @@ Mainly the 1920s, alongside the plain *Neues Bauen* but keeping ornament ([Wikip
   - Maps: {{MAPS: Kirche am Hohenzollernplatz, Berlin}}
   - Commons: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
   - Images: {{IMAGES: Backsteinexpressionismus Kirche am Hohenzollernplatz Berlin}}
+- **Meßberghof (Ballinhaus), Hamburg (Hamburg)**. The office block next to the Chilehaus: Hans and Oskar Gerson's plainer brick mass of 1922–1924; it lost its Jewish shipowner's name in 1938, so on a 1940s street sign it is the Meßberghof ([Wikipedia (de): Meßberghof](https://de.wikipedia.org/wiki/Me%C3%9Fberghof)).
+  - Maps: {{MAPS: Meßberghof, Meßberg 1, Hamburg}}
+  - Commons: [Commons: Meßberghof](https://commons.wikimedia.org/wiki/Category:Me%C3%9Fberghof) (category, 45 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Meßberghof Ballinhaus Hamburg Kontorhaus}}
+- **Davidwache, Spielbudenplatz 31, Hamburg (Hamburg-St. Pauli)**. The small civic forerunner: Fritz Schumacher's police station of 1913–14 on a street corner, dark brick gables with Richard Kuöhl's ceramic ornament ([Wikipedia (de): Davidwache](https://de.wikipedia.org/wiki/Davidwache)); the glassy side wing is new.
+  - Maps: {{MAPS: Davidwache, Spielbudenplatz 31, Hamburg}}
+  - Commons: [Commons: Davidwache](https://commons.wikimedia.org/wiki/Category:Davidwache) (category, 55 files; 2 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Davidwache Hamburg Schumacher 1914}}
+- **Ullsteinhaus, Mariendorfer Damm 1–3, Berlin (Berlin-Tempelhof)**. The factory: Eugen Schmohl's printing works of 1925–1927 on the Teltow canal, with a 77-metre tower and an owl over the workers' old gate ([Wikipedia (de): Ullsteinhaus](https://de.wikipedia.org/wiki/Ullsteinhaus)).
+  - Maps: {{MAPS: Ullsteinhaus, Mariendorfer Damm, Berlin}}
+  - Commons: [Commons: Ullsteinhaus](https://commons.wikimedia.org/wiki/Category:Ullsteinhaus) (category, 88 files and 3 subcategories; 4 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Ullsteinhaus Tempelhof Teltowkanal 1927}}
+- **Behrensbau, Höchst, Frankfurt am Main (Frankfurt am Main)**. The works office: Peter Behrens's building of 1920–1924 for the Hoechst dye company, with a clock tower joined to a bridge over the street and tall parabolic windows in the brick ([Wikipedia (de): Behrensbau](https://de.wikipedia.org/wiki/Technisches_Verwaltungsgeb%C3%A4ude_der_Hoechst_AG)).
+  - Maps: {{MAPS: Behrensbau, Brüningstraße, Frankfurt-Höchst}}
+  - Commons: [Commons: Behrensbau](https://commons.wikimedia.org/wiki/Category:Behrensbau) (category, 51 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Behrensbau Höchst Turm und Brücke}}
+- **Rathaus Wilhelmshaven, Rathausplatz, Wilhelmshaven (Lower Saxony)**. The town hall: Fritz Höger's long dark-brick front with a water tower rising out of the middle, opened in October 1929 ([Wikipedia (de): Rathaus Wilhelmshaven](https://de.wikipedia.org/wiki/Rathaus_Wilhelmshaven)).
+  - Maps: {{MAPS: Rathaus Wilhelmshaven, Rathausplatz, Wilhelmshaven}}
+  - Commons: [Commons: Rathaus Wilhelmshaven](https://commons.wikimedia.org/wiki/Category:Rathaus_Wilhelmshaven) (category, 39 files and 1 subcategory; 2 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Rathaus Wilhelmshaven Höger Klinker}}
+- **Hansahochhaus, Hansaring 97, Cologne (North Rhine-Westphalia)**. The brick tower on a boulevard corner: Jacob Koerfer's 17-storey office house of 1924–25, 65 metres high and for a short while the tallest building in Europe ([Wikipedia (de): Hansahochhaus](https://de.wikipedia.org/wiki/Hansahochhaus)); leave out the store sign on top.
+  - Maps: {{MAPS: Hansahochhaus, Hansaring 97, Köln}}
+  - Commons: [Commons: Hansahochhaus](https://commons.wikimedia.org/wiki/Category:Hansahochhaus) (category, 32 files and 1 subcategory; 3 dated before 1946, the latest 1928) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hansahochhaus Köln Koerfer 1925}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -954,6 +1002,30 @@ The Ruhr, with Essen, Dortmund, Bochum, Gelsenkirchen, Bottrop, Oberhausen and H
   - Maps: {{MAPS: Günnigfelder Straße 251, Bochum}}
   - Commons: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; 1 dated before 1946, the latest 1892) (pick photographs from before 1945)
   - Images: {{IMAGES: Malakowturm Zeche Hannover Bochum}}
+- **Zeche Carl, Wilhelm-Nieswandt-Allee, Essen (Essen-Altenessen)**. The oldest layer: a brick Malakoff tower with two engine-house wings, at work from 1861; coal was no longer raised here after 1929 ([Wikipedia (de): Zeche Carl](https://de.wikipedia.org/wiki/Zeche_Carl)).
+  - Maps: {{MAPS: Zeche Carl, Essen-Altenessen}}
+  - Commons: [Commons: Zeche Carl](https://commons.wikimedia.org/wiki/Category:Zeche_Carl) (category, 15 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zeche Carl Essen Malakowturm}}
+- **Zeche Westhausen, Dortmund (Dortmund-Bodelschwingh)**. The fortress type, black with soot: a Malakoff tower of 1873 with round corner turrets and battlements, beside Paul Knobbe's pay hall of 1906 ([Wikipedia (de): Zeche Westhausen](https://de.wikipedia.org/wiki/Zeche_Westhausen)).
+  - Maps: {{MAPS: Zeche Westhausen, Dortmund-Bodelschwingh}}
+  - Commons: [Commons: Zeche Westhausen Schacht 1](https://commons.wikimedia.org/wiki/Category:Zeche_Westhausen_Schacht_1) (category, 18 files; none dated before 1946) · [Commons: Zeche Westhausen](https://commons.wikimedia.org/wiki/Category:Zeche_Westhausen) (category, 10 files and 6 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zeche Westhausen Malakowturm Dortmund Lohnhalle}}
+- **Zeche Gneisenau, Derne, Dortmund (Dortmund-Derne)**. The iron one: a Tomson trestle headframe from the mine's first years, coal being raised from 1886, standing over a plain brick shaft hall, with the double trestle of 1934 beside it ([Wikipedia (de): Zeche Gneisenau](https://de.wikipedia.org/wiki/Zeche_Gneisenau)).
+  - Maps: {{MAPS: Zeche Gneisenau, Dortmund-Derne}}
+  - Commons: [Commons: Tomson-Bock (Zeche Gneisenau)](https://commons.wikimedia.org/wiki/Category:Tomson-Bock_%28Zeche_Gneisenau%29) (category, 57 files; none dated before 1946) · [Commons: Zeche Gneisenau](https://commons.wikimedia.org/wiki/Category:Zeche_Gneisenau) (category, 48 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zeche Gneisenau Tomson-Bock Dortmund}}
+- **Schacht Oberschuir (Consolidation 8), Feldmark, Gelsenkirchen (Gelsenkirchen)**. The small side shaft dressed up: a ventilation shaft sunk 1906–1908, its brick machine hall trimmed with pale plaster panels and gables, in use until 1981 and listed since ([Wikipedia (de): Zeche Consolidation](https://de.wikipedia.org/wiki/Zeche_Consolidation)).
+  - Maps: {{MAPS: Schacht Oberschuir, Gelsenkirchen}}
+  - Commons: [Commons: Zeche Consolidation Schacht 8](https://commons.wikimedia.org/wiki/Category:Zeche_Consolidation_Schacht_8) (category, 24 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Schacht Oberschuir Gelsenkirchen Maschinenhalle}}
+- **Zeche Unser Fritz shaft 1, Wanne-Eickel, Herne (Herne)**. The lone tower: a Malakoff tower of 1873 over the shaft Sophie, standing by itself on open ground with bricked-up windows and broken walls ([Wikipedia (de): Zeche Unser Fritz](https://de.wikipedia.org/wiki/Zeche_Unser_Fritz)).
+  - Maps: {{MAPS: Malakowturm Unser Fritz, Herne}}
+  - Commons: [Commons: Zeche Unser Fritz - Schacht 1](https://commons.wikimedia.org/wiki/Category:Zeche_Unser_Fritz_-_Schacht_1) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Malakowturm Unser Fritz Herne Wanne-Eickel}}
+- **Zeche Brockhauser Tiefbau, Sundern, Bochum (Bochum)**. The ruin: a Malakoff tower of 1874–75 in rough stone with Ruhr-sandstone corners, the only one of that kind left, now kept as a ruin ([Wikipedia (de): Zeche Brockhauser Tiefbau](https://de.wikipedia.org/wiki/Zeche_Brockhauser_Tiefbau)).
+  - Maps: {{MAPS: Zeche Brockhauser Tiefbau, Am Bliestollen, Bochum}}
+  - Commons: [Commons: Zeche Brockhauser Tiefbau](https://commons.wikimedia.org/wiki/Category:Zeche_Brockhauser_Tiefbau) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zeche Brockhauser Tiefbau Malakowturm Ruine}}
 
 #### 12. Nano Banana 3 prompt
 

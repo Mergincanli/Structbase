@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Austria | Medium | Rank 7 |
 
-Data: the `AT-3` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `AT-3` row of [run2_styles.csv](../run2_styles.csv) and its 9 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Brick housing blocks of three to five storeys wrapped round large planted courtyards and reached from the street only through great arched gates, with towers, flagpoles, loggias and ceramic art on the fronts ([Wien Geschichte Wiki: Wohnbaupolitik](https://www.geschichtewiki.wien.gv.at/Wohnbaupolitik_des_%22Roten_Wien%22); [Wikipedia (de): Karl-Marx-Hof](https://de.wikipedia.org/wiki/Karl-Marx-Hof); [wien.info: 100 years of Red Vienna](https://www.wien.info/en/art-culture/red-vienna/100-years-of-red-vienna-337622)).
@@ -92,6 +92,30 @@ Vienna, 1919 to 1934. The Social Democrats won the city council on 4 May 1919, a
   - Maps: [Google Maps: Rabenhof, Rabengasse, Wien](https://www.google.com/maps/search/?api=1&query=Rabenhof,+Rabengasse,+Wien)
   - Commons: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Gemeindebau Rabenhof Wien](https://www.google.com/search?tbm=isch&q=Gemeindebau+Rabenhof+Wien)
+- **Metzleinstaler Hof, Margaretengürtel 90–98, Vienna (5th district)**. The first one: a rental block taken over and finished by the city in 1920, then closed round a yard by Hubert Gessner in 1923–24, still with bay windows and coloured tile trim ([Wikipedia (de): Metzleinstaler Hof](https://de.wikipedia.org/wiki/Metzleinstaler_Hof)).
+  - Maps: [Google Maps: Metzleinstaler Hof, Margaretengürtel 90, Vienna](https://www.google.com/maps/search/?api=1&query=Metzleinstaler+Hof,+Margareteng%C3%BCrtel+90,+Vienna)
+  - Commons: [Commons: Metzleinstaler Hof](https://commons.wikimedia.org/wiki/Category:Metzleinstaler_Hof) (category, 24 files; 1 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Metzleinstaler Hof Margaretengürtel Wien Gemeindebau](https://www.google.com/search?tbm=isch&q=Metzleinstaler+Hof+Margareteng%C3%BCrtel+Wien+Gemeindebau)
+- **Schlingerhof, Brünner Straße 34–38, Vienna (21st district)**. The market version: arcaded shops, a clock turret with a copper cap and a covered market square opened in 1926, in a block of 1924–1926; two tanks broke through its barricades on 13 February 1934 ([Wikipedia (de): Schlingerhof](https://de.wikipedia.org/wiki/Schlingerhof)).
+  - Maps: [Google Maps: Schlingerhof, Brünner Straße 34, Vienna](https://www.google.com/maps/search/?api=1&query=Schlingerhof,+Br%C3%BCnner+Stra%C3%9Fe+34,+Vienna)
+  - Commons: [Commons: Schlinger-Hof](https://commons.wikimedia.org/wiki/Category:Schlinger-Hof) (category, 13 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Schlingerhof Floridsdorf Markt Gemeindebau](https://www.google.com/search?tbm=isch&q=Schlingerhof+Floridsdorf+Markt+Gemeindebau)
+- **Goethehof, Schüttaustraße 1–39, Vienna (22nd district)**. The shelled one: a very large block opened in 1932, raked with machine guns and set on fire by the army on 14 February 1934 ([Wikipedia (de): Goethehof](https://de.wikipedia.org/wiki/Goethehof)).
+  - Maps: [Google Maps: Goethehof, Schüttaustraße 1, Vienna](https://www.google.com/maps/search/?api=1&query=Goethehof,+Sch%C3%BCttaustra%C3%9Fe+1,+Vienna)
+  - Commons: [Commons: Goethehof](https://commons.wikimedia.org/wiki/Category:Goethehof) (category, 26 files; 1 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Goethehof Kaisermühlen 1934 beschossen](https://www.google.com/search?tbm=isch&q=Goethehof+Kaiserm%C3%BChlen+1934+beschossen)
+- **Amalienbad, Reumannplatz 23, Vienna (10th district)**. The public baths: Karl Schmalhofer and Otto Nadel's stepped mass with a clock on top, built 1923–1926 for a workers' district, with a glass roof that opened in three minutes ([Wikipedia (de): Amalienbad](https://de.wikipedia.org/wiki/Amalienbad)).
+  - Maps: [Google Maps: Amalienbad, Reumannplatz 23, Vienna](https://www.google.com/maps/search/?api=1&query=Amalienbad,+Reumannplatz+23,+Vienna)
+  - Commons: [Commons: Amalienbad](https://commons.wikimedia.org/wiki/Category:Amalienbad) (category, 51 files and 3 subcategories; 1 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Amalienbad Reumannplatz Wien 1926](https://www.google.com/search?tbm=isch&q=Amalienbad+Reumannplatz+Wien+1926)
+- **Sandleitenhof, Matteottiplatz, Vienna (16th district)**. The largest of all: 1,587 flats put up in stages between 1924 and 1929 as a small town of streets, terraces, a fountain and shops round one square ([Wikipedia (de): Sandleitenhof](https://de.wikipedia.org/wiki/Sandleitenhof)).
+  - Maps: [Google Maps: Sandleitenhof, Matteottiplatz, Vienna](https://www.google.com/maps/search/?api=1&query=Sandleitenhof,+Matteottiplatz,+Vienna)
+  - Commons: [Commons: Sandleitenhof](https://commons.wikimedia.org/wiki/Category:Sandleitenhof) (category, 53 files and 2 subcategories; 1 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Sandleitenhof Matteottiplatz Wien Gemeindebau](https://www.google.com/search?tbm=isch&q=Sandleitenhof+Matteottiplatz+Wien+Gemeindebau)
+- **Triestersiedlung, Triester Straße, Graz (Styria)**. The Graz version, grey and worn: council blocks of the 1920s and early 1930s under the mayor Vinzenz Muchitsch, a rare piece of a Red Graz ([steirischer herbst](https://2018.steirischerherbst.at/en/node/265)).
+  - Maps: [Google Maps: Triestersiedlung, Triester Straße, Graz](https://www.google.com/maps/search/?api=1&query=Triestersiedlung,+Triester+Stra%C3%9Fe,+Graz)
+  - Commons: [Commons: Triestersiedlung II, Graz](https://commons.wikimedia.org/wiki/Category:Triestersiedlung_II,_Graz) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Triestersiedlung Graz Gemeindebau Triester Straße](https://www.google.com/search?tbm=isch&q=Triestersiedlung+Graz+Gemeindebau+Triester+Stra%C3%9Fe)
 
 ## 12. Nano Banana 3 prompt
 

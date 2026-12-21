@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Belgium | High | Rank 1 |
 
-Data: the `BE-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `BE-4` row of [run1_styles.csv](../run1_styles.csv) and its 9 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A flat-fronted terraced house about 6 m wide, split into one wide and one narrow bay, with a half-buried kitchen floor at street level, steps up to a tall raised main floor, windows that shrink floor by floor and a cornice 12 to 14 m up.
@@ -94,6 +94,30 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
   - Maps: [Google Maps: Rue Faider, Ixelles](https://www.google.com/maps/search/?api=1&query=Rue+Faider,+Ixelles)
   - Commons: [Commons: Rue Faider/Faiderstraat](https://commons.wikimedia.org/wiki/Category:Rue_Faider/Faiderstraat) (category, 2 files and 2 subcategories; 1 dated before 1946, the latest 1895) (pick photographs from before 1945)
   - Images: [Google Images: maison bourgeoise Rue Faider Ixelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Faider+Ixelles)
+- **Maison Autrique, Chaussée de Haecht 266, Schaerbeek (Brussels-Capital Region)**. The middle-class house as Victor Horta built it in 1893, on the usual narrow terraced plot and only starting to loosen into Art Nouveau; restored in the 2000s back to its first layout ([Wikipedia (fr): Maison Autrique](https://fr.wikipedia.org/wiki/Maison_Autrique)).
+  - Maps: [Google Maps: Maison Autrique, Chaussée de Haecht 266, Schaerbeek](https://www.google.com/maps/search/?api=1&query=Maison+Autrique,+Chauss%C3%A9e+de+Haecht+266,+Schaerbeek)
+  - Commons: [Commons: Maison Autrique](https://commons.wikimedia.org/wiki/Category:Maison_Autrique) (category, 26 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Maison Autrique Schaerbeek façade](https://www.google.com/search?tbm=isch&q=Maison+Autrique+Schaerbeek+fa%C3%A7ade)
+- **Avenue Louis Bertrand, Schaerbeek (Brussels-Capital Region)**. The boulevard version: house fronts put up for the commune's façade competitions of 1905–1914, among them Gustave Strauven's no. 43 and nos. 53–61 ([Wikipedia (fr): Avenue Louis Bertrand](https://fr.wikipedia.org/wiki/Avenue_Louis_Bertrand)).
+  - Maps: [Google Maps: Avenue Louis Bertrand, Schaerbeek](https://www.google.com/maps/search/?api=1&query=Avenue+Louis+Bertrand,+Schaerbeek)
+  - Commons: [Commons: Avenue Louis Bertrand/Louis Bertrandlaan, Schaerbeek](https://commons.wikimedia.org/wiki/Category:Avenue_Louis_Bertrand/Louis_Bertrandlaan,_Schaerbeek) (category, 18 files and 8 subcategories; none dated before 1946) · [Commons: Avenue Louis Bertrand 53-61, Schaerbeek](https://commons.wikimedia.org/wiki/Category:Avenue_Louis_Bertrand_53-61,_Schaerbeek) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: avenue Louis Bertrand Schaerbeek maisons façades](https://www.google.com/search?tbm=isch&q=avenue+Louis+Bertrand+Schaerbeek+maisons+fa%C3%A7ades)
+- **Cogels-Osylei, Antwerp (Flanders)**. The Antwerp relative: a street of town houses for the well-off, developed between 1881 and 1914 by a company set up to build *maisons bourgeoises*, in neoclassical, eclectic and Art Nouveau dress ([Wikipedia (nl): Zurenborg](https://nl.wikipedia.org/wiki/Zurenborg)).
+  - Maps: [Google Maps: Cogels-Osylei, Antwerp](https://www.google.com/maps/search/?api=1&query=Cogels-Osylei,+Antwerp)
+  - Commons: [Commons: Cogels-Osylei (Antwerp)](https://commons.wikimedia.org/wiki/Category:Cogels-Osylei_%28Antwerp%29) (category, 39 files and 42 subcategories; 18 dated before 1946, the latest 1922) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Cogels-Osylei Antwerpen herenhuizen](https://www.google.com/search?tbm=isch&q=Cogels-Osylei+Antwerpen+herenhuizen)
+- **Rue du Bailli, Ixelles (Brussels-Capital Region)**. The shop-street version, laid out in 1864 between the Avenue Louise and the Trinity church, with shops under the raised houses; no. 75 is a pastry shop in a neoclassical house of 1890 ([Wikipedia (fr): Rue du Bailli](https://fr.wikipedia.org/wiki/Rue_du_Bailli)).
+  - Maps: [Google Maps: Rue du Bailli, Ixelles](https://www.google.com/maps/search/?api=1&query=Rue+du+Bailli,+Ixelles)
+  - Commons: [Commons: Rue du Bailli/Baljuwstraat](https://commons.wikimedia.org/wiki/Category:Rue_du_Bailli/Baljuwstraat) (category, 13 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: rue du Bailli Ixelles façades anciennes](https://www.google.com/search?tbm=isch&q=rue+du+Bailli+Ixelles+fa%C3%A7ades+anciennes)
+- **Avenue Palmerston, Brussels (Brussels-Capital Region)**. The grand version on the squares laid out by Gédéon Bordiau: town houses put up mainly between about 1893 and 1906 ([Wikipedia (nl): Palmerstonlaan](https://nl.wikipedia.org/wiki/Palmerstonlaan)), where fronts had to have projections and turrets; many neighbours gave way to flats after the war ([Wikipedia: Squares Quarter](https://en.wikipedia.org/wiki/Squares_Quarter)).
+  - Maps: [Google Maps: Avenue Palmerston, Brussels](https://www.google.com/maps/search/?api=1&query=Avenue+Palmerston,+Brussels)
+  - Commons: [Commons: Avenue Palmerston/Palmerstonlaan, Brussels](https://commons.wikimedia.org/wiki/Category:Avenue_Palmerston/Palmerstonlaan,_Brussels) (category, 16 files and 5 subcategories; 1 dated before 1946, the latest 1882) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: avenue Palmerston Bruxelles hôtels de maître](https://www.google.com/search?tbm=isch&q=avenue+Palmerston+Bruxelles+h%C3%B4tels+de+ma%C3%AEtre)
+- **Burned streets of Leuven, August 1914, Leuven (Flemish Brabant)**. The ruined look for Belgian brick town houses: German troops burned 1,120 of the town's 8,928 homes in 1914 ([Wikipedia: Sack of Louvain](https://en.wikipedia.org/wiki/Sack_of_Louvain)), leaving roofless street fronts; the streets were rebuilt after that war, so use the 1914–15 pictures only.
+  - Maps: [Google Maps: Bondgenotenlaan, Leuven](https://www.google.com/maps/search/?api=1&query=Bondgenotenlaan,+Leuven)
+  - Commons: [Commons: World War I destruction in Leuven](https://commons.wikimedia.org/wiki/Category:World_War_I_destruction_in_Leuven) (category, 40 files; 35 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Leuven 1914 verwoeste huizen Statiestraat](https://www.google.com/search?tbm=isch&q=Leuven+1914+verwoeste+huizen+Statiestraat)
 
 ## 12. Nano Banana 3 prompt
 

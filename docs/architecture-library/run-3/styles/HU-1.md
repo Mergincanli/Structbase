@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Hungary | Medium | Rank 2 |
 
-Data: the `HU-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `HU-1` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A stucco street wall of three to five storeys hiding a closed courtyard, ringed on every upper floor by open galleries on stone or steel consoles, onto which the doors of the small back flats open.
@@ -101,6 +101,30 @@ Budapest gallery-courtyard apartment house: Hungarian *bérház* (rental apartme
   - Maps: [Google Maps: Szentkirályi utca 6, Budapest](https://www.google.com/maps/search/?api=1&query=Szentkir%C3%A1lyi+utca+6,+Budapest)
   - Commons: none found: no Commons category for this place turned up in a search for "Szentkirályi utca 6 Budapest" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bérház Budapest Szentkirályi utca 6](https://www.google.com/search?tbm=isch&q=b%C3%A9rh%C3%A1z+Budapest+Szentkir%C3%A1lyi+utca+6)
+- **Gozsdu-udvar, Király utca 13 to Dob utca 16, Budapest (District VII, Hungary)**. The through-passage version: seven houses round six linked courtyards, built in 1901–02 by Győző Czigler and Gyula Bauer with 39 shops below and 61 flats above ([Wikipedia (hu): Gozsdu-udvar](https://hu.wikipedia.org/wiki/Gozsdu-udvar)); it lay inside the ghetto from November 1944 to January 1945 ([Wikipedia: Gozsdu-udvar](https://en.wikipedia.org/wiki/Gozsdu-udvar)). Rebuilt in 2002–08.
+  - Maps: [Google Maps: Gozsdu-udvar, Király utca, Budapest](https://www.google.com/maps/search/?api=1&query=Gozsdu-udvar,+Kir%C3%A1ly+utca,+Budapest)
+  - Commons: [Commons: Gozsdu courtyard](https://commons.wikimedia.org/wiki/Category:Gozsdu_courtyard) (category, 36 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Gozsdu-udvar Budapest régi udvar](https://www.google.com/search?tbm=isch&q=Gozsdu-udvar+Budapest+r%C3%A9gi+udvar)
+- **Klotild Palaces, Ferenciek tere, Budapest (District V, Hungary)**. The boulevard centrepiece: twin corner towers at the approach to Erzsébet Bridge, built in 1899–1902 by Flóris Korb and Kálmán Giergl on an iron frame clad in carved stone, and badly damaged in the Second World War ([Wikipedia (hu): Klotild paloták](https://hu.wikipedia.org/wiki/Klotild_palot%C3%A1k)).
+  - Maps: [Google Maps: Klotild paloták, Ferenciek tere, Budapest](https://www.google.com/maps/search/?api=1&query=Klotild+palot%C3%A1k,+Ferenciek+tere,+Budapest)
+  - Commons: [Commons: Klotild Palaces](https://commons.wikimedia.org/wiki/Category:Klotild_Palaces) (category, 92 files and 2 subcategories; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Klotild paloták Budapest Ferenciek tere 1945](https://www.google.com/search?tbm=isch&q=Klotild+palot%C3%A1k+Budapest+Ferenciek+tere+1945)
+- **Párizsi udvar, Ferenciek tere, Budapest (District V, Hungary)**. The arcade version: Henrik Schmahl's savings bank with flats over a covered shopping passage, begun on 15 May 1909 and finished in 1912 or 1913, its cut-off corner made the main front and dressed in Zsolnay majolica ([Wikipedia (hu): Párizsi udvar](https://hu.wikipedia.org/wiki/P%C3%A1rizsi_udvar)).
+  - Maps: [Google Maps: Párizsi udvar, Ferenciek tere, Budapest](https://www.google.com/maps/search/?api=1&query=P%C3%A1rizsi+udvar,+Ferenciek+tere,+Budapest)
+  - Commons: [Commons: Párizsi udvar](https://commons.wikimedia.org/wiki/Category:P%C3%A1rizsi_udvar) (category, 99 files and 1 subcategory; 2 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Párizsi udvar Budapest passzázs homlokzat](https://www.google.com/search?tbm=isch&q=P%C3%A1rizsi+udvar+Budapest+passz%C3%A1zs+homlokzat)
+- **Gutenberg-otthon, Gutenberg tér 4, Budapest (District VIII, Hungary)**. The civic version: the printers' union house by József and László Vágó, opened on 13 October 1907, with a hall and library, shops on the street and rental flats paying for the rest; majolica frames its large windows ([Wikipedia (hu): Gutenberg-otthon](https://hu.wikipedia.org/wiki/Gutenberg-otthon)).
+  - Maps: [Google Maps: Gutenberg-otthon, Gutenberg tér, Budapest](https://www.google.com/maps/search/?api=1&query=Gutenberg-otthon,+Gutenberg+t%C3%A9r,+Budapest)
+  - Commons: [Commons: Gutenberg-otthon](https://commons.wikimedia.org/wiki/Category:Gutenberg-otthon) (category, 18 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Gutenberg-otthon Budapest Gutenberg tér szecesszió](https://www.google.com/search?tbm=isch&q=Gutenberg-otthon+Budapest+Gutenberg+t%C3%A9r+szecesszi%C3%B3)
+- **Weidlich Palace, Széchenyi utca 19, Miskolc (Northern Hungary)**. The country-town version: two narrow plots joined round a closed courtyard in 1911 for the town's first department store and then its largest rental house, 24 shops and 30 flats, in late Secession dress ([Wikipedia (hu): Weidlich-palota](https://hu.wikipedia.org/wiki/Weidlich-palota)); the front was restored in 2011.
+  - Maps: [Google Maps: Weidlich-palota, Széchenyi utca 19, Miskolc](https://www.google.com/maps/search/?api=1&query=Weidlich-palota,+Sz%C3%A9chenyi+utca+19,+Miskolc)
+  - Commons: [Commons: Weidlich House](https://commons.wikimedia.org/wiki/Category:Weidlich_House) (category, 24 files; 1 dated before 1946, the latest 1899) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Weidlich palota Miskolc Széchenyi utca udvar](https://www.google.com/search?tbm=isch&q=Weidlich+palota+Miskolc+Sz%C3%A9chenyi+utca+udvar)
+- **Unger House, Múzeum körút 7, Budapest (District V, Hungary)**. The early, low version: Miklós Ybl's passage house with two upper floors, of about 1852–53, with a Renaissance arcade in the yard in place of the usual gallery; parts of its wood-block paving survive ([Wikipedia (hu): Unger-ház](https://hu.wikipedia.org/wiki/Unger-h%C3%A1z)).
+  - Maps: [Google Maps: Unger-ház, Múzeum körút 7, Budapest](https://www.google.com/maps/search/?api=1&query=Unger-h%C3%A1z,+M%C3%BAzeum+k%C3%B6r%C3%BAt+7,+Budapest)
+  - Commons: [Commons: Múzeum körút 7, Budapest (Unger-ház)](https://commons.wikimedia.org/wiki/Category:M%C3%BAzeum_k%C3%B6r%C3%BAt_7,_Budapest_%28Unger-h%C3%A1z%29) (category, 22 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Unger-ház Múzeum körút 7 Budapest átjáróház](https://www.google.com/search?tbm=isch&q=Unger-h%C3%A1z+M%C3%BAzeum+k%C3%B6r%C3%BAt+7+Budapest+%C3%A1tj%C3%A1r%C3%B3h%C3%A1z)
 
 ## 12. Nano Banana 3 prompt
 

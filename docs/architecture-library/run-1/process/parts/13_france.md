@@ -413,6 +413,38 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
   - Maps: {{MAPS: 140 bis rue de Rennes, Paris}}
   - Commons: [Commons: Immeuble Félix Potin](https://commons.wikimedia.org/wiki/Category:Immeuble_F%C3%A9lix_Potin) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: immeuble post-haussmannien Félix Potin rue de Rennes Paris}}
+- **Avenue de l'Opéra, Paris (Île-de-France)**. The uniform avenue: plots were sold on condition that buyers followed the city's façade drawings, the last blocks finished in 1879, and no trees planted so the Opéra stays in view ([Wikipedia (fr): Avenue de l'Opéra](https://fr.wikipedia.org/wiki/Avenue_de_l'Op%C3%A9ra)).
+  - Maps: {{MAPS: Avenue de l'Opéra, Paris}}
+  - Commons: [Commons: Avenue de l'Opéra (Paris)](https://commons.wikimedia.org/wiki/Category:Avenue_de_l'Op%C3%A9ra_%28Paris%29) (category, 106 files and 16 subcategories; 6 dated before 1946, the latest 1932) · [Commons: Historical images of Avenue de l'Opéra, Paris](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Avenue_de_l'Op%C3%A9ra,_Paris) (category, 96 files and 1 subcategory; 79 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: avenue de l'Opéra Paris 1900 immeubles haussmanniens}}
+- **Place Saint-Michel, Paris (Île-de-France)**. The square cut with the boulevard in 1855, its blocks closed by Gabriel Davioud's fountain of 1860; street fighting took place here in August 1944 ([Wikipedia (fr): Place Saint-Michel](https://fr.wikipedia.org/wiki/Place_Saint-Michel_(Paris))).
+  - Maps: {{MAPS: Place Saint-Michel, Paris}}
+  - Commons: [Commons: Place Saint-Michel (Paris)](https://commons.wikimedia.org/wiki/Category:Place_Saint-Michel_%28Paris%29) (category, 56 files and 8 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: place Saint-Michel Paris immeubles fontaine 1900}}
+- **Printemps department store, boulevard Haussmann, Paris (Île-de-France)**. The department store: Paul Sédille's stone blocks of 1882–83, put up after the fire of 1881, with four corner rotundas ([Wikipedia (fr): Printemps Haussmann](https://fr.wikipedia.org/wiki/Printemps_Haussmann)); the listing leaves out the modern storeys on top ([POP PA00088988](https://pop.culture.gouv.fr/notice/merimee/PA00088988)).
+  - Maps: {{MAPS: Printemps Haussmann, 64 boulevard Haussmann, Paris}}
+  - Commons: [Commons: Printemps Haussmann](https://commons.wikimedia.org/wiki/Category:Printemps_Haussmann) (category, 170 files and 6 subcategories; 14 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Printemps Haussmann rotonde façade Sédille}}
+- **Hôtel Lutetia, 45 boulevard Raspail, Paris (Île-de-France)**. The hotel of 1910 by Boileau and Tauzin, the late bow-windowed end of the family, enlarged in 1912 ([POP PA75060007](https://pop.culture.gouv.fr/notice/merimee/PA75060007)); in April 1945 it became the reception centre for people coming back from the camps ([Wikipedia (fr): Hôtel Lutetia](https://fr.wikipedia.org/wiki/H%C3%B4tel_Lutetia)).
+  - Maps: {{MAPS: Hôtel Lutetia, 45 boulevard Raspail, Paris}}
+  - Commons: [Commons: Hôtel Lutetia](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Lutetia) (category, 58 files and 2 subcategories; 3 dated before 1946, the latest 1927) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hôtel Lutetia Paris façade boulevard Raspail}}
+- **Gare Saint-Lazare, Paris (Île-de-France)**. The railway terminus in the same dress: Juste Lisch's street building of 1885–1889, with Corinthian capitals, dentils, cornices and balconies, plainer along the rue de Rome and rue d'Amsterdam ([Wikipedia (fr): Gare Saint-Lazare](https://fr.wikipedia.org/wiki/Gare_Saint-Lazare)).
+  - Maps: {{MAPS: Gare Saint-Lazare, Paris}}
+  - Commons: [Commons: Facade of gare de Paris-Saint-Lazare](https://commons.wikimedia.org/wiki/Category:Facade_of_gare_de_Paris-Saint-Lazare) (category, 45 files; 5 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: gare Saint-Lazare façade cour de Rome 1900}}
+- **Rue de la République, Marseille (Provence-Alpes-Côte d'Azur)**. The Marseille version: the former rue Impériale, cut from 1862 through a hill at the cost of 935 houses and lined with Haussmann-style flats between the old port and La Joliette; campaigners counted hundreds of empty flats in 2019 ([Wikipedia (fr): Rue de la République](https://fr.wikipedia.org/wiki/Rue_de_la_R%C3%A9publique_(Marseille))).
+  - Maps: {{MAPS: Rue de la République, Marseille}}
+  - Commons: [Commons: Rue de la République (Marseille)](https://commons.wikimedia.org/wiki/Category:Rue_de_la_R%C3%A9publique_%28Marseille%29) (category, 58 files and 1 subcategory; 33 dated before 1946, the latest 1943) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: rue de la République Marseille immeubles haussmanniens}}
+- **Rue de la République, Lyon (Auvergne-Rhône-Alpes)**. The Lyon version: the prefect Vaïsse's rue Impériale of 1862, lined mostly with 19th-century blocks built as the street was cut ([Wikipedia (fr): Rue de la République](https://fr.wikipedia.org/wiki/Rue_de_la_R%C3%A9publique_(Lyon))).
+  - Maps: {{MAPS: Rue de la République, Lyon}}
+  - Commons: [Commons: Rue de la République (Lyon)](https://commons.wikimedia.org/wiki/Category:Rue_de_la_R%C3%A9publique_%28Lyon%29) (category, 129 files and 6 subcategories; 15 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: rue de la République Lyon immeubles 1900}}
+- **Rue Royale after the fires of May 1871, Paris (Île-de-France)**. The burned-out look for Paris stone blocks: houses nos. 15 to 27 were set on fire during the last week of the Commune ([Wikipedia (fr): Rue Royale](https://fr.wikipedia.org/wiki/Rue_Royale_(Paris))); the street began in 1758 to a uniform design, so this shows the ruin of a stone street wall rather than of a Haussmann house, and it was rebuilt.
+  - Maps: {{MAPS: Rue Royale, Paris}}
+  - Commons: [Commons: Destructions of rue Royale during the Paris Commune](https://commons.wikimedia.org/wiki/Category:Destructions_of_rue_Royale_during_the_Paris_Commune) (category, 19 files; 18 dated before 1946, the latest 1871) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: rue Royale Paris 1871 ruines Commune}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -747,6 +779,34 @@ Towns of the 1914–18 front in Marne, Aisne and Pas-de-Calais. Reims saw the st
   - Maps: {{MAPS: Poste centrale, rue de Lyon, Saint-Quentin}}
   - Commons: none found: no Commons category for this place turned up in a search for "Poste Saint-Quentin rue de Lyon" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Art déco poste rue de Lyon Saint-Quentin}}
+- **Carnegie Library, Place Carnegie, Reims (Grand Est)**. The public library paid for by the Carnegie Endowment: Max Sainsaulieu's Art Deco building, begun in 1921 and opened on 10 June 1928 ([Wikipedia (fr): Bibliothèque Carnegie](https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_Carnegie_(Reims))).
+  - Maps: {{MAPS: Bibliothèque Carnegie, Place Carnegie, Reims}}
+  - Commons: [Commons: Carnegie Library, Reims](https://commons.wikimedia.org/wiki/Category:Carnegie_Library,_Reims) (category, 89 files and 4 subcategories; 6 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: bibliothèque Carnegie Reims façade art déco}}
+- **Halles du Boulingrin, Rue de Mars, Reims (Grand Est)**. The market hall: a concrete vault 38 metres wide with walls only 7 centimetres thick, opened on 30 October 1929 to replace the hall lost in the war; it leaked within a year and lumps were falling by 1942 ([Wikipedia (fr): Halles centrales de Reims](https://fr.wikipedia.org/wiki/Halles_centrales_de_Reims)).
+  - Maps: {{MAPS: Halles du Boulingrin, Rue de Mars, Reims}}
+  - Commons: [Commons: Halles du Boulingrin (Reims)](https://commons.wikimedia.org/wiki/Category:Halles_du_Boulingrin_%28Reims%29) (category, 52 files and 2 subcategories; 1 dated before 1946, the latest 1927) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Halles du Boulingrin Reims 1929}}
+- **Former Nouvelles Galeries, Rue de la Sellerie, Saint-Quentin (Hauts-de-France)**. The department store: rebuilt under Sylvère Laville after the war had destroyed the shop, its rounded corner tower and iron balconies running down two streets ([POP IA02010864](https://pop.culture.gouv.fr/notice/merimee/IA02010864)); shut shopfronts at the back give it the worn look.
+  - Maps: {{MAPS: Palais de l'Art déco, Rue de la Sellerie, Saint-Quentin}}
+  - Commons: [Commons: Anciennes Nouvelles Galeries de Saint-Quentin](https://commons.wikimedia.org/wiki/Category:Anciennes_Nouvelles_Galeries_de_Saint-Quentin) (category, 25 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Nouvelles Galeries Saint-Quentin art déco façade}}
+- **Railway station, Saint-Quentin (Hauts-de-France)**. The station: Gustave Umbdenstock's red-brick building of 1926 with big arched windows, and a station buffet decorated by Auguste Labouret in mosaic and glass ([POP PA02000049](https://pop.culture.gouv.fr/notice/merimee/PA02000049)).
+  - Maps: {{MAPS: Gare de Saint-Quentin}}
+  - Commons: [Commons: Gare de Saint-Quentin](https://commons.wikimedia.org/wiki/Category:Gare_de_Saint-Quentin) (category, 44 files and 3 subcategories; 2 dated before 1946, the latest 1930) · [Commons: Buffet de la gare de Saint-Quentin](https://commons.wikimedia.org/wiki/Category:Buffet_de_la_gare_de_Saint-Quentin) (category, 54 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: gare de Saint-Quentin Umbdenstock art déco}}
+- **Town hall, Grand'Place, Béthune (Hauts-de-France)**. The town hall in a rebuilt row: Jacques Alleman's concrete building of 1928 facing the belfry, its whole front one tall gable on a white stone base; the bombardment of 1918 had burned the centre ([POP PA62000040](https://pop.culture.gouv.fr/notice/merimee/PA62000040)).
+  - Maps: {{MAPS: Hôtel de ville, Grand'Place, Béthune}}
+  - Commons: [Commons: Town hall of Béthune](https://commons.wikimedia.org/wiki/Category:Town_hall_of_B%C3%A9thune) (category, 16 files; 1 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: hôtel de ville Béthune Grand'Place art déco pignons}}
+- **Grands Bureaux of the Lens mining company, Rue Jean Souvraz, Lens (Hauts-de-France)**. The company head office in the brick and gables of the Flemish-revival side of the rebuilding: Louis-Marie Cordonnier's offices, begun in 1928 and opened in 1930 after a shell had wiped out the old ones in 1916 ([POP PA62000091](https://pop.culture.gouv.fr/notice/merimee/PA62000091)).
+  - Maps: {{MAPS: Grands Bureaux des mines, Lens}}
+  - Commons: [Commons: Grands Bureaux de la Compagnie des mines de Lens](https://commons.wikimedia.org/wiki/Category:Grands_Bureaux_de_la_Compagnie_des_mines_de_Lens) (category, 31 files and 1 subcategory; 1 dated before 1946, the latest 1937) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: grands bureaux compagnie des mines de Lens Cordonnier}}
+- **Comptoir de l'Industrie, Rue Cérès 6–12, Reims (Grand Est)**. The commercial corner of 1922: a hardware wholesaler's rebuilt premises by Émile Thion and Marcel Rousseau, late Nancy-school Art Nouveau calmed down; colour photographs of 1917 show the ruin it replaced ([Wikipedia (fr): Comptoir de l'Industrie](https://fr.wikipedia.org/wiki/Comptoir_de_l%E2%80%99Industrie)).
+  - Maps: {{MAPS: Comptoir de l'Industrie, Rue Cérès, Reims}}
+  - Commons: [Commons: Comptoir de l'Industrie (Reims)](https://commons.wikimedia.org/wiki/Category:Comptoir_de_l'Industrie_%28Reims%29) (category, 17 files; 4 dated before 1946, the latest 1917) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Comptoir de l'Industrie rue Cérès Reims}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -852,6 +912,30 @@ Roubaix and Tourcoing (Nord). Motte-Bossut grew in campaigns from 1843 to 1922, 
   - Maps: {{MAPS: 156 chaussée Pierre-Curie, Tourcoing}}
   - Commons: [Commons: Tissage Louis Lepoutre](https://commons.wikimedia.org/wiki/Category:Tissage_Louis_Lepoutre) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: tissage Lepoutre Tourcoing château d'eau}}
+- **Condition publique, Place Faidherbe, Roubaix (Hauts-de-France)**. The wool exchange's warehouse: Albert Bouvy's building of 1900–01 where raw wool was dried, weighed and priced, with a 244-metre front in patterned and glazed brick; in use until 1972 ([POP PA59000015](https://pop.culture.gouv.fr/notice/merimee/PA59000015)).
+  - Maps: {{MAPS: La Condition Publique, 14 Place Faidherbe, Roubaix}}
+  - Commons: [Commons: Condition publique](https://commons.wikimedia.org/wiki/Category:Condition_publique) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Condition publique Roubaix façade brique}}
+- **Jules Desurmont & fils mill, Rue de Bradford, Tourcoing (Hauts-de-France)**. The derelict look: a wool-spinning mill begun in 1896, with Georges Forest's block of 1911 and its polychrome tower carrying the date and the initials JDF ([POP IA59000043](https://pop.culture.gouv.fr/notice/merimee/IA59000043)); photographed standing empty and overgrown.
+  - Maps: {{MAPS: 47 Rue de Bradford, Tourcoing}}
+  - Commons: [Commons: Desurmont](https://commons.wikimedia.org/wiki/Category:Desurmont) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: filature Jules Desurmont Tourcoing tour rue de Bradford}}
+- **Le Fil au Louis d'Or mill (Wallaert), Rue Jean Jaurès 53–55, Lille (Hauts-de-France)**. The five-storey city spinning mill of 1898 for Wallaert frères, about 34 m to the roof, with corner towers and red brick banded in white; it spun until 1967 and became offices in the 1980s ([PSS: Le Fil au Louis d'Or](https://www.pss-archi.eu/immeubles/FR-59350-5699.html)).
+  - Maps: {{MAPS: 53 rue Jean Jaurès, Lille}}
+  - Commons: [Commons: Filature du Fil au Louis d'Or](https://commons.wikimedia.org/wiki/Category:Filature_du_Fil_au_Louis_d'Or) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: filature Le Fil au Louis d'Or Lille Wallaert Moulins}}
+- **Tiberghien works, 105 Rue de Lille, Tourcoing (Hauts-de-France)**. The street front of a wool firm: workshops along the Rue de Lille turned into its offices around 1910, in brick with wide segment-headed windows; the dye-works behind closed in the 1990s and only the offices were to be kept ([POP IA59000050](https://pop.culture.gouv.fr/notice/merimee/IA59000050)).
+  - Maps: {{MAPS: 105 Rue de Lille, Tourcoing}}
+  - Commons: [Commons: Tiberghien](https://commons.wikimedia.org/wiki/Category:Tiberghien) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: usine Tiberghien rue de Lille Tourcoing}}
+- **Le Blan-Lafont mill (EuraTechnologies), Avenue de Bretagne, Lille (Hauts-de-France)**. The biggest slab of the type: a cotton-spinning mill of 1896 with a heavy corner tower, employing nearly 2,500 people at its height ([EuraTechnologies](https://www.euratechnologies.com/en/blog/events/videomapping)); its new glass roof and offices are recent.
+  - Maps: {{MAPS: EuraTechnologies, Avenue de Bretagne, Lille}}
+  - Commons: [Commons: EuraTechnologies](https://commons.wikimedia.org/wiki/Category:EuraTechnologies) (category, 22 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: filature Le Blan-Lafont Lille canal}}
+- **Cosserat velvet works, Rue Maberly, Amiens (Hauts-de-France)**. The low-built Amiens variant: a velvet works with a weaving hall for 500 looms and its engine house, put up between 1890 and 1908, and an entrance block of 1891 ([POP PA80000027](https://pop.culture.gouv.fr/notice/merimee/PA80000027)); now a brownfield, so it shows the worn state.
+  - Maps: {{MAPS: Usine Cosserat, Rue Maberly, Amiens}}
+  - Commons: [Commons: Ancienne usine Cosserat (Amiens)](https://commons.wikimedia.org/wiki/Category:Ancienne_usine_Cosserat_%28Amiens%29) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: usine Cosserat Amiens velours friche}}
 
 #### 12. Nano Banana 3 prompt
 

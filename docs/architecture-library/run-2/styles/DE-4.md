@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Germany | Medium | Rank 4 |
 
-Data: the `DE-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DE-4` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A continuous five-storey stucco street wall about 22 m high with one eaves line, a tall richly framed first floor, a red pantile roof over a knee wall behind the cornice, carriage arches into deep courtyards, and here and there a Jugendstil front of glazed brick or swirling stucco.
@@ -103,6 +103,30 @@ Berlin and its then separate suburbs, after James Hobrecht's plan, approved on 1
   - Maps: [Google Maps: Ainmillerstraße 22, München](https://www.google.com/maps/search/?api=1&query=Ainmillerstra%C3%9Fe+22,+M%C3%BCnchen)
   - Commons: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; none dated before 1946; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; none dated before 1946; the sister front of 1899)
   - Images: [Google Images: Münchner Jugendstil Ainmillerstraße 22](https://www.google.com/search?tbm=isch&q=M%C3%BCnchner+Jugendstil+Ainmillerstra%C3%9Fe+22)
+- **Riehmers Hofgarten, Yorckstraße, Berlin (Berlin-Kreuzberg)**. The better-off courtyard: a middle-class block of 1891–92 by Wilhelm Riehmer and Otto Mrosk, entered through an arch held up by giants, its inner fronts as richly stuccoed as the street ones ([Wikipedia (de): Riehmers Hofgarten](https://de.wikipedia.org/wiki/Riehmers_Hofgarten)).
+  - Maps: [Google Maps: Riehmers Hofgarten, Yorckstraße, Berlin](https://www.google.com/maps/search/?api=1&query=Riehmers+Hofgarten,+Yorckstra%C3%9Fe,+Berlin)
+  - Commons: [Commons: Riehmers Hofgarten](https://commons.wikimedia.org/wiki/Category:Riehmers_Hofgarten) (category, 33 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Riehmers Hofgarten Yorckstraße Berlin Hof](https://www.google.com/search?tbm=isch&q=Riehmers+Hofgarten+Yorckstra%C3%9Fe+Berlin+Hof)
+- **Stadtbad Oderberger Straße, Berlin (Berlin-Prenzlauer Berg)**. The public baths wedged into a tenement row: Ludwig Hoffmann's front of 1899–1902, altered inside in 1936 and shut from 1986, when it was photographed in decay ([Wikipedia (de): Stadtbad Oderberger Straße](https://de.wikipedia.org/wiki/Stadtbad_Oderberger_Stra%C3%9Fe)).
+  - Maps: [Google Maps: Stadtbad Oderberger Straße, Berlin](https://www.google.com/maps/search/?api=1&query=Stadtbad+Oderberger+Stra%C3%9Fe,+Berlin)
+  - Commons: [Commons: Stadtbad Oderberger Straße](https://commons.wikimedia.org/wiki/Category:Stadtbad_Oderberger_Stra%C3%9Fe) (category, 13 files; 1 dated before 1946, the latest 1903) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Stadtbad Oderberger Straße Berlin Fassade](https://www.google.com/search?tbm=isch&q=Stadtbad+Oderberger+Stra%C3%9Fe+Berlin+Fassade)
+- **Kollwitzplatz, Berlin (Berlin-Prenzlauer Berg)**. The square of corner houses, called Wörther Platz until after the war: the streets round it were filled with tenements between 1873 and 1891, and bombs destroyed five of its eleven corner houses in 1943–1945 and badly damaged four more ([Wikipedia (de): Kollwitzplatz](https://de.wikipedia.org/wiki/Kollwitzplatz)).
+  - Maps: [Google Maps: Kollwitzplatz, Berlin](https://www.google.com/maps/search/?api=1&query=Kollwitzplatz,+Berlin)
+  - Commons: [Commons: Ensemble Kollwitzplatz (Berlin-Prenzlauer Berg)](https://commons.wikimedia.org/wiki/Category:Ensemble_Kollwitzplatz_%28Berlin-Prenzlauer_Berg%29) (category, 38 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kollwitzplatz Wörther Platz Berlin Mietshäuser](https://www.google.com/search?tbm=isch&q=Kollwitzplatz+W%C3%B6rther+Platz+Berlin+Mietsh%C3%A4user)
+- **Oranienstraße, Berlin (Berlin-Kreuzberg)**. The shop street with workshops behind: no. 6 pairs a tenement of 1875 with a factory courtyard of 1898; the stretch west of Moritzplatz was wrecked in the war and is post-war building, so stay east of it ([Wikipedia (de): Oranienstraße](https://de.wikipedia.org/wiki/Oranienstra%C3%9Fe)).
+  - Maps: [Google Maps: Oranienstraße, Kreuzberg, Berlin](https://www.google.com/maps/search/?api=1&query=Oranienstra%C3%9Fe,+Kreuzberg,+Berlin)
+  - Commons: [Commons: Oranienstraße (Berlin-Kreuzberg)](https://commons.wikimedia.org/wiki/Category:Oranienstra%C3%9Fe_%28Berlin-Kreuzberg%29) (category, 121 files and 20 subcategories; 10 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Oranienstraße Kreuzberg Altbau Ladenfront](https://www.google.com/search?tbm=isch&q=Oranienstra%C3%9Fe+Kreuzberg+Altbau+Ladenfront)
+- **Haus Cumberland, Kurfürstendamm 193–194, Berlin (Berlin-Charlottenburg)**. The grand late end: Robert Leibnitz's block of 1911–12, planned as a boarding palace with shops below and three courtyards in a row running 180 metres deep ([Wikipedia (de): Haus Cumberland](https://de.wikipedia.org/wiki/Haus_Cumberland)).
+  - Maps: [Google Maps: Haus Cumberland, Kurfürstendamm 193, Berlin](https://www.google.com/maps/search/?api=1&query=Haus+Cumberland,+Kurf%C3%BCrstendamm+193,+Berlin)
+  - Commons: [Commons: Haus Cumberland](https://commons.wikimedia.org/wiki/Category:Haus_Cumberland) (category, 26 files; 1 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Haus Cumberland Kurfürstendamm Berlin](https://www.google.com/search?tbm=isch&q=Haus+Cumberland+Kurf%C3%BCrstendamm+Berlin)
+- **Bismarckstraße, Görlitz (Saxony)**. The worn state in another city: corner tenements with flaking stucco, old shop signs and boarded shopfronts, in a town the Second World War left almost untouched and whose large districts of this period still stand south of the old town ([Wikipedia (de): Görlitz](https://de.wikipedia.org/wiki/G%C3%B6rlitz)).
+  - Maps: [Google Maps: Bismarckstraße, Görlitz](https://www.google.com/maps/search/?api=1&query=Bismarckstra%C3%9Fe,+G%C3%B6rlitz)
+  - Commons: [Commons: Bismarckstraße (Görlitz)](https://commons.wikimedia.org/wiki/Category:Bismarckstra%C3%9Fe_%28G%C3%B6rlitz%29) (category, 32 files and 6 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Bismarckstraße Görlitz Gründerzeit unsaniert](https://www.google.com/search?tbm=isch&q=Bismarckstra%C3%9Fe+G%C3%B6rlitz+Gr%C3%BCnderzeit+unsaniert)
 
 ## 12. Nano Banana 3 prompt
 

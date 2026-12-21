@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Netherlands | Medium | Rank 8 |
 
-Data: the `NL-6` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NL-6` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Housing blocks modelled in brick like clay, with rounded barrel corner bays, ladder windows, bands of brick and tile, a dark hard base under softer orange brick, and pointed towers and spires at the ends ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam); [DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [Amsterdam School, Wikipedia](https://en.wikipedia.org/wiki/Amsterdam_School)).
@@ -92,6 +92,30 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
   - Maps: [Google Maps: Scheepvaarthuis, Prins Hendrikkade, Amsterdam](https://www.google.com/maps/search/?api=1&query=Scheepvaarthuis,+Prins+Hendrikkade,+Amsterdam)
   - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files; 24 dated before 1946, the latest 1939)
   - Images: [Google Images: Amsterdam School Scheepvaarthuis Amsterdam](https://www.google.com/search?tbm=isch&q=Amsterdam+School+Scheepvaarthuis+Amsterdam)
+- **De Bijenkorf, Grote Marktstraat 55, The Hague (Zuid-Holland)**. The department store: Piet Kramer's building of 1926 ([Wikipedia (nl): De Bijenkorf](https://nl.wikipedia.org/wiki/De_Bijenkorf_(Den_Haag))), a concrete frame in brick that runs in waves above big show windows, turning the corner in a curve ([Rijksmonument 459713](https://monumentenregister.cultureelerfgoed.nl/monumenten/459713)).
+  - Maps: [Google Maps: De Bijenkorf, Grote Marktstraat 55, The Hague](https://www.google.com/maps/search/?api=1&query=De+Bijenkorf,+Grote+Marktstraat+55,+The+Hague)
+  - Commons: [Commons: De Bijenkorf (The Hague)](https://commons.wikimedia.org/wiki/Category:De_Bijenkorf_%28The_Hague%29) (category, 84 files; 5 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: De Bijenkorf Den Haag Piet Kramer 1926](https://www.google.com/search?tbm=isch&q=De+Bijenkorf+Den+Haag+Piet+Kramer+1926)
+- **Tuschinski Theater, Reguliersbreestraat, Amsterdam (Noord-Holland)**. The cinema, opened on 28 October 1921 to Hijman Louis de Jong's first design; under the occupation its Jewish owner's name was taken off the front and it went back on 29 July 1945 ([Wikipedia (nl): Koninklijk Theater Tuschinski](https://nl.wikipedia.org/wiki/Koninklijk_Theater_Tuschinski)).
+  - Maps: [Google Maps: Koninklijk Theater Tuschinski, Reguliersbreestraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Koninklijk+Theater+Tuschinski,+Reguliersbreestraat,+Amsterdam)
+  - Commons: [Commons: Tuschinski Theater (exterior)](https://commons.wikimedia.org/wiki/Category:Tuschinski_Theater_%28exterior%29) (category, 77 files; 4 dated before 1946, the latest 1941) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Tuschinski theater Amsterdam gevel](https://www.google.com/search?tbm=isch&q=Tuschinski+theater+Amsterdam+gevel)
+- **Park Meerwijk, Bergen (Noord-Holland)**. The thatched country variant: villas of 1917–1918 by Kropholler, Kramer, Staal, Blaauw and La Croix with sweeping reed roofs, wooden frames and brick walls; three of Kramer's burned down in 1922 ([Wikipedia (nl): Park Meerwijk](https://nl.wikipedia.org/wiki/Park_Meerwijk)).
+  - Maps: [Google Maps: Park Meerwijk, Bergen, Noord-Holland](https://www.google.com/maps/search/?api=1&query=Park+Meerwijk,+Bergen,+Noord-Holland)
+  - Commons: [Commons: Park Meerwijk](https://commons.wikimedia.org/wiki/Category:Park_Meerwijk) (category, 26 files and 14 subcategories; 13 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Park Meerwijk Bergen Amsterdamse School villa](https://www.google.com/search?tbm=isch&q=Park+Meerwijk+Bergen+Amsterdamse+School+villa)
+- **Main post office, Neude, Utrecht (Utrecht)**. The post office: Joseph Crouwel jr.'s building of 1919–1924, in the Amsterdam School manner with a nod to Eliel Saarinen; now the city library ([Wikipedia: Utrecht Post Office](https://en.wikipedia.org/wiki/Utrecht_Post_Office)).
+  - Maps: [Google Maps: Post Utrecht, Neude 11, Utrecht](https://www.google.com/maps/search/?api=1&query=Post+Utrecht,+Neude+11,+Utrecht)
+  - Commons: [Commons: Hoofdpostkantoor, Utrecht](https://commons.wikimedia.org/wiki/Category:Hoofdpostkantoor,_Utrecht) (category, 108 files and 2 subcategories; 1 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hoofdpostkantoor Neude Utrecht](https://www.google.com/search?tbm=isch&q=Hoofdpostkantoor+Neude+Utrecht)
+- **Mercatorplein, Amsterdam (Noord-Holland)**. The square with corner towers: Berlage's brick blocks of 1925–1927 with two towers standing on gateways; one tower was pulled down and rebuilt with the north side in the 1990s ([Wikipedia (nl): Mercatorplein](https://nl.wikipedia.org/wiki/Mercatorplein_(Amsterdam))).
+  - Maps: [Google Maps: Mercatorplein, Amsterdam](https://www.google.com/maps/search/?api=1&query=Mercatorplein,+Amsterdam)
+  - Commons: [Commons: Mercatorplein, Amsterdam](https://commons.wikimedia.org/wiki/Category:Mercatorplein,_Amsterdam) (category, 48 files and 4 subcategories; 7 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Mercatorplein Amsterdam Berlage 1927 torens](https://www.google.com/search?tbm=isch&q=Mercatorplein+Amsterdam+Berlage+1927+torens)
+- **Vrijheidslaan, Amsterdam (Noord-Holland)**. The everyday avenue front: Michel de Klerk's flats on the eastern entrance to Berlage's Plan Zuid, called the Amstellaan from 1922 until May 1946 ([Wikipedia (nl): Vrijheidslaan](https://nl.wikipedia.org/wiki/Vrijheidslaan_(Amsterdam))).
+  - Maps: [Google Maps: Vrijheidslaan, Amsterdam](https://www.google.com/maps/search/?api=1&query=Vrijheidslaan,+Amsterdam)
+  - Commons: [Commons: Vrijheidslaan, Amsterdam](https://commons.wikimedia.org/wiki/Category:Vrijheidslaan,_Amsterdam) (category, 88 files and 3 subcategories; 15 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Vrijheidslaan Amsterdam De Klerk Amsterdamse School](https://www.google.com/search?tbm=isch&q=Vrijheidslaan+Amsterdam+De+Klerk+Amsterdamse+School)
 
 ## 12. Nano Banana 3 prompt
 

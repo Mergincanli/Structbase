@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Germany | Medium | Rank 3 |
 
-Data: the `DE-5` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DE-5` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Eight- to ten-storey office blocks in dark, rough clinker over concrete frames, combed by close vertical piers, stepping back in galleries at the top, their corners cut as ship's bows, crystals or curves; beyond Hamburg the same brick builds a domed newspaper tower and a pointed-arched church.
@@ -107,6 +107,30 @@ Mainly the 1920s, alongside the plain *Neues Bauen* but keeping ornament ([Wikip
   - Maps: [Google Maps: Kirche am Hohenzollernplatz, Berlin](https://www.google.com/maps/search/?api=1&query=Kirche+am+Hohenzollernplatz,+Berlin)
   - Commons: [Commons: Kirche am Hohenzollernplatz (Berlin)](https://commons.wikimedia.org/wiki/Category:Kirche_am_Hohenzollernplatz_%28Berlin%29) (category, 45 files, 1 subcategory; 6 dated before 1946, the latest 1935) (pick photographs from before 1945)
   - Images: [Google Images: Backsteinexpressionismus Kirche am Hohenzollernplatz Berlin](https://www.google.com/search?tbm=isch&q=Backsteinexpressionismus+Kirche+am+Hohenzollernplatz+Berlin)
+- **Meßberghof (Ballinhaus), Hamburg (Hamburg)**. The office block next to the Chilehaus: Hans and Oskar Gerson's plainer brick mass of 1922–1924; it lost its Jewish shipowner's name in 1938, so on a 1940s street sign it is the Meßberghof ([Wikipedia (de): Meßberghof](https://de.wikipedia.org/wiki/Me%C3%9Fberghof)).
+  - Maps: [Google Maps: Meßberghof, Meßberg 1, Hamburg](https://www.google.com/maps/search/?api=1&query=Me%C3%9Fberghof,+Me%C3%9Fberg+1,+Hamburg)
+  - Commons: [Commons: Meßberghof](https://commons.wikimedia.org/wiki/Category:Me%C3%9Fberghof) (category, 45 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Meßberghof Ballinhaus Hamburg Kontorhaus](https://www.google.com/search?tbm=isch&q=Me%C3%9Fberghof+Ballinhaus+Hamburg+Kontorhaus)
+- **Davidwache, Spielbudenplatz 31, Hamburg (Hamburg-St. Pauli)**. The small civic forerunner: Fritz Schumacher's police station of 1913–14 on a street corner, dark brick gables with Richard Kuöhl's ceramic ornament ([Wikipedia (de): Davidwache](https://de.wikipedia.org/wiki/Davidwache)); the glassy side wing is new.
+  - Maps: [Google Maps: Davidwache, Spielbudenplatz 31, Hamburg](https://www.google.com/maps/search/?api=1&query=Davidwache,+Spielbudenplatz+31,+Hamburg)
+  - Commons: [Commons: Davidwache](https://commons.wikimedia.org/wiki/Category:Davidwache) (category, 55 files; 2 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Davidwache Hamburg Schumacher 1914](https://www.google.com/search?tbm=isch&q=Davidwache+Hamburg+Schumacher+1914)
+- **Ullsteinhaus, Mariendorfer Damm 1–3, Berlin (Berlin-Tempelhof)**. The factory: Eugen Schmohl's printing works of 1925–1927 on the Teltow canal, with a 77-metre tower and an owl over the workers' old gate ([Wikipedia (de): Ullsteinhaus](https://de.wikipedia.org/wiki/Ullsteinhaus)).
+  - Maps: [Google Maps: Ullsteinhaus, Mariendorfer Damm, Berlin](https://www.google.com/maps/search/?api=1&query=Ullsteinhaus,+Mariendorfer+Damm,+Berlin)
+  - Commons: [Commons: Ullsteinhaus](https://commons.wikimedia.org/wiki/Category:Ullsteinhaus) (category, 88 files and 3 subcategories; 4 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Ullsteinhaus Tempelhof Teltowkanal 1927](https://www.google.com/search?tbm=isch&q=Ullsteinhaus+Tempelhof+Teltowkanal+1927)
+- **Behrensbau, Höchst, Frankfurt am Main (Frankfurt am Main)**. The works office: Peter Behrens's building of 1920–1924 for the Hoechst dye company, with a clock tower joined to a bridge over the street and tall parabolic windows in the brick ([Wikipedia (de): Behrensbau](https://de.wikipedia.org/wiki/Technisches_Verwaltungsgeb%C3%A4ude_der_Hoechst_AG)).
+  - Maps: [Google Maps: Behrensbau, Brüningstraße, Frankfurt-Höchst](https://www.google.com/maps/search/?api=1&query=Behrensbau,+Br%C3%BCningstra%C3%9Fe,+Frankfurt-H%C3%B6chst)
+  - Commons: [Commons: Behrensbau](https://commons.wikimedia.org/wiki/Category:Behrensbau) (category, 51 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Behrensbau Höchst Turm und Brücke](https://www.google.com/search?tbm=isch&q=Behrensbau+H%C3%B6chst+Turm+und+Br%C3%BCcke)
+- **Rathaus Wilhelmshaven, Rathausplatz, Wilhelmshaven (Lower Saxony)**. The town hall: Fritz Höger's long dark-brick front with a water tower rising out of the middle, opened in October 1929 ([Wikipedia (de): Rathaus Wilhelmshaven](https://de.wikipedia.org/wiki/Rathaus_Wilhelmshaven)).
+  - Maps: [Google Maps: Rathaus Wilhelmshaven, Rathausplatz, Wilhelmshaven](https://www.google.com/maps/search/?api=1&query=Rathaus+Wilhelmshaven,+Rathausplatz,+Wilhelmshaven)
+  - Commons: [Commons: Rathaus Wilhelmshaven](https://commons.wikimedia.org/wiki/Category:Rathaus_Wilhelmshaven) (category, 39 files and 1 subcategory; 2 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rathaus Wilhelmshaven Höger Klinker](https://www.google.com/search?tbm=isch&q=Rathaus+Wilhelmshaven+H%C3%B6ger+Klinker)
+- **Hansahochhaus, Hansaring 97, Cologne (North Rhine-Westphalia)**. The brick tower on a boulevard corner: Jacob Koerfer's 17-storey office house of 1924–25, 65 metres high and for a short while the tallest building in Europe ([Wikipedia (de): Hansahochhaus](https://de.wikipedia.org/wiki/Hansahochhaus)); leave out the store sign on top.
+  - Maps: [Google Maps: Hansahochhaus, Hansaring 97, Köln](https://www.google.com/maps/search/?api=1&query=Hansahochhaus,+Hansaring+97,+K%C3%B6ln)
+  - Commons: [Commons: Hansahochhaus](https://commons.wikimedia.org/wiki/Category:Hansahochhaus) (category, 32 files and 1 subcategory; 3 dated before 1946, the latest 1928) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hansahochhaus Köln Koerfer 1925](https://www.google.com/search?tbm=isch&q=Hansahochhaus+K%C3%B6ln+Koerfer+1925)
 
 ## 12. Nano Banana 3 prompt
 

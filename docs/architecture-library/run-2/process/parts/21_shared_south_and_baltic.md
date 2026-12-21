@@ -280,6 +280,34 @@ Carl Schwatlo with Wilhelm Tuckermann, and J. W. Schwedler for the iron dome: th
   - Maps: {{MAPS: Postfuhramt, Oranienburger Straße, Berlin}}
   - Commons: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files; 16 dated before 1946, the latest 1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
   - Images: {{IMAGES: Postfuhramt Berlin}}
+- **Main Post Office, Jagiellońska 6, Bydgoszcz (Kuyavia-Pomerania, Poland)**. The waterfront block: a post office of 1885 in the brick neo-Gothic that Prussia treated as its national style, in clinker from the Malbork works ([Wikipedia: Main Post Office, Bydgoszcz](https://en.wikipedia.org/wiki/Main_Post_Office,_Bydgoszcz)).
+  - Maps: {{MAPS: Poczta Główna, Jagiellońska 6, Bydgoszcz}}
+  - Commons: [Commons: Main Post Office in Bydgoszcz](https://commons.wikimedia.org/wiki/Category:Main_Post_Office_in_Bydgoszcz) (category, 208 files and 1 subcategory; 1 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Poczta Główna Bydgoszcz Brda neogotyk}}
+- **Main Post Office, Rynek Staromiejski, Toruń (Kuyavia-Pomerania, Poland)**. The market-corner version: Johannes Otzen's post office of 1881–1884 with stepped gables, joined in 1892 by a wing and tower on the site of an old hotel ([Wikipedia (de): Hauptpost Toruń](https://de.wikipedia.org/wiki/Hauptpost_(Toru%C5%84))).
+  - Maps: {{MAPS: Poczta Główna, Rynek Staromiejski 15, Toruń}}
+  - Commons: [Commons: Main Post Office in Toruń](https://commons.wikimedia.org/wiki/Category:Main_Post_Office_in_Toru%C5%84) (category, 60 files and 1 subcategory; 10 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Poczta Główna Toruń Rynek Staromiejski neogotyk}}
+- **Hauptpost, Lindenstraße 1–3, Frankfurt (Oder) (Brandenburg, Germany)**. The big postal complex with its yard: head post office, parcels, telegraph and stores, built 1899–1902 to Ernst Hake's plans ([Wikipedia (de): Baudenkmale in Frankfurt (Oder)](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Frankfurt_(Oder))).
+  - Maps: {{MAPS: Hauptpost, Lindenstraße, Frankfurt (Oder)}}
+  - Commons: [Commons: Hauptpost Frankfurt (Oder)](https://commons.wikimedia.org/wiki/Category:Hauptpost_Frankfurt_%28Oder%29) (category, 30 files and 1 subcategory; 1 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hauptpost Frankfurt (Oder) Backstein Postamt}}
+- **Hauptbahnhof, Tribseer Damm, Stralsund (Mecklenburg-Vorpommern, Germany)**. The railway station: exposed brick with a broad gabled hall and a clock tower, begun in November 1903 and opened on 29 March 1905 ([Wikipedia (de): Stralsund Hauptbahnhof](https://de.wikipedia.org/wiki/Stralsund_Hauptbahnhof)).
+  - Maps: {{MAPS: Stralsund Hauptbahnhof, Stralsund}}
+  - Commons: [Commons: Stralsund Hauptbahnhof](https://commons.wikimedia.org/wiki/Category:Stralsund_Hauptbahnhof) (category, 45 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Stralsund Hauptbahnhof 1905 Empfangsgebäude}}
+- **Rathaus Köpenick, Alt-Köpenick 21, Berlin (Berlin, Germany)**. The town hall cousin: a three-storey corner block of 1901–1905 by Hans Schütte and Hugo Kinzer with a 54-metre tower and stepped gables borrowed from Brandenburg brick Gothic ([Wikipedia (de): Rathaus Köpenick](https://de.wikipedia.org/wiki/Rathaus_K%C3%B6penick)).
+  - Maps: {{MAPS: Rathaus Köpenick, Alt-Köpenick 21, Berlin}}
+  - Commons: [Commons: Rathaus Köpenick](https://commons.wikimedia.org/wiki/Category:Rathaus_K%C3%B6penick) (category, 72 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rathaus Köpenick Backsteingotik Turm}}
+- **Former dragoon barracks, ul. Dąbrowskiego, Olsztyn (Warmia-Masuria, Poland)**. The barracks version: 19th-century stables, stores and a garrison bakery in red clinker, some with timber framing, used as depots after the war and hardly changed ([dzieje.pl](https://dzieje.pl/node/27462)).
+  - Maps: {{MAPS: Koszary Dragonów, Olsztyn}}
+  - Commons: [Commons: Cultural heritage monuments in Olsztyn (Former barracks)](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Olsztyn_%28Former_barracks%29) (category, 33 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Koszary Dragonów Olsztyn czerwona cegła}}
+- **Polish Post Office, Obrońców Poczty Polskiej 1–2, Gdańsk (Pomerania, Poland)**. The one with the war story: a brick former military hospital with round-headed windows, the Polish post office in the Free City until the attack of 1 September 1939; it burned out in March 1945 and was rebuilt in 1951 ([Wikipedia (pl): Muzeum Poczty Polskiej](https://pl.wikipedia.org/wiki/Muzeum_Poczty_Polskiej_w_Gda%C5%84sku)).
+  - Maps: {{MAPS: Muzeum Poczty Polskiej, Obrońców Poczty Polskiej 1/2, Gdańsk}}
+  - Commons: [Commons: Museum of the Polish Post in Gdańsk](https://commons.wikimedia.org/wiki/Category:Museum_of_the_Polish_Post_in_Gda%C5%84sk) (category, 96 files and 1 subcategory; 2 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Poczta Polska Gdańsk 1939 budynek}}
 
 #### 12. Nano Banana 3 prompt
 

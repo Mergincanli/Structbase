@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: the Low Countries and Germany | Netherlands and Germany | Medium | No |
 
-Data: the `NLDE-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NLDE-3` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A long red-brick spinning block of three or four storeys with a corner water or stair tower rising well above it, beside wide fields of sawtooth weaving sheds, a boiler house and a chimney ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf); [PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
@@ -86,6 +86,34 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
   - Maps: [Google Maps: LWL-Museum TextilWerk Spinnerei, Bocholt](https://www.google.com/maps/search/?api=1&query=LWL-Museum+TextilWerk+Spinnerei,+Bocholt)
   - Commons: [Commons: LWL-Museum Textilwerk Spinnerei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Spinnerei) (category, 177 files; none dated before 1946; parent categories not checked) · [Commons: LWL-Museum Textilwerk Weberei](https://commons.wikimedia.org/wiki/Category:LWL-Museum_Textilwerk_Weberei) (category, 313 files and 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: [Google Images: cotton mill TextilWerk Bocholt](https://www.google.com/search?tbm=isch&q=cotton+mill+TextilWerk+Bocholt)
+- **Laurenz weaving mill offices (Beltman-Bau), Laurenzstraße 55, Ochtrup (North Rhine-Westphalia, Germany)**. The show front of the family: Gerrit Beltman's office building of 1893 for the Laurenz mill, stepped gables and banded brick ([Baukunst NRW](https://www.baukunst-nrw.de/objekte/Ehemalige-Weberei-Laurenz--917.htm)); shops of an outlet centre stand round it now.
+  - Maps: [Google Maps: Beltman-Bau, Laurenzstraße 55, Ochtrup](https://www.google.com/maps/search/?api=1&query=Beltman-Bau,+Laurenzstra%C3%9Fe+55,+Ochtrup)
+  - Commons: [Commons: Beltmann-Bau Gebrüder Laurenz, Ochtrup](https://commons.wikimedia.org/wiki/Category:Beltmann-Bau_Gebr%C3%BCder_Laurenz,_Ochtrup) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Beltman-Bau Laurenz Ochtrup](https://www.google.com/search?tbm=isch&q=Beltman-Bau+Laurenz+Ochtrup)
+- **Boiler house of the Royal Steam Weaving Mill, Hoge Dijkje, Nijverdal (Overijssel, Netherlands)**. The power house: a gabled brick boiler house of 1912 with a clock in its front, beside weaving halls of 1852 to 1927 that keep part of their saw-tooth roofs ([Rijksmonument complex 512236](https://monumentenregister.cultureelerfgoed.nl/complexen/512236)).
+  - Maps: [Google Maps: Hoge Dijkje 2, Nijverdal](https://www.google.com/maps/search/?api=1&query=Hoge+Dijkje+2,+Nijverdal)
+  - Commons: [Commons: Fabriekscomplex Ten Cate, Nijverdal](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Ten_Cate,_Nijverdal) (category, 22 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Koninklijke Stoomweverij Nijverdal ketelhuis](https://www.google.com/search?tbm=isch&q=Koninklijke+Stoomweverij+Nijverdal+ketelhuis)
+- **Twenthe steam cotton mill, Twentheplein, Almelo (Overijssel, Netherlands)**. The late concrete-framed mill: brick infill, large steel windows, cornices and two water towers, one with the name Twenthe round its frieze ([Rijksmonument 507707](https://monumentenregister.cultureelerfgoed.nl/monumenten/507707)), to Arend Beltman's design of 1916.
+  - Maps: [Google Maps: Twentheplein 3, Almelo](https://www.google.com/maps/search/?api=1&query=Twentheplein+3,+Almelo)
+  - Commons: [Commons: Stoomspinnerij Twenthe](https://commons.wikimedia.org/wiki/Category:Stoomspinnerij_Twenthe) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Stoomspinnerij Twenthe Almelo watertoren](https://www.google.com/search?tbm=isch&q=Stoomspinnerij+Twenthe+Almelo+watertoren)
+- **Rawe spinning mill, Nordhorn (Lower Saxony, Germany)**. The German branch of the same designers: a tall spinning block with a stair tower, offices, sheds and boiler house built 1911–1913 to Gerrit Beltman's plans ([Wikipedia (de): Rawe](https://de.wikipedia.org/wiki/Rawe_(Textil))).
+  - Maps: [Google Maps: Rawe, Nordhorn](https://www.google.com/maps/search/?api=1&query=Rawe,+Nordhorn)
+  - Commons: [Commons: Rawe (Nordhorn)](https://commons.wikimedia.org/wiki/Category:Rawe_%28Nordhorn%29) (category, 33 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Rawe Nordhorn Spinnerei Beltman](https://www.google.com/search?tbm=isch&q=Rawe+Nordhorn+Spinnerei+Beltman)
+- **Povelturm, Nordhorn (Lower Saxony, Germany)**. The tower on its own: the water tower of 1906 of the Povel cotton mill, corner pilasters and arched top windows in brick; the mill round it is gone and it has been a museum since 1994 ([ERIH](https://www.erih.net/i-want-to-go-there/site/nordhorn-municipal-museum)).
+  - Maps: [Google Maps: Povelturm, Nordhorn](https://www.google.com/maps/search/?api=1&query=Povelturm,+Nordhorn)
+  - Commons: [Commons: Povelturm](https://commons.wikimedia.org/wiki/Category:Povelturm) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Povelturm Nordhorn](https://www.google.com/search?tbm=isch&q=Povelturm+Nordhorn)
+- **Greven cotton mill (Kulturzentrum GBS), Friedrich-Ebert-Straße, Greven (North Rhine-Westphalia, Germany)**. The mill yard: boiler house of 1927, chimney, bale store with red-brick piers and an office house of 1920 round a paved court, rebuilt from 1913 to Philipp Jakob Manz's plans after a fire ([Wikipedia (de): Kulturzentrum GBS](https://de.wikipedia.org/wiki/Kulturzentrum_GBS)).
+  - Maps: [Google Maps: Kulturzentrum GBS, Friedrich-Ebert-Straße, Greven](https://www.google.com/maps/search/?api=1&query=Kulturzentrum+GBS,+Friedrich-Ebert-Stra%C3%9Fe,+Greven)
+  - Commons: [Commons: Kulturzentrum GBS](https://commons.wikimedia.org/wiki/Category:Kulturzentrum_GBS) (category, 19 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Grevener Baumwollspinnerei GBS Greven Kesselhaus](https://www.google.com/search?tbm=isch&q=Grevener+Baumwollspinnerei+GBS+Greven+Kesselhaus)
+- **Spanjaard mill, Borne, near Almelo (Overijssel, Netherlands)**. The lost mill town: spinning mill, gatehouse, carpenter's shop and saw-tooth halls of a firm that ran from about 1825 to about 1972 ([Wikipedia (nl): Spanjaard](https://nl.wikipedia.org/wiki/Spanjaard_(textielbedrijf))); the heritage service photographed the yards when they were worn and nearly empty.
+  - Maps: [Google Maps: Spanjaard, Borne, Overijssel](https://www.google.com/maps/search/?api=1&query=Spanjaard,+Borne,+Overijssel)
+  - Commons: [Commons: Fabriekscomplex Spanjaard (Borne)](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Spanjaard_%28Borne%29) (category, 32 files and 1 subcategory; 1 dated before 1946, the latest 1893) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Spanjaard textielfabriek Borne spinnerij](https://www.google.com/search?tbm=isch&q=Spanjaard+textielfabriek+Borne+spinnerij)
 
 ## 12. Nano Banana 3 prompt
 

@@ -54,3 +54,9 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 ## Publishing
 - Run 3's dict is in RUNS in `docs/architecture-library/process/publish_library.py`, and PLANNED is empty. To republish: `python3 docs/architecture-library/process/publish_library.py <repo> --research /mnt/project-files/structbase/research` until it ends with "no problems found", update the root README table by hand, and commit.
 - Run 3 was committed on this project's session branch `claude/project-thread-pcazxl`, opened as draft pull request https://github.com/Mergincanli/Structbase/pull/2, and then pushed to main as for Run 2 (20 Dec, about 03:25 UTC), which GitHub counts as merging the pull request. The pull request is opened under Musti's own GitHub account, so it is assigned to Musti instead of carrying a review request, which GitHub refuses.
+
+## Depth pass 1 (21 December 2026)
+- 60 new examples in 10 styles (CZSK-2, HU-1, CZ-4, LV-3, PL-8, PL-6, HU-6, HUHR-1, PL-7, CZ-1); `run3_examples.csv` went from 173 to 233 rows. Existing examples keep their text.
+- The rows were added to field 11 in `parts/`, then the run was rebuilt with `tools/run3_build.py`; its "want 2 to 4" warnings for these styles are expected.
+- Row data, helper scripts and the photo check are in `research/depth-pass-1/` of the project files; the list is in `notes/depth_pass_1.md`.
+- The library's front page, `library.json` and `library-data.js` were not regenerated: another session owned them. Run `publish_library.py` to refresh their counts.

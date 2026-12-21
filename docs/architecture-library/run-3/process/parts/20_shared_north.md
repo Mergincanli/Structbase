@@ -311,7 +311,7 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
   - Images: {{IMAGES: Baťa factory Zlín 1930s}}
 - **Zálešná housing estate, Zlín (Moravia, Czechia)**. Built in 1925–30 ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)), with gabled roofs on its brick houses ([Zlín guide](https://zlin.eu/file/66b0c50a8b152915b730fa13)).
   - Maps: {{MAPS: Zálešná, Zlín}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Baťa houses Zlín" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: Zálešná I](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_I) (category, 3 files and 1 subcategory; none dated before 1946) · [Commons: Zálešná VI](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_VI) (category, 1 file; none dated before 1946) · [Commons: Zálešná X](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_X) (category, 1 file; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: baťovské domky Zálešná Zlín}}
 - **Baťa works and Námestie práce, Partizánske (Slovakia)**. Factories 40, 41, 60 and 61 and the town of 1938–43, "a well-preserved and highly liveable instance of an original Baťa Company garden city" ([Register architektúry: Partizánske](https://register-architektury.sk/en/objekt/250-batove-zavody)).
   - Maps: {{MAPS: Baťove závody, Partizánske}}
@@ -321,6 +321,30 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
   - Maps: {{MAPS: Plac Kilińskiego, Chełmek}}
   - Commons: [Commons: Chełmek](https://commons.wikimedia.org/wiki/Category:Che%C5%82mek) (category, 38 files; none dated before 1946) (for the town, not Stara Kolonia; pick photographs from before 1945)
   - Images: {{IMAGES: Bata Stara Kolonia Chełmek}}
+- **Kotěrova street, Letná estate, Zlín (Moravia, Czechia)**. The everyday street of brick house cubes behind hedges: Letná was Baťa's first colony, begun by Jan Kotěra with mansard roofs and plastered walls; F. L. Gahura then changed to flat roofs and bare jointed brick ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)).
+  - Maps: {{MAPS: Kotěrova, Letná, Zlín}}
+  - Commons: [Commons: Kotěrova (Zlín)](https://commons.wikimedia.org/wiki/Category:Kot%C4%9Brova_%28Zl%C3%ADn%29) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Letná Zlín baťovské domky Kotěrova}}
+- **Tržnice (market hall), náměstí Práce 1099, Zlín (Moravia, Czechia)**. The shop version: Baťa's first store building, of 1927, and the first public building on the factory's concrete skeleton, with small shops, a milk bar, a canteen and a little cinema inside ([City of Zlín architecture leaflet](https://zam.zlin.eu/file/551)); today's signs and shopfronts are modern.
+  - Maps: {{MAPS: Tržnice, náměstí Práce 1099, Zlín}}
+  - Commons: [Commons: Market hall in Zlín](https://commons.wikimedia.org/wiki/Category:Market_hall_in_Zl%C3%ADn) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Tržnice Zlín Baťa náměstí Práce 1927}}
+- **Společenský dům (now Hotel Zlín), náměstí Práce, Zlín (Moravia, Czechia)**. The landmark: an eleven-storey hotel and community house, begun in July 1931 to Miroslav Lorenc's study and opened in December 1932 ([Wikipedia (cs): Interhotel Zlín](https://cs.wikipedia.org/wiki/Interhotel_Zl%C3%ADn)); Lorenc drew the skeleton block and Karfík its interiors ([City of Zlín architecture leaflet](https://zam.zlin.eu/file/551)).
+  - Maps: {{MAPS: Hotel Zlín, náměstí Práce, Zlín}}
+  - Commons: [Commons: Hotel Zlín](https://commons.wikimedia.org/wiki/Category:Hotel_Zl%C3%ADn) (category, 49 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Společenský dům Baťa Zlín hotel Moskva 1933}}
+- **Baťa works, Svit (Slovakia)**. The mill-town version below the Tatras: a synthetic-fibre plant of 1934 planned by Gahura, on a 6.15 × 6.15 m skeleton with brick infill, kept apart from the housing by a green belt ([Register of modern architecture](https://register-architektury.sk/en/objekt/105-priema-obytne-stavby)).
+  - Maps: {{MAPS: Svit, Slovakia}}
+  - Commons: [Commons: Svit](https://commons.wikimedia.org/wiki/Category:Svit) (category, 49 files and 5 subcategories; 1 dated before 1946, the latest 1899) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Svit Baťa továreň tehlová budova}}
+- **Bataville, Moussey, near Sarrebourg (Moselle, France)**. The export version, and the most worn: rows of 80 × 20 m five-storey blocks in concrete with brick between the window bands, built from 1931 with a brick workers' estate beside them ([Wikipedia (fr): Bataville](https://fr.wikipedia.org/wiki/Bataville)); the factory canteen and one block were listed on 17 April 2014.
+  - Maps: {{MAPS: Bataville, Moussey, France}}
+  - Commons: [Commons: Bataville](https://commons.wikimedia.org/wiki/Category:Bataville) (category, 35 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Bataville Moussey usine Bata cité ouvrière}}
+- **Borovo Naselje, Vukovar (Slavonia, Croatia)**. The Danube version: a works founded on the edge of Vukovar in June 1931, with a workers' estate of 1932–38 planned by Gahura, Antonín Vítek and Karfík ([Wikipedia (de): Borovo Naselje](https://de.wikipedia.org/wiki/Borovo_Naselje)); use the pre-war picture, as recent ones show few original fronts.
+  - Maps: {{MAPS: Borovo Naselje, Vukovar, Croatia}}
+  - Commons: [Commons: Borovo Naselje](https://commons.wikimedia.org/wiki/Category:Borovo_Naselje) (category, 7 files and 1 subcategory; 1 dated before 1946, the latest 1938) · [Commons: File:Borovo bata hsd.jpg](https://commons.wikimedia.org/wiki/File:Borovo_bata_hsd.jpg) (file: a pre-war picture postcard of the Bata hotel and shops) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Borovo Bata tvornica 1930s Vukovar}}
 
 #### 12. Nano Banana 3 prompt
 

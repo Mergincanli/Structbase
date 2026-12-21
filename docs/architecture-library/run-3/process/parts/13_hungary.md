@@ -107,6 +107,30 @@ Budapest gallery-courtyard apartment house: Hungarian *bérház* (rental apartme
   - Maps: {{MAPS: Szentkirályi utca 6, Budapest}}
   - Commons: none found: no Commons category for this place turned up in a search for "Szentkirályi utca 6 Budapest" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: bérház Budapest Szentkirályi utca 6}}
+- **Gozsdu-udvar, Király utca 13 to Dob utca 16, Budapest (District VII, Hungary)**. The through-passage version: seven houses round six linked courtyards, built in 1901–02 by Győző Czigler and Gyula Bauer with 39 shops below and 61 flats above ([Wikipedia (hu): Gozsdu-udvar](https://hu.wikipedia.org/wiki/Gozsdu-udvar)); it lay inside the ghetto from November 1944 to January 1945 ([Wikipedia: Gozsdu-udvar](https://en.wikipedia.org/wiki/Gozsdu-udvar)). Rebuilt in 2002–08.
+  - Maps: {{MAPS: Gozsdu-udvar, Király utca, Budapest}}
+  - Commons: [Commons: Gozsdu courtyard](https://commons.wikimedia.org/wiki/Category:Gozsdu_courtyard) (category, 36 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gozsdu-udvar Budapest régi udvar}}
+- **Klotild Palaces, Ferenciek tere, Budapest (District V, Hungary)**. The boulevard centrepiece: twin corner towers at the approach to Erzsébet Bridge, built in 1899–1902 by Flóris Korb and Kálmán Giergl on an iron frame clad in carved stone, and badly damaged in the Second World War ([Wikipedia (hu): Klotild paloták](https://hu.wikipedia.org/wiki/Klotild_palot%C3%A1k)).
+  - Maps: {{MAPS: Klotild paloták, Ferenciek tere, Budapest}}
+  - Commons: [Commons: Klotild Palaces](https://commons.wikimedia.org/wiki/Category:Klotild_Palaces) (category, 92 files and 2 subcategories; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Klotild paloták Budapest Ferenciek tere 1945}}
+- **Párizsi udvar, Ferenciek tere, Budapest (District V, Hungary)**. The arcade version: Henrik Schmahl's savings bank with flats over a covered shopping passage, begun on 15 May 1909 and finished in 1912 or 1913, its cut-off corner made the main front and dressed in Zsolnay majolica ([Wikipedia (hu): Párizsi udvar](https://hu.wikipedia.org/wiki/P%C3%A1rizsi_udvar)).
+  - Maps: {{MAPS: Párizsi udvar, Ferenciek tere, Budapest}}
+  - Commons: [Commons: Párizsi udvar](https://commons.wikimedia.org/wiki/Category:P%C3%A1rizsi_udvar) (category, 99 files and 1 subcategory; 2 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Párizsi udvar Budapest passzázs homlokzat}}
+- **Gutenberg-otthon, Gutenberg tér 4, Budapest (District VIII, Hungary)**. The civic version: the printers' union house by József and László Vágó, opened on 13 October 1907, with a hall and library, shops on the street and rental flats paying for the rest; majolica frames its large windows ([Wikipedia (hu): Gutenberg-otthon](https://hu.wikipedia.org/wiki/Gutenberg-otthon)).
+  - Maps: {{MAPS: Gutenberg-otthon, Gutenberg tér, Budapest}}
+  - Commons: [Commons: Gutenberg-otthon](https://commons.wikimedia.org/wiki/Category:Gutenberg-otthon) (category, 18 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gutenberg-otthon Budapest Gutenberg tér szecesszió}}
+- **Weidlich Palace, Széchenyi utca 19, Miskolc (Northern Hungary)**. The country-town version: two narrow plots joined round a closed courtyard in 1911 for the town's first department store and then its largest rental house, 24 shops and 30 flats, in late Secession dress ([Wikipedia (hu): Weidlich-palota](https://hu.wikipedia.org/wiki/Weidlich-palota)); the front was restored in 2011.
+  - Maps: {{MAPS: Weidlich-palota, Széchenyi utca 19, Miskolc}}
+  - Commons: [Commons: Weidlich House](https://commons.wikimedia.org/wiki/Category:Weidlich_House) (category, 24 files; 1 dated before 1946, the latest 1899) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Weidlich palota Miskolc Széchenyi utca udvar}}
+- **Unger House, Múzeum körút 7, Budapest (District V, Hungary)**. The early, low version: Miklós Ybl's passage house with two upper floors, of about 1852–53, with a Renaissance arcade in the yard in place of the usual gallery; parts of its wood-block paving survive ([Wikipedia (hu): Unger-ház](https://hu.wikipedia.org/wiki/Unger-h%C3%A1z)).
+  - Maps: {{MAPS: Unger-ház, Múzeum körút 7, Budapest}}
+  - Commons: [Commons: Múzeum körút 7, Budapest (Unger-ház)](https://commons.wikimedia.org/wiki/Category:M%C3%BAzeum_k%C3%B6r%C3%BAt_7,_Budapest_%28Unger-h%C3%A1z%29) (category, 22 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Unger-ház Múzeum körút 7 Budapest átjáróház}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -694,6 +718,30 @@ Budapest iron-and-steel hall behind a historicist masonry front, in two variants
   - Maps: {{MAPS: Klauzál Square Market Hall, Budapest}}
   - Commons: [Commons: Klauzál Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_Market_Hall,_Budapest) (category, 27 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Klauzál téri vásárcsarnok Budapest}}
+- **Rákóczi tér Market Hall, Budapest (District VIII, Hungary)**. The district version: Hall II, by István Rozinay and Pál Klunzinger, begun in 1894, with corner pavilions for shops, police and restaurants; it burned on 6 May 1988 and reopened on 25 July 1991, so its roof is rebuilt ([Wikipedia: Rákóczi Square Market Hall](https://en.wikipedia.org/wiki/R%C3%A1k%C3%B3czi_Square_Market_Hall)).
+  - Maps: {{MAPS: Rákóczi téri vásárcsarnok, Rákóczi tér, Budapest}}
+  - Commons: [Commons: Rákóczi Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:R%C3%A1k%C3%B3czi_Market_Hall,_Budapest) (category, 21 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rákóczi téri vásárcsarnok Budapest}}
+- **Batthyány tér Market Hall, Budapest (District I, Hungary)**. The Buda version: Hall VI by Pál Klunzinger, opened on 13 April 1902, one tall arched brick gable squeezed between houses, with ironwork by the Schlick factory; it stood half empty by 1936 ([Wikipedia: Batthyány Square Market Hall](https://en.wikipedia.org/wiki/Batthy%C3%A1ny_Square_Market_Hall,_Budapest)).
+  - Maps: {{MAPS: Batthyány téri vásárcsarnok, Batthyány tér, Budapest}}
+  - Commons: [Commons: Batthyány tér market hall](https://commons.wikimedia.org/wiki/Category:Batthy%C3%A1ny_t%C3%A9r_market_hall) (category, 84 files and 2 subcategories; 1 dated before 1946, the latest 1903) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Batthyány téri vásárcsarnok homlokzat Bomba tér}}
+- **Hold utca Market Hall, Budapest (District V, Hungary)**. The hidden version: Hall V by Győző Czigler, built in 1892–96, whose iron nave runs from Hold utca to Vadász utca behind a front like an apartment house, with a coffee shop, a police room and a restaurant ([Wikipedia: Hold Street Marketplace](https://en.wikipedia.org/wiki/Hold_Street_Marketplace)).
+  - Maps: {{MAPS: Hold utcai vásárcsarnok, Hold utca 13, Budapest}}
+  - Commons: [Commons: Hold Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Hold_Market_Hall,_Budapest) (category, 51 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hold utcai vásárcsarnok Budapest belső}}
+- **Hunyadi tér Market Hall, Budapest (District VI, Hungary)**. The worn version: Hall IV by Győző Czigler, 1897, very run down until its front was renewed in 2019, with some original stalls, cast-iron ornament and grilles still in the side aisles ([Wikipedia: Hunyadi Square Market Hall](https://en.wikipedia.org/wiki/Hunyadi_Square_Market_Hall,_Budapest)).
+  - Maps: {{MAPS: Hunyadi téri vásárcsarnok, Hunyadi tér, Budapest}}
+  - Commons: [Commons: Hunyadi tér market hall](https://commons.wikimedia.org/wiki/Category:Hunyadi_t%C3%A9r_market_hall) (category, 45 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hunyadi téri vásárcsarnok régi állapot}}
+- **Public Warehouses (Közraktárak), Pest embankment, Budapest (District IX, Hungary)**. The riverside warehouse and the war-damaged one: four brick halls finished by 1881, all hit in the Second World War and one lost about 1945 ([Wikipedia (hu): Közraktárak](https://hu.wikipedia.org/wiki/K%C3%B6zrakt%C3%A1rak)). Copy only the brick halls; the glass "whale" between them is of 2012.
+  - Maps: {{MAPS: Közraktárak, Bálna, Fővám tér, Budapest}}
+  - Commons: [Commons: Public Warehouses, Budapest](https://commons.wikimedia.org/wiki/Category:Public_Warehouses,_Budapest) (category, 23 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Közraktárak Budapest Duna-part régi}}
+- **Eiffel Hall, Kőbányai út 30, Budapest (District X, Hungary)**. The workshop version: a steam-locomotive repair hall of 20,000 square metres, up by 1885, behind a yellow-brick front of low gables and arched windows ([Wikipedia (hu): Eiffel Műhelyház](https://hu.wikipedia.org/wiki/Eiffel_M%C5%B1helyh%C3%A1z)); converted for the opera in 2017–21, so use older photographs.
+  - Maps: {{MAPS: Eiffel Műhelyház, Kőbányai út 30, Budapest}}
+  - Commons: [Commons: Kőbányai út 30, Budapest (Eiffel-csarnok)](https://commons.wikimedia.org/wiki/Category:K%C5%91b%C3%A1nyai_%C3%BAt_30,_Budapest_%28Eiffel-csarnok%29) (category, 12 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Eiffel-csarnok Kőbányai út Északi Járműjavító}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Germany | Medium | Rank 2 |
 
-Data: the `DE-8` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DE-8` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A pithead of three ages: a fortress-like brick winding tower with round-arched windows and corner turrets, a brick "palace" of gables round a forecourt with a Jugendstil iron engine hall, and the 1930s flat-topped boxes of brick-red painted steel grid and brick under a 55 m riveted double-strut headframe.
@@ -97,6 +97,30 @@ The Ruhr, with Essen, Dortmund, Bochum, Gelsenkirchen, Bottrop, Oberhausen and H
   - Maps: [Google Maps: Günnigfelder Straße 251, Bochum](https://www.google.com/maps/search/?api=1&query=G%C3%BCnnigfelder+Stra%C3%9Fe+251,+Bochum)
   - Commons: [Commons: Zeche Hannover](https://commons.wikimedia.org/wiki/Category:Zeche_Hannover) (category, 45 files, 14 subcategories; 1 dated before 1946, the latest 1892) (pick photographs from before 1945)
   - Images: [Google Images: Malakowturm Zeche Hannover Bochum](https://www.google.com/search?tbm=isch&q=Malakowturm+Zeche+Hannover+Bochum)
+- **Zeche Carl, Wilhelm-Nieswandt-Allee, Essen (Essen-Altenessen)**. The oldest layer: a brick Malakoff tower with two engine-house wings, at work from 1861; coal was no longer raised here after 1929 ([Wikipedia (de): Zeche Carl](https://de.wikipedia.org/wiki/Zeche_Carl)).
+  - Maps: [Google Maps: Zeche Carl, Essen-Altenessen](https://www.google.com/maps/search/?api=1&query=Zeche+Carl,+Essen-Altenessen)
+  - Commons: [Commons: Zeche Carl](https://commons.wikimedia.org/wiki/Category:Zeche_Carl) (category, 15 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Zeche Carl Essen Malakowturm](https://www.google.com/search?tbm=isch&q=Zeche+Carl+Essen+Malakowturm)
+- **Zeche Westhausen, Dortmund (Dortmund-Bodelschwingh)**. The fortress type, black with soot: a Malakoff tower of 1873 with round corner turrets and battlements, beside Paul Knobbe's pay hall of 1906 ([Wikipedia (de): Zeche Westhausen](https://de.wikipedia.org/wiki/Zeche_Westhausen)).
+  - Maps: [Google Maps: Zeche Westhausen, Dortmund-Bodelschwingh](https://www.google.com/maps/search/?api=1&query=Zeche+Westhausen,+Dortmund-Bodelschwingh)
+  - Commons: [Commons: Zeche Westhausen Schacht 1](https://commons.wikimedia.org/wiki/Category:Zeche_Westhausen_Schacht_1) (category, 18 files; none dated before 1946) · [Commons: Zeche Westhausen](https://commons.wikimedia.org/wiki/Category:Zeche_Westhausen) (category, 10 files and 6 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Zeche Westhausen Malakowturm Dortmund Lohnhalle](https://www.google.com/search?tbm=isch&q=Zeche+Westhausen+Malakowturm+Dortmund+Lohnhalle)
+- **Zeche Gneisenau, Derne, Dortmund (Dortmund-Derne)**. The iron one: a Tomson trestle headframe from the mine's first years, coal being raised from 1886, standing over a plain brick shaft hall, with the double trestle of 1934 beside it ([Wikipedia (de): Zeche Gneisenau](https://de.wikipedia.org/wiki/Zeche_Gneisenau)).
+  - Maps: [Google Maps: Zeche Gneisenau, Dortmund-Derne](https://www.google.com/maps/search/?api=1&query=Zeche+Gneisenau,+Dortmund-Derne)
+  - Commons: [Commons: Tomson-Bock (Zeche Gneisenau)](https://commons.wikimedia.org/wiki/Category:Tomson-Bock_%28Zeche_Gneisenau%29) (category, 57 files; none dated before 1946) · [Commons: Zeche Gneisenau](https://commons.wikimedia.org/wiki/Category:Zeche_Gneisenau) (category, 48 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Zeche Gneisenau Tomson-Bock Dortmund](https://www.google.com/search?tbm=isch&q=Zeche+Gneisenau+Tomson-Bock+Dortmund)
+- **Schacht Oberschuir (Consolidation 8), Feldmark, Gelsenkirchen (Gelsenkirchen)**. The small side shaft dressed up: a ventilation shaft sunk 1906–1908, its brick machine hall trimmed with pale plaster panels and gables, in use until 1981 and listed since ([Wikipedia (de): Zeche Consolidation](https://de.wikipedia.org/wiki/Zeche_Consolidation)).
+  - Maps: [Google Maps: Schacht Oberschuir, Gelsenkirchen](https://www.google.com/maps/search/?api=1&query=Schacht+Oberschuir,+Gelsenkirchen)
+  - Commons: [Commons: Zeche Consolidation Schacht 8](https://commons.wikimedia.org/wiki/Category:Zeche_Consolidation_Schacht_8) (category, 24 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Schacht Oberschuir Gelsenkirchen Maschinenhalle](https://www.google.com/search?tbm=isch&q=Schacht+Oberschuir+Gelsenkirchen+Maschinenhalle)
+- **Zeche Unser Fritz shaft 1, Wanne-Eickel, Herne (Herne)**. The lone tower: a Malakoff tower of 1873 over the shaft Sophie, standing by itself on open ground with bricked-up windows and broken walls ([Wikipedia (de): Zeche Unser Fritz](https://de.wikipedia.org/wiki/Zeche_Unser_Fritz)).
+  - Maps: [Google Maps: Malakowturm Unser Fritz, Herne](https://www.google.com/maps/search/?api=1&query=Malakowturm+Unser+Fritz,+Herne)
+  - Commons: [Commons: Zeche Unser Fritz - Schacht 1](https://commons.wikimedia.org/wiki/Category:Zeche_Unser_Fritz_-_Schacht_1) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Malakowturm Unser Fritz Herne Wanne-Eickel](https://www.google.com/search?tbm=isch&q=Malakowturm+Unser+Fritz+Herne+Wanne-Eickel)
+- **Zeche Brockhauser Tiefbau, Sundern, Bochum (Bochum)**. The ruin: a Malakoff tower of 1874–75 in rough stone with Ruhr-sandstone corners, the only one of that kind left, now kept as a ruin ([Wikipedia (de): Zeche Brockhauser Tiefbau](https://de.wikipedia.org/wiki/Zeche_Brockhauser_Tiefbau)).
+  - Maps: [Google Maps: Zeche Brockhauser Tiefbau, Am Bliestollen, Bochum](https://www.google.com/maps/search/?api=1&query=Zeche+Brockhauser+Tiefbau,+Am+Bliestollen,+Bochum)
+  - Commons: [Commons: Zeche Brockhauser Tiefbau](https://commons.wikimedia.org/wiki/Category:Zeche_Brockhauser_Tiefbau) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Zeche Brockhauser Tiefbau Malakowturm Ruine](https://www.google.com/search?tbm=isch&q=Zeche+Brockhauser+Tiefbau+Malakowturm+Ruine)
 
 ## 12. Nano Banana 3 prompt
 

@@ -102,6 +102,30 @@ The Hungarian State Railways (MÁV) station of 1876–1910, above all Ferenc Pfa
   - Maps: {{MAPS: Bratislava hlavná stanica, Bratislava}}
   - Commons: [Commons: Bratislava hlavná stanica (Station old building)](https://commons.wikimedia.org/wiki/Category:Bratislava_hlavn%C3%A1_stanica_%28Station_old_building%29) (category, 2 files; none dated before 1946) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (subcategory, 7 files, old views by its title) · [Commons: Historical images of Bratislava hlavná stanica](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Bratislava_hlavn%C3%A1_stanica) (category, 7 files; 6 dated before 1946, the latest 1904) (pick photographs from before 1945)
   - Images: {{IMAGES: MÁV railway station Pfaff Bratislava hlavná stanica}}
+- **Tiszai railway station, Miskolc (Northern Hungary)**. The towered city version: rebuilt by Pfaff in 1901 in brick with white-painted stone window frames and cornices ([Wikipedia (hu): Miskolc-Tiszai pályaudvar](https://hu.wikipedia.org/wiki/Miskolc-Tiszai_p%C3%A1lyaudvar)); American aircraft bombed the station on 2 June 1944 ([Wikipedia: Miskolc Tiszai railway station](https://en.wikipedia.org/wiki/Miskolc_Tiszai_railway_station)).
+  - Maps: {{MAPS: Tiszai pályaudvar, Miskolc}}
+  - Commons: [Commons: Station building of Tiszai railway station](https://commons.wikimedia.org/wiki/Category:Station_building_of_Tiszai_railway_station) (category, 54 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Miskolc Tiszai pályaudvar felvételi épület}}
+- **Gömöri railway station, Miskolc (Northern Hungary)**. The weathered version: Pfaff's smaller Miskolc station of 1898–99 in yellowish clinker with violet sandstone capitals and terracotta reliefs, listed in 1989 and in very poor condition ([Wikipedia (hu): Miskolc-Gömöri pályaudvar](https://hu.wikipedia.org/wiki/Miskolc-G%C3%B6m%C3%B6ri_p%C3%A1lyaudvar)).
+  - Maps: {{MAPS: Gömöri pályaudvar, Miskolc}}
+  - Commons: [Commons: Station building of Gömöri railway station](https://commons.wikimedia.org/wiki/Category:Station_building_of_G%C3%B6m%C3%B6ri_railway_station) (category, 39 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Miskolc Gömöri pályaudvar}}
+- **Karlovac railway station, Karlovac (Croatia)**. The bare red-brick version in Croatia: Pfaff's Neo-Renaissance station of 1900–03, lower and simpler than Zagreb or Rijeka and set apart from them by its facing brick ([Damjanović and Brajković 2023](https://hrcak.srce.hr/file/451139)).
+  - Maps: {{MAPS: Željeznički kolodvor, Karlovac}}
+  - Commons: [Commons: Karlovac Station Building](https://commons.wikimedia.org/wiki/Category:Karlovac_Station_Building) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Karlovac željeznički kolodvor zgrada}}
+- **Kaposvár railway station, Kaposvár (Transdanubia, Hungary)**. The standard-plan version: built in 1899–1900 to the same drawings as Satu Mare and Vršac ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)); a heavy American raid struck the station and its surroundings on 30 June 1944 and killed fifteen people ([Wikipedia (hu): Kaposvár vasútállomás](https://hu.wikipedia.org/wiki/Kaposv%C3%A1r_vas%C3%BAt%C3%A1llom%C3%A1s)).
+  - Maps: {{MAPS: Kaposvár vasútállomás, Kaposvár}}
+  - Commons: [Commons: Station building of Kaposvár railway station](https://commons.wikimedia.org/wiki/Category:Station_building_of_Kaposv%C3%A1r_railway_station) (category, 26 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kaposvár vasútállomás felvételi épület}}
+- **Old railway station of 1894, Debrecen (Great Plain, Hungary)**. The lost one: Pfaff's great towered station of 1894, destroyed by American bombing in 1944 ([EPKO](https://ojs.emt.ro/EPKO/article/download/1293/1290/2292)) and a close model for Miskolc's ([Wikipedia (hu): Debrecen vasútállomás](https://hu.wikipedia.org/wiki/Debrecen_vas%C3%BAt%C3%A1llom%C3%A1s)). Only old photographs show it; today's station is post-war.
+  - Maps: {{MAPS: Debrecen vasútállomás, Debrecen}}
+  - Commons: [Commons: Debrecen Railway Station (1894–1944)](https://commons.wikimedia.org/wiki/Category:Debrecen_Railway_Station_%281894%E2%80%931944%29) (category, 2 files; 2 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Debrecen régi nagyállomás 1894 Pfaff}}
+- **Railway Directorate, Tisza Lajos körút 28–30, Szeged (Great Plain, Hungary)**. The office version: Pfaff's directorate building of 1894 for the state railways, a tall city block in red brick and pale stone with a central lantern ([Wikipedia (hu): A MÁV Igazgatóság székháza](https://hu.wikipedia.org/wiki/A_M%C3%81V_Igazgat%C3%B3s%C3%A1g_sz%C3%A9kh%C3%A1za_(Szeged))).
+  - Maps: {{MAPS: MÁV Igazgatóság, Tisza Lajos körút 28, Szeged}}
+  - Commons: [Commons: Tisza Lajos körút 28 -30 (MÁV Igazgatóság)](https://commons.wikimedia.org/wiki/Category:Tisza_Lajos_k%C3%B6r%C3%BAt_28_-30_%28M%C3%81V_Igazgat%C3%B3s%C3%A1g%29) (category, 15 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: MÁV Igazgatóság Szeged Tisza Lajos körút}}
 
 #### 12. Nano Banana 3 prompt
 

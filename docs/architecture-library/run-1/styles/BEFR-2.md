@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: France's northern and eastern borders | Belgium and France | Medium | Rank 9 |
 
-Data: the `BEFR-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `BEFR-2` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A riveted steel lattice headframe with two big pulley wheels over a brick pithead, spoil heaps behind, and long straight rows of low brick miners' houses behind low concrete garden rails.
@@ -87,6 +87,34 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
   - Maps: [Google Maps: Charbonnage du Hasard, rue de Visé 76, Cheratte](https://www.google.com/maps/search/?api=1&query=Charbonnage+du+Hasard,+rue+de+Vis%C3%A9+76,+Cheratte)
   - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents; 1 dated before 1946, the latest 1905) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view; none dated before 1946)
   - Images: [Google Images: charbonnage du Hasard Cheratte](https://www.google.com/search?tbm=isch&q=charbonnage+du+Hasard+Cheratte)
+- **Carré du Bois-du-Luc, Houdeng-Aimeries, La Louvière (Hainaut)**. The grid of company streets: two-storey rows built between 1838 and 1853 right outside the Saint-Emmanuel pit, which worked until 1973 ([Wikipedia (fr): Bois-du-Luc](https://fr.wikipedia.org/wiki/Bois-du-Luc)).
+  - Maps: [Google Maps: Bois-du-Luc, Houdeng-Aimeries, La Louvière](https://www.google.com/maps/search/?api=1&query=Bois-du-Luc,+Houdeng-Aimeries,+La+Louvi%C3%A8re)
+  - Commons: [Commons: Bois-du-Luc](https://commons.wikimedia.org/wiki/Category:Bois-du-Luc) (category, 83 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Bois-du-Luc carrés cité ouvrière](https://www.google.com/search?tbm=isch&q=Bois-du-Luc+carr%C3%A9s+cit%C3%A9+ouvri%C3%A8re)
+- **Grand-Hornu, Hornu, Boussu (Hainaut)**. The monumental ancestor: a neoclassical brick colliery round an oval court, built from 1810 with rows of workers' houses that stayed identical until it closed in 1954; the works then stood abandoned for years ([Wikipedia (fr): Grand-Hornu](https://fr.wikipedia.org/wiki/Grand-Hornu)).
+  - Maps: [Google Maps: Grand-Hornu, Hornu](https://www.google.com/maps/search/?api=1&query=Grand-Hornu,+Hornu)
+  - Commons: [Commons: Grand Hornu](https://commons.wikimedia.org/wiki/Category:Grand_Hornu) (category, 66 files and 5 subcategories; 1 dated before 1946, the latest 1852) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Grand-Hornu cité ouvrière maisons cour ovale](https://www.google.com/search?tbm=isch&q=Grand-Hornu+cit%C3%A9+ouvri%C3%A8re+maisons+cour+ovale)
+- **Cité des Électriciens, Bruay-la-Buissière (Hauts-de-France)**. The oldest surviving pit rows in the west of the coalfield, 1856 to 1861: plain hand-made brick terraces with outbuildings and gardens behind, little altered since ([POP PA62000078](https://pop.culture.gouv.fr/notice/merimee/PA62000078)).
+  - Maps: [Google Maps: Cité des Électriciens, Bruay-la-Buissière](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+des+%C3%89lectriciens,+Bruay-la-Buissi%C3%A8re)
+  - Commons: [Commons: Cité des Électriciens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_des_%C3%89lectriciens) (category, 35 files; 5 dated before 1946, the latest 1923) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Cité des Électriciens Bruay-la-Buissière corons](https://www.google.com/search?tbm=isch&q=Cit%C3%A9+des+%C3%89lectriciens+Bruay-la-Buissi%C3%A8re+corons)
+- **Cité Bruno, Dourges (Hauts-de-France)**. The garden-city turn: company houses of 1905–1908 with gardens on winding streets, said to be the first garden suburb of the coalfield and lived in by many Polish families ([POP PA62000081](https://pop.culture.gouv.fr/notice/merimee/PA62000081)).
+  - Maps: [Google Maps: Cité Bruno, Dourges](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Bruno,+Dourges)
+  - Commons: [Commons: Cité Bruno Ancienne (Dourges)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_Bruno_Ancienne_%28Dourges%29) (category, 58 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: cité Bruno Dourges cité-jardin maisons mines](https://www.google.com/search?tbm=isch&q=cit%C3%A9+Bruno+Dourges+cit%C3%A9-jardin+maisons+mines)
+- **Salle des fêtes d'Arenberg, Wallers (Hauts-de-France)**. The miners' dance hall: a red-brick front with white pilasters and coloured tiles, opened in 1910; the side nearest the pit was damaged when the Germans blew up the mine in 1918 ([POP PA59000156](https://pop.culture.gouv.fr/notice/merimee/PA59000156)).
+  - Maps: [Google Maps: Salle des fêtes d'Arenberg, Wallers](https://www.google.com/maps/search/?api=1&query=Salle+des+f%C3%AAtes+d%27Arenberg,+Wallers)
+  - Commons: [Commons: Salle des fêtes des cités de la fosse Arenberg des mines d'Anzin](https://commons.wikimedia.org/wiki/Category:Salle_des_f%C3%AAtes_des_cit%C3%A9s_de_la_fosse_Arenberg_des_mines_d'Anzin) (category, 51 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: salle des fêtes Arenberg Wallers mines d'Anzin](https://www.google.com/search?tbm=isch&q=salle+des+f%C3%AAtes+Arenberg+Wallers+mines+d%27Anzin)
+- **Fosse Arenberg, Wallers (Hauts-de-France)**. The pit beside the rows: brick engine houses marked 1900 and 1903 and a steel headframe of 1920 ([POP PA00107930](https://pop.culture.gouv.fr/notice/merimee/PA00107930)); leave out the tall headframe over shaft 3, which is of 1961.
+  - Maps: [Google Maps: Fosse Arenberg, Wallers](https://www.google.com/maps/search/?api=1&query=Fosse+Arenberg,+Wallers)
+  - Commons: [Commons: Fosse Arenberg](https://commons.wikimedia.org/wiki/Category:Fosse_Arenberg) (category, 639 files and 9 subcategories; 5 dated before 1946, the latest 1936, among the first 500 read) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: fosse Arenberg Wallers chevalement 1920](https://www.google.com/search?tbm=isch&q=fosse+Arenberg+Wallers+chevalement+1920)
+- **Charbonnage de Marcasse, Wasmes, Colfontaine (Hainaut)**. The ruined pit: an old Borinage colliery that Van Gogh went down with the miners between 1878 and 1880, sold as a complete ruin in 1993 and still roofless in part ([Wikipedia (fr): Charbonnage de Marcasse](https://fr.wikipedia.org/wiki/Charbonnage_de_Marcasse)).
+  - Maps: [Google Maps: Charbonnage de Marcasse, Colfontaine](https://www.google.com/maps/search/?api=1&query=Charbonnage+de+Marcasse,+Colfontaine)
+  - Commons: [Commons: Charbonnage de Marcasse](https://commons.wikimedia.org/wiki/Category:Charbonnage_de_Marcasse) (category, 31 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: charbonnage de Marcasse Wasmes ruine](https://www.google.com/search?tbm=isch&q=charbonnage+de+Marcasse+Wasmes+ruine)
 
 ## 12. Nano Banana 3 prompt
 

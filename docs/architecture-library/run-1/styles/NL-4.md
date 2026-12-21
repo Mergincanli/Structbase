@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Netherlands | Medium | Rank 5 |
 
-Data: the `NL-4` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NL-4` row of [run1_styles.csv](../run1_styles.csv) and its 9 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A long, flat brick street wall of three or four storeys over rendered ground floors, with keystoned windows in three axes per house, one continuous cornice on consoles and shared dormers, and no gables at all ([Smit 2012, Bulletin KNOB](https://bulletin.knob.nl/index.php/knob/article/download/Smit83/15); [CHV De Pijp 2016](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0363.K1603BPSTD-VG01/b_NL.IMRO.0363.K1603BPSTD-VG01_6.pdf)).
@@ -90,6 +90,30 @@ Amsterdam's 19th-century rings, De Pijp, the Kinkerstraat and Da Costakade area,
   - Maps: [Google Maps: Gerard Doustraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Gerard+Doustraat,+Amsterdam)
   - Commons: [Commons: Gerard Doustraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Gerard_Doustraat,_Amsterdam) (category, 59 files and 4 subcategories; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: [Google Images: revolutiebouw Gerard Doustraat Amsterdam](https://www.google.com/search?tbm=isch&q=revolutiebouw+Gerard+Doustraat+Amsterdam)
+- **Albert Cuypstraat, Amsterdam (Noord-Holland)**. The market street of De Pijp, named in 1883, its long flat fronts standing over shops and stalls ([Wikipedia (nl): Albert Cuypstraat](https://nl.wikipedia.org/wiki/Albert_Cuypstraat)); many shopfronts are modern, so take the ground floor from old photographs.
+  - Maps: [Google Maps: Albert Cuypstraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Albert+Cuypstraat,+Amsterdam)
+  - Commons: [Commons: Albert Cuypstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Albert_Cuypstraat,_Amsterdam) (category, 83 files and 7 subcategories; 7 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Albert Cuypstraat Amsterdam 1900 gevels](https://www.google.com/search?tbm=isch&q=Albert+Cuypstraat+Amsterdam+1900+gevels)
+- **Sarphatipark 1–97, Amsterdam (Noord-Holland)**. The richer version round the park, of about 1890: flats more heavily decorated than the rest of De Pijp, the whole north side protected ([Wikipedia (nl): Sarphatipark](https://nl.wikipedia.org/wiki/Sarphatipark)).
+  - Maps: [Google Maps: Sarphatipark, Amsterdam](https://www.google.com/maps/search/?api=1&query=Sarphatipark,+Amsterdam)
+  - Commons: [Commons: Sarphatipark, Amsterdam](https://commons.wikimedia.org/wiki/Category:Sarphatipark,_Amsterdam) (category, 242 files and 7 subcategories; 40 dated before 1946, the latest 1942) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Sarphatipark Amsterdam gevels 1890](https://www.google.com/search?tbm=isch&q=Sarphatipark+Amsterdam+gevels+1890)
+- **Kinkerstraat, Amsterdam (Noord-Holland)**. The tram and shopping street of the type, built up from about 1880 with trams from 1905; some blocks on the south side were pulled down in the 1970s and 1980s ([Wikipedia (nl): Kinkerstraat](https://nl.wikipedia.org/wiki/Kinkerstraat)).
+  - Maps: [Google Maps: Kinkerstraat, Amsterdam](https://www.google.com/maps/search/?api=1&query=Kinkerstraat,+Amsterdam)
+  - Commons: [Commons: Kinkerstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Kinkerstraat,_Amsterdam) (category, 104 files and 1 subcategory; 10 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kinkerstraat Amsterdam 1908 tram](https://www.google.com/search?tbm=isch&q=Kinkerstraat+Amsterdam+1908+tram)
+- **Kanaalstraat, Utrecht (Utrecht)**. The same housing in another city: main street of Lombok, a working-class district built between 1886 and 1920 ([Wikipedia (nl): Lombok](https://nl.wikipedia.org/wiki/Lombok_(Utrecht))), with a bathhouse of 1915–16 at nos. 36–38 ([Wikipedia (nl): Kanaalstraat](https://nl.wikipedia.org/wiki/Kanaalstraat_(Utrecht))).
+  - Maps: [Google Maps: Kanaalstraat, Utrecht](https://www.google.com/maps/search/?api=1&query=Kanaalstraat,+Utrecht)
+  - Commons: [Commons: Kanaalstraat (Utrecht)](https://commons.wikimedia.org/wiki/Category:Kanaalstraat_%28Utrecht%29) (category, 40 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kanaalstraat Lombok Utrecht 1900](https://www.google.com/search?tbm=isch&q=Kanaalstraat+Lombok+Utrecht+1900)
+- **Former Heineken brewery, Stadhouderskade 78, Amsterdam (Noord-Holland)**. The factory at the head of the same streets: the brick brewery of 1867, flanked by a silo building of 1925 and a large storehouse of 1933–34 ([Wikipedia (nl): Heineken Brouwerij](https://nl.wikipedia.org/wiki/Heineken_Brouwerij_(Amsterdam))); a visitor centre since 1991.
+  - Maps: [Google Maps: Heineken Experience, Stadhouderskade 78, Amsterdam](https://www.google.com/maps/search/?api=1&query=Heineken+Experience,+Stadhouderskade+78,+Amsterdam)
+  - Commons: [Commons: Heineken Experience](https://commons.wikimedia.org/wiki/Category:Heineken_Experience) (category, 67 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Heineken brouwerij Stadhouderskade Amsterdam 1930](https://www.google.com/search?tbm=isch&q=Heineken+brouwerij+Stadhouderskade+Amsterdam+1930)
+- **Bezuidenhout after 3 March 1945, The Hague (Zuid-Holland)**. The ruined look for Dutch brick flats and terraces: a mistaken RAF raid and the fires after it burned out this residential district, killing more than 500 people ([Wikipedia (nl): Bombardement op het Bezuidenhout](https://nl.wikipedia.org/wiki/Bombardement_op_het_Bezuidenhout)); the area was later rebuilt, so use the 1945 pictures only.
+  - Maps: [Google Maps: Bezuidenhout, The Hague](https://www.google.com/maps/search/?api=1&query=Bezuidenhout,+The+Hague)
+  - Commons: [Commons: Bombing of Bezuidenhout](https://commons.wikimedia.org/wiki/Category:Bombing_of_Bezuidenhout) (category, 39 files and 2 subcategories; 14 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Bezuidenhout 1945 bombardement huizen Den Haag](https://www.google.com/search?tbm=isch&q=Bezuidenhout+1945+bombardement+huizen+Den+Haag)
 
 ## 12. Nano Banana 3 prompt
 

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Poland | Medium | Rank 5 |
 
-Data: the `PL-8` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `PL-8` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Three-storey blocks of raw red brick closed into polygons round working yards, linked by arched bridges over the streets, every window framed in mining red, round a long square with a domed church.
@@ -99,6 +99,30 @@ The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by t
   - Maps: [Google Maps: Królowa Luiza, Zabrze](https://www.google.com/maps/search/?api=1&query=Kr%C3%B3lowa+Luiza,+Zabrze)
   - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category, 35 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Królowa Luiza mine Zabrze](https://www.google.com/search?tbm=isch&q=Kr%C3%B3lowa+Luiza+mine+Zabrze)
+- **Zandka estate, Zabrze (Upper Silesia)**. The garden-city version: housing of 1903–22 for the Donnersmarck smelter, with dark timber gables, green shutters and its own library, casino and baths; a trial house of steel was added in 1927 ([Wikipedia (pl): Zandka](https://pl.wikipedia.org/wiki/Zandka)).
+  - Maps: [Google Maps: Zandka, Zabrze](https://www.google.com/maps/search/?api=1&query=Zandka,+Zabrze)
+  - Commons: [Commons: Zandka Housing Estate in Zabrze](https://commons.wikimedia.org/wiki/Category:Zandka_Housing_Estate_in_Zabrze) (category, 25 files and 45 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Zandka Zabrze osiedle robotnicze](https://www.google.com/search?tbm=isch&q=Zandka+Zabrze+osiedle+robotnicze)
+- **Borsigwerk estate, Zabrze (Upper Silesia)**. The early ordinary version: more than fifty red-brick workers' houses of 1863–71 in plain rows with brick sheds behind, built for August Borsig's mines and smelter ([Wikipedia (pl): Osiedle Borsiga](https://pl.wikipedia.org/wiki/Osiedle_Borsiga)).
+  - Maps: [Google Maps: Osiedle Borsiga, Zabrze](https://www.google.com/maps/search/?api=1&query=Osiedle+Borsiga,+Zabrze)
+  - Commons: [Commons: Borsigwerk Housing Estate in Zabrze](https://commons.wikimedia.org/wiki/Category:Borsigwerk_Housing_Estate_in_Zabrze) (category, 29 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Osiedle Borsiga Zabrze familoki](https://www.google.com/search?tbm=isch&q=Osiedle+Borsiga+Zabrze+familoki)
+- **Ficinus colony, ulica Kubiny, Ruda Śląska (Upper Silesia)**. The stone version: sixteen identical houses of 1860–67 in bare sandstone with brick window frames, four flats each, set eaves to the street, with sheds and gardens behind ([Wikipedia (pl): Kolonia robotnicza Ficinus](https://pl.wikipedia.org/wiki/Kolonia_robotnicza_Ficinus)).
+  - Maps: [Google Maps: Kolonia Ficinus, ulica Kubiny, Ruda Śląska](https://www.google.com/maps/search/?api=1&query=Kolonia+Ficinus,+ulica+Kubiny,+Ruda+%C5%9Al%C4%85ska)
+  - Commons: [Commons: Kolonia Ficinus](https://commons.wikimedia.org/wiki/Category:Kolonia_Ficinus) (category, 28 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kolonia Ficinus Ruda Śląska](https://www.google.com/search?tbm=isch&q=Kolonia+Ficinus+Ruda+%C5%9Al%C4%85ska)
+- **Tenement yards of Lipiny, Świętochłowice (Upper Silesia)**. The decayed back side: soot-dark brick tenements round open yards with gate passages, sheds and broken plaster, in a district that grew round the Silesia zinc smelter, once the largest in Europe ([Wikipedia: Lipiny](https://en.wikipedia.org/wiki/Lipiny_(%C5%9Awi%C4%99toch%C5%82owice))).
+  - Maps: [Google Maps: Lipiny, Świętochłowice](https://www.google.com/maps/search/?api=1&query=Lipiny,+%C5%9Awi%C4%99toch%C5%82owice)
+  - Commons: [Commons: Backyards in Lipiny (Świętochłowice)](https://commons.wikimedia.org/wiki/Category:Backyards_in_Lipiny_%28%C5%9Awi%C4%99toch%C5%82owice%29) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Lipiny Świętochłowice familoki podwórka](https://www.google.com/search?tbm=isch&q=Lipiny+%C5%9Awi%C4%99toch%C5%82owice+familoki+podw%C3%B3rka)
+- **Zgorzelec colony, Bytom (Upper Silesia)**. The detached version, and the abandoned one: 34 unadorned red-brick houses of 1897–1901 for the Hubertus smelter, 14 of them left empty before the restoration that ended in March 2024 ([Wikipedia (pl): Kolonia Zgorzelec](https://pl.wikipedia.org/wiki/Kolonia_Zgorzelec)), so photographs differ by date.
+  - Maps: [Google Maps: Kolonia Zgorzelec, Bytom](https://www.google.com/maps/search/?api=1&query=Kolonia+Zgorzelec,+Bytom)
+  - Commons: [Commons: Kolonia Zgorzelec](https://commons.wikimedia.org/wiki/Category:Kolonia_Zgorzelec) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kolonia Zgorzelec Bytom familoki przed remontem](https://www.google.com/search?tbm=isch&q=Kolonia+Zgorzelec+Bytom+familoki+przed+remontem)
+- **Dębieńsko mine estate, Czerwionka-Leszczyny (Upper Silesia)**. The varied version: 84 red-brick houses of 1898–1916 in some forty designs, with white glazed brick, timber framing and patches of render ([Wikipedia (pl): Osiedle kopalni Dębieńsko](https://pl.wikipedia.org/wiki/Osiedle_kopalni_D%C4%99bie%C5%84sko_w_Czerwionce)).
+  - Maps: [Google Maps: Osiedle familoków, ulica Wolności, Czerwionka-Leszczyny](https://www.google.com/maps/search/?api=1&query=Osiedle+familok%C3%B3w,+ulica+Wolno%C5%9Bci,+Czerwionka-Leszczyny)
+  - Commons: [Commons: Coal miners village in Czerwionka](https://commons.wikimedia.org/wiki/Category:Coal_miners_village_in_Czerwionka) (category, 106 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Czerwionka familoki osiedle Dębieńsko](https://www.google.com/search?tbm=isch&q=Czerwionka+familoki+osiedle+D%C4%99bie%C5%84sko)
 
 ## 12. Nano Banana 3 prompt
 

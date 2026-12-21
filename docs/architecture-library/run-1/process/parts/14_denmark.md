@@ -543,6 +543,30 @@ The Østerbro survey ties Eugen Jørgensen to Strandboulevarden 35, Philip Smidt
   - Maps: {{MAPS: Søtorvet, Copenhagen}}
   - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories; 6 dated before 1946, the latest 1937)
   - Images: {{IMAGES: Copenhagen historicist corner Søtorvet}}
+- **Istedgade, Vesterbro, Copenhagen (Capital Region)**. The poor working-class version: a kilometre of speculative tenements begun in 1858 and finished at Enghave Plads by 1900, small flats of poor quality; residents fought German troops here in the summer strike of 1944 ([Wikipedia: Istedgade](https://en.wikipedia.org/wiki/Istedgade)).
+  - Maps: {{MAPS: Istedgade, Copenhagen}}
+  - Commons: [Commons: Istedgade](https://commons.wikimedia.org/wiki/Category:Istedgade) (category, 52 files and 5 subcategories; 5 dated before 1946, the latest 1942) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Istedgade København 1944 facader}}
+- **Frederiksberg Allé, Frederiksberg, Copenhagen (Capital Region)**. The boulevard version: a royal avenue of 1704 whose villas gave way to tall apartment houses with corner towers around 1900; the French School on it was bombed by mistake on 21 March 1945 ([Wikipedia: Frederiksberg Allé](https://en.wikipedia.org/wiki/Frederiksberg_All%C3%A9)).
+  - Maps: {{MAPS: Frederiksberg Allé, Frederiksberg}}
+  - Commons: [Commons: Frederiksberg Allé](https://commons.wikimedia.org/wiki/Category:Frederiksberg_All%C3%A9) (category, 57 files and 13 subcategories; 4 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Frederiksberg Allé etageejendomme 1900}}
+- **Magasin du Nord, Kongens Nytorv 13, Copenhagen (Capital Region)**. The department store at the rich end: Albert Jensen and Henri Glæsel's French Renaissance block of 1893–94 on the site of the old Hôtel du Nord ([Wikipedia: Magasin du Nord](https://en.wikipedia.org/wiki/Magasin_du_Nord)).
+  - Maps: {{MAPS: Magasin du Nord, Kongens Nytorv 13, Copenhagen}}
+  - Commons: [Commons: Magasin du Nord (Kongens Nytorv)](https://commons.wikimedia.org/wiki/Category:Magasin_du_Nord_%28Kongens_Nytorv%29) (category, 73 files; 6 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Magasin du Nord Kongens Nytorv 1900}}
+- **Absalons Gård (Hotel Bristol), Rådhuspladsen 45, Copenhagen (Capital Region)**. The red-brick corner with a tower: Vilhelm Fischer's hotel of 1901–02 on the town hall square, granite below, a 50-metre copper-capped tower above, a third wing added in 1932 ([Wikipedia: Hotel Bristol](https://en.wikipedia.org/wiki/Hotel_Bristol_(Copenhagen))).
+  - Maps: {{MAPS: Absalons Gård, Rådhuspladsen, Copenhagen}}
+  - Commons: [Commons: Absalons Gård](https://commons.wikimedia.org/wiki/Category:Absalons_G%C3%A5rd) (category, 25 files; 2 dated before 1946, the latest 1908) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Bristol Absalons Gård Rådhuspladsen København}}
+- **Løvenborg, Vesterbrogade 34, Copenhagen (Capital Region)**. The Art Nouveau shop and office front: Anton Rosen's narrow street building finished in 1907, nearly all window between painted metal frames, with a hotel in the rear wing ([Wikipedia: Savoy Hotel](https://en.wikipedia.org/wiki/Savoy_Hotel,_Copenhagen)).
+  - Maps: {{MAPS: Løvenborg, Vesterbrogade 34, Copenhagen}}
+  - Commons: [Commons: Løvenborg (Copenhagen)](https://commons.wikimedia.org/wiki/Category:L%C3%B8venborg_%28Copenhagen%29) (category, 14 files; 3 dated before 1946, the latest 1907) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Løvenborg Vesterbrogade 34 Anton Rosen}}
+- **Ryesgade, Aarhus (Århus) (Jutland)**. The Aarhus version: the station street laid out in 1873 and built up through the later 1870s; its upper third was torn down and rebuilt in 1929 to meet the new station square ([Wikipedia: Ryesgade](https://en.wikipedia.org/wiki/Ryesgade,_Aarhus)).
+  - Maps: {{MAPS: Ryesgade, Aarhus}}
+  - Commons: [Commons: Ryesgade (Aarhus)](https://commons.wikimedia.org/wiki/Category:Ryesgade_%28Aarhus%29) (category, 19 files and 3 subcategories; 1 dated before 1946, the latest 1888) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Ryesgade Aarhus 1900 sporvogn}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -19,3 +19,9 @@
 - Every Commons category and file on the photo lines was read again through the Commons API from a cloud helper signed in to Commons (16:00 to 16:22 UTC), and Commons was searched for every example with no link. Counts were refreshed, each category's note now gives how many files carry a year before 1946 in their date field and the latest such year, and subcategories whose titles mark old views were added. 59 of the 83 examples that had no Commons link now link a category (24 say "none found"); 154 of 178 examples link Commons. The build now keeps the next pair's bold heading out of the last `f14_confidence` cell (9 cells changed).
 - New notes file: `notes/commons_verified_2.md` (with its LINK LOG); new bullet in `parts/00_method.md`. Link check: 0 URLs outside the opened logs. Nobody has looked at the photographs.
 - Tools, choices and the line-by-line review: `research/commons-gaps/` (README there; published under `process/commons-gaps/`). This run's Claude Doc is in Musti's other account and was not updated; the repo copy and the project files were.
+
+## Depth pass 1 (21 December 2026)
+- 79 new examples in 12 styles (NL-1, NL-4, NL-6, BE-4, BE-5, FR-4, FR-7, FR-8, DK-5, NLDE-3, BEFR-2, FRDE-1); `run1_examples.csv` went from 178 to 257 rows. Existing examples keep their text.
+- The rows were added to field 11 in `parts/`, then the run was rebuilt with `tools/run1_build.py`; its "want 2 to 4" warnings for these styles are expected.
+- Row data, helper scripts and the photo check are in `research/depth-pass-1/` of the project files; the list is in `notes/depth_pass_1.md`.
+- The library's front page, `library.json` and `library-data.js` were not regenerated: another session owned them. Run `publish_library.py` to refresh their counts.

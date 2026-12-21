@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Austria | High | Rank 1 |
 
-Data: the `AT-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `AT-1` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A continuous four- or five-storey street wall of stone-coloured stucco under a heavy cornice that hides a low roof, richest on the first floor, its big corners rising into towers ([Junker 2018](https://repositum.tuwien.at/bitstream/20.500.12708/6144/2/Junker%20Helmut%20-%202018%20-%20Das%20Gruenderzeithaus%2020%20-%20Technische%20und%20wirtschaftliche...pdf); [Katalog Spätgründerzeit](https://denkmalpflege.tuwien.ac.at/wp-content/uploads/2015/05/Katalog_Sp%C3%A4tgr%C3%BCnderzeit.pdf)).
@@ -96,6 +96,30 @@ Vienna, built to the codes of 1829 to 1883 and the zoning plan of 24 March 1893,
   - Maps: [Google Maps: Mahenovo divadlo, Brno](https://www.google.com/maps/search/?api=1&query=Mahenovo+divadlo,+Brno)
   - Commons: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; 6 dated before 1946, the latest 1922; pick photographs from before 1945)
   - Images: [Google Images: Fellner Helmer Theater Mahenovo divadlo Brno](https://www.google.com/search?tbm=isch&q=Fellner+Helmer+Theater+Mahenovo+divadlo+Brno)
+- **Rathausplatz 7–9, Vienna (1st district)**. The arcaded corner block by the town hall: the district's first arcaded rental houses, built in 1877–78 by Friedrich von Schmidt and Franz von Neumann in old-German forms ([Wikipedia (de): Rathausplatz](https://de.wikipedia.org/wiki/Miethaus_Rathausplatz_7%E2%80%939)); the category includes Red Army men on its roof in April 1945.
+  - Maps: [Google Maps: Rathausplatz 7, Vienna](https://www.google.com/maps/search/?api=1&query=Rathausplatz+7,+Vienna)
+  - Commons: [Commons: Miethaus Rathausplatz 7-9](https://commons.wikimedia.org/wiki/Category:Miethaus_Rathausplatz_7-9) (category, 9 files and 1 subcategory; 4 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rathausplatz Wien Arkadenhäuser Rathausviertel](https://www.google.com/search?tbm=isch&q=Rathausplatz+Wien+Arkadenh%C3%A4user+Rathausviertel)
+- **Hotel Imperial, Kärntner Ring 16, Vienna (1st district)**. The hotel: Arnold Zenetti's city palace for the Duke of Württemberg, built 1862–1865 and opened as a hotel for the World Exhibition in April 1873; the two top storeys were added in 1927–28, so the 1940s front has them ([Wikipedia (de): Hotel Imperial](https://de.wikipedia.org/wiki/Hotel_Imperial_(Wien))).
+  - Maps: [Google Maps: Hotel Imperial, Kärntner Ring 16, Vienna](https://www.google.com/maps/search/?api=1&query=Hotel+Imperial,+K%C3%A4rntner+Ring+16,+Vienna)
+  - Commons: [Commons: Hotel Imperial, Vienna](https://commons.wikimedia.org/wiki/Category:Hotel_Imperial,_Vienna) (category, 42 files and 3 subcategories; 5 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hotel Imperial Wien Kärntner Ring 1930](https://www.google.com/search?tbm=isch&q=Hotel+Imperial+Wien+K%C3%A4rntner+Ring+1930)
+- **Palais Equitable, Stock-im-Eisen-Platz 3, Vienna (1st district)**. The commercial palace: Andreas Streit's corner of 1887–1891 for a New York insurer, shops below and a tiled inner court; badly damaged in an air raid in 1944 and evacuated ([Wikipedia (de): Palais Equitable](https://de.wikipedia.org/wiki/Palais_Equitable)).
+  - Maps: [Google Maps: Palais Equitable, Stock-im-Eisen-Platz 3, Vienna](https://www.google.com/maps/search/?api=1&query=Palais+Equitable,+Stock-im-Eisen-Platz+3,+Vienna)
+  - Commons: [Commons: Palais Equitable](https://commons.wikimedia.org/wiki/Category:Palais_Equitable) (category, 99 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Palais Equitable Wien Stock-im-Eisen-Platz 1900](https://www.google.com/search?tbm=isch&q=Palais+Equitable+Wien+Stock-im-Eisen-Platz+1900)
+- **Philipphof, Albertinaplatz, Vienna (1st district)**. The lost block: Carl König's domed neo-baroque rental palace of 1882–1884, burned out on 12 March 1945 with about 300 people dead in its cellars and pulled down in 1947 ([Wikipedia (de): Philipphof](https://de.wikipedia.org/wiki/Philipphof)); use the pictures from before and just after.
+  - Maps: [Google Maps: Helmut-Zilk-Platz, Vienna](https://www.google.com/maps/search/?api=1&query=Helmut-Zilk-Platz,+Vienna)
+  - Commons: [Commons: Philipphof, Vienna](https://commons.wikimedia.org/wiki/Category:Philipphof,_Vienna) (category, 15 files; 6 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Philipphof Wien Albertinaplatz 1945 Ruine](https://www.google.com/search?tbm=isch&q=Philipphof+Wien+Albertinaplatz+1945+Ruine)
+- **Gumpendorfer Straße, Vienna (6th district)**. The everyday suburb version: rental houses such as nos. 53 and 55 of 1880 in neo-Renaissance dress and no. 14 of 1891 with a turret-like corner bay, with the Café Sperl of 1880 on the ground floor at no. 11 ([Wikipedia (de): Gumpendorfer Straße](https://de.wikipedia.org/wiki/Gumpendorfer_Stra%C3%9Fe)).
+  - Maps: [Google Maps: Gumpendorfer Straße, Vienna](https://www.google.com/maps/search/?api=1&query=Gumpendorfer+Stra%C3%9Fe,+Vienna)
+  - Commons: [Commons: Gumpendorfer Straße, Vienna](https://commons.wikimedia.org/wiki/Category:Gumpendorfer_Stra%C3%9Fe,_Vienna) (category, 92 files and 33 subcategories; 3 dated before 1946, the latest 1908) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Gumpendorfer Straße Wien Zinshaus Café Sperl](https://www.google.com/search?tbm=isch&q=Gumpendorfer+Stra%C3%9Fe+Wien+Zinshaus+Caf%C3%A9+Sperl)
+- **Neuer Thonethof, Herrengasse 28, Graz (Styria)**. The Graz version: the Viennese theatre architects Fellner and Helmer's domed corner house of 1885 for the Thonet business family ([MeinBezirk: Grazer Herrengasse](https://www.meinbezirk.at/graz/c-lokales/altes-und-neues-aus-der-grazer-herrengasse_a6150793)).
+  - Maps: [Google Maps: Thonethof, Herrengasse 28, Graz](https://www.google.com/maps/search/?api=1&query=Thonethof,+Herrengasse+28,+Graz)
+  - Commons: [Commons: Neuer Thonethof, Graz](https://commons.wikimedia.org/wiki/Category:Neuer_Thonethof,_Graz) (category, 16 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Thonethof Herrengasse Graz Eisernes Tor](https://www.google.com/search?tbm=isch&q=Thonethof+Herrengasse+Graz+Eisernes+Tor)
 
 ## 12. Nano Banana 3 prompt
 

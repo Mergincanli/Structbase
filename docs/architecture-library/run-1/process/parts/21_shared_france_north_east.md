@@ -197,6 +197,34 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
   - Maps: {{MAPS: Charbonnage du Hasard, rue de Visé 76, Cheratte}}
   - Commons: [Commons: Category:Charbonnage du Hasard (documents d'époque)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28documents_d'%C3%A9poque%29) (category, 5 period documents; 1 dated before 1946, the latest 1905) · [Commons: Category:Charbonnage du Hasard (abandon)](https://commons.wikimedia.org/wiki/Category:Charbonnage_du_Hasard_%28abandon%29) (category, 112 files: a ruin reference, not a 1930s view; none dated before 1946)
   - Images: {{IMAGES: charbonnage du Hasard Cheratte}}
+- **Carré du Bois-du-Luc, Houdeng-Aimeries, La Louvière (Hainaut)**. The grid of company streets: two-storey rows built between 1838 and 1853 right outside the Saint-Emmanuel pit, which worked until 1973 ([Wikipedia (fr): Bois-du-Luc](https://fr.wikipedia.org/wiki/Bois-du-Luc)).
+  - Maps: {{MAPS: Bois-du-Luc, Houdeng-Aimeries, La Louvière}}
+  - Commons: [Commons: Bois-du-Luc](https://commons.wikimedia.org/wiki/Category:Bois-du-Luc) (category, 83 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Bois-du-Luc carrés cité ouvrière}}
+- **Grand-Hornu, Hornu, Boussu (Hainaut)**. The monumental ancestor: a neoclassical brick colliery round an oval court, built from 1810 with rows of workers' houses that stayed identical until it closed in 1954; the works then stood abandoned for years ([Wikipedia (fr): Grand-Hornu](https://fr.wikipedia.org/wiki/Grand-Hornu)).
+  - Maps: {{MAPS: Grand-Hornu, Hornu}}
+  - Commons: [Commons: Grand Hornu](https://commons.wikimedia.org/wiki/Category:Grand_Hornu) (category, 66 files and 5 subcategories; 1 dated before 1946, the latest 1852) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Grand-Hornu cité ouvrière maisons cour ovale}}
+- **Cité des Électriciens, Bruay-la-Buissière (Hauts-de-France)**. The oldest surviving pit rows in the west of the coalfield, 1856 to 1861: plain hand-made brick terraces with outbuildings and gardens behind, little altered since ([POP PA62000078](https://pop.culture.gouv.fr/notice/merimee/PA62000078)).
+  - Maps: {{MAPS: Cité des Électriciens, Bruay-la-Buissière}}
+  - Commons: [Commons: Cité des Électriciens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_des_%C3%89lectriciens) (category, 35 files; 5 dated before 1946, the latest 1923) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Cité des Électriciens Bruay-la-Buissière corons}}
+- **Cité Bruno, Dourges (Hauts-de-France)**. The garden-city turn: company houses of 1905–1908 with gardens on winding streets, said to be the first garden suburb of the coalfield and lived in by many Polish families ([POP PA62000081](https://pop.culture.gouv.fr/notice/merimee/PA62000081)).
+  - Maps: {{MAPS: Cité Bruno, Dourges}}
+  - Commons: [Commons: Cité Bruno Ancienne (Dourges)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_Bruno_Ancienne_%28Dourges%29) (category, 58 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: cité Bruno Dourges cité-jardin maisons mines}}
+- **Salle des fêtes d'Arenberg, Wallers (Hauts-de-France)**. The miners' dance hall: a red-brick front with white pilasters and coloured tiles, opened in 1910; the side nearest the pit was damaged when the Germans blew up the mine in 1918 ([POP PA59000156](https://pop.culture.gouv.fr/notice/merimee/PA59000156)).
+  - Maps: {{MAPS: Salle des fêtes d'Arenberg, Wallers}}
+  - Commons: [Commons: Salle des fêtes des cités de la fosse Arenberg des mines d'Anzin](https://commons.wikimedia.org/wiki/Category:Salle_des_f%C3%AAtes_des_cit%C3%A9s_de_la_fosse_Arenberg_des_mines_d'Anzin) (category, 51 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: salle des fêtes Arenberg Wallers mines d'Anzin}}
+- **Fosse Arenberg, Wallers (Hauts-de-France)**. The pit beside the rows: brick engine houses marked 1900 and 1903 and a steel headframe of 1920 ([POP PA00107930](https://pop.culture.gouv.fr/notice/merimee/PA00107930)); leave out the tall headframe over shaft 3, which is of 1961.
+  - Maps: {{MAPS: Fosse Arenberg, Wallers}}
+  - Commons: [Commons: Fosse Arenberg](https://commons.wikimedia.org/wiki/Category:Fosse_Arenberg) (category, 639 files and 9 subcategories; 5 dated before 1946, the latest 1936, among the first 500 read) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: fosse Arenberg Wallers chevalement 1920}}
+- **Charbonnage de Marcasse, Wasmes, Colfontaine (Hainaut)**. The ruined pit: an old Borinage colliery that Van Gogh went down with the miners between 1878 and 1880, sold as a complete ruin in 1993 and still roofless in part ([Wikipedia (fr): Charbonnage de Marcasse](https://fr.wikipedia.org/wiki/Charbonnage_de_Marcasse)).
+  - Maps: {{MAPS: Charbonnage de Marcasse, Colfontaine}}
+  - Commons: [Commons: Charbonnage de Marcasse](https://commons.wikimedia.org/wiki/Category:Charbonnage_de_Marcasse) (category, 31 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: charbonnage de Marcasse Wasmes ruine}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -408,6 +436,34 @@ Old tiles without engobe (a coloured slip) are preferred because they take on pa
   - Maps: {{MAPS: Engelgasse 18, Gengenbach}}
   - Commons: [Commons: Engelgasse (Gengenbach)](https://commons.wikimedia.org/wiki/Category:Engelgasse_%28Gengenbach%29) (category, 61 files and 16 subcategories; none dated before 1946) (the Engelgasse; no category for Oberdorfstraße 16–22 turned up; pick photographs from before 1945)
   - Images: {{IMAGES: alemannisches Fachwerkhaus Gengenbach Engelgasse}}
+- **Maison Katz, Grand'Rue 80, Saverne (Bas-Rhin, Grand Est)**. The carved showpiece: a house of 1605 with an oriel, enlarged in 1668, its front restored in 1899, so the 1940s saw it much as it is now ([POP IA00055431](https://pop.culture.gouv.fr/notice/merimee/IA00055431)).
+  - Maps: {{MAPS: Maison Katz, 80 Grand'Rue, Saverne}}
+  - Commons: [Commons: Maison Katz (Saverne)](https://commons.wikimedia.org/wiki/Category:Maison_Katz_%28Saverne%29) (category, 29 files; 2 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Maison Katz Saverne colombages}}
+- **40 Rue du Bain-aux-Plantes, Strasbourg (Bas-Rhin, Grand Est)**. The corner house over the canal: four storeys of dark timber, jettied, with an oriel and mullioned windows, 1566 cut into the corner post ([Wikipedia (fr): Maison au 40, rue du Bain-aux-Plantes](https://fr.wikipedia.org/wiki/Maison_au_40,_rue_du_Bain-aux-Plantes_%C3%A0_Strasbourg)).
+  - Maps: {{MAPS: 40 Rue du Bain-aux-Plantes, Strasbourg}}
+  - Commons: [Commons: Maison au 40, rue du Bain-aux-Plantes et 1, rue des Moulins à Strasbourg](https://commons.wikimedia.org/wiki/Category:Maison_au_40,_rue_du_Bain-aux-Plantes_et_1,_rue_des_Moulins_%C3%A0_Strasbourg) (category, 40 files and 1 subcategory; none dated before 1946) · [Commons: Place Benjamin-Zix (Strasbourg)](https://commons.wikimedia.org/wiki/Category:Place_Benjamin-Zix_%28Strasbourg%29) (category, 36 files and 3 subcategories; 1 dated before 1946, the latest 1903) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: 40 rue du Bain-aux-Plantes Strasbourg Petite France}}
+- **Rue du Rempart Sud, Eguisheim (Haut-Rhin, Grand Est)**. The narrow back lane inside the town wall, lined with half-timbered houses mostly of the 18th century, homes on the outer side and barns on the inner ([Lonely Planet: Rue du Rempart](https://www.lonelyplanet.fr/poi/alsace-colmaretlesuddelaroualsaceess-rue-du-rempart-nord-et-rue-du-rempart-sud)); the strong wall colours are today's.
+  - Maps: {{MAPS: Rue du Rempart Sud, Eguisheim}}
+  - Commons: [Commons: Rue du Rempart-Sud (Eguisheim)](https://commons.wikimedia.org/wiki/Category:Rue_du_Rempart-Sud_%28Eguisheim%29) (category, 34 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: rue du Rempart Sud Eguisheim colombages}}
+- **Rue du Général de Gaulle and side courts, Riquewihr (Haut-Rhin, Grand Est)**. The wine-town street: growers' houses mostly of the 16th century in a small walled town that both world wars passed by ([Wikipedia (fr): Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr)).
+  - Maps: {{MAPS: Rue du Général de Gaulle, Riquewihr}}
+  - Commons: [Commons: 16th-century houses in Riquewihr](https://commons.wikimedia.org/wiki/Category:16th-century_houses_in_Riquewihr) (category, 14 files and 36 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Riquewihr maisons vigneronnes colombages}}
+- **Rue des Tanneurs, Colmar (Haut-Rhin, Grand Est)**. The tall tanners' houses of the 17th and 18th centuries with open drying lofts under the roof; the timber was only laid bare in the restoration of 1968–1974 ([Wikipedia (fr): Quartier des tanneurs](https://fr.wikipedia.org/wiki/Quartier_des_tanneurs_de_Colmar)), so for the 1940s keep many frames under worn plaster.
+  - Maps: {{MAPS: Rue des Tanneurs, Colmar}}
+  - Commons: [Commons: Buildings in rue des Tanneurs (Colmar)](https://commons.wikimedia.org/wiki/Category:Buildings_in_rue_des_Tanneurs_%28Colmar%29) (category, 19 files and 9 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: quartier des Tanneurs Colmar avant restauration}}
+- **Marktplatz, Schiltach (Baden-Württemberg)**. The Black Forest market square: timber-framed houses built after the fire of 1791 round a stone town hall with arches and a stepped gable, whose wall paintings are of 1942 ([Wikipedia (de): Marktplatz Schiltach](https://de.wikipedia.org/wiki/Marktplatz_(Schiltach))).
+  - Maps: {{MAPS: Marktplatz, Schiltach}}
+  - Commons: [Commons: Marktplatz Schiltach](https://commons.wikimedia.org/wiki/Category:Marktplatz_Schiltach) (category, 44 files and 10 subcategories; 1 dated before 1946, the latest 1929) · [Commons: Rathaus Schiltach](https://commons.wikimedia.org/wiki/Category:Rathaus_Schiltach) (category, 28 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Marktplatz Schiltach Fachwerk Rathaus}}
+- **Old town hall ruin, Ammerschwihr (Haut-Rhin, Grand Est)**. The war ruin of the region: the Renaissance town hall of 1552 ([POP IA68000720](https://pop.culture.gouv.fr/notice/merimee/IA68000720)), wrecked by the shelling of December 1944 that destroyed 85 per cent of the small town ([Wikipedia (fr): Ammerschwihr](https://fr.wikipedia.org/wiki/Ammerschwihr)); its arches still stand open to the street.
+  - Maps: {{MAPS: Ancien hôtel de ville, Ammerschwihr}}
+  - Commons: [Commons: Ancien hôtel de ville (Ammerschwihr)](https://commons.wikimedia.org/wiki/Category:Ancien_h%C3%B4tel_de_ville_%28Ammerschwihr%29) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Ammerschwihr ancien hôtel de ville ruine 1944}}
 
 #### 12. Nano Banana 3 prompt
 

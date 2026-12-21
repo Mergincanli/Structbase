@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Netherlands | High | No |
 
-Data: the `NL-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NL-1` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A slim, tall, deep brick house with its gable to the canal, crowned by one of six dated gable tops and a hoist beam ([Canal house, Wikipedia](https://en.wikipedia.org/wiki/Canal_house); [Grachtenhuis](https://grachten.museum/en/?p=5673)).
@@ -91,6 +91,34 @@ Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prin
   - Maps: [Google Maps: Leidsegracht 1, Amsterdam](https://www.google.com/maps/search/?api=1&query=Leidsegracht+1,+Amsterdam)
   - Commons: [Commons: Leidsegracht 1, Amsterdam](https://commons.wikimedia.org/wiki/Category:Leidsegracht_1,_Amsterdam) (category, 3 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: canal house cornice Leidsegracht 1 Amsterdam](https://www.google.com/search?tbm=isch&q=canal+house+cornice+Leidsegracht+1+Amsterdam)
+- **Huis aan de Drie Grachten, Oudezijds Voorburgwal 249, Amsterdam (Noord-Holland)**. The corner case: a double house of about 1610 with a stepped gable on each of three canal fronts; the gables, cross-windows and sandstone gate are Jan de Meijer's restoration of 1909, so this is how it stood in the 1940s ([Wikipedia: Huis aan de Drie Grachten](https://en.wikipedia.org/wiki/Huis_aan_de_Drie_Grachten)).
+  - Maps: [Google Maps: Huis aan de Drie Grachten, Oudezijds Voorburgwal 249, Amsterdam](https://www.google.com/maps/search/?api=1&query=Huis+aan+de+Drie+Grachten,+Oudezijds+Voorburgwal+249,+Amsterdam)
+  - Commons: [Commons: Huis aan de Drie Grachten](https://commons.wikimedia.org/wiki/Category:Huis_aan_de_Drie_Grachten) (category, 61 files; 33 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Huis aan de Drie Grachten Amsterdam](https://www.google.com/search?tbm=isch&q=Huis+aan+de+Drie+Grachten+Amsterdam)
+- **Huis Bartolotti, Herengracht 170–172, Amsterdam (Noord-Holland)**. The grand double-width front, about 1617: pilasters, bands, masks, vases and a broken pediment on a stepped gable that bends twice to follow the canal; the top of the gable is a reconstruction ([Wikipedia (nl): Huis Bartolotti](https://nl.wikipedia.org/wiki/Huis_Bartolotti)).
+  - Maps: [Google Maps: Huis Bartolotti, Herengracht 170-172, Amsterdam](https://www.google.com/maps/search/?api=1&query=Huis+Bartolotti,+Herengracht+170-172,+Amsterdam)
+  - Commons: [Commons: Huis Bartolotti](https://commons.wikimedia.org/wiki/Category:Huis_Bartolotti) (category, 101 files; 38 dated before 1946, the latest 1943) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Huis Bartolotti Herengracht Amsterdam](https://www.google.com/search?tbm=isch&q=Huis+Bartolotti+Herengracht+Amsterdam)
+- **Entrepotdok warehouses, Amsterdam (Noord-Holland)**. The warehouse variant: 84 listed canal warehouses in one row, the oldest from after 1708, the middle part from 1830–1840, each with a town's name on its front; empty and run down for much of the 20th century, turned into homes from 1984 ([Wikipedia (nl): Entrepotdok](https://nl.wikipedia.org/wiki/Entrepotdok)).
+  - Maps: [Google Maps: Entrepotdok, Amsterdam](https://www.google.com/maps/search/?api=1&query=Entrepotdok,+Amsterdam)
+  - Commons: [Commons: Entrepotdok, Amsterdam](https://commons.wikimedia.org/wiki/Category:Entrepotdok,_Amsterdam) (category, 121 files and 6 subcategories; 40 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Entrepotdok Amsterdam pakhuizen](https://www.google.com/search?tbm=isch&q=Entrepotdok+Amsterdam+pakhuizen)
+- **De Onbeschaamde, Wijnstraat 123, Dordrecht (Zuid-Holland)**. The classical variant outside Amsterdam: a burgomaster's house of 1650 with a pilaster front shaped like a temple, drawings by Pieter Post; sash windows replaced the cross-windows later, and the plainer rear got an office front around 1910 ([Wikipedia (nl): De Onbeschaamde](https://nl.wikipedia.org/wiki/De_Onbeschaamde)).
+  - Maps: [Google Maps: De Onbeschaamde, Wijnstraat 123, Dordrecht](https://www.google.com/maps/search/?api=1&query=De+Onbeschaamde,+Wijnstraat+123,+Dordrecht)
+  - Commons: [Commons: De Onbeschaamde](https://commons.wikimedia.org/wiki/Category:De_Onbeschaamde) (category, 43 files and 1 subcategory; 6 dated before 1946, the latest 1919) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: De Onbeschaamde Wijnstraat Dordrecht](https://www.google.com/search?tbm=isch&q=De+Onbeschaamde+Wijnstraat+Dordrecht)
+- **Bossuhuizen, Slapershaven, Hoorn (Noord-Holland)**. Three small 17th-century harbour houses in a row, their fronts told like a strip cartoon in carved gable stones of the 1573 battle on the Zuiderzee ([Wikipedia (nl): Bossuhuizen](https://nl.wikipedia.org/wiki/Bossuhuizen)).
+  - Maps: [Google Maps: Bossuhuizen, Slapershaven, Hoorn](https://www.google.com/maps/search/?api=1&query=Bossuhuizen,+Slapershaven,+Hoorn)
+  - Commons: [Commons: Bossuhuizen](https://commons.wikimedia.org/wiki/Category:Bossuhuizen) (category, 65 files; 6 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Bossuhuizen Slapershaven Hoorn](https://www.google.com/search?tbm=isch&q=Bossuhuizen+Slapershaven+Hoorn)
+- **Kuiperspoort, Middelburg (Zeeland)**. The side-alley variant: a cobbled lane of 17th- and 18th-century pointed-gable warehouses with slanting cellar hatches behind a gatehouse of 1586; restored in the 1970s with the fronts kept ([Wikipedia (nl): Kuiperspoort](https://nl.wikipedia.org/wiki/Kuiperspoort)).
+  - Maps: [Google Maps: Kuiperspoort, Middelburg](https://www.google.com/maps/search/?api=1&query=Kuiperspoort,+Middelburg)
+  - Commons: [Commons: Kuiperspoort (Middelburg)](https://commons.wikimedia.org/wiki/Category:Kuiperspoort_%28Middelburg%29) (category, 41 files and 20 subcategories; 2 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kuiperspoort Middelburg pakhuizen](https://www.google.com/search?tbm=isch&q=Kuiperspoort+Middelburg+pakhuizen)
+- **Old town of Middelburg after 17 May 1940, Middelburg (Zeeland)**. The ruined look: shelling and fire on 17 May 1940 took nearly 600 buildings in the historic centre, so the photographs show Dutch gable houses as shells ([Wikipedia (nl): Bombardement op Middelburg](https://nl.wikipedia.org/wiki/Bombardement_op_Middelburg)); most of what stands there now is rebuilding, so use the 1940 pictures only.
+  - Maps: [Google Maps: Markt, Middelburg](https://www.google.com/maps/search/?api=1&query=Markt,+Middelburg)
+  - Commons: [Commons: 1940 in Middelburg, Zeeland](https://commons.wikimedia.org/wiki/Category:1940_in_Middelburg,_Zeeland) (category, 55 files; 54 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Middelburg 1940 verwoeste binnenstad](https://www.google.com/search?tbm=isch&q=Middelburg+1940+verwoeste+binnenstad)
 
 ## 12. Nano Banana 3 prompt
 

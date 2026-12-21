@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Belgium | High | Rank 7 |
 
-Data: the `BE-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `BE-5` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A tall, narrow terrace front on the bel-étage plot that bulges into bow and box windows on exposed iron columns, wrapped in whiplash ironwork, in white stone or many-coloured brick with a pastel sgraffito frieze under the eaves.
@@ -94,6 +94,30 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
   - Maps: [Google Maps: Maison Cauchie, Rue des Francs 5, Etterbeek](https://www.google.com/maps/search/?api=1&query=Maison+Cauchie,+Rue+des+Francs+5,+Etterbeek)
   - Commons: [Commons: Maison Cauchie](https://commons.wikimedia.org/wiki/Category:Maison_Cauchie) (category, 74 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Art Nouveau sgraffito Maison Cauchie Etterbeek](https://www.google.com/search?tbm=isch&q=Art+Nouveau+sgraffito+Maison+Cauchie+Etterbeek)
+- **Old England store, Rue Montagne de la Cour 2, Brussels (Brussels-Capital Region)**. The iron shopfront at full height: Paul Saintenoy's department store of 1898–99, wrought-iron columns and riveted beams; its ironwork ornament was stripped and the front repainted in 1938, so the 1940s look was plainer than today's restored one ([Wikipedia (fr): Old England](https://fr.wikipedia.org/wiki/Old_England)).
+  - Maps: [Google Maps: Old England, Rue Montagne de la Cour 2, Brussels](https://www.google.com/maps/search/?api=1&query=Old+England,+Rue+Montagne+de+la+Cour+2,+Brussels)
+  - Commons: [Commons: Old England (Brussels)](https://commons.wikimedia.org/wiki/Category:Old_England_%28Brussels%29) (category, 143 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Old England Bruxelles Saintenoy façade](https://www.google.com/search?tbm=isch&q=Old+England+Bruxelles+Saintenoy+fa%C3%A7ade)
+- **Hôtel Hannon, Avenue de la Jonction 1, Saint-Gilles (Brussels-Capital Region)**. The corner house: Jules Brunfaut's only Art Nouveau work, built 1902–1904 where the Avenue Brugmann meets the Avenue de la Jonction ([Wikipedia (fr): Hôtel Hannon](https://fr.wikipedia.org/wiki/H%C3%B4tel_Hannon)).
+  - Maps: [Google Maps: Hôtel Hannon, Avenue de la Jonction 1, Saint-Gilles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Hannon,+Avenue+de+la+Jonction+1,+Saint-Gilles)
+  - Commons: [Commons: Hotel Hannon](https://commons.wikimedia.org/wiki/Category:Hotel_Hannon) (category, 181 files; 1 dated before 1946, the latest 1880) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hôtel Hannon Saint-Gilles angle avenue Brugmann](https://www.google.com/search?tbm=isch&q=H%C3%B4tel+Hannon+Saint-Gilles+angle+avenue+Brugmann)
+- **Maison du Peuple, Place Émile Vandervelde, Brussels (Brussels-Capital Region)**. The workers' hall: Victor Horta's brick, glass and steel party house, opened in 1899, standing in the 1940s and pulled down in 1965 ([Wikipedia (fr): Maison du Peuple](https://fr.wikipedia.org/wiki/Maison_du_Peuple_(Bruxelles))); a tower stands there now, so work from old photographs.
+  - Maps: [Google Maps: Place Émile Vandervelde, Brussels](https://www.google.com/maps/search/?api=1&query=Place+%C3%89mile+Vandervelde,+Brussels)
+  - Commons: [Commons: Maison du Peuple, Brussels](https://commons.wikimedia.org/wiki/Category:Maison_du_Peuple,_Brussels) (category, 25 files; 7 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Maison du Peuple Horta Bruxelles 1899](https://www.google.com/search?tbm=isch&q=Maison+du+Peuple+Horta+Bruxelles+1899)
+- **Magasins Waucquez, Rue des Sables 20, Brussels (Brussels-Capital Region)**. The warehouse shop: Horta's wholesale fabric store, opened in 1906, with sales floors round a glass-roofed well and a great stair ([Wikipedia (fr): Anciens magasins Waucquez](https://fr.wikipedia.org/wiki/Anciens_magasins_Waucquez)); restored 1984–1989 as the comics museum ([Wikipedia (fr): Centre belge de la bande dessinée](https://fr.wikipedia.org/wiki/Centre_belge_de_la_bande_dessin%C3%A9e)).
+  - Maps: [Google Maps: Belgian Comic Strip Center, Rue des Sables 20, Brussels](https://www.google.com/maps/search/?api=1&query=Belgian+Comic+Strip+Center,+Rue+des+Sables+20,+Brussels)
+  - Commons: [Commons: Exterior of the Waucquez Building](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Waucquez_Building) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Magasins Waucquez Horta rue des Sables](https://www.google.com/search?tbm=isch&q=Magasins+Waucquez+Horta+rue+des+Sables)
+- **De Vijf Werelddelen, Schildersstraat, Antwerp (Flanders)**. The Antwerp variant: Frans Smet-Verhas's corner house of 1901 for a shipbuilder, with a balcony shaped like a ship's bow; one of its three sister houses was rebuilt plain in 1964 ([Inventaris Onroerend Erfgoed](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6366)).
+  - Maps: [Google Maps: De Vijf Werelddelen, Schildersstraat, Antwerp](https://www.google.com/maps/search/?api=1&query=De+Vijf+Werelddelen,+Schildersstraat,+Antwerp)
+  - Commons: [Commons: Ensemble De Vijf Werelddeelen](https://commons.wikimedia.org/wiki/Category:Ensemble_De_Vijf_Werelddeelen) (category, 61 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Het Bootje Schildersstraat Antwerpen art nouveau](https://www.google.com/search?tbm=isch&q=Het+Bootje+Schildersstraat+Antwerpen+art+nouveau)
+- **Maison Piot, Rue de Sélys, Liège (Liège)**. The Liège variant: Victor Rogister's house for a factory director, dated 1904 in blue stone on the front, with a pointed-arch window whose glazing bars echo its curve ([Wikipedia (fr): Maison Piot](https://fr.wikipedia.org/wiki/Maison_Piot)).
+  - Maps: [Google Maps: Maison Piot, Rue de Sélys, Liège](https://www.google.com/maps/search/?api=1&query=Maison+Piot,+Rue+de+S%C3%A9lys,+Li%C3%A8ge)
+  - Commons: [Commons: Maison Piot](https://commons.wikimedia.org/wiki/Category:Maison_Piot) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Maison Piot Liège Rogister art nouveau](https://www.google.com/search?tbm=isch&q=Maison+Piot+Li%C3%A8ge+Rogister+art+nouveau)
 
 ## 12. Nano Banana 3 prompt
 

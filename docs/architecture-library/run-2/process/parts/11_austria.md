@@ -101,6 +101,30 @@ Vienna, built to the codes of 1829 to 1883 and the zoning plan of 24 March 1893,
   - Maps: {{MAPS: Mahenovo divadlo, Brno}}
   - Commons: [Commons: Mahenovo divadlo](https://commons.wikimedia.org/wiki/Category:Mahenovo_divadlo) (category, 71 files, filed under Buildings in Brno and Büro Fellner & Helmer; 6 dated before 1946, the latest 1922; pick photographs from before 1945)
   - Images: {{IMAGES: Fellner Helmer Theater Mahenovo divadlo Brno}}
+- **Rathausplatz 7–9, Vienna (1st district)**. The arcaded corner block by the town hall: the district's first arcaded rental houses, built in 1877–78 by Friedrich von Schmidt and Franz von Neumann in old-German forms ([Wikipedia (de): Rathausplatz](https://de.wikipedia.org/wiki/Miethaus_Rathausplatz_7%E2%80%939)); the category includes Red Army men on its roof in April 1945.
+  - Maps: {{MAPS: Rathausplatz 7, Vienna}}
+  - Commons: [Commons: Miethaus Rathausplatz 7-9](https://commons.wikimedia.org/wiki/Category:Miethaus_Rathausplatz_7-9) (category, 9 files and 1 subcategory; 4 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Rathausplatz Wien Arkadenhäuser Rathausviertel}}
+- **Hotel Imperial, Kärntner Ring 16, Vienna (1st district)**. The hotel: Arnold Zenetti's city palace for the Duke of Württemberg, built 1862–1865 and opened as a hotel for the World Exhibition in April 1873; the two top storeys were added in 1927–28, so the 1940s front has them ([Wikipedia (de): Hotel Imperial](https://de.wikipedia.org/wiki/Hotel_Imperial_(Wien))).
+  - Maps: {{MAPS: Hotel Imperial, Kärntner Ring 16, Vienna}}
+  - Commons: [Commons: Hotel Imperial, Vienna](https://commons.wikimedia.org/wiki/Category:Hotel_Imperial,_Vienna) (category, 42 files and 3 subcategories; 5 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Imperial Wien Kärntner Ring 1930}}
+- **Palais Equitable, Stock-im-Eisen-Platz 3, Vienna (1st district)**. The commercial palace: Andreas Streit's corner of 1887–1891 for a New York insurer, shops below and a tiled inner court; badly damaged in an air raid in 1944 and evacuated ([Wikipedia (de): Palais Equitable](https://de.wikipedia.org/wiki/Palais_Equitable)).
+  - Maps: {{MAPS: Palais Equitable, Stock-im-Eisen-Platz 3, Vienna}}
+  - Commons: [Commons: Palais Equitable](https://commons.wikimedia.org/wiki/Category:Palais_Equitable) (category, 99 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palais Equitable Wien Stock-im-Eisen-Platz 1900}}
+- **Philipphof, Albertinaplatz, Vienna (1st district)**. The lost block: Carl König's domed neo-baroque rental palace of 1882–1884, burned out on 12 March 1945 with about 300 people dead in its cellars and pulled down in 1947 ([Wikipedia (de): Philipphof](https://de.wikipedia.org/wiki/Philipphof)); use the pictures from before and just after.
+  - Maps: {{MAPS: Helmut-Zilk-Platz, Vienna}}
+  - Commons: [Commons: Philipphof, Vienna](https://commons.wikimedia.org/wiki/Category:Philipphof,_Vienna) (category, 15 files; 6 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Philipphof Wien Albertinaplatz 1945 Ruine}}
+- **Gumpendorfer Straße, Vienna (6th district)**. The everyday suburb version: rental houses such as nos. 53 and 55 of 1880 in neo-Renaissance dress and no. 14 of 1891 with a turret-like corner bay, with the Café Sperl of 1880 on the ground floor at no. 11 ([Wikipedia (de): Gumpendorfer Straße](https://de.wikipedia.org/wiki/Gumpendorfer_Stra%C3%9Fe)).
+  - Maps: {{MAPS: Gumpendorfer Straße, Vienna}}
+  - Commons: [Commons: Gumpendorfer Straße, Vienna](https://commons.wikimedia.org/wiki/Category:Gumpendorfer_Stra%C3%9Fe,_Vienna) (category, 92 files and 33 subcategories; 3 dated before 1946, the latest 1908) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Gumpendorfer Straße Wien Zinshaus Café Sperl}}
+- **Neuer Thonethof, Herrengasse 28, Graz (Styria)**. The Graz version: the Viennese theatre architects Fellner and Helmer's domed corner house of 1885 for the Thonet business family ([MeinBezirk: Grazer Herrengasse](https://www.meinbezirk.at/graz/c-lokales/altes-und-neues-aus-der-grazer-herrengasse_a6150793)).
+  - Maps: {{MAPS: Thonethof, Herrengasse 28, Graz}}
+  - Commons: [Commons: Neuer Thonethof, Graz](https://commons.wikimedia.org/wiki/Category:Neuer_Thonethof,_Graz) (category, 16 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Thonethof Herrengasse Graz Eisernes Tor}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -218,6 +242,30 @@ Vienna, about 1897 to 1914: the Secession building of 1898 ([Secession: The buil
   - Maps: {{MAPS: Prešernov trg 1, Ljubljana}}
   - Commons: [Commons: Hauptmann House](https://commons.wikimedia.org/wiki/Category:Hauptmann_House) (category, 84 files; none dated before 1946) · [Commons: Historical images of the Hauptmann House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Hauptmann_House) (category, 12 files; 11 dated before 1946, the latest 1934; pick photographs from before 1945)
   - Images: {{IMAGES: secesija Hauptmannova hiša Ljubljana}}
+- **Apotheke zum weißen Engel, Bognergasse 9, Vienna (1st district)**. The shopfront: Oskar Laske's pharmacy in a new house of 1901–02, a marble front with two mosaic angels holding bowls either side of the door ([Wikipedia (de): Apotheke zum weißen Engel](https://de.wikipedia.org/wiki/Apotheke_zum_wei%C3%9Fen_Engel)).
+  - Maps: {{MAPS: Engel Apotheke, Bognergasse 9, Vienna}}
+  - Commons: [Commons: Apotheke zum weißen Engel, Vienna](https://commons.wikimedia.org/wiki/Category:Apotheke_zum_wei%C3%9Fen_Engel,_Vienna) (category, 31 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Engel Apotheke Bognergasse Wien Jugendstil}}
+- **Zacherlhaus, Brandstätte 6, Vienna (1st district)**. The dark corner block: Jože Plečnik's house of 1903–1905, polished grey granite slabs, a row of giants under the eaves and Ferdinand Andri's archangel on the front; damaged in the war and repaired in 1949 ([Wikipedia (de): Zacherlhaus](https://de.wikipedia.org/wiki/Zacherlhaus)).
+  - Maps: {{MAPS: Zacherlhaus, Brandstätte 6, Vienna}}
+  - Commons: [Commons: Zacherl-Haus](https://commons.wikimedia.org/wiki/Category:Zacherl-Haus) (category, 58 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zacherlhaus Wien Plečnik Granit Fassade}}
+- **Rüdigerhof, Hamburgerstraße 20, Vienna (5th district)**. The everyday flat block: Oskar Marmorek's house of 1902 on a tapering plot by the Wien river, a flat front with a band of ornament under the roof and a café below since April 1903 ([Wikipedia (de): Rüdigerhof](https://de.wikipedia.org/wiki/R%C3%BCdigerhof)).
+  - Maps: {{MAPS: Rüdigerhof, Hamburgerstraße 20, Vienna}}
+  - Commons: [Commons: Rüdigerhof](https://commons.wikimedia.org/wiki/Category:R%C3%BCdigerhof) (category, 37 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rüdigerhof Wien Marmorek Café}}
+- **Nussdorf weir and its offices, Vienna (19th district)**. The engineering version: the weir and Schemerl bridge finished in 1898 with lions on stone piers, and the office house of 1899 beside them, their architecture by Otto Wagner ([Wikipedia (de): Nußdorfer Wehr](https://de.wikipedia.org/wiki/Nu%C3%9Fdorfer_Wehr-_und_Schleusenanlage)).
+  - Maps: {{MAPS: Nussdorfer Wehr, Vienna}}
+  - Commons: [Commons: Nußdorfer Wehr](https://commons.wikimedia.org/wiki/Category:Nu%C3%9Fdorfer_Wehr) (category, 33 files and 4 subcategories; 6 dated before 1946, the latest 1945) · [Commons: Verwaltungsgebäude der Nußdorfer Wehr](https://commons.wikimedia.org/wiki/Category:Verwaltungsgeb%C3%A4ude_der_Nu%C3%9Fdorfer_Wehr) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Nussdorfer Wehr Otto Wagner Löwen}}
+- **Kirche am Steinhof, Baumgartner Höhe 1, Vienna (14th district)**. The landmark: Otto Wagner's domed hospital church of 1904–1907, faced in white marble slabs with gilded detail ([Wikipedia (de): Kirche am Steinhof](https://de.wikipedia.org/wiki/Kirche_am_Steinhof)).
+  - Maps: {{MAPS: Kirche am Steinhof, Baumgartner Höhe 1, Vienna}}
+  - Commons: [Commons: Exterior of Kirche am Steinhof](https://commons.wikimedia.org/wiki/Category:Exterior_of_Kirche_am_Steinhof) (category, 21 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kirche am Steinhof Otto Wagner 1907}}
+- **Museum of Eastern Bohemia, Eliščino nábřeží 465, Hradec Králové (Bohemia, Czechia)**. The brick relative by a Wagner pupil: Jan Kotěra's museum of 1909–1913, bare brick set against pale plaster bands, two seated ceramic figures at the door ([Wikipedia (cs): Historická budova Muzea východních Čech](https://cs.wikipedia.org/wiki/Historick%C3%A1_budova_Muzea_v%C3%BDchodn%C3%ADch_%C4%8Cech)).
+  - Maps: {{MAPS: Muzeum východních Čech, Eliščino nábřeží 465, Hradec Králové}}
+  - Commons: [Commons: Historical building of the Museum of Eastern Bohemia](https://commons.wikimedia.org/wiki/Category:Historical_building_of_the_Museum_of_Eastern_Bohemia) (category, 81 files and 1 subcategory; 4 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Muzeum východních Čech Hradec Králové Kotěra}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -326,6 +374,30 @@ Vienna, 1919 to 1934. The Social Democrats won the city council on 4 May 1919, a
   - Maps: {{MAPS: Rabenhof, Rabengasse, Wien}}
   - Commons: [Commons: Rabenhof](https://commons.wikimedia.org/wiki/Category:Rabenhof) (category, 30 files; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Gemeindebau Rabenhof Wien}}
+- **Metzleinstaler Hof, Margaretengürtel 90–98, Vienna (5th district)**. The first one: a rental block taken over and finished by the city in 1920, then closed round a yard by Hubert Gessner in 1923–24, still with bay windows and coloured tile trim ([Wikipedia (de): Metzleinstaler Hof](https://de.wikipedia.org/wiki/Metzleinstaler_Hof)).
+  - Maps: {{MAPS: Metzleinstaler Hof, Margaretengürtel 90, Vienna}}
+  - Commons: [Commons: Metzleinstaler Hof](https://commons.wikimedia.org/wiki/Category:Metzleinstaler_Hof) (category, 24 files; 1 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Metzleinstaler Hof Margaretengürtel Wien Gemeindebau}}
+- **Schlingerhof, Brünner Straße 34–38, Vienna (21st district)**. The market version: arcaded shops, a clock turret with a copper cap and a covered market square opened in 1926, in a block of 1924–1926; two tanks broke through its barricades on 13 February 1934 ([Wikipedia (de): Schlingerhof](https://de.wikipedia.org/wiki/Schlingerhof)).
+  - Maps: {{MAPS: Schlingerhof, Brünner Straße 34, Vienna}}
+  - Commons: [Commons: Schlinger-Hof](https://commons.wikimedia.org/wiki/Category:Schlinger-Hof) (category, 13 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Schlingerhof Floridsdorf Markt Gemeindebau}}
+- **Goethehof, Schüttaustraße 1–39, Vienna (22nd district)**. The shelled one: a very large block opened in 1932, raked with machine guns and set on fire by the army on 14 February 1934 ([Wikipedia (de): Goethehof](https://de.wikipedia.org/wiki/Goethehof)).
+  - Maps: {{MAPS: Goethehof, Schüttaustraße 1, Vienna}}
+  - Commons: [Commons: Goethehof](https://commons.wikimedia.org/wiki/Category:Goethehof) (category, 26 files; 1 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Goethehof Kaisermühlen 1934 beschossen}}
+- **Amalienbad, Reumannplatz 23, Vienna (10th district)**. The public baths: Karl Schmalhofer and Otto Nadel's stepped mass with a clock on top, built 1923–1926 for a workers' district, with a glass roof that opened in three minutes ([Wikipedia (de): Amalienbad](https://de.wikipedia.org/wiki/Amalienbad)).
+  - Maps: {{MAPS: Amalienbad, Reumannplatz 23, Vienna}}
+  - Commons: [Commons: Amalienbad](https://commons.wikimedia.org/wiki/Category:Amalienbad) (category, 51 files and 3 subcategories; 1 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Amalienbad Reumannplatz Wien 1926}}
+- **Sandleitenhof, Matteottiplatz, Vienna (16th district)**. The largest of all: 1,587 flats put up in stages between 1924 and 1929 as a small town of streets, terraces, a fountain and shops round one square ([Wikipedia (de): Sandleitenhof](https://de.wikipedia.org/wiki/Sandleitenhof)).
+  - Maps: {{MAPS: Sandleitenhof, Matteottiplatz, Vienna}}
+  - Commons: [Commons: Sandleitenhof](https://commons.wikimedia.org/wiki/Category:Sandleitenhof) (category, 53 files and 2 subcategories; 1 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sandleitenhof Matteottiplatz Wien Gemeindebau}}
+- **Triestersiedlung, Triester Straße, Graz (Styria)**. The Graz version, grey and worn: council blocks of the 1920s and early 1930s under the mayor Vinzenz Muchitsch, a rare piece of a Red Graz ([steirischer herbst](https://2018.steirischerherbst.at/en/node/265)).
+  - Maps: {{MAPS: Triestersiedlung, Triester Straße, Graz}}
+  - Commons: [Commons: Triestersiedlung II, Graz](https://commons.wikimedia.org/wiki/Category:Triestersiedlung_II,_Graz) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Triestersiedlung Graz Gemeindebau Triester Straße}}
 
 #### 12. Nano Banana 3 prompt
 

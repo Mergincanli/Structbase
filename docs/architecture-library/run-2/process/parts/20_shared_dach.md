@@ -101,6 +101,34 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
   - Maps: {{MAPS: Laubengasse, Bozen}}
   - Commons: [Commons: Via dei Portici (Bolzano)](https://commons.wikimedia.org/wiki/Category:Via_dei_Portici_%28Bolzano%29) (category, 32 files, 32 subcategories; 1 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: Bozner Lauben Laubengasse Bozen}}
+- **Rathaus, Marienplatz 2, Wasserburg am Inn (Bavaria)**. The town hall: two unequal stepped gables with painted niches, built 1457–1459 with the bread hall and corn store inside, and reworked in 1849–1852 and 1915 ([Wikipedia (de): Baudenkmäler in Wasserburg](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Wasserburg_am_Inn)).
+  - Maps: {{MAPS: Rathaus, Marienplatz 2, Wasserburg am Inn}}
+  - Commons: [Commons: Rathaus (Wasserburg am Inn)](https://commons.wikimedia.org/wiki/Category:Rathaus_%28Wasserburg_am_Inn%29) (category, 33 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rathaus Wasserburg am Inn Treppengiebel}}
+- **Kernhaus, Marienplatz 7, Wasserburg am Inn (Bavaria)**. The richest front of the type: a merchant's double house over arcades with four flat bays and rococo stucco by Johann Baptist Zimmermann, 1738–1740 ([Wikipedia (de): Amtsgericht Wasserburg](https://de.wikipedia.org/wiki/Amtsgericht_Wasserburg_am_Inn)); the house behind it is a rebuild of 1965–1968.
+  - Maps: {{MAPS: Kernhaus, Marienplatz, Wasserburg am Inn}}
+  - Commons: [Commons: Kernhaus in Wasserburg am Inn](https://commons.wikimedia.org/wiki/Category:Kernhaus_in_Wasserburg_am_Inn) (category, 20 files; 1 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kernhaus Wasserburg Stuckfassade Zimmermann}}
+- **Stadtplatz, Burghausen (Bavaria)**. The long square under the castle in the southern form of the Inn-Salzach style ([Wikipedia (de): Burghausen](https://de.wikipedia.org/wiki/Burghausen)), with a town hall made of three medieval houses behind one 18th-century front ([Wikipedia (de): Baudenkmäler in Burghausen](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Burghausen)); today's pastel paint is fresher than a 1940s wall.
+  - Maps: {{MAPS: Stadtplatz, Burghausen}}
+  - Commons: [Commons: Stadtplatz (Burghausen)](https://commons.wikimedia.org/wiki/Category:Stadtplatz_%28Burghausen%29) (category, 49 files and 40 subcategories; 2 dated before 1946, the latest 1923) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadtplatz Burghausen Inn-Salzach Häuser 1930}}
+- **Silberzeile, Oberer Stadtplatz, Schärding (Upper Austria)**. The gabled variant: a closed row of narrow houses with curved gables in different colours, three storeys with tall attics, mostly rebuilt after a fire on deep medieval plots ([Wikipedia (de): Silberzeile](https://de.wikipedia.org/wiki/Silberzeile)).
+  - Maps: {{MAPS: Silberzeile, Oberer Stadtplatz, Schärding}}
+  - Commons: [Commons: Silberzeile](https://commons.wikimedia.org/wiki/Category:Silberzeile) (category, 38 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Silberzeile Schärding Giebelhäuser}}
+- **Max-Josefs-Platz and Mittertor, Rosenheim (Bavaria)**. The arcaded shopping square, mostly rebuilt after the town fire of 1641 ([Wikipedia (de): Max-Josefs-Platz](https://de.wikipedia.org/wiki/Max-Josefs-Platz)), closed at one end by the last of five town gates ([Wikipedia (de): Mittertor](https://de.wikipedia.org/wiki/Mittertor)).
+  - Maps: {{MAPS: Max-Josefs-Platz, Rosenheim}}
+  - Commons: [Commons: Max-Josefs-Platz (Rosenheim)](https://commons.wikimedia.org/wiki/Category:Max-Josefs-Platz_%28Rosenheim%29) (category, 69 files and 33 subcategories; 2 dated before 1946, the latest 1919) · [Commons: Mittertor Rosenheim](https://commons.wikimedia.org/wiki/Category:Mittertor_Rosenheim) (category, 40 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Max-Josefs-Platz Rosenheim Arkaden 1930}}
+- **Oberer Stadtplatz, Hall in Tirol (Tyrol, Austria)**. The plain Tyrolean version: a sloping square of thick-walled houses below the town hall given to the town in 1406; the bombs meant for the railway in 1943–1945 spared the old town ([Wikipedia (de): Hall in Tirol](https://de.wikipedia.org/wiki/Hall_in_Tirol)).
+  - Maps: {{MAPS: Oberer Stadtplatz, Hall in Tirol}}
+  - Commons: [Commons: Oberer Stadtplatz, Hall in Tirol](https://commons.wikimedia.org/wiki/Category:Oberer_Stadtplatz,_Hall_in_Tirol) (category, 35 files and 3 subcategories; 2 dated before 1946, the latest 1922) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Oberer Stadtplatz Hall in Tirol Rathaus}}
+- **The Neustadt, Vipiteno (Sterzing) (South Tyrol, Italy)**. The southern end of the family: a street of bays and battlements with the town hall of 1468–1474 ([Wikipedia (de): Sterzing](https://de.wikipedia.org/wiki/Sterzing)), closed by the Zwölferturm, whose stepped gable dates from the rebuilding after a fire in 1867 ([Wikipedia (de): Zwölferturm](https://de.wikipedia.org/wiki/Zw%C3%B6lferturm)).
+  - Maps: {{MAPS: Via Città Nuova, Vipiteno}}
+  - Commons: [Commons: City hall of Sterzing](https://commons.wikimedia.org/wiki/Category:City_hall_of_Sterzing) (category, 17 files and 1 subcategory; 2 dated before 1946, the latest 1904) · [Commons: Zwölferturm](https://commons.wikimedia.org/wiki/Category:Zw%C3%B6lferturm) (category, 78 files and 1 subcategory; 2 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sterzing Neustadt Erker Zwölferturm}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -99,6 +99,34 @@ Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prin
   - Maps: {{MAPS: Leidsegracht 1, Amsterdam}}
   - Commons: [Commons: Leidsegracht 1, Amsterdam](https://commons.wikimedia.org/wiki/Category:Leidsegracht_1,_Amsterdam) (category, 3 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: canal house cornice Leidsegracht 1 Amsterdam}}
+- **Huis aan de Drie Grachten, Oudezijds Voorburgwal 249, Amsterdam (Noord-Holland)**. The corner case: a double house of about 1610 with a stepped gable on each of three canal fronts; the gables, cross-windows and sandstone gate are Jan de Meijer's restoration of 1909, so this is how it stood in the 1940s ([Wikipedia: Huis aan de Drie Grachten](https://en.wikipedia.org/wiki/Huis_aan_de_Drie_Grachten)).
+  - Maps: {{MAPS: Huis aan de Drie Grachten, Oudezijds Voorburgwal 249, Amsterdam}}
+  - Commons: [Commons: Huis aan de Drie Grachten](https://commons.wikimedia.org/wiki/Category:Huis_aan_de_Drie_Grachten) (category, 61 files; 33 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Huis aan de Drie Grachten Amsterdam}}
+- **Huis Bartolotti, Herengracht 170–172, Amsterdam (Noord-Holland)**. The grand double-width front, about 1617: pilasters, bands, masks, vases and a broken pediment on a stepped gable that bends twice to follow the canal; the top of the gable is a reconstruction ([Wikipedia (nl): Huis Bartolotti](https://nl.wikipedia.org/wiki/Huis_Bartolotti)).
+  - Maps: {{MAPS: Huis Bartolotti, Herengracht 170-172, Amsterdam}}
+  - Commons: [Commons: Huis Bartolotti](https://commons.wikimedia.org/wiki/Category:Huis_Bartolotti) (category, 101 files; 38 dated before 1946, the latest 1943) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Huis Bartolotti Herengracht Amsterdam}}
+- **Entrepotdok warehouses, Amsterdam (Noord-Holland)**. The warehouse variant: 84 listed canal warehouses in one row, the oldest from after 1708, the middle part from 1830–1840, each with a town's name on its front; empty and run down for much of the 20th century, turned into homes from 1984 ([Wikipedia (nl): Entrepotdok](https://nl.wikipedia.org/wiki/Entrepotdok)).
+  - Maps: {{MAPS: Entrepotdok, Amsterdam}}
+  - Commons: [Commons: Entrepotdok, Amsterdam](https://commons.wikimedia.org/wiki/Category:Entrepotdok,_Amsterdam) (category, 121 files and 6 subcategories; 40 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Entrepotdok Amsterdam pakhuizen}}
+- **De Onbeschaamde, Wijnstraat 123, Dordrecht (Zuid-Holland)**. The classical variant outside Amsterdam: a burgomaster's house of 1650 with a pilaster front shaped like a temple, drawings by Pieter Post; sash windows replaced the cross-windows later, and the plainer rear got an office front around 1910 ([Wikipedia (nl): De Onbeschaamde](https://nl.wikipedia.org/wiki/De_Onbeschaamde)).
+  - Maps: {{MAPS: De Onbeschaamde, Wijnstraat 123, Dordrecht}}
+  - Commons: [Commons: De Onbeschaamde](https://commons.wikimedia.org/wiki/Category:De_Onbeschaamde) (category, 43 files and 1 subcategory; 6 dated before 1946, the latest 1919) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: De Onbeschaamde Wijnstraat Dordrecht}}
+- **Bossuhuizen, Slapershaven, Hoorn (Noord-Holland)**. Three small 17th-century harbour houses in a row, their fronts told like a strip cartoon in carved gable stones of the 1573 battle on the Zuiderzee ([Wikipedia (nl): Bossuhuizen](https://nl.wikipedia.org/wiki/Bossuhuizen)).
+  - Maps: {{MAPS: Bossuhuizen, Slapershaven, Hoorn}}
+  - Commons: [Commons: Bossuhuizen](https://commons.wikimedia.org/wiki/Category:Bossuhuizen) (category, 65 files; 6 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Bossuhuizen Slapershaven Hoorn}}
+- **Kuiperspoort, Middelburg (Zeeland)**. The side-alley variant: a cobbled lane of 17th- and 18th-century pointed-gable warehouses with slanting cellar hatches behind a gatehouse of 1586; restored in the 1970s with the fronts kept ([Wikipedia (nl): Kuiperspoort](https://nl.wikipedia.org/wiki/Kuiperspoort)).
+  - Maps: {{MAPS: Kuiperspoort, Middelburg}}
+  - Commons: [Commons: Kuiperspoort (Middelburg)](https://commons.wikimedia.org/wiki/Category:Kuiperspoort_%28Middelburg%29) (category, 41 files and 20 subcategories; 2 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kuiperspoort Middelburg pakhuizen}}
+- **Old town of Middelburg after 17 May 1940, Middelburg (Zeeland)**. The ruined look: shelling and fire on 17 May 1940 took nearly 600 buildings in the historic centre, so the photographs show Dutch gable houses as shells ([Wikipedia (nl): Bombardement op Middelburg](https://nl.wikipedia.org/wiki/Bombardement_op_Middelburg)); most of what stands there now is rebuilding, so use the 1940 pictures only.
+  - Maps: {{MAPS: Markt, Middelburg}}
+  - Commons: [Commons: 1940 in Middelburg, Zeeland](https://commons.wikimedia.org/wiki/Category:1940_in_Middelburg,_Zeeland) (category, 55 files; 54 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Middelburg 1940 verwoeste binnenstad}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -430,6 +458,30 @@ Amsterdam's 19th-century rings, De Pijp, the Kinkerstraat and Da Costakade area,
   - Maps: {{MAPS: Gerard Doustraat, Amsterdam}}
   - Commons: [Commons: Gerard Doustraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Gerard_Doustraat,_Amsterdam) (category, 59 files and 4 subcategories; 3 dated before 1946, the latest 1936) (pick photographs from before 1945)
   - Images: {{IMAGES: revolutiebouw Gerard Doustraat Amsterdam}}
+- **Albert Cuypstraat, Amsterdam (Noord-Holland)**. The market street of De Pijp, named in 1883, its long flat fronts standing over shops and stalls ([Wikipedia (nl): Albert Cuypstraat](https://nl.wikipedia.org/wiki/Albert_Cuypstraat)); many shopfronts are modern, so take the ground floor from old photographs.
+  - Maps: {{MAPS: Albert Cuypstraat, Amsterdam}}
+  - Commons: [Commons: Albert Cuypstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Albert_Cuypstraat,_Amsterdam) (category, 83 files and 7 subcategories; 7 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Albert Cuypstraat Amsterdam 1900 gevels}}
+- **Sarphatipark 1–97, Amsterdam (Noord-Holland)**. The richer version round the park, of about 1890: flats more heavily decorated than the rest of De Pijp, the whole north side protected ([Wikipedia (nl): Sarphatipark](https://nl.wikipedia.org/wiki/Sarphatipark)).
+  - Maps: {{MAPS: Sarphatipark, Amsterdam}}
+  - Commons: [Commons: Sarphatipark, Amsterdam](https://commons.wikimedia.org/wiki/Category:Sarphatipark,_Amsterdam) (category, 242 files and 7 subcategories; 40 dated before 1946, the latest 1942) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sarphatipark Amsterdam gevels 1890}}
+- **Kinkerstraat, Amsterdam (Noord-Holland)**. The tram and shopping street of the type, built up from about 1880 with trams from 1905; some blocks on the south side were pulled down in the 1970s and 1980s ([Wikipedia (nl): Kinkerstraat](https://nl.wikipedia.org/wiki/Kinkerstraat)).
+  - Maps: {{MAPS: Kinkerstraat, Amsterdam}}
+  - Commons: [Commons: Kinkerstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Kinkerstraat,_Amsterdam) (category, 104 files and 1 subcategory; 10 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kinkerstraat Amsterdam 1908 tram}}
+- **Kanaalstraat, Utrecht (Utrecht)**. The same housing in another city: main street of Lombok, a working-class district built between 1886 and 1920 ([Wikipedia (nl): Lombok](https://nl.wikipedia.org/wiki/Lombok_(Utrecht))), with a bathhouse of 1915–16 at nos. 36–38 ([Wikipedia (nl): Kanaalstraat](https://nl.wikipedia.org/wiki/Kanaalstraat_(Utrecht))).
+  - Maps: {{MAPS: Kanaalstraat, Utrecht}}
+  - Commons: [Commons: Kanaalstraat (Utrecht)](https://commons.wikimedia.org/wiki/Category:Kanaalstraat_%28Utrecht%29) (category, 40 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kanaalstraat Lombok Utrecht 1900}}
+- **Former Heineken brewery, Stadhouderskade 78, Amsterdam (Noord-Holland)**. The factory at the head of the same streets: the brick brewery of 1867, flanked by a silo building of 1925 and a large storehouse of 1933–34 ([Wikipedia (nl): Heineken Brouwerij](https://nl.wikipedia.org/wiki/Heineken_Brouwerij_(Amsterdam))); a visitor centre since 1991.
+  - Maps: {{MAPS: Heineken Experience, Stadhouderskade 78, Amsterdam}}
+  - Commons: [Commons: Heineken Experience](https://commons.wikimedia.org/wiki/Category:Heineken_Experience) (category, 67 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Heineken brouwerij Stadhouderskade Amsterdam 1930}}
+- **Bezuidenhout after 3 March 1945, The Hague (Zuid-Holland)**. The ruined look for Dutch brick flats and terraces: a mistaken RAF raid and the fires after it burned out this residential district, killing more than 500 people ([Wikipedia (nl): Bombardement op het Bezuidenhout](https://nl.wikipedia.org/wiki/Bombardement_op_het_Bezuidenhout)); the area was later rebuilt, so use the 1945 pictures only.
+  - Maps: {{MAPS: Bezuidenhout, The Hague}}
+  - Commons: [Commons: Bombing of Bezuidenhout](https://commons.wikimedia.org/wiki/Category:Bombing_of_Bezuidenhout) (category, 39 files and 2 subcategories; 14 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Bezuidenhout 1945 bombardement huizen Den Haag}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -648,6 +700,30 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
   - Maps: {{MAPS: Scheepvaarthuis, Prins Hendrikkade, Amsterdam}}
   - Commons: [Commons: Scheepvaarthuis](https://commons.wikimedia.org/wiki/Category:Scheepvaarthuis) (category, 115 files; 24 dated before 1946, the latest 1939)
   - Images: {{IMAGES: Amsterdam School Scheepvaarthuis Amsterdam}}
+- **De Bijenkorf, Grote Marktstraat 55, The Hague (Zuid-Holland)**. The department store: Piet Kramer's building of 1926 ([Wikipedia (nl): De Bijenkorf](https://nl.wikipedia.org/wiki/De_Bijenkorf_(Den_Haag))), a concrete frame in brick that runs in waves above big show windows, turning the corner in a curve ([Rijksmonument 459713](https://monumentenregister.cultureelerfgoed.nl/monumenten/459713)).
+  - Maps: {{MAPS: De Bijenkorf, Grote Marktstraat 55, The Hague}}
+  - Commons: [Commons: De Bijenkorf (The Hague)](https://commons.wikimedia.org/wiki/Category:De_Bijenkorf_%28The_Hague%29) (category, 84 files; 5 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: De Bijenkorf Den Haag Piet Kramer 1926}}
+- **Tuschinski Theater, Reguliersbreestraat, Amsterdam (Noord-Holland)**. The cinema, opened on 28 October 1921 to Hijman Louis de Jong's first design; under the occupation its Jewish owner's name was taken off the front and it went back on 29 July 1945 ([Wikipedia (nl): Koninklijk Theater Tuschinski](https://nl.wikipedia.org/wiki/Koninklijk_Theater_Tuschinski)).
+  - Maps: {{MAPS: Koninklijk Theater Tuschinski, Reguliersbreestraat, Amsterdam}}
+  - Commons: [Commons: Tuschinski Theater (exterior)](https://commons.wikimedia.org/wiki/Category:Tuschinski_Theater_%28exterior%29) (category, 77 files; 4 dated before 1946, the latest 1941) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Tuschinski theater Amsterdam gevel}}
+- **Park Meerwijk, Bergen (Noord-Holland)**. The thatched country variant: villas of 1917–1918 by Kropholler, Kramer, Staal, Blaauw and La Croix with sweeping reed roofs, wooden frames and brick walls; three of Kramer's burned down in 1922 ([Wikipedia (nl): Park Meerwijk](https://nl.wikipedia.org/wiki/Park_Meerwijk)).
+  - Maps: {{MAPS: Park Meerwijk, Bergen, Noord-Holland}}
+  - Commons: [Commons: Park Meerwijk](https://commons.wikimedia.org/wiki/Category:Park_Meerwijk) (category, 26 files and 14 subcategories; 13 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Park Meerwijk Bergen Amsterdamse School villa}}
+- **Main post office, Neude, Utrecht (Utrecht)**. The post office: Joseph Crouwel jr.'s building of 1919–1924, in the Amsterdam School manner with a nod to Eliel Saarinen; now the city library ([Wikipedia: Utrecht Post Office](https://en.wikipedia.org/wiki/Utrecht_Post_Office)).
+  - Maps: {{MAPS: Post Utrecht, Neude 11, Utrecht}}
+  - Commons: [Commons: Hoofdpostkantoor, Utrecht](https://commons.wikimedia.org/wiki/Category:Hoofdpostkantoor,_Utrecht) (category, 108 files and 2 subcategories; 1 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hoofdpostkantoor Neude Utrecht}}
+- **Mercatorplein, Amsterdam (Noord-Holland)**. The square with corner towers: Berlage's brick blocks of 1925–1927 with two towers standing on gateways; one tower was pulled down and rebuilt with the north side in the 1990s ([Wikipedia (nl): Mercatorplein](https://nl.wikipedia.org/wiki/Mercatorplein_(Amsterdam))).
+  - Maps: {{MAPS: Mercatorplein, Amsterdam}}
+  - Commons: [Commons: Mercatorplein, Amsterdam](https://commons.wikimedia.org/wiki/Category:Mercatorplein,_Amsterdam) (category, 48 files and 4 subcategories; 7 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Mercatorplein Amsterdam Berlage 1927 torens}}
+- **Vrijheidslaan, Amsterdam (Noord-Holland)**. The everyday avenue front: Michel de Klerk's flats on the eastern entrance to Berlage's Plan Zuid, called the Amstellaan from 1922 until May 1946 ([Wikipedia (nl): Vrijheidslaan](https://nl.wikipedia.org/wiki/Vrijheidslaan_(Amsterdam))).
+  - Maps: {{MAPS: Vrijheidslaan, Amsterdam}}
+  - Commons: [Commons: Vrijheidslaan, Amsterdam](https://commons.wikimedia.org/wiki/Category:Vrijheidslaan,_Amsterdam) (category, 88 files and 3 subcategories; 15 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Vrijheidslaan Amsterdam De Klerk Amsterdamse School}}
 
 #### 12. Nano Banana 3 prompt
 

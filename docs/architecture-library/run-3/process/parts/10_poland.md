@@ -691,8 +691,32 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
   - Images: {{IMAGES: Kraków Secession Dom Pod Globusem}}
 - **Pałac Sztuki, plac Szczepański 4, Kraków (Lesser Poland)**. Mączyński's art pavilion, opened on 11 May 1901; Wyspiański's bust was set in the centre of the west front only in 1957, so a 1940 view lacks it there ([Gellner 2015](https://muzeumkrakowa.pl/plik-do-pobrania/567)).
   - Maps: {{MAPS: Pałac Sztuki, plac Szczepański 4, Kraków}}
-  - Commons: [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category of 1 subcategory, no files of its own) (interior only, by its title; pick photographs from before 1945)
+  - Commons: [Commons: Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Art_Palace_in_Krak%C3%B3w) (category, 124 files and 3 subcategories; 3 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945) · [Commons: Interior of Art Palace in Kraków](https://commons.wikimedia.org/wiki/Category:Interior_of_Art_Palace_in_Krak%C3%B3w) (category of 1 subcategory, no files of its own) (interior only, by its title; pick photographs from before 1945)
   - Images: {{IMAGES: Kraków Secession Pałac Sztuki}}
+- **Stary Teatr (Old Theatre), plac Szczepański, Kraków (Lesser Poland)**. The civic version: an older theatre fully remade in the Secession style in 1903–06, with concert and dance halls, restaurants and shops ([Wikipedia (pl): Stary Teatr](https://pl.wikipedia.org/wiki/Stary_Teatr_im._Heleny_Modrzejewskiej_w_Krakowie)), a plant frieze under its eaves and a glass-and-iron porch on ulica Jagiellońska.
+  - Maps: {{MAPS: Stary Teatr, plac Szczepański, Kraków}}
+  - Commons: [Commons: Old Theatre in Kraków](https://commons.wikimedia.org/wiki/Category:Old_Theatre_in_Krak%C3%B3w) (category, 65 files and 1 subcategory; 4 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stary Teatr Kraków secesja fryz plac Szczepański}}
+- **Jama Michalika café, ulica Floriańska 45, Kraków (Lesser Poland)**. The shopfront: the Young Poland artists' café, enlarged from 1910 by Franciszek Mączyński with rooms by Karol Frycz; its ground-floor front was rebuilt in 1929–30, also to Mączyński's design ([Wikipedia (pl): Jama Michalika](https://pl.wikipedia.org/wiki/Jama_Michalika)).
+  - Maps: {{MAPS: Jama Michalika, Floriańska 45, Kraków}}
+  - Commons: [Commons: Jama Michalika in Kraków](https://commons.wikimedia.org/wiki/Category:Jama_Michalika_in_Krak%C3%B3w) (category, 37 files; 4 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Jama Michalika Kraków Floriańska wejście}}
+- **Ohrenstein House, ulica Dietla 42, Kraków (Lesser Poland)**. The great corner block, still sooty: Jan Zawiejski's tenement of 1911–13, the largest in Kraków before the First World War; the spire on its corner dome was taken down during the Second, and a full renovation is still awaited ([Wikipedia: Ohrenstein House](https://en.wikipedia.org/wiki/Ohrenstein_House)).
+  - Maps: {{MAPS: Kamienica Ohrensteina, Dietla 42, Kraków}}
+  - Commons: [Commons: Kamienica Ohrensteina. Kraków ul. Dietla 42](https://commons.wikimedia.org/wiki/Category:Kamienica_Ohrensteina._Krak%C3%B3w_ul._Dietla_42) (category, 52 files; 1 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kamienica Ohrensteina Kraków Dietla Stradom}}
+- **Talowski's cutting and railway viaduct, ulica Lubicz, Kraków (Lesser Poland)**. The infrastructure version: the railway bridge and sunken street of 1896–98, with Teodor Talowski's banded sandstone retaining walls, sixteen stone columns and wrought railings with the emperor's monogram ([Wikipedia (pl): Przekop Talowskiego](https://pl.wikipedia.org/wiki/Przekop_Talowskiego_i_wiadukt_kolejowy)).
+  - Maps: {{MAPS: Przekop Talowskiego, ulica Lubicz, Kraków}}
+  - Commons: [Commons: Railway viaduct over Lubicz street in Kraków](https://commons.wikimedia.org/wiki/Category:Railway_viaduct_over_Lubicz_street_in_Krak%C3%B3w) (category, 20 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: wiadukt Lubicz Kraków Talowski}}
+- **Frog House (Kamienica Pod Żabami), Bielsko-Biała (Silesia)**. The second-city version: Emanuel Rost junior's corner wine bar and house of 1903, with sham timber framing, oriels, a small tower and two frogs in tailcoats, one with a mandolin and one with a pipe and glass ([Wikipedia (pl): Kamienica Pod Żabami](https://pl.wikipedia.org/wiki/Kamienica_Pod_%C5%BBabami_w_Bielsku-Bia%C5%82ej)).
+  - Maps: {{MAPS: Kamienica Pod Żabami, plac Wojska Polskiego 12, Bielsko-Biała}}
+  - Commons: [Commons: Frog House in Bielsko-Biała](https://commons.wikimedia.org/wiki/Category:Frog_House_in_Bielsko-Bia%C5%82a) (category, 47 files and 2 subcategories; 2 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kamienica Pod Żabami Bielsko-Biała}}
+- **Jasny Dom, ulica Biskupia 2, Kraków (Lesser Poland)**. The calmer rental house: Jan Zawiejski's own corner tenement of 1909, with a stone doorway and bay windows; it had a porcelain shop from the 1930s and went without repair until the end of the century, which left it badly worn ([Wikipedia (pl): Jasny Dom](https://pl.wikipedia.org/wiki/Kamienica_%E2%80%9EJasny_Dom%E2%80%9D_w_Krakowie)).
+  - Maps: {{MAPS: Jasny Dom, Biskupia 2, Kraków}}
+  - Commons: [Commons: 2 Biskupia Street in Kraków](https://commons.wikimedia.org/wiki/Category:2_Biskupia_Street_in_Krak%C3%B3w) (category, 14 files; 1 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Jasny Dom Kraków Biskupia 2 Zawiejski}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -804,6 +828,30 @@ War years: from 1 October 1939 the Szucha building was held by the German securi
   - Maps: {{MAPS: Prudential, Warszawa}}
   - Commons: [Commons: Prudential building in Warsaw](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw) (category, 77 files; 22 dated before 1946, the latest 1945) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (subcategory, 17 files, old views by its title) · [Commons: Prudential building in Warsaw during World War II](https://commons.wikimedia.org/wiki/Category:Prudential_building_in_Warsaw_during_World_War_II) (category, 17 files; 17 dated before 1946, the latest 1945) (the second titled for the war years; pick photographs from before 1945)
   - Images: {{IMAGES: Warsaw Art Deco Prudential tower}}
+- **Silesian Parliament, ulica Jagiellońska 25, Katowice (Upper Silesia)**. The second-city version: a vast square block of 1924–29, once Poland's largest office building by volume, with giant pilasters and Art Deco carving; the German administration sat in it from September 1939 ([Wikipedia (pl): Gmach Sejmu Śląskiego](https://pl.wikipedia.org/wiki/Gmach_Sejmu_%C5%9Al%C4%85skiego_w_Katowicach)).
+  - Maps: {{MAPS: Gmach Sejmu Śląskiego, Jagiellońska 25, Katowice}}
+  - Commons: [Commons: Exterior of Silesian Parliament Building](https://commons.wikimedia.org/wiki/Category:Exterior_of_Silesian_Parliament_Building) (category, 80 files; 8 dated before 1946, the latest 1939) · [Commons: Silesian Parliament Building in old photos](https://commons.wikimedia.org/wiki/Category:Silesian_Parliament_Building_in_old_photos) (category, 12 files; 8 dated before 1946, the latest 1939) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Gmach Sejmu Śląskiego Katowice 1930s}}
+- **National Museum, Aleje Jerozolimskie 3, Warsaw (Masovia)**. The museum version: long stone wings round open forecourts by Tadeusz Tołwiński and Antoni Dygat, built from 1927, opened on 18 June 1938 and damaged in the defence of Warsaw in September 1939 ([Wikipedia (pl): Muzeum Narodowe](https://pl.wikipedia.org/wiki/Muzeum_Narodowe_w_Warszawie)).
+  - Maps: {{MAPS: Muzeum Narodowe, Aleje Jerozolimskie 3, Warszawa}}
+  - Commons: [Commons: Building of the National Museum in Warsaw](https://commons.wikimedia.org/wiki/Category:Building_of_the_National_Museum_in_Warsaw) (category, 46 files and 4 subcategories; 4 dated before 1946, the latest 1939) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Muzeum Narodowe Warszawa gmach 1938}}
+- **State Security Printing Works (PWPW), ulica Sanguszki 1, Warsaw (Masovia)**. The factory version: Antoni Dygat's banknote works, finished in 1929, which became a stronghold of the Old Town in the Warsaw Uprising and was stormed on 27 August 1944 ([Wikipedia (pl): Polska Wytwórnia Papierów Wartościowych](https://pl.wikipedia.org/wiki/Polska_Wytw%C3%B3rnia_Papier%C3%B3w_Warto%C5%9Bciowych)).
+  - Maps: {{MAPS: Polska Wytwórnia Papierów Wartościowych, Sanguszki 1, Warszawa}}
+  - Commons: [Commons: Polish Security Printing Works building](https://commons.wikimedia.org/wiki/Category:Polish_Security_Printing_Works_building) (category, 37 files and 1 subcategory; 4 dated before 1946, the latest 1936) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: PWPW Sanguszki Warszawa 1944 gmach}}
+- **Ministry of Communications, ulica Chałubińskiego 4, Warsaw (Masovia)**. The dark office block: Rudolf Świerczyński's ministry of 1929–31, faced in clinker tile and polished black basalt, burnt out in part by the air raids of September 1939 and extended in 1948–50 ([Wikipedia (pl): Gmach Ministerstwa Komunikacji](https://pl.wikipedia.org/wiki/Gmach_Ministerstwa_Komunikacji)); leave the later wing out.
+  - Maps: {{MAPS: Ministerstwo Infrastruktury, Chałubińskiego 4, Warszawa}}
+  - Commons: [Commons: 4 Chałubińskiego Street in Warsaw](https://commons.wikimedia.org/wiki/Category:4_Cha%C5%82ubi%C5%84skiego_Street_in_Warsaw) (category, 17 files; 6 dated before 1946, the latest 1939) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Ministerstwo Komunikacji Chałubińskiego Warszawa Świerczyński}}
+- **Municipal Courts, Leszno and Ogrodowa, Warsaw (Masovia)**. The courthouse: Bohdan Pniewski's long stone slab of 1935–39 ([Wikipedia (pl): Bohdan Pniewski](https://pl.wikipedia.org/wiki/Bohdan_Pniewski)); under the occupation its Leszno side faced the ghetto and its other side the rest of the city ([Jewish Historical Institute](https://www.jhi.pl/en/exhibitions/the-heart-of-the-city-that-once-was/beata-chomatowska-about-the-object,251)).
+  - Maps: {{MAPS: Sąd Okręgowy, aleja Solidarności 127, Warszawa}}
+  - Commons: [Commons: Courthouse at Ogrodowa Street in Warsaw](https://commons.wikimedia.org/wiki/Category:Courthouse_at_Ogrodowa_Street_in_Warsaw) (category, 29 files; 2 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sądy Grodzkie Leszno Warszawa Pniewski}}
+- **Dworzec Główny (Main Station), Aleje Jerozolimskie, Warsaw (Masovia)**. The ruined one: the monumental station by Czesław Przybylski and Andrzej Pszenicki, begun in 1932, partly opened in 1938, burnt in June 1939, bombed that September and blown up by German troops in January 1945 ([Wikipedia (pl): Dworzec Główny](https://pl.wikipedia.org/wiki/Dworzec_G%C5%82%C3%B3wny_w_Warszawie)). Photographs show both states.
+  - Maps: {{MAPS: Warszawa Śródmieście, Aleje Jerozolimskie, Warszawa}}
+  - Commons: [Commons: Dworzec Główny in Warsaw](https://commons.wikimedia.org/wiki/Category:Dworzec_G%C5%82%C3%B3wny_in_Warsaw) (category, 23 files; 16 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Dworzec Główny Warszawa 1939 ruiny 1945}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -920,6 +968,30 @@ The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by t
   - Maps: {{MAPS: Królowa Luiza, Zabrze}}
   - Commons: [Commons: Królowa Luiza Mining Museum in Zabrze](https://commons.wikimedia.org/wiki/Category:Kr%C3%B3lowa_Luiza_Mining_Museum_in_Zabrze) (category, 35 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Królowa Luiza mine Zabrze}}
+- **Zandka estate, Zabrze (Upper Silesia)**. The garden-city version: housing of 1903–22 for the Donnersmarck smelter, with dark timber gables, green shutters and its own library, casino and baths; a trial house of steel was added in 1927 ([Wikipedia (pl): Zandka](https://pl.wikipedia.org/wiki/Zandka)).
+  - Maps: {{MAPS: Zandka, Zabrze}}
+  - Commons: [Commons: Zandka Housing Estate in Zabrze](https://commons.wikimedia.org/wiki/Category:Zandka_Housing_Estate_in_Zabrze) (category, 25 files and 45 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zandka Zabrze osiedle robotnicze}}
+- **Borsigwerk estate, Zabrze (Upper Silesia)**. The early ordinary version: more than fifty red-brick workers' houses of 1863–71 in plain rows with brick sheds behind, built for August Borsig's mines and smelter ([Wikipedia (pl): Osiedle Borsiga](https://pl.wikipedia.org/wiki/Osiedle_Borsiga)).
+  - Maps: {{MAPS: Osiedle Borsiga, Zabrze}}
+  - Commons: [Commons: Borsigwerk Housing Estate in Zabrze](https://commons.wikimedia.org/wiki/Category:Borsigwerk_Housing_Estate_in_Zabrze) (category, 29 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Osiedle Borsiga Zabrze familoki}}
+- **Ficinus colony, ulica Kubiny, Ruda Śląska (Upper Silesia)**. The stone version: sixteen identical houses of 1860–67 in bare sandstone with brick window frames, four flats each, set eaves to the street, with sheds and gardens behind ([Wikipedia (pl): Kolonia robotnicza Ficinus](https://pl.wikipedia.org/wiki/Kolonia_robotnicza_Ficinus)).
+  - Maps: {{MAPS: Kolonia Ficinus, ulica Kubiny, Ruda Śląska}}
+  - Commons: [Commons: Kolonia Ficinus](https://commons.wikimedia.org/wiki/Category:Kolonia_Ficinus) (category, 28 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kolonia Ficinus Ruda Śląska}}
+- **Tenement yards of Lipiny, Świętochłowice (Upper Silesia)**. The decayed back side: soot-dark brick tenements round open yards with gate passages, sheds and broken plaster, in a district that grew round the Silesia zinc smelter, once the largest in Europe ([Wikipedia: Lipiny](https://en.wikipedia.org/wiki/Lipiny_(%C5%9Awi%C4%99toch%C5%82owice))).
+  - Maps: {{MAPS: Lipiny, Świętochłowice}}
+  - Commons: [Commons: Backyards in Lipiny (Świętochłowice)](https://commons.wikimedia.org/wiki/Category:Backyards_in_Lipiny_%28%C5%9Awi%C4%99toch%C5%82owice%29) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Lipiny Świętochłowice familoki podwórka}}
+- **Zgorzelec colony, Bytom (Upper Silesia)**. The detached version, and the abandoned one: 34 unadorned red-brick houses of 1897–1901 for the Hubertus smelter, 14 of them left empty before the restoration that ended in March 2024 ([Wikipedia (pl): Kolonia Zgorzelec](https://pl.wikipedia.org/wiki/Kolonia_Zgorzelec)), so photographs differ by date.
+  - Maps: {{MAPS: Kolonia Zgorzelec, Bytom}}
+  - Commons: [Commons: Kolonia Zgorzelec](https://commons.wikimedia.org/wiki/Category:Kolonia_Zgorzelec) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kolonia Zgorzelec Bytom familoki przed remontem}}
+- **Dębieńsko mine estate, Czerwionka-Leszczyny (Upper Silesia)**. The varied version: 84 red-brick houses of 1898–1916 in some forty designs, with white glazed brick, timber framing and patches of render ([Wikipedia (pl): Osiedle kopalni Dębieńsko](https://pl.wikipedia.org/wiki/Osiedle_kopalni_D%C4%99bie%C5%84sko_w_Czerwionce)).
+  - Maps: {{MAPS: Osiedle familoków, ulica Wolności, Czerwionka-Leszczyny}}
+  - Commons: [Commons: Coal miners village in Czerwionka](https://commons.wikimedia.org/wiki/Category:Coal_miners_village_in_Czerwionka) (category, 106 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Czerwionka familoki osiedle Dębieńsko}}
 
 #### 12. Nano Banana 3 prompt
 

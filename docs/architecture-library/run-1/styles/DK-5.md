@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | Rank 3 |
 
-Data: the `DK-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DK-5` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Long, regular four- and five-storey street walls of red or yellow fair-faced brick over a rusticated base, under a near-flat "Copenhagen roof", breaking at the corners into bay windows and an octagonal tower with a copper spire.
@@ -93,6 +93,30 @@ The Østerbro survey ties Eugen Jørgensen to Strandboulevarden 35, Philip Smidt
   - Maps: [Google Maps: Søtorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=S%C3%B8torvet,+Copenhagen)
   - Commons: [Commons: Category:Søtorvet](https://commons.wikimedia.org/wiki/Category:S%C3%B8torvet) (category, 61 files, 5 subcategories; 6 dated before 1946, the latest 1937)
   - Images: [Google Images: Copenhagen historicist corner Søtorvet](https://www.google.com/search?tbm=isch&q=Copenhagen+historicist+corner+S%C3%B8torvet)
+- **Istedgade, Vesterbro, Copenhagen (Capital Region)**. The poor working-class version: a kilometre of speculative tenements begun in 1858 and finished at Enghave Plads by 1900, small flats of poor quality; residents fought German troops here in the summer strike of 1944 ([Wikipedia: Istedgade](https://en.wikipedia.org/wiki/Istedgade)).
+  - Maps: [Google Maps: Istedgade, Copenhagen](https://www.google.com/maps/search/?api=1&query=Istedgade,+Copenhagen)
+  - Commons: [Commons: Istedgade](https://commons.wikimedia.org/wiki/Category:Istedgade) (category, 52 files and 5 subcategories; 5 dated before 1946, the latest 1942) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Istedgade København 1944 facader](https://www.google.com/search?tbm=isch&q=Istedgade+K%C3%B8benhavn+1944+facader)
+- **Frederiksberg Allé, Frederiksberg, Copenhagen (Capital Region)**. The boulevard version: a royal avenue of 1704 whose villas gave way to tall apartment houses with corner towers around 1900; the French School on it was bombed by mistake on 21 March 1945 ([Wikipedia: Frederiksberg Allé](https://en.wikipedia.org/wiki/Frederiksberg_All%C3%A9)).
+  - Maps: [Google Maps: Frederiksberg Allé, Frederiksberg](https://www.google.com/maps/search/?api=1&query=Frederiksberg+All%C3%A9,+Frederiksberg)
+  - Commons: [Commons: Frederiksberg Allé](https://commons.wikimedia.org/wiki/Category:Frederiksberg_All%C3%A9) (category, 57 files and 13 subcategories; 4 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Frederiksberg Allé etageejendomme 1900](https://www.google.com/search?tbm=isch&q=Frederiksberg+All%C3%A9+etageejendomme+1900)
+- **Magasin du Nord, Kongens Nytorv 13, Copenhagen (Capital Region)**. The department store at the rich end: Albert Jensen and Henri Glæsel's French Renaissance block of 1893–94 on the site of the old Hôtel du Nord ([Wikipedia: Magasin du Nord](https://en.wikipedia.org/wiki/Magasin_du_Nord)).
+  - Maps: [Google Maps: Magasin du Nord, Kongens Nytorv 13, Copenhagen](https://www.google.com/maps/search/?api=1&query=Magasin+du+Nord,+Kongens+Nytorv+13,+Copenhagen)
+  - Commons: [Commons: Magasin du Nord (Kongens Nytorv)](https://commons.wikimedia.org/wiki/Category:Magasin_du_Nord_%28Kongens_Nytorv%29) (category, 73 files; 6 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Magasin du Nord Kongens Nytorv 1900](https://www.google.com/search?tbm=isch&q=Magasin+du+Nord+Kongens+Nytorv+1900)
+- **Absalons Gård (Hotel Bristol), Rådhuspladsen 45, Copenhagen (Capital Region)**. The red-brick corner with a tower: Vilhelm Fischer's hotel of 1901–02 on the town hall square, granite below, a 50-metre copper-capped tower above, a third wing added in 1932 ([Wikipedia: Hotel Bristol](https://en.wikipedia.org/wiki/Hotel_Bristol_(Copenhagen))).
+  - Maps: [Google Maps: Absalons Gård, Rådhuspladsen, Copenhagen](https://www.google.com/maps/search/?api=1&query=Absalons+G%C3%A5rd,+R%C3%A5dhuspladsen,+Copenhagen)
+  - Commons: [Commons: Absalons Gård](https://commons.wikimedia.org/wiki/Category:Absalons_G%C3%A5rd) (category, 25 files; 2 dated before 1946, the latest 1908) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hotel Bristol Absalons Gård Rådhuspladsen København](https://www.google.com/search?tbm=isch&q=Hotel+Bristol+Absalons+G%C3%A5rd+R%C3%A5dhuspladsen+K%C3%B8benhavn)
+- **Løvenborg, Vesterbrogade 34, Copenhagen (Capital Region)**. The Art Nouveau shop and office front: Anton Rosen's narrow street building finished in 1907, nearly all window between painted metal frames, with a hotel in the rear wing ([Wikipedia: Savoy Hotel](https://en.wikipedia.org/wiki/Savoy_Hotel,_Copenhagen)).
+  - Maps: [Google Maps: Løvenborg, Vesterbrogade 34, Copenhagen](https://www.google.com/maps/search/?api=1&query=L%C3%B8venborg,+Vesterbrogade+34,+Copenhagen)
+  - Commons: [Commons: Løvenborg (Copenhagen)](https://commons.wikimedia.org/wiki/Category:L%C3%B8venborg_%28Copenhagen%29) (category, 14 files; 3 dated before 1946, the latest 1907) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Løvenborg Vesterbrogade 34 Anton Rosen](https://www.google.com/search?tbm=isch&q=L%C3%B8venborg+Vesterbrogade+34+Anton+Rosen)
+- **Ryesgade, Aarhus (Århus) (Jutland)**. The Aarhus version: the station street laid out in 1873 and built up through the later 1870s; its upper third was torn down and rebuilt in 1929 to meet the new station square ([Wikipedia: Ryesgade](https://en.wikipedia.org/wiki/Ryesgade,_Aarhus)).
+  - Maps: [Google Maps: Ryesgade, Aarhus](https://www.google.com/maps/search/?api=1&query=Ryesgade,+Aarhus)
+  - Commons: [Commons: Ryesgade (Aarhus)](https://commons.wikimedia.org/wiki/Category:Ryesgade_%28Aarhus%29) (category, 19 files and 3 subcategories; 1 dated before 1946, the latest 1888) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Ryesgade Aarhus 1900 sporvogn](https://www.google.com/search?tbm=isch&q=Ryesgade+Aarhus+1900+sporvogn)
 
 ## 12. Nano Banana 3 prompt
 
