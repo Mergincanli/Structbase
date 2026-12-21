@@ -23,8 +23,6 @@
 .hero-drawing .swatches i { flex: 1; width: auto; height: 100%; }
 .hero-drawing .medal { top: 14px; left: 14px; bottom: auto; margin: 0; width: 46px; height: 46px; font-size: 1.6rem; }
 
-.round { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1.6px solid var(--ink); border-radius: 50%; background: var(--sheet); color: var(--ink); }
-.round:hover { background: var(--mustard); }
 .photos { position: relative; margin-bottom: 34px; }
 .strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--ink-2) transparent; padding: 3px 3px 12px; margin: 0 -3px; }
 .strip figure { flex: none; height: 292px; margin: 0; scroll-snap-align: start; display: flex; flex-direction: column; }
@@ -161,21 +159,6 @@
 .prompt-inner { display: flex; align-items: center; gap: 20px; width: min(1280px, 100%); margin: 0 auto; padding: 10px 28px; }
 .prompt-inner h2 { font-size: 1.5rem; white-space: nowrap; }
 .prompt-buttons { display: flex; gap: 10px; }
-.copy { display: inline-flex; align-items: center; gap: 11px; min-height: 50px; min-width: 152px; padding: 5px 17px 6px 13px; border: 1.6px solid var(--mustard); border-radius: 3px; background: var(--mustard); color: var(--ink); text-align: left; line-height: 1.1; transition: background .15s, transform .1s; }
-.copy:hover { background: #e9bd66; }
-.copy:active { transform: translateY(1px); }
-.copy b { display: block; font: 800 1.28rem/1 var(--head); }
-.copy small { font-size: .9rem; }
-.copy.done { background: #a9c4a8; border-color: #a9c4a8; }
-.copy.done .icon { animation: stamp .25s ease-out; }
-.copy.small { min-height: 44px; min-width: 0; }
-.switch { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; line-height: 1.15; }
-.switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.switch i { flex: none; position: relative; width: 42px; height: 24px; border: 1.6px solid currentColor; border-radius: 13px; }
-.switch i::after { content: ''; position: absolute; left: 3px; top: 3px; width: 15px; height: 15px; border-radius: 50%; background: currentColor; transition: transform .15s; }
-.switch input:checked + i { background: var(--verdigris); }
-.switch input:checked + i::after { transform: translateX(17.5px); }
-.switch input:focus-visible + i { outline: 3px solid var(--mustard); outline-offset: 2px; }
 .prompt-note { color: #d9c8a8; font-size: .98rem; line-height: 1.3; }
 .prompt-inner > .button { margin-left: auto; border-color: var(--sheet); color: var(--sheet); }
 .prompt-inner > .button:hover { background: transparent; }

@@ -76,6 +76,25 @@ img, svg { display: block; }
 .button:disabled { opacity: .5; pointer-events: none; }
 .chip { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 4px 13px; border: 1.4px solid var(--line); border-radius: 18px; background: var(--sheet); color: var(--ink); text-decoration: none; font-size: 0.98rem; line-height: 1.1; white-space: nowrap; }
 .chip:hover { border-color: var(--ink); }
+.link { border: 0; background: none; text-decoration: underline; text-underline-offset: .16em; min-height: 36px; }
+.round { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1.6px solid var(--ink); border-radius: 50%; background: var(--sheet); color: var(--ink); }
+.round:hover { background: var(--mustard); }
+.copy { display: inline-flex; align-items: center; gap: 11px; min-height: 50px; min-width: 152px; padding: 5px 17px 6px 13px; border: 1.6px solid var(--mustard); border-radius: 3px; background: var(--mustard); color: var(--ink); text-align: left; line-height: 1.1; transition: background .15s, transform .1s; }
+.copy:hover { background: #e9bd66; }
+.copy:active { transform: translateY(1px); }
+.copy b { display: block; font: 800 1.28rem/1 var(--head); }
+.copy small { font-size: .9rem; }
+.copy.done { background: #a9c4a8; border-color: #a9c4a8; }
+.copy.done .icon { animation: stamp .25s ease-out; }
+.copy.small { min-height: 44px; min-width: 0; }
+.switch { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; line-height: 1.15; }
+.switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.switch i { flex: none; position: relative; width: 42px; height: 24px; border: 1.6px solid currentColor; border-radius: 13px; }
+.switch i::after { content: ''; position: absolute; left: 3px; top: 3px; width: 15px; height: 15px; border-radius: 50%; background: currentColor; transition: transform .15s; }
+.switch input:checked + i { background: var(--verdigris); }
+.switch input:checked + i::after { background: #fff; }
+.switch input:checked + i::after { transform: translateX(17.5px); }
+.switch input:focus-visible + i { outline: 3px solid var(--mustard); outline-offset: 2px; }
 .notice { max-width: 560px; margin: 60px auto; display: grid; gap: 16px; justify-items: start; }
 .notice h1 { font-size: 3rem; }
 .waiting { display: grid; justify-items: center; gap: 14px; margin: 18vh auto 0; color: var(--ink-2); }

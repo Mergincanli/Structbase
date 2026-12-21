@@ -1,0 +1,33 @@
+.about { width: min(1080px, 100%); display: grid; gap: 54px; }
+.about-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 430px); gap: 48px; align-items: center; padding-top: 14px; }
+.about h1 { font-size: clamp(2.8rem, 6.4vw, 4.8rem); line-height: .94; }
+.about-head p { margin-top: 18px; font-size: 1.22rem; line-height: 1.45; }
+.about-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; }
+.about-row .drawing { width: 100%; height: 148px; object-fit: contain; }
+.about h2 { font-size: 2.1rem; margin-bottom: 14px; }
+.ways { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; }
+.ways a { display: block; font: 800 1.5rem/1.1 var(--head); margin-bottom: 4px; }
+.ways li { border-top: 6px solid var(--mustard); padding-top: 12px; }
+.ways li:nth-child(1) { border-color: var(--verdigris); }
+.ways li:nth-child(3) { border-color: var(--brick); }
+.about table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+.about th { text-align: left; color: var(--ink-2); font-weight: 400; }
+.about th, .about td { padding: 10px 14px 10px 0; border-bottom: 1.3px solid var(--line); vertical-align: top; }
+.about thead th { border-bottom: 1.6px solid var(--ink); }
+.about td:first-child { white-space: nowrap; }
+.about .num { text-align: right; padding-right: 30px; font-variant-numeric: lining-nums tabular-nums; }
+.notes dl { display: grid; grid-template-columns: 170px minmax(0, 68ch); gap: 0 24px; margin: 0; }
+.notes dt { font-weight: 700; padding: 10px 0; }
+.notes dd { margin: 0; padding: 10px 0; }
+@media (max-width: 760px) {
+  .about { gap: 40px; }
+  .about-head { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 0; }
+  .about-row { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .about-row .drawing { height: 84px; }
+  .ways { grid-template-columns: 1fr; gap: 20px; }
+  .about th:last-child, .about td:last-child { display: none; }
+  .about .num { padding-right: 12px; }
+  .notes dl { grid-template-columns: 1fr; }
+  .notes dt { padding-bottom: 0; }
+  .notes dd { padding-top: 2px; }
+}

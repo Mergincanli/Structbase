@@ -42,7 +42,6 @@ aside.filters { position: sticky; top: calc(var(--top) + 18px); max-height: calc
 .chosen { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 18px; }
 .chip.on, .chip.strong { border-color: var(--ink); }
 .chip.on { background: var(--ink); color: var(--sheet); cursor: pointer; }
-.link { border: 0; background: none; text-decoration: underline; text-underline-offset: .16em; min-height: 36px; }
 .buildings { margin-bottom: 24px; padding: 14px 16px 16px; background: var(--shade); border: 1.4px solid var(--line); }
 .buildings h2 { font-size: 1.45rem; margin-bottom: 8px; }
 .buildings h2 small { font: 400 1rem/1 var(--body); color: var(--ink-2); }
