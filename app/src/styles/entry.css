@@ -127,15 +127,15 @@
 .fold p { max-width: 80ch; }
 
 .places-tab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 430px); gap: 44px; align-items: start; }
-.buildings-list { list-style: none; margin: 0; padding: 0; }
-.building { display: grid; grid-template-columns: 208px minmax(0, 1fr); gap: 22px; padding: 20px 0; border-top: 1.3px solid var(--line); scroll-margin-top: 140px; }
-.building:first-child { border-top: 0; padding-top: 4px; }
-.building .picture { align-self: start; border: 1.5px solid var(--ink); }
-.building h3 { font-size: 1.62rem; }
-.building h3 b { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 9px; border-radius: 50%; background: var(--sheet); border: 1.5px solid var(--ink); font-size: 1.15rem; vertical-align: 2px; }
-.building.lit h3 b { background: var(--brick); color: #fff; }
-.building-text > p { margin-top: 5px; line-height: 1.42; }
-.building-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+.place-list { list-style: none; margin: 0; padding: 0; }
+.place { display: grid; grid-template-columns: 208px minmax(0, 1fr); gap: 22px; padding: 20px 0; border-top: 1.3px solid var(--line); scroll-margin-top: 140px; }
+.place:first-child { border-top: 0; padding-top: 4px; }
+.place .picture { align-self: start; border: 1.5px solid var(--ink); }
+.place h3 { font-size: 1.62rem; }
+.place h3 b { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 9px; border-radius: 50%; background: var(--sheet); border: 1.5px solid var(--ink); font-size: 1.15rem; vertical-align: 2px; }
+.place.lit h3 b { background: var(--brick); color: #fff; }
+.place-text > p { margin-top: 5px; line-height: 1.42; }
+.place-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
 .locator-frame { position: sticky; top: calc(var(--top) + 78px); }
 .locator { display: block; width: 100%; aspect-ratio: 4 / 3; background: var(--sea); }
 .locator-line { fill: none; stroke: var(--ink); stroke-width: 1.3; vector-effect: non-scaling-stroke; }
@@ -218,8 +218,8 @@
   .paints li:nth-child(4n + 1) i { border-left-width: 1.5px; }
   .paints i { height: 54px; }
   .season { grid-template-columns: 1fr; gap: 6px; }
-  .building { grid-template-columns: 1fr; gap: 12px; }
-  .building .picture { aspect-ratio: 16 / 10; }
+  .place { grid-template-columns: 1fr; gap: 12px; }
+  .place .picture { aspect-ratio: 16 / 10; }
   .more-row .cards { gap: 12px; }
   .more-row .card-glance { display: none; }
   .prompt-bar { position: static; margin: 0 -16px 22px; }

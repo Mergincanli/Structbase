@@ -56,6 +56,21 @@ test('a border style, a spotlight and a front zone each open their own drawer', 
   await expect(page.locator('h1')).toBeVisible();
 });
 
+test('buildings on the map keep their size after another page was open', async ({ page }) => {
+  await page.goto('region/france/');
+  const widths = () => page.locator('.building img').evaluateAll((all) => all.map((i) => (i as HTMLElement).offsetWidth));
+  await expect.poll(async () => (await widths()).length).toBeGreaterThan(10);
+  const before = await widths();
+  for (const path of ['Catalog', 'Moodboard', 'About']) await page.locator('.top').getByRole('link', { name: path }).click();
+  await page.goto('entry/r1-fr-1/');
+  await page.locator('.crumbs a').first().click();
+  await expect(page.locator('.drawer h2')).toHaveText('France');
+  await expect.poll(widths).toEqual(before);
+  await page.locator('.drawer .card').first().hover(); // fetches the sheet's own styles
+  await page.waitForTimeout(400);
+  expect(await widths()).toEqual(before);
+});
+
 test('layers switch on and off and are remembered', async ({ page }) => {
   await page.goto('');
   await settled(page);

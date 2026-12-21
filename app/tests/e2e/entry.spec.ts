@@ -23,8 +23,8 @@ test('a sheet shows photos, the look, the kit fit and the research', async ({ pa
 
 test('every real building has Maps and Images links', async ({ page }) => {
   await page.goto('entry/r1-be-5/?tab=places');
-  await expect(page.locator('.building')).toHaveCount(4);
-  for (const building of await page.locator('.building').all()) {
+  await expect(page.locator('.place')).toHaveCount(4);
+  for (const building of await page.locator('.place').all()) {
     await expect(building.getByRole('link', { name: 'Google Maps' })).toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=/);
     await expect(building.getByRole('link', { name: 'Google Images' })).toHaveAttribute('href', /^https:\/\/www\.google\.com\/search\?tbm=isch/);
   }
@@ -85,7 +85,7 @@ test('when Commons fails, drawings and links take over and nothing looks broken'
   await page.unrouteAll();
   await fakeCommons(page, { images: false, api: false });
   await page.goto('entry/r1-nl-1/?tab=places');
-  await expect(page.locator('.building .drawing').first()).toBeVisible({ timeout: 25_000 });
+  await expect(page.locator('.place .drawing').first()).toBeVisible({ timeout: 25_000 });
   await expect(page.locator('.no-photos')).toBeVisible({ timeout: 25_000 });
   expect(await page.locator('img').evaluateAll((all) => all.filter((i) => (i as HTMLImageElement).complete && !(i as HTMLImageElement).naturalWidth && getComputedStyle(i).opacity !== '0').length)).toBe(0);
 });

@@ -51,11 +51,11 @@
 .mini-paints li { display: flex; align-items: center; gap: 9px; }
 .mini-paints i { flex: none; width: 30px; height: 21px; border: 1.3px solid var(--ink); }
 .cell-prompts { display: grid; gap: 7px; justify-items: stretch; }
-.quiet { color: var(--ink-2); }
+.column .quiet { color: var(--ink-2); }
 
-.empty { max-width: 640px; margin: 34px 0 60px; display: grid; gap: 18px; }
-.empty h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: .95; }
-.empty p { font-size: 1.18rem; }
+.board-empty { max-width: 640px; margin: 34px 0 60px; display: grid; gap: 18px; }
+.board-empty h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: .95; }
+.board-empty p { font-size: 1.18rem; }
 .empty-links { display: flex; flex-wrap: wrap; gap: 12px; }
 .sets-title { font-size: 2rem; margin-bottom: 16px; }
 .sets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -75,5 +75,5 @@
   .column { scroll-snap-align: start; }
   .compare-head { flex-wrap: wrap; }
   .sets { grid-template-columns: minmax(0, 1fr); }
-  .empty { margin: 12px 0 40px; }
+  .board-empty { margin: 12px 0 40px; }
 }

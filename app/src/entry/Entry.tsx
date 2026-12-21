@@ -93,7 +93,6 @@ function Facts({ card, index, detail }: { card: Card; index: Index; detail?: Det
 
 function Tabs({ detail, card, shots }: { detail: Detail; card: Card; shots: ReturnType<typeof useShots>['shots'] }) {
   const [tab, setTab] = useState<Tab>(readTab);
-  const everything = fullText.use();
   const top = useRef<HTMLDivElement>(null);
   const buttons = useRef<Partial<Record<Tab, HTMLButtonElement | null>>>({});
   useEffect(() => {
@@ -129,7 +128,7 @@ function Tabs({ detail, card, shots }: { detail: Detail; card: Card; shots: Retu
         </div>
         <Length />
       </div>
-      <div role="tabpanel" id="tab-panel" aria-labelledby={`tab-${tab}`} class={`tab-panel ${tab}${everything ? ' everything' : ''}`}>
+      <div role="tabpanel" id="tab-panel" aria-labelledby={`tab-${tab}`} class="tab-panel">
         <Length />
         {tab === 'places' ? <Places detail={detail} shots={shots} /> : (
           <div class="panels">

@@ -154,7 +154,7 @@ function Empty({ index }: { index: Index }) {
   const sets = index.runs.map((r) => ({ run: r, picks: index.entries.filter((e) => e.run === r.run && e.rank).sort((a, b) => a.rank! - b.rank!).slice(0, 5) })).filter((s) => s.picks.length);
   return (
     <main class="page board" id="main">
-      <div class="empty">
+      <div class="board-empty">
         <h1>Pick styles for one map</h1>
         <p>Press the star on any building. It lands here, where you can compare five or six of them and export the shortlist. The board stays in this browser.</p>
         <p class="empty-links"><a class="button" href={href.atlas()}><Icon name="atlas" />Pick on the atlas</a><a class="button plain" href={href.catalog()}><Icon name="catalog" />Pick in the catalog</a></p>

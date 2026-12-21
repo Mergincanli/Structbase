@@ -60,20 +60,21 @@ export function Places({ detail, shots }: { detail: Detail; shots: Shot[] }) {
   }, []);
   return (
     <div class="places-tab">
-      <ol class="buildings-list">
+      <h2 class="visually-hidden">Real places</h2>
+      <ol class="place-list">
         {detail.examples.map((e, i) => {
           const photo = shots.find((s) => s.example === i && !failed.includes(s.photo.f))?.photo;
           return (
-            <li key={e.n} id={`b${i + 1}`} class={lit === i ? 'building lit' : 'building'} onPointerEnter={() => setLit(i)} onPointerLeave={() => setLit(null)}>
+            <li key={e.n} id={`b${i + 1}`} class={lit === i ? 'place lit' : 'place'} onPointerEnter={() => setLit(i)} onPointerLeave={() => setLit(null)}>
               <div class={photo ? 'picture has-photo' : 'picture'}>
                 {photo ? <CommonsPhoto photo={photo} alt={photoTitle(photo)} width={330} onFail={() => setFailed((f) => [...f, photo.f])} /> : <Drawing id={detail.id} />}
                 {photo?.y && photo.y < 1946 ? <span class="year">{photo.y}</span> : null}
               </div>
-              <div class="building-text">
+              <div class="place-text">
                 <h3><b>{i + 1}</b>{e.n}</h3>
                 <p class="card-place">{e.a}{e.ap ? <span class="approx" title="The pin stands on the nearest listed town"> · pin is approximate</span> : null}</p>
                 {everything ? <Html html={e.h} as="p" /> : <p>{e.w}</p>}
-                <div class="building-links">
+                <div class="place-links">
                   <a class="button small" href={e.m}><Icon name="pin" size={18} />Google Maps</a>
                   <a class="button plain small" href={e.g}><Icon name="photo" size={18} />Google Images</a>
                   {e.p.map((p, n) => <a key={p.u} class="button plain small" href={p.u} title={decodeURIComponent(p.u.split('/wiki/')[1] ?? '').replace(/_/g, ' ')}><Icon name="out" size={18} />Commons{e.p.length > 1 ? ` ${n + 1}` : ''}</a>)}

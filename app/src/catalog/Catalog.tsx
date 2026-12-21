@@ -78,6 +78,7 @@ export function Catalog({ index }: { index: Index }) {
       <div class="catalog-body">
         {!narrow && <aside class="filters" aria-label="Filters">{filters}</aside>}
         <section class="results" aria-label="Results">
+          <h2 class="visually-hidden">Results</h2>
           <div class="results-bar">
             <p role="status"><strong>{results.length}</strong> of {index.entries.length}</p>
             {narrow && <button type="button" class="chip strong" onClick={show} aria-expanded={open}><Icon name="filter" size={18} />Filters{chosen.length > 0 && <b class="count">{chosen.length}</b>}</button>}

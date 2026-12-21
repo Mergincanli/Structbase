@@ -52,7 +52,7 @@ export function Legend({ index, on, closed, narrow }: { index: Index; on: LayerK
             {LAYERS.map(({ key, name }) => (
               <li key={key}>
                 <button type="button" class="layer" role="switch" aria-checked={on.includes(key)} onClick={() => toggle(key)}>
-                  <Key layer={key} /><span>{name}</span><small>{count[key]}</small><i class="switch" />
+                  <Key layer={key} /><span>{name}</span><small>{count[key]}</small><i class="lever" />
                 </button>
               </li>
             ))}

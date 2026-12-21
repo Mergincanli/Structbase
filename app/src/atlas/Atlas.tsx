@@ -135,7 +135,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     if (on.includes('pairs')) for (const r of pairs) items.push({ key: r.key, at: map.ribbons[r.key].middle, w: 25, h: 25 });
     if (on.includes('spots')) for (const r of spots) items.push({ key: r.key, at: point(index.entries[r.own[0]].pins[0]), w: 25, h: 25 });
     if (on.includes('picks')) for (const e of picks) items.push({ key: `p:${e.id}`, at: point(e.pins[0]), w: 29, h: 29 });
-    if (on.includes('zones')) for (const r of zones) { const b = map.zones[r.key].box; items.push({ key: r.key, at: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], w: 9 * r.name.length + 12, h: 32 }); }
+    if (on.includes('zones')) for (const r of zones) { const b = map.zones[r.key].box; items.push({ key: r.key, at: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], w: 7.4 * r.name.length + 22, h: 24 }); }
     const moves = spread(items.map((i): Mark => ({ x: i.at[0] * k, y: i.at[1] * k, w: i.w, h: i.h, fixed: i.fixed })));
     return new Map(items.map((i, n) => [i.key, { at: i.at, by: moves[n] }]));
   }, [k, on.join(), map, size]);
@@ -152,12 +152,13 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     const group = (list: number[] | undefined, big: boolean) => (list ?? []).map((i) => ({ card: index.entries[i], big }));
     const all = [...group(region.own, true), ...group(region.spots, true), ...group(region.shared, false), ...(on.includes('zones') ? group(region.villages, false) : [])];
     const scale = narrow ? 0.62 : 1;
+    const few = all.length < 7; // room for larger drawings, with their names on show
     const items = all.map(({ card, big }) => {
       const town = card.pins.find((p) => !region.iso || map.towns[p][3] === region.iso) ?? card.pins[0];
-      const px = (big ? (all.length > 14 ? 78 : 92) : 50) * scale;
-      return { card, big, px, at: point(town) };
+      const px = (big ? (few ? 128 : all.length > 14 ? 78 : 92) : 50) * scale;
+      return { card, big, few, px, at: point(town) };
     });
-    const moves = spread(items.map((i) => ({ x: i.at[0] * target, y: i.at[1] * target - i.px * 0.4, w: i.px * 0.94, h: i.px * 0.84 })), 0.05, 160);
+    const moves = spread(items.map((i) => ({ x: i.at[0] * target, y: i.at[1] * target - i.px * 0.4, w: i.px * 0.94, h: i.px * 0.84 + (few ? 30 : 0) })), 0.05, 160);
     return items.map((i, n) => ({ ...i, by: moves[n] }));
   }, [region?.key, map, narrow, on.includes('zones')]);
 
@@ -202,7 +203,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
           <svg class="plate-svg over" viewBox={`0 0 ${map.width} ${map.height}`} width={map.width} height={map.height} aria-hidden="true">
             {!region && litIso && <g class="lifted"><use href={`#c-${litIso}`} class="lift-shadow" /><use href={`#c-${litIso}`} class={`country tint-${map.countries[litIso].colour}`} /></g>}
             {region && <Focus region={region} map={map} />}
-            {on.includes('zones') && zones.map((z) => (
+            {zones.filter((z) => on.includes('zones') || z === region).map((z) => (
               <g key={z.key} class={`zone${lit === z.key || region?.key === z.key ? ' lit' : ''}`} data-region={z.key}>
                 <path d={map.zones[z.key].d} fill="url(#pencil)" /><path d={map.zones[z.key].d} class="zone-edge" />
               </g>
@@ -232,7 +233,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
             );
           })}
           {!region && on.includes('pairs') && pairs.map((r) => regionLink(r, 'pair-badge', r.own.length, `${r.name}: ${r.own.length} shared ${r.own.length > 1 ? 'styles' : 'style'}`))}
-          {!region && on.includes('zones') && zones.map((r) => regionLink(r, 'zone-label', <><b>{r.name}</b><small>{r.date}</small></>, `${r.name}, ${r.own.length} wartime village types`))}
+          {!region && on.includes('zones') && zones.map((r) => regionLink(r, 'zone-label', r.name, `${r.name}, ${r.date ?? '1944–45'}: ${r.own.length} wartime village types`))}
           {!region && on.includes('spots') && spots.map((r) => regionLink(r, 'spot-star', <StarIcon on size={18} />, `Spotlight: ${r.name}`))}
           {!region && on.includes('picks') && picks.map((e) => (
             <a key={e.id} class={`mark pick-medal run-${e.run}${hover?.card === e.id ? ' lit' : ''}`} href={href.entry(e.id)} data-card={e.id} style={place(`p:${e.id}`)} aria-label={`Build first, number ${e.rank} of run ${e.run}: ${e.n}`}>{e.rank}</a>
@@ -241,9 +242,9 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
           {region && activeCard && [...new Set(activeCard.pins)].map((t) => (
             <span key={t} class="mark town" style={{ '--mx': map.towns[t][1], '--my': map.towns[t][2] }}><i />{map.towns[t][0]}</span>
           ))}
-          {region && buildings.map(({ card, at, by, px, big }) => (
+          {region && buildings.map(({ card, at, by, px, big, few }) => (
             <a
-              key={card.id} class={`mark building${big ? '' : ' small'}${active === card.id ? ' lit' : ''}${active && active !== card.id ? ' quiet' : ''}`}
+              key={card.id} class={`mark building${big ? '' : ' small'}${few ? ' named' : ''}${active === card.id ? ' lit' : ''}${active && active !== card.id ? ' quiet' : ''}`}
               href={href.entry(card.id)} style={{ '--mx': at[0], '--my': at[1], '--dx': `${by[0]}px`, '--dy': `${by[1] - px * 0.4}px`, '--px': `${px}px` }}
               onPointerEnter={() => setActive(card.id)} onPointerLeave={() => setActive(null)} onFocus={() => setActive(card.id)} onBlur={() => setActive(null)}
             >

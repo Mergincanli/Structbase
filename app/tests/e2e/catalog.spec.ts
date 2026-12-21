@@ -10,7 +10,7 @@ test('search finds styles, local words and real buildings at once', async ({ pag
   await expect(page.locator('.buildings')).toContainText('Hôtel Tassel');
   await page.locator('.buildings a').first().click();
   await expect(page).toHaveURL(/entry\/r1-be-5\/\?tab=places#b1/);
-  await expect(page.locator('.building').first()).toBeInViewport();
+  await expect(page.locator('.place').first()).toBeInViewport();
   await page.goBack();
   await expect(field).toHaveValue('hotel tassel');
 });

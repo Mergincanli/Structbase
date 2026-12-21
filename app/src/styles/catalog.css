@@ -73,9 +73,9 @@ aside.filters { position: sticky; top: calc(var(--top) + 18px); max-height: calc
   .catalog-head { position: sticky; top: var(--top); z-index: 20; background: var(--paper); padding: 10px 0; margin: -22px 0 8px; }
   .catalog-head h1 { position: absolute; clip-path: inset(50%); }
   .search input { height: 46px; font-size: 1.1rem; }
-  .cards { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .cards .card h3 { font-size: 1.22rem; }
-  .cards .card-glance { -webkit-line-clamp: 2; line-clamp: 2; font-size: .94rem; }
-  .cards .card-text { padding: 9px 10px 10px; }
+  .results .cards { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .results .cards .card h3 { font-size: 1.22rem; }
+  .results .cards .card-glance { -webkit-line-clamp: 2; line-clamp: 2; font-size: .94rem; }
+  .results .cards .card-text { padding: 9px 10px 10px; }
   .results-bar { gap: 10px; }
 }
