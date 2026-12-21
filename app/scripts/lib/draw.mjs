@@ -115,7 +115,7 @@ function openings(s, o, face, width, bays, wall, isFront) {
       const u = bw * (i + 0.5) - ww / 2;
       const v = k * sh + sh * 0.24;
       const shape = kind === 'arch' ? arched(face, u, v, ww, wh * 1.1) : kind === 'point' ? arched(face, u, v, ww, wh * 1.2, 'point') : rect(face, u, v, ww, wh);
-      (kind === 'arch' || kind === 'point' ? panes : panes).push(shape);
+      panes.push(shape);
       if (kind !== 'band') lines.push([face(u + ww / 2, v), face(u + ww / 2, v + wh)]);
       else for (let j = 1; j < 4; j++) lines.push([face(u + (ww * j) / 4, v), face(u + (ww * j) / 4, v + wh)]);
       lines.push([face(u, v + wh * 0.55), face(u + ww, v + wh * 0.55)]);
@@ -305,7 +305,7 @@ function roof(s, o) {
       s.lines([[[x0 - e, y1 + e, h - k], [L - 0.25, y1 + e, z - 0.1]]], light(top, 0.1), 0.4);
       break;
     }
-    case 'hip': case 'bell-hip': case 'thatch-hip': {
+    case 'hip': {
       const k = e * (r / (Math.min(o.w, o.d) / 2)) * 0.8;
       const run = Math.min(o.w, o.d) / 2;
       const A = [x0 - e, y1 + e, h - k], B = [x1 + e, y1 + e, h - k], D = [x1 + e, y0 - e, h - k];
@@ -413,9 +413,19 @@ function roof(s, o) {
   }
   for (let q = 0; q < (o.chim ?? 0); q++) {
     const cx = o.chim === 1 ? x0 + o.w * 0.24 : x0 + o.w * (0.12 + (0.76 * q) / (o.chim - 1));
-    const peak = { flat: 0, mansard: r * 0.68, attic: 0, battlement: 0 }[o.roof] ?? r * 0.86;
-    box(s, { x: cx - 0.45, y: ym - 0.45, z: h + peak - 0.4, w: 0.9, d: 0.9, h: 1.7 + (peak ? r * 0.14 : 0.6) }, o.chimCol ?? (paint(o.wall) === PAINT.white ? 'stucco' : 'brick'));
+    const peak = roofHeightAt(o, cx);
+    box(s, { x: cx - 0.45, y: ym - 0.45, z: h + peak - 0.5, w: 0.9, d: 0.9, h: 2.1 }, o.chimCol ?? (paint(o.wall) === PAINT.white ? 'stucco' : 'brick'));
   }
+}
+
+/** Height of the roof above the eaves at x, halfway back, so chimneys stand on the slope they rise from. */
+function roofHeightAt(o, x) {
+  const fromEnd = Math.min(x - o.x, o.x + o.w - x);
+  if (['flat', 'attic', 'battlement'].includes(o.roof)) return 0;
+  if (o.roof === 'mansard') return o.rh * 0.68;
+  if (o.roof === 'hip') return o.rh * Math.min(1, fromEnd / (Math.min(o.w, o.d) / 2));
+  if (['eaves', 'thatch', 'low'].includes(o.roof)) return o.rh;
+  return o.rh * (PROFILE[o.roof] ? 0.8 : 1) * Math.min(1, fromEnd / (o.w / 2));
 }
 
 function dormer(s, o, cx, cy, z, w, h, isFront) {
@@ -589,9 +599,9 @@ function drum(s, o) {
 
 export function parse(spec) {
   return spec.split(';').map((part) => {
-    const [kind, ...words] = part.trim().split(/\s+/);
-    if (!OBJECTS[kind]) throw new Error(`Unknown object "${kind}" in "${spec}"`);
-    return { kind, ...Object.fromEntries(words.map((w) => { const i = w.indexOf('='); return i < 0 ? [w, true] : [w.slice(0, i), w.slice(i + 1)]; })) };
+    const [name, ...words] = part.trim().split(/\s+/);
+    if (!OBJECTS[name]) throw new Error(`Unknown object "${name}" in "${spec}"`);
+    return { name, options: Object.fromEntries(words.map((w) => { const i = w.indexOf('='); return i < 0 ? [w, true] : [w.slice(0, i), w.slice(i + 1)]; })) };
   });
 }
 
@@ -599,7 +609,7 @@ export function parse(spec) {
 export function draw(spec, seed = spec, { ground = true } = {}) {
   const objects = parse(spec);
   const s = new Sheet(seed);
-  for (const { kind, ...o } of objects) OBJECTS[kind](s, o);
+  for (const { name, options } of objects) OBJECTS[name](s, options);
   if (ground) {
     const [a, , c, d] = s.box;
     const w = c - a, m = (a + c) / 2, y = d - w * 0.2, r = seeded(`${seed}g`);
