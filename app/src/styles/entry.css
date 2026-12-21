@@ -181,8 +181,9 @@
 .reader :focus-visible { outline-color: var(--focus); }
 
 @media (max-width: 1080px) {
-  .prompt-inner { flex-wrap: wrap; gap: 10px 18px; }
-  .prompt-inner h2 { display: none; }
+  .prompt-inner { gap: 14px; }
+  .prompt-inner h2, .prompt-bar .prompt-buttons small { display: none; }
+  .prompt-buttons .copy { min-width: 0; min-height: 44px; }
   .panels { gap: 34px 36px; }
   .places-tab { grid-template-columns: 1fr; gap: 26px; }
   .locator-frame { position: relative; top: 0; order: -1; max-width: 560px; }
@@ -224,7 +225,8 @@
   .more-row .card-glance { display: none; }
   .prompt-bar { position: static; margin: 0 -16px 22px; }
   .prompt-inner { padding: 14px 16px 18px; display: grid; grid-template-columns: 1fr auto; gap: 12px; }
-  .prompt-inner h2 { display: block; }
+  .prompt-inner h2, .prompt-bar .prompt-buttons small { display: block; }
+  .prompt-buttons .copy { min-height: 50px; }
   .prompt-buttons { display: grid; order: 3; grid-column: 1 / -1; }
   .prompt-inner > .switch, .prompt-note { order: 4; grid-column: 1 / -1; }
   .prompt-inner > .button { margin: 0; }

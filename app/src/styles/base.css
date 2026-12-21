@@ -82,7 +82,7 @@ img, svg { display: block; }
 .copy { display: inline-flex; align-items: center; gap: 11px; min-height: 50px; min-width: 152px; padding: 5px 17px 6px 13px; border: 1.6px solid var(--mustard); border-radius: 3px; background: var(--mustard); color: var(--ink); text-align: left; line-height: 1.1; transition: background .15s, transform .1s; }
 .copy:hover { background: #e9bd66; }
 .copy:active { transform: translateY(1px); }
-.copy b { display: block; font: 800 1.28rem/1 var(--head); }
+.copy b { display: block; white-space: nowrap; font: 800 1.28rem/1 var(--head); }
 .copy small { font-size: .9rem; }
 .copy.done { background: #a9c4a8; border-color: #a9c4a8; }
 .copy.done .icon { animation: stamp .25s ease-out; }
