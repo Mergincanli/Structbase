@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { loadMap, useLoaded, type Detail, type MapData } from '../data';
+import { useLoaded, type Detail, type MapData } from '../data';
 import { photoTitle } from '../commons';
 import { CommonsPhoto, Drawing } from '../ui/bits';
 import { Icon } from '../ui/icons';
@@ -9,7 +9,7 @@ import type { Shot } from './Photos';
 
 /** A small map of this entry's buildings. Pins stand at town level. */
 function Locator({ detail, lit, setLit }: { detail: Detail; lit: number | null; setLit: (i: number | null) => void }) {
-  const { data: map } = useLoaded<MapData>(loadMap, 'map');
+  const { data: map } = useLoaded<MapData>('map.json');
   if (!map) return <div class="locator" />;
   const xs = detail.examples.map((e) => map.towns[e.t][1]);
   const ys = detail.examples.map((e) => map.towns[e.t][2]);

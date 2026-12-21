@@ -1,37 +1,46 @@
 import type { ComponentType } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Atlas } from './atlas/Atlas';
-import { loadIndex, useLoaded, type Index } from './data';
-import { href, useRoute } from './router';
+import { BASE, load, useLoaded, type Index } from './data';
+import { href, parse, useRoute } from './router';
 import { board, useToast } from './store';
 import { Failed, Waiting } from './ui/bits';
-import { Icon, type IconName } from './ui/icons';
+import { Icon } from './ui/icons';
+import { LOGO, NAV } from './ui/paths';
 
 type Page<P = object> = ComponentType<{ index: Index } & P>;
 
 /** Pages other than the atlas load when first opened. */
-function lazy<P extends object>(load: () => Promise<Page<P>>): Page<P> {
+function lazy<P extends object>(load: () => Promise<Page<P>>): Page<P> & { fetch: () => Promise<void> } {
   let ready: Page<P> | null = null;
-  return function Lazy(props) {
+  const fetch = () => load().then((c) => { ready = c; });
+  return Object.assign(function Lazy(props: { index: Index } & P) {
     const [, redraw] = useState(0);
     const [failed, setFailed] = useState(false);
-    const start = () => { setFailed(false); load().then((c) => { ready = c; redraw((n) => n + 1); }, () => setFailed(true)); };
+    const start = () => { setFailed(false); fetch().then(() => redraw((n) => n + 1), () => setFailed(true)); };
     useEffect(() => { if (!ready) start(); }, []);
     if (failed) return <main class="page"><Failed what="This page" retry={start} /></main>;
     if (!ready) return <main class="page"><Waiting what="the page" /></main>;
     const Ready = ready;
     return <Ready {...props} />;
-  };
+  }, { fetch });
 }
 
 const Catalog = lazy(() => import('./catalog/Catalog').then((m) => m.Catalog));
-const Entry = lazy<{ id: string }>(() => import('./entry/Entry').then((m) => m.Entry));
+export const Entry = lazy<{ id: string }>(() => import('./entry/Entry').then((m) => m.Entry));
 const Board = lazy(() => import('./board/Board').then((m) => m.Board));
 const About = lazy(() => import('./about/About').then((m) => m.About));
 
+/** Everything the first view needs, fetched side by side while the pre-rendered page is on screen. */
+export async function prepare(): Promise<void> {
+  const route = parse(location.pathname);
+  const page = { catalog: Catalog, entry: Entry, board: Board, about: About }[route.view as string];
+  await Promise.allSettled([load('index.json'), page?.fetch(), route.view === 'atlas' && load('map.json'), route.view === 'entry' && load(`entry/${route.id}.json`)]);
+}
+
 export function App() {
   const route = useRoute();
-  const { data: index, error, retry } = useLoaded(loadIndex, 'index');
+  const { data: index, error, retry } = useLoaded<Index>('index.json');
   const toast = useToast();
   return (
     <div class={`app view-${route.view}`}>
@@ -71,18 +80,12 @@ function Toast({ text }: { text: string }) {
 
 function Header({ view }: { view: string }) {
   const count = board.use().length;
-  const links: { view: string; to: string; icon: IconName; name: string }[] = [
-    { view: 'atlas', to: href.atlas(), icon: 'atlas', name: 'Atlas' },
-    { view: 'catalog', to: href.catalog(), icon: 'catalog', name: 'Catalog' },
-    { view: 'board', to: href.board(), icon: 'board', name: 'Moodboard' },
-    { view: 'about', to: href.about(), icon: 'about', name: 'About' },
-  ];
   return (
     <header class="top">
       <a class="wordmark" href={href.atlas()} aria-label="Structbase, to the atlas"><Mark />Structbase</a>
       <nav aria-label="Main">
-        {links.map((l) => (
-          <a key={l.view} href={l.to} aria-current={view === l.view ? 'page' : undefined}>
+        {NAV.map((l) => (
+          <a key={l.view} href={BASE + l.to} aria-current={view === l.view ? 'page' : undefined}>
             <Icon name={l.icon} /><span>{l.name}</span>{l.view === 'board' && count > 0 && <b class="count" aria-label={`${count} pinned`}>{count}</b>}
           </a>
         ))}
@@ -91,12 +94,7 @@ function Header({ view }: { view: string }) {
   );
 }
 
-const Mark = () => (
-  <svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
-    <path d="M4 14 10 7l6 7v14H4Z" fill="#b9553c" /><path d="M16 11h12v17H16Z" fill="#dba94e" /><path d="M14.5 11 18 5h8l3.5 6Z" fill="#5f8f7d" />
-    <path d="M4 14 10 7l6 7v14H4ZM16 11h12v17H16ZM14.5 11 18 5h8l3.5 6ZM8 28v-6h4v6M8 16.5h4M19.5 15.5h2v3h-2ZM24 15.5h2v3h-2ZM19.5 22h2v3h-2ZM24 22h2v3h-2ZM2 28h28" fill="none" stroke="#33221a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
-  </svg>
-);
+const Mark = () => <svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" dangerouslySetInnerHTML={{ __html: LOGO }} />;
 
 function Missing() {
   useEffect(() => { document.title = 'Not on the map · Structbase'; }, []);

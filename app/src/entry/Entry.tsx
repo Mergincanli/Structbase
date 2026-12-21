@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import '../styles/entry.css';
-import { loadEntry, useLoaded, type Card, type Detail, type Index } from '../data';
+import { useLoaded, type Card, type Detail, type Index } from '../data';
 import { go, href } from '../router';
 import { fullText } from '../store';
 import { Drawing, EntryCard, Failed, Medal, PinButton, Swatches, Waiting, useMedia, useTitle } from '../ui/bits';
@@ -32,7 +32,7 @@ function NoSuchEntry({ id }: { id: string }) {
 function Sheet({ index, at }: { index: Index; at: number }) {
   const card = index.entries[at];
   useTitle(card.n);
-  const { data: detail, error, retry } = useLoaded(() => loadEntry(card.id), card.id);
+  const { data: detail, error, retry } = useLoaded<Detail>(`entry/${card.id}.json`);
   const { shots, searching } = useShots(detail);
   const region = index.regions.find((r) => r.key === card.home);
   const [prev, next] = [index.entries[at - 1], index.entries[at + 1]];

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { loadMap, useLoaded, drawingUrl, type Index, type MapData, type Region } from '../data';
+import { useLoaded, drawingUrl, type Index, type MapData, type Region } from '../data';
 import { go, href } from '../router';
 import { layers } from '../store';
 import { Failed, useMedia, useTitle, Waiting } from '../ui/bits';
@@ -18,7 +18,7 @@ const around = (points: [number, number][], pad: number): Box => [
 ];
 
 export function Atlas({ index, region: regionKey }: { index: Index; region?: string }) {
-  const { data: map, error, retry } = useLoaded(loadMap, 'map');
+  const { data: map, error, retry } = useLoaded<MapData>('map.json');
   const region = index.regions.find((r) => r.key === regionKey);
   useTitle(region ? region.name : '');
   useEffect(() => { if (regionKey && !region) go(href.atlas(), { replace: true }); }, [regionKey]);

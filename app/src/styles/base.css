@@ -97,7 +97,7 @@ img, svg { display: block; }
 .switch input:focus-visible + i { outline: 3px solid var(--mustard); outline-offset: 2px; }
 .notice { max-width: 560px; margin: 60px auto; display: grid; gap: 16px; justify-items: start; }
 .notice h1 { font-size: 3rem; }
-.waiting { display: grid; justify-items: center; gap: 14px; margin: 18vh auto 0; color: var(--ink-2); }
+.waiting { display: grid; justify-items: center; align-content: start; gap: 14px; margin: 18vh auto 0; color: var(--ink-2); }
 .hatch { width: 120px; height: 14px; border: 1.6px solid var(--ink); background: repeating-linear-gradient(135deg, var(--ink) 0 1.6px, transparent 1.6px 8px); background-size: 22.6px 100%; animation: hatch 0.7s linear infinite; }
 @keyframes hatch { to { background-position: 22.6px 0; } }
 .toast { position: fixed; inset: auto auto 26px 50%; margin: 0; border: 0; transform: translate(-50%, 24px); max-width: min(92vw, 520px); padding: 11px 20px; background: var(--ink); color: var(--sheet); font-weight: 700; border-radius: 3px; opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s; }

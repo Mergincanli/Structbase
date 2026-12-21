@@ -61,37 +61,41 @@ export interface SearchData { words: string; hits: string; examples: [entry: num
 export const BASE = import.meta.env.BASE_URL;
 const dataUrl = (name: string) => `${BASE}data/${name}?v=${__DATA_VERSION__}`;
 
-const cache = new Map<string, Promise<unknown>>();
+const asked = new Map<string, Promise<unknown>>();
+const ready = new Map<string, unknown>();
+/** Fetches a data file once and keeps it for the rest of the visit. A failed load may be tried again. */
 export function load<T>(name: string): Promise<T> {
-  let hit = cache.get(name) as Promise<T> | undefined;
+  let hit = asked.get(name) as Promise<T> | undefined;
   if (!hit) {
-    hit = fetch(dataUrl(name)).then((r) => {
+    hit = fetch(dataUrl(name)).then(async (r) => {
       if (!r.ok) throw new Error(`${name}: ${r.status}`);
-      return r.json() as Promise<T>;
+      const value = (await r.json()) as T;
+      ready.set(name, value);
+      return value;
     });
-    hit.catch(() => cache.delete(name)); // a failed load may be tried again
-    cache.set(name, hit);
+    hit.catch(() => asked.delete(name));
+    asked.set(name, hit);
   }
   return hit;
 }
 
-export const loadIndex = () => load<Index>('index.json');
-export const loadMap = () => load<MapData>('map.json');
 export const loadSearch = () => load<SearchData>('search.json');
 export const loadEntry = (id: string) => load<Detail>(`entry/${id}.json`);
 export const drawingUrl = (id: string) => dataUrl(`draw/${id}.svg`);
 
 export interface Loaded<T> { data?: T; error?: boolean; retry: () => void }
 
-/** Loads a value for as long as `key` stays the same. */
-export function useLoaded<T>(loader: () => Promise<T>, key: string): Loaded<T> {
-  const [state, set] = useState<{ key: string; data?: T; error?: boolean }>({ key });
-  const [attempt, again] = useState(0);
-  useEffect(() => {
+/** A data file as component state. A file that is already here is returned at once, without a blank frame. */
+export function useLoaded<T>(name: string): Loaded<T> {
+  const [failed, setFailed] = useState<string>();
+  const [, redraw] = useState(0);
+  const data = ready.get(name) as T | undefined;
+  const start = () => {
     let live = true;
-    loader().then((data) => live && set({ key, data }), () => live && set({ key, error: true }));
+    setFailed(undefined);
+    load<T>(name).then(() => live && redraw((n) => n + 1), () => live && setFailed(name));
     return () => { live = false; };
-  }, [key, attempt]);
-  const retry = () => { set({ key }); again((n) => n + 1); };
-  return state.key === key ? { data: state.data, error: state.error, retry } : { retry };
+  };
+  useEffect(() => (data ? undefined : start()), [name]);
+  return { data, error: failed === name, retry: start };
 }

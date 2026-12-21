@@ -8,6 +8,7 @@
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: 52px; align-items: center; margin-bottom: 40px; }
 .hero h1 { font-size: clamp(2.7rem, 5.6vw, 4.7rem); line-height: .93; }
+.hero-text.seed { align-self: start; padding-top: 14px; } /* the pre-rendered start of the page, before the facts arrive */
 .hero-term { margin-top: 12px; color: var(--ink-2); font-style: italic; font-size: 1.12rem; line-height: 1.35; }
 .hero-glance { margin-top: 16px; font-size: 1.3rem; line-height: 1.42; max-width: 34em; }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 0 26px; margin: 22px 0 24px; }

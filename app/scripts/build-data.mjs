@@ -24,7 +24,7 @@ import { draw } from './lib/draw.mjs';
 import { describe as autoDrawing } from './lib/draw-auto.mjs';
 import { drawMap, project, zoneShape } from './lib/map.mjs';
 
-const OUT = join(APP, 'public', 'data');
+const OUT = process.env.STRUCTBASE_OUT || join(APP, 'public', 'data');
 const REPO = 'https://github.com/Mergincanli/Structbase/blob/main/docs/architecture-library';
 const config = (name) => JSON.parse(readFileSync(join(APP, 'config', name), 'utf8'));
 const names = config('names.json').short;
