@@ -65,7 +65,7 @@ export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[];
 function Lightbox({ shots, at, examples, move }: { shots: Shot[]; at: number; examples: Example[]; move: (i: number | null) => void }) {
   const box = useRef<HTMLDialogElement>(null);
   const from = useRef<number | null>(null);
-  const [failed, setFailed] = useState<string>();
+  const [failed, setFailed] = useState<Record<string, number>>({}); // by photo: 1, show the strip's size instead; 2, give up
   const { photo, example } = shots[at];
   const step = (by: number) => move((at + by + shots.length) % shots.length);
   useEffect(() => { box.current?.showModal(); }, []);
@@ -84,9 +84,9 @@ function Lightbox({ shots, at, examples, move }: { shots: Shot[]; at: number; ex
       }}
     >
       <div class="lightbox-stage" onClick={(e) => { if (e.target === e.currentTarget) box.current?.close(); }}>
-        {failed === photo.f
+        {failed[photo.f] > 1
           ? <p class="lightbox-failed">This photo did not load. <a href={photoPage(photo)}>Open it on Commons</a></p>
-          : <img key={photo.f} src={photoUrl(photo, 1280)} style={{ backgroundImage: `url("${photoUrl(photo, 500)}")`, '--ratio': photo.w / photo.x, aspectRatio: `${photo.w} / ${photo.x}` }} alt={photoTitle(photo)} onError={() => setFailed(photo.f)} draggable={false} />}
+          : <img key={photo.f} src={photoUrl(photo, failed[photo.f] ? 500 : 1280)} style={{ backgroundImage: `url("${photoUrl(photo, 500)}")`, '--ratio': photo.w / photo.x, aspectRatio: `${photo.w} / ${photo.x}` }} alt={photoTitle(photo)} onError={() => setFailed((f) => ({ ...f, [photo.f]: (f[photo.f] ?? 0) + 1 }))} draggable={false} />}
       </div>
       <div class="lightbox-foot">
         <div>

@@ -1,6 +1,12 @@
 // Asks the real Wikimedia Commons. Run by hand or by the check workflow: LIVE=1 npx playwright test --project live
 import { expect, test } from '@playwright/test';
 
+// say which pictures Commons refused, and why
+test.beforeEach(({ page }) => {
+  page.on('response', (r) => { if (r.url().includes('wikimedia.org') && r.status() >= 400) console.log(r.status(), r.url()); });
+  page.on('requestfailed', (r) => { if (r.url().includes('wikimedia.org')) console.log(r.failure()?.errorText, r.url()); });
+});
+
 for (const id of ['r1-nl-1', 'r2-ch-7', 'r3-hu-1', 'r4-nor-1']) {
   test(`${id} shows real photos`, async ({ page }) => {
     await page.goto(`entry/${id}/`);
