@@ -1,5 +1,5 @@
 import type { ComponentType } from 'preact';
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { Atlas } from './atlas/Atlas';
 import { loadIndex, useLoaded, type Index } from './data';
 import { href, useRoute } from './router';
@@ -45,8 +45,27 @@ export function App() {
         : route.view === 'board' ? <Board index={index} />
         : route.view === 'about' ? <About index={index} />
         : <Missing />}
-      <div class={toast ? 'toast on' : 'toast'} role="status" aria-live="polite">{toast}</div>
+      <Toast text={toast} />
     </div>
+  );
+}
+
+/** A popover, so that it also shows above an open dialog. The words are read out from a plain live region. */
+function Toast({ text }: { text: string }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [last, setLast] = useState(''); // keeps the words while the box fades
+  useEffect(() => {
+    if (!text) return;
+    setLast(text);
+    const el = box.current!;
+    if (el.matches(':popover-open')) el.hidePopover();
+    el.showPopover();
+  }, [text]);
+  return (
+    <>
+      <div class="visually-hidden" role="status">{text}</div>
+      <div ref={box} popover="manual" class={text ? 'toast on' : 'toast'} aria-hidden="true">{text || last}</div>
+    </>
   );
 }
 

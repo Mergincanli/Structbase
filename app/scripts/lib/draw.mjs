@@ -615,7 +615,8 @@ export function draw(spec, seed = spec, { ground = true } = {}) {
     const w = c - a, m = (a + c) / 2, y = d - w * 0.2, r = seeded(`${seed}g`);
     const k = () => (0.92 + r() * 0.16);
     const n = (v) => v.toFixed(2);
-    const blob = `M${n(m - w * 0.56 * k())} ${n(y)}C${n(m - w * 0.5)} ${n(y - w * 0.17 * k())} ${n(m - w * 0.2)} ${n(y - w * 0.24 * k())} ${n(m + w * 0.1)} ${n(y - w * 0.2)}S${n(m + w * 0.6 * k())} ${n(y - w * 0.12)} ${n(m + w * 0.57 * k())} ${n(y + w * 0.02)}S${n(m + w * 0.26)} ${n(d + w * 0.075 * k())} ${n(m)} ${n(d + w * 0.06)}S${n(m - w * 0.6)} ${n(y + w * 0.14 * k())} ${n(m - w * 0.56)} ${n(y)}Z`;
+    const start = `${n(m - w * 0.56 * k())} ${n(y)}`;
+    const blob = `M${start}C${n(m - w * 0.5)} ${n(y - w * 0.17 * k())} ${n(m - w * 0.2)} ${n(y - w * 0.24 * k())} ${n(m + w * 0.1)} ${n(y - w * 0.2)}S${n(m + w * 0.6 * k())} ${n(y - w * 0.12)} ${n(m + w * 0.57 * k())} ${n(y + w * 0.02)}S${n(m + w * 0.26)} ${n(d + w * 0.075 * k())} ${n(m)} ${n(d + w * 0.06)}S${n(m - w * 0.6)} ${n(y + w * 0.14 * k())} ${start}Z`;
     s.out.unshift({ d: blob, fill: '#d9bd8c', stroke: 'none', w: 0 });
     s.box = [m - w * 0.62, s.box[1], m + w * 0.64, d + w * 0.08];
   }

@@ -8,7 +8,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "data": "node scripts/build-data.mjs && node scripts/build-map.mjs",
+    "data": "node scripts/build-data.mjs",
     "dev": "npm run data && vite",
     "build": "npm run data && tsc --noEmit && vite build && node scripts/prerender.mjs",
     "preview": "node scripts/serve.mjs",

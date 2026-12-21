@@ -147,6 +147,6 @@ export function brief(source, limit = 150) {
     const at = first.lastIndexOf(mark, limit);
     return at > limit * 0.5 ? at : -1;
   }));
-  if (clause > 0) return `${first.slice(0, clause)} …`;
-  return `${first.slice(0, first.lastIndexOf(' ', limit))} …`;
+  if (clause > 0) return `${first.slice(0, clause)}…`;
+  return `${first.slice(0, first.lastIndexOf(' ', limit))}…`;
 }
