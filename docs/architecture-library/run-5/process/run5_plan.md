@@ -10,3 +10,6 @@ Steps: 1 round 1 (ten researchers) · 2 fix the list (`run5_style_list.md`) · 3
 
 ## Log (UTC)
 - 21 Dec 22:43: brief received. 22:47–22:57: round 1, 181 searches and 364 fetches. 22:59: list fixed (57 IDs, 8 provisional).
+- 21 Dec 23:03–23:15: round 2, eleven researchers; the page-reading limit (400 an hour, shared, one refilled every 9 seconds) ran out and nine stopped early. 23:24–23:43: gap pass, four researchers, 160 pages (`tools/run5_round2b_prompts.md`). 23:45: list final, 56 entries (`run5_style_list.md`).
+- 21 Dec 23:00–23:52: Commons check, 255 categories, in the built-in browser on Musti's computer (`research-notes/commons_verified.md`).
+- 21 Dec 23:55: ten chapter writers started; each saves its chapter to `parts/`.

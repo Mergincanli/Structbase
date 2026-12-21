@@ -24,12 +24,13 @@ Musti, a game designer making a stylised, hand-painted "living comic" game set i
 Folder: `/home/claude/structbase/docs/architecture-library/run-5/research-notes/`.
 
 - Round 1: `england_wales.md` (EW), `scotland_ulster.md` (SU), `ireland.md` (IR), `norway.md` (NO), `sweden.md` (SV), `finland.md` (FI), `estonia.md` (EE), `lithuania.md` (LT), `industrial_west.md` (IW), `industrial_nordic_baltic.md` (IN).
-- Round 2, with final codes: `uk_south_r2.md`, `uk_north_r2.md`, `ireland_r2.md`, `west_industry_r2.md`, `norway_r2.md`, `norway_shared_r2.md`, `sweden_r2.md`, `finland_r2.md`, `nordic_industry_r2.md`, `estonia_r2.md`, `lithuania_r2.md`.
+- Round 2, with provisional codes: `uk_south_r2.md`, `uk_north_r2.md`, `ireland_r2.md`, `west_industry_r2.md`, `norway_r2.md`, `norway_shared_r2.md`, `sweden_r2.md`, `finland_r2.md`, `nordic_industry_r2.md`, `estonia_r2.md`, `lithuania_r2.md`.
+- Gap pass, the last and most reliable where it covers an entry: `gap_uk_ireland.md`, `gap_norway_sweden.md`, `gap_finland_industry.md`, `gap_baltics.md`.
 - `commons_verified.md`: the chosen examples and their checked Commons categories, by final code.
-- The fixed list with the round-1 source of every entry: `../process/run5_style_list.md`. **Its codes, names and order are final.** Mind that some round-1 codes look like final codes but mean something else (round-1 NO-8 is not final NO-8).
+- The fixed list, with the round-1, round-2 and gap source of every entry: `../process/run5_style_list.md`. **Its codes, names and order are final. Read its table "Old codes and final codes" first:** the round-2 and gap notes use provisional codes, so for example their NO-6 is now NO-5 and their EE-6 is now EE-5.
 
 How the notes work:
-- Where the two rounds disagree, round 2 wins unless it says otherwise. Start from round 2's "Kit numbers" and "Examples to use".
+- Where the rounds disagree, the gap notes win over round 2, and round 2 wins over round 1, unless they say otherwise. Start from the latest "Kit numbers" and "Examples to use".
 - **You may only use URLs from "LINK LOG — OPENED" sections.** Never build or repair a URL, never cite from memory.
 - "Inference:" marks a researcher's reasoning from sourced figures: usable if labelled as an estimate, with the arithmetic shown once. "[unsourced, verify]" is never a fact; it may go under "Not documented online".
 - Figures marked doubtful get "(doubtful figure, check)" in place.
@@ -89,7 +90,7 @@ What goes in each field:
 8. **Damaged and ruined look.** What fails first, what is exposed under the surface (brick core under render, log walls under clay or limewash, rubble-filled walls, iron or concrete frame, roof structure), how floors and roofs collapse, and documented war or fire damage in 1914–18 or 1939–45 with places and dates where sources give them.
 9. **Weathering and vegetation.** Copper patina, soot, sandstone blackening, lichen and moss, ivy, vines, limewash wear, rust, efflorescence, with sources.
 10. **Architects and builders.** Named architects, builders and workshops, including local and regional ones, each with one example. Mark uncertain attributions "(attribution uncertain)".
-11. **Real examples.** Two to four, in this exact shape:
+11. **Real examples.** Three or four (spotlights one or two), in this exact shape:
 
 ```
 - **<Building name or street and number>, <town> (<region or country>)**. <One or two sentences: why it shows this style, when and by whom it was built, and whether it survived or was rebuilt, with a citation.>
@@ -98,7 +99,7 @@ What goes in each field:
   - Images: {{IMAGES: <style name> <town or building>}}
 ```
 
-   **Copy the Commons line for each example exactly as `commons_verified.md` gives it** (it already holds the link, the file count and the count dated before 1946). Use the examples that file lists for your entry; if it has none for a building, write the line as `  - Commons: none verified. Look up yourself: search Wikimedia Commons for "<name>".`
+   **Copy the Commons line for each example exactly as `commons_verified.md` gives it** (it already holds the link, the file count and the count dated before 1946). Use the examples that file lists for your entry, in that order, at most four; items marked "(reserve)" replace a weak one or are left out, and an "in general" line may be added to the last example's Commons line with " · " between them. Where that file says "none verified", copy that line. Spread the examples over different towns where the style is.
 12. **Nano Banana 3 prompt.** One paragraph of 110 to 170 words, written as a blockquote (start the line with `> `), no line breaks inside it. It must name the subject (one street corner, building or short row of this style, in a named real setting, as it stood in the late 1930s, before wartime damage), list eight to twelve concrete, sourced things to draw (silhouette and roof, materials, details, palette, street surface and furniture), name two or three things to leave out (for example post-war reconstruction, plastic windows, modern signs), and end with this sentence, word for word: "Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred."
 13. **Sources.** A bullet list of the sources used for this entry, most important first, each as `- [<Publisher or site>: <page title>](<URL>): <what it supports>.` Prefer heritage registers and inventories (Historic England, Historic Environment Scotland, the NIAH's Buildings of Ireland, Riksantikvaren, the Swedish Bebyggelseregistret, rky.fi, the Estonian and Lithuanian registers), UNESCO and ICOMOS documents, and Commons; mark Wikipedia as Wikipedia.
 14. **Confidence.** One line in exactly this form: `**Confidence: <High|Medium|Low>.** <One or two sentences saying which fields are solid and which are thin.>`
