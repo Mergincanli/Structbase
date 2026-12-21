@@ -8,9 +8,9 @@
 //   node scripts/photos.mjs --minutes 40    stop after 40 minutes and keep what was found
 //
 // Wikimedia limits anonymous API use, so requests run one at a time and wait as long as Retry-After asks.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
 import { APP, readRuns, commonsTitle } from './lib/library.mjs';
 import { splitCell } from './lib/csv.mjs';
 
@@ -23,7 +23,7 @@ const arg = (name, fallback) => {
 const REFRESH = process.argv.includes('--refresh');
 const DEADLINE = Date.now() + arg('minutes', 45) * 60_000;
 const KEEP = 14; // pictures kept per category
-const SCAN = 150; // files looked at per category
+const SCAN = 100; // files looked at per category
 const PAUSE = Number(process.env.COMMONS_PAUSE ?? 350);
 
 class OutOfTime extends Error {}
@@ -168,6 +168,7 @@ export function wantedTitles() {
 async function main() {
   const index = existsSync(OUT) && !REFRESH ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
   const wanted = wantedTitles();
+  mkdirSync(dirname(OUT), { recursive: true });
   const todo = wanted.filter((t) => !(t in index));
   console.log(`${wanted.length} Commons pages linked, ${todo.length} to look up`);
   const save = () => writeFileSync(OUT, `{\n${wanted.filter((t) => t in index)

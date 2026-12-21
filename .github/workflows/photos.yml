@@ -24,14 +24,14 @@ concurrency:
 jobs:
   index:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Look up pictures
-        run: node app/scripts/photos.mjs --minutes 60 ${{ inputs.refresh && '--refresh' || '' }}
+        run: node app/scripts/photos.mjs --minutes 115 ${{ inputs.refresh && '--refresh' || '' }}
       - name: Commit the index
         env:
           GH_TOKEN: ${{ github.token }}
