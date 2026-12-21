@@ -1,26 +1,29 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Detail, Example, Photo, Run } from '../data';
 import { photoPage, photoTitle, photoUrl, usePhotos } from '../commons';
+import { score } from '../photo-choice.ts';
 import { CommonsPhoto } from '../ui/bits';
 import { Icon } from '../ui/icons';
 
 export interface Shot { photo: Photo; example: number }
 const MOST = 24; // a strip longer than this is no longer a glance
 
-/** Photos of an entry, dealt round its buildings so the first few show different places. */
+/** Photos of an entry, dealt round its buildings so the first few show different places, the best of each round first. */
 export function useShots(detail: Detail | undefined): { shots: Shot[]; searching: boolean } {
   const pages = detail?.examples.flatMap((e) => e.p) ?? [];
   const { photos, searching } = usePhotos(pages);
   const piles = (detail?.examples ?? []).map((e, example) => photos.filter(({ page }) => e.p.includes(page)).map(({ photo }): Shot => ({ photo, example })));
   const shots: Shot[] = [];
-  for (let i = 0; piles.some((p) => i < p.length); i++) for (const p of piles) if (p[i]) shots.push(p[i]);
+  for (let i = 0; piles.some((p) => i < p.length); i++) {
+    shots.push(...piles.flatMap((p) => p[i] ?? []).sort((a, b) => score(b.photo) - score(a.photo)));
+  }
   return { shots, searching: searching && !!detail };
 }
 
 export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[]; searching: boolean; examples: Example[]; run: Run }) {
   const strip = useRef<HTMLDivElement>(null);
   const [broken, setBroken] = useState<string[]>([]);
-  const [open, setOpen] = useState<number | null>(null);
+  const [open, setOpen] = useState<{ shots: Shot[]; at: number } | null>(null); // keeps its own list, as more photos may still arrive
   const [edge, setEdge] = useState({ start: true, end: false });
   const measure = () => {
     const el = strip.current;
@@ -45,7 +48,7 @@ export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[];
       <div class="strip" ref={strip} tabindex={0} onScroll={measure}>
         {good.map((s, i) => (
           <figure key={s.photo.f} style={{ aspectRatio: String(Math.max(0.66, Math.min(1.9, s.photo.w / s.photo.x || 1.4))) }}>
-            <button type="button" onClick={() => setOpen(i)} aria-label={`Open photo: ${photoTitle(s.photo)}`}>
+            <button type="button" onClick={() => setOpen({ shots: good, at: i })} aria-label={`Open photo: ${photoTitle(s.photo)}`}>
               <CommonsPhoto photo={s.photo} alt={photoTitle(s.photo)} width={500} eager={i < 4} onFail={() => setBroken((b) => [...b, s.photo.f])} />
               {s.photo.y && s.photo.y < 1946 ? <span class="year">{s.photo.y}</span> : null}
             </button>
@@ -57,7 +60,7 @@ export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[];
       {!edge.start && <button type="button" class="round strip-left" aria-label="Earlier photos" onClick={() => slide(-1)}><Icon name="left" /></button>}
       {!edge.end && <button type="button" class="round strip-right" aria-label="More photos" onClick={() => slide(1)}><Icon name="right" /></button>}
       <details class="caveat"><summary>{good.length === 1 ? '1 photo' : `${good.length} photos`} from Wikimedia Commons, not checked by eye</summary><p>{run.caveat}</p></details>
-      {open !== null && <Lightbox shots={good} at={Math.min(open, good.length - 1)} examples={examples} move={setOpen} />}
+      {open && <Lightbox {...open} examples={examples} move={(at) => setOpen(at === null ? null : { ...open, at })} />}
     </section>
   );
 }

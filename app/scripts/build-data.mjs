@@ -303,7 +303,7 @@ const cards = rows.map((r) => {
   write(`draw/${r.id}.svg`, draw(spec, r.key));
 
   // the card shows the best of its buildings' first pictures
-  const best = d.examples.flatMap((x) => x.p.flatMap((p) => p.f?.[0] ?? [])).map((p) => ({ p, s: score(p, []) })).sort((a, b) => b.s - a.s)[0]?.p;
+  const best = d.examples.flatMap((x) => x.p.flatMap((p) => p.f?.[0] ?? [])).map((p) => ({ p, s: score(p) })).sort((a, b) => b.s - a.s)[0]?.p;
   if (best) photoCount++;
   const category = r.village ? 'village' : CATEGORIES.find((c) => c.match?.test(r.row.category))?.key;
   if (!category) throw new Error(`${r.key}: unknown category "${r.row.category}"`);

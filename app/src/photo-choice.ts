@@ -22,7 +22,7 @@ const BUILDING = new RegExp([
 ].map((r) => r.source).join('|'), 'i');
 
 /** Higher is better: whole buildings, wide enough, wider than tall, named as one, and old. */
-export function score(p: Candidate, words: string[]): number {
+export function score(p: Candidate, words: string[] = []): number {
   const ratio = p.w / p.x;
   const name = p.f.replace(/_/g, ' ').toLowerCase();
   let s = 0;
