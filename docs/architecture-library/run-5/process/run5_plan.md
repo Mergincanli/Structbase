@@ -1,0 +1,12 @@
+# Run 5 plan and log
+
+Musti's brief: message of 21 December 2026, 23:42 Amsterdam time, in the project thread. Countries: UK, Ireland, Norway, Sweden, Finland, Estonia, Lithuania. Branch `feat/run-5-uk-nordics-baltics`; only `docs/architecture-library/run-5/` is written, plus new entries in `app/config/places.json` and `regions.json` if the build needs them, plus the fixed counts in `app/tests/` (Musti approved on a decision card, 21 December, 23:46). After the pull request: stop, and wait for Musti's go before Run 6 (Italy, Spain, Portugal).
+
+Steps: 1 round 1 (ten researchers) · 2 fix the list (`run5_style_list.md`) · 3 round 2 (eleven researchers, `tools/run5_round2_prompts.md`) · 4 Commons check through the API in the built-in browser, saved as `research-notes/commons_verified.md` · 5 chapter writers (`tools/run5_writer_brief.md`) into `parts/` · 6 digest, then the finish writer (`tools/run5_finish_brief.md`) · 7 `parts/00_method.md`, `tools/run5_build.py`, `tools/check_links.py` · 8 split into chapters and `styles/` with the publish script's own functions, run-5 folder only · 9 app tests and build, map pins · 10 pull request and report.
+
+## Facts to report at the end
+- The styles CSVs of Runs 1 to 3 have 34 columns, not 35; Run 5 matches the 34.
+- `library.json`, the library README and `publish_library.py` are not touched, so the app shows Run 5 as "Run 5" until someone adds its title there.
+
+## Log (UTC)
+- 21 Dec 22:43: brief received. 22:47–22:57: round 1, 181 searches and 364 fetches. 22:59: list fixed (57 IDs, 8 provisional).
