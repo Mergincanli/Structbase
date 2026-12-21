@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import '../styles/entry.css';
 import { useLoaded, type Card, type Detail, type Index } from '../data';
 import { go, href } from '../router';
-import { fullText } from '../store';
+import { fullText, promptBar } from '../store';
 import { Drawing, EntryCard, Failed, Medal, PinButton, Swatches, Waiting, useMedia, useTitle } from '../ui/bits';
 import { CategoryIcon, Icon, KitIcon } from '../ui/icons';
 import { Furniture, Html, KitFit, Palette, Panel, Points } from './Sections';
@@ -37,6 +37,7 @@ function Sheet({ index, at }: { index: Index; at: number }) {
   const region = index.regions.find((r) => r.key === card.home);
   const [prev, next] = [index.entries[at - 1], index.entries[at + 1]];
   const narrow = useMedia('(max-width: 760px)'); // a phone gets the prompts in the page, a wide screen as a bar along its foot
+  const prompts = promptBar.use();
   const run = index.runs.find((r) => r.run === card.run)!;
   return (
     <main class="page entry" id="main">
@@ -66,10 +67,10 @@ function Sheet({ index, at }: { index: Index; at: number }) {
       {error ? <Failed what="This sheet" retry={retry} /> : !detail ? <Waiting what="the sheet" /> : (
         <>
           <PhotoStrip shots={shots} searching={searching} examples={detail.examples} run={run} />
-          {narrow && <PromptBar detail={detail} />}
+          {prompts && narrow && <PromptBar detail={detail} />}
           <Tabs detail={detail} card={card} shots={shots} />
           <More index={index} at={at} />
-          {!narrow && <PromptBar detail={detail} />}
+          {prompts && !narrow && <PromptBar detail={detail} />}
         </>
       )}
     </main>

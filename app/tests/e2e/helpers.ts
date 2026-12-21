@@ -29,6 +29,9 @@ export const test = base.extend<{ quiet: string[] }>({
 });
 export { expect };
 
+/** Switches the prompt bar on, as the secret options do. */
+export const withPrompts = (page: Page) => page.addInitScript(() => localStorage.setItem('structbase:prompt-bar', 'true'));
+
 export const settled = (page: Page) => expect(page.locator('.stage.ready')).toBeVisible();
 /** No page may be wider than its window. */
 export const fits = async (page: Page, path: string) => expect(await page.evaluate(() => document.documentElement.scrollWidth), path || 'atlas').toBeLessThanOrEqual(page.viewportSize()!.width);

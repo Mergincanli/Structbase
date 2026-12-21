@@ -100,6 +100,16 @@ img, svg { display: block; }
 .waiting { display: grid; justify-items: center; align-content: start; gap: 14px; margin: 18vh auto 0; color: var(--ink-2); }
 .hatch { width: 120px; height: 14px; border: 1.6px solid var(--ink); background: repeating-linear-gradient(135deg, var(--ink) 0 1.6px, transparent 1.6px 8px); background-size: 22.6px 100%; animation: hatch 0.7s linear infinite; }
 @keyframes hatch { to { background-position: 22.6px 0; } }
+.secret { width: min(400px, 92vw); padding: 0; border: 1.8px solid var(--ink); background: var(--sheet); color: var(--ink); }
+.secret::backdrop { background: rgb(36 23 17 / .6); }
+.secret-in { display: grid; gap: 18px; padding: 16px 20px 18px; }
+.secret header { display: flex; align-items: center; justify-content: space-between; }
+.secret h2 { font-size: 2rem; }
+.secret .switch b, .secret .switch small { display: block; }
+.secret .switch small { margin-top: 3px; font-size: 1rem; color: var(--ink-2); }
+.secret p { padding-top: 12px; border-top: 1.4px solid var(--line); color: var(--ink-2); }
+.secret kbd { display: inline-block; min-width: 26px; margin-right: 4px; padding: 2px 7px; border: 1.4px solid var(--ink); border-radius: 3px; background: var(--paper); color: var(--ink); font: 700 1rem/1.2 var(--body); text-align: center; }
+
 .toast { position: fixed; inset: auto auto 26px 50%; margin: 0; border: 0; transform: translate(-50%, 24px); max-width: min(92vw, 520px); padding: 11px 20px; background: var(--ink); color: var(--sheet); font-weight: 700; border-radius: 3px; opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s; }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
 

@@ -50,6 +50,10 @@ npm run e2e        # clicks through the build on a desktop and a phone (after np
 - `scripts/photos.mjs` keeps `data/photos.json`: which Commons pictures belong to which link, with year, author and licence. A page missing from it is looked up live in the visitor's browser. Refresh it with the **Photo index** workflow.
 - `src/` is Preact and plain CSS. The map is one SVG with no map library.
 
+## Secret options
+
+Press `]` on any page. The menu holds switches that visitors do not need; for now the prompt bar on the style sheets, which is off by default. Each browser remembers its own choice. The menu is `src/ui/Secret.tsx`, the values live in `src/store.ts`.
+
 ## Credits
 
 Coast and borders: Natural Earth (public domain). Towns: GeoNames (CC BY 4.0) through `cities.json`. Photos: their authors on Wikimedia Commons. Typefaces: Sofia Sans Extra Condensed and Alegreya Sans (SIL Open Font License).

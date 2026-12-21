@@ -1,4 +1,5 @@
-.entry { padding-top: 16px; padding-bottom: 0; }
+.entry { padding-top: 16px; }
+.entry:has(.prompt-bar) { padding-bottom: 0; } /* the bar is the foot of the page */
 .crumbs { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin-bottom: 8px; }
 .crumbs a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; color: var(--ink); font-weight: 700; text-decoration: none; }
 .crumbs > a:hover { text-decoration: underline; }
@@ -199,7 +200,7 @@
   .sources { columns: 1; }
 }
 @media (max-width: 760px) {
-  .entry { padding-top: 6px; padding-bottom: 60px; }
+  .entry, .entry:has(.prompt-bar) { padding-top: 6px; padding-bottom: 60px; }
   .strip { margin: 0 -16px; padding: 0 16px 10px; scroll-padding: 16px; }
   .strip figure { height: 232px; }
   .strip-left, .strip-right { display: none; }
