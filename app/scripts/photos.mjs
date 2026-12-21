@@ -13,6 +13,7 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { APP, readRuns, commonsTitle } from './lib/library.mjs';
 import { splitCell } from './lib/csv.mjs';
+import { choose } from '../src/photo-choice.ts';
 
 const API = process.env.COMMONS_API || 'https://commons.wikimedia.org/w/api.php';
 const OUT = process.env.PHOTOS_OUT || join(APP, 'data', 'photos.json');
@@ -102,30 +103,6 @@ function toPhoto(page) {
   return photo;
 }
 
-const OFF_TOPIC = /interi|innen|inside|detail|plaque|gedenk|\bplan\b|\bmap\b|karte|kaart|logo|wappen|coat of arms|portrait|grundri|plattegrond|floor|sign\b|grave|tomb|altar|organ\b|orgel|fenster|stained|schild|keystone|door ?knob|inscription|info ?board|tafel|\bcat\b|dog\b|bird/i;
-
-/** Higher is better: whole buildings, wide enough, wider than tall, praised by Commons, and old. */
-export function score(p, words) {
-  const ratio = p.w / p.x;
-  let s = 0;
-  if (p.w >= 1000) s += 2; else if (p.w < 500) s -= 3;
-  if (ratio >= 1.15 && ratio <= 1.9) s += 2; else if (ratio > 2.4 || ratio < 0.5) s -= 3;
-  if (p.q) s += 3;
-  if (p.y && p.y < 1946) s += 2;
-  if (OFF_TOPIC.test(p.f)) s -= 5;
-  const name = p.f.toLowerCase();
-  s += Math.min(2, words.filter((w) => name.includes(w)).length);
-  return s;
-}
-
-export function pick(photos, title) {
-  const words = title.toLowerCase().split(/[^\p{L}\d]+/u).filter((w) => w.length > 4);
-  const ranked = photos.map((p, i) => ({ p, i, s: score(p, words) })).sort((a, b) => b.s - a.s || a.i - b.i);
-  const old = ranked.filter(({ p }) => p.y && p.y < 1946).slice(0, KEEP / 2);
-  const rest = ranked.filter((r) => !old.includes(r)).slice(0, KEEP - old.length);
-  return [...old, ...rest].sort((a, b) => b.s - a.s || a.i - b.i).map(({ p }) => p);
-}
-
 async function filesIn(category, limit) {
   const found = [];
   let cont = {};
@@ -148,7 +125,7 @@ async function category(title) {
     const seen = new Set();
     photos = photos.filter((p) => !seen.has(p.f) && seen.add(p.f));
   }
-  return pick(photos, title.replace(/^Category:/, ''));
+  return choose(photos, title, KEEP);
 }
 
 /** Every Commons page the example CSVs link to, in a fixed order. */

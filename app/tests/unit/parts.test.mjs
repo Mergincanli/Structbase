@@ -8,6 +8,7 @@ import { gazetteer, locate } from '../../scripts/lib/places.mjs';
 import { toHtml } from '../../scripts/lib/text.mjs';
 import { draw } from '../../scripts/lib/draw.mjs';
 import { photoUrl } from '../../src/commons.ts';
+import { choose } from '../../src/photo-choice.ts';
 import { passes, readQuery, writeQuery } from '../../src/catalog/filters.ts';
 import { search, unpack } from '../../src/catalog/search.ts';
 import { build } from './helpers.mjs';
@@ -57,6 +58,13 @@ test('photo addresses use the widths Wikimedia serves, and never ask for more th
   assert.equal(photoUrl({ ...live, w: 1000 }, 1280), `${commons}/a/ab/Old_mill.jpg`);
   const tiff = { ...live, w: 1000, t: `${commons}/thumb/a/ab/Plan.tif/lossy-page1-330px-Plan.tif.jpg` };
   assert.equal(photoUrl(tiff, 1280), `${commons}/thumb/a/ab/Plan.tif/lossy-page1-960px-Plan.tif.jpg`);
+});
+
+test('whole buildings come before maps, plaques and emblems', () => {
+  const files = ['Kaart van Delft', 'Plaque on the Waag', 'Captured flag', 'Interior of the Waag'].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
+  const views = ['Ansichtkaart Delft 1910', "Bird's-eye view of Delft", 'Innenstadt', "Waag, 's-Gravenhage"].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
+  assert.deepEqual(choose([...files, ...views], 'Category:Waag', 14), views);
+  assert.equal(choose(files.slice(0, 2), 'Category:Waag', 14).length, 2, 'a poor picture is better than none');
 });
 
 test('a drawing is repeatable and closed', () => {

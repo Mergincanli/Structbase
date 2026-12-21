@@ -2,6 +2,7 @@
 // thumbnails are plain image addresses. Pages missing from the index are looked up live, one at a time.
 import { useEffect, useState } from 'preact/hooks';
 import type { CommonsPage, Photo } from './data';
+import { choose } from './photo-choice.ts';
 
 /** Wikimedia only serves these widths freely; other sizes are rate-limited. */
 const WIDTHS = [330, 500, 960, 1280, 1920];
@@ -26,6 +27,7 @@ export const photoTitle = (p: Photo) => p.f.replace(/\.\w{3,4}$/, '').replace(/_
 // ---------------------------------------------------------------- live lookup
 
 const API = 'https://commons.wikimedia.org/w/api.php';
+const KEEP = 14; // pictures per category, as in the index
 const KEEP_DAYS = 14;
 const waiting: (() => Promise<void>)[] = [];
 let busy = false;
@@ -60,22 +62,23 @@ function lookUp(title: string): Promise<Photo[]> {
     const run = async () => {
       if (Date.now() < downUntil) { giveUp(); return; }
       const which: Record<string, string> = title.startsWith('Category:')
-        ? { generator: 'categorymembers', gcmtitle: title, gcmtype: 'file', gcmlimit: '24' }
+        ? { generator: 'categorymembers', gcmtitle: title, gcmtype: 'file', gcmlimit: '50' }
         : { titles: title };
       const query = new URLSearchParams({
         action: 'query', format: 'json', formatversion: '2', origin: '*', maxlag: '5', ...which,
-        prop: 'imageinfo', iiprop: 'size|mime|url|extmetadata', iiurlwidth: '330', iiextmetadatafilter: 'DateTimeOriginal|LicenseShortName|Artist',
+        prop: 'imageinfo', iiprop: 'size|mime|url|extmetadata', iiurlwidth: '330', iiextmetadatafilter: 'DateTimeOriginal|LicenseShortName|Artist|Assessments',
       });
       try {
         const r = await fetch(`${API}?${query}`);
         const j = r.ok ? await r.json() : null;
         if (!j || j.error) throw Number(r.headers.get('retry-after')) || 0;
-        const list = ((j.query?.pages ?? []) as ApiPage[]).flatMap((page): Photo[] => {
+        const found = ((j.query?.pages ?? []) as ApiPage[]).flatMap((page): (Photo & { q?: number })[] => {
           const i = page.imageinfo?.[0];
           if (!i || !/^image\/(jpeg|png|tiff|webp)$/.test(i.mime) || !i.thumburl) return [];
           const year = /(?<!\d)(1[5-9]\d\d|20[0-2]\d)(?!\d)/.exec(plain(i.extmetadata?.DateTimeOriginal?.value))?.[1];
-          return [{ f: page.title.replace(/^File:/, ''), h: '', w: i.width, x: i.height, t: i.thumburl, ...(year ? { y: Number(year) } : {}), a: plain(i.extmetadata?.Artist?.value).slice(0, 70), l: plain(i.extmetadata?.LicenseShortName?.value) }];
+          return [{ f: page.title.replace(/^File:/, ''), h: '', w: i.width, x: i.height, t: i.thumburl.replace(/\?.*$/, ''), ...(year ? { y: Number(year) } : {}), a: plain(i.extmetadata?.Artist?.value).slice(0, 70), l: plain(i.extmetadata?.LicenseShortName?.value), ...(/featured|quality|valued/.test(i.extmetadata?.Assessments?.value ?? '') ? { q: 1 } : {}) }];
         });
+        const list = choose(found, title, KEEP);
         failures = 0;
         try { localStorage.setItem(`structbase:photos:${title}`, JSON.stringify({ at: Date.now(), list })); } catch { /* storage is full or off */ }
         resolve(list);

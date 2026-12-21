@@ -23,6 +23,7 @@ import { seasonPalettes, swatches } from './lib/palette.mjs';
 import { draw } from './lib/draw.mjs';
 import { describe as autoDrawing } from './lib/draw-auto.mjs';
 import { drawMap, project, zoneShape } from './lib/map.mjs';
+import { choose, score } from '../src/photo-choice.ts';
 
 const OUT = process.env.STRUCTBASE_OUT || join(APP, 'public', 'data');
 const REPO = 'https://github.com/Mergincanli/Structbase/blob/main/docs/architecture-library';
@@ -245,7 +246,8 @@ function detail(r) {
       t: r.pins[i].index, ...(r.pins[i].approx ? { ap: 1 } : {}),
       p: pages.map((url) => {
         const title = commonsTitle(url);
-        return { u: url, ...(title ? { t: title, ...(photos[title]?.length ? { f: photos[title].map(thumb) } : {}) } : {}) };
+        const found = choose(photos[title] ?? [], title ?? '', 99);
+        return { u: url, ...(title ? { t: title, ...(found.length ? { f: found.map(thumb) } : {}) } : {}) };
       }),
       ...(note ? { c: html(note) } : {}),
     };
@@ -300,8 +302,8 @@ const cards = rows.map((r) => {
   if (!drawings[r.key]) warn(`${r.key}: drawn from keywords; add a description to config/drawings.json for a better likeness`);
   write(`draw/${r.id}.svg`, draw(spec, r.key));
 
-  const files = d.examples.flatMap((x) => x.p.flatMap((p) => p.f ?? []));
-  const best = files[0];
+  // the card shows the best of its buildings' first pictures
+  const best = d.examples.flatMap((x) => x.p.flatMap((p) => p.f?.[0] ?? [])).map((p) => ({ p, s: score(p, []) })).sort((a, b) => b.s - a.s)[0]?.p;
   if (best) photoCount++;
   const category = r.village ? 'village' : CATEGORIES.find((c) => c.match?.test(r.row.category))?.key;
   if (!category) throw new Error(`${r.key}: unknown category "${r.row.category}"`);
