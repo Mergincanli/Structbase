@@ -91,7 +91,7 @@
 .town i { width: 11px; height: 11px; border-radius: 50%; background: var(--brick); border: 2px solid var(--sheet); outline: 1.5px solid var(--ink); }
 
 /* ---- panels ---- */
-.legend { position: absolute; left: 34px; top: 34px; z-index: 5; width: 268px; padding: 17px 16px 12px; }
+.legend { position: absolute; left: 34px; top: 34px; z-index: 5; width: 296px; padding: 17px 16px 12px; }
 .legend-title { font: 800 1.95rem/1 var(--head); margin-bottom: 6px; }
 .legend header p:last-child { line-height: 1.35; color: var(--ink-2); }
 .legend ul { list-style: none; margin: 12px 0 0; padding: 8px 0 0; border-top: 1.4px solid var(--line); }
