@@ -334,7 +334,7 @@ map.landmarks = regionsConfig.landmarks.map((l) => {
   return [r.id, ...project(l.at), l.size];
 });
 for (const iso of covered) {
-  if (regionsConfig.landmarks.some((l) => rows.find((x) => x.key === l.entry)?.isos.includes(iso)) || iso === 'LU') continue;
+  if (regionsConfig.countries[iso]) continue;
   const first = rows[regions.find((g) => g.iso === iso).own[0]];
   map.landmarks.push([first.id, ...label(iso), 0.85]); // a newly covered country gets its first style as a landmark
 }
