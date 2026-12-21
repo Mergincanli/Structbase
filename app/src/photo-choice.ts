@@ -8,19 +8,29 @@ const OFF_TOPIC = new RegExp([
   /plaque|plaquette|gedenk|inscription|info ?board|\btafel\b|infotafel|\bsigns?\b|schild\b|keystone|door ?knob/,
   /\bplan\b|\bmaps?\b|\b(land|stadt)?karte\b|\b(land|stads)?kaart\b|\bcarte (de|du|des)\b|grundri|plattegrond|location|municipality/,
   /\blogo\b|wappen|\bblason|coat of arms|\bflags?\b|vlag\b|flagge|drapeau|swastika|hakenkreuz|\bnazi/, // emblems: the game keeps its flags blank
+  /engine|motor\b|aircraft|airplane|cockpit|\bcars?\b|\bbeer|\bfood\b|\bmenu\b|document|\bbook\b|\bcover\b/,
   /portrait|\bgraves?\b|gravestone|\btombs?\b|\bcats?\b|\bdogs?\b|\bbirds?\b(?!.?s?[ -]eye)/,
 ].map((r) => r.source).join('|'), 'i');
 
-/** Higher is better: whole buildings, wide enough, wider than tall, praised by Commons, and old. */
+/** Words for a building, a street or a view, in the languages the file names use. */
+const BUILDING = new RegExp([
+  /house|huis|huizen|haus|häuser|maison|kamienic|\bház|épület|palác|palais|palota|pałac|building|gebouw|gebäude|budynek|budova|bâtiment|bygning|zgrada/,
+  /fa[cç]ade|gevel|fassade|homlokzat|elewacj|street|straat|stra(ß|ss)e|gasse|\brue\b|gade\b|ulic|utca|square|plein|platz|\bplace\b|plac\b|náměstí|trg\b/,
+  /church|kerk|kirche|kirke|[ée]glise|ko[śs]ci[óo][łl]|kostel|templom|crkva|chapel|town ?hall|rathaus|mairie|stadhuis|radnic|ratusz|h[ôo]tel|theat|school|schule|villa\b/,
+  /village|dorp|dorf|\bwie[śs]|farm|\bhof\b|ferme|castle|ch[âa]teau|schloss|kasteel|zamek|hrad\b|\bview|\bvue\b|blick|gezicht|panorama|postcard|ansichtkaart|carte postale|pohled/,
+  /canal|gracht|bridge|brug\b|br[üu]cke|\bpont\b|viadu|station|bahnhof|\bgare\b|n[áa]dra[žz]|dworzec|mill\b|molen|m[üu]hle|moulin|factory|fabri|usine|tower|toren|turm\b|ruin|damage|destr/,
+].map((r) => r.source).join('|'), 'i');
+
+/** Higher is better: whole buildings, wide enough, wider than tall, named as one, and old. */
 export function score(p: Candidate, words: string[]): number {
   const ratio = p.w / p.x;
   const name = p.f.replace(/_/g, ' ').toLowerCase();
   let s = 0;
   if (p.w >= 1000) s += 2; else if (p.w < 500) s -= 3;
   if (ratio >= 1.15 && ratio <= 1.9) s += 2; else if (ratio > 2.4 || ratio < 0.5) s -= 3;
-  if (p.q) s += 3;
+  if (p.q) s += 1;
   if (p.y && p.y < 1946) s += 2;
-  if (OFF_TOPIC.test(name)) s -= 8;
+  if (OFF_TOPIC.test(name)) s -= 8; else if (BUILDING.test(name)) s += 2;
   return s + Math.min(2, words.filter((w) => name.includes(w)).length);
 }
 
