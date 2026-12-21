@@ -1,0 +1,52 @@
+import { expect, fits, settled, test } from './helpers';
+
+test('no page is wider than the screen', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('structbase:moodboard', '["r1-nl-1","r2-ch-7","r4-nor-1"]'));
+  for (const path of ['', 'region/france/', 'catalog/', 'entry/r1-be-5/', 'entry/r1-be-5/?tab=build', 'entry/r1-be-5/?tab=places', 'entry/r4-als-1/?tab=research', 'moodboard/', 'about/']) {
+    await page.goto(path);
+    await expect(page.locator('#main')).toBeVisible();
+    await page.waitForTimeout(250);
+    await fits(page, path);
+  }
+});
+
+test('a tap opens a region sheet that grows and closes', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  await page.locator('.country-label[data-region=france]').tap();
+  const drawer = page.locator('.drawer');
+  await expect(drawer.locator('h2')).toHaveText('France');
+  const height = async () => (await drawer.boundingBox())!.height;
+  const small = await height();
+  await drawer.getByRole('button', { name: 'Show more styles' }).tap();
+  await expect.poll(height).toBeGreaterThan(small * 1.2);
+  await drawer.getByRole('button', { name: /^Close/ }).tap();
+  await expect(drawer).toBeHidden();
+});
+
+test('layers sit behind one button', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  await page.getByRole('button', { name: 'Layers' }).tap();
+  await page.getByRole('switch', { name: /WW2 villages/ }).tap();
+  await expect(page.locator('.zone-label')).toHaveCount(7);
+});
+
+test('filters open as their own page and apply at once', async ({ page }) => {
+  await page.goto('catalog/');
+  await page.getByRole('button', { name: /^Filter/ }).tap();
+  const dialog = page.locator('.filter-dialog');
+  await dialog.getByRole('button', { name: /WW2 village/ }).tap();
+  await dialog.getByRole('button', { name: /22/ }).last().tap();
+  await expect(dialog).toBeHidden();
+  await expect(page.locator('.results .card')).toHaveCount(22);
+});
+
+test('a sheet puts the prompts within reach', async ({ page }) => {
+  await page.goto('entry/r1-be-5/');
+  await expect(page.locator('.prompt-inner [data-prompt]')).toHaveCount(3);
+  const [bar, tabs] = [await page.locator('.prompt-bar').boundingBox(), await page.locator('.tabs').boundingBox()];
+  expect(bar!.y).toBeLessThan(tabs!.y);
+  await page.locator('.hero .pin-button').tap();
+  await expect(page.locator('.top .count')).toHaveText('1');
+});

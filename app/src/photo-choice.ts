@@ -1,0 +1,46 @@
+// Which pictures of a Commons category come first. The photo index, the build and the live lookup share it.
+
+export interface Candidate { f: string; w: number; x: number; y?: number; q?: number }
+
+/** File names that promise something other than a building seen from outside. */
+const OFF_TOPIC = new RegExp([
+  /interi|inside|\binnen(?!stadt|hof)|detail|\bfloor|\baltar|\borgan\b|orgel|\bfenster\b|stained/, // indoors and close-ups
+  /plaque|plaquette|gedenk|inscription|info ?board|\btafel\b|infotafel|\bsigns?\b|schild\b|keystone|door ?knob/,
+  /\bplan\b|\bmaps?\b|\b(land|stadt)?karte\b|\b(land|stads)?kaart\b|\bcarte (de|du|des)\b|grundri|plattegrond|location|municipality/,
+  /\blogo\b|wappen|\bblason|coat of arms|\bflags?\b|vlag\b|flagge|drapeau|swastika|hakenkreuz|\bnazi/, // emblems: the game keeps its flags blank
+  /engine|motor\b|aircraft|airplane|cockpit|\bcars?\b|\bbeer|\bfood\b|\bmenu\b|document|\bbook\b|\bcover\b/,
+  /portrait|\bgraves?\b|gravestone|\btombs?\b|\bcats?\b|\bdogs?\b|\bbirds?\b(?!.?s?[ -]eye)/,
+].map((r) => r.source).join('|'), 'i');
+
+/** Words for a building, a street or a view, in the languages the file names use. */
+const BUILDING = new RegExp([
+  /house|huis|huizen|haus|häuser|maison|kamienic|\bház|épület|palác|palais|palota|pałac|building|gebouw|gebäude|budynek|budova|bâtiment|bygning|zgrada/,
+  /fa[cç]ade|gevel|fassade|homlokzat|elewacj|street|straat|stra(ß|ss)e|gasse|\brue\b|gade\b|ulic|utca|square|plein|platz|\bplace\b|plac\b|náměstí|trg\b/,
+  /church|kerk|kirche|kirke|[ée]glise|ko[śs]ci[óo][łl]|kostel|templom|crkva|chapel|town ?hall|rathaus|mairie|stadhuis|radnic|ratusz|h[ôo]tel|theat|school|schule|villa\b/,
+  /village|dorp|dorf|\bwie[śs]|farm|\bhof\b|ferme|castle|ch[âa]teau|schloss|kasteel|zamek|hrad\b|\bview|\bvue\b|blick|gezicht|panorama|postcard|ansichtkaart|carte postale|pohled/,
+  /canal|gracht|bridge|brug\b|br[üu]cke|\bpont\b|viadu|station|bahnhof|\bgare\b|n[áa]dra[žz]|dworzec|mill\b|molen|m[üu]hle|moulin|factory|fabri|usine|tower|toren|turm\b|ruin|damage|destr/,
+].map((r) => r.source).join('|'), 'i');
+
+/** Higher is better: whole buildings, wide enough, wider than tall, named as one, and old. */
+export function score(p: Candidate, words: string[] = []): number {
+  const ratio = p.w / p.x;
+  const name = p.f.replace(/_/g, ' ').toLowerCase();
+  let s = 0;
+  if (p.w >= 1000) s += 2; else if (p.w < 500) s -= 3;
+  if (ratio >= 1.15 && ratio <= 1.9) s += 2; else if (ratio > 2.4 || ratio < 0.5) s -= 3;
+  if (p.q) s += 1;
+  if (p.y && p.y < 1946) s += 2;
+  if (OFF_TOPIC.test(name)) s -= 8; else if (BUILDING.test(name)) s += 2;
+  return s + Math.min(2, words.filter((w) => name.includes(w)).length);
+}
+
+/** The best pictures of a category, half of them from before 1946 where it has them. */
+export function choose<P extends Candidate>(photos: P[], title: string, keep: number): P[] {
+  const words = title.replace(/^\w+:/, '').toLowerCase().split(/[^\p{L}\d]+/u).filter((w) => w.length > 4);
+  let ranked = photos.map((p, i) => ({ p, i, s: score(p, words) })).sort((a, b) => b.s - a.s || a.i - b.i);
+  const good = ranked.filter((r) => r.s >= 0);
+  if (good.length > 2) ranked = good; // a poor picture is only better than none
+  const old = ranked.filter(({ p }) => p.y && p.y < 1946).slice(0, Math.ceil(keep / 2));
+  const rest = ranked.filter((r) => !old.includes(r)).slice(0, keep - old.length);
+  return [...old, ...rest].sort((a, b) => b.s - a.s || a.i - b.i).map(({ p }) => p);
+}

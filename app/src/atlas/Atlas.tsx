@@ -1,0 +1,291 @@
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useLoaded, drawingUrl, type Index, type MapData, type Region } from '../data';
+import { go, href } from '../router';
+import { layers } from '../store';
+import { Failed, useMedia, useTitle, Waiting } from '../ui/bits';
+import { Icon, StarIcon } from '../ui/icons';
+import { Camera, spread, type Mark, type View } from './camera';
+import { Drawer } from './Drawer';
+import { Legend, type LayerKey } from './Legend';
+import { Plate } from './Plate';
+import { Preview, type Hover } from './Preview';
+import { ScaleBar } from './ScaleBar';
+
+type Box = [number, number, number, number];
+const around = (points: [number, number][], pad: number): Box => [
+  Math.min(...points.map((p) => p[0])) - pad, Math.min(...points.map((p) => p[1])) - pad,
+  Math.max(...points.map((p) => p[0])) + pad, Math.max(...points.map((p) => p[1])) + pad,
+];
+
+export function Atlas({ index, region: regionKey }: { index: Index; region?: string }) {
+  const { data: map, error, retry } = useLoaded<MapData>('map.json');
+  const region = index.regions.find((r) => r.key === regionKey);
+  useTitle(region ? region.name : '');
+  useEffect(() => { if (regionKey && !region) go(href.atlas(), { replace: true }); }, [regionKey]);
+  if (error) return <main class="atlas empty"><Failed what="The map" retry={retry} /></main>;
+  if (!map) return <main class="atlas empty"><Waiting what="the map" /></main>;
+  return <Stage index={index} map={map} region={region} />;
+}
+
+function Stage({ index, map, region }: { index: Index; map: MapData; region?: Region }) {
+  const on = layers.use() as LayerKey[];
+  const stage = useRef<HTMLDivElement>(null);
+  const plate = useRef<HTMLDivElement>(null);
+  const marks = useRef<HTMLDivElement>(null);
+  const camera = useRef<Camera>(null);
+  const [settled, setSettled] = useState<View>({ k: 1, x: 0, y: 0 });
+  const [ready, setReady] = useState(false);
+  const [hover, setHover] = useState<Hover | null>(null);
+  const [active, setActive] = useState<string | null>(null);
+  const [tall, setTall] = useState(false);
+  const narrow = useMedia('(max-width: 760px)');
+  const canHover = useMedia('(hover: hover)');
+
+  const countryRegion = useMemo(() => new Map(index.regions.filter((r) => r.kind === 'country').map((r) => [r.iso!, r.key])), [index]);
+  const regionOf = useCallback((iso: string) => countryRegion.get(iso)!, [countryRegion]);
+  const byKey = useMemo(() => new Map(index.regions.map((r) => [r.key, r])), [index]);
+  const point = (town: number): [number, number] => [map.towns[town][1], map.towns[town][2]];
+
+  const home = useMemo<Box>(() => {
+    const boxes = Object.values(map.countries).map((c) => c.box);
+    return [Math.min(...boxes.map((b) => b[0])), Math.min(...boxes.map((b) => b[1])), Math.max(...boxes.map((b) => b[2])), Math.max(...boxes.map((b) => b[3]))];
+  }, [map]);
+
+  // ------------------------------------------------------------ camera
+
+  const overview = () => {
+    const cam = camera.current!;
+    const { w, h } = cam.size;
+    const fit = cam.fit(home, narrow ? { top: 60, right: 14, bottom: 60, left: 14 } : { top: 34, right: 40, bottom: 34, left: w > 1100 ? 300 : 40 });
+    if (!narrow) return fit;
+    // a phone shows the middle of the map larger; the rest is a swipe away
+    const k = Math.max(fit.k, Math.min(0.62, (h - 40) / (home[3] - home[1])));
+    return { k, x: w / 2 - 760 * k, y: h / 2 - 690 * k };
+  };
+
+  const boxOf = (r: Region): Box => {
+    if (r.kind === 'country') return map.countries[r.iso!].box;
+    if (r.kind === 'zone') return map.zones[r.key].box;
+    const points = r.own.flatMap((i) => index.entries[i].pins.map(point));
+    if (r.kind === 'pair') points.push(map.ribbons[r.key].middle);
+    return around(points, r.kind === 'spot' ? 45 : 22);
+  };
+  const viewOf = (r: Region) => {
+    const { h } = camera.current!.size;
+    const pad = narrow ? { top: 74, right: 34, bottom: h * 0.58 + 26, left: 34 } : { top: 80, right: 470 + 60, bottom: 70, left: 70 };
+    return camera.current!.fit(boxOf(r), pad, 9);
+  };
+
+  useLayoutEffect(() => {
+    const cam = new Camera(stage.current!, (v, moving) => {
+      const p = plate.current, m = marks.current;
+      if (!p || !m) return;
+      p.style.transform = `translate(${v.x}px, ${v.y}px) scale(${v.k})`;
+      p.classList.toggle('moving', moving);
+      m.style.setProperty('--k', String(v.k));
+      m.style.setProperty('--x', `${v.x}px`);
+      m.style.setProperty('--y', `${v.y}px`);
+      if (!moving) { p.style.setProperty('--z', String(v.k ** 0.72)); setSettled(v); }
+    }, home);
+    camera.current = cam;
+    cam.minK = Math.min(overview().k * 0.75, 0.5);
+    cam.jump(region ? viewOf(region) : overview());
+    setReady(true);
+    const quiet = cam.listen();
+    const resize = new ResizeObserver(() => { const { w, h } = cam.size; if (w && h) cam.pan(0, 0); });
+    resize.observe(stage.current!);
+    return () => { quiet(); resize.disconnect(); cam.destroy(); };
+  }, [map]);
+
+  const before = useRef(region?.key);
+  useEffect(() => {
+    if (before.current === region?.key) return;
+    const opened = !before.current;
+    before.current = region?.key;
+    setHover(null); setActive(null);
+    if (region) camera.current!.fly(viewOf(region), opened ? 900 : 1000);
+    else camera.current!.fly(overview(), 800);
+  }, [region?.key]);
+
+  const open = (key: string) => { setHover(null); go(href.region(key)); };
+  const close = () => go(href.atlas());
+
+  useEffect(() => {
+    if (!region) return;
+    const f = (e: KeyboardEvent) => { if (e.key === 'Escape') close(); };
+    addEventListener('keydown', f);
+    return () => removeEventListener('keydown', f);
+  }, [region?.key]);
+
+  // ------------------------------------------------------------ marks
+
+  const k = settled.k;
+  const zones = index.regions.filter((r) => r.kind === 'zone');
+  const spots = index.regions.filter((r) => r.kind === 'spot');
+  const pairs = index.regions.filter((r) => r.kind === 'pair');
+  const picks = useMemo(() => index.entries.filter((e) => e.rank), [index]);
+  const labelled = Object.entries(map.countries);
+  const size = narrow ? 0.72 : 1;
+
+  /** Everything that floats over the overview, spread so that nothing hides anything else. */
+  const floating = useMemo(() => {
+    interface Item { key: string; at: [number, number]; w: number; h: number; fixed?: boolean }
+    const items: Item[] = [];
+    if (on.includes('countries')) for (const [iso, c] of labelled) items.push({ key: `c:${iso}`, at: c.label, w: iso === 'LU' ? 26 : 8.4 * index.countries[iso].length * size + 14, h: iso === 'LU' ? 18 : 38 * size, fixed: true });
+    if (on.includes('pairs')) for (const r of pairs) items.push({ key: r.key, at: map.ribbons[r.key].middle, w: 25, h: 25 });
+    if (on.includes('spots')) for (const r of spots) items.push({ key: r.key, at: point(index.entries[r.own[0]].pins[0]), w: 25, h: 25 });
+    if (on.includes('picks')) for (const e of picks) items.push({ key: `p:${e.id}`, at: point(e.pins[0]), w: 29, h: 29 });
+    if (on.includes('zones')) for (const r of zones) { const b = map.zones[r.key].box; items.push({ key: r.key, at: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], w: 7.4 * r.name.length + 22, h: 24 }); }
+    const moves = spread(items.map((i): Mark => ({ x: i.at[0] * k, y: i.at[1] * k, w: i.w, h: i.h, fixed: i.fixed })));
+    return new Map(items.map((i, n) => [i.key, { at: i.at, by: moves[n] }]));
+  }, [k, on.join(), map, size]);
+
+  const place = (key: string) => {
+    const f = floating.get(key);
+    return f ? { '--mx': f.at[0], '--my': f.at[1], '--dx': `${f.by[0]}px`, '--dy': `${f.by[1]}px` } : undefined;
+  };
+
+  /** The open region's own buildings, standing at their towns. */
+  const buildings = useMemo(() => {
+    if (!region) return [];
+    const target = camera.current ? viewOf(region).k : k;
+    const group = (list: number[] | undefined, big: boolean) => (list ?? []).map((i) => ({ card: index.entries[i], big }));
+    const all = [...group(region.own, true), ...group(region.spots, true), ...group(region.shared, false), ...(on.includes('zones') ? group(region.villages, false) : [])];
+    const scale = narrow ? 0.62 : 1;
+    const few = all.length < 7; // room for larger drawings, with their names on show
+    const items = all.map(({ card, big }) => {
+      const town = card.pins.find((p) => !region.iso || map.towns[p][3] === region.iso) ?? card.pins[0];
+      const px = (big ? (few ? 128 : all.length > 14 ? 78 : 92) : 50) * scale;
+      return { card, big, few, px, at: point(town) };
+    });
+    const moves = spread(items.map((i) => ({ x: i.at[0] * target, y: i.at[1] * target - i.px * 0.4, w: i.px * 0.94, h: i.px * 0.84 + (few ? 30 : 0) })), 0.05, 160);
+    return items.map((i, n) => ({ ...i, by: moves[n] }));
+  }, [region?.key, map, narrow, on.includes('zones')]);
+
+  const activeCard = active ? index.entries.find((e) => e.id === active) : undefined;
+  const lit = hover?.region ?? null;
+  const litIso = lit ? byKey.get(lit)?.iso : undefined;
+
+  const overMap = (e: PointerEvent) => {
+    if (!canHover || e.pointerType === 'touch' || (e.buttons & 1)) return;
+    const el = (e.target as Element).closest<HTMLElement | SVGElement>('[data-region],[data-card]');
+    const r = stage.current!.getBoundingClientRect();
+    if (!el) { if (hover) setHover(null); return; }
+    const next: Hover = { region: el.dataset.region, card: el.dataset.card, x: e.clientX - r.left, y: e.clientY - r.top };
+    if (region && next.region === region.key) { if (hover) setHover(null); return; }
+    setHover(next);
+  };
+  const focusMark = (e: FocusEvent) => {
+    const el = (e.target as Element).closest<HTMLElement>('[data-region],[data-card]');
+    if (!el || !el.matches(':focus-visible')) return;
+    const r = stage.current!.getBoundingClientRect(), b = el.getBoundingClientRect();
+    setHover({ region: el.dataset.region, card: el.dataset.card, x: b.right - r.left, y: b.top - r.top + b.height / 2 });
+  };
+  const clickMap = (e: MouseEvent) => {
+    const el = (e.target as Element).closest<HTMLElement | SVGElement>('[data-region]');
+    if (el?.dataset.region) { e.preventDefault(); if (el.dataset.region !== region?.key) open(el.dataset.region); }
+  };
+
+  const regionLink = (r: Region, className: string, children: preact.ComponentChildren, label: string) => (
+    <a key={r.key} class={`mark ${className}${lit === r.key ? ' lit' : ''}`} href={href.region(r.key)} data-region={r.key} style={place(r.key)} aria-label={label}>{children}</a>
+  );
+
+  return (
+    <main class={`atlas${region ? ' focused' : ''}${narrow ? ' narrow' : ''}`} id="main">
+      <h1 class="visually-hidden">{region ? region.name : 'Atlas of European buildings'}</h1>
+      <div
+        class={`stage${ready ? ' ready' : ''}`} ref={stage} tabIndex={0} role="group"
+        aria-label="Map of Europe. Use the arrow keys to pan, plus and minus to zoom, and Tab to reach the regions."
+        onPointerMove={overMap} onPointerLeave={() => setHover(null)} onFocusIn={focusMark} onFocusOut={() => setHover(null)} onClick={clickMap}
+      >
+        <div class="plate" ref={plate}>
+          <Plate map={map} regionOf={regionOf} />
+          <svg class="plate-svg over" viewBox={`0 0 ${map.width} ${map.height}`} width={map.width} height={map.height} aria-hidden="true">
+            {!region && litIso && <g class="lifted"><use href={`#c-${litIso}`} class="lift-shadow" /><use href={`#c-${litIso}`} class={`country tint-${map.countries[litIso].colour}`} /></g>}
+            {region && <Focus region={region} map={map} />}
+            {zones.filter((z) => on.includes('zones') || z === region).map((z) => (
+              <g key={z.key} class={`zone${lit === z.key || region?.key === z.key ? ' lit' : ''}`} data-region={z.key}>
+                <path d={map.zones[z.key].d} fill="url(#pencil)" /><path d={map.zones[z.key].d} class="zone-edge" />
+              </g>
+            ))}
+            {(on.includes('pairs') || region?.kind === 'pair') && pairs.filter((p) => on.includes('pairs') || p === region).map((p) => {
+              const d = map.ribbons[p.key].d;
+              return (
+                <g key={p.key} class={`ribbon${lit === p.key || region?.key === p.key ? ' lit' : ''}`} data-region={p.key}>
+                  <path d={d} class="ribbon-hit" /><path d={d} class="ribbon-edge" /><path d={d} class="ribbon-band" /><path d={d} class="ribbon-stitch" />
+                </g>
+              );
+            })}
+          </svg>
+        </div>
+
+        <div class="marks" ref={marks}>
+          <div class="landmarks" aria-hidden="true">
+            {map.landmarks.map(([id, x, y, s]) => <img key={id} class="landmark" src={drawingUrl(id)} alt="" style={{ '--mx': x, '--my': y, '--s': s }} decoding="async" draggable={false} />)}
+          </div>
+          {!region && on.includes('countries') && labelled.map(([iso]) => {
+            const r = byKey.get(regionOf(iso))!;
+            const n = r.own.length + r.shared!.length + r.spots!.length + r.villages!.length;
+            return (
+              <a key={iso} class={`mark country-label${iso === 'LU' ? ' tiny' : ''}${lit === r.key ? ' lit' : ''}`} href={href.region(r.key)} data-region={r.key} style={place(`c:${iso}`)} aria-label={`${r.name}, ${n} entries`}>
+                <b>{iso === 'LU' ? 'Lux.' : r.name}</b>{iso !== 'LU' && <small>{n}</small>}
+              </a>
+            );
+          })}
+          {!region && on.includes('pairs') && pairs.map((r) => regionLink(r, 'pair-badge', r.own.length, `${r.name}: ${r.own.length} shared ${r.own.length > 1 ? 'styles' : 'style'}`))}
+          {!region && on.includes('zones') && zones.map((r) => regionLink(r, 'zone-label', r.name, `${r.name}, ${r.date ?? '1944–45'}: ${r.own.length} wartime village types`))}
+          {!region && on.includes('spots') && spots.map((r) => regionLink(r, 'spot-star', <StarIcon on size={18} />, `Spotlight: ${r.name}`))}
+          {!region && on.includes('picks') && picks.map((e) => (
+            <a key={e.id} class={`mark pick-medal run-${e.run}${hover?.card === e.id ? ' lit' : ''}`} href={href.entry(e.id)} data-card={e.id} style={place(`p:${e.id}`)} aria-label={`Build first, number ${e.rank} of run ${e.run}: ${e.n}`}>{e.rank}</a>
+          ))}
+
+          {region && activeCard && [...new Set(activeCard.pins)].map((t) => (
+            <span key={t} class="mark town" style={{ '--mx': map.towns[t][1], '--my': map.towns[t][2] }}><i />{map.towns[t][0]}</span>
+          ))}
+          {region && buildings.map(({ card, at, by, px, big, few }) => (
+            <a
+              key={card.id} class={`mark building${big ? '' : ' small'}${few ? ' named' : ''}${active === card.id ? ' lit' : ''}${active && active !== card.id ? ' quiet' : ''}`}
+              href={href.entry(card.id)} style={{ '--mx': at[0], '--my': at[1], '--dx': `${by[0]}px`, '--dy': `${by[1] - px * 0.4}px`, '--px': `${px}px` }}
+              onPointerEnter={() => setActive(card.id)} onPointerLeave={() => setActive(null)} onFocus={() => setActive(card.id)} onBlur={() => setActive(null)}
+            >
+              <img src={drawingUrl(card.id)} alt="" draggable={false} /><span>{card.n}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div class="neatline" aria-hidden="true" />
+      <Legend index={index} on={on} closed={!!region || narrow} narrow={narrow} />
+      <div class="map-tools" data-panel>
+        <button type="button" class="tool" aria-label="Zoom in" onClick={() => camera.current!.zoomBy(1.6)}><Icon name="plus" /></button>
+        <button type="button" class="tool" aria-label="Zoom out" onClick={() => camera.current!.zoomBy(1 / 1.6)}><Icon name="minus" /></button>
+        <button type="button" class="tool" aria-label="Show all of Europe" onClick={() => (region ? close() : camera.current!.fly(overview()))}><Icon name="whole" /></button>
+      </div>
+      <ScaleBar k={k} />
+      {narrow && !region && <RegionStrip index={index} on={on} />}
+      {hover && canHover && <Preview hover={hover} index={index} width={stage.current?.clientWidth ?? 800} height={stage.current?.clientHeight ?? 600} />}
+      {region && <Drawer key={region.key} region={region} index={index} active={active} onActive={setActive} onClose={close} tall={tall} onTall={setTall} narrow={narrow} />}
+    </main>
+  );
+}
+
+/** Dims the rest of Europe and outlines what is open. */
+function Focus({ region, map }: { region: Region; map: MapData }) {
+  const isos = (region.iso ? [region.iso] : region.isos ?? []).filter((iso) => map.countries[iso]);
+  return (
+    <g>
+      <rect class="dim" x={-400} y={-400} width={map.width + 800} height={map.height + 800} />
+      {isos.map((iso) => <use key={iso} href={`#c-${iso}`} class={`country open tint-${map.countries[iso].colour}`} />)}
+      <path class="river" d={map.rivers} />
+    </g>
+  );
+}
+
+function RegionStrip({ index, on }: { index: Index; on: string[] }) {
+  const kinds = [on.includes('countries') && 'country', on.includes('zones') && 'zone', on.includes('pairs') && 'pair', on.includes('spots') && 'spot'];
+  return (
+    <nav class="region-strip" aria-label="Regions" data-panel>
+      {index.regions.filter((r) => kinds.includes(r.kind)).map((r) => <a key={r.key} class={`chip kind-${r.kind}`} href={href.region(r.key)}>{r.name}</a>)}
+    </nav>
+  );
+}

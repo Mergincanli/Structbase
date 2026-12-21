@@ -1,0 +1,108 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { before, describe, test } from 'node:test';
+import { parseCsv } from '../../scripts/lib/csv.mjs';
+import { kitClass } from '../../scripts/lib/kit.mjs';
+import { swatches } from '../../scripts/lib/palette.mjs';
+import { gazetteer, locate } from '../../scripts/lib/places.mjs';
+import { toHtml } from '../../scripts/lib/text.mjs';
+import { draw } from '../../scripts/lib/draw.mjs';
+import { photoUrl } from '../../src/commons.ts';
+import { choose } from '../../src/photo-choice.ts';
+import { passes, readQuery, writeQuery } from '../../src/catalog/filters.ts';
+import { search, unpack } from '../../src/catalog/search.ts';
+import { build } from './helpers.mjs';
+
+describe('CSV reader', () => {
+  test('reads quotes, commas, line breaks and a byte-order mark', () => {
+    assert.deepEqual(parseCsv('\ufeffa,b\r\n"x ""y"", z","two\r\nlines"\r\n'), [{ a: 'x "y", z', b: 'two\r\nlines' }]);
+  });
+  test('refuses a broken file', () => {
+    assert.throws(() => parseCsv('a,b\n"open,1\n'));
+    assert.throws(() => parseCsv('a,b\n1,2,3\n'));
+  });
+});
+
+test('text becomes safe HTML', () => {
+  const html = toHtml('**Bold** <script> & [a page](https://example.org/a_(b))');
+  assert.match(html, /<strong>Bold<\/strong> &lt;script&gt; &amp;/);
+  assert.match(html, /href="https:\/\/example\.org\/a_\(b\)"/);
+  assert.doesNotMatch(toHtml('[x](javascript:alert(1))'), /href="javascript/);
+});
+
+test('towns are found by name, in the right country', () => {
+  const towns = gazetteer();
+  const at = (name, query, isos) => { const hit = locate(towns, { name, query, isos }); return hit && `${hit.town}, ${hit.iso}`; };
+  assert.equal(at('Long Market, Gdańsk', 'Długi Targ, Gdańsk, Poland', ['PL']), 'Gdańsk, PL');
+  assert.equal(at('Herengracht 168, Amsterdam', '', ['NL']), 'Amsterdam, NL');
+});
+
+test('colour words become swatches, and an absent colour does not', () => {
+  assert.ok(swatches('red-brown brick; white sashes; doors dark green').length === 3);
+  assert.deepEqual(swatches('not documented online'), []);
+});
+
+test('kit notes fall into a class', () => {
+  assert.equal(kitClass('not documented online'), 'open');
+  assert.equal(kitClass('Main floor 3.81 to 4.15 m ceiling: taller, add a 450 cm piece'), 'tall');
+});
+
+test('photo addresses use the widths Wikimedia serves, and never ask for more than there is', () => {
+  const commons = 'https://upload.wikimedia.org/wikipedia/commons';
+  const listed = { f: 'Old mill.jpg', h: 'ab', w: 3000, x: 2000 };
+  assert.equal(photoUrl(listed, 330), `${commons}/thumb/a/ab/Old_mill.jpg/330px-Old_mill.jpg`);
+  assert.equal(photoUrl(listed, 400), `${commons}/thumb/a/ab/Old_mill.jpg/500px-Old_mill.jpg`);
+  assert.equal(photoUrl({ ...listed, w: 1000 }, 1280), `${commons}/a/ab/Old_mill.jpg`);
+  const live = { ...listed, h: '', t: `${commons}/thumb/a/ab/Old_mill.jpg/330px-Old_mill.jpg` };
+  assert.equal(photoUrl(live, 1280), `${commons}/thumb/a/ab/Old_mill.jpg/1280px-Old_mill.jpg`);
+  assert.equal(photoUrl({ ...live, w: 1000 }, 1280), `${commons}/a/ab/Old_mill.jpg`);
+  const tiff = { ...live, w: 1000, t: `${commons}/thumb/a/ab/Plan.tif/lossy-page1-330px-Plan.tif.jpg` };
+  assert.equal(photoUrl(tiff, 1280), `${commons}/thumb/a/ab/Plan.tif/lossy-page1-960px-Plan.tif.jpg`);
+});
+
+test('whole buildings come before maps, plaques and emblems', () => {
+  const files = ['Kaart van Delft', 'Plaque on the Waag', 'Captured flag', 'Interior of the Waag'].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
+  const views = ['Ansichtkaart Delft 1910', "Bird's-eye view of Delft", 'Innenstadt', "Waag, 's-Gravenhage"].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
+  assert.deepEqual(choose([...files, ...views], 'Category:Waag', 14), views);
+  assert.equal(choose(files.slice(0, 2), 'Category:Waag', 14).length, 2, 'a poor picture is better than none');
+});
+
+test('a drawing is repeatable and closed', () => {
+  const a = draw('row n=3 s=4 roof=neck wall=brick top=tile', 'x');
+  assert.equal(a, draw('row n=3 s=4 roof=neck wall=brick top=tile', 'x'));
+  assert.match(a, /<\/svg>$/);
+});
+
+describe('search and filters', () => {
+  let index; let words; let first;
+  before(() => {
+    const site = build();
+    index = site.index;
+    words = unpack(JSON.parse(readFileSync(`${site.out}/search.json`, 'utf8')));
+    first = (q) => { const { score } = search(index, words, q); return [...score].sort((a, b) => b[1] - a[1] || a[0] - b[0]).map(([i]) => index.entries[i]); };
+  });
+  test('finds names, local terms, towns and materials, with or without accents', () => {
+    assert.equal(first('grachtenpand')[0].id, 'r1-nl-1');
+    assert.ok(first('gdansk').some((e) => e.iso.includes('PL')));
+    assert.ok(first('Bergün').some((e) => e.code === 'CH-7') && first('bergun').some((e) => e.code === 'CH-7'));
+    assert.ok(first('thatch').length > 5);
+    assert.equal(first('zzzz').length, 0);
+  });
+  test('lists the matching real buildings', () => {
+    assert.ok(search(index, words, 'hotel tassel').buildings.some((b) => /Tassel/.test(b.name)));
+  });
+  test('needs every word', () => assert.ok(first('amsterdam brick').length <= first('amsterdam').length));
+  test('works on names alone while the word list loads', () => assert.ok(search(index, undefined, 'canal house').score.size > 0));
+  test('a query survives its address', () => {
+    const q = readQuery('?q=brick%20gable&cat=urban,village&era=1&place=nl&kit=tall&run=1&conf=High&pick=1&sort=old');
+    assert.deepEqual(readQuery(writeQuery(q)), q);
+  });
+  test('filters agree with the data', () => {
+    const count = (text) => index.entries.filter((e, i) => passes(e, i, readQuery(text).on, index)).length;
+    assert.equal(count(''), 167);
+    assert.equal(count('?run=4'), 22);
+    assert.equal(count('?cat=village'), 22);
+    assert.equal(count('?pick=1'), 35);
+    assert.equal(count('?run=1,2') + count('?run=3,4'), 167);
+  });
+});

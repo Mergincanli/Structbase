@@ -1,0 +1,55 @@
+# The Structbase app
+
+A static web app over the research in [`docs/architecture-library/`](../docs/architecture-library/README.md): an atlas, a searchable catalog, a sheet for every style and village type, and a moodboard. No server, no keys, no tracking. GitHub Pages hosts it.
+
+## Go live
+
+1. On GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions**.
+2. Merge to `main`, or start the **Pages** workflow by hand under **Actions**.
+
+The site is then at `https://mergincanli.github.io/Structbase/`. Every later push to `main` that touches `app/` or the research rebuilds it.
+
+## Add Run 5
+
+1. Put the CSVs in `docs/architecture-library/run-5/`: one entries file and one examples file. File names are free. The header row decides the schema: `styles` (Runs 1 to 3) or `village_types` (Run 4).
+2. Push to `main`.
+
+That is all. New countries get a colour, a label and their styles on the map; new border pairs get a ribbon; photos are looked up by the **Photo index** workflow and arrive a little later. `publish_library.py` still writes the titles and photo notes in `library.json`, and the app reads them when they are there.
+
+The build stops if a row would be dropped or could not go on the map. It prints a `note:` when something works but could look better, and these files take the improvement:
+
+| File in `app/config/` | What it holds |
+| --- | --- |
+| `names.json` | Short names for cards, where the research name is long |
+| `places.json` | Towns the gazetteer does not know, or knows twice |
+| `regions.json` | Country colours and label positions, names of border regions, front zones, the buildings on the overview |
+| `drawings.json` | One line per entry that describes its inked building, such as `row n=3 s=4 roof=neck wall=brick top=tile` |
+
+An entry without a line in `drawings.json` is drawn from the words in its silhouette and façade text.
+
+## Work on it
+
+Node 22.18 or later.
+
+```sh
+cd app
+npm ci
+npm run dev        # http://localhost:5173/Structbase/
+npm test           # counts every row, tries a run-5 folder, checks search and links
+npm run build      # CSV to JSON, type check, bundle, one HTML page per address
+npm run preview    # serves dist/ the way GitHub Pages does
+npm run e2e        # clicks through the build on a desktop and a phone (after npm run build)
+```
+
+## How it fits together
+
+- `scripts/build-data.mjs` reads the CSVs and writes `public/data/` (not in git). It never writes to `docs/`.
+  - `index.json` holds one light card per entry and loads first. `map.json` holds the map.
+  - `entry/<id>.json` loads when a sheet opens, `search.json` at the first search.
+- `scripts/prerender.mjs` writes a real page for every address, so links and refreshes answer 200. `404.html` is the app too.
+- `scripts/photos.mjs` keeps `data/photos.json`: which Commons pictures belong to which link, with year, author and licence. A page missing from it is looked up live in the visitor's browser. Refresh it with the **Photo index** workflow.
+- `src/` is Preact and plain CSS. The map is one SVG with no map library.
+
+## Credits
+
+Coast and borders: Natural Earth (public domain). Towns: GeoNames (CC BY 4.0) through `cities.json`. Photos: their authors on Wikimedia Commons. Typefaces: Sofia Sans Extra Condensed and Alegreya Sans (SIL Open Font License).

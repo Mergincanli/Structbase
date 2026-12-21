@@ -1,0 +1,389 @@
+#!/usr/bin/env node
+// CSV -> static JSON. Reads the research under docs/architecture-library, never writes there.
+//
+//   public/data/index.json     one light card per entry, the regions and the runs   (loaded at start)
+//   public/data/map.json       map shapes, region outlines and pins                 (loaded by the atlas)
+//   public/data/entry/*.json   everything about one entry                           (loaded by its page)
+//   public/data/search.json    every word of the research, by entry                 (loaded on first search)
+//   public/data/draw/*.svg     the inked building of each entry
+//
+// The same CSVs always give the same files. The script stops if a row would be dropped, and warns
+// about anything a person may want to tidy in config/.
+import { mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { gzipSync } from 'node:zlib';
+import { APP, commonsTitle, readManifest, readRuns } from './lib/library.mjs';
+import { splitCell } from './lib/csv.mjs';
+import { blocks, brief, fold, plain, toHtml } from './lib/text.mjs';
+import { COUNTRY, gazetteer, ISO, locate, mapsQuery } from './lib/places.mjs';
+import { fullName, shortName } from './lib/names.mjs';
+import { ERAS, erasFor, FRONT_LINE, styleYears } from './lib/eras.mjs';
+import { KIT, kitClass } from './lib/kit.mjs';
+import { seasonPalettes, swatches } from './lib/palette.mjs';
+import { draw } from './lib/draw.mjs';
+import { describe as autoDrawing } from './lib/draw-auto.mjs';
+import { drawMap, project, zoneShape } from './lib/map.mjs';
+import { choose, score } from '../src/photo-choice.ts';
+
+const OUT = process.env.STRUCTBASE_OUT || join(APP, 'public', 'data');
+const REPO = 'https://github.com/Mergincanli/Structbase/blob/main/docs/architecture-library';
+const config = (name) => JSON.parse(readFileSync(join(APP, 'config', name), 'utf8'));
+const names = config('names.json').short;
+const regionsConfig = config('regions.json');
+const drawings = config('drawings.json');
+const photoFile = join(APP, 'data', 'photos.json');
+const photos = existsSync(photoFile) ? JSON.parse(readFileSync(photoFile, 'utf8')) : {};
+
+const warnings = [];
+const warn = (text) => warnings.push(text);
+const slugify = (s) => fold(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+const CATEGORIES = [
+  { key: 'urban', name: 'Urban and civic', match: /urban/i },
+  { key: 'vernacular', name: 'Regional and vernacular', match: /vernacular|regional/i },
+  { key: 'expressive', name: 'Expressive 1870–1939', match: /expressive/i },
+  { key: 'industrial', name: 'Industrial and infrastructure', match: /industrial/i },
+  { key: 'village', name: 'WW2 village', match: null },
+];
+
+// ---------------------------------------------------------------- read
+
+const runs = readRuns();
+const manifest = readManifest();
+const byName = gazetteer();
+const rows = [];
+for (const run of runs) {
+  for (const row of run.entries) {
+    const village = run.schema === 'villages';
+    const code = village ? row.id : row.code;
+    rows.push({ run: run.run, code, id: `r${run.run}-${code.toLowerCase()}`, key: `${run.run}:${code}`, village, row, examples: [] });
+  }
+  for (const example of run.examples) {
+    const code = example.style_code ?? example.type_id;
+    const owner = rows.find((r) => r.run === run.run && r.code === code);
+    if (!owner) throw new Error(`${run.folder}: an example belongs to "${code}", which is not in the entries CSV`);
+    owner.examples.push(example);
+  }
+}
+const ids = new Set(rows.map((r) => r.id));
+if (ids.size !== rows.length) throw new Error('Two entries in one run share a code');
+
+for (const r of rows) {
+  const raw = r.village ? r.row.type_name : r.row.style_name;
+  r.term = r.village ? '' : plain(r.row.local_term);
+  r.full = fullName(raw, r.row.local_term);
+  r.short = names[r.key] ?? shortName(r.full);
+  if (r.short.length > 44) warn(`${r.key}: "${r.short}" is long for a card; add a short name to config/names.json`);
+}
+
+/** "FR-7" in the text of a Run 1 entry means Run 1's FR-7; other runs are tried when that fails. */
+const linkFor = (from) => (code) => {
+  const hit = rows.find((r) => r.run === from.run && r.code === code) ?? (rows.filter((r) => r.code === code).length === 1 ? rows.find((r) => r.code === code) : null);
+  return hit && hit !== from ? { slug: hit.id, name: hit.short } : null;
+};
+
+// ---------------------------------------------------------------- places and countries
+
+const townList = [];
+const townIndex = new Map();
+function townOf(place) {
+  const key = `${place.town}|${place.iso}`;
+  if (!townIndex.has(key)) {
+    const [x, y] = project([place.lon, place.lat]);
+    townIndex.set(key, townList.length);
+    townList.push([place.town, x, y, place.iso, ...(place.approx ? [1] : [])]);
+  }
+  return townIndex.get(key);
+}
+
+for (const r of rows) {
+  const pair = r.village ? '' : r.row.shared_pair.trim();
+  const own = r.village ? '' : r.row.country_or_group.trim();
+  const listed = pair ? pair.split(/\s+and\s+|,\s*/) : ISO[own] ? [own] : manifest.derived[r.key]?.countries ?? [];
+  let isos = listed.map((n) => ISO[n]).filter(Boolean);
+  r.pins = r.examples.map((x) => {
+    const name = plain(x.example ?? x.place);
+    const place = locate(byName, { name, query: mapsQuery(x.google_maps_link), isos: isos.length ? isos : Object.keys(COUNTRY) });
+    if (!place || place.choices) {
+      warn(`${r.key}: no single town found for "${name}"; it is pinned beside the entry's other places. Add it to config/places.json`);
+      return null;
+    }
+    return { index: townOf(place), iso: place.iso, approx: place.approx, town: place.town };
+  });
+  if (!isos.length) isos = [...new Set(r.pins.filter(Boolean).map((p) => p.iso))];
+  if (!isos.length) throw new Error(`${r.key}: no country could be worked out, so it cannot go on the map`);
+  r.isos = isos;
+  r.pair = pair ? isos : null;
+  const known = r.pins.find((p) => p && isos.includes(p.iso)) ?? r.pins.find(Boolean);
+  if (!known) throw new Error(`${r.key}: none of its examples could be placed on the map`);
+  r.pins = r.pins.map((p) => p ?? { ...known, approx: true });
+}
+
+// ---------------------------------------------------------------- regions
+
+const spotlight = (r) => !r.village && !r.pair && !ISO[r.row.country_or_group.trim()];
+const covered = [];
+for (const r of rows) if (!r.village && !r.pair && !spotlight(r)) for (const iso of r.isos) if (!covered.includes(iso)) covered.push(iso);
+
+const regions = [];
+const add = (region) => { regions.push(region); return region; };
+const indexOf = new Map(rows.map((r, i) => [r, i]));
+const pick = (test) => rows.filter(test).map((r) => indexOf.get(r));
+
+for (const iso of covered) {
+  add({
+    key: slugify(COUNTRY[iso]), kind: 'country', iso, name: COUNTRY[iso],
+    own: pick((r) => !r.village && !r.pair && !spotlight(r) && r.isos.includes(iso)),
+    shared: pick((r) => r.pair?.includes(iso)),
+    spots: pick((r) => spotlight(r) && r.isos.includes(iso)),
+    villages: pick((r) => r.village && r.isos.includes(iso)),
+  });
+}
+const pairs = [];
+for (const r of rows.filter((x) => x.pair)) {
+  const found = pairs.find((p) => p.isos.every((iso) => r.pair.includes(iso)));
+  if (found) { found.own.push(indexOf.get(r)); continue; }
+  const setting = regionsConfig.pairs[r.pair.join('-')] ?? regionsConfig.pairs[[...r.pair].reverse().join('-')];
+  if (!setting) warn(`${r.key}: the border ${r.pair.join('-')} has no name in config/regions.json, so a plain one is used`);
+  pairs.push({ key: r.pair.join('-').toLowerCase(), kind: 'pair', isos: r.pair, name: setting?.name ?? `${r.pair.map((i) => COUNTRY[i]).join(' and ')} border`, clip: setting?.clip, own: [indexOf.get(r)] });
+}
+pairs.forEach(({ clip, ...p }) => add(p));
+for (const r of rows.filter((x) => x.village)) {
+  const zone = regionsConfig.zones[r.row.region];
+  const key = zone?.slug ?? `ww2-${slugify(r.row.region)}`;
+  const region = regions.find((g) => g.key === key) ?? add({ key, kind: 'zone', name: zone?.name ?? r.row.region, title: r.row.region, date: zone?.date ?? '', isos: [], own: [] });
+  region.own.push(indexOf.get(r));
+  for (const iso of r.isos) if (!region.isos.includes(iso)) region.isos.push(iso);
+}
+for (const r of rows.filter(spotlight)) add({ key: r.id, kind: 'spot', isos: r.isos, name: r.short, own: [indexOf.get(r)] });
+
+const homeOf = (r) => regions.find((g) => (r.village ? g.kind === 'zone' : r.pair ? g.kind === 'pair' : spotlight(r) ? g.kind === 'spot' : g.kind === 'country') && g.own.includes(indexOf.get(r)));
+for (const r of rows) {
+  r.home = homeOf(r);
+  if (!r.home) throw new Error(`${r.key} belongs to no region on the map`);
+}
+
+// ---------------------------------------------------------------- one entry
+
+const SECTIONS = {
+  styles: [
+    ['look', 'silhouette', 'Silhouette and roof', 'f04_silhouette_roof'],
+    ['look', 'facade', 'Façade', 'f05_facade'],
+    ['look', 'details', 'Signature details', 'f06_signature_details'],
+    ['build', 'proportions', 'Proportions', 'f07_typical_proportions'],
+    ['build', 'ruin', 'Damaged and ruined look', 'f08_damaged_ruined_look'],
+    ['build', 'weathering', 'Weathering and vegetation', 'f09_weathering_vegetation'],
+    ['research', 'name', 'Name and local term', 'f01_name_local_term'],
+    ['research', 'period', 'Regions and period', 'f02_regions_period'],
+    ['research', 'types', 'Building types', 'f03_building_types'],
+    ['research', 'people', 'Architects and builders', 'f10_architects_builders'],
+  ],
+  villages: [
+    ['look', 'buildings', 'Buildings', 'f02_buildings'],
+    ['look', 'streets', 'Streets', 'f03_streets'],
+    ['look', 'furniture', 'Street furniture', 'f04_street_furniture'],
+    ['look', 'landscape', 'Landscape and vegetation', 'f05_landscape_vegetation'],
+    ['build', 'ruin', 'Wartime state', 'f07_wartime_state'],
+    ['build', 'proportions', 'Proportions', 'f08_proportions'],
+    ['build', 'weathering', 'Weather and light', 'f06_weather_palette'],
+    ['build', 'vegetation-kit', 'Vegetation kit pieces', 'vegetation_kit_pieces'],
+    ['build', 'props-kit', 'Prop kit pieces', 'props_kit_pieces'],
+    ['build', 'shared-kit', 'Pieces shared with other villages', 'pieces_shared_with_other_types'],
+    ['research', 'setting', 'Setting and fighting', 'f01_name_region_places'],
+  ],
+};
+// these paragraphs repeat columns of their own, which the page shows as swatches and badges
+const REPEATED = /^\*\*(?:Palette|Street furniture|Kit fit)[:.]?\*\*/;
+
+const thumb = (p) => ({ f: p.f, h: p.h, w: p.w, x: p.x, ...(p.y ? { y: p.y } : {}), ...(p.a ? { a: p.a } : {}), ...(p.l ? { l: p.l } : {}), ...(p.t ? { t: p.t } : {}) });
+
+function detail(r) {
+  const { row } = r;
+  const entry = linkFor(r);
+  const sources = [];
+  const cite = (url, label) => {
+    let i = sources.findIndex((s) => s.u === url);
+    if (i < 0) i = sources.push({ u: url, l: label }) - 1;
+    return i + 1;
+  };
+  const html = (text) => toHtml(text, { cite, entry });
+
+  // the entry's own source list comes first, so its numbers follow the research
+  const sourceCell = r.village ? row.f11_sources_confidence : row.f13_sources;
+  const remarks = [];
+  for (const line of sourceCell.split('\n')) {
+    const m = /^- \[/.test(line) && /^- (\[.*\]\(\S+\))(?::\s*(.*))?$/.exec(line.trim());
+    if (m) {
+      const [link] = blocksLinks(m[1]);
+      if (link) { sources.push({ u: link.url, l: plain(link.label), ...(m[2] ? { n: plain(m[2]) } : {}) }); continue; }
+    }
+    if (line.trim() && !/^\*\*Confidence/.test(line.trim())) remarks.push(line.replace(/^- /, '').trim());
+  }
+
+  const sections = [];
+  for (const [tab, key, title, field] of SECTIONS[r.village ? 'villages' : 'styles']) {
+    const cell = row[field];
+    if (!cell?.trim()) continue;
+    const kept = cell.split('\n').filter((line) => !REPEATED.test(line.trim())).join('\n');
+    const list = blocks(kept).filter((b) => !(field === 'f06_weather_palette' && /palette/i.test(b.lead || b.text.slice(0, 60)))).map((b) => ({
+      ...(b.lead ? { l: b.lead } : {}),
+      b: brief(b.text || (b.sub ?? []).join(' ')),
+      h: html(b.text),
+      ...(b.sub ? { s: b.sub.map(html) } : {}),
+    }));
+    if (list.length) sections.push({ tab, key, title, list });
+  }
+
+  const examples = r.examples.map((x, i) => {
+    const pages = splitCell(x.commons_links ?? x.photo_links_1940s ?? '');
+    const note = x.commons_check_note ?? x.photo_check_note ?? '';
+    return {
+      n: plain(x.example ?? x.place),
+      a: plain(x.area ?? ''),
+      w: brief(x.why_this_example, 170),
+      h: html(x.why_this_example),
+      m: x.google_maps_link, g: x.google_images_link,
+      t: r.pins[i].index, ...(r.pins[i].approx ? { ap: 1 } : {}),
+      p: pages.map((url) => {
+        const title = commonsTitle(url);
+        const found = choose(photos[title] ?? [], title ?? '', 99);
+        return { u: url, ...(title ? { t: title, ...(found.length ? { f: found.map(thumb) } : {}) } : {}) };
+      }),
+      ...(note ? { c: html(note) } : {}),
+    };
+  });
+
+  const confidence = /\*\*Confidence:?\s*([^*]*?)\.?\*\*\s*([\s\S]*)$/.exec(r.village ? row.f11_sources_confidence : row.f14_confidence);
+  const palette = r.village
+    ? { seasons: seasonPalettes(blocks(row.f06_weather_palette)), h: blocks(row.f06_weather_palette).filter((b) => /palette/i.test(b.lead || b.text.slice(0, 60))).map((b) => [b.lead, html(b.text), ...(b.sub ?? []).map(html)].filter(Boolean).join(': ')).join('<br>') }
+    : { list: swatches(row.palette), h: html(row.palette) };
+  const kitText = r.village ? blocks(row.f08_proportions).filter((b) => /kit/i.test(b.lead)).map((b) => b.text).join(' ') : row.kit_fit;
+
+  return {
+    id: r.id, run: r.run, code: r.code, full: r.full, term: r.term,
+    glance: r.village ? '' : html(row.at_a_glance),
+    ...(r.village ? { where: plain(row.typical_places), fought: plain(row.fought_over), kind: plain(row.kind), region: plain(row.region) } : {}),
+    sections, palette,
+    ...(r.village ? {} : { furniture: { b: splitList(row.street_furniture), h: html(row.street_furniture) } }),
+    kit: { line: r.village ? brief(kitText, 160) : plain(row.real_storey_vs_350cm), h: html(kitText) },
+    prompts: {
+      nano: (r.village ? row.f10_nano_banana_prompt : row.f12_nano_banana_prompt).trim(),
+      concept: row.concept_sheet_prompt.trim(), astra: row.astra_kit_prompt.trim(),
+    },
+    examples,
+    sources, remarks: remarks.map(html),
+    confidence: { level: plain(row.confidence), h: confidence ? html(confidence[2].trim()) : '' },
+    file: `${REPO}/run-${r.run}/styles/${r.code}.md`,
+  };
+}
+
+function blocksLinks(text) {
+  const out = [];
+  toHtml(`(${text})`, { cite: (url, label) => out.push({ url, label }) });
+  return out;
+}
+
+/** "a well; two pumps; a lamp" becomes short items, without their sources. */
+function splitList(text) {
+  return plain(text).split(/;\s+/).map((s) => s.replace(/\.$/, '').trim()).filter(Boolean).map((s) => brief(s, 90)).map((s) => s[0].toUpperCase() + s.slice(1)).slice(0, 8);
+}
+
+// ---------------------------------------------------------------- write
+
+rmSync(OUT, { recursive: true, force: true });
+for (const dir of ['', 'entry', 'draw']) mkdirSync(join(OUT, dir), { recursive: true });
+const write = (name, data) => { const text = typeof data === 'string' ? data : JSON.stringify(data); writeFileSync(join(OUT, name), text); return text; };
+
+let photoCount = 0;
+const cards = rows.map((r) => {
+  const d = detail(r);
+  write(`entry/${r.id}.json`, d);
+  const spec = drawings[r.key] ?? autoDrawing(r.village ? { ...r.row, village: true } : r.row);
+  if (!drawings[r.key]) warn(`${r.key}: drawn from keywords; add a description to config/drawings.json for a better likeness`);
+  write(`draw/${r.id}.svg`, draw(spec, r.key));
+
+  // the card shows the best of its buildings' first pictures
+  const best = d.examples.flatMap((x) => x.p.flatMap((p) => p.f?.[0] ?? [])).map((p) => ({ p, s: score(p) })).sort((a, b) => b.s - a.s)[0]?.p;
+  if (best) photoCount++;
+  const category = r.village ? 'village' : CATEGORIES.find((c) => c.match?.test(r.row.category))?.key;
+  if (!category) throw new Error(`${r.key}: unknown category "${r.row.category}"`);
+  const years = r.village ? null : styleYears(r.row);
+  const first = d.sections.find((s) => s.tab === 'look')?.list[0];
+  const kitText = r.village ? blocks(r.row.f08_proportions).filter((b) => /kit/i.test(b.lead)).map((b) => plain(b.text)).join(' ') : plain(r.row.real_storey_vs_350cm);
+  const colours = d.palette.list ?? d.palette.seasons[0]?.list ?? [];
+  return {
+    id: r.id, run: r.run, code: r.code, n: r.short,
+    ...(r.full !== r.short ? { full: r.full } : {}), ...(r.term ? { term: r.term } : {}),
+    cat: category, iso: r.isos, home: r.home.key,
+    ...(years ? { years } : {}), eras: r.village ? [FRONT_LINE] : erasFor(years),
+    conf: plain(r.row.confidence), kit: kitClass(kitText),
+    ...(r.row.build_first_rank.trim() ? { rank: Number(r.row.build_first_rank) } : {}),
+    glance: r.village ? brief(first?.b ?? '', 120) : brief(r.row.at_a_glance, 120),
+    sw: colours.slice(0, 5).map((s) => s.c),
+    ...(best ? { ph: thumb(best) } : {}),
+    pins: r.pins.map((p) => p.index),
+  };
+});
+
+const map = drawMap({ covered, pairs });
+const label = (iso) => { const at = regionsConfig.countries[iso]?.label; return at ? project(at) : map.countries[iso].centre; };
+const COLOURS = ['brick', 'mustard', 'verdigris', 'slate', 'sand', 'rose'];
+covered.forEach((iso, i) => Object.assign(map.countries[iso], { label: label(iso), colour: regionsConfig.countries[iso]?.colour ?? COLOURS[i % COLOURS.length] }));
+map.zones = Object.fromEntries(regions.filter((g) => g.kind === 'zone').map((g) => [g.key, zoneShape(g.own.flatMap((i) => rows[i].pins.map((p) => townList[p.index].slice(1, 3))))]));
+map.landmarks = regionsConfig.landmarks.map((l) => {
+  const r = rows.find((x) => x.key === l.entry);
+  if (!r) throw new Error(`config/regions.json: landmark ${l.entry} is not an entry`);
+  return [r.id, ...project(l.at), l.size];
+});
+for (const iso of covered) {
+  if (regionsConfig.countries[iso]) continue;
+  const first = rows[regions.find((g) => g.iso === iso).own[0]];
+  map.landmarks.push([first.id, ...label(iso), 0.85]); // a newly covered country gets its first style as a landmark
+}
+map.towns = townList;
+write('map.json', map);
+
+const runInfo = runs.map((run) => {
+  const m = manifest.runs.find((x) => x.run === run.run) ?? {};
+  return { run: run.run, title: m.title ?? `Run ${run.run}`, date: m.date ?? '', schema: run.schema, entries: run.entries.length, examples: run.examples.length, caveat: m.photo_caveat ?? '' };
+});
+const index = {
+  runs: runInfo,
+  categories: CATEGORIES.map(({ key, name }) => ({ key, name })),
+  eras: ERAS, kit: KIT,
+  countries: Object.fromEntries([...new Set(rows.flatMap((r) => r.isos))].map((iso) => [iso, COUNTRY[iso]])),
+  covered,
+  regions,
+  entries: cards,
+};
+write('index.json', index);
+
+// ---------------------------------------------------------------- search
+
+const STOP = new Set('the and for with that this from are was were has have had its their his her not but one two three four all any can may each also into onto over under than then they them there here where when which while who whose will would about after before between both only other such some more most many much very same own per out off down through during against without within because being been does did what how these those like just still even'.split(' '));
+const posting = new Map();
+rows.forEach((r, i) => {
+  const { row } = r;
+  const text = Object.entries(row).filter(([k]) => !/link|prompt|rank|source|confidence/.test(k)).map(([, v]) => plain(v));
+  for (const x of r.examples) text.push(plain(x.example ?? x.place), plain(x.area ?? ''), plain(x.why_this_example));
+  const terms = new Set(fold(text.join(' ')).split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2 && !STOP.has(w) && !(/^\d+$/.test(w) && w.length !== 4)));
+  for (const w of terms) { if (!posting.has(w)) posting.set(w, []); posting.get(w).push(i); }
+});
+const vocabulary = [...posting.keys()].filter((w) => posting.get(w).length < rows.length * 0.7).sort();
+const deltas = (list) => list.map((v, i) => (i ? v - list[i - 1] : v).toString(36)).join('.');
+write('search.json', {
+  words: vocabulary.join(' '),
+  hits: vocabulary.map((w) => deltas(posting.get(w))).join(' '),
+  examples: rows.flatMap((r, i) => r.examples.map((x, k) => [i, k, plain(x.example ?? x.place), plain(x.area ?? '')])),
+});
+
+// ---------------------------------------------------------------- report
+
+const examples = rows.reduce((n, r) => n + r.examples.length, 0);
+const expected = runs.reduce((n, r) => n + r.examples.length, 0);
+if (examples !== expected) throw new Error(`${expected - examples} examples were dropped`);
+const size = (name) => { const b = readFileSync(join(OUT, name)); return `${(b.length / 1024).toFixed(0)} KB, ${(gzipSync(b).length / 1024).toFixed(0)} KB gzipped`; };
+console.log(`${rows.length} entries and ${examples} real examples from ${runs.length} runs; 0 dropped, 0 off the map.`);
+console.log(`${regions.filter((g) => g.kind === 'country').length} countries, ${regions.filter((g) => g.kind === 'pair').length} borders, ${regions.filter((g) => g.kind === 'spot').length} spotlights, ${regions.filter((g) => g.kind === 'zone').length} village zones; ${townList.length} towns; ${photoCount} entries with a photo.`);
+for (const f of ['index.json', 'map.json', 'search.json']) console.log(`  ${f.padEnd(12)} ${size(f)}`);
+for (const w of warnings) console.warn(`note: ${w}`);
