@@ -63,7 +63,7 @@
 .country-label { display: grid; justify-items: center; font: 800 1.28rem/1 var(--head); text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 0 3px var(--halo), 0 0 3px var(--halo), 0 0 3px var(--halo), 0 0 5px var(--halo); --halo: rgb(251 245 228 / .95); }
 .country-label small { font: 700 .92rem/1 var(--body); letter-spacing: 0; color: var(--ink-2); }
 .country-label.lit b { color: var(--brick-dark); }
-.country-label.tiny { padding: 5px 2px; font-size: .95rem; letter-spacing: 0; text-transform: none; }
+.country-label.tiny { margin-top: -4px; padding: 9px 2px 1px; /* a finger-sized target, clear of the badges */ font-size: .95rem; letter-spacing: 0; text-transform: none; }
 .pair-badge { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #fbf0d3; border: 1.6px solid var(--ink); outline: 1.4px dashed var(--brick); outline-offset: -4.5px; font: 800 .98rem/1 var(--head); }
 .pair-badge.lit, .pair-badge:hover { background: var(--mustard); }
 .spot-star { display: grid; place-items: center; width: 25px; height: 25px; }
