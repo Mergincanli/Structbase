@@ -1,0 +1,36 @@
+{
+  "name": "structbase",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An illustrated atlas of European building styles, built from the research CSVs in docs/architecture-library.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "data": "node scripts/build-data.mjs && node scripts/build-map.mjs",
+    "dev": "npm run data && vite",
+    "build": "npm run data && tsc --noEmit && vite build && node scripts/prerender.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test": "node --test tests/unit/",
+    "photos": "node scripts/photos.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^26.6.12",
+    "cities.json": "^1.1.67",
+    "d3-geo": "^3.1.2",
+    "sane-topojson": "^4.0.0",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "world-atlas": "^2.0.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/sofia-sans-extra-condensed": "^5.3.1",
+    "@fontsource/alegreya-sans": "^5.3.1",
+    "preact": "^11.3.0"
+  }
+}
