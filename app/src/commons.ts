@@ -25,6 +25,8 @@ const KEEP_DAYS = 14;
 const waiting: (() => Promise<void>)[] = [];
 let busy = false;
 let pauseUntil = 0;
+let failures = 0; // in a row, whatever was asked for
+let downUntil = 0; // after three of them nobody waits for the API; it is asked again a minute later
 
 async function drain() {
   if (busy) return;
@@ -49,8 +51,9 @@ const plain = (s = '') => s.replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').repl
 
 function lookUp(title: string): Promise<Photo[]> {
   return new Promise((resolve) => {
-    let tries = 0;
+    const giveUp = () => { asked.delete(title); resolve([]); };
     const run = async () => {
+      if (Date.now() < downUntil) { giveUp(); return; }
       const which: Record<string, string> = title.startsWith('Category:')
         ? { generator: 'categorymembers', gcmtitle: title, gcmtype: 'file', gcmlimit: '24' }
         : { titles: title };
@@ -68,11 +71,12 @@ function lookUp(title: string): Promise<Photo[]> {
           const year = /(?<!\d)(1[5-9]\d\d|20[0-2]\d)(?!\d)/.exec(plain(i.extmetadata?.DateTimeOriginal?.value))?.[1];
           return [{ f: page.title.replace(/^File:/, ''), h: '', w: i.width, x: i.height, t: i.thumburl, ...(year ? { y: Number(year) } : {}), a: plain(i.extmetadata?.Artist?.value).slice(0, 70), l: plain(i.extmetadata?.LicenseShortName?.value) }];
         });
+        failures = 0;
         try { localStorage.setItem(`structbase:photos:${title}`, JSON.stringify({ at: Date.now(), list })); } catch { /* storage is full or off */ }
         resolve(list);
       } catch (after) {
-        if (++tries > 3) { resolve([]); return; }
-        pauseUntil = Date.now() + (typeof after === 'number' && after > 0 ? Math.min(after, 30) * 1000 : 1500 * 2 ** tries);
+        if (++failures > 2) { failures = 0; downUntil = Date.now() + 60_000; giveUp(); return; }
+        pauseUntil = Date.now() + (typeof after === 'number' && after > 0 ? Math.min(after, 30) * 1000 : 1500 * failures);
         waiting.push(run);
       }
     };

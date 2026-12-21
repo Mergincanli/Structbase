@@ -39,7 +39,7 @@ if (typeof window !== 'undefined') window.addEventListener('popstate', changed);
 
 export function go(url: string, { replace = false, quiet = false } = {}) {
   const from = location.pathname;
-  if (url === location.pathname + location.search) return;
+  if (url === location.pathname + location.search + location.hash) return;
   history[replace ? 'replaceState' : 'pushState'](null, '', url);
   if (quiet) return;
   changed();
@@ -69,7 +69,7 @@ export function interceptLinks() {
     if (url.origin === location.origin && url.pathname.startsWith(BASE) && a.target !== '_blank') {
       if (url.hash && url.pathname === location.pathname) return;
       e.preventDefault();
-      go(url.pathname + url.search);
+      go(url.pathname + url.search + url.hash);
     } else if (/^https?:$/.test(url.protocol)) {
       a.target = '_blank';
       a.rel = 'noopener';

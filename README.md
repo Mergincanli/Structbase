@@ -1,9 +1,13 @@
 # Structbase
 A database for historical European structures with distinct architectural styles
 
+## The app
+
+**https://mergincanli.github.io/Structbase/** is a map of Europe you can click through: every country, border region, local spotlight and WW2 front zone, with photos, colours, kit fit and copy-ready prompts for each style, a search page and a moodboard. It builds itself from the CSVs below. How it works, and how to add a Run 5: [app/README.md](app/README.md).
+
 ## The architecture library
 
-Everything researched so far is in **[docs/architecture-library/](docs/architecture-library/README.md)**: real European building styles and WW2-era village types, written up so they can be drawn and built as modular kits for a hand-painted "living comic" game set in an alt-history dieselpunk Europe. Every entry links to real places, to Wikimedia Commons pages and to its sources. Runs 1, 2 and 4 checked their Commons pages by caption and metadata; Run 3 found its categories by a title search only, so far.
+Everything researched so far is in **[docs/architecture-library/](docs/architecture-library/README.md)**: real European building styles and WW2-era village types, written up so they can be drawn and built as modular kits for a hand-painted "living comic" game set in an alt-history dieselpunk Europe. Every entry links to real places, to Wikimedia Commons pages and to its sources. All four runs checked their Commons pages by caption and metadata; nobody has looked at each photo.
 
 | Run | Scope | Status |
 | --- | --- | --- |
@@ -14,6 +18,6 @@ Everything researched so far is in **[docs/architecture-library/](docs/architect
 
 Each run has its own folder, with the report split into chapter files, one file per style or village type, and the CSV files beside them.
 
-## Visual browser
+## Offline browser
 
-Download or clone the repo and open [docs/architecture-library/index.html](docs/architecture-library/index.html) in a web browser. It shows every entry as a card with live Wikimedia Commons photos, filters by run, country, era, category and confidence, and copies the Nano Banana 3, concept-sheet and Astra prompts with one click. The photos need an internet connection.
+The older single-page browser still works without a server. Download or clone the repo and open [docs/architecture-library/index.html](docs/architecture-library/index.html) in a web browser. It shows every entry as a card with live Wikimedia Commons photos, filters by run, country, era, category and confidence, and copies the Nano Banana 3, concept-sheet and Astra prompts with one click. The photos need an internet connection.

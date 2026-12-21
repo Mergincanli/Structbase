@@ -1,0 +1,61 @@
+name: Check the app
+
+# Counts every row, builds the site and clicks through it in a browser, on a desktop and a phone.
+on:
+  pull_request:
+    paths:
+      - app/**
+      - docs/architecture-library/**
+      - .github/workflows/check.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: app
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - name: Test the data
+        run: npm test
+      - name: Build
+        run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Click through the app
+        run: npm run e2e
+
+  # Asks the real Wikimedia Commons, which can be slow or busy. A failure here is worth a look, but it
+  # does not mean that the app is broken: without photos it shows its drawings.
+  live-photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Load photos from Commons
+        run: npx playwright test --project live
+        env:
+          LIVE: "1"

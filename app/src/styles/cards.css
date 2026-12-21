@@ -44,6 +44,7 @@
 .icon.kit-tall .block { fill: #e7b45f; }
 .icon.kit-low .block { fill: #dd9f8a; }
 .icon .line-350 { stroke: var(--brick); }
+@media (hover: none) { .tip::after { display: none; } }
 @media (max-width: 420px) {
   .cards.two .card h3 { font-size: 1.24rem; }
   .cards.two .card-glance { display: none; }

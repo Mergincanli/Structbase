@@ -1,0 +1,95 @@
+import { expect, settled, test } from './helpers';
+
+test('a country opens by its shape, shows its styles and closes again', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  const box = (await page.locator('.countries [data-region=germany]').boundingBox())!;
+  // a spot in the country's north-east that no badge covers
+  await page.mouse.move(box.x + box.width * 0.62, box.y + box.height * 0.3);
+  await expect(page.locator('.preview')).toContainText('Germany');
+  await expect(page.locator('.preview')).toContainText(/8 styles/);
+  await page.mouse.click(box.x + box.width * 0.62, box.y + box.height * 0.3);
+  await expect(page).toHaveURL(/\/region\/germany\/$/);
+  const drawer = page.locator('.drawer');
+  await expect(drawer.getByRole('heading', { name: 'Germany', exact: true })).toBeVisible();
+  expect(await drawer.locator('.card').count()).toBeGreaterThan(20);
+  await page.keyboard.press('Escape');
+  await expect(drawer).toBeHidden();
+  await expect(page).toHaveURL(/\/Structbase\/$/);
+  await page.goBack();
+  await expect(drawer).toBeVisible();
+});
+
+test('all 15 countries, 25 borders and 12 spotlights can be clicked', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  await expect(page.locator('.country-label')).toHaveCount(15);
+  await expect(page.locator('.pair-badge')).toHaveCount(25);
+  await expect(page.locator('.spot-star')).toHaveCount(12);
+  await page.waitForTimeout(400);
+  // every mark must be the thing under the pointer at its own centre
+  const covered = await page.locator('.marks a.mark').evaluateAll((marks) => marks.filter((m) => {
+    const r = m.getBoundingClientRect();
+    const [x, y] = [r.x + r.width / 2, r.y + r.height / 2];
+    return x > 0 && y > 0 && x < innerWidth && y < innerHeight && document.elementFromPoint(x, y)?.closest('a') !== m;
+  }).map((m) => m.getAttribute('aria-label')));
+  expect(covered).toEqual([]);
+});
+
+test('a border style, a spotlight and a front zone each open their own drawer', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  await page.locator('.pair-badge[data-region=fr-de]').click();
+  await expect(page.locator('.drawer h2')).toHaveText('Alsace-Lorraine and the Upper Rhine');
+  await expect(page.locator('.drawer .card')).toHaveCount(3);
+  await page.locator('.drawer .close').click();
+  await page.locator('.spot-star').first().click();
+  await expect(page.locator('.drawer .card')).toHaveCount(1);
+  await page.locator('.drawer .close').click();
+  await page.getByRole('switch', { name: /WW2 villages/ }).click();
+  await expect(page.locator('.zone-label')).toHaveCount(7);
+  await page.locator('.zone-label[data-region=ww2-normandy]').click();
+  await expect(page.locator('.drawer h2')).toHaveText('Normandy');
+  await expect(page.locator('.drawer .card')).toHaveCount(3);
+  await page.locator('.drawer .card-link').first().click();
+  await expect(page).toHaveURL(/\/entry\/r4-nor-\d\/$/);
+  await expect(page.locator('h1')).toBeVisible();
+});
+
+test('layers switch on and off and are remembered', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  await page.getByRole('switch', { name: /Build-first picks/ }).click();
+  await expect(page.locator('.pick-medal')).toHaveCount(35);
+  await page.getByRole('switch', { name: /Cross-border/ }).click();
+  await expect(page.locator('.pair-badge')).toHaveCount(0);
+  await page.reload();
+  await settled(page);
+  await expect(page.locator('.pick-medal')).toHaveCount(35);
+  await expect(page.locator('.pair-badge')).toHaveCount(0);
+});
+
+test('the map zooms with its buttons, the wheel and the keyboard', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  const scale = () => page.locator('.plate').evaluate((el) => new DOMMatrix(getComputedStyle(el).transform).a);
+  const start = await scale();
+  await page.getByRole('button', { name: 'Zoom in' }).click();
+  await expect.poll(scale).toBeGreaterThan(start * 1.4);
+  await page.mouse.move(800, 500);
+  await page.mouse.wheel(0, 500);
+  await expect.poll(scale).toBeLessThan(start * 1.5);
+  await page.locator('.stage').focus();
+  const now = await scale();
+  await page.keyboard.press('+');
+  await expect.poll(scale).toBeGreaterThan(now);
+});
+
+test('keyboard users can reach a region and open it', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  await page.locator('.country-label[data-region=poland]').focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('.drawer h2')).toHaveText('Poland');
+  await expect(page.locator('.drawer h2')).toBeFocused();
+});

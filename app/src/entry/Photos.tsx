@@ -5,6 +5,7 @@ import { CommonsPhoto } from '../ui/bits';
 import { Icon } from '../ui/icons';
 
 export interface Shot { photo: Photo; example: number }
+const MOST = 24; // a strip longer than this is no longer a glance
 
 /** Photos of an entry, dealt round its buildings so the first few show different places. */
 export function useShots(detail: Detail | undefined): { shots: Shot[]; searching: boolean } {
@@ -25,7 +26,7 @@ export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[];
     const el = strip.current;
     if (el) setEdge({ start: el.scrollLeft < 8, end: el.scrollLeft + el.clientWidth > el.scrollWidth - 8 });
   };
-  const good = shots.filter((s) => !broken.includes(s.photo.f));
+  const good = shots.filter((s) => !broken.includes(s.photo.f)).slice(0, MOST);
   useEffect(measure, [good.length]);
   const slide = (by: number) => strip.current?.scrollBy({ left: by * strip.current.clientWidth * 0.8, behavior: 'smooth' });
 
@@ -51,6 +52,7 @@ export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[];
             <figcaption>{examples[s.example].n}</figcaption>
           </figure>
         ))}
+        {shots.length > MOST && <p class="strip-end"><b>More on Commons</b>{examples.filter((e) => e.p.length).map((e) => <a key={e.n} href={e.p[0].u}>{e.n}</a>)}</p>}
       </div>
       {!edge.start && <button type="button" class="round strip-left" aria-label="Earlier photos" onClick={() => slide(-1)}><Icon name="left" /></button>}
       {!edge.end && <button type="button" class="round strip-right" aria-label="More photos" onClick={() => slide(1)}><Icon name="right" /></button>}

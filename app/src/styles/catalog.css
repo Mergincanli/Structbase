@@ -51,7 +51,7 @@ aside.filters { position: sticky; top: calc(var(--top) + 18px); max-height: calc
 .buildings a .icon { color: var(--brick); margin-top: 1px; }
 .buildings b, .buildings small { display: block; }
 .buildings small { color: var(--ink-2); font-size: .95rem; }
-.results .card { content-visibility: auto; contain-intrinsic-size: auto 390px; }
+.results .card { content-visibility: auto; contain-intrinsic-height: auto 390px; min-width: 0; }
 .nothing { display: grid; justify-items: start; gap: 14px; padding: 40px 0; }
 .nothing h2 { font-size: 2.2rem; }
 .filter-dialog { width: 100%; max-width: 560px; height: 100dvh; max-height: 100dvh; margin: 0 0 0 auto; padding: 0; border: 0; background: var(--paper); color: var(--ink); }

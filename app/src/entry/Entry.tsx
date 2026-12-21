@@ -97,7 +97,7 @@ function Tabs({ detail, card, shots }: { detail: Detail; card: Card; shots: Retu
   const top = useRef<HTMLDivElement>(null);
   const buttons = useRef<Partial<Record<Tab, HTMLButtonElement | null>>>({});
   useEffect(() => {
-    if (location.hash || readTab() !== 'look') top.current?.scrollIntoView();
+    if (!location.hash && readTab() !== 'look') top.current?.scrollIntoView();
     const back = () => setTab(readTab());
     addEventListener('popstate', back);
     return () => removeEventListener('popstate', back);
