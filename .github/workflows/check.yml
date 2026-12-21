@@ -59,3 +59,10 @@ jobs:
         run: npx playwright test --project live
         env:
           LIVE: "1"
+      - name: Keep the pictures it took
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: live-photos
+          path: app/live
+          retention-days: 14

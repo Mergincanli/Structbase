@@ -7,6 +7,7 @@ import { swatches } from '../../scripts/lib/palette.mjs';
 import { gazetteer, locate } from '../../scripts/lib/places.mjs';
 import { toHtml } from '../../scripts/lib/text.mjs';
 import { draw } from '../../scripts/lib/draw.mjs';
+import { photoUrl } from '../../src/commons.ts';
 import { passes, readQuery, writeQuery } from '../../src/catalog/filters.ts';
 import { search, unpack } from '../../src/catalog/search.ts';
 import { build } from './helpers.mjs';
@@ -43,6 +44,19 @@ test('colour words become swatches, and an absent colour does not', () => {
 test('kit notes fall into a class', () => {
   assert.equal(kitClass('not documented online'), 'open');
   assert.equal(kitClass('Main floor 3.81 to 4.15 m ceiling: taller, add a 450 cm piece'), 'tall');
+});
+
+test('photo addresses use the widths Wikimedia serves, and never ask for more than there is', () => {
+  const commons = 'https://upload.wikimedia.org/wikipedia/commons';
+  const listed = { f: 'Old mill.jpg', h: 'ab', w: 3000, x: 2000 };
+  assert.equal(photoUrl(listed, 330), `${commons}/thumb/a/ab/Old_mill.jpg/330px-Old_mill.jpg`);
+  assert.equal(photoUrl(listed, 400), `${commons}/thumb/a/ab/Old_mill.jpg/500px-Old_mill.jpg`);
+  assert.equal(photoUrl({ ...listed, w: 1000 }, 1280), `${commons}/a/ab/Old_mill.jpg`);
+  const live = { ...listed, h: '', t: `${commons}/thumb/a/ab/Old_mill.jpg/330px-Old_mill.jpg` };
+  assert.equal(photoUrl(live, 1280), `${commons}/thumb/a/ab/Old_mill.jpg/1280px-Old_mill.jpg`);
+  assert.equal(photoUrl({ ...live, w: 1000 }, 1280), `${commons}/a/ab/Old_mill.jpg`);
+  const tiff = { ...live, w: 1000, t: `${commons}/thumb/a/ab/Plan.tif/lossy-page1-330px-Plan.tif.jpg` };
+  assert.equal(photoUrl(tiff, 1280), `${commons}/thumb/a/ab/Plan.tif/lossy-page1-960px-Plan.tif.jpg`);
 });
 
 test('a drawing is repeatable and closed', () => {

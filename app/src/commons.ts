@@ -8,7 +8,12 @@ const WIDTHS = [330, 500, 960, 1280, 1920];
 
 export function photoUrl(p: Photo, wanted: number): string {
   const width = WIDTHS.find((w) => w >= wanted) ?? 1920;
-  if (p.t) return p.w > width ? p.t.replace(/\/(lossy-page1-|page1-)?\d+px-/, (_, page = '') => `/${page}${width}px-`) : p.t;
+  if (p.t) {
+    const at = (w: number) => p.t!.replace(/\/(lossy-page1-|page1-)?\d+px-/, (_, page = '') => `/${page}${w}px-`);
+    if (p.w > width || !p.t.includes('/thumb/')) return at(width);
+    // no wider than the size wanted: the original, or for a TIFF, which browsers cannot show, the widest preview
+    return /\.tiff?\//i.test(p.t) ? at(WIDTHS.findLast((w) => w < p.w) ?? WIDTHS[0]) : p.t.replace('/thumb/', '/').replace(/\/[^/]*$/, '');
+  }
   const name = encodeURIComponent(p.f.replace(/ /g, '_'));
   const folder = `https://upload.wikimedia.org/wikipedia/commons/`;
   // Commons does not enlarge: ask for the original when it is no wider than the size wanted
