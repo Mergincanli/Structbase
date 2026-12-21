@@ -12,7 +12,9 @@ export type Route =
 /** Reads an address under the site's base path. Trailing slashes and capitals are forgiven. */
 export function parse(pathname: string): Route {
   const inside = pathname.toLowerCase().startsWith(BASE.toLowerCase()) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '');
-  const [first = '', second = '', ...rest] = decodeURIComponent(inside).toLowerCase().replace(/(?:index\.html|\/)$/, '').split('/');
+  let path = inside;
+  try { path = decodeURIComponent(inside); } catch { /* a broken escape is simply not one of our addresses */ }
+  const [first = '', second = '', ...rest] = path.toLowerCase().replace(/(?:index\.html|\/)$/, '').split('/');
   if (rest.length) return { view: 'missing' };
   if (!first) return { view: 'atlas' };
   if (first === 'region' && second) return { view: 'atlas', region: second };
