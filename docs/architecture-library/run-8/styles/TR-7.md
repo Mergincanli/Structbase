@@ -149,7 +149,7 @@ Roof pitch, ridge direction and eaves depth were not found.
 ### Astra kit prompt
 
 ```text
-Build a modular Blender kit for Unreal Engine 5.9 of the İzmir bay-window terrace (Sakız tipi ev), shown between 1911 and 1930. It must assemble the house by Nikolaos Kikiras (1911) with its two shops, a row like Muzaffer İzgü Sokak 7 in Alsancak (early 20th century), and the small one-storey house on a basement at 1226 Sokak 4 in Hilal (1901, a stand-in).
+Build a modular Blender kit for Unreal Engine 5.9 of the İzmir bay-window terrace (Sakız tipi ev), shown between 1911 and 1930. It must assemble the house by Nikolaos Kikiras (1911) with its two shops, a row like Muzaffer İzgü Sokak 7 in Alsancak (early 20th century, a stand-in), and the small one-storey house on a basement at 1226 Sokak 4 in Hilal (1901, a stand-in).
 
 Reference
 - Walls: cut, polygonal or rubble stone, or lime plaster, with moulded stone surrounds. Bearing walls about 60 cm, partitions 20 cm (a restored building in Kemeraltı).

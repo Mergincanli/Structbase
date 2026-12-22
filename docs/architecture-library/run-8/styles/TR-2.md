@@ -155,7 +155,7 @@ Build a modular Blender kit for Unreal Engine 5.9 of the Istanbul national-style
 Reference
 - Walls: white marble at street level, render with string courses above (Muradiye Han); limestone over brick (First Vakıf Han). Front 75 cm thick at street level, 36 cm on floors 1 to 4.
 - Roof: flat terrace with a small lift house, or hipped at about 24 degrees (First Vakıf Han). Lead domes, zinc eaves.
-- Openings: flattened or pointed ground-floor arches; windows 95 to 175 cm wide, 196 to 210 cm high; bay glazing 125 cm in front, 50 cm on each slanted side.
+- Openings: flattened or pointed ground-floor arches; windows 95 to 175 cm wide, 196 to 210 cm high, side windows on the front 190 cm wide; bay glazing 125 cm in front, 50 cm on each slanted side.
 - Forms: ground floor and five upper floors on a plot of 197 m², the eaves above the fourth, a flat terrace on top; four storeys at Tütün Han, five at Ankara Han; about 22 × 20 m at the First Vakıf Han.
 - Signature details: central bay on consoles; bays 90 cm deep and wide bracketed eaves (First Vakıf Han); tile panels; stalactite capitals; copper bosses.
 - Street: gas lamps; no overhead tram wire before 11 February 1914.
@@ -189,7 +189,7 @@ Clear ceilings are 450 to 474 cm below and 318 to 320 cm above (Muradiye Han). A
 Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: grey-beige or cream stone, soft yellow or blue-grey render, white marble, turquoise, dark blue, yellow and white tile, grey lead and zinc, dull copper; any sign, flag or insignia on a texture stays blank or illegible.
 ```
 
-Sources: see TR-2, fields 2, 4, 5, 6, 7, 8 and 11.
+Sources: see TR-2, fields 2, 3, 4, 5, 6, 7, 8, 9 and 11.
 
 ## Not documented online
 

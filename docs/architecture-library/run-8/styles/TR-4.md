@@ -164,15 +164,15 @@ Reference
 - Leave out: the two later storeys on Mısır, plastic windows, modern signs.
 
 Pieces. Sizes marked * are design choices. Every piece has intact, damaged and ruined versions: damaged means cracks, lost relief and rust; ruined means a broken wall with bent iron beams and bare brick.
-1. Jointed ground wall: 1 bay by 400 cm; plain, and with a window 115 × 200 cm.
-2. Shop front: 1 bay by 400 cm, blank sign band, iron shutter*.
-3. Recessed entrance: 1 bay by 400 cm, 120 cm deep*, iron and glass door*.
+1. Jointed ground wall: 1 bay by 400 cm*; plain, and with a window 115 × 200 cm.
+2. Shop front: 1 bay by 400 cm*, blank sign band, iron shutter*.
+3. Recessed entrance: 1 bay by 400 cm*, 120 cm deep*, iron and glass door*.
 4. Window wall: 1 bay by 1 storey, two windows 105 × 200 cm.
 5. Arched window wall: 1 bay by 1 storey.
 6. Plain and party walls: 1 bay by 1 storey, brick inside.
 7. Bay window: 1 bay by 1 storey, 80 cm deep*; carved base, top cap.
 8. Iron balcony: 1 bay, 80 cm deep*, floral or angular railing.
-9. Rounded corner: 1 × 1 bay, 400 and 350 cm high; oval window version.
+9. Rounded corner: 1 × 1 bay, 400* and 350 cm high; oval window version.
 10. Pilaster: 50 cm*, 1 storey.
 11. Relief set: rose, plant band, blank medallion.
 12. Floor band and top cornice: 1 bay, 60 cm deep*; corner.

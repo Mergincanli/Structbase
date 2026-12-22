@@ -159,7 +159,7 @@ No window size is documented online for this style. For comparison only: the neo
 Build a modular Blender kit for Unreal Engine 5.9 of the Turkish national-style civic palace (hükümet konağı, government house, in the provinces), shown between 1923 and 1933. It must assemble the Second Assembly (1923) and Ankara Palas (completed 1927) in Ulus, Ankara, the porch of the Ethnography Museum in Ankara, and the plain hipped Government House in Trabzon (opened 1933).
 
 Reference
-- Walls: pink Ankara stone (Second Assembly), plastered brick (Survey Directorate), or dark andesite below and stone-coloured plaster above (Ethnography Museum). Ground-floor wall 50 cm on a drawing of 1913 that was never built.
+- Walls: pink Ankara stone (Second Assembly), plastered brick (Survey Directorate), or andesite below and stone-coloured plaster above (Ethnography Museum). Ground-floor wall 50 cm on a drawing of 1913 that was never built.
 - Roof: low, hipped, in Marseille or round tiles; eaves about 100 cm on the same drawing; a lead-covered timber dome. No pitch is given.
 - Openings: flat-arched below, low pointed above, a larger one over the door (Trabzon). Main door 230 cm wide (Mesudiye). Window sizes are not documented.
 - Forms: two floors over a basement; fronts of 21 m (the drawing) and 24.7 m (Mesudiye); about 43 × 33 m, 12 m high, three levels at the Survey Directorate; plinths of 60 to 75 cm; centre or sides stepping 150 cm (Konya).

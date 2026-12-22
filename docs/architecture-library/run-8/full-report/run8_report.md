@@ -7,7 +7,7 @@ This is Run 8 of the reference library: 24 real building styles of Turkey as its
 ### What is in it
 
 - **Three chapters.** City streets (10 styles: Istanbul, İzmir, Ankara), the regions (9) and railways, piers and industry (5). Each style has the same fourteen fields: name and local term; regions and period; building types; silhouette and roof; facade, with its palette; signature details, with street furniture; typical proportions against the kit grid; damaged and ruined look; weathering and vegetation; architects; seven to ten real buildings with links; a Nano Banana 3 prompt; sources; and confidence. Each chapter ends with the candidates that were considered and not given a slot.
-- **Finish.** Three street mixes that could really have stood together (Istanbul about 1912, İzmir about 1930, Ankara about 1930), more mixes from the regions, mixes to avoid, the ten styles to build first and why, and for each of the ten a Nano Banana 3 concept-sheet prompt and an Astra kit prompt with the kit rules.
+- **Finish.** Three street mixes of buildings that stood in the same city in the same years (Istanbul about 1912, İzmir about 1930, Ankara about 1930), more mixes from the regions, mixes to avoid, the ten styles to build first and why, and for each of the ten a Nano Banana 3 concept-sheet prompt and an Astra kit prompt with the kit rules.
 - **Not documented online.** Everything the research looked for and could not find, with the archive, thesis or street where it may be found.
 - **Two CSV files.** `run8_styles.csv` has one row per style and one column per field; `run8_examples.csv` has one row per real building, 213 in all. Both have exactly the columns of the files of the other runs.
 
@@ -53,11 +53,11 @@ This is Run 8 of the reference library: 24 real building styles of Turkey as its
 
 ### How the research was done
 
-- **Two rounds.** Six researchers in round 1 covered Istanbul, Ankara with Central Anatolia, İzmir with the Aegean, the Black Sea with Kars and Erzurum, the south and south-east, and railways with industry. After round 1 the list was fixed with the help of about 200 photographs. Seven assignments in round 2 then looked only for what the fixed list lacked: measurements, dated buildings with an address, damage, colours and street furniture. Round 1 used 164 web searches and about 270 page reads, round 2 used 181 and about 280.
-- **Turkish sources first.** Most pages were in Turkish. The best ground were theses with measured drawings from Istanbul Technical University, Middle East Technical University, Fatih Sultan Mehmet, Uludağ and Gebze universities, and journal articles on DergiPark, the national journal platform; about four in ten of the pages cited are DergiPark articles. The Goethe-Institut's Ankara pages carry the state blocks. Salt Research, the largest open image archive for this period, was used for leads only, because its pictures may not be copied.
+- **Two rounds.** Six researchers in round 1 covered Istanbul, Ankara with Central Anatolia, İzmir with the Aegean, the Black Sea with Kars and Erzurum, the south and south-east, and railways with industry. After round 1 the list was fixed with the help of about 200 photographs. Seven assignments in round 2 then looked only for what the fixed list lacked: measurements, dated buildings with an address, damage, colours and street furniture. Round 1 used 166 web searches and about 270 page reads, round 2 used 181 and about 280.
+- **Turkish sources first.** Most pages were in Turkish. The best ground were theses with measured drawings from Istanbul Technical University, Middle East Technical University, Fatih Sultan Mehmet, Uludağ and Gebze universities, and journal articles on DergiPark, the national journal platform; about four in ten of the pages cited are DergiPark articles. The Goethe-Institut's Ankara pages carry the state blocks. Salt Research, the largest open image archive for this period, was used almost only for leads, because its pictures may not be copied; one photocard from Kars is cited (TR-15).
 - **How pages were read.** Pages were read through a tool that returns a summary rather than the exact words, and very long theses only up to about 100,000 characters. "Not given" therefore means "not in the part that could be read". Check a figure against the page before you print it.
 - **Photographs.** About 550 small pictures on Wikimedia Commons were looked at for colours, storey counts and outlines. Colours are today's, often after a restoration. What was seen is in `research-notes/photo_notes.md`.
-- **Fact check.** Six separate readers compared about 2,450 statements with the research notes, entry by entry, and corrected 143: mostly dropped cautions, a few wrong sizes and misplaced citations. Their logs, with the doubtful points they left open, are in `process/fact-check/`.
+- **Fact check.** Six separate readers compared about 2,450 statements with the research notes, entry by entry, and corrected 143: mostly dropped cautions, a few wrong sizes and misplaced citations. A seventh reader then compared the finish and this chapter with the corrected entries (about 1,130 statements, 36 edits). The logs, with the doubtful points left open, are in `process/fact-check/`.
 
 ### Links
 
@@ -68,10 +68,10 @@ This is Run 8 of the reference library: 24 real building styles of Turkey as its
 ### Confidence, gaps and the kit grid
 
 - **Ratings.** Five entries are High: Istanbul's office block (TR-2), the wooden mansion (TR-5), the timber-frame town house (TR-11), the Mardin house (TR-13) and the Erzurum house (TR-22). The other 19 are Medium. Each rating says which fields are solid and which are thin.
-- **Thin everywhere.** Window sizes of the national-style buildings and the state blocks, storey heights of the ordinary apartment houses, weathering, and street furniture. Lamps, paving and kiosks have hardly been written about.
-- **Dates.** Three types have no house with both an address and a year after 1905: Istanbul's row house (TR-6), the Aegean stone house (TR-17) and, among private houses, Diyarbakır (TR-14). They are in because the sources say the type carried on, and the entries say how sure that is.
+- **Thin everywhere.** Window sizes of the civic palaces, İzmir's banks and the state blocks, storey heights of the ordinary apartment houses, weathering, and street furniture. Lamps, paving and kiosks have hardly been written about.
+- **Dates.** Four types have no house with both an address and a year after 1905: Istanbul's row house (TR-6), İzmir's terrace (TR-7, whose one house of 1911 has no known address), the Aegean stone house (TR-17) and, among private houses, Diyarbakır (TR-14). They are in because the sources say the type carried on, and the entries say how sure that is.
 - **6 February 2023.** The earthquakes destroyed or damaged much of old Antakya (TR-18) and hurt Gaziantep (TR-13). The entries describe the streets as they stood before 1935 and give the state of each building as far as it was found.
-- **The kit grid.** The kit uses a 400 cm bay, a 350 cm storey and a 40 cm wall. Istanbul's office block (upper floors), the Art Nouveau house and the upper floor in Erzurum fit it well. Taller pieces are needed for the civic palace and the state block (400 to 450 cm), for Mardin (about 525 cm for the main floor) and for the piers (about 470 cm); lower ones for the timber-frame house (about 275 and 320 cm). Many of these figures are estimates, and the entries show the sum.
+- **The kit grid.** The kit uses a 400 cm bay, a 350 cm storey and a 40 cm wall. Istanbul's office block (upper floors), the Art Nouveau house and the upper floor in Erzurum fit it well. Taller pieces are needed for the civic palace and the state block (400 to 450 cm), for Mardin (about 525 cm for the main floor) and for the piers (about 440 to 470 cm); lower ones for the timber-frame house (about 275 and 320 cm). Many of these figures are estimates, and the entries show the sum.
 
 ## City streets
 
@@ -2783,7 +2783,7 @@ Style, not building type: stone walls with timber bands under a flat earth roof 
 
 ## Railways, piers and industry
 
-Five building sets for the working side of the period. The railway station of 1905 to 1915 (TR-19) and the tiled ferry pier (TR-20) are the public face; the power station with its first sugar-factory cousins (TR-21), the oil and soap works of the Aegean coast (TR-24) and the Soviet-designed textile works at Kayseri and Nazilli (TR-23) are the machine side. They are archetypes rather than styles, and each is built around one well-documented site.
+Five building sets for the working side of the period. The railway station of 1905 to 1915 (TR-19) and the tiled ferry pier (TR-20) are the public face; the power station with its first sugar-factory cousins (TR-21), the oil and soap works of the Aegean coast (TR-24) and the Soviet-designed textile works at Kayseri and Nazilli (TR-23) are the machine side. They are archetypes rather than styles, and each takes its sizes mainly from one well-documented building or site.
 
 | Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
 |---|---|---|---|---|---|
@@ -3473,13 +3473,13 @@ No architect is named; the sources give owners.
 ### Considered and not given a slot: Railways, piers and industry
 
 - **Concrete grain silo of the early 1930s.** The first four state silos, at Ankara, Konya, Eskişehir and Sivas, were identical and held 4,000 tons each; the bins were cast in slip-formed concrete ([Bulut, METU thesis: grain silos](https://open.metu.edu.tr/bitstream/handle/11511/95439/Nihan_Bulut_MSc_Thesis.pdf)). No outer sizes were found in the part that could be read. It could be swapped in as a landmark beside a station.
-- **Tobacco warehouse and cigarette factory.** Istanbul's Cibali and Samsun's works date from the 1880s ([Tunçer and Ateş Can 2022: three tobacco factories](https://dergipark.org.tr/en/download/article-file/2253654)), so they are older than the period; the İzmir warehouse of 1905 is a single small building ([İZKA: industrial heritage of İzmir](https://izka.org.tr/wp-content/uploads/2021/08/endustriyel-miras.pdf)).
-- **Sugar-factory town.** Alpullu, Uşak and Eskişehir are a variant inside TR-21, because only their halls are described well enough.
+- **Tobacco warehouse and cigarette factory.** Istanbul's Cibali and Samsun's works date from the 1880s ([Tunçer and Ateş Can 2022: three tobacco factories](https://dergipark.org.tr/en/download/article-file/2253654)), so they are older than the period; the İzmir warehouse of 1905 is a single two-storey building ([İZKA: industrial heritage of İzmir](https://izka.org.tr/wp-content/uploads/2021/08/endustriyel-miras.pdf)).
+- **Sugar-factory town.** Alpullu, Uşak and Eskişehir are a variant inside TR-21, because no source gives the size of any of them.
 - **Gasworks.** The gasworks of Istanbul and İzmir are of the 19th century; TR-21 names them as parents.
 
 ## Finish: from styles to kits
 
-This chapter turns the 24 entries into a build plan. It shows which styles shared a street in Istanbul about 1912, in İzmir about 1930 and in Ankara about 1930, which pairings look wrong, and which ten styles to build first, with two kit texts for each of the ten.
+This chapter turns the 24 entries into a build plan. It shows which styles can share a street in Istanbul about 1912, in İzmir about 1930 and in Ankara about 1930, which pairings look wrong, and which ten styles to build first, with two kit texts for each of the ten.
 
 ### 1. Styles that combine in one believable town
 
@@ -3489,16 +3489,16 @@ A street climbs from the bankers' quarter of Karaköy to Beyoğlu, with one lane
 
 - **Lower corner, TR-2.** After Tütün Han, 1910–11: four storeys, a taller corner tower under a lead-covered, dome-like roof, blue and white tile panels ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
 - **Next plot, TR-2.** After Ankara Han, 1911–12: five storeys, pilasters with stalactite capitals, a wide goods door ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)). Pale grey-beige stone is a choice.
-- **Office corner, TR-4.** After Vlora Han, 1904–08: six storeys with high rose reliefs ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)) and a curved corner in grey stone, black with dirt today ([Commons: Vlora Han](https://commons.wikimedia.org/wiki/Category:Vlora_Han)): paint it clean.
+- **Office corner, TR-4.** After Vlora Han, 1904–08: six storeys with high rose reliefs ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)) and a curved corner in grey stone, blackened today ([Commons: Vlora Han](https://commons.wikimedia.org/wiki/Category:Vlora_Han)): paint it clean.
 - **Street wall, TR-4.** After Baudouy Apartmanı, 1907: rows of large rectangular windows and angular ironwork ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)). Its storeys are not given; five is a choice.
-- **Landmark, TR-4.** After Mısır Apartmanı, 1910 ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)): grey stone, built with six storeys, without the two terraced ones added later ([Taşer, buildings of Mehmed Reşad's reign](https://dergipark.org.tr/tr/download/article-file/5579451)).
+- **Landmark, TR-4.** After Mısır Apartmanı, 1910 ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)): grey stone, designed with six storeys by one study, without the two terraced ones added later ([Taşer, buildings of Mehmed Reşad's reign](https://dergipark.org.tr/tr/download/article-file/5579451)).
 - **Upper corner, TR-4.** After Frej Apartmanı, 1905–06 by a traveller's list ([Grande Flânerie, Art Nouveau in Istanbul](https://grandeflanerie.com/istanbulartnouveau/)): tall and grey, with a rounded corner ([Commons: Frej Apartment](https://commons.wikimedia.org/wiki/Category:Frej_Apartment)).
 - **Side lane, TR-6.** Party-wall houses of three storeys, 4 to 5 m wide, each with one closed bay and a balcony above it ([Yücel 2004, row house in Istanbul](https://www.az.itu.edu.tr/jfa/article/download/529/479/1415)), in lime white, salmon and rose, with one boarded neighbour.
 - **Street.** Gas lamps, 1,988 of them in Beyoğlu in 1912, and no overhead tram wire, because electric trams began on 11 February 1914 ([History of Istanbul, electric lighting](https://istanbultarihi.ist/assets/uploads/pdf/istanbulun-aydinlatilmasinda-elektrik-donemi-357.pdf)). Shops on the ground floors, blank signs. Paving and lamp shapes are not documented online. The building law allowed at most 15 m of height on a street of 7.5 m ([Özcan 2006, urban reforms of the Tanzimat](https://dergipark.org.tr/tr/download/article-file/13268); [Aksoylu 2017, urban patterns of Istanbul](https://scispace.com/pdf/transformation-of-the-urban-patterns-of-istanbul-under-the-23bztsw3re.pdf)), so give the five- and six-storey fronts a wider street (estimate) and the row houses a lane of about 6 m.
 
 **Documented together:** Tütün Han and Ankara Han are neighbours on Bankalar Caddesi ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)); Vlora Han ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)) shares Büyük Postane Caddesi in Sirkeci with the Grand Post Office of 1905–09 ([Erdoğan & Eynallı, Architect Vedat Tek](https://acikerisim.fsm.edu.tr/bitstreams/33b8f4d2-be66-4cc4-b7e0-d24e31e9a8e0/download)).
 
-**Our combination:** Karaköy, Sirkeci and Beyoğlu are three places drawn as one street, and no source shows these fronts side by side. The row house is an older type: no example has a building year after 1905.
+**Our combination:** Karaköy, Sirkeci and Beyoğlu are three places drawn as one street, and no source shows these fronts side by side. The row house is an older type: no example has an exact building year after 1905.
 
 #### Street mix: İzmir about 1930
 
@@ -3506,7 +3506,7 @@ The new boulevards of Konak, such as Gazi Bulvarı, rebuilt after the fire of Se
 
 - **Boulevard corner, TR-8.** After the Ottoman Bank, opened in 1928: a basement and three storeys in stone-like render, an octagonal tower with a loggia and a tiled cap ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)); salmon-pink today ([Commons: Ottoman Bank Building (İzmir)](https://commons.wikimedia.org/wiki/Category:Ottoman_Bank_Building_%28%C4%B0zmir%29)).
 - **Next to it, TR-8.** After the Banca Commerciale Italiana, 1928: two storeys, five bays, round arches, wide eaves ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)). Yellow-cream is a choice.
-- **Middle of the block, TR-8.** After Akseki Han, whose tiles were ordered in 1916: three storeys, a cut corner raised into a dome, bright tile panels ([Akseki Han tiles](https://dergipark.org.tr/tr/download/article-file/409943)); white with grey trim today, the dome small and round ([Commons: Akseki Han](https://commons.wikimedia.org/wiki/Category:Akseki_Han)).
+- **Next corner, TR-8.** After Akseki Han, whose tiles were ordered in 1916: three storeys, a cut corner raised into a dome, bright tile panels ([Akseki Han tiles](https://dergipark.org.tr/tr/download/article-file/409943)); white with grey trim today, the dome small and round ([Commons: Akseki Han](https://commons.wikimedia.org/wiki/Category:Akseki_Han)).
 - **Second boulevard, TR-8.** After the Exchange, 1926 to 1928 ([İzmir cement tiles](https://dergipark.org.tr/en/download/article-file/4003766)): two to three storeys with an onion dome on the corner, ochre in older photographs ([Commons: Stock Exchange Palace, İzmir](https://commons.wikimedia.org/wiki/Category:Stock_Exchange_Palace,_%C4%B0zmir)).
 - **Its neighbour, TR-8.** After Silahçıoğlu Han, 1928 to 1930, three storeys ([İzmir cement tiles](https://dergipark.org.tr/en/download/article-file/4003766)): a round corner tower with wide eaves, ochre-orange today ([Commons: Silahçıoğlu Han](https://commons.wikimedia.org/wiki/Category:Silah%C3%A7%C4%B1o%C4%9Flu_Han)).
 - **Round the corner, TR-7.** A terrace of two-storey houses on raised basements, in stone or in pink, ochre and cream render, each with a white timber bay in the middle ([Commons: Houses in İzmir](https://commons.wikimedia.org/wiki/Category:Houses_in_%C4%B0zmir)).
@@ -3542,14 +3542,14 @@ One avenue leads from Ulus, the parliament quarter, down to the Ministry of Heal
 - **Ayvalık and Cunda (TR-17, TR-24).** Stone town houses with pilasters and a shop door ([Akın 2015, Ayvalık](https://dergipark.org.tr/en/download/article-file/255014)) in a town that had 32 oil works and 28 soap works in 1923 ([Yıldız and Şahin Güçhan 2018](https://iris.polito.it/retrieve/handle/11583/2723874/230902)).
 - **Antakya about 1933 (TR-18, both variants).** New avenue fronts of 1928–35 stand before older courtyard houses, sometimes on the same plot ([Rifaioğlu 2021, mandate-era Antakya](https://jfa.arch.metu.edu.tr/uploads/docs/sayilar/sayi-38-2/metujfa2021205.pdf)).
 - **Ardahan and the Kars railway (TR-15).** Three buildings of 1910 and 1911 share Kongre Caddesi in Ardahan ([Oral Patacı 2020: Ardahan buildings](https://dergipark.org.tr/en/download/article-file/1171985)), and stone stations of 1910 to 1913 follow the line west of Kars ([Yavuz and Tavukçu, part II: Kars to Erzurum line](https://www.sosyalarastirmalar.com/articles/dogukapiakyakakarssarikamiserzurum-old-railway-line-and-architectural-formation-ii-buildings.pdf)).
-- **Mardin and Erzurum, one stone each (TR-13; TR-22).** Mardin sets carved mansions of 1906 to 1911 ([Pençe 2024, Mardin fronts](https://www.az.itu.edu.tr/jfa/article/download/817/701/14293)) over 55 vaulted street tunnels ([Karadağlı 2023, abbaras](https://dergipark.org.tr/en/download/article-file/3356605)); in Erzurum most dated houses stand in two quarters, Rabia Ana and Kazım Karabekir Paşa ([Köşklü and Kındığılı 2024: house inscriptions of Erzurum](https://dergipark.org.tr/tr/download/article-file/3609022)).
+- **Mardin and Erzurum, one stone each (TR-13; TR-22).** Mardin has carved mansions of 1906 to 1911 ([Pençe 2024, Mardin fronts](https://www.az.itu.edu.tr/jfa/article/download/817/701/14293)) and 55 vaulted street tunnels ([Karadağlı 2023, abbaras](https://dergipark.org.tr/en/download/article-file/3356605)); in Erzurum most dated houses stand in two quarters, Rabia Ana and Kazım Karabekir Paşa ([Köşklü and Kındığılı 2024: house inscriptions of Erzurum](https://dergipark.org.tr/tr/download/article-file/3609022)).
 
 #### Mixes to avoid
 
 - **Later landmarks in the Istanbul of 1912 (TR-2, TR-3).** Muradiye Han is of 1914 ([ITU record, Muradiye Han](https://polen.itu.edu.tr/handle/11527/4308)), the Tayyare blocks opened in 1922 ([Kartal & Kartal 2020, Harikzedegân Apartments](https://dergipark.org.tr/tr/download/article-file/1311793)) and the Fourth Vakıf Han was finished in 1926 ([Şuta & Zencirkıran 2024, 4th Vakıf Han](https://dergipark.org.tr/en/download/article-file/3799938)).
 - **Istanbul's tall hans on İzmir's boulevards (TR-2 with TR-8).** Tiles and eaves match, but the scale does not: the Fourth Vakıf Han has six floors above a basement ([Şuta & Zencirkıran 2024, 4th Vakıf Han](https://dergipark.org.tr/en/download/article-file/3799938)), while Silahçıoğlu Han and the Ziraat Bankası in İzmir have three ([İzmir cement tiles](https://dergipark.org.tr/en/download/article-file/4003766)).
 - **Wooden summer mansions in a shopping street (TR-5 with TR-2 or TR-4).** They are garden houses of the suburbs ([Erarslan 2023, Kadıköy summerhouses](https://www.az.itu.edu.tr/jfa/article/download/712/656/3893)) and islands: set them behind trees or on the water.
-- **Ankara's long ministries in another city (TR-10).** Every example stands in Ankara; the one twin on record was in Zonguldak ([Ministry of Health article](https://dergipark.org.tr/en/download/article-file/834087)). None is older than 1928.
+- **Ankara's long ministries in another city (TR-10).** Every example stands in Ankara; the one twin on record was in Zonguldak ([Ministry of Health article](https://dergipark.org.tr/en/download/article-file/834087)). None had this look before 1928.
 - **Art Deco before the late 1920s (TR-9 with the Istanbul of 1912).** A study of 123 buildings puts it mainly between 1927 and 1940 ([Dikbaş 1996, Istanbul Art Deco](https://polen.itu.edu.tr/items/3b6188e6-c274-456a-9226-788e836f6066)), and all our examples stand in Istanbul.
 - **One generic "eastern stone town" (TR-13, TR-14, TR-15, TR-22).** Mardin and Midyat are yellow limestone under stone parapets ([Dalkılıç & Aksulu 2004, Midyat](https://dergipark.org.tr/tr/download/article-file/76170)), Diyarbakır black basalt with a thin eave ([Payaslı Oğuz & Halifeoğlu 2017](https://dergipark.org.tr/en/download/article-file/432169)), Kars dark stone under sheet metal ([Alınak 2022, GTU thesis: Topçu Evi](https://acikerisim.gtu.edu.tr/bitstreams/790210e3-2acf-46bb-8653-8af82f550200/download)). Erzurum's metal roofs mostly came with restoration ([Çakıcı and Başaran 2026: façade types of Erzurum houses](https://dergipark.org.tr/tr/download/article-file/4862786)).
 - **The Black Sea farmhouse in a town street (TR-12).** The villages Ortan and Yolkıyı have only paths, one or two people wide ([Pamukçu and Güler 2022: Ortan and Yolkıyı](https://tasarimkuram.com/index.php/dtj/article/download/338/326/682)).
@@ -3567,7 +3567,7 @@ One avenue leads from Ulus, the parliament quarter, down to the Ministry of Heal
 | 6 | TR-4 | Istanbul Art Nouveau apartment house | Four of the seven buildings in the Istanbul street, office block included, with bays, roses and ironwork that read at once. | Fits: about 348 cm a level in the one measured house ([ITU record, Tevfik Tura Apartmanı](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab)), or 406 cm without its basement (estimates) | TR-2 (corner, windows), TR-8 (balconies) |
 | 7 | TR-10 | Ankara state block | The other half of Ankara: very long, low and heavy, with a real length, height and storey for one ministry ([Ministry of Health article](https://dergipark.org.tr/en/download/article-file/834087)). | Taller: 400 to 500 cm in the original drawings | TR-1 (street set, stone base, hidden hipped roof) |
 | 8 | TR-7 | İzmir bay-window terrace | The old İzmir beside the new boulevards: one door part, one window part and one timber bay make whole streets. | Not documented; 350 cm is an assumption | TR-11 (sashes, tiles), TR-8 (street set) |
-| 9 | TR-13 | Mardin and Midyat limestone house | The strongest outline of the south-east, a staircase of terraces, with sizes for walls, gates, stairs and parapets ([Dalkılıç & Aksulu 2004, Midyat](https://dergipark.org.tr/tr/download/article-file/76170)). | Taller: ceilings mostly 400 to 500 cm; a 525 cm main floor (estimate) | TR-22 (flat earth roof), later TR-14 and TR-16 |
+| 9 | TR-13 | Mardin and Midyat limestone house | The strongest outline of the south-east, a staircase of terraces, with sizes for court walls, gates, stairs and parapets ([Dalkılıç & Aksulu 2004, Midyat](https://dergipark.org.tr/tr/download/article-file/76170)). | Taller: ceilings mostly 400 to 500 cm; a 525 cm main floor (estimate) | TR-22 (flat earth roof), later TR-14 and TR-16 |
 | 10 | TR-22 | Erzurum stone house | The snowy east on the safest numbers of the run, averages of 224 houses ([Sağlam and Yurttaş 2020: 224 Erzurum houses](https://dergipark.org.tr/en/download/article-file/956979)). | Upper floor about 350 cm: fits, if the averages run floor to floor; ground floor about 380 cm | TR-13 (flat roof), TR-11 (timbers), later TR-15 (cut corner stones) |
 
 The ten follow the three streets first. Istanbul about 1912 needs only one style from outside the list (the row house, TR-6), İzmir about 1930 none, and Ankara about 1930 one (the apartment block, TR-3), so each street can be built mostly from these kits. Six are expressive or industrial styles of 1870 to 1939 (TR-2, TR-21, TR-1, TR-8, TR-4, TR-10). The other four cover old İzmir, the inland towns from Edirne to Denizli, the south-east and the east. TR-2, TR-11, TR-13 and TR-22 have High confidence, the other six Medium. Next in line: TR-6 and TR-3, which would complete two streets but have no storey height or only an average, then TR-19, the railway station, and TR-5, the wooden mansion.
@@ -3590,7 +3590,7 @@ Build a modular Blender kit for Unreal Engine 5.9 of the Istanbul national-style
 Reference
 - Walls: white marble at street level, render with string courses above (Muradiye Han); limestone over brick (First Vakıf Han). Front 75 cm thick at street level, 36 cm on floors 1 to 4.
 - Roof: flat terrace with a small lift house, or hipped at about 24 degrees (First Vakıf Han). Lead domes, zinc eaves.
-- Openings: flattened or pointed ground-floor arches; windows 95 to 175 cm wide, 196 to 210 cm high; bay glazing 125 cm in front, 50 cm on each slanted side.
+- Openings: flattened or pointed ground-floor arches; windows 95 to 175 cm wide, 196 to 210 cm high, side windows on the front 190 cm wide; bay glazing 125 cm in front, 50 cm on each slanted side.
 - Forms: ground floor and five upper floors on a plot of 197 m², the eaves above the fourth, a flat terrace on top; four storeys at Tütün Han, five at Ankara Han; about 22 × 20 m at the First Vakıf Han.
 - Signature details: central bay on consoles; bays 90 cm deep and wide bracketed eaves (First Vakıf Han); tile panels; stalactite capitals; copper bosses.
 - Street: gas lamps; no overhead tram wire before 11 February 1914.
@@ -3624,7 +3624,7 @@ Clear ceilings are 450 to 474 cm below and 318 to 320 cm above (Muradiye Han). A
 Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: grey-beige or cream stone, soft yellow or blue-grey render, white marble, turquoise, dark blue, yellow and white tile, grey lead and zinc, dull copper; any sign, flag or insignia on a texture stays blank or illegible.
 ```
 
-Sources: see TR-2, fields 2, 4, 5, 6, 7, 8 and 11.
+Sources: see TR-2, fields 2, 3, 4, 5, 6, 7, 8, 9 and 11.
 
 #### TR-21 · Power station, gasworks and works hall, with the first sugar factories as a variant (*elektrik santrali*, *gazhane*, *şeker fabrikası*)
 
@@ -3689,7 +3689,7 @@ Sources: see TR-21, fields 2, 3, 4, 5, 6, 7, 8, 9 and 11.
 Build a modular Blender kit for Unreal Engine 5.9 of the Turkish national-style civic palace (hükümet konağı, government house, in the provinces), shown between 1923 and 1933. It must assemble the Second Assembly (1923) and Ankara Palas (completed 1927) in Ulus, Ankara, the porch of the Ethnography Museum in Ankara, and the plain hipped Government House in Trabzon (opened 1933).
 
 Reference
-- Walls: pink Ankara stone (Second Assembly), plastered brick (Survey Directorate), or dark andesite below and stone-coloured plaster above (Ethnography Museum). Ground-floor wall 50 cm on a drawing of 1913 that was never built.
+- Walls: pink Ankara stone (Second Assembly), plastered brick (Survey Directorate), or andesite below and stone-coloured plaster above (Ethnography Museum). Ground-floor wall 50 cm on a drawing of 1913 that was never built.
 - Roof: low, hipped, in Marseille or round tiles; eaves about 100 cm on the same drawing; a lead-covered timber dome. No pitch is given.
 - Openings: flat-arched below, low pointed above, a larger one over the door (Trabzon). Main door 230 cm wide (Mesudiye). Window sizes are not documented.
 - Forms: two floors over a basement; fronts of 21 m (the drawing) and 24.7 m (Mesudiye); about 43 × 33 m, 12 m high, three levels at the Survey Directorate; plinths of 60 to 75 cm; centre or sides stepping 150 cm (Konya).
@@ -3792,7 +3792,7 @@ Build a modular Blender kit for Unreal Engine 5.9 of the timber-frame Anatolian 
 Reference
 - Walls: stone ground floor, timber frame with mud brick above, 20 to 25 cm thick (Denizli); limewash over mud plaster; boards on a masonry basement in Edirne. Posts every 70 to 75 cm with mud-brick filling (Safranbolu).
 - Roof: gabled in Denizli, hipped in Edirne; about 15 to 19 degrees (estimate); round tiles, or flat Marseille-type tiles in Edirne. Eaves about 50 cm on the small house, 67 to 190 cm on a mansion in Tokat.
-- Openings: windows 95 × 170 cm above, 80 × 145 cm below (Denizli); tall sliding sashes.
+- Openings: windows about 95 × 170 and 80 × 165 cm above, 80 × 140 to 145 cm below, double door 114 × 200 cm (Denizli); tall sliding sashes.
 - Forms: two storeys, sometimes three; street front about 15.5 m long and 6.5 m high (Denizli); mansion fronts of 14 to 16 m (Tokat).
 - Signature details: upper floor projecting 75 to 83 cm (Tokat); struts 20 cm thick, 90 to 110 cm long (Bursa); boarded eaves in green; a roof lookout on some; a blank year plate.
 - Street: not documented. Garden walls 3 to 4 m high (Amasya).
@@ -3801,7 +3801,7 @@ Reference
 
 Pieces. Sizes marked * are design choices. Every piece has intact, damaged and ruined versions: damaged means lost plaster and bare frame; ruined means empty timber cells, charred rafters and a broken stone base.
 1. Stone ground wall: 1 bay by 275 cm; plain, and with one or two windows 80 × 145 cm.
-2. Street door wall: 1 bay by 275 cm, double door 130 × 220 cm*.
+2. Street door wall: 1 bay by 275 cm, double door 114 × 200 cm.
 3. Upper window wall: 1 bay by 320 cm, two windows 95 × 170 cm.
 4. Upper plain wall: 1 bay by 320 cm, plaster outside, frame inside.
 5. Bare-frame panel: 1 bay by 320 cm, five post spaces, braces, removable mud-brick fill.
@@ -3849,15 +3849,15 @@ Reference
 - Leave out: the two later storeys on Mısır, plastic windows, modern signs.
 
 Pieces. Sizes marked * are design choices. Every piece has intact, damaged and ruined versions: damaged means cracks, lost relief and rust; ruined means a broken wall with bent iron beams and bare brick.
-1. Jointed ground wall: 1 bay by 400 cm; plain, and with a window 115 × 200 cm.
-2. Shop front: 1 bay by 400 cm, blank sign band, iron shutter*.
-3. Recessed entrance: 1 bay by 400 cm, 120 cm deep*, iron and glass door*.
+1. Jointed ground wall: 1 bay by 400 cm*; plain, and with a window 115 × 200 cm.
+2. Shop front: 1 bay by 400 cm*, blank sign band, iron shutter*.
+3. Recessed entrance: 1 bay by 400 cm*, 120 cm deep*, iron and glass door*.
 4. Window wall: 1 bay by 1 storey, two windows 105 × 200 cm.
 5. Arched window wall: 1 bay by 1 storey.
 6. Plain and party walls: 1 bay by 1 storey, brick inside.
 7. Bay window: 1 bay by 1 storey, 80 cm deep*; carved base, top cap.
 8. Iron balcony: 1 bay, 80 cm deep*, floral or angular railing.
-9. Rounded corner: 1 × 1 bay, 400 and 350 cm high; oval window version.
+9. Rounded corner: 1 × 1 bay, 400* and 350 cm high; oval window version.
 10. Pilaster: 50 cm*, 1 storey.
 11. Relief set: rose, plant band, blank medallion.
 12. Floor band and top cornice: 1 bay, 60 cm deep*; corner.
@@ -3882,7 +3882,7 @@ Sources: see TR-4, fields 3, 4, 5, 6, 7, 8, 9 and 11.
 
 ##### Nano Banana 3 concept sheet
 
-> One kit sheet on cream paper in a thin ink frame: title "Ankara State Block Kit" top left, a 0 to 10 m scale bar bottom left, a small figure in plain clothes for scale. Part one, intact, the Ministry of Health at Sıhhiye, Ankara, in 1930: a very long, low block; three storeys over a basement; no roof to be seen; a ground floor of reddish Ankara stone, grey render above; stone columns, long rows of equal white-framed windows; a wide boulevard with a planted middle strip, young trees and plain lamp posts; behind it a smaller school of two storeys with a steep tiled roof and a clock tower with a blank dial. Part two, damaged: render fallen in sheets, stone slabs dropped from the base, a broken parapet showing roof tiles behind it. Part three, the enterable ruin: a bare concrete frame, collapsed hipped roof, the tall entrance still standing, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: basement wall, stone wall, rendered wall, three-bay entrance, parapet, half-round end, oriel on pillars, tiled roof. Leave out air conditioners, brown window frames and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> One kit sheet on cream paper in a thin ink frame: title "Ankara State Block Kit" top left, a 0 to 10 m scale bar bottom left, a small figure in plain clothes for scale. Part one, intact, the Ministry of Health at Sıhhiye, Ankara, in 1930: a very long, low block; three storeys over a basement; no roof to be seen; a ground floor of pinkish Ankara stone, grey render above; stone columns, long rows of equal white-framed windows; a wide boulevard with a planted middle strip, young trees and plain lamp posts; behind it a smaller school of two storeys with a steep tiled roof and a clock tower with a blank dial. Part two, damaged: render fallen in sheets, stone slabs dropped from the base, a broken parapet showing roof tiles behind it. Part three, the enterable ruin: a bare concrete frame, collapsed hipped roof, the tall entrance still standing, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: basement wall, stone wall, rendered wall, three-bay entrance, parapet, half-round end, oriel on pillars, tiled roof. Leave out air conditioners, brown window frames and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 ##### Astra kit prompt
 
@@ -3890,7 +3890,7 @@ Sources: see TR-4, fields 3, 4, 5, 6, 7, 8, 9 and 11.
 Build a modular Blender kit for Unreal Engine 5.9 of the Ankara state block (bakanlık binası, ministry building), shown between 1928 and 1935. It must assemble the Ministry of Health at Sıhhiye (opened 1928, the only one with figures), the General Staff building (1929 to 1930) with its half-round ends, the entrance of the Central Bank (1931 to 1933) in Ulus and, as variant B, the Commercial High School (1928 to 1930) with its tiled roof and clock tower.
 
 Reference
-- Walls: a ground floor of reddish Ankara stone with grey render above (Health); rustic stone bases at Defence and the General Staff; stone cladding all over at the Central Bank. Inner walls over 40 cm, partitions 14 to 20 cm.
+- Walls: a ground floor of pinkish Ankara stone with grey render above (Health); rustic stone bases at Defence and the General Staff; stone cladding all over at the Central Bank. Inner walls over 40 cm, partitions 14 to 20 cm.
 - Roof: variant A looks flat, but a hipped or tiled roof hides behind a parapet. Variant B shows a steep tiled roof. No pitch is given.
 - Openings: equal windows in long rows, white frames; square with stone surrounds at the Officers' School (1935). Sizes are not documented.
 - Forms: front over 70 m long and up to 13 m high, three storeys over a basement (Health); an H plan with half-round ends (General Staff).
@@ -3924,7 +3924,7 @@ Kit rules
 Storey height
 350 cm is too low: the original drawings of the Ministry of Health give 400 to 500 cm. Use 450 cm for the ground floor, 400 cm for each of two floors above and a 50 cm parapet: 1,300 cm, the real maximum (estimate). A front of 70 m is 17.5 bays, so use 17 or 19 to keep the entrance in the middle. Outer wall thickness is not documented.
 
-Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: reddish andesite, pale pinkish-buff stone, dark grey-brown stone, grey render, white window frames, tile red for variant B; any sign, flag or insignia on a texture stays blank or illegible.
+Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: pinkish and red andesite, pale pinkish-buff stone, dark grey-brown stone, grey render, white window frames, tile red for variant B; any sign, flag or insignia on a texture stays blank or illegible.
 ```
 
 Sources: see TR-10, fields 2, 3, 4, 5, 6, 7, 8 and 11.
@@ -3938,7 +3938,7 @@ Sources: see TR-10, fields 2, 3, 4, 5, 6, 7, 8 and 11.
 ##### Astra kit prompt
 
 ```text
-Build a modular Blender kit for Unreal Engine 5.9 of the İzmir bay-window terrace (Sakız tipi ev), shown between 1911 and 1930. It must assemble the house by Nikolaos Kikiras (1911) with its two shops, a row like Muzaffer İzgü Sokak 7 in Alsancak (early 20th century), and the small one-storey house on a basement at 1226 Sokak 4 in Hilal (1901, a stand-in).
+Build a modular Blender kit for Unreal Engine 5.9 of the İzmir bay-window terrace (Sakız tipi ev), shown between 1911 and 1930. It must assemble the house by Nikolaos Kikiras (1911) with its two shops, a row like Muzaffer İzgü Sokak 7 in Alsancak (early 20th century, a stand-in), and the small one-storey house on a basement at 1226 Sokak 4 in Hilal (1901, a stand-in).
 
 Reference
 - Walls: cut, polygonal or rubble stone, or lime plaster, with moulded stone surrounds. Bearing walls about 60 cm, partitions 20 cm (a restored building in Kemeraltı).
@@ -3982,12 +3982,12 @@ Sources: see TR-7, fields 2, 3, 4, 5, 6, 7, 8 and 11.
 
 ##### Nano Banana 3 concept sheet
 
-> One kit sheet on cream paper in a thin ink frame: title "Mardin Terraced Stone House Kit" top left, a 0 to 10 m scale bar bottom left, a small figure in plain clothes for scale. Part one, intact, a hill in Midyat about 1910: a low ground floor and three upper storeys, each smaller and set back behind a terrace; flat roofs with a stone parapet and snow slots; honey-coloured limestone in fine even courses; a blank street wall with thorn brush on top; a double-leaf gate with a carved leaf border; tall narrow open arches; a half-round balcony on a carved cone-shaped base; narrow windows in arched niches with iron grilles; an outside stone stair; a vaulted tunnel over a stepped lane. Part two, damaged: cream repair stones beside brown-ochre old ones, a pale shell peeling off a brown rubble core. Part three, the enterable ruin: an upper room collapsed, earth spilling from broken vaults, thick double walls, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: street wall, gate, open arch, arcade, window niche, vault, parapet, stair, tunnel, balcony. Leave out tiled roofs, plastic windows and cables. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> One kit sheet on cream paper in a thin ink frame: title "Mardin Terraced Stone House Kit" top left, a 0 to 10 m scale bar bottom left, a small figure in plain clothes for scale. Part one, intact, a hill in Midyat about 1910: a low ground floor and three upper storeys, each smaller and set back behind a terrace; flat roofs with stone parapets and snow slots; honey-coloured limestone in fine even courses; a blank street wall with thorn brush on top; a double-leaf gate with a carved leaf border; tall narrow open arches; a half-round balcony on a carved cone-shaped base; narrow windows in arched niches with iron grilles; an outside stone stair; a vaulted Mardin-type tunnel over a stepped lane. Part two, damaged: cream repair stones beside brown-ochre old ones, a pale shell peeling off a brown rubble core. Part three, the enterable ruin: an upper room collapsed, earth spilling from broken vaults, thick double walls, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: street wall, gate, open arch, arcade, window niche, vault, parapet, stair, tunnel, balcony. Leave out tiled roofs, plastic windows and cables. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 ##### Astra kit prompt
 
 ```text
-Build a modular Blender kit for Unreal Engine 5.9 of the carved limestone house of Mardin and Midyat (Mardin evi, taş konak), shown between 1905 and 1911. It must assemble the arcaded terrace front of Şahkulubey Konağı (1906/07) on Birinci Cadde and Cebur Mansion (1907) in Mardin, and the four storeys stepping back of Midyat Çevre Kültür Evi (about 1900, a stand-in).
+Build a modular Blender kit for Unreal Engine 5.9 of the carved limestone house of Mardin and Midyat (Mardin evi, taş konak), shown between 1905 and 1911. It must assemble the arcaded terrace front of Şahkulubey Konağı (1906/07) on Birinci Cadde and Cebur Mansion (1907) in Mardin, and the four storeys stepping back of Midyat Çevre Kültür Evi (late 19th or early 20th century, a stand-in).
 
 Reference
 - Walls: dressed limestone in front, coarser stone at the sides and back, no plaster; a rubble core; 70 to 120 cm thick in Mardin. Courses of 21 to 25 cm (Savur).
@@ -4040,7 +4040,7 @@ Sources: see TR-13, fields 2, 4, 5, 6, 7, 8, 9 and 11.
 Build a modular Blender kit for Unreal Engine 5.9 of the Erzurum stone house with timber bands (Erzurum evi), shown between 1905 and 1912. It must assemble Saklı Konak (1905) at Taş Ambarlar Sokak 11, the Kullebiler House (1909) on Palandöken Caddesi, the Terzi Yusuf Efendi House (1907) and the Müceldili Mansion (1901 to 1903, a stand-in for the large size).
 
 Reference
-- Walls: rubble with cut stone at corners and openings, tied with timber bands; usually one band below and one above the windows, close bands every 60 to 70 cm as a variant (judged by eye). Thickness is not documented.
+- Walls: rubble with cut stone at corners and openings, tied with timber bands; most often (6 of 19 houses) one band below and one above the windows, close bands every 60 to 70 cm as a variant (judged by eye). Thickness is not documented.
 - Roof: flat earth roof on round beams of 34 cm, about 95 to 100 cm thick in all; beams stick out about 40 cm; stone cornice to the street.
 - Openings: upper windows 90 × 150 cm with iron grilles; small slits below that widen inwards. Door sizes are not documented.
 - Forms: two storeys; ground area 155 m² on average; the upper floor juts out 40 to 100 cm, often along the whole front.
@@ -4076,7 +4076,7 @@ The averages of 224 houses are about 380 cm for the ground floor and 350 cm for 
 Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: grey stone, black base stone, reddish pink stone, dark timber bands, brick red chimney, earth brown, snow white; any sign, flag or insignia on a texture stays blank or illegible.
 ```
 
-Sources: see TR-22, fields 1, 2, 4, 5, 6, 7, 8, 9 and 11.
+Sources: see TR-22, fields 1, 2, 3, 4, 5, 6, 7, 8, 9 and 11.
 
 ## Not documented online: things to research on the street yourself
 
