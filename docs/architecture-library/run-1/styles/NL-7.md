@@ -88,7 +88,7 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
   - Maps: [Google Maps: Van Lawick van Pabststraat 33, Arnhem](https://www.google.com/maps/search/?api=1&query=Van+Lawick+van+Pabststraat+33,+Arnhem)
   - Commons: [Commons: Van Lawick van Pabststraat 33, Arnhem](https://commons.wikimedia.org/wiki/Category:Van_Lawick_van_Pabststraat_33,_Arnhem) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Granpré Molière villa Arnhem](https://www.google.com/search?tbm=isch&q=Granpr%C3%A9+Moli%C3%A8re+villa+Arnhem)
-- **Monnikendammerplantsoen 29–36, Amsterdam (Noord-Holland)**. A garden-village row with red pantiles, capped chimneys, a gatehouse and green boarding; Rijksmonument 508388, its architect and date not given on the register page, so check that it is pre-1940 ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
+- **Monnikendammerplantsoen 29–36, Amsterdam (Noord-Holland)**. A garden-village row with red pantiles, capped chimneys, a gatehouse and green boarding; Rijksmonument 508388, with a stone-topped bench on the front of the gatehouse ([RM 508388](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)). It belongs to the *bankwoningen* (bench houses) that Jo Mulder designed round this green in 1931–33 ([nl.wikipedia: Jo Mulder (architect)](https://nl.wikipedia.org/wiki/Jo_Mulder_%28architect%29); [nl.wikipedia: Tuindorp Nieuwendam](https://nl.wikipedia.org/wiki/Tuindorp_Nieuwendam)).
   - Maps: [Google Maps: Monnikendammerplantsoen 29, Amsterdam](https://www.google.com/maps/search/?api=1&query=Monnikendammerplantsoen+29,+Amsterdam)
   - Commons: [Commons: Monnikendammerplantsoen](https://commons.wikimedia.org/wiki/Category:Monnikendammerplantsoen) (category, 3 files; none dated before 1946) (the square, not these houses; pick photographs from before 1945)
   - Images: [Google Images: tuindorp Monnikendammerplantsoen Amsterdam-Noord](https://www.google.com/search?tbm=isch&q=tuindorp+Monnikendammerplantsoen+Amsterdam-Noord)
@@ -143,6 +143,6 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
 
 What the research could not find for this entry, and where to look instead:
 
-- **Interwar traditionalism (NL-7).** Roof pitches, tile colours, window types and house widths at Vreewijk; which Vreewijk streets keep 1919–40 houses; a dated Gooi country house besides Oranjestein; the date and architect of Monnikendammerplantsoen 29–36. Look in: the register's Vreewijk complex records and its protected-townscape description; the Laren and Blaricum municipal monument lists.
+- **Interwar traditionalism (NL-7).** Roof pitches, tile colours, window types and house widths at Vreewijk; which Vreewijk streets keep 1919–40 houses; a dated Gooi country house besides Oranjestein. Look in: the register's Vreewijk complex records and its protected-townscape description; the Laren and Blaricum municipal monument lists.
 
 More gaps that apply here: [Not documented online › Netherlands](../12_not-documented-online.md#netherlands).

@@ -174,7 +174,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town
 - Chapter table row: | ARD-3 | Gorge-and-bridge small town of the Ourthe, Amblève and Salm valleys | Houffalize, La Roche-en-Ardenne, Hotton, Stavelot, Stoumont, La Gleize, Malmedy; Luxembourg variant: Clervaux, Wiltz, Vianden | Peiper's column, 18–19 December 1944; bombing of the towns, 23 December 1944 to 6 January 1945; Houffalize link-up, 16 January 1945 | Medium |
 - Reference works matched to this ID in the media table: Company of Heroes 2: Ardennes Assault (2014)
-- Words per field (citation URLs removed): 1:225, 2:401, 3:215, 4:166, 5:121, 6:220, 7:451, 8:136, 9:1017, 10:179, 11:732
+- Words per field (citation URLs removed): 1:225, 2:401, 3:215, 4:166, 5:121, 6:220, 7:451, 8:136, 9:1044, 10:179, 11:732
 - Field 1 (full, links removed):
 
 - **Setting.** No local type name was found. The Ourthe, in a narrow defile between Ortheuville and La Roche, was "the most severe military obstacle east of the Meuse", and the Amblève and Salm had to be crossed by anyone moving west from St. Vith, Malmedy or Spa ([Cole, ch. III]); La Roche lies "at the bottom of a gorge with access only through deep defiles" ([Cole, ch. XXV, second copy]).

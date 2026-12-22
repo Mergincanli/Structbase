@@ -85,7 +85,7 @@ Christian IV may have designed Rosenborg himself (attribution uncertain) ([lex.d
   - Maps: [Google Maps: Jens Bangs Stenhus, Østerågade 9, Aalborg](https://www.google.com/maps/search/?api=1&query=Jens+Bangs+Stenhus,+%C3%98ster%C3%A5gade+9,+Aalborg)
   - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files; 5 dated before 1946, the latest 1909)
   - Images: [Google Images: Christian IV Renaissance Jens Bangs Stenhus Aalborg](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Jens+Bangs+Stenhus+Aalborg)
-- **Rosenborg, Kongens Have, Copenhagen (Capital Region)**. A summer house of 1606, given towers and bay windows in 1613–15 and an east stair tower in 1634 ([lex.dk: Rosenborg Slot](https://lex.dk/Rosenborg_Slot)); its present fabric could not be checked online.
+- **Rosenborg, Kongens Have, Copenhagen (Capital Region)**. A summer house of 1606, given towers and bay windows in 1613–15 and an east stair tower in 1634 ([lex.dk: Rosenborg Slot](https://lex.dk/Rosenborg_Slot)). It stands today with its high towers and red walls trimmed with sandstone, of a piece despite many changes along the way ([da.wikipedia: Rosenborg Slot](https://da.wikipedia.org/wiki/Rosenborg_Slot)).
   - Maps: [Google Maps: Rosenborg Slot, Copenhagen](https://www.google.com/maps/search/?api=1&query=Rosenborg+Slot,+Copenhagen)
   - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files; 6 dated before 1946, the latest 1922)
   - Images: [Google Images: Christian IV Renaissance Rosenborg Copenhagen](https://www.google.com/search?tbm=isch&q=Christian+IV+Renaissance+Rosenborg+Copenhagen)

@@ -387,7 +387,7 @@ The German offensive opened on 16 December 1944 against the northern shoulder at
   - Maps: {{MAPS: Houffalize, Luxembourg province, Belgium}}
   - 1940s photos: [Commons: Category:1945 in Houffalize](https://commons.wikimedia.org/wiki/Category:1945_in_Houffalize) (category with 16 files; 15 dated before 1946, the latest 1945) · [Commons: Aerial view of Houffalize, 25–26 December 1944](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Houffalize,_Belgium,_25-26_December_1944_%28152951337%29.jpg) (file dated 25–26 December 1944)
   - Images: {{IMAGES: Houffalize 1945}}
-- **Stavelot (Liège province, Belgium)**. The best surviving model for slate-hung and half-timbered town houses round a square ([Stavelot tourist office: town walk](https://tourismestavelot.be/en/node/3140)); its 1944–45 fighting is not described in the pages opened.
+- **Stavelot (Liège province, Belgium)**. The best surviving model for slate-hung and half-timbered town houses round a square ([Stavelot tourist office: town walk](https://tourismestavelot.be/en/node/3140)). On 18 December 1944 Peiper's tanks took the intact bridge over the Amblève after hours of fighting ([Stavelot tourist office: 40–45](https://tourismestavelot.be/en/40-45-0)); more than 130 civilians were killed in and around the town by 20 December ([fr.wikipedia: Stavelot](https://fr.wikipedia.org/wiki/Stavelot)).
   - Maps: {{MAPS: Stavelot, Amblève valley, Belgium}}
   - 1940s photos: [Commons: Category:1944 in Stavelot](https://commons.wikimedia.org/wiki/Category:1944_in_Stavelot) (category with 6 files; 4 dated before 1946, the latest 1944)
   - Images: {{IMAGES: Stavelot 1944}}

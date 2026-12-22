@@ -91,11 +91,11 @@ Budapest gallery-courtyard apartment house: Hungarian *bérház* (rental apartme
 
 #### 11. Real examples
 
-- **Kazinczy utca 14 (Szimpla Kert), Budapest (District VII, Hungary)**. A gallery house named in the BME study; a ruin bar since about 2000–2002, so today's courtyard is dressed; build date and war damage not found ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)).
+- **Kazinczy utca 14 (Szimpla Kert), Budapest (District VII, Hungary)**. A gallery house named in the BME study; a ruin bar since about 2000–2002, so today's courtyard is dressed ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)). It is a Classicist house by Mihály Pollack that went from tenement to stove factory to car workshop ([Budapest100: Kazinczy utca 14](https://budapest100.hu/en/?p=55024)); build date and war damage not found.
   - Maps: {{MAPS: Kazinczy utca 14, Budapest}}
   - Commons: [Commons: Szimpla Kert](https://commons.wikimedia.org/wiki/Category:Szimpla_Kert) (category, 35 files; none dated before 1946) · [Commons: Kazinczy utca (Budapest 7)](https://commons.wikimedia.org/wiki/Category:Kazinczy_utca_%28Budapest_7%29) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: gangos ház Budapest Kazinczy utca 14}}
-- **Akácfa utca 51 ("Fogas ház"), Budapest (District VII, Hungary)**. A gallery house in the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)); build date and war damage not documented.
+- **Akácfa utca 51 ("Fogas ház"), Budapest (District VII, Hungary)**. A gallery house in the same study ([BME study 2020](https://www.kozep.bme.hu/storage/uploads/31bc5714-3678-4d90-81f7-32923c325f20/02_GANGbeKOLTOZES.pdf)), named after an old sign for denture repairs found during its first renovation ([In Your Pocket: Fogasház](https://www.inyourpocket.com/budapest/Fogashaz_125195v)); build date and war damage not documented.
   - Maps: {{MAPS: Akácfa utca 51, Budapest}}
   - Commons: [Commons: Akácfa Street, 51 (Fogasház)](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_Street,_51_%28Fogash%C3%A1z%29) (category, 5 files; none dated before 1946) · [Commons: Akácfa utca, Budapest](https://commons.wikimedia.org/wiki/Category:Ak%C3%A1cfa_utca,_Budapest) (category, 18 files and 11 subcategories; none dated before 1946; the street) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: gangos ház Budapest Akácfa utca 51}}
@@ -658,7 +658,7 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 
 #### 11. Real examples
 
-- **Dóm tér, Szeged (Hungary)**. The closed square with its statue arcade and ranges, inaugurated on 23–26 October 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you)); its state in 1944–45 is not documented.
+- **Dóm tér, Szeged (Hungary)**. The closed square with its statue arcade and ranges, inaugurated on 23–26 October 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you)). Béla Rerrich's clinker-brick ranges close it on three sides, after the brick building of northern Europe; the brick-faced library and archive west of the church were only added in 1978–84 ([hu.wikipedia: Dóm tér (Szeged)](https://hu.wikipedia.org/wiki/D%C3%B3m_t%C3%A9r_%28Szeged%29)). Its state in 1944–45 is not documented.
   - Maps: {{MAPS: Dóm tér, Szeged}}
   - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category, 22 files; 2 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: {{IMAGES: Szeged Dóm tér 1930s}}
@@ -810,7 +810,7 @@ Budapest iron-and-steel hall behind a historicist masonry front, in two variants
   - Maps: {{MAPS: Budapest-Keleti pályaudvar, Budapest}}
   - Commons: [Commons: Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Budapest-Keleti_p%C3%A1lyaudvar) (category, 247 files; 3 dated before 1946, the latest 1937) · [Commons: Historical images of Budapest-Keleti pályaudvar](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Budapest-Keleti_p%C3%A1lyaudvar) (subcategory, 42 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Keleti pályaudvar Budapest 1930s}}
-- **Klauzál tér Market Hall, Budapest (Hungary)**. One of the four smaller district halls of 1897 ([Szablyár 2010](https://library.hungaricana.hu/hu/view/VaroshazaKiado_0013/?pg=51)); its materials are not documented online.
+- **Klauzál tér Market Hall, Budapest (Hungary)**. One of the four smaller district halls of 1897 ([Szablyár 2010](https://library.hungaricana.hu/hu/view/VaroshazaKiado_0013/?pg=51)). It stands at Klauzál tér 11, with a block of flats built along with it on the square ([hu.wikipedia: Klauzál téri vásárcsarnok](https://hu.wikipedia.org/wiki/Klauz%C3%A1l_t%C3%A9ri_v%C3%A1s%C3%A1rcsarnok)); its materials are not documented online.
   - Maps: {{MAPS: Klauzál Square Market Hall, Budapest}}
   - Commons: [Commons: Klauzál Market Hall, Budapest](https://commons.wikimedia.org/wiki/Category:Klauz%C3%A1l_Market_Hall,_Budapest) (category, 27 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Klauzál téri vásárcsarnok Budapest}}

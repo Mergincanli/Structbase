@@ -354,7 +354,7 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
   - Maps: {{MAPS: Parc du haut-fourneau U4, Uckange}}
   - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; 2 dated before 1946, the latest 1920; parent categories not checked)
   - Images: {{IMAGES: Minette haut-fourneau U4 Uckange}}
-- **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated. Broken roof slopes and gables after the German Baroque set it apart from the region's own houses ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+- **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910, with 617 homes in 248 houses by 1919; what stands today is not stated. Broken roof slopes and gables after the German Baroque set it apart from the region's own houses ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
   - Maps: {{MAPS: Cité Waldheim, Hagondange}}
   - Commons: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
   - Images: {{IMAGES: cité ouvrière Hagondange}}
@@ -741,7 +741,7 @@ Anonymous masons, named with the year on Saarland door lintels ([memotransfront]
   - Maps: {{MAPS: Prévocourt, Moselle, France}}
   - Commons: [Commons: Prévocourt](https://commons.wikimedia.org/wiki/Category:Pr%C3%A9vocourt) (category, 2 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: {{IMAGES: maison lorraine usoir Prévocourt}}
-- **Maison Lorraine, Hemmersdorf (Saarland)**. A Lorraine house on the German side ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); no street address was found.
+- **Maison Lorraine, Hemmersdorf (Saarland)**. A Lorraine house on the German side ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); no street address was found for it, but the village still has many Lorraine farmhouses, a good number of them restored ([de.wikipedia: Hemmersdorf](https://de.wikipedia.org/wiki/Hemmersdorf)).
   - Maps: {{MAPS: Hemmersdorf, Saarland, Germany}}
   - Commons: [Commons: File:LothringerHaus.jpg](https://commons.wikimedia.org/wiki/File:LothringerHaus.jpg) (file; a Lorraine house in Hemmersdorf) · [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Lothringer Haus Hemmersdorf}}

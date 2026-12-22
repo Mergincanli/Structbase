@@ -101,3 +101,6 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 
 ## Pass 11, what the buildings look like (22 December 2026)
 - 54 of 77 short example texts now describe the building; 23 stay short because their pages say no more. No example was added or removed, and no link to a map or a picture changed. Details in `notes/depth_pass_11.md`; scripts in `research/depth-pass-11/` of the project files.
+
+## Pass 12, open remarks (22 December 2026)
+- 16 of 33 example texts with an open remark now give the answer; 17 keep it. No example was added or removed and no picture link changed. Details in `notes/depth_pass_12.md`; scripts in `research/depth-pass-12/` of the project files.

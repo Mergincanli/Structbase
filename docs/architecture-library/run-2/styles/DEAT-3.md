@@ -78,7 +78,7 @@ Data: the `DEAT-3` row of [run2_styles.csv](../run2_styles.csv) and its 10 examp
 
 ## 11. Real examples
 
-- **Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau (Bavaria)**. Zwinck's masterpiece, painted in 1784 ([Brillux](https://www.brillux.com/company/blog/living-picture-books/); [Ammergauer Alpen: Pilatushaus](https://www.ammergauer-alpen.de/en/poi/pilatushaus)); what the painting shows was not recorded on the pages opened. It is true fresco, pigment laid into a two-millimetre coat of wet lime plaster ([Brillux](https://www.brillux.com/company/blog/living-picture-books/)).
+- **Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau (Bavaria)**. Zwinck's masterpiece, painted in 1784 ([Brillux](https://www.brillux.com/company/blog/living-picture-books/); [Ammergauer Alpen: Pilatushaus](https://www.ammergauer-alpen.de/en/poi/pilatushaus)). The garden front shows Christ before Pilate, the painting that named the house ([Alpen-Guide: Pilatushaus](https://www.alpen-guide.de/reisefuehrer/poi/pilatushaus-werkstatt-oberammergau)). It is true fresco, pigment laid into a two-millimetre coat of wet lime plaster ([Brillux](https://www.brillux.com/company/blog/living-picture-books/)).
   - Maps: [Google Maps: Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau](https://www.google.com/maps/search/?api=1&query=Pilatushaus,+Ludwig-Thoma-Stra%C3%9Fe+10,+Oberammergau)
   - Commons: [Commons: File:Pilatushaus, Oberammergau (9555189492).jpg](https://commons.wikimedia.org/wiki/File:Pilatushaus,_Oberammergau_%289555189492%29.jpg) (file; about 1900, hand-coloured slide) · [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; none dated before 1946; parent categories include Built in Bavaria in 1775)
   - Images: [Google Images: Lüftlmalerei Pilatushaus Oberammergau](https://www.google.com/search?tbm=isch&q=L%C3%BCftlmalerei+Pilatushaus+Oberammergau)
@@ -143,7 +143,7 @@ Data: the `DEAT-3` row of [run2_styles.csv](../run2_styles.csv) and its 10 examp
 
 What the research could not find for this entry, and where to look instead:
 
-- **DEAT-3 painted subjects and pigments.** What the Pilatushaus painting shows and in which colours: open the Zentralinstitut für Kunstgeschichte colour-slide record "Oberammergau, Dorfstraße 24, Franz Zwinck" on Google Arts & Culture in a browser (it was blocked to the research tool). Pigments on named fronts: ask a Werdenfels restorer or the Bavarian State Office.
+- **DEAT-3 painted subjects and pigments.** The colours of the Pilatushaus painting: open the Zentralinstitut für Kunstgeschichte colour-slide record "Oberammergau, Dorfstraße 24, Franz Zwinck" on Google Arts & Culture in a browser (it was blocked to the research tool). Pigments on named fronts: ask a Werdenfels restorer or the Bavarian State Office.
 - **DEAT-3 Mittenwald addresses.** The street addresses of the Hornsteinerhaus and the Seitzhaus, and the date of Heinrich Bickel's "modern frescoes": the Bavarian monument-list PDF for Mittenwald.
 - **Austrian and South Tyrolean street furniture.** Signs, lamps, post boxes and fountains for the Austrian and South Tyrolean sides of DEAT-1 to DEAT-3, for Vienna (DEAT-4) and for Tyrol (ATCH-1) were not researched in this run: look at dated photographs of the 1930s; the Swiss side of DECH-1, DECH-2 and ATCH-1 likewise.
 

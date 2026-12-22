@@ -65,7 +65,7 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 ## 11. Real examples
 
-- **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)); its war damage is not described. Dark-red clinker rises from a plastered, three-stepped base, with a sandstone relief over the door and five round merlons of three heights that look like the fingers of a raised hand; ribbon windows run round its corners ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
+- **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)). In 1944 the exhibition halls beside it burned out, but the tower came through largely intact apart from its roof ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)). Dark-red clinker rises from a plastered, three-stepped base, with a sandstone relief over the door and five round merlons of three heights that look like the fingers of a raised hand; ribbon windows run round its corners ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
   - Maps: [Google Maps: Hochzeitsturm, Darmstadt](https://www.google.com/maps/search/?api=1&query=Hochzeitsturm,+Darmstadt)
   - Commons: [Commons: File:Darmstadt, Hessen - Hochzeitsturm und Ausstellungsgebäude (Zeno Ansichtskarten).jpg](https://commons.wikimedia.org/wiki/File:Darmstadt,_Hessen_-_Hochzeitsturm_und_Ausstellungsgeb%C3%A4ude_%28Zeno_Ansichtskarten%29.jpg) (file; undated old postcard, tower and exhibition building) · [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Hochzeitsturm Mathildenhöhe Darmstadt](https://www.google.com/search?tbm=isch&q=Hochzeitsturm+Mathildenh%C3%B6he+Darmstadt)
@@ -96,6 +96,6 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 What the research could not find for this entry, and where to look instead:
 
-- **SP-3 dimensions of the exhibition building, the Ernst-Ludwig-Haus and the houses; war damage to the tower, the exhibition building and the Ernst-Ludwig-Haus; the night the colony burned.** Look in the UNESCO nomination dossier for site 1614, the 1901 Haus Behrens plans (Commons file above), the Institut Mathildenhöhe and vielfaltdermoderne.de.
+- **SP-3 dimensions of the exhibition building, the Ernst-Ludwig-Haus and the houses; war damage to the Ernst-Ludwig-Haus; the night the colony burned.** Look in the UNESCO nomination dossier for site 1614, the 1901 Haus Behrens plans (Commons file above), the Institut Mathildenhöhe and vielfaltdermoderne.de.
 
 More gaps that apply here: [Not documented online › local spotlights](../10_not-documented-online.md#local-spotlights).

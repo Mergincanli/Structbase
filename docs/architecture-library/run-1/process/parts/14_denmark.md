@@ -92,7 +92,7 @@ Christian IV may have designed Rosenborg himself (attribution uncertain) ([lex.d
   - Maps: {{MAPS: Jens Bangs Stenhus, Østerågade 9, Aalborg}}
   - Commons: [Commons: Category:Jens Bangs Stenhus](https://commons.wikimedia.org/wiki/Category:Jens_Bangs_Stenhus) (category, 19 files; 5 dated before 1946, the latest 1909)
   - Images: {{IMAGES: Christian IV Renaissance Jens Bangs Stenhus Aalborg}}
-- **Rosenborg, Kongens Have, Copenhagen (Capital Region)**. A summer house of 1606, given towers and bay windows in 1613–15 and an east stair tower in 1634 ([lex.dk: Rosenborg Slot](https://lex.dk/Rosenborg_Slot)); its present fabric could not be checked online.
+- **Rosenborg, Kongens Have, Copenhagen (Capital Region)**. A summer house of 1606, given towers and bay windows in 1613–15 and an east stair tower in 1634 ([lex.dk: Rosenborg Slot](https://lex.dk/Rosenborg_Slot)). It stands today with its high towers and red walls trimmed with sandstone, of a piece despite many changes along the way ([da.wikipedia: Rosenborg Slot](https://da.wikipedia.org/wiki/Rosenborg_Slot)).
   - Maps: {{MAPS: Rosenborg Slot, Copenhagen}}
   - Commons: [Commons: Category:Rosenborg Castle](https://commons.wikimedia.org/wiki/Category:Rosenborg_Castle) (category, 58 files; 6 dated before 1946, the latest 1922)
   - Images: {{IMAGES: Christian IV Renaissance Rosenborg Copenhagen}}
@@ -910,11 +910,11 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
   - Maps: {{MAPS: Classensgade 52, Copenhagen}}
   - Commons: [Commons: Category:Ved Classens Have](https://commons.wikimedia.org/wiki/Category:Ved_Classens_Have) (category, 9 files; none dated before 1946; parent categories include Apartment buildings in Østerbro and Buildings by Povl Baumann)
   - Images: {{IMAGES: Nordic Classicism Ved Classens Have Classensgade}}
-- **Politigården, Polititorvet, Copenhagen (Capital Region)**. The civic showpiece: excavation began in August 1918, the foundation stone was laid on 6 November 1920 and the building was inaugurated on 30 March 1924; the main entrance is on Polititorvet, another on Otto Mønsteds Gade, no street number is given, and later alterations were not checked ([Københavns Politi: Folder Politigården](https://politi.dk/-/media/mediefiler/kbh/dokumenter/historie/folder-politig%C3%A5rden.pdf)).
+- **Politigården, Polititorvet, Copenhagen (Capital Region)**. The civic showpiece: excavation began in August 1918, the foundation stone was laid on 6 November 1920 and the building was inaugurated on 30 March 1924; the main entrance is on Polititorvet, another on Otto Mønsteds Gade ([Københavns Politi: Folder Politigården](https://politi.dk/-/media/mediefiler/kbh/dokumenter/historie/folder-politig%C3%A5rden.pdf)).
   - Maps: {{MAPS: Politigården, Polititorvet, Copenhagen}}
   - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters; 3 dated before 1946, the latest 1924)
   - Images: {{IMAGES: Nordic Classicism Politigården Copenhagen}}
-- **Faaborg Museum, Faaborg (Southern Denmark)**. Carl Petersen's museum of 1912–15 ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)); its street address and later alterations are not given there. A one-storey grey front, set back from the street in a concave curve with a gabled entrance portal framed by columns; the rooms behind it are painted in different colours, a dark one after a bright one ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)).
+- **Faaborg Museum, Faaborg (Southern Denmark)**. Carl Petersen's museum of 1912–15 ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)). It stands at Grønnegade 75, and an exhibition wing was added in 1997 ([da.wikipedia: Faaborg Museum](https://da.wikipedia.org/wiki/Faaborg_Museum)). A one-storey grey front, set back from the street in a concave curve with a gabled entrance portal framed by columns; the rooms behind it are painted in different colours, a dark one after a bright one ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)).
   - Maps: {{MAPS: Faaborg Museum, Faaborg}}
   - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
   - Images: {{IMAGES: Nordic Classicism Faaborg Museum}}

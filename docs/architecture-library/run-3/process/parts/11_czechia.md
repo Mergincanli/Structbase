@@ -503,7 +503,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
   - Maps: {{MAPS: Fantova budova, Praha hlavní nádraží, Praha}}
   - Commons: [Commons: Fantova budova (Praha hlavní nádraží)](https://commons.wikimedia.org/wiki/Category:Fantova_budova_%28Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD%29) (category, 282 files; 19 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Art Nouveau Fanta building main station}}
-- **Dům U Nováků, Vodičkova, Prague (Bohemia)**. Polívka's department store of 1901–04, with its granite base, Preisler's mosaic and broken-pediment corner gables ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)); the house number is not confirmed by a page opened.
+- **Dům U Nováků, Vodičkova, Prague (Bohemia)**. Polívka's department store of 1901–04, with its granite base, Preisler's mosaic and broken-pediment corner gables ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)). Its address is Vodičkova 699/34 ([cs.wikipedia: Dům U Nováků](https://cs.wikipedia.org/wiki/D%C5%AFm_U_Nov%C3%A1k%C5%AF)).
   - Maps: {{MAPS: Dům U Nováků, Vodičkova, Praha}}
   - Commons: [Commons: Dům U Nováků](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Nov%C3%A1k%C5%AF) (category, 44 files; 1 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Art Nouveau U Nováků Vodičkova mosaic}}

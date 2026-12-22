@@ -80,7 +80,7 @@ Interwar Hungarian civic architecture in brick, built under minister Kuno Klebel
 
 ## 11. Real examples
 
-- **Dóm tér, Szeged (Hungary)**. The closed square with its statue arcade and ranges, inaugurated on 23–26 October 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you)); its state in 1944–45 is not documented.
+- **Dóm tér, Szeged (Hungary)**. The closed square with its statue arcade and ranges, inaugurated on 23–26 October 1930 ([Rubicon: Klebelsberg the builder](https://rubicon.hu/en/cikkek/klebelsberg-the-builder-the-stones-speak-of-you)). Béla Rerrich's clinker-brick ranges close it on three sides, after the brick building of northern Europe; the brick-faced library and archive west of the church were only added in 1978–84 ([hu.wikipedia: Dóm tér (Szeged)](https://hu.wikipedia.org/wiki/D%C3%B3m_t%C3%A9r_%28Szeged%29)). Its state in 1944–45 is not documented.
   - Maps: [Google Maps: Dóm tér, Szeged](https://www.google.com/maps/search/?api=1&query=D%C3%B3m+t%C3%A9r,+Szeged)
   - Commons: [Commons: Dóm tér (Szeged)](https://commons.wikimedia.org/wiki/Category:D%C3%B3m_t%C3%A9r_%28Szeged%29) (category, 22 files; 2 dated before 1946, the latest 1937) (pick photographs from before 1945)
   - Images: [Google Images: Szeged Dóm tér 1930s](https://www.google.com/search?tbm=isch&q=Szeged+D%C3%B3m+t%C3%A9r+1930s)
