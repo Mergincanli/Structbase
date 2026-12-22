@@ -1,8 +1,10 @@
 ## Italy
 
-Italy has fifteen entries: eight from the first round (IT-1 to IT-8) and seven that show ancient Italy (IT-9 to IT-15). Of the first eight, three are urban: the palazzo street and tower town of Tuscany (IT-1), the canal palazzo of Venice (IT-2) and the arcaded, painted towns of the north-east (IT-3). One is regional, the golden limestone Baroque town of south-east Sicily (IT-4). Three belong to the expressive years of 1870 to 1939: Liberty in Milan, Turin and Palermo (IT-5), the great plain arches and towers of Stripped Classicism (IT-6), and the low brick-and-travertine post offices, stations and new towns of the 1930s (IT-7). One is industrial, the Lombard cotton mill whose sawtooth gables face the street (IT-8), the closest match in Italy to the red-brick factory of the target scene. Trulli, the seaside bathing palace and the hydropower palace stand in the local spotlights (SP-1, SP-2, SP-3). For Bolzano and Merano, see Run 2's DEAT-1.
+Italy has twenty-two entries: eight from the first round (IT-1 to IT-8), seven that show ancient Italy (IT-9 to IT-15) and seven for the Middle Ages (IT-16 to IT-22). Of the first eight, three are urban: the palazzo street and tower town of Tuscany (IT-1), the canal palazzo of Venice (IT-2) and the arcaded, painted towns of the north-east (IT-3). One is regional, the golden limestone Baroque town of south-east Sicily (IT-4). Three belong to the expressive years of 1870 to 1939: Liberty in Milan, Turin and Palermo (IT-5), the great plain arches and towers of Stripped Classicism (IT-6), and the low brick-and-travertine post offices, stations and new towns of the 1930s (IT-7). One is industrial, the Lombard cotton mill whose sawtooth gables face the street (IT-8), the closest match in Italy to the red-brick factory of the target scene. Trulli, the seaside bathing palace and the hydropower palace stand in the local spotlights (SP-1, SP-2, SP-3). For Bolzano and Merano, see Run 2's DEAT-1.
 
 The ancient seven are drawn as they stood around 1940: ruins in fields and town squares, gates with traffic running through, temples used as churches, and digs that had only just been cleared. They run from the stone towers of Sardinia (IT-9) and the gates and tomb streets of the Etruscans (IT-10) to the Greek temples of the south (IT-11). Four show Rome: temples and forums (IT-12), arenas and theatres (IT-13), baths, aqueducts and gates (IT-14), and ordinary houses and flats (IT-15).
+
+The medieval seven run from the first churches to the castles. Plain brick basilicas (IT-16) and the churches of Ravenna, Venice and the south under Constantinople (IT-17) come first. Romanesque churches (IT-18), the Arab-Norman mix of Sicily (IT-19) and the wide Gothic churches (IT-20) follow. Town halls (IT-21) and castles (IT-22) show who ruled. All are drawn as they stood around 1940, often freshly restored, and several as the air raids of 1943 to 1945 left them.
 
 | Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
 |---|---|---|---|---|---|
@@ -21,6 +23,13 @@ The ancient seven are drawn as they stood around 1940: ruins in fields and town 
 | IT-13 | Roman arena and theatre | Urban or civic | A giant curved wall of stacked round arches, broken off in steps | Hero piece: rows of arches about 11.5 m high (estimate from Capua) | High |
 | IT-14 | Roman baths, aqueducts and gates | Urban or civic | Broken brick halls, long rows of tall arches and double-arched town gates | Hero piece: gates about 13 m high, the aqueduct 17 to 27 m | High |
 | IT-15 | Roman houses and apartment blocks | Urban or civic | Brown brick walls broken off at one or two storeys above a row of wide shop openings | Rooms 290 cm high in Herculaneum; five 350 cm storeys fit the old limit of 17.75 m (estimate) | High |
+| IT-16 | Early Christian basilica | Urban or civic | A long plain brick hall, high in the middle and low at the sides, with a columned porch and a slim brick tower | Hero piece: drum 22 m high, tower stages about 4.9 m (own arithmetic) | High |
+| IT-17 | Byzantine church of Ravenna, Venice and the south | Urban or civic | Bare brick boxes, crosses and octagons with hidden or small domes and round bell towers | No storeys, a hero piece: dome 16 m wide, bell tower 44 m | High |
+| IT-18 | Romanesque church and bell tower | Urban or civic | A heavy round-arched church with rows of tiny columns across the front and a tall square tower beside it | Hero piece: about 7 m a ring at Pisa (own arithmetic) | High |
+| IT-19 | Arab-Norman church and palace of Sicily | Urban or civic | Sandy stone cubes with pointed blind arches and smooth red domes among palms | No storeys, a hero piece: walls about 9 m high (estimate) | High |
+| IT-20 | Gothic church and cathedral | Urban or civic | A wide front of striped marble, or of raw brick that was never finished, with pointed windows | Hero piece: fronts up to 51 m high | High |
+| IT-21 | Medieval town hall | Urban or civic | A tall block with battlements, twin and triple pointed windows, street arches and a very high tower | Taller: about 760 cm a storey at Udine (own arithmetic) | High |
+| IT-22 | Medieval castle | Urban or civic | Thick, almost blank walls between big towers, with battlements and one high keep | Hero piece: towers of 30 to 47 m | High |
 
 ### IT-1 · Tuscan palazzo street and tower-house town (*palazzo*, *casa-torre*)
 
@@ -2165,6 +2174,975 @@ The builders are not named on the pages read. The excavators shaped the look: Gu
 #### 14. Confidence
 
 **Confidence: High.** Plans, materials and dates come from excavation reports and are well documented. Upper floors are mostly reconstruction, because few survive.
+
+### IT-16 · Early Christian basilica (*basilica paleocristiana*)
+
+**Category:** Urban or civic
+**At a glance:** A long, plain brick hall with a high middle, low sides and a round end, often behind a columned porch and beside a slim brick bell tower.
+
+#### 1. Name and local term
+
+*Basilica* was the Roman word for a large public hall. When Emperor Constantine wanted big churches, builders took over that hall: a middle nave, an aisle on each side and an apse at the far end ([Wikipedia: Early Christian art and architecture](https://en.wikipedia.org/wiki/Early_Christian_art_and_architecture)). *Paleocristiano* means early Christian. The style also has round tomb churches and baptisteries, such as Santa Costanza ([it.wikipedia: Mausoleo di Santa Costanza](https://it.wikipedia.org/wiki/Mausoleo_di_Santa_Costanza)).
+
+#### 2. Regions and period
+
+- **Where.** Rome above all, then Milan, the lagoon coast in the north-east (Aquileia, Grado) and the plain near Naples (Cimitile) ([it.wikipedia: Basilica di San Lorenzo (Milano)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Milano)); [it.wikipedia: Basilica di Santa Maria Assunta (Aquileia)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia)); [it.wikipedia: Basilica di Sant'Eufemia (Grado)](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Eufemia_(Grado)); [it.wikipedia: Basiliche paleocristiane di Cimitile](https://it.wikipedia.org/wiki/Basiliche_paleocristiane_di_Cimitile)).
+- **When.** From about 320 to 600. Santa Costanza was built around 340 to 345 ([it.wikipedia: Mausoleo di Santa Costanza](https://it.wikipedia.org/wiki/Mausoleo_di_Santa_Costanza)), Santa Sabina between 422 and 432 ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina)), the cathedral of Grado in the sixth century ([it.wikipedia: Basilica di Sant'Eufemia (Grado)](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Eufemia_(Grado))).
+- **What stands today is mixed.** Porches and bell towers were added in the Middle Ages, and some churches, San Clemente among them, were built anew on the old plan ([it.wikipedia: Basilica di San Clemente al Laterano](https://it.wikipedia.org/wiki/Basilica_di_San_Clemente_al_Laterano); [it.wikipedia: Basilica di San Lorenzo fuori le mura](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_fuori_le_mura)).
+- **What the 1940s showed.** Later plaster had just been taken off. Santa Sabina was brought back to its early form in 1914 to 1919 and 1936 to 1937 ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina)), San Giorgio in Velabro in 1923 to 1926 ([it.wikipedia: Chiesa di San Giorgio in Velabro](https://it.wikipedia.org/wiki/Chiesa_di_San_Giorgio_in_Velabro)).
+
+#### 3. Building types
+
+- **Long hall with aisles.** Santa Sabina, San Lorenzo, Aquileia, Grado ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina); [it.wikipedia: Basilica di San Lorenzo fuori le mura](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_fuori_le_mura); [it.wikipedia: Basilica di Santa Maria Assunta (Aquileia)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia)); [it.wikipedia: Basilica di Sant'Eufemia (Grado)](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Eufemia_(Grado))).
+- **Round church.** Santa Costanza and Santo Stefano Rotondo, with a high drum over a low ring ([it.wikipedia: Mausoleo di Santa Costanza](https://it.wikipedia.org/wiki/Mausoleo_di_Santa_Costanza); [it.wikipedia: Basilica di Santo Stefano Rotondo](https://it.wikipedia.org/wiki/Basilica_di_Santo_Stefano_Rotondo)).
+- **Church round one centre.** San Lorenzo in Milan, behind sixteen reused Roman columns ([it.wikipedia: Basilica di San Lorenzo (Milano)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Milano))).
+- **Cluster of small churches.** Cimitile, dug out of the ground from 1933 ([it.wikipedia: Basiliche paleocristiane di Cimitile](https://it.wikipedia.org/wiki/Basiliche_paleocristiane_di_Cimitile)).
+
+#### 4. Silhouette and roof
+
+- **Stepped section.** The nave stands high above the aisles, with windows in the strip between the two roofs ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina); [Wikipedia: Early Christian art and architecture](https://en.wikipedia.org/wiki/Early_Christian_art_and_architecture)).
+- **Low tiled roofs.** Open wooden trusses carry them, so the walls need no buttresses ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina)).
+- **Round end.** The apse is a half drum with its own low cone of tiles ([Commons photograph](https://commons.wikimedia.org/wiki/File:Rom,_Basilika_Santa_Sabina,_Au%C3%9Fenansicht.jpg)).
+- **Tower beside it.** In Rome a slim square brick tower in many short stages, in the north-east a tall one with a pointed cap ([it.wikipedia: Basilica di Santa Maria in Cosmedin](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_in_Cosmedin); [it.wikipedia: Basilica di Santa Maria Assunta (Aquileia)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia)); [it.wikipedia: Basilica di Sant'Eufemia (Grado)](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Eufemia_(Grado))).
+
+#### 5. Facade
+
+- **Bare brick.** Outer walls are smooth and flat, with almost no carving ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina)).
+- **Big round-arched windows.** One row high in the nave and three large ones in the apse ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina)).
+- **Porch across the front.** Reused Roman columns under a straight beam and a tiled lean-to roof, six of them at San Lorenzo ([it.wikipedia: Basilica di San Lorenzo fuori le mura](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_fuori_le_mura)).
+- **Front court.** San Clemente still has a square yard with a covered walk before the door ([it.wikipedia: Basilica di San Clemente al Laterano](https://it.wikipedia.org/wiki/Basilica_di_San_Clemente_al_Laterano)).
+
+**Palette:** red-brown and orange-brown brick, grey-brown terracotta tiles, grey and white column shafts, honey sandstone and brick at Grado, grey limestone at Aquileia (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Santa_Sabina_(Rome)_-_Exterior))).
+
+#### 6. Signature details
+
+- **Mixed columns.** Shafts of different stone and width, taken from Roman buildings ([it.wikipedia: Basilica di San Lorenzo fuori le mura](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_fuori_le_mura); [it.wikipedia: Mausoleo di Santa Costanza](https://it.wikipedia.org/wiki/Mausoleo_di_Santa_Costanza)).
+- **Walled-up openings.** Old arches filled with newer brick. Santo Stefano Rotondo had fourteen of its high windows closed ([it.wikipedia: Basilica di Santo Stefano Rotondo](https://it.wikipedia.org/wiki/Basilica_di_Santo_Stefano_Rotondo)).
+- **Tower stages.** At Santa Maria in Cosmedin seven stages, each with a small stone ledge, and three arches side by side in the upper four ([it.wikipedia: Basilica di Santa Maria in Cosmedin](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_in_Cosmedin)).
+- **Iron grilles.** The porch of San Giorgio in Velabro has been closed by railings since 1704 ([it.wikipedia: Chiesa di San Giorgio in Velabro](https://it.wikipedia.org/wiki/Chiesa_di_San_Giorgio_in_Velabro)).
+
+**Street furniture:** a column with a statue on the square at San Lorenzo ([Commons photograph](https://commons.wikimedia.org/wiki/File:Outside_the_walls,_San_Lorenzo,_Rome,_Italy-LCCN2001700963.jpg)), a low basin in the yard of San Clemente ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Clemente_0511-06_chiostro.JPG)), cypresses, garden walls and cobbled forecourts.
+
+#### 7. Typical proportions
+
+- **Santo Stefano Rotondo.** Drum 22 m across and 22.16 m high, ring 42 m across ([it.wikipedia: Basilica di Santo Stefano Rotondo](https://it.wikipedia.org/wiki/Basilica_di_Santo_Stefano_Rotondo)).
+- **Santa Maria in Cosmedin.** Tower 34.20 m high in seven stages ([it.wikipedia: Basilica di Santa Maria in Cosmedin](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_in_Cosmedin)), so about 4.9 m a stage (own arithmetic).
+- **Aquileia.** The hall of the late fourth century measured 65 by 29 m, and the later tower is more than 70 m high ([it.wikipedia: Basilica di Santa Maria Assunta (Aquileia)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia))).
+- **Grado.** Tower 42 m high ([it.wikipedia: Basilica di Sant'Eufemia (Grado)](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Eufemia_(Grado))).
+
+**Kit fit:** a hero piece, not a house. The porch is about one 350 cm storey high and the aisle wall about two, so the lower parts can share kit walls (estimate from photographs). The nave wall, the apse and the tower stages need parts of their own.
+
+#### 8. Damaged and ruined look
+
+- **San Lorenzo, 19 July 1943.** The first Allied air raid on Rome hit the church hard. The brick front had to be built again, and the repairs with the old material ended in 1948 ([it.wikipedia: Basilica di San Lorenzo fuori le mura](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_fuori_le_mura)).
+- **San Lorenzo in Milan.** The raids flattened the houses behind it. They were never rebuilt, and the gap became a park ([it.wikipedia: Basilica di San Lorenzo (Milano)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Milano))).
+- **How it breaks.** The wooden roof falls in first, then the thin high nave walls and the brick front, while the row of columns can stay up (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Moss on tiles.** Green and grey patches on the low roofs of Santa Costanza ([Commons photograph](https://commons.wikimedia.org/wiki/File:Santa_costanza1.jpg)).
+- **Ruins sunk in a yard.** At Cimitile the churches lie below the level of the town, with grass and shrubs along the walls ([Commons photograph](https://commons.wikimedia.org/wiki/File:Basiliche_paleocristiane_di_Cimitile_WLM24_(2).jpg)).
+- **Dark brick.** Rain streaks and soot below the ledges, paler where windows were opened again (estimate).
+
+#### 10. Architects and builders
+
+The first architects are unknown on the pages read. The look of the 1940s owes much to restorers: Antonio Muñoz at Santa Sabina and San Giorgio in Velabro ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina); [it.wikipedia: Chiesa di San Giorgio in Velabro](https://it.wikipedia.org/wiki/Chiesa_di_San_Giorgio_in_Velabro)) and Gino Chierici at Cimitile ([it.wikipedia: Basiliche paleocristiane di Cimitile](https://it.wikipedia.org/wiki/Basiliche_paleocristiane_di_Cimitile)). In Milan Martino Bassi rebuilt the fallen dome of San Lorenzo in the sixteenth century ([it.wikipedia: Basilica di San Lorenzo (Milano)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Milano))).
+
+#### 11. Real examples
+
+- **Santa Sabina, Rome (Rome, Italy)**. The model of the type, on the Aventine hill. It was built between 422 and 432 and brought back to its early form by Antonio Muñoz in 1914 to 1919 and 1936 to 1937 ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina)). From the garden you see a tall rounded end in plain red-brown brick, a high nave with large round-arched windows and low tiled aisles ([Commons photograph](https://commons.wikimedia.org/wiki/File:Rom,_Basilika_Santa_Sabina,_Au%C3%9Fenansicht.jpg)). There is no street front: a convent hides it ([it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina)).
+  - Maps: {{MAPS: Basilica di Santa Sabina, Rome, Italy}}
+  - Commons: [Commons: File:Rom, Basilika Santa Sabina, Außenansicht.jpg](https://commons.wikimedia.org/wiki/File:Rom,_Basilika_Santa_Sabina,_Au%C3%9Fenansicht.jpg) (file; the apse and nave from the garden) · [Commons: Santa Sabina (Rome) - Exterior](https://commons.wikimedia.org/wiki/Category:Santa_Sabina_(Rome)_-_Exterior) (category, 29 files and 2 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Santa Sabina Aventino esterno abside}}
+- **Santo Stefano Rotondo, Rome (Rome, Italy)**. The big round one. A brick drum 22 metres across and 22.16 metres high rises from a wide, low ring of tiled roof. In the twelfth century the outer columns were closed with brick walls and fourteen of the high windows were filled in ([it.wikipedia: Basilica di Santo Stefano Rotondo](https://it.wikipedia.org/wiki/Basilica_di_Santo_Stefano_Rotondo)). A photograph from 1932 shows it behind a plain garden wall, like a farm on the edge of town ([Commons photograph](https://commons.wikimedia.org/wiki/File:Rom_-_KMB_-_16001000150906.jpg)).
+  - Maps: {{MAPS: Santo Stefano Rotondo, Rome, Italy}}
+  - Commons: [Commons: File:Rom - KMB - 16001000150906.jpg](https://commons.wikimedia.org/wiki/File:Rom_-_KMB_-_16001000150906.jpg) (file; the drum over its ring, 1932) · [Commons: Santo Stefano Rotondo (Rome)](https://commons.wikimedia.org/wiki/Category:Santo_Stefano_Rotondo_(Rome)) (category, 27 files and 6 subcategories; 1 dated before 1946, the latest 1932) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Santo Stefano Rotondo esterno}}
+- **Santa Costanza, Rome (Rome, Italy)**. A small round church, built around 340 to 345 as the tomb of Constantine's daughter. Twelve arched windows light the drum, and twelve pairs of columns stand inside ([it.wikipedia: Mausoleo di Santa Costanza](https://it.wikipedia.org/wiki/Mausoleo_di_Santa_Costanza)). Outside it is a stack of two plain ochre-brown brick drums with mossy tile roofs ([Commons photograph](https://commons.wikimedia.org/wiki/File:Santa_costanza1.jpg)). The ruined wall of a much larger church stands next to it ([it.wikipedia: Mausoleo di Santa Costanza](https://it.wikipedia.org/wiki/Mausoleo_di_Santa_Costanza)).
+  - Maps: {{MAPS: Mausoleo di Santa Costanza, Rome, Italy}}
+  - Commons: [Commons: File:Santa costanza1.jpg](https://commons.wikimedia.org/wiki/File:Santa_costanza1.jpg) (file; the two brick drums) · [Commons: Santa Costanza (Rome) - Exterior](https://commons.wikimedia.org/wiki/Category:Santa_Costanza_(Rome)_-_Exterior) (category, 11 files and 1 subcategory; 3 dated before 1946, the latest 1828) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Mausoleo di Santa Costanza esterno}}
+- **San Lorenzo fuori le Mura, Rome (Rome, Italy)**. The one with the war story. A wide porch of six reused Roman columns stands before a brick hall, with a column and a bronze statue on the square. On 19 July 1943 the first Allied raid on Rome hit the church hard. The brick front was rebuilt with the old material by 1948 ([it.wikipedia: Basilica di San Lorenzo fuori le mura](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_fuori_le_mura)). The first picture shows it whole around 1900, with its slim brick bell tower ([Commons photograph](https://commons.wikimedia.org/wiki/File:Outside_the_walls,_San_Lorenzo,_Rome,_Italy-LCCN2001700963.jpg)).
+  - Maps: {{MAPS: Basilica di San Lorenzo fuori le mura, Rome, Italy}}
+  - Commons: [Commons: File:Outside the walls, San Lorenzo, Rome, Italy-LCCN2001700963.jpg](https://commons.wikimedia.org/wiki/File:Outside_the_walls,_San_Lorenzo,_Rome,_Italy-LCCN2001700963.jpg) (file; colour print, about 1890 to 1900) · [Commons: San Lorenzo fuori le mura (Rome)](https://commons.wikimedia.org/wiki/Category:San_Lorenzo_fuori_le_mura_(Rome)) (category, 30 files and 7 subcategories; 3 dated before 1946, the latest 1901) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Lorenzo fuori le mura bombardamento 1943}}
+- **San Clemente, Rome (Rome, Italy)**. The courtyard side. The church of the twelfth century stands on top of an older one, and you enter it through a square yard with a covered walk on all sides ([it.wikipedia: Basilica di San Clemente al Laterano](https://it.wikipedia.org/wiki/Basilica_di_San_Clemente_al_Laterano)). Thin grey Roman columns carry the tiled roofs, and there is a low stone basin on the cobbles ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Clemente_0511-06_chiostro.JPG)). The front behind the yard is Baroque ([it.wikipedia: Basilica di San Clemente al Laterano](https://it.wikipedia.org/wiki/Basilica_di_San_Clemente_al_Laterano)).
+  - Maps: {{MAPS: Basilica di San Clemente, Rome, Italy}}
+  - Commons: [Commons: File:San Clemente 0511-06 chiostro.JPG](https://commons.wikimedia.org/wiki/File:San_Clemente_0511-06_chiostro.JPG) (file; the front court) · [Commons: San Clemente (Rome) - Courtyard](https://commons.wikimedia.org/wiki/Category:San_Clemente_(Rome)_-_Courtyard) (category, 42 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: San Clemente Roma quadriportico}}
+- **San Giorgio in Velabro, Rome (Rome, Italy)**. An ordinary street corner church near the cattle market of ancient Rome. The low brick porch of the thirteenth century is closed by iron railings, and a square brick tower stands on one corner, partly on top of a Roman arch. The works of 1923 to 1926 opened its old arched windows again ([it.wikipedia: Chiesa di San Giorgio in Velabro](https://it.wikipedia.org/wiki/Chiesa_di_San_Giorgio_in_Velabro)). A car bomb wrecked the porch in 1993 and it was rebuilt with the same bricks ([it.wikipedia: Chiesa di San Giorgio in Velabro](https://it.wikipedia.org/wiki/Chiesa_di_San_Giorgio_in_Velabro)).
+  - Maps: {{MAPS: San Giorgio in Velabro, Rome, Italy}}
+  - Commons: [Commons: File:Medieval architecture, its origins and development, with lists of monuments and bibliographies (1909) (14578658020).jpg](https://commons.wikimedia.org/wiki/File:Medieval_architecture,_its_origins_and_development,_with_lists_of_monuments_and_bibliographies_(1909)_(14578658020).jpg) (file; porch and tower, printed in 1909) · [Commons: Historical images of San Giorgio in Velabro (Rome)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_San_Giorgio_in_Velabro_(Rome)) (category, 23 files and 1 subcategory; 7 dated before 1946, the latest 1924) · [Commons: San Giorgio in Velabro (Rome)](https://commons.wikimedia.org/wiki/Category:San_Giorgio_in_Velabro_(Rome)) (category, 50 files and 7 subcategories; 2 dated before 1946, the latest 1909) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Giorgio in Velabro 1930}}
+- **San Lorenzo Maggiore, Milan (Lombardy, Italy)**. The city version, with a tram street in front. Sixteen Roman columns stand in a row before the church, which was laid out between 390 and 410. The high eight-sided dome tower is from the sixteenth century. Poor houses once leaned against the columns, and the raids of the Second World War destroyed the houses behind the church, where a park was made instead ([it.wikipedia: Basilica di San Lorenzo (Milano)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Milano))).
+  - Maps: {{MAPS: Basilica di San Lorenzo Maggiore, Milan, Italy}}
+  - Commons: [Commons: File:MI-Milano-1964-colonne-di-San-Lorenzo.jpg](https://commons.wikimedia.org/wiki/File:MI-Milano-1964-colonne-di-San-Lorenzo.jpg) (file; postcard of the columns and the dome) · [Commons: San Lorenzo (Milan)](https://commons.wikimedia.org/wiki/Category:San_Lorenzo_(Milan)) (category, 13 files and 6 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Colonne di San Lorenzo Milano anni 40}}
+- **Basilica of Santa Maria Assunta, Aquileia (Friuli, Italy)**. A very long stone church on the site of two halls from just after 313. The present walls go back to the works finished in 1031. The free-standing tower is over 70 metres high and was built with blocks from the Roman arena ([it.wikipedia: Basilica di Santa Maria Assunta (Aquileia)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia))). A cemetery of the First World War lies behind the apse ([it.wikipedia: Basilica di Santa Maria Assunta (Aquileia)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia))). An Austrian war photograph from 16 November 1917 shows nave, porch and tower ([Commons photograph](https://commons.wikimedia.org/wiki/File:Kirche_in_Aquileja_16.11.17._(BildID_15610884).jpg)).
+  - Maps: {{MAPS: Basilica di Aquileia, Italy}}
+  - Commons: [Commons: File:Kirche in Aquileja 16.11.17. (BildID 15610884).jpg](https://commons.wikimedia.org/wiki/File:Kirche_in_Aquileja_16.11.17._(BildID_15610884).jpg) (file; photograph of 16 November 1917) · [Commons: Basilica Patriarcale (Aquileia) - Exterior](https://commons.wikimedia.org/wiki/Category:Basilica_Patriarcale_(Aquileia)_-_Exterior) (category, 111 files and 1 subcategory; 4 dated before 1946, the latest 1918) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di Aquileia campanile}}
+- **Cathedral of Sant'Eufemia, Grado (Friuli, Italy)**. The seaside one, on the old square of Grado. It dates from the sixth century and is built of bare brick and sandstone, with three big windows in the front and more along the walls. Its bell tower of 1455 is 42 metres high, with a pointed cap and a copper angel as weathervane ([it.wikipedia: Basilica di Sant'Eufemia (Grado)](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Eufemia_(Grado))).
+  - Maps: {{MAPS: Basilica di Sant'Eufemia, Grado, Italy}}
+  - Commons: [Commons: File:Basilika Eufemia Grado.jpg](https://commons.wikimedia.org/wiki/File:Basilika_Eufemia_Grado.jpg) (file; nave wall and bell tower) · [Commons: Cathedral of St Eufemia (Grado)](https://commons.wikimedia.org/wiki/Category:Cathedral_of_St_Eufemia_(Grado)) (category, 44 files and 2 subcategories; 3 dated before 1946, the latest 1917) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di Sant'Eufemia Grado}}
+- **Early Christian churches, Cimitile (Campania, Italy)**. The ruin version: a cluster of small churches round the tomb of Saint Felix, half below the ground. The place was long left to itself. Gino Chierici dug it out and repaired it from 1933, so in the 1940s it was a dig with fresh trenches ([it.wikipedia: Basiliche paleocristiane di Cimitile](https://it.wikipedia.org/wiki/Basiliche_paleocristiane_di_Cimitile)). Weeds and shrubs grow between the bare walls ([Commons photograph](https://commons.wikimedia.org/wiki/File:Basiliche_paleocristiane_di_Cimitile_WLM24_(2).jpg)).
+  - Maps: {{MAPS: Basiliche paleocristiane, Cimitile, Italy}}
+  - Commons: [Commons: File:Basiliche paleocristiane di Cimitile WLM24 (2).jpg](https://commons.wikimedia.org/wiki/File:Basiliche_paleocristiane_di_Cimitile_WLM24_(2).jpg) (file; walls and yard, under a modern shelter) · [Commons: Basiliche paleocristiane di Cimitile](https://commons.wikimedia.org/wiki/Category:Basiliche_paleocristiane_di_Cimitile) (category, 116 files; 2 dated before 1946, the latest 1860) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basiliche paleocristiane di Cimitile scavi}}
+
+#### 12. Nano Banana 3 prompt
+
+> The church of San Lorenzo fuori le Mura in Rome around 1940: a long, plain, red-brown brick hall with a high nave, lower aisles and low terracotta roofs. Across the front runs a wide porch of six grey and white Roman columns under a straight beam and a tiled lean-to roof. To the right rises a slim square brick bell tower in short stages, with small arched openings and thin stone ledges. Draw round-arched windows high in the nave wall, patches of older brick, a walled-up arch, a tall column with a statue on the forecourt, iron railings, a tram line with overhead wires, two carts, a bicycle and dark cypresses behind a cemetery wall. Colours are red-brown, orange-brown, grey, cream and dark green. Leave out modern cars and street signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Wikipedia: Early Christian art and architecture](https://en.wikipedia.org/wiki/Early_Christian_art_and_architecture): the Roman hall as model, the plan and the windows.
+- [it.wikipedia: Basilica di Santa Sabina](https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina): dates, smooth walls, windows and the restorations.
+- [it.wikipedia: Basilica di Santo Stefano Rotondo](https://it.wikipedia.org/wiki/Basilica_di_Santo_Stefano_Rotondo): sizes, closed windows and the brick ring.
+- [it.wikipedia: Mausoleo di Santa Costanza](https://it.wikipedia.org/wiki/Mausoleo_di_Santa_Costanza): dates and the round plan.
+- [it.wikipedia: Basilica di San Lorenzo fuori le mura](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_fuori_le_mura): porch, bombing and rebuilding.
+- [it.wikipedia: Basilica di San Clemente al Laterano](https://it.wikipedia.org/wiki/Basilica_di_San_Clemente_al_Laterano): front court and the rebuilt church.
+- [it.wikipedia: Chiesa di San Giorgio in Velabro](https://it.wikipedia.org/wiki/Chiesa_di_San_Giorgio_in_Velabro): porch, railings, tower and the 1923 to 1926 works.
+- [it.wikipedia: Basilica di Santa Maria in Cosmedin](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_in_Cosmedin): the stages and height of the tower.
+- [it.wikipedia: Basilica di San Lorenzo (Milano)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Milano)): sixteen columns, dome and wartime losses.
+- [it.wikipedia: Basilica di Santa Maria Assunta (Aquileia)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia)): halls, rebuilding and tower.
+- [it.wikipedia: Basilica di Sant'Eufemia (Grado)](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Eufemia_(Grado)): brick and sandstone, tower.
+- [it.wikipedia: Basiliche paleocristiane di Cimitile](https://it.wikipedia.org/wiki/Basiliche_paleocristiane_di_Cimitile): the dig of 1933 and after.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, sizes, repairs and the bombing are recorded on the pages read. Storey heights of porches and aisles are my own estimate from photographs.
+
+### IT-17 · Byzantine church of Ravenna, Venice and the south (*chiesa bizantina*)
+
+**Category:** Urban or civic
+**At a glance:** Plain brick boxes, crosses and octagons with small domes or a round bell tower outside, and glittering mosaics inside.
+
+#### 1. Name and local term
+
+*Bizantino* refers to Constantinople, once called Byzantium, whose emperors ruled parts of Italy after Rome had fallen. Style, not building type: long churches, eight-sided churches, small tombs and tiny village chapels all belong here. In Ravenna the brick-built churches of the fifth and sixth centuries share one look, with walls of bare brick and a rich inside ([UNESCO: Early Christian Monuments of Ravenna](https://whc.unesco.org/en/list/788/); [it.wikipedia: Battistero Neoniano](https://it.wikipedia.org/wiki/Battistero_Neoniano)).
+
+#### 2. Regions and period
+
+- **Where.** Ravenna on the Adriatic, the lagoon of Venice, and the far south: Calabria and the heel of Apulia ([UNESCO: Early Christian Monuments of Ravenna](https://whc.unesco.org/en/list/788/); [it.wikipedia: Chiesa di Santa Fosca (Venezia, Torcello)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Fosca_(Venezia,_Torcello)); [it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo); [it.wikipedia: Chiesa di San Pietro (Otranto)](https://it.wikipedia.org/wiki/Chiesa_di_San_Pietro_(Otranto))).
+- **When.** Ravenna from about 425 to 550 ([it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia); [it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe)). Venice follows much later: the present San Marco was probably begun in 1063 ([it.wikipedia: Basilica di San Marco](https://it.wikipedia.org/wiki/Basilica_di_San_Marco)), and Santa Fosca got its shape around the 12th century ([it.wikipedia: Chiesa di Santa Fosca (Venezia, Torcello)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Fosca_(Venezia,_Torcello))). The small churches of the south lie in between ([it.wikipedia: Chiesa di San Pietro (Otranto)](https://it.wikipedia.org/wiki/Chiesa_di_San_Pietro_(Otranto))).
+- **What the 1940s showed.** Bomb repairs of the First World War, rebuilt porches, and walls that look low because the ground has sunk ([it.wikipedia: Basilica di Sant'Apollinare Nuovo](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_Nuovo); [it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe); [it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia)).
+
+#### 3. Building types
+
+- **Long church with a round tower.** Sant'Apollinare Nuovo and Sant'Apollinare in Classe ([it.wikipedia: Basilica di Sant'Apollinare Nuovo](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_Nuovo); [it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe)).
+- **Eight-sided church.** San Vitale and the two baptisteries of Ravenna ([it.wikipedia: Basilica di San Vitale (Ravenna)](https://it.wikipedia.org/wiki/Basilica_di_San_Vitale_(Ravenna)); [it.wikipedia: Battistero Neoniano](https://it.wikipedia.org/wiki/Battistero_Neoniano)).
+- **Small tomb in the shape of a cross.** Galla Placidia ([it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia)). The tomb of Theodoric is a stone drum instead ([it.wikipedia: Mausoleo di Teodorico](https://it.wikipedia.org/wiki/Mausoleo_di_Teodorico)).
+- **Church with five domes.** San Marco in marble, and the tiny Cattolica of Stilo in brick ([it.wikipedia: Basilica di San Marco](https://it.wikipedia.org/wiki/Basilica_di_San_Marco); [it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo)).
+
+#### 4. Silhouette and roof
+
+- **Hidden domes.** In Ravenna the dome sits inside a brick box or octagon with a low tiled roof, so from the street there is no dome to see ([it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia); [it.wikipedia: Basilica di San Vitale (Ravenna)](https://it.wikipedia.org/wiki/Basilica_di_San_Vitale_(Ravenna))).
+- **Round bell towers.** Plain brick cylinders whose openings go from one arch to two and then three towards the top ([it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe)).
+- **Little drums.** At Stilo five small drums with tiled caps crowd on one roof ([it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo)).
+- **Tall onion caps.** At San Marco the outer domes were raised so that they could be seen from the square ([it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia)).
+
+#### 5. Facade
+
+- **Bare brick with shallow arches.** Flat brick walls are divided by blind arches and small pairs of arches under the eaves ([it.wikipedia: Battistero Neoniano](https://it.wikipedia.org/wiki/Battistero_Neoniano); [it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia)).
+- **A wide porch.** Columns under a lean-to or flat roof: 16th-century at Sant'Apollinare Nuovo, rebuilt in 1909 at Classe ([it.wikipedia: Basilica di Sant'Apollinare Nuovo](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_Nuovo); [it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe)).
+- **Marble skin.** San Marco alone is dressed in coloured marble, with columns and carvings brought in from the 13th century on ([it.wikipedia: Basilica di San Marco](https://it.wikipedia.org/wiki/Basilica_di_San_Marco)).
+
+**Palette:** orange-red and brown brick, cream Istrian stone, grey-white marble, terracotta tiles, grey lead on the domes of San Marco, cream limestone at Otranto (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Exterior_of_San_Vitale))).
+
+#### 6. Signature details
+
+- **One-piece roof.** Theodoric's tomb is covered by a single block of Aurisina stone, 10.76 m across and about 230 tonnes in weight, with stone lugs round the rim ([it.wikipedia: Mausoleo di Teodorico](https://it.wikipedia.org/wiki/Mausoleo_di_Teodorico)).
+- **Diamond tiles.** The drums at Stilo are faced with square clay tiles set on their corners ([it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo)).
+- **Thin bricks.** Long, flat bricks with wide joints, as at San Vitale ([it.wikipedia: Basilica di San Vitale (Ravenna)](https://it.wikipedia.org/wiki/Basilica_di_San_Vitale_(Ravenna)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Ravenna_-_Basilica_di_San_Vitale_-_2023-09-25_14-45-17_001.jpg)).
+- **Open porch round the church.** Santa Fosca has arches on tall-footed columns on five sides ([it.wikipedia: Chiesa di Santa Fosca (Venezia, Torcello)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Fosca_(Venezia,_Torcello))).
+
+**Street furniture:** cypresses, low walls and gravel paths at Ravenna, stone benches and loose carved blocks on the grass at Torcello ([Commons photograph](https://commons.wikimedia.org/wiki/File:Torcello_-_KMB_-_16001000117104.jpg)).
+
+#### 7. Typical proportions
+
+- **San Vitale.** Dome about 16 m across, bell tower 44 m high ([it.wikipedia: Basilica di San Vitale (Ravenna)](https://it.wikipedia.org/wiki/Basilica_di_San_Vitale_(Ravenna))).
+- **Tomb of Theodoric.** Roof 10.76 m across and 3.09 m high ([it.wikipedia: Mausoleo di Teodorico](https://it.wikipedia.org/wiki/Mausoleo_di_Teodorico)).
+- **Ground level.** Galla Placidia has sunk by 1.5 m and the Neonian baptistery by about 2 m ([it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia); [it.wikipedia: Battistero Neoniano](https://it.wikipedia.org/wiki/Battistero_Neoniano)).
+- **Stilo.** Brick walls 70 cm thick ([it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo)).
+
+**Kit fit:** a hero piece with no storeys. Low aisles and porches are close to one or one and a half 350 cm storeys (estimate from photographs). The octagon, the round tower and the small drums need curved or angled parts of their own.
+
+#### 8. Damaged and ruined look
+
+- **Sant'Apollinare Nuovo, 12 February 1916.** An air raid at night badly damaged the church. Pictures of the broken church went round the world ([it.wikipedia: Basilica di Sant'Apollinare Nuovo](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_Nuovo)).
+- **Classe, 1942 and 1944.** The church was shelled in 1942. In November 1944 the round tower had been mined, and partisans and a British officer kept it from being blown up ([it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe)).
+- **Venice.** British soldiers on leave stood before an undamaged San Marco in June 1945 ([Commons photograph](https://commons.wikimedia.org/wiki/File:Soldiers_of_the_British_Army_on_Leave_in_Venice,_Italy,_June_1945_TR2887.jpg)).
+
+#### 9. Weathering and vegetation
+
+- **Damp feet.** The sunken walls of Ravenna are dark and mossy at the bottom (estimate from the levels given ([it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia))).
+- **Grass round everything.** At Torcello the churches stand in a rough meadow with a few trees ([Commons photograph](https://commons.wikimedia.org/wiki/File:Torcello_-_KMB_-_16001000116964.jpg)).
+- **Dry slope.** The Cattolica of Stilo sits on a bare hillside among prickly pears and rocks ([Commons photograph](https://commons.wikimedia.org/wiki/File:La_cattolica_di_stilo,_esterno_09.jpg)).
+
+#### 10. Architects and builders
+
+The builders are unknown on the pages read. Bishop Maximian consecrated Classe in 549 ([it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe)). Paolo Orsi repaired the Cattolica of Stilo between 1912 and 1927 and took a later gable off the front ([it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo)).
+
+#### 11. Real examples
+
+- **San Vitale, Ravenna (Emilia-Romagna, Italy)**. The eight-sided church, begun in 532 and finished in 547. A brick octagon with a smaller octagon on top hides the dome, which is about 16 metres wide. The entrance hall is set at a slant to the rest ([it.wikipedia: Basilica di San Vitale (Ravenna)](https://it.wikipedia.org/wiki/Basilica_di_San_Vitale_(Ravenna))). Outside there is only thin brown brick, tile roofs and heavy sloping buttresses ([Commons photograph](https://commons.wikimedia.org/wiki/File:Ravenna_-_Basilica_di_San_Vitale_-_2023-09-25_14-45-17_001.jpg)).
+  - Maps: {{MAPS: Basilica di San Vitale, Ravenna, Italy}}
+  - Commons: [Commons: File:Ravenna - Basilica di San Vitale - 2023-09-25 14-45-17 001.jpg](https://commons.wikimedia.org/wiki/File:Ravenna_-_Basilica_di_San_Vitale_-_2023-09-25_14-45-17_001.jpg) (file; the brick octagon) · [Commons: Exterior of San Vitale](https://commons.wikimedia.org/wiki/Category:Exterior_of_San_Vitale) (category, 103 files and 9 subcategories; 1 dated before 1946, the latest 1913) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di San Vitale Ravenna esterno}}
+- **Mausoleum of Galla Placidia, Ravenna (Emilia-Romagna, Italy)**. The smallest and simplest, from about 425 to 430. It is a brick cross with a square brick box in the middle that hides a dome. The ground has sunk by a metre and a half, so it looks squat ([it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia)). Shallow blind arches run round the walls, as a photograph printed in 1913 shows ([Commons photograph](https://commons.wikimedia.org/wiki/File:Byzantine_and_Romanesque_architecture_(1913)_(14753320526).jpg)).
+  - Maps: {{MAPS: Mausoleo di Galla Placidia, Ravenna, Italy}}
+  - Commons: [Commons: File:Byzantine and Romanesque architecture (1913) (14753320526).jpg](https://commons.wikimedia.org/wiki/File:Byzantine_and_Romanesque_architecture_(1913)_(14753320526).jpg) (file; photograph printed in 1913) · [Commons: Mausoleum of Galla Placidia (Ravenna) - Exterior](https://commons.wikimedia.org/wiki/Category:Mausoleum_of_Galla_Placidia_(Ravenna)_-_Exterior) (category, 83 files and 2 subcategories; 7 dated before 1946, the latest 1920) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Mausoleo di Galla Placidia esterno}}
+- **Sant'Apollinare Nuovo, Ravenna (Emilia-Romagna, Italy)**. The town front. A brick gable stands behind a white porch of the sixteenth century, with a round brick bell tower at its right. In the night of 12 February 1916 a bombing raid did heavy damage, and the picture of the wrecked church went round the world ([it.wikipedia: Basilica di Sant'Apollinare Nuovo](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_Nuovo)).
+  - Maps: {{MAPS: Basilica di Sant'Apollinare Nuovo, Ravenna, Italy}}
+  - Commons: [Commons: File:Ravenna 2014-08-15f.jpg](https://commons.wikimedia.org/wiki/File:Ravenna_2014-08-15f.jpg) (file; porch, gable and round tower) · [Commons: Sant'Apollinare Nuovo (Ravenna) - Exterior](https://commons.wikimedia.org/wiki/Category:Sant'Apollinare_Nuovo_(Ravenna)_-_Exterior) (category, 76 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Sant'Apollinare Nuovo Ravenna bombardamento 1916}}
+- **Sant'Apollinare in Classe, Ravenna (Emilia-Romagna, Italy)**. The lonely one in the flat fields south of the town, consecrated in 549. The round tower opens up from one arch to three towards the top. The porch was rebuilt in 1909. Shells hit the church in 1942, and in November 1944 the tower was already mined, but partisans and a British officer kept it standing ([it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe)). The first picture shows it before 1909, with farm-like rooms across the front ([Commons photograph](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14783706132).jpg)).
+  - Maps: {{MAPS: Basilica di Sant'Apollinare in Classe, Ravenna, Italy}}
+  - Commons: [Commons: File:A history of architecture in Italy from the time of Constantine to the dawn of the renaissance (1901) (14783706132).jpg](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14783706132).jpg) (file; the front before 1909, printed in 1901) · [Commons: Sant'Apollinare in Classe (Ravenna) - Exterior](https://commons.wikimedia.org/wiki/Category:Sant'Apollinare_in_Classe_(Ravenna)_-_Exterior) (category, 57 files and 5 subcategories; 1 dated before 1946, the latest 1901) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sant'Apollinare in Classe 1944}}
+- **Mausoleum of Theodoric, Ravenna (Emilia-Romagna, Italy)**. The odd one out, because it is stone instead of brick: two ten-sided storeys in pale blocks, with deep round-arched niches below. One single stone, 10.76 metres across and about 230 tonnes in weight, makes the roof, and a crack runs through it ([it.wikipedia: Mausoleo di Teodorico](https://it.wikipedia.org/wiki/Mausoleo_di_Teodorico)). Stone lugs stick up all round its edge ([Commons photograph](https://commons.wikimedia.org/wiki/File:Ravenna_-_Mausoleo_di_Teodorico_-_2025-09-11_10-45-49_001.jpg)).
+  - Maps: {{MAPS: Mausoleo di Teodorico, Ravenna, Italy}}
+  - Commons: [Commons: File:Ravenna - Mausoleo di Teodorico - 2025-09-11 10-45-49 001.jpg](https://commons.wikimedia.org/wiki/File:Ravenna_-_Mausoleo_di_Teodorico_-_2025-09-11_10-45-49_001.jpg) (file; the stone drum and its one-piece roof) · [Commons: Mausoleum of Theodoric (Ravenna)](https://commons.wikimedia.org/wiki/Category:Mausoleum_of_Theodoric_(Ravenna)) (category, 54 files and 5 subcategories; 1 dated before 1946, the latest 1905) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Mausoleo di Teodorico Ravenna}}
+- **St Mark's Basilica, Venice (Veneto, Italy)**. The rich one. Behind the marble stands a brick church with five domes, probably begun in 1063. The coloured marble, columns and carvings came in the thirteenth century, and four bronze horses stand over the door ([it.wikipedia: Basilica di San Marco](https://it.wikipedia.org/wiki/Basilica_di_San_Marco)). In June 1945 British soldiers on leave walked about before it, and the front was whole ([Commons photograph](https://commons.wikimedia.org/wiki/File:Soldiers_of_the_British_Army_on_Leave_in_Venice,_Italy,_June_1945_TR2887.jpg)).
+  - Maps: {{MAPS: Basilica di San Marco, Venice, Italy}}
+  - Commons: [Commons: File:Plaça de Sant Marc amb gent i al fons la façana de la basílica.jpeg](https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_de_Sant_Marc_amb_gent_i_al_fons_la_fa%C3%A7ana_de_la_bas%C3%ADlica.jpeg) (file; the square and the front, before 1926) · [Commons: File:Soldiers of the British Army on Leave in Venice, Italy, June 1945 TR2887.jpg](https://commons.wikimedia.org/wiki/File:Soldiers_of_the_British_Army_on_Leave_in_Venice,_Italy,_June_1945_TR2887.jpg) (file; colour photograph, June 1945) · [Commons: West facade of St. Mark's Basilica](https://commons.wikimedia.org/wiki/Category:West_facade_of_St._Mark's_Basilica) (category, 132 files and 10 subcategories; 4 dated before 1946, the latest 1926) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di San Marco Venezia 1945}}
+- **Santa Maria Assunta, Torcello (Veneto, Italy)**. The old cathedral on a quiet island in the lagoon, founded in 639 and given its present shape by 1008. The front has twelve flat half-columns joined by arches, with a low porch before it, and the bell tower dates from the eleventh century ([Wikipedia: Torcello Cathedral](https://en.wikipedia.org/wiki/Torcello_Cathedral)). The Swedish photograph of 1932 shows bare brick, two cypresses and grass right up to the walls ([Commons photograph](https://commons.wikimedia.org/wiki/File:Torcello_-_KMB_-_16001000117104.jpg)).
+  - Maps: {{MAPS: Basilica di Santa Maria Assunta, Torcello, Venice, Italy}}
+  - Commons: [Commons: File:Torcello - KMB - 16001000117104.jpg](https://commons.wikimedia.org/wiki/File:Torcello_-_KMB_-_16001000117104.jpg) (file; the east end and the tower, 1932) · [Commons: Exterior of Santa Maria Assunta (Torcello)](https://commons.wikimedia.org/wiki/Category:Exterior_of_Santa_Maria_Assunta_(Torcello)) (category, 18 files and 6 subcategories; 4 dated before 1946, the latest 1932) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Torcello Santa Maria Assunta}}
+- **Santa Fosca, Torcello (Veneto, Italy)**. The little neighbour of the cathedral. It got its present form around the twelfth century to hold the relics of a saint. An open porch wraps round five sides, with raised arches on slim columns, and a low round drum with a flat tiled roof covers the middle ([it.wikipedia: Chiesa di Santa Fosca (Venezia, Torcello)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Fosca_(Venezia,_Torcello)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Torcello_-_KMB_-_16001000116964.jpg)). A good small piece for a square.
+  - Maps: {{MAPS: Chiesa di Santa Fosca, Torcello, Venice, Italy}}
+  - Commons: [Commons: File:Torcello - KMB - 16001000116964.jpg](https://commons.wikimedia.org/wiki/File:Torcello_-_KMB_-_16001000116964.jpg) (file; the arched porch, 1932) · [Commons: Exterior of Santa Fosca (Torcello) - Facade](https://commons.wikimedia.org/wiki/Category:Exterior_of_Santa_Fosca_(Torcello)_-_Facade) (category, 34 files and 1 subcategory; 4 dated before 1946, the latest 1932) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Santa Fosca Torcello}}
+- **La Cattolica, Stilo (Calabria, Italy)**. A tiny village version on a hillside in Calabria. It is a brick cube with five small drums on its roof, faced with square clay tiles set in a diamond pattern. Paolo Orsi repaired it between 1912 and 1927 and took a later gable off the front. The tiled caps and gables were changed again between 1947 and 1951 ([it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo)).
+  - Maps: {{MAPS: Cattolica di Stilo, Stilo, Italy}}
+  - Commons: [Commons: File:La cattolica di stilo, esterno 09.jpg](https://commons.wikimedia.org/wiki/File:La_cattolica_di_stilo,_esterno_09.jpg) (file; the five drums from the slope) · [Commons: Cattolica di Stilo](https://commons.wikimedia.org/wiki/Category:Cattolica_di_Stilo) (category, 42 files and 1 subcategory; 1 dated before 1946, the latest 1901) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Cattolica di Stilo}}
+- **San Pietro, Otranto (Apulia, Italy)**. A small square church in the old town of Otranto, from the ninth or tenth century. A single dome stands on four columns inside, with Greek writing in the frescoes ([it.wikipedia: Chiesa di San Pietro (Otranto)](https://it.wikipedia.org/wiki/Chiesa_di_San_Pietro_(Otranto))). Outside it is cream stone with blind arches and a low round drum. A Touring Club photograph shows it around 1930 ([Commons photograph](https://commons.wikimedia.org/wiki/File:Photo_View_of_the_church_of_San_Pietro_in_Otranto_1930_-_Touring_Club_Italiano_s06144-01.jpg)).
+  - Maps: {{MAPS: Chiesa di San Pietro, Otranto, Italy}}
+  - Commons: [Commons: File:Otranto, san pietro, esterno 03.jpg](https://commons.wikimedia.org/wiki/File:Otranto,_san_pietro,_esterno_03.jpg) (file; the cream stone walls and the drum) · [Commons: File:Photo View of the church of San Pietro in Otranto 1930 - Touring Club Italiano s06144-01.jpg](https://commons.wikimedia.org/wiki/File:Photo_View_of_the_church_of_San_Pietro_in_Otranto_1930_-_Touring_Club_Italiano_s06144-01.jpg) (file; photograph of 1930) · [Commons: San Pietro (Otranto)](https://commons.wikimedia.org/wiki/Category:San_Pietro_(Otranto)) (category, 27 files and 1 subcategory; 1 dated before 1946, the latest 1930) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Chiesa di San Pietro Otranto}}
+
+#### 12. Nano Banana 3 prompt
+
+> Sant'Apollinare Nuovo in Ravenna in the late 1930s: a long, plain orange-brown brick church with a low gable, a double round-arched window high in the front and a wide white marble porch of slim columns under a tiled lean-to roof. Beside it stands a tall round brick bell tower whose openings grow from one arch at the bottom to three at the top. Draw thin flat bricks, small blind arches under the eaves, patches of newer brick where an old bomb hit was repaired, terracotta roofs, a gravel forecourt with two cypresses, a low wall, an iron lamp post, a bicycle against the porch and a horse cart. Colours are orange-brown, cream, grey-white and dark green. Leave out modern cars and signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [UNESCO: Early Christian Monuments of Ravenna](https://whc.unesco.org/en/list/788/): the group of early churches at Ravenna.
+- [it.wikipedia: Basilica di San Vitale (Ravenna)](https://it.wikipedia.org/wiki/Basilica_di_San_Vitale_(Ravenna)): octagon, dome, brick and bell tower.
+- [it.wikipedia: Mausoleo di Galla Placidia](https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia): date, brick box over the dome, sunken level.
+- [it.wikipedia: Basilica di Sant'Apollinare Nuovo](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_Nuovo): porch, round tower and the raid of 1916.
+- [it.wikipedia: Basilica di Sant'Apollinare in Classe](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe): date, round tower, porch of 1909, 1942 and 1944.
+- [it.wikipedia: Mausoleo di Teodorico](https://it.wikipedia.org/wiki/Mausoleo_di_Teodorico): the one-piece roof.
+- [it.wikipedia: Battistero Neoniano](https://it.wikipedia.org/wiki/Battistero_Neoniano): octagon, blind arches and sunken level.
+- [it.wikipedia: Basilica di San Marco](https://it.wikipedia.org/wiki/Basilica_di_San_Marco): begun 1063, marble skin of the 13th century.
+- [it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia): the raised domes of San Marco.
+- [it.wikipedia: Chiesa di Santa Fosca (Venezia, Torcello)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Fosca_(Venezia,_Torcello)): shape, porch and date.
+- [it.wikipedia: Cattolica di Stilo](https://it.wikipedia.org/wiki/Cattolica_di_Stilo): five drums, tiles and Orsi's repairs.
+- [it.wikipedia: Chiesa di San Pietro (Otranto)](https://it.wikipedia.org/wiki/Chiesa_di_San_Pietro_(Otranto)): date and plan.
+
+#### 14. Confidence
+
+**Confidence: High.** The dates, sizes and war damage are recorded. The heights of porches and aisles are my own estimate from photographs.
+
+### IT-18 · Romanesque church and bell tower (*romanico*)
+
+**Category:** Urban or civic
+**At a glance:** A heavy, simple church with round arches, rows of tiny columns running across the front, striped or plain stone, and a tall square bell tower standing apart.
+
+#### 1. Name and local term
+
+*Romanico* means built in the Roman manner, because the round arch came back after centuries. Style, not building type: cathedrals, abbeys, baptisteries and bell towers share it. Each region has its own version, in its own stone or brick ([it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia)). A *battistero* is a separate building for baptism, a *campanile* a bell tower, and a *protiro* the small porch on two columns in front of a church door ([it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia); [it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno)).
+
+#### 2. Regions and period
+
+- **Where.** The whole country: Lombardy and Emilia in brick and pale stone, Pisa, Lucca and Florence in marble, Apulia in cream limestone, Sardinia in black and white stripes ([it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia); [it.wikipedia: Chiesa di San Michele in Foro](https://it.wikipedia.org/wiki/Chiesa_di_San_Michele_in_Foro); [it.wikipedia: Basilica di San Nicola](https://it.wikipedia.org/wiki/Basilica_di_San_Nicola); [it.wikipedia: Basilica della Santissima Trinità di Saccargia](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_di_Saccargia)).
+- **When.** From about the middle of the 11th century to the end of the 13th century ([it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia)).
+- **What the 1940s showed.** Many had been stripped of later layers between the two wars, San Nicola at Bari among them ([it.wikipedia: Basilica di San Nicola](https://it.wikipedia.org/wiki/Basilica_di_San_Nicola)). At Modena the small towers on the front had just been put back ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena)).
+
+#### 3. Building types
+
+- **Cathedral or abbey church.** Modena, San Zeno, San Nicola ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena); [it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno); [it.wikipedia: Basilica di San Nicola](https://it.wikipedia.org/wiki/Basilica_di_San_Nicola)).
+- **Church with a front court.** Sant'Ambrogio in Milan ([it.wikipedia: Basilica di Sant'Ambrogio](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Ambrogio)).
+- **Baptistery.** The eight-sided one of Parma ([it.wikipedia: Battistero di Parma](https://it.wikipedia.org/wiki/Battistero_di_Parma)).
+- **Free-standing bell tower.** Pisa, and the towers beside Modena and San Zeno ([it.wikipedia: Torre di Pisa](https://it.wikipedia.org/wiki/Torre_di_Pisa); [it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena); [it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno)).
+- **Country church.** Saccargia, alone in the fields of Sardinia ([it.wikipedia: Basilica della Santissima Trinità di Saccargia](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_di_Saccargia)).
+
+#### 4. Silhouette and roof
+
+- **Front with two or three gables.** The middle rises over the sides and shows the nave and aisles behind ([it.wikipedia: Basilica di San Nicola](https://it.wikipedia.org/wiki/Basilica_di_San_Nicola); [it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno)). In Lucca the front stands much higher than the church, like a stage wall ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lucca,_San_Michele_in_Foro,_facciata_(3).jpg)).
+- **Tower apart.** Square and divided into storeys, with one opening low down, then two and then three side by side ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena)).
+- **Low roofs.** Grey-brown tiles or lead, hardly seen from the square (estimate from photographs).
+- **Eight-sided lantern tower.** Over the crossing of Lombard churches, with blind galleries ([it.wikipedia: Basilica di Sant'Ambrogio](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Ambrogio)).
+
+#### 5. Facade
+
+- **Dwarf galleries.** Rows of small arches on thin columns run across the front, one row at Modena, four at Lucca and six rings at Pisa ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena); [it.wikipedia: Chiesa di San Michele in Foro](https://it.wikipedia.org/wiki/Chiesa_di_San_Michele_in_Foro); [it.wikipedia: Torre di Pisa](https://it.wikipedia.org/wiki/Torre_di_Pisa)).
+- **Little hanging arches.** A row of small blind arches under every ledge and gable, linked to flat strips in the wall ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena); [it.wikipedia: Basilica di Sant'Ambrogio](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Ambrogio)).
+- **Porch with lions.** Two columns resting on lions or other beasts carry a small roof before the door ([it.wikipedia: Basilica di San Nicola](https://it.wikipedia.org/wiki/Basilica_di_San_Nicola); [it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno)).
+- **Stripes and patterns.** Green and white marble at Florence, black basalt and white limestone at Saccargia, brick and tufa at Verona ([it.wikipedia: Abbazia di San Miniato al Monte](https://it.wikipedia.org/wiki/Abbazia_di_San_Miniato_al_Monte); [it.wikipedia: Basilica della Santissima Trinità di Saccargia](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_di_Saccargia); [it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno)).
+
+**Palette:** cream and white limestone, grey-white and dark green marble, pink Verona marble, black basalt, orange-brown brick and yellow-grey tufa, terracotta tiles (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:San_Zeno_(Verona)))).
+
+#### 6. Signature details
+
+- **Rose or wheel window.** San Zeno's is called the Wheel of Fortune ([it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno)).
+- **Diamond recesses.** Sunken lozenges under the blind arches in Pisa and Lucca ([it.wikipedia: Chiesa di San Michele in Foro](https://it.wikipedia.org/wiki/Chiesa_di_San_Michele_in_Foro); [it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia)).
+- **Carved band.** Seventy-five small animal reliefs run round the foot of the baptistery at Parma ([it.wikipedia: Battistero di Parma](https://it.wikipedia.org/wiki/Battistero_di_Parma)).
+- **Metal wings.** The great angel on top of San Michele in Lucca has wings of metal sheets ([it.wikipedia: Chiesa di San Michele in Foro](https://it.wikipedia.org/wiki/Chiesa_di_San_Michele_in_Foro)).
+
+**Street furniture:** stone lions beside the doors, broad shallow steps, iron torch rings, market stalls against the south wall, trams passing Sant'Ambrogio (estimate).
+
+#### 7. Typical proportions
+
+- **Leaning Tower of Pisa.** 57 m high, a base storey, six galleries and a bell room ([it.wikipedia: Torre di Pisa](https://it.wikipedia.org/wiki/Torre_di_Pisa)), so about 7 m a storey (own arithmetic).
+- **Tower of Modena.** 86.12 m ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena)).
+- **Parma.** Dome 23.25 m across ([it.wikipedia: Battistero di Parma](https://it.wikipedia.org/wiki/Battistero_di_Parma)).
+- **Trani, for comparison.** Tower 59 m high, door 5 m above the street at the top of a double stair ([it.wikipedia: Cattedrale di Trani](https://it.wikipedia.org/wiki/Cattedrale_di_Trani)).
+
+**Kit fit:** a hero piece. The dwarf gallery is the part to build once and repeat: one storey high, open, with thin columns about a metre apart (estimate). The plain side walls take two or three 350 cm wall storeys with very few openings (estimate).
+
+#### 8. Damaged and ruined look
+
+- **Milan, 1943.** Bombs wrecked the outer side of the front court of Sant'Ambrogio and damaged the dome ([it.wikipedia: Basilica di Sant'Ambrogio](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Ambrogio)).
+- **Pisa, 27 July 1944.** Allied shellfire set the roof of the Camposanto alight. The lead of the roof melted, and the frescoes and statues below were badly damaged ([it.wikipedia: Camposanto monumentale](https://it.wikipedia.org/wiki/Camposanto_monumentale)).
+- **Modena, 1944.** A bomb blew the south door to pieces. A local journalist gathered the fragments and the door was put together again ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena)).
+
+#### 9. Weathering and vegetation
+
+- **Marble.** Rain washes the top edges white and leaves black streaks below the ledges (estimate from photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:San_Miniato_al_Monte_(Florence)_-_Exterior))).
+- **Tufa and soft stone.** Edges are rounded and pitted, and small plants root in the joints (estimate).
+- **Settling.** The tower at Pisa leaned about 4.5 m out of true by 1993 ([it.wikipedia: Torre di Pisa](https://it.wikipedia.org/wiki/Torre_di_Pisa)).
+
+#### 10. Architects and builders
+
+Lanfranco designed Modena from 1099, with carvings by Wiligelmo ([it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia); [it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena)). Benedetto Antelami began the baptistery of Parma in 1196 ([it.wikipedia: Battistero di Parma](https://it.wikipedia.org/wiki/Battistero_di_Parma)). Guidetto worked on the galleries at Lucca ([it.wikipedia: Chiesa di San Michele in Foro](https://it.wikipedia.org/wiki/Chiesa_di_San_Michele_in_Foro)), and Giovanni di Simone took up the Tower of Pisa in 1275 and began the Camposanto in 1277 ([it.wikipedia: Torre di Pisa](https://it.wikipedia.org/wiki/Torre_di_Pisa); [it.wikipedia: Camposanto monumentale](https://it.wikipedia.org/wiki/Camposanto_monumentale)).
+
+#### 11. Real examples
+
+- **Sant'Ambrogio, Milan (Lombardy, Italy)**. The brick one in a big city, with a front court like a cloister. It got its present shape between 1088 and 1099, and the court keeps the plan of the church before it. Two unequal brick towers stand left and right ([it.wikipedia: Basilica di Sant'Ambrogio](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Ambrogio)). Allied bombs in 1943 wrecked the outer side of the court and damaged the dome ([it.wikipedia: Basilica di Sant'Ambrogio](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Ambrogio)). It is still a working part of the street, with a wall and gate before it.
+  - Maps: {{MAPS: Basilica di Sant'Ambrogio, Milan, Italy}}
+  - Commons: [Commons: File:Milano, Basilica di Sant'Ambrogio, quadriportico 01.jpg](https://commons.wikimedia.org/wiki/File:Milano,_Basilica_di_Sant'Ambrogio,_quadriportico_01.jpg) (file; the front court, between 1860 and 1890) · [Commons: Historical images of Sant'Ambrogio (Milan) - Atrium](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Sant'Ambrogio_(Milan)_-_Atrium) (category, 23 files and 1 subcategory; 15 dated before 1946, the latest 1931) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sant'Ambrogio Milano bombardamento 1943}}
+- **Modena Cathedral, Modena (Emilia-Romagna, Italy)**. The model of the type, designed by Lanfranco in 1099 and built within a few decades ([it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia)). White stone covers a brick core. A gallery of triple arches runs round the whole church, and the tower beside it is 86.12 metres high. The little towers on the front went back up in 1936. In 1944 a bomb smashed the south door, which was put together again from its pieces ([it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena)).
+  - Maps: {{MAPS: Duomo di Modena, Modena, Italy}}
+  - Commons: [Commons: File:Modena - Duomo di Modena - 2025-09-29 15-15-31 001.jpg](https://commons.wikimedia.org/wiki/File:Modena_-_Duomo_di_Modena_-_2025-09-29_15-15-31_001.jpg) (file; the front with rose window and gallery) · [Commons: Duomo (Modena)](https://commons.wikimedia.org/wiki/Category:Duomo_(Modena)) (category, 121 files and 9 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Duomo di Modena Porta dei Principi 1944}}
+- **Baptistery, Parma (Emilia-Romagna, Italy)**. An eight-sided tower of pink Verona marble, begun by Benedetto Antelami in 1196. The dome inside is 23.25 metres across, and seventy-five small animal carvings run round the foot ([it.wikipedia: Battistero di Parma](https://it.wikipedia.org/wiki/Battistero_di_Parma)). Four rows of open galleries climb the walls above three deep round doors, with a row of blind arches on top ([Commons photograph](https://commons.wikimedia.org/wiki/File:Battistero_Parma_400_25.jpg)). It can stand alone on a square as one piece.
+  - Maps: {{MAPS: Battistero di Parma, Parma, Italy}}
+  - Commons: [Commons: File:Battistero Parma 400 25.jpg](https://commons.wikimedia.org/wiki/File:Battistero_Parma_400_25.jpg) (file; the pink octagon) · [Commons: Baptistry (Parma)](https://commons.wikimedia.org/wiki/Category:Baptistry_(Parma)) (category, 133 files and 4 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Battistero di Parma}}
+- **Leaning Tower, Pisa (Tuscany, Italy)**. The most famous bell tower in the world, begun in 1173 and 57 metres high. It is a round tower with blind arches at the foot and six rings of open galleries. In 1934 cement was pumped into the ground to set it straight, and it leaned further instead ([it.wikipedia: Torre di Pisa](https://it.wikipedia.org/wiki/Torre_di_Pisa)). In February 1911 people crowded the top galleries to watch an aeroplane fly round it ([Commons photograph](https://commons.wikimedia.org/wiki/File:Circling_around_the_Tower_of_Pisa.jpg)).
+  - Maps: {{MAPS: Torre di Pisa, Pisa, Italy}}
+  - Commons: [Commons: File:Fotografia dell'Emilia - n. 2314 - Pisa - Il campanile.jpg](https://commons.wikimedia.org/wiki/File:Fotografia_dell'Emilia_-_n._2314_-_Pisa_-_Il_campanile.jpg) (file; photograph from before 1914) · [Commons: File:Circling around the Tower of Pisa.jpg](https://commons.wikimedia.org/wiki/File:Circling_around_the_Tower_of_Pisa.jpg) (file; with an aeroplane, February 1911) · [Commons: Historical images of the Leaning Tower (Pisa)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Leaning_Tower_(Pisa)) (category, 72 files and 1 subcategory; 50 dated before 1946, the latest 1936) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Torre di Pisa 1940}}
+- **Camposanto, Pisa (Tuscany, Italy)**. A long white wall next to the cathedral, and the war ruin of the group. The cemetery was begun in 1277. Outside it is plain white marble with 43 blind arches and two doors, inside a cloister with pointed tracery. On 27 July 1944 Allied shellfire set the roof on fire. The lead melted, and the frescoes, statues and stone coffins below were badly damaged ([it.wikipedia: Camposanto monumentale](https://it.wikipedia.org/wiki/Camposanto_monumentale)).
+  - Maps: {{MAPS: Camposanto monumentale, Pisa, Italy}}
+  - Commons: [Commons: File:Pisa.Camposanto01.jpg](https://commons.wikimedia.org/wiki/File:Pisa.Camposanto01.jpg) (file; the outer wall with blind arches) · [Commons: Camposanto (Pisa) - Facade](https://commons.wikimedia.org/wiki/Category:Camposanto_(Pisa)_-_Facade) (category, 49 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Camposanto Pisa 1944 incendio}}
+- **San Miniato al Monte, Florence (Tuscany, Italy)**. The Florentine version, on a hill above the town. The front was begun in the eleventh century: five round arches on green half-columns below, and a temple-like gable above, all in flat patterns of white and dark green marble. The squat bell tower was finished in 1535, and repairs ran from 1908 to 1929 ([it.wikipedia: Abbazia di San Miniato al Monte](https://it.wikipedia.org/wiki/Abbazia_di_San_Miniato_al_Monte)).
+  - Maps: {{MAPS: San Miniato al Monte, Florence, Italy}}
+  - Commons: [Commons: File:San Miniato al Monte Fassade Florenz-02.jpg](https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte_Fassade_Florenz-02.jpg) (file; the marble front) · [Commons: San Miniato al Monte (Florence) - Exterior](https://commons.wikimedia.org/wiki/Category:San_Miniato_al_Monte_(Florence)_-_Exterior) (category, 182 files and 4 subcategories; none dated before 1946, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: San Miniato al Monte Firenze}}
+- **San Michele in Foro, Lucca (Tuscany, Italy)**. The front of a town square, and much taller than the church behind it. Four rows of galleries climb it, every column different, with inlaid green and white stone between them. On top stands a great marble archangel with metal wings. The upper part dates from the thirteenth century, and many columns and heads were renewed between 1849 and 1876 ([it.wikipedia: Chiesa di San Michele in Foro](https://it.wikipedia.org/wiki/Chiesa_di_San_Michele_in_Foro)).
+  - Maps: {{MAPS: Chiesa di San Michele in Foro, Lucca, Italy}}
+  - Commons: [Commons: File:Lucca, San Michele in Foro, facciata (3).jpg](https://commons.wikimedia.org/wiki/File:Lucca,_San_Michele_in_Foro,_facciata_(3).jpg) (file; the gallery front) · [Commons: San Michele in Foro (Lucca) - Facade](https://commons.wikimedia.org/wiki/Category:San_Michele_in_Foro_(Lucca)_-_Facade) (category, 37 files and 2 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: San Michele in Foro Lucca facciata}}
+- **San Nicola, Bari (Apulia, Italy)**. The southern version, close to a fortress. A plain high front of pale stone stands between two stumpy towers that do not match, with stone animals at the door. The church had its own walled quarter with courtyards. The later Baroque parts were taken off between 1925 and 1930 ([it.wikipedia: Basilica di San Nicola](https://it.wikipedia.org/wiki/Basilica_di_San_Nicola)). An old photograph of about 1895 still shows houses built against the towers ([Commons photograph](https://commons.wikimedia.org/wiki/File:S03_06_01_026_image_3265.jpg)).
+  - Maps: {{MAPS: Basilica di San Nicola, Bari, Italy}}
+  - Commons: [Commons: File:S03 06 01 026 image 3265.jpg](https://commons.wikimedia.org/wiki/File:S03_06_01_026_image_3265.jpg) (file; photograph of about 1895) · [Commons: File:Basilique San Nicola - Bari (IT75) - 2026-10-25 - 17.jpg](https://commons.wikimedia.org/wiki/File:Basilique_San_Nicola_-_Bari_(IT75)_-_2026-10-25_-_17.jpg) (file; the restored front) · [Commons: San Nicola (Bari) - Exterior](https://commons.wikimedia.org/wiki/Category:San_Nicola_(Bari)_-_Exterior) (category, 89 files and 4 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di San Nicola Bari 1900}}
+- **San Zeno, Verona (Veneto, Italy)**. The best full set for a square: a cream front with a wheel window called the Wheel of Fortune, a porch on two columns, bronze-covered doors, a slim striped bell tower finished in 1173 and a heavy brick abbey tower with battlements, begun in 1145. Brick and yellow-grey tufa lie in bands along the side walls ([it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno)). A photograph from before 1900 shows all of it round an empty gravel square ([Commons photograph](https://commons.wikimedia.org/wiki/File:Verona-S._Zeno,_RP-F-F02159.jpg)).
+  - Maps: {{MAPS: Basilica di San Zeno, Verona, Italy}}
+  - Commons: [Commons: File:Verona-S. Zeno, RP-F-F02159.jpg](https://commons.wikimedia.org/wiki/File:Verona-S._Zeno,_RP-F-F02159.jpg) (file; church and both towers, before 1900) · [Commons: San Zeno (Verona)](https://commons.wikimedia.org/wiki/Category:San_Zeno_(Verona)) (category, 27 files and 8 subcategories; 3 dated before 1946, the latest 1939) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di San Zeno Verona}}
+- **Santissima Trinità di Saccargia, Codrongianos (Sardinia, Italy)**. The country one, alone in a grassy valley in northern Sardinia. White limestone and black basalt alternate in stripes on the front, the porch and the very tall square bell tower. The church was finished in 1116 and enlarged soon after by builders from Pisa. Much of the front and the tower was repaired in the 1890s ([it.wikipedia: Basilica della Santissima Trinità di Saccargia](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_di_Saccargia)).
+  - Maps: {{MAPS: Basilica della Santissima Trinità di Saccargia, Codrongianos, Italy}}
+  - Commons: [Commons: File:Sardinia-Saccargia1.jpg](https://commons.wikimedia.org/wiki/File:Sardinia-Saccargia1.jpg) (file; front and tower) · [Commons: Basilica di Saccargia](https://commons.wikimedia.org/wiki/Category:Basilica_di_Saccargia) (category, 157 files and 1 subcategory; none dated before 1946, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Saccargia basilica Codrongianos}}
+
+#### 12. Nano Banana 3 prompt
+
+> The church of San Zeno in Verona in the late 1930s: a broad front of cream and yellow-grey stone with a high middle gable and lower sides, a large round wheel window in the centre and a small porch on two columns that rest on stone lions. To the right stands a tall square bell tower with thin stripes of red brick and pale stone, to the left a massive brick abbey tower with battlements. Draw flat wall strips, rows of small hanging arches, bronze-covered doors, shallow stone steps, a gravel square with plane trees, an iron lamp post, two bicycles, a handcart and low ochre houses with green shutters. Colours are cream, yellow-grey, brick red, pink and dark green. Leave out modern cars, signs and café umbrellas. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Architettura romanica in Italia](https://it.wikipedia.org/wiki/Architettura_romanica_in_Italia): period, regions and the Lombard, Pisan and Florentine versions.
+- [it.wikipedia: Basilica di Sant'Ambrogio](https://it.wikipedia.org/wiki/Basilica_di_Sant%27Ambrogio): front court, lantern tower and the raids of 1943.
+- [it.wikipedia: Duomo di Modena](https://it.wikipedia.org/wiki/Duomo_di_Modena): gallery, tower, 1936 repairs and the bomb of 1944.
+- [it.wikipedia: Battistero di Parma](https://it.wikipedia.org/wiki/Battistero_di_Parma): octagon, marble, reliefs and dome.
+- [it.wikipedia: Torre di Pisa](https://it.wikipedia.org/wiki/Torre_di_Pisa): height, galleries and lean.
+- [it.wikipedia: Camposanto monumentale](https://it.wikipedia.org/wiki/Camposanto_monumentale): the fire of 27 July 1944.
+- [it.wikipedia: Abbazia di San Miniato al Monte](https://it.wikipedia.org/wiki/Abbazia_di_San_Miniato_al_Monte): green and white marble.
+- [it.wikipedia: Chiesa di San Michele in Foro](https://it.wikipedia.org/wiki/Chiesa_di_San_Michele_in_Foro): four galleries, lozenges and the angel.
+- [it.wikipedia: Basilica di San Nicola](https://it.wikipedia.org/wiki/Basilica_di_San_Nicola): towers, lions and the works of 1925 to 1930.
+- [it.wikipedia: Basilica di San Zeno](https://it.wikipedia.org/wiki/Basilica_di_San_Zeno): front, wheel window, brick and tufa, towers.
+- [it.wikipedia: Basilica della Santissima Trinità di Saccargia](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_di_Saccargia): black and white walls, porch and tower.
+- [it.wikipedia: Cattedrale di Trani](https://it.wikipedia.org/wiki/Cattedrale_di_Trani): tower and raised door.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, sizes and war damage are recorded. Storey heights of galleries and side walls are my own estimates.
+
+### IT-19 · Arab-Norman church and palace of Sicily (*arabo-normanno*)
+
+**Category:** Urban or civic
+**At a glance:** Plain sandy cubes with pointed blind arches, topped with smooth red or bare stone domes, among palms and orange trees.
+
+#### 1. Name and local term
+
+*Arabo-normanno* names the art of Sicily after Norman knights had taken the island from its Arab rulers. Their kings employed Arab and Byzantine builders, so one building can have a Norman tower, an Arab arch and a Greek mosaic ([Wikipedia: Norman–Arab–Byzantine culture](https://en.wikipedia.org/wiki/Norman%E2%80%93Arab%E2%80%93Byzantine_culture); [Wikipedia: Arab-Norman Palermo and the Cathedral Churches of Cefalù and Monreale](https://en.wikipedia.org/wiki/Arab-Norman_Palermo_and_the_Cathedral_Churches_of_Cefal%C3%B9_and_Monreale)). Two local words help: a *cuba* is a small cube with a dome ([it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba); [it.wikipedia: Chiesa della Santissima Trinità di Delia](https://it.wikipedia.org/wiki/Chiesa_della_Santissima_Trinit%C3%A0_di_Delia)), and *muqarnas* are ceilings of small stacked niches ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa); [it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba)).
+
+#### 2. Regions and period
+
+- **Where.** Palermo and the towns near it (Monreale, Cefalù), the west of Sicily (Castelvetrano) and the hills above the strait of Messina (Casalvecchio Siculo) ([UNESCO: Arab-Norman Palermo, Cefalù and Monreale](https://whc.unesco.org/en/list/1487/); [it.wikipedia: Chiesa della Santissima Trinità di Delia](https://it.wikipedia.org/wiki/Chiesa_della_Santissima_Trinit%C3%A0_di_Delia); [it.wikipedia: Chiesa dei Santi Pietro e Paolo d'Agrò](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_d%27Agr%C3%B2)).
+- **When.** From about 1117 to 1240: Casalvecchio in 1117, Cefalù begun in 1131, San Cataldo between 1154 and 1160, Monreale from 1172, the Cuba in 1180, and the front of Cefalù finished in 1240 ([it.wikipedia: Chiesa dei Santi Pietro e Paolo d'Agrò](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_d%27Agr%C3%B2); [it.wikipedia: Duomo di Cefalù](https://it.wikipedia.org/wiki/Duomo_di_Cefal%C3%B9); [it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo)); [it.wikipedia: Duomo di Monreale](https://it.wikipedia.org/wiki/Duomo_di_Monreale); [it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba)).
+- **What the 1940s showed.** The red domes of Palermo are a repair of the late nineteenth century, based on traces of old plaster ([it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti); [it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo))). The Zisa was still a dwelling with an extra floor on top ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa)).
+
+#### 3. Building types
+
+- **Small domed church.** San Giovanni degli Eremiti, San Cataldo, the Trinity church of Delia ([it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti); [it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo)); [it.wikipedia: Chiesa della Santissima Trinità di Delia](https://it.wikipedia.org/wiki/Chiesa_della_Santissima_Trinit%C3%A0_di_Delia)).
+- **Royal pleasure palace.** The Zisa and the Cuba, tall blocks that once stood in gardens with water basins ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa); [it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba)).
+- **Great cathedral with two towers.** Cefalù, Monreale and Palermo ([it.wikipedia: Duomo di Cefalù](https://it.wikipedia.org/wiki/Duomo_di_Cefal%C3%B9); [it.wikipedia: Duomo di Monreale](https://it.wikipedia.org/wiki/Duomo_di_Monreale); [it.wikipedia: Cattedrale di Palermo](https://it.wikipedia.org/wiki/Cattedrale_di_Palermo)).
+- **Monastery church.** The Magione in Palermo and Casalvecchio ([it.wikipedia: Basilica della Santissima Trinità del Cancelliere](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_del_Cancelliere); [it.wikipedia: Chiesa dei Santi Pietro e Paolo d'Agrò](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_d%27Agr%C3%B2)).
+
+#### 4. Silhouette and roof
+
+- **Cube and half ball.** Walls rise straight to a flat edge, and one, three or five smooth domes sit on top without a visible drum or tiles ([it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo)); [it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti)).
+- **Twin towers.** At Cefalù two heavy square towers have small pointed caps, one square and one eight-sided ([it.wikipedia: Duomo di Cefalù](https://it.wikipedia.org/wiki/Duomo_di_Cefal%C3%B9)).
+- **Broken skyline.** At Palermo the cathedral has battlements, turrets and a much later dome that does not match ([it.wikipedia: Cattedrale di Palermo](https://it.wikipedia.org/wiki/Cattedrale_di_Palermo)).
+
+#### 5. Facade
+
+- **Blind pointed arches.** Tall, shallow recesses run up the wall, one inside the other, with small slit windows in them ([it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba); [it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa); [it.wikipedia: Basilica della Santissima Trinità del Cancelliere](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_del_Cancelliere)).
+- **Crossing arches.** At the round ends of Monreale, Palermo and the Magione the arches overlap like a woven band, in white limestone and dark lava ([it.wikipedia: Duomo di Monreale](https://it.wikipedia.org/wiki/Duomo_di_Monreale); [it.wikipedia: Cattedrale di Palermo](https://it.wikipedia.org/wiki/Cattedrale_di_Palermo); [it.wikipedia: Basilica della Santissima Trinità del Cancelliere](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_del_Cancelliere)).
+- **Three great openings.** The ground floor of the Zisa is closed except for three high arches ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa)).
+- **Striped walls.** Casalvecchio mixes red brick, black lava and pale stone in bands and herringbone ([it.wikipedia: Chiesa dei Santi Pietro e Paolo d'Agrò](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_d%27Agr%C3%B2)).
+
+**Palette:** honey and sandy yellow stone, dark red dome plaster, black lava, white limestone, brick red at Casalvecchio, palm green (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:San_Cataldo_(Palermo)_-_Exterior))).
+
+#### 6. Signature details
+
+- **Inscription round the top.** The parapets of the Zisa and the Cuba carried a text in Arabic letters. The one on the Zisa was later cut into battlements ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa); [it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba)).
+- **Stone lattice.** Windows closed by a pierced slab instead of glass ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Cataldo_(Palermo)_17_07_2019_01.jpg)).
+- **Fringe of battlements.** A lace-like carved edge on San Cataldo ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Cataldo_(Palermo)_17_07_2019_01.jpg)).
+- **Tall narrow door.** At Casalvecchio the door sits in a high recess between two stair towers, under an arch in three colours ([it.wikipedia: Chiesa dei Santi Pietro e Paolo d'Agrò](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_d%27Agr%C3%B2)).
+
+**Street furniture:** palms, orange trees and prickly pears, stone troughs and fountains, painted Sicilian carts ([Commons photograph](https://commons.wikimedia.org/wiki/File:Horses_at_Pallazo_della_Cuba,_Palermo,_Sicily,_Italy_(35849605632).jpg)).
+
+#### 7. Typical proportions
+
+- **The Cuba.** 31.15 by 16.80 m ([it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba)).
+- **The Zisa.** Three tiers, the lowest closed but for its three arches ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa)).
+- **Cloister of Monreale.** 47 m square ([it.wikipedia: Duomo di Monreale](https://it.wikipedia.org/wiki/Duomo_di_Monreale)).
+
+**Kit fit:** a hero piece with no storeys on the outside. A small domed church fits a square of three or four kit walls of 400 cm with a dome piece on top, and its wall is about two and a half 350 cm storeys high (estimate). For the palaces build one tall blind-arch panel and repeat it.
+
+#### 8. Damaged and ruined look
+
+- **Palermo, 1943.** Bombs hit the Magione ([it.wikipedia: Basilica della Santissima Trinità del Cancelliere](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_del_Cancelliere)) and the old building in front of San Cataldo, which was cleared away in 1948 ([it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo))).
+- **Neglect.** Part of the right wing of the Zisa fell down in 1971, after years without repairs ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa)).
+- **How it breaks.** The thick walls of cut stone lose blocks along the parapet first, and the domes crack in rings (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Eaten stone.** Soft yellow stone is pitted and rounded near the ground (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:San_Giovanni_degli_Eremiti_(Palermo)_-_Exterior))).
+- **Faded domes.** The red plaster goes patchy, pink and grey (estimate).
+- **Garden ruins.** San Giovanni degli Eremiti stands in a thick garden beside its small roofless cloister ([it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti); [Commons photograph](https://commons.wikimedia.org/wiki/File:Underwood_%26_Underwood_%C2%A9_1906_No._8557_-_Palermo_-_Saracenic_Domes_and_Christian_Cloisters_of_S_Giovanni_dett.jpg)).
+
+#### 10. Architects and builders
+
+The first builders are mostly unknown. The patrons were kings and their ministers: Roger II at Cefalù, William II at Monreale and the Cuba, Maione of Bari at San Cataldo ([it.wikipedia: Duomo di Cefalù](https://it.wikipedia.org/wiki/Duomo_di_Cefal%C3%B9); [it.wikipedia: Duomo di Monreale](https://it.wikipedia.org/wiki/Duomo_di_Monreale); [it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba); [it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo))). Giuseppe Patricolo repaired San Cataldo, San Giovanni degli Eremiti and Delia in the 1880s, and Francesco Valenti the Magione in 1920 ([it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti); [it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo)); [it.wikipedia: Chiesa della Santissima Trinità di Delia](https://it.wikipedia.org/wiki/Chiesa_della_Santissima_Trinit%C3%A0_di_Delia); [it.wikipedia: Basilica della Santissima Trinità del Cancelliere](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_del_Cancelliere)).
+
+#### 11. Real examples
+
+- **San Giovanni degli Eremiti, Palermo (Sicily, Italy)**. The postcard of the style: five smooth red domes on plain stone cubes, in a garden with palms. King Roger II had it built from 1132. The red follows traces of old plaster and dates from Patricolo's repairs in the nineteenth century ([it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti)). The bell tower has pointed arches, and a small cloister of paired columns stands without a roof ([it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti); [Commons photograph](https://commons.wikimedia.org/wiki/File:Underwood_%26_Underwood_%C2%A9_1906_No._8557_-_Palermo_-_Saracenic_Domes_and_Christian_Cloisters_of_S_Giovanni_dett.jpg)).
+  - Maps: {{MAPS: San Giovanni degli Eremiti, Palermo, Italy}}
+  - Commons: [Commons: File:Palermo Chiesa di San Giovanni degli Eremiti.jpg](https://commons.wikimedia.org/wiki/File:Palermo_Chiesa_di_San_Giovanni_degli_Eremiti.jpg) (file; domes and tower) · [Commons: File:Underwood & Underwood © 1906 No. 8557 - Palermo - Saracenic Domes and Christian Cloisters of S Giovanni dett.jpg](https://commons.wikimedia.org/wiki/File:Underwood_%26_Underwood_%C2%A9_1906_No._8557_-_Palermo_-_Saracenic_Domes_and_Christian_Cloisters_of_S_Giovanni_dett.jpg) (file; stereo photograph of 1906) · [Commons: San Giovanni degli Eremiti (Palermo) - Exterior](https://commons.wikimedia.org/wiki/Category:San_Giovanni_degli_Eremiti_(Palermo)_-_Exterior) (category, 21 files and 3 subcategories; 2 dated before 1946, the latest 1855) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Giovanni degli Eremiti Palermo}}
+- **San Cataldo, Palermo (Sicily, Italy)**. The simplest piece to build: one stone box with blind arches, a lace-like edge and three red domes in a row. It was built between 1154 and 1160, later used as a post office, and freed again from 1882. Bombs damaged the house in front of it in 1943, which was pulled down in 1948 ([it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo))). It stands in the middle of the old town, on a terrace above the street ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Cataldo_(Palermo)_17_07_2019_01.jpg)).
+  - Maps: {{MAPS: Chiesa di San Cataldo, Palermo, Italy}}
+  - Commons: [Commons: File:San Cataldo (Palermo) 17 07 2019 01.jpg](https://commons.wikimedia.org/wiki/File:San_Cataldo_(Palermo)_17_07_2019_01.jpg) (file; the three domes) · [Commons: San Cataldo (Palermo) - Exterior](https://commons.wikimedia.org/wiki/Category:San_Cataldo_(Palermo)_-_Exterior) (category, 13 files and 3 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: San Cataldo Palermo}}
+- **Palermo Cathedral, Palermo (Sicily, Italy)**. The city landmark, a whole street long. It was built anew from about 1170 to 1185 and changed in every century since. The round ends still have crossing arches and patterns of black lava in yellow stone, and a wide Gothic porch of about 1465 faces the square. The big dome came after 1781 and does not fit the rest ([it.wikipedia: Cattedrale di Palermo](https://it.wikipedia.org/wiki/Cattedrale_di_Palermo)).
+  - Maps: {{MAPS: Cattedrale di Palermo, Palermo, Italy}}
+  - Commons: [Commons: File:Palermo Cathedral (28943567194).jpg](https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_(28943567194).jpg) (file; the long side on the square) · [Commons: Cathedral (Palermo) - Exterior](https://commons.wikimedia.org/wiki/Category:Cathedral_(Palermo)_-_Exterior) (category, 28 files and 10 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Cattedrale di Palermo 1940}}
+- **La Zisa, Palermo (Sicily, Italy)**. A summer palace of the kings, begun in 1165. It is a tall, plain yellow block, closed at the bottom except for three high arches, with rows of blind arches above. A line of Arabic letters along the top was cut up into battlements later. In the 1940s it was a neglected private house with an extra floor on top. The state took it over in 1955, and part of the right wing fell down in 1971 ([it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa)).
+  - Maps: {{MAPS: Palazzo della Zisa, Palermo, Italy}}
+  - Commons: [Commons: File:La Zisa (Palerme) (7035274315).jpg](https://commons.wikimedia.org/wiki/File:La_Zisa_(Palerme)_(7035274315).jpg) (file; the front with its three arches) · [Commons: La Zisa (Palermo) - Facade](https://commons.wikimedia.org/wiki/Category:La_Zisa_(Palermo)_-_Facade) (category, 20 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: La Zisa Palermo 1900}}
+- **La Cuba, Palermo (Sicily, Italy)**. A royal garden house that later housed plague patients and then soldiers. It dates from 1180 and measures 31.15 by 16.80 metres, with a projecting block on each side and tall blind arches all round. It once stood in an artificial lake, so its main opening hangs oddly high in the wall ([it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba)). A photograph of 1932 shows horses tied up along its walls ([Commons photograph](https://commons.wikimedia.org/wiki/File:Horses_at_Pallazo_della_Cuba,_Palermo,_Sicily,_Italy_(35849605632).jpg)).
+  - Maps: {{MAPS: Palazzo della Cuba, Palermo, Italy}}
+  - Commons: [Commons: File:Horses at Pallazo della Cuba, Palermo, Sicily, Italy (35849605632).jpg](https://commons.wikimedia.org/wiki/File:Horses_at_Pallazo_della_Cuba,_Palermo,_Sicily,_Italy_(35849605632).jpg) (file; horses in front of the walls, 1932) · [Commons: La Cuba (Palermo)](https://commons.wikimedia.org/wiki/Category:La_Cuba_(Palermo)) (category, 19 files and 5 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: La Cuba Palermo caserma}}
+- **Monreale Cathedral, Monreale (Sicily, Italy)**. The largest, on a square above Palermo, begun in 1172. The front is plain, with a white porch of 1770 between two unequal towers. The left one was never finished and the right one lost its top to lightning in 1807. The surprise is at the back, where pointed arches cross each other in pale limestone and black lava. The cloister beside it is 47 metres square ([it.wikipedia: Duomo di Monreale](https://it.wikipedia.org/wiki/Duomo_di_Monreale)).
+  - Maps: {{MAPS: Duomo di Monreale, Monreale, Italy}}
+  - Commons: [Commons: File:Mediaeval Sicily, aspects of life and art in the middle ages (1910) (14755908256).jpg](https://commons.wikimedia.org/wiki/File:Mediaeval_Sicily,_aspects_of_life_and_art_in_the_middle_ages_(1910)_(14755908256).jpg) (file; the round ends, printed in 1910) · [Commons: Cathedral (Monreale) - Apse exterior](https://commons.wikimedia.org/wiki/Category:Cathedral_(Monreale)_-_Apse_exterior) (category, 41 files; 1 dated before 1946, the latest 1910) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Duomo di Monreale absidi}}
+- **Cefalù Cathedral, Cefalù (Sicily, Italy)**. The seaside town version, under a huge bare rock. Building began in 1131 and the front was finished in 1240. Two strong square towers with pointed caps hold a low porch of three arches from 1471. The caps differ on purpose: one is square with flame-shaped battlements, the other eight-sided ([it.wikipedia: Duomo di Cefalù](https://it.wikipedia.org/wiki/Duomo_di_Cefal%C3%B9)). Palms and low houses stand round the raised square ([Commons photograph](https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_(Pa)_Duomo.jpg)).
+  - Maps: {{MAPS: Duomo di Cefalù, Cefalù, Italy}}
+  - Commons: [Commons: File:Cefalù (Pa) Duomo.jpg](https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_(Pa)_Duomo.jpg) (file; the two towers under the rock) · [Commons: Duomo (Cefalù) - Facade](https://commons.wikimedia.org/wiki/Category:Duomo_(Cefal%C3%B9)_-_Facade) (category, 88 files and 3 subcategories; 9 dated before 1946, the latest 1899) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Duomo di Cefalù}}
+- **La Magione, Palermo (Sicily, Italy)**. A plain monastery church by the Kalsa quarter of the old town, once held by the Teutonic Knights. The front has three pointed doors with bossed frames, and blind arches above. A later gallery across the front was taken down in 1920. The bombs of 1943 damaged it, and repairs followed after the war ([it.wikipedia: Basilica della Santissima Trinità del Cancelliere](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_del_Cancelliere)).
+  - Maps: {{MAPS: Basilica La Magione, Palermo, Italy}}
+  - Commons: [Commons: File:Magione - facade.jpg](https://commons.wikimedia.org/wiki/File:Magione_-_facade.jpg) (file; the front with blind arches) · [Commons: La Magione (Palermo) - Exterior](https://commons.wikimedia.org/wiki/Category:La_Magione_(Palermo)_-_Exterior) (category, 17 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: La Magione Palermo 1943}}
+- **Santissima Trinità di Delia, Castelvetrano (Sicily, Italy)**. A country chapel among the fields west of Castelvetrano, and the smallest of the group. It is a sandy stone cube with three clearly bulging round ends and one dome on a square base with four windows, from the first half of the twelfth century. Giuseppe Patricolo found it again and repaired it in 1880 for the family that owns it ([it.wikipedia: Chiesa della Santissima Trinità di Delia](https://it.wikipedia.org/wiki/Chiesa_della_Santissima_Trinit%C3%A0_di_Delia)).
+  - Maps: {{MAPS: Chiesa della Santissima Trinità di Delia, Castelvetrano, Italy}}
+  - Commons: [Commons: File:Castelvetrano Chiesa Delia.jpg](https://commons.wikimedia.org/wiki/File:Castelvetrano_Chiesa_Delia.jpg) (file; the cube and its dome) · [Commons: Santissima Trinità di Delia (Castelvetrano)](https://commons.wikimedia.org/wiki/Category:Santissima_Trinit%C3%A0_di_Delia_(Castelvetrano)) (category, 8 files and 2 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Trinità di Delia Castelvetrano}}
+- **Santi Pietro e Paolo d'Agrò, Casalvecchio Siculo (Sicily, Italy)**. The colourful one, in the valley of the Agrò in the north-east of the island. Red brick, black lava and pale stone make stripes and herringbone all over the walls. Two stair towers flank a deep porch with an arch in three colours. It was built in 1117, and by 1904 the houses leaning against it had been cleared away ([it.wikipedia: Chiesa dei Santi Pietro e Paolo d'Agrò](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_d%27Agr%C3%B2)). Wilhelm von Gloeden photographed it in the 1890s ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gloeden,_Wilhelm_von_(1856-1931)_-_n._1705_recto_-_San_Pietro_d'Agr%C3%B2_-_Sant'Alessio.jpg)).
+  - Maps: {{MAPS: Chiesa dei Santi Pietro e Paolo d'Agrò, Casalvecchio Siculo, Italy}}
+  - Commons: [Commons: File:Casalvecchio Siculo - chiesa dei Santi Pietro e Paolo d'Agrò - 2025-11-13 front.jpeg](https://commons.wikimedia.org/wiki/File:Casalvecchio_Siculo_-_chiesa_dei_Santi_Pietro_e_Paolo_d'Agr%C3%B2_-_2025-11-13_front.jpeg) (file; the striped front) · [Commons: File:Gloeden, Wilhelm von (1856-1931) - n. 1705 recto - San Pietro d'Agrò - Sant'Alessio.jpg](https://commons.wikimedia.org/wiki/File:Gloeden,_Wilhelm_von_(1856-1931)_-_n._1705_recto_-_San_Pietro_d'Agr%C3%B2_-_Sant'Alessio.jpg) (file; photograph from the 1890s) · [Commons: Santi Pietro e Paolo d'Agrò (San Pietro, Casalvecchio Siculo)](https://commons.wikimedia.org/wiki/Category:Santi_Pietro_e_Paolo_d'Agr%C3%B2_(San_Pietro,_Casalvecchio_Siculo)) (category, 65 files and 2 subcategories; 2 dated before 1946, the latest 1900) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Santi Pietro e Paolo d'Agrò}}
+
+#### 12. Nano Banana 3 prompt
+
+> The church of San Giovanni degli Eremiti in Palermo in the late 1930s: a plain, box-like church of sandy yellow cut stone with small pointed windows and five smooth, dark red domes, one of them on top of a square bell tower with pointed arches. In front lies a small roofless cloister of thin paired columns, thick with palms, orange trees, prickly pears and climbing plants. Draw worn, pitted stone, faded patches on the domes, a low garden wall with an iron gate, a stone well, a painted donkey cart in the lane, and tall plain town houses with balconies and closed shutters behind. Colours are sandy yellow, dark red, grey-green, white and warm brown. Leave out modern cars, street signs and tourists. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [Wikipedia: Norman–Arab–Byzantine culture](https://en.wikipedia.org/wiki/Norman%E2%80%93Arab%E2%80%93Byzantine_culture): the mixed court and its builders.
+- [Wikipedia: Arab-Norman Palermo and the Cathedral Churches of Cefalù and Monreale](https://en.wikipedia.org/wiki/Arab-Norman_Palermo_and_the_Cathedral_Churches_of_Cefal%C3%B9_and_Monreale): the group of buildings and their shared look.
+- [UNESCO: Arab-Norman Palermo, Cefalù and Monreale](https://whc.unesco.org/en/list/1487/): the listed sites.
+- [it.wikipedia: Chiesa di San Giovanni degli Eremiti](https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti): red domes and cloister.
+- [it.wikipedia: Chiesa di San Cataldo (Palermo)](https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo)): dates, domes and the bombs of 1943.
+- [it.wikipedia: Cattedrale di Palermo](https://it.wikipedia.org/wiki/Cattedrale_di_Palermo): towers, lava patterns and later dome.
+- [it.wikipedia: La Zisa](https://it.wikipedia.org/wiki/La_Zisa): three tiers, arches, later floor and collapse.
+- [it.wikipedia: Palazzo della Cuba](https://it.wikipedia.org/wiki/Palazzo_della_Cuba): size, blind arches and inscription.
+- [it.wikipedia: Duomo di Monreale](https://it.wikipedia.org/wiki/Duomo_di_Monreale): towers, crossing arches and cloister.
+- [it.wikipedia: Duomo di Cefalù](https://it.wikipedia.org/wiki/Duomo_di_Cefal%C3%B9): towers and dates.
+- [it.wikipedia: Basilica della Santissima Trinità del Cancelliere](https://it.wikipedia.org/wiki/Basilica_della_Santissima_Trinit%C3%A0_del_Cancelliere): front, 1920 repair and bombs.
+- [it.wikipedia: Chiesa della Santissima Trinità di Delia](https://it.wikipedia.org/wiki/Chiesa_della_Santissima_Trinit%C3%A0_di_Delia): the small domed cube.
+- [it.wikipedia: Chiesa dei Santi Pietro e Paolo d'Agrò](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_d%27Agr%C3%B2): coloured walls and stair towers.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, repairs and the war losses are recorded. Wall heights are my own estimates from photographs.
+
+### IT-20 · Gothic church and cathedral (*gotico italiano*)
+
+**Category:** Urban or civic
+**At a glance:** A huge wide church with pointed windows, often a striped or patterned marble front like a painted panel, or a bare brick front that was never finished.
+
+#### 1. Name and local term
+
+*Gotico* came to Italy from France with the Cistercian monks and was then changed by the preaching orders, the Franciscans and Dominicans, who built big simple churches in the towns ([it.wikipedia: Architettura gotica in Italia](https://it.wikipedia.org/wiki/Architettura_gotica_in_Italia)). Style, not building type. Italian Gothic is broader and calmer than the French: walls stay large, and few churches have the forest of outside props seen in the north. Milan is the great exception ([it.wikipedia: Architettura gotica in Italia](https://it.wikipedia.org/wiki/Architettura_gotica_in_Italia); [Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_Duomo_a_Milano_prima_del_1893.jpg)).
+
+#### 2. Regions and period
+
+- **Where.** Tuscany and Umbria with coloured marble, the Po valley and Venice with brick, Milan with marble spires, Naples with plain tufa halls ([it.wikipedia: Architettura gotica in Italia](https://it.wikipedia.org/wiki/Architettura_gotica_in_Italia); [it.wikipedia: Basilica dei Santi Giovanni e Paolo (Venezia)](https://it.wikipedia.org/wiki/Basilica_dei_Santi_Giovanni_e_Paolo_(Venezia)); [it.wikipedia: Basilica di Santa Chiara (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Chiara_(Napoli))).
+- **When.** From the 13th century to the 15th century, with a first wave from the monks before that ([it.wikipedia: Architettura gotica in Italia](https://it.wikipedia.org/wiki/Architettura_gotica_in_Italia)). Some fronts were only finished centuries later: the one of Florence Cathedral is from the late nineteenth century ([it.wikipedia: Cattedrale di Santa Maria del Fiore](https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore)).
+- **What the 1940s showed.** At Milan Cathedral the stained glass had been taken out and rolls of cloth hung in its place. The gilded Madonna on the roof was wrapped in rags, so that bombers could not steer by its shine ([it.wikipedia: Duomo di Milano](https://it.wikipedia.org/wiki/Duomo_di_Milano)).
+
+#### 3. Building types
+
+- **Friars' church.** Assisi, Santa Maria Novella, Santi Giovanni e Paolo, Santa Chiara ([it.wikipedia: Basilica di San Francesco (Assisi)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_(Assisi)); [it.wikipedia: Basilica di Santa Maria Novella](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Novella); [it.wikipedia: Basilica dei Santi Giovanni e Paolo (Venezia)](https://it.wikipedia.org/wiki/Basilica_dei_Santi_Giovanni_e_Paolo_(Venezia)); [it.wikipedia: Basilica di Santa Chiara (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Chiara_(Napoli))).
+- **City cathedral.** Florence, Siena, Orvieto, Milan ([it.wikipedia: Cattedrale di Santa Maria del Fiore](https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore); [it.wikipedia: Duomo di Siena](https://it.wikipedia.org/wiki/Duomo_di_Siena); [it.wikipedia: Duomo di Orvieto](https://it.wikipedia.org/wiki/Duomo_di_Orvieto); [it.wikipedia: Duomo di Milano](https://it.wikipedia.org/wiki/Duomo_di_Milano)).
+- **City church of the citizens.** San Petronio in Bologna ([it.wikipedia: Basilica di San Petronio](https://it.wikipedia.org/wiki/Basilica_di_San_Petronio)).
+- **Abbey in the country.** San Galgano, now without a roof ([it.wikipedia: Abbazia di San Galgano](https://it.wikipedia.org/wiki/Abbazia_di_San_Galgano)).
+
+#### 4. Silhouette and roof
+
+- **Screen front.** At Siena and Orvieto the front is a flat, rich panel with three gables and slim towers, standing before a plainer striped church ([Commons photograph](https://commons.wikimedia.org/wiki/File:Alinari_-_Duomo_di_Siena.JPG)).
+- **Wide gable.** Friars' churches have one or three broad brick gables, with small stone towers on the edge in Venice ([Commons photograph](https://commons.wikimedia.org/wiki/File:Santi_Giovanni_e_Paolo_(50444221866).jpg)).
+- **Bell tower beside it.** Square, striped or patterned, about 77 m high at Siena ([it.wikipedia: Duomo di Siena](https://it.wikipedia.org/wiki/Duomo_di_Siena)).
+- **Forest of spires.** Only at Milan, where the last ones were finished in 1892 ([it.wikipedia: Duomo di Milano](https://it.wikipedia.org/wiki/Duomo_di_Milano)).
+
+#### 5. Facade
+
+- **Coloured marble.** White, dark green and pink in squares and bands in Florence, black and white stripes in Siena ([it.wikipedia: Basilica di Santa Maria Novella](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Novella); [it.wikipedia: Cattedrale di Santa Maria del Fiore](https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore); [Commons photograph](https://commons.wikimedia.org/wiki/File:Alinari_-_Duomo_di_Siena.JPG)).
+- **Three deep doors.** Round or pointed, set back in rings of columns, with a triangle above each ([Commons photograph](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597872508).jpg)).
+- **Rose window.** One big wheel in the middle of the front ([it.wikipedia: Basilica di San Francesco (Assisi)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_(Assisi)); [it.wikipedia: Chiesa degli Eremitani](https://it.wikipedia.org/wiki/Chiesa_degli_Eremitani)).
+- **Raw brick.** At San Petronio only the lower part got its marble. Above it the rough brick stands out in ridges, ready for a skin that never came ([it.wikipedia: Basilica di San Petronio](https://it.wikipedia.org/wiki/Basilica_di_San_Petronio)).
+
+**Palette:** white, dark green and pink marble, black and white stripes, orange-red brick, cream and grey stone, pale pink-grey stone at Assisi (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Santa_Maria_Novella_(Florence)_-_Facade))).
+
+#### 6. Signature details
+
+- **Holes for the skin.** Rows of putlog holes and toothed brick in unfinished walls ([it.wikipedia: Basilica di San Petronio](https://it.wikipedia.org/wiki/Basilica_di_San_Petronio); [Commons photograph](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597887208).jpg)).
+- **Scrolls.** At Santa Maria Novella two big marble scrolls, added by Leon Battista Alberti by 1470, hide the aisle roofs ([it.wikipedia: Basilica di Santa Maria Novella](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Novella)).
+- **Tall narrow windows.** Two pointed lights with a round hole above, between flat wall strips ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Galgano_old.jpg)).
+- **Tomb niches.** Pointed recesses along the foot of the front, as at the Eremitani in Padua ([it.wikipedia: Chiesa degli Eremitani](https://it.wikipedia.org/wiki/Chiesa_degli_Eremitani)).
+
+**Street furniture:** broad steps, an obelisk or column on the square, market stalls under awnings against San Petronio, trams in the square at Milan ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_Duomo_a_Milano_prima_del_1893.jpg)).
+
+#### 7. Typical proportions
+
+- **Santa Maria Novella.** 99.20 m long, 28.20 m wide ([it.wikipedia: Basilica di Santa Maria Novella](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Novella)).
+- **San Petronio.** 132 by 60 m, front 51 m high ([it.wikipedia: Basilica di San Petronio](https://it.wikipedia.org/wiki/Basilica_di_San_Petronio)).
+- **Santi Giovanni e Paolo.** 101.60 m long, 32.20 m high ([it.wikipedia: Basilica dei Santi Giovanni e Paolo (Venezia)](https://it.wikipedia.org/wiki/Basilica_dei_Santi_Giovanni_e_Paolo_(Venezia))).
+- **Santa Chiara.** About 130 m long, 40 m wide and 45 m high ([it.wikipedia: Basilica di Santa Chiara (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Chiara_(Napoli))).
+- **San Galgano.** 69 by 21 m ([it.wikipedia: Abbazia di San Galgano](https://it.wikipedia.org/wiki/Abbazia_di_San_Galgano)).
+
+**Kit fit:** a hero piece, five to fifteen times the height of a kit storey. San Galgano, at 21 m, is about five kit walls of 400 cm wide, so it is the best one to build first (own arithmetic). Friars' churches come next: plain brick panels with one tall window each.
+
+#### 8. Damaged and ruined look
+
+- **Naples, 4 August 1943.** Santa Chiara was hit in an Allied raid and burned for almost two days. The roof and the Baroque inside were gone, and the bare medieval walls stood open to the sky ([it.wikipedia: Basilica di Santa Chiara (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Chiara_(Napoli)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Chiesa_Santa_Chiara,_bombardata_(agosto_1943).jpg)).
+- **Padua, 11 March 1944.** The Eremitani was blown open in an air raid ([it.wikipedia: Chiesa degli Eremitani](https://it.wikipedia.org/wiki/Chiesa_degli_Eremitani)).
+- **Milan, 1943.** The cathedral was hit too, on its right side and at the main door ([it.wikipedia: Duomo di Milano](https://it.wikipedia.org/wiki/Duomo_di_Milano)).
+- **Old ruin.** San Galgano lost its roof long before the war and was repaired as a ruin from 1924 ([it.wikipedia: Abbazia di San Galgano](https://it.wikipedia.org/wiki/Abbazia_di_San_Galgano)).
+
+#### 9. Weathering and vegetation
+
+- **Black and white marble.** White edges washed by rain, grey and black under the ledges (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Duomo_(Orvieto)_-_historical_images))).
+- **Weeds on brick.** Small plants root in the open holes of rough brick fronts (estimate).
+- **Grass floor.** At San Galgano the nave is a lawn, with fields up to the walls ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Galgano_old.jpg)).
+
+#### 10. Architects and builders
+
+Arnolfo di Cambio began Florence Cathedral, and Emilio De Fabris designed its present front ([it.wikipedia: Cattedrale di Santa Maria del Fiore](https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore)). Giovanni Pisano led the works on the lower front at Siena ([it.wikipedia: Duomo di Siena](https://it.wikipedia.org/wiki/Duomo_di_Siena)), Lorenzo Maitani those at Orvieto ([it.wikipedia: Duomo di Orvieto](https://it.wikipedia.org/wiki/Duomo_di_Orvieto)). Antonio di Vincenzo designed San Petronio ([it.wikipedia: Basilica di San Petronio](https://it.wikipedia.org/wiki/Basilica_di_San_Petronio)).
+
+#### 11. Real examples
+
+- **Basilica of San Francesco, Assisi (Umbria, Italy)**. The first great friars' church, begun in 1228 and consecrated in 1253. Two churches stand one on top of the other, held up by buttresses and a long arcaded convent on the edge of the hill ([it.wikipedia: Basilica di San Francesco (Assisi)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_(Assisi))). The upper front is a calm stone gable with one double door and a big rose window, beside a square bell tower and a lawn ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Francesco_(Assisi)_06_05_2026_36.jpg)).
+  - Maps: {{MAPS: Basilica di San Francesco, Assisi, Italy}}
+  - Commons: [Commons: File:San Francesco (Assisi) 06 05 2026 36.jpg](https://commons.wikimedia.org/wiki/File:San_Francesco_(Assisi)_06_05_2026_36.jpg) (file; the upper front and lawn) · [Commons: Basilica di San Francesco (Assisi)](https://commons.wikimedia.org/wiki/Category:Basilica_di_San_Francesco_(Assisi)) (category, 60 files and 12 subcategories; 2 dated before 1946, the latest 1924) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di San Francesco Assisi}}
+- **Santa Maria Novella, Florence (Tuscany, Italy)**. A friars' church 99.20 metres long with a front like a sheet of inlaid paper. The lower half is medieval, in white and dark green marble. Leon Battista Alberti added the big door, the temple gable and the two scrolls, finished in 1470. The right-hand scroll got its marble only in 1920 ([it.wikipedia: Basilica di Santa Maria Novella](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Novella)). It looks out on a large square near the railway station.
+  - Maps: {{MAPS: Basilica di Santa Maria Novella, Florence, Italy}}
+  - Commons: [Commons: File:Santa Maria Novella (Florence) - 0844.jpg](https://commons.wikimedia.org/wiki/File:Santa_Maria_Novella_(Florence)_-_0844.jpg) (file; the marble front) · [Commons: Santa Maria Novella (Florence) - Facade](https://commons.wikimedia.org/wiki/Category:Santa_Maria_Novella_(Florence)_-_Facade) (category, 79 files and 4 subcategories; 1 dated before 1946, the latest 1905) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Santa Maria Novella facciata}}
+- **Florence Cathedral, Florence (Tuscany, Italy)**. The giant of the town, in white, green and pink marble. Arnolfo di Cambio began it, the nave was roofed by 1380, and the brick dome came after that. The front you see is much younger: Emilio De Fabris finished it in 1887 ([it.wikipedia: Cattedrale di Santa Maria del Fiore](https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore)). The old Brogi photograph shows it nearly new, with the patterned bell tower at its side ([Commons photograph](https://commons.wikimedia.org/wiki/File:Florence-_Facade_of_the_Cathedral,_No._5407_(SM_stf1150).png)).
+  - Maps: {{MAPS: Cattedrale di Santa Maria del Fiore, Florence, Italy}}
+  - Commons: [Commons: File:Florence- Facade of the Cathedral, No. 5407 (SM stf1150).png](https://commons.wikimedia.org/wiki/File:Florence-_Facade_of_the_Cathedral,_No._5407_(SM_stf1150).png) (file; front and bell tower, after 1887; the file page dates it too early) · [Commons: Historical images of Santa Maria del Fiore (Florence)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Santa_Maria_del_Fiore_(Florence)) (category, 173 files and 3 subcategories; 86 dated before 1946, the latest 1928, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Duomo di Firenze 1940}}
+- **Siena Cathedral, Siena (Tuscany, Italy)**. The striped one. Bands of dark and white marble run round the church and up the bell tower, which is about 77 metres high. Giovanni Pisano led the works on the lower front from about 1284 to 1297. The roof timbers and the outer dome were renewed after a fire in 1870 ([it.wikipedia: Duomo di Siena](https://it.wikipedia.org/wiki/Duomo_di_Siena)). The Alinari photograph shows statues, gables and thin towers in sharp detail ([Commons photograph](https://commons.wikimedia.org/wiki/File:Alinari_-_Duomo_di_Siena.JPG)).
+  - Maps: {{MAPS: Duomo di Siena, Siena, Italy}}
+  - Commons: [Commons: File:Alinari - Duomo di Siena.JPG](https://commons.wikimedia.org/wiki/File:Alinari_-_Duomo_di_Siena.JPG) (file; Alinari photograph from the 1880s) · [Commons: Historical images of Cathedral (Siena)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Cathedral_(Siena)) (category, 42 files and 2 subcategories; 29 dated before 1946, the latest 1914) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Duomo di Siena facciata}}
+- **Orvieto Cathedral, Orvieto (Umbria, Italy)**. A golden picture front on a small hill town square. The church was begun in 1290. Lorenzo Maitani shaped the front until 1330, and its last spires date from 1571 to 1591 ([it.wikipedia: Duomo di Orvieto](https://it.wikipedia.org/wiki/Duomo_di_Orvieto)). Behind the glittering screen the sides are plain bands of light and dark stone with half-round chapels, as a photograph printed in 1901 shows ([Commons photograph](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597872508).jpg)).
+  - Maps: {{MAPS: Duomo di Orvieto, Orvieto, Italy}}
+  - Commons: [Commons: File:A history of architecture in Italy from the time of Constantine to the dawn of the renaissance (1901) (14597872508).jpg](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597872508).jpg) (file; front and side, printed in 1901) · [Commons: Duomo (Orvieto) - historical images](https://commons.wikimedia.org/wiki/Category:Duomo_(Orvieto)_-_historical_images) (category, 31 files; 17 dated before 1946, the latest 1932) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Duomo di Orvieto}}
+- **Milan Cathedral, Milan (Lombardy, Italy)**. The exception: a white marble mountain with a forest of spires, begun in 1386 and finished only in 1892. Bombs in 1943 hit the right side and the main door. The windows had been swapped for rolls of cloth, and the gilded Madonna on top was wrapped in rags ([it.wikipedia: Duomo di Milano](https://it.wikipedia.org/wiki/Duomo_di_Milano)). A photograph from before 1893 shows the wide square full of trams and carriages ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_Duomo_a_Milano_prima_del_1893.jpg)).
+  - Maps: {{MAPS: Duomo di Milano, Milan, Italy}}
+  - Commons: [Commons: File:Piazza Duomo a Milano prima del 1893.jpg](https://commons.wikimedia.org/wiki/File:Piazza_Duomo_a_Milano_prima_del_1893.jpg) (file; the square before 1893) · [Commons: Historical images of the Duomo (Milan) - exterior](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Duomo_(Milan)_-_exterior) (category, 141 files and 2 subcategories; 101 dated before 1946, the latest 1945) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Duomo di Milano 1943 bombardamento}}
+- **Santi Giovanni e Paolo, Venice (Veneto, Italy)**. The Venetian brick version, 101.60 metres long. The high gabled front has one rose window, two round side windows and three small stone towers along the edge ([it.wikipedia: Basilica dei Santi Giovanni e Paolo (Venezia)](https://it.wikipedia.org/wiki/Basilica_dei_Santi_Giovanni_e_Paolo_(Venezia))). The lower part has pointed niches and a stone doorway, and the marble was never finished. A canal and a white Renaissance hospital front stand right beside it ([Commons photograph](https://commons.wikimedia.org/wiki/File:Santi_Giovanni_e_Paolo_(50444221866).jpg)).
+  - Maps: {{MAPS: Basilica dei Santi Giovanni e Paolo, Venice, Italy}}
+  - Commons: [Commons: File:Santi Giovanni e Paolo (50444221866).jpg](https://commons.wikimedia.org/wiki/File:Santi_Giovanni_e_Paolo_(50444221866).jpg) (file; brick front beside the hospital) · [Commons: Exterior of Santi Giovanni e Paolo (Venice)](https://commons.wikimedia.org/wiki/Category:Exterior_of_Santi_Giovanni_e_Paolo_(Venice)) (category, 28 files and 8 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Santi Giovanni e Paolo Venezia}}
+- **San Petronio, Bologna (Emilia-Romagna, Italy)**. The unfinished one, and the best for a rough look. The city began it in 1390 and it grew to 132 by 60 metres. The front, 51 metres high, has its marble only at the bottom. The rest is raw brick, which the writer Cesare Marchi compared to a ploughed field ([it.wikipedia: Basilica di San Petronio](https://it.wikipedia.org/wiki/Basilica_di_San_Petronio)). Market stalls with awnings stand close to the doors on an old photograph printed in 1901 ([Commons photograph](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597887208).jpg)).
+  - Maps: {{MAPS: Basilica di San Petronio, Bologna, Italy}}
+  - Commons: [Commons: File:A history of architecture in Italy from the time of Constantine to the dawn of the renaissance (1901) (14597887208).jpg](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597887208).jpg) (file; front and market stalls, printed in 1901) · [Commons: San Petronio (Bologna) - Facade](https://commons.wikimedia.org/wiki/Category:San_Petronio_(Bologna)_-_Facade) (category, 208 files and 4 subcategories; 2 dated before 1946, the latest 1901, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Petronio Bologna facciata}}
+- **Santa Chiara, Naples (Campania, Italy)**. The war ruin. This plain hall of about 130 by 40 metres and 45 metres high had been dressed up inside in Baroque style. On 4 August 1943 an Allied raid set it on fire for almost two days. The roof and the rich inside were lost, and planning for the repair began in October 1944 ([it.wikipedia: Basilica di Santa Chiara (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Chiara_(Napoli))). A colour photograph from August 1943 shows bare walls and rubble under a blue sky ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Chiesa_Santa_Chiara,_bombardata_(agosto_1943).jpg)).
+  - Maps: {{MAPS: Basilica di Santa Chiara, Naples, Italy}}
+  - Commons: [Commons: File:Napoli, Chiesa Santa Chiara, bombardata (agosto 1943).jpg](https://commons.wikimedia.org/wiki/File:Napoli,_Chiesa_Santa_Chiara,_bombardata_(agosto_1943).jpg) (file; burnt-out nave, August 1943) · [Commons: File:Napoli, Santa Chiara (1).jpg](https://commons.wikimedia.org/wiki/File:Napoli,_Santa_Chiara_(1).jpg) (file; the plain gabled front) · [Commons: Historical images of Santa Chiara, Naples (after bombing 1943)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Santa_Chiara,_Naples_(after_bombing_1943)) (category, 9 files; 9 dated before 1946, the latest 1944) · [Commons: Santa Chiara (Naples) - Exterior](https://commons.wikimedia.org/wiki/Category:Santa_Chiara_(Naples)_-_Exterior) (category, 39 files and 2 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Santa Chiara Napoli bombardamento 1943}}
+- **Abbey of San Galgano, Chiusdino (Tuscany, Italy)**. A roofless abbey in the fields south-west of Siena, and the piece that fits a game map best. The church is 69 by 21 metres. The last vaults fell in 1781 and the bell tower in 1786. From 1924 Gino Chierici repaired it, but left it a ruin ([it.wikipedia: Abbazia di San Galgano](https://it.wikipedia.org/wiki/Abbazia_di_San_Galgano)). An old postcard shows the row of tall pointed windows against the sky, with vines and a rough stone wall in front ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Galgano_old.jpg)).
+  - Maps: {{MAPS: Abbazia di San Galgano, Chiusdino, Italy}}
+  - Commons: [Commons: File:San Galgano old.jpg](https://commons.wikimedia.org/wiki/File:San_Galgano_old.jpg) (file; old postcard, undated) · [Commons: Historical images of San Galgano Abbey](https://commons.wikimedia.org/wiki/Category:Historical_images_of_San_Galgano_Abbey) (category, 14 files; 3 dated before 1946, the latest 1919) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Abbazia di San Galgano rovine}}
+
+#### 12. Nano Banana 3 prompt
+
+> The basilica of San Petronio in Bologna in the late 1930s: an enormous wide church front whose lower part is dressed in white and pink marble with three carved round-arched doors, while the upper part is bare, rough orange-brown brick with ridges and holes, stepping up to a high plain gable. Draw a few round windows, small weeds in the brick, wide shallow steps, market stalls with striped awnings and handcarts at the foot, a tram on the square with overhead wires, iron lamp posts, bicycles and a row of arcaded brick houses beside it. Colours are orange-brown, cream, soft pink and grey. Leave out modern cars, scaffolding and signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Architettura gotica in Italia](https://it.wikipedia.org/wiki/Architettura_gotica_in_Italia): how the style came to Italy and its phases.
+- [it.wikipedia: Basilica di San Francesco (Assisi)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_(Assisi)): dates and rose window.
+- [it.wikipedia: Basilica di Santa Maria Novella](https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Novella): size, marble front and Alberti's part.
+- [it.wikipedia: Cattedrale di Santa Maria del Fiore](https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore): builders and the later front.
+- [it.wikipedia: Duomo di Siena](https://it.wikipedia.org/wiki/Duomo_di_Siena): front and bell tower.
+- [it.wikipedia: Duomo di Orvieto](https://it.wikipedia.org/wiki/Duomo_di_Orvieto): front and its builders.
+- [it.wikipedia: Duomo di Milano](https://it.wikipedia.org/wiki/Duomo_di_Milano): start, last spires and the war years.
+- [it.wikipedia: Basilica dei Santi Giovanni e Paolo (Venezia)](https://it.wikipedia.org/wiki/Basilica_dei_Santi_Giovanni_e_Paolo_(Venezia)): size and brick church of the friars.
+- [it.wikipedia: Basilica di San Petronio](https://it.wikipedia.org/wiki/Basilica_di_San_Petronio): size and unfinished front.
+- [it.wikipedia: Basilica di Santa Chiara (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Chiara_(Napoli)): size and the fire of August 1943.
+- [it.wikipedia: Abbazia di San Galgano](https://it.wikipedia.org/wiki/Abbazia_di_San_Galgano): size and repair as a ruin.
+- [it.wikipedia: Chiesa degli Eremitani](https://it.wikipedia.org/wiki/Chiesa_degli_Eremitani): the raid of March 1944 and the front.
+
+#### 14. Confidence
+
+**Confidence: High.** Sizes, dates and war damage are recorded for almost every church. The advice on kit pieces is my own estimate.
+
+### IT-21 · Medieval town hall (*palazzo pubblico, palazzo comunale*)
+
+**Category:** Urban or civic
+**At a glance:** A tall stone or brick block with battlements, rows of pointed windows, open arches at street level and a slim tower far higher than the rest.
+
+#### 1. Name and local term
+
+From the 12th century many Italian towns ruled themselves, and each built a hall for its council. Names differ by town: *palazzo pubblico* in Siena, *palazzo dei priori* in Perugia and Volterra, *broletto* or *palazzo della ragione* in the north ([it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena)); [it.wikipedia: Palazzo dei Priori (Perugia)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Perugia)); [it.wikipedia: Palazzo dei Priori (Volterra)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Volterra)); [it.wikipedia: Broletto](https://it.wikipedia.org/wiki/Broletto); [it.wikipedia: Palazzo della Ragione (Padova)](https://it.wikipedia.org/wiki/Palazzo_della_Ragione_(Padova))). One building held the council room, law court, prison, archive and market arches.
+
+#### 2. Regions and period
+
+- **Where.** Tuscany and Umbria with closed stone blocks, the Po valley and the Veneto with halls standing on open arches ([it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena)); [it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli); [it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza)); [it.wikipedia: Palazzo dei Trecento](https://it.wikipedia.org/wiki/Palazzo_dei_Trecento)).
+- **When.** From the early 13th century to the middle of the 15th century. The hall at Treviso dates from about 1213, Volterra was finished in 1257, Siena begun in 1297, Gubbio built from 1332 to 1349 ([it.wikipedia: Palazzo dei Trecento](https://it.wikipedia.org/wiki/Palazzo_dei_Trecento); [it.wikipedia: Palazzo dei Priori (Volterra)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Volterra)); [it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena)); [it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli)).
+- **What the 1940s showed.** A clean medieval look that is partly younger. Restorers around the turn of the century had put back lost battlements, arches and stairs in Bologna, Treviso, Todi and Piacenza ([it.wikipedia: Palazzo Re Enzo](https://it.wikipedia.org/wiki/Palazzo_Re_Enzo); [it.wikipedia: Palazzo dei Trecento](https://it.wikipedia.org/wiki/Palazzo_dei_Trecento); [it.wikipedia: Palazzo del Popolo (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Popolo_(Todi)); [it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza))).
+
+#### 3. Building types
+
+- **Closed block with a tower.** Florence, Volterra, Siena, Gubbio ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio); [it.wikipedia: Palazzo dei Priori (Volterra)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Volterra)); [it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena)); [it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli)).
+- **Hall on arches.** Piacenza, Padua, Treviso, with the market below and one great room above ([it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza)); [it.wikipedia: Palazzo della Ragione (Padova)](https://it.wikipedia.org/wiki/Palazzo_della_Ragione_(Padova)); [it.wikipedia: Palazzo dei Trecento](https://it.wikipedia.org/wiki/Palazzo_dei_Trecento)).
+- **Long street palace.** Perugia, grown in stages along the main street ([it.wikipedia: Palazzo dei Priori (Perugia)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Perugia))).
+- **Pair on one square.** Todi, two halls joined by one outside stair ([it.wikipedia: Palazzo del Popolo (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Popolo_(Todi)); [it.wikipedia: Palazzo del Capitano (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Capitano_(Todi))).
+
+#### 4. Silhouette and roof
+
+- **Battlements.** Square teeth or swallow tails along the edge hide a low tiled roof ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)).
+- **One very tall tower.** In Florence it is about 94 m high and stands off centre, on top of an older tower house ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)).
+- **Overhanging top.** In Florence a covered walk on stone brackets runs all round below the battlements ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)).
+- **Ship's-hull roof.** The great hall of Padua has a huge curved roof like a boat turned over ([it.wikipedia: Palazzo della Ragione (Padova)](https://it.wikipedia.org/wiki/Palazzo_della_Ragione_(Padova))).
+
+#### 5. Facade
+
+- **Rows of twin and triple windows.** Two or three pointed lights on thin columns, all set in one bigger arch, one row to each floor ([it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena)); [it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza))).
+- **Few openings below.** A plain, strong wall with a single carved door, or else five wide pointed arches ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio); [it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza))).
+- **Two materials.** Pale stone below and red brick above, at Siena and Piacenza ([it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena)); [it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza))).
+- **Outside stair.** A broad flight, often fan-shaped, climbs from the square to the hall on the first floor ([it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli); [it.wikipedia: Palazzo dei Priori (Perugia)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Perugia)); [it.wikipedia: Palazzo del Popolo (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Popolo_(Todi))).
+
+**Palette:** brown sandstone in Florence, red brick and white marble in Siena, white and pink stone in Perugia, white stone in Todi, red brick over pink-white marble in Piacenza (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Palazzo_del_Comune_(Piacenza))) and ([it.wikipedia: Palazzo dei Priori (Perugia)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Perugia)))).
+
+#### 6. Signature details
+
+- **Rough blocks.** The front of Palazzo Vecchio is faced with bossed blocks of brown *pietraforte* ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)).
+- **Coats of arms.** Shields in stone or paint between the windows. Leave them blank in the game ([it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena))).
+- **Clock and bells.** A clock on the front or tower, and a big bell in an open top. The one of Gubbio is rung by a team of bell ringers ([it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli)).
+- **Chapel at the foot.** A small marble porch chapel stands against the tower at Siena ([it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena))).
+
+**Street furniture:** a round fountain with steps at Perugia, iron rings and torch holders, stone benches along the wall, market carts and stalls ([Commons photograph](https://commons.wikimedia.org/wiki/File:Italia._%D0%9F%D0%B5%D1%80%D1%83%D0%B4%D0%B6%D0%B0._%D0%9F%D0%BB.%D0%9F%D1%8C%D1%8F%D1%86%D1%86%D0%B0-%D0%93%D1%80%D0%B0%D0%BD%D0%B4%D0%B5_-_%D1%84%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%9C%D0%B0%D0%B4%D0%B6%D0%BE%D1%80%D0%B5_1859_9585_t3e1fW.jpg)).
+
+#### 7. Typical proportions
+
+- **Florence.** Tower about 94 m, great hall 54 by 23 m ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)).
+- **Padua.** Hall about 80 by 27 m and nearly 40 m high ([it.wikipedia: Palazzo della Ragione (Padova)](https://it.wikipedia.org/wiki/Palazzo_della_Ragione_(Padova))).
+- **Gubbio.** 60 m from the lower street to the top of the bell tower ([it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli)).
+- **Udine.** The small one: 35.50 by 18.50 m and 15.20 m high ([it.wikipedia: Loggia del Lionello](https://it.wikipedia.org/wiki/Loggia_del_Lionello)).
+
+**Kit fit:** taller than the kit. Two storeys at Udine fill 15.20 m ([it.wikipedia: Loggia del Lionello](https://it.wikipedia.org/wiki/Loggia_del_Lionello)), so one hall storey takes about two 350 cm storeys (own arithmetic). Pointed twin windows, arches and battlements are worth a set of their own, because they serve houses, gates and castles too.
+
+#### 8. Damaged and ruined look
+
+- **Treviso, 7 April 1944.** Bombs broke the hall open. The roof and a long piece of wall lay in the square, and for a time the ruin was to be pulled down. When it was mended, a line of bricks set back in the wall was left to show which parts are new ([it.wikipedia: Palazzo dei Trecento](https://it.wikipedia.org/wiki/Palazzo_dei_Trecento); [Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_dei_Trecento_dopo_il_bombardamento_del_7_aprile_1944_a_Treviso.jpg)).
+- **Florence, summer 1944.** Palazzo Vecchio stood whole behind streets of rubble by the river ([Commons photograph](https://commons.wikimedia.org/wiki/File:Borgo_SJacopo_1944.jpg)).
+- **How it breaks.** Brick halls on arches fall one bay at a time. The arches stay up, with beams and roof tiles hanging over them ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_dei_Trecento_dopo_il_bombardamento_del_7_aprile_1944_a_Treviso.jpg)).
+
+#### 9. Weathering and vegetation
+
+- **Sandstone.** The brown stone of Florence flakes and darkens near the ground (estimate).
+- **Birds and weeds.** Pigeons in the square wall holes, small plants on the battlements (estimate).
+- **Patches.** Old window openings show in the wall as filled arches of another colour ([Commons photograph](https://commons.wikimedia.org/wiki/File:History_of_art_(1921)_(14783124892).jpg)).
+
+#### 10. Architects and builders
+
+Arnolfo di Cambio is named for Palazzo Vecchio ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)), Angelo da Orvieto or Matteo Gattapone for Gubbio ([it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli)), and Giovanni degli Eremitani for the great roof at Padua ([it.wikipedia: Palazzo della Ragione (Padova)](https://it.wikipedia.org/wiki/Palazzo_della_Ragione_(Padova))). Alfonso Rubbiani rebuilt the medieval look of Palazzo Re Enzo in 1905, with much that was his own idea ([it.wikipedia: Palazzo Re Enzo](https://it.wikipedia.org/wiki/Palazzo_Re_Enzo)).
+
+#### 11. Real examples
+
+- **Palazzo Pubblico, Siena (Tuscany, Italy)**. The model of the type, at the low side of the shell-shaped main square. It was built from 1297 to 1310, with pale stone at street level and brick above. Rows of pointed triple windows cross the whole front. The Torre del Mangia, built from 1325 to 1348, ends in a white stone top, and a marble chapel stands at its foot ([it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena))).
+  - Maps: {{MAPS: Palazzo Pubblico, Siena, Italy}}
+  - Commons: [Commons: File:Siena - Palazzo Pubblico - 2024-09-27 09-40-17 001.jpg](https://commons.wikimedia.org/wiki/File:Siena_-_Palazzo_Pubblico_-_2024-09-27_09-40-17_001.jpg) (file; front and tower on the square) · [Commons: Palazzo Pubblico (Siena)](https://commons.wikimedia.org/wiki/Category:Palazzo_Pubblico_(Siena)) (category, 60 files and 6 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palazzo Pubblico Siena 1940}}
+- **Palazzo Vecchio, Florence (Tuscany, Italy)**. The strongest one, begun in 1299 and finished in 1314. It is a cube of rough brown stone blocks with twin windows, an overhanging walk with square battlements and an off-centre tower of about 94 metres ([it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)). In the summer of 1944 it stood unharmed behind the rubble of the riverside streets ([Commons photograph](https://commons.wikimedia.org/wiki/File:Borgo_SJacopo_1944.jpg)).
+  - Maps: {{MAPS: Palazzo Vecchio, Florence, Italy}}
+  - Commons: [Commons: File:Brogi, Giacomo (1822-1881) - n. 3024 - Firenze - Palazzo Vecchio.jpg](https://commons.wikimedia.org/wiki/File:Brogi,_Giacomo_(1822-1881)_-_n._3024_-_Firenze_-_Palazzo_Vecchio.jpg) (file; photograph from before 1881) · [Commons: File:Borgo SJacopo 1944.jpg](https://commons.wikimedia.org/wiki/File:Borgo_SJacopo_1944.jpg) (file; the tower above the rubble, 1944) · [Commons: Historical images of the exterior of Palazzo Vecchio (Florence)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_exterior_of_Palazzo_Vecchio_(Florence)) (category, 37 files and 1 subcategory; 24 dated before 1946, the latest 1944) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo Vecchio Firenze 1944}}
+- **Palazzo dei Priori, Volterra (Tuscany, Italy)**. The small-town version and probably the model for Florence, finished in 1257. It is all of bare stone, divided by thin ledges, with rounded battlements that may date from the sixteenth century. The five-sided tower on top was partly rebuilt after an earthquake in 1846 ([it.wikipedia: Palazzo dei Priori (Volterra)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Volterra)); [it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio)). A photograph printed in 1921 shows a stern block on a stone-paved square, with old window openings walled up ([Commons photograph](https://commons.wikimedia.org/wiki/File:History_of_art_(1921)_(14783124892).jpg)).
+  - Maps: {{MAPS: Palazzo dei Priori, Volterra, Italy}}
+  - Commons: [Commons: File:History of art (1921) (14783124892).jpg](https://commons.wikimedia.org/wiki/File:History_of_art_(1921)_(14783124892).jpg) (file; photograph printed in 1921) · [Commons: Palazzo dei Priori (Volterra)](https://commons.wikimedia.org/wiki/Category:Palazzo_dei_Priori_(Volterra)) (category, 112 files and 3 subcategories; 4 dated before 1946, the latest 1921) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo dei Priori Volterra}}
+- **Palazzo dei Priori, Perugia (Umbria, Italy)**. The long street version. It grew from 1293 to 1443 along the main street, with ten windows in the first part and nineteen gabled triple windows in the upper row, in white and pink stone. A fan-shaped stair of 1902 climbs to a big door on the square ([it.wikipedia: Palazzo dei Priori (Perugia)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Perugia))). The photograph of 1859 still shows the older double stair, with market carts round the fountain ([Commons photograph](https://commons.wikimedia.org/wiki/File:Italia._%D0%9F%D0%B5%D1%80%D1%83%D0%B4%D0%B6%D0%B0._%D0%9F%D0%BB.%D0%9F%D1%8C%D1%8F%D1%86%D1%86%D0%B0-%D0%93%D1%80%D0%B0%D0%BD%D0%B4%D0%B5_-_%D1%84%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%9C%D0%B0%D0%B4%D0%B6%D0%BE%D1%80%D0%B5_1859_9585_t3e1fW.jpg)).
+  - Maps: {{MAPS: Palazzo dei Priori, Perugia, Italy}}
+  - Commons: [Commons: File:Italia. Перуджа. Пл.Пьяцца-Гранде - фонтан Маджоре 1859 9585 t3e1fW.jpg](https://commons.wikimedia.org/wiki/File:Italia._%D0%9F%D0%B5%D1%80%D1%83%D0%B4%D0%B6%D0%B0._%D0%9F%D0%BB.%D0%9F%D1%8C%D1%8F%D1%86%D1%86%D0%B0-%D0%93%D1%80%D0%B0%D0%BD%D0%B4%D0%B5_-_%D1%84%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%9C%D0%B0%D0%B4%D0%B6%D0%BE%D1%80%D0%B5_1859_9585_t3e1fW.jpg) (file; palace, fountain and carts, 1859) · [Commons: Palazzo dei Priori (Perugia)](https://commons.wikimedia.org/wiki/Category:Palazzo_dei_Priori_(Perugia)) (category, 177 files and 8 subcategories; 6 dated before 1946, the latest 1901, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo dei Priori Perugia}}
+- **Palazzo dei Consoli, Gubbio (Umbria, Italy)**. A cliff of a building on a mountainside. Built from 1332 to 1349, it stands partly under its own square, so it is 60 metres high from the lower street to the top of the bell tower. The square side has a fan-shaped stair, twin windows and battlements on small pointed arches. An iron cage for thieves still hangs on the wall ([it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli)).
+  - Maps: {{MAPS: Palazzo dei Consoli, Gubbio, Italy}}
+  - Commons: [Commons: File:A history of architecture in Italy from the time of Constantine to the dawn of the renaissance (1901) (14761583096).jpg](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14761583096).jpg) (file; the palace on its slope, printed in 1901) · [Commons: Palazzo dei Consoli (Gubbio)](https://commons.wikimedia.org/wiki/Category:Palazzo_dei_Consoli_(Gubbio)) (category, 214 files and 1 subcategory; 2 dated before 1946, the latest 1901, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo dei Consoli Gubbio}}
+- **Palazzo della Ragione, Padua (Veneto, Italy)**. The market hall. One huge room of about 80 by 27 metres and nearly 40 metres high stands on rows of shops between two market squares. The hall dates from 1218 to 1219, the open galleries and the great curved roof, like a boat upside down, from 1306 to 1309 ([it.wikipedia: Palazzo della Ragione (Padova)](https://it.wikipedia.org/wiki/Palazzo_della_Ragione_(Padova))). White railings and columns run along both upper floors ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_della_Ragione-Padova.jpg)).
+  - Maps: {{MAPS: Palazzo della Ragione, Padua, Italy}}
+  - Commons: [Commons: File:Palazzo della Ragione-Padova.jpg](https://commons.wikimedia.org/wiki/File:Palazzo_della_Ragione-Padova.jpg) (file; the galleries on the market square) · [Commons: Palazzo della Ragione (Padua) - Exterior](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Ragione_(Padua)_-_Exterior) (category, 116 files and 5 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palazzo della Ragione Padova Piazza delle Erbe}}
+- **Palazzo Comunale, Piacenza (Emilia-Romagna, Italy)**. The northern hall on arches, called simply the Gothic, begun in 1281. Five wide pointed arches in white stone and pink Verona marble carry a red brick upper floor with big round-headed windows and swallow-tail battlements. The bricked-up arches were opened again and the outside renewed between 1906 and 1909 ([it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza))). The market and the tram square lie right in front ([Commons photograph](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597934899).jpg)).
+  - Maps: {{MAPS: Palazzo Gotico, Piacenza, Italy}}
+  - Commons: [Commons: File:A history of architecture in Italy from the time of Constantine to the dawn of the renaissance (1901) (14597934899).jpg](https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597934899).jpg) (file; the hall before the works, printed in 1901) · [Commons: Palazzo del Comune (Piacenza)](https://commons.wikimedia.org/wiki/Category:Palazzo_del_Comune_(Piacenza)) (category, 116 files and 1 subcategory; 4 dated before 1946, the latest 1937) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo Gotico Piacenza}}
+- **Palazzo Re Enzo, Bologna (Emilia-Romagna, Italy)**. The street corner one, in plain brick, built from 1244 to 1246 as an extension of the town hall. Alfonso Rubbiani gave it back its battlements, ground-floor arches, stair and triple windows in 1905, with a good deal of his own fantasy. The houses stuck to its walls were cleared away from 1910, when the street beside it was widened ([it.wikipedia: Palazzo Re Enzo](https://it.wikipedia.org/wiki/Palazzo_Re_Enzo)).
+  - Maps: {{MAPS: Palazzo Re Enzo, Bologna, Italy}}
+  - Commons: [Commons: File:Bologna Palazzo di Re Enzo Esterno 13.jpg](https://commons.wikimedia.org/wiki/File:Bologna_Palazzo_di_Re_Enzo_Esterno_13.jpg) (file; brick corner, arches and battlements) · [Commons: Palazzo di re Enzo (Bologna)](https://commons.wikimedia.org/wiki/Category:Palazzo_di_re_Enzo_(Bologna)) (category, 100 files and 6 subcategories; 3 dated before 1946, the latest 1900) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo Re Enzo Bologna}}
+- **Palazzo dei Trecento, Treviso (Veneto, Italy)**. The war ruin. The brick hall of about 1213 had open arches below, an outside stair and triple windows above. It was hit in the air raid of 7 April 1944, and at first people wanted to pull down what was left. Ferdinando Forlati rebuilt the fallen walls, the roof and the battlements, with a line in the brickwork that shows old from new ([it.wikipedia: Palazzo dei Trecento](https://it.wikipedia.org/wiki/Palazzo_dei_Trecento)).
+  - Maps: {{MAPS: Palazzo dei Trecento, Treviso, Italy}}
+  - Commons: [Commons: File:Palazzo dei Trecento dopo il bombardamento del 7 aprile 1944 a Treviso.jpg](https://commons.wikimedia.org/wiki/File:Palazzo_dei_Trecento_dopo_il_bombardamento_del_7_aprile_1944_a_Treviso.jpg) (file; the broken hall, April 1944) · [Commons: Palazzo dei Trecento](https://commons.wikimedia.org/wiki/Category:Palazzo_dei_Trecento) (category, 40 files and 2 subcategories; 1 dated before 1946, the latest 1944) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo dei Trecento Treviso bombardamento 1944}}
+- **Palazzo del Popolo, Todi (Umbria, Italy)**. Two halls side by side on one of the best kept squares of Umbria. The Palazzo del Popolo was enlarged in 1213 and raised in 1228, and its swallow-tail battlements were added in the late nineteenth century ([it.wikipedia: Palazzo del Popolo (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Popolo_(Todi))). Its white neighbour of 1293 has three gabled triple windows. One big outside stair serves them both ([it.wikipedia: Palazzo del Capitano (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Capitano_(Todi))).
+  - Maps: {{MAPS: Palazzo del Popolo, Todi, Italy}}
+  - Commons: [Commons: File:Todi02.jpg](https://commons.wikimedia.org/wiki/File:Todi02.jpg) (file; both halls and the shared stair) · [Commons: Palazzo del Popolo (Todi)](https://commons.wikimedia.org/wiki/Category:Palazzo_del_Popolo_(Todi)) (category, 39 files and 1 subcategory; 2 dated before 1946, the latest 1867) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo del Popolo Todi Palazzo del Capitano}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Palazzo Pubblico of Siena in the late 1930s: a wide town hall on a sloping brick-paved square, pale grey stone at street level and red brick above, higher in the middle than at the sides, with rows of pointed triple windows on thin white columns and square battlements. At the left rises a very tall slim brick tower with a white stone top and a bell. Draw a small marble porch chapel at the foot of the tower, dark arched doors, iron rings in the wall, a row of stone posts, a few market stalls, two carts, bicycles and tall narrow brick houses with shutters curving round the square. Colours are brick red, grey, cream and dark green. Leave out modern cars, café umbrellas and crowds. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Palazzo Pubblico (Siena)](https://it.wikipedia.org/wiki/Palazzo_Pubblico_(Siena)): dates, stone and brick front, tower and chapel.
+- [it.wikipedia: Palazzo Vecchio](https://it.wikipedia.org/wiki/Palazzo_Vecchio): tower, bossed stone, walk and great hall.
+- [it.wikipedia: Palazzo dei Priori (Volterra)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Volterra)): date and stone front.
+- [it.wikipedia: Palazzo dei Priori (Perugia)](https://it.wikipedia.org/wiki/Palazzo_dei_Priori_(Perugia)): growth, windows, stair and coloured stone.
+- [it.wikipedia: Palazzo dei Consoli](https://it.wikipedia.org/wiki/Palazzo_dei_Consoli): dates, height, stair and bells.
+- [it.wikipedia: Palazzo della Ragione (Padova)](https://it.wikipedia.org/wiki/Palazzo_della_Ragione_(Padova)): size, roof and loggias.
+- [it.wikipedia: Palazzo Comunale (Piacenza)](https://it.wikipedia.org/wiki/Palazzo_Comunale_(Piacenza)): arches, materials and the works of 1906 to 1909.
+- [it.wikipedia: Palazzo Re Enzo](https://it.wikipedia.org/wiki/Palazzo_Re_Enzo): date and the 1905 rebuilding.
+- [it.wikipedia: Palazzo dei Trecento](https://it.wikipedia.org/wiki/Palazzo_dei_Trecento): date and the bombs of 1944.
+- [it.wikipedia: Palazzo del Popolo (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Popolo_(Todi)): date, stair and later battlements.
+- [it.wikipedia: Palazzo del Capitano (Todi)](https://it.wikipedia.org/wiki/Palazzo_del_Capitano_(Todi)): the second hall on the square.
+- [it.wikipedia: Loggia del Lionello](https://it.wikipedia.org/wiki/Loggia_del_Lionello): sizes of a small hall.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, sizes, repairs and war damage are recorded. The storey height is worked out from the hall at Udine.
+
+### IT-22 · Medieval castle (*castello, rocca*)
+
+**Category:** Urban or civic
+**At a glance:** Thick, almost windowless walls between big towers, with swallow-tail battlements in the north, round lava or tufa towers in the south, and one high keep.
+
+#### 1. Name and local term
+
+*Castello* is the general word, *rocca* a fort on a height, *mastio* or *maschio* the strongest tower, *ponte levatoio* the drawbridge ([it.wikipedia: Castello](https://it.wikipedia.org/wiki/Castello); [it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione)); [it.wikipedia: Rocca Calascio](https://it.wikipedia.org/wiki/Rocca_Calascio)). Building type, with a style for each ruling family: the della Scala lords of Verona, the Este of Ferrara and the Sforza of Milan in brick, Emperor Frederick II in strict geometry in the south ([it.wikipedia: Castelvecchio (Verona)](https://it.wikipedia.org/wiki/Castelvecchio_(Verona)); [it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense); [it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco); [it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte)).
+
+#### 2. Regions and period
+
+- **Where.** From the Aosta valley and Lake Garda to Naples, Apulia and Sicily ([it.wikipedia: Castello di Fénis](https://it.wikipedia.org/wiki/Castello_di_F%C3%A9nis); [it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione)); [it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino); [it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte); [it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino)).
+- **When.** From the 13th century to the 15th century. Castel del Monte and Castello Ursino belong to the time of Frederick II, Ferrara was begun in 1385, Torrechiara was finished in 1460 ([it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte); [it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino); [it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense); [it.wikipedia: Castello di Torrechiara](https://it.wikipedia.org/wiki/Castello_di_Torrechiara)).
+- **What the 1940s showed.** Freshly restored walls, made to look more medieval than before: Verona and Naples between the wars, Fénis shortly before the Second World War ([it.wikipedia: Castelvecchio (Verona)](https://it.wikipedia.org/wiki/Castelvecchio_(Verona)); [it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino); [it.wikipedia: Castello di Fénis](https://it.wikipedia.org/wiki/Castello_di_F%C3%A9nis)). Many had become museums or offices ([it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino); [it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco)).
+
+#### 3. Building types
+
+- **City castle.** Milan, Ferrara, Verona, Naples, Catania ([it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco); [it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense); [it.wikipedia: Castelvecchio (Verona)](https://it.wikipedia.org/wiki/Castelvecchio_(Verona)); [it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino); [it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino)).
+- **Water castle.** Sirmione, with walls standing in Lake Garda and a walled harbour for the fleet ([it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione))).
+- **Hill castle of a lord.** Torrechiara and Fénis ([it.wikipedia: Castello di Torrechiara](https://it.wikipedia.org/wiki/Castello_di_Torrechiara); [it.wikipedia: Castello di Fénis](https://it.wikipedia.org/wiki/Castello_di_F%C3%A9nis)).
+- **Mountain watch post.** Rocca Calascio, at 1,464 m above the sea ([it.wikipedia: Rocca Calascio](https://it.wikipedia.org/wiki/Rocca_Calascio)).
+- **Emperor's castle.** Castel del Monte, an exact octagon on a lonely hill ([it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte)).
+
+#### 4. Silhouette and roof
+
+- **Towers at the corners.** Square in the north, round in Naples and Catania, eight-sided at Castel del Monte ([it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense); [it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino); [it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino); [it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte)).
+- **Battlements.** Swallow-tail teeth for the della Scala and Sforza castles ([it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione)); [it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco)). In Ferrara they were later swapped for marble railings and roof pavilions ([it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense)).
+- **One keep above all.** 47 m high at Sirmione ([it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione))).
+- **Low roofs.** Tiled caps on the towers at Torrechiara, stone slabs at Fénis, flat tops in the south ([it.wikipedia: Castello di Torrechiara](https://it.wikipedia.org/wiki/Castello_di_Torrechiara); [it.wikipedia: Castello di Fénis](https://it.wikipedia.org/wiki/Castello_di_F%C3%A9nis); [Commons photograph](https://commons.wikimedia.org/wiki/File:Castel_del_Monte_044.jpg)).
+
+#### 5. Facade
+
+- **Blank lower wall.** It slopes outwards at the foot, with slits only. Real windows start two storeys up ([Commons photograph](https://commons.wikimedia.org/wiki/File:Masehio_Angioino_-_Napels.jpg)).
+- **Overhanging walk.** A ring of brackets and small arches carries the battlements ([it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco)).
+- **Gate tower.** One deep arch with slots for the drawbridge beams above it ([it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Sermione_(i.e._Sirmione)_Castle,_Lake_Garda,_Italy-LCCN2001700835.jpg)).
+
+**Palette:** orange-red brick in Milan, Ferrara and Verona, grey-brown stone at Sirmione and Fénis, cream limestone at Castel del Monte, dark lava and pale stone at Catania, dark grey piperno stone and yellow tufa at Naples (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Castello_di_Torrechiara_-_Exterior))).
+
+#### 6. Signature details
+
+- **Marble arch in a dark wall.** At Naples a white triumphal arch is squeezed between two dark round towers ([it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino); [Commons photograph](https://commons.wikimedia.org/wiki/File:Masehio_Angioino_-_Napels.jpg)).
+- **Fortified bridge.** Verona's castle has a brick bridge with battlements and one arch of 48.69 m ([it.wikipedia: Castelvecchio (Verona)](https://it.wikipedia.org/wiki/Castelvecchio_(Verona))).
+- **Moat.** Still full of water round the castle of Ferrara ([it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense)), filled in by lava at Catania ([it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino)).
+- **Putlog holes.** Rows of small square holes across every brick wall ([Commons photograph](https://commons.wikimedia.org/wiki/File:Castello_Sforzesco_Milano_Citt%C3%A0.jpg)).
+
+**Street furniture:** stone and iron bollards, a fountain before the gate in Milan, palms in Naples and Catania, washing lines and vegetable plots under country castles ([Commons photograph](https://commons.wikimedia.org/wiki/File:Castello_Sforzesco_Milano_Citt%C3%A0.jpg)).
+
+#### 7. Typical proportions
+
+- **Castel del Monte.** Sides of 10.30 m between towers 7.90 m across ([it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte)).
+- **Milan.** A square with sides of 200 m, walls 7 m thick ([it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco)).
+- **Catania.** Sides of about 50 m, towers a little over 10 m across and up to 30 m high, walls 2.50 m thick ([it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino)).
+- **Torrechiara.** Four towers of 40 m, the keep 6 m more ([it.wikipedia: Castello di Torrechiara](https://it.wikipedia.org/wiki/Castello_di_Torrechiara)).
+
+**Kit fit:** a hero piece. Castel del Monte is the easiest to build: eight equal sides of about two and a half kit walls of 400 cm (10.30 / 4, own arithmetic). Plain curtain walls with battlements can be made from kit walls stacked three or four high and closed up (estimate).
+
+#### 8. Damaged and ruined look
+
+- **Verona, 1945.** Air raids wrecked the east wing, and the retreating German army blew up the bridge ([it.wikipedia: Castelvecchio (Verona)](https://it.wikipedia.org/wiki/Castelvecchio_(Verona)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Castel_Vecchio_1945.jpg)).
+- **Ferrara.** Bombs destroyed the northern gatehouse, which was rebuilt in 1946 ([it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense)).
+- **Naples.** Raids of the Second World War destroyed a vault of the fifteenth century inside the walls ([it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino)).
+- **Old ruin.** An earthquake in 1461 wrecked Rocca Calascio, and it was never put back in order ([Wikipedia: Rocca Calascio](https://en.wikipedia.org/wiki/Rocca_Calascio)). The village beside it was slowly emptying ([it.wikipedia: Rocca Calascio](https://it.wikipedia.org/wiki/Rocca_Calascio)).
+
+#### 9. Weathering and vegetation
+
+- **Capers and grass.** Plants grow in putlog holes and on ledges of the southern castles (estimate).
+- **Water line.** Green and black bands along the foot of the walls at Sirmione and Ferrara (estimate).
+- **Bare hill.** Dry grass and stones round Castel del Monte ([Commons photograph](https://commons.wikimedia.org/wiki/File:Castel_del_Monte_044.jpg)).
+
+#### 10. Architects and builders
+
+Riccardo da Lentini worked for Frederick II at Catania ([it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino)). Filarete designed the tall gate tower of Milan, which fell in 1521 and was rebuilt by Luca Beltrami by 1905 ([it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco)). Count Pier Maria Rossi planned the defences of Torrechiara himself ([it.wikipedia: Castello di Torrechiara](https://it.wikipedia.org/wiki/Castello_di_Torrechiara)).
+
+#### 11. Real examples
+
+- **Castel del Monte, Andria (Apulia, Italy)**. The perfect one, built for Emperor Frederick II in the thirteenth century. It is an octagon with an eight-sided tower on every corner, 40 metres across in all, with walls of pale stone and one small window per side and floor. Repairs in 1928 cleared the rubble round it and rebuilt weak parts ([it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte)). It stands alone on a bare hill with dry grass ([Commons photograph](https://commons.wikimedia.org/wiki/File:Castel_del_Monte_044.jpg)).
+  - Maps: {{MAPS: Castel del Monte, Andria, Italy}}
+  - Commons: [Commons: File:Castel del Monte 044.jpg](https://commons.wikimedia.org/wiki/File:Castel_del_Monte_044.jpg) (file; the octagon on its hill) · [Commons: Castel del Monte](https://commons.wikimedia.org/wiki/Category:Castel_del_Monte) (category, 266 files and 9 subcategories; none dated before 1946, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Castel del Monte Andria}}
+- **Castel Nuovo, Naples (Campania, Italy)**. The harbour castle. Five thick round towers, four of them faced in dark stone, stand round a crooked court, with a white marble triumphal arch squeezed between two of them. Factory sheds round it were cleared away from 1923 and the repairs lasted until 1939. Raids in the war destroyed one of the old vaults inside ([it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino)). A postcard of the time shows palms, flower beds and a tram wire ([Commons photograph](https://commons.wikimedia.org/wiki/File:Masehio_Angioino_-_Napels.jpg)).
+  - Maps: {{MAPS: Castel Nuovo, Naples, Italy}}
+  - Commons: [Commons: File:Masehio Angioino - Napels.jpg](https://commons.wikimedia.org/wiki/File:Masehio_Angioino_-_Napels.jpg) (file; postcard, about 1920) · [Commons: Historical images of Castel Nuovo (Naples)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Castel_Nuovo_(Naples)) (category, 55 files and 1 subcategory; 44 dated before 1946, the latest 1945) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Maschio Angioino Napoli 1940}}
+- **Castello Sforzesco, Milan (Lombardy, Italy)**. The big city version in red brick, a square with sides of 200 metres and walls 7 metres thick. It dates from the fifteenth century, but Luca Beltrami rebuilt much of it from 1890 to 1905. The tall gate tower with its clock is his copy of one that blew up in 1521. The castle was damaged in the Second World War ([it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco)). It closes the view at the end of a straight boulevard ([Commons photograph](https://commons.wikimedia.org/wiki/File:Castello_Sforzesco_Milano_Citt%C3%A0.jpg)).
+  - Maps: {{MAPS: Castello Sforzesco, Milan, Italy}}
+  - Commons: [Commons: File:Castello Sforzesco (Milan) - main entrance.jpg](https://commons.wikimedia.org/wiki/File:Castello_Sforzesco_(Milan)_-_main_entrance.jpg) (file; the gate tower) · [Commons: Castello Sforzesco (Milan) - Filarete Tower](https://commons.wikimedia.org/wiki/Category:Castello_Sforzesco_(Milan)_-_Filarete_Tower) (category, 284 files and 3 subcategories; none dated before 1946, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Castello Sforzesco Milano 1943}}
+- **Castello Estense, Ferrara (Emilia-Romagna, Italy)**. A brick castle in the middle of a flat town, with water still in its moat. It was built from 1385 to guard the Este family against their own people. Later the battlements made way for white marble railings, and roof pavilions were put on the four towers. Bombs destroyed the northern gatehouse in the Second World War, and army engineers rebuilt it in 1946 ([it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense)).
+  - Maps: {{MAPS: Castello Estense, Ferrara, Italy}}
+  - Commons: [Commons: File:Gebouw met twee torens, vermoedelijk in Noord-Italië, RP-F-F01162-AU.jpg](https://commons.wikimedia.org/wiki/File:Gebouw_met_twee_torens,_vermoedelijk_in_Noord-Itali%C3%AB,_RP-F-F01162-AU.jpg) (file; photograph of about 1905 to 1910) · [Commons: Historical images of Castello Estense (Ferrara)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Castello_Estense_(Ferrara)) (category, 10 files and 2 subcategories; 4 dated before 1946, the latest 1910) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Castello Estense Ferrara 1944}}
+- **Castelvecchio, Verona (Veneto, Italy)**. A river castle with its own battlemented bridge, whose largest arch spans 48.69 metres. The works of 1923 to 1926 turned an old barracks back into something that looked medieval. In 1945 bombs wrecked the east wing, and the retreating German army blew up the bridge ([it.wikipedia: Castelvecchio (Verona)](https://it.wikipedia.org/wiki/Castelvecchio_(Verona))). One photograph shows the bridge whole in 1930, another the wrecked court in 1945 ([Commons photograph](https://commons.wikimedia.org/wiki/File:Ponte_di_Castelvecchio._Fortepan_28788.jpg)).
+  - Maps: {{MAPS: Castelvecchio, Verona, Italy}}
+  - Commons: [Commons: File:Ponte di Castelvecchio. Fortepan 28788.jpg](https://commons.wikimedia.org/wiki/File:Ponte_di_Castelvecchio._Fortepan_28788.jpg) (file; bridge and towers, 1930) · [Commons: File:Castel Vecchio 1945.jpg](https://commons.wikimedia.org/wiki/File:Castel_Vecchio_1945.jpg) (file; the bombed wing, 1945) · [Commons: Castelvecchio (Verona)](https://commons.wikimedia.org/wiki/Category:Castelvecchio_(Verona)) (category, 319 files and 5 subcategories; 2 dated before 1946, the latest 1945, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Castelvecchio Verona 1945}}
+- **Scaliger castle, Sirmione (Lombardy, Italy)**. The water castle. Its walls rise straight out of Lake Garda and protect the only way into the little town. Three towers with swallow-tail battlements stand before a keep 47 metres high, and a walled harbour once held the fleet. It was begun around the middle of the thirteenth century ([it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione))). A colour print of about 1900 shows grass and a dirt road where cars park now ([Commons photograph](https://commons.wikimedia.org/wiki/File:Sermione_(i.e._Sirmione)_Castle,_Lake_Garda,_Italy-LCCN2001700835.jpg)).
+  - Maps: {{MAPS: Castello Scaligero, Sirmione, Italy}}
+  - Commons: [Commons: File:Sermione (i.e. Sirmione) Castle, Lake Garda, Italy-LCCN2001700835.jpg](https://commons.wikimedia.org/wiki/File:Sermione_(i.e._Sirmione)_Castle,_Lake_Garda,_Italy-LCCN2001700835.jpg) (file; colour print, about 1890 to 1900) · [Commons: Historical images of Castle (Sirmione)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Castle_(Sirmione)) (category, 13 files; 6 dated before 1946, the latest 1910) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Castello Scaligero Sirmione}}
+- **Fénis Castle, Fénis (Aosta Valley, Italy)**. The picture-book castle of the Alps. A double ring of battlemented walls surrounds a bundle of square and round towers under roofs of stone slabs. The outer wall was begun in 1340. It stands on a low hill among meadows and was meant to impress more than to defend. Repairs from 1935 made it look even more medieval ([it.wikipedia: Castello di Fénis](https://it.wikipedia.org/wiki/Castello_di_F%C3%A9nis)).
+  - Maps: {{MAPS: Castello di Fénis, Fénis, Italy}}
+  - Commons: [Commons: File:2172FenisCastello.jpg](https://commons.wikimedia.org/wiki/File:2172FenisCastello.jpg) (file; towers and double wall) · [Commons: Castello di Fénis](https://commons.wikimedia.org/wiki/Category:Castello_di_F%C3%A9nis) (category, 241 files and 3 subcategories; none dated before 1946, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Castello di Fénis}}
+- **Torrechiara Castle, Langhirano (Emilia-Romagna, Italy)**. The lord's castle on a hill, built from 1448 to 1460 for Count Pier Maria Rossi. Four square towers of 40 metres with low tiled caps stand at the corners, and three rings of walls run round the hill. The lower parts are stone, the tower tops brick ([it.wikipedia: Castello di Torrechiara](https://it.wikipedia.org/wiki/Castello_di_Torrechiara)). Wheat and vines grow right up to the slope, with a small village at the gate ([Commons photograph](https://commons.wikimedia.org/wiki/File:Langhirano_-_Castello_di_Torrechiara.jpg)).
+  - Maps: {{MAPS: Castello di Torrechiara, Langhirano, Italy}}
+  - Commons: [Commons: File:Langhirano - Castello di Torrechiara.jpg](https://commons.wikimedia.org/wiki/File:Langhirano_-_Castello_di_Torrechiara.jpg) (file; the castle above a wheat field) · [Commons: Castello di Torrechiara - Exterior](https://commons.wikimedia.org/wiki/Category:Castello_di_Torrechiara_-_Exterior) (category, 141 files and 3 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Castello di Torrechiara Langhirano}}
+- **Rocca Calascio, Calascio (Abruzzo, Italy)**. The ruin on the ridge, at 1,464 metres one of the highest castles in Italy. A keep stands inside a walled court with a round tower at each corner, with bigger stones below than above. An earthquake in 1461 wrecked it ([Wikipedia: Rocca Calascio](https://en.wikipedia.org/wiki/Rocca_Calascio)). The village beside it lived on sheep and slowly emptied, until nobody was left in 1957. The repairs came only in the 1980s, so in the war it was a wild ruin ([it.wikipedia: Rocca Calascio](https://it.wikipedia.org/wiki/Rocca_Calascio)). The walls are pale, broken limestone ([Commons photograph](https://commons.wikimedia.org/wiki/File:Rocca_Calascio_-Castello-_2015_by-RaBoe_046.jpg)).
+  - Maps: {{MAPS: Rocca di Calascio, Calascio, Italy}}
+  - Commons: [Commons: File:Rocca Calascio -Castello- 2015 by-RaBoe 046.jpg](https://commons.wikimedia.org/wiki/File:Rocca_Calascio_-Castello-_2015_by-RaBoe_046.jpg) (file; the keep and broken walls) · [Commons: Castello di Rocca Calascio](https://commons.wikimedia.org/wiki/Category:Castello_di_Rocca_Calascio) (category, 307 files and 2 subcategories; none dated before 1946, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rocca Calascio rovine}}
+- **Castello Ursino, Catania (Sicily, Italy)**. The black one, built for Frederick II of dark lava stone. It is a square of about 50 metres with a fat round tower at each corner, up to 30 metres high. It once stood by the sea, but the lava of an eruption filled its moat and pushed the coast away. Old additions were removed in the 1930s, and it opened as the town museum in October 1934 ([it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino)).
+  - Maps: {{MAPS: Castello Ursino, Catania, Italy}}
+  - Commons: [Commons: File:Catania - Museo civico al Castello Ursino - 2023-09-02 16-37-20 001.jpeg](https://commons.wikimedia.org/wiki/File:Catania_-_Museo_civico_al_Castello_Ursino_-_2023-09-02_16-37-20_001.jpeg) (file; two round lava towers and the wall) · [Commons: Castello Ursino (Catania) - Western curtain](https://commons.wikimedia.org/wiki/Category:Castello_Ursino_(Catania)_-_Western_curtain) (category, 22 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Castello Ursino Catania}}
+
+#### 12. Nano Banana 3 prompt
+
+> The Scaliger castle of Sirmione on Lake Garda around 1940: grey-brown stone walls with swallow-tail battlements rising straight out of clear shallow water, three square towers and one much taller square keep with a bracketed top. A small bridge leads to an arched gate with two long slots for drawbridge beams. Draw a walled harbour with fishing boats, brick patches and rows of small square holes in the stone, tiled lean-to roofs inside the walls, tufts of grass on the ledges, a dark water line, nets drying on poles, a handcart, a bicycle and two ochre houses with green shutters beside the gate. Colours are grey-brown, cream, brick red, blue-green and ochre. Leave out modern boats, cars and signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Castello](https://it.wikipedia.org/wiki/Castello): general terms and parts of a castle.
+- [it.wikipedia: Castel del Monte](https://it.wikipedia.org/wiki/Castel_del_Monte): octagon, sizes and the works of 1928.
+- [it.wikipedia: Maschio Angioino](https://it.wikipedia.org/wiki/Maschio_Angioino): clearing and repairs from 1923 to 1939, war damage.
+- [it.wikipedia: Castello Sforzesco](https://it.wikipedia.org/wiki/Castello_Sforzesco): size, gate tower and rebuilding.
+- [it.wikipedia: Castello Estense](https://it.wikipedia.org/wiki/Castello_Estense): 1385, marble railings, moat and bombs.
+- [it.wikipedia: Castelvecchio (Verona)](https://it.wikipedia.org/wiki/Castelvecchio_(Verona)): works of 1923 to 1926, bridge and 1945.
+- [it.wikipedia: Castello Scaligero (Sirmione)](https://it.wikipedia.org/wiki/Castello_Scaligero_(Sirmione)): keep, harbour and battlements.
+- [it.wikipedia: Castello di Fénis](https://it.wikipedia.org/wiki/Castello_di_F%C3%A9nis): towers, stone roof and the works from 1935.
+- [it.wikipedia: Castello di Torrechiara](https://it.wikipedia.org/wiki/Castello_di_Torrechiara): towers, dates and builder.
+- [it.wikipedia: Rocca Calascio](https://it.wikipedia.org/wiki/Rocca_Calascio): height above the sea and decline.
+- [Wikipedia: Rocca Calascio](https://en.wikipedia.org/wiki/Rocca_Calascio): round towers and the earthquake of 1461.
+- [it.wikipedia: Castello Ursino](https://it.wikipedia.org/wiki/Castello_Ursino): sizes, lava walls and museum.
+
+#### 14. Confidence
+
+**Confidence: High.** Sizes, dates, repairs and war damage are recorded. The advice on kit walls is my own arithmetic and estimate.
 
 ### Considered and not given a slot: Italy
 
