@@ -6,7 +6,7 @@ export type Category = 'urban' | 'vernacular' | 'expressive' | 'industrial' | 'v
 export type KitClass = 'fits' | 'tall' | 'low' | 'hero' | 'keep' | 'open';
 
 /** One photo on Wikimedia Commons: file name, hash folder, size, year, author, licence, odd thumb URL. */
-export interface Photo { f: string; h: string; w: number; x: number; y?: number; a?: string; l?: string; t?: string }
+export interface Photo { f: string; h: string; w: number; x: number; y?: number; a?: string; l?: string; t?: string; s?: 'b' | 'd' }
 
 export interface Card {
   id: string; run: number; code: string; n: string; full?: string; term?: string;
@@ -19,7 +19,7 @@ export interface Region {
   iso?: string; isos?: string[]; own: number[]; shared?: number[]; spots?: number[]; villages?: number[];
 }
 
-export interface Run { run: number; title: string; date: string; schema: string; entries: number; examples: number; caveat: string }
+export interface Run { run: number; title: string; date: string; schema: string; entries: number; examples: number }
 
 export interface Index {
   runs: Run[]; categories: { key: Category; name: string }[]; eras: string[]; kit: Record<KitClass, string>;

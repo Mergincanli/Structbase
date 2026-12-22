@@ -38,7 +38,6 @@ function Sheet({ index, at }: { index: Index; at: number }) {
   const [prev, next] = [index.entries[at - 1], index.entries[at + 1]];
   const narrow = useMedia('(max-width: 760px)'); // a phone gets the prompts in the page, a wide screen as a bar along its foot
   const prompts = usePromptParts();
-  const run = index.runs.find((r) => r.run === card.run)!;
   return (
     <main class="page entry" id="main">
       <nav class="crumbs" aria-label="Where this is">
@@ -66,7 +65,7 @@ function Sheet({ index, at }: { index: Index; at: number }) {
 
       {error ? <Failed what="This sheet" retry={retry} /> : !detail ? <Waiting what="the sheet" /> : (
         <>
-          <PhotoStrip key={card.id} shots={shots} searching={searching} examples={detail.examples} run={run} />
+          <PhotoStrip key={card.id} shots={shots} searching={searching} examples={detail.examples} />
           {prompts && narrow && <prompts.PromptBar id={card.id} />}
           <Tabs detail={detail} card={card} shots={shots} />
           <More index={index} at={at} />

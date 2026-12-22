@@ -45,7 +45,7 @@ export function About({ index }: { index: Index }) {
         <h2>What to trust, and what to check</h2>
         <dl>
           <dt>Photos</dt>
-          <dd>They load from Wikimedia Commons, from categories the research checked by name, file count and date. Nobody has looked at each picture, so some show a rebuilt or modern state. {photos > 0 ? `${photos} of ${total.entries} entries have at least one photo; the others show their drawing.` : ''}</dd>
+          <dd>They load from Wikimedia Commons, from categories the research checked by name, file count and date. Pictures without a building in them, and pictures taken indoors, were filtered out, though a stray one may be left. Some show a rebuilt or modern state. {photos > 0 ? `${photos} of ${total.entries} entries have at least one photo; the others show their drawing.` : ''}</dd>
           <dt>Drawings</dt>
           <dd>Each inked building is a sketch of the type, drawn by code from the entry’s description. It is not a survey of one house.</dd>
           <dt>Colours</dt>

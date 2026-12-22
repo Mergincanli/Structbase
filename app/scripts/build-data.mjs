@@ -37,6 +37,7 @@ const drawings = config('drawings.json');
 const unsaid = config('unsaid.json');
 const photoFile = join(APP, 'data', 'photos.json');
 const photos = existsSync(photoFile) ? JSON.parse(readFileSync(photoFile, 'utf8')) : {};
+const looks = JSON.parse(readFileSync(join(APP, 'data', 'looks.json'), 'utf8')); // what each picture shows; see scripts/look.mjs
 
 const warnings = [];
 const warn = (text) => warnings.push(text);
@@ -210,7 +211,13 @@ const SECTIONS = {
 // these paragraphs repeat columns of their own, which the page shows as swatches and badges
 const REPEATED = /^\*\*(?:Palette|Street furniture|Kit fit)[:.]?\*\*/;
 
-const thumb = ({ t: address, ...p }) => { const t = oddAddress(p.f, address); return { f: p.f, h: p.h, w: p.w, x: p.x, ...(p.y ? { y: p.y } : {}), ...(p.a ? { a: p.a } : {}), ...(p.l ? { l: p.l } : {}), ...(t ? { t } : {}) }; };
+const thumb = ({ t: address, ...p }) => { const t = oddAddress(p.f, address); return { f: p.f, h: p.h, w: p.w, x: p.x, ...(p.y ? { y: p.y } : {}), ...(p.a ? { a: p.a } : {}), ...(p.l ? { l: p.l } : {}), ...(p.s ? { s: p.s } : {}), ...(t ? { t } : {}) }; };
+
+/** The pictures of a Commons page that show the building, or whose looks nobody knows yet. */
+const showing = (title) => (photos[title] ?? []).flatMap((p) => {
+  const look = looks[p.f]?.toLowerCase();
+  return never.includes(p.f) || look === 'i' || look === 'n' ? [] : [look ? { ...p, s: look } : p];
+});
 
 function detail(r) {
   const { row } = r;
@@ -261,8 +268,8 @@ function detail(r) {
       t: r.pins[i].index, ...(r.pins[i].approx ? { ap: 1 } : {}),
       p: pages.map((url) => {
         const title = commonsTitle(url);
-        const found = choose((photos[title] ?? []).filter((p) => !never.includes(p.f)), title ?? '', 99);
-        return { u: url, ...(title ? { t: title, ...(found.length ? { f: found.map(thumb) } : {}) } : {}) };
+        // a page in the index gets its list even when no picture passed: without one the browser would ask Commons for them all
+        return { u: url, ...(title ? { t: title, ...(title in photos ? { f: choose(showing(title), title, 99).map(thumb) } : {}) } : {}) };
       }),
       ...(note ? { c: html(note) } : {}),
     };
@@ -381,7 +388,7 @@ write('map.json', map);
 
 const runInfo = runs.map((run) => {
   const m = manifest.runs.find((x) => x.run === run.run) ?? {};
-  return { run: run.run, title: m.title ?? `Run ${run.run}`, date: m.date ?? '', schema: run.schema, entries: run.entries.length, examples: run.examples.length, caveat: m.photo_caveat ?? '' };
+  return { run: run.run, title: m.title ?? `Run ${run.run}`, date: m.date ?? '', schema: run.schema, entries: run.entries.length, examples: run.examples.length };
 });
 const index = {
   runs: runInfo,

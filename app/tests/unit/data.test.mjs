@@ -159,6 +159,19 @@ describe('the built data', () => {
     assert.deepEqual(never.filter((f) => shown.has(f)), []);
   });
 
+  test('shows no picture that was found to have no building in it', () => {
+    const looks = JSON.parse(readFileSync(new URL('../../data/looks.json', import.meta.url), 'utf8'));
+    const index = JSON.parse(readFileSync(new URL('../../data/photos.json', import.meta.url), 'utf8'));
+    assert.deepEqual(Object.entries(looks).filter(([, look]) => !/^[bdin]$/i.test(look)), []);
+    for (const e of site.index.entries) {
+      assert.doesNotMatch(looks[e.ph?.f] ?? 'b', /[in]/i, `${e.id} opens with ${e.ph?.f}`);
+      for (const page of site.read(`entry/${e.id}.json`).examples.flatMap((x) => x.p)) {
+        for (const p of page.f ?? []) assert.equal(looks[p.f]?.toLowerCase(), p.s, `${e.id}: ${p.f}`);
+        assert.equal(!!page.f, page.t in index, `${page.u}: without a list of its own, the browser asks Commons for every picture`);
+      }
+    }
+  });
+
   test('starts light', () => {
     assert.ok(readFileSync(join(site.out, 'index.json')).length < 30_000 + 800 * entries);
     assert.ok(existsSync(join(site.out, 'search.json')));
