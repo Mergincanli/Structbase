@@ -1,0 +1,39 @@
+RU-1 | Rusakov Club, Stromynka 6, Moscow
+RU-1 | Zuev Club, Lesnaya ulitsa 18, Moscow
+RU-1 | Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg
+RU-1 | Ivselbank, corner of ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo
+RU-2 | Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow
+RU-2 | Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow
+RU-2 | Bakery No. 5, Khodynskaya ulitsa 2, Moscow
+RU-2 | Red Banner power station, ulitsa Krasnogo Kursanta 25, Saint Petersburg
+RU-3 | "Paris" barracks, ulitsa Dvor Proletarki 70, Tver
+RU-3 | Tomna mill with its barracks, ulitsa Aristarkha Makarova, Kineshma
+RU-3 | Danilovskaya Manufactory, Varshavskoye shosse 9, Moscow
+RU-3 | Novo-Tkatskaya weaving mill, Glukhovo, Noginsk
+RU-4 | Gorstkin House, Fontanka embankment 91, Saint Petersburg
+RU-4 | Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg
+RU-4 | House with Towers, Bolshoy prospekt of the Petrograd Side 75, Saint Petersburg
+RU-4 | Tolstoy House, ulitsa Rubinshteyna 15–17, Saint Petersburg
+RU-5 | Pertsova House, Soymonovsky proyezd 1, Moscow
+RU-5 | Igumnov House, Bolshaya Yakimanka 43, Moscow
+RU-5 | State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod
+RU-5 | New Bread Exchange, Volzhskaya embankment 2, Rybinsk
+RU-6 | Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow
+RU-6 | Isakov House, ulitsa Prechistenka 28, Moscow
+RU-6 | Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod
+RU-6 | Terebin House, ulitsa Krupskoy 10, Pavlovo
+RU-7 | Volkov House, Leningradskaya ulitsa 28, Vologda
+RU-7 | Nagorsky House, Nagornaya ulitsa 2, Kineshma
+RU-7 | Shorin House, Moskovskaya ulitsa 43, Gorokhovets
+RU-7 | Lakhanin House, ulitsa Yermaka 12/14, Ivanovo
+RU-8 | Red Rows and Large Flour Rows, Susaninskaya ploshchad, Kostroma
+RU-8 | Fire Tower, ulitsa Simanovskogo 1/2, Kostroma
+RU-8 | Gostiny Dvor, ploshchad Stary Torg, Kaluga
+RU-8 | Fire Tower, ulitsa Gertsena 2, Rybinsk
+SP-1 | Sokolniki Metro pavilion, Moscow
+SP-1 | Arbatskaya Metro pavilion, Moscow
+SP-2 | Shukhov radio tower, Shabolovka 37, Moscow
+SP-2 | Shukhov water tower, Riumina Street, Mykolaiv
+SP-3 | DniproHES, Zaporizhzhia
+SP-4 | Church of the Transfiguration, Kizhi
+SP-4 | Church of the Ascension, Piyala
