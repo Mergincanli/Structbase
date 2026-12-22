@@ -281,8 +281,10 @@ def main():
             if not r[col]:
                 problems.append(f'{c}: no {col} line')
         n_ex = len(e['examples'])
-        if not 2 <= n_ex <= 4 and not c.startswith('SP-'):
-            problems.append(f'{c}: {n_ex} examples (want 2 to 4)')
+        # Italy was widened to 8 to 10 examples a style after delivery; the other countries keep 2 to 4.
+        lo, hi = (8, 10) if c.startswith('IT-') else (2, 4)
+        if not lo <= n_ex <= hi and not c.startswith('SP-'):
+            problems.append(f'{c}: {n_ex} examples (want {lo} to {hi})')
         for x in e['examples']:
             if not urls(x['maps']) or not urls(x['images']) or not x['commons']:
                 problems.append(f'{c}: example "{x["label"]}" lacks a Maps, Commons or Images line')
