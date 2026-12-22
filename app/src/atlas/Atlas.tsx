@@ -6,10 +6,11 @@ import { Failed, useMedia, useTitle, Waiting } from '../ui/bits';
 import { Icon, StarIcon } from '../ui/icons';
 import { Camera, spread, type Mark, type Padding, type View } from './camera';
 import { Drawer } from './Drawer';
+import { Landmarks } from './Landmarks';
 import { Legend, type LayerKey } from './Legend';
 import { near } from './near';
-import { Plate } from './Plate';
-import { Preview, type Hover } from './Preview';
+import { Plate, Rivers } from './Plate';
+import { besidePointer, Preview, type Hover } from './Preview';
 import { ScaleBar } from './ScaleBar';
 
 type Box = [number, number, number, number];
@@ -35,16 +36,21 @@ export function Atlas({ index, region: regionKey }: { index: Index; region?: str
 function Stage({ index, map, region }: { index: Index; map: MapData; region?: Region }) {
   const on = layers.use() as LayerKey[];
   const stage = useRef<HTMLDivElement>(null);
-  const plate = useRef<HTMLDivElement>(null);
+  const plate = useRef<HTMLDivElement>(null), overlay = useRef<HTMLDivElement>(null);
   const marks = useRef<HTMLDivElement>(null);
   const camera = useRef<Camera>(null);
-  const [settled, setSettled] = useState<View>({ k: 1, x: 0, y: 0 });
+  const [k, setK] = useState(1); // the scale the map came to rest at
+  const [inView, setInView] = useState(''); // the part of the map on show, once somebody zooms in
   const [ready, setReady] = useState(false);
   const [hover, setHover] = useState<Hover | null>(null);
   const [active, setActive] = useState<string | null>(null);
   const [tall, setTall] = useState(false);
   const narrow = useMedia('(max-width: 760px)');
   const canHover = useMedia('(hover: hover)');
+  const pointer = useRef<[number, number]>([0, 0]);
+  const preview = useRef<HTMLDivElement>(null);
+  const seenEurope = useRef(false); // a visitor who comes for one country does not load the buildings of all the others
+  if (!region) seenEurope.current = true;
 
   const countryRegion = useMemo(() => new Map(index.regions.filter((r) => r.kind === 'country').map((r) => [r.iso!, r.key])), [index]);
   const regionOf = useCallback((iso: string) => countryRegion.get(iso)!, [countryRegion]);
@@ -101,16 +107,23 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   };
 
   useLayoutEffect(() => {
-    const cam = new Camera(stage.current!, (v, moving) => {
-      const p = plate.current, m = marks.current;
-      if (!p || !m) return;
-      p.style.transform = `translate(${v.x}px, ${v.y}px) scale(${v.k})`;
-      p.classList.toggle('moving', moving);
-      m.style.setProperty('--k', String(v.k));
-      m.style.setProperty('--x', `${v.x}px`);
-      m.style.setProperty('--y', `${v.y}px`);
-      m.style.setProperty('--size', String(sizeAt(v.k)));
-      if (!moving) { p.style.setProperty('--z', String(v.k ** 0.72)); setSettled(v); }
+    let shownK = 0, wasMoving = false;
+    const cam: Camera = new Camera(stage.current!, (v, moving) => {
+      const m = marks.current, printed = [plate.current, overlay.current];
+      if (!m) return;
+      for (const layer of printed) layer!.style.transform = `translate(${v.x}px, ${v.y}px) scale(${v.k})`;
+      m.style.transform = `translate(${v.x}px, ${v.y}px)`;
+      if (v.k !== shownK) { // a pan only shifts the layers
+        shownK = v.k;
+        m.style.setProperty('--k', String(v.k));
+        m.style.setProperty('--size', String(sizeAt(v.k)));
+      }
+      if (moving !== wasMoving) { wasMoving = moving; stage.current!.classList.toggle('moving', moving); }
+      if (moving) return;
+      for (const layer of printed) layer!.style.setProperty('--z', String(v.k ** 0.72));
+      setK(v.k);
+      const { w, h } = cam.size;
+      setInView(v.k > 0.6 ? [-v.x / v.k, -v.y / v.k, (w - v.x) / v.k, (h - v.y) / v.k].map(Math.round).join(' ') : '');
     }, [home[0] - ROAM, home[1] - ROAM, home[2] + ROAM, home[3] + ROAM], map.drawn);
     camera.current = cam;
     cam.minK = Math.min(overview().k * 0.75, 0.5);
@@ -144,7 +157,6 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
 
   // ------------------------------------------------------------ marks
 
-  const k = settled.k;
   const zones = index.regions.filter((r) => r.kind === 'zone');
   const spots = index.regions.filter((r) => r.kind === 'spot');
   const pairs = index.regions.filter((r) => r.kind === 'pair');
@@ -194,17 +206,19 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   const overMap = (e: PointerEvent) => {
     if (!canHover || e.pointerType === 'touch' || (e.buttons & 1)) return;
     const el = (e.target as Element).closest<HTMLElement | SVGElement>('[data-region],[data-card]');
+    if (!el || (region && el.dataset.region === region.key)) { setHover(null); return; }
     const r = stage.current!.getBoundingClientRect();
-    if (!el) { if (hover) setHover(null); return; }
-    const next: Hover = { region: el.dataset.region, card: el.dataset.card, x: e.clientX - r.left, y: e.clientY - r.top };
-    if (region && next.region === region.key) { if (hover) setHover(null); return; }
-    setHover(next);
+    pointer.current = [e.clientX - r.left, e.clientY - r.top];
+    if (hover && hover.region === el.dataset.region && hover.card === el.dataset.card) { // the same place: only the note moves along
+      if (preview.current) preview.current.style.transform = besidePointer(pointer.current, r.width, r.height);
+    } else setHover({ region: el.dataset.region, card: el.dataset.card });
   };
   const focusMark = (e: FocusEvent) => {
     const el = (e.target as Element).closest<HTMLElement>('[data-region],[data-card]');
     if (!el || !el.matches(':focus-visible')) return;
     const r = stage.current!.getBoundingClientRect(), b = el.getBoundingClientRect();
-    setHover({ region: el.dataset.region, card: el.dataset.card, x: b.right - r.left, y: b.top - r.top + b.height / 2 });
+    pointer.current = [b.right - r.left, b.top - r.top + b.height / 2];
+    setHover({ region: el.dataset.region, card: el.dataset.card });
   };
   const clickMap = (e: MouseEvent) => {
     const el = (e.target as Element).closest<HTMLElement | SVGElement>('[data-region]');
@@ -225,29 +239,31 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
       >
         <div class="plate" ref={plate}>
           <Plate map={map} regionOf={regionOf} />
-          <svg class="plate-svg over" viewBox={`0 0 ${map.width} ${map.height}`} width={map.width} height={map.height} aria-hidden="true">
-            {!region && litIso && <g class="lifted"><use href={`#c-${litIso}`} class="lift-shadow" /><use href={`#c-${litIso}`} class={`country tint-${map.countries[litIso].colour}`} /></g>}
-            {region && <Focus region={region} map={map} />}
-            {zones.filter((z) => on.includes('zones') || z === region).map((z) => (
-              <g key={z.key} class={`zone${lit === z.key || region?.key === z.key ? ' lit' : ''}`} data-region={z.key}>
-                <path d={map.zones[z.key].d} fill="url(#pencil)" /><path d={map.zones[z.key].d} class="zone-edge" />
-              </g>
-            ))}
-            {(on.includes('pairs') || region?.kind === 'pair') && pairs.filter((p) => on.includes('pairs') || p === region).map((p) => {
-              const d = map.ribbons[p.key].d;
-              return (
-                <g key={p.key} class={`ribbon${lit === p.key || region?.key === p.key ? ' lit' : ''}`} data-region={p.key}>
-                  <path d={d} class="ribbon-hit" /><path d={d} class="ribbon-edge" /><path d={d} class="ribbon-band" /><path d={d} class="ribbon-stitch" />
+        </div>
+        <div class="film">
+          <div class="overlay" ref={overlay}>
+            <svg class="plate-svg over" viewBox={`0 0 ${map.width} ${map.height}`} width={map.width} height={map.height} aria-hidden="true">
+              {!region && litIso && <g class="lifted"><use href={`#c-${litIso}`} class="lift-shadow" /><use href={`#c-${litIso}`} class={`country tint-${map.countries[litIso].colour}`} /></g>}
+              {region && <Focus region={region} map={map} />}
+              {zones.filter((z) => on.includes('zones') || z === region).map((z) => (
+                <g key={z.key} class={`zone${lit === z.key || region?.key === z.key ? ' lit' : ''}`} data-region={z.key}>
+                  <path d={map.zones[z.key].d} fill="url(#pencil)" /><path d={map.zones[z.key].d} class="zone-edge" />
                 </g>
-              );
-            })}
-          </svg>
+              ))}
+              {(on.includes('pairs') || region?.kind === 'pair') && pairs.filter((p) => on.includes('pairs') || p === region).map((p) => {
+                const d = map.ribbons[p.key].d;
+                return (
+                  <g key={p.key} class={`ribbon${lit === p.key || region?.key === p.key ? ' lit' : ''}`} data-region={p.key}>
+                    <path d={d} class="ribbon-hit" /><path d={d} class="ribbon-edge" /><path d={d} class="ribbon-band" /><path d={d} class="ribbon-stitch" />
+                  </g>
+                );
+              })}
+            </svg>
+            {seenEurope.current && <Landmarks map={map} grow={k * (narrow ? 0.95 : 0.82)} view={inView} />}
+          </div>
         </div>
 
         <div class="marks" ref={marks}>
-          <div class="landmarks" aria-hidden="true">
-            {map.landmarks.map(([id, x, y, s]) => <img key={id} class="landmark" src={drawingUrl(id)} alt="" style={{ '--mx': x, '--my': y, '--s': s }} decoding="async" draggable={false} />)}
-          </div>
           {!region && on.includes('countries') && labelled.map(([iso]) => {
             const r = byKey.get(regionOf(iso))!;
             const n = r.own.length + r.shared!.length + r.spots!.length + r.villages!.length;
@@ -288,7 +304,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
       </div>
       <ScaleBar k={k} />
       {narrow && !region && <RegionStrip index={index} on={on} />}
-      {hover && canHover && <Preview hover={hover} index={index} width={stage.current?.clientWidth ?? 800} height={stage.current?.clientHeight ?? 600} />}
+      {hover && canHover && <Preview hover={hover} index={index} box={preview} at={besidePointer(pointer.current, stage.current!.clientWidth, stage.current!.clientHeight)} />}
       {region && <Drawer key={region.key} region={region} index={index} active={active} onActive={setActive} onClose={() => { near.leave(region.key); close(); }} tall={tall} onTall={setTall} narrow={narrow} />}
     </main>
   );
@@ -302,7 +318,7 @@ function Focus({ region, map }: { region: Region; map: MapData }) {
     <g>
       <rect class="dim" x={left} y={top} width={right - left} height={bottom - top} />
       {isos.map((iso) => <use key={iso} href={`#c-${iso}`} class={`country open tint-${map.countries[iso].colour}`} />)}
-      <path class="river" d={map.rivers} />
+      <Rivers map={map} />
     </g>
   );
 }

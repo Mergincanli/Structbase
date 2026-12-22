@@ -1,7 +1,7 @@
 // The front page opens with a paper map that rolls out and becomes the page. The page itself is ready underneath from the
 // start, so any click, key or scroll ends the opening at once, and so does anything that goes wrong here.
 // The script in index.html decides whether it plays and covers the page until then; the styles are in styles/opening.css.
-import { measure } from './paper';
+import { measure, smallBuildings } from './paper';
 import { HANDOVER } from './roll';
 import { Scene } from './scene';
 
@@ -44,8 +44,7 @@ export async function play(rendered: Promise<unknown>) {
 /** Whether the map, its letters and its little buildings are there to be printed. */
 async function pageReady() {
   for (let i = 0; i < 40 && !document.querySelector('.stage.ready'); i++) await wait(25);
-  const buildings = [...document.querySelectorAll<HTMLImageElement>('.landmark')];
-  await Promise.all([document.fonts.load('800 30px "Sofia Sans Extra Condensed"'), ...buildings.map((i) => i.decode().catch(() => {}))]);
+  await Promise.all([document.fonts.load('800 30px "Sofia Sans Extra Condensed"'), smallBuildings()]);
   return !!document.querySelector('.stage.ready');
 }
 

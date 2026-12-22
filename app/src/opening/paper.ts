@@ -1,4 +1,5 @@
 // What is printed on the sheet: the front page itself, taken from the page that lies ready underneath, and the outside of the roll.
+import { CELL, COLUMNS, GAP, spot } from '../atlas/sprite';
 import { LIP, ROLL } from './roll';
 import { TILE } from './shaders';
 
@@ -34,12 +35,20 @@ async function pictureOf(svgs: SVGSVGElement[], w: number, h: number, viewBox: s
   return image;
 }
 
+/** The picture with the small buildings that the map uses, or nothing if it does not arrive. */
+export async function smallBuildings(): Promise<HTMLImageElement | null> {
+  const url = /url\("(.+?)"\)/.exec(document.querySelector<HTMLElement>('.landmarks')?.style.getPropertyValue('--sprite') ?? '')?.[1];
+  if (!url) return null;
+  const image = new Image();
+  image.src = url;
+  return image.decode().then(() => image, () => null);
+}
+
 /** The printed side: the page as it stands, without the parts that arrive later, inside the measured border of an old map. */
 export async function frontOfSheet({ W, H, m, SW, SH }: Sheet, res: number) {
   const find = <T extends Element>(q: string) => document.querySelector<T>(q)!;
   const [c, g] = canvasOf(SW, SH, res), ink = colour('--ink');
-  const stage = find('.stage').getBoundingClientRect(), marks = find<HTMLElement>('.marks').style;
-  const [k, x, y] = ['--k', '--x', '--y'].map((v) => parseFloat(marks.getPropertyValue(v)));
+  const stage = find('.stage').getBoundingClientRect(), { a: k, e: x, f: y } = new DOMMatrix(find<HTMLElement>('.plate').style.transform);
   g.fillStyle = colour('--paper'); g.fillRect(0, 0, SW, SH);
   g.translate(m, m); // from here on in pixels of the window
 
@@ -49,10 +58,11 @@ export async function frontOfSheet({ W, H, m, SW, SH }: Sheet, res: number) {
     `${-x / k} ${-y / k} ${stage.width / k} ${stage.height / k}`, `--z:${find<HTMLElement>('.plate').style.getPropertyValue('--z')}`);
   g.drawImage(map, stage.x, stage.y, stage.width, stage.height);
   g.imageSmoothingQuality = 'high';
-  for (const i of document.querySelectorAll<HTMLImageElement>('.landmark')) {
-    const at = i.getBoundingClientRect();
-    if (i.naturalWidth && at.right > 0 && at.left < W && at.bottom > stage.y && at.top < H) g.drawImage(i, at.x, at.y, at.width, at.height);
-  }
+  const buildings = await smallBuildings(), px = buildings ? buildings.naturalWidth / (COLUMNS * (CELL + 2 * GAP)) : 0;
+  if (buildings) document.querySelectorAll('.landmark').forEach((place, i) => {
+    const at = place.getBoundingClientRect(), from = spot(i);
+    if (at.right > 0 && at.left < W && at.bottom > stage.y && at.top < H) g.drawImage(buildings, from.x * px, from.y * px, CELL * px, CELL * px * (at.height / at.width), at.x, at.y, at.width, at.height);
+  });
   g.restore();
 
   // the ink lines around the map: the header's, the window's edge, and the frame that the page draws inside it

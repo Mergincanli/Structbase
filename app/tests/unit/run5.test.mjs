@@ -37,7 +37,7 @@ test('a new run folder adds a country, a border and its styles without a code ch
   assert.equal(greece.kind, 'country');
   assert.equal(index.entries[greece.own[0]].id, `r${next}-gr-1`);
   assert.ok(index.covered.includes('GR') && !index.covered.includes('AL')); // Albania only has a shared style so far
-  assert.ok(map.countries.GR.d && map.countries.GR.colour && map.countries.GR.label);
+  assert.ok(map.countries.GR.arcs.length && map.countries.GR.colour && map.countries.GR.label);
   assert.ok(index.regions.some((r) => r.kind === 'pair' && r.isos.includes('GR') && r.isos.includes('AL')));
   assert.ok(index.runs.some((r) => r.run === next && r.entries === 2));
   assert.equal(read(`entry/r${next}-gr-1.json`).examples.length, 2);

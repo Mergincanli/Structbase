@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
+import { unfold } from './atlas/shapes';
 
 declare const __DATA_VERSION__: string;
 
@@ -28,13 +29,23 @@ export interface Index {
 
 export type Town = [name: string, x: number, y: number, iso: string, approx?: 1];
 export type Box = [number, number, number, number];
-export interface MapData {
-  width: number; height: number; drawn: Box; other: string; borders: string; faint: string; rivers: string; lakes: string; graticule: string;
-  countries: Record<string, { d: string; box: Box; centre: [number, number]; area: number; label: [number, number]; colour: string }>;
-  ribbons: Record<string, { d: string; box: Box; middle: [number, number] }>;
+interface MapBase {
+  width: number; height: number; drawn: Box; other: string; lakes: string;
   zones: Record<string, { d: string; box: Box }>;
-  landmarks: [id: string, x: number, y: number, size: number][];
+  landmarks: [id: string, x: number, y: number, size: number, tall: number][];
   towns: Town[];
+}
+interface Land { box: Box; centre: [number, number]; area: number; label: [number, number]; colour: string }
+interface Ribbon { box: Box; middle: [number, number] }
+/** map.json as it is sent: countries, borders and ribbons share their lines (scripts/lib/arcs.mjs). */
+export interface MapFile extends MapBase {
+  arcs: string[]; borders: number[][]; faint: string; rivers: string; graticule: string;
+  countries: Record<string, Land & { arcs: number[][] }>; ribbons: Record<string, Ribbon & { arcs: number[][] }>;
+}
+/** The map as SVG paths. The lists hold the same lines in many short paths, which draw much faster (atlas/shapes.ts). */
+export interface MapData extends MapBase {
+  shores: string[]; borders: string[]; rivers: string[]; graticule: string[]; faint: [d: string, dashOffset: number][];
+  countries: Record<string, Land & { d: string }>; ribbons: Record<string, Ribbon & { d: string }>;
 }
 
 export interface Chunk { l?: string; b: string; h: string; s?: string[] }
@@ -70,7 +81,8 @@ export function load<T>(name: string): Promise<T> {
   if (!hit) {
     hit = fetch(dataUrl(name)).then(async (r) => {
       if (!r.ok) throw new Error(`${name}: ${r.status}`);
-      const value = (await r.json()) as T;
+      const sent = await r.json();
+      const value = (name === 'map.json' ? unfold(sent as MapFile) : sent) as T;
       ready.set(name, value);
       return value;
     });
@@ -84,6 +96,7 @@ export const loadSearch = () => load<SearchData>('search.json');
 export const loadEntry = (id: string) => load<Detail>(`entry/${id}.json`);
 export const loadPrompts = (id: string) => load<Prompts>(`prompts/${id}.json`);
 export const drawingUrl = (id: string) => dataUrl(`draw/${id}.svg`);
+export const spriteUrl = (size: number) => dataUrl(`landmarks-${size}.webp`);
 
 export interface Loaded<T> { data?: T; error?: boolean; retry: () => void }
 
