@@ -7,6 +7,7 @@ import { Icon } from '../ui/icons';
 
 export interface Shot { photo: Photo; example: number }
 const MOST = 24; // a strip longer than this is no longer a glance
+const REFUSED = 8; // this many failures before the first photo shows means Wikimedia is refusing or out of reach
 
 /** Photos of an entry, dealt round its buildings so the first few show different places, the best of each round first. */
 export function useShots(detail: Detail | undefined): { shots: Shot[]; searching: boolean } {
@@ -23,23 +24,27 @@ export function useShots(detail: Detail | undefined): { shots: Shot[]; searching
 export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[]; searching: boolean; examples: Example[]; run: Run }) {
   const strip = useRef<HTMLDivElement>(null);
   const [broken, setBroken] = useState<string[]>([]);
+  const [loaded, setLoaded] = useState(false);
   const [open, setOpen] = useState<{ shots: Shot[]; at: number } | null>(null); // keeps its own list, as more photos may still arrive
   const [edge, setEdge] = useState({ start: true, end: false });
   const measure = () => {
     const el = strip.current;
     if (el) setEdge({ start: el.scrollLeft < 8, end: el.scrollLeft + el.clientWidth > el.scrollWidth - 8 });
   };
-  const good = shots.filter((s) => !broken.includes(s.photo.f)).slice(0, MOST);
+  // a failed photo makes room for the next one, but only so often: a busy Wikimedia is not asked for hundreds
+  const refused = !loaded && broken.length >= REFUSED;
+  const good = refused ? [] : shots.slice(0, 2 * MOST).filter((s) => !broken.includes(s.photo.f)).slice(0, MOST);
   useEffect(measure, [good.length]);
   const slide = (by: number) => strip.current?.scrollBy({ left: by * strip.current.clientWidth * 0.8, behavior: 'smooth' });
 
   if (!good.length) {
-    if (searching) return <div class="strip waiting-strip" role="status"><span class="hatch" />Asking Wikimedia Commons for photos</div>;
+    if (searching && !refused) return <div class="strip waiting-strip" role="status"><span class="hatch" />Asking Wikimedia Commons for photos</div>;
     const links = examples.flatMap((e) => (e.p.length ? [{ u: e.p[0].u, n: e.n, w: 'Wikimedia Commons' }] : [{ u: e.g, n: e.n, w: 'Google Images' }]));
     return (
       <div class="no-photos">
         <p><strong>{shots.length ? 'The photos did not load.' : 'No Commons photos were found for these buildings.'}</strong> See them at the source:</p>
         <ul>{links.map((l) => <li key={l.n}><a href={l.u} title={l.w}>{l.n}</a></li>)}</ul>
+        {shots.length > 0 && <button type="button" class="button plain small" onClick={() => { setBroken([]); setLoaded(false); }}>Try the photos again</button>}
       </div>
     );
   }
@@ -49,7 +54,7 @@ export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[];
         {good.map((s, i) => (
           <figure key={s.photo.f} style={{ aspectRatio: String(Math.max(0.66, Math.min(1.9, s.photo.w / s.photo.x || 1.4))) }}>
             <button type="button" onClick={() => setOpen({ shots: good, at: i })} aria-label={`Open photo: ${photoTitle(s.photo)}`}>
-              <CommonsPhoto photo={s.photo} alt={photoTitle(s.photo)} width={500} eager={i < 4} onFail={() => setBroken((b) => [...b, s.photo.f])} />
+              <CommonsPhoto photo={s.photo} alt={photoTitle(s.photo)} width={500} eager={i < 4} onShow={() => setLoaded(true)} onFail={() => setBroken((b) => [...b, s.photo.f])} />
               {s.photo.y && s.photo.y < 1946 ? <span class="year">{s.photo.y}</span> : null}
             </button>
             <figcaption>{examples[s.example].n}</figcaption>

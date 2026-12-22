@@ -66,7 +66,7 @@ function Sheet({ index, at }: { index: Index; at: number }) {
 
       {error ? <Failed what="This sheet" retry={retry} /> : !detail ? <Waiting what="the sheet" /> : (
         <>
-          <PhotoStrip shots={shots} searching={searching} examples={detail.examples} run={run} />
+          <PhotoStrip key={card.id} shots={shots} searching={searching} examples={detail.examples} run={run} />
           {prompts && narrow && <prompts.PromptBar id={card.id} />}
           <Tabs detail={detail} card={card} shots={shots} />
           <More index={index} at={at} />
