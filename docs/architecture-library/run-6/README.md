@@ -2,7 +2,7 @@
 
 # Run 6: Italy, Spain and Portugal
 
-Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 48 styles and 356 example places.
+Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 53 styles and 406 example places.
 
 The report's own title is "Reference library Run 6: building styles of Italy, Spain and Portugal".
 
@@ -58,6 +58,11 @@ The report's own title is "Reference library Run 6: building styles of Italy, Sp
 | [IT-25](styles/IT-25.md) | Mannerism (*Manierismo*) | Urban or civic | Italy | Medium |  |
 | [IT-26](styles/IT-26.md) | Palladian villa (*villa palladiana*) | Regional or vernacular | Italy | High |  |
 | [IT-27](styles/IT-27.md) | Star fort (*fortezza bastionata, fortificazione alla moderna*) | Urban or civic | Italy | High |  |
+| [IT-28](styles/IT-28.md) | Roman Baroque (*Barocco romano*) | Urban or civic | Italy | High |  |
+| [IT-29](styles/IT-29.md) | Turin Baroque (*Barocco piemontese*) | Urban or civic | Italy | High |  |
+| [IT-30](styles/IT-30.md) | Lecce Baroque (*Barocco leccese*) | Urban or civic | Italy | High |  |
+| [IT-31](styles/IT-31.md) | Neoclassical (*Neoclassicismo*) | Urban or civic | Italy | High |  |
+| [IT-32](styles/IT-32.md) | Grand city block and glass arcade (*Palazzo umbertino e galleria*) | Urban or civic | Italy | High |  |
 | [ES-1](styles/ES-1.md) | Catalan Modernisme apartment house on the chamfered Eixample block (*casa modernista*) | Expressive 1870–1939 | Spain | High | 2 |
 | [ES-2](styles/ES-2.md) | Catalan brick-vault industry: the vaulted sawtooth mill and the "wine cathedral" (*vapor*, *celler cooperatiu*) | Industrial or infrastructure 1870–1939 | Spain | High | 1 |
 | [ES-3](styles/ES-3.md) | Atlantic glazed-gallery front (*galería*, *mirador*) | Urban or civic | Spain | Medium |  |

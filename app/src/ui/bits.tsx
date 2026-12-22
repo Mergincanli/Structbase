@@ -5,6 +5,7 @@ import { photoTitle, photoUrl } from '../commons';
 import { href } from '../router';
 import { board, togglePin, toast } from '../store';
 import { CategoryIcon, Icon, KitIcon, StarIcon } from './icons';
+import { memo } from './memo';
 
 /** A Commons photo that never shows a broken frame: it retries once, then gives way to the drawing. */
 export function CommonsPhoto({ photo, alt, width, sizes, eager, onShow, onFail }: { photo: Photo; alt: string; width: number; sizes?: string; eager?: boolean; onShow?: () => void; onFail?: () => void }) {
@@ -77,7 +78,8 @@ export const Swatches = ({ colours }: { colours: string[] }) => (
 
 export const Medal = ({ rank }: { rank: number }) => <span class="medal" title={`Build first, number ${rank} of its run`}>{rank}</span>;
 
-export function EntryCard({ card, index, eager, note }: { card: Card; index: Index; eager?: boolean; note?: ComponentChildren }) {
+/** A style's card. The catalog holds hundreds: only those that change are drawn again. */
+export const EntryCard = memo(function EntryCard({ card, index, eager, note }: { card: Card; index: Index; eager?: boolean; note?: ComponentChildren }) {
   const place = card.iso.map((c) => index.countries[c]).join(', ');
   return (
     <article class="card">
@@ -99,7 +101,7 @@ export function EntryCard({ card, index, eager, note }: { card: Card; index: Ind
       <PinButton id={card.id} name={card.n} />
     </article>
   );
-}
+});
 
 export function Failed({ what, retry }: { what: string; retry: () => void }) {
   return (

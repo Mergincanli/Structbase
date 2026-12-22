@@ -28,9 +28,9 @@ function Locator({ detail, lit, setLit }: { detail: Detail; lit: number | null; 
       <rect x={x} y={y} width={w} height={h} fill="#a9c4bd" />
       <path d={map.other} fill="#e4d6b4" />
       {Object.entries(map.countries).map(([iso, c]) => <path key={iso} d={c.d} class={`tint-${c.colour}`} />)}
-      <path class="locator-line faint" d={map.faint} />
-      <path class="locator-line" d={map.borders} />
-      <path d={map.rivers} class="locator-river" /><path d={map.lakes} fill="#a9c4bd" />
+      <path class="locator-line faint" d={map.faint.map(([d]) => d).join('')} />
+      <path class="locator-line" d={map.borders.join('')} />
+      <path d={map.rivers.join('')} class="locator-river" /><path d={map.lakes} fill="#a9c4bd" />
       {[...spots].map(([t, list]) => {
         const [name, px, py] = map.towns[t];
         const right = px < x + w * 0.62;

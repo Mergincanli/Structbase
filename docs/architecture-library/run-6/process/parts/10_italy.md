@@ -1,12 +1,14 @@
 ## Italy
 
-Italy has twenty-seven entries: eight from the first round (IT-1 to IT-8), seven that show ancient Italy (IT-9 to IT-15), seven for the Middle Ages (IT-16 to IT-22) and five for the Renaissance (IT-23 to IT-27). Of the first eight, three are urban: the palazzo street and tower town of Tuscany (IT-1), the canal palazzo of Venice (IT-2) and the arcaded, painted towns of the north-east (IT-3). One is regional, the golden limestone Baroque town of south-east Sicily (IT-4). Three belong to the expressive years of 1870 to 1939: Liberty in Milan, Turin and Palermo (IT-5), the great plain arches and towers of Stripped Classicism (IT-6), and the low brick-and-travertine post offices, stations and new towns of the 1930s (IT-7). One is industrial, the Lombard cotton mill whose sawtooth gables face the street (IT-8), the closest match in Italy to the red-brick factory of the target scene. Trulli, the seaside bathing palace and the hydropower palace stand in the local spotlights (SP-1, SP-2, SP-3). For Bolzano and Merano, see Run 2's DEAT-1.
+Italy has thirty-two entries: eight from the first round (IT-1 to IT-8), seven that show ancient Italy (IT-9 to IT-15), seven for the Middle Ages (IT-16 to IT-22), five for the Renaissance (IT-23 to IT-27) and five for the years from 1600 to 1911 (IT-28 to IT-32). Of the first eight, three are urban: the palazzo street and tower town of Tuscany (IT-1), the canal palazzo of Venice (IT-2) and the arcaded, painted towns of the north-east (IT-3). One is regional, the golden limestone Baroque town of south-east Sicily (IT-4). Three belong to the expressive years of 1870 to 1939: Liberty in Milan, Turin and Palermo (IT-5), the great plain arches and towers of Stripped Classicism (IT-6), and the low brick-and-travertine post offices, stations and new towns of the 1930s (IT-7). One is industrial, the Lombard cotton mill whose sawtooth gables face the street (IT-8), the closest match in Italy to the red-brick factory of the target scene. Trulli, the seaside bathing palace and the hydropower palace stand in the local spotlights (SP-1, SP-2, SP-3). For Bolzano and Merano, see Run 2's DEAT-1.
 
 The ancient seven are drawn as they stood around 1940: ruins in fields and town squares, gates with traffic running through, temples used as churches, and digs that had only just been cleared. They run from the stone towers of Sardinia (IT-9) and the gates and tomb streets of the Etruscans (IT-10) to the Greek temples of the south (IT-11). Four show Rome: temples and forums (IT-12), arenas and theatres (IT-13), baths, aqueducts and gates (IT-14), and ordinary houses and flats (IT-15).
 
 The medieval seven run from the first churches to the castles. Plain brick basilicas (IT-16) and the churches of Ravenna, Venice and the south under Constantinople (IT-17) come first. Romanesque churches (IT-18), the Arab-Norman mix of Sicily (IT-19) and the wide Gothic churches (IT-20) follow. Town halls (IT-21) and castles (IT-22) show who ruled. All are drawn as they stood around 1940, often freshly restored, and several as the air raids of 1943 to 1945 left them.
 
 The Renaissance five cover the years from 1419 to about 1600, and the forts a little longer. Early palaces and arcades from Florence (IT-23), the heavy Roman manner (IT-24) and the playful, rule-breaking late form (IT-25) are for towns. Palladio's farm villas (IT-26) stand in the country of the Veneto. Star forts (IT-27) close the edge of a map.
+
+The last five lead up to the everyday city of the 1940s. The Baroque looks different in each region: curved plaster and travertine in Rome (IT-28), brick and long arcades in Turin (IT-29), carved golden stone in Lecce (IT-30). The Neoclassical type (IT-31) gives opera houses, palaces and gates. The grand block with its glass arcade (IT-32) is the big-city street in which much of the war damage of 1943 was photographed.
 
 | Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
 |---|---|---|---|---|---|
@@ -37,6 +39,11 @@ The Renaissance five cover the years from 1419 to about 1600, and the forts a li
 | IT-25 | Mannerism | Urban or civic | Renaissance parts used against the rules: rough blocks, sliding stones, giants, masks and bent fronts | Taller: main floors of one and a half to two kit storeys (estimate) | Medium |
 | IT-26 | Palladian villa | Regional or vernacular | A plain plaster house with a temple porch, broad stairs and low arcaded barns on both sides | Base of 340 cm and barns fit, main floor two storeys (estimate) | High |
 | IT-27 | Star fort | Urban or civic | Low, thick, sloping walls with arrowhead corners, a wide ditch, grass and trees on top | No storeys, a hero piece: walls 5 to 12 m thick | High |
+| IT-28 | Roman Baroque | Urban or civic | Fronts that swell and curve, columns pushed forward, domes, stairs and fountains among plain ochre houses | Taller: about 525 cm a storey at San Michele (own arithmetic) | High |
+| IT-29 | Turin Baroque | Urban or civic | Long equal fronts over arcades, moulded bare brick, now and then a curved palace or a wild dome | Taller: arcade floor of one and a half to two kit storeys (estimate) | High |
+| IT-30 | Lecce Baroque | Urban or civic | Plain golden stone walls that burst into carving round doors, windows, balconies and roof edges | Taller: about two kit storeys a palace floor (estimate) | High |
+| IT-31 | Neoclassical | Urban or civic | Straight and symmetrical: temple porches, rows of columns, flat gables, smooth stone bases and pale plaster | Taller: about 800 cm a floor at Caserta (own arithmetic) | High |
+| IT-32 | Grand city block and glass arcade | Urban or civic | Tall dressed-up blocks with shops below and flats above, and covered streets under iron and glass | Taller: shop floor and first floor about two kit storeys each (estimate) | High |
 
 ### IT-1 · Tuscan palazzo street and tower-house town (*palazzo*, *casa-torre*)
 
@@ -3851,6 +3858,708 @@ Antonio da Sangallo the Elder at Livorno ([it.wikipedia: Fortezza Vecchia](https
 #### 14. Confidence
 
 **Confidence: High.** Dates, lengths, wall thicknesses and war damage are recorded. How the barracks fit the kit is an estimate.
+
+### IT-28 · Roman Baroque (*Barocco romano*)
+
+**Category:** Urban or civic
+**At a glance:** Fronts that swell and curve, columns pushed forward, domes with twisted lanterns, stairs and fountains, all set among plain ochre houses.
+
+#### 1. Name and local term
+
+*Barocco romano*. A curved front is called *concava* where it bends in and *convessa* where it bends out. *Travertino* is the pale, pitted stone from near Tivoli ([Wikipedia: Trevi Fountain](https://en.wikipedia.org/wiki/Trevi_Fountain)). The five little curved houses on Piazza Sant'Ignazio are still called *i Burrò* ([it.wikipedia: Piazza Sant'Ignazio](https://it.wikipedia.org/wiki/Piazza_Sant'Ignazio)).
+
+#### 2. Regions and period
+
+- **Where.** Rome, and the papal hill towns round it such as Frascati and Ariccia ([it.wikipedia: Architettura barocca](https://it.wikipedia.org/wiki/Architettura_barocca); [it.wikipedia: Cattedrale di Frascati](https://it.wikipedia.org/wiki/Cattedrale_di_Frascati); [it.wikipedia: Collegiata di Santa Maria Assunta (Ariccia)](https://it.wikipedia.org/wiki/Collegiata_di_Santa_Maria_Assunta_(Ariccia))).
+- **When.** The front of Santa Susanna of 1603 is often called the first full example. The best years ran from 1630 to 1670 ([it.wikipedia: Architettura barocca](https://it.wikipedia.org/wiki/Architettura_barocca)). The Spanish Steps and the houses of Sant'Ignazio belong to the 1720s, and the Trevi Fountain was finished in 1762 ([it.wikipedia: Scalinata di Trinità dei Monti](https://it.wikipedia.org/wiki/Scalinata_di_Trinit%C3%A0_dei_Monti); [it.wikipedia: Piazza Sant'Ignazio](https://it.wikipedia.org/wiki/Piazza_Sant'Ignazio); [it.wikipedia: Fontana di Trevi](https://it.wikipedia.org/wiki/Fontana_di_Trevi)).
+- **What the 1940s showed.** Churches, palaces and flats in full use, a crumbling hospice on the river, and hill towns hit by bombs ([it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande); [it.wikipedia: Cattedrale di Frascati](https://it.wikipedia.org/wiki/Cattedrale_di_Frascati)).
+
+#### 3. Building types
+
+- **Small church with a big front.** Round, oval or wavy inside ([it.wikipedia: Chiesa di San Carlo alle Quattro Fontane](https://it.wikipedia.org/wiki/Chiesa_di_San_Carlo_alle_Quattro_Fontane); [it.wikipedia: Chiesa di Sant'Andrea al Quirinale](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Andrea_al_Quirinale)).
+- **Noble palace.** Arches in the middle, a garden behind, a grand and a winding stair ([it.wikipedia: Palazzo Barberini](https://it.wikipedia.org/wiki/Palazzo_Barberini)).
+- **Rented flats.** Four floors with curved fronts, let out by noble owners ([it.wikipedia: Piazza Sant'Ignazio](https://it.wikipedia.org/wiki/Piazza_Sant'Ignazio)).
+- **Street theatre.** Stairs, fountains and squares planned to surprise ([it.wikipedia: Scalinata di Trinità dei Monti](https://it.wikipedia.org/wiki/Scalinata_di_Trinit%C3%A0_dei_Monti); [it.wikipedia: Fontana di Trevi](https://it.wikipedia.org/wiki/Fontana_di_Trevi)).
+- **Charity block.** A home, school, mill and prison in one endless plain building ([it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande)).
+
+#### 4. Silhouette and roof
+
+- **Domes.** A drum with windows, a round or stepped cap and a tall lantern, at Sant'Ivo twisted like a corkscrew ([Wikipedia: Sant'Ivo alla Sapienza](https://en.wikipedia.org/wiki/Sant'Ivo_alla_Sapienza)).
+- **Pairs of towers.** Low bell towers left and right of the dome ([it.wikipedia: Chiesa di Sant'Agnese in Agone](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Agnese_in_Agone)).
+- **Plain roofs.** Low brown tiles behind a stone edge on all the ordinary houses ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_S._Ignazio_-_panoramio.jpg)).
+
+#### 5. Facade
+
+- **Movement.** The front works like a piece of sculpture between the church and the street, and no longer just shows the shape of the hall behind it ([it.wikipedia: Architettura barocca](https://it.wikipedia.org/wiki/Architettura_barocca)).
+- **Weight in the middle.** Pilasters at the sides turn into half columns and then full columns towards the door ([it.wikipedia: Architettura barocca](https://it.wikipedia.org/wiki/Architettura_barocca)).
+- **Cheap skin.** Borromini used plaster and stucco on brick, and kept real stone for few places ([it.wikipedia: Chiesa di San Carlo alle Quattro Fontane](https://it.wikipedia.org/wiki/Chiesa_di_San_Carlo_alle_Quattro_Fontane)).
+- **House fronts.** Flat plaster, thin white strips at the corners, small framed windows with shutters, iron balconies ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_S._Ignazio_-_panoramio.jpg)).
+
+**Palette:** cream and grey travertine, ochre, orange-yellow and dull red plaster, white stucco strips, grey-blue or brown shutters, brown roof tiles (reading of the photographs ([Commons photograph](https://commons.wikimedia.org/wiki/File:154SAndreaAlQuirinale.JPG))).
+
+#### 6. Signature details
+
+- **Broken gable.** The gable over a door opens in the middle to make room for a shield or a head (estimate, after ([Commons photographs](https://commons.wikimedia.org/wiki/Category:San_Carlo_alle_Quattro_Fontane_(Rome)))).
+- **Corner fountain.** At the Quattro Fontane each corner of the crossing is cut off for a fountain ([Wikipedia: San Carlo alle Quattro Fontane](https://en.wikipedia.org/wiki/San_Carlo_alle_Quattro_Fontane)).
+- **Round steps.** Half circles of stairs run out into the street ([it.wikipedia: Chiesa di Sant'Andrea al Quirinale](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Andrea_al_Quirinale)).
+- **Rock and water.** Rough stone blocks, sea horses and basins ([Commons photograph](https://commons.wikimedia.org/wiki/File:Trevifontein_in_Rome_The_fountain_of_Trevi_(titel_op_object),_RP-F-F01143-BA.jpg)).
+- **Oval windows.** Small ones, lying or standing, over doors and under roofs ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_S._Ignazio_-_panoramio.jpg)).
+
+**Street furniture:** stone posts, low fountains, iron lamps with several arms, awnings, flower stalls with white umbrellas ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_Navona,_Rome,_Italy-LCCN2001700930.jpg)) ([Commons photograph](https://commons.wikimedia.org/wiki/File:Spanish_Steps_%E2%80%93_Rome,_Italy.jpg)).
+
+#### 7. Typical proportions
+
+- **San Michele.** Four storeys in 21 m up to the cornice, so about 5.25 m each (own arithmetic), and 334 m long ([it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande)).
+- **Frascati.** A front 32.1 m wide on a church 42.3 m long and 21.8 m high ([it.wikipedia: Cattedrale di Frascati](https://it.wikipedia.org/wiki/Cattedrale_di_Frascati)).
+- **Trevi.** 26.3 m high and about 49 m wide ([Wikipedia: Trevi Fountain](https://en.wikipedia.org/wiki/Trevi_Fountain)).
+- **Spanish Steps.** 136 steps ([it.wikipedia: Scalinata di Trinità dei Monti](https://it.wikipedia.org/wiki/Scalinata_di_Trinit%C3%A0_dei_Monti)).
+
+**Kit fit:** taller than the kit. A storey of 5.25 m at San Michele is one and a half times 350 cm ([it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande)). The rented houses look lower, so kit storeys with a taller ground floor will do there (estimate). Curved walls are the new part to make: one that bends in and one that bends out, each about two kit walls wide. Church fronts and fountains are single hero pieces.
+
+#### 8. Damaged and ruined look
+
+- **Frascati, 8 September 1943.** About half the town was destroyed. The cathedral lost its altar end and organ, and the stone front was left standing before it ([it.wikipedia: Frascati](https://it.wikipedia.org/wiki/Frascati); [it.wikipedia: Cattedrale di Frascati](https://it.wikipedia.org/wiki/Cattedrale_di_Frascati)).
+- **Ariccia, 1944.** The round church by Bernini cracked, and its big half-round windows were walled up for the time being ([it.wikipedia: Collegiata di Santa Maria Assunta (Ariccia)](https://it.wikipedia.org/wiki/Collegiata_di_Santa_Maria_Assunta_(Ariccia))).
+- **Rome.** Little hit in the old centre, but San Michele was packed with people who had lost their homes, and floors gave way there later ([it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande)).
+
+#### 9. Weathering and vegetation
+
+- **Travertine.** Black crusts under every ledge and white streaks where rain runs ([Commons photograph](https://commons.wikimedia.org/wiki/File:1393RomaSCarlo4Fontane.jpg)).
+- **Plaster.** Ochre walls fade in patches and turn dark near the ground (estimate).
+- **Green.** Ferns and moss at fountains, potted bushes and creepers in courts (estimate).
+
+#### 10. Architects and builders
+
+Carlo Maderno, Gian Lorenzo Bernini and Francesco Borromini ([it.wikipedia: Palazzo Barberini](https://it.wikipedia.org/wiki/Palazzo_Barberini)), Carlo Rainaldi ([it.wikipedia: Chiesa di Sant'Agnese in Agone](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Agnese_in_Agone)), Carlo Fontana and Ferdinando Fuga at San Michele ([it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande)), Francesco De Sanctis ([it.wikipedia: Scalinata di Trinità dei Monti](https://it.wikipedia.org/wiki/Scalinata_di_Trinit%C3%A0_dei_Monti)), Filippo Raguzzini ([it.wikipedia: Piazza Sant'Ignazio](https://it.wikipedia.org/wiki/Piazza_Sant'Ignazio)) and Nicola Salvi with Pietro Bracci at the Trevi Fountain ([it.wikipedia: Fontana di Trevi](https://it.wikipedia.org/wiki/Fontana_di_Trevi)).
+
+#### 11. Real examples
+
+- **San Carlo alle Quattro Fontane, Rome (Lazio, Italy)**. The small corner church that shows the style best. Francesco Borromini built it with its cloister for a poor order of friars, starting in 1634, and the street front came last, between about 1664 and 1680. He liked cheap plaster and stucco better than costly stone ([it.wikipedia: Chiesa di San Carlo alle Quattro Fontane](https://it.wikipedia.org/wiki/Chiesa_di_San_Carlo_alle_Quattro_Fontane)). The front bends out and in again like a wave, with niches between its columns ([Wikipedia: San Carlo alle Quattro Fontane](https://en.wikipedia.org/wiki/San_Carlo_alle_Quattro_Fontane)). It stands tall and narrow at a crossing, and the cut corner beside it holds a fountain ([Commons photograph](https://commons.wikimedia.org/wiki/File:1393RomaSCarlo4Fontane.jpg)).
+  - Maps: {{MAPS: San Carlo alle Quattro Fontane, Rome, Italy}}
+  - Commons: [Commons: File:1393RomaSCarlo4Fontane.jpg](https://commons.wikimedia.org/wiki/File:1393RomaSCarlo4Fontane.jpg) (file; the curved front and the corner with its fountain) · [Commons: San Carlo alle Quattro Fontane (Rome)](https://commons.wikimedia.org/wiki/Category:San_Carlo_alle_Quattro_Fontane_(Rome)) (category, 87 files and 6 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: San Carlo alle Quattro Fontane facciata}}
+- **Sant'Andrea al Quirinale, Rome (Lazio, Italy)**. Gian Lorenzo Bernini's answer, a little further along the same street. The little church of 1658 to 1670 is oval and wider than it is deep. Two hollow side walls draw people in, and round steps lead up to a half-round porch on two columns ([it.wikipedia: Chiesa di Sant'Andrea al Quirinale](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Andrea_al_Quirinale)). A tall flat frame with a gable stands in front of the oval, and the walls behind it are orange-yellow plaster with pale stone ribs ([Commons photograph](https://commons.wikimedia.org/wiki/File:154SAndreaAlQuirinale.JPG)).
+  - Maps: {{MAPS: Sant'Andrea al Quirinale, Rome, Italy}}
+  - Commons: [Commons: File:154SAndreaAlQuirinale.JPG](https://commons.wikimedia.org/wiki/File:154SAndreaAlQuirinale.JPG) (file; front and side with the plaster walls) · [Commons: Sant'Andrea al Quirinale - Exterior](https://commons.wikimedia.org/wiki/Category:Sant'Andrea_al_Quirinale_-_Exterior) (category, 30 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Sant'Andrea al Quirinale facciata Bernini}}
+- **Sant'Agnese in Agone, Rome (Lazio, Italy)**. The church that rules a whole square. Work began in 1652, Borromini led it from 1653 to 1657 and pulled the front inwards to bring out the dome, and Carlo Rainaldi finished it in 1672. Two bell towers with pointed caps stand left and right ([it.wikipedia: Chiesa di Sant'Agnese in Agone](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Agnese_in_Agone)). In a colour print of about 1890 to 1900 the church rises from a row of plain ochre houses four and five floors high, with a fountain, an obelisk and shops with awnings on the long square ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_Navona,_Rome,_Italy-LCCN2001700930.jpg)).
+  - Maps: {{MAPS: Sant'Agnese in Agone, Piazza Navona, Rome, Italy}}
+  - Commons: [Commons: File:Piazza Navona, Rome, Italy-LCCN2001700930.jpg](https://commons.wikimedia.org/wiki/File:Piazza_Navona,_Rome,_Italy-LCCN2001700930.jpg) (file; colour print of about 1890 to 1900) · [Commons: Historical images of Piazza Navona (Rome)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Piazza_Navona_(Rome)) (category, 29 files; 18 dated before 1946, the latest 1938) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Piazza Navona Roma 1940}}
+- **Palazzo Barberini, Rome (Lazio, Italy)**. A palace that opens up instead of closing itself off. Carlo Maderno, Bernini and Borromini worked on it between 1625 and 1633. It is planned like a letter H, half town palace and half country villa. The front is seven bays wide and stacks three rows of arches, each with its own kind of columns ([it.wikipedia: Palazzo Barberini](https://it.wikipedia.org/wiki/Palazzo_Barberini)). The bottom row is open to carriages, the upper two are glazed, and everything is pale stone behind a tall iron fence ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_Barberini,_Roma.jpg)).
+  - Maps: {{MAPS: Palazzo Barberini, Rome, Italy}}
+  - Commons: [Commons: File:Palazzo Barberini, Roma.jpg](https://commons.wikimedia.org/wiki/File:Palazzo_Barberini,_Roma.jpg) (file; the arches seen from the gate) · [Commons: Palazzo Barberini (Rome)](https://commons.wikimedia.org/wiki/Category:Palazzo_Barberini_(Rome)) (category, 87 files and 9 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palazzo Barberini Roma facciata}}
+- **Sant'Ivo alla Sapienza, Rome (Lazio, Italy)**. The courtyard side of the style. The church of the old university, built between 1642 and 1660, closes the end of a long court. During the Second World War deserters and anti-fascists met here in secret ([it.wikipedia: Chiesa di Sant'Ivo alla Sapienza](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Ivo_alla_Sapienza)). The two-storey arcade of the court simply runs on across the hollow church front, with small windows and a door set into the arches ([Wikipedia: Sant'Ivo alla Sapienza](https://en.wikipedia.org/wiki/Sant'Ivo_alla_Sapienza)). Above it swells a white drum with a stepped roof and a lantern twisted like a corkscrew ([Commons photograph](https://commons.wikimedia.org/wiki/File:Sant'Ivo_alla_Sapienza_1_(14861857063).jpg)).
+  - Maps: {{MAPS: Sant'Ivo alla Sapienza, Rome, Italy}}
+  - Commons: [Commons: File:Sant'Ivo alla Sapienza 1 (14861857063).jpg](https://commons.wikimedia.org/wiki/File:Sant'Ivo_alla_Sapienza_1_(14861857063).jpg) (file; the court with the church at its end) · [Commons: Sant'Ivo alla Sapienza (Rome) - Courtyard](https://commons.wikimedia.org/wiki/Category:Sant'Ivo_alla_Sapienza_(Rome)_-_Courtyard) (category, 86 files; 1 dated before 1946, the latest 1665) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sant'Ivo alla Sapienza cortile}}
+- **Piazza Sant'Ignazio, Rome (Lazio, Italy)**. Ordinary rented flats, laid out like a stage set. Filippo Raguzzini built these houses in 1727 and 1728 on a ground plan of three ovals. They have four floors, hollow fronts and wrought-iron balconies, and they were among the first houses that nobles put up to let out ([it.wikipedia: Piazza Sant'Ignazio](https://it.wikipedia.org/wiki/Piazza_Sant'Ignazio)). The walls are ochre plaster with thin white strips at the corners, grey shutters and small oval windows, and narrow lanes slip out between the blocks ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_S._Ignazio_-_panoramio.jpg)).
+  - Maps: {{MAPS: Piazza di Sant'Ignazio, Rome, Italy}}
+  - Commons: [Commons: File:Piazza S. Ignazio - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Piazza_S._Ignazio_-_panoramio.jpg) (file; the curved middle house) · [Commons: Piazza di Sant'Ignazio (Rome) - i Burrò](https://commons.wikimedia.org/wiki/Category:Piazza_di_Sant'Ignazio_(Rome)_-_i_Burr%C3%B2) (category, 40 files; 1 dated before 1946, the latest 1759) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Piazza Sant'Ignazio Roma Raguzzini case}}
+- **Spanish Steps, Rome (Lazio, Italy)**. A street made of stairs. Francesco De Sanctis designed the 136 steps with their garden terraces, France paid for them from 1721, and the pope opened them in 1725. They climb from a busy square to the church of Trinità dei Monti ([it.wikipedia: Scalinata di Trinità dei Monti](https://it.wikipedia.org/wiki/Scalinata_di_Trinit%C3%A0_dei_Monti)). On a postcard of about 1930 flower sellers have their stalls under big white umbrellas at the foot, between two tall corner houses with shutters, and the two church towers close the view ([Commons photograph](https://commons.wikimedia.org/wiki/File:Spanish_Steps_%E2%80%93_Rome,_Italy.jpg)).
+  - Maps: {{MAPS: Spanish Steps, Rome, Italy}}
+  - Commons: [Commons: File:Spanish Steps – Rome, Italy.jpg](https://commons.wikimedia.org/wiki/File:Spanish_Steps_%E2%80%93_Rome,_Italy.jpg) (file; postcard of about 1930) · [Commons: Historical images of Trinità dei Monti and Scalinata (Rome)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Trinit%C3%A0_dei_Monti_and_Scalinata_(Rome)) (category, 36 files and 2 subcategories; 18 dated before 1946, the latest 1938) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Piazza di Spagna scalinata 1940}}
+- **Trevi Fountain, Rome (Lazio, Italy)**. A palace wall turned into a waterfall. The fountain was built between 1732 and 1762 against the side of Palazzo Poli ([it.wikipedia: Fontana di Trevi](https://it.wikipedia.org/wiki/Fontana_di_Trevi)). It is 26.3 metres high and about 49 metres wide, mostly in travertine stone ([Wikipedia: Trevi Fountain](https://en.wikipedia.org/wiki/Trevi_Fountain)). Rough rock, sea horses and a big niche fill the middle, and ordinary palace windows with columns carry on left and right. An old photograph shows how small and tight the square around it is ([Commons photograph](https://commons.wikimedia.org/wiki/File:Trevifontein_in_Rome_The_fountain_of_Trevi_(titel_op_object),_RP-F-F01143-BA.jpg)).
+  - Maps: {{MAPS: Trevi Fountain, Rome, Italy}}
+  - Commons: [Commons: File:Trevifontein in Rome The fountain of Trevi (titel op object), RP-F-F01143-BA.jpg](https://commons.wikimedia.org/wiki/File:Trevifontein_in_Rome_The_fountain_of_Trevi_(titel_op_object),_RP-F-F01143-BA.jpg) (file; photograph from between 1860 and 1900) · [Commons: Trevi fountain](https://commons.wikimedia.org/wiki/Category:Trevi_fountain) (category, 141 files and 8 subcategories; 2 dated before 1946, the latest 1900) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Fontana di Trevi 1940}}
+- **San Michele a Ripa, Rome (Lazio, Italy)**. The plain working side. This huge home for orphans and the old poor stands along the river and grew between 1693 and 1735, with workshops, a wool mill, a customs house and two prisons inside. It is 334 metres long and has three floors above the ground floor. Later most of it stood almost empty, and during the war people who had lost their homes sheltered in it ([it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande)). The walls are flat ochre and red plaster with small square windows in endless rows ([Commons photograph](https://commons.wikimedia.org/wiki/File:Roma_-_Complesso_di_San_Michele_a_Ripa_Grande.jpg)).
+  - Maps: {{MAPS: Complesso San Michele a Ripa Grande, Rome, Italy}}
+  - Commons: [Commons: File:Ripa Grande Rome.jpg](https://commons.wikimedia.org/wiki/File:Ripa_Grande_Rome.jpg) (file; old view with ships at the river port) · [Commons: File:Roma - Complesso di San Michele a Ripa Grande.jpg](https://commons.wikimedia.org/wiki/File:Roma_-_Complesso_di_San_Michele_a_Ripa_Grande.jpg) (file; the river front in 2017) · [Commons: Istituto di san Michele a Ripa (Rome)](https://commons.wikimedia.org/wiki/Category:Istituto_di_san_Michele_a_Ripa_(Rome)) (category, 16 files and 7 subcategories; 2 dated before 1946, the latest 1872) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Michele a Ripa Grande Roma}}
+- **Cathedral of San Pietro, Frascati (Lazio, Italy)**. The style in a hill town that was bombed. Girolamo Fontana designed the front, built by 1698 in dark local stone and pale travertine, 32 metres wide, with a clock tower on each side. On 8 September 1943 Allied bombs hit the town. The part around the altar was wrecked and the organ lost, and the church was not whole again until 1949 ([it.wikipedia: Cattedrale di Frascati](https://it.wikipedia.org/wiki/Cattedrale_di_Frascati)). About half the buildings of Frascati were destroyed that day ([it.wikipedia: Frascati](https://it.wikipedia.org/wiki/Frascati)). The brown and white front makes it easy to recognise ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_Pietro_Apostolo_(Frascati).JPG)).
+  - Maps: {{MAPS: Cattedrale di San Pietro Apostolo, Frascati, Italy}}
+  - Commons: [Commons: File:San Pietro Apostolo (Frascati).JPG](https://commons.wikimedia.org/wiki/File:San_Pietro_Apostolo_(Frascati).JPG) (file; the two-coloured front) · [Commons: File:Frascati, la Cattedrale o San Pietro (xilografia).jpg](https://commons.wikimedia.org/wiki/File:Frascati,_la_Cattedrale_o_San_Pietro_(xilografia).jpg) (file; print of 1898) · [Commons: San Pietro Apostolo (Frascati) - Facade](https://commons.wikimedia.org/wiki/Category:San_Pietro_Apostolo_(Frascati)_-_Facade) (category, 17 files and 1 subcategory; 1 dated before 1946, the latest 1898) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Frascati cattedrale 1943 bombardamento}}
+
+#### 12. Nano Banana 3 prompt
+
+> A small Roman crossing around 1940 with a tall narrow Baroque church on the corner. Its grey stone front bends out and in like a wave, with four columns on each of two floors, niches with saints, an oval shield at the top and a small bell tower. The cut-off corner beside it holds a wall fountain with a stone figure. Along the street stand plain houses of four floors in ochre and orange plaster, with white corner strips, small windows, grey shutters and iron balconies. Add dark worn paving stones, a flower stall under a white umbrella, a horse cab, a priest and a boy on a bicycle. Black rain streaks mark the ledges. Leave out cars and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Architettura barocca](https://it.wikipedia.org/wiki/Architettura_barocca): dates, movement of the fronts and the best years.
+- [it.wikipedia: Chiesa di San Carlo alle Quattro Fontane](https://it.wikipedia.org/wiki/Chiesa_di_San_Carlo_alle_Quattro_Fontane): dates, plaster and stucco.
+- [Wikipedia: San Carlo alle Quattro Fontane](https://en.wikipedia.org/wiki/San_Carlo_alle_Quattro_Fontane): the wavy front and the four corner fountains.
+- [it.wikipedia: Chiesa di Sant'Andrea al Quirinale](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Andrea_al_Quirinale): dates, oval plan and round steps.
+- [it.wikipedia: Chiesa di Sant'Agnese in Agone](https://it.wikipedia.org/wiki/Chiesa_di_Sant'Agnese_in_Agone): dates, builders and towers.
+- [it.wikipedia: Palazzo Barberini](https://it.wikipedia.org/wiki/Palazzo_Barberini): dates, builders and arches.
+- [Wikipedia: Sant'Ivo alla Sapienza](https://en.wikipedia.org/wiki/Sant'Ivo_alla_Sapienza): court, drum and twisted lantern.
+- [it.wikipedia: Piazza Sant'Ignazio](https://it.wikipedia.org/wiki/Piazza_Sant'Ignazio): the rented houses, date and number of floors.
+- [it.wikipedia: Scalinata di Trinità dei Monti](https://it.wikipedia.org/wiki/Scalinata_di_Trinit%C3%A0_dei_Monti): steps, date and money.
+- [it.wikipedia: Fontana di Trevi](https://it.wikipedia.org/wiki/Fontana_di_Trevi): dates and builders.
+- [Wikipedia: Trevi Fountain](https://en.wikipedia.org/wiki/Trevi_Fountain): size and stone.
+- [it.wikipedia: Complesso monumentale di San Michele a Ripa Grande](https://it.wikipedia.org/wiki/Complesso_monumentale_di_San_Michele_a_Ripa_Grande): size, storeys, uses and the war years.
+- [it.wikipedia: Cattedrale di Frascati](https://it.wikipedia.org/wiki/Cattedrale_di_Frascati): sizes, front and bombs.
+- [it.wikipedia: Frascati](https://it.wikipedia.org/wiki/Frascati): the raid of 8 September 1943.
+- [it.wikipedia: Collegiata di Santa Maria Assunta (Ariccia)](https://it.wikipedia.org/wiki/Collegiata_di_Santa_Maria_Assunta_(Ariccia)): damage of 1944.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, builders, war damage and one full set of measurements, at San Michele, are recorded. The height of the rented houses is an estimate from photographs.
+
+### IT-29 · Turin Baroque (*Barocco piemontese*)
+
+**Category:** Urban or civic
+**At a glance:** Long, equal brick or plaster fronts over arcades, planned by the ruler, and now and then a curved brick palace or a wild dome that breaks the line.
+
+#### 1. Name and local term
+
+*Barocco piemontese* or *barocco torinese*. *Cotto* is baked clay, here for bare brick moulded into frames and stars ([it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano)). *Portici* are the street arcades, and a *manica* is one long wing of a building ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo); [it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale)).
+
+#### 2. Regions and period
+
+- **Where.** Turin and the royal houses round it, and towns and shrines across Piedmont ([it.wikipedia: Barocco piemontese](https://it.wikipedia.org/wiki/Barocco_piemontese); [it.wikipedia: Palazzina di caccia di Stupinigi](https://it.wikipedia.org/wiki/Palazzina_di_caccia_di_Stupinigi); [it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale); [it.wikipedia: Santuario di Vicoforte](https://it.wikipedia.org/wiki/Santuario_di_Vicoforte)).
+- **When.** Piazza San Carlo was laid out from 1618, Palazzo Carignano was begun in 1679, and Juvarra worked for the court from about 1714 to 1735. The last stables at Venaria date from 1760 ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo); [it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano); [it.wikipedia: Filippo Juvarra](https://it.wikipedia.org/wiki/Filippo_Juvarra); [it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale)).
+- **What the 1940s showed.** Museums, barracks and flats, with gaps from the raids and wooden boxes round the statues ([it.wikipedia: Palazzo Madama (Torino)](https://it.wikipedia.org/wiki/Palazzo_Madama_(Torino)); [it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale); [it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo)).
+
+#### 3. Building types
+
+- **The planned square.** Two long rows of palaces with one front and arcades below ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo)).
+- **Town palace round a court.** Street door, hall with columns, galleries and stairs, with a second yard for horses ([it.wikipedia: Palazzo Saluzzo di Paesana](https://it.wikipedia.org/wiki/Palazzo_Saluzzo_di_Paesana)).
+- **Royal lodge.** A tall oval hall with low wings round a wide forecourt ([it.wikipedia: Palazzina di caccia di Stupinigi](https://it.wikipedia.org/wiki/Palazzina_di_caccia_di_Stupinigi)).
+- **Domed church.** Small below, bold above ([it.wikipedia: Real chiesa di San Lorenzo](https://it.wikipedia.org/wiki/Real_chiesa_di_San_Lorenzo); [it.wikipedia: Basilica di Superga](https://it.wikipedia.org/wiki/Basilica_di_Superga)).
+- **Palace turned barracks.** Long brick wings and huge stables ([it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale)).
+
+#### 4. Silhouette and roof
+
+- **Level streets.** The cornice runs on at one height for a whole square ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo)).
+- **Domes in steps.** San Lorenzo rises in rings of brick with curved windows ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Chiesa_Di_San_Lorenzo,_Cupola_Vista_Da_Sud_Con_Palazzo_Reale_Sullo_Sfondo_017P10.jpg)).
+- **Steep caps.** Pavilions at Venaria carry tall dark roofs with dormers ([Commons photograph](https://commons.wikimedia.org/wiki/File:Reggia_di_Venaria_Reale_-_Belvedere_e_Padiglione_Garove.jpg)).
+
+#### 5. Facade
+
+- **Same for all.** Turin grew in planned pieces, and long rows of palaces had to share one design ([it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano); [it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo)).
+- **Bare brick.** Guarini treated brick like clay that can be modelled ([it.wikipedia: Guarino Guarini](https://it.wikipedia.org/wiki/Guarino_Guarini)).
+- **Waves.** The front of Palazzo Carignano bends in, out and in again ([it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano)).
+- **White stone face.** Juvarra gave Palazzo Madama tall glass between columns, on top of a rough stone base ([it.wikipedia: Palazzo Madama (Torino)](https://it.wikipedia.org/wiki/Palazzo_Madama_(Torino))).
+
+**Palette:** dark red-brown brick, yellow and cream plaster, grey stone bases and columns, white stone balconies, green copper and dark slate roofs (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_carignano,_facciata_seicentesca.JPG)) and ([Commons photograph](https://commons.wikimedia.org/wiki/File:Nichelino_Palazzina_di_Caccia_di_Stupinigi_Esterno_07.jpg))).
+
+#### 6. Signature details
+
+- **Star vault.** Ribs cross under the dome of San Lorenzo and let light in between them ([it.wikipedia: Real chiesa di San Lorenzo](https://it.wikipedia.org/wiki/Real_chiesa_di_San_Lorenzo)).
+- **Moulded brick frames.** Each window at Palazzo Carignano wears a brick frame that remembers a war in Canada ([it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano)).
+- **Vases and statues.** They stand along the roof edge of Palazzo Madama and Stupinigi ([it.wikipedia: Palazzo Madama (Torino)](https://it.wikipedia.org/wiki/Palazzo_Madama_(Torino)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Nichelino_Palazzina_di_Caccia_di_Stupinigi_Esterno_07.jpg)).
+- **The stag.** A bronze deer on top of the hunting lodge ([it.wikipedia: Palazzina di caccia di Stupinigi](https://it.wikipedia.org/wiki/Palazzina_di_caccia_di_Stupinigi)).
+- **Cannonballs.** Three balls from the siege of 1706 still stick in the walls of Piazza San Carlo ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo)).
+
+**Street furniture:** iron chains between stone posts, tram rails and wires, bookstalls under the arcades, large iron lamps ([Commons photograph](https://commons.wikimedia.org/wiki/File:Maggi,_Giovanni_Battista_(183..-18...)_-_n._69_-_Torino_-_Piazza_San_Carlo.jpg)) ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Piazza_San_Carlo,_Portici_Occidentali,_Un_Soldato_Consulta_Le_Bancarelle_Di_Libri_038B23.jpg)).
+
+#### 7. Typical proportions
+
+- **Piazza San Carlo.** 168 m by 76 m, with palaces of three floors over arcades ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo)).
+- **Vicoforte.** A dome 74 m high and 37.15 m by 24.80 m across ([it.wikipedia: Santuario di Vicoforte](https://it.wikipedia.org/wiki/Santuario_di_Vicoforte)).
+- **Palazzo Paesana.** Two rows of open arches and one row of plain windows round the court ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Palazzo_Paesana_Di_Saluzzo,_Via_Della_Consolata_1,_Portico_E_Loggiato_Della_Manica_Occidentale_026P20.jpg)).
+
+**Kit fit:** taller than the kit. No measured storey height was found. In the photographs of Piazza San Carlo a person reaches about a third of the arcade arch, so the ground floor needs about one and a half to two 350 cm storeys (estimate). A straight arcade wall and a brick window frame repeat endlessly and give the most street for the least work. The curved palace and the domes are hero pieces.
+
+#### 8. Damaged and ruined look
+
+- **The Carmine, 8 August 1943.** A bomb opened a hole between two side chapels, and the church was shut until 1955 ([it.wikipedia: Chiesa del Carmine (Torino)](https://it.wikipedia.org/wiki/Chiesa_del_Carmine_(Torino))).
+- **The Consolata, 13 August 1943.** Heavy bombs cracked ceilings and stucco and destroyed a chapel ([it.wikipedia: Santuario della Consolata](https://it.wikipedia.org/wiki/Santuario_della_Consolata)).
+- **The town.** Fires, no water for the hoses and thousands of damaged homes in the raids of 1942 and 1943 ([it.wikipedia: Bombardamenti di Torino](https://it.wikipedia.org/wiki/Bombardamenti_di_Torino)).
+- **Venaria.** Troops moved out in 1943, vandals moved in, and the palace slid into ruin ([it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale)).
+
+#### 9. Weathering and vegetation
+
+- **Brick.** Soot turns it nearly black under ledges (estimate).
+- **Plaster over brick.** At Venaria the white skin ends in a ragged edge and shows brick ([Commons photograph](https://commons.wikimedia.org/wiki/File:Venaria_Reggia_Fronte.jpg)).
+- **Parks.** Lawns and clipped trees at the lodges run wild in the war years (estimate).
+
+#### 10. Architects and builders
+
+Carlo and Amedeo di Castellamonte ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo); [it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale)), Guarino Guarini ([it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano); [it.wikipedia: Real chiesa di San Lorenzo](https://it.wikipedia.org/wiki/Real_chiesa_di_San_Lorenzo)), Filippo Juvarra ([it.wikipedia: Basilica di Superga](https://it.wikipedia.org/wiki/Basilica_di_Superga); [it.wikipedia: Palazzina di caccia di Stupinigi](https://it.wikipedia.org/wiki/Palazzina_di_caccia_di_Stupinigi); [it.wikipedia: Palazzo Madama (Torino)](https://it.wikipedia.org/wiki/Palazzo_Madama_(Torino))), Michelangelo Garove and Benedetto Alfieri at Venaria ([it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale)), Gian Giacomo Plantery ([it.wikipedia: Palazzo Saluzzo di Paesana](https://it.wikipedia.org/wiki/Palazzo_Saluzzo_di_Paesana)) and Francesco Gallo at Vicoforte ([it.wikipedia: Santuario di Vicoforte](https://it.wikipedia.org/wiki/Santuario_di_Vicoforte)).
+
+#### 11. Real examples
+
+- **Palazzo Carignano, Turin (Piedmont, Italy)**. The brick palace that moves. Guarino Guarini started it in 1679 for a branch of the ruling family. The front swells out in the middle and curves in at both sides, all in bare, almost rough brick, while other Turin palaces of that time ran on in one straight line ([it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano)). Every window has a thick moulded brick frame, and the middle opens in a tall niche with a white stone balcony and doorway ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_carignano,_facciata_seicentesca.JPG)).
+  - Maps: {{MAPS: Palazzo Carignano, Turin, Italy}}
+  - Commons: [Commons: File:Palazzo carignano, facciata seicentesca.JPG](https://commons.wikimedia.org/wiki/File:Palazzo_carignano,_facciata_seicentesca.JPG) (file; the curved brick front) · [Commons: Palazzo Carignano (Turin) - Facade on Piazza Carignano](https://commons.wikimedia.org/wiki/Category:Palazzo_Carignano_(Turin)_-_Facade_on_Piazza_Carignano) (category, 33 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palazzo Carignano Torino facciata}}
+- **Piazza San Carlo, Turin (Piedmont, Italy)**. A square with one front for everybody. Carlo di Castellamonte laid it out between 1618 and 1638, with long three-storey palaces of one design, and arcades followed from 1643 to 1646. Twin churches stand at the south end. The arcades hold old coffee houses, and in the war the bronze rider in the middle was boxed in with wood against the bombs ([it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo)). A photograph of about 1930 shows a soldier at a bookstall in the shade of the heavy vaults ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Piazza_San_Carlo,_Portici_Occidentali,_Un_Soldato_Consulta_Le_Bancarelle_Di_Libri_038B23.jpg)).
+  - Maps: {{MAPS: Piazza San Carlo, Turin, Italy}}
+  - Commons: [Commons: File:Maggi, Giovanni Battista (183..-18...) - n. 69 - Torino - Piazza San Carlo.jpg](https://commons.wikimedia.org/wiki/File:Maggi,_Giovanni_Battista_(183..-18...)_-_n._69_-_Torino_-_Piazza_San_Carlo.jpg) (file; the twin churches and the bronze rider, 19th century) · [Commons: File:Gabinio.Torino-Piazza San Carlo, Portici Occidentali, Un Soldato Consulta Le Bancarelle Di Libri 038B23.jpg](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Piazza_San_Carlo,_Portici_Occidentali,_Un_Soldato_Consulta_Le_Bancarelle_Di_Libri_038B23.jpg) (file; under the arcade, about 1930) · [Commons: Historical images of Piazza San Carlo (Turin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Piazza_San_Carlo_(Turin)) (category, 74 files and 1 subcategory; 8 dated before 1946, the latest 1922) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Piazza San Carlo Torino 1940}}
+- **Palazzo Madama, Turin (Piedmont, Italy)**. A royal mask on a medieval castle. Filippo Juvarra gave the old fortress a new front in 1716 to 1718, with a rusticated ground floor, tall windows between columns and a balustrade with vases and statues. It has been the city's museum of old art since 1934 ([it.wikipedia: Palazzo Madama (Torino)](https://it.wikipedia.org/wiki/Palazzo_Madama_(Torino))). Walk round the corner and the white stone stops at once. Behind it stand bare brick walls and a round castle tower ([Commons photograph](https://commons.wikimedia.org/wiki/File:Monumento_ID_0012722849_(3).JPG)).
+  - Maps: {{MAPS: Palazzo Madama, Turin, Italy}}
+  - Commons: [Commons: File:Monumento ID 0012722849 (3).JPG](https://commons.wikimedia.org/wiki/File:Monumento_ID_0012722849_(3).JPG) (file; the stone front against the brick castle) · [Commons: Palazzo Madama (Turin)](https://commons.wikimedia.org/wiki/Category:Palazzo_Madama_(Turin)) (category, 241 files and 8 subcategories; none dated before 1946, among the first 150 read) · [Commons: Historical images of Palazzo Madama (Turin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Palazzo_Madama_(Turin)) (category, 15 files and 2 subcategories; 10 dated before 1946, the latest 1926) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo Madama Torino facciata Juvarra}}
+- **San Lorenzo, Turin (Piedmont, Italy)**. A church that hides behind a palace. Guarini drew a front for it, but it was never built, because it would have broken the even line of the royal square. So the church looks like the block next door, and only the dome gives it away. Inside, sixteen ribs cross to form a star ([it.wikipedia: Real chiesa di San Lorenzo](https://it.wikipedia.org/wiki/Real_chiesa_di_San_Lorenzo)). A photograph of about 1932 looks through a street arch at the plain front and the dome, stepping up in brick with curved windows ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Chiesa_Di_San_Lorenzo,_Piazza_Castello,_Vista_Da_Est,_Dal_Fornice_Di_Testa_Della_Manica_Della_Prefettura_076B3.jpg)).
+  - Maps: {{MAPS: Real Chiesa di San Lorenzo, Turin, Italy}}
+  - Commons: [Commons: File:Gabinio.Torino-Chiesa Di San Lorenzo, Piazza Castello, Vista Da Est, Dal Fornice Di Testa Della Manica Della Prefettura 076B3.jpg](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Chiesa_Di_San_Lorenzo,_Piazza_Castello,_Vista_Da_Est,_Dal_Fornice_Di_Testa_Della_Manica_Della_Prefettura_076B3.jpg) (file; plain front and dome, about 1932) · [Commons: File:Gabinio.Torino-Chiesa Di San Lorenzo, Cupola Vista Da Sud Con Palazzo Reale Sullo Sfondo 017P10.jpg](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Chiesa_Di_San_Lorenzo,_Cupola_Vista_Da_Sud_Con_Palazzo_Reale_Sullo_Sfondo_017P10.jpg) (file; the dome over the roofs, about 1930) · [Commons: Historical images of San Lorenzo (Turin) by Mario Gabinio](https://commons.wikimedia.org/wiki/Category:Historical_images_of_San_Lorenzo_(Turin)_by_Mario_Gabinio) (category, 95 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Lorenzo Torino cupola Guarini}}
+- **Basilica of Superga, Turin (Piedmont, Italy)**. The landmark above the city, on a hill 672 metres above the sea. Juvarra built it for the king between 1717 and 1731, in thanks for a victory over the French. The porch rests on eight Corinthian columns ([it.wikipedia: Basilica di Superga](https://it.wikipedia.org/wiki/Basilica_di_Superga)). A postcard sent in September 1932 shows the high dome and one of the two bell towers, and behind them the long plain convent wing with its rows of small windows ([Commons photograph](https://commons.wikimedia.org/wiki/File:1932-09-04-Arrigo-da-Torino.jpg)). It works as a skyline piece at the edge of a map.
+  - Maps: {{MAPS: Basilica di Superga, Turin, Italy}}
+  - Commons: [Commons: File:1932-09-04-Arrigo-da-Torino.jpg](https://commons.wikimedia.org/wiki/File:1932-09-04-Arrigo-da-Torino.jpg) (file; postcard sent in 1932) · [Commons: Historical images of Basilica di Superga (Turin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Basilica_di_Superga_(Turin)) (category, 8 files and 2 subcategories; 7 dated before 1946, the latest 1932) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Superga basilica 1940}}
+- **Hunting lodge, Stupinigi (Piedmont, Italy)**. A palace at the edge of the fields, about ten kilometres from the centre of Turin. Juvarra designed it as a royal hunting lodge around one tall oval hall, with a bronze stag on the roof, and low service wings close in a big eight-sided court ([it.wikipedia: Palazzina di caccia di Stupinigi](https://it.wikipedia.org/wiki/Palazzina_di_caccia_di_Stupinigi)). The walls are cream plaster with tall round-topped windows. The roof over the hall is green copper, and vases line the balustrades of the wings ([Commons photograph](https://commons.wikimedia.org/wiki/File:Nichelino_Palazzina_di_Caccia_di_Stupinigi_Esterno_07.jpg)).
+  - Maps: {{MAPS: Palazzina di Caccia di Stupinigi, Nichelino, Italy}}
+  - Commons: [Commons: File:Nichelino Palazzina di Caccia di Stupinigi Esterno 07.jpg](https://commons.wikimedia.org/wiki/File:Nichelino_Palazzina_di_Caccia_di_Stupinigi_Esterno_07.jpg) (file; the oval middle and the gate) · [Commons: Exterior of the Palazzina di caccia of Stupinigi](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Palazzina_di_caccia_of_Stupinigi) (category, 90 files; 2 dated before 1946, the latest 1890) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzina di caccia Stupinigi}}
+- **Royal palace, Venaria Reale (Piedmont, Italy)**. A royal palace that soldiers used up. It was begun in 1659, and Michelangelo Garove and then Juvarra made it larger after 1700. From Napoleon's time it was a barracks, and the army kept horse artillery and a riding school here until 1943. After the soldiers left it was vandalised and fell into ruin ([it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale)). One half is bare brick with pale stone windows and a tall slate roof, the other is white plaster, and the seam between them is plain to see ([Commons photograph](https://commons.wikimedia.org/wiki/File:Reggia_di_Venaria_Reale_-_Belvedere_e_Padiglione_Garove.jpg); [Commons photograph](https://commons.wikimedia.org/wiki/File:Venaria_Reggia_Fronte.jpg)).
+  - Maps: {{MAPS: Reggia di Venaria, Venaria Reale, Italy}}
+  - Commons: [Commons: File:Reggia di Venaria Reale - Belvedere e Padiglione Garove.jpg](https://commons.wikimedia.org/wiki/File:Reggia_di_Venaria_Reale_-_Belvedere_e_Padiglione_Garove.jpg) (file; the brick half with its corner tower) · [Commons: File:Venaria Reggia Fronte.jpg](https://commons.wikimedia.org/wiki/File:Venaria_Reggia_Fronte.jpg) (file; the white plaster half before the works were finished) · [Commons: Reggia (Venaria Reale)](https://commons.wikimedia.org/wiki/Category:Reggia_(Venaria_Reale)) (category, 143 files and 6 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Reggia di Venaria Reale abbandonata caserma}}
+- **Palazzo Saluzzo di Paesana, Turin (Piedmont, Italy)**. The Turin town house, seen from the inside. Gian Giacomo Plantery built this block between 1715 and 1722 for a senator, in the new western part of the city. Behind the street door comes a hall with columns and then a large court with two open galleries and two staircases. Servants and stables had a yard of their own ([it.wikipedia: Palazzo Saluzzo di Paesana](https://it.wikipedia.org/wiki/Palazzo_Saluzzo_di_Paesana)). In photographs of 1924 two rows of round arches stand one above the other, with a third floor of plain windows on top ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Palazzo_Paesana_Di_Saluzzo,_Via_Della_Consolata_1,_Portico_E_Loggiato_Della_Manica_Occidentale_026P20.jpg)).
+  - Maps: {{MAPS: Palazzo Saluzzo Paesana, Turin, Italy}}
+  - Commons: [Commons: File:Gabinio.Torino-Palazzo Paesana Di Saluzzo, Via Della Consolata 1, Portico E Loggiato Della Manica Occidentale 026P20.jpg](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Palazzo_Paesana_Di_Saluzzo,_Via_Della_Consolata_1,_Portico_E_Loggiato_Della_Manica_Occidentale_026P20.jpg) (file; arcades of the court, 6 September 1924) · [Commons: Historical images of Palazzo Saluzzo di Paesana](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Palazzo_Saluzzo_di_Paesana) (category, 26 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo Saluzzo Paesana cortile Torino}}
+- **Sanctuary of Vicoforte, Vicoforte (Piedmont, Italy)**. A giant in a small valley town. The dome is oval, 74 metres high and about 37 by 25 metres across, and no larger one of that shape exists. Building began in 1596, stopped at the cornice, and the brick drum and dome were only finished in 1732. The four bell towers and the grey stone fronts were completed after 1884 ([it.wikipedia: Santuario di Vicoforte](https://it.wikipedia.org/wiki/Santuario_di_Vicoforte)). Raw brick curves above smooth grey stone, and the bare towers stand like posts at the corners ([Commons photograph](https://commons.wikimedia.org/wiki/File:Santuario_Vicoforte_4.JPG)).
+  - Maps: {{MAPS: Santuario di Vicoforte, Vicoforte, Italy}}
+  - Commons: [Commons: File:Santuario Vicoforte 4.JPG](https://commons.wikimedia.org/wiki/File:Santuario_Vicoforte_4.JPG) (file; the oval dome from the side) · [Commons: File:Facciata del Santuario di Vicoforte (xilografia).jpg](https://commons.wikimedia.org/wiki/File:Facciata_del_Santuario_di_Vicoforte_(xilografia).jpg) (file; print of 1900, when the towers still had spires) · [Commons: Santuario di Vicoforte](https://commons.wikimedia.org/wiki/Category:Santuario_di_Vicoforte) (category, 68 files and 3 subcategories; 9 dated before 1946, the latest 1923) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Santuario di Vicoforte}}
+- **Madonna del Carmine, Turin (Piedmont, Italy)**. A corner church with a bomb hole. Juvarra designed it, and it was built from 1732 to 1736, though the front was only finished in 1872. In the night of 8 August 1943 a bomb tore a gap between two side chapels and destroyed the wooden choir. The church stayed shut until 1955 ([it.wikipedia: Chiesa del Carmine (Torino)](https://it.wikipedia.org/wiki/Chiesa_del_Carmine_(Torino))). A photograph of 1925 shows it before the damage, with plain plaster walls, flat pilasters and a wavy brick bell tower at a street corner under tram wires ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Carmine._Torino-Chiesa_Del_Carmine,_Via_Del_Carmine_Angolo_Via_Bligny,_Vista_Da_Nord_Est_25P4.jpg)).
+  - Maps: {{MAPS: Chiesa della Madonna del Carmine, Turin, Italy}}
+  - Commons: [Commons: File:Gabinio.Carmine. Torino-Chiesa Del Carmine, Via Del Carmine Angolo Via Bligny, Vista Da Nord Est 25P4.jpg](https://commons.wikimedia.org/wiki/File:Gabinio.Carmine._Torino-Chiesa_Del_Carmine,_Via_Del_Carmine_Angolo_Via_Bligny,_Vista_Da_Nord_Est_25P4.jpg) (file; street corner on 15 October 1925) · [Commons: Madonna del Carmine (Turin)](https://commons.wikimedia.org/wiki/Category:Madonna_del_Carmine_(Turin)) (category, 4 files and 2 subcategories; none dated before 1946) · [Commons: Fondazione Torino Musei - Fondo Gabinio - Madonna del Carmine (Turin)](https://commons.wikimedia.org/wiki/Category:Fondazione_Torino_Musei_-_Fondo_Gabinio_-_Madonna_del_Carmine_(Turin)) (category, 2 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Chiesa del Carmine Torino bombardamento 1943}}
+
+#### 12. Nano Banana 3 prompt
+
+> A small square in Turin around 1940 with a long seventeenth-century brick palace. The front bends inwards, swells out in the middle and bends in again, three tall floors of dark red-brown brick with thick moulded frames round every window and small attic windows on top. A white stone doorway with a round balcony stands in the centre under a tall niche. To the right a plain yellow plaster block runs on in a straight line over a deep stone arcade with a bookstall and a café. Add smooth paving slabs, tram rails and overhead wires, an iron lamp with five arms, a small tram, two soldiers and a newspaper seller. Sandbags protect a statue in a wooden box. Leave out cars and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Barocco piemontese](https://it.wikipedia.org/wiki/Barocco_piemontese): the style in Piedmont.
+- [it.wikipedia: Piazza San Carlo](https://it.wikipedia.org/wiki/Piazza_San_Carlo): dates, size, arcades and the war years.
+- [it.wikipedia: Palazzo Carignano](https://it.wikipedia.org/wiki/Palazzo_Carignano): date, brick and the curved front.
+- [it.wikipedia: Guarino Guarini](https://it.wikipedia.org/wiki/Guarino_Guarini): the way he used brick.
+- [it.wikipedia: Filippo Juvarra](https://it.wikipedia.org/wiki/Filippo_Juvarra): his years at the court.
+- [it.wikipedia: Palazzo Madama (Torino)](https://it.wikipedia.org/wiki/Palazzo_Madama_(Torino)): date and parts of the stone front.
+- [it.wikipedia: Real chiesa di San Lorenzo](https://it.wikipedia.org/wiki/Real_chiesa_di_San_Lorenzo): the missing front and the star dome.
+- [it.wikipedia: Basilica di Superga](https://it.wikipedia.org/wiki/Basilica_di_Superga): dates, height and columns.
+- [it.wikipedia: Palazzina di caccia di Stupinigi](https://it.wikipedia.org/wiki/Palazzina_di_caccia_di_Stupinigi): plan, hall and stag.
+- [it.wikipedia: Reggia di Venaria Reale](https://it.wikipedia.org/wiki/Reggia_di_Venaria_Reale): dates, builders and the army years.
+- [it.wikipedia: Palazzo Saluzzo di Paesana](https://it.wikipedia.org/wiki/Palazzo_Saluzzo_di_Paesana): date, court and stairs.
+- [it.wikipedia: Santuario di Vicoforte](https://it.wikipedia.org/wiki/Santuario_di_Vicoforte): sizes and dates of the dome.
+- [it.wikipedia: Chiesa del Carmine (Torino)](https://it.wikipedia.org/wiki/Chiesa_del_Carmine_(Torino)): dates and the bomb of 1943.
+- [it.wikipedia: Santuario della Consolata](https://it.wikipedia.org/wiki/Santuario_della_Consolata): damage of August 1943.
+- [it.wikipedia: Bombardamenti di Torino](https://it.wikipedia.org/wiki/Bombardamenti_di_Torino): raids on the city.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, builders, plans and war damage are recorded, and many buildings have photographs from the 1920s and 1930s. Storey heights were not found and are estimates.
+
+### IT-30 · Lecce Baroque (*Barocco leccese*)
+
+**Category:** Urban or civic
+**At a glance:** Plain golden stone walls that burst into carving round doors, windows, balconies and roof edges: leaves, fruit, faces, animals and monsters.
+
+#### 1. Name and local term
+
+*Barocco leccese*. The stone is *pietra leccese*, *leccisu* in dialect, a fine, soft limestone that can be cut with hand tools and even turned like wood ([it.wikipedia: Pietra leccese](https://it.wikipedia.org/wiki/Pietra_leccese)). *Carparo* is its coarser cousin from the same area, used at Nardò and Gallipoli ([it.wikipedia: Pietra leccese](https://it.wikipedia.org/wiki/Pietra_leccese); [it.wikipedia: Chiesa di San Domenico (Nardò)](https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Nard%C3%B2)); [it.wikipedia: Concattedrale di Sant'Agata](https://it.wikipedia.org/wiki/Concattedrale_di_Sant'Agata)).
+
+#### 2. Regions and period
+
+- **Where.** Lecce and the heel of Italy round it: Nardò, Gallipoli, Galatina, Melpignano, and as far as Martina Franca ([it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese); [it.wikipedia: Chiesa dei Santi Pietro e Paolo (Galatina)](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_(Galatina)); [it.wikipedia: Convento degli Agostiniani (Melpignano)](https://it.wikipedia.org/wiki/Convento_degli_Agostiniani_(Melpignano)); [it.wikipedia: Basilica di San Martino (Martina Franca)](https://it.wikipedia.org/wiki/Basilica_di_San_Martino_(Martina_Franca))).
+- **When.** Santa Croce was started early, in 1549, but the style itself spread from the middle of the 1600s with Giuseppe Zimbalo and Giuseppe Cino. The Carmine church in Lecce was built from 1711 to 1733 ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce)); [it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese)).
+- **What the 1940s showed.** Government offices, a school for priests and busy parish churches in town, half-empty convents in the villages ([it.wikipedia: Palazzo dei Celestini](https://it.wikipedia.org/wiki/Palazzo_dei_Celestini); [it.wikipedia: Piazza del Duomo (Lecce)](https://it.wikipedia.org/wiki/Piazza_del_Duomo_(Lecce)); [it.wikipedia: Convento degli Agostiniani (Melpignano)](https://it.wikipedia.org/wiki/Convento_degli_Agostiniani_(Melpignano))).
+
+#### 3. Building types
+
+- **Order church.** One great carved front on a small square ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce)); [it.wikipedia: Chiesa di San Matteo (Lecce)](https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_(Lecce))).
+- **Convent as office.** Long two-storey wings round a court ([it.wikipedia: Palazzo dei Celestini](https://it.wikipedia.org/wiki/Palazzo_dei_Celestini)).
+- **Closed cathedral square.** Church, tower, bishop's house and seminary behind one gate ([it.wikipedia: Piazza del Duomo (Lecce)](https://it.wikipedia.org/wiki/Piazza_del_Duomo_(Lecce))).
+- **Town gate.** An arch with columns and saints ([it.wikipedia: Porta Rudiae](https://it.wikipedia.org/wiki/Porta_Rudiae)).
+- **Noble and middle-class houses.** The carving moved from churches to doors and balconies of private houses ([it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese)).
+
+#### 4. Silhouette and roof
+
+- **Flat town, one tower.** Roofs are flat terraces, and the bell tower of about 70 m stands far above them ([it.wikipedia: Piazza del Duomo (Lecce)](https://it.wikipedia.org/wiki/Piazza_del_Duomo_(Lecce)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Photo_Bell_tower_of_the_Cathedral_of_Santa_Maria_Assunta_in_Lecce_1930_-_Touring_Club_Italiano_s06118-01.jpg)).
+- **Busy tops.** Curved gables, urns and statues make a jagged edge against the sky ([Commons photograph](https://commons.wikimedia.org/wiki/File:Cattedrale_Gallippoli.JPG)).
+
+#### 5. Facade
+
+- **Two storeys.** Below a plain or calm level, above it the show ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce)); [it.wikipedia: Concattedrale di Sant'Agata](https://it.wikipedia.org/wiki/Concattedrale_di_Sant'Agata)).
+- **Raised blocks.** The palace walls are cut into small cushions that catch the sun ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lecce_Palazzo_dei_Celestini.JPG)).
+- **Bent wall.** San Matteo swells below and curves in above ([it.wikipedia: Chiesa di San Matteo (Lecce)](https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_(Lecce))).
+- **Heavy balcony.** A ledge across the whole front, carried by carved figures ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce))).
+
+**Palette:** white to straw yellow when fresh, honey and amber with age, brown-yellow for carparo, green shutters and doors, bright blue sky (after ([it.wikipedia: Pietra leccese](https://it.wikipedia.org/wiki/Pietra_leccese)) and the photograph ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lecce,_Palazzo_del_Seminario.jpg))).
+
+#### 6. Signature details
+
+- **Carriers.** Bent men, soldiers, a she-wolf, a dragon and other beasts hold up the balcony of Santa Croce ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce))).
+- **Round window in leaves.** A rose window framed by rings of flowers and little heads ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Croce_a_Lecce_-_FG01.jpg)).
+- **Window crowns.** Every window has its own carved frame with scrolls ([it.wikipedia: Palazzo dei Celestini](https://it.wikipedia.org/wiki/Palazzo_dei_Celestini)).
+- **Stone scales.** The middle of San Matteo looks like fish skin ([it.wikipedia: Chiesa di San Matteo (Lecce)](https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_(Lecce))).
+- **Carved well.** A stone well with columns and garlands in the seminary court ([it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese)).
+
+**Street furniture:** stone benches, iron balconies with pot plants, palms in small gardens, statues on tall columns, wall lamps ([Commons photograph](https://commons.wikimedia.org/wiki/File:Photo_View_of_Piazza_Vittorio_Emanuele_II_in_Lecce_1930_-_Touring_Club_Italiano_s06121-01.jpg)).
+
+#### 7. Typical proportions
+
+- **San Martino, Martina Franca.** A front about 37 m high on a base 24 m wide, 18 m wide in the upper part, with eleven steps in a half circle ([it.wikipedia: Basilica di San Martino (Martina Franca)](https://it.wikipedia.org/wiki/Basilica_di_San_Martino_(Martina_Franca))).
+- **Bell tower.** About 70 m in five blocks, each narrower than the last ([it.wikipedia: Piazza del Duomo (Lecce)](https://it.wikipedia.org/wiki/Piazza_del_Duomo_(Lecce)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Il_campanile_del_duomo_di_Lecce.jpg)).
+- **Palazzo dei Celestini.** Two tall storeys and no roof to be seen ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lecce_Palazzo_dei_Celestini.JPG)).
+
+**Kit fit:** taller than the kit. No measured storey height was found. In the photograph of Palazzo dei Celestini a person comes to about a quarter of the ground floor, so one palace storey stands for about two 350 cm storeys (estimate). The houses on the squares look close to kit height. Use plain kit walls in golden stone and keep the money for a few carved parts: window crown, door, balcony with beasts, urns for the roof edge.
+
+#### 8. Damaged and ruined look
+
+- **No big raids found.** The pages read on these buildings name no bomb damage. Lecce shows hunger and unrest instead: on 25 September 1945 police fired on a crowd in front of the government palace ([it.wikipedia: Palazzo dei Celestini](https://it.wikipedia.org/wiki/Palazzo_dei_Celestini)).
+- **Empty convents.** At Melpignano a roofless wing and broken cloister arches stand in grass ([it.wikipedia: Convento degli Agostiniani (Melpignano)](https://it.wikipedia.org/wiki/Convento_degli_Agostiniani_(Melpignano)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Chiesa_degli_Agostiniani_Melpignano.jpg)).
+- **Earthquake.** In 1743 a church at Nardò fell down behind its own front. That is a good model for a ruin: a rich wall with nothing behind it ([it.wikipedia: Chiesa di San Domenico (Nardò)](https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Nard%C3%B2))).
+
+#### 9. Weathering and vegetation
+
+- **Soft stone.** Wind, damp from the ground and smog eat it away, and the carving turns to sponge ([it.wikipedia: Pietra leccese](https://it.wikipedia.org/wiki/Pietra_leccese)).
+- **Milk coat.** Builders soaked the blocks in a liquid with milk to seal them ([it.wikipedia: Pietra leccese](https://it.wikipedia.org/wiki/Pietra_leccese)).
+- **Plants.** Capers and grass in cracks, palms and oleanders in the squares (estimate, after ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Piazzetta_Santa_Chiara_(Lecce)))).
+
+#### 10. Architects and builders
+
+Giuseppe Zimbalo, called *lo Zingarello*, and Giuseppe Cino ([it.wikipedia: Cattedrale di Maria Santissima Assunta (Lecce)](https://it.wikipedia.org/wiki/Cattedrale_di_Maria_Santissima_Assunta_(Lecce)); [it.wikipedia: Palazzo dei Celestini](https://it.wikipedia.org/wiki/Palazzo_dei_Celestini); [it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese)), Francesco Antonio Zimbalo and Cesare Penna at Santa Croce ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce))), Mauro and Emanuele Manieri ([it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese)), and Placido Buffelli for statues and altars ([it.wikipedia: Chiesa di San Matteo (Lecce)](https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_(Lecce)); [it.wikipedia: Convento degli Agostiniani (Melpignano)](https://it.wikipedia.org/wiki/Convento_degli_Agostiniani_(Melpignano))).
+
+#### 11. Real examples
+
+- **Basilica di Santa Croce, Lecce (Apulia, Italy)**. The wall people come to Lecce for. Building started in 1549, and three generations of local masters carved the front until after 1646. The lower half is calm, with six smooth columns. Then a long balcony rests on a row of carved men, animals and monsters, and above it a huge round window sits in a field of leaves, fruit and saints ([it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce))). In sunlight the soft local stone looks almost white, with deep black shadows ([Commons photograph](https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Croce_a_Lecce_-_FG01.jpg)).
+  - Maps: {{MAPS: Basilica di Santa Croce, Lecce, Italy}}
+  - Commons: [Commons: File:Basilica di Santa Croce a Lecce - FG01.jpg](https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Croce_a_Lecce_-_FG01.jpg) (file; the whole front and the paved square) · [Commons: Santa Croce (Lecce) - Facade](https://commons.wikimedia.org/wiki/Category:Santa_Croce_(Lecce)_-_Facade) (category, 63 files and 1 subcategory; 1 dated before 1946, the latest 1899) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Basilica di Santa Croce Lecce facciata}}
+- **Palazzo dei Celestini, Lecce (Apulia, Italy)**. The long palace next door to Santa Croce, first a monastery and government offices since 1807. Giuseppe Zimbalo built the ground floor and Giuseppe Cino the upper one between 1659 and 1695. On 25 September 1945 about 10,000 people protested here against hunger and high prices, and police shot three of them dead ([it.wikipedia: Palazzo dei Celestini](https://it.wikipedia.org/wiki/Palazzo_dei_Celestini)). The wall is cut into many small raised blocks, and each tall window has a thick carved frame of its own ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lecce_Palazzo_dei_Celestini.JPG)).
+  - Maps: {{MAPS: Palazzo dei Celestini, Lecce, Italy}}
+  - Commons: [Commons: File:Lecce Palazzo dei Celestini.JPG](https://commons.wikimedia.org/wiki/File:Lecce_Palazzo_dei_Celestini.JPG) (file; the long front on the square) · [Commons: File:Palais Celestini - Lecce (IT75) - 2026-10-26 - 10.jpg](https://commons.wikimedia.org/wiki/File:Palais_Celestini_-_Lecce_(IT75)_-_2026-10-26_-_10.jpg) (file; the arcaded court) · [Commons: Palazzo dei Celestini (Lecce)](https://commons.wikimedia.org/wiki/Category:Palazzo_dei_Celestini_(Lecce)) (category, 80 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palazzo dei Celestini Lecce cortile}}
+- **Cathedral bell tower, Lecce (Apulia, Italy)**. The tower you see from every roof in town. It is about 70 metres high and stands in the corner of the closed cathedral square, which is entered through a kind of stage gate with statues on both sides ([it.wikipedia: Piazza del Duomo (Lecce)](https://it.wikipedia.org/wiki/Piazza_del_Duomo_(Lecce))). Zimbalo built it between 1661 and 1682 as a pile of ever smaller blocks, each with a window and a balustrade that looks like a balcony ([it.wikipedia: Cattedrale di Maria Santissima Assunta (Lecce)](https://it.wikipedia.org/wiki/Cattedrale_di_Maria_Santissima_Assunta_(Lecce))). A photograph of 1930 frames it in a dark street arch ([Commons photograph](https://commons.wikimedia.org/wiki/File:Photo_Bell_tower_of_the_Cathedral_of_Santa_Maria_Assunta_in_Lecce_1930_-_Touring_Club_Italiano_s06118-01.jpg)).
+  - Maps: {{MAPS: Campanile del Duomo, Piazza del Duomo, Lecce, Italy}}
+  - Commons: [Commons: File:Photo Bell tower of the Cathedral of Santa Maria Assunta in Lecce 1930 - Touring Club Italiano s06118-01.jpg](https://commons.wikimedia.org/wiki/File:Photo_Bell_tower_of_the_Cathedral_of_Santa_Maria_Assunta_in_Lecce_1930_-_Touring_Club_Italiano_s06118-01.jpg) (file; through an arch, 1930) · [Commons: File:Il campanile del duomo di Lecce.jpg](https://commons.wikimedia.org/wiki/File:Il_campanile_del_duomo_di_Lecce.jpg) (file; the whole tower) · [Commons: Bell Tower of the cathedral (Lecce)](https://commons.wikimedia.org/wiki/Category:Bell_Tower_of_the_cathedral_(Lecce)) (category, 79 files; 1 dated before 1946, the latest 1930) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Piazza del Duomo Lecce campanile 1930}}
+- **Seminary, Lecce (Apulia, Italy)**. The palace side of the cathedral square, built between 1694 and 1709, with a richly carved well by Giuseppe Cino in its court ([it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese)). Later the front was tidied into something heavier and plainer ([it.wikipedia: Piazza del Duomo (Lecce)](https://it.wikipedia.org/wiki/Piazza_del_Duomo_(Lecce))). Flat strips run through two floors, each window has a carved crown, and a balcony with three small arches sits over the door. A plain extra floor was set back on the roof behind a balustrade ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lecce,_Palazzo_del_Seminario.jpg)). It is a good model for a school, an office or a headquarters.
+  - Maps: {{MAPS: Palazzo del Seminario, Piazza del Duomo, Lecce, Italy}}
+  - Commons: [Commons: File:Lecce, Palazzo del Seminario.jpg](https://commons.wikimedia.org/wiki/File:Lecce,_Palazzo_del_Seminario.jpg) (file; the front in evening light) · [Commons: Palazzo del Seminario (Lecce) - Exterior](https://commons.wikimedia.org/wiki/Category:Palazzo_del_Seminario_(Lecce)_-_Exterior) (category, 26 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palazzo del Seminario Lecce pozzo cortile}}
+- **San Matteo, Lecce (Apulia, Italy)**. The most Roman of the Lecce churches, on a tight street. It was built between 1667 and 1700. The lower half of the front swells outwards and the upper half curves inwards, an idea taken from Borromini's San Carlo in Rome. The middle of the wall is covered in stone scales like a fish ([it.wikipedia: Chiesa di San Matteo (Lecce)](https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_(Lecce))). Two thick columns stand on high square blocks, and over them runs a wavy ledge deep enough to stand on ([Commons photograph](https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Matteo_a_Lecce.jpg)).
+  - Maps: {{MAPS: Chiesa di San Matteo, Lecce, Italy}}
+  - Commons: [Commons: File:Chiesa di San Matteo a Lecce.jpg](https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Matteo_a_Lecce.jpg) (file; the bent front from below) · [Commons: San Matteo (Lecce) - Facade](https://commons.wikimedia.org/wiki/Category:San_Matteo_(Lecce)_-_Facade) (category, 25 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: San Matteo Lecce facciata}}
+- **Porta Rudiae, Lecce (Apulia, Italy)**. One of the old town gates, rebuilt in 1703 after an earlier one fell down. It is a single arch with two columns on each side, and carved busts of the legendary founders of the city. The town's patron saint Oronzo stands on top with other saints beside him ([it.wikipedia: Porta Rudiae](https://it.wikipedia.org/wiki/Porta_Rudiae)). On a postcard of 1903 the tall wooden doors are shut, trees grow on one side, and the ground in front is bare earth ([Commons photograph](https://commons.wikimedia.org/wiki/File:Porta_Rudiae,_Lecce_1903.jpg)). A strong way in or out for a map.
+  - Maps: {{MAPS: Porta Rudiae, Lecce, Italy}}
+  - Commons: [Commons: File:Porta Rudiae, Lecce 1903.jpg](https://commons.wikimedia.org/wiki/File:Porta_Rudiae,_Lecce_1903.jpg) (file; postcard of 1903) · [Commons: Porta Rudiae (Lecce)](https://commons.wikimedia.org/wiki/Category:Porta_Rudiae_(Lecce)) (category, 36 files; 1 dated before 1946, the latest 1903) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Porta Rudiae Lecce 1903}}
+- **Santa Chiara and its square, Lecce (Apulia, Italy)**. A church among ordinary houses. It was rebuilt between 1687 and 1691 and never got its top, so the bulging front ends in a flat line. The columns stand between empty niches ([it.wikipedia: Chiesa di Santa Chiara (Lecce)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Chiara_(Lecce))). A postcard of 1930 shows the square as a small town garden with palms and a statue. Plain houses of two and three floors with iron balconies and shutters line the right side, and the cathedral tower looks over the roofs ([Commons photograph](https://commons.wikimedia.org/wiki/File:Photo_View_of_Piazza_Vittorio_Emanuele_II_in_Lecce_1930_-_Touring_Club_Italiano_s06121-01.jpg)).
+  - Maps: {{MAPS: Chiesa di Santa Chiara, Piazzetta Vittorio Emanuele II, Lecce, Italy}}
+  - Commons: [Commons: File:Photo View of Piazza Vittorio Emanuele II in Lecce 1930 - Touring Club Italiano s06121-01.jpg](https://commons.wikimedia.org/wiki/File:Photo_View_of_Piazza_Vittorio_Emanuele_II_in_Lecce_1930_-_Touring_Club_Italiano_s06121-01.jpg) (file; postcard of the square, 1930) · [Commons: Piazzetta Santa Chiara (Lecce)](https://commons.wikimedia.org/wiki/Category:Piazzetta_Santa_Chiara_(Lecce)) (category, 13 files and 1 subcategory; 2 dated before 1946, the latest 1930) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Piazzetta Santa Chiara Lecce 1930}}
+- **San Domenico, Nardò (Apulia, Italy)**. One of the strangest fronts of the region, in a second town. It is cut from carparo, a coarser cousin of the Lecce stone ([it.wikipedia: Pietra leccese](https://it.wikipedia.org/wiki/Pietra_leccese)). An earthquake in 1743 brought down most of the church but left this wall standing ([it.wikipedia: Chiesa di San Domenico (Nardò)](https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Nard%C3%B2))). In a photograph of 1930 carved figures lean out between the columns on the lower half, and the upper half is quite plain ([Commons photograph](https://commons.wikimedia.org/wiki/File:Photo_Facade_of_the_church_of_San_Domenico_in_Nard%C3%B2_1930_-_Touring_Club_Italiano_s06132-01.jpg)). From 1943 to 1947 the Allies housed Jewish survivors of the camps in a seaside village of the same town ([it.wikipedia: Nardò](https://it.wikipedia.org/wiki/Nard%C3%B2)).
+  - Maps: {{MAPS: Chiesa di San Domenico, Nardò, Italy}}
+  - Commons: [Commons: File:Photo Facade of the church of San Domenico in Nardò 1930 - Touring Club Italiano s06132-01.jpg](https://commons.wikimedia.org/wiki/File:Photo_Facade_of_the_church_of_San_Domenico_in_Nard%C3%B2_1930_-_Touring_Club_Italiano_s06132-01.jpg) (file; the front in 1930) · [Commons: San Domenico (Nardò)](https://commons.wikimedia.org/wiki/Category:San_Domenico_(Nard%C3%B2)) (category, 24 files and 1 subcategory; 1 dated before 1946, the latest 1930) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Domenico Nardò facciata}}
+- **Cathedral of Sant'Agata, Gallipoli (Apulia, Italy)**. The cathedral of a port town on an island. The first stone was laid in 1629, and the front was finished in 1696, the date carved in its gable. It is made of carparo in two storeys, and the upper one follows ideas by Giuseppe Zimbalo of Lecce ([it.wikipedia: Concattedrale di Sant'Agata](https://it.wikipedia.org/wiki/Concattedrale_di_Sant'Agata)). The stone is warm brown-yellow. The lower wall is almost bare, and all the busts, scrolls and little pointed urns crowd together at the top ([Commons photograph](https://commons.wikimedia.org/wiki/File:Cattedrale_Gallippoli.JPG)).
+  - Maps: {{MAPS: Concattedrale di Sant'Agata, Gallipoli, Lecce, Italy}}
+  - Commons: [Commons: File:Cattedrale Gallippoli.JPG](https://commons.wikimedia.org/wiki/File:Cattedrale_Gallippoli.JPG) (file; the front from the street) · [Commons: Cathedral (Gallipoli)](https://commons.wikimedia.org/wiki/Category:Cathedral_(Gallipoli)) (category, 36 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Cattedrale Sant'Agata Gallipoli facciata}}
+- **Augustinian convent, Melpignano (Apulia, Italy)**. The weathered look. The convent was begun in 1573 and rebuilt from 1638 to a design by Zimbalo, and its church was finished in 1662. The door stands between pairs of carved columns on turned blocks. Later the convent lay empty for decades, and only pieces of the rich cloister arcade are left ([it.wikipedia: Convento degli Agostiniani (Melpignano)](https://it.wikipedia.org/wiki/Convento_degli_Agostiniani_(Melpignano))). The grey front, eaten by wind and rain, stands almost alone at the edge of the village beside a roofless wing ([Commons photograph](https://commons.wikimedia.org/wiki/File:Chiesa_degli_Agostiniani_Melpignano.jpg)).
+  - Maps: {{MAPS: Ex Convento degli Agostiniani, Melpignano, Italy}}
+  - Commons: [Commons: File:Chiesa degli Agostiniani Melpignano.jpg](https://commons.wikimedia.org/wiki/File:Chiesa_degli_Agostiniani_Melpignano.jpg) (file; the worn front in the open field) · [Commons: Ex Convento degli Agostiniani (Melpignano)](https://commons.wikimedia.org/wiki/Category:Ex_Convento_degli_Agostiniani_(Melpignano)) (category, 8 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Convento degli Agostiniani Melpignano}}
+
+#### 12. Nano Banana 3 prompt
+
+> A small square in Lecce around 1940 with a church of soft golden limestone. The lower half of the front is calm, with six smooth columns and three doors. Above it a long balcony rests on a row of crouching men, lions and dragons, and over that a big round window sits in a thick wreath of leaves, fruit and small heads, with saints in niches and stone urns along the curved top. Next to it stands a long two-storey palace with walls of small raised blocks and a carved crown over every tall window. Add big worn paving slabs, a palm, a water seller with a donkey cart, two women in black and green shutters. The sun is strong and the shadows are deep. Leave out cars and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Barocco leccese](https://it.wikipedia.org/wiki/Barocco_leccese): dates, builders and how the style spread.
+- [it.wikipedia: Pietra leccese](https://it.wikipedia.org/wiki/Pietra_leccese): the stone, its colour and how it ages.
+- [it.wikipedia: Basilica di Santa Croce (Lecce)](https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce_(Lecce)): dates, builders and the carved front.
+- [it.wikipedia: Palazzo dei Celestini](https://it.wikipedia.org/wiki/Palazzo_dei_Celestini): dates, windows, use and the shooting of 1945.
+- [it.wikipedia: Cattedrale di Maria Santissima Assunta (Lecce)](https://it.wikipedia.org/wiki/Cattedrale_di_Maria_Santissima_Assunta_(Lecce)): the bell tower.
+- [it.wikipedia: Piazza del Duomo (Lecce)](https://it.wikipedia.org/wiki/Piazza_del_Duomo_(Lecce)): the closed square, height of the tower and the seminary.
+- [it.wikipedia: Chiesa di San Matteo (Lecce)](https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_(Lecce)): dates, bent front and stone scales.
+- [it.wikipedia: Porta Rudiae](https://it.wikipedia.org/wiki/Porta_Rudiae): date and figures.
+- [it.wikipedia: Chiesa di San Domenico (Nardò)](https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Nard%C3%B2)): carparo and the earthquake.
+- [it.wikipedia: Concattedrale di Sant'Agata](https://it.wikipedia.org/wiki/Concattedrale_di_Sant'Agata): dates and stone.
+- [it.wikipedia: Convento degli Agostiniani (Melpignano)](https://it.wikipedia.org/wiki/Convento_degli_Agostiniani_(Melpignano)): dates and the empty years.
+- [it.wikipedia: Chiesa dei Santi Pietro e Paolo (Galatina)](https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Pietro_e_Paolo_(Galatina)): the same style at Galatina.
+- [it.wikipedia: Basilica di San Martino (Martina Franca)](https://it.wikipedia.org/wiki/Basilica_di_San_Martino_(Martina_Franca)): measurements of a front.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, builders, stone and one measured front are recorded. Storey heights of the palaces are estimates from photographs, and no page on war damage was found.
+
+### IT-31 · Neoclassical (*Neoclassicismo*)
+
+**Category:** Urban or civic
+**At a glance:** Clean, straight and symmetrical: temple porches, long rows of columns, flat gables, smooth stone bases and pale plaster, for theatres, palaces, gates, cafés and even waterworks.
+
+#### 1. Name and local term
+
+*Architettura neoclassica*. It went back to Greek and Roman buildings after the digs at Herculaneum and Pompeii, and against the show of the Baroque ([it.wikipedia: Architettura neoclassica](https://it.wikipedia.org/wiki/Architettura_neoclassica)). A *pronao* is a temple porch, a *timpano* the flat gable over it. *Stile impero* is used for the years of Napoleon (estimate).
+
+#### 2. Regions and period
+
+- **Where.** Milan, Trieste, Naples and Caserta most of all, with single great buildings in Genoa, Padua, Livorno and Turin ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala); [it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti); [it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli)); [it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta); [it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice); [it.wikipedia: Caffè Pedrocchi](https://it.wikipedia.org/wiki/Caff%C3%A8_Pedrocchi); [it.wikipedia: Cisternone (Livorno)](https://it.wikipedia.org/wiki/Cisternone_(Livorno)); [it.wikipedia: Chiesa della Gran Madre di Dio (Torino)](https://it.wikipedia.org/wiki/Chiesa_della_Gran_Madre_di_Dio_(Torino))).
+- **When.** From 1752, when Caserta was begun, still half Baroque, to 1846, when San Francesco di Paola was finished. La Scala dates from 1776 to 1778, the Cisternone from 1829 to 1842 ([it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta); [it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli)); [it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala); [it.wikipedia: Cisternone (Livorno)](https://it.wikipedia.org/wiki/Cisternone_(Livorno))).
+- **What the 1940s showed.** Burnt-out opera houses in Milan and Genoa, and the Allied headquarters in the royal palace at Caserta ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala); [it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice); [it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta)).
+
+#### 3. Building types
+
+- **Opera house.** A porch for carriages, a plain front and a big box behind ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala); [it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice)).
+- **Royal palace.** Endless rows of windows round square courts ([it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta)).
+- **Merchant's palace.** Columns and a dome on the harbour front ([it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti)).
+- **Round church.** After the Pantheon, with a colonnade or a flight of steps ([it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli)); [it.wikipedia: Tempio Canoviano](https://it.wikipedia.org/wiki/Tempio_Canoviano)).
+- **Useful temples.** A water tank, a coffee house, a silk mill and a customs gate ([it.wikipedia: Cisternone (Livorno)](https://it.wikipedia.org/wiki/Cisternone_(Livorno)); [it.wikipedia: Caffè Pedrocchi](https://it.wikipedia.org/wiki/Caff%C3%A8_Pedrocchi); [it.wikipedia: Belvedere di San Leucio](https://it.wikipedia.org/wiki/Belvedere_di_San_Leucio); [it.wikipedia: Arco della Pace](https://it.wikipedia.org/wiki/Arco_della_Pace)).
+
+#### 4. Silhouette and roof
+
+- **Low and level.** Roofs hide behind a flat edge or a balustrade with statues ([it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti)).
+- **Flat gable.** One wide, low triangle in the middle ([Commons photograph](https://commons.wikimedia.org/wiki/File:Front_facade_of_La_Scala,_Milan.jpg)).
+- **Low domes.** Broad and stepped, like the Pantheon ([it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli))).
+
+#### 5. Facade
+
+- **Three layers.** A stone base with flat joints, a tall floor with columns or pilasters, a small attic ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala); [it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta)).
+- **Middle first.** Columns stand only in the centre, and the sides stay plain ([it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti)).
+- **Lines, not lumps.** Edges are sharp and ornament is flat ([it.wikipedia: Architettura neoclassica](https://it.wikipedia.org/wiki/Architettura_neoclassica)).
+- **Blind arches.** Filled-in arches with plain windows at street level ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala)).
+
+**Palette:** white and grey stone, cream, yellow-ochre and orange plaster with white trim, pink-red courts at Caserta, green copper domes (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:5011TriestePalazzoCarciotti.jpg)) and ([Commons photograph](https://commons.wikimedia.org/wiki/File:ReggiadiCasertaInnerCourtyard01.jpg))).
+
+#### 6. Signature details
+
+- **Doric or Ionic porch.** Six or eight columns in a row ([it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice); [it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli)); [it.wikipedia: Tempio Canoviano](https://it.wikipedia.org/wiki/Tempio_Canoviano)).
+- **Half dome.** Open to the street, with square hollows, at Livorno ([it.wikipedia: Cisternone (Livorno)](https://it.wikipedia.org/wiki/Cisternone_(Livorno))).
+- **Stone lions.** Four at the doors of Caffè Pedrocchi ([it.wikipedia: Caffè Pedrocchi](https://it.wikipedia.org/wiki/Caff%C3%A8_Pedrocchi)).
+- **Bronze horses.** Six in a row and four more at the corners on top of the Milan arch ([it.wikipedia: Arco della Pace](https://it.wikipedia.org/wiki/Arco_della_Pace)).
+- **Framed words.** Long inscriptions in capitals over the porch ([Commons photograph](https://commons.wikimedia.org/wiki/File:Genoa_(25).jpg)).
+
+**Street furniture:** wide bare paving, granite posts with chains, tall iron lamps, waiting carriages, café tables ([Commons photograph](https://commons.wikimedia.org/wiki/File:Genoa_(25).jpg)) ([Commons photograph](https://commons.wikimedia.org/wiki/File:Basilique_Saint-Fran%C3%A7ois-de-Paule.png)).
+
+#### 7. Typical proportions
+
+- **Caserta.** 247 m by 190 m and 41 m high, five floors and a cellar, so about 8 m a floor on average (own arithmetic) ([it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta)).
+- **Milan arch.** 25 m high and 24 m wide ([it.wikipedia: Arco della Pace](https://it.wikipedia.org/wiki/Arco_della_Pace)).
+- **Possagno.** Columns 10.14 m high and 1.69 m thick at the foot ([it.wikipedia: Tempio Canoviano](https://it.wikipedia.org/wiki/Tempio_Canoviano)).
+- **Naples.** A round hall of 34 m under a dome 53 m high ([it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli))).
+
+**Kit fit:** taller than the kit. A floor at Caserta averages about 8 m, more than two 350 cm storeys (own arithmetic). A column of 10 m covers almost three kit storeys. The workers' rows at San Leucio have two low floors and fit the kit as they are (estimate from ([Commons photograph](https://commons.wikimedia.org/wiki/File:Caserta_San_Leucio.jpg))). One porch, one flat gable and one smooth stone base turn plain kit walls into this style.
+
+#### 8. Damaged and ruined look
+
+- **La Scala, August 1943.** A fire bomb brought down the ceiling and the top rows of boxes, and only the iron curtain saved the stage. The street front stood ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala)).
+- **Carlo Felice, Genoa.** Hit twice. Boxes, floors and ceilings were gone, and porch and outer arcades stood round an empty shell for decades ([it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice)).
+- **Caserta.** Damaged, then filled with Allied offices from October 1943 ([it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta)).
+
+#### 9. Weathering and vegetation
+
+- **Black and white stone.** Soot sits in the hollows, and rain washes the edges white (estimate).
+- **Missing metal.** Copper was taken off the Trieste dome in 1918 ([it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti)).
+- **Plaster columns.** Brick shows where the skin has fallen from cheap columns (estimate).
+
+#### 10. Architects and builders
+
+Luigi Vanvitelli ([it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta)), Giuseppe Piermarini ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala)), Matteo Pertsch ([it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti)), Luigi Cagnola ([it.wikipedia: Arco della Pace](https://it.wikipedia.org/wiki/Arco_della_Pace)), Carlo Barabino ([it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice)), Pietro Bianchi ([it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli))), Giuseppe Jappelli ([it.wikipedia: Caffè Pedrocchi](https://it.wikipedia.org/wiki/Caff%C3%A8_Pedrocchi)), Pasquale Poccianti ([it.wikipedia: Cisternone (Livorno)](https://it.wikipedia.org/wiki/Cisternone_(Livorno))), Francesco Collecini ([it.wikipedia: Belvedere di San Leucio](https://it.wikipedia.org/wiki/Belvedere_di_San_Leucio)) and Ferdinando Bonsignore in Turin ([it.wikipedia: Chiesa della Gran Madre di Dio (Torino)](https://it.wikipedia.org/wiki/Chiesa_della_Gran_Madre_di_Dio_(Torino))).
+
+#### 11. Real examples
+
+- **Teatro alla Scala, Milan (Lombardy, Italy)**. The world's best-known opera house, and from outside a quiet one. Giuseppe Piermarini built it between 1776 and 1778 for a narrow street, and the square in front came only in 1858. It has a rusticated ground floor with blind arches, a porch for carriages with a terrace on top, and a flat gable. In the night of 15 August 1943 a fire bomb brought down the ceiling and the upper rows of boxes ([it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala)). It opened again on 11 May 1946 ([Wikipedia: La Scala](https://en.wikipedia.org/wiki/La_Scala)). A photograph of 1906 shows the old street face ([Commons photograph](https://commons.wikimedia.org/wiki/File:Mil%C3%A1n%C3%B3i_Scala_(Teatro_alla_Scala)._Fortepan_17789.jpg)).
+  - Maps: {{MAPS: Teatro alla Scala, Milan, Italy}}
+  - Commons: [Commons: File:Milánói Scala (Teatro alla Scala). Fortepan 17789.jpg](https://commons.wikimedia.org/wiki/File:Mil%C3%A1n%C3%B3i_Scala_(Teatro_alla_Scala)._Fortepan_17789.jpg) (file; the theatre in 1906) · [Commons: File:Front facade of La Scala, Milan.jpg](https://commons.wikimedia.org/wiki/File:Front_facade_of_La_Scala,_Milan.jpg) (file; the front in 2016) · [Commons: Teatro alla Scala](https://commons.wikimedia.org/wiki/Category:Teatro_alla_Scala) (category, 123 files and 23 subcategories; 3 dated before 1946, the latest 1890) · [Commons: History of Teatro alla Scala](https://commons.wikimedia.org/wiki/Category:History_of_Teatro_alla_Scala) (category, 12 files and 6 subcategories; 4 dated before 1946, the latest 1927) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Teatro alla Scala Milano bombardamento 1943}}
+- **Palazzo Carciotti, Trieste (Friuli-Venezia Giulia, Italy)**. A merchant's house on the harbour front. The Greek trader Demetrio Carciotti had Matteo Pertsch build it between 1798 and 1805. Six tall Ionic columns stand on a smooth stone base, and statues line the balustrade in front of a round dome. The copper of the dome was taken off for the war effort in 1918, and offices of the Allied Military Government were here later ([it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti)). The walls are orange-yellow plaster with white stone round every window ([Commons photograph](https://commons.wikimedia.org/wiki/File:5011TriestePalazzoCarciotti.jpg)).
+  - Maps: {{MAPS: Palazzo Carciotti, Trieste, Italy}}
+  - Commons: [Commons: File:5011TriestePalazzoCarciotti.jpg](https://commons.wikimedia.org/wiki/File:5011TriestePalazzoCarciotti.jpg) (file; the harbour front) · [Commons: File:19130122 trieste palazzo carciotti.jpg](https://commons.wikimedia.org/wiki/File:19130122_trieste_palazzo_carciotti.jpg) (file; postcard of 1913) · [Commons: Palazzo Carciotti](https://commons.wikimedia.org/wiki/Category:Palazzo_Carciotti) (category, 32 files; 4 dated before 1946, the latest 1940) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo Carciotti Trieste riva}}
+- **Teatro Carlo Felice, Genoa (Liguria, Italy)**. The theatre that stayed a ruin. Carlo Barabino built it between 1825 and 1828, with a deep Doric porch and a stone arcade at the side. It was hit twice in the war. The boxes, floors and ceilings were gone, while the porch and the outer arcades stood, and a new house behind them was only begun in 1987 ([it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice)). An old album photograph shows it whole, with six heavy columns, a figure on the roof and a row of waiting carriages ([Commons photograph](https://commons.wikimedia.org/wiki/File:Genoa_(25).jpg)).
+  - Maps: {{MAPS: Teatro Carlo Felice, Genoa, Italy}}
+  - Commons: [Commons: File:Genoa (25).jpg](https://commons.wikimedia.org/wiki/File:Genoa_(25).jpg) (file; the theatre before the war) · [Commons: Historical images of Teatro Carlo Felice (Genoa)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Teatro_Carlo_Felice_(Genoa)) (category, 15 files; 13 dated before 1946, the latest 1924) · [Commons: Teatro Carlo Felice (Genoa) - Pronao](https://commons.wikimedia.org/wiki/Category:Teatro_Carlo_Felice_(Genoa)_-_Pronao) (category, 129 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Teatro Carlo Felice Genova bombardato 1943}}
+- **San Francesco di Paola, Naples (Campania, Italy)**. A church and a half-round colonnade that fill one side of the great palace square. The colonnade was begun in 1809 as a public forum under Joachim Murat. When the old king came back he added the church in thanks, built from 1816 to 1846 after the Pantheon in Rome, with a dome 53 metres high and a porch of six Ionic columns in white marble ([it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli))). In a photograph from before 1910 the paved square in front is wide and almost empty ([Commons photograph](https://commons.wikimedia.org/wiki/File:Basilique_Saint-Fran%C3%A7ois-de-Paule.png)).
+  - Maps: {{MAPS: Basilica Reale San Francesco di Paola, Piazza del Plebiscito, Naples, Italy}}
+  - Commons: [Commons: File:Basilique Saint-François-de-Paule.png](https://commons.wikimedia.org/wiki/File:Basilique_Saint-Fran%C3%A7ois-de-Paule.png) (file; the square, before 1910) · [Commons: San Francesco di Paola (Naples) - Exterior](https://commons.wikimedia.org/wiki/Category:San_Francesco_di_Paola_(Naples)_-_Exterior) (category, 25 files and 5 subcategories; 2 dated before 1946, the latest 1910) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Francesco di Paola Napoli 1943}}
+- **Caffè Pedrocchi, Padua (Veneto, Italy)**. A coffee house built like a temple. Giuseppe Jappelli designed it for the owner Antonio Pedrocchi, and the ground floor opened in 1831. Until 1916 it never closed, day or night, so people called it the café without doors. Four stone lions rest at the entrances ([it.wikipedia: Caffè Pedrocchi](https://it.wikipedia.org/wiki/Caff%C3%A8_Pedrocchi)). Open porches on short columns face the street, a loggia with tall columns sits above, and a pointed Gothic wing was stuck on the side in 1839 ([it.wikipedia: Caffè Pedrocchi](https://it.wikipedia.org/wiki/Caff%C3%A8_Pedrocchi); [Commons photograph](https://commons.wikimedia.org/wiki/File:055PadovaCaffePedrocchi.JPG)).
+  - Maps: {{MAPS: Caffè Pedrocchi, Padua, Italy}}
+  - Commons: [Commons: File:055PadovaCaffePedrocchi.JPG](https://commons.wikimedia.org/wiki/File:055PadovaCaffePedrocchi.JPG) (file; porch and Gothic wing at the corner) · [Commons: File:Padova caffè Pedrocchi.jpg](https://commons.wikimedia.org/wiki/File:Padova_caff%C3%A8_Pedrocchi.jpg) (file; print of 1903) · [Commons: Caffè Pedrocchi](https://commons.wikimedia.org/wiki/Category:Caff%C3%A8_Pedrocchi) (category, 45 files and 1 subcategory; 3 dated before 1946, the latest 1903) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Caffè Pedrocchi Padova 1940}}
+- **Cisternone, Livorno (Tuscany, Italy)**. A water tank that looks like a monument. Pasquale Poccianti built it between 1829 and 1842 to store and share out spring water for the port town, and it still does that job. Eight plain columns carry the porch, and above it opens a half dome with square hollows, like the Pantheon sliced in two. The side blocks have only slits and half-round windows ([it.wikipedia: Cisternone (Livorno)](https://it.wikipedia.org/wiki/Cisternone_(Livorno))). All of it is yellow-brown stone, set on a wide avenue among trees and flats ([Commons photograph](https://commons.wikimedia.org/wiki/File:Cisternone_livorno.JPG)).
+  - Maps: {{MAPS: Cisternone, Livorno, Italy}}
+  - Commons: [Commons: File:Cisternone livorno.JPG](https://commons.wikimedia.org/wiki/File:Cisternone_livorno.JPG) (file; the front in 2013) · [Commons: File:Livorno Cisternone o deposito dell’acqua potabile.jpg](https://commons.wikimedia.org/wiki/File:Livorno_Cisternone_o_deposito_dell%E2%80%99acqua_potabile.jpg) (file; print of 1900) · [Commons: Cisternone (Livorno)](https://commons.wikimedia.org/wiki/Category:Cisternone_(Livorno)) (category, 31 files; 2 dated before 1946, the latest 1900) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Cisternone Livorno}}
+- **Temple of Canova, Possagno (Veneto, Italy)**. A village church the size of a city landmark. The sculptor Antonio Canova paid for it himself and gave it to his home village. It was begun in 1819 and finished in 1830. The porch has Doric columns 10 metres high, like the Parthenon, and behind it stands a round body with a dome, like the Pantheon ([it.wikipedia: Tempio Canoviano](https://it.wikipedia.org/wiki/Tempio_Canoviano)). The stone is almost white, and the forecourt is a carpet of dark and light pebbles in star patterns, with wooded hills close behind ([Commons photograph](https://commons.wikimedia.org/wiki/File:Possagno,_tempio_canoviano_02.jpg)).
+  - Maps: {{MAPS: Tempio Canoviano, Possagno, Italy}}
+  - Commons: [Commons: File:Possagno, tempio canoviano 02.jpg](https://commons.wikimedia.org/wiki/File:Possagno,_tempio_canoviano_02.jpg) (file; the porch and the pebble forecourt) · [Commons: Tempio canoviano (Possagno)](https://commons.wikimedia.org/wiki/Category:Tempio_canoviano_(Possagno)) (category, 51 files and 3 subcategories; 1 dated before 1946, the latest 1899) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Tempio Canoviano Possagno}}
+- **Royal Palace, Caserta (Campania, Italy)**. One of the largest palaces of its century in Europe ([Wikipedia: Royal Palace of Caserta](https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta)), begun by Luigi Vanvitelli in 1752. It is 247 metres long, 190 deep and 41 high, with 1,742 windows and four courts. The walls are brick, travertine and marble. The Allies had their headquarters here from October 1943 ([it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta)). In April 1945 the German surrender in Italy was signed inside ([Wikipedia: Royal Palace of Caserta](https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta)). The courts have cut-off corners and five rows of windows in pink-red plaster over a grey stone base ([Commons photograph](https://commons.wikimedia.org/wiki/File:ReggiadiCasertaInnerCourtyard01.jpg)).
+  - Maps: {{MAPS: Reggia di Caserta, Caserta, Italy}}
+  - Commons: [Commons: File:ReggiadiCasertaInnerCourtyard01.jpg](https://commons.wikimedia.org/wiki/File:ReggiadiCasertaInnerCourtyard01.jpg) (file; one of the four courts) · [Commons: File:Campania Caserta2 tango7174.jpg](https://commons.wikimedia.org/wiki/File:Campania_Caserta2_tango7174.jpg) (file; the long front) · [Commons: Exterior of the Palace of Caserta](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Palace_of_Caserta) (category, 148 files; 6 dated before 1946, the latest 1910) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Reggia di Caserta 1945 Allied Force Headquarters}}
+- **San Leucio silk town, Caserta (Campania, Italy)**. A royal silk mill with a village round it. The king founded it in 1778, and Francesco Collecini drew the plans. Every worker got a house, with running water and a lavatory from the start, and children had to go to school ([it.wikipedia: Belvedere di San Leucio](https://it.wikipedia.org/wiki/Belvedere_di_San_Leucio)). The mill looks like a palace, with an orange front, white pilasters and a gable, at the end of a street of plain houses ([Commons photograph](https://commons.wikimedia.org/wiki/File:San_leucio.jpg)). Below it run the weavers' rows, two floors high, in long plain lines of cream and yellow plaster ([Commons photograph](https://commons.wikimedia.org/wiki/File:Caserta_San_Leucio.jpg)).
+  - Maps: {{MAPS: Complesso Monumentale Belvedere di San Leucio, Caserta, Italy}}
+  - Commons: [Commons: File:San leucio.jpg](https://commons.wikimedia.org/wiki/File:San_leucio.jpg) (file; the mill palace at the end of the street) · [Commons: File:Caserta San Leucio.jpg](https://commons.wikimedia.org/wiki/File:Caserta_San_Leucio.jpg) (file; the long rows of weavers' houses) · [Commons: File:San Leucio, panorama.jpg](https://commons.wikimedia.org/wiki/File:San_Leucio,_panorama.jpg) (file; postcard of 1910) · [Commons: Complesso Monumentale Belvedere di San Leucio](https://commons.wikimedia.org/wiki/Category:Complesso_Monumentale_Belvedere_di_San_Leucio) (category, 19 files and 2 subcategories; 2 dated before 1946, the latest 1910) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: San Leucio Caserta quartieri operai}}
+- **Arco della Pace, Milan (Lombardy, Italy)**. A city gate dressed as a Roman triumphal arch. Luigi Cagnola began it in 1807 for Napoleon, and it was finished under the Austrians in 1838 and named after peace. It has three openings and stands 25 metres high and 24 wide, with bronze horses on the roof. Two small customs houses went with it ([it.wikipedia: Arco della Pace](https://it.wikipedia.org/wiki/Arco_della_Pace)). In a colour print of about 1890 to 1900 it stands alone on a bare paved square, with a tree-lined road running away behind ([Commons photograph](https://commons.wikimedia.org/wiki/File:The_Arch_of_Peace,_Milan,_Italy-LCCN2001700894.jpg)).
+  - Maps: {{MAPS: Arco della Pace, Milan, Italy}}
+  - Commons: [Commons: File:The Arch of Peace, Milan, Italy-LCCN2001700894.jpg](https://commons.wikimedia.org/wiki/File:The_Arch_of_Peace,_Milan,_Italy-LCCN2001700894.jpg) (file; colour print of about 1890 to 1900) · [Commons: Historical images of Arco della Pace (Milan)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Arco_della_Pace_(Milan)) (category, 21 files and 2 subcategories; 10 dated before 1946, the latest 1941) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Arco della Pace Milano 1940}}
+
+#### 12. Nano Banana 3 prompt
+
+> A square in a north Italian city in 1945 with a burnt-out opera house of about 1830. A deep porch of six heavy grey stone columns with a plain flat gable stands unharmed in front. Behind it the big hall is an open shell: no roof, black smoke marks above the empty windows, twisted iron and rubble inside. A low stone arcade runs along the side. On the left stands a smooth ochre palace of three floors with a stone base, white window frames and a balustrade, its glass broken. Add wide paving slabs, tram rails, a bronze statue on a high base, a horse cart loaded with bricks and three workers with shovels. Grey, cream and ochre colours. Leave out cars and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Architettura neoclassica](https://it.wikipedia.org/wiki/Architettura_neoclassica): where the style came from and its main ideas.
+- [it.wikipedia: Teatro alla Scala](https://it.wikipedia.org/wiki/Teatro_alla_Scala): dates, front and the raid of August 1943.
+- [it.wikipedia: Palazzo Carciotti](https://it.wikipedia.org/wiki/Palazzo_Carciotti): dates, columns, dome and later offices.
+- [it.wikipedia: Teatro Carlo Felice](https://it.wikipedia.org/wiki/Teatro_Carlo_Felice): dates, porch and the ruin.
+- [it.wikipedia: Basilica di San Francesco di Paola (Napoli)](https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_di_Paola_(Napoli)): dates, sizes and colonnade.
+- [it.wikipedia: Caffè Pedrocchi](https://it.wikipedia.org/wiki/Caff%C3%A8_Pedrocchi): dates, porches and lions.
+- [it.wikipedia: Cisternone (Livorno)](https://it.wikipedia.org/wiki/Cisternone_(Livorno)): dates, columns and half dome.
+- [it.wikipedia: Tempio Canoviano](https://it.wikipedia.org/wiki/Tempio_Canoviano): dates and size of the columns.
+- [it.wikipedia: Reggia di Caserta](https://it.wikipedia.org/wiki/Reggia_di_Caserta): size, builder and the war years.
+- [it.wikipedia: Belvedere di San Leucio](https://it.wikipedia.org/wiki/Belvedere_di_San_Leucio): the silk town and its houses.
+- [it.wikipedia: Arco della Pace](https://it.wikipedia.org/wiki/Arco_della_Pace): dates, size and bronze horses.
+- [it.wikipedia: Chiesa della Gran Madre di Dio (Torino)](https://it.wikipedia.org/wiki/Chiesa_della_Gran_Madre_di_Dio_(Torino)): the Turin church and its builder.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, builders, war damage and many sizes are recorded. The height of one floor at Caserta is an average worked out from the total.
+
+### IT-32 · Grand city block and glass arcade (*Palazzo umbertino e galleria*)
+
+**Category:** Urban or civic
+**At a glance:** Whole new streets of tall, richly dressed blocks with shops below and flats above, and between them covered streets under roofs of iron and glass.
+
+#### 1. Name and local term
+
+*Stile umbertino*, after King Umberto I, for the mix of Renaissance, Baroque and classical parts of the late 19th century ([it.wikipedia: Stile umbertino](https://it.wikipedia.org/wiki/Stile_umbertino)). A *galleria* is a covered shopping street. *Risanamento*, "making healthy", was the official word for pulling down old quarters ([it.wikipedia: Risanamento di Napoli](https://it.wikipedia.org/wiki/Risanamento_di_Napoli); [it.wikipedia: Risanamento di Firenze](https://it.wikipedia.org/wiki/Risanamento_di_Firenze)).
+
+#### 2. Regions and period
+
+- **Where.** The big cities of the new kingdom: Turin, Milan, Florence, Rome, Naples and Genoa ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli)); [it.wikipedia: Piazza della Repubblica (Firenze)](https://it.wikipedia.org/wiki/Piazza_della_Repubblica_(Firenze)); [it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma)); [it.wikipedia: Via XX Settembre (Genova)](https://it.wikipedia.org/wiki/Via_XX_Settembre_(Genova)); [it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina)).
+- **When.** From 1861, when Porta Nuova station was begun, to 1911, when the Rome law courts opened. The Milan arcade dates from 1865 to 1878, the one in Naples from 1887 to 1890 ([it.wikipedia: Stazione di Torino Porta Nuova](https://it.wikipedia.org/wiki/Stazione_di_Torino_Porta_Nuova); [it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma)); [it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))).
+- **What the 1940s showed.** Smashed glass roofs in Milan and Naples, wrecked shops, and poor people's stalls under the arcades ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli)); [it.wikipedia: Piazza Vittorio Emanuele II (Roma)](https://it.wikipedia.org/wiki/Piazza_Vittorio_Emanuele_II_(Roma))).
+
+#### 3. Building types
+
+- **Glass arcade.** Two crossing indoor streets, or just one long room ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina)).
+- **Block of flats.** Shops and a low floor above them, three or four floors of flats, a deep eave ([it.wikipedia: Piazza Vittorio Emanuele II (Roma)](https://it.wikipedia.org/wiki/Piazza_Vittorio_Emanuele_II_(Roma)); [Commons photograph](https://commons.wikimedia.org/wiki/File:VittEmma.jpg)).
+- **Arcaded square.** One design all round, with a big arch ([it.wikipedia: Piazza della Repubblica (Firenze)](https://it.wikipedia.org/wiki/Piazza_della_Repubblica_(Firenze))).
+- **State palace.** Law courts, banks and ministries as heavy as mountains ([it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma)); [it.wikipedia: Palazzo Koch](https://it.wikipedia.org/wiki/Palazzo_Koch)).
+- **Iron halls.** Markets and stations with stone outside and iron inside ([it.wikipedia: Mercato di San Lorenzo (Firenze)](https://it.wikipedia.org/wiki/Mercato_di_San_Lorenzo_(Firenze)); [it.wikipedia: Stazione di Torino Porta Nuova](https://it.wikipedia.org/wiki/Stazione_di_Torino_Porta_Nuova)).
+
+#### 4. Silhouette and roof
+
+- **Glass vaults and domes.** 29.2 m high along the Milan arms and 47 m at the crossing ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II)).
+- **Even street line.** New streets keep one height from end to end ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Piazza_Nicola_Amore_e_Corso_Umberto.jpg)).
+- **Fan window.** The great half-round glass front of Porta Nuova ([Commons photograph](https://commons.wikimedia.org/wiki/File:Torino_Porta_Nuova_-_prospetto_principale_-_vista_da_nord_est_-_Fotografia_di_Mario_Gabinio_1931.jpg)).
+
+#### 5. Facade
+
+- **Mixed dress.** Columns, arches, gables, garlands and statues from several older styles in one front ([it.wikipedia: Stile umbertino](https://it.wikipedia.org/wiki/Stile_umbertino)).
+- **Stone below, plaster above.** Shop level in stone or false stone, flats in coloured plaster ([it.wikipedia: Stile umbertino](https://it.wikipedia.org/wiki/Stile_umbertino)).
+- **Shop bays.** An arch or tall frame with the shop window below and a low mezzanine window above ([it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))).
+- **Arcade inside and out.** The same rich front is used indoors ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))).
+
+**Palette:** ochre, orange and grey-brown plaster, white travertine in Rome, grey stone, dark red and dark green iron, clear glass, mosaic floors in red, black and cream (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:VittEmma.jpg)) and ([Commons photograph](https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_04.JPG))).
+
+#### 6. Signature details
+
+- **Iron ribs.** Thin round ribs with glass panes, often with a small dome at the crossing ([it.wikipedia: Galleria Mazzini (Genova)](https://it.wikipedia.org/wiki/Galleria_Mazzini_(Genova)); [it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))).
+- **Triumphal arch.** The way in from the big square ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Piazza della Repubblica (Firenze)](https://it.wikipedia.org/wiki/Piazza_della_Repubblica_(Firenze))).
+- **Balcony all round.** At the Subalpina it runs along the whole room above the shops ([it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina)).
+- **Mosaic floor.** Coats of arms and star signs under everyone's feet ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))).
+- **Four-horse car.** A huge bronze group on the roof of the law courts ([it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma))).
+
+**Street furniture:** hanging lamps, café tables, awnings, tram rails, newspaper kiosks, iron stands for posters ([Commons photograph](https://commons.wikimedia.org/wiki/File:Interieur_van_de_Mazzinigalerij_in_Genua_Genova._Galleria_Mazzini_(titel_op_object),_RP-F-F01093-J.jpg)) ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Corso_Umberto,_lastricatura.jpg)).
+
+#### 7. Typical proportions
+
+- **Milan arcade.** 14.5 m wide and 29.2 m high, twice as high as wide, with three floors and a mezzanine inside ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II)).
+- **Turin arcade.** 50 m long, 14 m wide and about 18 m high ([it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina)).
+- **Rome square.** 325 m by 185 m ([it.wikipedia: Piazza Vittorio Emanuele II (Roma)](https://it.wikipedia.org/wiki/Piazza_Vittorio_Emanuele_II_(Roma))).
+- **Rome law courts.** 170 m by 155 m ([it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma))).
+
+**Kit fit:** taller than the kit. No measured storey height was found. In the Turin arcade the shops and the floor with the balcony fill most of 18 m, so each takes about two 350 cm storeys (estimate). In the flats the shop floor is tall and the floors above are closer to the kit (estimate). A roof of iron ribs and glass, 14 m wide, fits over a street of three and a half kit walls (14 / 4, own arithmetic) and turns any two kit fronts into an arcade.
+
+#### 8. Damaged and ruined look
+
+- **Milan, August 1943.** The glass is gone, iron ribs hang bent, and stone, plaster and glass cover the floor ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [Commons photograph](https://commons.wikimedia.org/wiki/File:Milano,_Galleria_Vittorio_Emanuele_II_(bombardata)_01.jpg)).
+- **Naples.** Every glass roof of the Umberto arcade was shattered ([it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))), and on Corso Umberto shop fronts hung loose after the raid of 4 April 1943 ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli_1943,_Corso_Umberto,_negozi.jpg)).
+- **Turin.** Station and Subalpina were both damaged and rebuilt after the war ([it.wikipedia: Stazione di Torino Porta Nuova](https://it.wikipedia.org/wiki/Stazione_di_Torino_Porta_Nuova); [it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina)).
+
+#### 9. Weathering and vegetation
+
+- **Dirty glass.** Soot and pigeon mess turn the panes brown (estimate).
+- **Rust.** Red-brown lines run down from iron ribs and balconies (estimate).
+- **Plaster ornaments.** Garlands and brackets drop off and leave pale marks (estimate).
+
+#### 10. Architects and builders
+
+Giuseppe Mengoni in Milan and Florence ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II); [it.wikipedia: Mercato di San Lorenzo (Firenze)](https://it.wikipedia.org/wiki/Mercato_di_San_Lorenzo_(Firenze))), Pietro Carrera ([it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina)), Alessandro Mazzucchetti and Carlo Ceppi ([it.wikipedia: Stazione di Torino Porta Nuova](https://it.wikipedia.org/wiki/Stazione_di_Torino_Porta_Nuova)), Emmanuele Rocco, Ernesto di Mauro and the engineer Paolo Boubée in Naples ([it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))), Vincenzo Micheli in Florence ([it.wikipedia: Piazza della Repubblica (Firenze)](https://it.wikipedia.org/wiki/Piazza_della_Repubblica_(Firenze))), Guglielmo Calderini in Rome ([it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma))) and Cesare Gamba in Genoa ([it.wikipedia: Via XX Settembre (Genova)](https://it.wikipedia.org/wiki/Via_XX_Settembre_(Genova))).
+
+#### 11. Real examples
+
+- **Galleria Vittorio Emanuele II, Milan (Lombardy, Italy)**. The arcade all the others copy. Giuseppe Mengoni won the contest for it, the king laid the first stone in 1865, and the great arch on the cathedral square opened in 1878. The two glass-roofed streets are 196 and 105 metres long and cross under a dome 47 metres high. The raids of 15 and 16 August 1943 smashed the glass roof and part of the iron ([it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II)). A photograph from that month shows a bent iron skeleton, rubble on the mosaic floor and torn window frames ([Commons photograph](https://commons.wikimedia.org/wiki/File:Milano,_Galleria_Vittorio_Emanuele_II_(bombardata)_01.jpg)).
+  - Maps: {{MAPS: Galleria Vittorio Emanuele II, Milan, Italy}}
+  - Commons: [Commons: File:Milano, Galleria Vittorio Emanuele II (bombardata) 01.jpg](https://commons.wikimedia.org/wiki/File:Milano,_Galleria_Vittorio_Emanuele_II_(bombardata)_01.jpg) (file; inside after the raids of August 1943) · [Commons: File:Paolo Monti - Servizio fotografico (Milano, 1981) - BEIC 6354006.jpg](https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Milano,_1981)_-_BEIC_6354006.jpg) (file; the arch on the cathedral square, 1981) · [Commons: Historical images of the Galleria Vittorio Emanuele II (Milan) - Interior](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Galleria_Vittorio_Emanuele_II_(Milan)_-_Interior) (category, 21 files and 1 subcategory; 12 dated before 1946, the latest 1943) · [Commons: Historical images of the Galleria Vittorio Emanuele II (Milan) - Exterior](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Galleria_Vittorio_Emanuele_II_(Milan)_-_Exterior) (category, 10 files and 1 subcategory; 8 dated before 1946, the latest 1941) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Galleria Vittorio Emanuele II Milano 1943 bombardata}}
+- **Galleria Umberto I, Naples (Campania, Italy)**. The southern answer to Milan, higher and lighter. It was built between 1887 and 1890 on the site of slum lanes where cholera had raged. Four arms meet in an eight-sided hall 57 metres high under a dome of iron and glass. In the war bombs shattered every pane of the roof ([it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli))). The outside is a hollow curved front with a tall arch and a columned walk facing the opera house, as an old postcard shows ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Galleria_Umberto_2.jpg)).
+  - Maps: {{MAPS: Galleria Umberto I, Naples, Italy}}
+  - Commons: [Commons: File:Napoli, Galleria Umberto 2.jpg](https://commons.wikimedia.org/wiki/File:Napoli,_Galleria_Umberto_2.jpg) (file; postcard of the curved front, end of the 19th century) · [Commons: File:Sommer, Giorgio (1834-1914) - n. 1135 - Napoli - Galleria Umberto I.jpg](https://commons.wikimedia.org/wiki/File:Sommer,_Giorgio_(1834-1914)_-_n._1135_-_Napoli_-_Galleria_Umberto_I.jpg) (file; the hall inside) · [Commons: Historical images of Galleria Umberto I (Naples)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Galleria_Umberto_I_(Naples)) (category, 24 files; 17 dated before 1946, the latest 1920) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Galleria Umberto I Napoli 1944}}
+- **Galleria Subalpina, Turin (Piedmont, Italy)**. The small and cosy one. Pietro Carrera built it in eighteen months, and it opened on 30 December 1874. It is one room, 50 metres long, 14 wide and about 18 high, with shops below and a balcony running all the way round. A famous café and a music hall were inside. Bombs damaged part of it in the war ([it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina)). In photographs of 1926 daylight falls through the glass roof onto shop windows, awnings and an empty stone floor ([Commons photograph](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Galleria_Subalpina,_Piazza_Castello,_Vista_Da_Nord_025P3.jpg)).
+  - Maps: {{MAPS: Galleria Subalpina, Turin, Italy}}
+  - Commons: [Commons: File:Gabinio.Torino-Galleria Subalpina, Piazza Castello, Vista Da Nord 025P3.jpg](https://commons.wikimedia.org/wiki/File:Gabinio.Torino-Galleria_Subalpina,_Piazza_Castello,_Vista_Da_Nord_025P3.jpg) (file; inside on 9 September 1926) · [Commons: Historical images of Galleria Subalpina](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Galleria_Subalpina) (category, 5 files; none dated before 1946) · [Commons: Galleria Subalpina](https://commons.wikimedia.org/wiki/Category:Galleria_Subalpina) (category, 28 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Galleria Subalpina Torino}}
+- **Galleria Mazzini, Genoa (Liguria, Italy)**. A straight glass street behind the opera. It was laid out between about 1870 and 1880 together with Via Roma, which runs beside it, and old churches and convents were pulled down for both ([it.wikipedia: Galleria Mazzini (Genova)](https://it.wikipedia.org/wiki/Galleria_Mazzini_(Genova))). A photograph from the 19th century shows tall fronts with shop windows on both sides, a round-backed roof of iron and glass with small domes, and gas lamps hanging in a row ([Commons photograph](https://commons.wikimedia.org/wiki/File:Interieur_van_de_Mazzinigalerij_in_Genua_Genova._Galleria_Mazzini_(titel_op_object),_RP-F-F01093-J.jpg)).
+  - Maps: {{MAPS: Galleria Mazzini, Genoa, Italy}}
+  - Commons: [Commons: File:Interieur van de Mazzinigalerij in Genua Genova. Galleria Mazzini (titel op object), RP-F-F01093-J.jpg](https://commons.wikimedia.org/wiki/File:Interieur_van_de_Mazzinigalerij_in_Genua_Genova._Galleria_Mazzini_(titel_op_object),_RP-F-F01093-J.jpg) (file; inside, late 19th century) · [Commons: Galleria Mazzini (Genoa)](https://commons.wikimedia.org/wiki/Category:Galleria_Mazzini_(Genoa)) (category, 104 files; 3 dated before 1946, the latest 1895) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Galleria Mazzini Genova}}
+- **Piazza della Repubblica, Florence (Tuscany, Italy)**. A new square cut out of the oldest part of town. From 1885 the city pulled down the old market quarter with its towers and churches. In its place came big hotels, department stores and cafés, and an arcade with a triumphal arch in the middle, designed by Vincenzo Micheli ([it.wikipedia: Piazza della Repubblica (Firenze)](https://it.wikipedia.org/wiki/Piazza_della_Repubblica_(Firenze))). From the bell tower you see one long ochre block of four floors with round arches below, the arch standing taller in the centre, and red roofs all around ([Commons photograph](https://commons.wikimedia.org/wiki/File:Firenze-view.jpg)).
+  - Maps: {{MAPS: Piazza della Repubblica, Florence, Italy}}
+  - Commons: [Commons: File:Firenze-view.jpg](https://commons.wikimedia.org/wiki/File:Firenze-view.jpg) (file; the arcade block and the arch from above) · [Commons: Palazzo dell'Arcone di Piazza (Florence)](https://commons.wikimedia.org/wiki/Category:Palazzo_dell'Arcone_di_Piazza_(Florence)) (category, 34 files and 3 subcategories; none dated before 1946) · [Commons: Piazza della Repubblica (Florence)](https://commons.wikimedia.org/wiki/Category:Piazza_della_Repubblica_(Florence)) (category, 48 files and 13 subcategories; 8 dated before 1946, the latest 1915) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Piazza della Repubblica Firenze 1944}}
+- **Mercato Centrale, Florence (Tuscany, Italy)**. The working side of the style. The architect of the Milan arcade built this food market between 1870 and 1874 after the halls of Paris. It mixes iron, cast iron and glass with old Florentine stone, and each side has a loggia of ten round arches on grey stone columns ([it.wikipedia: Mercato di San Lorenzo (Firenze)](https://it.wikipedia.org/wiki/Mercato_di_San_Lorenzo_(Firenze))). Above the arches rises a tall iron and glass hall painted dark red, with green shutters below and market stalls pressed against the walls ([Commons photograph](https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_04.JPG); [Commons photograph](https://commons.wikimedia.org/wiki/File:Mercato_Centrale.JPG)).
+  - Maps: {{MAPS: Mercato Centrale, Florence, Italy}}
+  - Commons: [Commons: File:Mercato centrale di san lorenzo 04.JPG](https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_04.JPG) (file; arches and iron hall) · [Commons: File:Mercato Centrale.JPG](https://commons.wikimedia.org/wiki/File:Mercato_Centrale.JPG) (file; the side with street stalls) · [Commons: File:Veduta esterna del mercato centrale di Firenze durante l’esposizione di Floricultura (xilografia).jpg](https://commons.wikimedia.org/wiki/File:Veduta_esterna_del_mercato_centrale_di_Firenze_durante_l%E2%80%99esposizione_di_Floricultura_(xilografia).jpg) (file; print of 1874) · [Commons: Mercato Centrale (Florence)](https://commons.wikimedia.org/wiki/Category:Mercato_Centrale_(Florence)) (category, 25 files and 2 subcategories; 1 dated before 1946, the latest 1874) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Mercato Centrale San Lorenzo Firenze}}
+- **Palazzo di Giustizia, Rome (Lazio, Italy)**. The heavyweight. Guglielmo Calderini's law courts were built between 1889 and 1911, 170 metres long and 155 deep, all faced in travertine. Romans call it Palazzaccio, the ugly great palace, and one critic said the stone had tetanus. A special court of the dictatorship sat here from 1926 to 1943 ([it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma))). In an old photograph it lies along the river wall behind a row of trees, with three stepped roof blocks and deep window frames everywhere ([Commons photograph](https://commons.wikimedia.org/wiki/File:Edifici_de_Roma_amb_un_riu_en_primer_terme.jpeg)).
+  - Maps: {{MAPS: Palazzo di Giustizia, Piazza Cavour, Rome, Italy}}
+  - Commons: [Commons: File:Edifici de Roma amb un riu en primer terme.jpeg](https://commons.wikimedia.org/wiki/File:Edifici_de_Roma_amb_un_riu_en_primer_terme.jpeg) (file; from across the river, before 1926) · [Commons: Palazzo di Giustizia (Rome)](https://commons.wikimedia.org/wiki/Category:Palazzo_di_Giustizia_(Rome)) (category, 174 files and 1 subcategory; 5 dated before 1946, the latest 1926, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo di Giustizia Roma Palazzaccio 1944}}
+- **Piazza Vittorio Emanuele II, Rome (Lazio, Italy)**. The new capital's housing square, built from about 1880, soon after the government moved to Rome. It is 325 by 185 metres, with a garden in the middle and tall blocks of flats over arcades on all sides. Right after the war the arcades were full of stalls that sold loose tobacco from cigarette ends and spare parts for bicycles ([it.wikipedia: Piazza Vittorio Emanuele II (Roma)](https://it.wikipedia.org/wiki/Piazza_Vittorio_Emanuele_II_(Roma))). The arcade is plain, with round columns, cream vaults and shop shutters ([Commons photograph](https://commons.wikimedia.org/wiki/File:2019-06_Roma_(6).jpg)). The corner houses are orange plaster, six floors high ([Commons photograph](https://commons.wikimedia.org/wiki/File:VittEmma.jpg)).
+  - Maps: {{MAPS: Piazza Vittorio Emanuele II, Rome, Italy}}
+  - Commons: [Commons: File:VittEmma.jpg](https://commons.wikimedia.org/wiki/File:VittEmma.jpg) (file; a corner block seen from the arcade) · [Commons: File:2019-06 Roma (6).jpg](https://commons.wikimedia.org/wiki/File:2019-06_Roma_(6).jpg) (file; inside the arcade) · [Commons: Piazza Vittorio Emanuele II (Rome) - Arcades](https://commons.wikimedia.org/wiki/Category:Piazza_Vittorio_Emanuele_II_(Rome)_-_Arcades) (category, 7 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Piazza Vittorio Emanuele II Roma portici mercato 1945}}
+- **Porta Nuova station, Turin (Piedmont, Italy)**. A railway station that behaves like a palace. Alessandro Mazzucchetti and the young Carlo Ceppi built it between 1861 and 1868 around one huge vault with a glass front. It was damaged in the war and changed inside between 1948 and 1953 ([it.wikipedia: Stazione di Torino Porta Nuova](https://it.wikipedia.org/wiki/Stazione_di_Torino_Porta_Nuova)). A photograph of 1931 shows the long front with two rows of round arches, a huge fan-shaped window in the middle and a balustrade along the roof, on a square criss-crossed by tram wires ([Commons photograph](https://commons.wikimedia.org/wiki/File:Torino_Porta_Nuova_-_prospetto_principale_-_vista_da_nord_est_-_Fotografia_di_Mario_Gabinio_1931.jpg)).
+  - Maps: {{MAPS: Stazione di Torino Porta Nuova, Turin, Italy}}
+  - Commons: [Commons: File:Torino Porta Nuova - prospetto principale - vista da nord est - Fotografia di Mario Gabinio 1931.jpg](https://commons.wikimedia.org/wiki/File:Torino_Porta_Nuova_-_prospetto_principale_-_vista_da_nord_est_-_Fotografia_di_Mario_Gabinio_1931.jpg) (file; the front in 1931) · [Commons: Torino Porta Nuova train station](https://commons.wikimedia.org/wiki/Category:Torino_Porta_Nuova_train_station) (category, 23 files and 4 subcategories; 1 dated before 1946, the latest 1931) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Torino Porta Nuova stazione 1943}}
+- **Corso Umberto I, Naples (Campania, Italy)**. The straight street cut through the slums after the cholera of 1884. Behind its grand blocks the old alleys stayed almost as poor as before ([it.wikipedia: Risanamento di Napoli](https://it.wikipedia.org/wiki/Risanamento_di_Napoli)). It opened in 1894, and the tall blocks at the main crossing have cut-off corners and shops below ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Corso_Umberto,_lastricatura.jpg); [Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Piazza_Nicola_Amore_e_Corso_Umberto.jpg)). After the raid of 4 April 1943 people walk past wrecked shops, with bent iron frames hanging down and rubble on the pavement ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli_1943,_Corso_Umberto,_negozi.jpg)).
+  - Maps: {{MAPS: Corso Umberto I, Naples, Italy}}
+  - Commons: [Commons: File:Napoli, Piazza Nicola Amore e Corso Umberto.jpg](https://commons.wikimedia.org/wiki/File:Napoli,_Piazza_Nicola_Amore_e_Corso_Umberto.jpg) (file; the main crossing, early 20th century) · [Commons: File:Napoli 1943, Corso Umberto, negozi.jpg](https://commons.wikimedia.org/wiki/File:Napoli_1943,_Corso_Umberto,_negozi.jpg) (file; bombed shops, 4 April 1943) · [Commons: File:Napoli, Corso Umberto, lastricatura.jpg](https://commons.wikimedia.org/wiki/File:Napoli,_Corso_Umberto,_lastricatura.jpg) (file; paving work in the 1900s) · [Commons: Historical images of Corso Umberto I (Naples)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Corso_Umberto_I_(Naples)) (category, 15 files and 2 subcategories; 6 dated before 1946, the latest 1943) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Corso Umberto I Napoli bombardamento 1943}}
+
+#### 12. Nano Banana 3 prompt
+
+> The crossing of a grand Italian shopping arcade in late 1943, cut open so that we look in from the street. Four tall storeys of carved grey-brown fronts with arches, pilasters and balconies face each other across a mosaic floor. The round roof of iron ribs has lost all its glass, some ribs hang down bent, and daylight falls on heaps of plaster, glass and broken frames. Shop windows are boarded with planks, one café has opened again with two small tables, and a man sweeps a path. Outside a high triumphal arch joins a five-storey ochre block with awnings and iron balconies. Add tram rails, a handcart and a soldier with a bicycle. Leave out cars and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Stile umbertino](https://it.wikipedia.org/wiki/Stile_umbertino): name and parts of the style.
+- [it.wikipedia: Galleria Vittorio Emanuele II](https://it.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II): dates, sizes and the raids of August 1943.
+- [it.wikipedia: Galleria Umberto I (Napoli)](https://it.wikipedia.org/wiki/Galleria_Umberto_I_(Napoli)): dates, height, shop bays and broken glass.
+- [it.wikipedia: Galleria dell'Industria Subalpina](https://it.wikipedia.org/wiki/Galleria_dell'Industria_Subalpina): dates, sizes and damage.
+- [it.wikipedia: Galleria Mazzini (Genova)](https://it.wikipedia.org/wiki/Galleria_Mazzini_(Genova)): dates and iron roof.
+- [it.wikipedia: Piazza della Repubblica (Firenze)](https://it.wikipedia.org/wiki/Piazza_della_Repubblica_(Firenze)): the cleared market and the arcades.
+- [it.wikipedia: Mercato di San Lorenzo (Firenze)](https://it.wikipedia.org/wiki/Mercato_di_San_Lorenzo_(Firenze)): dates, builder and materials.
+- [it.wikipedia: Palazzo di Giustizia (Roma)](https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_(Roma)): dates, size and stone.
+- [it.wikipedia: Palazzo Koch](https://it.wikipedia.org/wiki/Palazzo_Koch): a bank palace in the same taste.
+- [it.wikipedia: Piazza Vittorio Emanuele II (Roma)](https://it.wikipedia.org/wiki/Piazza_Vittorio_Emanuele_II_(Roma)): size, arcades and stalls after the war.
+- [it.wikipedia: Stazione di Torino Porta Nuova](https://it.wikipedia.org/wiki/Stazione_di_Torino_Porta_Nuova): dates, builders and damage.
+- [it.wikipedia: Risanamento di Napoli](https://it.wikipedia.org/wiki/Risanamento_di_Napoli): the clearing of Naples.
+- [it.wikipedia: Risanamento di Firenze](https://it.wikipedia.org/wiki/Risanamento_di_Firenze): the clearing of Florence.
+- [it.wikipedia: Via XX Settembre (Genova)](https://it.wikipedia.org/wiki/Via_XX_Settembre_(Genova)): the new street in Genoa.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, builders, sizes of the arcades and war damage are recorded, with photographs taken in 1943. Storey heights are estimates.
 
 ### Considered and not given a slot: Italy
 

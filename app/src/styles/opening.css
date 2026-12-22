@@ -1,7 +1,12 @@
-/* The opening of the front page: a paper map rolls out (src/opening/). Until it starts, the page is covered with the colour of the floor. */
-.opening body::before, .opening-scene { position: fixed; inset: 0; z-index: 200; background: radial-gradient(ellipse at 45% 62%, #6b4632, #452b1f 55%, #2c1b14); }
-.opening body::before { content: ''; }
-.opening:not(.held) body::before { animation: uncover 0s 4s forwards; } /* if the code never arrives, the page still shows */
+/* The opening of the front page: a paper map rolls out (src/opening/). Until it starts, the page is covered with the colour of the
+   floor, and then with a still of the first moment: the closed roll. Its place matches the moving picture, which fades in over it. */
+.opening body::before, .opening body::after, .opening-scene { position: fixed; inset: 0; z-index: 200; }
+.opening-scene { z-index: 201; } /* the still belongs to the end of the page, and would lie on top otherwise */
+.opening body::before { content: ''; background: radial-gradient(ellipse at 45% 62%, #6b4632, #452b1f 55%, #2c1b14); }
+.opening body::after { content: ''; background: url(../opening/roll-wide.avif) center / cover; opacity: 0; transition: opacity .25s; }
+.opening.roll body::after { opacity: 1; }
+.opening:not(.held) body::before, .opening:not(.held) body::after { animation: uncover 0s 8s forwards; } /* if the code never arrives, the page still shows */
+.opening.lifting body::before, .opening.lifting body::after { opacity: 0; transition: opacity .3s; pointer-events: none; }
 @keyframes uncover { to { visibility: hidden; } }
 .opening-scene canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity .3s; }
 .opening-scene.on canvas { opacity: 1; }
@@ -21,6 +26,7 @@
 @keyframes rise-in { from { transform: translateY(22px); opacity: 0; } }
 @keyframes pop { from { --pop: 0; opacity: 0; } }
 @media (max-width: 760px) {
+  .opening body::after { background-image: url(../opening/roll-tall.avif); }
   .arriving .top nav { animation: bar-in .3s ease-out backwards; }
   .arriving .top nav a { animation: none; }
   @keyframes bar-in { from { transform: translateY(100%); } }

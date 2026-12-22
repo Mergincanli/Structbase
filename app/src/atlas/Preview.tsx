@@ -1,8 +1,15 @@
+import type { Ref } from 'preact';
 import type { Index, Region } from '../data';
 import { drawingUrl } from '../data';
 import { Picture } from '../ui/bits';
 
-export interface Hover { region?: string; card?: string; x: number; y: number }
+export interface Hover { region?: string; card?: string }
+
+/** Where the note goes, as a CSS transform: beside the pointer, and always inside the map. */
+export function besidePointer([x, y]: [number, number], width: number, height: number): string {
+  const left = x + 18 + 250 > width ? x - 18 - 250 : x + 18, top = Math.max(12, Math.min(height - 210, y - 30));
+  return `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
+}
 
 const count = (n: number, one: string, many = `${one}s`) => (n ? `${n} ${n === 1 ? one : many}` : '');
 
@@ -19,15 +26,13 @@ export const kindName = (r: Region, index: Index): string => {
   return r.kind === 'pair' ? `Across the border: ${places}` : r.kind === 'zone' ? `WW2 front line: ${places}` : places;
 };
 
-export function Preview({ hover, index, width, height }: { hover: Hover; index: Index; width: number; height: number }) {
+export function Preview({ hover, index, box, at }: { hover: Hover; index: Index; box: Ref<HTMLDivElement>; at: string }) {
   const region = index.regions.find((r) => r.key === hover.region);
   const card = index.entries.find((e) => e.id === hover.card) ?? (region?.kind === 'spot' ? index.entries[region.own[0]] : undefined);
   if (!region && !card) return null;
-  const left = hover.x + 18 + 250 > width ? hover.x - 18 - 250 : hover.x + 18;
-  const top = Math.max(12, Math.min(height - 210, hover.y - 30));
   const some = region ? [...region.own, ...(region.shared ?? [])].slice(0, 4).map((i) => index.entries[i]) : [];
   return (
-    <div class="preview sheet" style={{ transform: `translate(${Math.round(left)}px, ${Math.round(top)}px)` }} aria-hidden="true">
+    <div class="preview sheet" ref={box} style={{ transform: at }} aria-hidden="true">
       {card ? (
         <>
           <Picture card={card} eager />

@@ -65,7 +65,7 @@ describe('the built data', () => {
     const first = { country: 15, pair: 25, spot: 12, zone: 7 }; // Runs 1 to 4
     for (const kind in first) assert.ok(count(kind) >= first[kind], `${count(kind)} of kind ${kind}`);
     for (const r of site.index.regions) {
-      if (r.kind === 'pair') assert.ok(site.map.ribbons[r.key]?.d, `${r.key} has no ribbon`);
+      if (r.kind === 'pair') assert.ok(site.map.ribbons[r.key]?.arcs.length, `${r.key} has no ribbon`);
       if (r.kind === 'zone') assert.ok(site.map.zones[r.key]?.d, `${r.key} has no shape`);
     }
   });

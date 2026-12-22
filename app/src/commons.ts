@@ -1,6 +1,6 @@
 // Wikimedia Commons photos. The build ships a photo index, so a page normally needs no API call: the
 // thumbnails are plain image addresses. Pages missing from the index are looked up live, one at a time.
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { CommonsPage, Photo } from './data';
 import { choose } from './photo-choice.ts';
 
@@ -113,8 +113,10 @@ export function usePhotos(pages: CommonsPage[]): { photos: { page: CommonsPage; 
     }
     return () => { on = false; };
   }, [key]);
-  const seen = new Set<string>();
-  const photos = pages.flatMap((page) => (page.f ?? live[page.t ?? ''] ?? []).map((photo) => ({ page, photo })))
-    .filter(({ photo }) => !seen.has(photo.f) && seen.add(photo.f));
+  const photos = useMemo(() => {
+    const seen = new Set<string>();
+    return pages.flatMap((page) => (page.f ?? live[page.t ?? ''] ?? []).map((photo) => ({ page, photo })))
+      .filter(({ photo }) => !seen.has(photo.f) && seen.add(photo.f));
+  }, [key, live]);
   return { photos, searching: missing.some((p) => !live[p.t!]) };
 }
