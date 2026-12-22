@@ -500,6 +500,30 @@ Anonymous village builders. The board gables were made by carpenters from Kozár
   - Maps: {{MAPS: Polichno, okres Lučenec}}
   - Commons: [Commons: Polichno, Slovakia](https://commons.wikimedia.org/wiki/Category:Polichno,_Slovakia) (category, 27 files; none dated before 1946) (for the village, not the parish house; pick photographs from before 1945)
   - Images: {{IMAGES: gánok Polichno Novohrad}}
+- **Stará Hora wine village, Sebechleby (near Krupina) (Hont, Slovakia)**. The wine-cellar version: small vineyard houses of one or two rooms with a columned porch, built in front of cellars cut into soft volcanic rock. They stand round a small spindle-shaped square with a chapel of 1737 ([Wikipedia (sk): Sebechleby](https://sk.wikipedia.org/wiki/Sebechleby)).
+  - Maps: {{MAPS: Stará Hora, Sebechleby}}
+  - Commons: [Commons: Pamiatková rezervácia ľudovej architektúry (Sebechleby)](https://commons.wikimedia.org/wiki/Category:Pamiatkov%C3%A1_rezerv%C3%A1cia_%C4%BEudovej_architekt%C3%BAry_%28Sebechleby%29) (category, 78 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Sebechleby Stará Hora vinohradnícke domčeky}}
+- **House No. 142 and the rock dwellings, Brhlovce (near Levice) (Hont, Slovakia)**. The yard cut in rock: cellars, summer kitchens and stables carved into the tuff behind the houses, some of them once lived in. House No. 142 is open as an exhibition ([Wikipedia (sk): Brhlovce](https://sk.wikipedia.org/wiki/Brhlovce)).
+  - Maps: {{MAPS: Skalné obydlia, Brhlovce 142}}
+  - Commons: [Commons: House Nr. 142 in Brhlovce](https://commons.wikimedia.org/wiki/Category:House_Nr._142_in_Brhlovce) (category, 12 files; none dated before 1946) · [Commons: Tuff buildings in Brhlovce](https://commons.wikimedia.org/wiki/Category:Tuff_buildings_in_Brhlovce) (category, 25 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Brhlovce skalné obydlia dom 142}}
+- **Palóc house museum, Árpád út 20, Kisterenye (Bátonyterenye) (Nógrád, Hungary)**. The ordinary house as it stood around 1900: room, kitchen, pantry and stable in one line under a half-hipped roof. The timber gable carries the letters and date TJ 1901, from the owner who swapped the thatch for tiles, and people lived here until 1986 ([Wikipedia (hu): Bátonyterenye](https://hu.wikipedia.org/wiki/B%C3%A1tonyterenye)).
+  - Maps: {{MAPS: Palóc Tájház, Árpád út 20, Bátonyterenye}}
+  - Commons: [Commons: Palóc Tájház (Bátonyterenye)](https://commons.wikimedia.org/wiki/Category:Pal%C3%B3c_T%C3%A1jh%C3%A1z_%28B%C3%A1tonyterenye%29) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kisterenye Palóc Tájház Árpád út}}
+- **Rákóczi Ferenc utca, Jósvafő (near Rudabánya) (Borsod-Abaúj-Zemplén, Hungary)**. The stream-side street: rows of porch houses of the 19th century and timber-framed barns follow the bends of the brooks through a village centre protected since 1999 ([Wikipedia (hu): Jósvafő](https://hu.wikipedia.org/wiki/J%C3%B3svaf%C5%91)). A photograph of 1930 on Commons shows this street and the Jósva brook.
+  - Maps: {{MAPS: Rákóczi Ferenc utca, Jósvafő}}
+  - Commons: [Commons: Jósvafő](https://commons.wikimedia.org/wiki/Category:J%C3%B3svaf%C5%91) (category, 23 files and 14 subcategories; 5 dated before 1946, the latest 1943) · [Commons: File:Rákóczi Ferenc utca, szemben a Jósva-patak. Fortepan 95404.jpg](https://commons.wikimedia.org/wiki/File:R%C3%A1k%C3%B3czi_Ferenc_utca,_szemben_a_J%C3%B3sva-patak._Fortepan_95404.jpg) (file; Fortepan photograph of 1930, the street and the Jósva brook) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Jósvafő Rákóczi utca 1930 Fortepan tornácos ház}}
+- **Cave dwellings, Honvéd utca, Noszvaj (near Eger) (Heves and Borsod border, Hungary)**. The poorest version: a group of cellar houses dug into the soft rock at the edge of the village, probably in the 19th century, and used by artists since the 1990s. In the village a farmhouse of 1889 in cut local stone shows the richer side ([Wikipedia (hu): Noszvaj](https://hu.wikipedia.org/wiki/Noszvaj)).
+  - Maps: {{MAPS: Barlanglakások, Honvéd utca, Noszvaj}}
+  - Commons: [Commons: Cave dwellings (Noszvaj)](https://commons.wikimedia.org/wiki/Category:Cave_dwellings_%28Noszvaj%29) (category, 34 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Noszvaj barlanglakások}}
+- **Palóc house, Sziget utca 10, Parád (Heves, Hungary)**. The oldest timber house of the group: built in 1770, the last surviving piece of timber building in the Mátra hills, open to visitors since 1963 ([Wikipedia (hu): Parád](https://hu.wikipedia.org/wiki/Par%C3%A1d)).
+  - Maps: {{MAPS: Palóc ház, Sziget utca 10, Parád}}
+  - Commons: [Commons: Region houses in Parád](https://commons.wikimedia.org/wiki/Category:Region_houses_in_Par%C3%A1d) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Parád palóc ház Sziget utca 1770}}
 
 #### 12. Nano Banana 3 prompt
 

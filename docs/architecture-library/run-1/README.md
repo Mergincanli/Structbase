@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 57 styles and 488 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 57 styles and 523 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 

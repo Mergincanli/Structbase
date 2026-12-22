@@ -95,6 +95,34 @@ Posavina traditional wooden house (*posavska tradicijska drvena kuća*), with th
   - Maps: {{MAPS: Staro selo, Kumrovec}}
   - Commons: [Commons: Open air museum Staro selo, Kumrovec](https://commons.wikimedia.org/wiki/Category:Open_air_museum_Staro_selo,_Kumrovec) (category, 116 files; none dated before 1946) · [Commons: Kumrovec](https://commons.wikimedia.org/wiki/Category:Kumrovec) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: zagorska hiža Kumrovec Staro selo}}
+- **Farmyards Nos. 145–152 and house No. 83, Letovanić (near Lekenik) (Kupa valley, Croatia)**. One of the few unbroken rows left: seven listed plots of houses and farm buildings in oak planks under gabled roofs, beside a timber chapel of 1771. House No. 83, dated 1763 on its main beam and 15.7 m long, is among the oldest timber houses of central Croatia ([bus.hr: heritage of Lekenik](https://bus.hr/hrvatska/kulturna-dobra-opcine-lekenik/)).
+  - Maps: {{MAPS: Letovanić, Lekenik}}
+  - Commons: [Commons: Letovanić](https://commons.wikimedia.org/wiki/Category:Letovani%C4%87) (category, 18 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Letovanić drvena kuća tradicijska okućnica}}
+- **Drenov Bok (near Jasenovac) (Lonjsko polje, Croatia)**. The half-empty Sava village: about 70 timber houses, mostly of one storey with the gable to the street, on long narrow plots between the river road and the flood land ([bus.hr: heritage of Jasenovac](https://bus.hr/hrvatska/kulturna-dobra-opcine-jasenovac/)). The Commons photo shows one of them abandoned.
+  - Maps: {{MAPS: Drenov Bok, Jasenovac}}
+  - Commons: [Commons: File:Abandones wooden house in Drenov Bok, Croatia.jpg](https://commons.wikimedia.org/wiki/File:Abandones_wooden_house_in_Drenov_Bok,_Croatia.jpg) (file; caption: abandoned wooden house in Drenov Bok; photo 17 March 2024) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Drenov Bok drvena kuća Posavina}}
+- **'Trijem' house, Zagrebačka 7, Popovača (Moslavina, Croatia)**. The version on a town street: a long two-storey plank house with small protective roofs between the floors and carved geometric ornament on the front, with its well and timber stable behind ([bus.hr: heritage of Popovača](https://bus.hr/hrvatska/kulturna-dobra-grada-popovace/)).
+  - Maps: {{MAPS: Zagrebačka 7, Popovača}}
+  - Commons: [Commons: File:Stari trijem u Popovači.jpg](https://commons.wikimedia.org/wiki/File:Stari_trijem_u_Popova%C4%8Di.jpg) (file; caption: traditional farmyard, Zagrebačka 7; photo 20 April 2014) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Popovača Zagrebačka 7 trijem drvena katnica}}
+- **Kurija Modić-Bedeković, Donja Lomnica (near Velika Gorica) (Turopolje, Croatia)**. The gentry version: a timber manor of 1806 built for the assessor Petar Modić, with stores on the ground floor and the living rooms above. It is still in the family and is called the best-preserved manor in Turopolje ([In Your Pocket: Modić-Bedeković manor](https://www.inyourpocket.com/croatia/zagreb/venues/modic-bedekovic-kurija)).
+  - Maps: {{MAPS: Kurija Modić-Bedeković, Donja Lomnica}}
+  - Commons: [Commons: File:Kurija Modić-Bedeković.jpg](https://commons.wikimedia.org/wiki/File:Kurija_Modi%C4%87-Bedekovi%C4%87.jpg) (file, public domain; caption: the Modić-Bedeković manor; photo 7 December 2006) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kurija Modić-Bedeković Donja Lomnica}}
+- **Chardaks of Mraclin (near Velika Gorica) (Turopolje, Croatia)**. The two-storey timber chardak close to Zagreb, the emblem of this village. About thirty chardaks and as many single-storey timber houses were left in the early 2000s, scattered among newer buildings ([Wikipedia (hr): Mraclin](https://hr.wikipedia.org/wiki/Mraclin)).
+  - Maps: {{MAPS: Mraclin, Velika Gorica}}
+  - Commons: [Commons: File:Cardak mraclin.jpg](https://commons.wikimedia.org/wiki/File:Cardak_mraclin.jpg) (file; caption: chardak in Mraclin; photo 20 March 2008) · [Commons: File:Cardak2.JPG](https://commons.wikimedia.org/wiki/File:Cardak2.JPG) (file; caption: chardak in Mraclin; photo 30 March 2008) · [Commons: File:Tradicijska okućnica u Mraclinu.jpg](https://commons.wikimedia.org/wiki/File:Tradicijska_oku%C4%87nica_u_Mraclinu.jpg) (file; caption: traditional croft in Mraclin; photo 15 July 2013) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Mraclin čardak Turopolje}}
+- **Wooden chapel of St John the Baptist, Buševec (near Velika Gorica) (Turopolje, Croatia)**. The timber church that goes with these houses: rebuilt in its present form in 1768. Fires were so common in this timber village that a volunteer fire brigade was founded in 1900 ([Wikipedia (hr): Buševec](https://hr.wikipedia.org/wiki/Bu%C5%A1evec)).
+  - Maps: {{MAPS: Crkva sv. Ivana Krstitelja, Buševec}}
+  - Commons: [Commons: File:Crkva sv. Ivana Krstitelja u Buševcu.jpg](https://commons.wikimedia.org/wiki/File:Crkva_sv._Ivana_Krstitelja_u_Bu%C5%A1evcu.jpg) (file; the wooden chapel; photo 6 December 2007) · [Commons: File:Tradicijska okućnica u Buševcu.jpg](https://commons.wikimedia.org/wiki/File:Tradicijska_oku%C4%87nica_u_Bu%C5%A1evcu.jpg) (file; caption: traditional croft in Buševec; photo 2 May 2011) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Buševec drvena crkva sv. Ivana Krstitelja}}
+- **Local museum, Donja Kupčina (near Pisarovina) (Pokuplje, Croatia)**. The farmyard side: an open-air museum of 1973 with houses, farm buildings and a sweep well, shown as poor farmers lived here in the late 19th and early 20th century ([bus.hr: heritage of Pisarovina](https://bus.hr/hrvatska/kulturna-dobra-opcine-pisarovina/)).
+  - Maps: {{MAPS: Zavičajni muzej Donja Kupčina}}
+  - Commons: [Commons: File:Zavičajni muzej Donja Kupčina.jpg](https://commons.wikimedia.org/wiki/File:Zavi%C4%8Dajni_muzej_Donja_Kup%C4%8Dina.jpg) (file; caption: Donja Kupčina museum; photo 3 April 2003) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Donja Kupčina zavičajni muzej drvena kuća}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -241,6 +241,30 @@ Village carpenters; no names were found online. Dated beams give the building ye
   - Maps: {{MAPS: Špalíček, Cheb}}
   - Commons: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Špalíček Cheb}}
+- **Village green, Nos. 1 and 13, Nový Drahov (once Rohr, near Františkovy Lázně) (Cheb district, Czechia)**. The best whole village: four-sided farms with diamond patterns in the timber and gates with rays of wood stand round the green; No. 1 shows this best, while No. 13 has a later plastered front ([Wikipedia (de): Nový Drahov](https://de.wikipedia.org/wiki/Nov%C3%BD_Drahov)). It was a German-speaking village that was emptied after 1945 and partly pulled down, but got no disturbing new houses. Nos. 1 and 13 are among the five listed farms ([Wikipedia (cs): Nový Drahov](https://cs.wikipedia.org/wiki/Nov%C3%BD_Drahov)).
+  - Maps: {{MAPS: Nový Drahov, Třebeň}}
+  - Commons: [Commons: Homestead Nr. 1 in Nový Drahov](https://commons.wikimedia.org/wiki/Category:Homestead_Nr._1_in_Nov%C3%BD_Drahov) (category, 27 files; none dated before 1946) · [Commons: Homestead Nr. 13 in Nový Drahov](https://commons.wikimedia.org/wiki/Category:Homestead_Nr._13_in_Nov%C3%BD_Drahov) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Nový Drahov usedlost hrázděná Rohr Egerland}}
+- **Watermill (Gahmühle), No. 9, Salajna (near Dolní Žandov) (Cheb district, Czechia)**. The most ornate working building: a mill with a carved half-timbered upper floor, chequered gables and a wooden crucifix 3.5 m high on the front gable. An arched gate leads into the yard, and one post of the big barn is dated 1764 ([Wikipedia (cs): Salajna](https://cs.wikipedia.org/wiki/Salajna)).
+  - Maps: {{MAPS: Vodní mlýn Salajna, Dolní Žandov}}
+  - Commons: [Commons: Watermill in Salajna (Dolní Žandov)](https://commons.wikimedia.org/wiki/Category:Watermill_in_Salajna_%28Doln%C3%AD_%C5%BDandov%29) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Salajna mlýn Gahmühle hrázděný}}
+- **Farmstead No. 12, Salajna (near Dolní Žandov) (Cheb district, Czechia)**. The yard: a house of log and masonry with a half-timbered upper floor set off-centre on a painted beam wreath, with stables beside it. The yard was once closed on all four sides. The farm was run down when it was sold in 2004 and is now a guesthouse with a tool display in the shed ([Wikipedia (cs): Salajna](https://cs.wikipedia.org/wiki/Salajna)).
+  - Maps: {{MAPS: Salajna 12, Dolní Žandov}}
+  - Commons: [Commons: Homestead Nr. 12 in Salajna (Dolní Žandov)](https://commons.wikimedia.org/wiki/Category:Homestead_Nr._12_in_Salajna_%28Doln%C3%AD_%C5%BDandov%29) (category, 19 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Salajna čp. 12 hrázděný statek}}
+- **Farmstead No. 16, Salajna (near Dolní Žandov) (Cheb district, Czechia)**. The decayed look: a listed farm on the Czech list of endangered monuments, together with Nos. 18 and 24 in the same village ([Wikipedia (cs): Salajna](https://cs.wikipedia.org/wiki/Salajna)).
+  - Maps: {{MAPS: Salajna 16, Dolní Žandov}}
+  - Commons: [Commons: Homestead Nr. 16 in Salajna (Dolní Žandov)](https://commons.wikimedia.org/wiki/Category:Homestead_Nr._16_in_Salajna_%28Doln%C3%AD_%C5%BDandov%29) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Salajna čp. 16 ohrožená památka statek}}
+- **House No. 125, Česká, Skalná (Wildstein) (Cheb district, Czechia)**. The small-town house in the same timber: a listed house in the town below Wildstein castle, one of several Eger half-timbered houses there ([Wikipedia (cs): Skalná](https://cs.wikipedia.org/wiki/Skaln%C3%A1), [monument list of Skalná](https://cs.wikipedia.org/wiki/Seznam_kulturn%C3%ADch_pam%C3%A1tek_ve_Skaln%C3%A9)).
+  - Maps: {{MAPS: Česká 125, Skalná}}
+  - Commons: [Commons: House Nr. 125 in Skalná](https://commons.wikimedia.org/wiki/Category:House_Nr._125_in_Skaln%C3%A1) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Skalná čp. 125 hrázděný dům Wildstein}}
+- **Four-sided farm, Turmstraße 5 and 7, Bad Neualbenreuth (Upper Palatinate, Bavaria)**. The Bavarian side of the border: a stable-house of the mid-18th century in plastered rubble with half-timbered gables, next to a log-built house for the retired farmer ([Wikipedia (de): monument list of Bad Neualbenreuth](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bad_Neualbenreuth)).
+  - Maps: {{MAPS: Turmstraße 5, Bad Neualbenreuth}}
+  - Commons: [Commons: Bad Neualbenreuth Turmstraße 5 und 7](https://commons.wikimedia.org/wiki/Category:Bad_Neualbenreuth_Turmstra%C3%9Fe_5_und_7) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Bad Neualbenreuth Turmstraße Vierseithof}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -772,6 +796,30 @@ Village builders and farmers; no names were found online. The 18th-century build
   - Maps: {{MAPS: Pityerszer, Szalafő}}
   - Commons: [Commons: Szalafő](https://commons.wikimedia.org/wiki/Category:Szalaf%C5%91) (29 files, 3 subcategories; none dated before 1946; village category, mixed subjects) (pick photographs from before 1945)
   - Images: {{IMAGES: Szalafő Pityerszer kerített ház}}
+- **Nagy Lajos utca (house row of the village museum), Fertőszéplak (near Fertőd) (Győr-Moson-Sopron, Hungary)**. The street side of the type: five porch houses in one row, each set back a little from the next so the fronts form a saw-tooth line. The row is called a masterpiece of folk building on the Little Hungarian Plain ([Wikipedia (hu): Fertőszéplak](https://hu.wikipedia.org/wiki/Fert%C5%91sz%C3%A9plak)).
+  - Maps: {{MAPS: Falumúzeum, Nagy Lajos utca, Fertőszéplak}}
+  - Commons: [Commons: Region Houses, Fertőszéplak](https://commons.wikimedia.org/wiki/Category:Region_Houses,_Fert%C5%91sz%C3%A9plak) (category, 25 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Fertőszéplak Nagy Lajos utca falumúzeum tornácos ház}}
+- **Tschardakenhof, Hauptstraße 28, Lutzmannsburg (Burgenland, Austria)**. The arcaded long yard: a listed Streckhof of the first half of the 19th century with arches along the side. It was the local museum until the mid-2010s and is now a guesthouse named after the slatted maize store at its entrance ([Wikipedia (de): monument list of Lutzmannsburg](https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Lutzmannsburg)).
+  - Maps: {{MAPS: Tschardakenhof, Hauptstraße 28, Lutzmannsburg}}
+  - Commons: [Commons: Tschardakenhof, Lutzmannsburg](https://commons.wikimedia.org/wiki/Category:Tschardakenhof,_Lutzmannsburg) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Tschardakenhof Lutzmannsburg Streckhof Arkaden}}
+- **Hofgassen off Hauptstraße, Mörbisch am See (Burgenland, Austria)**. The yard lanes: several farmers lived behind each other along one long yard, with outside-stair porches at the houses and barns at the end. A shared well stands in an arched passage between Hofgasse 1 and 2 ([Wikipedia (de): monument list of Mörbisch](https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_M%C3%B6rbisch_am_See)). The lanes have been part of the World Heritage site since 2001 ([Wikipedia (de): Mörbisch am See](https://de.wikipedia.org/wiki/M%C3%B6rbisch_am_See)).
+  - Maps: {{MAPS: Hofgasse, Hauptstraße, Mörbisch am See}}
+  - Commons: [Commons: Buildings in Mörbisch am See](https://commons.wikimedia.org/wiki/Category:Buildings_in_M%C3%B6rbisch_am_See) (category, 39 files and 2 subcategories; none dated before 1946) · [Commons: File:Mörbisch am See, Hofgasse-1.JPG](https://commons.wikimedia.org/wiki/File:M%C3%B6rbisch_am_See,_Hofgasse-1.JPG) (file; caption: yard lane; photo 12 May 2013) · [Commons: File:Mörbisch am See, Hofgasse-6.jpg](https://commons.wikimedia.org/wiki/File:M%C3%B6rbisch_am_See,_Hofgasse-6.jpg) (file; caption: yard lane; photo 12 May 2013) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Mörbisch Hofgasse Stiegenlaube}}
+- **Freilichtmuseum Ensemble Gerersdorf, Museumsstraße 20 (near Güssing) (Burgenland, Austria)**. The poor thatched version of the south: a straw-roofed farm of the early 19th century, bought in 1972 and opened as a museum in 1976, with timber granaries and stables moved here from villages around ([Wikipedia (de): Freilichtmuseum Ensemble Gerersdorf](https://de.wikipedia.org/wiki/Freilichtmuseum_Ensemble_Gerersdorf)).
+  - Maps: {{MAPS: Freilichtmuseum Ensemble Gerersdorf}}
+  - Commons: [Commons: Freilichtmuseum Ensemble Gerersdorf](https://commons.wikimedia.org/wiki/Category:Freilichtmuseum_Ensemble_Gerersdorf) (category, 22 files and 24 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gerersdorf Freilichtmuseum strohgedeckt Streckhof}}
+- **Freilichtmuseum (open-air museum), Josef-Hölzel-Allee 1, Bad Tatzmannsdorf (Burgenland, Austria)**. The farm buildings: barns, a forge from Ollersdorf and other timber buildings of southern Burgenland on one site ([Wikipedia (de): Freilichtmuseum Bad Tatzmannsdorf](https://de.wikipedia.org/wiki/Freilichtmuseum_Bad_Tatzmannsdorf)). The log granary (Kitting) from Oberwart is dated 1820, and its loose thatched roof could be thrown off in a fire ([Wikipedia (de): monument list of Bad Tatzmannsdorf](https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Bad_Tatzmannsdorf)).
+  - Maps: {{MAPS: Freilichtmuseum Bad Tatzmannsdorf}}
+  - Commons: [Commons: Freilichtmuseum Bad Tatzmannsdorf](https://commons.wikimedia.org/wiki/Category:Freilichtmuseum_Bad_Tatzmannsdorf) (category, 56 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Bad Tatzmannsdorf Freilichtmuseum Kitting Schmiede}}
+- **Göcsej Village Museum and Hencz mill, Falumúzeum utca, Zalaegerszeg (Zala, Hungary)**. The Hungarian woodland version: thatched log houses, a forge and a church grouped round the Hencz watermill, which still stands in its original place and worked until 1952. It opened in 1968 as the first open-air museum in Hungary ([Wikipedia (hu): Göcseji Falumúzeum](https://hu.wikipedia.org/wiki/G%C3%B6cseji_Falum%C3%BAzeum)).
+  - Maps: {{MAPS: Göcseji Falumúzeum, Zalaegerszeg}}
+  - Commons: [Commons: Göcsej Village Museum](https://commons.wikimedia.org/wiki/Category:G%C3%B6csej_Village_Museum) (category, 116 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Göcseji Falumúzeum Hencz malom zsúptetős ház}}
 
 #### 12. Nano Banana 3 prompt
 

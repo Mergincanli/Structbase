@@ -374,6 +374,30 @@ South Bohemian folk Baroque. Czech *selské baroko* ("peasant Baroque"), also *l
   - Maps: {{MAPS: Předslavice, Strakonice District}}
   - Commons: [Commons: Předslavice](https://commons.wikimedia.org/wiki/Category:P%C5%99edslavice) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: selské baroko Bursa gate Předslavice}}
+- **Village green with farmsteads Nos. 3, 4, 5, 10 and 19, Dobčice (near České Budějovice) (České Budějovice district, Czechia)**. A whole green in the style, smaller and quieter than the World Heritage village of Holašovice: five listed farmsteads and a niche chapel in a protected village zone ([Wikipedia (cs): Dobčice](https://cs.wikipedia.org/wiki/Dob%C4%8Dice)).
+  - Maps: {{MAPS: Dobčice, Záboří}}
+  - Commons: [Commons: Dobčice](https://commons.wikimedia.org/wiki/Category:Dob%C4%8Dice) (category, 41 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Dobčice selské baroko náves}}
+- **Farmstead No. 6 (U Dudáků), Libotyně (near Vlachovo Březí) (Prachatice district, Czechia)**. The best gable of the style's best-known builder: Jakub Bursa made it in 1845 ([Wikipedia (cs): Libotyně](https://cs.wikipedia.org/wiki/Libotyn%C4%9B)). It is called his finest work, with pictures, sayings and stucco reliefs ([Wikipedia (cs): Jakub Bursa](https://cs.wikipedia.org/wiki/Jakub_Bursa)).
+  - Maps: {{MAPS: Libotyně 6, Radhostice}}
+  - Commons: [Commons: File:Libotyně - usedlost č.p. 6.JPG](https://commons.wikimedia.org/wiki/File:Libotyn%C4%9B_-_usedlost_%C4%8D.p._6.JPG) (file; caption: farmstead No. 6, Jakub Bursa; photo 27 November 2013) · [Commons: File:Libotyně (okr. Prachatice), čp. 6, detail štítu.JPG](https://commons.wikimedia.org/wiki/File:Libotyn%C4%9B_%28okr._Prachatice%29,_%C4%8Dp._6,_detail_%C5%A1t%C3%ADtu.JPG) (file; No. 6, detail of the gable; photo 11 July 2012) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Libotyně čp. 6 Jakub Bursa štít}}
+- **Bursa's forge, Pražská 21, Vlachovo Březí (Prachatice district, Czechia)**. The workshop on a small-town street: Jakub Bursa built this forge as his masterpiece on becoming a master mason in 1840 ([Wikipedia (cs): Jakub Bursa](https://cs.wikipedia.org/wiki/Jakub_Bursa)). The house, forge, stables and barn are listed together ([Wikipedia (cs): monument list of Vlachovo Březí](https://cs.wikipedia.org/wiki/Seznam_kulturn%C3%ADch_pam%C3%A1tek_ve_Vlachov%C4%9B_B%C5%99ez%C3%AD)).
+  - Maps: {{MAPS: Pražská 21, Vlachovo Březí}}
+  - Commons: [Commons: File:Vlachovo Březí - Bursova kovárna.JPG](https://commons.wikimedia.org/wiki/File:Vlachovo_B%C5%99ez%C3%AD_-_Bursova_kov%C3%A1rna.JPG) (file; caption: Bursa's forge; photo 27 November 2013) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Vlachovo Březí Bursova kovárna}}
+- **Forge and farmsteads round the green, Záluží (near Soběslav) (Tábor district, Czechia)**. The working village of the Blata wetlands: 25 dwellings round a green with a pond. The old forge is a protected technical monument and a museum of the smith's craft, and the centre has been a village reserve since 1995 ([Wikipedia (cs): Záluží](https://cs.wikipedia.org/wiki/Z%C3%A1lu%C5%BE%C3%AD_(Vlastibo%C5%99))).
+  - Maps: {{MAPS: Záluží, Vlastiboř}}
+  - Commons: [Commons: Cultural monuments in Záluží (Vlastiboř)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Z%C3%A1lu%C5%BE%C3%AD_%28Vlastibo%C5%99%29) (category, 12 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Záluží Vlastiboř kovárna selské baroko}}
+- **Farmsteads Nos. 1 and 28 of Komárov with their granaries (near Soběslav) (Tábor district, Czechia)**. The eastern group: rich farms rebuilt from timber to masonry in the early 19th century and decorated in the 1860s by the mason Martin Paták. The granary of No. 1 is dated 1862 and that of No. 28 is dated 1865 ([Wikipedia (cs): Komárov](https://cs.wikipedia.org/wiki/Kom%C3%A1rov_(okres_T%C3%A1bor))).
+  - Maps: {{MAPS: Komárov, Soběslav}}
+  - Commons: [Commons: Homestead No. 1 (Komárov)](https://commons.wikimedia.org/wiki/Category:Homestead_No._1_%28Kom%C3%A1rov%29) (category, 5 files; none dated before 1946) · [Commons: Homestead No. 28 (Komárov)](https://commons.wikimedia.org/wiki/Category:Homestead_No._28_%28Kom%C3%A1rov%29) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Komárov Soběslav selské baroko špýchar Paták}}
+- **Former town hall of Adamov, No. 39 (near České Budějovice) (České Budějovice district, Czechia)**. The public building at village scale: the former town hall of a tiny mining settlement, Baroque with later classical changes ([Wikipedia (cs): Adamov](https://cs.wikipedia.org/wiki/Adamov_(okres_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice))).
+  - Maps: {{MAPS: Adamov 39, České Budějovice}}
+  - Commons: [Commons: Former town hall in Adamov (České Budějovice District)](https://commons.wikimedia.org/wiki/Category:Former_town_hall_in_Adamov_%28%C4%8Cesk%C3%A9_Bud%C4%9Bjovice_District%29) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Adamov čp. 39 bývalá radnice České Budějovice}}
 
 #### 12. Nano Banana 3 prompt
 

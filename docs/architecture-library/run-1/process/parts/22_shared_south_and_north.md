@@ -605,6 +605,34 @@ No builders are named. Haus Olesen is named after its last occupant ([museum.de]
   - Maps: {{MAPS: Altfriesisches Haus, Keitum}}
   - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; 1 dated before 1946, the latest 1882; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt)
   - Images: {{IMAGES: Altfriesisches Haus Keitum}}
+- **Slotsgaden, Møgeltønder (Tønder, Region of Southern Denmark)**. The street version: one straight street leading to Schackenborg manor, laid out in 1680 by Count Otto Didrik Schack, who drew traders and craftsmen to it with freedom from tax ([Wikipedia (de): Møgeltønder](https://de.wikipedia.org/wiki/M%C3%B8gelt%C3%B8nder)).
+  - Maps: {{MAPS: Slotsgaden, Møgeltønder}}
+  - Commons: [Commons: Slotsgaden (Møgeltønder)](https://commons.wikimedia.org/wiki/Category:Slotsgaden_%28M%C3%B8gelt%C3%B8nder%29) (category, 17 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Slotsgaden Møgeltønder 1930}}
+- **Torvet and Højer Præstegård, Torvet 1, Højer (Tønder, Region of Southern Denmark)**. The market square: the thatched parsonage wing of 1777 stands at Torvet 1 ([Wikipedia (da): listed buildings in Tønder](https://da.wikipedia.org/wiki/Fredede_bygninger_i_T%C3%B8nder_Kommune)), and the thatched mayor's office of 1803 is on the same square. Kiers Gaard of 1760 in Møllegade is the large marsh farm of the town ([Wikipedia (da): Højer](https://da.wikipedia.org/wiki/H%C3%B8jer)).
+  - Maps: {{MAPS: Torvet, Højer}}
+  - Commons: [Commons: Torvet (Højer)](https://commons.wikimedia.org/wiki/Category:Torvet_%28H%C3%B8jer%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Højer Torvet stråtækt præstegård}}
+- **Königspesel, Hanswarft, Hallig Hooge (near Pellworm) (Nordfriesland, Schleswig-Holstein)**. The richest room of the type: a captain's house of 1776, built by Tade Hans Bandix, whose best room is covered in blue-and-white Dutch tiles ([Wikipedia (de): Königspesel](https://de.wikipedia.org/wiki/K%C3%B6nigspesel)). The Danish king Frederik VI had to sleep here in July 1825 because of a storm flood. The houses stand on a raised mound ([Wikipedia (de): Hallig Hooge](https://de.wikipedia.org/wiki/Hallig_Hooge)).
+  - Maps: {{MAPS: Königspesel, Hanswarft, Hallig Hooge}}
+  - Commons: [Commons: Kapitänshaus auf der Hanswarft](https://commons.wikimedia.org/wiki/Category:Kapit%C3%A4nshaus_auf_der_Hanswarft) (category, 5 files; 1 dated before 1946, the latest 1905) · [Commons: Königspesel](https://commons.wikimedia.org/wiki/Category:K%C3%B6nigspesel) (category, 13 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Königspesel Hallig Hooge Hanswarft}}
+- **Öömrang Hüs, Waaswai 1, Nebel, Amrum (near Wyk auf Föhr) (Nordfriesland, Schleswig-Holstein)**. The island captain's house as a museum, with a cast-iron stove of 1681 against a wall of tiles that shows a ship. Its age is uncertain: about 1683 by one account ([Wikipedia (de): Öömrang Hüs](https://de.wikipedia.org/wiki/%C3%96%C3%B6mrang_H%C3%BCs)), about 1751 in the monument list ([Wikipedia (de): monument list of Nebel](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Nebel_(Amrum))).
+  - Maps: {{MAPS: Öömrang Hüs, Waaswai 1, Nebel}}
+  - Commons: [Commons: Öömrang Hüs](https://commons.wikimedia.org/wiki/Category:%C3%96%C3%B6mrang_H%C3%BCs) (category, 16 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Öömrang Hüs Nebel Amrum}}
+- **Jens-Jacob-Eschel-Straße 15, Nieblum, Föhr (near Wyk auf Föhr) (Nordfriesland, Schleswig-Holstein)**. A listed house of the type in a village where many houses belonged to captains, who made their money on Dutch whaling ships ([Wikipedia (de): monument list of Nieblum](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Nieblum), [Wikipedia (de): Nieblum](https://de.wikipedia.org/wiki/Nieblum)).
+  - Maps: {{MAPS: Jens-Jacob-Eschel-Straße 15, Nieblum}}
+  - Commons: [Commons: Jens-Jacob-Eschel-Straße 15 (Nieblum)](https://commons.wikimedia.org/wiki/Category:Jens-Jacob-Eschel-Stra%C3%9Fe_15_%28Nieblum%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Nieblum Jens-Jacob-Eschel-Straße Friesenhaus}}
+- **Village street and windmill, Oldsum, Föhr (near Wyk auf Föhr) (Nordfriesland, Schleswig-Holstein)**. The working villages: Oldsum, Klintum and Toftum form one row of thatched farmhouses about two kilometres long, with a thatched windmill as the landmark ([Wikipedia (de): Oldsum](https://de.wikipedia.org/wiki/Oldsum)).
+  - Maps: {{MAPS: Oldsum, Föhr}}
+  - Commons: [Commons: Oldsum](https://commons.wikimedia.org/wiki/Category:Oldsum) (category, 16 files and 3 subcategories; 1 dated before 1946, the latest 1901) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Oldsum Föhr Windmühle Friesenhaus}}
+- **Border street, Rudbøl (near Højer) (Tønder, Region of Southern Denmark)**. The border look: most of the houses stand on the sea dike of 1556. Since 1920 the border between Denmark and Germany has run down the middle of the street for about 170 m. The inn has been here since 1711 ([Wikipedia (da): Rudbøl](https://da.wikipedia.org/wiki/Rudb%C3%B8l)).
+  - Maps: {{MAPS: Rudbøl}}
+  - Commons: [Commons: Rudbøl](https://commons.wikimedia.org/wiki/Category:Rudb%C3%B8l) (category, 11 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rudbøl grænse gade 1930}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -26,7 +26,7 @@ test('a run-5 folder adds a country, a border and its styles without a code chan
   writeFileSync(join(root, 'run-5', 'run5_examples.csv'), csv([example('ES-1', 'Casa de Pilatos, Seville', 'Casa de Pilatos, Seville, Spain'), example('ES-1', 'Patio house, Córdoba', 'Córdoba, Spain'), example('ESPT-1', 'Valencia de Alcántara', 'Valencia de Alcántara, Spain'), example('ESPT-1', 'Marvão', 'Marvão, Portugal')]));
 
   const { index, map, read, log } = build(root);
-  assert.match(log, /169 entries and 1331 real examples from 5 runs; 0 dropped, 0 off the map/);
+  assert.match(log, /169 entries and 1415 real examples from 5 runs; 0 dropped, 0 off the map/);
   const spain = index.regions.find((r) => r.key === 'spain');
   assert.equal(spain.kind, 'country');
   assert.equal(index.entries[spain.own[0]].id, 'r5-es-1');
