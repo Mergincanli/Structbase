@@ -6,7 +6,7 @@ import { HANDOVER } from './roll';
 import { Scene } from './scene';
 
 const LIMIT = 8000; // milliseconds after the visit began: by then the page shows, whatever is still missing
-const GRACE = 3000; // and a page that is ready does not wait longer than this for the opening
+const GRACE = 5000; // and a page that is ready does not wait longer than this for the opening
 const wait = (ms: number) => new Promise<void>((done) => { setTimeout(done, ms); });
 
 export async function play(rendered: Promise<unknown>) {

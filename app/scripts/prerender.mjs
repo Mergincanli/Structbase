@@ -53,7 +53,7 @@ const ahead = () => {
         const root = document.documentElement, ask = (o) => document.head.append(Object.assign(document.createElement('link'), o));
         if (root.classList.contains('opening')) {
           const still = Object.assign(new Image(), { fetchPriority: 'high', src: innerWidth <= 760 ? "${named('roll-tall')}" : "${named('roll-wide')}" });
-          window.still = still.decode().then(() => root.classList.add('roll'), () => {});
+          window.still = still.decode().then(() => { if (root.classList.contains('opening')) root.classList.add('roll'); }, () => {});
           ask({ rel: 'modulepreload', href: "${named('opening/play')}", crossOrigin: '' });
         }
         ask({ rel: 'preload', as: 'image', href: ${ENOUGH} ? "${small(SIZES[0])}" : "${small(SIZES[1])}" });
