@@ -105,7 +105,7 @@ Swedish *bruk* or *jarnbruk* ([UNESCO document 153748](https://whc.unesco.org/do
 
 ## 14. Confidence
 
-**Confidence: Medium.** Village plans, the Swedish yellow plaster and two measured Finnish buildings are well sourced; workers' houses have no dimensions on either side, and the prompt's red for the mansard house is an assumption for the 1930s.
+**Confidence: Medium.** Village plans, the Swedish yellow plaster and two measured Finnish buildings are well sourced; workers' houses have no dimensions on either side, and a red mansard house is an assumption for the 1930s.
 
 ## Not documented online
 

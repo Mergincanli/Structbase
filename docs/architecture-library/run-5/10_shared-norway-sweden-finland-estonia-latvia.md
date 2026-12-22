@@ -331,7 +331,7 @@ Oslo's brick tenement is a *murgård* ([SINTEF/NIKU guide](https://core.ac.uk/do
 
 ### 14. Confidence
 
-**Confidence: Medium.** Hall sizes, dates, architects and pipes are well sourced; windows and roofs are not documented online, so the window row in the prompt is an assumption, and sources disagree on whether Olidan is granite or brick.
+**Confidence: Medium.** Hall sizes, dates, architects and pipes are well sourced; windows and roofs are not documented online, so a row of tall windows is an assumption, and sources disagree on whether Olidan is granite or brick.
 
 **Sweden and Finland**
 
@@ -537,7 +537,7 @@ Swedish *bruk* or *jarnbruk* ([UNESCO document 153748](https://whc.unesco.org/do
 
 ### 14. Confidence
 
-**Confidence: Medium.** Village plans, the Swedish yellow plaster and two measured Finnish buildings are well sourced; workers' houses have no dimensions on either side, and the prompt's red for the mansard house is an assumption for the 1930s.
+**Confidence: Medium.** Village plans, the Swedish yellow plaster and two measured Finnish buildings are well sourced; workers' houses have no dimensions on either side, and a red mansard house is an assumption for the 1930s.
 
 **Estonia and Latvia**
 
@@ -638,7 +638,7 @@ Manor is *mõis* in Estonian and *muiža* in Latvian, as in the name Ungurmuiža
 
 ### 14. Confidence
 
-**Confidence: Medium.** Roof forms, materials, layout and the 1905 burnings are sourced on both sides, but the pairing is this library's own comparison of single houses; no dimension, roof pitch or paint colour is documented online, and the prompt borrows its windows, chimney and yard from Estonian houses.
+**Confidence: Medium.** Roof forms, materials, layout and the 1905 burnings are sourced on both sides, but the pairing is this library's own comparison of single houses; no dimension, roof pitch or paint colour is documented online, and the windows, chimney and yard can only be borrowed from Estonian houses.
 
 ---
 

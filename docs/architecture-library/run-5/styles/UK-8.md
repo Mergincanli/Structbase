@@ -55,7 +55,7 @@ Style, not building type: this is an industrial archetype built around the steam
 - **Engine house:** Chadderton's projects from the long side, with two round-arched windows, a dated pediment and the chimney alongside ([Historic England: Chadderton Mill](https://historicengland.org.uk/listing/the-list/list-entry/1376626)).
 - **Office front:** Triple key-blocks over the windows and decorative iron grilles in Wigan ([Historic England: Swan Meadow works office](https://historicengland.org.uk/listing/the-list/list-entry/1384531)).
 
-**Street furniture:** Not documented online for this style. The setts and tram rails in the prompt come from the target scene, not from a source.
+**Street furniture:** Not documented online for this style. Setts and tram rails belong to the game's target scene; no source shows them beside a mill.
 
 ## 7. Typical proportions
 

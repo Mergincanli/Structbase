@@ -13,3 +13,6 @@ Steps: 1 round 1 (ten researchers) · 2 fix the list (`run5_style_list.md`) · 3
 - 21 Dec 23:03–23:15: round 2, eleven researchers; the page-reading limit (400 an hour, shared, one refilled every 9 seconds) ran out and nine stopped early. 23:24–23:43: gap pass, four researchers, 160 pages (`tools/run5_round2b_prompts.md`). 23:45: list final, 56 entries (`run5_style_list.md`).
 - 21 Dec 23:00–23:52: Commons check, 255 categories, in the built-in browser on Musti's computer (`research-notes/commons_verified.md`).
 - 21 Dec 23:55: ten chapter writers started; each saves its chapter to `parts/`.
+- 22 Dec 00:04: all chapters written; the two halves of the United Kingdom chapter merged. An independent reader compared about 1,000 cited statements with the notes: two wrong statements, two dropped cautions and several inferred "standing" remarks, all corrected. 00:15: finish written by two writers.
+- 22 Dec 00:14–00:30: method chapter, first full build (56 styles, 34 columns; 0 links outside the opened logs). One more example each for SP-1 and SP-4 (`research-notes/top_up_spotlights.md`): 214 examples.
+- 22 Dec: split into chapters and style files with `tools/run5_publish.py`. 35 new places in `app/config/places.json`; the app build reports 223 entries, 791 examples, 0 dropped, 0 off the map. Fixed counts in `app/tests/` updated.

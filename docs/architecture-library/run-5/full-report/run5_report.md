@@ -793,7 +793,7 @@ Style, not building type: the same busy skyline and moulded ornament dress law c
 - **Arcade mouth:** Wrought-iron arch signs with the arcade's name and date, and cast-iron balustrades with stone balls ([Historic England: County Arcade](https://historicengland.org.uk/listing/the-list/list-entry/1256197)).
 - **Entrance towers:** Recessed polygonal towers over the doors at both ends of a small front ([Historic England: Prudential, Oldham](https://historicengland.org.uk/listing/the-list/list-entry/1282574)).
 
-**Street furniture:** Nothing was found for these streets in particular. A general English piece is the red cast-iron K2 telephone kiosk, domed, 9 ft 3 in (2.82 m) high and on the streets from 1926 ([Wikipedia: Red telephone box](https://en.wikipedia.org/wiki/Red_telephone_box)); leave its crown off. Setts and tram rails in the prompt come from the target scene, not from a source.
+**Street furniture:** Nothing was found for these streets in particular. A general English piece is the red cast-iron K2 telephone kiosk, domed, 9 ft 3 in (2.82 m) high and on the streets from 1926 ([Wikipedia: Red telephone box](https://en.wikipedia.org/wiki/Red_telephone_box)); leave its crown off. Setts and tram rails belong to the game's target scene; no source shows them here.
 
 #### 7. Typical proportions
 
@@ -1049,7 +1049,7 @@ Style, not building type: this is an industrial archetype built around the steam
 - **Engine house:** Chadderton's projects from the long side, with two round-arched windows, a dated pediment and the chimney alongside ([Historic England: Chadderton Mill](https://historicengland.org.uk/listing/the-list/list-entry/1376626)).
 - **Office front:** Triple key-blocks over the windows and decorative iron grilles in Wigan ([Historic England: Swan Meadow works office](https://historicengland.org.uk/listing/the-list/list-entry/1384531)).
 
-**Street furniture:** Not documented online for this style. The setts and tram rails in the prompt come from the target scene, not from a source.
+**Street furniture:** Not documented online for this style. Setts and tram rails belong to the game's target scene; no source shows them beside a mill.
 
 #### 7. Typical proportions
 
@@ -5958,7 +5958,7 @@ Oslo's brick tenement is a *murgård* ([SINTEF/NIKU guide](https://core.ac.uk/do
 
 #### 14. Confidence
 
-**Confidence: Medium.** Hall sizes, dates, architects and pipes are well sourced; windows and roofs are not documented online, so the window row in the prompt is an assumption, and sources disagree on whether Olidan is granite or brick.
+**Confidence: Medium.** Hall sizes, dates, architects and pipes are well sourced; windows and roofs are not documented online, so a row of tall windows is an assumption, and sources disagree on whether Olidan is granite or brick.
 
 **Sweden and Finland**
 
@@ -6164,7 +6164,7 @@ Swedish *bruk* or *jarnbruk* ([UNESCO document 153748](https://whc.unesco.org/do
 
 #### 14. Confidence
 
-**Confidence: Medium.** Village plans, the Swedish yellow plaster and two measured Finnish buildings are well sourced; workers' houses have no dimensions on either side, and the prompt's red for the mansard house is an assumption for the 1930s.
+**Confidence: Medium.** Village plans, the Swedish yellow plaster and two measured Finnish buildings are well sourced; workers' houses have no dimensions on either side, and a red mansard house is an assumption for the 1930s.
 
 **Estonia and Latvia**
 
@@ -6265,7 +6265,7 @@ Manor is *mõis* in Estonian and *muiža* in Latvian, as in the name Ungurmuiža
 
 #### 14. Confidence
 
-**Confidence: Medium.** Roof forms, materials, layout and the 1905 burnings are sourced on both sides, but the pairing is this library's own comparison of single houses; no dimension, roof pitch or paint colour is documented online, and the prompt borrows its windows, chimney and yard from Estonian houses.
+**Confidence: Medium.** Roof forms, materials, layout and the 1905 burnings are sourced on both sides, but the pairing is this library's own comparison of single houses; no dimension, roof pitch or paint colour is documented online, and the windows, chimney and yard can only be borrowed from Estonian houses.
 
 ## Local spotlights
 

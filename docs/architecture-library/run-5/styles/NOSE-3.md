@@ -109,7 +109,7 @@ Data: the `NOSE-3` row of [run5_styles.csv](../run5_styles.csv) and its 4 exampl
 
 ## 14. Confidence
 
-**Confidence: Medium.** Hall sizes, dates, architects and pipes are well sourced; windows and roofs are not documented online, so the window row in the prompt is an assumption, and sources disagree on whether Olidan is granite or brick.
+**Confidence: Medium.** Hall sizes, dates, architects and pipes are well sourced; windows and roofs are not documented online, so a row of tall windows is an assumption, and sources disagree on whether Olidan is granite or brick.
 
 ## Not documented online
 

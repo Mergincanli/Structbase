@@ -103,7 +103,7 @@ Manor is *mõis* in Estonian and *muiža* in Latvian, as in the name Ungurmuiža
 
 ## 14. Confidence
 
-**Confidence: Medium.** Roof forms, materials, layout and the 1905 burnings are sourced on both sides, but the pairing is this library's own comparison of single houses; no dimension, roof pitch or paint colour is documented online, and the prompt borrows its windows, chimney and yard from Estonian houses.
+**Confidence: Medium.** Roof forms, materials, layout and the 1905 burnings are sourced on both sides, but the pairing is this library's own comparison of single houses; no dimension, roof pitch or paint colour is documented online, and the windows, chimney and yard can only be borrowed from Estonian houses.
 
 ## Not documented online
 

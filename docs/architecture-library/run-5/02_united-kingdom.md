@@ -684,7 +684,7 @@ Style, not building type: the same busy skyline and moulded ornament dress law c
 - **Arcade mouth:** Wrought-iron arch signs with the arcade's name and date, and cast-iron balustrades with stone balls ([Historic England: County Arcade](https://historicengland.org.uk/listing/the-list/list-entry/1256197)).
 - **Entrance towers:** Recessed polygonal towers over the doors at both ends of a small front ([Historic England: Prudential, Oldham](https://historicengland.org.uk/listing/the-list/list-entry/1282574)).
 
-**Street furniture:** Nothing was found for these streets in particular. A general English piece is the red cast-iron K2 telephone kiosk, domed, 9 ft 3 in (2.82 m) high and on the streets from 1926 ([Wikipedia: Red telephone box](https://en.wikipedia.org/wiki/Red_telephone_box)); leave its crown off. Setts and tram rails in the prompt come from the target scene, not from a source.
+**Street furniture:** Nothing was found for these streets in particular. A general English piece is the red cast-iron K2 telephone kiosk, domed, 9 ft 3 in (2.82 m) high and on the streets from 1926 ([Wikipedia: Red telephone box](https://en.wikipedia.org/wiki/Red_telephone_box)); leave its crown off. Setts and tram rails belong to the game's target scene; no source shows them here.
 
 ### 7. Typical proportions
 
@@ -940,7 +940,7 @@ Style, not building type: this is an industrial archetype built around the steam
 - **Engine house:** Chadderton's projects from the long side, with two round-arched windows, a dated pediment and the chimney alongside ([Historic England: Chadderton Mill](https://historicengland.org.uk/listing/the-list/list-entry/1376626)).
 - **Office front:** Triple key-blocks over the windows and decorative iron grilles in Wigan ([Historic England: Swan Meadow works office](https://historicengland.org.uk/listing/the-list/list-entry/1384531)).
 
-**Street furniture:** Not documented online for this style. The setts and tram rails in the prompt come from the target scene, not from a source.
+**Street furniture:** Not documented online for this style. Setts and tram rails belong to the game's target scene; no source shows them beside a mill.
 
 ### 7. Typical proportions
 
