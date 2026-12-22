@@ -60,11 +60,11 @@ P.V. Jensen-Klint, completed by Kaare Klint ([Wikipedia](https://en.wikipedia.or
 
 ## 11. Real examples
 
-- **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)).
+- **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)). The lower half of the tower is plain yellow brick, the upper half one rippling surface, like the front of a church organ ([en.wikipedia: Grundtvig's Church](https://en.wikipedia.org/wiki/Grundtvig's_Church)); the west front steps down from the middle, and the side chapels have crow-stepped gables with tall blind niches ([lex.dk](https://lex.dk/Grundtvigskirken)).
   - Maps: [Google Maps: Grundtvigs Kirke, På Bjerget 14B, København](https://www.google.com/maps/search/?api=1&query=Grundtvigs+Kirke,+P%C3%A5+Bjerget+14B,+K%C3%B8benhavn)
   - Commons: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory; 1 dated before 1946, the latest 1926)
   - Images: [Google Images: Grundtvigs Kirke Bispebjerg](https://www.google.com/search?tbm=isch&q=Grundtvigs+Kirke+Bispebjerg)
-- **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
+- **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front. Yellow brick and red-tiled roofs run through the housing around the church, with green front gardens and sight lines towards the church ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
   - Maps: [Google Maps: Bispebjerg Torv, København](https://www.google.com/maps/search/?api=1&query=Bispebjerg+Torv,+K%C3%B8benhavn)
   - Commons: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: [Google Images: På Bjerget Bispebjerg trappegavl](https://www.google.com/search?tbm=isch&q=P%C3%A5+Bjerget+Bispebjerg+trappegavl)

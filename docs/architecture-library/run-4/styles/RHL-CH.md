@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Country house | The Rhineland | October 1944 to February 1945 | Medium | No |
 
-Data: the `RHL-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `RHL-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 10 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Country house
 
@@ -82,7 +82,7 @@ For a country house, this field covers features in the grounds.
 
 ## 9. Real examples
 
-- **Schloss Rimburg (North Rhine-Westphalia)**. The moated German outpost on the Wurm at Übach-Palenberg in October 1944, now private ([KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527)).
+- **Schloss Rimburg (North Rhine-Westphalia)**. The moated German outpost on the Wurm at Übach-Palenberg in October 1944, now private ([KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527)). An L-shaped outer ward faces the main house across a broad moat ([de.wikipedia: Schloss Rimburg](https://de.wikipedia.org/wiki/Schloss_Rimburg)); the main house has a Baroque front, and its one remaining flanking tower a cap ([KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527)).
   - Maps: [Google Maps: Schloss Rimburg, Übach-Palenberg, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Rimburg,+%C3%9Cbach-Palenberg,+Germany)
   - 1940s photos: [Commons: Schloss Rimburg](https://commons.wikimedia.org/wiki/Category:Schloss_Rimburg) (category, 31 files; none dated before 1946) · For wartime photographs, look up yourself: the photograph captioned "RIMBURG CASTLE, showing moat in the foreground" in MacDonald, The Siegfried Line Campaign, ch. 11; NARA record group 111-SC.
   - Images: [Google Images: Schloss Rimburg 1944](https://www.google.com/search?tbm=isch&q=Schloss+Rimburg+1944)
@@ -90,14 +90,38 @@ For a country house, this field covers features in the grounds.
   - Maps: [Google Maps: Schloss Merode, Langerwehe, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Merode,+Langerwehe,+Germany)
   - 1940s photos: [Commons: Schloss Merode](https://commons.wikimedia.org/wiki/Category:Schloss_Merode) (category, 32 files; 7 dated before 1946, the latest 1915) · [National WWII Museum: American jeep can be seen through damaged medieval castle, 12 December 1944](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944) (Signal Corps photograph taken through a hole in the wall of "Merode Castle"; the page labels the place Düren)
   - Images: [Google Images: Schloss Merode 1944](https://www.google.com/search?tbm=isch&q=Schloss+Merode+1944)
-- **Schloss Moyland (North Rhine-Westphalia)**. The neo-Gothic red-brick house at Bedburg-Hau, taken intact in February 1945, a ruin after 1956 and reopened in 1997 ([Museum Schloss Moyland](https://moyland.de/en/castle-and-garden/castle/)).
+- **Schloss Moyland (North Rhine-Westphalia)**. The neo-Gothic red-brick house at Bedburg-Hau, taken intact in February 1945, a ruin after 1956 and reopened in 1997 ([Museum Schloss Moyland](https://moyland.de/en/castle-and-garden/castle/)). The main house has two storeys of brick in Tudor manner, with battlements on corbels round four closed wings ([de.wikipedia: Schloss Moyland](https://de.wikipedia.org/wiki/Schloss_Moyland)).
   - Maps: [Google Maps: Schloss Moyland, Bedburg-Hau, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Moyland,+Bedburg-Hau,+Germany)
   - 1940s photos: [Commons: Exterior of Schloss Moyland](https://commons.wikimedia.org/wiki/Category:Exterior_of_Schloss_Moyland) (category, 80 files; 2 dated before 1946, the latest 1909) (the castle's exterior views) · For wartime photographs, look up yourself: Museum Schloss Moyland archive; Imperial War Museums, search "Moyland 1945".
   - Images: [Google Images: Schloss Moyland 1945](https://www.google.com/search?tbm=isch&q=Schloss+Moyland+1945)
-- **Schloss Trips (North Rhine-Westphalia)**. The best-described layout, still on its four islands at Geilenkirchen ([Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips)).
+- **Schloss Trips (North Rhine-Westphalia)**. The best-described layout, still on its four islands at Geilenkirchen. A rectangular moat holds it, avenues of chestnuts lead to it, and the medieval keep wears a low mansard cap with a lantern ([Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips)). The house is a plain, square brick block with small windows and a grey slate roof, rising straight out of a wide pond ([Commons: Schloss Trips](https://commons.wikimedia.org/wiki/Category:Schloss_Trips)). In the Second World War the Baroque garden and the south wing of the inner outer court were completely destroyed ([Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips)).
   - Maps: [Google Maps: Schloss Trips, Geilenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Trips,+Geilenkirchen,+Germany)
   - 1940s photos: [Commons: Schloss Trips](https://commons.wikimedia.org/wiki/Category:Schloss_Trips) (category, 36 files and 1 subcategory; 9 dated before 1946, the latest 1916) · For wartime photographs, look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
   - Images: [Google Images: Schloss Trips 1944](https://www.google.com/search?tbm=isch&q=Schloss+Trips+1944)
+- **Schloss Leerodt, Geilenkirchen (North Rhine-Westphalia)**. The battle-ruin of the group, in the Wurm valley between Süggerath and Müllendorf. A manor of 1647 in the Dutch Renaissance manner, lived in until the evacuation of 14 September 1944 and then destroyed in the fighting ([de.wikipedia: Schloss Leerodt](https://de.wikipedia.org/wiki/Schloss_Leerodt)). The outer court with its slate-capped gate tower stands. Twelve photographs before 1917 show stepped gables, an arcade and an onion-domed tower.
+  - Maps: [Google Maps: Schloss Leerodt, Geilenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Leerodt,+Geilenkirchen,+Germany)
+  - 1940s photos: [Commons: Schloss Leerodt](https://commons.wikimedia.org/wiki/Category:Schloss_Leerodt) (category, 25 files; 12 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Leerodt Geilenkirchen 1944](https://www.google.com/search?tbm=isch&q=Schloss+Leerodt+Geilenkirchen+1944)
+- **Haus Hertefeld, Weeze (North Rhine-Westphalia)**. Burned down in February 1945 during the fighting for the Reichswald; the estate office beside it was damaged but could be lived in again in 1946. Its moats had long silted up and the park had become an English garden ([de.wikipedia: Haus Hertefeld](https://de.wikipedia.org/wiki/Schloss_Hertefeld)). Bare brick window walls, a tree avenue with brick gate piers and the gate tower make a readable ruin plan. The tower's Baroque cap was put back after 1998, so leave it off.
+  - Maps: [Google Maps: Haus Hertefeld, Weeze, Germany](https://www.google.com/maps/search/?api=1&query=Haus+Hertefeld,+Weeze,+Germany)
+  - 1940s photos: [Commons: Haus Hertefeld](https://commons.wikimedia.org/wiki/Category:Haus_Hertefeld) (category, 25 files; 4 dated before 1946, the latest 1762) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Haus Hertefeld Weeze Schloss 1945](https://www.google.com/search?tbm=isch&q=Haus+Hertefeld+Weeze+Schloss+1945)
+- **Schloss Kellenberg, Barmen, near Jülich (North Rhine-Westphalia)**. A working estate on the Rur, right on the front line of the winter of 1944: main house on its own moat, and an outer court of farm buildings with most of a second moat, all from the 15th and 16th centuries ([de.wikipedia: Schloss Kellenberg](https://de.wikipedia.org/wiki/Schloss_Kellenberg)). Dark brick, slate roofs, pointed corner turrets and an arched gate tower. Five photographs of 1915 show it before the war.
+  - Maps: [Google Maps: Schloss Kellenberg, Barmen, Jülich, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Kellenberg,+Barmen,+J%C3%BClich,+Germany)
+  - 1940s photos: [Commons: Schloss Kellenberg](https://commons.wikimedia.org/wiki/Category:Schloss_Kellenberg) (category, 13 files; 5 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Kellenberg Jülich Barmen](https://www.google.com/search?tbm=isch&q=Schloss+Kellenberg+J%C3%BClich+Barmen)
+- **Schloss Hambach, Niederzier (North Rhine-Westphalia)**. A ducal hunting castle of the Jülich family with massive round brick towers at the corners. In 1944 it was the headquarters of a German Volksgrenadier regiment, and American guns wrecked the west side while the living quarters got off lightly ([de.wikipedia: Schloss Hambach](https://de.wikipedia.org/wiki/Schloss_Hambach)). Parts of two wings and three towers of the old square plan are left.
+  - Maps: [Google Maps: Schloss Hambach, Niederzier, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Hambach,+Niederzier,+Germany)
+  - 1940s photos: [Commons: Schloss Hambach](https://commons.wikimedia.org/wiki/Category:Schloss_Hambach) (category, 12 files; 4 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Hambach Niederzier 1944](https://www.google.com/search?tbm=isch&q=Schloss+Hambach+Niederzier+1944)
+- **Schloss Wissen, Weeze (North Rhine-Westphalia)**. The complete estate on the Niers, with outer court, main house, chapel, mill and orangery inside a moat about a metre deep. The three-winged brick outer court is medieval at the core; Vincenz Statz made the whole neo-Gothic between 1876 and 1886 ([de.wikipedia: Schloss Wissen](https://de.wikipedia.org/wiki/Schloss_Wissen)). Seventeen photographs of 1915 and earlier cover courts, bridge and water front. On the evening of 1 March 1945 the last German paratroopers left and blew up the Niers bridge south-east of the house, which was full of refugees ([de.wikipedia: Schloss Wissen](https://de.wikipedia.org/wiki/Schloss_Wissen)).
+  - Maps: [Google Maps: Schloss Wissen, Weeze, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Wissen,+Weeze,+Germany)
+  - 1940s photos: [Commons: Schloss Wissen](https://commons.wikimedia.org/wiki/Category:Schloss_Wissen) (category, 56 files and 2 subcategories; 17 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Wissen Weeze historisch](https://www.google.com/search?tbm=isch&q=Schloss+Wissen+Weeze+historisch)
+- **Schloss Paffendorf, Bergheim, near Bedburg (North Rhine-Westphalia)**. The showy variant nearer Cologne: a Renaissance brick house of 1531 to 1546, dressed up in 1861 to 1865 with battlements, turrets, balustrades and balconies, inside a wide moat fed by the Erft. A family home until 1958, when the brown-coal pit reached the park ([de.wikipedia: Schloss Paffendorf](https://de.wikipedia.org/wiki/Schloss_Paffendorf)). Two gatehouses face each other between farm court and main house.
+  - Maps: [Google Maps: Schloss Paffendorf, Bergheim, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Paffendorf,+Bergheim,+Germany)
+  - 1940s photos: [Commons: Schloss Paffendorf](https://commons.wikimedia.org/wiki/Category:Schloss_Paffendorf) (category, 134 files; 3 dated before 1946, the latest 1883) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Paffendorf Bergheim alte Ansicht](https://www.google.com/search?tbm=isch&q=Schloss+Paffendorf+Bergheim+alte+Ansicht)
 
 ## 10. Nano Banana 3 prompt
 
@@ -106,25 +130,25 @@ For a country house, this field covers features in the grounds.
 ## 11. Sources and confidence
 
 - [Wikipedia (de): Schloss Moyland](https://de.wikipedia.org/wiki/Schloss_Moyland): building, storeys, approach, avenues, state in 1945, later decay. Read in full.
-- [Museum Schloss Moyland: The castle](https://moyland.de/en/castle-and-garden/castle/): baileys and gatehouse, statues, occupation and plunder, 1956 fire. Read through a summarising tool.
-- [LVR KuLaDig: Schloss Moyland](https://www.kuladig.de/Objektansicht/Drucken/KLD-258392): towers, interiors, damage by soldiers. Read through a summarising tool.
-- [European Garden Heritage Network: Park Schloss Moyland](https://www.eghn.org/nl/park-schloss-moyland-4/): moats, bridges, avenues, oldest oak. Read through a summarising tool.
-- [Wikipedia: Moyland Castle](https://en.wikipedia.org/wiki/Moyland_Castle): neo-Gothic windows. Read through a summarising tool.
+- [Museum Schloss Moyland: The castle](https://moyland.de/en/castle-and-garden/castle/): baileys and gatehouse, statues, occupation and plunder, 1956 fire. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Schloss Moyland](https://www.kuladig.de/Objektansicht/Drucken/KLD-258392): towers, interiors, damage by soldiers. Numbers compared with the page text, 22 December 2026.
+- [European Garden Heritage Network: Park Schloss Moyland](https://www.eghn.org/nl/park-schloss-moyland-4/): moats, bridges, avenues, oldest oak. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Moyland Castle](https://en.wikipedia.org/wiki/Moyland_Castle): neo-Gothic windows. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips): layout, house, farm courts, bridges, avenues, losses of 1944. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): fighting at Rimburg, weather, wood and banks. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): fighting at Rimburg, weather, wood and banks. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Rimburg](https://de.wikipedia.org/wiki/Schloss_Rimburg): layout, 1899 façade, war damage, mills. Read in full.
-- [LVR KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527): terms, ring wall, repair. Read through a summarising tool.
-- [LVR KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19): materials, 1901–03 restoration, post-war rebuild. Read through a summarising tool.
+- [LVR KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527): terms, ring wall, repair. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19): materials, 1901–03 restoration, post-war rebuild. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Merode](https://de.wikipedia.org/wiki/Schloss_Merode): extent of destruction. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 25](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-25.html): capture of Merode, mud. Read through a summarising tool.
-- [Wikipedia: Operation Queen](https://en.wikipedia.org/wiki/Operation_Queen): the other Merode date. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 25](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-25.html): capture of Merode, mud. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Operation Queen](https://en.wikipedia.org/wiki/Operation_Queen): the other Merode date. Numbers compared with the page text, 22 December 2026.
 - [National WWII Museum: American jeep can be seen through damaged medieval castle](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944): Merode on 12 December 1944. Read through a summarising tool.
 - [Wikipedia (de): Schloss Leerodt](https://de.wikipedia.org/wiki/Schloss_Leerodt) and [Schloss Kalbeck](https://de.wikipedia.org/wiki/Schloss_Kalbeck): further houses and their fate. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Hürtgenwald](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%BCrtgenwald): Haus Gronau. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Bedburg-Hau](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bedburg-Hau): Moyland estate buildings. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Aldenhoven](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Aldenhoven): pebble-paved estate yard. Read in full.
-- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Moyland in February 1945. Read through a summarising tool.
-- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024) and [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): setting, estates, mill. Read through a summarising tool.
+- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Moyland in February 1945. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024) and [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): setting, estates, mill. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Linnich](https://de.wikipedia.org/wiki/Linnich): Burg Breitenbend. Read in full.
 
 Further country-wide sources are cited in place; the common chapter lists them.

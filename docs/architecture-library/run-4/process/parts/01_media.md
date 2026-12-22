@@ -64,8 +64,8 @@ Outside the regions are the base at Thorpe Abbotts in Norfolk, where the 100th B
 - **Runway and tower.** An old runway at the former RAF Abingdon was used for taxiing and to stage the control tower, and CGI joined the separate sites into one base. *Documented* ([Variety](https://variety.com/2024/artisans/awards/masters-of-the-air-on-building-b-17s-bombers-flight-uniforms-for-world-war-ii-drama-1236035260)).
 - **Base buildings.** A £5 million set with Nissen huts stood in for Thorpe Abbotts at Newland Park ([Filming in England](https://www.filminginengland.co.uk/masters-of-the-air-english-filming-locations/)). A second check settled the estate's address as Chalfont St Peter, Buckinghamshire, where first sources had disagreed. *Documented* ([Wikipedia: Newland Park](https://en.wikipedia.org/wiki/Newland_Park%2C_Chalfont_St_Peter)).
 - **Photo research.** The production designer, Chris Seagers, says his team spent days in the photographs of the Thorpe Abbotts museum. *Documented* ([Solzy at the Movies](https://solzyatthemovies.com:443/2024/05/30/chris-seagers-on-masters-of-the-air-production-design)).
-- **One camp for all camps.** Seagers says four huts were built as one corner of a camp and redressed as about five camps ([Solzy at the Movies](https://solzyatthemovies.com:443/2024/05/30/chris-seagers-on-masters-of-the-air-production-design)). IBC quotes six buildings. *Documented, with a conflict* ([IBC](https://ibc.org/features/behind-the-scenes-masters-of-the-air/10805.article)).
-- **Flying scenes.** They were shot on two LED volumes (stages walled with screens) at Symmetry Studios near Aylesbury. *Documented* ([IBC](https://ibc.org/features/behind-the-scenes-masters-of-the-air/10805.article)).
+- **One camp for all camps.** Seagers says four huts were built as one corner of a camp and redressed as about five camps ([Solzy at the Movies](https://solzyatthemovies.com:443/2024/05/30/chris-seagers-on-masters-of-the-air-production-design)). IBC quotes six buildings. *Documented, with a conflict* ([IBC](https://web.archive.org/web/20240815013253/https://www.ibc.org/features/behind-the-scenes-masters-of-the-air/10805.article)).
+- **Flying scenes.** They were shot on two LED volumes (stages walled with screens) at Symmetry Studios near Aylesbury. *Documented* ([IBC](https://web.archive.org/web/20240815013253/https://www.ibc.org/features/behind-the-scenes-masters-of-the-air/10805.article)).
 - **Villages and farms.** Bledlow in Buckinghamshire was dressed as a Norfolk village, and Panorama Farm in the same county played a Belgian farmstead. *Documented* ([Filming in England](https://www.filminginengland.co.uk/masters-of-the-air-english-filming-locations/)).
 
 #### What this means for the library
@@ -183,7 +183,7 @@ Every named mission lies inside the regions.
 - **Books, then hand-made maps.** Relic's Erin Daly wrote that the team read history books, memoirs and war letters, and described each location as a handcrafted environment. *Documented* ([GameSpot Designer Diary 7](https://www.gamespot.com/articles/company-of-heroes-designer-diary-7-final-thoughts/1100-6157156/)).
 - **Carentan from television.** Game director Quinn Duffy called the Carentan missions Relic's own take, with Band of Brothers as the reference. *Documented* ([PC Gamer](https://www.pcgamer.com/au/the-making-of-company-of-heroes-design-prototypes-and-the-donkeyschreck/)).
 - **"Autry" matches no real commune.** French Wikipedia lists only two communes named Autry, neither in Normandy, so the village is probably invented; Relic has not said so. *Unconfirmed* ([French Wikipedia: Autry](https://fr.wikipedia.org/wiki/Autry_(homonymie))).
-- **Not documented.** A press trip to Omaha Beach is recorded, but no page says Relic used aerial photographs, period maps or site visits ([VideoGamer](https://www.videogamer.com/features/company-of-heroes-travelogue/)).
+- **Not documented.** A press trip to Omaha Beach is recorded, but no page says Relic used aerial photographs, period maps or site visits ([VideoGamer](https://web.archive.org/web/20260303230020/https://www.videogamer.com/features/company-of-heroes-travelogue/)).
 
 #### What this means for the library
 
@@ -195,7 +195,7 @@ NOR-1 covers the Cotentin and Saint-Lô bocage missions and Villers-Bocage; NOR-
 
 - **Bastogne and Houffalize.** GamesBeat names both in a campaign of 11 missions and seven engagements. *Documented* ([GamesBeat](https://gamesbeat.com/relive-the-intense-battle-of-the-bulge-in-company-of-heroes-2-ardennes-assault/)).
 - **St. Vith, Stavelot and Stoumont.** The same writer names St. Vith as a map and the other two as battles; La Gleize is named in no opened source. *Documented* ([GamesBeat, page 3](https://gamesbeat.com/relive-the-intense-battle-of-the-bulge-in-company-of-heroes-2-ardennes-assault/3)).
-- **Elsenborn Ridge, Eschdorf, Espeler and Ouren.** A fan guide ties these to four missions, and a fifth to the Siegfried Line. *Fan-sourced* ([Ludusmax fan guide](https://ludusmax.github.io/company-of-heroes-2-ardennes-assault-campaign-missions-guide)).
+- **Elsenborn Ridge, Eschdorf, Espeler and Ouren.** A fan guide ties these to four missions, and a fifth to the Siegfried Line. *Fan-sourced* ([Ludusmax fan guide](https://web.archive.org/web/20220813040447/https://ludusmax.github.io/company-of-heroes-2-ardennes-assault-campaign-missions-guide/)).
 - **Real villages.** Ouren stands where Belgium, Germany and Luxembourg meet, and Eschdorf is in north-western Luxembourg. *Documented* ([Wikipedia: Ouren](https://en.wikipedia.org/wiki/Ouren); [Wikipedia: Eschdorf](https://en.wikipedia.org/wiki/Eschdorf)).
 
 No named place lies outside the regions.
@@ -218,7 +218,7 @@ ARD-1 covers Bastogne, with its Luxembourg ridge-village variant for Eschdorf; A
 - **Mortain, 7 August 1944.** The map is set on the German attack on US-held Mortain. *Documented*, from a developer brief read in an aggregator copy ([devtrackers.gg: Mortain](https://devtrackers.gg/hell-let-loose/p/b9e40f81-dev-brief-mortain-weekend-pte-now-live)).
 - **Remagen, March 1945.** The map is set shortly before the bridge is captured, in a battle framed as 7 to 25 March 1945. *Documented* ([devtrackers.gg: Briefing 169](https://devtrackers.gg/hell-let-loose/p/5b50d29f-developer-briefing-169-a-first-look-at-remagen-and-briefings-moving-forward)).
 - **Hill 400 and Driel.** The real hill is the Burgberg at Bergstein, *Documented* ([German Wikipedia: Burgberg](https://de.wikipedia.org/wiki/Burgberg_(Bergstein))). Driel is the one Market Garden map. *Fan-sourced* ([low.ms map guide](https://low.ms/blog/hell-let-loose-map-guide-server-operators)).
-- **Not in the game.** Metz was only an option in a community vote, *Fan-sourced* ([PBS Gameteam roadmap](https://pbsgameteam.com/?p=129882)). "Mount Porchia" and "Point du Hoc" appear on one auto-generated fan page only. *Unconfirmed* ([shapes.inc](https://shapes.inc/fandom/hell-let-loose/maps)).
+- **Not in the game.** Metz was only an option in a community vote, *Fan-sourced* ([PBS Gameteam roadmap](https://pbsgameteam.com/?p=129882)). "Mount Porchia" and "Point du Hoc" appear on one auto-generated fan page only. *Unconfirmed* (shapes.inc (page since removed)).
 
 Outside the regions are four Eastern Front maps and two in North Africa ([low.ms map guide](https://low.ms/blog/hell-let-loose-map-guide-server-operators)).
 

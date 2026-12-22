@@ -6,14 +6,14 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Czechia | Medium | No |
 
-Data: the `CZ-6` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `CZ-6` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Flat-fronted bank and office palaces on the street line whose stone fronts swell with heavy arcs, cylindrical pilasters and circles in red and white, with battlemented towers on the Adria Palace.
 
 ## 1. Name and local term
 
-Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovakia ([Wikipedia: Rondocubism](https://en.wikipedia.org/wiki/Rondocubism)). Style, not building type: it fronts a bank, office and insurance palaces, a radio house, a crematorium, an anatomy institute, a boarding school, a villa and a newspaper kiosk (same source; [prague.eu: Prague's Cubist architecture](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)). It shares architects with Cubism (CZ-5) but no kit pieces: Cubism folds the wall into facets, while Rondocubism keeps the wall flat and adds arcs, cylinders and colour (reading of the sources).
+Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovakia ([Wikipedia: Rondocubism](https://en.wikipedia.org/wiki/Rondocubism)). Style, not building type: it fronts a bank, office and insurance palaces, a radio house, a crematorium, an anatomy institute, a boarding school, a villa and a newspaper kiosk (same source; [prague.eu: Prague's Cubist architecture](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)). It shares architects with Cubism (CZ-5) but no kit pieces: Cubism folds the wall into facets, while Rondocubism keeps the wall flat and adds arcs, cylinders and colour (reading of the sources).
 
 ## 2. Regions and period
 
@@ -25,7 +25,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 - **Bank palaces.** Legiobanka, with a three-nave banking hall in its courtyard ([archiweb: Legiobanka](https://www.archiweb.cz/en/b/legiobanka)), and Gočár's Anglobanka ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
 - **Insurance palace.** The Adria Palace, commissioned in 1922 by the Riunione Adriatica di Sicurtà of Trieste, with a shopping passage and a café ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)).
-- **Radio house.** Radiopalác, Vinohradská 40 ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Radio house.** Radiopalác, Vinohradská 40 ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 - **First Czech crematorium.** Pardubice, the first Czech crematorium ([Wikipedia: Pardubice Crematorium](https://en.wikipedia.org/wiki/Pardubice_Crematorium)).
 
 ## 4. Silhouette and roof
@@ -38,17 +38,17 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 - **Arcs and cylinders.** Legiobanka's five-bay front has "weighty arcs and cylindrical pilasters" in "a blend of red and white stone", chosen to echo the national colours ([pragitecture: Bank of Legions](https://pragitecture.eu/na-porici-104624-bank-of-legions)).
 - **Round forms, much colour.** Semicircles, circles and ovals, with "a striking wealth of colour and profusion of ornaments, probably derived from folklore sources" ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
-- **Rounds and prisms.** The Adria Palace and Radiopalác mix "rounded and prismatic elements" ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Rounds and prisms.** The Adria Palace and Radiopalác mix "rounded and prismatic elements" ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 
 **Palette:** red and white stone at Legiobanka, its stone types not documented ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions)); sandstone for the frieze ([archiweb](https://www.archiweb.cz/en/b/legiobanka)) and metal for the Adria's roof group; red and white named as typical of the style in general, not as the Adria's colours ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); deep blue with bands of stars inside the crematorium hall ([Novinky: crematorium](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)); the Adria's cladding and the crematorium's outside colours are not documented (reading of the sources).
 
 ## 6. Signature details
 
-- **Figures on the pillars.** Jan Štursa made four sculptures of legionaries on the pillars of Legiobanka's main entrance ([archiweb](https://www.archiweb.cz/en/b/legiobanka)), one for each front the legions fought on ([Wikipedia: Legiobanka](https://en.wikipedia.org/wiki/Legiobanka)); above them runs Otto Gutfreund's sandstone relief frieze on the second-floor parapet (same sources), showing the legionaries' return ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions)). Round 1 read the pragitecture page as four large reliefs; archiweb and Wikipedia show four figures on the entrance pillars. Keep these military subjects generic in art.
+- **Figures on the pillars.** Jan Štursa made four sculptures of legionaries on the pillars of Legiobanka's main entrance ([archiweb](https://www.archiweb.cz/en/b/legiobanka)), one for each front the legions fought on ([Wikipedia: Legiobanka](https://en.wikipedia.org/wiki/Legiobanka)); above them runs Otto Gutfreund's sandstone relief frieze on the second-floor parapet (same sources), showing the legionaries' return ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions)). The four are figures on the entrance pillars, not four large reliefs. Keep these military subjects generic in art.
 - **Roof and door sculpture.** At the Adria's Jungmannova entrance stand Karel Dvořák's allegories of a sailor with a ship and a peasant woman reaper; over the café terrace stands Štursa's metal group *Adria – Seafaring*, "over three tonnes" ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)).
 - **Adria's skylit passage.** The Adria's passage from Jungmannova to Národní has a skylit hall open to a glazed circular gallery, a mosaic floor of insured mishaps such as a burning house, and a zodiac clock (same source).
 
-**Street furniture:** a Rondocubist wooden tobacco and newspaper kiosk of the First Republic in Vrchlického sady, at the corner of Bolzanova and Opletalova ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+**Street furniture:** a Rondocubist wooden tobacco and newspaper kiosk of the First Republic in Vrchlického sady, at the corner of Bolzanova and Opletalova ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 
 ## 7. Typical proportions
 
@@ -78,15 +78,15 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 ## 11. Real examples
 
-- **Legiobanka (Bank of the Czechoslovak Legions), Na Poříčí 1046/24, Prague (Bohemia)**. Gočár's bank of 1921–23, five bays of arcs and cylinders in red and white stone with Štursa's figures and Gutfreund's frieze ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions); [archiweb](https://www.archiweb.cz/en/b/legiobanka)); standing, reconstructed in 1992–94 and now part of the Archa Palace ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Legiobanka (Bank of the Czechoslovak Legions), Na Poříčí 1046/24, Prague (Bohemia)**. Gočár's bank of 1921–23, five bays of arcs and cylinders in red and white stone with Štursa's figures and Gutfreund's frieze ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions); [archiweb](https://www.archiweb.cz/en/b/legiobanka)); standing, reconstructed in 1992–94 and now part of the Archa Palace ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)). In 1940 the occupiers had the name of the legions taken away: the bank became the Českomoravská banka ([Wikipedia (cs): Legiobanka](https://cs.wikipedia.org/wiki/Legiobanka)).
   - Maps: [Google Maps: Legiobanka, Na Poříčí 24, Praha](https://www.google.com/maps/search/?api=1&query=Legiobanka,+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+24,+Praha)
   - Commons: [Commons: Bank of the Czechoslovak Legions, Prague](https://commons.wikimedia.org/wiki/Category:Bank_of_the_Czechoslovak_Legions,_Prague) (category, 75 files; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Legiobanka Na Poříčí Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Legiobanka+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+Prague)
-- **Palác Adria (Adria Palace), Jungmannova 31 at Národní třída, Prague (Bohemia)**. Zasche and Janák's insurance palace of 1922–25, with battlemented towers and Štursa's metal group ([archiweb](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta); [Novinky](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); standing, adapted for a theatre in 1958–59.
+- **Palác Adria (Adria Palace), Jungmannova 31 at Národní třída, Prague (Bohemia)**. Zasche and Janák's insurance palace of 1922–25, with battlemented towers and Štursa's metal group ([archiweb](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta); [Novinky](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); standing, adapted for a theatre in 1958–59. The front is brown-grey stone broken into round and square blocks round every window, with reddish panels between, above a dark glazed shop floor ([Commons: Adria Palace (Prague)](https://commons.wikimedia.org/wiki/Category:Adria_Palace_%28Prague%29)).
   - Maps: [Google Maps: Palác Adria, Jungmannova 31, Praha](https://www.google.com/maps/search/?api=1&query=Pal%C3%A1c+Adria,+Jungmannova+31,+Praha)
   - Commons: [Commons: Adria Palace (Prague)](https://commons.wikimedia.org/wiki/Category:Adria_Palace_%28Prague%29) (category, 64 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Adria Palace Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Adria+Palace+Prague)
-- **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)). Six upper floors fill a whole street block, with oriels, balconies and a strong main cornice ([cs.wikipedia: Radiopalác](https://cs.wikipedia.org/wiki/Radiopal%C3%A1c)). An air raid damaged the building in February 1945 ([cs.wikipedia: Radiopalác](https://cs.wikipedia.org/wiki/Radiopal%C3%A1c)).
   - Maps: [Google Maps: Radiopalác, Vinohradská 40, Praha](https://www.google.com/maps/search/?api=1&query=Radiopal%C3%A1c,+Vinohradsk%C3%A1+40,+Praha)
   - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category, 15 files; 2 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Radiopalác Vinohradská Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Radiopal%C3%A1c+Vinohradsk%C3%A1+Prague)
@@ -94,6 +94,30 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
   - Maps: [Google Maps: Krematorium Pardubice, Pardubice](https://www.google.com/maps/search/?api=1&query=Krematorium+Pardubice,+Pardubice)
   - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category, 25 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism crematorium Pardubice](https://www.google.com/search?tbm=isch&q=Rondocubism+crematorium+Pardubice)
+- **Kamenická 35, Holešovice, Prague (Bohemia)**. The rented house: a six-storey terrace front of 1923–1924 by Otakar Novotný for the teachers' building cooperative, with long rounded window ledges and fat half-cylinders between the windows ([Czech Academy of Sciences: Tenement building no. 811](https://umeleckepamatky.udu.cas.cz/en/object/200-tenement-building-no-811)).
+  - Maps: [Google Maps: Kamenická 35, Praha](https://www.google.com/maps/search/?api=1&query=Kamenick%C3%A1+35,+Praha)
+  - Commons: [Commons: Kamenická 35 (Prague)](https://commons.wikimedia.org/wiki/Category:Kamenick%C3%A1_35_%28Prague%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kamenická 35 Praha Novotný rondokubismus](https://www.google.com/search?tbm=isch&q=Kamenick%C3%A1+35+Praha+Novotn%C3%BD+rondokubismus)
+- **Švehlova student hostel, Slavíkova, Žižkov, Prague (Bohemia)**. The big corner: a hostel of 1923–1925 by Jan Chládek, deep red walls ribbed with rolls and blocks, with a wartime memory: German police stormed it in the autumn of 1939 and dragged students out ([Wikipedia (cs): Švehlova kolej](https://cs.wikipedia.org/wiki/%C5%A0vehlova_kolej)).
+  - Maps: [Google Maps: Švehlova kolej, Slavíkova, Praha](https://www.google.com/maps/search/?api=1&query=%C5%A0vehlova+kolej,+Slav%C3%ADkova,+Praha)
+  - Commons: [Commons: Švehlova kolej](https://commons.wikimedia.org/wiki/Category:%C5%A0vehlova_kolej) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Švehlova kolej Žižkov rondokubismus](https://www.google.com/search?tbm=isch&q=%C5%A0vehlova+kolej+%C5%BDi%C5%BEkov+rondokubismus)
+- **Anglobanka, Masarykovo náměstí, Hradec Králové (East Bohemia)**. The square front: Gočár took over a half-built bank in 1923 and stretched one crown of repeated arches over it and the houses next door, so the whole north side reads as one building ([Wikipedia (cs): Anglobanka](https://cs.wikipedia.org/wiki/Anglobanka)).
+  - Maps: [Google Maps: Anglobanka, Masarykovo náměstí, Hradec Králové](https://www.google.com/maps/search/?api=1&query=Anglobanka,+Masarykovo+n%C3%A1m%C4%9Bst%C3%AD,+Hradec+Kr%C3%A1lov%C3%A9)
+  - Commons: [Commons: File:Hradec Králové pomník TGM 1926.png](https://commons.wikimedia.org/wiki/File:Hradec_Kr%C3%A1lov%C3%A9_pomn%C3%ADk_TGM_1926.png) (file; the unveiling of the Masaryk monument on 28 October 1926, with the bank behind) · [Commons: Anglobanka (Hradec Králové)](https://commons.wikimedia.org/wiki/Category:Anglobanka_%28Hradec_Kr%C3%A1lov%C3%A9%29) (category, 4 files; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Anglobanka Hradec Králové Gočár](https://www.google.com/search?tbm=isch&q=Anglobanka+Hradec+Kr%C3%A1lov%C3%A9+Go%C4%8D%C3%A1r)
+- **UP furniture factory, Třebíč (Vysočina)**. The factory: Gočár's works for a large furniture maker, finished in 1922, long rows of workshop windows between flat bands and pilasters under a round company sign ([Wikipedia (cs): Továrna UP závodů](https://cs.wikipedia.org/wiki/Tov%C3%A1rna_UP_z%C3%A1vod%C5%AF_(T%C5%99eb%C3%AD%C4%8D))).
+  - Maps: [Google Maps: Továrna UP závodů, Třebíč](https://www.google.com/maps/search/?api=1&query=Tov%C3%A1rna+UP+z%C3%A1vod%C5%AF,+T%C5%99eb%C3%AD%C4%8D)
+  - Commons: [Commons: UP factory (Třebíč)](https://commons.wikimedia.org/wiki/Category:UP_factory_%28T%C5%99eb%C3%AD%C4%8D%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: továrna UP závody Třebíč Gočár](https://www.google.com/search?tbm=isch&q=tov%C3%A1rna+UP+z%C3%A1vody+T%C5%99eb%C3%AD%C4%8D+Go%C4%8D%C3%A1r)
+- **Houses in Maroldova street, Kladno (Central Bohemia)**. The steel-town street: a row of about 1923 by Václav Košař and Jan Pilař in red and ochre, every door and window wrapped in half-circles, rolls and segment gables ([Wikipedia (cs): Rondokubismus](https://cs.wikipedia.org/wiki/Rondokubismus)).
+  - Maps: [Google Maps: Maroldova 1968, Kladno](https://www.google.com/maps/search/?api=1&query=Maroldova+1968,+Kladno)
+  - Commons: [Commons: Maroldova 1967, 1968, 1969 (Kladno)](https://commons.wikimedia.org/wiki/Category:Maroldova_1967,_1968,_1969_%28Kladno%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Maroldova Kladno rondokubismus](https://www.google.com/search?tbm=isch&q=Maroldova+Kladno+rondokubismus)
+- **Kbely water tower and beacon, Kbely, Prague (Bohemia)**. The airfield tower: a 43 m water tower with an aircraft beacon on top, 1927 by Otakar Novotný, a six-sided concrete frame that narrows upward and then swells into a round tank ([Wikipedia (cs): Majáková a vodárenská věž Kbely](https://cs.wikipedia.org/wiki/Maj%C3%A1kov%C3%A1_a_vod%C3%A1rensk%C3%A1_v%C4%9B%C5%BE_Kbely)).
+  - Maps: [Google Maps: Vodárenská věž Kbely, Praha](https://www.google.com/maps/search/?api=1&query=Vod%C3%A1rensk%C3%A1+v%C4%9B%C5%BE+Kbely,+Praha)
+  - Commons: [Commons: Airport tower in Kbely](https://commons.wikimedia.org/wiki/Category:Airport_tower_in_Kbely) (category, 6 files; 2 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: věž Kbely letiště Novotný 1927](https://www.google.com/search?tbm=isch&q=v%C4%9B%C5%BE+Kbely+leti%C5%A1t%C4%9B+Novotn%C3%BD+1927)
 
 ## 12. Nano Banana 3 prompt
 
@@ -109,7 +133,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 - [archiweb: Adria Palace](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta): address, dates, architects, sculptors, the 1958–59 adaptation.
 - [Novinky: the Pardubice crematorium at 100](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900): competition and dates, gable, round window, stair, starred vault, later annex.
 - [Wikipedia: Pardubice Crematorium](https://en.wikipedia.org/wiki/Pardubice_Crematorium): 1921–23, the first Czech crematorium, the 2010 listing.
-- [prague.eu: Prague's Cubist architecture is like no other in the world](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world): Adria and Radiopalác forms, Legiobanka today, the Rondocubist kiosk.
+- [prague.eu: Prague's Cubist architecture is like no other in the world](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/): Adria and Radiopalác forms, Legiobanka today, the Rondocubist kiosk.
 
 ## 14. Confidence
 

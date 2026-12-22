@@ -61,11 +61,11 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 ## 11. Real examples
 
-- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991 ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
+- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991. It is a reinforced-concrete frame in Art Deco form ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)). It is pale cream, with a row of giant half-round columns between dark windows, a flat roof and a tall, square, ribbed tower ([Commons: Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne)).
   - Maps: [Google Maps: Hôtel de ville de Villeurbanne](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+ville+de+Villeurbanne)
   - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: [Google Images: Art Deco hôtel de ville Villeurbanne](https://www.google.com/search?tbm=isch&q=Art+Deco+h%C3%B4tel+de+ville+Villeurbanne)
-- **Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. The stepped blocks stand along the avenue in an alternating layout, "implantation alternée" ([Grand Lyon 2019](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2019/20190712_gratte-ciel-centre-ville.pdf)).
+- **Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. The stepped blocks stand along the avenue in an alternating layout, "implantation alternée" ([Grand Lyon 2019](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2019/20190712_gratte-ciel-centre-ville.pdf)). The tower steps back in blocks towards the top like an American skyscraper, pale and smooth, with a full-height glazed stair in the middle ([Commons: Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29)).
   - Maps: [Google Maps: Avenue Henri-Barbusse, Villeurbanne](https://www.google.com/maps/search/?api=1&query=Avenue+Henri-Barbusse,+Villeurbanne)
   - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories; 8 dated before 1946, the latest 1934)
   - Images: [Google Images: Gratte-Ciel Villeurbanne 1934](https://www.google.com/search?tbm=isch&q=Gratte-Ciel+Villeurbanne+1934)

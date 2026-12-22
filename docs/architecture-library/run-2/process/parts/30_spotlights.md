@@ -47,7 +47,7 @@ Four one-off places, each a single structure or ensemble rather than a style, th
 
 #### 7. Typical proportions
 
-- **Spans and stations.** Spans of 33, 30, 27, 24 or 21 m (another source: 18–24 m over the street, 24–30 m over the river); platforms about 3 m wide; stations 25 m long ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)); Kluse station hung between supports 268 and 269 ([de.wikipedia: Kluse](https://de.wikipedia.org/wiki/Schwebebahnstation_Kluse)).
+- **Spans and stations.** Spans of 33, 30, 27, 24 or 21 m (another source: 18–24 m over the street, 24–30 m over the river); platforms about 3 m wide; stations 25 m long ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)); Kluse station hung between supports 266 and 267 ([de.wikipedia: Kluse](https://de.wikipedia.org/wiki/Schwebebahnstation_Kluse)).
 
 **Kit fit:** A span is 5 to 8 bays (estimate: 2,100–3,300 ÷ 400), a station about 6 bays filling one span; the rail sits 2½ to 4 storeys up (estimate: 800–1,400 ÷ 350).
 
@@ -67,13 +67,13 @@ The girders are of a type named after Rieppel ([de.wikipedia](https://de.wikiped
 
 #### 11. Real examples
 
-- **Werther Brücke station, Barmen, Wuppertal (North Rhine-Westphalia)**. The only surviving pre-war station with clearly visible Jugendstil, restored to its original colours in 1984, dismantled at the end of 2012 and rebuilt identical in form, opened 19 August 2013 ([de.wikipedia: Werther Brücke](https://de.wikipedia.org/wiki/Schwebebahnstation_Werther_Br%C3%BCcke)); round 1 had it rebuilt after 1996.
+- **Werther Brücke station, Barmen, Wuppertal (North Rhine-Westphalia)**. The only surviving pre-war station with clearly visible Jugendstil, restored to its original colours in 1984, dismantled at the end of 2012 and rebuilt identical in form, opened 19 August 2013 ([de.wikipedia: Werther Brücke](https://de.wikipedia.org/wiki/Schwebebahnstation_Werther_Br%C3%BCcke)). It hangs over the river on slanting green steel lattice legs: a wooden hall with cream and brown panels and a curved metal roof, reached by covered stairs ([Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke)); a photograph of about 1913 shows it over the Wupper with its gabled entrance house below ([Commons: File:Wuppertaler Schwebebahn c1913 LOC 03961u.jpg](https://commons.wikimedia.org/wiki/File:Wuppertaler_Schwebebahn_c1913_LOC_03961u.jpg)).
   - Maps: {{MAPS: Schwebebahnstation Werther Brücke, Wuppertal}}
-  - Commons: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Wuppertaler Schwebebahn c1913 LOC 03961u.jpg](https://commons.wikimedia.org/wiki/File:Wuppertaler_Schwebebahn_c1913_LOC_03961u.jpg) (file; about 1913, the station and the hanging railway) · [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Schwebebahn Werther Brücke Jugendstil}}
-- **River section, Oberbarmen to Sonnborner Straße, Wuppertal (North Rhine-Westphalia)**. About 12 m above the Wupper ([en.wikipedia](https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn)); its steel has since been renewed ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)).
+- **River section, Oberbarmen to Sonnborner Straße, Wuppertal (North Rhine-Westphalia)**. About 12 m above the Wupper ([en.wikipedia](https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn)); its steel has since been renewed ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)). Old photographs show slanting lattice legs that straddle the river and carry an iron girder, with boxy cars hanging below it between tall town houses and factory chimneys ([Commons: Historical images of Wuppertal Schwebebahn](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Wuppertal_Schwebebahn)).
   - Maps: {{MAPS: Wuppertaler Schwebebahn, Oberbarmen, Wuppertal}}
-  - Commons: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, 8 files and 9 subcategories; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Historical images of Wuppertal Schwebebahn](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Wuppertal_Schwebebahn) (category, 51 files; 31 dated before 1946, the latest 1943; the track over the river) · [Commons: File:Schwebebahn (Werksfotografie Gutehoffnungshütte).jpg](https://commons.wikimedia.org/wiki/File:Schwebebahn_%28Werksfotografie_Gutehoffnungsh%C3%BCtte%29.jpg) (file; 1913, the arched supports over a street in Elberfeld, not the river section) · [Commons: File:Wuppertaler Schwebebahn - 1910.jpg](https://commons.wikimedia.org/wiki/File:Wuppertaler_Schwebebahn_-_1910.jpg) (file; 1910, the same arched street section) · [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, 8 files and 9 subcategories; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Wuppertaler Schwebebahn 1930s}}
 
 #### 12. Nano Banana 3 prompt
@@ -122,7 +122,7 @@ The girders are of a type named after Rieppel ([de.wikipedia](https://de.wikiped
 
 #### 6. Signature details
 
-- **Carillon.** Thirty porcelain bells of 1934 linked to ten carved wooden panels by Hoetger, with a mosaic clock face by Eduard Scotland ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)); [boettcherstrasse.de](https://www.boettcherstrasse.de/architecture/?lang=en)).
+- **Carillon.** Thirty porcelain bells of 1934 linked to ten carved wooden panels by Hoetger, with a mosaic clock face by Eduard Scotland ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)); [boettcherstrasse.de](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en)).
 - **Tree of Life.** Hoetger's carved wooden *Lebensbaum* over Atlantis's entrance ([en.wikipedia: Atlantis House](https://en.wikipedia.org/wiki/Atlantis_House)).
 - **Bronze relief.** Hoetger's *Lichtbringer* over the street entrance, 1936, at first "nicht vergoldet" (not gilded) ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))); its dedication was political ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)), so draw a plain dark-bronze figure with no emblem.
 
@@ -145,15 +145,15 @@ The girders are of a type named after Rieppel ([de.wikipedia](https://de.wikiped
 
 #### 10. Architects and builders
 
-Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))); Eduard Scotland and Runge (Haus der Sieben Faulen, 1924–1927 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))), so named only in 1954); Karl von Weihe (Robinson-Crusoe-Haus) ([boettcherstrasse.de](https://www.boettcherstrasse.de/architecture/?lang=en)). Runge is Alfred in de.wikipedia ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))) and Eduard on the street's own site ([boettcherstrasse.de](https://www.boettcherstrasse.de/architecture/?lang=en)).
+Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))); Eduard Scotland and Runge (Haus der Sieben Faulen, 1924–1927 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))), so named only in 1954); Karl von Weihe (Robinson-Crusoe-Haus) ([boettcherstrasse.de](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en)). Runge is Alfred in de.wikipedia ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))) and Eduard on the street's own site ([boettcherstrasse.de](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en)).
 
 #### 11. Real examples
 
-- **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999 ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
+- **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999. Several of its brick and sandstone houses count as Brick Expressionism; the Paula Modersohn-Becker house of 1926 breaks with them in walls sculpted like a relief ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
   - Maps: {{MAPS: Böttcherstraße, Bremen}}
   - Commons: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files; none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, 2 files and 10 subcategories; 1 dated before 1946, the latest 1939)
   - Images: {{IMAGES: Böttcherstraße Bremen Backsteinexpressionismus}}
-- **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))).
+- **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))). Red-brick gabled fronts in Neo-Renaissance form stand either side of the round stair tower, where ten coloured wooden panels of seafarers and aviators turn past as the bells play ([en.wikipedia: Glockenspiel House](https://en.wikipedia.org/wiki/Glockenspiel_House)).
   - Maps: {{MAPS: Haus des Glockenspiels, Bremen}}
   - Commons: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files; 1 dated before 1946, the latest 1934) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
   - Images: {{IMAGES: Haus des Glockenspiels Bremen}}
@@ -165,7 +165,7 @@ Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https:/
 #### 13. Sources
 
 - [Wikipedia (de): Böttcherstraße (Bremen)](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)): length, dates, houses, materials, carillon, relief, 1944 damage, rebuilding, Runge.
-- [boettcherstrasse.de: Architecture](https://www.boettcherstrasse.de/architecture/?lang=en): carillon panels and clock, architects, Haus der Sieben Faulen, Runge.
+- [boettcherstrasse.de: Architecture](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en): carillon panels and clock, architects, Haus der Sieben Faulen, Runge.
 - [Wikipedia (en): Atlantis House](https://en.wikipedia.org/wiki/Atlantis_House): steel-gridded front, Tree of Life, post-war fronts.
 - [Wikipedia (en): Böttcherstraße](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe): length, relief dedication, 1999 restoration.
 - [Brick Bulletin: Riotous assembly](https://www.brick.org.uk/brick-bulletin/riotous-assembly): building dates.
@@ -195,12 +195,12 @@ The *Künstlerkolonie* (artists' colony) on the Mathildenhöhe and its *Hochzeit
 #### 4. Silhouette and roof
 
 - **Five fingers.** "Five crenellations of three heights in a wedge-like stagger, rounded like fingers", clad in copper ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
-- **House roofs.** Haus Behrens has tall curved gables on the north and west ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Haus Olbrich a red hip roof carried down over the ground floor on the north; Haus Habich a flat roof ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
+- **House roofs.** Haus Behrens has tall curved gables on the north and west ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Haus Olbrich a red hip roof carried down over the ground floor on the north; Haus Habich a flat roof ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
 
 #### 5. Facade
 
 - **Tower.** Dark red peat-fired clinker (*Torfbrandklinker*), sandstone reliefs under the windows, window bands wrapping the corners on the 4th and 5th floors ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
-- **Houses.** Behrens: red-brown iron clinker and green-glazed bricks with light, plain plaster between ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Olbrich: white and blue tiles; the Blue House: blue-glazed ground-floor tiles; the Grey House: dark rough plaster ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
+- **Houses.** Behrens: red-brown iron clinker and green-glazed bricks with light, plain plaster between ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Olbrich: white and blue tiles; the Blue House: blue-glazed ground-floor tiles; the Grey House: dark rough plaster ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
 
 **Palette:** dark red clinker and copper; red-brown clinker, green glaze and pale plaster; white and blue tiles under a red roof; the Grey House's dark rough render (grey by its name, reading of the sources); gilding (sources above and field 6).
 
@@ -208,19 +208,19 @@ The *Künstlerkolonie* (artists' colony) on the Mathildenhöhe and its *Hochzeit
 
 - **Clock and sundial.** A gilded 4 × 4 m clock dial on the north face and a mosaic sundial on the south, both 1914 ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
 - **Portal figures.** Two 6 m statues by Ludwig Habich at the Ernst-Ludwig-Haus, its entrance niche with gold-plated flowers ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
-- **Deep portal.** Haus Behrens has a dark portal set deep into a stepped clinker frame, ornamented with "stylised eagle wings" ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)), which the prompt leaves out.
+- **Deep portal.** Haus Behrens has a dark portal set deep into a stepped clinker frame, ornamented with "stylised eagle wings" ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)), which the prompt leaves out.
 
 **Street furniture:** a lily pool with colourful floor tiles ([mathildenhoehe.de](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe)), the pergola of 1914 and the plane-tree grove ([de.wikipedia: Mathildenhöhe](https://de.wikipedia.org/wiki/Mathildenh%C3%B6he)).
 
 #### 7. Typical proportions
 
-- **Tower.** 48.5 m high ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)); Haus Behrens three storeys on an almost square plan ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)). No other dimensions are documented online.
+- **Tower.** 48.5 m high ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)); Haus Behrens three storeys on an almost square plan ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)). No other dimensions are documented online.
 
 **Kit fit:** The tower is about 14 storeys (estimate: 4,850 ÷ 350), its clock one 400 cm bay wide; the portal statues stand almost two storeys (estimate: 600 ÷ 350 = 1.7).
 
 #### 8. Damaged and ruined look
 
-- **Shell.** Haus Behrens burnt in 1944 but kept its outer walls, clinker strips and green ceramics ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
+- **Shell.** Haus Behrens burnt in 1944 but kept its outer walls, clinker strips and green ceramics ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
 - **Losses.** Haus Christiansen destroyed; Haus Olbrich rebuilt in 1950–51, changed above the ground floor; the Grey House replaced; Haus Deiters unscathed ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
 
 #### 9. Weathering and vegetation
@@ -229,15 +229,15 @@ The *Künstlerkolonie* (artists' colony) on the Mathildenhöhe and its *Hochzeit
 
 #### 10. Architects and builders
 
-Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin Müller (clock, pergola, lily pool) ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm); [mathildenhoehe.de](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe)); Peter Behrens (his own house, 1901) ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
+Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin Müller (clock, pergola, lily pool) ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm); [mathildenhoehe.de](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe)); Peter Behrens (his own house, 1901) ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
 
 #### 11. Real examples
 
-- **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)); its war damage is not described.
+- **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)). In 1944 the exhibition halls beside it burned out, but the tower came through largely intact apart from its roof ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)). Dark-red clinker rises from a plastered, three-stepped base, with a sandstone relief over the door and five round merlons of three heights that look like the fingers of a raised hand; ribbon windows run round its corners ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
   - Maps: {{MAPS: Hochzeitsturm, Darmstadt}}
-  - Commons: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
+  - Commons: [Commons: File:Darmstadt, Hessen - Hochzeitsturm und Ausstellungsgebäude (Zeno Ansichtskarten).jpg](https://commons.wikimedia.org/wiki/File:Darmstadt,_Hessen_-_Hochzeitsturm_und_Ausstellungsgeb%C3%A4ude_%28Zeno_Ansichtskarten%29.jpg) (file; undated old postcard, tower and exhibition building) · [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Hochzeitsturm Mathildenhöhe Darmstadt}}
-- **Haus Behrens, Mathildenhöhe, Darmstadt (Hesse)**. Exterior largely restored to its original state ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
+- **Haus Behrens, Mathildenhöhe, Darmstadt (Hesse)**. Exterior largely restored to its original state ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)). The white walls are edged with strips of dark red clinker and green glazed brick, which rise into a pointed, ogee-shaped gable, under a steep pyramid roof of red-brown tiles ([Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt)).
   - Maps: {{MAPS: Haus Behrens, Darmstadt}}
   - Commons: [Commons: Haus Behrens, Darmstadt](https://commons.wikimedia.org/wiki/Category:Haus_Behrens,_Darmstadt) (category, 32 files; 6 dated before 1946, the latest 1931) · [Commons: Haus Behrens Pläne DKD 1901 02.jpg](https://commons.wikimedia.org/wiki/File:Haus_Behrens_Pl%C3%A4ne_DKD_1901_02.jpg) (plans published in 1901)
   - Images: {{IMAGES: Haus Behrens Darmstadt}}
@@ -250,7 +250,7 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 - [Wikipedia (de): Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm): height, crown, clinker, reliefs, window bands, clock, sundial, Olbrich, Müller.
 - [Wikipedia (en): Darmstadt Artists' Colony](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony): houses, roofs, tiles, render, statues, gilding, war fate.
-- [Mathildenhöhe Darmstadt: Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/): storeys, plan, clinker and glazed brick, gables, portal, 1944 shell.
+- [Mathildenhöhe Darmstadt: Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/): storeys, plan, clinker and glazed brick, gables, portal, 1944 shell.
 - [Wikipedia (de): Mathildenhöhe](https://de.wikipedia.org/wiki/Mathildenh%C3%B6he): exhibitions, houses, pergola, plane trees.
 - [mathildenhoehe.de: World Heritage Mathildenhöhe](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe): 1914 end, lily pool, Müller.
 - [Mathildenhöhe glossary (PDF)](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf): tower inscription.
@@ -271,23 +271,23 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 #### 2. Regions and period
 
-- **Built.** Between 1356 and 1367, about 1360 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/); [KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); de.wikipedia's 1332 does not fit the tree-ring date ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
+- **Built.** Between 1356 and 1367, about 1360 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/); [KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); de.wikipedia's 1332 does not fit the tree-ring date ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
 - **Shortened.** From 279 m to 205 m in 1833–1898 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)): 74 m, matching de.wikipedia's "about 75 m" ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)) better than the KGS sheet's 85 m.
 - **Rebuilt twice.** Taken down and rebuilt in 1968/69 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)); burned on 18 August 1993 and reopened on 14 April 1994 ([en.wikipedia: Kapellbrücke](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)). The 1940s bridge was the older, pre-1968 fabric.
 
 #### 3. Building types
 
-- **Bridge and tower.** The Wasserturm served as treasury, archive, prison and interrogation tower ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
+- **Bridge and tower.** The Wasserturm served as treasury, archive, prison and interrogation tower ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
 
 #### 4. Silhouette and roof
 
-- **Gallery.** 28 piers, 20 of wood and 8 of stone, and 27 spans ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)); an open roof truss and a higher parapet on the lake side, from its role in the defences ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
+- **Gallery.** 28 piers, 20 of wood and 8 of stone, and 27 spans ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)); an open roof truss and a higher parapet on the lake side, from its role in the defences ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
 - **Roof.** A gable roof that "comes far down", in a student description without sources ([HSLU student description, 2021](https://blog.hslu.ch/mur-hs21/files/2021/10/Raumbeschreibung-Kappelbruecke_patricia-halter.pdf)); pitch and covering are not documented online, and the panels suggest about 47° (estimate: atan(90 ÷ 82.5) for a 165 × 90 cm panel).
-- **Tower.** Octagonal, of sandstone, with a steep pyramid roof of about 1339 and a timber top storey ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)); 34.5 m tall ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
+- **Tower.** Octagonal, of sandstone, with a steep pyramid roof of about 1339 and a timber top storey ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)); 34.5 m tall ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
 
 #### 5. Facade
 
-- **Panels.** Painted from 1607 (KGS sheet) or 1614 (bridge site) by Hans Heinrich Wägmann ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)) and his sons ([de.wikipedia](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)); 111 hung on the bridge before the fire ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)).
+- **Panels.** Painted from 1607 (KGS sheet) or 1614 (bridge site) by Hans Heinrich Wägmann ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)) and his sons ([de.wikipedia](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)); 111 hung on the bridge before the fire ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)).
 
 **Palette:** not documented online beyond sandstone, timber and the painted panels.
 
@@ -307,7 +307,7 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 #### 8. Damaged and ruined look
 
-- **The 1993 fire.** Half the bridge burned in ten minutes; roof and bearing beams went, bridgeheads and substructure survived, and the tower's sandstone was pitted up to 20 cm deep; 86 of the 111 panels burned ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)), 85 by the KGS sheet ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
+- **The 1993 fire.** Half the bridge burned in ten minutes; roof and bearing beams went, bridgeheads and substructure survived, and the tower's sandstone was pitted up to 20 cm deep; 86 of the 111 panels burned ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)), 85 by the KGS sheet ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
 
 #### 9. Weathering and vegetation
 
@@ -315,17 +315,17 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 #### 10. Architects and builders
 
-Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)), with verses by Cysat and Hans Rudolf Sonnenberg ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); Joseph Ritter built the Spreuerbrücke's north part in 1803 ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
+Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)), with verses by Cysat and Hans Rudolf Sonnenberg ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); Joseph Ritter built the Spreuerbrücke's north part in 1803 ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
 
 #### 11. Real examples
 
-- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994 (field 2), so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)).
+- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994, so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)). The bridge is a long, bent wooden gallery with a tiled gable roof on groups of timber posts, and the tower beside it is eight-sided grey stone with a pointed tiled cap; a coloured slide shows both in 1937 ([Commons: File:Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Ka…](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif)).
   - Maps: {{MAPS: Kapellbrücke, Luzern}}
-  - Commons: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files; 32 dated before 1946, the latest 1933) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
+  - Commons: [Commons: File:Le Kapellbrücke (pont de la Chapelle) et la Reuss - A5983.jpg](https://commons.wikimedia.org/wiki/File:Le_Kapellbr%C3%BCcke_%28pont_de_la_Chapelle%29_et_la_Reuss_-_A5983.jpg) (file; the bridge and the tower, colour photograph of September 1911) · [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files; 32 dated before 1946, the latest 1933) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Kapellbrücke Luzern vor 1993}}
-- **Spreuerbrücke, Lucerne (Lucerne)**. Rebuilt after the flood of 1566 with hanging trusses ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
+- **Spreuerbrücke, Lucerne (Lucerne)**. Rebuilt after the flood of 1566 with hanging trusses ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)). A roofed wooden footbridge on stone piers, 81 m long ([en.wikipedia: Spreuer Bridge](https://en.wikipedia.org/wiki/Spreuer_Bridge)); 45 of its 67 painted boards of a Dance of Death still hang in the gable triangles ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)). A colour photograph of September 1911 shows weathered grey-brown boards, tiled roofs and a small chapel with a pointed roof on one of the piers ([Commons: File:Le Spreuerbrücke sur la Reuss - A5976.jpg](https://commons.wikimedia.org/wiki/File:Le_Spreuerbr%C3%BCcke_sur_la_Reuss_-_A5976.jpg)).
   - Maps: {{MAPS: Spreuerbrücke, Luzern}}
-  - Commons: [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files; 21 dated before 1946, the latest 1935) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata)
+  - Commons: [Commons: File:Le Spreuerbrücke sur la Reuss - A5976.jpg](https://commons.wikimedia.org/wiki/File:Le_Spreuerbr%C3%BCcke_sur_la_Reuss_-_A5976.jpg) (file; the bridge and its small chapel, colour photograph of September 1911) · [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files; 21 dated before 1946, the latest 1935) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Spreuerbrücke Luzern}}
 
 #### 12. Nano Banana 3 prompt
@@ -337,7 +337,7 @@ Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https:/
 - [kapellbruecke.com: The Chapel Bridge](https://www.kapellbruecke.com/en/chapel-bridge/): dates, length and cuts, 1968/69 rebuild, panel date.
 - [kapellbruecke.com: A landmark is on fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/): the 1993 fire, panels on the bridge, tower sandstone.
 - [kapellbruecke.com: Floral decoration](https://www.kapellbruecke.com/en/stories/floral-decoration-chapel-bridge/): flowers from 1940–1950, boxes from 1978.
-- [KGS inventory sheet 03729: Kapellbrücke and Wasserturm](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf): date, truss, parapets, tower, panels, verses, fire count.
+- [KGS inventory sheet 03729: Kapellbrücke and Wasserturm](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf): date, truss, parapets, tower, panels, verses, fire count.
 - [Wikipedia (de): Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke): length, 1835 cut, 1332 date, panel sizes, Wägmann's sons, Cysat's programme.
 - [Wikipedia (en): Kapellbrücke](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke): piers, spans, tower height, fire and reopening dates.
 - [Wikipedia (de): Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke): 1566 rebuild, trusses, panels, chapel, Ritter.
@@ -353,7 +353,7 @@ Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https:/
 - **SP-1 station sizes beyond 25 m, the colours of the 1984 Werther Brücke restoration, which girders and supports were hit in 1943–45, and how long service stopped.** Look in the WSW and Wuppertal city archives and the Commons subcategory "Old Schwebebahn station Werther Brücke".
 - **SP-2 street width, storeys and heights, brick type and colour, and the carillon's position and size.** Ask Bremen's Landesamt für Denkmalpflege or the Böttcherstraße foundation, or measure from pre-1944 photographs.
 - **SP-2 Lichtbringer gilding.** When the relief was first gilded is not documented online.
-- **SP-3 dimensions of the exhibition building, the Ernst-Ludwig-Haus and the houses; war damage to the tower, the exhibition building and the Ernst-Ludwig-Haus; the night the colony burned.** Look in the UNESCO nomination dossier for site 1614, the 1901 Haus Behrens plans (Commons file above), the Institut Mathildenhöhe and vielfaltdermoderne.de.
+- **SP-3 dimensions of the exhibition building, the Ernst-Ludwig-Haus and the houses; war damage to the Ernst-Ludwig-Haus; the night the colony burned.** Look in the UNESCO nomination dossier for site 1614, the 1901 Haus Behrens plans (Commons file above), the Institut Mathildenhöhe and vielfaltdermoderne.de.
 - **SP-4 width, deck height, pile spacing, roof covering and pitch, and parapet heights of the Kapellbrücke; the Spreuerbrücke's dimensions; a second source for the tower's 34.5 m.** Ask Lucerne's monument office for the 1968/69 and 1994 rebuild drawings, or measure on site.
 - **SP-4 the Säckingen bridge in the 1940s.** When demolition charges were first laid in its piers is not documented online.
 - **Weathering for all four spotlights.** No source on rust and soot on SP-1's steel or on the others' brick, stone and timber; use dated 1930s photographs.
