@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Country house | The Rhineland | October 1944 to February 1945 | Medium | No |
 
-Data: the `RHL-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 4 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `RHL-CH` row of [run4_village_types.csv](../run4_village_types.csv) and its 10 example places in [run4_examples.csv](../run4_examples.csv). Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Kind:** Country house
 
@@ -98,6 +98,30 @@ For a country house, this field covers features in the grounds.
   - Maps: [Google Maps: Schloss Trips, Geilenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Trips,+Geilenkirchen,+Germany)
   - 1940s photos: [Commons: Schloss Trips](https://commons.wikimedia.org/wiki/Category:Schloss_Trips) (category, 36 files and 1 subcategory; 9 dated before 1946, the latest 1916) · For wartime photographs, look up yourself: NARA record group 111-SC, search "Geilenkirchen 1944".
   - Images: [Google Images: Schloss Trips 1944](https://www.google.com/search?tbm=isch&q=Schloss+Trips+1944)
+- **Schloss Leerodt, Geilenkirchen (North Rhine-Westphalia)**. The battle-ruin of the group, in the Wurm valley between Süggerath and Müllendorf. A manor of 1647 in the Dutch Renaissance manner, lived in until the evacuation of 14 September 1944 and then destroyed in the fighting ([de.wikipedia: Schloss Leerodt](https://de.wikipedia.org/wiki/Schloss_Leerodt)). The outer court with its slate-capped gate tower stands. Twelve photographs before 1917 show stepped gables, an arcade and an onion-domed tower.
+  - Maps: [Google Maps: Schloss Leerodt, Geilenkirchen, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Leerodt,+Geilenkirchen,+Germany)
+  - 1940s photos: [Commons: Schloss Leerodt](https://commons.wikimedia.org/wiki/Category:Schloss_Leerodt) (category, 25 files; 12 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Leerodt Geilenkirchen 1944](https://www.google.com/search?tbm=isch&q=Schloss+Leerodt+Geilenkirchen+1944)
+- **Haus Hertefeld, Weeze (North Rhine-Westphalia)**. Burned down in February 1945 during the fighting for the Reichswald; the estate office beside it was damaged but could be lived in again in 1946. Its moats had long silted up and the park had become an English garden ([de.wikipedia: Haus Hertefeld](https://de.wikipedia.org/wiki/Schloss_Hertefeld)). Bare brick window walls, a tree avenue with brick gate piers and the gate tower make a readable ruin plan. The tower's Baroque cap was put back after 1998, so leave it off.
+  - Maps: [Google Maps: Haus Hertefeld, Weeze, Germany](https://www.google.com/maps/search/?api=1&query=Haus+Hertefeld,+Weeze,+Germany)
+  - 1940s photos: [Commons: Haus Hertefeld](https://commons.wikimedia.org/wiki/Category:Haus_Hertefeld) (category, 25 files; 4 dated before 1946, the latest 1762) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Haus Hertefeld Weeze Schloss 1945](https://www.google.com/search?tbm=isch&q=Haus+Hertefeld+Weeze+Schloss+1945)
+- **Schloss Kellenberg, Barmen, near Jülich (North Rhine-Westphalia)**. A working estate on the Rur, right on the front line of the winter of 1944: main house on its own moat, and an outer court of farm buildings with most of a second moat, all from the 15th and 16th centuries ([de.wikipedia: Schloss Kellenberg](https://de.wikipedia.org/wiki/Schloss_Kellenberg)). Dark brick, slate roofs, pointed corner turrets and an arched gate tower. Five photographs of 1915 show it before the war.
+  - Maps: [Google Maps: Schloss Kellenberg, Barmen, Jülich, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Kellenberg,+Barmen,+J%C3%BClich,+Germany)
+  - 1940s photos: [Commons: Schloss Kellenberg](https://commons.wikimedia.org/wiki/Category:Schloss_Kellenberg) (category, 13 files; 5 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Kellenberg Jülich Barmen](https://www.google.com/search?tbm=isch&q=Schloss+Kellenberg+J%C3%BClich+Barmen)
+- **Schloss Hambach, Niederzier (North Rhine-Westphalia)**. A ducal hunting castle of the Jülich family with massive round brick towers at the corners. In 1944 it was the headquarters of a German Volksgrenadier regiment, and American guns wrecked the west side while the living quarters got off lightly ([de.wikipedia: Schloss Hambach](https://de.wikipedia.org/wiki/Schloss_Hambach)). Parts of two wings and three towers of the old square plan are left.
+  - Maps: [Google Maps: Schloss Hambach, Niederzier, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Hambach,+Niederzier,+Germany)
+  - 1940s photos: [Commons: Schloss Hambach](https://commons.wikimedia.org/wiki/Category:Schloss_Hambach) (category, 12 files; 4 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Hambach Niederzier 1944](https://www.google.com/search?tbm=isch&q=Schloss+Hambach+Niederzier+1944)
+- **Schloss Wissen, Weeze (North Rhine-Westphalia)**. The complete estate on the Niers, with outer court, main house, chapel, mill and orangery inside a moat about a metre deep. The three-winged brick outer court is medieval at the core; Vincenz Statz made the whole neo-Gothic between 1876 and 1886 ([de.wikipedia: Schloss Wissen](https://de.wikipedia.org/wiki/Schloss_Wissen)). Seventeen photographs of 1915 and earlier cover courts, bridge and water front.
+  - Maps: [Google Maps: Schloss Wissen, Weeze, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Wissen,+Weeze,+Germany)
+  - 1940s photos: [Commons: Schloss Wissen](https://commons.wikimedia.org/wiki/Category:Schloss_Wissen) (category, 56 files and 2 subcategories; 17 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Wissen Weeze historisch](https://www.google.com/search?tbm=isch&q=Schloss+Wissen+Weeze+historisch)
+- **Schloss Paffendorf, Bergheim, near Bedburg (North Rhine-Westphalia)**. The showy variant nearer Cologne: a Renaissance brick house of 1531 to 1546, dressed up in 1861 to 1865 with battlements, turrets, balustrades and balconies, inside a wide moat fed by the Erft. A family home until 1958, when the brown-coal pit reached the park ([de.wikipedia: Schloss Paffendorf](https://de.wikipedia.org/wiki/Schloss_Paffendorf)). Two gatehouses face each other between farm court and main house.
+  - Maps: [Google Maps: Schloss Paffendorf, Bergheim, Germany](https://www.google.com/maps/search/?api=1&query=Schloss+Paffendorf,+Bergheim,+Germany)
+  - 1940s photos: [Commons: Schloss Paffendorf](https://commons.wikimedia.org/wiki/Category:Schloss_Paffendorf) (category, 134 files; 3 dated before 1946, the latest 1883) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schloss Paffendorf Bergheim alte Ansicht](https://www.google.com/search?tbm=isch&q=Schloss+Paffendorf+Bergheim+alte+Ansicht)
 
 ## 10. Nano Banana 3 prompt
 

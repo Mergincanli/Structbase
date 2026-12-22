@@ -81,3 +81,8 @@ Four research runs in one thread. Full prompts are in the thread's first message
 - Every Commons category and file on the photo lines was read again through the Commons API from a cloud helper signed in to Commons (16:00 to 16:22 UTC), and Commons was searched for every example with no link. Counts were refreshed, each category's note now gives how many files carry a year before 1946 in their date field and the latest such year, and subcategories whose titles mark old views were added. All 27 places that had no Commons link now link the category of the village, town or castle; 82 of 82 examples link Commons. `tools/run4_build.py` now reads RUN4_PARTS and RUN4_BUILD from the environment (defaults unchanged). The finish's photo scores were left as they were.
 - New notes file: `notes/commons_verified_2.md` (with its LINK LOG); new bullet in `parts/00_method.md`. Link check: 0 URLs outside the opened logs. Nobody has looked at the photographs.
 - Tools, choices and the line-by-line review: `research/commons-gaps/` (README there; published under `process/commons-gaps/`). This run's Claude Doc is in Musti's other account and was not updated; the repo copy and the project files were.
+
+## Depth pass 6 (22 December 2026)
+- 138 new examples in all 22 entries; `run4_examples.csv` went from 82 to 220 rows. The numbers and names in the new texts were compared with the cited pages. Existing examples keep their text.
+- Row data, helper scripts and the photo check are in `research/depth-pass-6/` of the project files; the list is in `notes/depth_pass_6.md`.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
