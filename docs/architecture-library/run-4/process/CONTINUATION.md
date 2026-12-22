@@ -110,3 +110,6 @@ Four research runs in one thread. Full prompts are in the thread's first message
 
 ## Pass 12, open remarks (22 December 2026)
 - 1 of 8 example texts with an open remark now give the answer; 7 keep it. No example was added or removed and no picture link changed. Details in `notes/depth_pass_12.md`; scripts in `research/depth-pass-12/` of the project files.
+
+## Pass 13, building records (22 December 2026)
+- 314 linked Commons categories compared with the texts; 2 texts and 4 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.

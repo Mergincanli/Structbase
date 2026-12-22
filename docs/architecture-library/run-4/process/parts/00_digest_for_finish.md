@@ -80,7 +80,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and countryside
 - Chapter table row: | NPC-1 | Flemish brick town and drained plain | Bergues, Cassel, Wormhout, Bourbourg, Hondschoote | 25 May to 4 June 1940 (round Dunkirk); September 1944 to 9 May 1945 (Dunkirk pocket) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1223, 10:169, 11:588
+- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1247, 10:169, 11:588
 - Field 1 (full, links removed):
 
 - **Local names.** *Flandre maritime* (maritime Flanders): the *Blootland* ("bare land", the sandy coastal plain) and the *Houtland* ("wood country", inner Flanders) ([Atlas NPdC]). Its farm is the *hofstède*, the open-courtyard Flemish farm ([fr.wikipedia: Hofstède]).
@@ -320,7 +320,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | ALS-3 | Alsace plain and Outre-Forêt half-timbered courtyard-farm village, with Haguenau | Hatten, Rittershoffen, Drusenheim, Jebsheim, Hunspach (intact); Haguenau; Wingen-sur-Moder as the forest-valley variant | January to March 1945 (Nordwind, the Moder front, the Colmar plain) | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1162, 10:177, 11:361
+- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1191, 10:177, 11:361
 - Field 1 (full, links removed):
 
 - **Names and where.** The *maison cour* (courtyard house) farm ([PNR maison cour]) of the Lower Alsace plain round Haguenau, the Outre-Forêt north of its forest ([Wikipedia: Outre-Forêt]), the Rhine-side *ried* (reed country) ([Wikipedia: Bischwiller]) and the Colmar plain.
@@ -347,7 +347,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | RHL-1 | North Eifel ridge-top street village (Hürtgen type), with the Monschau hedge country as a variant | Vossenack, Schmidt, Kommerscheidt, Hürtgen, Großhau, Kesternich; Höfen and Kalterherberg for the hedge variant | September 1944 to February 1945; the villages mainly in November and December 1944 | Medium |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:112, 2:228, 3:138, 4:172, 5:123, 6:97, 7:208, 8:189, 9:1218, 10:170, 11:355
+- Words per field (citation URLs removed): 1:112, 2:228, 3:138, 4:172, 5:123, 6:97, 7:208, 8:189, 9:1262, 10:170, 11:355
 - Field 1 (full, links removed):
 
 - **Terms.** Vossenack is a *Straßendorf* (street village: houses strung along one road) ([KuLaDig: Vossenack church]); the farm is the *Winkelhof* (L-shaped farmstead), "typical of the North Eifel" ([Simmerath list]).
@@ -370,7 +370,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | RHL-2 | Brick farming village and small town of the Roer plain and Lower Rhine | Gereonsweiler, Ederen, Puffendorf, Setterich, Linnich, Jülich, Düren; Kleve, Goch, Kalkar | October 1944 to March 1945 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:133, 2:233, 3:153, 4:152, 5:93, 6:120, 7:290, 8:140, 9:1213, 10:170, 11:361
+- Words per field (citation URLs removed): 1:133, 2:233, 3:153, 4:152, 5:93, 6:120, 7:290, 8:140, 9:1237, 10:170, 11:361
 - Field 1 (full, links removed):
 
 - **Terms.** The *Jülicher Börde* (the fertile loess plain round Jülich) is a land of *Straßendörfer* (street villages) and single farms ([KuLaDig: Jülicher Börde]); the big farm is the *Vierkanthof* (four-sided courtyard farm).
@@ -487,7 +487,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town
 - Chapter table row: | BAV-3 | Old Bavarian–Swabian river-terrace market town (Landsberg am Lech) | Landsberg am Lech; Burghausen for the Inn–Salzach variant | 27–28 April 1945: bridges blown, a few hours of tank and machine-gun fire | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001)
-- Words per field (citation URLs removed): 1:139, 2:340, 3:155, 4:192, 5:72, 6:123, 7:475, 8:113, 9:1416, 10:180, 11:305
+- Words per field (citation URLs removed): 1:139, 2:340, 3:155, 4:192, 5:72, 6:123, 7:475, 8:113, 9:1415, 10:180, 11:305
 - Field 1 (full, links removed):
 
 - **Local terms.** The monument list sorts houses into the *Giebelbau* (gable-front house) and *Traufseitbau* (eaves-front house), with *Stufengiebel* (stepped gables), *Schweifgiebel* (curved gables) and *Ohrwaschlgauben* (small "ear" dormers) ([Landsberg monument list]).
@@ -510,7 +510,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Country house
 - Chapter table row: | BAV-CH | Bavarian country house: the Obersalzberg Landhaus compound and three wider variants | Obersalzberg; villas at Garmisch and Tegernsee; Schloss Hirschberg; Gut Kaltenbrunn; Schloss Wässerndorf | Obersalzberg bombed 25 April and burned 4 May 1945; Wässerndorf burned 5 April 1945 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), The Boy in the Striped Pyjamas (2008), Call of Duty, United Offensive, Call of Duty 2 (2003–2005)
-- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:1124, 10:176, 11:397
+- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:1130, 10:176, 11:397
 - Field 1 (full, links removed):
 
 - **Local terms.** A *Landhaus* (country house) is a detached rural-style house in a garden for a well-off family with servants ([Landhaus])); the *Heimatschutz* (homeland-protection) manner used local materials, wood in the Alps, and in simplified form was the regime's preferred style for housing ([Heimatschutzarchitektur]). A *Gutshof* is an estate farm.

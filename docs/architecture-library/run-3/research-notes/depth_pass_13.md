@@ -1,0 +1,21 @@
+# Run 3: pass 13, building records, 22 December 2026
+
+The building record (name, address, dates, architect, monument number) on the page of each Commons category linked from this run, 467 links, was read beside the text. One link showed the wrong building: Bratislava's 1848 station instead of the state station; replaced. 7 texts were corrected or filled in from pages found on the way. Examples whose links did not name the building were searched again by street and house number, and 1 photo line was improved. 2 photo lines that named one category twice were tidied. They are listed below.
+
+## Texts corrected or filled in
+
+Links are left out here; they stand in the data.
+
+- **Blue Church (Church of St Elizabeth), Bratislava** (HU-3): Lechner's late work across today's border: foundation stone on 23 August 1909, consecrated on 11 October 1913. A small church with a round tower 36.8 m high, a steep hipped roof of blue glazed tiles, pale blue plaster with a line of blue tiles and wavy bands round the walls, and a mosaic over the main door. At first the front was painted in light pastel colours ([Wikipedia: Blue Church]; [sk.wikipedia: Modrý kostolík]).
+- **Alberta iela 12, Riga** (LV-4): Konstantīns Pēkšēns's house of 1903, designed with Eižens Laube, then still a student, in the National Romantic style, which in Riga was one strand of Art Nouveau ([lv.wikipedia: Rīgas Jūgendstila muzejs]). Pēkšēns's own flat has been the Riga Art Nouveau Museum since April 2009, so its interior can be visited ([Wikipedia: Albert Street, Riga]).
+- **Plečnik's Žale (Garden of All Saints), Ljubljana** (SI-2): The cemetery's propylaeum and chapels, UNESCO component 1643-007 ([Wikipedia: The works of Jože Plečnik in Ljubljana]). Plečnik took the job over in 1936, building began in 1938, and the mayor opened it on 7 July 1940. Each small mortuary chapel belongs to a parish of the city and looks different: one is shaped like a burial mound, another is put together from classical building parts ([sl.wikipedia: Plečnikove Žale]). The address is Med hmeljniki 2 ([In Your Pocket: Žale Cemetery]).
+- **Bratislava hlavná stanica, Bratislava** (HUHR-1): Pfaff's station of 1905 ([Wikipedia: Ferenc Pfaff]), now "erősen elrejtették" (heavily hidden): its eclectic features were removed in 1960 and a foyer was built in front in 1987 ([EPKO]; [Wikipedia: Bratislava main station]), so today's front is not the 1940s one. The station of 1848 that still stands nearby, now the railway police headquarters, is a different building ([Wikipedia: Bratislava main station]).
+- **Museum of Applied Arts (Iparművészeti Múzeum), Üllői út 33–37, Budapest** (HU-3): The type piece, by Ödön Lechner and Gyula Pártos: built 1891–1896 and opened on 20 November 1897 ([IMM: building record]); damaged in the war and restored by 1949, closed since 2017. The lantern of the dome was taken down in 2011 and the Zsolnay ceramic dressing in 2018, so use photographs from before 2011 ([hu.wikipedia: Iparművészeti Múzeum]; [welovebudapest: the Museum's history]).
+- **Nyugati station (Budapest-Nyugati pályaudvar), Nyugati tér, Budapest** (HU-6): The glass-fronted terminus, designed by Auguste de Serres, built by the Eiffel company and opened on 28 October 1877 ([Wikipedia: Budapest Nyugati station]); part of its iron dates from the 1975–1979 rebuild. Each side wing had two tall domed corner towers and the middle a French-style dome ([welovebudapest: Nyugati (English)]).
+- **Keleti station (Budapest-Keleti pályaudvar), Budapest** (HU-6): The statue-fronted terminus of 1881–1884 by Gyula Rochlitz, with a hall 42 m wide on ironwork by János Feketeházy ([hu.wikipedia: Budapest-Keleti pályaudvar]), listed in 1988 and given a new roof and slab by 2004. James Watt stands on one side of the main front and George Stephenson on the other, and the entrance hall had wall paintings by Mór Than and Károly Lotz ([welovebudapest: Keleti]).
+
+## New pictures
+
+Each picture was looked at before it was linked.
+
+- **Bratislava hlavná stanica, Bratislava** (HUHR-1): Bratislava hlavná stanica (Station building) (category, 25 files and 2 subcategories; none dated before 1946; today's front, behind the glass hall of the 1980s)

@@ -110,7 +110,7 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
   - Images: {{IMAGES: Gandria Luganersee 1930}}
 - **Stallazzo (stable building) and barns, village of Soglio (near Promontogno) (Graubünden, Switzerland)**. The working side of a palace village: a two-and-a-half-storey stable of 1696 with a rusticated gate, iron balconies and marble masks holding rings to tie horses to, among plain stone barns ([Wikipedia (de): Soglio](https://de.wikipedia.org/wiki/Soglio_GR)).
   - Maps: {{MAPS: Soglio, Bregaglia}}
-  - Commons: [Commons: Buildings in Soglio, Switzerland](https://commons.wikimedia.org/wiki/Category:Buildings_in_Soglio,_Switzerland) (category, 5 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: File:Soglio, Bregaglia - Swisstopo technical image 000-409-253.tif](https://commons.wikimedia.org/wiki/File:Soglio,_Bregaglia_-_Swisstopo_technical_image_000-409-253.tif) (file; the village in 1931) · [Commons: File:Soglio, Bregaglia - Swisstopo technical image 000-409-252.tif](https://commons.wikimedia.org/wiki/File:Soglio,_Bregaglia_-_Swisstopo_technical_image_000-409-252.tif) (file; a lane with timber barns and drystone walls, 1931) · [Commons: Buildings in Soglio, Switzerland](https://commons.wikimedia.org/wiki/Category:Buildings_in_Soglio,_Switzerland) (category, 5 files and 5 subcategories; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Soglio Bergell Ställe Steindächer 1930}}
 
 #### 12. Nano Banana 3 prompt
@@ -324,7 +324,7 @@ Carl Schwatlo with Wilhelm Tuckermann, and J. W. Schwedler for the iron dome: th
   - Maps: {{MAPS: Former Prussian Royal Post, Szczecin}}
   - Commons: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; none dated before 1946; check it is this building) (pick photographs from before 1945)
   - Images: {{IMAGES: Prussian red-brick post office Szczecin}}
-- **Main station, Danzig (Gdańsk Główny, Pomerania)**. Restored after 1945 and in 2017–2023, so not clean pre-war fabric. A tall tower beside a hall with a sloping roof makes its outline, which German railways then copied as far as Luxembourg ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
+- **Main station, Danzig (Gdańsk Główny, Pomerania)**. The brick station of 1894–1900, richly trimmed with sandstone in the so-called Danzig neo-Renaissance ([pl.wikipedia: Gdańsk Główny](https://pl.wikipedia.org/wiki/Gda%C5%84sk_G%C5%82%C3%B3wny)); restored after 1945 and in 2017–2023, so not clean pre-war fabric. A tall tower beside a hall with a sloping roof makes its outline, which German railways then copied as far as Luxembourg ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
   - Maps: {{MAPS: Gdańsk Główny, Gdańsk}}
   - Commons: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 117 files; 7 dated before 1946, the latest 1914) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
   - Images: {{IMAGES: Danzig Hauptbahnhof red brick station}}

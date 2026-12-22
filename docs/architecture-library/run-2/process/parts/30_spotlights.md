@@ -73,7 +73,7 @@ The girders are of a type named after Rieppel ([de.wikipedia](https://de.wikiped
   - Images: {{IMAGES: Schwebebahn Werther Brücke Jugendstil}}
 - **River section, Oberbarmen to Sonnborner Straße, Wuppertal (North Rhine-Westphalia)**. About 12 m above the Wupper ([en.wikipedia](https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn)); its steel has since been renewed ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)).
   - Maps: {{MAPS: Wuppertaler Schwebebahn, Oberbarmen, Wuppertal}}
-  - Commons: [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, 8 files and 9 subcategories; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Schwebebahn (Werksfotografie Gutehoffnungshütte).jpg](https://commons.wikimedia.org/wiki/File:Schwebebahn_%28Werksfotografie_Gutehoffnungsh%C3%BCtte%29.jpg) (file; 1913, the arched supports over a street in Elberfeld, not the river section) · [Commons: File:Wuppertaler Schwebebahn - 1910.jpg](https://commons.wikimedia.org/wiki/File:Wuppertaler_Schwebebahn_-_1910.jpg) (file; 1910, the same arched street section) · [Commons: Wuppertal in the 1940s](https://commons.wikimedia.org/wiki/Category:Wuppertal_in_the_1940s) (decade category, 8 files and 9 subcategories; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Wuppertaler Schwebebahn 1930s}}
 
 #### 12. Nano Banana 3 prompt
