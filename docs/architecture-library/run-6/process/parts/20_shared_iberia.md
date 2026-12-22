@@ -86,19 +86,19 @@ Anonymous local builders; marks they left date some of Extremadura's chimneys ([
 
 - **Rua Egas Moniz 5–9, Évora (Alentejo, Portugal)**. Two floors with the chimney at the side of the front, which the town's inventory calls the village-house type ([Évora inventory report](https://www.cm-evora.pt/wp-content/uploads/2025/02/2e_Relatorio-inventario.pdf)); the pages read give no date and do not mention limewash.
   - Maps: {{MAPS: Rua Egas Moniz 5, Évora, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Évora](https://commons.wikimedia.org/wiki/Category:%C3%89vora) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: chaminé de fachada casa alentejana Évora}}
 - **Rua da Barbacã 23, Serpa (Alentejo, Portugal)**. Limewashed all over, with white, dark green or brown joinery; works of 1999, building date not given ([Serpa norms study](https://dspace.uevora.pt/rdpc/bitstream/10174/16244/1/Influ%c3%aancia%20das%20Normas%20e%20Regulamentos%20no%20Desenvolvimento%20do%20Centro%20Hist%c3%b3rico%20de%20Serpa.pdf)).
   - Maps: {{MAPS: Rua da Barbacã 23, Serpa, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Serpa](https://commons.wikimedia.org/wiki/Category:Serpa) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: casas caiadas Serpa Alentejo}}
 - **Calle Torre, Jerez de los Caballeros (Extremadura, Spain)**. The street chosen by the chimney study to show the white street-front chimney "of Portuguese influence"; no house number is given ([González Rodríguez: *Las chimeneas bajoextremeñas*](https://dialnet.unirioja.es/descarga/articulo/2746594.pdf)).
   - Maps: {{MAPS: Calle Torre, Jerez de los Caballeros, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Jerez de los Caballeros](https://commons.wikimedia.org/wiki/Category:Jerez_de_los_Caballeros) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: chimeneas de fachada Jerez de los Caballeros}}
 - **Calle Bóvedas 9, Arcos de la Frontera (Andalusia, Spain)**. The Andalusian side: a house with a vaulted room, courtyards and a terrace, now a guest house and recently renovated ([Andalucía tourism: Casa de Bóvedas](https://andalucia.org/fr/arcos-de-la-frontera-hebergements-casa-rural-la-casa-de-bovedas)). Its street front is not described; the town has white houses, red roofs and arches between them ([Andalusian heritage institute: Arcos de la Frontera](https://repositorio.iaph.es/bitstream/11532/326331/5/Ficha_tecnica_paisaje_interes_cultural_Arcos_de_la_Frontera.pdf)).
   - Maps: {{MAPS: Calle Bóvedas 9, Arcos de la Frontera, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Conjunto histórico de Arcos de la Frontera](https://commons.wikimedia.org/wiki/Category:Conjunto_hist%C3%B3rico_de_Arcos_de_la_Frontera) (category for the whole quarter) · [Commons: Arcos de la Frontera](https://commons.wikimedia.org/wiki/Category:Arcos_de_la_Frontera) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: pueblo blanco Arcos de la Frontera}}
 
 #### 12. Nano Banana 3 prompt
@@ -201,19 +201,19 @@ Anonymous local builders; marks they left date some of Extremadura's chimneys ([
 
 - **San Patricio, Calle Santísimo Cristo de la Defensión 3, Jerez de la Frontera (Andalusia, Spain)**. The Garvey firm's hall of the 19th century, with six arcaded aisles and a full-length arcaded walk; once almost 200 m long, later shortened ([Jerez catalogue, sector 4](https://www.jerez.es/fileadmin/pgou_casco_historico/FICHAS/SECTOR%204.pdf)).
   - Maps: {{MAPS: Bodega San Patricio, Calle Santísimo Cristo de la Defensión 3, Jerez de la Frontera, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Mercadona Bodega San Patricio](https://commons.wikimedia.org/wiki/Category:Mercadona_Bodega_San_Patricio) (category) · [Commons: File:Bodegas San Patricio - Garvey B.V. - IMG 20220626 213610.jpg](https://commons.wikimedia.org/wiki/File:Bodegas_San_Patricio_-_Garvey_B.V._-_IMG_20220626_213610.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: bodega San Patricio Garvey Jerez de la Frontera}}
 - **Bodega La Arboledilla, Sanlúcar de Barrameda (Andalusia, Spain)**. The Barbadillo firm's tall cathedral cellar of 1876 ([SherryNotes: bodegas in Jerez](https://sherrynotes.com/2017/background/architecture-of-bodegas-in-jerez)); no street address was found.
   - Maps: {{MAPS: Bodega La Arboledilla, Sanlúcar de Barrameda, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:La arboledilla bodega catedral sanlúcar barrameda.jpg](https://commons.wikimedia.org/wiki/File:La_arboledilla_bodega_catedral_sanl%C3%BAcar_barrameda.jpg) (single file) · [Commons: Bodegas Barbadillo](https://commons.wikimedia.org/wiki/Category:Bodegas_Barbadillo) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: bodega La Arboledilla Barbadillo Sanlúcar de Barrameda}}
 - **Graham's 1890 Lodge, Rua Rei Ramiro, Vila Nova de Gaia (Norte, Portugal)**. A lodge with cast-iron columns and a timber roof; restored, with a mid-20th-century concrete floor taken out for beaten earth ([Architizer: Graham's 1890 lodge](https://architizer.com/projects/grahams-1890-port-wine-lodge)).
   - Maps: {{MAPS: Graham's 1890 Lodge, Rua Rei Ramiro, Vila Nova de Gaia, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Graham's 1890 Lodge, Vila Nova de Gaia".
   - Images: {{IMAGES: Graham's port wine lodge Vila Nova de Gaia}}
 - **Sandeman, Largo Miguel Bombarda 3, Vila Nova de Gaia (Norte, Portugal)**. The lodge on the river front ([Portugal Visitor: port wine lodges](https://www.portugalvisitor.com/portugal-city-guides/portugal-attractions/port-wine-lodges)); one hobby site dates it to 1797 (doubtful figure, check) ([Waymarking: Sandeman Cellars](https://www.waymarking.com/waymarks/WM182JH_Sandeman_Cellars_Vila_Nova_de_Gaia_Portugal)).
   - Maps: {{MAPS: Sandeman, Largo Miguel Bombarda 3, Vila Nova de Gaia, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Bodega Sandeman, Vila Nova de Gaia, Portugal, 2012-05-09, DD 02.JPG](https://commons.wikimedia.org/wiki/File:Bodega_Sandeman,_Vila_Nova_de_Gaia,_Portugal,_2012-05-09,_DD_02.JPG) (single file) · [Commons: Largo Miguel Bombarda (Vila Nova de Gaia)](https://commons.wikimedia.org/wiki/Category:Largo_Miguel_Bombarda_(Vila_Nova_de_Gaia)) (category for the whole square) (pick photographs from before 1945)
   - Images: {{IMAGES: Sandeman port wine lodge Vila Nova de Gaia}}
 
 #### 12. Nano Banana 3 prompt

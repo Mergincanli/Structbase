@@ -1,0 +1,17 @@
+# Run 6: how to carry on
+
+State on 22 December 2026: research, chapters, fact check, CSVs and style files are finished on branch `feat/run-6-southern-europe`, which is stacked on Run 5's branch. The list and its reasons are in `run6_style_list.md`, the fact-check logs in `fact-check/`.
+
+**To change an entry:** edit the chapter in `parts/`, then from `tools/` run
+
+1. `python3 run6_build.py --expect 29`
+2. `python3 check_links.py /tmp/run6_build/run6_report.md` (0 links outside the opened logs)
+3. `python3 run6_publish.py` (writes only inside `run-6/`)
+
+Never edit the chapters, `styles/` or CSVs at the top of `run-6/` by hand: they are generated.
+
+**Commons.** The categories were found by web searches limited to Commons (`tools/commons_brief.md` explains how), because the container cannot reach Commons and the desktop app's browser was offline. File counts and dates of the pictures are therefore missing; `research-notes/commons_verified.md` lists the doubtful matches. If someone runs the check through the Commons API, add the counts there and refill the "Commons:" lines of `parts/` (`fill_commons.py` matches on code and example name).
+
+**Left for whoever owns the shared files** (Run 6 was not allowed to touch them): add Run 6 to `RUNS` and its three countries to `COUNTRIES` in `docs/architecture-library/process/publish_library.py` (copy `RUN` from `tools/run6_publish.py`) and run it, so that `library.json`, the library README and the root README name the run; short card names, border name ES-PT and a drawing line per entry in `app/config/`.
+
+**Gaps worth another round:** window sizes and roof pitches almost everywhere; the halls of the Portuguese works (PT-7, Low confidence); storey heights of the arcaded houses above the arcade (IT-3), of Seville's Regionalist houses (ES-7) and of Lisbon's Streamline buildings (PT-6).

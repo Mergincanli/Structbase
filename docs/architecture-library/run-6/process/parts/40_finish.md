@@ -121,7 +121,7 @@ Reference: the houses in the late 1930s
 - Roof: a walkable flat tiled terrace, slope 6 to 8 per cent, with stair huts at most 4 m high.
 - Openings: balcony doors; sizes and spacing are not documented.
 - Forms: ground floor and five upper floors, at most 22 m high; fronts 8.8 to 14.8 m wide, houses 20 to 28 m deep; blocks 113.3 m square on streets 20 m wide, every corner cut at 45 degrees along 21.2 m.
-- Balcony order: one long balcony on the main floor, double balconies on the middle floors, single ones at the top. A house with a glazed bay (tribuna) has it in the middle.
+- Balcony order: one long balcony on the main floor, double balconies on the middle floors, single ones at the top. With a glazed bay (tribuna) in the middle the order turns round: single balconies low down, double ones above, one long balcony at the top.
 - Signature details: cast railings with whiplash, palm-leaf and butterfly motifs; cast-iron shop columns; round corner turrets; a parapet that swells into a wave.
 - Street: patterned cement tiles 20 × 20 cm, tile-clad benches with a wrought-iron lamp above, letter tiles for street names, a drinks kiosk, one tree every 8 m.
 - Wartime damage look: a bomb of 1938 took Casa Navàs's turret and left only its lower drum; shrapnel marks in Barcelona run from pits under 3 cm to wide splashes, up to 3.5 m above the ground.

@@ -93,19 +93,19 @@ Catalan *casa modernista*, the regional form of Art Nouveau. *Eixample* ("extens
 
 - **Casa de les Punxes, Avinguda Diagonal 416–420, Barcelona (Catalonia)**. The corner towers with cones over a ground floor on cast-iron columns. Josep Puig i Cadafalch, works from 1905; listed in 1976 ([Wikipedia: Casa de les Punxes](https://en.wikipedia.org/wiki/Casa_de_les_Punxes)).
   - Maps: {{MAPS: Casa de les Punxes, Avinguda Diagonal 416–420, Barcelona, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casa de les Punxes](https://commons.wikimedia.org/wiki/Category:Casa_de_les_Punxes) (category) · [Commons: Interior of Casa de les Punxes](https://commons.wikimedia.org/wiki/Category:Interior_of_Casa_de_les_Punxes) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Modernisme Casa de les Punxes Barcelona}}
 - **Carrer de Viladomat 122, Barcelona (Catalonia)**. The ordinary house to measure the kit on: 1902, 12 m wide, six storeys, floral sgraffito and the full balcony order ([UPC, Fontané 2010: façades of one Eixample block](https://core.ac.uk/download/41795733.pdf)).
   - Maps: {{MAPS: Carrer de Viladomat 122, Barcelona, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Carrer de Viladomat 122, Barcelona".
   - Images: {{IMAGES: Modernisme Eixample house Carrer de Viladomat Barcelona}}
 - **Casa Navàs, Plaça del Mercadal 5–7, Reus (Catalonia)**. A shop of 1905 behind the square's arcade, a dwelling of 1908 above, and rounded corner balconies ([Arquitectura Catalana: Casa Navàs](https://www.arquitecturacatalana.cat/en/works/casa-navas)). The turret was lost to a bomb in 1938; today's is a rebuild of 2025–26 ([Wikipedia: Casa Navàs](https://en.wikipedia.org/wiki/Casa_Nav%C3%A0s)).
   - Maps: {{MAPS: Casa Navàs, Plaça del Mercadal 5–7, Reus, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casa Navàs](https://commons.wikimedia.org/wiki/Category:Casa_Nav%C3%A0s) (category) · [Commons: Plaça del Mercadal (Reus)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_del_Mercadal_(Reus)) (category for the whole square) (pick photographs from before 1945)
   - Images: {{IMAGES: Modernisme Casa Navàs Reus}}
 - **Edificio Chapa, Gran Vía Marqués del Turia 69, Valencia (Valencian Community)**. Emilio Ferrer, 1911: ground floor, main floor, three more storeys and an attic; listed and in good condition ([City of Valencia: Edificio Chapa sheet](https://www.valencia.es/documents/20142/629631/2.21+Gran+V%EDa+Marqu%E9s+del+Turia%2C+69_firmado.pdf/63c808ce-aefd-02bd-724c-7f93181e2429)).
   - Maps: {{MAPS: Edificio Chapa, Gran Vía Marqués del Turia 69, Valencia, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Cases Chapa (València)](https://commons.wikimedia.org/wiki/Category:Cases_Chapa_(Val%C3%A8ncia)) (category) · [Commons: Gran Via del Marqués del Túria](https://commons.wikimedia.org/wiki/Category:Gran_Via_del_Marqu%C3%A9s_del_T%C3%BAria) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Modernismo Edificio Chapa Valencia}}
 
 #### 12. Nano Banana 3 prompt
@@ -216,19 +216,19 @@ Catalan *vapor* (a steam-driven mill), *fàbrica* and, for the winery, *celler c
 
 - **Vapor Aymerich, Amat i Jover, Rambla d'Ègara 270, Terrassa (Catalonia)**. The wave roof: Lluís Muncunill, 1907–08, restored in 1984, 1996 and 2000 ([Arquitectura Catalana: Vapor Aymerich, Amat i Jover](https://arquitecturacatalana.cat/en/works/vapor-aymerich-amat-i-jover)). Now the museum of science and technology, listed in 2019 ([MNACTEC museum: Vapor Aymerich, Amat i Jover](https://mnactec.cat/en/the-museum/the-mnactec/the-vapor-aymerich-amat-i-jover)).
   - Maps: {{MAPS: Vapor Aymerich, Amat i Jover, Rambla d'Ègara 270, Terrassa, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Vapor Aymerich, Amat i Jover](https://commons.wikimedia.org/wiki/Category:Vapor_Aymerich,_Amat_i_Jover) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Vapor Aymerich vaulted roof Terrassa}}
 - **Fàbrica Casaramona, Avinguda de Francesc Ferrer i Guàrdia 6–8, Barcelona (Catalonia)**. Puig i Cadafalch's castle-like mill, 1909–12 ([Lacuesta 2017: Catalan industrial buildings](https://revistes.iec.cat/index.php/CHR/article/download/143745/pdf_1288/165447)). Everything of the arts centre by Arata Isozaki and others dates from 1998–2002 ([Arquitectura Catalana: Casaramona, now CaixaForum](https://www.arquitecturacatalana.cat/en/works/caixaforum-barcelona)): leave it off.
   - Maps: {{MAPS: Fàbrica Casaramona, Avinguda de Francesc Ferrer i Guàrdia 6–8, Barcelona, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casaramona](https://commons.wikimedia.org/wiki/Category:Casaramona) (category) · [Commons: CaixaForum Barcelona](https://commons.wikimedia.org/wiki/Category:CaixaForum_Barcelona) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Fàbrica Casaramona brick mill Barcelona}}
 - **La Fàbrica, Colònia Güell, Avinguda de Ferran Alsina, Santa Coloma de Cervelló (Catalonia)**. Begun in 1890: exposed brick, five-storey mill, sawtooth sheds and chimney. Listed in 1991 and in fair condition; two buildings were restored in 2001–04 ([Diputació de Barcelona: Colònia Güell works](https://patrimonicultural.diba.cat/print/pdf/node/64785)).
   - Maps: {{MAPS: Colònia Güell, Avinguda de Ferran Alsina, Santa Coloma de Cervelló, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Colònia Güell](https://commons.wikimedia.org/wiki/Category:Col%C3%B2nia_G%C3%BCell) (category for the whole estate) (pick photographs from before 1945)
   - Images: {{IMAGES: Colònia Güell brick factory Santa Coloma de Cervelló}}
 - **Celler Cooperatiu, Avinguda Via Catalunya 28, Gandesa (Catalonia)**. Cèsar Martinell, built 1919–20, in brick because timber was scarce ([Diari de Tarragona: Gandesa winery](https://www.diaridetarragona.com/ebre/187192/el-celler-de-cesar-martinell-de-gandesa-i-la-forca-de-les-dones-fh20726751.html)). The tavern behind it is of the 1980s ([La Fatarella: guide to the wine cathedrals](https://www.lafatarella.cat/wp-content/uploads/bsk-pdf-manager/2019/03/catedrals.pdf)).
   - Maps: {{MAPS: Celler Cooperatiu, Avinguda Via Catalunya 28, Gandesa, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Celler Cooperatiu de Gandesa](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Gandesa) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Celler Cooperatiu wine cathedral Gandesa}}
 
 #### 12. Nano Banana 3 prompt
@@ -342,19 +342,19 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
 
 - **Rego de Auga 25–27, A Coruña (Galicia)**. A Neo-Gothic gallery over the full harbour face, 1871–72. The gallery seen today is a replacement of 2005 ([Sánchez García 2022: the house at Rego de Auga 25–27](https://dialnet.unirioja.es/descarga/articulo/9114028.pdf)).
   - Maps: {{MAPS: Rego de Auga 25, A Coruña, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Galerías of A Coruña](https://commons.wikimedia.org/wiki/Category:Galer%C3%ADas_of_A_Coru%C3%B1a) (category for the type in A Coruña) · [Commons: File:Rúa Rego de Auga, A Coruña.jpg](https://commons.wikimedia.org/wiki/File:R%C3%BAa_Rego_de_Auga,_A_Coru%C3%B1a.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: galerías de la Marina A Coruña}}
 - **Casa Rey, Puerta Real 1, A Coruña (Galicia)**. Julio Galán Carvajal, 1911, noted for its mixed materials and colours ([Quintana 12: Casa Rey and Casa Molina](https://revistas.usc.gal/index.php/quintana/article/download/1297/2359)). Another paper gives the address as Plaza de María Pita 12 ([RM journal, Oviedo: Galán Carvajal in A Coruña](https://reunido.uniovi.es/index.php/RM/article/download/10129/9862/17405)); it is probably one house with two fronts (inference).
   - Maps: {{MAPS: Casa Rey, Puerta Real 1, A Coruña, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Casa Rey (1911).101 - A Coruña.JPG](https://commons.wikimedia.org/wiki/File:Casa_Rey_(1911).101_-_A_Coru%C3%B1a.JPG) (single file) · [Commons: Galerías of A Coruña](https://commons.wikimedia.org/wiki/Category:Galer%C3%ADas_of_A_Coru%C3%B1a) (category for the type in A Coruña) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa Rey galería A Coruña}}
 - **Capitanía General, Ferrol (Galicia)**. A house of 1761 with three galleries of 1863, whose position is not stated, and eleven window axes on the south front. The double vertical gallery there is of the 1940s to 1970s ([Minius journal: the Capitanía of Ferrol](https://revistas.uvigo.es/index.php/mns/article/download/3181/2969)): leave it off.
   - Maps: {{MAPS: Palacio de Capitanía General, Ferrol, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ferrol](https://commons.wikimedia.org/wiki/Category:Ferrol) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Capitanía galería acristalada Ferrol}}
 - **Paseo de Salamanca 7, San Sebastián (Basque Country)**. The stone variant by José Majó y Xibert: ashlar, glazed bays with carved trim and a crenellated parapet, from 1895, raised by one storey in 1913 ([San Sebastián city: sheet for Paseo de Salamanca 7](https://donostia.eus/ide/PLANEAMENDUA_PLANEAMIENTO/shp/HOEBPB_2021_PEPPUC/pdf/ES/Grado%20B/GR%20B-16.pdf)).
   - Maps: {{MAPS: Paseo de Salamanca 7, San Sebastián, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Paseo de Salamanca, Donostia-San Sebastián](https://commons.wikimedia.org/wiki/Category:Paseo_de_Salamanca,_Donostia-San_Sebasti%C3%A1n) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: mirador acristalado Paseo de Salamanca San Sebastián}}
 
 #### 12. Nano Banana 3 prompt
@@ -464,19 +464,19 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
 
 - **Plaza Mayor 7, Aranda de Duero (Castile and León)**. Three levels, rendered, tiled, with five arches on granite columns; in good condition ([Aranda de Duero: building catalogue, volume 1](https://transparencia.arandadeduero.es/wp-content/uploads/2019/01/TOMO_IV_DN_CT_CATALOGO-1.pdf)). The sheet seems to put the arches on the first floor (*planta primera*); the street arcade is probably meant (inference), so check a photograph. Date and builder are not given.
   - Maps: {{MAPS: Plaza Mayor 7, Aranda de Duero, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Aranda de Duero](https://commons.wikimedia.org/wiki/Category:Aranda_de_Duero) (category for the whole town) · [Commons: File:Wikiencuentro Aranda de Duero, plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:Wikiencuentro_Aranda_de_Duero,_plaza_Mayor.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: soportales Plaza Mayor Aranda de Duero}}
 - **Plaza Mayor, Tordesillas (Castile and León)**. The classic set of the 16th and 17th centuries: Tuscan columns, timber brackets and open joists ([Castile and León tourism: Plaza Mayor, Tordesillas](https://www.turismocastillayleon.com/es/patrimonio-cultura/plazas-mayores/plaza-mayor-tordesillas)).
   - Maps: {{MAPS: Plaza Mayor, Tordesillas, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Plaza Mayor, Tordesillas](https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Tordesillas) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: soportales Plaza Mayor Tordesillas}}
 - **Plaza Mayor, La Alberca (Castile and León)**. The mountain version: granite columns, two tiers of timber balconies and framed walls round an irregular square; undated ([University of Valencia: La Alberca](https://www.uv.es/charco/documentos/alberca.htm)).
   - Maps: {{MAPS: Plaza Mayor, La Alberca, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: La Alberca, Salamanca](https://commons.wikimedia.org/wiki/Category:La_Alberca,_Salamanca) (category for the whole village) · [Commons: File:Plaza Mayor de La Alberca (Salamanca).JPG](https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_La_Alberca_(Salamanca).JPG) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: soportales Plaza Mayor La Alberca}}
 - **Plaza Mayor, Chinchón (Community of Madrid)**. The timber-gallery version. Repaired in 1966–69 ([Basterra and others 2009: Chinchón timber study](https://core.ac.uk/download/230690736.pdf)) and renovated in 1967–71, with a new town hall front ([ICOMOS Monumentum: Chinchón renovation 1967–71](https://www.icomos.org/public/monumentum/vol10/vol10_10.pdf)): paint the joinery blue and leave the town hall out.
   - Maps: {{MAPS: Plaza Mayor, Chinchón, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Plaza Mayor, Chinchón](https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Chinch%C3%B3n) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: balcones Plaza Mayor Chinchón}}
 
 #### 12. Nano Banana 3 prompt
@@ -588,19 +588,19 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
 
 - **Casa Pinillos, Plaza de Mina 6, Cádiz (Andalusia)**. From 1715, front redrawn in 1825: the one house with surveyed floor levels. Now part of the museum; its tower top was replaced after 1983 ([IAPH: Casa Pinillos, Cádiz](https://www.iaph.es/revistaph/index.php/revistaph/article/view/3401/4336)).
   - Maps: {{MAPS: Casa Pinillos, Plaza de Mina 6, Cádiz, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Plaza de Mina, Cádiz](https://commons.wikimedia.org/wiki/Category:Plaza_de_Mina,_C%C3%A1diz) (category for the whole square) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa Pinillos torre mirador Cádiz}}
 - **Casa Palacio de los Mora, Calle Ancha 28–30, Cádiz (Andalusia)**. The 19th-century version with large iron-and-glass openings, dated 1862 ([Laboratorio de Arte: Isabelline façades of Cádiz](https://revistascientificas.us.es/index.php/LAB-ARTE/article/download/19287/16888/72461)) or about 1860 ([Cirici Narváez 2010: the lookout towers of Cádiz](https://revistascientificas.us.es/index.php/LAB-ARTE/article/download/19125/16704/71782)). Its tower has two square stages and a glazed eight-sided gallery ([Cirici Narváez 2010: the lookout towers of Cádiz](https://revistascientificas.us.es/index.php/LAB-ARTE/article/download/19125/16704/71782)).
   - Maps: {{MAPS: Casa Palacio de los Mora, Calle Ancha 28, Cádiz, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Palacio de Mora, Cádiz](https://commons.wikimedia.org/wiki/Category:Palacio_de_Mora,_C%C3%A1diz) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Palacio de los Mora Calle Ancha Cádiz}}
 - **Casa Vizarrón, Plaza del Polvorista 10, El Puerto de Santa María (Andalusia)**. The lower, wider version: seven bays, two storeys, a terrace parapet and chained patio arches. Listed in 2006; date and architect are not given ([BOJA 223, 2006: listing of Casa Vizarrón](https://www.juntadeandalucia.es/boja/2006/223/66)).
   - Maps: {{MAPS: Casa Vizarrón, Plaza del Polvorista 10, El Puerto de Santa María, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casa Vizarrón](https://commons.wikimedia.org/wiki/Category:Casa_Vizarr%C3%B3n) (category) · [Commons: Conjunto histórico artístico de El Puerto de Santa María](https://commons.wikimedia.org/wiki/Category:Conjunto_hist%C3%B3rico_art%C3%ADstico_de_El_Puerto_de_Santa_Mar%C3%ADa) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa de las Cadenas Vizarrón El Puerto de Santa María}}
 - **Calle Barrionuevo 10, Córdoba (Andalusia)**. The patio house variant, built in 1908, with a gallery cantilevered over the court ([Revista de Humanidades 46: courtyard houses of Córdoba](https://dialnet.unirioja.es/descarga/articulo/8746098.pdf)).
   - Maps: {{MAPS: Calle Barrionuevo 10, Córdoba, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Patios in Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Patios_in_C%C3%B3rdoba,_Spain) (category for the type in Córdoba) (pick photographs from before 1945)
   - Images: {{IMAGES: casa patio Calle Barrionuevo Córdoba}}
 
 #### 12. Nano Banana 3 prompt
@@ -709,19 +709,19 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
 
 - **Toledo railway station, Paseo de la Rosa 1, Toledo (Castile-La Mancha)**. The full set of tower, lobed arches, deep eaves and tile. Narciso Clavería, designed in 1910 and opened in 1919 ([Toledo city: catalogue sheet of the station](https://www.toledo.es/wp-content/uploads/modificacion29/6%20-%20Fichas%20catalogo/Integral/10-Estaci%C3%B3n%20ferrocarril.pdf)).
   - Maps: {{MAPS: Estación de Toledo, Paseo de la Rosa 1, Toledo, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Toledo train station](https://commons.wikimedia.org/wiki/Category:Toledo_train_station) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: estación neomudéjar Toledo}}
 - **Escuelas Aguirre, Calle de Alcalá, Madrid (Community of Madrid)**. Emilio Rodríguez Ayuso, 1881–86: a two-storey school round a rear patio, with the slim brick-and-iron tower ([BOE 2025: listing of the Escuelas Aguirre](https://boe.es/boe/dias/2025/02/19/pdfs/BOE-A-2025-3283.pdf)). Now Casa Árabe ([Madrid tourism: Neo-Mudéjar](https://www.esmadrid.com/en/neo-mudejar-spanish-architectural-style)).
   - Maps: {{MAPS: Escuelas Aguirre, Casa Árabe, Calle de Alcalá, Madrid, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casa Árabe, Madrid](https://commons.wikimedia.org/wiki/Category:Casa_%C3%81rabe,_Madrid) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Escuelas Aguirre neomudéjar Madrid}}
 - **Plaza de Armas station, Seville (Andalusia)**. Works of 1899–1901, with brick relief and tiled arch heads round an iron hall; a monument since 1987. Shops and a leisure centre since 1997–98 ([Junta de Andalucía 1998: Plaza de Armas station, Seville](https://juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17265/1/AAA_1998_106_mercadohervas_plazadearmas_sevilla.pdf)).
   - Maps: {{MAPS: Estación de Plaza de Armas, Seville, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Plaza de Armas train station](https://commons.wikimedia.org/wiki/Category:Plaza_de_Armas_train_station) (category) · [Commons: File:Sevilla - Centro Comercial Plaza de Armas 03.jpg](https://commons.wikimedia.org/wiki/File:Sevilla_-_Centro_Comercial_Plaza_de_Armas_03.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: estación Plaza de Armas neomudéjar Sevilla}}
 - **Calle Avelino Montero Ríos 19–27, Madrid (Community of Madrid)**. The small-house model: a two-storey brick terrace of 1876, with window hoods, bands and cornices ([Madrid city: Neo-Mudéjar in Tetuán](https://madrid.es/UnidadWeb/NxC/RecorridosTetuan/ficheros/folletomudejar.pdf)).
   - Maps: {{MAPS: Calle de Avelino Montero Ríos 19, Madrid, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Calle de Avelino Montero Ríos, Madrid.JPG](https://commons.wikimedia.org/wiki/File:Calle_de_Avelino_Montero_R%C3%ADos,_Madrid.JPG) (single file) · [Commons: Historicist architecture in Madrid](https://commons.wikimedia.org/wiki/Category:Historicist_architecture_in_Madrid) (category for the type in Madrid) (pick photographs from before 1945)
   - Images: {{IMAGES: casas neomudéjares Tetuán Madrid}}
 
 #### 12. Nano Banana 3 prompt
@@ -838,19 +838,19 @@ Spanish *regionalismo sevillano* or *andaluz*: a revival of local brick, tile an
 
 - **Plaza de España, Parque de María Luisa, Seville (Andalusia)**. Aníbal González, 1914–28 ([IAPH: a hundred years of architecture in Andalusia](https://repositorio.iaph.es/bitstream/11532/266174/1/Cien_a%c3%b1os_arquitectura_Andalucia_E-PHCuadernos3RAAC.pdf)): the grand version, with two tall towers and tiled alcoves. Much of its ceramic was renewed by 2010 ([Hispanopedia: Plaza de España, Seville](https://es.hispanopedia.com/wiki/Plaza_de_Espa%C3%B1a_%28Sevilla%29)).
   - Maps: {{MAPS: Plaza de España, Parque de María Luisa, Seville, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Plaza de España, Seville](https://commons.wikimedia.org/wiki/Category:Plaza_de_Espa%C3%B1a,_Seville) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Plaza de España regionalismo Sevilla}}
 - **Avenida de la Constitución 24–26, Seville (Andalusia)**. An ordinary apartment house by José Espiau y Muñoz, built from December 1927 to December 1929 ([Laboratorio de Arte 24: Espiau's apartment house](https://institucional.us.es/revistas/arte/24/t2_art_12.pdf)).
   - Maps: {{MAPS: Avenida de la Constitución 24, Seville, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Avenida de la Constitución 24–26, Seville".
   - Images: {{IMAGES: regionalismo Avenida de la Constitución Sevilla}}
 - **El Gallo Azul, Calle Larga 2, Jerez de la Frontera (Andalusia)**. Aníbal González, project of 1927, registered in 2023. The neon signs are of the 1960s: leave them off ([BOJA 119, 2023: listing of El Gallo Azul](https://www.juntadeandalucia.es/boja/2023/119/BOJA23-119-00005-10747-01_00285770.pdf)).
   - Maps: {{MAPS: El Gallo Azul, Calle Larga 2, Jerez de la Frontera, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Gallo Azul](https://commons.wikimedia.org/wiki/Category:Gallo_Azul) (category) · [Commons: Calle Larga, Jerez de la Frontera](https://commons.wikimedia.org/wiki/Category:Calle_Larga,_Jerez_de_la_Frontera) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: El Gallo Azul Jerez de la Frontera}}
 - **Casas de Félix Sáenz, Paseo de Reding 37–39, Málaga (Andalusia)**. Fernando Guerrero Strachan, 1922: brick bands, tiled arch corners, green eaves and four towers, with no alterations noted. The listing calls it historicist ([BOJA 30, 2013: listed buildings in Málaga](https://juntadeandalucia.es/boja/2013/30/BOJA13-030-00016-2123-01_00021214.pdf)); it is placed here by its look (inference).
   - Maps: {{MAPS: Casas de Félix Sáenz, Paseo de Reding 37, Málaga, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casas de Félix Sáenz](https://commons.wikimedia.org/wiki/Category:Casas_de_F%C3%A9lix_S%C3%A1enz) (category) · [Commons: Paseo de Reding](https://commons.wikimedia.org/wiki/Category:Paseo_de_Reding) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Casas de Félix Sáenz Málaga}}
 
 #### 12. Nano Banana 3 prompt
@@ -967,19 +967,19 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
 
 - **Edificio Metrópolis, Calle de Alcalá 39, Madrid (Community of Madrid)**. The dome end of the type: Jules and Raymond Février, 1907–10, opened in January 1911 ([Wikipedia: Metropolis Building, Madrid](https://en.wikipedia.org/wiki/Metropolis_Building,_Madrid)).
   - Maps: {{MAPS: Edificio Metrópolis, Calle de Alcalá 39, Madrid, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Edificio Metrópolis](https://commons.wikimedia.org/wiki/Category:Edificio_Metr%C3%B3polis) (category) · [Commons: Calle de Alcalá, Madrid](https://commons.wikimedia.org/wiki/Category:Calle_de_Alcal%C3%A1,_Madrid) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Edificio Metrópolis Gran Vía Madrid}}
 - **Edificio Capitol, Gran Vía 41, Madrid (Community of Madrid)**. The rounded end of the type: begun in April 1931, opened in October 1933, listed in 2018. The corner shopfront has been rebuilt to match the original ([Community of Madrid: Edificio Capitol](https://www.comunidad.madrid/patrimonio-cultural/edificio-capitol)).
   - Maps: {{MAPS: Edificio Capitol, Gran Vía 41, Madrid, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Edificio Carrión](https://commons.wikimedia.org/wiki/Category:Edificio_Carri%C3%B3n) (category) · [Commons: Gran Vía, Madrid](https://commons.wikimedia.org/wiki/Category:Gran_V%C3%ADa,_Madrid) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Edificio Capitol Carrión Madrid}}
 - **Edificio Gil, Plaza del Ayuntamiento 8, Valencia (Valencian Community)**. Joaquín Rieta, 1930 or 1931 (the thesis gives both): brick, ceramic, bay windows and a triangular corner tower. Its 16 planned pinnacles were never built ([UPV, Núñez: Edificio Gil, Valencia](https://riunet.upv.es/bitstream/handle/10251/167153/N%C3%BA%C3%B1ez%20-%20La%20arqutectura%20resdencal%20de%20Joaqu%C3%ADn%20Reta%20S%C3%ADster.%20El%20Edfco%20Gl..pdf?sequence=2)).
   - Maps: {{MAPS: Edificio Gil, Plaza del Ayuntamiento 8, Valencia, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Plaça de l'Ajuntament (València)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_de_l'Ajuntament_(Val%C3%A8ncia)) (category for the whole square) (pick photographs from before 1945)
   - Images: {{IMAGES: Edificio Gil Plaza del Ayuntamiento Valencia}}
 - **Alameda de Urquijo 58–64, Bilbao (Basque Country)**. Tomás Bilbao, 1933–35: a plain street block, largely of red brick ([Muñoz 2004: Bilbao flats of the 1930s](https://ojs.ehu.eus/index.php/Bidebarrieta/article/view/18569/16416)).
   - Maps: {{MAPS: Alameda de Urquijo 58, Bilbao, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Alameda de Urquijo](https://commons.wikimedia.org/wiki/Category:Alameda_de_Urquijo) (category for the whole street) · [Commons: Apartment buildings in Bilbao](https://commons.wikimedia.org/wiki/Category:Apartment_buildings_in_Bilbao) (category for the type in Bilbao) (pick photographs from before 1945)
   - Images: {{IMAGES: racionalismo Alameda de Urquijo Bilbao}}
 
 #### 12. Nano Banana 3 prompt

@@ -75,11 +75,11 @@ Anonymous masons; the pinnacle was often the mason's signature ([Wikipedia: Trul
 
 - **Trullo Sovrano, Piazza Sacramento, Alberobello (Apulia, Italy)**. The two-storey landmark of the 18th century, dated to its middle ([Buildings 2023](https://mdpi.com/2075-5309/13/2/340)) or to 1780, and restored in the 1990s ([Wikivoyage: Alberobello](https://it.wikivoyage.org/wiki/Alberobello)).
   - Maps: {{MAPS: Trullo Sovrano, Piazza Sacramento, Alberobello, Italy}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Trullo Sovrano](https://commons.wikimedia.org/wiki/Category:Trullo_Sovrano) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: trullo Trullo Sovrano Alberobello}}
 - **Casa Pezzolla, Piazza XXVII Maggio, Alberobello (Apulia, Italy)**. Fifteen linked trulli behind a pedimented front, now the *Museo del Territorio*; restored 1993–97 ([Italia.it: Casa Pezzolla](https://www.italia.it/it/puglia/alberobello/musei/museo-del-territorio-casa-dottor-giacomo-giuseppe-pezzolla)).
   - Maps: {{MAPS: Casa Pezzolla, Piazza XXVII Maggio, Alberobello, Italy}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Alberobello - Museo Casa Pezzolla - 20170607023255.jpg](https://commons.wikimedia.org/wiki/File:Alberobello_-_Museo_Casa_Pezzolla_-_20170607023255.jpg) (single file) · [Commons: Trulli in Alberobello](https://commons.wikimedia.org/wiki/Category:Trulli_in_Alberobello) (category for the type in Alberobello) (pick photographs from before 1945)
   - Images: {{IMAGES: trulli Casa Pezzolla Alberobello}}
 
 #### 12. Nano Banana 3 prompt
@@ -164,15 +164,15 @@ Not documented online. Salt air would rust and split thin concrete, while glazed
 
 - **Bathing establishment, Viale Regina Elena, Mondello, Palermo (Sicily, Italy)**. Stands in the sea on piers, 1911–12; the sea portico was altered in 1924–25, so the 1930s look includes that change ([Sessa: *Vocazione ludica*](https://iris.unipa.it/bitstream/10447/55336/2/SESSA%20VOCAZIONE%20LUDICA.pdf)); now a restaurant ([Wikipedia: Mondello](https://en.wikipedia.org/wiki/Antico_Stabilimento_Balneare_of_Mondello)).
   - Maps: {{MAPS: Antico Stabilimento Balneare, Viale Regina Elena, Mondello, Palermo, Italy}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Alle Terrazze](https://commons.wikimedia.org/wiki/Category:Alle_Terrazze) (category) · [Commons: File:Stabilimento Balneare, Mondello.jpg](https://commons.wikimedia.org/wiki/File:Stabilimento_Balneare,_Mondello.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: stabilimento balneare Mondello Palermo}}
 - **Gran Caffè Margherita, Viale Regina Margherita, Viareggio (Tuscany, Italy)**. The twin-domed front of 1928–29 ([Turismo Lucca: Gran Caffè Margherita](https://wwwold.turismo.lucca.it/en/gran-caffe-margherita)). It may be partly a rebuild, since a decision of 1946 was to restore the 1929 design ([Catalogo generale ICCD15487508](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15487508)).
   - Maps: {{MAPS: Gran Caffè Margherita, Viale Regina Margherita, Viareggio, Italy}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Passeggiata di viareggio 07 gran caffè margherita.JPG](https://commons.wikimedia.org/wiki/File:Passeggiata_di_viareggio_07_gran_caff%C3%A8_margherita.JPG) (single file) · [Commons: File:Gran Caffè Ristorante Margherita, Viareggio - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Gran_Caff%C3%A8_Ristorante_Margherita,_Viareggio_-_panoramio.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Gran Caffè Margherita Viareggio domes}}
 - **Real Pabellón de Baños, Paseo de la Concha, San Sebastián (Basque Country, Spain)**. Designed in 1910 and built in 1912 by Ramón Cortázar; protected, with its original look kept ([San Sebastián protection sheet C-74](https://donostia.eus/ide/PLANEAMENDUA_PLANEAMIENTO/shp/HOEBPB_2021_PEPPUC/pdf/ES/Grado%20C/GR%20C-74.pdf)).
   - Maps: {{MAPS: Real Pabellón de Baños, Paseo de la Concha, San Sebastián, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Caseta Real (Donostia-San Sebastián)](https://commons.wikimedia.org/wiki/Category:Caseta_Real_(Donostia-San_Sebasti%C3%A1n)) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Caseta Real de Baños La Concha San Sebastián}}
 
 #### 12. Nano Banana 3 prompt
@@ -261,15 +261,15 @@ Taccani was in fair condition in 1993 ([Lombardia Beni Culturali MI100-09081](ht
 
 - **Centrale Taccani, Via Barnabò Visconti 12, Trezzo sull'Adda (Lombardy, Italy)**. The river palace of 1904–06 below the ruined castle ([Ecco Lecco: Taccani plant](https://www.eccolecco.it/en/art-and-culture/lecco-museums/taccani-hydroelectric-plant/)); listed in 1982 ([Lombardia Beni Culturali MI100-09081](https://lombardiabeniculturali.it/architetture/schede-complete/MI100-09081)).
   - Maps: {{MAPS: Centrale idroelettrica Taccani, Via Barnabò Visconti 12, Trezzo sull'Adda, Italy}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Centrale idroelettrica Taccani](https://commons.wikimedia.org/wiki/Category:Centrale_idroelettrica_Taccani) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: centrale idroelettrica Taccani Trezzo sull'Adda}}
 - **Centrale di Cadarese, Premia (Piedmont, Italy)**. The coloured one, designed in 1925 as the last and largest of Portaluppi's Ossola plants ([Enel Green Power: Cadarese](https://www.enelgreenpower.com/our-projects/operating/carlo-feltrinelli-hydroelectric-power-plant-in-cadarese)).
   - Maps: {{MAPS: Centrale idroelettrica di Cadarese, Premia, Italy}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Cadarese](https://commons.wikimedia.org/wiki/Category:Cadarese) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: centrale idroelettrica Cadarese Portaluppi Premia}}
 - **Centrale Giuseppe Ponzio, Grosotto (Lombardy, Italy)**. The arcaded clinker hall of 1907–10; altered, with its river side changed in 1934 and its transformer house cut from four storeys to two ([Politecnico di Milano: *I luoghi dell'acqua*](https://re.public.polimi.it/retrieve/handle/11311/1051478/279363/I%20luoghi%20dell%27acqua.pdf)).
   - Maps: {{MAPS: Centrale idroelettrica Giuseppe Ponzio, Grosotto, Italy}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Grosotto](https://commons.wikimedia.org/wiki/Category:Grosotto) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: centrale idroelettrica Grosotto}}
 
 #### 12. Nano Banana 3 prompt
@@ -352,7 +352,7 @@ Alberto de Palacio; the rebuilding was by José Juan Aracil ([Aguiló: Fabrikart
 
 - **Puente de Vizcaya, Portugalete (Basque Country, Spain)**. The original of its type, 1893, a World Heritage Site since 2006 ([Wikipedia: Vizcaya Bridge](https://en.wikipedia.org/wiki/Vizcaya_Bridge)). Its beam, cables and gondola were replaced in 1941 or later ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)).
   - Maps: {{MAPS: Puente de Vizcaya, Portugalete, Spain}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Transporter bridge of Biscay](https://commons.wikimedia.org/wiki/Category:Transporter_bridge_of_Biscay) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Puente de Vizcaya transporter bridge Portugalete}}
 
 #### 12. Nano Banana 3 prompt

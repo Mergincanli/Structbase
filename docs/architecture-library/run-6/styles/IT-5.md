@@ -1,0 +1,184 @@
+[Architecture library](../../README.md) › [Run 6](../README.md) › [Italy](../02_italy.md) › IT-5
+
+# IT-5 · Italian Liberty (*stile Liberty*, *stile floreale*)
+
+| Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- |
+| Expressive 1870–1939 | Italy | Medium | Rank 5 |
+
+Data: the `IT-5` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+
+**Category:** Expressive 1870–1939
+**At a glance:** A tall, flat-topped city block on a base of rough, rock-like stone, its upper walls grown over with cement flowers, painted tiles and curling iron, and in Turin a glazed bay window down the middle.
+
+## 1. Name and local term
+
+Italian Art Nouveau, called *stile Liberty* or *stile floreale* ("floral style"). Style, not building type: the same stone base, modelled cement, tile and iron dress apartment houses, town palaces, villas, kiosks and hotels. The broad flat top separates it from the gabled French version (FR-6) and the narrow Brussels house (BE-5) in Run 1, and the rough stone from Run 2's smooth Vienna Secession (AT-2).
+
+## 2. Regions and period
+
+- **Milan and Turin.** About 1900 to 1914; the dated houses here were built between 1901 and 1906 ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196); [Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)).
+- **Palermo, the southern variant.** About 1889 to 1914 ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)). Its street blocks have the same parts in warmer colours; its turreted villas are a different, landmark outline.
+- **Elsewhere.** Pesaro's Villino Ruggeri, 1902–07, is a free-standing villa ([Arte Liberty: Villino Ruggeri](https://www.arteliberty.it/pesaro_villino_ruggeri_ing.html)).
+
+## 3. Building types
+
+- **Apartment house.** Casa Battaini, Milan, has four storeys over a raised ground floor without shops ([Edilizia Moderna 1910](https://digit.biblio.polito.it/secure/5677/1/Edilizia%20Moderna_1910_compresso.pdf)).
+- **Corner block with shops.** Palazzo Ammirata, via Roma 391, Palermo, has shops, flats and a polygonal corner turret ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
+- **Villa.** Villino Ruggeri, at most 15 m high on about 90 m² ([Arte Liberty: Villino Ruggeri](https://www.arteliberty.it/pesaro_villino_ruggeri_ing.html)).
+
+## 4. Silhouette and roof
+
+- **Flat top.** The front ends in a strong, far-projecting cornice ([MuseoTorino, house types](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf)); Palazzo Utveggio's sits on paired scrolled brackets ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)).
+- **Roof.** Timber trusses under clay tiles at Casa Fenoglio, Turin ([SIGEC: Casa Fenoglio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444)). Inference: a low tiled roof hidden behind the cornice, with no mansard.
+- **One accent.** An attic turret at the corner of Casa Campanini, Milan ([Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)), or the bold oriel between the two wings of Casa Fenoglio ([Wikipedia: Casa Fenoglio-Lafleur](https://en.wikipedia.org/wiki/Casa_Fenoglio-Lafleur)).
+
+## 5. Facade
+
+- **Rough stone type, Milan.** Palazzo Castiglioni has a high *serizzo* stone base with heavy, rock-like rustication, lush stucco and iron, and tall narrow windows framed by putti; its single balcony sits off-centre ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196)).
+- **Tile type, Milan.** Casa Galimberti has a base of *ceppo gentile* (a pebbly conglomerate stone), walls clad in ceramic tiles, cement flowers and wrought iron ([Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393)).
+- **Bay-window type, Turin.** Shaped cement and an oriel with many-coloured glass ([Wikipedia: Casa Fenoglio-Lafleur](https://en.wikipedia.org/wiki/Casa_Fenoglio-Lafleur)). Ordinary Turin blocks of the late 1800s were plastered or bare brick, with tall narrow windows, shutters and iron-railed balconies ([MuseoTorino, house types](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf)).
+- **Palermo type.** Grey stone base, red brick courses, plaster made to look like stone, painted friezes that imitate tiles ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)).
+
+**Palette:** in Palermo grey *Billiemi* stone, brick red, straw yellow, and ochre, yellow and red on blue panels ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)). For Milan and Turin, grey-brown stone, warm grey cement and dark iron (reading of the sources: no page names the colours).
+
+## 6. Signature details
+
+- **The six recurring parts.** Artificial stone, wrought iron, coloured glass, bow windows, scratched plaster (*graffiti*) and carved wooden doors, by a study of Turin ([Politecnico di Torino thesis](https://webthesis.biblio.polito.it/17658/1/tesi.pdf)).
+- **Giant figures at the door.** Two cement women flank the entrance of Casa Campanini ([Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)).
+- **Shaped windows.** Odd-shaped frames with shutters cut to match, at Palazzo Ammirata ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
+
+**Street furniture:** Milan's streets give the setts with tram rails of the target scene. Granite and reddish porphyry blocks of about 30 × 50 cm lay mainly along the tram lines ([Immobiliare.it, Milan paving](https://www.immobiliare.it/news/vivere-a/milano/il-pave-di-milano-perche-ce-in-centro-da-dove-viene-e-qual-e-la-sua-storia-580409/)); the track gauge was 1,445 mm and the cars drew power through a roof pole ([Wikipedia: Trams in Milan](https://en.wikipedia.org/wiki/Trams_in_Milan)). Add cast-iron lamp posts ([Bassi 2024](https://rivisteopen.unimc.it/index.php/cap-cult/article/download/3606/7236/27296)), a zinc-covered newspaper kiosk of iron and wood in Turin ([Luci sulla città](https://www.museotorino.it/resources/pdf/books/122/files/assets/common/downloads/publication.pdf)), and Palermo's red sheet-metal kiosk of 1894 ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
+
+## 7. Typical proportions
+
+- **Turin's legal limits.** 22 m and six storeys on streets wider than 35 m from 1905; 25 m from 1912 ([MuseoTorino, height rules](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0809.pdf)).
+- **Milan.** Piazza Castello 28, a rich stone house not called Liberty, is 22.00 m high with four storeys ([Edilizia Moderna 1901](https://digit.biblio.polito.it/5670/1/Edilizia%20Moderna_1901_compresso.pdf)).
+- **Fronts.** Casa Galimberti 68 m long ([Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393)); Palazzo Utveggio 5 bays by 3 ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)); cheaper Turin houses 4 or 5 windows ([MuseoTorino, house types](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf)).
+- **Not found.** Storey heights, roof pitch, window sizes, bay widths and wall thickness of any named house.
+
+**Kit fit:** Turin's limit averages 3.67 m a storey (22 / 6, estimate), so 350 cm works for upper floors. A fair stack is one 500 cm ground floor and five floors of 340 cm (500 + 1,700 = 2,200, estimate; the 500 is an assumption). The one rich Milan house with a sourced height averages 5.5 m a storey (22 / 4, estimate): for that type use a 500 cm main-floor piece. Palazzo Utveggio becomes 5 × 3 kit bays.
+
+## 8. Damaged and ruined look
+
+- **Under the skin.** Brick walls behind plaster, floors of small brick vaults (*voltine*) and timber roof trusses ([SIGEC: Casa Fenoglio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444)); some Turin floors have steel joists with vaults between ([MuseoTorino, house types](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf)). Inference: a broken floor shows a row of shallow brick arches between rusty beams.
+- **How it fails (inference).** Tiles drop in patches and leave a mortar grid, cement flowers break to rusty wire, the oriel falls first, and the stone base lasts longest.
+- **War.** Casa Fenoglio escaped the bombing, then decayed until the 1990s ([Wikipedia: Casa Fenoglio-Lafleur](https://en.wikipedia.org/wiki/Casa_Fenoglio-Lafleur)). No war damage to a named Liberty house was found.
+
+## 9. Weathering and vegetation
+
+Not documented online. Inference, for painting only: soot settles in deep relief and leaves the raised edges pale, rust runs from balcony fixings, and glazed tile stays clean while its joints darken.
+
+## 10. Architects and builders
+
+- **Giuseppe Sommaruga.** Palazzo Castiglioni ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196)).
+- **Giovan Battista Bossi.** Casa Galimberti, with ironwork by Arcari and tiles by Brambilla and Pinzauti ([Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393)).
+- **Alfredo Campanini.** Casa Campanini, with ironwork by the Mazzucotelli firm ([Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)).
+- **Pietro Fenoglio.** Casa Fenoglio, Turin ([SIGEC: Casa Fenoglio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444)).
+- **Ernesto Basile.** Palazzo Utveggio, Palermo ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)).
+
+## 11. Real examples
+
+- **Casa Galimberti, via Malpighi 3, Milan (Lombardy, Italy)**. The tiled type, on a corner, 1902–05; protected in 1965 ([Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393)).
+  - Maps: [Google Maps: Casa Galimberti, via Malpighi 3, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Casa+Galimberti,+via+Malpighi+3,+Milan,+Italy)
+  - Commons: [Commons: Casa Galimberti (Milan)](https://commons.wikimedia.org/wiki/Category:Casa_Galimberti_(Milan)) (category) (pick photographs from before 1945)
+  - Images: [Google Images: Casa Galimberti Milan Liberty tiles](https://www.google.com/search?tbm=isch&q=Casa+Galimberti+Milan+Liberty+tiles)
+- **Palazzo Castiglioni, corso Venezia 47–49, Milan (Lombardy, Italy)**. The rough-stone type, 1901–04, renovated in the 1970s; listed ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196)).
+  - Maps: [Google Maps: Palazzo Castiglioni, corso Venezia 47, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Castiglioni,+corso+Venezia+47,+Milan,+Italy)
+  - Commons: [Commons: Palazzo Castiglioni (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Castiglioni_(Milan)) (category) (pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Castiglioni Milan Liberty](https://www.google.com/search?tbm=isch&q=Palazzo+Castiglioni+Milan+Liberty)
+- **Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin (Piedmont, Italy)**. The bay-window type, 1902; protected in 1974, with work on the fronts from 2020 ([SIGEC: Casa Fenoglio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444)).
+  - Maps: [Google Maps: Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin, Italy](https://www.google.com/maps/search/?api=1&query=Casa+Fenoglio-Lafleur,+via+Principi+d%27Acaja+11,+Turin,+Italy)
+  - Commons: [Commons: Casa Fenoglio-Lafleur](https://commons.wikimedia.org/wiki/Category:Casa_Fenoglio-Lafleur) (category) (pick photographs from before 1945)
+  - Images: [Google Images: Casa Fenoglio-Lafleur Turin Liberty](https://www.google.com/search?tbm=isch&q=Casa+Fenoglio-Lafleur+Turin+Liberty)
+- **Palazzo Utveggio, via XX Settembre, Palermo (Sicily, Italy)**. The southern street block, 1901–03, with sourced bays and colours. Its second front, three bays, is on via Siracusa by the study of the building itself ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)); the regional guide says via Carducci ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
+  - Maps: [Google Maps: Palazzo Utveggio, via XX Settembre, Palermo, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Utveggio,+via+XX+Settembre,+Palermo,+Italy)
+  - Commons: [Commons: Art Nouveau architecture in Palermo](https://commons.wikimedia.org/wiki/Category:Art_Nouveau_architecture_in_Palermo) (category for the type in Palermo) (pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Utveggio Palermo Liberty Basile](https://www.google.com/search?tbm=isch&q=Palazzo+Utveggio+Palermo+Liberty+Basile)
+
+## 12. Nano Banana 3 prompt
+
+> A street corner on via Malpighi, Milan, Italy, with a Liberty apartment house as it stood in the late 1930s, before wartime damage. Draw a tall, flat-topped corner block: a rough, pebbly stone base with shops, upper walls covered in painted ceramic tiles with flowers, cement garlands round tall narrow windows, curling wrought-iron balconies and a strong projecting cornice. Next door stands a grey stone palace with rock-like blocks at street level and putti round the windows. Add a glazed oriel with coloured glass, two large cement figures beside a carved wooden door, a cast-iron lamp post, a zinc-covered kiosk, granite and reddish porphyry setts, tram rails and one overhead wire. Leave out post-war buildings, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+## 13. Sources
+
+- [Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393): address, front length, materials, makers.
+- [Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196): address, dates, front.
+- [Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318): storeys, turret, figures, makers.
+- [SIGEC catalogue: Casa Fenoglio-Lafleur, Turin](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444): address, roof, floors, protection.
+- [University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf): bays, stone, colours.
+- [Regione Siciliana: Liberty guide, vol. 13](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf): Palermo addresses, details, kiosk.
+- [MuseoTorino: book 151, page 264](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf): ordinary Turin house types.
+- [MuseoTorino: book 151, page 809](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0809.pdf): height rules.
+- [Politecnico di Torino: thesis 17658](https://webthesis.biblio.polito.it/17658/1/tesi.pdf): six recurring parts.
+- [Politecnico di Torino: Edilizia Moderna 1901](https://digit.biblio.polito.it/5670/1/Edilizia%20Moderna_1901_compresso.pdf): height of a Milan house.
+- [Politecnico di Torino: Edilizia Moderna 1910](https://digit.biblio.polito.it/secure/5677/1/Edilizia%20Moderna_1910_compresso.pdf): Casa Battaini.
+- [MuseoTorino: Luci sulla città](https://www.museotorino.it/resources/pdf/books/122/files/assets/common/downloads/publication.pdf): zinc kiosks.
+- [Il capitale culturale: Bassi 2024](https://rivisteopen.unimc.it/index.php/cap-cult/article/download/3606/7236/27296): cast-iron lamps.
+- [Immobiliare.it: Milan's paving](https://www.immobiliare.it/news/vivere-a/milano/il-pave-di-milano-perche-ce-in-centro-da-dove-viene-e-qual-e-la-sua-storia-580409/): block size, stones, tram lines.
+- [Arte Liberty: Villino Ruggeri, Pesaro](https://www.arteliberty.it/pesaro_villino_ruggeri_ing.html): height, footprint, dates.
+- [Wikipedia: Casa Fenoglio-Lafleur](https://en.wikipedia.org/wiki/Casa_Fenoglio-Lafleur): oriel, restoration.
+- [Wikipedia: Trams in Milan](https://en.wikipedia.org/wiki/Trams_in_Milan): gauge, roof poles.
+
+## 14. Confidence
+
+**Confidence: Medium.** Materials, dates, addresses and Palermo's colours come from registers and a university survey. Storey heights are only averages from legal limits, and window sizes, roof pitch and the colours of Milan and Turin are thin.
+
+## From the finish chapter: Concept-sheet and kit prompts for the ten
+
+### Nano Banana 3 concept sheet
+
+> One kit sheet on cream paper in a thin ink frame: title "Italian Liberty Tram Street Kit" top left, 0 to 10 m scale bar bottom left, small plain-clothed figure for scale. Part one, intact, Milan in the late 1930s: a tall, flat-topped corner block on a rough, rock-like stone base, a carved door between two giant cement women, upper walls in painted tiles and cement flowers, tall narrow windows, curling iron balconies, a deep cornice and a small attic turret at the corner; beside it, as in Turin, a plastered house with a bay in many-coloured glass; granite and reddish porphyry setts with tram rails and an iron lamp post. Part two, damaged: tiles dropped to a grid of mortar, cement flowers broken to rusty wire, the glazed bay hanging. Part three, the enterable ruin: floors broken open to rows of shallow brick vaults between steel beams above the surviving stone base, the floor plan cut away at 15 per cent of wall height. Part four, labelled kit pieces: stone base, door bay, shop bay, tiled wall, window wall, balcony, glazed bay, cornice, turret, floor slab, tram track. Leave out mansard roofs, modern shopfronts and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+### Astra kit prompt
+
+```text
+Build a modular Blender kit for Unreal Engine 5.9 of Italian Liberty (stile Liberty, stile floreale), the Art Nouveau street block of Milan, Turin and Palermo, as it stood in the late 1930s. It must assemble Casa Galimberti in Milan (tiled corner house, 68 m long), Palazzo Castiglioni in Milan (rough stone and stucco), Casa Fenoglio-Lafleur in Turin (glazed bay between two wings) and Palazzo Utveggio in Palermo (5 by 3 bays).
+
+Reference: the houses in the late 1930s
+- Walls: brick behind plaster, ceramic tile or shaped cement, over a high base in rough, rock-like stone (Milan). Palermo: grey stone base, red brick courses, plaster imitating stone, painted friezes that look like tile.
+- Roof: low, clay tile on timber trusses, hidden behind a far-projecting cornice (estimate); no mansard.
+- Openings: tall and narrow, with shutters; odd-shaped frames in Palermo. No sizes are documented.
+- Forms: Turin allowed 22 m and six storeys on its widest streets, 25 m from 1912; cheaper Turin fronts have four or five windows; a rich Milan house reaches 22 m with four storeys.
+- Signature details: cement flowers, wrought iron, coloured glass, scratched plaster, carved doors, one accent per block (corner turret or glazed bay).
+- Street: granite and reddish porphyry blocks of about 30 × 50 cm along the tram lines, rails 144.5 cm apart, overhead wire, cast-iron lamp posts; a zinc-covered newspaper kiosk (Turin), a red sheet-metal kiosk (Palermo).
+- Wartime damage look: no hit on a named house is recorded. Estimate: the glazed bay falls first, the stone base lasts longest.
+- Leave out: mansards, modern shopfronts, plastic windows.
+
+Pieces. Each piece has intact, damaged and ruined versions; walls are 1 bay by 1 storey unless stated. Damaged means tiles lost to a mortar grid, cement flowers broken to rusty wire and a cracked glazed bay; ruined means a shell on its stone base with vaulted floors broken off at the wall.
+1. Stone base wall: 1 bay by 500 cm, rock-like blocks.
+2. Door bay: 1 bay by 500 cm, carved wooden door, two cement figures as separate pieces.
+3. Shop bay: 1 bay by 500 cm.
+4. Upper wall: plaster, painted-tile and Palermo (brick courses, painted frieze) skins.
+5. Window wall: one window 110 × 220 cm (design choice), cement-flower frame, shutters, same skins; one odd-shaped Palermo version.
+6. Main-floor window wall: 1 bay by 500 cm, for rich Milan houses.
+7. Iron balcony: 1 and 2 bays.
+8. Glazed bay (Turin): 1 bay by 1 storey, 100 cm deep (design choice), coloured glass, with bracket and cap.
+9. Cornice: 1 bay, 100 cm deep (design choice), on paired scrolled brackets; corner version.
+10. Low roof: 1 bay wide, 600 cm deep, 20 degrees (design choice), clay tile.
+11. Corner turret: 1 × 1 bay attic turret (Milan); many-sided version (Palermo).
+12. Floor slab: 1 × 1 bay, shallow brick vaults between steel beams.
+13. Side wall: bare brick with beam sockets.
+14. Track set: street slab 1 × 1 bay in stone blocks, with and without rails, straight and curved; wire pole.
+15. Street set: lamp post, zinc-covered kiosk, red kiosk.
+16. Rubble: rough stone, brick, tile, cement flowers on wire.
+
+Kit rules
+400 cm bays, 350 cm storeys, 40 cm walls, pivot at the bottom-left corner. Walls are built one storey at a time, solid, with painted inside faces. Doors and windows are real openings, with closed versions as optional separate pieces. Damage variants use the same pieces. Collision uses Unreal UCX boxes. Triangle budgets: under 500 for plain walls, pillars and slabs; under 3,000 for window, door and ruined walls; under 1,500 for rubble. Foliage is alpha-cut cards. Use a shared atlas at about 5 px per cm. Deliver an audit table, the .blend, one FBX per piece and the atlas PNG. If the style's real storeys are much taller than 350 cm, say so and suggest a taller storey variant.
+
+Storey height
+Upper floors fit: Turin's limit averages about 367 cm a storey (estimate: 22 m ÷ 6), so 350 cm works. Give the base its own 500 cm (an assumption); 500 cm and five floors of 350 cm make 2,250 cm, 50 cm over the 22 m limit. The one rich Milan house with a sourced height averages 550 cm (estimate): use the 500 cm main floor there. Bay widths and wall thickness are not documented: keep 400 and 40 cm.
+
+Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: grey-brown stone, warm grey cement and dark iron for Milan and Turin (a reading, no source names them); grey stone, brick red, straw yellow, and ochre, yellow and red on blue panels for Palermo; soot in the deep relief (estimate); any sign, flag, banner, eagle or insignia on a texture stays blank or illegible.
+```
+
+Sources: see IT-5, fields 2, 3, 4, 5, 6, 7, 8, 9 and 11.
+
+## Not documented online
+
+What the research could not find for this entry, and where to look instead:
+
+- **Liberty storey heights, window spacing and stone colours (IT-5).** Permit drawings in the city archives of Turin and Milan, and the plates of *Edilizia Moderna* 1905 and 1910, in a browser.
+- **War damage to named Liberty houses in 1943 (IT-5).** Milan's and Turin's photographic archives.
+
+More gaps that apply here: [Not documented online › Italy](../08_not-documented-online.md#italy).

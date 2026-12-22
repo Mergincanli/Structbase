@@ -86,19 +86,19 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 - **Rua da Conceição 75, Lisbon (Portugal)**. A measured house whose cage posts stand exactly four palms (0.90 m) apart ([Penn, Wild and Mascarenhas 1996](https://www.arct.cam.ac.uk/system/files/documents/chs-vol.11-pp.3-to-17.pdf)). The source gives no date or present state for this or the next two.
   - Maps: {{MAPS: Rua da Conceição 75, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rua da Conceição (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_da_Concei%C3%A7%C3%A3o_(Lisbon)) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Pombaline building Rua da Conceição Lisbon}}
 - **Rua do Ouro 60, Lisbon (Portugal)**. Posts at four, five and six palms (0.90, 1.13 and 1.35 m), so the window rhythm follows the timber (same).
   - Maps: {{MAPS: Rua do Ouro 60, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rua do Ouro (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_do_Ouro_(Lisbon)) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Pombaline building Rua do Ouro Lisbon}}
 - **Rua de São Nicolau 110, Lisbon (Portugal)**. A cross-street house on a slightly tighter module of 0.83 m (same).
   - Maps: {{MAPS: Rua de São Nicolau 110, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Baixa Pombalina](https://commons.wikimedia.org/wiki/Category:Baixa_Pombalina) (category for the whole quarter) (pick photographs from before 1945)
   - Images: {{IMAGES: Pombaline building Rua de São Nicolau Lisbon}}
 - **Block on Praça Marquês de Pombal, Vila Real de Santo António (Portugal)**. The low version of the late 18th century: two floors and an attic, with shops below. Altered since, with a floor added on several sides ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
   - Maps: {{MAPS: Praça Marquês de Pombal, Vila Real de Santo António, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Núcleo histórico pombalino de Vila Real de Santo António](https://commons.wikimedia.org/wiki/Category:N%C3%BAcleo_hist%C3%B3rico_pombalino_de_Vila_Real_de_Santo_Ant%C3%B3nio) (category for the whole quarter) (pick photographs from before 1945)
   - Images: {{IMAGES: Pombaline houses Praça Marquês de Pombal Vila Real de Santo António}}
 
 #### 12. Nano Banana 3 prompt
@@ -198,19 +198,19 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 - **Rua Alexandre Herculano 169, Porto (Portugal)**. The type front: four storeys, about 13 m, in sky-blue relief tile from Devesas, second half of the 19th century ([Porto tiled-front sheets](https://comum.rcaap.pt/bitstreams/f09456ed-b2bb-4938-8b08-c1942cde55bc/download)).
   - Maps: {{MAPS: Rua Alexandre Herculano 169, Porto, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Rua de Alexandre Herculano, Porto".
   - Images: {{IMAGES: Porto tiled house Rua Alexandre Herculano}}
 - **Rua das Fontainhas 191, Porto (Portugal)**. Four storeys in yellow-and-white relief tile with a vine border, also from Devesas (same).
   - Maps: {{MAPS: Rua das Fontainhas 191, Porto, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Fontainhas (Porto)](https://commons.wikimedia.org/wiki/Category:Fontainhas_(Porto)) (category for the whole quarter) (pick photographs from before 1945)
   - Images: {{IMAGES: Porto azulejo house Rua das Fontainhas}}
 - **Casa Manuel Espregueira e Oliveira, Rua Manuel Espregueira 190, Viana do Castelo (Portugal)**. Front and lobby in hand-painted stencil tile, about 1890; now a guest house after rehabilitation ([Viana do Castelo tile guide](https://www.cm-viana-castelo.pt/wp-content/uploads/2022/11/roteiro_do_azulejo_2017.pdf)).
   - Maps: {{MAPS: Rua Manuel Espregueira 190, Viana do Castelo, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Azulejos in Viana do Castelo (district)](https://commons.wikimedia.org/wiki/Category:Azulejos_in_Viana_do_Castelo_(district)) (category for the type in Viana do Castelo district) (pick photographs from before 1945)
   - Images: {{IMAGES: tiled house Rua Manuel Espregueira Viana do Castelo}}
 - **Rua do Almada 255, Porto (Portugal)**. Four floors with a shop below, a tiled front and two skylights ([Ferreira](https://estudogeral.sib.uc.pt/bitstream/10316/25512/1/A%20CASA%20PARA%20UMA%20CIDADE%20INTENSA%20-%20Jo%C3%A3o%20Ferreira.pdf)). The source calls it "lote 255", so check that this is also the house number.
   - Maps: {{MAPS: Rua do Almada 255, Porto, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rua do Almada (Porto)](https://commons.wikimedia.org/wiki/Category:Rua_do_Almada_(Porto)) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: casa burguesa do Porto Rua do Almada}}
 
 #### 12. Nano Banana 3 prompt
@@ -309,15 +309,15 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 - **Avenida Almirante Reis 2, Lisbon (Portugal)**. The domed corner block with peacock tile panels, by Adães Bermudes: built in 1905 by one page ([lifecooler](https://lifecooler.com/artigo/comer/edifcio-na-avenida-almirante-reis-2-2k/296311)) and from 1908 by another ([Pardal Monteiro](https://pardalmonteiro.com/en/portfolio_page/hotel1908-avenida-almirante-reis/)). It won the Prémio Valmor of 1908 and is listed. Now Hotel 1908, restored in 2016–17 with later additions removed.
   - Maps: {{MAPS: Avenida Almirante Reis 2, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Avenida Almirante Reis, 2-2K](https://commons.wikimedia.org/wiki/Category:Avenida_Almirante_Reis,_2-2K) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Hotel 1908 Avenida Almirante Reis 2 Lisbon Art Nouveau}}
 - **Viúva Lamego ceramic works, Largo do Intendente 25, Lisbon (Portugal)**. Built in 1865 with its whole front in picture tiles; listed in 1978 ([lifecooler: Viúva Lamego](https://lifecooler.com/artigo/comer/edifcio-da-fbrica-de-cermica-da-viva-lamego/296326)). On the same square as the block above.
   - Maps: {{MAPS: Largo do Intendente 25, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Fábrica de Cerâmica da Viúva Lamego](https://commons.wikimedia.org/wiki/Category:F%C3%A1brica_de_Cer%C3%A2mica_da_Vi%C3%BAva_Lamego) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Viúva Lamego azulejo facade Largo do Intendente Lisbon}}
 - **Edifício do Ferreira das Tabuletas, Rua da Trindade 28–34, Lisbon (Portugal)**. A front of 1865 painted in tile with false statue niches by Luís Ferreira; listed ([lifecooler: Ferreira das Tabuletas](https://lifecooler.com/artigo/atividades/edifcio-do-ferreira-das-tabuletas/296499)).
   - Maps: {{MAPS: Rua da Trindade 28, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casa do Ferreira das Tabuletas](https://commons.wikimedia.org/wiki/Category:Casa_do_Ferreira_das_Tabuletas) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa do Ferreira das Tabuletas azulejo Rua da Trindade Lisbon}}
 
 #### 12. Nano Banana 3 prompt
@@ -427,19 +427,19 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 - **Casa Pires, Rua Teófilo Braga 19–23, Olhão (Portugal)**. Documented from 1715: two old floors with a shop below and an iron balcony. Renovated in 1848 and 2020; the upper structure is new, so leave it out ([ArchiTour Algarve](https://stqry.app/projects/1674/tour/54898/preview)).
   - Maps: {{MAPS: Rua Teófilo Braga 19, Olhão, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rua Teófilo Braga, Olhão](https://commons.wikimedia.org/wiki/Category:Rua_Te%C3%B3filo_Braga,_Olh%C3%A3o) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Olhão cubist houses Rua Teófilo Braga}}
 - **Rua dos Micanos 26, Olhão (Portugal)**. The textbook stack: ground floor, look-out level and a flat roof used as a terrace (same).
   - Maps: {{MAPS: Rua dos Micanos 26, Olhão, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Olhão (freguesia)](https://commons.wikimedia.org/wiki/Category:Olh%C3%A3o_(freguesia)) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Olhão açoteia mirante Rua dos Micanos}}
 - **Casa Artística, Rua das Lavadeiras 46–50, Olhão (Portugal)**. Two floors in white render with decorative parapets; restored (same).
   - Maps: {{MAPS: Rua das Lavadeiras 46, Olhão, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Olhão (freguesia)](https://commons.wikimedia.org/wiki/Category:Olh%C3%A3o_(freguesia)) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Olhão casa de açoteia Rua das Lavadeiras}}
 - **Rua Nova Grande, Tavira (Portugal)**. A street, not a single house: the river quarter with steep treasure roofs, named in the study of those roofs ([Santos](https://sapientia.ualg.pt/bitstreams/5458ef43-3257-444d-b182-5941f090ec57/download)). Use it for the roof variant.
   - Maps: {{MAPS: Rua Nova Grande, Tavira, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Buildings in Tavira](https://commons.wikimedia.org/wiki/Category:Buildings_in_Tavira) (category for the type in Tavira) (pick photographs from before 1945)
   - Images: {{IMAGES: telhados de tesouro Tavira}}
 
 #### 12. Nano Banana 3 prompt
@@ -542,19 +542,19 @@ Casa Major Pessoa covers about 120 m² ([Oliveira, Varum and Guerreiro](https://
 
 - **Casa do Major Pessoa, Rua Barbosa de Magalhães 9–11, Aveiro (Portugal)**. The type piece on the central canal, 1907–09, now the Arte Nova museum ([Center of Portugal](https://centerofportugal.com/tour/art-nouveau-tour-aveiro)). Rebuilt behind its front: a repair after 2005 kept the front, the rear facade and the adobe side walls, with a new metal structure inside ([Oliveira, Varum and Guerreiro](https://core.ac.uk/download/15567042.pdf)).
   - Maps: {{MAPS: Rua Barbosa de Magalhães 9, Aveiro, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casa do Major Pessoa](https://commons.wikimedia.org/wiki/Category:Casa_do_Major_Pessoa) (category) · [Commons: Edifício Arte Nova, também denominado «Casa do Major Pessoa»](https://commons.wikimedia.org/wiki/Category:Edif%C3%ADcio_Arte_Nova,_tamb%C3%A9m_denominado_%C2%ABCasa_do_Major_Pessoa%C2%BB) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa do Major Pessoa Arte Nova Aveiro}}
 - **Edifício da Cooperativa Agrícola, Rua João Mendonça 5–7, Aveiro (Portugal)**. The tiled variant: many-coloured panels, carved Ançã stone and iron ([Center of Portugal](https://centerofportugal.com/tour/art-nouveau-tour-aveiro)), with tiles of 1913 ([Europeana](https://www.europeana.eu/en/blog/art-nouveau-in-aveiro-a-walk-through-the-city)).
   - Maps: {{MAPS: Rua João Mendonça 5, Aveiro, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Casa da Cooperativa Agrícola em Aveiro.jpg](https://commons.wikimedia.org/wiki/File:Casa_da_Cooperativa_Agr%C3%ADcola_em_Aveiro.jpg) (single file) · [Commons: Buildings in Aveiro](https://commons.wikimedia.org/wiki/Category:Buildings_in_Aveiro) (category for the type in Aveiro) (pick photographs from before 1945)
   - Images: {{IMAGES: Cooperativa Agrícola Arte Nova Aveiro azulejo}}
 - **Vila Africana, Rua Vasco da Gama 135, Ílhavo (Portugal)**. The villa variant, 1911–17, its front heavily covered in colourful tile, with iron railings and carved stone ([Aveiro region architecture route](https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/document/file/1251/rota_20da_20arquitetura.pdf); [Oliveira 2011](https://estudogeral.sib.uc.pt/bitstream/10316/20204/1/Tese.pdf)).
   - Maps: {{MAPS: Vila Africana, Rua Vasco da Gama 135, Ílhavo, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Vila Africana](https://commons.wikimedia.org/wiki/Category:Vila_Africana) (category) · [Commons: File:Vila Africana - Ílhavo - Aveiro.jpg](https://commons.wikimedia.org/wiki/File:Vila_Africana_-_%C3%8Dlhavo_-_Aveiro.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Vila Africana Ílhavo Arte Nova}}
 - **Casa de Francisco Maria de Oliveira Simões, Largo da Igreja 4, Salreu, Estarreja (Portugal)**. Green tile above, limestone below and a two-arched porch; Silva Rocha, 1914 ([Aveiro region architecture route](https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/document/file/1251/rota_20da_20arquitetura.pdf)).
   - Maps: {{MAPS: Largo da Igreja 4, Salreu, Estarreja, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Fotografia noturna da casa Francisco Maria de Oliveira Simões.jpg](https://commons.wikimedia.org/wiki/File:Fotografia_noturna_da_casa_Francisco_Maria_de_Oliveira_Sim%C3%B5es.jpg) (single file) · [Commons: Salreu](https://commons.wikimedia.org/wiki/Category:Salreu) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa Oliveira Simões Salreu Arte Nova}}
 
 #### 12. Nano Banana 3 prompt
@@ -657,19 +657,19 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
 
 - **Hotel Vitória, Avenida da Liberdade 170, Lisbon (Portugal)**. The balcony piece by Cassiano Branco: designed in 1934–35 by one source ([Cassiano Branco paper](https://repositorio.iscte-iul.pt/bitstream/10071/12881/5/16_06_07_Cassiano_Branco_PTP.pdf)), dated 1937 by another ([Lisbon Triennale](https://www.trienaldelisboa.com/ohl/en/espaco/antigo-hotel-vitoria/)).
   - Maps: {{MAPS: Avenida da Liberdade 170, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Edifício do antigo Hotel Vitória](https://commons.wikimedia.org/wiki/Category:Edif%C3%ADcio_do_antigo_Hotel_Vit%C3%B3ria) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Hotel Vitória Cassiano Branco Avenida da Liberdade Lisbon}}
 - **Garagem do Comércio do Porto, Praça Dona Filipa de Lencastre, Porto (Portugal)**. The corner cylinder, with blank parking floors under strip windows, by Rogério de Azevedo, 1928–32 ([Infopédia](https://www.infopedia.pt/artigos/$garagem-do-comercio-do-porto)).
   - Maps: {{MAPS: Garagem do Comércio do Porto, Praça Dona Filipa de Lencastre, Porto, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Garagem do Comércio do Porto](https://commons.wikimedia.org/wiki/Category:Garagem_do_Com%C3%A9rcio_do_Porto) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Garagem do Comércio do Porto Art Deco}}
 - **Algarve Exportador cannery, factory no. 6, Matosinhos (Portugal)**. The cannery with the sea tower, by António Varela, 1938 or 1939. A ruin ([Fernandes, pp. 53–59](https://ler.letras.up.pt/uploads/ficheiros/11895.pdf)); no street address was found.
   - Maps: {{MAPS: Fábrica Algarve Exportador, Matosinhos, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Algarve Exportador, Matosinhos".
   - Images: {{IMAGES: Algarve Exportador fábrica de conservas Matosinhos}}
 - **Casa Belo-Ar, Rua Afonso de Albuquerque 3, Estoril (Portugal)**. A villa of 1938 with a glazed half-cylinder running through four floors; a set-back floor was added on the roof later, so leave it out ([Cascais modernist route](https://cultura.cascais.pt/sites/default/files/anexos/gerais/new/2022_patrimonio_rota_arquitetura_modernista_estoril_1.pdf)).
   - Maps: {{MAPS: Rua Afonso de Albuquerque 3, Estoril, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Belo-Ar, Estoril".
   - Images: {{IMAGES: Casa Belo-Ar Estoril modernist villa}}
 
 #### 12. Nano Banana 3 prompt
@@ -773,19 +773,19 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
 
 - **Central Tejo, Belém, Lisbon (Portugal)**. The type piece: red brick naves of 1914–30 and the tall block of 1938–41, which was enlarged in 1950–51. Listed in 1986 ([Wikipedia: Tejo Power Station](https://en.wikipedia.org/wiki/Tejo_Power_Station)).
   - Maps: {{MAPS: Central Tejo, Belém, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Museu da Electricidade (Lisbon)](https://commons.wikimedia.org/wiki/Category:Museu_da_Electricidade_(Lisbon)) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Central Tejo power station Lisbon brick}}
 - **A Napolitana, Rua Maria Luísa Holstein, Lisbon (Portugal)**. The stacked version in white and grey brick, also given the address Travessa Teixeira Júnior 1; listed in 2021 ([Idealista](https://www.idealista.pt/news/node/47414)).
   - Maps: {{MAPS: Fábrica A Napolitana, Rua Maria Luísa Holstein, Lisbon, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fábrica A Napolitana, Lisboa".
   - Images: {{IMAGES: Fábrica A Napolitana Alcântara Lisbon brick}}
 - **Former Massarelos power station, Alameda de Basílio Teles 51, Porto (Portugal)**. Twin halls and a chimney, now the Tram Museum, "inspired by French factory structures" ([Tram Museum, Porto](https://www.museudocarroelectrico.pt/en/o-museu/)). No opened page names its wall material: check a photograph.
   - Maps: {{MAPS: Museu do Carro Eléctrico, Alameda de Basílio Teles 51, Porto, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Museu do Carro Elétrico (STCP)](https://commons.wikimedia.org/wiki/Category:Museu_do_Carro_El%C3%A9trico_(STCP)) (category) · [Commons: File:Former Massarelos Power Station building, now part of the Museu do Carro Eléctrico in Porto, Portugal. The historic power station supplied electricity for Porto's tramway system.jpg](https://commons.wikimedia.org/wiki/File:Former_Massarelos_Power_Station_building,_now_part_of_the_Museu_do_Carro_El%C3%A9ctrico_in_Porto,_Portugal._The_historic_power_station_supplied_electricity_for_Porto's_tramway_system.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Massarelos power station Museu do Carro Eléctrico Porto}}
 - **Former Jerónimo Pereira Campos works, Cais da Fonte Nova, Aveiro (Portugal)**. A brick front with a crowning chimney, 1915–17 ([Aveiro region architecture route](https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/document/file/1251/rota_20da_20arquitetura.pdf); [Ryo](https://ryo.co/en/destinations/portugal/places/the-former-jeronimo-pereira-campos-ceramics-factory/)). Partly demolished; the fronts were restored.
   - Maps: {{MAPS: Fábrica Jerónimo Pereira Campos, Cais da Fonte Nova, Aveiro, Portugal}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Centro Cultural e de Congressos de Aveiro - Portugal (5679301195).jpg](https://commons.wikimedia.org/wiki/File:Centro_Cultural_e_de_Congressos_de_Aveiro_-_Portugal_(5679301195).jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Fábrica Jerónimo Pereira Campos Aveiro brick}}
 
 #### 12. Nano Banana 3 prompt
