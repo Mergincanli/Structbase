@@ -52,17 +52,18 @@ const CATEGORIES = [
 
 // ---------------------------------------------------------------- read
 
-/** Remarks about the AI prompts stay out of the pages: visitors do not see the prompts. The CSVs keep them. */
-function withoutPromptTalk(row) {
+/** Remarks about the AI prompts, and those written to the owner by name, stay out of the pages. The CSVs keep them. config/unsaid.json holds words to cut, or [words, better words]. */
+function withoutAsides(row) {
   return Object.fromEntries(Object.entries(row).map(([key, cell]) => {
     if (/prompt/.test(key) || !cell) return [key, cell];
-    const text = unsaid.reduce((t, words) => t.replaceAll(words, ''), cell.replaceAll('\r\n', '\n'));
+    const text = unsaid.reduce((t, words) => t.replaceAll(...(Array.isArray(words) ? words : [words, ''])), cell.replaceAll('\r\n', '\n'));
+    if (/\bMusti\b/.test(text)) warn(`${row.code ?? row.id ?? row.style_code ?? row.type_id}, ${key}: visitors will read the owner's name; add those words to config/unsaid.json`);
     if (/\bprompts?\b/i.test(text)) warn(`${row.code ?? row.id ?? row.style_code ?? row.type_id}, ${key}: visitors will read about a prompt; add those words to config/unsaid.json`);
     return [key, text];
   }));
 }
 
-const runs = withoutHidden(readRuns(), { warn }).map((run) => ({ ...run, entries: run.entries.map(withoutPromptTalk), examples: run.examples.map(withoutPromptTalk) }));
+const runs = withoutHidden(readRuns(), { warn }).map((run) => ({ ...run, entries: run.entries.map(withoutAsides), examples: run.examples.map(withoutAsides) }));
 const manifest = readManifest();
 const byName = gazetteer();
 const rows = [];
