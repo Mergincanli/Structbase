@@ -79,7 +79,7 @@ South Bohemian folk Baroque. Czech *selské baroko* ("peasant Baroque"), also *l
 
 ## 11. Real examples
 
-- **Farmstead No. 3, Holašovice (South Bohemia)**. The type case: a double-gabled front with a big and a small gate, the granary gable dated 1857 and the farmhouse gable 1863 ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the village was restored after 1990, so some fabric is renewed ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)).
+- **Farmstead No. 3, Holašovice (South Bohemia)**. The type case: a double-gabled front with a big and a small gate, the granary gable dated 1857 and the farmhouse gable 1863 ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the village was restored after 1990, so some fabric is renewed ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)). From 1938 to 1945 the village was part of Germany ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)).
   - Maps: [Google Maps: Holašovice 3, Holašovice](https://www.google.com/maps/search/?api=1&query=Hola%C5%A1ovice+3,+Hola%C5%A1ovice)
   - Commons: [Commons: House No. 3 (Holašovice)](https://commons.wikimedia.org/wiki/Category:House_No._3_%28Hola%C5%A1ovice%29) (category, 9 files; none dated before 1946) · [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category, 77 files and 8 subcategories; none dated before 1946; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: selské baroko Holašovice farmstead gable](https://www.google.com/search?tbm=isch&q=selsk%C3%A9+baroko+Hola%C5%A1ovice+farmstead+gable)

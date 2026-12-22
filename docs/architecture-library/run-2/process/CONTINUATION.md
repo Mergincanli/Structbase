@@ -105,3 +105,6 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 
 ## Pass 16, real colour photographs of 1910 to 1929 (22 December 2026)
 - 6 examples now link colour photographs from the Musée Albert-Kahn collection on Commons, and 5 texts say what they show. No example was added or removed and no link was taken away. Details in `notes/depth_pass_16.md`; scripts in `research/depth-pass-16/` of the project files.
+
+## Pass 17, the war years (22 December 2026)
+- 51 texts have a sentence on 1939 to 1946, and 18 examples link chosen photographs of those years. No example was added or removed and no link was taken away. Details in `notes/depth_pass_17.md`; scripts in `research/depth-pass-17/` of the project files.
