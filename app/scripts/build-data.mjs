@@ -24,13 +24,14 @@ import { draw } from './lib/draw.mjs';
 import { describe as autoDrawing } from './lib/draw-auto.mjs';
 import { drawMap, project, zoneShape } from './lib/map.mjs';
 import { oddAddress } from './photos.mjs';
-import { choose, score } from '../src/photo-choice.ts';
+import { cardScore, choose } from '../src/photo-choice.ts';
 
 const OUT = process.env.STRUCTBASE_OUT || join(APP, 'public', 'data');
 const REPO = 'https://github.com/Mergincanli/Structbase/blob/main/docs/architecture-library';
 const config = (name) => JSON.parse(readFileSync(join(APP, 'config', name), 'utf8'));
 const names = config('names.json').short;
 const regionsConfig = config('regions.json');
+const { photos: leads } = config('leads.json');
 const drawings = config('drawings.json');
 const unsaid = config('unsaid.json');
 const photoFile = join(APP, 'data', 'photos.json');
@@ -314,8 +315,11 @@ const cards = rows.map((r) => {
   if (!drawings[r.key]) warn(`${r.key}: drawn from keywords; add a description to config/drawings.json for a better likeness`);
   write(`draw/${r.id}.svg`, draw(spec, r.key));
 
-  // the card shows the best of its buildings' first pictures
-  const best = d.examples.flatMap((x) => x.p.flatMap((p) => p.f?.[0] ?? [])).map((p) => ({ p, s: score(p) })).sort((a, b) => b.s - a.s)[0]?.p;
+  // the card shows the photo picked by eye, or else the best of its buildings' first pictures
+  const found = d.examples.flatMap((x) => x.p.map((p) => p.f ?? []));
+  const picked = leads[r.key] && found.flat().find((p) => p.f === leads[r.key]);
+  if (leads[r.key] && !picked) warn(`${r.key}: the photo named in config/leads.json is not among its pictures, so another one leads`);
+  const best = picked || found.flatMap((list) => list.slice(0, 2)).map((p) => ({ p, s: cardScore(p) })).sort((a, b) => b.s - a.s)[0]?.p;
   if (best) photoCount++;
   const category = r.village ? 'village' : CATEGORIES.find((c) => c.match?.test(r.row.category))?.key;
   if (!category) throw new Error(`${r.key}: unknown category "${r.row.category}"`);
