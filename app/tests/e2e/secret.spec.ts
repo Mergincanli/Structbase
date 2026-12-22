@@ -25,7 +25,7 @@ test('a new visitor meets nothing about AI prompts', async ({ page }) => {
   }
   await page.goto('moodboard/');
   for (const name of ['Markdown file', 'JSON file']) expect((await download(page, name)).match(TELLS)?.[0], name).toBeUndefined();
-  expect(asked.filter((url) => url.includes('/prompts/'))).toEqual([]);
+  expect(asked.filter((url) => /prompt/i.test(url)), 'neither the prompts nor the code that shows them is fetched').toEqual([]);
 });
 
 test('the ] key opens the secret options, which bring the prompts back everywhere', async ({ page }) => {

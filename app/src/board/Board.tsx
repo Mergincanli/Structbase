@@ -4,10 +4,10 @@ import '../styles/board.css';
 import { loadEntry, loadPrompts, type Card, type Detail, type Index, type Prompts } from '../data';
 import { go, href } from '../router';
 import { aiPrompts, board, boardTitle, copy, preamble, toast, togglePin } from '../store';
-import { CopyPrompt, PreambleSwitch } from '../entry/Prompts';
 import { PROMPTS } from '../entry/prompts';
 import { Drawing, Picture, Swatches, useTitle } from '../ui/bits';
 import { CategoryIcon, Icon, KitIcon, StarIcon, type IconName } from '../ui/icons';
+import { usePromptParts } from '../ui/promptParts';
 import { builtText, download, fileName, furnitureOf, placeText, points, toJson, toMarkdown, type Pinned } from './export';
 
 /** A board someone sent as a link: ?pick=r1-nl-1,r4-nor-1&title=River%20town */
@@ -111,6 +111,7 @@ const Few = ({ list, max = 3 }: { list: { lead?: string; text: string }[]; max?:
 );
 
 function Compare({ cards, details, prompts, index, own }: { cards: Card[]; details: Record<string, Detail>; prompts: Record<string, Prompts> | null; index: Index; own: boolean }) {
+  const parts = usePromptParts();
   const move = (id: string, by: number) => {
     const list = [...board.get()];
     const at = list.indexOf(id);
@@ -126,10 +127,10 @@ function Compare({ cards, details, prompts, index, own }: { cards: Card[]; detai
     ['350 cm kit', (c, d) => <><p class="with-icon"><KitIcon kit={c.kit} size={22} /><b>{index.kit[c.kit]}</b></p><p>{d.kit.line}</p></>],
     ['Damaged look', (_, d) => <Few list={points(d, 'ruin')} max={2} />],
   ];
-  if (prompts) rows.push(['Prompts', (c) => { const own = prompts[c.id]; return own && <div class="cell-prompts">{PROMPTS.filter((p) => own[p.key]).map((p) => <CopyPrompt key={p.key} prompts={own} which={p.key} small />)}</div>; }]);
+  if (prompts && parts) rows.push(['Prompts', (c) => { const own = prompts[c.id]; return own && <div class="cell-prompts">{PROMPTS.filter((p) => own[p.key]).map((p) => <parts.CopyPrompt key={p.key} prompts={own} which={p.key} small />)}</div>; }]);
   return (
     <section class="compare-wrap" aria-label="Compare side by side">
-      <div class="compare-head"><h2>Side by side</h2>{prompts && cards.some((c) => prompts[c.id]?.astra) && <PreambleSwitch />}</div>
+      <div class="compare-head"><h2>Side by side</h2>{prompts && cards.some((c) => prompts[c.id]?.astra) && parts && <parts.PreambleSwitch />}</div>
       <div class="compare" tabindex={0} style={{ '--rows': rows.length + 1 }}>
         {cards.map((c, i) => (
           <article key={c.id} class="column">
