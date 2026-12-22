@@ -112,10 +112,24 @@ function withEntryLinks(text, entry) {
 
 const LEAD = /^\*\*(.+?)\*\*(\s*\([^()]*\))?[.:]?\s*/;
 
-/** Cuts a cell into blocks: one per bullet or paragraph, each with its bold lead split off. */
+const row = (line) => line.trim().slice(1, -1).split('|').map((c) => c.trim());
+/** Rewrites Markdown tables as bullets, since the pages show lists: "| Door | 90 cm | Kars |" becomes "- **Door.** 90 cm, Kars". */
+function untable(cell) {
+  const lines = cell.split('\n'), out = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (!/^\s*\|.*\|\s*$/.test(lines[i]) || !/^\s*\|[\s|:-]+\|\s*$/.test(lines[i + 1] ?? '')) { out.push(lines[i]); continue; }
+    const head = row(lines[i]);
+    if (head.length === 2 && !/^(?:figure|size)$/i.test(head[1])) out.push(`- ${head[1]}`); // the one building all its figures are of
+    for (i += 2; /^\s*\|.*\|\s*$/.test(lines[i] ?? ''); i++) { const [first, ...rest] = row(lines[i]); out.push(`- **${plain(first)}.** ${rest.filter(Boolean).join(', ')}`); }
+    i--;
+  }
+  return out.join('\n');
+}
+
+/** Cuts a cell into blocks: one per bullet, paragraph or table row, each with its bold lead split off. */
 export function blocks(cell) {
   const out = [];
-  for (const line of cell.split('\n')) {
+  for (const line of untable(cell).split('\n')) {
     if (!line.trim()) continue;
     const sub = /^\s{2,}[-*] (.*)$/.exec(line);
     const top = /^[-*] (.*)$/.exec(line);
