@@ -5,7 +5,7 @@ import { expect, test } from '@playwright/test';
 let refused: string[];
 test.beforeEach(({ page }) => {
   refused = [];
-  page.on('response', (r) => { if (r.url().includes('upload.wikimedia.org') && r.status() >= 300) refused.push(`${r.status()} ${r.url()}`); });
+  page.on('response', (r) => { if (/(upload|thumb)\.wikimedia\.org/.test(r.url()) && r.status() >= 300) refused.push(`${r.status()} ${r.url()}`); });
 });
 
 for (const id of ['r1-nl-1', 'r2-ch-7', 'r3-hu-1', 'r4-nor-1']) {

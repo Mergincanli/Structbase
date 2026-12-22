@@ -23,6 +23,7 @@ import { seasonPalettes, swatches } from './lib/palette.mjs';
 import { draw } from './lib/draw.mjs';
 import { describe as autoDrawing } from './lib/draw-auto.mjs';
 import { drawMap, project, zoneShape } from './lib/map.mjs';
+import { oddAddress } from './photos.mjs';
 import { choose, score } from '../src/photo-choice.ts';
 
 const OUT = process.env.STRUCTBASE_OUT || join(APP, 'public', 'data');
@@ -206,7 +207,7 @@ const SECTIONS = {
 // these paragraphs repeat columns of their own, which the page shows as swatches and badges
 const REPEATED = /^\*\*(?:Palette|Street furniture|Kit fit)[:.]?\*\*/;
 
-const thumb = (p) => ({ f: p.f, h: p.h, w: p.w, x: p.x, ...(p.y ? { y: p.y } : {}), ...(p.a ? { a: p.a } : {}), ...(p.l ? { l: p.l } : {}), ...(p.t ? { t: p.t } : {}) });
+const thumb = ({ t: address, ...p }) => { const t = oddAddress(p.f, address); return { f: p.f, h: p.h, w: p.w, x: p.x, ...(p.y ? { y: p.y } : {}), ...(p.a ? { a: p.a } : {}), ...(p.l ? { l: p.l } : {}), ...(t ? { t } : {}) }; };
 
 function detail(r) {
   const { row } = r;
@@ -331,7 +332,7 @@ const cards = rows.map((r) => {
     ...(r.row.build_first_rank.trim() ? { rank: Number(r.row.build_first_rank) } : {}),
     glance: r.village ? brief(first?.b ?? '', 120) : brief(r.row.at_a_glance, 120),
     sw: colours.slice(0, 5).map((s) => s.c),
-    ...(best ? { ph: thumb(best) } : {}),
+    ...(best ? { ph: { f: best.f, h: best.h, w: best.w, x: best.x, ...(best.y ? { y: best.y } : {}), ...(best.t ? { t: best.t } : {}) } } : {}), // its author and licence are on the sheet
     pins: r.pins.map((p) => p.index),
   };
 });

@@ -1,4 +1,5 @@
-// The research has 167 entries and 577 real examples. Every one must reach the site and the map.
+// Every entry and every real example in the research must reach the site and the map. The expected numbers
+// come from the research files themselves, so new runs and new examples need no change here.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -9,21 +10,30 @@ import { build } from './helpers.mjs';
 
 const runs = readRuns();
 const print = () => createHash('md5').update(readdirSync(LIBRARY, { recursive: true }).filter((f) => /^run-\d.*\.(csv|md)$/.test(f)).sort().map((f) => readFileSync(join(LIBRARY, f)).toString('base64')).join()).digest('hex');
+const entries = runs.reduce((n, r) => n + r.entries.length, 0);
+const examples = runs.reduce((n, r) => n + r.examples.length, 0);
 const squash = (t) => t.replace(/\s+/g, ' ').trim();
 let site; let researchBefore;
 before(() => { researchBefore = print(); site = build(); });
 
-test('the CSVs hold the published counts', () => {
-  assert.deepEqual(runs.map((r) => [r.run, r.schema, r.entries.length, r.examples.length]), [[1, 'styles', 57, 178], [2, 'styles', 42, 144], [3, 'styles', 46, 173], [4, 'villages', 22, 82]]);
+/** Counts without the CSV reader: a run has one Markdown file per entry, and each example one Google Maps link. */
+function countByHand({ folder, files }) {
+  const maps = files.map((f) => readFileSync(join(LIBRARY, f), 'utf8').match(/,"?https:\/\/www\.google\.com\/maps\/search/g)?.length ?? 0);
+  return [readdirSync(join(LIBRARY, folder, 'styles')).filter((f) => f.endsWith('.md')).length, Math.max(...maps)];
+}
+
+test('no row gets lost on the way in', () => {
+  for (const run of runs) assert.deepEqual([run.entries.length, run.examples.length], countByHand(run), run.folder);
+  assert.ok(entries >= 167 && examples >= 577, 'the first four runs alone hold 167 entries and 577 examples');
 });
 
 test('the build leaves the research files alone', () => assert.equal(print(), researchBefore));
 
 describe('the built data', () => {
   test('keeps every entry and every example', () => {
-    assert.equal(site.index.entries.length, 167);
+    assert.equal(site.index.entries.length, entries);
     const details = site.index.entries.map((e) => site.read(`entry/${e.id}.json`));
-    assert.equal(details.reduce((n, d) => n + d.examples.length, 0), 577);
+    assert.equal(details.reduce((n, d) => n + d.examples.length, 0), examples);
     for (const run of runs) for (const row of run.entries) assert.ok(site.index.entries.some((e) => e.run === run.run && e.code === (row.code ?? row.id)), `run ${run.run} ${row.code ?? row.id}`);
   });
 
@@ -36,14 +46,18 @@ describe('the built data', () => {
       assert.ok(index.regions.some((r) => r.key === e.home), `${e.id} has no home`);
       for (const x of site.read(`entry/${e.id}.json`).examples) {
         const [name, px, py] = map.towns[x.t];
-        assert.ok(px > 0 && px < map.width && py > 0 && py < map.height, `${e.id}: ${name} is off the map`);
+        // the land is drawn 260 px past the plate's edge, and the far north of Sweden and Finland lies in that strip
+        assert.ok(px > 0 && px < map.width && py > -260 && py < map.height, `${e.id}: ${name} is off the map`);
       }
     });
   });
 
-  test('covers the 15 countries, 25 borders, 12 spotlights and 7 front zones', () => {
+  test('draws every country, border, spotlight and front zone', () => {
     const count = (kind) => site.index.regions.filter((r) => r.kind === kind).length;
-    assert.deepEqual(['country', 'pair', 'spot', 'zone'].map(count), [15, 25, 12, 7]);
+    assert.equal(count('country'), site.index.covered.length);
+    assert.equal(count('spot'), runs.flatMap((r) => r.entries).filter((r) => /^SP-/.test(r.code ?? '')).length);
+    const first = { country: 15, pair: 25, spot: 12, zone: 7 }; // Runs 1 to 4
+    for (const kind in first) assert.ok(count(kind) >= first[kind], `${count(kind)} of kind ${kind}`);
     for (const r of site.index.regions) {
       if (r.kind === 'pair') assert.ok(site.map.ribbons[r.key]?.d, `${r.key} has no ribbon`);
       if (r.kind === 'zone') assert.ok(site.map.zones[r.key]?.d, `${r.key} has no shape`);
@@ -62,9 +76,9 @@ describe('the built data', () => {
     }
   });
 
-  test('has 35 build-first picks, each with all three prompts', () => {
+  test('keeps every build-first pick, each with all three prompts', () => {
     const picks = site.index.entries.filter((e) => e.rank);
-    assert.equal(picks.length, 35);
+    assert.equal(picks.length, runs.flatMap((r) => r.entries).filter((r) => r.build_first_rank.trim()).length);
     for (const p of picks) assert.ok(Object.values(site.read(`prompts/${p.id}.json`)).every((t) => t.length > 100), p.id);
   });
 
@@ -97,8 +111,9 @@ describe('the built data', () => {
 
   test('dates styles as the research browser does', () => {
     const { derived } = readManifest();
-    const styles = site.index.entries.filter((e) => e.cat !== 'village');
-    assert.equal(styles.length, 145);
+    // library.json only knows the runs that publish_library.py has added
+    const styles = site.index.entries.filter((e) => e.cat !== 'village' && derived[`${e.run}:${e.code}`]);
+    assert.ok(styles.length >= 145);
     for (const e of styles) {
       const theirs = derived[`${e.run}:${e.code}`];
       assert.deepEqual([e.years, e.eras.map((i) => site.index.eras[i])], [theirs.years, theirs.eras], e.id);
@@ -111,7 +126,7 @@ describe('the built data', () => {
   });
 
   test('starts light', () => {
-    assert.ok(readFileSync(join(site.out, 'index.json')).length < 160_000);
+    assert.ok(readFileSync(join(site.out, 'index.json')).length < 30_000 + 800 * entries);
     assert.ok(existsSync(join(site.out, 'search.json')));
   });
 });

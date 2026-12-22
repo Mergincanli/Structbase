@@ -4,13 +4,16 @@ export interface Candidate { f: string; w: number; x: number; y?: number; q?: nu
 
 /** File names that promise something other than a building seen from outside. */
 const OFF_TOPIC = new RegExp([
-  /interi|inside|\binnen(?!stadt|hof)|detail|\bfloor|\baltar|\borgan\b|orgel|\bfenster\b|stained/, // indoors and close-ups
-  /plaque|plaquette|gedenk|inscription|info ?board|\btafel\b|infotafel|\bsigns?\b|schild\b|keystone|door ?knob/,
-  /\bplan\b|\bmaps?\b|\b(land|stadt)?karte\b|\b(land|stads)?kaart\b|\bcarte (de|du|des)\b|grundri|plattegrond|location|municipality/,
+  /interi|inside|\binnen(?!stadt|hof)|detail|\bfloor|\baltar|\borgan\b|orgel|\bfenster\b|stained|escalier|staircase|treppenhaus|trappenhuis|schodišt|vestib|\btüre?n?\b|doorway|fragment|büste|\bbust\b|sculptur|skulptur/, // indoors and close-ups
+  /plaque|plaquette|gedenk|inscription|info ?board|\btafel\b|infotafel|\bsigns?\b|schild\b|keystone|door ?knob|naam op|straatbord|gevelteken/,
+  /\bplan\b|\bmaps?\b|\b(land|stadt)?karte\b|\b(land|stads)?kaart\b|\bcarte (de|du|des)\b|grundri|plattegrond|location|municipality|\w{4}plan\b|\bmodel (of|de|van)\b|\bmodell\b/,
   /\blogo\b|wappen|\bblason|coat of arms|\bflags?\b|vlag\b|flagge|drapeau|swastika|hakenkreuz|\bnazi/, // emblems: the game keeps its flags blank
   /engine|motor\b|aircraft|airplane|cockpit|\bcars?\b|\bbeer|\bfood\b|\bmenu\b|document|\bbook\b|\bcover\b/,
   /portrait|\bgraves?\b|gravestone|\btombs?\b|\bcats?\b|\bdogs?\b|\bbirds?\b(?!.?s?[ -]eye)/,
 ].map((r) => r.source).join('|'), 'i');
+
+/** People and machines in front of it: fine in the strip, seldom the best first look. */
+const PEOPLE = /soldier|infantry|\btroops|\bpatrol|dressing station|\bcrew\b|\bguns?\b|\btanks?\b|\bjeep|\bjeunes\b|\bfamily\b|\bwedding|children|playground|brunnen\b|fountain/;
 
 /** Words for a building, a street or a view, in the languages the file names use. */
 const BUILDING = new RegExp([
@@ -31,6 +34,7 @@ export function score(p: Candidate, words: string[] = []): number {
   if (p.q) s += 1;
   if (p.y && p.y < 1946) s += 2;
   if (OFF_TOPIC.test(name)) s -= 8; else if (BUILDING.test(name)) s += 2;
+  if (PEOPLE.test(name)) s -= 3;
   return s + Math.min(2, words.filter((w) => name.includes(w)).length);
 }
 
