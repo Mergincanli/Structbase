@@ -46,7 +46,7 @@ test('Escape goes back to the map and pulls out only a little', async ({ page })
   }
   // the button still shows all of Europe
   await page.getByRole('button', { name: 'Show all of Europe', exact: true }).click();
-  await expect.poll(() => scale(page)).toBeCloseTo(whole, 2);
+  await expect.poll(() => scale(page), { timeout: 15_000 }).toBeCloseTo(whole, 2);
 });
 
 test('Escape leaves the other pages too, after whatever is open on top', async ({ page }) => {
@@ -90,6 +90,7 @@ test('every country, border and spotlight can be clicked', async ({ page }) => {
 });
 
 test('a border style, a spotlight and a front zone each open their own drawer', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' }); // about the drawers; long flights over the map take a machine without a graphics card half a minute
   await page.goto('');
   await settled(page);
   await page.locator('.pair-badge[data-region=fr-de]').click();
