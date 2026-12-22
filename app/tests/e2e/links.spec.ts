@@ -5,7 +5,7 @@ const index = JSON.parse(readFileSync(new URL('../../dist/data/index.json', impo
 
 test('every address answers 200 with its own title, and an unknown one 404', async ({ request }) => {
   const paths = ['', 'catalog/', 'moodboard/', 'about/', ...index.regions.map((r: { key: string }) => `region/${r.key}/`), ...index.entries.map((e: { id: string }) => `entry/${e.id}/`)];
-  expect(paths).toHaveLength(4 + 59 + 167);
+  expect(paths).toHaveLength(4 + 74 + 223);
   const titles = new Set<string>();
   for (const p of paths) {
     const r = await request.get(p);
