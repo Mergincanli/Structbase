@@ -17,27 +17,27 @@ This is Run 8 of the reference library: 24 real building styles of Turkey as its
 |---|---|---|---|---|---|---|
 | TR-1 | National-style civic palace, Ankara and the provinces (*Birinci Ulusal Mimarlık*, *hükümet konağı*) | Expressive 1870–1939 | City streets | About 400 to 450 cm (estimate), so 350 cm is too low | Medium | 3 |
 | TR-2 | Istanbul national-style office block (*han*) | Expressive 1870–1939 | City streets | Upper floors fit (about 350 cm, estimate); ground floor 480 to 500 cm (estimate), or about 840 cm at the First Vakıf Han, probably with its mezzanine | High | 1 |
-| TR-3 | National-style apartment block, Istanbul and Ankara (*apartman*, *vakıf apartmanı*) | Urban or civic | City streets | About 383 cm on average in Istanbul (estimate); no figure for Ankara | Medium |  |
-| TR-4 | Istanbul Art Nouveau apartment house (*Art Nouveau apartmanı*) | Expressive 1870–1939 | City streets | About 348 cm per level in the one measured house, or 406 cm if its basement is not counted (both estimates) | Medium | 6 |
+| TR-3 | National-style apartment block, Istanbul and Ankara (*apartman*, *vakıf apartmanı*) | Urban or civic | City streets | Fits above a 500 cm shop floor in Istanbul (estimate: 23 m over six storeys); no figure for Ankara | Medium |  |
+| TR-4 | Istanbul Art Nouveau apartment house (*Art Nouveau apartmanı*) | Expressive 1870–1939 | City streets | Fits: about 348 cm per level in the one measured house, or 406 cm if its basement is not counted (both estimates) | Medium | 6 |
 | TR-5 | Wooden summer mansion and waterside house (*köşk* and *yalı*) | Expressive 1870–1939 | City streets | Much taller: about 430 to 460 cm (estimate from one measured house) | High |  |
-| TR-6 | Istanbul row house with bay window (*cumbalı sıra ev*) | Urban or civic | City streets | Not documented; 350 cm kept as an assumption | Medium |  |
-| TR-7 | İzmir bay-window terrace (*Sakız tipi ev*) | Urban or civic | City streets | Not documented; 350 cm kept as an assumption | Medium | 8 |
+| TR-6 | Istanbul row house with bay window (*cumbalı sıra ev*) | Urban or civic | City streets | Not documented; keep 350 cm as an assumption | Medium |  |
+| TR-7 | İzmir bay-window terrace (*Sakız tipi ev*) | Urban or civic | City streets | Not documented; keep 350 cm as an assumption | Medium | 8 |
 | TR-8 | İzmir boulevard bank and han (*banka*, *han*) | Expressive 1870–1939 | City streets | Not measured; borrowed from Istanbul: about 350 cm above a 480 cm ground floor (estimate) | Medium | 4 |
 | TR-9 | Istanbul Art Deco apartment house (*Art Deco apartmanı*) | Expressive 1870–1939 | City streets | No storey height documented; keep 350 cm (five floors = 17.5 m, estimate) | Medium |  |
-| TR-10 | Ankara state block (*bakanlık binası*) | Expressive 1870–1939 | City streets | 400 to 500 cm in the original drawings of one ministry, so 350 cm is too low | Medium | 7 |
-| TR-11 | Timber-frame Anatolian town house (*hımış ev*) | Regional or vernacular | The regions | Small house lower (about 275 and 320 cm), mansion taller (about 370 to 405 cm), both estimates | High | 5 |
-| TR-12 | Black Sea timber-cell house with granary (*göz dolma ev*) | Regional or vernacular | The regions | Not documented; estimate 300 cm on a 250 cm stone base | Medium |  |
+| TR-10 | Ankara state block (*bakanlık binası*) | Expressive 1870–1939 | City streets | Taller: 400 to 500 cm in the original drawings of one ministry | Medium | 7 |
+| TR-11 | Timber-frame Anatolian town house (*hımış ev*) | Regional or vernacular | The regions | Small house lower than 350 cm (about 275 and 320 cm), mansion taller (about 370 to 405 cm), both estimates | High | 5 |
+| TR-12 | Black Sea timber-cell house with granary (*göz dolma ev*) | Regional or vernacular | The regions | Not documented; probably lower than 350 cm (estimate: 300 cm on a 250 cm stone base) | Medium |  |
 | TR-13 | Mardin and Midyat carved limestone house, with Gaziantep and Urfa as the flat-land variant (*Mardin evi, taş konak*) | Regional or vernacular | The regions | Taller: upper-floor ceilings in Midyat mostly 400 to 500 cm | High | 9 |
 | TR-14 | Diyarbakır black basalt courtyard house (*Diyarbakır evi, bazalt avlulu ev*) | Regional or vernacular | The regions | Taller: open rooms 418 to 537 cm high, storey heights not found online | Medium |  |
 | TR-15 | Russian-built stone town of Kars and Ardahan (*Rus dönemi yapıları*) | Urban or civic | The regions | Not documented; 3 m doors point to 350 to 400 cm (estimate) | Medium |  |
-| TR-16 | Carved stone mansion of Cappadocia and Kayseri (*taş konak*) | Regional or vernacular | The regions | Not documented online; 350 cm is an assumption | Medium |  |
-| TR-17 | Aegean Greek stone town house (*Rum evi, taş ev*) | Regional or vernacular | The regions | Close: 350 cm or more on the main floor, 190 to 200 cm for the service floor | Medium |  |
+| TR-16 | Carved stone mansion of Cappadocia and Kayseri (*taş konak*) | Regional or vernacular | The regions | Not documented online; keep 350 cm as an assumption | Medium |  |
+| TR-17 | Aegean Greek stone town house (*Rum evi, taş ev*) | Regional or vernacular | The regions | Fits closely: 350 cm or more on the floor people live on, 190 to 200 cm for the service floor | Medium |  |
 | TR-18 | Antakya courtyard house and avenue front of the 1920s and 1930s (*Antakya evi, manda dönemi konutu*) | Urban or civic | The regions | Ground floor taller: 420 to 432 cm clear in one house | Medium |  |
-| TR-22 | Erzurum stone house with timber bands (*Erzurum evi*) | Regional or vernacular | The regions | Ground floor about 380 cm, upper floor about 350 cm on average: the upper floor fits if these run floor to floor | High | 10 |
+| TR-22 | Erzurum stone house with timber bands (*Erzurum evi*) | Regional or vernacular | The regions | Upper floor fits (about 350 cm on average, if that runs floor to floor); ground floor about 30 cm more | High | 10 |
 | TR-19 | Railway station of 1905 to 1915 (*istasyon binası*, *gar*) | Industrial or infrastructure 1870–1939 | Railways, piers and industry | 336 cm and a 355 cm room height, only from one office at Çumra: roughly fits; the terminus is far taller | Medium |  |
 | TR-20 | National-style ferry pier and station (*vapur iskelesi*, *istasyon*) | Industrial or infrastructure 1870–1939 | Railways, piers and industry | 436 to 442 cm on the ground floor of the one measured pier; about 470 cm with the floor (estimate), a third taller | Medium |  |
 | TR-21 | Power station, gasworks and works hall, with the first sugar factories as a variant (*elektrik santrali*, *gazhane*, *şeker fabrikası*) | Industrial or infrastructure 1870–1939 | Railways, piers and industry | Clear rooms of 300 to 400 cm, office storeys of about 417 cm: a fifth taller | Medium | 2 |
-| TR-23 | Soviet-designed textile works, Kayseri and Nazilli (*Sümerbank bez fabrikası*, *basma fabrikası*) | Industrial or infrastructure 1870–1939 | Railways, piers and industry | Halls of 5 to 9.15 m, about one and a half to two and a half storeys; housing heights unknown | Medium |  |
+| TR-23 | Soviet-designed textile works, Kayseri and Nazilli (*Sümerbank bez fabrikası*, *basma fabrikası*) | Industrial or infrastructure 1870–1939 | Railways, piers and industry | Halls 5 to 9.15 m high, about one and a half to two and a half storeys; housing heights unknown | Medium |  |
 | TR-24 | Aegean stone oil and soap works with chimney (*zeytinyağı fabrikası*, *sabunhane*) | Industrial or infrastructure 1870–1939 | Railways, piers and industry | About 375 to 400 cm a storey (estimate): 25 to 50 cm taller | Medium |  |
 
 ## Codes, categories and the rules for the list

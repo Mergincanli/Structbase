@@ -1,4 +1,4 @@
-<!-- row: | TR-6 | Istanbul row house with bay window | Urban or civic | Narrow party-wall front of three or four storeys, with a closed bay on the first floor and a balcony above it | Not documented; 350 cm kept as an assumption | Medium | -->
+<!-- row: | TR-6 | Istanbul row house with bay window | Urban or civic | Narrow party-wall front of three or four storeys, with a closed bay on the first floor and a balcony above it | Not documented; keep 350 cm as an assumption | Medium | -->
 ### TR-6 · Istanbul row house with bay window (*cumbalı sıra ev*)
 
 **Category:** Urban or civic

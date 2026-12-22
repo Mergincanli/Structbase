@@ -1,4 +1,4 @@
-<!-- row: | TR-7 | İzmir bay-window terrace | Urban or civic | Two-storey terrace house on a raised basement, with a recessed iron door to one side and a timber bay on iron brackets in the middle | Not documented; 350 cm kept as an assumption | Medium | -->
+<!-- row: | TR-7 | İzmir bay-window terrace | Urban or civic | Two-storey terrace house on a raised basement, with a recessed iron door to one side and a timber bay on iron brackets in the middle | Not documented; keep 350 cm as an assumption | Medium | -->
 ### TR-7 · İzmir bay-window terrace (*Sakız tipi ev*)
 
 **Category:** Urban or civic

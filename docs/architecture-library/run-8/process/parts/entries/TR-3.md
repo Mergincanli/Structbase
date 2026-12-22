@@ -1,4 +1,4 @@
-<!-- row: | TR-3 | National-style apartment block, Istanbul and Ankara | Urban or civic | Four to seven storeys over shops, bays or half-round projections, wide tiled eaves; courts and lanes in Istanbul | About 383 cm on average in Istanbul (estimate); no figure for Ankara | Medium | -->
+<!-- row: | TR-3 | National-style apartment block, Istanbul and Ankara | Urban or civic | Four to seven storeys over shops, bays or half-round projections, wide tiled eaves; courts and lanes in Istanbul | Fits above a 500 cm shop floor in Istanbul (estimate: 23 m over six storeys); no figure for Ankara | Medium | -->
 ### TR-3 · National-style apartment block, Istanbul and Ankara (*apartman*, *vakıf apartmanı*)
 
 **Category:** Urban or civic

@@ -1,4 +1,4 @@
-<!-- row: | TR-4 | Istanbul Art Nouveau apartment house | Expressive 1870–1939 | Five or six storeys in one flat masonry wall, broken by bays and iron balconies, plant relief above a stone ground floor, sometimes a rounded corner | About 348 cm per level in the one measured house, or 406 cm if its basement is not counted (both estimates) | Medium | -->
+<!-- row: | TR-4 | Istanbul Art Nouveau apartment house | Expressive 1870–1939 | Five or six storeys in one flat masonry wall, broken by bays and iron balconies, plant relief above a stone ground floor, sometimes a rounded corner | Fits: about 348 cm per level in the one measured house, or 406 cm if its basement is not counted (both estimates) | Medium | -->
 ### TR-4 · Istanbul Art Nouveau apartment house (*Art Nouveau apartmanı*)
 
 **Category:** Expressive 1870–1939

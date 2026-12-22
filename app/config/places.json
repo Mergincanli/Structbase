@@ -161,6 +161,13 @@
   "Gostilj": { "near": "Čajetina", "iso": "RS" },
   "Donja Jablanica": { "near": "Zlatibor", "iso": "RS" },
   "Bastav": { "near": "Valjevo", "iso": "RS" },
-  "Heringsdorf": { "near": "Świnoujście", "iso": "PL", "as": "DE" }
+  "Heringsdorf": { "near": "Świnoujście", "iso": "PL", "as": "DE" },
+  "Aksaray": { "near": "Aksaray", "iso": "TR", "by": [ 38.37, 34.03 ], "exact": true },
+  "Hacıkırı station": { "near": "Karaisalı", "iso": "TR", "by": [ 37.26, 35.06 ] },
+  "Çatak station": { "near": "Selim", "iso": "TR" },
+  "Büyükada": { "near": "Adalar", "iso": "TR" },
+  "Mustafapaşa": { "near": "Ürgüp", "iso": "TR" },
+  "Cunda": { "near": "Ayvalık", "iso": "TR" },
+  "Alpullu": { "near": "Babaeski", "iso": "TR" }
  }
 }

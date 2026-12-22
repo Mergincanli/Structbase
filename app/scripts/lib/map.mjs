@@ -20,7 +20,7 @@ export const project = ([lon, lat]) => projection([lon, lat]).map((v) => Math.ro
 const NUMERIC = {
   528: 'NL', 56: 'BE', 442: 'LU', 250: 'FR', 208: 'DK', 276: 'DE', 40: 'AT', 756: 'CH', 616: 'PL', 203: 'CZ', 703: 'SK', 348: 'HU', 705: 'SI', 191: 'HR', 428: 'LV',
   380: 'IT', 724: 'ES', 492: 'MC', 233: 'EE', 440: 'LT', 578: 'NO', 752: 'SE', 246: 'FI', 826: 'GB', 372: 'IE', 620: 'PT', 642: 'RO', 100: 'BG', 688: 'RS', 70: 'BA', 499: 'ME',
-  8: 'AL', 300: 'GR', 807: 'MK', 804: 'UA', 112: 'BY', 498: 'MD', 438: 'LI', 643: 'RU',
+  8: 'AL', 300: 'GR', 807: 'MK', 804: 'UA', 112: 'BY', 498: 'MD', 438: 'LI', 643: 'RU', 792: 'TR',
 };
 
 /** Rewrites d3's absolute path as relative moves with one decimal: about half the size. */
