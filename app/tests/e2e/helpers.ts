@@ -4,7 +4,7 @@ const PHOTO = (hue: number) => `<svg xmlns="http://www.w3.org/2000/svg" width="6
 
 /** Stands in for Wikimedia Commons: every category holds three pictures, and every picture loads. */
 export async function fakeCommons(page: Page, { images = true, api = true } = {}) {
-  await page.route(/upload\.wikimedia\.org/, (r) => (images ? r.fulfill({ contentType: 'image/svg+xml', body: PHOTO(r.request().url().length % 360) }) : r.fulfill({ status: 429 })));
+  await page.route(/(upload|thumb)\.wikimedia\.org/, (r) => (images ? r.fulfill({ contentType: 'image/svg+xml', body: PHOTO(r.request().url().length % 360) }) : r.fulfill({ status: 429 })));
   await page.route(/commons\.wikimedia\.org\/w\/api\.php/, (r) => {
     if (!api) return r.fulfill({ status: 503 });
     const p = new URL(r.request().url()).searchParams;
