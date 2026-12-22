@@ -44,6 +44,7 @@
 .caveat p { max-width: 70ch; padding-bottom: 6px; }
 .no-photos { margin-bottom: 34px; padding: 16px 20px; background: var(--shade); border: 1.4px solid var(--line); }
 .no-photos ul { margin: 6px 0 0; padding-left: 1.1em; }
+.no-photos .button { margin-top: 12px; }
 
 .lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #241711; color: var(--sheet); }
 .lightbox[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
