@@ -78,3 +78,6 @@
 
 ## Pass 15, more of what the photographs show (22 December 2026)
 - 73 example texts gained one to three sentences on materials, colours, roof and shape, written from the linked photographs; 4 photo lines changed. No example was added or removed. Details in `notes/depth_pass_15.md`; scripts in `research/depth-pass-15/` of the project files.
+
+## Pass 16, real colour photographs of 1910 to 1929 (22 December 2026)
+- 50 examples now link colour photographs from the Musée Albert-Kahn collection on Commons, and 49 texts say what they show. No example was added or removed and no link was taken away. Details in `notes/depth_pass_16.md`; scripts in `research/depth-pass-16/` of the project files.

@@ -54,7 +54,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and bourg
 - Chapter table row: | NOR-3 | Pays d'Auge half-timbered farmstead country and bourg | Orbec, Lisieux, Pont-l'Évêque, Livarot, Vimoutiers | Bombing of 6–7 June 1944; retreat of late August 1944 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:115, 9:1412, 10:175, 11:329
+- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:115, 9:1802, 10:175, 11:329
 - Field 1 (full, links removed):
 
 - **Local terms.** *Pan de bois* is the timber frame; *colombage* comes from *colombes*, the full-height upright studs; *torchis* is earth-and-straw daub; *tuileau* is thin tile-brick infill; *essentage* is slate or timber cladding on a wall ([UDAP 14: timber-framing sheet]).
@@ -80,7 +80,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and countryside
 - Chapter table row: | NPC-1 | Flemish brick town and drained plain | Bergues, Cassel, Wormhout, Bourbourg, Hondschoote | 25 May to 4 June 1940 (round Dunkirk); September 1944 to 9 May 1945 (Dunkirk pocket) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1361, 10:169, 11:588
+- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1662, 10:169, 11:588
 - Field 1 (full, links removed):
 
 - **Local names.** *Flandre maritime* (maritime Flanders): the *Blootland* ("bare land", the sandy coastal plain) and the *Houtland* ("wood country", inner Flanders) ([Atlas NPdC]). Its farm is the *hofstède*, the open-courtyard Flemish farm ([fr.wikipedia: Hofstède]).
@@ -272,7 +272,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ALS-1 | Lorraine street-village with usoirs | Prévocourt, Gravelotte, Distroff; Dabo as the forest-valley variant | September to November 1944 (Lorraine campaign, Saverne Gap) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:168, 5:93, 6:134, 7:161, 8:155, 9:1417, 10:166, 11:421
+- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:168, 5:93, 6:134, 7:161, 8:155, 9:1577, 10:166, 11:421
 - Field 1 (full, links removed):
 
 - **Names.** A *village-rue* (street-village), fronted by the *usoir*, the open public strip between façades and roadway ([Wikipedia: Usoir]).
@@ -297,7 +297,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ALS-2 | Alsace wine village of the Vosges foothills | Riquewihr (intact), Kaysersberg, Ammerschwihr, Bennwihr, Mittelwihr, Sigolsheim | December 1944 to February 1945 (Colmar Pocket) | Medium |
 - Reference works matched to this ID in the media table: Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:189, 5:74, 6:122, 7:221, 8:103, 9:1291, 10:179, 11:306
+- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:189, 5:74, 6:122, 7:221, 8:103, 9:1692, 10:179, 11:306
 - Field 1 (full, links removed):
 
 - **Names.** A *village viticole* (wine village) of the Vosges foothills, on the Alsace wine road in the Haut-Rhin ([Wikipedia: Mittelwihr]).
@@ -320,7 +320,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | ALS-3 | Alsace plain and Outre-Forêt half-timbered courtyard-farm village, with Haguenau | Hatten, Rittershoffen, Drusenheim, Jebsheim, Hunspach (intact); Haguenau; Wingen-sur-Moder as the forest-valley variant | January to March 1945 (Nordwind, the Moder front, the Colmar plain) | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1260, 10:177, 11:361
+- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1487, 10:177, 11:361
 - Field 1 (full, links removed):
 
 - **Names and where.** The *maison cour* (courtyard house) farm ([PNR maison cour]) of the Lower Alsace plain round Haguenau, the Outre-Forêt north of its forest ([Wikipedia: Outre-Forêt]), the Rhine-side *ried* (reed country) ([Wikipedia: Bischwiller]) and the Colmar plain.
@@ -393,7 +393,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town
 - Chapter table row: | RHL-3 | Middle Rhine and Ahr river town (Remagen, Erpel, Ahrweiler) | Remagen, Erpel, Linz, Unkel, Ahrweiler | Air attacks from October 1944; ground fighting 7–24 March 1945 | Medium (low for damage) |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:136, 2:241, 3:123, 4:157, 5:119, 6:110, 7:333, 8:149, 9:1220, 10:173, 11:464
+- Words per field (citation URLs removed): 1:136, 2:241, 3:123, 4:157, 5:119, 6:110, 7:333, 8:149, 9:1401, 10:173, 11:464
 - Field 1 (full, links removed):
 
 - **Region.** The *Unteres Mittelrheintal* (lower Middle Rhine valley), a strip 1 to 3 km wide taking in Remagen, Sinzig, Erpel, Linz and Unkel; in its northern part the towns stand directly on the river ([KuLaDig: Unteres Mittelrheintal]); Ahrweiler is the walled town of the Ahr ([Ahrweiler]).
@@ -441,7 +441,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and village
 - Chapter table row: | BAV-1 | Franconian walled small town and barn-ringed village | Rothenburg ob der Tauber, Dinkelsbühl, Ochsenfurt, Leutershausen, Seinsheim | 28 March to 20 April 1945: air raids, shelling and burned barns along the Seventh Army's axis | Medium |
 - Reference works matched to this ID in the media table: Medal of Honor: Allied Assault and Spearhead (2002) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:114, 2:298, 3:147, 4:216, 5:79, 6:104, 7:353, 8:190, 9:1445, 10:178, 11:536
+- Words per field (citation URLs removed): 1:114, 2:298, 3:147, 4:216, 5:79, 6:104, 7:353, 8:190, 9:1551, 10:178, 11:536
 - Field 1 (full, links removed):
 
 - **Local terms.** *Fachwerk* is half-timber; a *Scheunenviertel* (barn quarter) is a group of barns on a town's edge ([Freilandmuseum: Stein]; [inFranken.de]).
