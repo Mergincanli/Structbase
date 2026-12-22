@@ -231,6 +231,7 @@
   "Oosterhout": { "near": "Oosterhout", "iso": "NL", "by": [ 51.65, 4.86 ], "exact": true },
   "Heusden": { "near": "Heusden", "iso": "NL", "by": [ 51.73, 5.14 ], "exact": true },
   "Laren": { "near": "Laren", "iso": "NL", "by": [ 52.26, 5.23 ], "exact": true },
+  "Hengelo": { "near": "Hengelo", "iso": "NL", "by": [ 52.27, 6.79 ], "exact": true },
   "Moergestel": { "near": "Oisterwijk", "iso": "NL" },
   "Riel": { "near": "Goirle", "iso": "NL" },
   "Capelle": { "near": "Waspik", "iso": "NL" },
