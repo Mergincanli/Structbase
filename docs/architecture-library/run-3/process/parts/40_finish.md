@@ -48,7 +48,7 @@ The ten put the target scene first: red-brick industry (CZSK-2, PL-8, HR-3), cor
 
 ### 3. Concept-sheet and kit prompts for the ten
 
-*Added by pass 19 (22 December 2026): the prompts below were written before real buildings were measured. Where a prompt says that a storey height is not documented, use the "Kit fit" line of the style's own entry instead; the table above already gives the measured figures.*
+*The storey-height part of the kit prompt for CZ-4 gives sizes measured from open government height data (passes 19 and 21, 22 December 2026). The other styles were not measured, so their prompts keep the estimates.*
 
 Each style gets a concept sheet for Nano Banana 3, to be run with the Townhouse Quarter sheet attached, and a paste-ready Astra kit prompt; the prompts carry no citations, so the line under each names the entry fields it draws on.
 
@@ -192,7 +192,7 @@ Kit rules
 400 cm bays, 350 cm storeys, 40 cm walls, pivot at the bottom-left corner. Walls are built one storey at a time, solid, with painted inside faces. Doors and windows are real openings, with closed versions as optional separate pieces. Damage variants use the same pieces. Collision uses Unreal UCX boxes. Triangle budgets: under 500 for plain walls, pillars and slabs; under 3,000 for window, door and ruined walls; under 1,500 for rubble. Foliage is alpha-cut cards. Use a shared atlas at about 5 px per cm. Deliver an audit table, the .blend, one FBX per piece and the atlas PNG. If the style's real storeys are much taller than 350 cm, say so and suggest a taller storey variant.
 
 Storey height
-Prague's storeys are much taller than the kit storey: the code's 3.0 m clear minimum leaves at most 50 cm of floor in a 350 cm storey, while a full-height block averages up to 5.0 m a storey (estimate: 20 m ÷ 4). Build a Prague set with 450 cm granite floors and 400 cm floors above (estimate). U Nováků's upper axes sit at 8/14 of the lower spacing, about 230 cm if the lower bay is 400 cm (estimate).
+Prague's storeys are much taller than the kit storey: the code's 3.0 m clear minimum leaves at most 50 cm of floor in a 350 cm storey, while a full-height block averages up to 5.0 m a storey (estimate: 20 m ÷ 4). Build a Prague set with 450 cm granite floors and 400 cm floors above (estimate). Measured from the air, roof tops stand at 25 to 36.5 m, gables and corner towers included, so roof pieces reach about three kit storeys; eaves could not be measured. Pařížská 9 is 24 by 32 m, the Hotel Evropa 23 by 39.5 m. U Nováků's upper axes sit at 8/14 of the lower spacing, about 230 cm if the lower bay is 400 cm (estimate).
 
 Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: green and red granite, glass mosaic with gilded cubes, bronze, coloured glass, ceramic squares, travertine, one muted stucco colour per front (colours not documented), copper green on the designer's roof; any sign, flag, banner, eagle or insignia on a texture stays blank or illegible.
 ```

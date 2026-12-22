@@ -69,7 +69,7 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
   - Images: [Google Images: Průmyslový palác 1891 Praha](https://www.google.com/search?tbm=isch&q=Pr%C5%AFmyslov%C3%BD+pal%C3%A1c+1891+Praha)
 - **Křižík's light fountain, Výstaviště, Prague (Bohemia)**. Of 1891, rebuilt in the 1920s ([en.wikipedia: Výstaviště Praha](https://en.wikipedia.org/wiki/V%C3%BDstavi%C5%A1t%C4%9B_Praha)). Thick glass panes form the floors of its basins, with arc lamps and reflectors underneath ([cs.wikipedia: Křižíkova světelná fontána](https://cs.wikipedia.org/wiki/K%C5%99i%C5%BE%C3%ADkova_sv%C4%9Bteln%C3%A1_font%C3%A1na)).
   - Maps: [Google Maps: Křižík fountain, Výstaviště, Praha](https://www.google.com/maps/search/?api=1&query=K%C5%99i%C5%BE%C3%ADk+fountain,+V%C3%BDstavi%C5%A1t%C4%9B,+Praha)
-  - Commons: [Commons: Křižíkova fontána](https://commons.wikimedia.org/wiki/Category:K%C5%99i%C5%BE%C3%ADkova_font%C3%A1na) (category, 27 files; 2 dated before 1946, the latest 1891) (pick photographs from before 1945)
+  - Commons: [Commons: File:Krizik Fountain 1891.png](https://commons.wikimedia.org/wiki/File:Krizik_Fountain_1891.png) (file; the fountain in 1891) · [Commons: Křižíkova fontána](https://commons.wikimedia.org/wiki/Category:K%C5%99i%C5%BE%C3%ADkova_font%C3%A1na) (category, 27 files; 2 dated before 1946, the latest 1891) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Křižík fountain Výstaviště Praha 1930s](https://www.google.com/search?tbm=isch&q=K%C5%99i%C5%BE%C3%ADk+fountain+V%C3%BDstavi%C5%A1t%C4%9B+Praha+1930s)
 
 ## 12. Nano Banana 3 prompt

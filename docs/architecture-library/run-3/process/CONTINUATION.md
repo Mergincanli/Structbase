@@ -125,3 +125,9 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 
 ## Pass 19, sizes measured from the air (22 December 2026)
 - 45 example texts and 7 styles carry measured sizes; no example, picture or source link was removed. Details in `notes/depth_pass_19.md`; scripts and raw counts in `research/depth-pass-19/` of the project files.
+
+## Pass 20, the first photograph (22 December 2026)
+- 124 examples now show the building itself in their first photograph. One link was replaced: the old one for the World Heritage church at Kwiatoń led to the newer Orthodox church of the same name, and the text cited that church too. Details in `notes/depth_pass_20.md`; scripts in `research/depth-pass-20/` of the project files.
+
+## Pass 21, measured sizes in the Astra prompts (22 December 2026)
+- 1 kit prompt changed: CZ-4. Old and new text in `notes/depth_pass_21.md`; scripts in `research/depth-pass-21/` of the project files.
