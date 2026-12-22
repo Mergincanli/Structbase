@@ -89,7 +89,7 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
 
 ## 11. Real examples
 
-- **Szeged water tower, Szent István tér, Szeged (Hungary)**. The best-documented of the four and the subject of this style's art prompt. It is 46 m high to its lookout, with a reinforced-concrete flagpole of another 9 m, and its stairs climb through the middle of the tank ([Szeged Waterworks](https://szegedivizmu.hu/en/our-company/the-history-of-water-supply-in-szeged/the-history-of-the-water-tower-in-szent-istvan-square)).
+- **Szeged water tower, Szent István tér, Szeged (Hungary)**. The best-documented of the four. It is 46 m high to its lookout, with a reinforced-concrete flagpole of another 9 m, and its stairs climb through the middle of the tank ([Szeged Waterworks](https://szegedivizmu.hu/en/our-company/the-history-of-water-supply-in-szeged/the-history-of-the-water-tower-in-szent-istvan-square)).
   - Maps: [Google Maps: Víztorony, Szent István tér, Szeged](https://www.google.com/maps/search/?api=1&query=V%C3%ADztorony,+Szent+Istv%C3%A1n+t%C3%A9r,+Szeged)
   - Commons: [Commons: Water tower in Szeged by Szilárd Zielinski](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szeged_by_Szil%C3%A1rd_Zielinski) (category, 44 files; none dated before 1946) · [Commons: Szent István tér (Szeged)](https://commons.wikimedia.org/wiki/Category:Szent_Istv%C3%A1n_t%C3%A9r_%28Szeged%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: szegedi víztorony Szent István tér Zielinski](https://www.google.com/search?tbm=isch&q=szegedi+v%C3%ADztorony+Szent+Istv%C3%A1n+t%C3%A9r+Zielinski)

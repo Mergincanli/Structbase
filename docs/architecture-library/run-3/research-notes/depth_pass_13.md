@@ -1,6 +1,6 @@
 # Run 3: pass 13, building records, 22 December 2026
 
-The building record (name, address, dates, architect, monument number) on the page of each Commons category linked from this run, 467 links, was read beside the text. One link showed the wrong building: Bratislava's 1848 station instead of the state station; replaced. 7 texts were corrected or filled in from pages found on the way. Examples whose links did not name the building were searched again by street and house number, and 1 photo line was improved. 2 photo lines that named one category twice were tidied. They are listed below.
+The building record (name, address, dates, architect, monument number) on the page of each Commons category linked from this run, 467 links, was read beside the text. One link showed the wrong building: Bratislava's 1848 station instead of the state station; replaced. 8 texts were corrected or filled in from pages found on the way. Examples whose links did not name the building were searched again by street and house number, and 1 photo line was improved. 2 photo lines that named one category twice were tidied. They are listed below.
 
 ## Texts corrected or filled in
 
@@ -13,6 +13,7 @@ Links are left out here; they stand in the data.
 - **Museum of Applied Arts (Iparművészeti Múzeum), Üllői út 33–37, Budapest** (HU-3): The type piece, by Ödön Lechner and Gyula Pártos: built 1891–1896 and opened on 20 November 1897 ([IMM: building record]); damaged in the war and restored by 1949, closed since 2017. The lantern of the dome was taken down in 2011 and the Zsolnay ceramic dressing in 2018, so use photographs from before 2011 ([hu.wikipedia: Iparművészeti Múzeum]; [welovebudapest: the Museum's history]).
 - **Nyugati station (Budapest-Nyugati pályaudvar), Nyugati tér, Budapest** (HU-6): The glass-fronted terminus, designed by Auguste de Serres, built by the Eiffel company and opened on 28 October 1877 ([Wikipedia: Budapest Nyugati station]); part of its iron dates from the 1975–1979 rebuild. Each side wing had two tall domed corner towers and the middle a French-style dome ([welovebudapest: Nyugati (English)]).
 - **Keleti station (Budapest-Keleti pályaudvar), Budapest** (HU-6): The statue-fronted terminus of 1881–1884 by Gyula Rochlitz, with a hall 42 m wide on ironwork by János Feketeházy ([hu.wikipedia: Budapest-Keleti pályaudvar]), listed in 1988 and given a new roof and slab by 2004. James Watt stands on one side of the main front and George Stephenson on the other, and the entrance hall had wall paintings by Mór Than and Károly Lotz ([welovebudapest: Keleti]).
+- **Szeged water tower, Szent István tér, Szeged** (HU-7): The best-documented of the four. It is 46 m high to its lookout, with a reinforced-concrete flagpole of another 9 m, and its stairs climb through the middle of the tank ([Szeged Waterworks]).
 
 ## New pictures
 

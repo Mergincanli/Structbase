@@ -71,4 +71,4 @@
 - 14 of 40 example texts with an open remark now give the answer; 26 keep it. No example was added or removed and no picture link changed. The Enschede mill is now named Jannink mill, with a corrected map link. Details in `notes/depth_pass_12.md`; scripts in `research/depth-pass-12/` of the project files.
 
 ## Pass 13, building records (22 December 2026)
-- 549 linked Commons categories compared with the texts; 4 texts and 9 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.
+- 549 linked Commons categories compared with the texts; 4 texts and 11 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.

@@ -66,7 +66,7 @@ Edwin Clark of Clark, Stansfield and Clark designed it after the Anderton lift; 
 
 - **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)).
   - Maps: {{MAPS: Ascenseur hydraulique n°3, Strépy-Bracquegnies}}
-  - Commons: [Commons: Canal du Centre - Ascenseur no 3](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_-_Ascenseur_no_3) (category, 60 files and 1 subcategory; 1 dated before 1946, the latest 1894) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
+  - Commons: [Commons: Canal du Centre - Ascenseur no 3](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_-_Ascenseur_no_3) (category, 60 files and 1 subcategory; 1 dated before 1946, the latest 1894) · [Commons: Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own and 4 subcategories; none dated before 1946; the whole canal, the new section included) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: ascenseur hydraulique canal du Centre Strépy-Bracquegnies}}
 
 #### 12. Nano Banana 3 prompt

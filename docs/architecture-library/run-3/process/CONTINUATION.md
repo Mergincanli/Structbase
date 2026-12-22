@@ -106,4 +106,4 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - 16 of 33 example texts with an open remark now give the answer; 17 keep it. No example was added or removed and no picture link changed. Details in `notes/depth_pass_12.md`; scripts in `research/depth-pass-12/` of the project files.
 
 ## Pass 13, building records (22 December 2026)
-- 467 linked Commons categories compared with the texts; 7 texts and 3 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.
+- 467 linked Commons categories compared with the texts; 8 texts and 3 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.

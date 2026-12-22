@@ -1,6 +1,6 @@
 # Run 2: pass 13, building records, 22 December 2026
 
-The building record (name, address, dates, architect, monument number) on the page of each Commons category linked from this run, 438 links, was read beside the text. 3 texts were corrected or filled in from pages found on the way. Examples whose links did not name the building were searched again by street and house number, and 4 photo lines were improved. They are listed below.
+The building record (name, address, dates, architect, monument number) on the page of each Commons category linked from this run, 438 links, was read beside the text. 3 texts were corrected or filled in from pages found on the way. Examples whose links did not name the building were searched again by street and house number, and 4 photo lines were improved. 2 photo lines again link the picture that the website opens the style's card with. They are listed below.
 
 ## Texts corrected or filled in
 
@@ -18,3 +18,5 @@ Each picture was looked at before it was linked.
 - **Stallazzo (stable building) and barns, village of Soglio (near Promontogno)** (CHIT-1): File:Soglio, Bregaglia - Swisstopo technical image 000-409-253.tif (file; the village in 1931); File:Soglio, Bregaglia - Swisstopo technical image 000-409-252.tif (file; a lane with timber barns and drystone walls, 1931)
 - **Provincial Mansion, Ljubljana** (ATCZ-1): File:Postcard of Ljubljana, Deželni dvorec.jpg (file; postcard of 1940)
 - **River section, Oberbarmen to Sonnborner Straße, Wuppertal** (SP-1): File:Schwebebahn (Werksfotografie Gutehoffnungshütte).jpg (file; 1913, the arched supports over a street in Elberfeld, not the river section); File:Wuppertaler Schwebebahn - 1910.jpg (file; 1910, the same arched street section)
+- **Piazza Mercato, Domodossola** (CHIT-2): Teatro Galletti (Domodossola) (category, 4 files; none dated before 1946; the town theatre with its arcade)
+- **Hofgassen off Hauptstraße, Mörbisch am See** (ATHU-1): Mörbisch am See (category, 65 files and 6 subcategories; 1 dated before 1946, the latest 1873; the village, its main street included)

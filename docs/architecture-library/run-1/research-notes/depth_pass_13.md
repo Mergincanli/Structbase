@@ -1,6 +1,6 @@
 # Run 1: pass 13, building records, 22 December 2026
 
-The building record (name, address, dates, architect, monument number) on the page of each Commons category linked from this run, 549 links, was read beside the text. 4 texts were corrected or filled in from pages found on the way. Examples whose links did not name the building were searched again by street and house number, and 9 photo lines were improved. They are listed below.
+The building record (name, address, dates, architect, monument number) on the page of each Commons category linked from this run, 549 links, was read beside the text. 4 texts were corrected or filled in from pages found on the way. Examples whose links did not name the building were searched again by street and house number, and 9 photo lines were improved. 2 photo lines again link the picture that the website opens the style's card with. They are listed below.
 
 ## Texts corrected or filled in
 
@@ -24,3 +24,5 @@ Each picture was looked at before it was linked.
 - **Calle Mayor and old town, Hondarribia** (FRES-1): Kale Nagusia, Hondarribia (category, 3 files and 2 subcategories; 1 dated before 1946, the latest 1890; the street itself)
 - **Entrevaux (near Puget-Théniers)** (FR-3): Pont de la Porte Royale (category, 29 files; none dated before 1946; the bridge and the gate)
 - **Rue du Général de Gaulle and side courts, Riquewihr** (FRDE-1): File:Rue du General-de-Gaulle in Riquewihr 02.jpg (file; the street, October 2018)
+- **Maison des Quatre Fils Aymon, 185 rue Eau-de-Robec, Rouen** (FR-2): File:The old town of Rouen includes about 2,000 half-timbered houses, of which half have been restored (30599720890).jpg (file; other timber-framed houses in Rouen, December 2014)
+- **Lift no. 3, Strépy-Bracquegnies, La Louvière** (SP-1): Canal du Centre (Belgium) (category, no files of its own and 4 subcategories; none dated before 1946; the whole canal, the new section included)
