@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'preact/hooks';
-import { aiPrompts } from '../store';
+import { aiPrompts, opening } from '../store';
 import { Icon } from './icons';
 
 export const isTyping = (e: KeyboardEvent) => e.target instanceof Element && !!e.target.closest('input:not([type=checkbox]), textarea, select, [contenteditable]');
@@ -8,6 +8,7 @@ export const isTyping = (e: KeyboardEvent) => e.target instanceof Element && !!e
 export function SecretOptions() {
   const box = useRef<HTMLDialogElement>(null);
   const prompts = aiPrompts.use();
+  const opens = opening.use();
   useEffect(() => {
     const press = (e: KeyboardEvent) => {
       if (e.key !== ']' || e.repeat || isTyping(e)) return;
@@ -26,6 +27,10 @@ export function SecretOptions() {
         <label class="switch">
           <input type="checkbox" role="switch" autofocus checked={prompts} onChange={(e) => aiPrompts.set(e.currentTarget.checked)} />
           <i /><span><b>AI prompts</b><small>On style sheets, the moodboard and its exports, plus the GitHub links</small></span>
+        </label>
+        <label class="switch">
+          <input type="checkbox" role="switch" checked={opens} onChange={(e) => opening.set(e.currentTarget.checked)} />
+          <i /><span><b>Opening</b><small>The paper map that rolls out when the front page opens</small></span>
         </label>
         <p><kbd>]</kbd> opens and closes this menu</p>
       </div>

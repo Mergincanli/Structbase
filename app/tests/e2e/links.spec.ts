@@ -34,20 +34,23 @@ test('addresses are forgiving about capitals and a missing slash', async ({ page
   await expect(page.locator('h1')).toHaveText('Not on the map');
 });
 
-test('the first visit stays light', async ({ page }) => {
-  const sizes: Record<string, number> = {};
-  page.on('response', async (r) => {
-    if (!r.url().includes('localhost')) return;
-    const { responseBodySize } = await r.request().sizes().catch(() => ({ responseBodySize: 0 }));
-    sizes[new URL(r.url()).pathname.replace('/Structbase/', '')] = responseBodySize;
+test.describe('with the opening', () => {
+  test.use({ opening: true });
+  test('the first visit stays light', async ({ page }) => {
+    const sizes: Record<string, number> = {};
+    page.on('response', async (r) => {
+      if (!r.url().includes('localhost')) return;
+      const { responseBodySize } = await r.request().sizes().catch(() => ({ responseBodySize: 0 }));
+      sizes[new URL(r.url()).pathname.replace('/Structbase/', '')] = responseBodySize;
+    });
+    await page.goto('', { waitUntil: 'networkidle' });
+    const sum = (test: RegExp) => Object.entries(sizes).filter(([k]) => test.test(k)).reduce((n, [, v]) => n + v, 0);
+    const code = sum(/\.(js|css)$/), data = sum(/\.json$/), all = sum(/./);
+    console.log(`first visit: code ${(code / 1024).toFixed(0)} KB, data ${(data / 1024).toFixed(0)} KB, drawings ${(sum(/\.svg$/) / 1024).toFixed(0)} KB, fonts ${(sum(/woff2$/) / 1024).toFixed(0)} KB, everything ${(all / 1024).toFixed(0)} KB in ${Object.keys(sizes).length} files`);
+    expect(code).toBeLessThan(50_000); // 13 of them are the opening's
+    expect(data).toBeLessThan(80_000 + 300 * index.entries.length);
+    expect(Object.keys(sizes).some((k) => /search\.json|library-data/.test(k))).toBe(false);
   });
-  await page.goto('', { waitUntil: 'networkidle' });
-  const sum = (test: RegExp) => Object.entries(sizes).filter(([k]) => test.test(k)).reduce((n, [, v]) => n + v, 0);
-  const code = sum(/\.(js|css)$/), data = sum(/\.json$/), all = sum(/./);
-  console.log(`first visit: code ${(code / 1024).toFixed(0)} KB, data ${(data / 1024).toFixed(0)} KB, drawings ${(sum(/\.svg$/) / 1024).toFixed(0)} KB, fonts ${(sum(/woff2$/) / 1024).toFixed(0)} KB, everything ${(all / 1024).toFixed(0)} KB in ${Object.keys(sizes).length} files`);
-  expect(code).toBeLessThan(45_000);
-  expect(data).toBeLessThan(80_000 + 300 * index.entries.length);
-  expect(Object.keys(sizes).some((k) => /search\.json|library-data/.test(k))).toBe(false);
 });
 
 test('nothing in the build points at a missing file', () => {
