@@ -99,10 +99,10 @@ describe('search and filters', () => {
   });
   test('filters agree with the data', () => {
     const count = (text) => index.entries.filter((e, i) => passes(e, i, readQuery(text).on, index)).length;
-    assert.equal(count(''), 167);
+    assert.equal(count(''), 223);
     assert.equal(count('?run=4'), 22);
     assert.equal(count('?cat=village'), 22);
-    assert.equal(count('?pick=1'), 35);
-    assert.equal(count('?run=1,2') + count('?run=3,4'), 167);
+    assert.equal(count('?pick=1'), 45);
+    assert.equal(count('?run=1,2') + count('?run=3,4,5'), 223);
   });
 });

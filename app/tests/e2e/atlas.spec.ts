@@ -20,12 +20,12 @@ test('a country opens by its shape, shows its styles and closes again', async ({
   await expect(drawer).toBeVisible();
 });
 
-test('all 15 countries, 25 borders and 12 spotlights can be clicked', async ({ page }) => {
+test('all 22 countries, 29 borders and 16 spotlights can be clicked', async ({ page }) => {
   await page.goto('');
   await settled(page);
-  await expect(page.locator('.country-label')).toHaveCount(15);
-  await expect(page.locator('.pair-badge')).toHaveCount(25);
-  await expect(page.locator('.spot-star')).toHaveCount(12);
+  await expect(page.locator('.country-label')).toHaveCount(22);
+  await expect(page.locator('.pair-badge')).toHaveCount(29);
+  await expect(page.locator('.spot-star')).toHaveCount(16);
   await page.waitForTimeout(400);
   // every mark must be the thing under the pointer at its own centre
   const covered = await page.locator('.marks a.mark').evaluateAll((marks) => marks.filter((m) => {
@@ -75,12 +75,12 @@ test('layers switch on and off and are remembered', async ({ page }) => {
   await page.goto('');
   await settled(page);
   await page.getByRole('switch', { name: /Build-first picks/ }).click();
-  await expect(page.locator('.pick-medal')).toHaveCount(35);
+  await expect(page.locator('.pick-medal')).toHaveCount(45);
   await page.getByRole('switch', { name: /Cross-border/ }).click();
   await expect(page.locator('.pair-badge')).toHaveCount(0);
   await page.reload();
   await settled(page);
-  await expect(page.locator('.pick-medal')).toHaveCount(35);
+  await expect(page.locator('.pick-medal')).toHaveCount(45);
   await expect(page.locator('.pair-badge')).toHaveCount(0);
 });
 

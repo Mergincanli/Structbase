@@ -1,0 +1,178 @@
+[Architecture library](../README.md) › [Run 5](README.md) › Not documented online: things to research on the street yourself
+
+# Not documented online: things to research on the street yourself
+
+These are the things the research looked for and could not find on any page it could open, gathered from every chapter. Each line says where you could look instead: archives, books, local societies, or the street itself.
+
+## United Kingdom
+
+- **UK-1, storey height, house frontage and roof pitch.** Only London's legal minimum room height was found. The Leeds figures exist but were missing from the online text: open Harrison's article in *Industrial Archaeology Review* 39(2), 2017, in a browser, or ask a city archive for the plans deposited under the building by-laws. Stefan Muthesius, *The English Terraced House*, is the book to try (named from general knowledge, not opened).
+- **UK-1, legal wall thicknesses.** The London Building Act of 1894 has a schedule of them; a scan is on archive.org, too long to read in this run.
+- **UK-1, paint colours and ageing.** No opened page gives period door or window colours, or describes soot and staining. Try a local museum or a dated colour painting of the street.
+- **UK-1, Welsh terraces and the date of Luxor Avenue.** Wales was not researched; the Leeds date may be in the *Industrial Archaeology Review* article.
+- **UK-2, gable width, eaves height and wall thickness.** The council guides call gables narrow and walls thick without figures. Ask the National Trust for drawings of Arlington Row, or measure it on the street.
+- **UK-2, damage in 1939–45.** Nothing was found for the four towns. Ask Gloucestershire Archives.
+- **UK-3, storey height and roof pitch of a border town house.** A recording of the Owen Owen store in Shrewsbury says measured drawings were made at 1:20 ([Archaeology Data Service: Owen Owen store, Shrewsbury](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-1959-1/dissemination/pdf/reports/0161.pdf)): ask Shropshire Archives.
+- **UK-3, the Row walkway.** Its width, headroom and height above the street were not found. Ask Cheshire West and Chester Council, look for the Chester Rows Research Project's book *The Rows of Chester* (not opened), or measure it on Bridge Street.
+- **UK-3, how old the black paint is.** It is widely said that strict black and white is a Victorian habit, but no opened page proves it. Ask the council's conservation officer.
+- **UK-4, storey and ceiling height, bay width, bay projection and roof pitch.** Look in John Gilbert, *The Tenement Revealed* (2025), said to hold 150 diagrams and plans ([Designing Buildings: The Tenement Revealed](https://www.designingbuildings.co.uk/wiki/The%20Tenement%20Revealed:%20history,%20design%20and%20construction)), in Frank Worsdall, *The Tenement* (not opened), or in the measured drawings on Historic Environment Scotland's Canmore site.
+- **UK-4, tile colours and height in a wally close.** Ask the National Trust for Scotland, which runs the Tenement House.
+- **UK-4, how many tenements Clydebank lost.** The National Records of Scotland name two files to order, HH50/162/147 and HH50/162/149 ([National Records of Scotland: the Clydebank Blitz](https://nrscotland.gov.uk/learning-and-events/the-clydebank-blitz-13-15-march-1941)).
+- **UK-4, soot and paint in the 1930s, and Bell o' the Brae today.** Not found. Try dated photographs at Glasgow City Archives, and look at the street.
+- **UK-4, the Glasgow School of Art after its fires.** The fires of 2014 and 2018 are known, but no opened page describes the building since. Use photographs from before 2014.
+- **Street furniture for all four.** Pillar boxes, tram poles, police boxes and enamel signs of the 1930s were not on any opened page. Open Historic England's *Street Furniture* selection guide in a browser; its file would not load here.
+- **UK-5, storey heights, turret diameters and roof pitch:** ask for the Dean of Guild drawings at Dundee City Archives (234 Hilltown) and Edinburgh City Archives (Burgess Street, Leith, warrant of 11 December 1895).
+- **UK-5, frontages, wall thickness and windows of the Fife burgh houses:** measure them on the street in Crail and Culross, or ask the National Trust for Scotland for its records of restored houses.
+- **UK-5, a Baronial example in Belfast, and any war damage to the style:** try the Northern Ireland Buildings Database and the city archives.
+- **UK-6, storey heights and bay widths:** look for the contract drawings of the Refuge Assurance Building or the Victoria Law Courts in the RIBA collections.
+- **UK-6, pub lanterns, gilded glass signs and tiled pub fronts:** no page described them. Look closely at the Philharmonic in Liverpool, or ask a local pub-history society.
+- **UK-7, size of the Arnos Grove drum and the Sudbury Town box:** London Transport Museum drawings, or measure them on site.
+- **UK-7, frontage, bay width and storey height of Hoover, and the height of the Gillette tower:** RIBA collections (Wallis, Gilbert and Partners; Banister Fletcher).
+- **UK-7, Hoover's camouflage pattern:** try the Imperial War Museums' photographs.
+- **UK-8, column grid, window size, wall thickness, and tower and chimney heights:** Historic England's book *Textile Mills of Lancashire: The Legacy*, and the Mills Archive library.
+- **UK-8, a second storey height:** measure a stair tower at Pear New Mill or Leigh Mill, because the only figure comes from a letting advert.
+- **UK-6 to UK-8, bomb damage to these buildings:** no opened page reports any. Try the Imperial War Museums.
+- **All four entries, 1930s street furniture:** pillar boxes, tram poles and wires, police boxes, enamel signs and paint colours were not on any opened page. Try Historic England's *Street Furniture* guide in a normal browser.
+
+## Ireland
+
+- **Market-town frontages, storey heights and 1930s wall colours (IE-1).** Look in the conservation-area statements for Westport, Birr, Kenmare and Clonakilty, and in the Lawrence and Valentine photograph collections at the National Library of Ireland; or measure a house on Rossa Street, Clonakilty.
+- **O'Connell Street's regulated cornice and storey heights (IE-2).** Look in Dublin City Archives, in the city architect's scheme of 1922–24, and in the last pages of the O'Connell Street conservation-area report, which were not read.
+- **Copper domes on O'Connell Street (IE-2).** Not confirmed on any page opened. Check the register entries for the corners of Lower O'Connell Street and North Earl Street, or look up on the street.
+- **Roches Stores' frontage and dome size (IE-2).** The architects' drawings are in the Cork City and County Archives, references ARC1/537 and ARC1/468 ([NIAH Building of the Month: Roches Stores](https://www.buildingsofireland.ie/building-of-the-month/roches-stores-saint-patricks-street-cork-county-cork/)).
+- **Which side of O'Connell Street suffered in 1916 (IE-2).** The Irish Times names the west side (doubtful, check) ([Irish Times](https://www.irishtimes.com/life-and-style/homes-and-property/interiors/rising-from-the-dust-the-reconstruction-of-o-connell-street-1.2584775)). Look in Dublin City Archives.
+- **Frontage, bow radius, slate size and step per house (IE-3).** Ask Cork County Council's conservation office, look for the Kinsale and Cobh conservation-area statements, or measure West View on the street.
+- **Render colours and builders of the Cork harbour houses (IE-3).** Look in the Cork City and County Archives and in old postcards of Kinsale and Cobh.
+- **Whether Cork's bow fronts and slate hanging are related to south-west England (IE-3).** No source was opened. Look in regional books on vernacular building.
+- **Floor height, bay width and wall thickness of a malthouse (IE-4).** The best hope is the conservation report on Cassidy's, Monasterevin, listed among Kildare County Council's conservation publications; the site failed to serve it. Otherwise try the Irish Architectural Archive, Dublin.
+- **Whether the glazed lantern on Murphy's kiln is original (IE-4).** Look in the Irish Architectural Archive or the Cork City and County Archives.
+- **Weathering, soot and planting for all four styles.** No source describes them. Look at 1930s street photographs in the National Library of Ireland.
+- **Tram poles, post boxes, telephone kiosks, street name plates and paving of the 1930s.** Look in the National Transport Museum, Howth.
+- **Bomb damage in Dublin in 1941 (North Strand).** Not searched in this run. Look in Dublin City Archives.
+- **Hospitals, cinemas, Garda stations and factories of the 1930s.** Only named in passing, some of them "in the Modernist style" ([NIAH: Dublin South City introduction](https://www.buildingsofireland.ie/app/uploads/2019/10/Dublin-South-City.pdf)). Look in the Irish Architectural Archive.
+
+## Norway
+
+- **Bryggen's widths, heights and roof pitch (NO-1).** Ask Stiftelsen Bryggen in Bergen for building surveys, try the Bryggen Papers of the University of Bergen, or measure the gables from the quay.
+- **Hatch and window sizes and 1930s colours of the wharves (NO-1).** Ask the city heritage officers (*Byantikvaren*) in Trondheim and Bergen; Trondheim's paper "Farger i Trondheim" and its 1976 register of Kjøpmannsgata may open in a browser.
+- **When the rest of Bryggen was pulled down (NO-1).** One report seems to put the big demolitions around 1800 ([Riksantikvaren: CVI report on Bryggen](https://riksantikvaren.no/content/uploads/2024/12/Application-of-the-CVI-to-Bryggen_final.pdf)) (doubtful figure, check). Stiftelsen Bryggen can settle it.
+- **Storey heights, eaves heights, house widths and window sizes of the white towns (NO-2).** Try measured drawings at KUBEN in Arendal and at Norsk Folkemuseum in Oslo, or measure on Store Elvegate in Mandal.
+- **Shed colours in the Norwegian outports before 1940 (NO-2).** Try Agder's full outport report of 2020 and KUBEN in Arendal.
+- **Roof covering, pitch, bays and the height rule in Ålesund's centre (NO-3).** Ask Jugendstilsenteret; Hagbarth Schytte-Berg's drawings are on DigitaltMuseum, for example Apotekergata 6 ([DigitaltMuseum: Devold's house, drawing](https://digitaltmuseum.no/011073022582/grosserer-p-devold-nygbygning-plantegning)), without a scale on the page. The page "Jugendhus i Ålesund" on lokalhistoriewiki.no may open in a browser.
+- **Colours of Dalen Hotel and Frognerseteren, and every dragon-style measurement (NO-4).** Photographs settle the colours. For drawings, try Riksantikvaren's files and the other parts of Lorentz Dietrichson's book on Norwegian timber building (Berlin, 1893).
+- **Whether Adelsteen Normann's villa still stands, and the date of Villa Balderslund (NO-4).** Ask the local-history site Kringom in Balestrand.
+- **Plan, height, gallery depth and roof pitch of a *loft* (NO-5).** Try measured drawings at Norsk Folkemuseum and Setesdalsmuseet, and plates J, L and M in Dietrichson's book.
+- **Any house size at Røros (NO-5).** Ask Rørosmuseet, or measure along Bergmannsgata and Kjerkgata.
+- **A well-described farm in Gudbrandsdal (NO-5).** Visit or write to Maihaugen in Lillehammer.
+- **Whether fishermen's cabins (*rorbu*) were red before 1940.** They stand with one end on poles over the water, mostly from Lofoten northwards ([Wikipedia: Rorbu](https://en.wikipedia.org/wiki/Rorbu)), but no opened page gives their old colour. Ask Lofotmuseet and Norsk Fiskeværsmuseum.
+- **How Kristiansund and Molde looked before April 1940.** No page was opened. Try Kristiansund's heritage-area register and lokalhistoriewiki.no.
+- **More brick civic buildings of the 1920s and 1930s in Bergen and Trondheim.** The heritage officers' lists would show whether interwar Oslo has company.
+- **Street furniture.** Advertising pillars, post boxes, street name plates, tram poles and lamp colours were not found. Try the photograph collections of Oslo Museum and the city archives; the size of the red telephone kiosk should be with Telenor Kulturarv.
+
+## Sweden
+
+- **Storey heights and window spacing, all styles.** The book *Så byggdes husen 1880–2020* (Svensk Byggtjänst) has chapters on *landshövdingehus*, National Romantic and classicist houses, but its free sample shows only one house of 1884 ([Så byggdes husen 1880–2020, sample pages](https://byggtjanstcms.byggtjanst.se/globalassets/bokhandeln/provlas/provlas_sa-byggdes-husen_1880_2020.pdf)). Buy or borrow the book.
+- **Gothenburg *landshövdingehus* (SE-1).** Window sizes, bay widths, roof pitch, street furniture, and an address with an 1880s corner tower. Chalmers' open archive lists measured drawings of windows, bays and a section, and a thesis on Såggatan 49 (2022) that failed to load here: open them in a browser, or ask Göteborgs stadsmuseum. North of Amiralitetsgatan in Majorna is the place to look for the towers.
+- **Bohuslän villages (SE-2).** Floor heights, historical shed sizes, lane widths, builders and weathering. The 2024 Chalmers thesis holds boathouse sections at 1:40 that can be scaled by hand ([Smith and Erixon, Chalmers 2024](https://odr.chalmers.se/server/api/core/bitstreams/a0b0fe54-eaeb-431b-9f2b-e154164d6b42/content)); also ask Bohusläns museum. Check on a map that Koholmen belongs to Klädesholmen. Nothing was found for Smögen.
+- **Stockholm Old Town (SE-3).** Frontages, storey heights, wall thickness, gable pitch, window sizes and plaster colours, including whether ochre and orange fronts were common in the 1930s. Try the city museum's inventories on Stockholmskällan, building-permit drawings at Stockholms stadsarkiv, or measure on Västerlånggatan.
+- **National Romanticism (SE-4).** Roof coverings, windows, brick size, wall thickness and bays of the City Hall and Court House, the wall material of Masthuggskyrkan, and examples in Västerås and Borås. Try the Göteborg University thesis *Nationalromantikens tegelmurverk* in a normal browser, the City Hall's own architecture page, and the 1925 article in *The Studio*.
+- **Visby (SE-5).** Packhouse heights, frontages and storey heights, the street number of Gamla apoteket, the address of Liljehornska huset, and the materials of Burmeisterska huset. Ask Gotlands Museum or search Bebyggelseregistret, the national register.
+- **Swedish Grace (SE-6).** Window sizes, bays and roof pitch at Röda bergen, the height of Konserthuset's columns, the sizes of the Sölvesborg court house, and the wall material and colour of Göteborgs konstmuseum. Try building-permit drawings at Stockholms stadsarkiv and Gunnar Asplund's drawings in the Canadian Centre for Architecture's online collection.
+- **Hälsingland farms (SE-7).** House lengths and widths, room heights, log thickness, window sizes and roof pitch. Ask Länsmuseet Gävleborg or Nordiska museet for measured drawings.
+- **Weathering and war damage, all styles.** Weathering is sourced only for Visby's plinths, one Old Town portal and log repair in Hälsingland. No opened page reports war damage to any of these seven styles; that is a gap in what was read, not proof that there was none.
+- **Street furniture.** Kiosks, advertising pillars, tram poles, post boxes, street name plates and the exact shape of the street lamps. Try Stockholms stadsarkiv, the tram museum and DigitaltMuseum.
+- **Northern Sweden.** No page was opened on the church town of Gammelstad or the wooden towns of Hudiksvall and Haparanda. Start with UNESCO's file on Gammelstad and the municipalities.
+
+## Finland
+
+- **Storey heights, bays and windows of the granite and Jugend blocks (FI-1, FI-3).** No figure was found. Look in the permit drawings of the Helsinki City Archives (the Arska service), or count and measure stone courses and window axes on the street.
+- **A Finnish name for the granite style (FI-1).** The research searched with *kansallisromantiikka*, but no opened page used it. Ask the Helsinki City Museum.
+- **Tampere Cathedral's tower height, plan and roof covering (FI-1).** Ask the Tampere parish office.
+- **Helsinki station's arch and roofs (FI-2).** The arch's width, the distance from tower to entrance and the covering of the main roof (iron sheet or copper) need a building survey or old photographs from the Helsinki City Museum.
+- **Lahti's and Joensuu's towers (FI-2).** Heights, storeys and brick colour: try the Finnish Heritage Agency's register, rky.fi, or measure them on the street.
+- **Vyborg's lost station (FI-2).** Its look needs photographs from before the war, in Vyborg photo archives.
+- **Olofsborg's architect, and whether Koulukatu 16 in Tampere has a corner tower (FI-3).** Look at the buildings, or ask the city museums.
+- **Eaves heights and roof pitches in the Empire towns, and the size and storeys of Pekkatori (FI-4).** Ask the Raahe Museum.
+- **Senate Square in Helsinki, Vaasa and Kristinestad (FI-4).** No page about their buildings was opened; try rky.fi.
+- **Sizes of the Puu-Käpylä terraces (FI-5).** Storey and eaves heights, and window sizes: use the permit drawings in the Arska service, or measure on Pohjolankatu.
+- **The Ostrobothnian house in metres (FI-6).** Plan, log height, windows and roof pitch: try article 107951 in the journal *Tekniikan waiheita* on journal.fi, which opens only in a browser, or measure at Yli-Laurosela or the Stundars museum in Solf.
+- **How many storeys Ylinen in Kuortane has (FI-6).** Two sources point different ways; look at the house.
+- **Mill storeys, bays, roof pitches and coverings (FI-7).** Ask Werstas, the labour museum in Tampere, or the Satakunta Museum in Pori for section drawings.
+- **Tampere's mills in 1918.** The city's survey says war left little from before 1918 in the centre, but names no damaged mill ([Tampere centre survey](https://www.tampere.fi/sites/default/files/2024-03/yk051_Tampereen_keskustan_rakennetun_kulttuuriymp%C3%A4rist%C3%B6n_selvitys_saavutettava.pdf)) (doubtful, check). Try the museums Werstas and Vapriikki.
+- **War damage to granite, Jugend and wooden buildings, 1939–44.** Beyond the KOP bank, Helsinki station and Verkatehdas nothing was found. Look in SA-kuva, the Finnish wartime photo archive, and at the Helsinki City Museum.
+- **Street furniture of the 1930s.** Lamps, advertising pillars, telephone boxes, tram poles and Helsinki's setts were not found; look at the Helsinki City Museum's photographs. Today's city guide prescribes graphite black (RAL 9011) for steel furniture in the historic stone city ([Helsinki urban space guide](https://kaupunkitilaohje.hel.fi/?p=4794)), which is a present-day rule and no proof of 1930s colours.
+- **Weathering.** No source describes patina, soot, moss or creepers on any of the seven styles; use dated 1930s photographs.
+
+## Estonia
+
+- **Street furniture and paving, 1930s.** No page on Tallinn's or Narva's kiosks, advertising pillars, lamps, tram poles, shop signs or paving could be read. Look in the National Archives' photograph database (Fotis) and at Tallinn City Museum.
+- **EE-1, heights and roofs.** Storey, hall, gable and ridge heights, roof pitch, tiles, hoist beams, and the size of windows, doors and hatches. Look in the building files of the state monument register (register.muinas.ee, which would not open for the research tools), ask Tallinn City Museum, or measure the Three Sisters on the street.
+- **EE-1, surface.** Whether the fronts were bare stone, limewashed or rendered in the 1930s. Look for dated photographs in the National Archives.
+- **EE-2, bay widths.** Window-axis spacing, door sizes and the roof pitch of a tenement. The drawings in the Vabriku 45 and Tähe 7 theses should show them. The book to find is *Tallinna puitarhitektuur*, edited by Leele Välja (2014), with Anni Nool's chapter "Lenderi maja".
+- **EE-3, form.** Roof shape, parapets, ordinary storey heights, window sizes, stone thickness and the Estonian term. Ask the Estonian Museum of Architecture, and measure Majaka 2 and Raua 2 on the street.
+- **EE-3, survival.** The present state of the Kehra factory, the Maardu plant and August Jürgens' bed factory. Ask locally or look on the street.
+- **EE-4, more farms.** Where and when the Rusi and Pulga houses were built, how much of them is original, and sizes other than Jõesaare's. Ask the Estonian Open Air Museum.
+- **EE-5, sizes and windows.** Length, height, bay width, wall thickness, window shapes and roofs of the first Kreenholm mill and the Rotermann stores, and what the war did to Kalda 8. Ask Narva Museum and the Estonian Museum of Architecture.
+- **EE-6, everything measured.** Frontages, heights, plaster colours, roof coverings and window shapes, and the fate of Rüütli 19 and 24. Look at the University of Tartu's façade drawings in a browser, starting with [the Poorten house](https://dspace.ut.ee/items/93020d6e-5182-401b-8633-46a29b8eb411/full), and at [Narva Museum's model of old Narva](https://narvamuuseum.ee/eng/muuseum/model-of-old-narva).
+- **Weathering.** How limestone fronts, boarded walls and thatch looked after decades of coal smoke and sea air. Look at dated photographs, and at sheltered yard walls on the street.
+- **Pärnu.** The 1930s beach buildings. Ask Pärnu Museum.
+
+## Lithuania
+
+- **Kaunas interiors and windows (LT-1).** Room heights, bay widths, window sizes and wall thickness. Look in the drawings annexed to the UNESCO nomination dossier, the building pages of autc.lt, Vladas Švipas's book *Miesto gyvenamieji namai* (1933), and flat listings for 1930s houses, which often give ceiling heights.
+- **Kaunas colours and cornices (LT-1).** Render paint colours, and any proof of a named "Kaunas eave" cornice. Look in the printed Kaunas Architectural Guide (Lapas) and compare the fronts on the street.
+- **Kaunas heights house by house (LT-1).** Which house sets the 15.7 m eaves limit of block 159A(56), and its date. Ask for the heritage register file of Naujamiestis, code 22149.
+- **Free pictures of Pienocentras (LT-1).** The Commons category for the building exists but is empty. Look in Kaunas's city museums and archives, or photograph it.
+- **Vilnius Baroque sizes and colours (LT-2).** Height and width of the paired towers, cap shapes, church front widths, facade colours (St Catherine's is often said to be pink and white, but no opened page confirms it) and the date of the Basilian Gate. Look in the heritage register (kvr.kpd.lt) and Vladas Drėma's books on Vilnius.
+- **Aglona and the other Latvian churches (LT-2).** Dates, towers, colours and present state. Look in the Latvian heritage portal mantojums.lv.
+- **Museum farmhouses (LT-3).** Home villages and sizes of the moved houses at Telšiai and Rumšiškės. Ask the two museums.
+- **Farmhouses still on their own sites (LT-3).** Whether the house at Tabariškiai stands, and any measured house at Zervynos. Ask the Rumšiškės museum, or measure on the street.
+- **Curonian Spit house sizes (LT-4).** Length, width, wall height, roof pitch and windows. Look in the national park's building regulations, the register entries for Preilos g. 51 and 53 (nos. 1275 and 1277) and the book *Kaimo statyba: Mažoji Lietuva*. For layouts, plans of Nida and Juodkrantė from 1942 survive ([Neringa: Preila planning report](https://neringa.lt/data/public/uploads/2024/03/aiskinamasis.pdf)).
+- **Curonian extras (LT-4).** Carved grave markers (*krikštai*) and boat weathervanes were not on any opened page. Look in the museums at Nida.
+- **Klaipėda frames (LT-5).** Post spacing, storey height, roof pitch, hoists and timber colour, and why half-timbered warehouses were still built in 1913. Look in the register files for Aukštoji g. 3 and Daržų g. 10, or measure on the street.
+- **Vilnius courtyards (LT-6).** Plaster colours, vaults, window spacing, and gallery and yard sizes. Ask for the heritage register file of a single house, such as Bernardinų g. 11, or measure the yard.
+- **Brick town houses of 1880–1914.** Addresses and descriptions. Open finonamai.lt in a normal browser; the research tools could not read it.
+- **Street furniture of the 1930s (all towns).** Lamps, kiosks, advertising pillars, post and telephone boxes, street name plates and bus equipment. Look for studies of Kaunas's interwar public spaces and in the photograph collections of the Kaunas and Vilnius museums.
+- **Borders and signs.** The dates given for Vilnius (Polish Wilno between the wars) and Klaipėda (German Memel) come from the project brief. Any standard history will confirm them; dated street photographs show the language on the signs.
+
+## the United Kingdom and Ireland, shared styles
+
+- **UKIE-1 storey heights, front-wall thickness and roof pitch.** Several searches found none for Dublin, Limerick or London. Look at the measured plans of Bedford Square in *Survey of London*, volume 5 part 2, and at the drawings of the Irish Architectural Archive, 45 Merrion Square, Dublin.
+- **UKIE-1 a measured bow front or Bath house.** Neither was found. Ask Bath and North East Somerset's and Brighton and Hove's planning archives, or measure a bow in Brunswick Square on the street.
+- **UKIE-1 front-door colours, post boxes and tram poles in the 1930s, and bomb damage in Dublin.** Not found or not searched. Look at the National Library of Ireland's photographs and the National Transport Museum, Howth.
+- **UKIE-2 wall height, length, width and openings of an Irish thatched house.** Six register pages give no measurements. Look at the measured drawings of the Ulster Folk Museum and the National Museum of Ireland at Turlough Park.
+- **UKIE-2 length and width of a blackhouse, and whether its outside was ever limewashed.** Ask Historic Environment Scotland for the Arnol plans of 1853, 1898 and 1990, which its guide names.
+- **UKIE-2 a Gaelic term for the blackhouse, and the nearest towns of Lenankeel and Aghadoon.** No opened page confirms them. Check with Historic Environment Scotland and on an Ordnance Survey map.
+- **UKIE-3 a house for an 80- or 90-inch engine.** Its sizes exist only as drawings, figures 110 to 119 of the [Cornwall Archaeological Unit's South Wheal Frances report](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-1062-1/dissemination/pdf/cornwall2-510700_207989.pdf): open the PDF and read them off.
+- **UKIE-3 who built the Irish houses.** Ask the Allihies Copper Mine Museum. That Knockmahon's house is the one known as Tankardstown rests on the Commons category; check it with the National Inventory of Architectural Heritage.
+- **UKIE-3 the state of the ruins in the 1930s.** No page describes it. Ask the Cornish Mining World Heritage Site office and Cornwall's county archive for dated photographs.
+
+## Norway, Sweden, Finland, Estonia and Latvia, shared styles
+
+- **Swiss style (NOSE-1), all measurements.** Storey heights, bays, veranda depth and roof pitch. Measure Magnus Lagabøtes gate 3 in Tønsberg, or ask the municipal heritage officers in Tønsberg, Stavanger and Trondheim for drawings.
+- **Swiss style, a Swedish station.** None was found. Try Nacka municipality's railway heritage programme (*kulturmiljöprogram järnvägen*) and Hjo's building-culture programme.
+- **Oslo's *murgård* (NOSE-2), roofs, colours and height law.** The usual roof form, its street-side covering, paint colours and the height limits of the 1875 and 1899 acts. Ask Byantikvaren (the city heritage office) in Oslo, or look up the full act of 26 May 1899 at the National Library of Norway.
+- **Stone-town windows and frontages (NOSE-2).** Window sizes, axis spacing and frontages in both cities. Permit drawings (*bygglovsritningar*) at Stockholm City Archives; the full book *Så byggdes husen 1880–2020*.
+- **Stockholm's colours in the 1930s.** The plaster colours come from inventories of 1985 and 1987. Compare old photographs and paint surveys at Stockholm City Museum.
+- **Power-station windows and roofs (NOSE-3).** No opened page gives window shapes, roof form or covering. Try the Norwegian Industrial Workers' Museum at Vemork, Kraftmuseet in Tyssedal and Vattenfall's archive for drawings.
+- **Olidan's walls.** The town says red granite over concrete, Vattenfall says brick. A look at the building, or Trollhättan's heritage officer, settles it.
+- **Old Rauma's street sizes and colours (SEFI-1).** Frontages, roof pitch, street widths and front colours. Ask Rauma Museum, Kauppakatu 24, for measured drawings; sections 12, 17, 28 and 32 of the Old Rauma plan rules (a PDF at rauma.fi) cover roofs, windows, fences and painting.
+- **Eksjö's roofs and storey heights (SEFI-1).** Ask Eksjö museum or the municipality's heritage officer, or measure in the street.
+- **Workers' houses at the ironworks (SEFI-2).** No height, frontage or window size on either side, and no colour for the workers' rows at Strömfors. Try Loviisa's Norrahaka survey, the Uppsala county board and rky.fi.
+- **Armonlinna's colour in the 1930s (SEFI-2).** Yellow at first, red today; the end of the Loviisa survey, which was not read, may date the change.
+- **Manor houses in metres (EELV-1).** No length, room height, pitch or paint colour. Try the manor theses at digiteek.artun.ee and digikogu.taltech.ee, the Latvian register at mantojums.lv, and Rundāle Palace Museum's publications on Latvian manors.
+- **War damage, 1939 to 1945.** Only Vemork is documented; nothing was found for the wooden towns, ironworks villages or manors. Try SA-kuva, the Finnish wartime photograph archive, and the Estonian photograph archive at ra.ee/fotis.
+- **Street furniture.** Advertising pillars, post boxes, tram poles, name plates and lamp colours were not found for any of these styles. Try Stockholm's tram museum, Oslo Museum and Helsinki City Museum's photograph collections.
+
+## local spotlights
+
+- **SP-1 the height of a surviving hovel, workshop storey heights and the brick colour.** Two pages of one site give different heights. Look at the Gladstone Pottery Museum, Longton, or the Stoke-on-Trent City Archives, or measure an oven at Middleport Pottery.
+- **SP-1 bomb damage to a potbank.** No source was found. Try the Imperial War Museums and the Stoke-on-Trent City Archives.
+- **SP-2 the height of the domes, the size of the light-eyes and the original gates.** Ask the Estonian Maritime Museum; two Tallinn University of Technology papers are only catalogue entries online.
+- **SP-3 the height, roof pitch, roof structure and 1930s colours of the generating house, and which dam length is right, 123.4 m or 100 m.** Ask the ESB Archives, Dublin.
+- **SP-4 the eaves height and brick colour of the engine shops and the crane's 1930s paint.** Look at the drawings on Canmore, Historic Environment Scotland's archive.
+- **Weathering, street furniture and paving.** Almost nothing is documented for any of the four beyond Stoke's smoke and Tallinn's decayed concrete. Use dated 1930s photographs; the Ardnacrusha Commons category holds 15 files dated before 1946 and the Fairfield yard's holds 8.
+
+---
+
+Previous: [Finish: from styles to kits](12_finish.md)
