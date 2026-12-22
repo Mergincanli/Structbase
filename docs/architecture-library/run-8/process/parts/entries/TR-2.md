@@ -18,7 +18,7 @@
 - **Civic relatives.** The Grand Post Office and the land registry (*Defter-i Hakani*), four storeys each ([Erdoğan & Eynallı, Architect Vedat Tek](https://acikerisim.fsm.edu.tr/bitstreams/33b8f4d2-be66-4cc4-b7e0-d24e31e9a8e0/download)).
 
 #### 4. Silhouette and roof
-- **Outline A, narrow han.** When surveyed, Muradiye Han had a ground floor and five upper floors. Zinc-clad timber eaves crown the fourth upper floor; the fifth stands above them. The first roof was a flat terrace with a hipped roof on the lift shaft; the tiled slope is later ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)). One storey was also added later, and the text read does not say which. The fifth is the likely one, since it stands above the eaves on thinner walls, but that is an estimate.
+- **Outline A, narrow han.** Muradiye Han has a ground floor and five upper floors, and the insurance map of 1914 already marks it with six storeys. Zinc-clad timber eaves crown the fourth upper floor; the fifth stands above them. The first top was a flat concrete terrace with a hipped roof on the lift shaft only; the raised, tiled roof storey is later ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)).
 - **Outline B, corner han.** The Fourth Vakıf Han has six floors above a basement, a hipped roof on steel trusses, and domes on its top-floor corners ([Şuta & Zencirkıran 2024, 4th Vakıf Han](https://dergipark.org.tr/en/download/article-file/3799938)). Tütün Han has a taller corner tower with a lead-covered, dome-like roof ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
 - **Pitch and eaves (*saçak*).** The First Vakıf Han's hipped concrete roof slopes at about 45%, or about 24 degrees; a wide eaves band on steel brackets runs round every front ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)). No source gives its depth.
 - **Original height.** Before additions, four storeys at Tütün Han and five at Ankara Han ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
@@ -70,7 +70,7 @@ Only damaged zinc on Muradiye Han's eaves is recorded ([Karahan 2007, Muradiye H
 - **Giulio Mongeri.** Karaköy Palas, with Vedat Tek and Kemaleddin also taking part. The same study names no architect for Tütün Han, Ankara Han or the Ottoman Insurance han ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
 
 #### 11. Real examples
-- **Muradiye Han, Galata Şarap İskelesi Sokak 10, Istanbul**. The kit model, by Vedat Tek, 1914, also called *Sabit Bey Hanı* ([ITU record, Muradiye Han](https://polen.itu.edu.tr/handle/11527/4308)). When surveyed for the thesis of 2007 it had a storey added, a raised roof and some plastic windows ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)).
+- **Muradiye Han, Galata Şarap İskelesi Sokak 10, Istanbul**. The kit model, by Vedat Tek, 1914, also called *Sabit Bey Hanı* ([ITU record, Muradiye Han](https://polen.itu.edu.tr/handle/11527/4308)). When surveyed for the thesis of 2007 it had a later roof storey and some plastic windows ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)).
   - Maps: {{MAPS: Muradiye Han, Galata Şarap İskelesi Sokak 10, Karaköy, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Muradiye Han Karaköy Istanbul}}
@@ -132,11 +132,10 @@ Only damaged zinc on Muradiye Han's eaves is recorded ([Karahan 2007, Muradiye H
 - [Commons: Üçüncü Vakıf Han](https://commons.wikimedia.org/wiki/Category:%C3%9C%C3%A7%C3%BCnc%C3%BC_Vak%C4%B1f_Han): outline and colour today.
 
 #### 14. Confidence
-**Confidence: High.** Look, dates, addresses and construction are solid. Window and storey figures come from one building, Muradiye Han, where one storey is a later addition; eaves depth, paving and plants are not documented.
+**Confidence: High.** Look, dates, addresses and construction are solid. Window and storey figures come from one building, Muradiye Han; eaves depth, paving and plants are not documented.
 
 <!-- notdoc:
 - Eaves depth, axis spacing and front length of any han: look in the drawings of the Muradiye Han thesis (Karahan 2007, ITU), or measure on the street.
-- Which storey of Muradiye Han is the later one: the thesis text read here reports an added storey and a raised roof without saying which storey is meant; look in the full thesis and its drawings.
 - Original paint colour of the rendered fronts: look in Salt Research postcards and in the restoration files of the Foundations Directorate (*Vakıflar Genel Müdürlüğü*).
 - Street of the Third Vakıf Han: look in the Kadir Has University thesis *İstanbul Vakıf Hanları ve Koruma Sorunları*.
 - Paving, kiosks and lamp-post sizes in Karaköy and Eminönü: look in the collections of the tram company İETT and the Rahmi M. Koç Museum.

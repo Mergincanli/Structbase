@@ -53,3 +53,6 @@ TR-6 | 7 kit fit | bay box 90 cm deep for both skins | 80 to 100 cm is known onl
 TR-6 | 12 | first-floor bay with balcony on most houses of Merdivenli Yokuşu | photographs there show one bay on two floors on each house (ph TR-6; field 4) | fixed: that is now the main form, and two houses keep the bay with a balcony
 TR-6 | 12 | scene set in 1912 | the only dated house there is "before 1930"; the type ended in the late 1910s; gas lamps in side streets fit the early 1920s (t2 F2, r1 F2, r2 Street furniture) | fixed: 1920
 TR-6 | 12 | salmon, rose and grey render in 1920 | colours of today; no period colour is known for masonry (ph, t2 F5) | left: field 5 and the palette line say so
+
+## Settled afterwards by the coordinator
+TR-2, Muradiye Han: the thesis was opened again. The Goad map of 1914 marks six storeys, so ground floor plus five upper floors is the state of 1914; the later storey is the raised roof storey. Fields 4, 11, 12 and 14 and the finish follow this.

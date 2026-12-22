@@ -112,7 +112,7 @@ Reference
 - Walls: white marble at street level, render with string courses above (Muradiye Han); limestone over brick (First Vakıf Han). Front 75 cm thick at street level, 36 cm on floors 1 to 4.
 - Roof: flat terrace with a small lift house, or hipped at about 24 degrees (First Vakıf Han). Lead domes, zinc eaves.
 - Openings: flattened or pointed ground-floor arches; windows 95 to 175 cm wide, 196 to 210 cm high; bay glazing 125 cm in front, 50 cm on each slanted side.
-- Forms: ground floor and four upper floors up to the eaves on a plot of 197 m² (a fifth is probably later); four storeys at Tütün Han, five at Ankara Han; about 22 × 20 m at the First Vakıf Han.
+- Forms: ground floor and five upper floors on a plot of 197 m², the eaves above the fourth, a flat terrace on top; four storeys at Tütün Han, five at Ankara Han; about 22 × 20 m at the First Vakıf Han.
 - Signature details: central bay on consoles; bays 90 cm deep and wide bracketed eaves (First Vakıf Han); tile panels; stalactite capitals; copper bosses.
 - Street: gas lamps; no overhead tram wire before 11 February 1914.
 - Damage look: render bursts in level lines as the steel behind it rusts; tiles drop from the cornice; bars show in the roof slab.

@@ -3,12 +3,13 @@
 
 Usage:
   python3 run8_assemble.py --check FILE.md [FILE2.md ...]   check the shape of entry files
-  python3 run8_assemble.py                                  write ../parts/10_city.md, 20_regions.md, 30_industry.md
+  python3 run8_assemble.py [DIR]                            write the three chapters, and copies of 00_method.md and
+                                                            40_finish.md, to DIR (default /tmp/run8_build/parts)
 
 One entry is one file, ../parts/entries/TR-<n>.md: a "row" comment on top, the entry, a "notdoc" comment
 at the end. The words around the entries (intro, considered candidates) are in ../parts/entries/_chapters.md.
 """
-import glob, os, re, sys
+import os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PARTS = os.path.join(HERE, '..', 'parts')
@@ -91,7 +92,10 @@ def check(path, names):
     return not bad
 
 
-def assemble():
+def assemble(dest):
+    os.makedirs(dest, exist_ok=True)
+    for name in ('00_method.md', '40_finish.md'):
+        shutil.copy(os.path.join(PARTS, name), dest)
     words = {}
     for block in re.split(r'^(?=# )', open(os.path.join(PARTS, 'entries', '_chapters.md'), encoding='utf-8').read(), flags=re.M):
         m = re.match(r'# (\S+)\n', block)
@@ -109,7 +113,7 @@ def assemble():
         out = [f'## {title}', '', intro, '', '| Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |',
                '|---|---|---|---|---|---|', *rows, '', '\n\n'.join(bodies), '', f'### Considered and not given a slot: {title}', '', considered, '',
                f'### Not documented online: {title}', '', *gaps, '']
-        open(os.path.join(PARTS, name), 'w', encoding='utf-8').write('\n'.join(out))
+        open(os.path.join(dest, name), 'w', encoding='utf-8').write('\n'.join(out))
         print(name, len(numbers), 'entries')
 
 
@@ -117,4 +121,4 @@ if __name__ == '__main__':
     if sys.argv[1:2] == ['--check']:
         names = example_names()
         sys.exit(0 if all([check(p, names) for p in sys.argv[2:]]) else 1)
-    assemble()
+    assemble(sys.argv[1] if len(sys.argv) > 1 else '/tmp/run8_build/parts')

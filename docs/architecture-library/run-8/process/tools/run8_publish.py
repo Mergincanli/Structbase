@@ -17,20 +17,20 @@ sys.dont_write_bytecode = True
 from publish_library import STYLE_COLS, Out, build_run  # noqa: E402
 
 RUN = dict(
-    num=7, folder='run-8', status='Done', date='22 December 2026',
-    title='Russia, Ukraine, Romania, Bulgaria and Serbia',
-    scope='Building styles of Russia, Ukraine, Romania, Bulgaria and Serbia, the styles these countries share, and '
-          'four local spotlights.',
+    num=8, folder='run-8', status='Done', date='22 December 2026',
+    title='Turkey, 1905 to 1935',
+    scope='Building styles of Turkey as its streets stood between 1905 and 1935: the city streets of Istanbul, İzmir and '
+          'Ankara, nine regional ways of building, and railways, piers and industry.',
     report='run8_report', entries_csv='run8_styles.csv', examples_csv='run8_examples.csv',
     schema='styles', cols=STYLE_COLS, ex_code='style_code',
     entry_word='style', entries_word='styles',
-    countries={'SP-1': ['Russia'], 'SP-2': ['Russia', 'Ukraine'], 'SP-3': ['Ukraine'], 'SP-4': ['Russia']},
-    commons_note='Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and '
-                 'the app\'s photo index checked them; nobody has looked at the photographs yet.',
-    commons_note_none='A search limited to Wikimedia Commons on 22 December 2026 found no category for this entry; '
+    countries={},
+    commons_note='Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small '
+                 'versions of many of the photographs were looked at.',
+    commons_note_none='A search of Wikimedia Commons on 22 December 2026 found no category for this entry; '
                       'each example says what to search for.',
-    photo_caveat='Live from Wikimedia Commons. Run 8 found these categories by searching Commons, but nobody has '
-                 'looked at the photos before you, and a category can also hold modern views of rebuilt places.')
+    photo_caveat='Live from Wikimedia Commons. Run 8 checked these categories and looked at small versions of many of '
+                 'the photographs. They show today\'s colours, and a category can also hold later buildings.')
 
 
 def main():

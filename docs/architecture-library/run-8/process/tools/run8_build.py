@@ -3,12 +3,14 @@
 
 Usage: python3 run8_build.py [--parts DIR] [--build DIR] [--expect N]
 Reads the chapter parts (default ../parts/) and writes to /tmp/run8_build/.
-Adapted from Run 5's run5_build.py: same parser, same checks, same CSV columns. Commons lines are filled first by fill_commons.py.
+Adapted from Run 7's build script: same parser, same checks, same CSV columns. The parts are made by run8_assemble.py
+and their Commons lines filled by fill_commons.py. The chapters are parts of one country, so the CSV's country is fixed.
 """
 import re, os, csv, sys, argparse, urllib.parse
 
-TITLE = "Reference library Run 8: building styles of Russia, Ukraine, Romania, Bulgaria and Serbia"
-ENTRY_FILES = ["10_russia.md", "11_ukraine.md", "12_romania.md", "13_bulgaria.md", "14_serbia.md", "20_shared_east.md", "30_spotlights.md"]
+TITLE = "Reference library Run 8: building styles of Turkey, 1905 to 1935"
+COUNTRY = "Turkey"
+ENTRY_FILES = ["10_city.md", "20_regions.md", "30_industry.md"]
 ORDER = ["00_method.md"] + ENTRY_FILES + ["40_finish.md"]
 FIELDS = ['1. Name and local term', '2. Regions and period', '3. Building types', '4. Silhouette and roof',
           '5. Facade', '6. Signature details', '7. Typical proportions', '8. Damaged and ruined look',
@@ -189,7 +191,7 @@ def main():
             entries += parse_entries(f, texts[f], problems)
     finish = parse_finish(texts.get('40_finish.md', ''))
 
-    glance = ["| Code | Style | Category | Country or pair | Real storey vs 350 cm | Confidence | Build first |",
+    glance = ["| Code | Style | Category | Chapter | Real storey vs 350 cm | Confidence | Build first |",
               "|---|---|---|---|---|---|---|"]
     for e in entries:
         where = e['pair'] or e['chapter']
@@ -220,7 +222,7 @@ def main():
     for e in entries:
         s, f = e['secs'], finish.get(e['code'], {})
         row = {'code': e['code'], 'style_name': e['name'], 'local_term': e['local'], 'category': e['category'],
-               'country_or_group': e['chapter'], 'shared_pair': e['pair'], 'at_a_glance': e['glance'],
+               'country_or_group': COUNTRY, 'shared_pair': e['pair'], 'at_a_glance': e['glance'],
                'confidence': e['confidence']}
         for col, fld in zip(FIELD_COLS, FIELDS):
             row[col] = s[fld]
@@ -281,8 +283,8 @@ def main():
             if not r[col]:
                 problems.append(f'{c}: no {col} line')
         n_ex = len(e['examples'])
-        if not 2 <= n_ex <= 4 and not c.startswith('SP-'):
-            problems.append(f'{c}: {n_ex} examples (want 2 to 4)')
+        if not 7 <= n_ex <= 10:
+            problems.append(f'{c}: {n_ex} examples (want 7 to 10)')
         for x in e['examples']:
             if not urls(x['maps']) or not urls(x['images']) or not x['commons']:
                 problems.append(f'{c}: example "{x["label"]}" lacks a Maps, Commons or Images line')

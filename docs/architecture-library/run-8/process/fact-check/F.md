@@ -50,3 +50,6 @@ TR-21 | 12 | engine hall in brown-buff brick in 1928 | photo TR-21: brown-buff t
 TR-21 | row | clear rooms of 300 to 400 cm | r1 kit numbers: 3 m is the canteen's upper floor, which the table in field 7 does not list | left, true by the notes
 TR-21 | 10 | Ganz alone as builder | r1 F10: a French company "Girolou" as co-builder, in one source (Kurak Açıcı 2020) | left, omission and not an error
 TR-23 | 2 | foundation 20 May 1934 | r2 F10: Architizer dates the complex to 1933 and r2 rules for 1934 | left, right as it stands
+
+## Settled afterwards by the coordinator
+TR-20, Büyükdere: the thesis says *kat yüksekliği*, room by room, 436 to 442 cm, without saying whether it is clear height. The entry now gives both readings.

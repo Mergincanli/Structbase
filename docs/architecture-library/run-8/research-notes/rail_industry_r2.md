@@ -337,3 +337,6 @@ TR-23 | Nazilli mill | Category:Nazilli Sümerbank Printed Cloth Factory (guess)
 - https://archives.saltresearch.org/bitstream/123456789/168086/1/ECOBARCE060.pdf | seen in results: a Salt file that came up for Beşiktaş pier
 - https://levantineheritage.com/electrictycomp.htm | seen in results: İzmir electricity company
 - https://dergipark.org.tr/tr/download/article-file/607107 | seen in results: came up for the Uşak sugar factory
+
+## ADDED AFTER THE FACT CHECK (22 December 2026)
+Büyükdere pier, read again: the thesis gives the heights room by room as *kat yüksekliği*, 436 to 442 cm, and does not say whether that is clear height. Doors and windows it calls *sivri kemerli* (pointed); hall door ZKB01 265 × 310 cm, windows of waiting room ZK04 210 × 260 cm. The part read names no round-arched window ([Başar 2007](https://polen.itu.edu.tr/bitstream/11527/4299/1/4814.pdf)).

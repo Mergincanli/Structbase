@@ -297,3 +297,6 @@ Seen in search results only:
 - <https://transphoto.ru/articles/3218?lang=en> | article matching the Istanbul tram search
 - <https://archive.org/download/dersaattramvaysirketi/273634-1.pdf> | tram company
 - <https://istanbultarihi.ist/685-the-gasworks-of-istanbul> | gasworks
+
+## ADDED AFTER THE FACT CHECK (22 December 2026)
+The Muradiye Han thesis was read again, this time with its last chapters. The insurance map of 1914 (Goad) marks the building with "6", and the author reads that as six storeys: "Yapının altı katlı olduğunu harita üzerinde yazan '6' rakamından anlamaktayız." So the ground floor and all five upper floors are original. The map shows no roof but a cement or concrete top and a hipped roof on the lift shaft only. The later change is a roof storey ("eklenen çatı katı"), made when the roof was raised. The eaves stand at the end of the fourth upper floor ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)).
