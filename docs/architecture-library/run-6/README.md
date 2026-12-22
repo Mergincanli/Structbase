@@ -2,7 +2,7 @@
 
 # Run 6: Italy, Spain and Portugal
 
-Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 29 styles and 108 example places.
+Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 29 styles and 166 example places.
 
 The report's own title is "Reference library Run 6: building styles of Italy, Spain and Portugal".
 

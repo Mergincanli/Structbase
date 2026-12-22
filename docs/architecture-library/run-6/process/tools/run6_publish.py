@@ -26,7 +26,9 @@ RUN = dict(
     entry_word='style', entries_word='styles',
     countries={'SP-1': ['Italy'], 'SP-2': ['Italy', 'Spain'], 'SP-3': ['Italy'], 'SP-4': ['Spain']},
     commons_note='Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and '
-                 'the app\'s photo index found pictures behind each of them; nobody has looked at the photographs yet.',
+                 'the app\'s photo index found pictures behind each of them; nobody has looked at the photographs yet. '
+                 'The Italian examples whose line gives file counts were added later that day: their links were checked '
+                 'through the Commons API, and the first photograph of each was looked at.',
     commons_note_none='A search limited to Wikimedia Commons on 22 December 2026 found no category for this entry; '
                       'each example says what to search for.',
     photo_caveat='Live from Wikimedia Commons. Run 6 found these categories by searching Commons, but nobody has '

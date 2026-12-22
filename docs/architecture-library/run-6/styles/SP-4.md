@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | High | No |
 
-Data: the `SP-4` row of [run6_styles.csv](../run6_styles.csv) and its 1 example place in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
+Data: the `SP-4` row of [run6_styles.csv](../run6_styles.csv) and its 1 example place in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Two pairs of black iron lattice towers on either side of an estuary, a thin beam 45 m up between them, and a small ferry-like gondola hanging from it on cables.
