@@ -1,7 +1,8 @@
 name: Photo index
 
-# Looks up the Wikimedia Commons pictures behind every link in the CSVs and commits the short list to
-# app/data/photos.json. Runs by itself when a run's CSVs change; start it by hand to refresh.
+# Looks up the Wikimedia Commons pictures behind every link in the CSVs, looks at the new ones to tell which show
+# a building, and commits both lists: app/data/photos.json and app/data/looks.json. Runs by itself when a run's
+# CSVs change; start it by hand to refresh.
 on:
   workflow_dispatch:
     inputs:
@@ -13,6 +14,7 @@ on:
     paths:
       - docs/architecture-library/run-*/*.csv
       - app/scripts/photos.mjs
+      - app/scripts/look.mjs
 
 permissions:
   contents: write
@@ -24,7 +26,7 @@ concurrency:
 jobs:
   index:
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -32,11 +34,18 @@ jobs:
           node-version: 24
       - name: Look up pictures
         run: node app/scripts/photos.mjs --minutes 115 ${{ inputs.refresh && '--refresh' || '' }}
+      - name: Look at new pictures
+        continue-on-error: true # the index is worth keeping without it; the next run looks at what is left
+        working-directory: app
+        run: |
+          npm ci
+          npm install --no-save @huggingface/transformers@4.3.2 sharp@0.35.6
+          node scripts/look.mjs --minutes 60
       - name: Commit the index
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add app/data/photos.json
+          git add app/data/photos.json app/data/looks.json
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import type { Detail, Example, Photo, Run } from '../data';
+import type { Detail, Example, Photo } from '../data';
 import { photoPage, photoTitle, photoUrl, usePhotos } from '../commons';
 import { score } from '../photo-choice.ts';
 import { CommonsPhoto } from '../ui/bits';
@@ -21,7 +21,7 @@ export function useShots(detail: Detail | undefined): { shots: Shot[]; searching
   return { shots, searching: searching && !!detail };
 }
 
-export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[]; searching: boolean; examples: Example[]; run: Run }) {
+export function PhotoStrip({ shots, searching, examples }: { shots: Shot[]; searching: boolean; examples: Example[] }) {
   const strip = useRef<HTMLDivElement>(null);
   const [broken, setBroken] = useState<string[]>([]);
   const [loaded, setLoaded] = useState(false);
@@ -64,7 +64,7 @@ export function PhotoStrip({ shots, searching, examples, run }: { shots: Shot[];
       </div>
       {!edge.start && <button type="button" class="round strip-left" aria-label="Earlier photos" onClick={() => slide(-1)}><Icon name="left" /></button>}
       {!edge.end && <button type="button" class="round strip-right" aria-label="More photos" onClick={() => slide(1)}><Icon name="right" /></button>}
-      <details class="caveat"><summary>{good.length === 1 ? '1 photo' : `${good.length} photos`} from Wikimedia Commons, not checked by eye</summary><p>{run.caveat}</p></details>
+      <details class="caveat"><summary>{good.length === 1 ? '1 photo' : `${good.length} photos`} from Wikimedia Commons</summary><p>Pictures without a building in them, and pictures taken indoors, were filtered out, though a stray one may be left. Nobody checked that a photo shows this very building, and some show a rebuilt or modern state.</p></details>
       {open && <Lightbox {...open} examples={examples} move={(at) => setOpen(at === null ? null : { ...open, at })} />}
     </section>
   );

@@ -14,7 +14,7 @@ The site is then at `https://mergincanli.github.io/Structbase/`. Every later pus
 1. Put the CSVs in `docs/architecture-library/run-5/`: one entries file and one examples file. File names are free. The header row decides the schema: `styles` (Runs 1 to 3) or `village_types` (Run 4).
 2. Push to `main`.
 
-That is all. New countries get a colour, a label and their styles on the map; new border pairs get a ribbon; photos are looked up by the **Photo index** workflow and arrive a little later. `publish_library.py` still writes the titles and photo notes in `library.json`, and the app reads them when they are there.
+That is all. New countries get a colour, a label and their styles on the map; new border pairs get a ribbon; photos are looked up by the **Photo index** workflow and arrive a little later. `publish_library.py` still writes the titles in `library.json`, and the app reads them when they are there.
 
 The build stops if a row would be dropped or could not go on the map. It prints a `note:` when something works but could look better, and these files take the improvement:
 
@@ -52,7 +52,21 @@ npm run e2e        # clicks through the build on a desktop and a phone (after np
   - `entry/<id>.json` loads when a sheet opens, `search.json` at the first search.
 - `scripts/prerender.mjs` writes a real page for every address, so links and refreshes answer 200. `404.html` is the app too.
 - `scripts/photos.mjs` keeps `data/photos.json`: which Commons pictures belong to which link, with year, author and licence. A page missing from it is looked up live in the visitor's browser. Refresh it with the **Photo index** workflow.
+- `scripts/look.mjs` runs after it and keeps `data/looks.json`: what each picture shows. See below.
 - `src/` is Preact and plain CSS. The map is one SVG with no map library.
+
+## Only photos that show a building
+
+Commons categories also hold pots, plaques, portraits, maps and rooms. `data/looks.json` gives every picture one letter:
+
+| Letter | The picture shows | On the site |
+| --- | --- | --- |
+| `b` | a building, a street or a village, from outside | yes |
+| `d` | a close-up of the outside: a door, a gable, a carving | yes, after the whole buildings |
+| `i` | a room, a stair, a church nave | no |
+| `n` | no building, or one too small, dark or hidden to learn from | no |
+
+A capital letter was given by eye, by Claude on contact sheets; a small one by an image model that learned from the capitals (`config/look-model.json`). The capitals cover nearly every picture that a sheet showed on 22 December 2026. The **Photo index** workflow looks at new pictures by itself, so a new run needs nothing extra. To overrule a letter, change it in `data/looks.json` to the right capital; nothing overwrites it.
 
 ## The opening
 

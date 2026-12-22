@@ -7,7 +7,7 @@ test('a sheet shows photos, the look, the kit fit and the research', async ({ pa
   await expect(page.locator('h1')).toHaveText('Brussels Art Nouveau');
   await expect(page.locator('.strip figure').first()).toBeVisible();
   await expect(page.locator('.strip .photo.shown').first()).toBeVisible();
-  await expect(page.locator('.caveat')).toContainText('not checked by eye');
+  await expect(page.locator('.caveat')).toContainText('from Wikimedia Commons');
   for (const title of ['Colour palette', 'Silhouette and roof', 'Façade', 'Signature details', 'Street furniture']) await expect(page.getByRole('heading', { name: title })).toBeVisible();
   await page.getByRole('tab', { name: 'Build' }).click();
   await expect(page.locator('.kit-fit')).toContainText('350 cm');

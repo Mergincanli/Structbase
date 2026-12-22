@@ -1,6 +1,7 @@
 // Which pictures of a Commons category come first. The photo index, the build and the live lookup share it.
 
-export interface Candidate { f: string; w: number; x: number; y?: number; q?: number }
+/** `s` is there when the picture was looked at (scripts/look.mjs): 'b' shows a building, 'd' a close-up of one. Without it only the name can tell. */
+export interface Candidate { f: string; w: number; x: number; y?: number; q?: number; s?: 'b' | 'd' }
 
 /** File names that promise something other than a building seen from outside. */
 const OFF_TOPIC = new RegExp([
@@ -39,7 +40,8 @@ export function score(p: Candidate, words: string[] = []): number {
   if (ratio >= 1.15 && ratio <= 1.9) s += 2; else if (ratio > 2.4 || ratio < 0.5) s -= 3;
   if (p.q) s += 1;
   if (p.y && p.y < 1946) s += 2;
-  if (OFF_TOPIC.test(name)) s -= 8; else if (BUILDING.test(name)) s += 2;
+  if (p.s) s += p.s === 'b' ? 2 : -4; // looked at: whole buildings first, close-ups after them
+  else if (OFF_TOPIC.test(name)) s -= 8; else if (BUILDING.test(name)) s += 2;
   if (PEOPLE.test(name)) s -= 3;
   if (PAPER.test(name)) s -= 4;
   return s + Math.min(2, words.filter((w) => name.includes(w)).length);

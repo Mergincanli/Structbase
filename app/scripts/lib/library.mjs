@@ -39,7 +39,7 @@ export function readRuns(root = LIBRARY) {
   return runs.sort((a, b) => a.run - b.run);
 }
 
-/** Titles, dates and photo caveats that the research publishes beside the CSVs. Optional. */
+/** Titles and dates that the research publishes beside the CSVs. Optional. */
 export function readManifest(root = LIBRARY) {
   const p = join(root, 'library.json');
   return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : { runs: [], derived: {} };

@@ -9,6 +9,7 @@ import { blocks, toHtml } from '../../scripts/lib/text.mjs';
 import { draw, floating, covered } from '../../scripts/lib/draw.mjs';
 import { describe as standIn } from '../../scripts/lib/draw-auto.mjs';
 import { drawMap, project } from '../../scripts/lib/map.mjs';
+import { judge, written } from '../../scripts/look.mjs';
 import { hashOf, oddAddress } from '../../scripts/photos.mjs';
 import { photoUrl } from '../../src/commons.ts';
 import { choose } from '../../src/photo-choice.ts';
@@ -81,6 +82,24 @@ test('whole buildings come before maps, plaques and emblems', () => {
   assert.equal(choose(files.slice(0, 2), 'Category:Waag', 14).length, 2, 'a poor picture is better than none');
   const shunned = ['München, Hitler', 'Malmedy Massacre', 'American Dead Carentan 1944'].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
   assert.equal(choose(shunned, 'Category:1944', 14).length, 0, 'but some pictures never show');
+});
+
+test('what a picture shows counts for more than its name', () => {
+  const at = { w: 2000, x: 1400 };
+  const close = { f: 'House with a view of the street.jpg', ...at, s: 'd' }, whole = { f: 'Detail 12.jpg', ...at, s: 'b' };
+  assert.deepEqual(choose([close, whole], 'Category:Waag', 14), [whole, close]);
+  assert.equal(choose([close, whole, { ...whole, f: 'a.jpg' }, { ...whole, f: 'b.jpg' }], 'Category:Waag', 14).length, 4, 'close-ups stay, behind the buildings');
+});
+
+test('the image model leaves a picture out on a small doubt', () => {
+  const model = { letters: ['b', 'd', 'i', 'n'], weights: [[4, 0], [0, 0], [0, 0], [0, 4]], bias: [0, -9, -9, 0], doubt: 0.3 };
+  assert.equal(judge([9, 0], model), 'b');
+  assert.equal(judge([1, 1], model), 'n', 'an even chance is not enough');
+  assert.equal(judge([0, 0.1], model), 'n');
+});
+
+test('the list of looks is one line a picture, in a fixed order', () => {
+  assert.equal(written({ 'b.jpg': 'n', 'a "b".jpg': 'B' }), '{\n"a \\"b\\".jpg": "B",\n"b.jpg": "n"\n}\n');
 });
 
 test('countries keep their near islands and lose the far ones, and Crimea is Ukrainian', () => {
