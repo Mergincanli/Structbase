@@ -1,6 +1,6 @@
 # Run 4: pass 20, the first photograph of each example, 22 December 2026
 
-The website shows the first photograph of each example first, so that picture was looked at for all 1,549 examples of Runs 1 to 4. Where it showed people, an interior, a detail, a drawing, a neighbour or the wrong place, a photograph of the building itself now stands first in the photo line. In this run 61 examples changed: 58 got a new `File:` link and 3 had a link that was already there moved to the front. No link was removed.
+The website shows the first photograph of each example first, so that picture was looked at for all 1,549 examples of Runs 1 to 4. Where it showed people, an interior, a detail, a drawing, a neighbour or the wrong place, a photograph of the building itself now stands first in the photo line. In this run 61 examples changed: 57 got a new `File:` link and 4 had a link that was already there moved to the front. No link was removed.
 
 ## How it was done
 
@@ -11,7 +11,7 @@ The website shows the first photograph of each example first, so that picture wa
 ## Changes
 
 - **Gothic arcades, Place de la République, Carentan** (NOR-1): File:Arcades de Carentan - Jean-Eugene Durand.jpg (the arcades with their shops, old photograph)
-- **Place de l'Église, Sainte-Marie-du-Mont, near Carentan** (NOR-1): File:Église de Sainte-Marie-du-Mont Mieusement..jpg (the church on the square, old photograph)
+- **Place de l'Église, Sainte-Marie-du-Mont, near Carentan** (NOR-1): File:Eglise Sainte-Marie-du-Mont.jpg (the church from the square, 2013)
 - **Château de Creully and its village, Creully** (NOR-2): File:Chateau de creully 1.JPG (the castle front, 2005)
 - **Church and village street, Bernières-sur-Mer** (NOR-2): File:Canadians in Bernières-sur-Mer.jpg (was already linked, now first)
 - **Manoir de Coupesarte, Coupesarte, near Livarot** (NOR-3): File:Coupesarte-14-manoir-3.JPG (the manor in its moat)
@@ -26,7 +26,7 @@ The website shows the first photograph of each example first, so that picture wa
 - **Burg-Reuland** (ARD-2): File:Burg-Reuland 050710 (1).jpg (the village and the castle ruin, 2005)
 - **Village centre, Honsfeld, near Heppenbach** (ARD-2): File:Alt-St. Matthias (Honsfeld) 01.jpg (the old church, 2021)
 - **Village street, Wirtzfeld, near Rocherath** (ARD-2): File:99th Infantry Division Moving Through Wirtzfeld.jpg (the village street in December 1944)
-- **Elsenborn camp, Elsenborn** (ARD-2): File:Lager Elsenborn - Gesamtansicht.jpg (the camp from above, about 1913)
+- **Elsenborn camp, Elsenborn** (ARD-2): File:Camp d'Elsenborn. Avenue du Camp, GP112514.jpg (was already linked, now first)
 - **Büchelturm, St. Vith** (ARD-2): File:Sankt-Vith-Büchelturm (5).jpg (the tower, 2018)
 - **Stavelot** (ARD-3): File:STAVELOT rue Haute 14 (1-2013).JPG (a half-timbered house, Rue Haute 14, 2013)
 - **Village square, La Gleize** (ARD-3): File:La Gleize - December 44 Museum.jpg (the timber-framed house with the Tiger II in front, 2021)

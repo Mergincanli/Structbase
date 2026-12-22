@@ -8,7 +8,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and market bourg
 - Chapter table row: | NOR-1 | Cotentin hedgerow-and-marsh stone village and market bourg | Sainte-Mère-Église, Saint-Côme-du-Mont, Carentan, Périers, La Haye-du-Puits, Villers-Bocage | June and July 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Medal of Honor: Allied Assault and Spearhead (2002), Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:208, 2:311, 3:144, 4:171, 5:239, 6:148, 7:271, 8:305, 9:1778, 10:170, 11:800
+- Words per field (citation URLs removed): 1:208, 2:311, 3:144, 4:171, 5:239, 6:148, 7:271, 8:305, 9:1775, 10:170, 11:800
 - Field 1 (full, links removed):
 
 - **Local terms.** *Bocage* is country of small fields closed by hedges, often on earth banks ([fr.wikipedia: Bocage]). Its settlements are the *bourg* (market village), the *hameau* (hamlet) and the *bordage* (a hamlet strung along the marsh edge) ([Regional park booklet: Sainte-Mère-Église]).
@@ -151,7 +151,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | ARD-2 | East Cantons border farm village and plateau market town | St. Vith, Krinkelt-Rocherath, Büllingen, Bütgenbach, Elsenborn, Lanzerath, Burg-Reuland | Northern shoulder from 16 December 1944; St. Vith bombed 25–26 December 1944 and re-entered 23 January 1945 | Medium |
 - Reference works matched to this ID in the media table: Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:211, 9:1531, 10:172, 11:582
+- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:211, 9:1518, 10:172, 11:582
 - Field 1 (full, links removed):
 
 - **Setting.** The Belgian Eifel round St. Vith and the foreland of the *Hohes Venn* (High Fens), a long tableland "topped with lakes and marshes" whose highest point is 694 m (2,276 ft) ([Cole, ch. III]; [MacDonald, ch. II]). No single type name was found; the farmhouse forms carry German names (field 2).
