@@ -281,8 +281,12 @@ def main():
             if not r[col]:
                 problems.append(f'{c}: no {col} line')
         n_ex = len(e['examples'])
-        # Italy was widened to 8 to 10 examples a style after delivery; the other countries keep 2 to 4.
-        lo, hi = (8, 10) if c.startswith('IT-') else (2, 4)
+        # Italy was widened to 8 to 10 examples a style after delivery, and its regional everyday types
+        # (IT-33 on) have 20 each; the other countries keep 2 to 4.
+        if c.startswith('IT-'):
+            lo, hi = (20, 20) if int(c[3:]) >= 33 else (8, 10)
+        else:
+            lo, hi = 2, 4
         if not lo <= n_ex <= hi and not c.startswith('SP-'):
             problems.append(f'{c}: {n_ex} examples (want {lo} to {hi})')
         for x in e['examples']:

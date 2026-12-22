@@ -2,7 +2,7 @@
 
 Fixed from the round-1 notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country (Musti lifted this for Italy alone, see below), at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 5. Musti's own wishes for this run all have a slot: Liberty, Stripped Classicism and Rationalism, the Tuscan, Venetian and Alpine town, Modernisme, Regionalism and Neo-Mudéjar, the Pombaline block and azulejo houses, and the seaside *Kursaal*.
 
-**First round, 29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final. **Later on 22 December 2026 Musti raised Italy to 32 styles**, with 24 new historical types from the Bronze Age to 1900, and 8 to 10 examples for each. IT-9 to IT-15 (ancient Italy) are the first seven, IT-16 to IT-22 (the Middle Ages) the next seven, IT-23 to IT-27 (the Renaissance) the next five and IT-28 to IT-32 (1600 to 1911) the last five, which makes 53 entries.
+**First round, 29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final. **Later on 22 December 2026 Musti raised Italy to 32 styles**, with 24 new historical types from the Bronze Age to 1900, and 8 to 10 examples for each. IT-9 to IT-15 (ancient Italy) are the first seven, IT-16 to IT-22 (the Middle Ages) the next seven, IT-23 to IT-27 (the Renaissance) the next five and IT-28 to IT-32 (1600 to 1911) the last five. IT-33 to IT-35 are regional everyday types outside the list of 32, with twenty examples each. That makes 56 entries.
 
 ## Old codes and final codes
 
@@ -73,6 +73,14 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 | IT-30 | Lecce Baroque | U | italy_depth_5 |
 | IT-31 | Neoclassical | U | italy_depth_5 |
 | IT-32 | Grand city block and glass arcade | U | italy_depth_5 |
+
+### Italy, regional everyday types: Rome, Naples and Turin (3)
+
+| ID | Style | Cat. | Notes |
+|---|---|---|---|
+| IT-33 | Rome ochre street house | V | italy_depth_6 |
+| IT-34 | Naples courtyard palace | V | italy_depth_6 |
+| IT-35 | Turin arcaded street | V | italy_depth_6 |
 
 ## Spain (8)
 
