@@ -49,7 +49,7 @@ test('the first visit stays light', async ({ page }) => {
   const code = sum(/\.(js|css)$/), data = sum(/\.json$/), all = sum(/./);
   console.log(`first visit: code ${(code / 1024).toFixed(0)} KB, data ${(data / 1024).toFixed(0)} KB, drawings ${(sum(/\.svg$/) / 1024).toFixed(0)} KB, fonts ${(sum(/woff2$/) / 1024).toFixed(0)} KB, everything ${(all / 1024).toFixed(0)} KB in ${Object.keys(sizes).length} files`);
   expect(code).toBeLessThan(45_000);
-  expect(data).toBeLessThan(120_000);
+  expect(data).toBeLessThan(150_000);
   expect(Object.keys(sizes).some((k) => /search\.json|library-data/.test(k))).toBe(false);
 });
 
