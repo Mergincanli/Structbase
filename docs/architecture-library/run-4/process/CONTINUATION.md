@@ -134,3 +134,6 @@ Four research runs in one thread. Full prompts are in the thread's first message
 
 ## Pass 20, the first photograph (22 December 2026)
 - 61 examples now show the building itself in their first photograph. No link was removed. Details in `notes/depth_pass_20.md`; scripts in `research/depth-pass-20/` of the project files.
+
+## Pass 21, measured sizes in the Astra prompts (22 December 2026)
+- 5 kit prompts changed: NOR-1, ARD-1, ALS-3, RHL-3, BAV-1. Old and new text in `notes/depth_pass_21.md`; scripts in `research/depth-pass-21/` of the project files.

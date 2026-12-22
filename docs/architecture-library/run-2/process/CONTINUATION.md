@@ -117,3 +117,6 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 
 ## Pass 20, the first photograph (22 December 2026)
 - 104 examples now show the building itself in their first photograph. No link was removed. Details in `notes/depth_pass_20.md`; scripts in `research/depth-pass-20/` of the project files.
+
+## Pass 21, measured sizes in the Astra prompts (22 December 2026)
+- 7 kit prompts changed: DE-4, DE-8, AT-1, AT-2, AT-3, CH-5, DEAT-4. Old and new text in `notes/depth_pass_21.md`; scripts in `research/depth-pass-21/` of the project files.
