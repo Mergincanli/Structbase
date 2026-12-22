@@ -27,6 +27,18 @@ These are the things the research looked for and could not find on any page it c
 - **Dudok (considered).** Brick colour and format, tower height, named Hilversum schools and housing with dates. Look in: the Dudok Architectuur Centrum; the register record of Hilversum town hall.
 - **Thorn (considered).** When and why the houses were whitewashed, and what is under the paint. Look in: the RCE's protected-townscape (*beschermd gezicht*) description for Thorn.
 - **Water towers (considered).** Heights, diameters and roof forms of the eclectic and neo-Gothic towers, and a full list with heights. Look in: Dutch Wikipedia's list of water towers; the appendix of PIE report 08.
+- **Dutch Classicism (NL-9).** How the walls divide into storeys, and paint colours before 1946. Look in: the building-history reports of the Rijksvastgoedbedrijf for the Hague palaces; measure.
+- **Porch-stair streets (NL-10).** Paint colours, brick formats and dated photographs of ordinary streets. Look in: the Haags Gemeentearchief image bank.
+- **Utrecht wharves (NL-11).** The water level of the canals against the wharves, one agreed count of the cellars, and photographs of the wharves in the war years. Look in: Het Utrechts Archief; the city's wharf-wall programme.
+- **Kempen towers (NL-12).** The names of the master masons, and what was left of the tower at Gilze in 1944. Look in: the Brabants Historisch Informatie Centrum; the parish archives.
+- **Tanneries (NL-13).** A photograph from before 1946 with the shutters open; whether the tannery on the Herengracht in Drimmelen still stands. Look in: the shoe and leather museum in Waalwijk; the Regionaal Archief Tilburg.
+- **Pyramid farms (NL-14).** A pyramid farm with a known address that the war damaged, and the date of the oldest one. Look in: the Boerderijenstichting Noord-Holland; the Noord-Hollands Archief.
+- **Frisian farms (NL-15).** Which farms burnt at Pingjum in April 1945. Look in: Tresoar, Leeuwarden.
+- **South Limburg timber frames (NL-16).** Timber-framed inns, and buildings in Eys, Slenaken and Sint Geertruid with a clear photograph. Look in: Van Agt's volume on South Limburg of 1983, which is on DBNL; measure.
+- **Zeeland barns (NL-17).** The height of the lifted barn doors, and an old barn on Sint Philipsland. Look in: the Zeeuws Archief; measure.
+- **Giethoorn (NL-18).** Any farm burnt in the war, and house numbers for the boat shed and the *tjasker* mill. Look in: the Historisch Centrum Overijssel.
+- **Moated castles (NL-19).** Storey heights, wall colours before 1946, and photographs of war damage besides Dussen. Look in: the image bank of the Rijksdienst voor het Cultureel Erfgoed; the Nederlandse Kastelenstichting.
+- **Mound churches (NL-20).** The height of most mounds, and wall colours before 1946. Look in: the national height model (AHN); the Stichting Oude Groninger Kerken.
 
 ## Belgium
 

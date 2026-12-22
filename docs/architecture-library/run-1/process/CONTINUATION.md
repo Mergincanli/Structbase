@@ -96,3 +96,9 @@
 
 ## Pass 21, measured sizes in the Astra prompts (22 December 2026)
 - 8 kit prompts changed: NL-4, NL-6, BE-4, BE-5, FR-4, FR-7, FR-8, BEFR-2. Old and new text in `notes/depth_pass_21.md`; scripts in `research/depth-pass-21/` of the project files.
+
+## The Netherlands, widened (22 December 2026)
+- NL-9 to NL-20 are new, with 20 examples each; NL-1 to NL-8 have 20 each (82 more). `run1_styles.csv` went from 57 to 69 rows and `run1_examples.csv` from 523 to 845. Build with `run1_build.py --expect 69`.
+- Method: seven surveys (`notes/nl_survey_*.md`), one writer per style, a second reader for every text, all first photographs on contact sheets, every photo year compared with Commons. Tools, briefs and entry texts are in `research/netherlands-1/` of the project files; the list and the open points are in `notes/nl_depth_1.md`.
+- Next candidates if the chapter grows: Dudok's brick cubism, the mill town, the fortress town, the water tower; their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

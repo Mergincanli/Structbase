@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 57 styles and 523 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 69 styles and 845 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -43,6 +43,18 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [NL-6](styles/NL-6.md) | Amsterdam School (*Amsterdamse School*) | Expressive 1870–1939 | Netherlands | Medium | 8 |
 | [NL-7](styles/NL-7.md) | Interwar traditionalism: Delft School, garden villages, Gooi country houses (*Delftse School*, *tuindorp*, *Gooische landhuisstijl*) | Regional or vernacular | Netherlands | Medium |  |
 | [NL-8](styles/NL-8.md) | Steam pumping station (*stoomgemaal*) | Industrial or infrastructure 1870–1939 | Netherlands | Medium |  |
+| [NL-9](styles/NL-9.md) | Dutch Classicism, the court-city palace (*Hollands classicisme*) | Urban or civic | Netherlands | High |  |
+| [NL-10](styles/NL-10.md) | New Hague School and the porch-stair street (*Nieuwe Haagse School*, *Haagse portiekwoning*) | Expressive 1870–1939 | Netherlands | High |  |
+| [NL-11](styles/NL-11.md) | Utrecht wharf canal with town castles (*werf*, *werfkelder*, *stadskasteel*) | Urban or civic | Netherlands | High |  |
+| [NL-12](styles/NL-12.md) | Kempen Gothic tower village (*Kempense gotiek*) | Regional or vernacular | Netherlands | High |  |
+| [NL-13](styles/NL-13.md) | Brabant tannery with a louvred drying loft (*leerlooierij*, *droogzolder*) | Industrial or infrastructure 1870–1939 | Netherlands | High |  |
+| [NL-14](styles/NL-14.md) | Pyramid-roofed farmhouse of North Holland (*stolpboerderij*) | Regional or vernacular | Netherlands | High |  |
+| [NL-15](styles/NL-15.md) | Frisian head-neck-body farm (*kop-hals-rompboerderij*, *stelp*) | Regional or vernacular | Netherlands | High |  |
+| [NL-16](styles/NL-16.md) | South Limburg timber-framed hamlet (*vakwerk*) | Regional or vernacular | Netherlands | High |  |
+| [NL-17](styles/NL-17.md) | Zeeland farm with the black tarred barn (*Zeeuwse schuur*, *hofstede*) | Regional or vernacular | Netherlands | High |  |
+| [NL-18](styles/NL-18.md) | Giethoorn peat-water village (*kameeldakboerderij*, *veendorp*) | Regional or vernacular | Netherlands | High |  |
+| [NL-19](styles/NL-19.md) | Moated brick castle and manor (*waterburcht*, *kasteel*, *havezate*) | Regional or vernacular | Netherlands | High |  |
+| [NL-20](styles/NL-20.md) | Northern mound church (*terpkerk*, *wierdekerk*, *zadeldaktoren*) | Regional or vernacular | Netherlands | High |  |
 | [BE-1](styles/BE-1.md) | Brabantine and Flemish civic Gothic (*Brabantse gotiek*, *gothique brabançon*) | Urban or civic | Belgium | High |  |
 | [BE-2](styles/BE-2.md) | Flemish brick stepped-gable house and its revivals (*trapgevelhuis*, *wederopbouwstijl*) | Regional or vernacular | Belgium | Medium |  |
 | [BE-3](styles/BE-3.md) | Brussels Baroque guildhouse, Grand-Place type (*maison de corporation*, *gildehuis*) | Urban or civic | Belgium | Medium |  |
