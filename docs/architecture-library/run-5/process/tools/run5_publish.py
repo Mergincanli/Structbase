@@ -27,13 +27,13 @@ RUN = dict(
     countries={'SP-1': ['United Kingdom'], 'SP-2': ['Estonia'], 'SP-3': ['Ireland'], 'SP-4': ['United Kingdom']},
     commons_note='Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: '
                  'file counts, parent categories and the date fields of up to 500 files each; nobody has looked at '
-                 'the photographs yet. The photographs of the United Kingdom\'s own styles (UK-1 to UK-16) are the '
-                 'exception: they were looked at on 22 December 2026.',
+                 'the photographs yet. The photographs of the United Kingdom\'s own styles (UK-1 to UK-16) and of '
+                 'Sweden\'s own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.',
     commons_note_none='A search through the Commons API on 21 December 2026 found no Wikimedia Commons category '
                       'for this entry; each example says what to search for.',
     photo_caveat='Live from Wikimedia Commons. Run 5 checked these categories through the Commons API (file '
                  'counts, parent categories and the dates in the files\' metadata), but outside the '
-                 'United Kingdom nobody has looked at the photos before you, and a category can also hold modern views of rebuilt places.')
+                 'United Kingdom and Sweden nobody has looked at the photos before you, and a category can also hold modern views of rebuilt places.')
 
 
 def main():

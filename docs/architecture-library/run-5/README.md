@@ -2,7 +2,7 @@
 
 # Run 5: United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania
 
-Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 64 styles and 510 example places.
+Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 73 styles and 818 example places.
 
 The report's own title is "Reference library Run 5: building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania".
 
@@ -66,8 +66,17 @@ The report's own title is "Reference library Run 5: building styles of the Unite
 | [SE-3](styles/SE-3.md) | Stockholm Old Town merchant house (*Gamla stan*) | Urban or civic | Sweden | Medium |  |
 | [SE-4](styles/SE-4.md) | Swedish National Romanticism in brick and granite (*nationalromantik*) | Expressive 1870–1939 | Sweden | Medium |  |
 | [SE-5](styles/SE-5.md) | Visby limestone packhouse with stepped gable (*packhus*) | Urban or civic | Sweden | Medium |  |
-| [SE-6](styles/SE-6.md) | Swedish Grace, the 1920s classicism | Expressive 1870–1939 | Sweden | Medium |  |
+| [SE-6](styles/SE-6.md) | Swedish Grace classicism | Expressive 1870–1939 | Sweden | Medium |  |
 | [SE-7](styles/SE-7.md) | Red log farmstead with painted porch: the Hälsingland farmhouse (*hälsingegård*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-8](styles/SE-8.md) | Gotland stone farmstead and fishing huts (*gotlandsgård*, *agtak*, *strandbodar*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-9](styles/SE-9.md) | Shingled wooden church with free-standing bell tower (*spånkyrka*, *klockstapel*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-10](styles/SE-10.md) | Öland row village with limestone barns and post mills (*radby*, *malmbebyggelse*, *stubbkvarn*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-11](styles/SE-11.md) | Karlskrona naval town (*örlogsstad*) | Urban or civic | Sweden | Medium |  |
+| [SE-12](styles/SE-12.md) | Bergslagen mine and blast furnace (*gruvlave*, *hjulhus*, *mulltimmerhytta*) | Industrial or infrastructure 1870–1939 | Sweden | Medium |  |
+| [SE-13](styles/SE-13.md) | Northern church town and Sámi church camp (*kyrkstad*, *lappstad*, *kåta*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-14](styles/SE-14.md) | Vasa castle and fortified stone house (*vasaborg*, *fast hus*) | Urban or civic | Sweden | Medium |  |
+| [SE-15](styles/SE-15.md) | Norrköping yellow mill town on the rapids (*industrilandskapet*) | Industrial or infrastructure 1870–1939 | Sweden | Medium |  |
+| [SE-16](styles/SE-16.md) | Manor with stepped roof and free-standing wings (*karolinsk herrgård*, *säteritak*) | Regional or vernacular | Sweden | Medium |  |
 | [FI-1](styles/FI-1.md) | Granite and soapstone National Romanticism | Expressive 1870–1939 | Finland | Medium |  |
 | [FI-2](styles/FI-2.md) | Saarinen civic tower and station | Expressive 1870–1939 | Finland | Medium | 7 |
 | [FI-3](styles/FI-3.md) | Helsinki Jugend corner-tower apartment block (*jugend*) | Expressive 1870–1939 | Finland | Medium | 2 |

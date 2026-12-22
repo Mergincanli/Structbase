@@ -1,6 +1,6 @@
 ## Finish: from styles to kits
 
-This chapter turns Run 5's first 56 entries into a build plan; the eight styles added later for the United Kingdom (UK-9 to UK-16) are not ranked here. It shows which styles share real towns and which pairings look wrong, ranks the ten styles to build first for Musti's target scene, and gives each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
+This chapter turns Run 5's first 56 entries into a build plan; the styles added later for the United Kingdom (UK-9 to UK-16) and Sweden (SE-8 to SE-16) are not ranked here. It shows which styles share real towns and which pairings look wrong, ranks the ten styles to build first for Musti's target scene, and gives each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
 
 ### 1. Styles that combine in one believable town
 

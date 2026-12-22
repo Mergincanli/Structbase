@@ -113,15 +113,57 @@ These are the things the research looked for and could not find on any page it c
 
 - **Storey heights and window spacing, all styles.** The book *Så byggdes husen 1880–2020* (Svensk Byggtjänst) has chapters on *landshövdingehus*, National Romantic and classicist houses, but its free sample shows only one house of 1884 ([Så byggdes husen 1880–2020, sample pages](https://byggtjanstcms.byggtjanst.se/globalassets/bokhandeln/provlas/provlas_sa-byggdes-husen_1880_2020.pdf)). Buy or borrow the book.
 - **Gothenburg *landshövdingehus* (SE-1).** Window sizes, bay widths, roof pitch, street furniture, and an address with an 1880s corner tower. Chalmers' open archive lists measured drawings of windows, bays and a section, and a thesis on Såggatan 49 (2022) that failed to load here: open them in a browser, or ask Göteborgs stadsmuseum. North of Amiralitetsgatan in Majorna is the place to look for the towers.
-- **Bohuslän villages (SE-2).** Floor heights, historical shed sizes, lane widths, builders and weathering. The 2024 Chalmers thesis holds boathouse sections at 1:40 that can be scaled by hand ([Smith and Erixon, Chalmers 2024](https://odr.chalmers.se/server/api/core/bitstreams/a0b0fe54-eaeb-431b-9f2b-e154164d6b42/content)); also ask Bohusläns museum. Check on a map that Koholmen belongs to Klädesholmen. Nothing was found for Smögen.
-- **Stockholm Old Town (SE-3).** Frontages, storey heights, wall thickness, gable pitch, window sizes and plaster colours, including whether ochre and orange fronts were common in the 1930s. Try the city museum's inventories on Stockholmskällan, building-permit drawings at Stockholms stadsarkiv, or measure on Västerlånggatan.
-- **National Romanticism (SE-4).** Roof coverings, windows, brick size, wall thickness and bays of the City Hall and Court House, the wall material of Masthuggskyrkan, and examples in Västerås and Borås. Try the Göteborg University thesis *Nationalromantikens tegelmurverk* in a normal browser, the City Hall's own architecture page, and the 1925 article in *The Studio*.
-- **Visby (SE-5).** Packhouse heights, frontages and storey heights, the street number of Gamla apoteket, the address of Liljehornska huset, and the materials of Burmeisterska huset. Ask Gotlands Museum or search Bebyggelseregistret, the national register.
+- **Bohuslän villages (SE-2).** Floor heights, historical shed sizes, lane widths, builders and weathering. The 2024 Chalmers thesis holds boathouse sections at 1:40 that can be scaled by hand ([Smith and Erixon, Chalmers 2024](https://odr.chalmers.se/server/api/core/bitstreams/a0b0fe54-eaeb-431b-9f2b-e154164d6b42/content)); also ask Bohusläns museum. Check on a map that Koholmen belongs to Klädesholmen.
+- **Stockholm Old Town (SE-3).** Frontages, storey heights, wall thickness, gable pitch, window sizes and plaster colours: how common the yellow and yellow-red fronts were in the 1930s. Try the city museum's inventories on Stockholmskällan, building-permit drawings at Stockholms stadsarkiv, or measure on Västerlånggatan.
+- **National Romanticism (SE-4).** Roof covering, windows, brick size, wall thickness and bays of the City Hall and Court House, and the wall material of Masthuggskyrkan. Try the Göteborg University thesis *Nationalromantikens tegelmurverk* in a normal browser, the City Hall's own architecture page, and the 1925 article in *The Studio*.
+- **Visby (SE-5).** Packhouse frontages, window sizes and the street number of Gamla apoteket. Ask Gotlands Museum.
 - **Swedish Grace (SE-6).** Window sizes, bays and roof pitch at Röda bergen, the height of Konserthuset's columns, the sizes of the Sölvesborg court house, and the wall material and colour of Göteborgs konstmuseum. Try building-permit drawings at Stockholms stadsarkiv and Gunnar Asplund's drawings in the Canadian Centre for Architecture's online collection.
-- **Hälsingland farms (SE-7).** House lengths and widths, room heights, log thickness, window sizes and roof pitch. Ask Länsmuseet Gävleborg or Nordiska museet for measured drawings.
-- **Weathering and war damage, all styles.** Weathering is sourced only for Visby's plinths, one Old Town portal and log repair in Hälsingland. No opened page reports war damage to any of these seven styles; that is a gap in what was read, not proof that there was none.
+- **Hälsingland farms (SE-7).** House widths, room heights, log thickness, window sizes and roof pitch. Ask Länsmuseet Gävleborg or Nordiska museet for measured drawings.
+- **Weathering and war damage, all styles.** Weathering is sourced only for Visby's plinths, one Old Town portal and log repair in Hälsingland. No opened page reports war damage to any of the first seven styles; that is a gap in what was read, not proof that there was none.
 - **Street furniture.** Kiosks, advertising pillars, tram poles, post boxes, street name plates and the exact shape of the street lamps. Try Stockholms stadsarkiv, the tram museum and DigitaltMuseum.
-- **Northern Sweden.** No page was opened on the church town of Gammelstad or the wooden towns of Hudiksvall and Haparanda. Start with UNESCO's file on Gammelstad and the municipalities.
+- **Northern Sweden.** The wooden towns of Hudiksvall and Haparanda were not researched. Start with the municipalities.
+- **SE-8, storey heights and window sizes of the farmhouses.** Ask Gotlands Museum in Visby for any measured drawings of Petes and Kattlunds, or measure there; both are open as museum farms.
+- **SE-8, length, width and wall height of a fishing hut.** Look in the municipal inventory of fishing places at gotland.se (KMPfiskelagen), or measure at Tomtbod and Helgumannen.
+- **SE-8, roof pitch in degrees for sedge, flag and tile roofs, and the thickness of a sedge roof.** Erik W. Ohlsson's article "Agtak och nutida täckatingar" in the yearbook Från Gutabygd, 1979, pages 50 to 71, is the first place to look.
+- **SE-8, how many sedge roofs were left in the 1930s.** Ask Gotlands Museum or the Heritage Board's archive for the farm surveys of the time.
+- **SE-9, exact heights, roof slope and window spacing of the churches.** The drawing measured here comes from the series *Sveriges Kyrkor*: look up Marian Ullén's volume on Granhult and Nottebäck (Åseda 1977), and Ullén's book *Medeltida träkyrkor*.
+- **SE-9, measured height of any standing bell tower.** Ask the parishes of Habo, Håsjö or Granhult, or the archive of the Swedish National Heritage Board (Antikvarisk-topografiska arkivet, Stockholm).
+- **SE-9, a Halland church that wore shingles in the 1930s.** None could be confirmed; ask the county museum service of Halland or go through the parish churches there in the building register.
+- **SE-9, old photographs and sizes of church stables.** Look in the county museums of Östergötland and Jämtland and in the Heritage Board's picture archive.
+- **SE-10, storey heights of farmhouses and cottages.** Kalmar county museum's archive and the building inventories of southern Öland from the late 1970s.
+- **SE-10, width, height and roof pitch of the barns.** Gunnar Henriksson, *Skiftesverk på Öland*, and the measured drawings in the archive of the Swedish National Heritage Board in Stockholm.
+- **SE-10, body and sail sizes of a farm post mill.** Evert Johansson, *Ölands väderkvarnar*, or the Öland mill society.
+- **SE-10, height of the alum works chimney at Degerhamn.** Kalmar county board.
+- **SE-10, lamps, signs and fuel pumps in the villages in the 1930s.** Mårten Sjöbeck's photographs in the picture database of the Swedish National Heritage Board.
+- **SE-11, storey heights and window spacing of stores, barracks and officers' houses.** Drawings in Krigsarkivet, Stockholm, and in the archive of Fortifikationsverket; or measure on Stumholmen, which is open to the public.
+- **SE-11, height and width of the Wasa shed, and the size of the Five-Finger Dock.** Marinmuseum in Karlskrona and the dockyard history society, Varvshistoriska föreningen.
+- **SE-11, diameter, height and wall thickness of Godnatt and Kurrholmen.** Statens fastighetsverk, which looks after both, and Krigsarkivet. The register calls the towers round, while photographs of Godnatt show many flat sides.
+- **SE-11, plot and house sizes on Björkholmen.** Blekinge museum and the town's building archive.
+- **SE-11, wall colours of the yard in the 1930s.** Colour surveys at Fortifikationsverket and Blekinge museum.
+- **SE-11, street lamps, shop signs and quay cranes of the 1930s.** Photographs in Blekinge museum and Marinmuseum.
+- **SE-12, storey and eaves heights.** The county boards' protection files for Stora Hagen, Creutz *lave* and Solgruvestugan may hold measured drawings; the mine archives at Dalarnas museum and Tekniska museet are the next place to ask.
+- **SE-12, a daylight photograph of the Nordschakt headframe at Dannemora.** Commons has none under its name; try Upplandsmuseet's picture archive and the county board of Uppsala.
+- **SE-12, material, height and architect of the wedge-shaped headframe at Grängesberg, about 1925.** The Tekniska museet picture caption gives only the date; try the Grängesberg company archive.
+- **SE-12, first colours of headframes before 1900.** No paint study was opened; try the restoration reports for Mossgruvan (1986) and Kilgruvan (1987).
+- **SE-12, lamps, signs and fences in mine yards.** Nothing written was found; older photographs at Tekniska museet and Örebro läns museum are the best lead.
+- **SE-13, the plan size and wall height of an ordinary church cottage.** Ask Norrbottens museum in Luleå and Skellefteå museum for measured drawings, or look in Ragnar Bergling's *Kyrkstaden i övre Norrland* (1964).
+- **SE-13, the scale of the drawings of Fatmomakke's huts 79 and 107.** Skellefteå museum drew them in 2021.
+- **SE-13, the size and height of the log huts and stores at Arvidsjaur.** Ask Norrbottens museum or the local Sámi association; Ernst Manker surveyed the place in 1943, and Nordiska museet keeps his photographs.
+- **SE-13, the look of Åsele's and Norrfjärden's cottages and Leksand's stables.** No usable photograph was found on Commons; try DigitaltMuseum, Västerbottens museum, Piteå museum and Dalarnas museum.
+- **SE-13, the thickness of the log walls.** Measure at a corner in Lövånger or Gammelstad.
+- **SE-14, heights and tower widths of Gripsholm, Kalmar, Vadstena and Uppsala.** Measured drawings and care plans (*vårdprogram*) of the National Property Board; Martin Olsson's volumes on Kalmar.
+- **SE-14, storey heights, window sizes and roof pitches.** Survey drawings in the Antiquarian-Topographical Archive (ATA), Stockholm; for Vik, the regional museum in Uppsala.
+- **SE-14, wall colour of Uppsala in the 1930s.** The present scheme goes back to the 1740s and was put back in 2002–2003; look for colour postcards and the county archive's repair files.
+- **SE-14, lamps, benches and paving in castle yards of the 1930s.** Photographs of the 1920s and 1930s in the Kulturmiljöbild collection of the National Heritage Board.
+- **SE-15, storey heights, window bays and wall thickness of the yellow mills.** Ask Norrköpings stadsmuseum and the city archive (Norrköpings stadsarkiv) for building-permit drawings of Bomullsspinneriet and Drags.
+- **SE-15, original paint colours of plaster and trim.** Look for colour surveys at Östergötlands museum or in the files of the county board (Länsstyrelsen Östergötland).
+- **SE-15, architect and exact year of Bomullsspinneriet, Strykbrädan and the large river block at Drags.** Ask the archive of Holmen and Norrköpings stadsmuseum.
+- **SE-15, tram depot, street lamps and the building of Bergsbron.** No opened page describes them; try the local tramway society or the city archive.
+- **SE-16, storey heights, window sizes and roof angles.** Survey drawings of Skogaholm (measured in 1932) at Skansen and Nordiska museet, and the Antiquarian-Topographical Archive (ATA), Stockholm.
+- **SE-16, sizes of Riddarhuset, Fullerö and Stola.** Riddarhuset's own archive; survey drawings in ATA; Västmanland and Västergötland museums.
+- **SE-16, model drawings for officers' houses.** Krigsarkivet, Stockholm; one for a colonel's house is reproduced in Fataburen 1932.
+- **SE-16, a parsonage with the full roof and a surviving example in Skåne.** None was found in the register; try diocesan archives and the regional museum in Kristianstad.
+- **SE-16, wall colours in the 1930s.** Dated colour postcards and repair files of the county museums.
 
 ## Finland
 

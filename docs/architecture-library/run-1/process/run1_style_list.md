@@ -55,6 +55,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Denmark (8)
 
+(Widened to 16 on 22 December 2026, with DK-9 to DK-16; see `notes/dk_depth_1.md`. The codes DK-01 to DK-07 in the last column are those of the first survey and have nothing to do with the new entries.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | DK-1 | Christian IV Renaissance (with a pointer to Kristianstad in Scania) | U | DK-01 |

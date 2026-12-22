@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Lithuania | Medium | Rank 9 |
 
-Data: the `LT-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
+Data: the `LT-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) and of Sweden's own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A compact block of three to five storeys with a rounded corner, long round-ended balconies, folk-pattern ornament and a high parapet that hides a low roof.

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-3` row of [run5_styles.csv](../run5_styles.csv) and its 1 example place in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
+Data: the `SP-3` row of [run5_styles.csv](../run5_styles.csv) and its 1 example place in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) and of Sweden's own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A giant rendered power house wearing a steep slate house-roof with two rows of dormers, at the foot of huge iron pipes that slope down from a long flat-roofed dam building.
