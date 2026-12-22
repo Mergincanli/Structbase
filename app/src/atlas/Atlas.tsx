@@ -40,7 +40,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   const marks = useRef<HTMLDivElement>(null);
   const camera = useRef<Camera>(null);
   const [k, setK] = useState(1); // the scale the map came to rest at
-  const [inView, setInView] = useState(''); // the part of the map on show, once somebody zooms in
+  const [inView, setInView] = useState(''); // once somebody zooms in: the part of the map on show and its scale, a little ahead of k
   const [ready, setReady] = useState(false);
   const [hover, setHover] = useState<Hover | null>(null);
   const [active, setActive] = useState<string | null>(null);
@@ -107,7 +107,12 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   };
 
   useLayoutEffect(() => {
-    let shownK = 0, wasMoving = false;
+    let shownK = 0, wasMoving = false, looked = 0;
+    const look = (v: View) => {
+      const { w, h } = camera.current!.size;
+      looked = performance.now();
+      setInView(v.k > 0.6 ? [-v.x / v.k, -v.y / v.k, (w - v.x) / v.k, (h - v.y) / v.k].map(Math.round).join(' ') + ` ${v.k.toFixed(2)}` : '');
+    };
     const cam: Camera = new Camera(stage.current!, (v, moving) => {
       const m = marks.current, printed = [plate.current, overlay.current];
       if (!m) return;
@@ -119,11 +124,13 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
         m.style.setProperty('--size', String(sizeAt(v.k)));
       }
       if (moving !== wasMoving) { wasMoving = moving; stage.current!.classList.toggle('moving', moving); }
-      if (moving) return;
+      if (moving) { // somebody who zooms in finds the drawings ready when the map comes to rest
+        if (v.k > 0.6 && !before.current && performance.now() - looked > 200) look(v);
+        return;
+      }
       for (const layer of printed) layer!.style.setProperty('--z', String(v.k ** 0.72));
       setK(v.k);
-      const { w, h } = cam.size;
-      setInView(v.k > 0.6 ? [-v.x / v.k, -v.y / v.k, (w - v.x) / v.k, (h - v.y) / v.k].map(Math.round).join(' ') : '');
+      look(v);
     }, [home[0] - ROAM, home[1] - ROAM, home[2] + ROAM, home[3] + ROAM], map.drawn);
     camera.current = cam;
     cam.minK = Math.min(overview().k * 0.75, 0.5);
@@ -259,7 +266,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
                 );
               })}
             </svg>
-            {ready && seenEurope.current && <Landmarks map={map} grow={k * (narrow ? 0.95 : 0.82)} view={inView} />}
+            {ready && seenEurope.current && <Landmarks map={map} k={k} grow={narrow ? 0.95 : 0.82} view={inView} />}
           </div>
         </div>
 
