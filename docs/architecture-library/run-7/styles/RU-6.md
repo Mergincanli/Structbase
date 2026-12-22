@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Russia | Medium | No |
 
-Data: the `RU-6` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-6` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Smooth pale walls of glazed brick, one oversized curved window, and a band of mosaic flowers high up under a cornice that juts out like the brim of a hat.
@@ -92,11 +92,11 @@ Data: the `RU-6` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow (Russia)**. The villa type, 1900–02, in light glazed brick with bands of mosaic; a museum since 1965 ([Moskvich Mag: Ryabushinsky mansion](https://moskvichmag.ru/?p=212632)).
   - Maps: [Google Maps: Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Ryabushinsky+Mansion,+Malaya+Nikitskaya+ulitsa+6%2F2,+Moscow,+Russia)
-  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category, some pictures dated 1904) (pick photographs from before 1945)
   - Images: [Google Images: Moscow Modern Ryabushinsky Mansion Moscow](https://www.google.com/search?tbm=isch&q=Moscow+Modern+Ryabushinsky+Mansion+Moscow)
 - **Isakov House, ulitsa Prechistenka 28, Moscow (Russia)**. The block of flats with the deep cornice on metal brackets, 1906; a federal monument ([Moscow heritage office: Isakov house, Prechistenka 28](https://www.mos.ru/upload/documents/files/8393/1AktGIKEECPPREChISTENKAot31032021%281%29.pdf)).
   - Maps: [Google Maps: Isakov House, ulitsa Prechistenka 28, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Isakov+House,+ulitsa+Prechistenka+28,+Moscow,+Russia)
-  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category, some pictures dated 1853 to 1912) (pick photographs from before 1945)
   - Images: [Google Images: Moscow Modern Isakov House Prechistenka Moscow](https://www.google.com/search?tbm=isch&q=Moscow+Modern+Isakov+House+Prechistenka+Moscow)
 - **Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod (Russia)**. Many-coloured tile and a gabled river front, dated 1913–16 by a specialist ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)) and 1910–14 by a travel page ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)). A project of 2022 changes its use and partly rebuilds the inside ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)).
   - Maps: [Google Maps: Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod, Russia](https://www.google.com/maps/search/?api=1&query=Rukavishnikov+Bank,+Rozhdestvenskaya+ulitsa+23,+Nizhny+Novgorod,+Russia)
@@ -104,7 +104,7 @@ Data: the `RU-6` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
   - Images: [Google Images: Shekhtel Rukavishnikov Bank Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Shekhtel+Rukavishnikov+Bank+Nizhny+Novgorod)
 - **Terebin House, ulitsa Krupskoy 10, Pavlovo (Russia)**. The small-town version with a measured front, 1908–11; a regional monument, disused ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)).
   - Maps: [Google Maps: Terebin House, ulitsa Krupskoy 10, Pavlovo, Russia](https://www.google.com/maps/search/?api=1&query=Terebin+House,+ulitsa+Krupskoy+10,+Pavlovo,+Russia)
-  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town, some pictures dated 1900) (pick photographs from before 1945)
   - Images: [Google Images: Art Nouveau Terebin House Pavlovo Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Terebin+House+Pavlovo+Nizhny+Novgorod)
 
 ## 12. Nano Banana 3 prompt

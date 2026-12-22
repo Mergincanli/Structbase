@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Eastern Europe | Romania and Ukraine | Medium | No |
 
-Data: the `ROUA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `ROUA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A small dark log church under a huge, steep shingle roof, with a tower over the entrance that runs up into one needle spire, often between four corner turrets.

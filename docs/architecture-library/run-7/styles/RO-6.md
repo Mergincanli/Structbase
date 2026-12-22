@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Romania | High | No |
 
-Data: the `RO-6` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RO-6` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** An unbroken street wall of low half-hipped gables and high gate walls, with a church turned into a small castle rising behind its own ring wall.
@@ -89,11 +89,11 @@ Village masons and carpenters. No names were found on the pages opened.
 
 - **Fortified church and main street, Viscri (Transylvania, Brașov county)**. The measured keep and ring wall, with towers of 1630 to 1650; repaired in 1970–71 ([Burgenwelt: Viscri](https://www.burgenwelt.org/rumaenien/viscri/burgenwelt-viscri-rumaenien.pdf)). Do not use house no. 163, largely a rebuild after its fall in 2001 ([Mihai Eminescu Trust: 163 Viscri](https://mihaieminescutrust.org/Content/Projects/Buildings/Viscri.html)).
   - Maps: [Google Maps: Fortified church, Viscri, Romania](https://www.google.com/maps/search/?api=1&query=Fortified+church,+Viscri,+Romania)
-  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village, some pictures dated 1933) (pick photographs from before 1945)
   - Images: [Google Images: Viscri sat săsesc biserică fortificată](https://www.google.com/search?tbm=isch&q=Viscri+sat+s%C4%83sesc+biseric%C4%83+fortificat%C4%83)
 - **Fortified church, Prejmer (Transylvania, Brașov county)**. The highest of the four ring walls given above, with storerooms inside it; listed, and brought back to an earlier form in 1960–70 ([Wikipedia: Prejmer fortified church](https://en.wikipedia.org/wiki/Prejmer_fortified_church)).
   - Maps: [Google Maps: Fortified church, Prejmer, Romania](https://www.google.com/maps/search/?api=1&query=Fortified+church,+Prejmer,+Romania)
-  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category, some pictures dated 1900) (pick photographs from before 1945)
   - Images: [Google Images: Prejmer biserică fortificată zid](https://www.google.com/search?tbm=isch&q=Prejmer+biseric%C4%83+fortificat%C4%83+zid)
 - **Citadel and village, Câlnic (Transylvania, Alba county)**. A ring wall of 7 m round a four-storey dwelling tower, begun about 1270 and sold to the villagers in 1430 ([Kirchenburgen.org: church-castle leaflet](https://kirchenburgen.org/wp-content/uploads/2014/04/PDF-Unesco-Kirchenburgen.pdf)).
   - Maps: [Google Maps: Câlnic Citadel, Câlnic, Romania](https://www.google.com/maps/search/?api=1&query=C%C3%A2lnic+Citadel,+C%C3%A2lnic,+Romania)

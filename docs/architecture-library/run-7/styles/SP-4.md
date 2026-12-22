@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Local spotlights | Medium | No |
 
-Data: the `SP-4` row of [run7_styles.csv](../run7_styles.csv) and its 2 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `SP-4` row of [run7_styles.csv](../run7_styles.csv) and its 2 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A tower-high timber church, either a pyramid of 22 small domes or one steep timber tent, with its logs hidden under boards in the 1930s.
@@ -75,7 +75,7 @@ No builder is named in the sources read.
   - Images: [Google Images: Church of the Transfiguration Kizhi 1930s boarded walls](https://www.google.com/search?tbm=isch&q=Church+of+the+Transfiguration+Kizhi+1930s+boarded+walls)
 - **Church of the Ascension, Piyala (Arkhangelsk region, Russia)**. The tented type, 1651–54 ([Sobory.ru: Piyala](https://sobory.ru/o/voznesenskaya-tserkov-piyala)), called the tallest surviving wooden church in Russia; emergency works of 2022–23 replaced the structure of the tent ([Interfax: Piyala](https://www.interfax.ru/culture/926445)).
   - Maps: [Google Maps: Church of the Ascension, Piyala, Russia](https://www.google.com/maps/search/?api=1&query=Church+of+the+Ascension,+Piyala,+Russia)
-  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex, some pictures dated 1913) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
   - Images: [Google Images: Ascension Church Piyala wooden tented church](https://www.google.com/search?tbm=isch&q=Ascension+Church+Piyala+wooden+tented+church)
 
 ## 12. Nano Banana 3 prompt

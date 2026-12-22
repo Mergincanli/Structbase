@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Romania | Medium | No |
 
-Data: the `RO-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RO-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A white, nearly blind box of three low levels under a shingled pyramid roof, opening only at the top into a gallery of trefoil arches.

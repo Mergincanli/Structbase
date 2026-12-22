@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Russia | High | No |
 
-Data: the `RU-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A continuous wall of pale stuccoed houses under one level cornice, low metal roofs cut by blank firewalls, and an arched gate leading to courts as deep and narrow as wells.
@@ -93,7 +93,7 @@ Data: the `RU-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Gorstkin House, Fontanka embankment 91, Saint Petersburg (Russia)**. The plain stuccoed house of 1875 with rusticated base, cut corner and well court; a regional monument since 2016 ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)).
   - Maps: [Google Maps: Fontanka embankment 91, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Fontanka+embankment+91,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street, some pictures dated 1941) (pick photographs from before 1945)
   - Images: [Google Images: income house Fontanka 91 Saint Petersburg](https://www.google.com/search?tbm=isch&q=income+house+Fontanka+91+Saint+Petersburg)
 - **Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg (Russia)**. The Northern Modern variant round an open garden court, 1900–04; a regional monument ([Znanie: Lidval house](https://znanierussia.ru/articles/Доходный_дом_Лидваль)).
   - Maps: [Google Maps: Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Lidval+House,+Kamennoostrovsky+prospekt+1%E2%80%933,+Saint+Petersburg,+Russia)

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-1` row of [run7_styles.csv](../run7_styles.csv) and its 2 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `SP-1` row of [run7_styles.csv](../run7_styles.csv) and its 2 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A small free-standing showpiece on a square or boulevard, shaped as a shell, a five-sided stack of tiers or twin blocks with a passage, and marked by lit "METRO" letters.
@@ -71,7 +71,7 @@ Not documented online. Rain streaks below the wide cornices are likely (estimate
 
 - **Sokolniki Metro pavilion, Moscow (Russia)**. The best described of the family, 1935, between Rusakovskaya ulitsa and Sokolniki park; its cornice heights are protected ([Sokolniki expert report](https://www.mos.ru/upload/documents/files/5729/gMoskvastSokolnikiMoskvastSokolniki.pdf)).
   - Maps: [Google Maps: Sokolniki Metro station, Rusakovskaya ulitsa, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Sokolniki+Metro+station,+Rusakovskaya+ulitsa,+Moscow,+Russia)
-  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
+  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category, some pictures dated 1935) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
   - Images: [Google Images: Sokolniki Metro pavilion 1935 Moscow](https://www.google.com/search?tbm=isch&q=Sokolniki+Metro+pavilion+1935+Moscow)
 - **Arbatskaya Metro pavilion, Moscow (Russia)**. The five-sided one, 1935, on the square of Arbatskiye Vorota, today's Filyovskaya line ([Wikipedia: Arbatskaya](https://en.wikipedia.org/wiki/Arbatskaya_(Filyovskaya_line))). The arch-shaped pavilion beside it is of 1953: leave it out ([Arbatskaya expert report](https://www.mos.ru/upload/documents/files/1144/Aktarbatskaya250623secp.pdf)).
   - Maps: [Google Maps: Arbatskaya Metro station Filyovskaya line, Arbatskiye Vorota, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Arbatskaya+Metro+station+Filyovskaya+line,+Arbatskiye+Vorota,+Moscow,+Russia)

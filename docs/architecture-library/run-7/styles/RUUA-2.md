@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Expressive 1870–1939 | Shared styles: Eastern Europe | Russia and Ukraine | Medium | Rank 5 |
 
-Data: the `RUUA-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RUUA-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Low, plain blocks set in parallel, at an angle or on a strict grid among green courts, joined by half-arches or raised at one corner, with one glazed canteen for them all.
@@ -83,15 +83,15 @@ Data: the `RUUA-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 exampl
 
 - **Traktornaya Street estate, Traktornaya ulitsa 3–10, Saint Petersburg (Russia)**. The half-arch street, 1925–27, by Gegello, Nikolsky and Simonov ([ArchDaily: Leningrad avant-garde](https://www.archdaily.com/801577/hidden-history-of-st-saint-petersburgs-leningrad-era-avant-garde)); house numbers from a city guide ([t-j.ru: avant-garde Saint Petersburg](https://t-j.ru/avangard-spb-1/)).
   - Maps: [Google Maps: Traktornaya ulitsa 3, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Traktornaya+ulitsa+3,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street, some pictures dated 1920) (pick photographs from before 1945)
   - Images: [Google Images: Traktornaya ulitsa constructivist estate Saint Petersburg](https://www.google.com/search?tbm=isch&q=Traktornaya+ulitsa+constructivist+estate+Saint+Petersburg)
 - **Ship House, prospekt Lenina 49, Ivanovo (Russia)**. The landmark block with a tower, 1929–30, by D. F. Fridman; a listed federal monument, never thoroughly repaired until works began in 2024 ([Znanie Russia: Ship House](https://znanierussia.ru/articles/%D0%94%D0%BE%D0%BC-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29)).
   - Maps: [Google Maps: Ship House, prospekt Lenina 49, Ivanovo, Russia](https://www.google.com/maps/search/?api=1&query=Ship+House,+prospekt+Lenina+49,+Ivanovo,+Russia)
-  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category, some pictures dated 1931) (pick photographs from before 1945)
   - Images: [Google Images: Dom Korabl Ivanovo constructivism](https://www.google.com/search?tbm=isch&q=Dom+Korabl+Ivanovo+constructivism)
 - **New Kharkiv, Myru Street 20, Kharkiv (Ukraine)**. A surviving house of the first stage, 1930–33, by Yevhen Lymar; with Biblyka Street 19 it fills one block ([Moniacs: KhTZ](https://moniacs.kh.ua/en/khtz/)).
   - Maps: [Google Maps: Myru Street 20, Kharkiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Myru+Street+20,+Kharkiv,+Ukraine)
-  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv) (pick photographs from before 1945)
+  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex, some pictures dated 1930) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: New Kharkiv KhTZ sotsmisto constructivism](https://www.google.com/search?tbm=isch&q=New+Kharkiv+KhTZ+sotsmisto+constructivism)
 - **Khavsko-Shabolovsky estate, Serpukhovsky Val 22, building 2, Moscow (Russia)**. The angled estate in red and white; 24 houses were planned and 15 built ([Moskvich Mag: Khavsko-Shabolovsky](https://moskvichmag.ru/?p=178698)), in 1927–30 ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)). Do not copy the outline of no. 24, building 2, which was raised in the 1970s and 1980s ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)).
   - Maps: [Google Maps: Serpukhovsky Val 22, building 2, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Serpukhovsky+Val+22,+building+2,+Moscow,+Russia)

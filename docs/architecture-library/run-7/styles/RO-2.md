@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Romania | Medium | Rank 2 |
 
-Data: the `RO-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RO-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A low stuccoed house in its own garden or yard, with a big mansard roof, corner turret and dormers, and a shell of iron and glass over the door.

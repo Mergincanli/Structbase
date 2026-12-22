@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Romania | Medium | No |
 
-Data: the `RO-7` row of [run7_styles.csv](../run7_styles.csv) and its 3 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RO-7` row of [run7_styles.csv](../run7_styles.csv) and its 3 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A huge, nearly blank brick box on the quay, either long and low like a warehouse or as tall as a twelve-storey block, with a honeycomb of concrete grain cells inside.
@@ -80,15 +80,15 @@ No source was found. Inference: river damp and salts at the foot of the brick, r
 
 - **Saligny silos, berths 17 and 18, Constanța (Dobruja)**. The tall version, 1906–09 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)), in industrial use ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). Two warehouses were planned in 1906 ([Navy Museum: port of Constanța in 1906](https://muzeulmarinei.ro/wp-content/uploads/2024/06/9-ok.-Dumitrascu-Lavinia.pdf)); a newspaper counts three today ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). The third is undated, so draw a pair.
   - Maps: [Google Maps: Silozurile Saligny, Portul Constanța, Constanța, Romania](https://www.google.com/maps/search/?api=1&query=Silozurile+Saligny,+Portul+Constan%C8%9Ba,+Constan%C8%9Ba,+Romania)
-  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category for the type in Romania) (pick photographs from before 1945)
+  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category, some pictures dated 1914) (pick photographs from before 1945)
   - Images: [Google Images: silozuri Anghel Saligny Port Constanța](https://www.google.com/search?tbm=isch&q=silozuri+Anghel+Saligny+Port+Constan%C8%9Ba)
 - **Silo of the Brăila docks, Brăila (Wallachia)**. The low version, 1884–88 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: [Google Maps: Siloz Anghel Saligny, Docurile Brăila, Brăila, Romania](https://www.google.com/maps/search/?api=1&query=Siloz+Anghel+Saligny,+Docurile+Br%C4%83ila,+Br%C4%83ila,+Romania)
-  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex, some pictures dated 1933 to 1943) (pick photographs from before 1945)
   - Images: [Google Images: siloz Anghel Saligny docuri Brăila](https://www.google.com/search?tbm=isch&q=siloz+Anghel+Saligny+docuri+Br%C4%83ila)
 - **Silo of the Galați docks, Portul Docuri, Galați (Moldavia)**. Its twin, 1884–89 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: [Google Maps: Siloz Anghel Saligny, Portul Docuri, Galați, Romania](https://www.google.com/maps/search/?api=1&query=Siloz+Anghel+Saligny,+Portul+Docuri,+Gala%C8%9Bi,+Romania)
-  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex, some pictures dated 1898 to 1942) (pick photographs from before 1945)
   - Images: [Google Images: siloz Anghel Saligny Portul Docuri Galați](https://www.google.com/search?tbm=isch&q=siloz+Anghel+Saligny+Portul+Docuri+Gala%C8%9Bi)
 
 ## 12. Nano Banana 3 prompt

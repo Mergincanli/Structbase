@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Russia | Medium | No |
 
-Data: the `RU-8` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-8` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A wide market square walled in by long, low, plastered arcades, one arch to each shop, with a single yellow fire tower on a columned base standing up out of the flat town like a chess piece.
@@ -90,7 +90,7 @@ Data: the `RU-8` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Red Rows and Large Flour Rows, Susaninskaya ploshchad, Kostroma (Russia)**. The largest sourced arcades, from 1775 and the early 19th century, still used as shops and market ([Tonkosti: trading rows of Kostroma](https://tonkosti.ru/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5_%D1%80%D1%8F%D0%B4%D1%8B_%D0%B2_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B5)).
   - Maps: [Google Maps: Trading Rows, Susaninskaya ploshchad, Kostroma, Russia](https://www.google.com/maps/search/?api=1&query=Trading+Rows,+Susaninskaya+ploshchad,+Kostroma,+Russia)
-  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square, some pictures dated 1900 to 1913) (pick photographs from before 1945)
   - Images: [Google Images: trading rows arcade Susaninskaya Kostroma](https://www.google.com/search?tbm=isch&q=trading+rows+arcade+Susaninskaya+Kostroma)
 - **Fire Tower, ulitsa Simanovskogo 1/2, Kostroma (Russia)**. The columned tower of 1824–27, 35 m high; address from a travel guide ([Tonkosti: Kostroma fire tower](https://tonkosti.ru/%D0%9F%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%8B)). Today's lantern is a restoration of the 1950s ([Ermakvagus: Kostroma watchtower](https://ermakvagus.com/Europe/Russia/kostroma/watchtower.html)).
   - Maps: [Google Maps: Fire Tower, ulitsa Simanovskogo 1/2, Kostroma, Russia](https://www.google.com/maps/search/?api=1&query=Fire+Tower,+ulitsa+Simanovskogo+1%2F2,+Kostroma,+Russia)
@@ -98,7 +98,7 @@ Data: the `RU-8` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
   - Images: [Google Images: fire tower kalancha Kostroma](https://www.google.com/search?tbm=isch&q=fire+tower+kalancha+Kostroma)
 - **Gostiny Dvor, ploshchad Stary Torg, Kaluga (Russia)**. Fourteen blocks from the late 18th century on, bright red today, each front different ([Tonkosti: Kaluga Gostiny Dvor](https://tonkosti.ru/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80_%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B8)).
   - Maps: [Google Maps: Gostiny Dvor, ploshchad Stary Torg, Kaluga, Russia](https://www.google.com/maps/search/?api=1&query=Gostiny+Dvor,+ploshchad+Stary+Torg,+Kaluga,+Russia)
-  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category, some pictures dated 1913 to 1914) (pick photographs from before 1945)
   - Images: [Google Images: Gostiny Dvor trading rows Kaluga](https://www.google.com/search?tbm=isch&q=Gostiny+Dvor+trading+rows+Kaluga)
 - **Fire Tower, ulitsa Gertsena 2, Rybinsk (Russia)**. The tall late variant of 1912, 48 m ([Tonkosti: Rybinsk fire tower](https://tonkosti.ru/%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0)). It is almost ninety years younger than Kostroma's and no source read gives its shape, so use it for height only.
   - Maps: [Google Maps: Fire Tower, ulitsa Gertsena 2, Rybinsk, Russia](https://www.google.com/maps/search/?api=1&query=Fire+Tower,+ulitsa+Gertsena+2,+Rybinsk,+Russia)

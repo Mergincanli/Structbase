@@ -90,7 +90,7 @@ Style, not building type: one way of ordering and painting a wealthy house, by m
 
 - **Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv (Bulgaria)**. A symmetrical front on a slope, built in 1847 and now the Regional Ethnographic Museum ([Wikipedia: Plovdiv Regional Ethnographic Museum](https://en.wikipedia.org/wiki/Plovdiv_Regional_Ethnographic_Museum)).
   - Maps: {{MAPS: Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv, Bulgaria}}
-  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category, some pictures dated 1888) (pick photographs from before 1945)
   - Images: {{IMAGES: Plovdiv symmetrical Revival house Kuyumdzhioglu}}
 - **Hindliyan House, 4 Artin Gidikov Street, Plovdiv (Bulgaria)**. Built in 1834–35; the best source for colour, painted columns and the yard ([Wander-Lush: Hindliyan House](https://wander-lush.org/bulgarian-architecture-hindliyan-house/)).
   - Maps: {{MAPS: Hindliyan House, 4 Artin Gidikov Street, Plovdiv, Bulgaria}}
@@ -224,7 +224,7 @@ Style, not building type: it is one way of dressing a wall, in brick bands, reli
   - Images: {{IMAGES: Holy Synod Palace Sofia majolica frieze}}
 - **Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven (Bulgaria)**. The domed type in a second town, 1903–07 ([Wikipedia: Pleven mausoleum](https://en.wikipedia.org/wiki/St_George_the_Conqueror_Chapel_Mausoleum)). Its walls are not described on any page opened, so check for stripes in a photograph first.
   - Maps: {{MAPS: Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven, Bulgaria}}
-  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category, some pictures dated 1906 to 1918) (pick photographs from before 1945)
   - Images: {{IMAGES: Saint George Chapel Mausoleum Pleven dome}}
 
 #### 12. Nano Banana 3 prompt
@@ -459,7 +459,7 @@ No source describes it. Inference: lichen on roof plates and rubble, plaster kep
   - Images: {{IMAGES: Raykovo Smolyan Cheshite houses}}
 - **Old School, Kovachevitsa (Bulgaria)**. A two-storey house, now a museum ([Wikipedia: Kovachevitsa](https://en.wikipedia.org/wiki/Kovachevitsa)), in the village whose lanes and storeys are described above.
   - Maps: {{MAPS: Old School, Kovachevitsa, Bulgaria}}
-  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village, some pictures dated 1882 to 1908) (pick photographs from before 1945)
   - Images: {{IMAGES: Kovachevitsa stone houses}}
 
 #### 12. Nano Banana 3 prompt
@@ -568,11 +568,11 @@ No source describes ageing. Inference: salt wind turns the boards silver-grey, n
   - Images: {{IMAGES: Nessebar Ethnographic Museum wooden house}}
 - **Kurdilis House, Sozopol (Bulgaria)**. One of the named boarded houses of the old town, now the Ethnographic Museum ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: {{MAPS: Kurdilis House, Sozopol, Bulgaria}}
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
   - Images: {{IMAGES: Sozopol old wooden house Kurdilis}}
 - **Kurtidi House, Sozopol (Bulgaria)**. Known as the "Thracian Inn", with fretwork in a room on the second floor ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: {{MAPS: Kurtidi House, Sozopol, Bulgaria}}
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
   - Images: {{IMAGES: Sozopol old wooden house Kurtidi}}
 - **Old Pomorie Houses, Pomorie (Bulgaria)**. A street scene: two storeys, stone below and horizontal pine planks above, cart doors and cobbles ([Visit Bulgaria: Old Pomorie houses](https://visitbulgaria.com/?p=174143)).
   - Maps: {{MAPS: Old Pomorie Houses, Pomorie, Bulgaria}}

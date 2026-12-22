@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Ukraine | Medium | No |
 
-Data: the `UA-7` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `UA-7` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A white cross-shaped brick church with five domes on eight-sided drums, much the same from every side, and beside it a free-standing tower that climbs in tiers of columns to a small dome or spire.
@@ -94,7 +94,7 @@ Data: the `UA-7` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
   - Images: [Google Images: Cossack Baroque Saint Catherine's Church Chernihiv](https://www.google.com/search?tbm=isch&q=Cossack+Baroque+Saint+Catherine%27s+Church+Chernihiv)
 - **Bell tower of the Trinity Monastery, Lva Tolstoho Street 92, Chernihiv (Ukraine)**. The broad tower, 1771–75, ochre and white; repaired after the bombing ([sobory.ru: Trinity Monastery, Chernihiv](https://sobory.ru/article/?object=01652)). The street may have a new name.
   - Maps: [Google Maps: Trinity Monastery bell tower, Chernihiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Trinity+Monastery+bell+tower,+Chernihiv,+Ukraine)
-  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category, some pictures dated 1899) (pick photographs from before 1945)
   - Images: [Google Images: Cossack Baroque Trinity Monastery bell tower Chernihiv](https://www.google.com/search?tbm=isch&q=Cossack+Baroque+Trinity+Monastery+bell+tower+Chernihiv)
 - **Cathedral of the Nativity of the Virgin with its bell tower, Kozelets (Chernihiv region)**. The diagonal five-dome plan, 1752–63, and the slim tower, begun in 1766 ([sobory.ru: Kozelets cathedral](https://sobory.ru/article/?object=01444)).
   - Maps: [Google Maps: Cathedral of the Nativity of the Virgin, Kozelets, Ukraine](https://www.google.com/maps/search/?api=1&query=Cathedral+of+the+Nativity+of+the+Virgin,+Kozelets,+Ukraine)

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Bulgaria | Medium | No |
 
-Data: the `BG-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `BG-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A timber upper floor with an open gallery hangs over a rough stone base, under a roof so low and wide that the house looks like a box wearing a flat hat.

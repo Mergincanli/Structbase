@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Serbia | Medium | No |
 
-Data: the `SR-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `SR-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A brick street front banded with pale mortar, set with rosettes and chequerboards round large or arched windows, and on some corners crowned by a ribbed dome.
@@ -90,7 +90,7 @@ Style, not building type: it is one way of dressing a front, used for a telephon
 
 - **Old Telephone Exchange, Kosovska 47, Belgrade (Serbia)**. Rosettes, chequers and the corner dome, 1908; protected since 1981 ([Castles of Serbia: Telephone Exchange](https://dvorcisrbije.rs/?p=24652)). A lecture dates it 1905–08 ([Academy of Arts, Novi Sad: lecture on the Secession in Serbia](https://dizajn.akademija.uns.ac.rs/wp-content/uploads/2024/12/102a-Secesija-u-Srbiji-2024.pdf)).
   - Maps: [Google Maps: Old Telephone Exchange, Kosovska 47, Belgrade, Serbia](https://www.google.com/maps/search/?api=1&query=Old+Telephone+Exchange,+Kosovska+47,+Belgrade,+Serbia)
-  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
   - Images: [Google Images: Old Telephone Exchange Belgrade Kosovska 47](https://www.google.com/search?tbm=isch&q=Old+Telephone+Exchange+Belgrade+Kosovska+47)
 - **Old District Office, Peti kongres 1, Vranje (Serbia)**. The best banded brick front, 1908; conservation work in 1997, in good condition according to the page ([Castles of Serbia: Vranje district office](https://www.dvorcisrbije.rs/en/the-old-administration-building-vranje/?pismo=lat)).
   - Maps: [Google Maps: Old District Office, Peti kongres 1, Vranje, Serbia](https://www.google.com/maps/search/?api=1&query=Old+District+Office,+Peti+kongres+1,+Vranje,+Serbia)
@@ -98,11 +98,11 @@ Style, not building type: it is one way of dressing a front, used for a telephon
   - Images: [Google Images: Načelstvo Vranje srpsko-vizantijski stil](https://www.google.com/search?tbm=isch&q=Na%C4%8Delstvo+Vranje+srpsko-vizantijski+stil)
 - **Bishop's Palace, Zmaj Jovina 27, Novi Sad (Serbia)**. Red brick with paired and triple windows, 1899–1901 ([Wikipedia: Bishop's Palace, Novi Sad](https://en.wikipedia.org/wiki/Bishop%27s_Palace,_Novi_Sad); [Ancient History Sites: Vladičanski dvor](https://www.ancient-history-sites.com/sites/vladicanski-dvor-novi-sad/)). It was under restoration when the article was written ([Novosti: tiles of the Bishop's Palace](https://www.novosti.rs/c/srbija/vesti/923705/polemika-zbog-plocica-1901-obnova-fasade-vladicanskog-dvora-novom-sadu-pretvorila-optuzbe-protiv-spc)), so compare new photographs with old ones.
   - Maps: [Google Maps: Bishop's Palace, Zmaj Jovina 27, Novi Sad, Serbia](https://www.google.com/maps/search/?api=1&query=Bishop%27s+Palace,+Zmaj+Jovina+27,+Novi+Sad,+Serbia)
-  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
   - Images: [Google Images: Vladičanski dvor Novi Sad facade](https://www.google.com/search?tbm=isch&q=Vladi%C4%8Danski+dvor+Novi+Sad+facade)
 - **Grammar School, corner of Crkveni trg and Mutapova Street, Čačak (Serbia)**. The plain version, from the first half of the 20th century; the street names are those of the article ([Radovanović, Čačak museum: Čačak on old postcards](https://zbornik.cacakmuzej.org.rs/files/zbornik/34/ZRNMC_34_09.pdf)).
   - Maps: [Google Maps: Grammar School, Mutapova Street, Čačak, Serbia](https://www.google.com/maps/search/?api=1&query=Grammar+School,+Mutapova+Street,+%C4%8Ca%C4%8Dak,+Serbia)
-  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town, some pictures dated 1877) (pick photographs from before 1945)
   - Images: [Google Images: Gimnazija Čačak](https://www.google.com/search?tbm=isch&q=Gimnazija+%C4%8Ca%C4%8Dak)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Bulgaria | Medium | No |
 
-Data: the `BG-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `BG-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A tall house climbs a steep lane in two, three or four very low storeys: stone below, and a lighter plastered top floor that leans out over it under a heavy stone roof.
@@ -95,7 +95,7 @@ No source describes it. Inference: lichen on roof plates and rubble, plaster kep
   - Images: [Google Images: Raykovo Smolyan Cheshite houses](https://www.google.com/search?tbm=isch&q=Raykovo+Smolyan+Cheshite+houses)
 - **Old School, Kovachevitsa (Bulgaria)**. A two-storey house, now a museum ([Wikipedia: Kovachevitsa](https://en.wikipedia.org/wiki/Kovachevitsa)), in the village whose lanes and storeys are described above.
   - Maps: [Google Maps: Old School, Kovachevitsa, Bulgaria](https://www.google.com/maps/search/?api=1&query=Old+School,+Kovachevitsa,+Bulgaria)
-  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village, some pictures dated 1882 to 1908) (pick photographs from before 1945)
   - Images: [Google Images: Kovachevitsa stone houses](https://www.google.com/search?tbm=isch&q=Kovachevitsa+stone+houses)
 
 ## 12. Nano Banana 3 prompt

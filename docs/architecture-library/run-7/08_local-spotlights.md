@@ -76,7 +76,7 @@ Not documented online. Rain streaks below the wide cornices are likely (estimate
 
 - **Sokolniki Metro pavilion, Moscow (Russia)**. The best described of the family, 1935, between Rusakovskaya ulitsa and Sokolniki park; its cornice heights are protected ([Sokolniki expert report](https://www.mos.ru/upload/documents/files/5729/gMoskvastSokolnikiMoskvastSokolniki.pdf)).
   - Maps: [Google Maps: Sokolniki Metro station, Rusakovskaya ulitsa, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Sokolniki+Metro+station,+Rusakovskaya+ulitsa,+Moscow,+Russia)
-  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
+  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category, some pictures dated 1935) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
   - Images: [Google Images: Sokolniki Metro pavilion 1935 Moscow](https://www.google.com/search?tbm=isch&q=Sokolniki+Metro+pavilion+1935+Moscow)
 - **Arbatskaya Metro pavilion, Moscow (Russia)**. The five-sided one, 1935, on the square of Arbatskiye Vorota, today's Filyovskaya line ([Wikipedia: Arbatskaya](https://en.wikipedia.org/wiki/Arbatskaya_(Filyovskaya_line))). The arch-shaped pavilion beside it is of 1953: leave it out ([Arbatskaya expert report](https://www.mos.ru/upload/documents/files/1144/Aktarbatskaya250623secp.pdf)).
   - Maps: [Google Maps: Arbatskaya Metro station Filyovskaya line, Arbatskiye Vorota, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Arbatskaya+Metro+station+Filyovskaya+line,+Arbatskiye+Vorota,+Moscow,+Russia)
@@ -170,7 +170,7 @@ The engineer V. G. Shukhov, for example the tower of 1896 ([Etudes: Shukhov Towe
   - Images: [Google Images: Shukhov radio tower Shabolovka Moscow 1930s](https://www.google.com/search?tbm=isch&q=Shukhov+radio+tower+Shabolovka+Moscow+1930s)
 - **Shukhov water tower, Riumina Street, Mykolaiv (Ukraine)**. The town size, begun in 1906, joined to the water network on 15 March 1907 and used until 1958; a monument of local significance ([MoreInfo: Mykolaiv tower](https://moreinfo.ua/en/nikolaev/place/vodonapornaja_bashnja_inzhenera_shuhova)). Partly a rebuild after 1944 (see field 8); its state since 2022 was not found.
   - Maps: [Google Maps: Shukhov water tower, Riumina Street, Mykolaiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Shukhov+water+tower,+Riumina+Street,+Mykolaiv,+Ukraine)
-  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category, some pictures dated 1907) (pick photographs from before 1945)
   - Images: [Google Images: Shukhov water tower Mykolaiv](https://www.google.com/search?tbm=isch&q=Shukhov+water+tower+Mykolaiv)
 
 ### 12. Nano Banana 3 prompt
@@ -256,7 +256,7 @@ Viktor Vesnin with Nikolai Kolli; Georgy Orlov and Sergei Andrievsky as co-autho
 
 - **DniproHES, Zaporizhzhia (Ukraine)**. The only example, built 1927–32 ([Smolenska, Docomomo Journal](https://docomomojournal.com/index.php/journal/article/download/549/450)). Destroyed in part and rebuilt 1944–50 with changes, so for the hall's front use only pictures dated before August 1941.
   - Maps: [Google Maps: Dnipro Hydroelectric Station, Zaporizhzhia, Ukraine](https://www.google.com/maps/search/?api=1&query=Dnipro+Hydroelectric+Station,+Zaporizhzhia,+Ukraine)
-  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category, some pictures dated 1928 to 1942) (pick photographs from before 1945)
   - Images: [Google Images: DniproHES Zaporizhzhia 1930s powerhouse Vesnin](https://www.google.com/search?tbm=isch&q=DniproHES+Zaporizhzhia+1930s+powerhouse+Vesnin)
 
 ### 12. Nano Banana 3 prompt
@@ -344,7 +344,7 @@ No builder is named in the sources read.
   - Images: [Google Images: Church of the Transfiguration Kizhi 1930s boarded walls](https://www.google.com/search?tbm=isch&q=Church+of+the+Transfiguration+Kizhi+1930s+boarded+walls)
 - **Church of the Ascension, Piyala (Arkhangelsk region, Russia)**. The tented type, 1651–54 ([Sobory.ru: Piyala](https://sobory.ru/o/voznesenskaya-tserkov-piyala)), called the tallest surviving wooden church in Russia; emergency works of 2022–23 replaced the structure of the tent ([Interfax: Piyala](https://www.interfax.ru/culture/926445)).
   - Maps: [Google Maps: Church of the Ascension, Piyala, Russia](https://www.google.com/maps/search/?api=1&query=Church+of+the+Ascension,+Piyala,+Russia)
-  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex, some pictures dated 1913) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
   - Images: [Google Images: Ascension Church Piyala wooden tented church](https://www.google.com/search?tbm=isch&q=Ascension+Church+Piyala+wooden+tented+church)
 
 ### 12. Nano Banana 3 prompt

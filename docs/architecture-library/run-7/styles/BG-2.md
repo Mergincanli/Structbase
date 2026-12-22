@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Bulgaria | Medium | No |
 
-Data: the `BG-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `BG-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A long civic front in bands of brick and white plaster, with domes standing on arched drums and a ribbon of blue, green and ochre ceramic under the cornice.
@@ -102,7 +102,7 @@ Style, not building type: it is one way of dressing a wall, in brick bands, reli
   - Images: [Google Images: Holy Synod Palace Sofia majolica frieze](https://www.google.com/search?tbm=isch&q=Holy+Synod+Palace+Sofia+majolica+frieze)
 - **Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven (Bulgaria)**. The domed type in a second town, 1903–07 ([Wikipedia: Pleven mausoleum](https://en.wikipedia.org/wiki/St_George_the_Conqueror_Chapel_Mausoleum)). Its walls are not described on any page opened, so check for stripes in a photograph first.
   - Maps: [Google Maps: Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven, Bulgaria](https://www.google.com/maps/search/?api=1&query=Saint+George+the+Conqueror+Chapel+Mausoleum,+Vazrazhdane+Square,+Pleven,+Bulgaria)
-  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category, some pictures dated 1906 to 1918) (pick photographs from before 1945)
   - Images: [Google Images: Saint George Chapel Mausoleum Pleven dome](https://www.google.com/search?tbm=isch&q=Saint+George+Chapel+Mausoleum+Pleven+dome)
 
 ## 12. Nano Banana 3 prompt

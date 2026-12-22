@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Russia | High | Rank 4 |
 
-Data: the `RU-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A flat-topped block of concrete, brick and glass from which one part breaks out: the auditorium as solid boxes hanging over the street, or the staircase as a glass cylinder.
@@ -91,19 +91,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Rusakov Club, Stromynka 6, Moscow (Russia)**. The hanging-box type, 1927–29, by Konstantin Melnikov ([Moskvich Mag: Rusakov club](https://moskvichmag.ru/?p=253318)). Refurbished in 2015 ([Wikipedia: Rusakov Workers' Club](https://en.wikipedia.org/wiki/Rusakov_Workers%27_Club)).
   - Maps: [Google Maps: Rusakov Club, Stromynka 6, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Rusakov+Club,+Stromynka+6,+Moscow,+Russia)
-  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category, some pictures dated 1930 to 1931) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist workers' club Rusakov Club Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+workers%27+club+Rusakov+Club+Moscow)
 - **Zuev Club, Lesnaya ulitsa 18, Moscow (Russia)**. The glass-cylinder type, 1927–29, by Ilya Golosov; the roof is now pitched and the balcony gone ([Afisha: ten clubs of the Moscow avant-garde](https://daily.afisha.ru/archive/gorod/archive/clubs-of-avantgarde/)).
   - Maps: [Google Maps: Zuev Club, Lesnaya ulitsa 18, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Zuev+Club,+Lesnaya+ulitsa+18,+Moscow,+Russia)
-  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category, some pictures dated 1928 to 1931) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist workers' club Zuev Club Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+workers%27+club+Zuev+Club+Moscow)
 - **Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg (Russia)**. The curved-front type, a hall behind an arc of large windows ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). Its size was not found.
   - Maps: [Google Maps: Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Gorky+Palace+of+Culture,+ploshchad+Stachek+4,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category, some pictures dated 1926 to 1938) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist palace of culture Gorky Palace Saint Petersburg](https://www.google.com/search?tbm=isch&q=Constructivist+palace+of+culture+Gorky+Palace+Saint+Petersburg)
 - **Ivselbank, corner of ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo (Russia)**. The rounded corner in a provincial town, 1927–28; a federally protected monument. Its flat canopy was swapped for a pitched one in 1989 ([HSE journal: Ivselbank in Ivanovo](https://usp.hse.ru/article/download/12874/13010)).
   - Maps: [Google Maps: Ivselbank, ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo, Russia](https://www.google.com/maps/search/?api=1&query=Ivselbank,+ulitsa+Krasnoy+Armii+and+Teatralnaya+ulitsa,+Ivanovo,+Russia)
-  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category, some pictures dated 1927 to 1928) (pick photographs from before 1945)
   - Images: [Google Images: Constructivism Ivselbank Ivanovo](https://www.google.com/search?tbm=isch&q=Constructivism+Ivselbank+Ivanovo)
 
 ## 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Russia | Medium | Rank 1 |
 
-Data: the `RU-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A whole town in one bare red brick: mills as long as a street, a tower and a tapering chimney over them, and workers' barracks whose staircase shows as a single window four storeys high.
@@ -104,7 +104,7 @@ Data: the `RU-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
   - Images: [Google Images: red-brick mill Danilovskaya Manufactory Moscow](https://www.google.com/search?tbm=isch&q=red-brick+mill+Danilovskaya+Manufactory+Moscow)
 - **Novo-Tkatskaya weaving mill, Glukhovo, Noginsk (Russia)**. The hall with a field of roof lights, 1907; a regional monument ([RIAMO: Novo-Tkatskaya mill, Noginsk](https://riamo.ru/news/kultura/v-noginske-utverdili-predmet-ohrany-novo-tkatskoj-fabriki/)). No street number was found.
   - Maps: [Google Maps: Novo-Tkatskaya weaving mill, Glukhovo, Noginsk, Russia](https://www.google.com/maps/search/?api=1&query=Novo-Tkatskaya+weaving+mill,+Glukhovo,+Noginsk,+Russia)
-  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex, some pictures dated 1911) (pick photographs from before 1945)
   - Images: [Google Images: Bogorodsk-Glukhovo manufactory weaving mill Noginsk](https://www.google.com/search?tbm=isch&q=Bogorodsk-Glukhovo+manufactory+weaving+mill+Noginsk)
 
 ## 12. Nano Banana 3 prompt

@@ -83,9 +83,9 @@ This is Run 7 of the reference library: the most distinctive real building style
 
 ### Links
 
-- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 3,011 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
+- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 3,008 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from building names or addresses. They were not opened, and the Maps links never use coordinates.
-- **Photo links: found by search.** Wikimedia Commons could not be opened during this run. Instead, 175 web searches limited to Commons returned the exact titles of real Commons pages. Of the 152 examples, 97 link to the building's own category and 50 to a wider one (its street, quarter, works, village, town or type), five of them with a single photograph beside it; the line says which. Five have no link, and their line says what to search for: Lakhanin House in Ivanovo (RU-7), Vladishka House in Shiroka Laka (BG-4), and Tucović House, the feast huts of Donja Jablanica and the Soldatović homestead (all SR-3). The weakest matches are the three of the Malaxa works (RO-8), whose category is called only "Faur" after the works' later name; the doubtful ones are listed in `research-notes/commons_verified.md`. **Nobody has looked at the photographs themselves, so open one before you rely on it, and pick photographs from before 1945.**
+- **Photo links: found by search, then checked by the app.** Wikimedia Commons could not be opened during this run. Instead, 180 web searches limited to Commons returned the exact titles of real Commons pages, and the app's own photo index then read the Commons database for them on 22 December. The links exist and hold pictures; two single photographs were added after that check. Where the index found pictures dated between 1850 and 1945, the line gives the years; there are 58 such links, among them the Rusakov and Zuev clubs, Derzhprom, the Igumnov house, Bucharest's Telephone Palace and the Dnipro dam. Of the 152 examples, 98 link to the building's own category, 45 to a wider one (its street, quarter, works, village, town or type) and one to a single photograph of its street; the line says which. Eight have no link, and their line says what to search for: Lakhanin House in Ivanovo (RU-7), Vladishka House in Shiroka Laka (BG-4), the three parts of the Malaxa works (RO-8, whose category on Commons shows only the locomotives and trucks it built), and Tucović House, the feast huts of Donja Jablanica and the Soldatović homestead (all SR-3). The doubtful matches are listed in `research-notes/commons_verified.md`. **Nobody has looked at the photographs themselves, so open one before you rely on it, and pick photographs from before 1945.**
 
 ### Confidence, gaps and the kit grid
 
@@ -194,19 +194,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Rusakov Club, Stromynka 6, Moscow (Russia)**. The hanging-box type, 1927–29, by Konstantin Melnikov ([Moskvich Mag: Rusakov club](https://moskvichmag.ru/?p=253318)). Refurbished in 2015 ([Wikipedia: Rusakov Workers' Club](https://en.wikipedia.org/wiki/Rusakov_Workers%27_Club)).
   - Maps: [Google Maps: Rusakov Club, Stromynka 6, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Rusakov+Club,+Stromynka+6,+Moscow,+Russia)
-  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category, some pictures dated 1930 to 1931) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist workers' club Rusakov Club Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+workers%27+club+Rusakov+Club+Moscow)
 - **Zuev Club, Lesnaya ulitsa 18, Moscow (Russia)**. The glass-cylinder type, 1927–29, by Ilya Golosov; the roof is now pitched and the balcony gone ([Afisha: ten clubs of the Moscow avant-garde](https://daily.afisha.ru/archive/gorod/archive/clubs-of-avantgarde/)).
   - Maps: [Google Maps: Zuev Club, Lesnaya ulitsa 18, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Zuev+Club,+Lesnaya+ulitsa+18,+Moscow,+Russia)
-  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category, some pictures dated 1928 to 1931) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist workers' club Zuev Club Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+workers%27+club+Zuev+Club+Moscow)
 - **Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg (Russia)**. The curved-front type, a hall behind an arc of large windows ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). Its size was not found.
   - Maps: [Google Maps: Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Gorky+Palace+of+Culture,+ploshchad+Stachek+4,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category, some pictures dated 1926 to 1938) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist palace of culture Gorky Palace Saint Petersburg](https://www.google.com/search?tbm=isch&q=Constructivist+palace+of+culture+Gorky+Palace+Saint+Petersburg)
 - **Ivselbank, corner of ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo (Russia)**. The rounded corner in a provincial town, 1927–28; a federally protected monument. Its flat canopy was swapped for a pitched one in 1989 ([HSE journal: Ivselbank in Ivanovo](https://usp.hse.ru/article/download/12874/13010)).
   - Maps: [Google Maps: Ivselbank, ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo, Russia](https://www.google.com/maps/search/?api=1&query=Ivselbank,+ulitsa+Krasnoy+Armii+and+Teatralnaya+ulitsa,+Ivanovo,+Russia)
-  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category, some pictures dated 1927 to 1928) (pick photographs from before 1945)
   - Images: [Google Images: Constructivism Ivselbank Ivanovo](https://www.google.com/search?tbm=isch&q=Constructivism+Ivselbank+Ivanovo)
 
 #### 12. Nano Banana 3 prompt
@@ -324,7 +324,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow (Russia)**. The slanted shed with stepped gates, 1926–28 ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)); listed in 1990, restored in 2007–08 ([Wikipedia: Bakhmetevsky Bus Garage](https://en.wikipedia.org/wiki/Bakhmetevsky_Bus_Garage)) and now a museum ([Jewish Museum, Moscow: the museum building](https://jewish-museum.ru/en/about-the-museum/museum-building)).
   - Maps: [Google Maps: Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Bakhmetevsky+Bus+Garage,+ulitsa+Obraztsova+11,+Moscow,+Russia)
-  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category, some pictures dated 1926 to 1929) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist garage Bakhmetevsky Bus Garage Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+garage+Bakhmetevsky+Bus+Garage+Moscow)
 - **Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow (Russia)**. The horseshoe with the 35 m trusses. The dark brick attic and the underground storey are new ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)).
   - Maps: [Google Maps: Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Novo-Ryazanskaya+Street+Garage,+Novoryazanskaya+ulitsa+27,+Moscow,+Russia)
@@ -462,7 +462,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
   - Images: [Google Images: red-brick mill Danilovskaya Manufactory Moscow](https://www.google.com/search?tbm=isch&q=red-brick+mill+Danilovskaya+Manufactory+Moscow)
 - **Novo-Tkatskaya weaving mill, Glukhovo, Noginsk (Russia)**. The hall with a field of roof lights, 1907; a regional monument ([RIAMO: Novo-Tkatskaya mill, Noginsk](https://riamo.ru/news/kultura/v-noginske-utverdili-predmet-ohrany-novo-tkatskoj-fabriki/)). No street number was found.
   - Maps: [Google Maps: Novo-Tkatskaya weaving mill, Glukhovo, Noginsk, Russia](https://www.google.com/maps/search/?api=1&query=Novo-Tkatskaya+weaving+mill,+Glukhovo,+Noginsk,+Russia)
-  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex, some pictures dated 1911) (pick photographs from before 1945)
   - Images: [Google Images: Bogorodsk-Glukhovo manufactory weaving mill Noginsk](https://www.google.com/search?tbm=isch&q=Bogorodsk-Glukhovo+manufactory+weaving+mill+Noginsk)
 
 #### 12. Nano Banana 3 prompt
@@ -580,7 +580,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Gorstkin House, Fontanka embankment 91, Saint Petersburg (Russia)**. The plain stuccoed house of 1875 with rusticated base, cut corner and well court; a regional monument since 2016 ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)).
   - Maps: [Google Maps: Fontanka embankment 91, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Fontanka+embankment+91,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street, some pictures dated 1941) (pick photographs from before 1945)
   - Images: [Google Images: income house Fontanka 91 Saint Petersburg](https://www.google.com/search?tbm=isch&q=income+house+Fontanka+91+Saint+Petersburg)
 - **Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg (Russia)**. The Northern Modern variant round an open garden court, 1900–04; a regional monument ([Znanie: Lidval house](https://znanierussia.ru/articles/Доходный_дом_Лидваль)).
   - Maps: [Google Maps: Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Lidval+House,+Kamennoostrovsky+prospekt+1%E2%80%933,+Saint+Petersburg,+Russia)
@@ -711,19 +711,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Pertsova House, Soymonovsky proyezd 1, Moscow (Russia)**. The Neo-Russian block with tile pictures on its gables; a federal monument dated 1906–10 ([Moscow heritage office: Pertsova house, Kursovoy 1](https://www.mos.ru/upload/documents/files/4776/AktGIKEkyrsovoiper-1.pdf)).
   - Maps: [Google Maps: Pertsova House, Soymonovsky proyezd 1, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Pertsova+House,+Soymonovsky+proyezd+1,+Moscow,+Russia)
-  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category, some pictures dated 1913 to 1921) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian style Pertsova House Moscow](https://www.google.com/search?tbm=isch&q=Neo-Russian+style+Pertsova+House+Moscow)
 - **Igumnov House, Bolshaya Yakimanka 43, Moscow (Russia)**. The patterned-brick mansion with tent roofs, 1888–95; the French Embassy since 1938 ([Moskvich Mag: Igumnov house](https://moskvichmag.ru/?p=241873)).
   - Maps: [Google Maps: Igumnov House, Bolshaya Yakimanka 43, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Igumnov+House,+Bolshaya+Yakimanka+43,+Moscow,+Russia)
-  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category, some pictures dated 1895 to 1917) (pick photographs from before 1945)
   - Images: [Google Images: Russian Revival Igumnov House Moscow](https://www.google.com/search?tbm=isch&q=Russian+Revival+Igumnov+House+Moscow)
 - **State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod (Russia)**. The white-stone version with a tent roof over the porch, its stonework contracted in 1911, opened on 14 May 1913 ([Bank of Russia: history of the Nizhny Novgorod branch](https://cbr.ru/nnov/history/)); address from a city guide ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)).
   - Maps: [Google Maps: State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod, Russia](https://www.google.com/maps/search/?api=1&query=State+Bank,+Bolshaya+Pokrovskaya+ulitsa+26,+Nizhny+Novgorod,+Russia)
-  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category, some pictures dated 1913) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian State Bank Bolshaya Pokrovskaya Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Neo-Russian+State+Bank+Bolshaya+Pokrovskaya+Nizhny+Novgorod)
 - **New Bread Exchange, Volzhskaya embankment 2, Rybinsk (Russia)**. "Old Russian chambers" above the Volga by A. V. Ivanov, 1912 ([Tonkosti: Rybinsk museum](https://tonkosti.ru/Рыбинский_музей-заповедник)); now a museum ([Visit Yaroslavia: Rybinsk museum](https://visityaroslavia.ru/en/places/766)). Its storeys and tiles are not sourced.
   - Maps: [Google Maps: Rybinsk Museum, Volzhskaya embankment 2, Rybinsk, Russia](https://www.google.com/maps/search/?api=1&query=Rybinsk+Museum,+Volzhskaya+embankment+2,+Rybinsk,+Russia)
-  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex, some pictures dated 1860 to 1873) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian New Bread Exchange Rybinsk](https://www.google.com/search?tbm=isch&q=Neo-Russian+New+Bread+Exchange+Rybinsk)
 
 #### 12. Nano Banana 3 prompt
@@ -840,11 +840,11 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow (Russia)**. The villa type, 1900–02, in light glazed brick with bands of mosaic; a museum since 1965 ([Moskvich Mag: Ryabushinsky mansion](https://moskvichmag.ru/?p=212632)).
   - Maps: [Google Maps: Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Ryabushinsky+Mansion,+Malaya+Nikitskaya+ulitsa+6%2F2,+Moscow,+Russia)
-  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category, some pictures dated 1904) (pick photographs from before 1945)
   - Images: [Google Images: Moscow Modern Ryabushinsky Mansion Moscow](https://www.google.com/search?tbm=isch&q=Moscow+Modern+Ryabushinsky+Mansion+Moscow)
 - **Isakov House, ulitsa Prechistenka 28, Moscow (Russia)**. The block of flats with the deep cornice on metal brackets, 1906; a federal monument ([Moscow heritage office: Isakov house, Prechistenka 28](https://www.mos.ru/upload/documents/files/8393/1AktGIKEECPPREChISTENKAot31032021%281%29.pdf)).
   - Maps: [Google Maps: Isakov House, ulitsa Prechistenka 28, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Isakov+House,+ulitsa+Prechistenka+28,+Moscow,+Russia)
-  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category, some pictures dated 1853 to 1912) (pick photographs from before 1945)
   - Images: [Google Images: Moscow Modern Isakov House Prechistenka Moscow](https://www.google.com/search?tbm=isch&q=Moscow+Modern+Isakov+House+Prechistenka+Moscow)
 - **Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod (Russia)**. Many-coloured tile and a gabled river front, dated 1913–16 by a specialist ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)) and 1910–14 by a travel page ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)). A project of 2022 changes its use and partly rebuilds the inside ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)).
   - Maps: [Google Maps: Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod, Russia](https://www.google.com/maps/search/?api=1&query=Rukavishnikov+Bank,+Rozhdestvenskaya+ulitsa+23,+Nizhny+Novgorod,+Russia)
@@ -852,7 +852,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
   - Images: [Google Images: Shekhtel Rukavishnikov Bank Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Shekhtel+Rukavishnikov+Bank+Nizhny+Novgorod)
 - **Terebin House, ulitsa Krupskoy 10, Pavlovo (Russia)**. The small-town version with a measured front, 1908–11; a regional monument, disused ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)).
   - Maps: [Google Maps: Terebin House, ulitsa Krupskoy 10, Pavlovo, Russia](https://www.google.com/maps/search/?api=1&query=Terebin+House,+ulitsa+Krupskoy+10,+Pavlovo,+Russia)
-  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town, some pictures dated 1900) (pick photographs from before 1945)
   - Images: [Google Images: Art Nouveau Terebin House Pavlovo Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Terebin+House+Pavlovo+Nizhny+Novgorod)
 
 #### 12. Nano Banana 3 prompt
@@ -1093,7 +1093,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Red Rows and Large Flour Rows, Susaninskaya ploshchad, Kostroma (Russia)**. The largest sourced arcades, from 1775 and the early 19th century, still used as shops and market ([Tonkosti: trading rows of Kostroma](https://tonkosti.ru/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5_%D1%80%D1%8F%D0%B4%D1%8B_%D0%B2_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B5)).
   - Maps: [Google Maps: Trading Rows, Susaninskaya ploshchad, Kostroma, Russia](https://www.google.com/maps/search/?api=1&query=Trading+Rows,+Susaninskaya+ploshchad,+Kostroma,+Russia)
-  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square, some pictures dated 1900 to 1913) (pick photographs from before 1945)
   - Images: [Google Images: trading rows arcade Susaninskaya Kostroma](https://www.google.com/search?tbm=isch&q=trading+rows+arcade+Susaninskaya+Kostroma)
 - **Fire Tower, ulitsa Simanovskogo 1/2, Kostroma (Russia)**. The columned tower of 1824–27, 35 m high; address from a travel guide ([Tonkosti: Kostroma fire tower](https://tonkosti.ru/%D0%9F%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%8B)). Today's lantern is a restoration of the 1950s ([Ermakvagus: Kostroma watchtower](https://ermakvagus.com/Europe/Russia/kostroma/watchtower.html)).
   - Maps: [Google Maps: Fire Tower, ulitsa Simanovskogo 1/2, Kostroma, Russia](https://www.google.com/maps/search/?api=1&query=Fire+Tower,+ulitsa+Simanovskogo+1%2F2,+Kostroma,+Russia)
@@ -1101,7 +1101,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
   - Images: [Google Images: fire tower kalancha Kostroma](https://www.google.com/search?tbm=isch&q=fire+tower+kalancha+Kostroma)
 - **Gostiny Dvor, ploshchad Stary Torg, Kaluga (Russia)**. Fourteen blocks from the late 18th century on, bright red today, each front different ([Tonkosti: Kaluga Gostiny Dvor](https://tonkosti.ru/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80_%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B8)).
   - Maps: [Google Maps: Gostiny Dvor, ploshchad Stary Torg, Kaluga, Russia](https://www.google.com/maps/search/?api=1&query=Gostiny+Dvor,+ploshchad+Stary+Torg,+Kaluga,+Russia)
-  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category, some pictures dated 1913 to 1914) (pick photographs from before 1945)
   - Images: [Google Images: Gostiny Dvor trading rows Kaluga](https://www.google.com/search?tbm=isch&q=Gostiny+Dvor+trading+rows+Kaluga)
 - **Fire Tower, ulitsa Gertsena 2, Rybinsk (Russia)**. The tall late variant of 1912, 48 m ([Tonkosti: Rybinsk fire tower](https://tonkosti.ru/%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0)). It is almost ninety years younger than Kostroma's and no source read gives its shape, so use it for height only.
   - Maps: [Google Maps: Fire Tower, ulitsa Gertsena 2, Rybinsk, Russia](https://www.google.com/maps/search/?api=1&query=Fire+Tower,+ulitsa+Gertsena+2,+Rybinsk,+Russia)
@@ -1249,7 +1249,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Derzhprom, Svobody Square, Kharkiv (Ukraine)**. The bridges and stepped towers, 1925–28; a national monument, no. 200031 ([Wikipedia: Derzhprom](https://en.wikipedia.org/wiki/Derzhprom)). Render renewed without the mica, stair glass now clear ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)); hit in 2024 ([Objectiv: damage to Derzhprom, 2024](https://www.objectiv.tv/?p=459286)).
   - Maps: [Google Maps: Derzhprom, Svobody Square, Kharkiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Derzhprom,+Svobody+Square,+Kharkiv,+Ukraine)
-  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category, some pictures dated 1920 to 1943) (pick photographs from before 1945)
   - Images: [Google Images: Constructivism Derzhprom Kharkiv 1930s](https://www.google.com/search?tbm=isch&q=Constructivism+Derzhprom+Kharkiv+1930s)
 - **Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv (Ukraine)**. The folded front, 1928–32, listed ([Constructivism Kharkiv: Workers' Palace](https://constructivism-kharkiv.com/en/objects/74-03-45-workers-palace)). Its main hall was destroyed in August 2022 ([Moniacs: Palace Zaliznychnyk](https://moniacs.kh.ua/en/palace-zaliznychnyk/)), so use pictures from before then.
   - Maps: [Google Maps: Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Railway+Workers%27+Palace+of+Culture,+Velyka+Panasivska+Street+83A,+Kharkiv,+Ukraine)
@@ -1390,7 +1390,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
   - Images: [Google Images: Ukrainian Architectural Modern Kharkiv Art School](https://www.google.com/search?tbm=isch&q=Ukrainian+Architectural+Modern+Kharkiv+Art+School)
 - **Khrennikov House, corner of Dmytra Yavornytskoho Avenue and Korolenka Street, Dnipro (Ukraine)**. The town corner, 1913; badly damaged in the war and restored in the 1950s ([Wikipedia: Khrennikov House](https://en.wikipedia.org/wiki/Khrennikov_House)).
   - Maps: [Google Maps: Khrennikov House, Dmytra Yavornytskoho Avenue, Dnipro, Ukraine](https://www.google.com/maps/search/?api=1&query=Khrennikov+House,+Dmytra+Yavornytskoho+Avenue,+Dnipro,+Ukraine)
-  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category, some pictures dated 1913 to 1920) (pick photographs from before 1945)
   - Images: [Google Images: Ukrainian Architectural Modern Khrennikov House Dnipro](https://www.google.com/search?tbm=isch&q=Ukrainian+Architectural+Modern+Khrennikov+House+Dnipro)
 - **Zemstvo school, Kharsiky (Poltava region)**. The village version, 1913: three classes, U-shaped plan, small towers and white patterned brick; empty and decaying ([Telegraf: the school at Kharsiky](https://news.telegraf.com.ua/ukr/obshhestvo/5953570-z-bastockoiu-ta-vizerunkami-iakii-vigliad-maje-odna-z-unikalnix-skil-na-poltavshhini)).
   - Maps: [Google Maps: Zemstvo school, Kharsiky, Ukraine](https://www.google.com/maps/search/?api=1&query=Zemstvo+school,+Kharsiky,+Ukraine)
@@ -1509,11 +1509,11 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Zhylianska Street 96, Kyiv (Ukraine)**. The house to measure the kit on: four storeys, 1908, painted patterned brick, listed as local monument no. 1581; damaged by a blast in 2023 ([State building register: Zhylianska 96, Kyiv](https://e-construction.gov.ua/document_detail/doc_id=3256205483370874639/optype=6)).
   - Maps: [Google Maps: Zhylianska Street 96, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Zhylianska+Street+96,+Kyiv,+Ukraine)
-  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: Kyiv brick income house Zhylianska 96](https://www.google.com/search?tbm=isch&q=Kyiv+brick+income+house+Zhylianska+96)
 - **Oleksiia Honchara Street 60, Kyiv (Ukraine)**. The yellow Gothic front, 1908: eight storeys, two small towers, set back from the street ([Ivashko and Dmytrenko 2026: Kyiv income houses](https://reposit.nupp.edu.ua/files/original/27197849bc4f8fc13d1550097a0464e75e95d98c.pdf)).
   - Maps: [Google Maps: Oleksiia Honchara Street 60, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Oleksiia+Honchara+Street+60,+Kyiv,+Ukraine)
-  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: Kyiv yellow brick Gothic income house Honchara 60](https://www.google.com/search?tbm=isch&q=Kyiv+yellow+brick+Gothic+income+house+Honchara+60)
 - **Richard's Castle, Andriivskyi uzviz 15, Kyiv (Ukraine)**. The castle variant, 1902–04, burned while being built and finished by 1905 ([Gazeta.ua: Richard's Castle](https://gazeta.ua/ru/articles/history/_zabudovniki-z-minulogo-zamok-richarda-na-andrijivskomu-zvodili-bez-dozvolu/430988)). In February 2025 it was described as neglected ([Telegraf 2025: Richard's Castle](https://news.telegraf.com.ua/ukr/kiev/2025-02-04/5896635-yak-viglyadae-nayromantichnisha-budivlya-u-kievi-ta-de-ii-znayti-foto)). Its brick colour was not found.
   - Maps: [Google Maps: Richard's Castle, Andriivskyi uzviz 15, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Richard%27s+Castle,+Andriivskyi+uzviz+15,+Kyiv,+Ukraine)
@@ -1637,11 +1637,11 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Shvarts income house, Dvorianska Street 8 and Sadova Street 9, Odesa (Ukraine)**. The corner house to measure the kit on: four storeys, U-shaped plan, shell stone and brick, 1887; listed, no. 209-Od ([State building register: Dvorianska 8, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2981263465827534739/optype=6)).
   - Maps: [Google Maps: Dvorianska Street 8, Odesa, Ukraine](https://www.google.com/maps/search/?api=1&query=Dvorianska+Street+8,+Odesa,+Ukraine)
-  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street) · [Commons: Dvorianska Street](https://commons.wikimedia.org/wiki/Category:Dvorianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street, some pictures dated 1895) (pick photographs from before 1945)
   - Images: [Google Images: Odesa income house Dvorianska 8 Sadova 9 courtyard](https://www.google.com/search?tbm=isch&q=Odesa+income+house+Dvorianska+8+Sadova+9+courtyard)
 - **Burnazo income house, Hoholia Street 4, Odesa (Ukraine)**. Three storeys, plinth storey and mansard round a court, 1870; listed ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)). The record calls it 57% worn and unfit for normal use ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)).
   - Maps: [Google Maps: Hoholia Street 4, Odesa, Ukraine](https://www.google.com/maps/search/?api=1&query=Hoholia+Street+4,+Odesa,+Ukraine)
-  - Commons: [Commons: Hoholia Street, Odessa](https://commons.wikimedia.org/wiki/Category:Hoholia_Street,_Odessa) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: File:Gogolia Str., Odessa.jpg](https://commons.wikimedia.org/wiki/File:Gogolia_Str.,_Odessa.jpg) (single file of the street) (pick photographs from before 1945)
   - Images: [Google Images: Odesa income house Hoholia 4 courtyard](https://www.google.com/search?tbm=isch&q=Odesa+income+house+Hoholia+4+courtyard)
 - **Courtyard at Bohdana Khmelnytskoho Street 23, Moldavanka, Odesa (Ukraine)**. The poor version: an old shell-stone arch and a narrow passage lead into the yard ([Telegraf: a Moldavanka yard](https://news.telegraf.com.ua/ukr/obshhestvo/5936922-tut-zhila-kokhanka-mishki-yaponchika-yak-zaraz-viglyadae-dvorik-korolya-banditskoi-odesi-foto/amp)). Date and storeys are not given.
   - Maps: [Google Maps: Bohdana Khmelnytskoho Street 23, Odesa, Ukraine](https://www.google.com/maps/search/?api=1&query=Bohdana+Khmelnytskoho+Street+23,+Odesa,+Ukraine)
@@ -1760,11 +1760,11 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Dnister insurance building, Ruska Street 20, Lviv (Ukraine)**. The corner model, built 1904–06 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)) or 1905–06 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)). Its roof was stripped in the 1950s and partly restored in 2006 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)).
   - Maps: [Google Maps: Ruska Street 20, Lviv, Ukraine](https://www.google.com/maps/search/?api=1&query=Ruska+Street+20,+Lviv,+Ukraine)
-  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
+  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street, some pictures dated 1907 to 1930) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
   - Images: [Google Images: Hutsul Secession Dnister building Ruska 20 Lviv](https://www.google.com/search?tbm=isch&q=Hutsul+Secession+Dnister+building+Ruska+20+Lviv)
 - **Narodnyi Dim dormitory, Lysenka Street 14–14a, Lviv (Ukraine)**. The fullest roof of the group, 1906–07 ([Lviv Interactive: Lysenka 14–14a](https://lia.lvivcenter.org/en/objects/lysenka-14-14a/)).
   - Maps: [Google Maps: Lysenka Street 14, Lviv, Ukraine](https://www.google.com/maps/search/?api=1&query=Lysenka+Street+14,+Lviv,+Ukraine)
-  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street, some pictures dated 1908) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
   - Images: [Google Images: Hutsul Secession dormitory Lysenka 14 Lviv](https://www.google.com/search?tbm=isch&q=Hutsul+Secession+dormitory+Lysenka+14+Lviv)
 - **Deacons' dormitory of St George's Cathedral, Ozarkevycha Street 2, Lviv (Ukraine)**. The simplest front to build: flat wall, four tile colours. Dated 1903–04 ([Forgotten Galicia: Hutsul Secession in Lviv](https://forgottengalicia.com/?p=3881)) or 1906 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)).
   - Maps: [Google Maps: Ozarkevycha Street 2, Lviv, Ukraine](https://www.google.com/maps/search/?api=1&query=Ozarkevycha+Street+2,+Lviv,+Ukraine)
@@ -1772,7 +1772,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
   - Images: [Google Images: Hutsul Secession Ozarkevycha 2 Lviv](https://www.google.com/search?tbm=isch&q=Hutsul+Secession+Ozarkevycha+2+Lviv)
 - **Pottery school, Kolomyia (Ukraine)**. For the tiled front only: two tile friezes and a tiled arch over the gate, end of the 19th to early 20th century ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)). Its street and roof are not described.
   - Maps: [Google Maps: Pottery school, Kolomyia, Ukraine](https://www.google.com/maps/search/?api=1&query=Pottery+school,+Kolomyia,+Ukraine)
-  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town, some pictures dated 1905 to 1941) (pick photographs from before 1945)
   - Images: [Google Images: Kolomyia pottery school ceramic tile facade](https://www.google.com/search?tbm=isch&q=Kolomyia+pottery+school+ceramic+tile+facade)
 
 #### 12. Nano Banana 3 prompt
@@ -1885,7 +1885,7 @@ Village builders and the owners themselves. No name was found.
 
 - **Old hut of the Shevchenko museum, Shevchenkove (Cherkasy region)**. The only original building of the group, on its first site: walls original, roof renewed. The Shevchenko family house in the same village is a rebuild ([Zaxid: the villages of Shevchenko's childhood](https://zaxid.net/nash_taras_u_ridnih_selah_tarasa_shevchenka_berezhut_togochasni_rariteti_n81835)).
   - Maps: [Google Maps: Shevchenko museum, Cherkasy region, Shevchenkove, Ukraine](https://www.google.com/maps/search/?api=1&query=Shevchenko+museum,+Cherkasy+region,+Shevchenkove,+Ukraine)
-  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village, some pictures dated 1912) (pick photographs from before 1945)
   - Images: [Google Images: Ukrainian khata Shevchenkove Kyrylivka old hut](https://www.google.com/search?tbm=isch&q=Ukrainian+khata+Shevchenkove+Kyrylivka+old+hut)
 - **House from Velyka Pavlivka, Pyrohiv open-air museum, Kyiv (Ukraine)**. A Poltava house moved to the museum: thatch, daubed walls, timber ceiling. Students measured it, so drawings exist ([KNUBA 2023: study trip to the Pyrohiv museum](https://www.knuba.edu.ua/wp-content/uploads/2023/09/7-lypnya-2023-r.-ekskursiya-v-pyrogovo.pdf)).
   - Maps: [Google Maps: National Museum of Folk Architecture and Life, Pyrohiv, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=National+Museum+of+Folk+Architecture+and+Life,+Pyrohiv,+Kyiv,+Ukraine)
@@ -2005,7 +2005,7 @@ Village builders and the owners themselves. No name was found.
   - Images: [Google Images: Cossack Baroque Saint Catherine's Church Chernihiv](https://www.google.com/search?tbm=isch&q=Cossack+Baroque+Saint+Catherine%27s+Church+Chernihiv)
 - **Bell tower of the Trinity Monastery, Lva Tolstoho Street 92, Chernihiv (Ukraine)**. The broad tower, 1771–75, ochre and white; repaired after the bombing ([sobory.ru: Trinity Monastery, Chernihiv](https://sobory.ru/article/?object=01652)). The street may have a new name.
   - Maps: [Google Maps: Trinity Monastery bell tower, Chernihiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Trinity+Monastery+bell+tower,+Chernihiv,+Ukraine)
-  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category, some pictures dated 1899) (pick photographs from before 1945)
   - Images: [Google Images: Cossack Baroque Trinity Monastery bell tower Chernihiv](https://www.google.com/search?tbm=isch&q=Cossack+Baroque+Trinity+Monastery+bell+tower+Chernihiv)
 - **Cathedral of the Nativity of the Virgin with its bell tower, Kozelets (Chernihiv region)**. The diagonal five-dome plan, 1752–63, and the slim tower, begun in 1766 ([sobory.ru: Kozelets cathedral](https://sobory.ru/article/?object=01444)).
   - Maps: [Google Maps: Cathedral of the Nativity of the Virgin, Kozelets, Ukraine](https://www.google.com/maps/search/?api=1&query=Cathedral+of+the+Nativity+of+the+Virgin,+Kozelets,+Ukraine)
@@ -2150,11 +2150,11 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
 
 - **Telephone Palace, Calea Victoriei 37, Bucharest (Wallachia)**. The stepped top at full size, built from 5 September 1931 to 24 April 1933 and listed; this source gives the number as 35 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)). Another gives number 37 and the dates 1929–1934 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)); which number is right is not settled. It was enlarged in 1940 and 1946, and its front was duplicated in the rebuilding of 1997–2005 ([Wikipedia: Telephones Company Building](https://en.wikipedia.org/wiki/Telephones_Company_Building)); the first source dates the strengthening 1996–2004 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)).
   - Maps: [Google Maps: Telephone Palace, Calea Victoriei 37, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Telephone+Palace,+Calea+Victoriei+37,+Bucharest,+Romania)
-  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category, some pictures dated 1931 to 1941) (pick photographs from before 1945)
   - Images: [Google Images: Palatul Telefoanelor Calea Victoriei Bucharest Art Deco](https://www.google.com/search?tbm=isch&q=Palatul+Telefoanelor+Calea+Victoriei+Bucharest+Art+Deco)
 - **ARO block with the Patria cinema, Bulevardul Magheru 12–14, Bucharest (Wallachia)**. Horia Creangă's listed boulevard block, in the highest seismic risk class and waiting to be strengthened ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)). Dates differ from 1930–31 ([Profit.ro: ten facts on Magheru](https://profit.ro/de-weekend/bucuresti-ro-10-lucruri-mai-putin-stiute-despre-bulevardul-magheru-22531230)) to 1935 ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)); the cinema opened in January 1935 ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)).
   - Maps: [Google Maps: Patria cinema, Bulevardul Magheru 12–14, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Patria+cinema,+Bulevardul+Magheru+12%E2%80%9314,+Bucharest,+Romania)
-  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category, some pictures dated 1932 to 1944) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
   - Images: [Google Images: Blocul ARO Patria Bulevardul Magheru Bucharest 1930s](https://www.google.com/search?tbm=isch&q=Blocul+ARO+Patria+Bulevardul+Magheru+Bucharest+1930s)
 - **Corner block, Strada Răscoala 1907 nr. 18, Constanța (Dobruja)**. The lower seaside version: a corner block of the 1930s with shops, on the corner of Strada Ștefan cel Mare ([Argument 8: interwar Constanța](https://argument.uauim.ro/f/a/ARG8_Teodorescu_qUnAcpF.pdf)). Its storey count is not given.
   - Maps: [Google Maps: Strada Răscoala 1907 nr. 18, Constanța, Romania](https://www.google.com/maps/search/?api=1&query=Strada+R%C4%83scoala+1907+nr.+18,+Constan%C8%9Ba,+Romania)
@@ -2162,7 +2162,7 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
   - Images: [Google Images: Art Deco interbelic Constanța Strada Ștefan cel Mare](https://www.google.com/search?tbm=isch&q=Art+Deco+interbelic+Constan%C8%9Ba+Strada+%C8%98tefan+cel+Mare)
 - **ARO Palace hotel, Brașov (Transylvania)**. Horia Creangă, 1938 ([Argument 1: Creangă's ARO buildings](https://argument.uauim.ro/f/a/ARG1_Dinoiu.pdf)). A hotel with a cinema and a roof pool; it was extended later, so use only the original body ([Wall-street.ro: ARO Palace](https://www.wall-street.ro/articol/Turism/298565/galerie-foto-cum-mai-arata-astazi-aro-palace-bijuteria-art-deco-insuficient-exploatata-a-brasovului.html)). Its street number was not found.
   - Maps: [Google Maps: ARO Palace hotel, Brașov, Romania](https://www.google.com/maps/search/?api=1&query=ARO+Palace+hotel,+Bra%C8%99ov,+Romania)
-  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category, some pictures dated 1939) (pick photographs from before 1945)
   - Images: [Google Images: ARO Palace hotel Brașov 1938 Art Deco](https://www.google.com/search?tbm=isch&q=ARO+Palace+hotel+Bra%C8%99ov+1938+Art+Deco)
 
 #### 12. Nano Banana 3 prompt
@@ -2412,11 +2412,11 @@ No source was found. Inference: the deep eaves keep the upper wall clean, while 
   - Images: [Google Images: Școala Centrală de Fete Ion Mincu Strada Icoanei Bucharest](https://www.google.com/search?tbm=isch&q=%C8%98coala+Central%C4%83+de+Fete+Ion+Mincu+Strada+Icoanei+Bucharest)
 - **Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest (Wallachia)**. The villa with the tower and loggia ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)). By Cristofi Cerchez, 1906–07 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)) or 1905 ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
   - Maps: [Google Maps: Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Nicolae+Minovici+House,+Strada+Doctor+Nicolae+Minovici+1,+Bucharest,+Romania)
-  - Commons: [Commons: Museum of Popular Art "Nicolae Minovici"](https://commons.wikimedia.org/wiki/Category:Museum_of_Popular_Art_%22Nicolae_Minovici%22) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Museum of Popular Art "Nicolae Minovici"](https://commons.wikimedia.org/wiki/Category:Museum_of_Popular_Art_%22Nicolae_Minovici%22) (category, some pictures dated 1941) (pick photographs from before 1945)
   - Images: [Google Images: Vila Minovici neoromânesc foișor Bucharest](https://www.google.com/search?tbm=isch&q=Vila+Minovici+neorom%C3%A2nesc+foi%C8%99or+Bucharest)
 - **Former Communal Palace, Piața Ovidiu 12, Constanța (Dobruja)**. The civic version, by Victor Ștefănescu; listed, and now the National History and Archaeology Museum ([Wikipedia: Constanța museum](https://en.wikipedia.org/wiki/Constan%C8%9Ba_History_and_Archaeology_Museum)). Work began in May 1912, stopped in 1913 and in the First World War, and ended with the opening of 17 July 1921 ([Adevărul: the Communal Palace](https://adevarul.ro/stiri-locale/constanta/povestea-fabuloasa-a-palatului-ridicat-prin-1709000.html)).
   - Maps: [Google Maps: National History and Archaeology Museum, Piața Ovidiu 12, Constanța, Romania](https://www.google.com/maps/search/?api=1&query=National+History+and+Archaeology+Museum,+Pia%C8%9Ba+Ovidiu+12,+Constan%C8%9Ba,+Romania)
-  - Commons: [Commons: Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Constan%C8%9Ba_Museum_of_National_History) (category) · [Commons: Exterior of the Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Constan%C8%9Ba_Museum_of_National_History) (category) · [Commons: Exterior of the Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History) (category, some pictures dated 1921) (pick photographs from before 1945)
   - Images: [Google Images: Palatul Comunal Piața Ovidiu Constanța neoromânesc](https://www.google.com/search?tbm=isch&q=Palatul+Comunal+Pia%C8%9Ba+Ovidiu+Constan%C8%9Ba+neorom%C3%A2nesc)
 - **Palace of Navigation, Strada Portului 34, Galați (Moldavia)**. The style on a Danube port office, 1912 ([Wikipedia: Romanian Revival architecture](https://en.wikipedia.org/wiki/Romanian_Revival_architecture)).
   - Maps: [Google Maps: Palace of Navigation, Strada Portului 34, Galați, Romania](https://www.google.com/maps/search/?api=1&query=Palace+of+Navigation,+Strada+Portului+34,+Gala%C8%9Bi,+Romania)
@@ -2765,11 +2765,11 @@ Village masons and carpenters. No names were found on the pages opened.
 
 - **Fortified church and main street, Viscri (Transylvania, Brașov county)**. The measured keep and ring wall, with towers of 1630 to 1650; repaired in 1970–71 ([Burgenwelt: Viscri](https://www.burgenwelt.org/rumaenien/viscri/burgenwelt-viscri-rumaenien.pdf)). Do not use house no. 163, largely a rebuild after its fall in 2001 ([Mihai Eminescu Trust: 163 Viscri](https://mihaieminescutrust.org/Content/Projects/Buildings/Viscri.html)).
   - Maps: [Google Maps: Fortified church, Viscri, Romania](https://www.google.com/maps/search/?api=1&query=Fortified+church,+Viscri,+Romania)
-  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village, some pictures dated 1933) (pick photographs from before 1945)
   - Images: [Google Images: Viscri sat săsesc biserică fortificată](https://www.google.com/search?tbm=isch&q=Viscri+sat+s%C4%83sesc+biseric%C4%83+fortificat%C4%83)
 - **Fortified church, Prejmer (Transylvania, Brașov county)**. The highest of the four ring walls given above, with storerooms inside it; listed, and brought back to an earlier form in 1960–70 ([Wikipedia: Prejmer fortified church](https://en.wikipedia.org/wiki/Prejmer_fortified_church)).
   - Maps: [Google Maps: Fortified church, Prejmer, Romania](https://www.google.com/maps/search/?api=1&query=Fortified+church,+Prejmer,+Romania)
-  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category, some pictures dated 1900) (pick photographs from before 1945)
   - Images: [Google Images: Prejmer biserică fortificată zid](https://www.google.com/search?tbm=isch&q=Prejmer+biseric%C4%83+fortificat%C4%83+zid)
 - **Citadel and village, Câlnic (Transylvania, Alba county)**. A ring wall of 7 m round a four-storey dwelling tower, begun about 1270 and sold to the villagers in 1430 ([Kirchenburgen.org: church-castle leaflet](https://kirchenburgen.org/wp-content/uploads/2014/04/PDF-Unesco-Kirchenburgen.pdf)).
   - Maps: [Google Maps: Câlnic Citadel, Câlnic, Romania](https://www.google.com/maps/search/?api=1&query=C%C3%A2lnic+Citadel,+C%C3%A2lnic,+Romania)
@@ -2879,15 +2879,15 @@ No source was found. Inference: river damp and salts at the foot of the brick, r
 
 - **Saligny silos, berths 17 and 18, Constanța (Dobruja)**. The tall version, 1906–09 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)), in industrial use ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). Two warehouses were planned in 1906 ([Navy Museum: port of Constanța in 1906](https://muzeulmarinei.ro/wp-content/uploads/2024/06/9-ok.-Dumitrascu-Lavinia.pdf)); a newspaper counts three today ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). The third is undated, so draw a pair.
   - Maps: [Google Maps: Silozurile Saligny, Portul Constanța, Constanța, Romania](https://www.google.com/maps/search/?api=1&query=Silozurile+Saligny,+Portul+Constan%C8%9Ba,+Constan%C8%9Ba,+Romania)
-  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category for the type in Romania) (pick photographs from before 1945)
+  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category, some pictures dated 1914) (pick photographs from before 1945)
   - Images: [Google Images: silozuri Anghel Saligny Port Constanța](https://www.google.com/search?tbm=isch&q=silozuri+Anghel+Saligny+Port+Constan%C8%9Ba)
 - **Silo of the Brăila docks, Brăila (Wallachia)**. The low version, 1884–88 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: [Google Maps: Siloz Anghel Saligny, Docurile Brăila, Brăila, Romania](https://www.google.com/maps/search/?api=1&query=Siloz+Anghel+Saligny,+Docurile+Br%C4%83ila,+Br%C4%83ila,+Romania)
-  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex, some pictures dated 1933 to 1943) (pick photographs from before 1945)
   - Images: [Google Images: siloz Anghel Saligny docuri Brăila](https://www.google.com/search?tbm=isch&q=siloz+Anghel+Saligny+docuri+Br%C4%83ila)
 - **Silo of the Galați docks, Portul Docuri, Galați (Moldavia)**. Its twin, 1884–89 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: [Google Maps: Siloz Anghel Saligny, Portul Docuri, Galați, Romania](https://www.google.com/maps/search/?api=1&query=Siloz+Anghel+Saligny,+Portul+Docuri,+Gala%C8%9Bi,+Romania)
-  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex, some pictures dated 1898 to 1942) (pick photographs from before 1945)
   - Images: [Google Images: siloz Anghel Saligny Portul Docuri Galați](https://www.google.com/search?tbm=isch&q=siloz+Anghel+Saligny+Portul+Docuri+Gala%C8%9Bi)
 
 #### 12. Nano Banana 3 prompt
@@ -2980,15 +2980,15 @@ All three are parts of one works.
 
 - **Pipe factory, Malaxa works, bulevardul Basarabia, Bucharest (Wallachia)**. The longest glass wall and the raised end bodies ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)); listed, and dated 1933 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)) or the second half of the 1930s ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: [Google Maps: Fabrica de țevi Malaxa, Bulevardul Basarabia, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Fabrica+de+%C8%9Bevi+Malaxa,+Bulevardul+Basarabia,+Bucharest,+Romania)
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: [Google Images: Uzinele Malaxa fabrica de țevi Horia Creangă Bucharest](https://www.google.com/search?tbm=isch&q=Uzinele+Malaxa+fabrica+de+%C8%9Bevi+Horia+Creang%C4%83+Bucharest)
 - **Laminor hall, bulevardul Basarabia, Bucharest (Wallachia)**. The rolling mill of 1938 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)). Renovated as an events hall in 2017–22 ([Playtech: Hala Laminor](https://playtech.ro/2025/cum-a-aparut-hala-laminor-nucleul-industriei-bucurestene-de-la-colosul-malaxa-la-targul-de-craciun-de-astazi/)), so today's interior is no guide.
   - Maps: [Google Maps: Hala Laminor, Bulevardul Basarabia, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Hala+Laminor,+Bulevardul+Basarabia,+Bucharest,+Romania)
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: [Google Images: Hala Laminor Malaxa Bucharest](https://www.google.com/search?tbm=isch&q=Hala+Laminor+Malaxa+Bucharest)
 - **Works gate, by Titan railway station, Bucharest (Wallachia)**. The four lit brick pillars, 1930–31; whether the gate survives is not stated ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: [Google Maps: Poarta Uzinelor Malaxa, Gara Titan, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Poarta+Uzinelor+Malaxa,+Gara+Titan,+Bucharest,+Romania)
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: [Google Images: poarta Uzinele Malaxa Bucharest 1931 Horia Creangă](https://www.google.com/search?tbm=isch&q=poarta+Uzinele+Malaxa+Bucharest+1931+Horia+Creang%C4%83)
 
 #### 12. Nano Banana 3 prompt
@@ -3117,7 +3117,7 @@ Style, not building type: one way of ordering and painting a wealthy house, by m
 
 - **Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv (Bulgaria)**. A symmetrical front on a slope, built in 1847 and now the Regional Ethnographic Museum ([Wikipedia: Plovdiv Regional Ethnographic Museum](https://en.wikipedia.org/wiki/Plovdiv_Regional_Ethnographic_Museum)).
   - Maps: [Google Maps: Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv, Bulgaria](https://www.google.com/maps/search/?api=1&query=Kuyumdzhioglu+House,+2+Dr+Chomakov+Street,+Plovdiv,+Bulgaria)
-  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category, some pictures dated 1888) (pick photographs from before 1945)
   - Images: [Google Images: Plovdiv symmetrical Revival house Kuyumdzhioglu](https://www.google.com/search?tbm=isch&q=Plovdiv+symmetrical+Revival+house+Kuyumdzhioglu)
 - **Hindliyan House, 4 Artin Gidikov Street, Plovdiv (Bulgaria)**. Built in 1834–35; the best source for colour, painted columns and the yard ([Wander-Lush: Hindliyan House](https://wander-lush.org/bulgarian-architecture-hindliyan-house/)).
   - Maps: [Google Maps: Hindliyan House, 4 Artin Gidikov Street, Plovdiv, Bulgaria](https://www.google.com/maps/search/?api=1&query=Hindliyan+House,+4+Artin+Gidikov+Street,+Plovdiv,+Bulgaria)
@@ -3251,7 +3251,7 @@ Style, not building type: it is one way of dressing a wall, in brick bands, reli
   - Images: [Google Images: Holy Synod Palace Sofia majolica frieze](https://www.google.com/search?tbm=isch&q=Holy+Synod+Palace+Sofia+majolica+frieze)
 - **Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven (Bulgaria)**. The domed type in a second town, 1903–07 ([Wikipedia: Pleven mausoleum](https://en.wikipedia.org/wiki/St_George_the_Conqueror_Chapel_Mausoleum)). Its walls are not described on any page opened, so check for stripes in a photograph first.
   - Maps: [Google Maps: Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven, Bulgaria](https://www.google.com/maps/search/?api=1&query=Saint+George+the+Conqueror+Chapel+Mausoleum,+Vazrazhdane+Square,+Pleven,+Bulgaria)
-  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category, some pictures dated 1906 to 1918) (pick photographs from before 1945)
   - Images: [Google Images: Saint George Chapel Mausoleum Pleven dome](https://www.google.com/search?tbm=isch&q=Saint+George+Chapel+Mausoleum+Pleven+dome)
 
 #### 12. Nano Banana 3 prompt
@@ -3486,7 +3486,7 @@ No source describes it. Inference: lichen on roof plates and rubble, plaster kep
   - Images: [Google Images: Raykovo Smolyan Cheshite houses](https://www.google.com/search?tbm=isch&q=Raykovo+Smolyan+Cheshite+houses)
 - **Old School, Kovachevitsa (Bulgaria)**. A two-storey house, now a museum ([Wikipedia: Kovachevitsa](https://en.wikipedia.org/wiki/Kovachevitsa)), in the village whose lanes and storeys are described above.
   - Maps: [Google Maps: Old School, Kovachevitsa, Bulgaria](https://www.google.com/maps/search/?api=1&query=Old+School,+Kovachevitsa,+Bulgaria)
-  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village, some pictures dated 1882 to 1908) (pick photographs from before 1945)
   - Images: [Google Images: Kovachevitsa stone houses](https://www.google.com/search?tbm=isch&q=Kovachevitsa+stone+houses)
 
 #### 12. Nano Banana 3 prompt
@@ -3595,11 +3595,11 @@ No source describes ageing. Inference: salt wind turns the boards silver-grey, n
   - Images: [Google Images: Nessebar Ethnographic Museum wooden house](https://www.google.com/search?tbm=isch&q=Nessebar+Ethnographic+Museum+wooden+house)
 - **Kurdilis House, Sozopol (Bulgaria)**. One of the named boarded houses of the old town, now the Ethnographic Museum ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: [Google Maps: Kurdilis House, Sozopol, Bulgaria](https://www.google.com/maps/search/?api=1&query=Kurdilis+House,+Sozopol,+Bulgaria)
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
   - Images: [Google Images: Sozopol old wooden house Kurdilis](https://www.google.com/search?tbm=isch&q=Sozopol+old+wooden+house+Kurdilis)
 - **Kurtidi House, Sozopol (Bulgaria)**. Known as the "Thracian Inn", with fretwork in a room on the second floor ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: [Google Maps: Kurtidi House, Sozopol, Bulgaria](https://www.google.com/maps/search/?api=1&query=Kurtidi+House,+Sozopol,+Bulgaria)
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
   - Images: [Google Images: Sozopol old wooden house Kurtidi](https://www.google.com/search?tbm=isch&q=Sozopol+old+wooden+house+Kurtidi)
 - **Old Pomorie Houses, Pomorie (Bulgaria)**. A street scene: two storeys, stone below and horizontal pine planks above, cart doors and cobbles ([Visit Bulgaria: Old Pomorie houses](https://visitbulgaria.com/?p=174143)).
   - Maps: [Google Maps: Old Pomorie Houses, Pomorie, Bulgaria](https://www.google.com/maps/search/?api=1&query=Old+Pomorie+Houses,+Pomorie,+Bulgaria)
@@ -3731,7 +3731,7 @@ Style, not building type: it is one way of dressing a front, used for a telephon
 
 - **Old Telephone Exchange, Kosovska 47, Belgrade (Serbia)**. Rosettes, chequers and the corner dome, 1908; protected since 1981 ([Castles of Serbia: Telephone Exchange](https://dvorcisrbije.rs/?p=24652)). A lecture dates it 1905–08 ([Academy of Arts, Novi Sad: lecture on the Secession in Serbia](https://dizajn.akademija.uns.ac.rs/wp-content/uploads/2024/12/102a-Secesija-u-Srbiji-2024.pdf)).
   - Maps: [Google Maps: Old Telephone Exchange, Kosovska 47, Belgrade, Serbia](https://www.google.com/maps/search/?api=1&query=Old+Telephone+Exchange,+Kosovska+47,+Belgrade,+Serbia)
-  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
   - Images: [Google Images: Old Telephone Exchange Belgrade Kosovska 47](https://www.google.com/search?tbm=isch&q=Old+Telephone+Exchange+Belgrade+Kosovska+47)
 - **Old District Office, Peti kongres 1, Vranje (Serbia)**. The best banded brick front, 1908; conservation work in 1997, in good condition according to the page ([Castles of Serbia: Vranje district office](https://www.dvorcisrbije.rs/en/the-old-administration-building-vranje/?pismo=lat)).
   - Maps: [Google Maps: Old District Office, Peti kongres 1, Vranje, Serbia](https://www.google.com/maps/search/?api=1&query=Old+District+Office,+Peti+kongres+1,+Vranje,+Serbia)
@@ -3739,11 +3739,11 @@ Style, not building type: it is one way of dressing a front, used for a telephon
   - Images: [Google Images: Načelstvo Vranje srpsko-vizantijski stil](https://www.google.com/search?tbm=isch&q=Na%C4%8Delstvo+Vranje+srpsko-vizantijski+stil)
 - **Bishop's Palace, Zmaj Jovina 27, Novi Sad (Serbia)**. Red brick with paired and triple windows, 1899–1901 ([Wikipedia: Bishop's Palace, Novi Sad](https://en.wikipedia.org/wiki/Bishop%27s_Palace,_Novi_Sad); [Ancient History Sites: Vladičanski dvor](https://www.ancient-history-sites.com/sites/vladicanski-dvor-novi-sad/)). It was under restoration when the article was written ([Novosti: tiles of the Bishop's Palace](https://www.novosti.rs/c/srbija/vesti/923705/polemika-zbog-plocica-1901-obnova-fasade-vladicanskog-dvora-novom-sadu-pretvorila-optuzbe-protiv-spc)), so compare new photographs with old ones.
   - Maps: [Google Maps: Bishop's Palace, Zmaj Jovina 27, Novi Sad, Serbia](https://www.google.com/maps/search/?api=1&query=Bishop%27s+Palace,+Zmaj+Jovina+27,+Novi+Sad,+Serbia)
-  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
   - Images: [Google Images: Vladičanski dvor Novi Sad facade](https://www.google.com/search?tbm=isch&q=Vladi%C4%8Danski+dvor+Novi+Sad+facade)
 - **Grammar School, corner of Crkveni trg and Mutapova Street, Čačak (Serbia)**. The plain version, from the first half of the 20th century; the street names are those of the article ([Radovanović, Čačak museum: Čačak on old postcards](https://zbornik.cacakmuzej.org.rs/files/zbornik/34/ZRNMC_34_09.pdf)).
   - Maps: [Google Maps: Grammar School, Mutapova Street, Čačak, Serbia](https://www.google.com/maps/search/?api=1&query=Grammar+School,+Mutapova+Street,+%C4%8Ca%C4%8Dak,+Serbia)
-  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town, some pictures dated 1877) (pick photographs from before 1945)
   - Images: [Google Images: Gimnazija Čačak](https://www.google.com/search?tbm=isch&q=Gimnazija+%C4%8Ca%C4%8Dak)
 
 #### 12. Nano Banana 3 prompt
@@ -3855,11 +3855,11 @@ No page describes ordinary ageing. Part of the marble of Palace Albanija was rep
 
 - **Palace Albanija, Knez Mihailova 2–4, Belgrade (Serbia)**. The stone tower; it also fronts Kolarčeva 12. It survived the bomb of 1944; part of its marble is of 1958 ([Wikipedia: Palace Albania](https://en.wikipedia.org/wiki/Palace_Albania)).
   - Maps: [Google Maps: Palace Albanija, Knez Mihailova 2, Belgrade, Serbia](https://www.google.com/maps/search/?api=1&query=Palace+Albanija,+Knez+Mihailova+2,+Belgrade,+Serbia)
-  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category, some pictures dated 1900 to 1944) (pick photographs from before 1945)
   - Images: [Google Images: Palata Albanija Belgrade 1939](https://www.google.com/search?tbm=isch&q=Palata+Albanija+Belgrade+1939)
 - **Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad (Serbia)**. The white marble horseshoe with its tower, 1936–39. Reliefs at the north entrance were destroyed in the war and are copies of 2010 ([Wikipedia: Banovina Palace, Novi Sad](https://en.wikipedia.org/wiki/Banovina_Palace_%28Novi_Sad%29)).
   - Maps: [Google Maps: Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad, Serbia](https://www.google.com/maps/search/?api=1&query=Banovina+Palace,+Bulevar+Mihajla+Pupina+16,+Novi+Sad,+Serbia)
-  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category, some pictures dated 1941 to 1942) (pick photographs from before 1945)
   - Images: [Google Images: Banovina Palace Novi Sad marble tower](https://www.google.com/search?tbm=isch&q=Banovina+Palace+Novi+Sad+marble+tower)
 - **University Building, Univerzitetski trg, Niš (Serbia)**. The rendered, academic face: a block of 1886, raised in 1925 and enlarged in 1930–35 as the regional government seat ([Niš University library: history of the building](https://ubnt.ni.ac.rs/legacy/images/pdf/ZgradaUniverziteta/Zgrada_Univerziteta_u_Nisu_Istorija.pdf)). Its copper roofs are of 1976–77 ([Saopštenja 1988–89: University building in Niš](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-XX-XXI-1988-89/Saopstenje_XX-XXI_1988-89_Zgrada_Univerziteta_u_Nisu.pdf)).
   - Maps: [Google Maps: University of Niš, Univerzitetski trg, Niš, Serbia](https://www.google.com/maps/search/?api=1&query=University+of+Ni%C5%A1,+Univerzitetski+trg,+Ni%C5%A1,+Serbia)
@@ -4119,7 +4119,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Northern River Terminal, Leningradskoye shosse 51, Moscow (Russia)**. The tower type and the best-measured example here, finished in 1937, closed in 2010 and restored by September 2020 ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
   - Maps: [Google Maps: Northern River Terminal, Leningradskoye shosse 51, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Northern+River+Terminal,+Leningradskoye+shosse+51,+Moscow,+Russia)
-  - Commons: [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
+  - Commons: [Commons: File:North river terminal1.jpg](https://commons.wikimedia.org/wiki/File:North_river_terminal1.jpg) (single file) · [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
   - Images: [Google Images: Northern River Terminal Moscow 1937](https://www.google.com/search?tbm=isch&q=Northern+River+Terminal+Moscow+1937)
 - **House of Soviets, Moskovsky prospekt 212, Saint Petersburg (Russia)**. The giant portico, by Noi Trotsky, 1936–41 ([Wikipedia: House of Soviets](https://en.wikipedia.org/wiki/House_of_Soviets_(Saint_Petersburg))); it now holds offices and shops ([Otello: House of Soviets](https://otello.ru/hotels/sankt_peterburg/place/dom_sovetov)).
   - Maps: [Google Maps: House of Soviets, Moskovsky prospekt 212, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=House+of+Soviets,+Moskovsky+prospekt+212,+Saint+Petersburg,+Russia)
@@ -4237,15 +4237,15 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Traktornaya Street estate, Traktornaya ulitsa 3–10, Saint Petersburg (Russia)**. The half-arch street, 1925–27, by Gegello, Nikolsky and Simonov ([ArchDaily: Leningrad avant-garde](https://www.archdaily.com/801577/hidden-history-of-st-saint-petersburgs-leningrad-era-avant-garde)); house numbers from a city guide ([t-j.ru: avant-garde Saint Petersburg](https://t-j.ru/avangard-spb-1/)).
   - Maps: [Google Maps: Traktornaya ulitsa 3, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Traktornaya+ulitsa+3,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street, some pictures dated 1920) (pick photographs from before 1945)
   - Images: [Google Images: Traktornaya ulitsa constructivist estate Saint Petersburg](https://www.google.com/search?tbm=isch&q=Traktornaya+ulitsa+constructivist+estate+Saint+Petersburg)
 - **Ship House, prospekt Lenina 49, Ivanovo (Russia)**. The landmark block with a tower, 1929–30, by D. F. Fridman; a listed federal monument, never thoroughly repaired until works began in 2024 ([Znanie Russia: Ship House](https://znanierussia.ru/articles/%D0%94%D0%BE%D0%BC-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29)).
   - Maps: [Google Maps: Ship House, prospekt Lenina 49, Ivanovo, Russia](https://www.google.com/maps/search/?api=1&query=Ship+House,+prospekt+Lenina+49,+Ivanovo,+Russia)
-  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category, some pictures dated 1931) (pick photographs from before 1945)
   - Images: [Google Images: Dom Korabl Ivanovo constructivism](https://www.google.com/search?tbm=isch&q=Dom+Korabl+Ivanovo+constructivism)
 - **New Kharkiv, Myru Street 20, Kharkiv (Ukraine)**. A surviving house of the first stage, 1930–33, by Yevhen Lymar; with Biblyka Street 19 it fills one block ([Moniacs: KhTZ](https://moniacs.kh.ua/en/khtz/)).
   - Maps: [Google Maps: Myru Street 20, Kharkiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Myru+Street+20,+Kharkiv,+Ukraine)
-  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv) (pick photographs from before 1945)
+  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex, some pictures dated 1930) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: New Kharkiv KhTZ sotsmisto constructivism](https://www.google.com/search?tbm=isch&q=New+Kharkiv+KhTZ+sotsmisto+constructivism)
 - **Khavsko-Shabolovsky estate, Serpukhovsky Val 22, building 2, Moscow (Russia)**. The angled estate in red and white; 24 houses were planned and 15 built ([Moskvich Mag: Khavsko-Shabolovsky](https://moskvichmag.ru/?p=178698)), in 1927–30 ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)). Do not copy the outline of no. 24, building 2, which was raised in the 1970s and 1980s ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)).
   - Maps: [Google Maps: Serpukhovsky Val 22, building 2, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Serpukhovsky+Val+22,+building+2,+Moscow,+Russia)
@@ -4352,7 +4352,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol (Ukraine)**. The fullest example, of 1910, by Victor Nielsen: four tiers, white bands and an overhanging roof; damaged in 2022 ([Wikipedia: Old Tower, Mariupol](https://en.wikipedia.org/wiki/Old_Tower,_Mariupol)).
   - Maps: [Google Maps: Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol, Ukraine](https://www.google.com/maps/search/?api=1&query=Old+Tower,+vulytsia+Arkhitektora+Nilsena+36,+Mariupol,+Ukraine)
-  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category, some pictures dated 1917) (pick photographs from before 1945)
   - Images: [Google Images: Old Tower water tower Mariupol](https://www.google.com/search?tbm=isch&q=Old+Tower+water+tower+Mariupol)
 - **Water tower, European Square, Vinnytsia (Ukraine)**. Built in 1912 by Hryhorii Artynov; out of use from 1920, a look-out in the Second World War, then flats, a museum since 1985 and listed in 1983 ([Wikipedia: Vinnytsia water tower](https://en.wikipedia.org/wiki/Vinnytsia_water_tower)).
   - Maps: [Google Maps: Water tower, European Square, Vinnytsia, Ukraine](https://www.google.com/maps/search/?api=1&query=Water+tower,+European+Square,+Vinnytsia,+Ukraine)
@@ -4360,7 +4360,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
   - Images: [Google Images: Vinnytsia water tower 1912](https://www.google.com/search?tbm=isch&q=Vinnytsia+water+tower+1912)
 - **Water tower, corner of Krasnoarmeyskaya and Gulyayeva streets, Zaraysk (Russia)**. The eight-sided type, 1914–16, restored in 2016, with a look-out open to visitors since then ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)).
   - Maps: [Google Maps: Water tower, Krasnoarmeyskaya ulitsa, Zaraysk, Russia](https://www.google.com/maps/search/?api=1&query=Water+tower,+Krasnoarmeyskaya+ulitsa,+Zaraysk,+Russia)
-  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town, some pictures dated 1914) (pick photographs from before 1945)
   - Images: [Google Images: Zaraysk water tower](https://www.google.com/search?tbm=isch&q=Zaraysk+water+tower)
 - **Water tower near the Golden Gate, Vladimir (Russia)**. The round red-brick type with the widening head, early 20th century, now an exhibition on the old town; the page gives no street number ([Advantour: Vladimir tower](https://www.advantour.com/rus/russia/vladimir/water-tower.htm)).
   - Maps: [Google Maps: Water tower near the Golden Gate, Vladimir, Russia](https://www.google.com/maps/search/?api=1&query=Water+tower+near+the+Golden+Gate,+Vladimir,+Russia)
@@ -4587,11 +4587,11 @@ No size was found for a Halych church, and no log thickness, wall height, dome s
   - Images: [Google Images: cerkiew bojkowska Smolnik](https://www.google.com/search?tbm=isch&q=cerkiew+bojkowska+Smolnik)
 - **Church of the Synaxis of the Archangel Michael, Uzhok (Ukraine)**. The Boyko type with a stepped middle roof, 1745, and a separate belfry of 1927 ([Karpaty Rocks: Uzhok](https://karpaty.rocks/en/node/22485)).
   - Maps: [Google Maps: Church of the Archangel Michael, Uzhok, Ukraine](https://www.google.com/maps/search/?api=1&query=Church+of+the+Archangel+Michael,+Uzhok,+Ukraine)
-  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category, some pictures dated 1920 to 1929) (pick photographs from before 1945)
   - Images: [Google Images: Uzhok wooden church Archangel Michael](https://www.google.com/search?tbm=isch&q=Uzhok+wooden+church+Archangel+Michael)
 - **Church of St George, Drohobych (Ukraine)**. The newer Halych type with onion domes, rebuilt from 1657 with a church bought at Nadiieve; bell tower of 1670 ([Miliaieva 2010: Drohobych](https://www.sm.etnolog.org.ua/zmist/2010/4/72.pdf)). Under restoration since 2015 ([Zaxid.net: Drohobych](https://zaxid.net/u_tserkvi_svyatogo_yura_v_drogobichi_vidnovlyuyut_restavratsiyni_roboti_n1563948)).
   - Maps: [Google Maps: Church of St George, Drohobych, Ukraine](https://www.google.com/maps/search/?api=1&query=Church+of+St+George,+Drohobych,+Ukraine)
-  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category, some pictures dated 1887 to 1941) (pick photographs from before 1945)
   - Images: [Google Images: Drohobych St George wooden church](https://www.google.com/search?tbm=isch&q=Drohobych+St+George+wooden+church)
 - **Church of St Paraskeva, Radruż (Poland)**. The older Halych type, about 1583, restored in 1964–66 ([ICOMOS 2013: Carpathian tserkvas](https://whc.unesco.org/document/152643)); it shows one dome, not three ([Medieval Heritage: Radruż](https://medievalheritage.eu/en/main-page/heritage/poland/radruz-orthodox-church/)).
   - Maps: [Google Maps: Church of St Paraskeva, Radruż, Poland](https://www.google.com/maps/search/?api=1&query=Church+of+St+Paraskeva,+Radru%C5%BC,+Poland)
@@ -4810,7 +4810,7 @@ Not documented online. Rain streaks below the wide cornices are likely (estimate
 
 - **Sokolniki Metro pavilion, Moscow (Russia)**. The best described of the family, 1935, between Rusakovskaya ulitsa and Sokolniki park; its cornice heights are protected ([Sokolniki expert report](https://www.mos.ru/upload/documents/files/5729/gMoskvastSokolnikiMoskvastSokolniki.pdf)).
   - Maps: [Google Maps: Sokolniki Metro station, Rusakovskaya ulitsa, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Sokolniki+Metro+station,+Rusakovskaya+ulitsa,+Moscow,+Russia)
-  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
+  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category, some pictures dated 1935) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
   - Images: [Google Images: Sokolniki Metro pavilion 1935 Moscow](https://www.google.com/search?tbm=isch&q=Sokolniki+Metro+pavilion+1935+Moscow)
 - **Arbatskaya Metro pavilion, Moscow (Russia)**. The five-sided one, 1935, on the square of Arbatskiye Vorota, today's Filyovskaya line ([Wikipedia: Arbatskaya](https://en.wikipedia.org/wiki/Arbatskaya_(Filyovskaya_line))). The arch-shaped pavilion beside it is of 1953: leave it out ([Arbatskaya expert report](https://www.mos.ru/upload/documents/files/1144/Aktarbatskaya250623secp.pdf)).
   - Maps: [Google Maps: Arbatskaya Metro station Filyovskaya line, Arbatskiye Vorota, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Arbatskaya+Metro+station+Filyovskaya+line,+Arbatskiye+Vorota,+Moscow,+Russia)
@@ -4904,7 +4904,7 @@ The engineer V. G. Shukhov, for example the tower of 1896 ([Etudes: Shukhov Towe
   - Images: [Google Images: Shukhov radio tower Shabolovka Moscow 1930s](https://www.google.com/search?tbm=isch&q=Shukhov+radio+tower+Shabolovka+Moscow+1930s)
 - **Shukhov water tower, Riumina Street, Mykolaiv (Ukraine)**. The town size, begun in 1906, joined to the water network on 15 March 1907 and used until 1958; a monument of local significance ([MoreInfo: Mykolaiv tower](https://moreinfo.ua/en/nikolaev/place/vodonapornaja_bashnja_inzhenera_shuhova)). Partly a rebuild after 1944 (see field 8); its state since 2022 was not found.
   - Maps: [Google Maps: Shukhov water tower, Riumina Street, Mykolaiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Shukhov+water+tower,+Riumina+Street,+Mykolaiv,+Ukraine)
-  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category, some pictures dated 1907) (pick photographs from before 1945)
   - Images: [Google Images: Shukhov water tower Mykolaiv](https://www.google.com/search?tbm=isch&q=Shukhov+water+tower+Mykolaiv)
 
 #### 12. Nano Banana 3 prompt
@@ -4990,7 +4990,7 @@ Viktor Vesnin with Nikolai Kolli; Georgy Orlov and Sergei Andrievsky as co-autho
 
 - **DniproHES, Zaporizhzhia (Ukraine)**. The only example, built 1927–32 ([Smolenska, Docomomo Journal](https://docomomojournal.com/index.php/journal/article/download/549/450)). Destroyed in part and rebuilt 1944–50 with changes, so for the hall's front use only pictures dated before August 1941.
   - Maps: [Google Maps: Dnipro Hydroelectric Station, Zaporizhzhia, Ukraine](https://www.google.com/maps/search/?api=1&query=Dnipro+Hydroelectric+Station,+Zaporizhzhia,+Ukraine)
-  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category, some pictures dated 1928 to 1942) (pick photographs from before 1945)
   - Images: [Google Images: DniproHES Zaporizhzhia 1930s powerhouse Vesnin](https://www.google.com/search?tbm=isch&q=DniproHES+Zaporizhzhia+1930s+powerhouse+Vesnin)
 
 #### 12. Nano Banana 3 prompt
@@ -5078,7 +5078,7 @@ No builder is named in the sources read.
   - Images: [Google Images: Church of the Transfiguration Kizhi 1930s boarded walls](https://www.google.com/search?tbm=isch&q=Church+of+the+Transfiguration+Kizhi+1930s+boarded+walls)
 - **Church of the Ascension, Piyala (Arkhangelsk region, Russia)**. The tented type, 1651–54 ([Sobory.ru: Piyala](https://sobory.ru/o/voznesenskaya-tserkov-piyala)), called the tallest surviving wooden church in Russia; emergency works of 2022–23 replaced the structure of the tent ([Interfax: Piyala](https://www.interfax.ru/culture/926445)).
   - Maps: [Google Maps: Church of the Ascension, Piyala, Russia](https://www.google.com/maps/search/?api=1&query=Church+of+the+Ascension,+Piyala,+Russia)
-  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex, some pictures dated 1913) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
   - Images: [Google Images: Ascension Church Piyala wooden tented church](https://www.google.com/search?tbm=isch&q=Ascension+Church+Piyala+wooden+tented+church)
 
 #### 12. Nano Banana 3 prompt

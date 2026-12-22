@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Bulgaria | Medium | No |
 
-Data: the `BG-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `BG-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A rough stone ground floor bends with the lane, and a straight upper floor of horizontal boards sits slightly askew on top, pushed out on oriels and full of tall windows.
@@ -92,11 +92,11 @@ No source describes ageing. Inference: salt wind turns the boards silver-grey, n
   - Images: [Google Images: Nessebar Ethnographic Museum wooden house](https://www.google.com/search?tbm=isch&q=Nessebar+Ethnographic+Museum+wooden+house)
 - **Kurdilis House, Sozopol (Bulgaria)**. One of the named boarded houses of the old town, now the Ethnographic Museum ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: [Google Maps: Kurdilis House, Sozopol, Bulgaria](https://www.google.com/maps/search/?api=1&query=Kurdilis+House,+Sozopol,+Bulgaria)
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
   - Images: [Google Images: Sozopol old wooden house Kurdilis](https://www.google.com/search?tbm=isch&q=Sozopol+old+wooden+house+Kurdilis)
 - **Kurtidi House, Sozopol (Bulgaria)**. Known as the "Thracian Inn", with fretwork in a room on the second floor ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: [Google Maps: Kurtidi House, Sozopol, Bulgaria](https://www.google.com/maps/search/?api=1&query=Kurtidi+House,+Sozopol,+Bulgaria)
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
   - Images: [Google Images: Sozopol old wooden house Kurtidi](https://www.google.com/search?tbm=isch&q=Sozopol+old+wooden+house+Kurtidi)
 - **Old Pomorie Houses, Pomorie (Bulgaria)**. A street scene: two storeys, stone below and horizontal pine planks above, cart doors and cobbles ([Visit Bulgaria: Old Pomorie houses](https://visitbulgaria.com/?p=174143)).
   - Maps: [Google Maps: Old Pomorie Houses, Pomorie, Bulgaria](https://www.google.com/maps/search/?api=1&query=Old+Pomorie+Houses,+Pomorie,+Bulgaria)

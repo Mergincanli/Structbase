@@ -100,19 +100,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Rusakov Club, Stromynka 6, Moscow (Russia)**. The hanging-box type, 1927–29, by Konstantin Melnikov ([Moskvich Mag: Rusakov club](https://moskvichmag.ru/?p=253318)). Refurbished in 2015 ([Wikipedia: Rusakov Workers' Club](https://en.wikipedia.org/wiki/Rusakov_Workers%27_Club)).
   - Maps: [Google Maps: Rusakov Club, Stromynka 6, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Rusakov+Club,+Stromynka+6,+Moscow,+Russia)
-  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category, some pictures dated 1930 to 1931) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist workers' club Rusakov Club Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+workers%27+club+Rusakov+Club+Moscow)
 - **Zuev Club, Lesnaya ulitsa 18, Moscow (Russia)**. The glass-cylinder type, 1927–29, by Ilya Golosov; the roof is now pitched and the balcony gone ([Afisha: ten clubs of the Moscow avant-garde](https://daily.afisha.ru/archive/gorod/archive/clubs-of-avantgarde/)).
   - Maps: [Google Maps: Zuev Club, Lesnaya ulitsa 18, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Zuev+Club,+Lesnaya+ulitsa+18,+Moscow,+Russia)
-  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category, some pictures dated 1928 to 1931) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist workers' club Zuev Club Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+workers%27+club+Zuev+Club+Moscow)
 - **Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg (Russia)**. The curved-front type, a hall behind an arc of large windows ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). Its size was not found.
   - Maps: [Google Maps: Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Gorky+Palace+of+Culture,+ploshchad+Stachek+4,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category, some pictures dated 1926 to 1938) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist palace of culture Gorky Palace Saint Petersburg](https://www.google.com/search?tbm=isch&q=Constructivist+palace+of+culture+Gorky+Palace+Saint+Petersburg)
 - **Ivselbank, corner of ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo (Russia)**. The rounded corner in a provincial town, 1927–28; a federally protected monument. Its flat canopy was swapped for a pitched one in 1989 ([HSE journal: Ivselbank in Ivanovo](https://usp.hse.ru/article/download/12874/13010)).
   - Maps: [Google Maps: Ivselbank, ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo, Russia](https://www.google.com/maps/search/?api=1&query=Ivselbank,+ulitsa+Krasnoy+Armii+and+Teatralnaya+ulitsa,+Ivanovo,+Russia)
-  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category, some pictures dated 1927 to 1928) (pick photographs from before 1945)
   - Images: [Google Images: Constructivism Ivselbank Ivanovo](https://www.google.com/search?tbm=isch&q=Constructivism+Ivselbank+Ivanovo)
 
 ### 12. Nano Banana 3 prompt
@@ -230,7 +230,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow (Russia)**. The slanted shed with stepped gates, 1926–28 ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)); listed in 1990, restored in 2007–08 ([Wikipedia: Bakhmetevsky Bus Garage](https://en.wikipedia.org/wiki/Bakhmetevsky_Bus_Garage)) and now a museum ([Jewish Museum, Moscow: the museum building](https://jewish-museum.ru/en/about-the-museum/museum-building)).
   - Maps: [Google Maps: Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Bakhmetevsky+Bus+Garage,+ulitsa+Obraztsova+11,+Moscow,+Russia)
-  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category, some pictures dated 1926 to 1929) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist garage Bakhmetevsky Bus Garage Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+garage+Bakhmetevsky+Bus+Garage+Moscow)
 - **Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow (Russia)**. The horseshoe with the 35 m trusses. The dark brick attic and the underground storey are new ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)).
   - Maps: [Google Maps: Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Novo-Ryazanskaya+Street+Garage,+Novoryazanskaya+ulitsa+27,+Moscow,+Russia)
@@ -368,7 +368,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
   - Images: [Google Images: red-brick mill Danilovskaya Manufactory Moscow](https://www.google.com/search?tbm=isch&q=red-brick+mill+Danilovskaya+Manufactory+Moscow)
 - **Novo-Tkatskaya weaving mill, Glukhovo, Noginsk (Russia)**. The hall with a field of roof lights, 1907; a regional monument ([RIAMO: Novo-Tkatskaya mill, Noginsk](https://riamo.ru/news/kultura/v-noginske-utverdili-predmet-ohrany-novo-tkatskoj-fabriki/)). No street number was found.
   - Maps: [Google Maps: Novo-Tkatskaya weaving mill, Glukhovo, Noginsk, Russia](https://www.google.com/maps/search/?api=1&query=Novo-Tkatskaya+weaving+mill,+Glukhovo,+Noginsk,+Russia)
-  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex, some pictures dated 1911) (pick photographs from before 1945)
   - Images: [Google Images: Bogorodsk-Glukhovo manufactory weaving mill Noginsk](https://www.google.com/search?tbm=isch&q=Bogorodsk-Glukhovo+manufactory+weaving+mill+Noginsk)
 
 ### 12. Nano Banana 3 prompt
@@ -486,7 +486,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Gorstkin House, Fontanka embankment 91, Saint Petersburg (Russia)**. The plain stuccoed house of 1875 with rusticated base, cut corner and well court; a regional monument since 2016 ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)).
   - Maps: [Google Maps: Fontanka embankment 91, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Fontanka+embankment+91,+Saint+Petersburg,+Russia)
-  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street, some pictures dated 1941) (pick photographs from before 1945)
   - Images: [Google Images: income house Fontanka 91 Saint Petersburg](https://www.google.com/search?tbm=isch&q=income+house+Fontanka+91+Saint+Petersburg)
 - **Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg (Russia)**. The Northern Modern variant round an open garden court, 1900–04; a regional monument ([Znanie: Lidval house](https://znanierussia.ru/articles/Доходный_дом_Лидваль)).
   - Maps: [Google Maps: Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=Lidval+House,+Kamennoostrovsky+prospekt+1%E2%80%933,+Saint+Petersburg,+Russia)
@@ -617,19 +617,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Pertsova House, Soymonovsky proyezd 1, Moscow (Russia)**. The Neo-Russian block with tile pictures on its gables; a federal monument dated 1906–10 ([Moscow heritage office: Pertsova house, Kursovoy 1](https://www.mos.ru/upload/documents/files/4776/AktGIKEkyrsovoiper-1.pdf)).
   - Maps: [Google Maps: Pertsova House, Soymonovsky proyezd 1, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Pertsova+House,+Soymonovsky+proyezd+1,+Moscow,+Russia)
-  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category, some pictures dated 1913 to 1921) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian style Pertsova House Moscow](https://www.google.com/search?tbm=isch&q=Neo-Russian+style+Pertsova+House+Moscow)
 - **Igumnov House, Bolshaya Yakimanka 43, Moscow (Russia)**. The patterned-brick mansion with tent roofs, 1888–95; the French Embassy since 1938 ([Moskvich Mag: Igumnov house](https://moskvichmag.ru/?p=241873)).
   - Maps: [Google Maps: Igumnov House, Bolshaya Yakimanka 43, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Igumnov+House,+Bolshaya+Yakimanka+43,+Moscow,+Russia)
-  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category, some pictures dated 1895 to 1917) (pick photographs from before 1945)
   - Images: [Google Images: Russian Revival Igumnov House Moscow](https://www.google.com/search?tbm=isch&q=Russian+Revival+Igumnov+House+Moscow)
 - **State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod (Russia)**. The white-stone version with a tent roof over the porch, its stonework contracted in 1911, opened on 14 May 1913 ([Bank of Russia: history of the Nizhny Novgorod branch](https://cbr.ru/nnov/history/)); address from a city guide ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)).
   - Maps: [Google Maps: State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod, Russia](https://www.google.com/maps/search/?api=1&query=State+Bank,+Bolshaya+Pokrovskaya+ulitsa+26,+Nizhny+Novgorod,+Russia)
-  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category, some pictures dated 1913) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian State Bank Bolshaya Pokrovskaya Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Neo-Russian+State+Bank+Bolshaya+Pokrovskaya+Nizhny+Novgorod)
 - **New Bread Exchange, Volzhskaya embankment 2, Rybinsk (Russia)**. "Old Russian chambers" above the Volga by A. V. Ivanov, 1912 ([Tonkosti: Rybinsk museum](https://tonkosti.ru/Рыбинский_музей-заповедник)); now a museum ([Visit Yaroslavia: Rybinsk museum](https://visityaroslavia.ru/en/places/766)). Its storeys and tiles are not sourced.
   - Maps: [Google Maps: Rybinsk Museum, Volzhskaya embankment 2, Rybinsk, Russia](https://www.google.com/maps/search/?api=1&query=Rybinsk+Museum,+Volzhskaya+embankment+2,+Rybinsk,+Russia)
-  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex, some pictures dated 1860 to 1873) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian New Bread Exchange Rybinsk](https://www.google.com/search?tbm=isch&q=Neo-Russian+New+Bread+Exchange+Rybinsk)
 
 ### 12. Nano Banana 3 prompt
@@ -746,11 +746,11 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow (Russia)**. The villa type, 1900–02, in light glazed brick with bands of mosaic; a museum since 1965 ([Moskvich Mag: Ryabushinsky mansion](https://moskvichmag.ru/?p=212632)).
   - Maps: [Google Maps: Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Ryabushinsky+Mansion,+Malaya+Nikitskaya+ulitsa+6%2F2,+Moscow,+Russia)
-  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category, some pictures dated 1904) (pick photographs from before 1945)
   - Images: [Google Images: Moscow Modern Ryabushinsky Mansion Moscow](https://www.google.com/search?tbm=isch&q=Moscow+Modern+Ryabushinsky+Mansion+Moscow)
 - **Isakov House, ulitsa Prechistenka 28, Moscow (Russia)**. The block of flats with the deep cornice on metal brackets, 1906; a federal monument ([Moscow heritage office: Isakov house, Prechistenka 28](https://www.mos.ru/upload/documents/files/8393/1AktGIKEECPPREChISTENKAot31032021%281%29.pdf)).
   - Maps: [Google Maps: Isakov House, ulitsa Prechistenka 28, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Isakov+House,+ulitsa+Prechistenka+28,+Moscow,+Russia)
-  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category, some pictures dated 1853 to 1912) (pick photographs from before 1945)
   - Images: [Google Images: Moscow Modern Isakov House Prechistenka Moscow](https://www.google.com/search?tbm=isch&q=Moscow+Modern+Isakov+House+Prechistenka+Moscow)
 - **Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod (Russia)**. Many-coloured tile and a gabled river front, dated 1913–16 by a specialist ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)) and 1910–14 by a travel page ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)). A project of 2022 changes its use and partly rebuilds the inside ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)).
   - Maps: [Google Maps: Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod, Russia](https://www.google.com/maps/search/?api=1&query=Rukavishnikov+Bank,+Rozhdestvenskaya+ulitsa+23,+Nizhny+Novgorod,+Russia)
@@ -758,7 +758,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
   - Images: [Google Images: Shekhtel Rukavishnikov Bank Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Shekhtel+Rukavishnikov+Bank+Nizhny+Novgorod)
 - **Terebin House, ulitsa Krupskoy 10, Pavlovo (Russia)**. The small-town version with a measured front, 1908–11; a regional monument, disused ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)).
   - Maps: [Google Maps: Terebin House, ulitsa Krupskoy 10, Pavlovo, Russia](https://www.google.com/maps/search/?api=1&query=Terebin+House,+ulitsa+Krupskoy+10,+Pavlovo,+Russia)
-  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town, some pictures dated 1900) (pick photographs from before 1945)
   - Images: [Google Images: Art Nouveau Terebin House Pavlovo Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Terebin+House+Pavlovo+Nizhny+Novgorod)
 
 ### 12. Nano Banana 3 prompt
@@ -999,7 +999,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Red Rows and Large Flour Rows, Susaninskaya ploshchad, Kostroma (Russia)**. The largest sourced arcades, from 1775 and the early 19th century, still used as shops and market ([Tonkosti: trading rows of Kostroma](https://tonkosti.ru/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5_%D1%80%D1%8F%D0%B4%D1%8B_%D0%B2_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B5)).
   - Maps: [Google Maps: Trading Rows, Susaninskaya ploshchad, Kostroma, Russia](https://www.google.com/maps/search/?api=1&query=Trading+Rows,+Susaninskaya+ploshchad,+Kostroma,+Russia)
-  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square, some pictures dated 1900 to 1913) (pick photographs from before 1945)
   - Images: [Google Images: trading rows arcade Susaninskaya Kostroma](https://www.google.com/search?tbm=isch&q=trading+rows+arcade+Susaninskaya+Kostroma)
 - **Fire Tower, ulitsa Simanovskogo 1/2, Kostroma (Russia)**. The columned tower of 1824–27, 35 m high; address from a travel guide ([Tonkosti: Kostroma fire tower](https://tonkosti.ru/%D0%9F%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%8B)). Today's lantern is a restoration of the 1950s ([Ermakvagus: Kostroma watchtower](https://ermakvagus.com/Europe/Russia/kostroma/watchtower.html)).
   - Maps: [Google Maps: Fire Tower, ulitsa Simanovskogo 1/2, Kostroma, Russia](https://www.google.com/maps/search/?api=1&query=Fire+Tower,+ulitsa+Simanovskogo+1%2F2,+Kostroma,+Russia)
@@ -1007,7 +1007,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
   - Images: [Google Images: fire tower kalancha Kostroma](https://www.google.com/search?tbm=isch&q=fire+tower+kalancha+Kostroma)
 - **Gostiny Dvor, ploshchad Stary Torg, Kaluga (Russia)**. Fourteen blocks from the late 18th century on, bright red today, each front different ([Tonkosti: Kaluga Gostiny Dvor](https://tonkosti.ru/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80_%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B8)).
   - Maps: [Google Maps: Gostiny Dvor, ploshchad Stary Torg, Kaluga, Russia](https://www.google.com/maps/search/?api=1&query=Gostiny+Dvor,+ploshchad+Stary+Torg,+Kaluga,+Russia)
-  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category, some pictures dated 1913 to 1914) (pick photographs from before 1945)
   - Images: [Google Images: Gostiny Dvor trading rows Kaluga](https://www.google.com/search?tbm=isch&q=Gostiny+Dvor+trading+rows+Kaluga)
 - **Fire Tower, ulitsa Gertsena 2, Rybinsk (Russia)**. The tall late variant of 1912, 48 m ([Tonkosti: Rybinsk fire tower](https://tonkosti.ru/%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0)). It is almost ninety years younger than Kostroma's and no source read gives its shape, so use it for height only.
   - Maps: [Google Maps: Fire Tower, ulitsa Gertsena 2, Rybinsk, Russia](https://www.google.com/maps/search/?api=1&query=Fire+Tower,+ulitsa+Gertsena+2,+Rybinsk,+Russia)

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Ukraine | Medium | No |
 
-Data: the `UA-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `UA-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A light brick or tile-faced building under a high, broken roof with slim tent-roofed towers, whose windows and doors are trapezoids and hexagons instead of plain rectangles.
@@ -101,7 +101,7 @@ Data: the `UA-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
   - Images: [Google Images: Ukrainian Architectural Modern Kharkiv Art School](https://www.google.com/search?tbm=isch&q=Ukrainian+Architectural+Modern+Kharkiv+Art+School)
 - **Khrennikov House, corner of Dmytra Yavornytskoho Avenue and Korolenka Street, Dnipro (Ukraine)**. The town corner, 1913; badly damaged in the war and restored in the 1950s ([Wikipedia: Khrennikov House](https://en.wikipedia.org/wiki/Khrennikov_House)).
   - Maps: [Google Maps: Khrennikov House, Dmytra Yavornytskoho Avenue, Dnipro, Ukraine](https://www.google.com/maps/search/?api=1&query=Khrennikov+House,+Dmytra+Yavornytskoho+Avenue,+Dnipro,+Ukraine)
-  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category, some pictures dated 1913 to 1920) (pick photographs from before 1945)
   - Images: [Google Images: Ukrainian Architectural Modern Khrennikov House Dnipro](https://www.google.com/search?tbm=isch&q=Ukrainian+Architectural+Modern+Khrennikov+House+Dnipro)
 - **Zemstvo school, Kharsiky (Poltava region)**. The village version, 1913: three classes, U-shaped plan, small towers and white patterned brick; empty and decaying ([Telegraf: the school at Kharsiky](https://news.telegraf.com.ua/ukr/obshhestvo/5953570-z-bastockoiu-ta-vizerunkami-iakii-vigliad-maje-odna-z-unikalnix-skil-na-poltavshhini)).
   - Maps: [Google Maps: Zemstvo school, Kharsiky, Ukraine](https://www.google.com/maps/search/?api=1&query=Zemstvo+school,+Kharsiky,+Ukraine)

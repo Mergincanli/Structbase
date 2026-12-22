@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Russia | Medium | No |
 
-Data: the `RU-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A fairy-tale skyline of steep pointed tent roofs, tall gables and ogee arches over red brick, with white stone carving and tile pictures as the only bright colours in the street.
@@ -91,19 +91,19 @@ Data: the `RU-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Pertsova House, Soymonovsky proyezd 1, Moscow (Russia)**. The Neo-Russian block with tile pictures on its gables; a federal monument dated 1906–10 ([Moscow heritage office: Pertsova house, Kursovoy 1](https://www.mos.ru/upload/documents/files/4776/AktGIKEkyrsovoiper-1.pdf)).
   - Maps: [Google Maps: Pertsova House, Soymonovsky proyezd 1, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Pertsova+House,+Soymonovsky+proyezd+1,+Moscow,+Russia)
-  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category, some pictures dated 1913 to 1921) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian style Pertsova House Moscow](https://www.google.com/search?tbm=isch&q=Neo-Russian+style+Pertsova+House+Moscow)
 - **Igumnov House, Bolshaya Yakimanka 43, Moscow (Russia)**. The patterned-brick mansion with tent roofs, 1888–95; the French Embassy since 1938 ([Moskvich Mag: Igumnov house](https://moskvichmag.ru/?p=241873)).
   - Maps: [Google Maps: Igumnov House, Bolshaya Yakimanka 43, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Igumnov+House,+Bolshaya+Yakimanka+43,+Moscow,+Russia)
-  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category, some pictures dated 1895 to 1917) (pick photographs from before 1945)
   - Images: [Google Images: Russian Revival Igumnov House Moscow](https://www.google.com/search?tbm=isch&q=Russian+Revival+Igumnov+House+Moscow)
 - **State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod (Russia)**. The white-stone version with a tent roof over the porch, its stonework contracted in 1911, opened on 14 May 1913 ([Bank of Russia: history of the Nizhny Novgorod branch](https://cbr.ru/nnov/history/)); address from a city guide ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)).
   - Maps: [Google Maps: State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod, Russia](https://www.google.com/maps/search/?api=1&query=State+Bank,+Bolshaya+Pokrovskaya+ulitsa+26,+Nizhny+Novgorod,+Russia)
-  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category, some pictures dated 1913) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian State Bank Bolshaya Pokrovskaya Nizhny Novgorod](https://www.google.com/search?tbm=isch&q=Neo-Russian+State+Bank+Bolshaya+Pokrovskaya+Nizhny+Novgorod)
 - **New Bread Exchange, Volzhskaya embankment 2, Rybinsk (Russia)**. "Old Russian chambers" above the Volga by A. V. Ivanov, 1912 ([Tonkosti: Rybinsk museum](https://tonkosti.ru/Рыбинский_музей-заповедник)); now a museum ([Visit Yaroslavia: Rybinsk museum](https://visityaroslavia.ru/en/places/766)). Its storeys and tiles are not sourced.
   - Maps: [Google Maps: Rybinsk Museum, Volzhskaya embankment 2, Rybinsk, Russia](https://www.google.com/maps/search/?api=1&query=Rybinsk+Museum,+Volzhskaya+embankment+2,+Rybinsk,+Russia)
-  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex, some pictures dated 1860 to 1873) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
   - Images: [Google Images: Neo-Russian New Bread Exchange Rybinsk](https://www.google.com/search?tbm=isch&q=Neo-Russian+New+Bread+Exchange+Rybinsk)
 
 ## 12. Nano Banana 3 prompt

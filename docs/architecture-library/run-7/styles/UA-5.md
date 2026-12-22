@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Ukraine | Medium | No |
 
-Data: the `UA-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `UA-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A light plastered town house of four storeys, carrying a high, broken tiled roof with pyramid caps, spires and a small timber turret borrowed from Carpathian churches, and bars of bright folk tile under the eaves.
@@ -91,11 +91,11 @@ Data: the `UA-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Dnister insurance building, Ruska Street 20, Lviv (Ukraine)**. The corner model, built 1904–06 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)) or 1905–06 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)). Its roof was stripped in the 1950s and partly restored in 2006 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)).
   - Maps: [Google Maps: Ruska Street 20, Lviv, Ukraine](https://www.google.com/maps/search/?api=1&query=Ruska+Street+20,+Lviv,+Ukraine)
-  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
+  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street, some pictures dated 1907 to 1930) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
   - Images: [Google Images: Hutsul Secession Dnister building Ruska 20 Lviv](https://www.google.com/search?tbm=isch&q=Hutsul+Secession+Dnister+building+Ruska+20+Lviv)
 - **Narodnyi Dim dormitory, Lysenka Street 14–14a, Lviv (Ukraine)**. The fullest roof of the group, 1906–07 ([Lviv Interactive: Lysenka 14–14a](https://lia.lvivcenter.org/en/objects/lysenka-14-14a/)).
   - Maps: [Google Maps: Lysenka Street 14, Lviv, Ukraine](https://www.google.com/maps/search/?api=1&query=Lysenka+Street+14,+Lviv,+Ukraine)
-  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street, some pictures dated 1908) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
   - Images: [Google Images: Hutsul Secession dormitory Lysenka 14 Lviv](https://www.google.com/search?tbm=isch&q=Hutsul+Secession+dormitory+Lysenka+14+Lviv)
 - **Deacons' dormitory of St George's Cathedral, Ozarkevycha Street 2, Lviv (Ukraine)**. The simplest front to build: flat wall, four tile colours. Dated 1903–04 ([Forgotten Galicia: Hutsul Secession in Lviv](https://forgottengalicia.com/?p=3881)) or 1906 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)).
   - Maps: [Google Maps: Ozarkevycha Street 2, Lviv, Ukraine](https://www.google.com/maps/search/?api=1&query=Ozarkevycha+Street+2,+Lviv,+Ukraine)
@@ -103,7 +103,7 @@ Data: the `UA-5` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
   - Images: [Google Images: Hutsul Secession Ozarkevycha 2 Lviv](https://www.google.com/search?tbm=isch&q=Hutsul+Secession+Ozarkevycha+2+Lviv)
 - **Pottery school, Kolomyia (Ukraine)**. For the tiled front only: two tile friezes and a tiled arch over the gate, end of the 19th to early 20th century ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)). Its street and roof are not described.
   - Maps: [Google Maps: Pottery school, Kolomyia, Ukraine](https://www.google.com/maps/search/?api=1&query=Pottery+school,+Kolomyia,+Ukraine)
-  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town, some pictures dated 1905 to 1941) (pick photographs from before 1945)
   - Images: [Google Images: Kolomyia pottery school ceramic tile facade](https://www.google.com/search?tbm=isch&q=Kolomyia+pottery+school+ceramic+tile+facade)
 
 ## 12. Nano Banana 3 prompt

@@ -98,7 +98,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Derzhprom, Svobody Square, Kharkiv (Ukraine)**. The bridges and stepped towers, 1925–28; a national monument, no. 200031 ([Wikipedia: Derzhprom](https://en.wikipedia.org/wiki/Derzhprom)). Render renewed without the mica, stair glass now clear ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)); hit in 2024 ([Objectiv: damage to Derzhprom, 2024](https://www.objectiv.tv/?p=459286)).
   - Maps: {{MAPS: Derzhprom, Svobody Square, Kharkiv, Ukraine}}
-  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category, some pictures dated 1920 to 1943) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism Derzhprom Kharkiv 1930s}}
 - **Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv (Ukraine)**. The folded front, 1928–32, listed ([Constructivism Kharkiv: Workers' Palace](https://constructivism-kharkiv.com/en/objects/74-03-45-workers-palace)). Its main hall was destroyed in August 2022 ([Moniacs: Palace Zaliznychnyk](https://moniacs.kh.ua/en/palace-zaliznychnyk/)), so use pictures from before then.
   - Maps: {{MAPS: Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv, Ukraine}}
@@ -239,7 +239,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
   - Images: {{IMAGES: Ukrainian Architectural Modern Kharkiv Art School}}
 - **Khrennikov House, corner of Dmytra Yavornytskoho Avenue and Korolenka Street, Dnipro (Ukraine)**. The town corner, 1913; badly damaged in the war and restored in the 1950s ([Wikipedia: Khrennikov House](https://en.wikipedia.org/wiki/Khrennikov_House)).
   - Maps: {{MAPS: Khrennikov House, Dmytra Yavornytskoho Avenue, Dnipro, Ukraine}}
-  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category, some pictures dated 1913 to 1920) (pick photographs from before 1945)
   - Images: {{IMAGES: Ukrainian Architectural Modern Khrennikov House Dnipro}}
 - **Zemstvo school, Kharsiky (Poltava region)**. The village version, 1913: three classes, U-shaped plan, small towers and white patterned brick; empty and decaying ([Telegraf: the school at Kharsiky](https://news.telegraf.com.ua/ukr/obshhestvo/5953570-z-bastockoiu-ta-vizerunkami-iakii-vigliad-maje-odna-z-unikalnix-skil-na-poltavshhini)).
   - Maps: {{MAPS: Zemstvo school, Kharsiky, Ukraine}}
@@ -358,11 +358,11 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Zhylianska Street 96, Kyiv (Ukraine)**. The house to measure the kit on: four storeys, 1908, painted patterned brick, listed as local monument no. 1581; damaged by a blast in 2023 ([State building register: Zhylianska 96, Kyiv](https://e-construction.gov.ua/document_detail/doc_id=3256205483370874639/optype=6)).
   - Maps: {{MAPS: Zhylianska Street 96, Kyiv, Ukraine}}
-  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street, some pictures dated 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: Kyiv brick income house Zhylianska 96}}
 - **Oleksiia Honchara Street 60, Kyiv (Ukraine)**. The yellow Gothic front, 1908: eight storeys, two small towers, set back from the street ([Ivashko and Dmytrenko 2026: Kyiv income houses](https://reposit.nupp.edu.ua/files/original/27197849bc4f8fc13d1550097a0464e75e95d98c.pdf)).
   - Maps: {{MAPS: Oleksiia Honchara Street 60, Kyiv, Ukraine}}
-  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category, some pictures dated 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: Kyiv yellow brick Gothic income house Honchara 60}}
 - **Richard's Castle, Andriivskyi uzviz 15, Kyiv (Ukraine)**. The castle variant, 1902–04, burned while being built and finished by 1905 ([Gazeta.ua: Richard's Castle](https://gazeta.ua/ru/articles/history/_zabudovniki-z-minulogo-zamok-richarda-na-andrijivskomu-zvodili-bez-dozvolu/430988)). In February 2025 it was described as neglected ([Telegraf 2025: Richard's Castle](https://news.telegraf.com.ua/ukr/kiev/2025-02-04/5896635-yak-viglyadae-nayromantichnisha-budivlya-u-kievi-ta-de-ii-znayti-foto)). Its brick colour was not found.
   - Maps: {{MAPS: Richard's Castle, Andriivskyi uzviz 15, Kyiv, Ukraine}}
@@ -486,11 +486,11 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Shvarts income house, Dvorianska Street 8 and Sadova Street 9, Odesa (Ukraine)**. The corner house to measure the kit on: four storeys, U-shaped plan, shell stone and brick, 1887; listed, no. 209-Od ([State building register: Dvorianska 8, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2981263465827534739/optype=6)).
   - Maps: {{MAPS: Dvorianska Street 8, Odesa, Ukraine}}
-  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street) · [Commons: Dvorianska Street](https://commons.wikimedia.org/wiki/Category:Dvorianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street, some pictures dated 1895) (pick photographs from before 1945)
   - Images: {{IMAGES: Odesa income house Dvorianska 8 Sadova 9 courtyard}}
 - **Burnazo income house, Hoholia Street 4, Odesa (Ukraine)**. Three storeys, plinth storey and mansard round a court, 1870; listed ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)). The record calls it 57% worn and unfit for normal use ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)).
   - Maps: {{MAPS: Hoholia Street 4, Odesa, Ukraine}}
-  - Commons: [Commons: Hoholia Street, Odessa](https://commons.wikimedia.org/wiki/Category:Hoholia_Street,_Odessa) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: File:Gogolia Str., Odessa.jpg](https://commons.wikimedia.org/wiki/File:Gogolia_Str.,_Odessa.jpg) (single file of the street) (pick photographs from before 1945)
   - Images: {{IMAGES: Odesa income house Hoholia 4 courtyard}}
 - **Courtyard at Bohdana Khmelnytskoho Street 23, Moldavanka, Odesa (Ukraine)**. The poor version: an old shell-stone arch and a narrow passage lead into the yard ([Telegraf: a Moldavanka yard](https://news.telegraf.com.ua/ukr/obshhestvo/5936922-tut-zhila-kokhanka-mishki-yaponchika-yak-zaraz-viglyadae-dvorik-korolya-banditskoi-odesi-foto/amp)). Date and storeys are not given.
   - Maps: {{MAPS: Bohdana Khmelnytskoho Street 23, Odesa, Ukraine}}
@@ -609,11 +609,11 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Dnister insurance building, Ruska Street 20, Lviv (Ukraine)**. The corner model, built 1904–06 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)) or 1905–06 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)). Its roof was stripped in the 1950s and partly restored in 2006 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)).
   - Maps: {{MAPS: Ruska Street 20, Lviv, Ukraine}}
-  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
+  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street, some pictures dated 1907 to 1930) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
   - Images: {{IMAGES: Hutsul Secession Dnister building Ruska 20 Lviv}}
 - **Narodnyi Dim dormitory, Lysenka Street 14–14a, Lviv (Ukraine)**. The fullest roof of the group, 1906–07 ([Lviv Interactive: Lysenka 14–14a](https://lia.lvivcenter.org/en/objects/lysenka-14-14a/)).
   - Maps: {{MAPS: Lysenka Street 14, Lviv, Ukraine}}
-  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street, some pictures dated 1908) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Hutsul Secession dormitory Lysenka 14 Lviv}}
 - **Deacons' dormitory of St George's Cathedral, Ozarkevycha Street 2, Lviv (Ukraine)**. The simplest front to build: flat wall, four tile colours. Dated 1903–04 ([Forgotten Galicia: Hutsul Secession in Lviv](https://forgottengalicia.com/?p=3881)) or 1906 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)).
   - Maps: {{MAPS: Ozarkevycha Street 2, Lviv, Ukraine}}
@@ -621,7 +621,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
   - Images: {{IMAGES: Hutsul Secession Ozarkevycha 2 Lviv}}
 - **Pottery school, Kolomyia (Ukraine)**. For the tiled front only: two tile friezes and a tiled arch over the gate, end of the 19th to early 20th century ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)). Its street and roof are not described.
   - Maps: {{MAPS: Pottery school, Kolomyia, Ukraine}}
-  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town, some pictures dated 1905 to 1941) (pick photographs from before 1945)
   - Images: {{IMAGES: Kolomyia pottery school ceramic tile facade}}
 
 #### 12. Nano Banana 3 prompt
@@ -734,7 +734,7 @@ Village builders and the owners themselves. No name was found.
 
 - **Old hut of the Shevchenko museum, Shevchenkove (Cherkasy region)**. The only original building of the group, on its first site: walls original, roof renewed. The Shevchenko family house in the same village is a rebuild ([Zaxid: the villages of Shevchenko's childhood](https://zaxid.net/nash_taras_u_ridnih_selah_tarasa_shevchenka_berezhut_togochasni_rariteti_n81835)).
   - Maps: {{MAPS: Shevchenko museum, Cherkasy region, Shevchenkove, Ukraine}}
-  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village, some pictures dated 1912) (pick photographs from before 1945)
   - Images: {{IMAGES: Ukrainian khata Shevchenkove Kyrylivka old hut}}
 - **House from Velyka Pavlivka, Pyrohiv open-air museum, Kyiv (Ukraine)**. A Poltava house moved to the museum: thatch, daubed walls, timber ceiling. Students measured it, so drawings exist ([KNUBA 2023: study trip to the Pyrohiv museum](https://www.knuba.edu.ua/wp-content/uploads/2023/09/7-lypnya-2023-r.-ekskursiya-v-pyrogovo.pdf)).
   - Maps: {{MAPS: National Museum of Folk Architecture and Life, Pyrohiv, Kyiv, Ukraine}}
@@ -854,7 +854,7 @@ Village builders and the owners themselves. No name was found.
   - Images: {{IMAGES: Cossack Baroque Saint Catherine's Church Chernihiv}}
 - **Bell tower of the Trinity Monastery, Lva Tolstoho Street 92, Chernihiv (Ukraine)**. The broad tower, 1771–75, ochre and white; repaired after the bombing ([sobory.ru: Trinity Monastery, Chernihiv](https://sobory.ru/article/?object=01652)). The street may have a new name.
   - Maps: {{MAPS: Trinity Monastery bell tower, Chernihiv, Ukraine}}
-  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category, some pictures dated 1899) (pick photographs from before 1945)
   - Images: {{IMAGES: Cossack Baroque Trinity Monastery bell tower Chernihiv}}
 - **Cathedral of the Nativity of the Virgin with its bell tower, Kozelets (Chernihiv region)**. The diagonal five-dome plan, 1752–63, and the slim tower, begun in 1766 ([sobory.ru: Kozelets cathedral](https://sobory.ru/article/?object=01444)).
   - Maps: {{MAPS: Cathedral of the Nativity of the Virgin, Kozelets, Ukraine}}

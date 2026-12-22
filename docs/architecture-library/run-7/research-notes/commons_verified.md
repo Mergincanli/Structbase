@@ -5,18 +5,18 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RU-1 · Constructivist workers' club and palace of culture (*rabochiy klub*, *dvorets kultury*)
 
 - **Rusakov Club, Stromynka 6, Moscow**
-  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category, some pictures dated 1930 to 1931) (pick photographs from before 1945)
 - **Zuev Club, Lesnaya ulitsa 18, Moscow**
-  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category, some pictures dated 1928 to 1931) (pick photographs from before 1945)
 - **Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg**
-  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category, some pictures dated 1926 to 1938) (pick photographs from before 1945)
 - **Ivselbank, corner of ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo**
-  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category, some pictures dated 1927 to 1928) (pick photographs from before 1945)
 
 ## RU-2 · Constructivist garage, ring bakery and power station (*garazh*, *khlebozavod*, *silovaya stantsiya*)
 
 - **Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow**
-  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category, some pictures dated 1926 to 1929) (pick photographs from before 1945)
 - **Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow**
   - Commons: [Commons: Novo-Ryazanskaya Street Garage](https://commons.wikimedia.org/wiki/Category:Novo-Ryazanskaya_Street_Garage) (category) (pick photographs from before 1945)
 - **Bakery No. 5, Khodynskaya ulitsa 2, Moscow**
@@ -33,12 +33,12 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **Danilovskaya Manufactory, Varshavskoye shosse 9, Moscow**
   - Commons: [Commons: Danilovskaja manufactura](https://commons.wikimedia.org/wiki/Category:Danilovskaja_manufactura) (category) (pick photographs from before 1945)
 - **Novo-Tkatskaya weaving mill, Glukhovo, Noginsk**
-  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex, some pictures dated 1911) (pick photographs from before 1945)
 
 ## RU-4 · Saint Petersburg income-house street wall with courtyard wells (*dokhodny dom*, *dvor-kolodets*)
 
 - **Gorstkin House, Fontanka embankment 91, Saint Petersburg**
-  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street, some pictures dated 1941) (pick photographs from before 1945)
 - **Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg**
   - Commons: [Commons: House of Lidval](https://commons.wikimedia.org/wiki/Category:House_of_Lidval) (category) (pick photographs from before 1945)
 - **House with Towers, Bolshoy prospekt of the Petrograd Side 75, Saint Petersburg**
@@ -49,24 +49,24 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RU-5 · Russian Revival and Neo-Russian in patterned brick, stone and majolica (*russky stil*, *neorussky stil*)
 
 - **Pertsova House, Soymonovsky proyezd 1, Moscow**
-  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category, some pictures dated 1913 to 1921) (pick photographs from before 1945)
 - **Igumnov House, Bolshaya Yakimanka 43, Moscow**
-  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category, some pictures dated 1895 to 1917) (pick photographs from before 1945)
 - **State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod**
-  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category, some pictures dated 1913) (pick photographs from before 1945)
 - **New Bread Exchange, Volzhskaya embankment 2, Rybinsk**
-  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex, some pictures dated 1860 to 1873) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
 
 ## RU-6 · Moscow Modern (*stil modern*)
 
 - **Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow**
-  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category, some pictures dated 1904) (pick photographs from before 1945)
 - **Isakov House, ulitsa Prechistenka 28, Moscow**
-  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category, some pictures dated 1853 to 1912) (pick photographs from before 1945)
 - **Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod**
   - Commons: [Commons: Rukavishnikov Trade House, Nizhny Novgorod](https://commons.wikimedia.org/wiki/Category:Rukavishnikov_Trade_House,_Nizhny_Novgorod) (category) · [Commons: Rozhdestvenskaya Street (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:Rozhdestvenskaya_Street_%28Nizhny_Novgorod%29) (category for the whole street) (pick photographs from before 1945)
 - **Terebin House, ulitsa Krupskoy 10, Pavlovo**
-  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town, some pictures dated 1900) (pick photographs from before 1945)
 
 ## RU-7 · Carved wooden town house with *nalichniki*, with the half-stone merchant house as a variant (*derevyanny osobnyak*, *polukamenny dom*)
 
@@ -82,18 +82,18 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RU-8 · Volga trading rows and fire tower: the provincial classical centre (*torgovye ryady*, *pozharnaya kalancha*)
 
 - **Red Rows and Large Flour Rows, Susaninskaya ploshchad, Kostroma**
-  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square, some pictures dated 1900 to 1913) (pick photographs from before 1945)
 - **Fire Tower, ulitsa Simanovskogo 1/2, Kostroma**
   - Commons: [Commons: Fire lookout tower in Kostroma](https://commons.wikimedia.org/wiki/Category:Fire_lookout_tower_in_Kostroma) (category) (pick photographs from before 1945)
 - **Gostiny Dvor, ploshchad Stary Torg, Kaluga**
-  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category, some pictures dated 1913 to 1914) (pick photographs from before 1945)
 - **Fire Tower, ulitsa Gertsena 2, Rybinsk**
   - Commons: [Commons: Fire lookout tower in Rybinsk](https://commons.wikimedia.org/wiki/Category:Fire_lookout_tower_in_Rybinsk) (category) (pick photographs from before 1945)
 
 ## UA-1 · Ukrainian Constructivism: Kharkiv, with Odesa and Kyiv (*kharkivskyi konstruktyvizm*)
 
 - **Derzhprom, Svobody Square, Kharkiv**
-  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category, some pictures dated 1920 to 1943) (pick photographs from before 1945)
 - **Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv**
   - Commons: [Commons: Palace of culture of railroad workers in Kharkiv](https://commons.wikimedia.org/wiki/Category:Palace_of_culture_of_railroad_workers_in_Kharkiv) (category) (pick photographs from before 1945)
 - **Institute of Municipal Engineers, block 1, Didrikhsona Street 4, Odesa**
@@ -108,16 +108,16 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **Kharkiv Art School, Mystetstv Street 8, Kharkiv**
   - Commons: [Commons: Main building of Kharkiv Academy of Design and Arts](https://commons.wikimedia.org/wiki/Category:Main_building_of_Kharkiv_Academy_of_Design_and_Arts) (category) (pick photographs from before 1945)
 - **Khrennikov House, corner of Dmytra Yavornytskoho Avenue and Korolenka Street, Dnipro**
-  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category, some pictures dated 1913 to 1920) (pick photographs from before 1945)
 - **Zemstvo school, Kharsiky**
   - Commons: [Commons: Zemstvo school in Kharsiky](https://commons.wikimedia.org/wiki/Category:Zemstvo_school_in_Kharsiky) (category) (pick photographs from before 1945)
 
 ## UA-3 · Kyiv brick income house, yellow or painted red, with the brick-Gothic corner and Kyiv Modern as variants (*prybutkovyi budynok*)
 
 - **Zhylianska Street 96, Kyiv**
-  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street, some pictures dated 1930) (pick photographs from before 1945)
 - **Oleksiia Honchara Street 60, Kyiv**
-  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category, some pictures dated 1930) (pick photographs from before 1945)
 - **Richard's Castle, Andriivskyi uzviz 15, Kyiv**
   - Commons: [Commons: Castle of Richard the Lionheart, Kyiv](https://commons.wikimedia.org/wiki/Category:Castle_of_Richard_the_Lionheart,_Kyiv) (category) (pick photographs from before 1945)
 - **Hoholivska Street 23, Kyiv**
@@ -126,9 +126,9 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## UA-4 · Odesa shell-limestone courtyard house (*odeskyi dvoryk*)
 
 - **Shvarts income house, Dvorianska Street 8 and Sadova Street 9, Odesa**
-  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street) · [Commons: Dvorianska Street](https://commons.wikimedia.org/wiki/Category:Dvorianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street, some pictures dated 1895) (pick photographs from before 1945)
 - **Burnazo income house, Hoholia Street 4, Odesa**
-  - Commons: [Commons: Hoholia Street, Odessa](https://commons.wikimedia.org/wiki/Category:Hoholia_Street,_Odessa) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: File:Gogolia Str., Odessa.jpg](https://commons.wikimedia.org/wiki/File:Gogolia_Str.,_Odessa.jpg) (single file of the street) (pick photographs from before 1945)
 - **Courtyard at Bohdana Khmelnytskoho Street 23, Moldavanka, Odesa**
   - Commons: [Commons: Moldavanka (Odesa)](https://commons.wikimedia.org/wiki/Category:Moldavanka_(Odesa)) (category for the whole quarter) (pick photographs from before 1945)
 - **Falz-Fein house, Hoholia Street 5, Odesa**
@@ -137,18 +137,18 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## UA-5 · Hutsul Secession of Lviv (*hutsulska setsesiia*)
 
 - **Dnister insurance building, Ruska Street 20, Lviv**
-  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
+  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street, some pictures dated 1907 to 1930) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
 - **Narodnyi Dim dormitory, Lysenka Street 14–14a, Lviv**
-  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street, some pictures dated 1908) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
 - **Deacons' dormitory of St George's Cathedral, Ozarkevycha Street 2, Lviv**
   - Commons: [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
 - **Pottery school, Kolomyia**
-  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town, some pictures dated 1905 to 1941) (pick photographs from before 1945)
 
 ## UA-6 · Whitewashed thatched house (*khata*, *mazanka*)
 
 - **Old hut of the Shevchenko museum, Shevchenkove**
-  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village, some pictures dated 1912) (pick photographs from before 1945)
 - **House from Velyka Pavlivka, Pyrohiv open-air museum, Kyiv**
   - Commons: [Commons: Museum of Folk Architecture and Ethnography in Pyrohiv](https://commons.wikimedia.org/wiki/Category:Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv) (category for the whole complex) (pick photographs from before 1945)
 - **Farmstead from Leliukhivka, Pyrohiv open-air museum, Kyiv**
@@ -159,7 +159,7 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **St Catherine's Church, Prospekt Myru 6a, Chernihiv**
   - Commons: [Commons: The Saint Catherine's Church (Chernihiv)](https://commons.wikimedia.org/wiki/Category:The_Saint_Catherine's_Church_(Chernihiv)) (category) (pick photographs from before 1945)
 - **Bell tower of the Trinity Monastery, Lva Tolstoho Street 92, Chernihiv**
-  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category, some pictures dated 1899) (pick photographs from before 1945)
 - **Cathedral of the Nativity of the Virgin with its bell tower, Kozelets**
   - Commons: [Commons: Cathedral of the Nativity of the Theotokos (Kozelets)](https://commons.wikimedia.org/wiki/Category:Cathedral_of_the_Nativity_of_the_Theotokos_(Kozelets)) (category) (pick photographs from before 1945)
 - **Ascension Cathedral and monastery bell tower, Pereiaslav**
@@ -168,13 +168,13 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RO-1 · Bucharest Art Deco and streamlined boulevard block with stepped top (*bloc interbelic*)
 
 - **Telephone Palace, Calea Victoriei 37, Bucharest**
-  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category, some pictures dated 1931 to 1941) (pick photographs from before 1945)
 - **ARO block with the Patria cinema, Bulevardul Magheru 12–14, Bucharest**
-  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category, some pictures dated 1932 to 1944) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
 - **Corner block, Strada Răscoala 1907 nr. 18, Constanța**
   - Commons: [Commons: Buildings in Constanța](https://commons.wikimedia.org/wiki/Category:Buildings_in_Constan%C8%9Ba) (category for the type in Constanța) · [Commons: Art Deco architecture in Romania](https://commons.wikimedia.org/wiki/Category:Art_Deco_architecture_in_Romania) (category for the type in Romania) (pick photographs from before 1945)
 - **ARO Palace hotel, Brașov**
-  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category, some pictures dated 1939) (pick photographs from before 1945)
 
 ## RO-2 · Bucharest "Little Paris" town palace and villa, with the wagon house as the ordinary street variant (*Micul Paris*, *casă vagon*)
 
@@ -192,9 +192,9 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **Central Girls' School, Strada Icoanei 3–5, Bucharest**
   - Commons: [Commons: Central Girls' School](https://commons.wikimedia.org/wiki/Category:Central_Girls%27_School) (category) (pick photographs from before 1945)
 - **Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest**
-  - Commons: [Commons: Museum of Popular Art "Nicolae Minovici"](https://commons.wikimedia.org/wiki/Category:Museum_of_Popular_Art_%22Nicolae_Minovici%22) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Museum of Popular Art "Nicolae Minovici"](https://commons.wikimedia.org/wiki/Category:Museum_of_Popular_Art_%22Nicolae_Minovici%22) (category, some pictures dated 1941) (pick photographs from before 1945)
 - **Former Communal Palace, Piața Ovidiu 12, Constanța**
-  - Commons: [Commons: Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Constan%C8%9Ba_Museum_of_National_History) (category) · [Commons: Exterior of the Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Constan%C8%9Ba_Museum_of_National_History) (category) · [Commons: Exterior of the Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History) (category, some pictures dated 1921) (pick photographs from before 1945)
 - **Palace of Navigation, Strada Portului 34, Galați**
   - Commons: [Commons: Navigation Palace, Galați](https://commons.wikimedia.org/wiki/Category:Navigation_Palace,_Gala%C8%9Bi) (category) (pick photographs from before 1945)
 
@@ -223,9 +223,9 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RO-6 · Saxon village street with walled gates and fortified church (*sat săsesc*, *biserică fortificată*)
 
 - **Fortified church and main street, Viscri**
-  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village, some pictures dated 1933) (pick photographs from before 1945)
 - **Fortified church, Prejmer**
-  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category, some pictures dated 1900) (pick photographs from before 1945)
 - **Citadel and village, Câlnic**
   - Commons: [Commons: Câlnic fort](https://commons.wikimedia.org/wiki/Category:C%C3%A2lnic_fort) (category) · [Commons: Câlnic, Alba](https://commons.wikimedia.org/wiki/Category:C%C3%A2lnic,_Alba) (category for the whole village) (pick photographs from before 1945)
 - **Farmstead at Strada Principală 107, Alma Vii**
@@ -234,25 +234,25 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RO-7 · Saligny's harbour silo-warehouse (*magazie cu silozuri*)
 
 - **Saligny silos, berths 17 and 18, Constanța**
-  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category for the type in Romania) (pick photographs from before 1945)
+  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category, some pictures dated 1914) (pick photographs from before 1945)
 - **Silo of the Brăila docks, Brăila**
-  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex, some pictures dated 1933 to 1943) (pick photographs from before 1945)
 - **Silo of the Galați docks, Portul Docuri, Galați**
-  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex, some pictures dated 1898 to 1942) (pick photographs from before 1945)
 
 ## RO-8 · Interwar brick-pier works of the Malaxa type (*Uzinele Malaxa*)
 
 - **Pipe factory, Malaxa works, bulevardul Basarabia, Bucharest**
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
 - **Laminor hall, bulevardul Basarabia, Bucharest**
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
 - **Works gate, by Titan railway station, Bucharest**
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
 
 ## BG-1 · Plovdiv symmetrical Revival house (*plovdivska simetrichna kashta*)
 
 - **Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv**
-  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category, some pictures dated 1888) (pick photographs from before 1945)
 - **Hindliyan House, 4 Artin Gidikov Street, Plovdiv**
   - Commons: [Commons: Hindliyan house](https://commons.wikimedia.org/wiki/Category:Hindliyan_house) (category) (pick photographs from before 1945)
 - **Todor Kableshkov House, Koprivshtitsa**
@@ -269,7 +269,7 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **Palace of the Holy Synod, 4 Oborishte Street, Sofia**
   - Commons: [Commons: Synodal Palace, Sofia](https://commons.wikimedia.org/wiki/Category:Synodal_Palace,_Sofia) (category) (pick photographs from before 1945)
 - **Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven**
-  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category, some pictures dated 1906 to 1918) (pick photographs from before 1945)
 
 ## BG-3 · Balkan Mountain timber house with open gallery (*chardak*)
 
@@ -291,36 +291,36 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **Cheshite Houses, Raykovo quarter, Smolyan**
   - Commons: [Commons: Smolyan](https://commons.wikimedia.org/wiki/Category:Smolyan) (category for the whole town) (pick photographs from before 1945)
 - **Old School, Kovachevitsa**
-  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village, some pictures dated 1882 to 1908) (pick photographs from before 1945)
 
 ## BG-5 · Black Sea boarded house on a stone ground floor (*chernomorska kashta*)
 
 - **Ethnographic Museum House, Nessebar**
   - Commons: [Commons: Ancient City of Nessebar](https://commons.wikimedia.org/wiki/Category:Ancient_City_of_Nessebar) (category for the whole town) (pick photographs from before 1945)
 - **Kurdilis House, Sozopol**
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
 - **Kurtidi House, Sozopol**
-  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town, some pictures dated 1938) (pick photographs from before 1945)
 - **Old Pomorie Houses, Pomorie**
   - Commons: [Commons: Pomorie](https://commons.wikimedia.org/wiki/Category:Pomorie) (category for the whole town) (pick photographs from before 1945)
 
 ## SR-1 · Serbo-Byzantine revival, civic branch (*srpsko-vizantijski stil*)
 
 - **Old Telephone Exchange, Kosovska 47, Belgrade**
-  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
 - **Old District Office, Peti kongres 1, Vranje**
   - Commons: [Commons: Vranje](https://commons.wikimedia.org/wiki/Category:Vranje) (category for the whole town) (pick photographs from before 1945)
 - **Bishop's Palace, Zmaj Jovina 27, Novi Sad**
-  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
 - **Grammar School, corner of Crkveni trg and Mutapova Street, Čačak**
-  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town, some pictures dated 1877) (pick photographs from before 1945)
 
 ## SR-2 · Belgrade interwar palace and stone tower
 
 - **Palace Albanija, Knez Mihailova 2–4, Belgrade**
-  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category, some pictures dated 1900 to 1944) (pick photographs from before 1945)
 - **Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad**
-  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category, some pictures dated 1941 to 1942) (pick photographs from before 1945)
 - **University Building, Univerzitetski trg, Niš**
   - Commons: [Commons: File:Niš University Building, Niš, Serbia.jpg](https://commons.wikimedia.org/wiki/File:Ni%C5%A1_University_Building,_Ni%C5%A1,_Serbia.jpg) (single file) · [Commons: Buildings in Niš](https://commons.wikimedia.org/wiki/Category:Buildings_in_Ni%C5%A1) (category for the type in Niš) (pick photographs from before 1945)
 - **Ministry of Finance, Nemanjina 11, Belgrade**
@@ -340,7 +340,7 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RUUA-1 · Early monumental state building and civic palace, 1932–41 (Russian *postkonstruktivizm*, Ukrainian *uriadovyi kvartal*)
 
 - **Northern River Terminal, Leningradskoye shosse 51, Moscow**
-  - Commons: [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
+  - Commons: [Commons: File:North river terminal1.jpg](https://commons.wikimedia.org/wiki/File:North_river_terminal1.jpg) (single file) · [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
 - **House of Soviets, Moskovsky prospekt 212, Saint Petersburg**
   - Commons: [Commons: Dom Sovetov (House of Soviets), Saint Petersburg](https://commons.wikimedia.org/wiki/Category:Dom_Sovetov_(House_of_Soviets),_Saint_Petersburg) (category) (pick photographs from before 1945)
 - **Government Building, Hrushevskoho Street 12/2, Kyiv**
@@ -351,22 +351,22 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## RUUA-2 · Constructivist workers' estate with factory kitchen (Russian *sotsgorod*, *zhilmassiv*; Ukrainian *sotsmisto*)
 
 - **Traktornaya Street estate, Traktornaya ulitsa 3–10, Saint Petersburg**
-  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street, some pictures dated 1920) (pick photographs from before 1945)
 - **Ship House, prospekt Lenina 49, Ivanovo**
-  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category, some pictures dated 1931) (pick photographs from before 1945)
 - **New Kharkiv, Myru Street 20, Kharkiv**
-  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv) (pick photographs from before 1945)
+  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex, some pictures dated 1930) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv, some pictures dated 1930) (pick photographs from before 1945)
 - **Khavsko-Shabolovsky estate, Serpukhovsky Val 22, building 2, Moscow**
   - Commons: [Commons: Havsko-Shabolovskiy residential block](https://commons.wikimedia.org/wiki/Category:Havsko-Shabolovskiy_residential_block) (category for the whole estate) (pick photographs from before 1945)
 
 ## RUUA-3 · Imperial brick water tower with a wide head (Russian *vodonapornaya bashnya*, Ukrainian *vodonapirna vezha*)
 
 - **Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol**
-  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category, some pictures dated 1917) (pick photographs from before 1945)
 - **Water tower, European Square, Vinnytsia**
   - Commons: [Commons: Water tower in Vinnytsia](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Vinnytsia) (category) (pick photographs from before 1945)
 - **Water tower, corner of Krasnoarmeyskaya and Gulyayeva streets, Zaraysk**
-  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town, some pictures dated 1914) (pick photographs from before 1945)
 - **Water tower near the Golden Gate, Vladimir**
   - Commons: [Commons: Water tower, Vladimir](https://commons.wikimedia.org/wiki/Category:Water_tower,_Vladimir) (category) (pick photographs from before 1945)
 
@@ -386,9 +386,9 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **Church of St Michael the Archangel, Smolnik**
   - Commons: [Commons: Church of Saint Michael Archangel in Smolnik](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Michael_Archangel_in_Smolnik) (category) (pick photographs from before 1945)
 - **Church of the Synaxis of the Archangel Michael, Uzhok**
-  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category, some pictures dated 1920 to 1929) (pick photographs from before 1945)
 - **Church of St George, Drohobych**
-  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category, some pictures dated 1887 to 1941) (pick photographs from before 1945)
 - **Church of St Paraskeva, Radruż**
   - Commons: [Commons: Paraskevi of Iconium church in Radruż](https://commons.wikimedia.org/wiki/Category:Paraskevi_of_Iconium_church_in_Radru%C5%BC) (category) (pick photographs from before 1945)
 
@@ -406,7 +406,7 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 ## SP-1 · Moscow Metro entrance pavilions, 1935–38 (*nazemny vestibyul*)
 
 - **Sokolniki Metro pavilion, Moscow**
-  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
+  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category, some pictures dated 1935) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
 - **Arbatskaya Metro pavilion, Moscow**
   - Commons: [Commons: Arbatskaya (Filyovskaya Line)](https://commons.wikimedia.org/wiki/Category:Arbatskaya_%28Filyovskaya_Line%29) (category) · [Commons: File:Metro MSK Line4 Arbatskaya Pavilion.jpg](https://commons.wikimedia.org/wiki/File:Metro_MSK_Line4_Arbatskaya_Pavilion.jpg) (single file) (pick photographs from before 1945)
 
@@ -415,21 +415,36 @@ Checked on 22 December 2026 with 178 web searches, 175 of them limited to common
 - **Shukhov radio tower, Shabolovka 37, Moscow**
   - Commons: [Commons: Shukhov tower (Moscow)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Moscow%29) (category) (pick photographs from before 1945)
 - **Shukhov water tower, Riumina Street, Mykolaiv**
-  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category, some pictures dated 1907) (pick photographs from before 1945)
 
 ## SP-3 · Dnipro hydroelectric station, Zaporizhzhia (*DniproHES*)
 
 - **DniproHES, Zaporizhzhia**
-  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category, some pictures dated 1928 to 1942) (pick photographs from before 1945)
 
 ## SP-4 · Many-domed and tented log church of the Russian north (*mnogoglavaya tserkov*, *shatrovaya tserkov*)
 
 - **Church of the Transfiguration, Kizhi**
   - Commons: [Commons: Church of the Transfiguration (Kizhi)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Transfiguration_%28Kizhi%29) (category) (pick photographs from before 1945)
 - **Church of the Ascension, Piyala**
-  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex, some pictures dated 1913) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
 
 ## Notes from the check
+
+### Second check, 22 December 2026, 05:07 UTC: what the photo index found
+
+The app's own photo index read the Commons API for every link of the CSV files (it lists up to 14 usable pictures from the first 100 files of a category). All of them exist. "Some pictures dated 1927 to 1931" gives the years between 1850 and 1945 that the index found; such a date is what the uploader typed. A line without it may still hold old pictures beyond the index's reach. The file titles it returned settled several doubts:
+
+- **Faur (RO-8) was taken out.** Every picture in it is of a locomotive, a truck or a tractor made by the works, not of a building. The three Malaxa examples now have no link.
+- **Hoholia Street and Dvorianska Street, Odesa (UA-4)** are empty redirects. The first was replaced by one photograph of the street, the second dropped; Vsevoloda Zmienka Street is the same street and has pictures.
+- **Moscow North River Terminal (RUUA-1)** holds mostly a toy-boat exhibition and views of the reservoir, so one photograph titled after the terminal now stands first.
+- **Anghel Saligny silos (RO-7)** does show Constanța: one picture of 1914 is titled "Uit Konstanza".
+- **KhTZ (RUUA-2)** is the housing district, with two drawings of 1930.
+- **Kotel (BG-3)** is the Bulgarian town, but holds only three pictures, none titled after the Kozichkovi houses.
+- **Architecture Academy, Odesa (UA-1)** holds one picture, of the admissions office.
+- **Smolyan and Pomorie (BG-4, BG-5)** hold few pictures, none titled after our houses.
+
+### First check
 
 ### Russia and the spotlights
 
@@ -601,7 +616,6 @@ Titles returned by a search of Commons on 22 December 2026.
 - https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv
 - https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History
 - https://commons.wikimedia.org/wiki/Category:Falz-Fein_apartament_house
-- https://commons.wikimedia.org/wiki/Category:Faur
 - https://commons.wikimedia.org/wiki/Category:Fire_lookout_tower_in_Kostroma
 - https://commons.wikimedia.org/wiki/Category:Fire_lookout_tower_in_Rybinsk
 - https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment
@@ -615,7 +629,8 @@ Titles returned by a search of Commons on 22 December 2026.
 - https://commons.wikimedia.org/wiki/Category:Havsko-Shabolovskiy_residential_block
 - https://commons.wikimedia.org/wiki/Category:Hindliyan_house
 - https://commons.wikimedia.org/wiki/Category:Historical_monuments_in_Sibiu
-- https://commons.wikimedia.org/wiki/Category:Hoholia_Street,_Odessa
+- https://commons.wikimedia.org/wiki/File:Gogolia_Str.,_Odessa.jpg
+- https://commons.wikimedia.org/wiki/File:North_river_terminal1.jpg
 - https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)
 - https://commons.wikimedia.org/wiki/Category:House-museum_of_Sava_Filaretov
 - https://commons.wikimedia.org/wiki/Category:House_of_Lidval

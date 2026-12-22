@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Romania | Low | No |
 
-Data: the `RO-8` row of [run7_styles.csv](../run7_styles.csv) and its 3 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RO-8` row of [run7_styles.csv](../run7_styles.csv) and its 3 example places in [run7_examples.csv](../run7_examples.csv). A search limited to Wikimedia Commons on 22 December 2026 found no category for this entry; each example says what to search for.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Long, level factory halls with bare brick piers in an even beat and tall glass between them, entered through a gate of four brick pillars with lit glass tops.
@@ -79,15 +79,15 @@ All three are parts of one works.
 
 - **Pipe factory, Malaxa works, bulevardul Basarabia, Bucharest (Wallachia)**. The longest glass wall and the raised end bodies ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)); listed, and dated 1933 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)) or the second half of the 1930s ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: [Google Maps: Fabrica de țevi Malaxa, Bulevardul Basarabia, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Fabrica+de+%C8%9Bevi+Malaxa,+Bulevardul+Basarabia,+Bucharest,+Romania)
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: [Google Images: Uzinele Malaxa fabrica de țevi Horia Creangă Bucharest](https://www.google.com/search?tbm=isch&q=Uzinele+Malaxa+fabrica+de+%C8%9Bevi+Horia+Creang%C4%83+Bucharest)
 - **Laminor hall, bulevardul Basarabia, Bucharest (Wallachia)**. The rolling mill of 1938 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)). Renovated as an events hall in 2017–22 ([Playtech: Hala Laminor](https://playtech.ro/2025/cum-a-aparut-hala-laminor-nucleul-industriei-bucurestene-de-la-colosul-malaxa-la-targul-de-craciun-de-astazi/)), so today's interior is no guide.
   - Maps: [Google Maps: Hala Laminor, Bulevardul Basarabia, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Hala+Laminor,+Bulevardul+Basarabia,+Bucharest,+Romania)
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: [Google Images: Hala Laminor Malaxa Bucharest](https://www.google.com/search?tbm=isch&q=Hala+Laminor+Malaxa+Bucharest)
 - **Works gate, by Titan railway station, Bucharest (Wallachia)**. The four lit brick pillars, 1930–31; whether the gate survives is not stated ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: [Google Maps: Poarta Uzinelor Malaxa, Gara Titan, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Poarta+Uzinelor+Malaxa,+Gara+Titan,+Bucharest,+Romania)
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: [Google Images: poarta Uzinele Malaxa Bucharest 1931 Horia Creangă](https://www.google.com/search?tbm=isch&q=poarta+Uzinele+Malaxa+Bucharest+1931+Horia+Creang%C4%83)
 
 ## 12. Nano Banana 3 prompt

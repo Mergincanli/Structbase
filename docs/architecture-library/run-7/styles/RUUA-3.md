@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: Eastern Europe | Russia and Ukraine | Medium | Rank 8 |
 
-Data: the `RUUA-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RUUA-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A tall eight-sided or round brick shaft in stacked tiers, like a fortress tower, with a wider head or an overhanging roof on top.
@@ -83,7 +83,7 @@ Data: the `RUUA-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 exampl
 
 - **Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol (Ukraine)**. The fullest example, of 1910, by Victor Nielsen: four tiers, white bands and an overhanging roof; damaged in 2022 ([Wikipedia: Old Tower, Mariupol](https://en.wikipedia.org/wiki/Old_Tower,_Mariupol)).
   - Maps: [Google Maps: Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol, Ukraine](https://www.google.com/maps/search/?api=1&query=Old+Tower,+vulytsia+Arkhitektora+Nilsena+36,+Mariupol,+Ukraine)
-  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category, some pictures dated 1917) (pick photographs from before 1945)
   - Images: [Google Images: Old Tower water tower Mariupol](https://www.google.com/search?tbm=isch&q=Old+Tower+water+tower+Mariupol)
 - **Water tower, European Square, Vinnytsia (Ukraine)**. Built in 1912 by Hryhorii Artynov; out of use from 1920, a look-out in the Second World War, then flats, a museum since 1985 and listed in 1983 ([Wikipedia: Vinnytsia water tower](https://en.wikipedia.org/wiki/Vinnytsia_water_tower)).
   - Maps: [Google Maps: Water tower, European Square, Vinnytsia, Ukraine](https://www.google.com/maps/search/?api=1&query=Water+tower,+European+Square,+Vinnytsia,+Ukraine)
@@ -91,7 +91,7 @@ Data: the `RUUA-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 exampl
   - Images: [Google Images: Vinnytsia water tower 1912](https://www.google.com/search?tbm=isch&q=Vinnytsia+water+tower+1912)
 - **Water tower, corner of Krasnoarmeyskaya and Gulyayeva streets, Zaraysk (Russia)**. The eight-sided type, 1914–16, restored in 2016, with a look-out open to visitors since then ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)).
   - Maps: [Google Maps: Water tower, Krasnoarmeyskaya ulitsa, Zaraysk, Russia](https://www.google.com/maps/search/?api=1&query=Water+tower,+Krasnoarmeyskaya+ulitsa,+Zaraysk,+Russia)
-  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town, some pictures dated 1914) (pick photographs from before 1945)
   - Images: [Google Images: Zaraysk water tower](https://www.google.com/search?tbm=isch&q=Zaraysk+water+tower)
 - **Water tower near the Golden Gate, Vladimir (Russia)**. The round red-brick type with the widening head, early 20th century, now an exhibition on the old town; the page gives no street number ([Advantour: Vladimir tower](https://www.advantour.com/rus/russia/vladimir/water-tower.htm)).
   - Maps: [Google Maps: Water tower near the Golden Gate, Vladimir, Russia](https://www.google.com/maps/search/?api=1&query=Water+tower+near+the+Golden+Gate,+Vladimir,+Russia)

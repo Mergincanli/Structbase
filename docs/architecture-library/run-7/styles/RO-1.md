@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Romania | High | No |
 
-Data: the `RO-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RO-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A level street wall of about seven storeys that steps back twice at the top like a ziggurat, with a taller corner tower or a rounded corner wrapped in ship-deck balconies.
@@ -90,11 +90,11 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
 
 - **Telephone Palace, Calea Victoriei 37, Bucharest (Wallachia)**. The stepped top at full size, built from 5 September 1931 to 24 April 1933 and listed; this source gives the number as 35 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)). Another gives number 37 and the dates 1929–1934 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)); which number is right is not settled. It was enlarged in 1940 and 1946, and its front was duplicated in the rebuilding of 1997–2005 ([Wikipedia: Telephones Company Building](https://en.wikipedia.org/wiki/Telephones_Company_Building)); the first source dates the strengthening 1996–2004 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)).
   - Maps: [Google Maps: Telephone Palace, Calea Victoriei 37, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Telephone+Palace,+Calea+Victoriei+37,+Bucharest,+Romania)
-  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category, some pictures dated 1931 to 1941) (pick photographs from before 1945)
   - Images: [Google Images: Palatul Telefoanelor Calea Victoriei Bucharest Art Deco](https://www.google.com/search?tbm=isch&q=Palatul+Telefoanelor+Calea+Victoriei+Bucharest+Art+Deco)
 - **ARO block with the Patria cinema, Bulevardul Magheru 12–14, Bucharest (Wallachia)**. Horia Creangă's listed boulevard block, in the highest seismic risk class and waiting to be strengthened ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)). Dates differ from 1930–31 ([Profit.ro: ten facts on Magheru](https://profit.ro/de-weekend/bucuresti-ro-10-lucruri-mai-putin-stiute-despre-bulevardul-magheru-22531230)) to 1935 ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)); the cinema opened in January 1935 ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)).
   - Maps: [Google Maps: Patria cinema, Bulevardul Magheru 12–14, Bucharest, Romania](https://www.google.com/maps/search/?api=1&query=Patria+cinema,+Bulevardul+Magheru+12%E2%80%9314,+Bucharest,+Romania)
-  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category, some pictures dated 1932 to 1944) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
   - Images: [Google Images: Blocul ARO Patria Bulevardul Magheru Bucharest 1930s](https://www.google.com/search?tbm=isch&q=Blocul+ARO+Patria+Bulevardul+Magheru+Bucharest+1930s)
 - **Corner block, Strada Răscoala 1907 nr. 18, Constanța (Dobruja)**. The lower seaside version: a corner block of the 1930s with shops, on the corner of Strada Ștefan cel Mare ([Argument 8: interwar Constanța](https://argument.uauim.ro/f/a/ARG8_Teodorescu_qUnAcpF.pdf)). Its storey count is not given.
   - Maps: [Google Maps: Strada Răscoala 1907 nr. 18, Constanța, Romania](https://www.google.com/maps/search/?api=1&query=Strada+R%C4%83scoala+1907+nr.+18,+Constan%C8%9Ba,+Romania)
@@ -102,7 +102,7 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
   - Images: [Google Images: Art Deco interbelic Constanța Strada Ștefan cel Mare](https://www.google.com/search?tbm=isch&q=Art+Deco+interbelic+Constan%C8%9Ba+Strada+%C8%98tefan+cel+Mare)
 - **ARO Palace hotel, Brașov (Transylvania)**. Horia Creangă, 1938 ([Argument 1: Creangă's ARO buildings](https://argument.uauim.ro/f/a/ARG1_Dinoiu.pdf)). A hotel with a cinema and a roof pool; it was extended later, so use only the original body ([Wall-street.ro: ARO Palace](https://www.wall-street.ro/articol/Turism/298565/galerie-foto-cum-mai-arata-astazi-aro-palace-bijuteria-art-deco-insuficient-exploatata-a-brasovului.html)). Its street number was not found.
   - Maps: [Google Maps: ARO Palace hotel, Brașov, Romania](https://www.google.com/maps/search/?api=1&query=ARO+Palace+hotel,+Bra%C8%99ov,+Romania)
-  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category, some pictures dated 1939) (pick photographs from before 1945)
   - Images: [Google Images: ARO Palace hotel Brașov 1938 Art Deco](https://www.google.com/search?tbm=isch&q=ARO+Palace+hotel+Bra%C8%99ov+1938+Art+Deco)
 
 ## 12. Nano Banana 3 prompt

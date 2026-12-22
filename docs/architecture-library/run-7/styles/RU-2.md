@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Russia | Medium | Rank 7 |
 
-Data: the `RU-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Red brick in pure geometry: a low, very wide vehicle shed with a line of gates and round windows over them, and a bakery built as a tall drum with two stair towers beside it.
@@ -93,7 +93,7 @@ Data: the `RU-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow (Russia)**. The slanted shed with stepped gates, 1926–28 ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)); listed in 1990, restored in 2007–08 ([Wikipedia: Bakhmetevsky Bus Garage](https://en.wikipedia.org/wiki/Bakhmetevsky_Bus_Garage)) and now a museum ([Jewish Museum, Moscow: the museum building](https://jewish-museum.ru/en/about-the-museum/museum-building)).
   - Maps: [Google Maps: Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Bakhmetevsky+Bus+Garage,+ulitsa+Obraztsova+11,+Moscow,+Russia)
-  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category, some pictures dated 1926 to 1929) (pick photographs from before 1945)
   - Images: [Google Images: Constructivist garage Bakhmetevsky Bus Garage Moscow](https://www.google.com/search?tbm=isch&q=Constructivist+garage+Bakhmetevsky+Bus+Garage+Moscow)
 - **Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow (Russia)**. The horseshoe with the 35 m trusses. The dark brick attic and the underground storey are new ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)).
   - Maps: [Google Maps: Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Novo-Ryazanskaya+Street+Garage,+Novoryazanskaya+ulitsa+27,+Moscow,+Russia)

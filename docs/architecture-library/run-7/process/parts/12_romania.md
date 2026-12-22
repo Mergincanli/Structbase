@@ -97,11 +97,11 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
 
 - **Telephone Palace, Calea Victoriei 37, Bucharest (Wallachia)**. The stepped top at full size, built from 5 September 1931 to 24 April 1933 and listed; this source gives the number as 35 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)). Another gives number 37 and the dates 1929–1934 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)); which number is right is not settled. It was enlarged in 1940 and 1946, and its front was duplicated in the rebuilding of 1997–2005 ([Wikipedia: Telephones Company Building](https://en.wikipedia.org/wiki/Telephones_Company_Building)); the first source dates the strengthening 1996–2004 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)).
   - Maps: {{MAPS: Telephone Palace, Calea Victoriei 37, Bucharest, Romania}}
-  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category, some pictures dated 1931 to 1941) (pick photographs from before 1945)
   - Images: {{IMAGES: Palatul Telefoanelor Calea Victoriei Bucharest Art Deco}}
 - **ARO block with the Patria cinema, Bulevardul Magheru 12–14, Bucharest (Wallachia)**. Horia Creangă's listed boulevard block, in the highest seismic risk class and waiting to be strengthened ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)). Dates differ from 1930–31 ([Profit.ro: ten facts on Magheru](https://profit.ro/de-weekend/bucuresti-ro-10-lucruri-mai-putin-stiute-despre-bulevardul-magheru-22531230)) to 1935 ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)); the cinema opened in January 1935 ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)).
   - Maps: {{MAPS: Patria cinema, Bulevardul Magheru 12–14, Bucharest, Romania}}
-  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category, some pictures dated 1932 to 1944) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Blocul ARO Patria Bulevardul Magheru Bucharest 1930s}}
 - **Corner block, Strada Răscoala 1907 nr. 18, Constanța (Dobruja)**. The lower seaside version: a corner block of the 1930s with shops, on the corner of Strada Ștefan cel Mare ([Argument 8: interwar Constanța](https://argument.uauim.ro/f/a/ARG8_Teodorescu_qUnAcpF.pdf)). Its storey count is not given.
   - Maps: {{MAPS: Strada Răscoala 1907 nr. 18, Constanța, Romania}}
@@ -109,7 +109,7 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
   - Images: {{IMAGES: Art Deco interbelic Constanța Strada Ștefan cel Mare}}
 - **ARO Palace hotel, Brașov (Transylvania)**. Horia Creangă, 1938 ([Argument 1: Creangă's ARO buildings](https://argument.uauim.ro/f/a/ARG1_Dinoiu.pdf)). A hotel with a cinema and a roof pool; it was extended later, so use only the original body ([Wall-street.ro: ARO Palace](https://www.wall-street.ro/articol/Turism/298565/galerie-foto-cum-mai-arata-astazi-aro-palace-bijuteria-art-deco-insuficient-exploatata-a-brasovului.html)). Its street number was not found.
   - Maps: {{MAPS: ARO Palace hotel, Brașov, Romania}}
-  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category, some pictures dated 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: ARO Palace hotel Brașov 1938 Art Deco}}
 
 #### 12. Nano Banana 3 prompt
@@ -359,11 +359,11 @@ No source was found. Inference: the deep eaves keep the upper wall clean, while 
   - Images: {{IMAGES: Școala Centrală de Fete Ion Mincu Strada Icoanei Bucharest}}
 - **Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest (Wallachia)**. The villa with the tower and loggia ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)). By Cristofi Cerchez, 1906–07 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)) or 1905 ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
   - Maps: {{MAPS: Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest, Romania}}
-  - Commons: [Commons: Museum of Popular Art "Nicolae Minovici"](https://commons.wikimedia.org/wiki/Category:Museum_of_Popular_Art_%22Nicolae_Minovici%22) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Museum of Popular Art "Nicolae Minovici"](https://commons.wikimedia.org/wiki/Category:Museum_of_Popular_Art_%22Nicolae_Minovici%22) (category, some pictures dated 1941) (pick photographs from before 1945)
   - Images: {{IMAGES: Vila Minovici neoromânesc foișor Bucharest}}
 - **Former Communal Palace, Piața Ovidiu 12, Constanța (Dobruja)**. The civic version, by Victor Ștefănescu; listed, and now the National History and Archaeology Museum ([Wikipedia: Constanța museum](https://en.wikipedia.org/wiki/Constan%C8%9Ba_History_and_Archaeology_Museum)). Work began in May 1912, stopped in 1913 and in the First World War, and ended with the opening of 17 July 1921 ([Adevărul: the Communal Palace](https://adevarul.ro/stiri-locale/constanta/povestea-fabuloasa-a-palatului-ridicat-prin-1709000.html)).
   - Maps: {{MAPS: National History and Archaeology Museum, Piața Ovidiu 12, Constanța, Romania}}
-  - Commons: [Commons: Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Constan%C8%9Ba_Museum_of_National_History) (category) · [Commons: Exterior of the Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Constan%C8%9Ba_Museum_of_National_History) (category) · [Commons: Exterior of the Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History) (category, some pictures dated 1921) (pick photographs from before 1945)
   - Images: {{IMAGES: Palatul Comunal Piața Ovidiu Constanța neoromânesc}}
 - **Palace of Navigation, Strada Portului 34, Galați (Moldavia)**. The style on a Danube port office, 1912 ([Wikipedia: Romanian Revival architecture](https://en.wikipedia.org/wiki/Romanian_Revival_architecture)).
   - Maps: {{MAPS: Palace of Navigation, Strada Portului 34, Galați, Romania}}
@@ -712,11 +712,11 @@ Village masons and carpenters. No names were found on the pages opened.
 
 - **Fortified church and main street, Viscri (Transylvania, Brașov county)**. The measured keep and ring wall, with towers of 1630 to 1650; repaired in 1970–71 ([Burgenwelt: Viscri](https://www.burgenwelt.org/rumaenien/viscri/burgenwelt-viscri-rumaenien.pdf)). Do not use house no. 163, largely a rebuild after its fall in 2001 ([Mihai Eminescu Trust: 163 Viscri](https://mihaieminescutrust.org/Content/Projects/Buildings/Viscri.html)).
   - Maps: {{MAPS: Fortified church, Viscri, Romania}}
-  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village, some pictures dated 1933) (pick photographs from before 1945)
   - Images: {{IMAGES: Viscri sat săsesc biserică fortificată}}
 - **Fortified church, Prejmer (Transylvania, Brașov county)**. The highest of the four ring walls given above, with storerooms inside it; listed, and brought back to an earlier form in 1960–70 ([Wikipedia: Prejmer fortified church](https://en.wikipedia.org/wiki/Prejmer_fortified_church)).
   - Maps: {{MAPS: Fortified church, Prejmer, Romania}}
-  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category, some pictures dated 1900) (pick photographs from before 1945)
   - Images: {{IMAGES: Prejmer biserică fortificată zid}}
 - **Citadel and village, Câlnic (Transylvania, Alba county)**. A ring wall of 7 m round a four-storey dwelling tower, begun about 1270 and sold to the villagers in 1430 ([Kirchenburgen.org: church-castle leaflet](https://kirchenburgen.org/wp-content/uploads/2014/04/PDF-Unesco-Kirchenburgen.pdf)).
   - Maps: {{MAPS: Câlnic Citadel, Câlnic, Romania}}
@@ -826,15 +826,15 @@ No source was found. Inference: river damp and salts at the foot of the brick, r
 
 - **Saligny silos, berths 17 and 18, Constanța (Dobruja)**. The tall version, 1906–09 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)), in industrial use ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). Two warehouses were planned in 1906 ([Navy Museum: port of Constanța in 1906](https://muzeulmarinei.ro/wp-content/uploads/2024/06/9-ok.-Dumitrascu-Lavinia.pdf)); a newspaper counts three today ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). The third is undated, so draw a pair.
   - Maps: {{MAPS: Silozurile Saligny, Portul Constanța, Constanța, Romania}}
-  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category for the type in Romania) (pick photographs from before 1945)
+  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category, some pictures dated 1914) (pick photographs from before 1945)
   - Images: {{IMAGES: silozuri Anghel Saligny Port Constanța}}
 - **Silo of the Brăila docks, Brăila (Wallachia)**. The low version, 1884–88 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: {{MAPS: Siloz Anghel Saligny, Docurile Brăila, Brăila, Romania}}
-  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex, some pictures dated 1933 to 1943) (pick photographs from before 1945)
   - Images: {{IMAGES: siloz Anghel Saligny docuri Brăila}}
 - **Silo of the Galați docks, Portul Docuri, Galați (Moldavia)**. Its twin, 1884–89 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: {{MAPS: Siloz Anghel Saligny, Portul Docuri, Galați, Romania}}
-  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex, some pictures dated 1898 to 1942) (pick photographs from before 1945)
   - Images: {{IMAGES: siloz Anghel Saligny Portul Docuri Galați}}
 
 #### 12. Nano Banana 3 prompt
@@ -927,15 +927,15 @@ All three are parts of one works.
 
 - **Pipe factory, Malaxa works, bulevardul Basarabia, Bucharest (Wallachia)**. The longest glass wall and the raised end bodies ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)); listed, and dated 1933 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)) or the second half of the 1930s ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: {{MAPS: Fabrica de țevi Malaxa, Bulevardul Basarabia, Bucharest, Romania}}
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: {{IMAGES: Uzinele Malaxa fabrica de țevi Horia Creangă Bucharest}}
 - **Laminor hall, bulevardul Basarabia, Bucharest (Wallachia)**. The rolling mill of 1938 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)). Renovated as an events hall in 2017–22 ([Playtech: Hala Laminor](https://playtech.ro/2025/cum-a-aparut-hala-laminor-nucleul-industriei-bucurestene-de-la-colosul-malaxa-la-targul-de-craciun-de-astazi/)), so today's interior is no guide.
   - Maps: {{MAPS: Hala Laminor, Bulevardul Basarabia, Bucharest, Romania}}
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: {{IMAGES: Hala Laminor Malaxa Bucharest}}
 - **Works gate, by Titan railway station, Bucharest (Wallachia)**. The four lit brick pillars, 1930–31; whether the gate survives is not stated ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: {{MAPS: Poarta Uzinelor Malaxa, Gara Titan, Bucharest, Romania}}
-  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Uzinele Malaxa București".
   - Images: {{IMAGES: poarta Uzinele Malaxa Bucharest 1931 Horia Creangă}}
 
 #### 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Eastern Europe | Poland and Ukraine | Medium | No |
 
-Data: the `PLUA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `PLUA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Three log boxes in a row, each with its own shingled top, and the middle one the highest.
@@ -91,11 +91,11 @@ No size was found for a Halych church, and no log thickness, wall height, dome s
   - Images: [Google Images: cerkiew bojkowska Smolnik](https://www.google.com/search?tbm=isch&q=cerkiew+bojkowska+Smolnik)
 - **Church of the Synaxis of the Archangel Michael, Uzhok (Ukraine)**. The Boyko type with a stepped middle roof, 1745, and a separate belfry of 1927 ([Karpaty Rocks: Uzhok](https://karpaty.rocks/en/node/22485)).
   - Maps: [Google Maps: Church of the Archangel Michael, Uzhok, Ukraine](https://www.google.com/maps/search/?api=1&query=Church+of+the+Archangel+Michael,+Uzhok,+Ukraine)
-  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category, some pictures dated 1920 to 1929) (pick photographs from before 1945)
   - Images: [Google Images: Uzhok wooden church Archangel Michael](https://www.google.com/search?tbm=isch&q=Uzhok+wooden+church+Archangel+Michael)
 - **Church of St George, Drohobych (Ukraine)**. The newer Halych type with onion domes, rebuilt from 1657 with a church bought at Nadiieve; bell tower of 1670 ([Miliaieva 2010: Drohobych](https://www.sm.etnolog.org.ua/zmist/2010/4/72.pdf)). Under restoration since 2015 ([Zaxid.net: Drohobych](https://zaxid.net/u_tserkvi_svyatogo_yura_v_drogobichi_vidnovlyuyut_restavratsiyni_roboti_n1563948)).
   - Maps: [Google Maps: Church of St George, Drohobych, Ukraine](https://www.google.com/maps/search/?api=1&query=Church+of+St+George,+Drohobych,+Ukraine)
-  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category, some pictures dated 1887 to 1941) (pick photographs from before 1945)
   - Images: [Google Images: Drohobych St George wooden church](https://www.google.com/search?tbm=isch&q=Drohobych+St+George+wooden+church)
 - **Church of St Paraskeva, Radruż (Poland)**. The older Halych type, about 1583, restored in 1964–66 ([ICOMOS 2013: Carpathian tserkvas](https://whc.unesco.org/document/152643)); it shows one dome, not three ([Medieval Heritage: Radruż](https://medievalheritage.eu/en/main-page/heritage/poland/radruz-orthodox-church/)).
   - Maps: [Google Maps: Church of St Paraskeva, Radruż, Poland](https://www.google.com/maps/search/?api=1&query=Church+of+St+Paraskeva,+Radru%C5%BC,+Poland)

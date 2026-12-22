@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | High | No |
 
-Data: the `SP-2` row of [run7_styles.csv](../run7_styles.csv) and its 2 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `SP-2` row of [run7_styles.csv](../run7_styles.csv) and its 2 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** An open net of straight steel bars between level rings, narrowing upwards; one net carries a water tank, six stacked on each other make a radio tower of about 150 m.
@@ -74,7 +74,7 @@ The engineer V. G. Shukhov, for example the tower of 1896 ([Etudes: Shukhov Towe
   - Images: [Google Images: Shukhov radio tower Shabolovka Moscow 1930s](https://www.google.com/search?tbm=isch&q=Shukhov+radio+tower+Shabolovka+Moscow+1930s)
 - **Shukhov water tower, Riumina Street, Mykolaiv (Ukraine)**. The town size, begun in 1906, joined to the water network on 15 March 1907 and used until 1958; a monument of local significance ([MoreInfo: Mykolaiv tower](https://moreinfo.ua/en/nikolaev/place/vodonapornaja_bashnja_inzhenera_shuhova)). Partly a rebuild after 1944 (see field 8); its state since 2022 was not found.
   - Maps: [Google Maps: Shukhov water tower, Riumina Street, Mykolaiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Shukhov+water+tower,+Riumina+Street,+Mykolaiv,+Ukraine)
-  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category, some pictures dated 1907) (pick photographs from before 1945)
   - Images: [Google Images: Shukhov water tower Mykolaiv](https://www.google.com/search?tbm=isch&q=Shukhov+water+tower+Mykolaiv)
 
 ## 12. Nano Banana 3 prompt

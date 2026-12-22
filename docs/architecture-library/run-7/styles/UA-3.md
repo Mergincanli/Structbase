@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Ukraine | Medium | Rank 3 |
 
-Data: the `UA-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `UA-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A tall brick street wall of four to eight storeys, in bare yellow brick or in red brick under paint, with a gabled centre bay or a corner turret and spire, and narrow courts like wells behind it.
@@ -92,11 +92,11 @@ Data: the `UA-3` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Zhylianska Street 96, Kyiv (Ukraine)**. The house to measure the kit on: four storeys, 1908, painted patterned brick, listed as local monument no. 1581; damaged by a blast in 2023 ([State building register: Zhylianska 96, Kyiv](https://e-construction.gov.ua/document_detail/doc_id=3256205483370874639/optype=6)).
   - Maps: [Google Maps: Zhylianska Street 96, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Zhylianska+Street+96,+Kyiv,+Ukraine)
-  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: Kyiv brick income house Zhylianska 96](https://www.google.com/search?tbm=isch&q=Kyiv+brick+income+house+Zhylianska+96)
 - **Oleksiia Honchara Street 60, Kyiv (Ukraine)**. The yellow Gothic front, 1908: eight storeys, two small towers, set back from the street ([Ivashko and Dmytrenko 2026: Kyiv income houses](https://reposit.nupp.edu.ua/files/original/27197849bc4f8fc13d1550097a0464e75e95d98c.pdf)).
   - Maps: [Google Maps: Oleksiia Honchara Street 60, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Oleksiia+Honchara+Street+60,+Kyiv,+Ukraine)
-  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: Kyiv yellow brick Gothic income house Honchara 60](https://www.google.com/search?tbm=isch&q=Kyiv+yellow+brick+Gothic+income+house+Honchara+60)
 - **Richard's Castle, Andriivskyi uzviz 15, Kyiv (Ukraine)**. The castle variant, 1902–04, burned while being built and finished by 1905 ([Gazeta.ua: Richard's Castle](https://gazeta.ua/ru/articles/history/_zabudovniki-z-minulogo-zamok-richarda-na-andrijivskomu-zvodili-bez-dozvolu/430988)). In February 2025 it was described as neglected ([Telegraf 2025: Richard's Castle](https://news.telegraf.com.ua/ukr/kiev/2025-02-04/5896635-yak-viglyadae-nayromantichnisha-budivlya-u-kievi-ta-de-ii-znayti-foto)). Its brick colour was not found.
   - Maps: [Google Maps: Richard's Castle, Andriivskyi uzviz 15, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Richard%27s+Castle,+Andriivskyi+uzviz+15,+Kyiv,+Ukraine)

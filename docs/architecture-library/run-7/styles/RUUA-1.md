@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Expressive 1870–1939 | Shared styles: Eastern Europe | Russia and Ukraine | Medium | Rank 6 |
 
-Data: the `RUUA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RUUA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A long, heavy, symmetrical state block behind a giant row of columns or square stone piers, often topped by a dome or one very tall tower.
@@ -84,7 +84,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Northern River Terminal, Leningradskoye shosse 51, Moscow (Russia)**. The tower type and the best-measured example here, finished in 1937, closed in 2010 and restored by September 2020 ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
   - Maps: [Google Maps: Northern River Terminal, Leningradskoye shosse 51, Moscow, Russia](https://www.google.com/maps/search/?api=1&query=Northern+River+Terminal,+Leningradskoye+shosse+51,+Moscow,+Russia)
-  - Commons: [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
+  - Commons: [Commons: File:North river terminal1.jpg](https://commons.wikimedia.org/wiki/File:North_river_terminal1.jpg) (single file) · [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
   - Images: [Google Images: Northern River Terminal Moscow 1937](https://www.google.com/search?tbm=isch&q=Northern+River+Terminal+Moscow+1937)
 - **House of Soviets, Moskovsky prospekt 212, Saint Petersburg (Russia)**. The giant portico, by Noi Trotsky, 1936–41 ([Wikipedia: House of Soviets](https://en.wikipedia.org/wiki/House_of_Soviets_(Saint_Petersburg))); it now holds offices and shops ([Otello: House of Soviets](https://otello.ru/hotels/sankt_peterburg/place/dom_sovetov)).
   - Maps: [Google Maps: House of Soviets, Moskovsky prospekt 212, Saint Petersburg, Russia](https://www.google.com/maps/search/?api=1&query=House+of+Soviets,+Moskovsky+prospekt+212,+Saint+Petersburg,+Russia)

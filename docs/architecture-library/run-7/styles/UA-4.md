@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Ukraine | High | No |
 
-Data: the `UA-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `UA-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A long, even, plastered street wall of two to four storeys on a wide tree-lined street, with an arch that opens into a stone court with galleries, read here as timber.
@@ -92,11 +92,11 @@ Data: the `UA-4` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Shvarts income house, Dvorianska Street 8 and Sadova Street 9, Odesa (Ukraine)**. The corner house to measure the kit on: four storeys, U-shaped plan, shell stone and brick, 1887; listed, no. 209-Od ([State building register: Dvorianska 8, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2981263465827534739/optype=6)).
   - Maps: [Google Maps: Dvorianska Street 8, Odesa, Ukraine](https://www.google.com/maps/search/?api=1&query=Dvorianska+Street+8,+Odesa,+Ukraine)
-  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street) · [Commons: Dvorianska Street](https://commons.wikimedia.org/wiki/Category:Dvorianska_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street, some pictures dated 1895) (pick photographs from before 1945)
   - Images: [Google Images: Odesa income house Dvorianska 8 Sadova 9 courtyard](https://www.google.com/search?tbm=isch&q=Odesa+income+house+Dvorianska+8+Sadova+9+courtyard)
 - **Burnazo income house, Hoholia Street 4, Odesa (Ukraine)**. Three storeys, plinth storey and mansard round a court, 1870; listed ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)). The record calls it 57% worn and unfit for normal use ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)).
   - Maps: [Google Maps: Hoholia Street 4, Odesa, Ukraine](https://www.google.com/maps/search/?api=1&query=Hoholia+Street+4,+Odesa,+Ukraine)
-  - Commons: [Commons: Hoholia Street, Odessa](https://commons.wikimedia.org/wiki/Category:Hoholia_Street,_Odessa) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: File:Gogolia Str., Odessa.jpg](https://commons.wikimedia.org/wiki/File:Gogolia_Str.,_Odessa.jpg) (single file of the street) (pick photographs from before 1945)
   - Images: [Google Images: Odesa income house Hoholia 4 courtyard](https://www.google.com/search?tbm=isch&q=Odesa+income+house+Hoholia+4+courtyard)
 - **Courtyard at Bohdana Khmelnytskoho Street 23, Moldavanka, Odesa (Ukraine)**. The poor version: an old shell-stone arch and a narrow passage lead into the yard ([Telegraf: a Moldavanka yard](https://news.telegraf.com.ua/ukr/obshhestvo/5936922-tut-zhila-kokhanka-mishki-yaponchika-yak-zaraz-viglyadae-dvorik-korolya-banditskoi-odesi-foto/amp)). Date and storeys are not given.
   - Maps: [Google Maps: Bohdana Khmelnytskoho Street 23, Odesa, Ukraine](https://www.google.com/maps/search/?api=1&query=Bohdana+Khmelnytskoho+Street+23,+Odesa,+Ukraine)

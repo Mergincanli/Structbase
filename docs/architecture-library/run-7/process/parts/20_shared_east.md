@@ -91,7 +91,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Northern River Terminal, Leningradskoye shosse 51, Moscow (Russia)**. The tower type and the best-measured example here, finished in 1937, closed in 2010 and restored by September 2020 ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
   - Maps: {{MAPS: Northern River Terminal, Leningradskoye shosse 51, Moscow, Russia}}
-  - Commons: [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
+  - Commons: [Commons: File:North river terminal1.jpg](https://commons.wikimedia.org/wiki/File:North_river_terminal1.jpg) (single file) · [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Northern River Terminal Moscow 1937}}
 - **House of Soviets, Moskovsky prospekt 212, Saint Petersburg (Russia)**. The giant portico, by Noi Trotsky, 1936–41 ([Wikipedia: House of Soviets](https://en.wikipedia.org/wiki/House_of_Soviets_(Saint_Petersburg))); it now holds offices and shops ([Otello: House of Soviets](https://otello.ru/hotels/sankt_peterburg/place/dom_sovetov)).
   - Maps: {{MAPS: House of Soviets, Moskovsky prospekt 212, Saint Petersburg, Russia}}
@@ -209,15 +209,15 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Traktornaya Street estate, Traktornaya ulitsa 3–10, Saint Petersburg (Russia)**. The half-arch street, 1925–27, by Gegello, Nikolsky and Simonov ([ArchDaily: Leningrad avant-garde](https://www.archdaily.com/801577/hidden-history-of-st-saint-petersburgs-leningrad-era-avant-garde)); house numbers from a city guide ([t-j.ru: avant-garde Saint Petersburg](https://t-j.ru/avangard-spb-1/)).
   - Maps: {{MAPS: Traktornaya ulitsa 3, Saint Petersburg, Russia}}
-  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street, some pictures dated 1920) (pick photographs from before 1945)
   - Images: {{IMAGES: Traktornaya ulitsa constructivist estate Saint Petersburg}}
 - **Ship House, prospekt Lenina 49, Ivanovo (Russia)**. The landmark block with a tower, 1929–30, by D. F. Fridman; a listed federal monument, never thoroughly repaired until works began in 2024 ([Znanie Russia: Ship House](https://znanierussia.ru/articles/%D0%94%D0%BE%D0%BC-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29)).
   - Maps: {{MAPS: Ship House, prospekt Lenina 49, Ivanovo, Russia}}
-  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category, some pictures dated 1931) (pick photographs from before 1945)
   - Images: {{IMAGES: Dom Korabl Ivanovo constructivism}}
 - **New Kharkiv, Myru Street 20, Kharkiv (Ukraine)**. A surviving house of the first stage, 1930–33, by Yevhen Lymar; with Biblyka Street 19 it fills one block ([Moniacs: KhTZ](https://moniacs.kh.ua/en/khtz/)).
   - Maps: {{MAPS: Myru Street 20, Kharkiv, Ukraine}}
-  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv) (pick photographs from before 1945)
+  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex, some pictures dated 1930) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv, some pictures dated 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: New Kharkiv KhTZ sotsmisto constructivism}}
 - **Khavsko-Shabolovsky estate, Serpukhovsky Val 22, building 2, Moscow (Russia)**. The angled estate in red and white; 24 houses were planned and 15 built ([Moskvich Mag: Khavsko-Shabolovsky](https://moskvichmag.ru/?p=178698)), in 1927–30 ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)). Do not copy the outline of no. 24, building 2, which was raised in the 1970s and 1980s ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)).
   - Maps: {{MAPS: Serpukhovsky Val 22, building 2, Moscow, Russia}}
@@ -324,7 +324,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol (Ukraine)**. The fullest example, of 1910, by Victor Nielsen: four tiers, white bands and an overhanging roof; damaged in 2022 ([Wikipedia: Old Tower, Mariupol](https://en.wikipedia.org/wiki/Old_Tower,_Mariupol)).
   - Maps: {{MAPS: Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol, Ukraine}}
-  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category, some pictures dated 1917) (pick photographs from before 1945)
   - Images: {{IMAGES: Old Tower water tower Mariupol}}
 - **Water tower, European Square, Vinnytsia (Ukraine)**. Built in 1912 by Hryhorii Artynov; out of use from 1920, a look-out in the Second World War, then flats, a museum since 1985 and listed in 1983 ([Wikipedia: Vinnytsia water tower](https://en.wikipedia.org/wiki/Vinnytsia_water_tower)).
   - Maps: {{MAPS: Water tower, European Square, Vinnytsia, Ukraine}}
@@ -332,7 +332,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
   - Images: {{IMAGES: Vinnytsia water tower 1912}}
 - **Water tower, corner of Krasnoarmeyskaya and Gulyayeva streets, Zaraysk (Russia)**. The eight-sided type, 1914–16, restored in 2016, with a look-out open to visitors since then ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)).
   - Maps: {{MAPS: Water tower, Krasnoarmeyskaya ulitsa, Zaraysk, Russia}}
-  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town, some pictures dated 1914) (pick photographs from before 1945)
   - Images: {{IMAGES: Zaraysk water tower}}
 - **Water tower near the Golden Gate, Vladimir (Russia)**. The round red-brick type with the widening head, early 20th century, now an exhibition on the old town; the page gives no street number ([Advantour: Vladimir tower](https://www.advantour.com/rus/russia/vladimir/water-tower.htm)).
   - Maps: {{MAPS: Water tower near the Golden Gate, Vladimir, Russia}}
@@ -559,11 +559,11 @@ No size was found for a Halych church, and no log thickness, wall height, dome s
   - Images: {{IMAGES: cerkiew bojkowska Smolnik}}
 - **Church of the Synaxis of the Archangel Michael, Uzhok (Ukraine)**. The Boyko type with a stepped middle roof, 1745, and a separate belfry of 1927 ([Karpaty Rocks: Uzhok](https://karpaty.rocks/en/node/22485)).
   - Maps: {{MAPS: Church of the Archangel Michael, Uzhok, Ukraine}}
-  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category, some pictures dated 1920 to 1929) (pick photographs from before 1945)
   - Images: {{IMAGES: Uzhok wooden church Archangel Michael}}
 - **Church of St George, Drohobych (Ukraine)**. The newer Halych type with onion domes, rebuilt from 1657 with a church bought at Nadiieve; bell tower of 1670 ([Miliaieva 2010: Drohobych](https://www.sm.etnolog.org.ua/zmist/2010/4/72.pdf)). Under restoration since 2015 ([Zaxid.net: Drohobych](https://zaxid.net/u_tserkvi_svyatogo_yura_v_drogobichi_vidnovlyuyut_restavratsiyni_roboti_n1563948)).
   - Maps: {{MAPS: Church of St George, Drohobych, Ukraine}}
-  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category, some pictures dated 1887 to 1941) (pick photographs from before 1945)
   - Images: {{IMAGES: Drohobych St George wooden church}}
 - **Church of St Paraskeva, Radruż (Poland)**. The older Halych type, about 1583, restored in 1964–66 ([ICOMOS 2013: Carpathian tserkvas](https://whc.unesco.org/document/152643)); it shows one dome, not three ([Medieval Heritage: Radruż](https://medievalheritage.eu/en/main-page/heritage/poland/radruz-orthodox-church/)).
   - Maps: {{MAPS: Church of St Paraskeva, Radruż, Poland}}

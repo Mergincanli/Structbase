@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Ukraine | Medium | No |
 
-Data: the `UA-6` row of [run7_styles.csv](../run7_styles.csv) and its 3 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `UA-6` row of [run7_styles.csv](../run7_styles.csv) and its 3 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A low white box under a soft four-sided thatch as tall as the wall, with a dark clay bench at its foot, two small windows on the long front and no gable to the street.
@@ -92,7 +92,7 @@ Village builders and the owners themselves. No name was found.
 
 - **Old hut of the Shevchenko museum, Shevchenkove (Cherkasy region)**. The only original building of the group, on its first site: walls original, roof renewed. The Shevchenko family house in the same village is a rebuild ([Zaxid: the villages of Shevchenko's childhood](https://zaxid.net/nash_taras_u_ridnih_selah_tarasa_shevchenka_berezhut_togochasni_rariteti_n81835)).
   - Maps: [Google Maps: Shevchenko museum, Cherkasy region, Shevchenkove, Ukraine](https://www.google.com/maps/search/?api=1&query=Shevchenko+museum,+Cherkasy+region,+Shevchenkove,+Ukraine)
-  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village) (pick photographs from before 1945)
+  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village, some pictures dated 1912) (pick photographs from before 1945)
   - Images: [Google Images: Ukrainian khata Shevchenkove Kyrylivka old hut](https://www.google.com/search?tbm=isch&q=Ukrainian+khata+Shevchenkove+Kyrylivka+old+hut)
 - **House from Velyka Pavlivka, Pyrohiv open-air museum, Kyiv (Ukraine)**. A Poltava house moved to the museum: thatch, daubed walls, timber ceiling. Students measured it, so drawings exist ([KNUBA 2023: study trip to the Pyrohiv museum](https://www.knuba.edu.ua/wp-content/uploads/2023/09/7-lypnya-2023-r.-ekskursiya-v-pyrogovo.pdf)).
   - Maps: [Google Maps: National Museum of Folk Architecture and Life, Pyrohiv, Kyiv, Ukraine](https://www.google.com/maps/search/?api=1&query=National+Museum+of+Folk+Architecture+and+Life,+Pyrohiv,+Kyiv,+Ukraine)

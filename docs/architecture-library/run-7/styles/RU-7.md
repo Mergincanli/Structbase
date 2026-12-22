@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Russia | Medium | No |
 
-Data: the `RU-7` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `RU-7` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A low timber house whose windows wear carved wooden frames like lace collars, under a hipped roof with a mezzanine or a small tent-topped tower; the merchant's variant sets the same timber floor on a plastered brick one.

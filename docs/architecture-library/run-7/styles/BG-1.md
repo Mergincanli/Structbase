@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Bulgaria | Medium | Rank 10 |
 
-Data: the `BG-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `BG-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A painted house front that folds exactly down the middle, with matching jutting bays left and right, a columned porch between them and a low curved pediment above, all under a wide tiled roof.
@@ -86,7 +86,7 @@ Style, not building type: one way of ordering and painting a wealthy house, by m
 
 - **Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv (Bulgaria)**. A symmetrical front on a slope, built in 1847 and now the Regional Ethnographic Museum ([Wikipedia: Plovdiv Regional Ethnographic Museum](https://en.wikipedia.org/wiki/Plovdiv_Regional_Ethnographic_Museum)).
   - Maps: [Google Maps: Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv, Bulgaria](https://www.google.com/maps/search/?api=1&query=Kuyumdzhioglu+House,+2+Dr+Chomakov+Street,+Plovdiv,+Bulgaria)
-  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category, some pictures dated 1888) (pick photographs from before 1945)
   - Images: [Google Images: Plovdiv symmetrical Revival house Kuyumdzhioglu](https://www.google.com/search?tbm=isch&q=Plovdiv+symmetrical+Revival+house+Kuyumdzhioglu)
 - **Hindliyan House, 4 Artin Gidikov Street, Plovdiv (Bulgaria)**. Built in 1834–35; the best source for colour, painted columns and the yard ([Wander-Lush: Hindliyan House](https://wander-lush.org/bulgarian-architecture-hindliyan-house/)).
   - Maps: [Google Maps: Hindliyan House, 4 Artin Gidikov Street, Plovdiv, Bulgaria](https://www.google.com/maps/search/?api=1&query=Hindliyan+House,+4+Artin+Gidikov+Street,+Plovdiv,+Bulgaria)

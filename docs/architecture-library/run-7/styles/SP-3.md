@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-3` row of [run7_styles.csv](../run7_styles.csv) and its 1 example place in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `SP-3` row of [run7_styles.csv](../run7_styles.csv) and its 1 example place in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A curved dam of 47 equal openings across a wide river, with one long, low power hall in reddish stone and glass.
@@ -70,7 +70,7 @@ Viktor Vesnin with Nikolai Kolli; Georgy Orlov and Sergei Andrievsky as co-autho
 
 - **DniproHES, Zaporizhzhia (Ukraine)**. The only example, built 1927–32 ([Smolenska, Docomomo Journal](https://docomomojournal.com/index.php/journal/article/download/549/450)). Destroyed in part and rebuilt 1944–50 with changes, so for the hall's front use only pictures dated before August 1941.
   - Maps: [Google Maps: Dnipro Hydroelectric Station, Zaporizhzhia, Ukraine](https://www.google.com/maps/search/?api=1&query=Dnipro+Hydroelectric+Station,+Zaporizhzhia,+Ukraine)
-  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category, some pictures dated 1928 to 1942) (pick photographs from before 1945)
   - Images: [Google Images: DniproHES Zaporizhzhia 1930s powerhouse Vesnin](https://www.google.com/search?tbm=isch&q=DniproHES+Zaporizhzhia+1930s+powerhouse+Vesnin)
 
 ## 12. Nano Banana 3 prompt

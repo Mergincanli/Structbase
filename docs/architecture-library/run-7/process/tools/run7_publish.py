@@ -25,8 +25,8 @@ RUN = dict(
     schema='styles', cols=STYLE_COLS, ex_code='style_code',
     entry_word='style', entries_word='styles',
     countries={'SP-1': ['Russia'], 'SP-2': ['Russia', 'Ukraine'], 'SP-3': ['Ukraine'], 'SP-4': ['Russia']},
-    commons_note='Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody '
-                 'has looked at the photographs yet.',
+    commons_note='Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and '
+                 'the app\'s photo index checked them; nobody has looked at the photographs yet.',
     commons_note_none='A search limited to Wikimedia Commons on 22 December 2026 found no category for this entry; '
                       'each example says what to search for.',
     photo_caveat='Live from Wikimedia Commons. Run 7 found these categories by searching Commons, but nobody has '

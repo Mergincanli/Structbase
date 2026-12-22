@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Serbia | Medium | Rank 9 |
 
-Data: the `SR-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `SR-2` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Two faces of one heavy city manner: a grand block with pilasters that turns the corner under a dome, and a smooth slab of pale marble with a tower rising out of it.
@@ -89,11 +89,11 @@ No page describes ordinary ageing. Part of the marble of Palace Albanija was rep
 
 - **Palace Albanija, Knez Mihailova 2–4, Belgrade (Serbia)**. The stone tower; it also fronts Kolarčeva 12. It survived the bomb of 1944; part of its marble is of 1958 ([Wikipedia: Palace Albania](https://en.wikipedia.org/wiki/Palace_Albania)).
   - Maps: [Google Maps: Palace Albanija, Knez Mihailova 2, Belgrade, Serbia](https://www.google.com/maps/search/?api=1&query=Palace+Albanija,+Knez+Mihailova+2,+Belgrade,+Serbia)
-  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category, some pictures dated 1900 to 1944) (pick photographs from before 1945)
   - Images: [Google Images: Palata Albanija Belgrade 1939](https://www.google.com/search?tbm=isch&q=Palata+Albanija+Belgrade+1939)
 - **Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad (Serbia)**. The white marble horseshoe with its tower, 1936–39. Reliefs at the north entrance were destroyed in the war and are copies of 2010 ([Wikipedia: Banovina Palace, Novi Sad](https://en.wikipedia.org/wiki/Banovina_Palace_%28Novi_Sad%29)).
   - Maps: [Google Maps: Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad, Serbia](https://www.google.com/maps/search/?api=1&query=Banovina+Palace,+Bulevar+Mihajla+Pupina+16,+Novi+Sad,+Serbia)
-  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category, some pictures dated 1941 to 1942) (pick photographs from before 1945)
   - Images: [Google Images: Banovina Palace Novi Sad marble tower](https://www.google.com/search?tbm=isch&q=Banovina+Palace+Novi+Sad+marble+tower)
 - **University Building, Univerzitetski trg, Niš (Serbia)**. The rendered, academic face: a block of 1886, raised in 1925 and enlarged in 1930–35 as the regional government seat ([Niš University library: history of the building](https://ubnt.ni.ac.rs/legacy/images/pdf/ZgradaUniverziteta/Zgrada_Univerziteta_u_Nisu_Istorija.pdf)). Its copper roofs are of 1976–77 ([Saopštenja 1988–89: University building in Niš](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-XX-XXI-1988-89/Saopstenje_XX-XXI_1988-89_Zgrada_Univerziteta_u_Nisu.pdf)).
   - Maps: [Google Maps: University of Niš, Univerzitetski trg, Niš, Serbia](https://www.google.com/maps/search/?api=1&query=University+of+Ni%C5%A1,+Univerzitetski+trg,+Ni%C5%A1,+Serbia)

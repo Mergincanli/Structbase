@@ -92,7 +92,7 @@ Style, not building type: it is one way of dressing a front, used for a telephon
 
 - **Old Telephone Exchange, Kosovska 47, Belgrade (Serbia)**. Rosettes, chequers and the corner dome, 1908; protected since 1981 ([Castles of Serbia: Telephone Exchange](https://dvorcisrbije.rs/?p=24652)). A lecture dates it 1905–08 ([Academy of Arts, Novi Sad: lecture on the Secession in Serbia](https://dizajn.akademija.uns.ac.rs/wp-content/uploads/2024/12/102a-Secesija-u-Srbiji-2024.pdf)).
   - Maps: {{MAPS: Old Telephone Exchange, Kosovska 47, Belgrade, Serbia}}
-  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
   - Images: {{IMAGES: Old Telephone Exchange Belgrade Kosovska 47}}
 - **Old District Office, Peti kongres 1, Vranje (Serbia)**. The best banded brick front, 1908; conservation work in 1997, in good condition according to the page ([Castles of Serbia: Vranje district office](https://www.dvorcisrbije.rs/en/the-old-administration-building-vranje/?pismo=lat)).
   - Maps: {{MAPS: Old District Office, Peti kongres 1, Vranje, Serbia}}
@@ -100,11 +100,11 @@ Style, not building type: it is one way of dressing a front, used for a telephon
   - Images: {{IMAGES: Načelstvo Vranje srpsko-vizantijski stil}}
 - **Bishop's Palace, Zmaj Jovina 27, Novi Sad (Serbia)**. Red brick with paired and triple windows, 1899–1901 ([Wikipedia: Bishop's Palace, Novi Sad](https://en.wikipedia.org/wiki/Bishop%27s_Palace,_Novi_Sad); [Ancient History Sites: Vladičanski dvor](https://www.ancient-history-sites.com/sites/vladicanski-dvor-novi-sad/)). It was under restoration when the article was written ([Novosti: tiles of the Bishop's Palace](https://www.novosti.rs/c/srbija/vesti/923705/polemika-zbog-plocica-1901-obnova-fasade-vladicanskog-dvora-novom-sadu-pretvorila-optuzbe-protiv-spc)), so compare new photographs with old ones.
   - Maps: {{MAPS: Bishop's Palace, Zmaj Jovina 27, Novi Sad, Serbia}}
-  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street, some pictures dated 1904) (pick photographs from before 1945)
   - Images: {{IMAGES: Vladičanski dvor Novi Sad facade}}
 - **Grammar School, corner of Crkveni trg and Mutapova Street, Čačak (Serbia)**. The plain version, from the first half of the 20th century; the street names are those of the article ([Radovanović, Čačak museum: Čačak on old postcards](https://zbornik.cacakmuzej.org.rs/files/zbornik/34/ZRNMC_34_09.pdf)).
   - Maps: {{MAPS: Grammar School, Mutapova Street, Čačak, Serbia}}
-  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town, some pictures dated 1877) (pick photographs from before 1945)
   - Images: {{IMAGES: Gimnazija Čačak}}
 
 #### 12. Nano Banana 3 prompt
@@ -216,11 +216,11 @@ No page describes ordinary ageing. Part of the marble of Palace Albanija was rep
 
 - **Palace Albanija, Knez Mihailova 2–4, Belgrade (Serbia)**. The stone tower; it also fronts Kolarčeva 12. It survived the bomb of 1944; part of its marble is of 1958 ([Wikipedia: Palace Albania](https://en.wikipedia.org/wiki/Palace_Albania)).
   - Maps: {{MAPS: Palace Albanija, Knez Mihailova 2, Belgrade, Serbia}}
-  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category, some pictures dated 1900 to 1944) (pick photographs from before 1945)
   - Images: {{IMAGES: Palata Albanija Belgrade 1939}}
 - **Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad (Serbia)**. The white marble horseshoe with its tower, 1936–39. Reliefs at the north entrance were destroyed in the war and are copies of 2010 ([Wikipedia: Banovina Palace, Novi Sad](https://en.wikipedia.org/wiki/Banovina_Palace_%28Novi_Sad%29)).
   - Maps: {{MAPS: Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad, Serbia}}
-  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category, some pictures dated 1941 to 1942) (pick photographs from before 1945)
   - Images: {{IMAGES: Banovina Palace Novi Sad marble tower}}
 - **University Building, Univerzitetski trg, Niš (Serbia)**. The rendered, academic face: a block of 1886, raised in 1925 and enlarged in 1930–35 as the regional government seat ([Niš University library: history of the building](https://ubnt.ni.ac.rs/legacy/images/pdf/ZgradaUniverziteta/Zgrada_Univerziteta_u_Nisu_Istorija.pdf)). Its copper roofs are of 1976–77 ([Saopštenja 1988–89: University building in Niš](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-XX-XXI-1988-89/Saopstenje_XX-XXI_1988-89_Zgrada_Univerziteta_u_Nisu.pdf)).
   - Maps: {{MAPS: University of Niš, Univerzitetski trg, Niš, Serbia}}

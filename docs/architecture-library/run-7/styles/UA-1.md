@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Ukraine | Medium | No |
 
-Data: the `UA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons; nobody has looked at the photographs yet.
+Data: the `UA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example places in [run7_examples.csv](../run7_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index checked them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A cluster of flat-topped concrete towers of different heights, tied together several floors up by bridges, with folded-front clubs and corner-towered housing around it.
@@ -92,7 +92,7 @@ Data: the `UA-1` row of [run7_styles.csv](../run7_styles.csv) and its 4 example 
 
 - **Derzhprom, Svobody Square, Kharkiv (Ukraine)**. The bridges and stepped towers, 1925–28; a national monument, no. 200031 ([Wikipedia: Derzhprom](https://en.wikipedia.org/wiki/Derzhprom)). Render renewed without the mica, stair glass now clear ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)); hit in 2024 ([Objectiv: damage to Derzhprom, 2024](https://www.objectiv.tv/?p=459286)).
   - Maps: [Google Maps: Derzhprom, Svobody Square, Kharkiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Derzhprom,+Svobody+Square,+Kharkiv,+Ukraine)
-  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category, some pictures dated 1920 to 1943) (pick photographs from before 1945)
   - Images: [Google Images: Constructivism Derzhprom Kharkiv 1930s](https://www.google.com/search?tbm=isch&q=Constructivism+Derzhprom+Kharkiv+1930s)
 - **Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv (Ukraine)**. The folded front, 1928–32, listed ([Constructivism Kharkiv: Workers' Palace](https://constructivism-kharkiv.com/en/objects/74-03-45-workers-palace)). Its main hall was destroyed in August 2022 ([Moniacs: Palace Zaliznychnyk](https://moniacs.kh.ua/en/palace-zaliznychnyk/)), so use pictures from before then.
   - Maps: [Google Maps: Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv, Ukraine](https://www.google.com/maps/search/?api=1&query=Railway+Workers%27+Palace+of+Culture,+Velyka+Panasivska+Street+83A,+Kharkiv,+Ukraine)
