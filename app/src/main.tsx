@@ -9,6 +9,7 @@ import { interceptLinks, parse } from './router';
 
 // After a new release the old page's files are gone: fetch the new page, once.
 addEventListener('vite:preloadError', (e) => {
+  if (document.documentElement.classList.contains('opening')) return; // the opening's own file: the page is fine without it
   const key = 'structbase:reloaded';
   if (sessionStorage.getItem(key) === location.pathname) return;
   sessionStorage.setItem(key, location.pathname);
