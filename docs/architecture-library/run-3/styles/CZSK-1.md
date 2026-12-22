@@ -76,7 +76,7 @@ Dušan Jurkovič designed them; the Skalica hall was Pavel Blaho's idea ([Wikipe
 
 ## 11. Real examples
 
-- **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild (field 8).
+- **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild.
   - Maps: [Google Maps: Maměnka, Pustevny](https://www.google.com/maps/search/?api=1&query=Mam%C4%9Bnka,+Pustevny)
   - Commons: [Commons: Maměnka](https://commons.wikimedia.org/wiki/Category:Mam%C4%9Bnka) (category, 65 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič folk Secession Maměnka Pustevny](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+folk+Secession+Mam%C4%9Bnka+Pustevny)

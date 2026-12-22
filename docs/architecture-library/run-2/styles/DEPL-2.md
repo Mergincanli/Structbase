@@ -76,7 +76,7 @@ The Wolgaster Actien-Gesellschaft für Holzbearbeitung: Villa Undine and Herings
 
 ## 11. Real examples
 
-- **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+- **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)). Each front has a portico with a triangular pediment; the one to the sea has Ionic columns of Swedish porphyry and a glass mosaic of bathing Graces by Antonio Salviati ([de.wikipedia: Villa Oechsler](https://de.wikipedia.org/wiki/Villa_Oechsler)).
   - Maps: [Google Maps: Delbrückstraße 5, Heringsdorf](https://www.google.com/maps/search/?api=1&query=Delbr%C3%BCckstra%C3%9Fe+5,+Heringsdorf)
   - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Bäderarchitektur Villa Oechsler Heringsdorf](https://www.google.com/search?tbm=isch&q=B%C3%A4derarchitektur+Villa+Oechsler+Heringsdorf)

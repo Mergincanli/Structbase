@@ -82,7 +82,7 @@ Data: the `DECH-1` row of [run2_styles.csv](../run2_styles.csv) and its 10 examp
 
 ## 11. Real examples
 
-- **Haus zum Ritter, Vordergasse 65, Schaffhausen (canton of Schaffhausen)**. In 1940 the front was Carl Roesch's fresh copy of 1938–39; the ground floor became a shop in 1942 ([de.wikipedia: Haus zum Ritter](https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Schaffhausen))).
+- **Haus zum Ritter, Vordergasse 65, Schaffhausen (canton of Schaffhausen)**. In 1940 the front was Carl Roesch's fresh copy of 1938–39; the ground floor became a shop in 1942. The two top floors were added in 1566, and the paintings after Tobias Stimmer show personifications ([de.wikipedia: Haus zum Ritter](https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Schaffhausen))).
   - Maps: [Google Maps: Haus zum Ritter, Vordergasse 65, Schaffhausen](https://www.google.com/maps/search/?api=1&query=Haus+zum+Ritter,+Vordergasse+65,+Schaffhausen)
   - Commons: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 3 dated before 1946, the latest 1909) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
   - Images: [Google Images: Haus zum Ritter Schaffhausen Fassade](https://www.google.com/search?tbm=isch&q=Haus+zum+Ritter+Schaffhausen+Fassade)

@@ -65,11 +65,11 @@ Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https:/
 
 ## 11. Real examples
 
-- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994 (field 2), so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)).
+- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994, so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)).
   - Maps: [Google Maps: Kapellbrücke, Luzern](https://www.google.com/maps/search/?api=1&query=Kapellbr%C3%BCcke,+Luzern)
   - Commons: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files; 32 dated before 1946, the latest 1933) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
   - Images: [Google Images: Kapellbrücke Luzern vor 1993](https://www.google.com/search?tbm=isch&q=Kapellbr%C3%BCcke+Luzern+vor+1993)
-- **Spreuerbrücke, Lucerne (Lucerne)**. Rebuilt after the flood of 1566 with hanging trusses ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
+- **Spreuerbrücke, Lucerne (Lucerne)**. Rebuilt after the flood of 1566 with hanging trusses ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)). A roofed wooden footbridge on stone piers, 81 m long ([en.wikipedia: Spreuer Bridge](https://en.wikipedia.org/wiki/Spreuer_Bridge)); 45 of its 67 painted boards of a Dance of Death still hang in the gable triangles ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
   - Maps: [Google Maps: Spreuerbrücke, Luzern](https://www.google.com/maps/search/?api=1&query=Spreuerbr%C3%BCcke,+Luzern)
   - Commons: [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files; 21 dated before 1946, the latest 1935) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata)
   - Images: [Google Images: Spreuerbrücke Luzern](https://www.google.com/search?tbm=isch&q=Spreuerbr%C3%BCcke+Luzern)

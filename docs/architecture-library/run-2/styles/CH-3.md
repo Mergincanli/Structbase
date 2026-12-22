@@ -75,7 +75,7 @@ Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncerta
 
 ## 11. Real examples
 
-- **Dorfplatz, Gais (Appenzell Ausserrhoden)**. The rebuilt square of field 2, with five joined panelled mansard-gabled houses, two curved-gabled manufacturers' houses and two inns; standing ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)).
+- **Dorfplatz, Gais (Appenzell Ausserrhoden)**. The rebuilt square, with five joined panelled mansard-gabled houses, two curved-gabled manufacturers' houses and two inns; standing ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)).
   - Maps: [Google Maps: Dorfplatz, Gais](https://www.google.com/maps/search/?api=1&query=Dorfplatz,+Gais)
   - Commons: [Commons: File:CH-KBAR - Gais, Dorfplatz - KB-033100.tif](https://commons.wikimedia.org/wiki/File:CH-KBAR_-_Gais,_Dorfplatz_-_KB-033100.tif) (file; the north side of the square in 1911) · [Commons: Dorfplatz (Gais AR)](https://commons.wikimedia.org/wiki/Category:Dorfplatz_%28Gais_AR%29) (category, 10 files, 12 subcategories; 4 dated before 1946, the latest 1922; pick photographs from before 1945) · [Commons: Haus zum Neuen Ochsen, Gais](https://commons.wikimedia.org/wiki/Category:Haus_zum_Neuen_Ochsen,_Gais) (category, 7 files, built 1796 per its parent categories; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Appenzellerhaus Dorfplatz Gais geschweifte Giebel](https://www.google.com/search?tbm=isch&q=Appenzellerhaus+Dorfplatz+Gais+geschweifte+Giebel)

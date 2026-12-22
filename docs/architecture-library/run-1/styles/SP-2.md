@@ -60,7 +60,7 @@ The tile works are named above; Louis Brossard remodelled the Château des Toure
 
 ## 11. Real examples
 
-- **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
+- **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles. Two-storey ranges with half-timbered galleries and dormered roofs stand round a stone courtyard ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
   - Maps: [Google Maps: Hôtel-Dieu, Hospices de Beaune, Beaune](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel-Dieu,+Hospices+de+Beaune,+Beaune)
   - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; 1 dated before 1946, the latest 1909; parent categories include Built in France in 1457) · [Commons: Historical images of Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:Historical_images_of_H%C3%B4tel-Dieu_de_Beaune) (subcategory, 41 files, old views by its title)
   - Images: [Google Images: toits vernissés Hôtel-Dieu Beaune](https://www.google.com/search?tbm=isch&q=toits+verniss%C3%A9s+H%C3%B4tel-Dieu+Beaune)

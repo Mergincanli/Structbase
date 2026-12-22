@@ -77,7 +77,7 @@ Data: the `RHL-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 ## 9. Real examples
 
-- **Remagen (Rhineland-Palatinate)**. The rendered promenade and railway town at the west end of the bridge, shelled until 17 March 1945 ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)).
+- **Remagen (Rhineland-Palatinate)**. The rendered promenade and railway town at the west end of the bridge, shelled until 17 March 1945 ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)). At the south end of the promenade stood the bridge's stone towers, faced in tuff and basalt ([de.wikipedia: Ludendorff-Brücke](https://de.wikipedia.org/wiki/Ludendorff-Br%C3%BCcke)).
   - Maps: [Google Maps: Remagen, Landkreis Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Remagen,+Landkreis+Ahrweiler,+Germany)
   - 1940s photos: [Commons: Remagen in the 1940s](https://commons.wikimedia.org/wiki/Category:Remagen_in_the_1940s) (category with 19 files; 17 dated before 1946, the latest 1945) · [Commons: Ludendorff Bridge](https://commons.wikimedia.org/wiki/Category:Ludendorff_Bridge) (category with 63 files and 5 subcategories; 41 dated before 1946, the latest 1945)
   - Images: [Google Images: Remagen 1945](https://www.google.com/search?tbm=isch&q=Remagen+1945)
@@ -89,7 +89,7 @@ Data: the `RHL-3` row of [run4_village_types.csv](../run4_village_types.csv) and
   - Maps: [Google Maps: Linz am Rhein, Landkreis Neuwied, Germany](https://www.google.com/maps/search/?api=1&query=Linz+am+Rhein,+Landkreis+Neuwied,+Germany)
   - 1940s photos: [Commons: 1941 in Linz am Rhein](https://commons.wikimedia.org/wiki/Category:1941_in_Linz_am_Rhein) (category with 9 files; 9 dated before 1946, the latest 1941; the town before any damage)
   - Images: [Google Images: Linz am Rhein 1945](https://www.google.com/search?tbm=isch&q=Linz+am+Rhein+1945)
-- **Ahrweiler (Rhineland-Palatinate)**. The walled red-wine town of the Ahr, with a four-storey half-timbered house on its market place ([Ahrweiler](https://de.wikipedia.org/wiki/Ahrweiler)).
+- **Ahrweiler (Rhineland-Palatinate)**. The walled red-wine town of the Ahr, with a four-storey half-timbered house on its market place. Its ring of town walls is complete, with four gates: Ahrtor, Niedertor, Obertor and Adenbachtor ([Ahrweiler](https://de.wikipedia.org/wiki/Ahrweiler)).
   - Maps: [Google Maps: Ahrweiler, Bad Neuenahr-Ahrweiler, Germany](https://www.google.com/maps/search/?api=1&query=Ahrweiler,+Bad+Neuenahr-Ahrweiler,+Germany)
   - 1940s photos: [Commons: History of Ahrweiler](https://commons.wikimedia.org/wiki/Category:History_of_Ahrweiler) (category with 6 files; 6 dated before 1946, the latest 1940)
   - Images: [Google Images: Ahrweiler 1945](https://www.google.com/search?tbm=isch&q=Ahrweiler+1945)

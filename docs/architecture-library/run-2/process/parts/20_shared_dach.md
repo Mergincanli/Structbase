@@ -243,11 +243,11 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 #### 11. Real examples
 
-- **Wieskirche, Steingaden (Upper Bavaria)**. The pink-and-white Rococo pilgrimage church, 1744–1754, its interior finished in 1757; no war damage is named ([de.wikipedia: Wieskirche](https://de.wikipedia.org/wiki/Wieskirche)).
+- **Wieskirche, Steingaden (Upper Bavaria)**. The pink-and-white Rococo pilgrimage church, 1744–1754, its interior finished in 1757; no war damage is named. The west front swells forward with limestone half-columns, and pilasters on a continuous base divide the long walls ([de.wikipedia: Wieskirche](https://de.wikipedia.org/wiki/Wieskirche)).
   - Maps: {{MAPS: Wieskirche, Steingaden}}
   - Commons: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Wieskirche Steingaden Rokoko}}
-- **St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald (Bavaria)**. A painted tower of 1746 with octagonal upper stages, in a painted-façade town; no war damage is named ([de.wikipedia: St. Peter und Paul (Mittenwald)](https://de.wikipedia.org/wiki/St._Peter_und_Paul_(Mittenwald))).
+- **St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald (Bavaria)**. A painted tower of 1746 with octagonal upper stages, in a painted-façade town; no war damage is named. The church stands beside the tower; Ionic pilasters frame the second stage and scrolls stand before the slanting sides of the third ([de.wikipedia: St. Peter und Paul (Mittenwald)](https://de.wikipedia.org/wiki/St._Peter_und_Paul_(Mittenwald))).
   - Maps: {{MAPS: St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald}}
   - Commons: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; 1 dated before 1946, the latest 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
   - Images: {{IMAGES: St. Peter und Paul Mittenwald Kirchturm}}
@@ -255,7 +255,7 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
   - Maps: {{MAPS: Basilika Wilten, Innsbruck}}
   - Commons: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Basilika Wilten Innsbruck Türme}}
-- **Pfarrkirche St. Nikolaus, Tannheim (Tyrol)**. The Tyrolean village type at full size, built in 1725–1729 and renovated in 1990–1997 ([de.wikipedia: Pfarrkirche Tannheim](https://de.wikipedia.org/wiki/Pfarrkirche_Tannheim)).
+- **Pfarrkirche St. Nikolaus, Tannheim (Tyrol)**. The Tyrolean village type at full size, built in 1725–1729 and renovated in 1990–1997. A massive nave under one saddle roof, a west tower, round-headed, half-round and oval windows, and wooden shingles on the west side of church and tower ([de.wikipedia: Pfarrkirche Tannheim](https://de.wikipedia.org/wiki/Pfarrkirche_Tannheim)).
   - Maps: {{MAPS: Pfarrkirche St. Nikolaus, Tannheim, Tirol}}
   - Commons: [Commons: Pfarrkirche St. Nikolaus Tannheim (Tirol)](https://commons.wikimedia.org/wiki/Category:Pfarrkirche_St._Nikolaus_Tannheim_%28Tirol%29) (category, 14 files; none dated before 1946)
   - Images: {{IMAGES: Pfarrkirche Tannheim Tirol Zwiebelturm}}
@@ -378,7 +378,7 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 #### 11. Real examples
 
-- **Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau (Bavaria)**. Zwinck's masterpiece, painted in 1784 ([Brillux](https://www.brillux.com/company/blog/living-picture-books/); [Ammergauer Alpen: Pilatushaus](https://www.ammergauer-alpen.de/en/poi/pilatushaus)); what the painting shows was not recorded on the pages opened.
+- **Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau (Bavaria)**. Zwinck's masterpiece, painted in 1784 ([Brillux](https://www.brillux.com/company/blog/living-picture-books/); [Ammergauer Alpen: Pilatushaus](https://www.ammergauer-alpen.de/en/poi/pilatushaus)); what the painting shows was not recorded on the pages opened. It is true fresco, pigment laid into a two-millimetre coat of wet lime plaster ([Brillux](https://www.brillux.com/company/blog/living-picture-books/)).
   - Maps: {{MAPS: Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau}}
   - Commons: [Commons: File:Pilatushaus, Oberammergau (9555189492).jpg](https://commons.wikimedia.org/wiki/File:Pilatushaus,_Oberammergau_%289555189492%29.jpg) (file; about 1900, hand-coloured slide) · [Commons: Pilatushaus (Oberammergau)](https://commons.wikimedia.org/wiki/Category:Pilatushaus_%28Oberammergau%29) (category, 45 files; none dated before 1946; parent categories include Built in Bavaria in 1775)
   - Images: {{IMAGES: Lüftlmalerei Pilatushaus Oberammergau}}
@@ -648,7 +648,7 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
 
 #### 11. Real examples
 
-- **Haus zum Ritter, Vordergasse 65, Schaffhausen (canton of Schaffhausen)**. In 1940 the front was Carl Roesch's fresh copy of 1938–39; the ground floor became a shop in 1942 ([de.wikipedia: Haus zum Ritter](https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Schaffhausen))).
+- **Haus zum Ritter, Vordergasse 65, Schaffhausen (canton of Schaffhausen)**. In 1940 the front was Carl Roesch's fresh copy of 1938–39; the ground floor became a shop in 1942. The two top floors were added in 1566, and the paintings after Tobias Stimmer show personifications ([de.wikipedia: Haus zum Ritter](https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Schaffhausen))).
   - Maps: {{MAPS: Haus zum Ritter, Vordergasse 65, Schaffhausen}}
   - Commons: [Commons: Haus zum Ritter (Schaffhausen)](https://commons.wikimedia.org/wiki/Category:Haus_zum_Ritter_%28Schaffhausen%29) (category, 34 files; 3 dated before 1946, the latest 1909) · [Commons: File:CH-NB Photoglob-Wehrli EAD-WEHR-16754-B.tif](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-16754-B.tif) (dated 1907, before the 1935 detachment)
   - Images: {{IMAGES: Haus zum Ritter Schaffhausen Fassade}}
@@ -918,7 +918,7 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
   - Maps: {{MAPS: Guarda, Engadin}}
   - Commons: [Commons: Guarda, Switzerland](https://commons.wikimedia.org/wiki/Category:Guarda,_Switzerland) (category, 46 files; none dated before 1946) · [Commons: Historical photographs of Guarda](https://commons.wikimedia.org/wiki/Category:Historical_photographs_of_Guarda) (category, 10 files; 2 dated before 1946, the latest 1925) (pick photographs from before 1945)
   - Images: {{IMAGES: Guarda Engadin Sgraffito Haus}}
-- **Vnà, Valsot (Graubünden)**. A hillside village of 16th- to 18th-century farmhouses that escaped the burnings of 1621/22 ([ISOS 2305](https://api.isos.bak.admin.ch/ob/2305/doc/ISOS_2305.pdf)).
+- **Vnà, Valsot (Graubünden)**. A hillside village of 16th- to 18th-century farmhouses that escaped the burnings of 1621/22. The houses stand one above the other along a very steep meadow slope and are among the oldest in the Lower Engadine ([ISOS 2305](https://api.isos.bak.admin.ch/ob/2305/doc/ISOS_2305.pdf)).
   - Maps: {{MAPS: Vnà, Valsot}}
   - Commons: [Commons: Vnà](https://commons.wikimedia.org/wiki/Category:Vn%C3%A0) (category, 121 files; 1 dated before 1946, the latest 1934) · [Commons: File:ETH-BIB-Unterengadin von Süden, mit Ramosch, Vna und Fluchthorn im Hintergrund-Inlandflüge-LBS MH01-007965.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Unterengadin_von_S%C3%BCden,_mit_Ramosch,_Vna_und_Fluchthorn_im_Hintergrund-Inlandfl%C3%BCge-LBS_MH01-007965.tif) (dated 1934; its title names the Lower Engadine from the south with Ramosch and Vnà)
   - Images: {{IMAGES: Vnà Unterengadin Dorf}}

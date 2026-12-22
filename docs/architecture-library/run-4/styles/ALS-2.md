@@ -79,11 +79,11 @@ Data: the `ALS-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 ## 9. Real examples
 
-- **Riquewihr (Haut-Rhin)**. The intact reference: walls, gate tower and 16th- and 17th-century houses, untouched in 1944–45 ([Wikipedia: Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr)).
+- **Riquewihr (Haut-Rhin)**. The intact reference: walls, gate tower and 16th- and 17th-century houses, untouched in 1944–45 ([Wikipedia: Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr)). Its landmark is the Dolder of 1291, a 25 m gate tower dressed in timber framing, among cobbled lanes of half-timbered houses ([de.wikipedia: Riquewihr](https://de.wikipedia.org/wiki/Riquewihr)).
   - Maps: [Google Maps: Riquewihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Riquewihr,+Haut-Rhin,+France)
   - 1940s photos: [Commons: Vignerons de Riquewihr](https://commons.wikimedia.org/wiki/File:Vignerons_de_Riquewihr_-_btv1b10212810n.jpg) (Gallica press photo dated 1931) · [Commons: Riquewihr, scène de vendanges](https://commons.wikimedia.org/wiki/File:Riquewihr,_sc%C3%A8ne_de_vendanges_-_btv1b101120824.jpg) (Gallica press photo, 1930s)
   - Images: [Google Images: Riquewihr 1944](https://www.google.com/search?tbm=isch&q=Riquewihr+1944)
-- **Ammerschwihr (Haut-Rhin)**. A walled wine town burned in December 1944 and January 1945, with gate, towers, church and fountain left standing (field 7) ([Wikipedia: Ammerschwihr](https://fr.wikipedia.org/wiki/Ammerschwihr)).
+- **Ammerschwihr (Haut-Rhin)**. A walled wine town burned in December 1944 and January 1945, with gate, towers, church and fountain left standing ([Wikipedia: Ammerschwihr](https://fr.wikipedia.org/wiki/Ammerschwihr)).
   - Maps: [Google Maps: Ammerschwihr, Haut-Rhin, France](https://www.google.com/maps/search/?api=1&query=Ammerschwihr,+Haut-Rhin,+France)
   - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; 25 dated before 1946, the latest 1938)
   - Images: [Google Images: Ammerschwihr 1944](https://www.google.com/search?tbm=isch&q=Ammerschwihr+1944)

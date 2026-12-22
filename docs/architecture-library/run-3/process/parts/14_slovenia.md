@@ -89,7 +89,7 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
   - Maps: {{MAPS: Oplenova hiša, Studor 16, Studor v Bohinju}}
   - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Oplenova hiša Studor v Bohinju}}
-- **Double hayrack at Ravne, Bohinjska Bistrica (Gorenjska)**. The measured, dated rack of fields 6 and 7: two bays with two tails, fully boarded gables and a board roof ([Bohinj book](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
+- **Double hayrack at Ravne, Bohinjska Bistrica (Gorenjska)**. The measured, dated rack: two bays with two tails, fully boarded gables and a board roof ([Bohinj book](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
   - Maps: {{MAPS: Ravne, Bohinjska Bistrica}}
   - Commons: none found: no Commons category for this place turned up in a search for "kozolec Ravne Bohinj" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: toplar Ravne Bohinjska Bistrica}}
@@ -223,19 +223,19 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
 
 #### 11. Real examples
 
-- **Triple Bridge (*Tromostovje*), Ljubljana (Slovenia)**. The defining piece, Plečnik's two footbridges of 1931–32 fanned beside Picco's arch; it stands, renovated in 1992 ([Wikipedia: Triple Bridge](https://en.wikipedia.org/wiki/Triple_Bridge)).
+- **Triple Bridge (*Tromostovje*), Ljubljana (Slovenia)**. The defining piece, Plečnik's two footbridges of 1931–32 fanned beside Picco's arch; it stands, renovated in 1992. The old middle bridge has two arches, partly of Glinica limestone; the 1842 dedication to Archduke Franz Karl is still on its central pier ([Wikipedia: Triple Bridge](https://en.wikipedia.org/wiki/Triple_Bridge)).
   - Maps: {{MAPS: Tromostovje, Ljubljana}}
   - Commons: [Commons: File:Postcard of Ljubljana, Prešeren Square (18).jpg](https://commons.wikimedia.org/wiki/File:Postcard_of_Ljubljana,_Pre%C5%A1eren_Square_%2818%29.jpg) (file; the square and the bridge, postcard of 1933 to 1947) · [Commons: Triple Bridge](https://commons.wikimedia.org/wiki/Category:Triple_Bridge) (category, 51 files; 1 dated before 1946, the latest 1942) · [Commons: History of the Triple Bridge](https://commons.wikimedia.org/wiki/Category:History_of_the_Triple_Bridge) (category of 3 subcategories, no files of its own) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Plečnik Tromostovje Ljubljana}}
-- **National and University Library (NUK), between Turjaška, Gosposka and Vegova ulica, Ljubljana (Slovenia)**. The brick-and-stone palazzo of 1936–41, burnt inside in 1944 (field 8); its cellar was strengthened against earthquakes in 2000 ([Wikipedia: National and University Library of Slovenia](https://en.wikipedia.org/wiki/National_and_University_Library_of_Slovenia)).
+- **National and University Library (NUK), between Turjaška, Gosposka and Vegova ulica, Ljubljana (Slovenia)**. The brick-and-stone palazzo of 1936–41, burnt inside in 1944; its cellar was strengthened against earthquakes in 2000 ([Wikipedia: National and University Library of Slovenia](https://en.wikipedia.org/wiki/National_and_University_Library_of_Slovenia)).
   - Maps: {{MAPS: Narodna in univerzitetna knjižnica, Turjaška ulica, Ljubljana}}
   - Commons: [Commons: National and University Library of Slovenia](https://commons.wikimedia.org/wiki/Category:National_and_University_Library_of_Slovenia) (category, 34 files; 16 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: {{IMAGES: Plečnik NUK Ljubljana}}
-- **Central Market colonnade on the Ljubljanica beside the Triple Bridge, Ljubljana (Slovenia)**. The two-level riverside hall, built from 1940 (field 2), whose fish market has an entrance from the Triple Bridge ([Kongres Magazine](https://kongres-magazine.eu/2017/08/joze-plecnik-market-halls-1939-1942/)); the street name is not given.
+- **Central Market colonnade on the Ljubljanica beside the Triple Bridge, Ljubljana (Slovenia)**. The two-level riverside hall, built from 1940, whose fish market has an entrance from the Triple Bridge ([Kongres Magazine](https://kongres-magazine.eu/2017/08/joze-plecnik-market-halls-1939-1942/)); the street name is not given.
   - Maps: {{MAPS: Plečnikova tržnica, Ljubljana}}
   - Commons: [Commons: Arch. Plečnik's Marketplace](https://commons.wikimedia.org/wiki/Category:Arch._Ple%C4%8Dnik's_Marketplace) (category, 37 files; 2 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: {{IMAGES: Plečnik tržnica kolonada Ljubljana}}
-- **Plečnik's Žale (Garden of All Saints), Ljubljana (Slovenia)**. The cemetery's propylaeum and chapels, UNESCO component 1643-007 ([Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design)), in place by 1940 or 1942 (field 2); the street address is not given.
+- **Plečnik's Žale (Garden of All Saints), Ljubljana (Slovenia)**. The cemetery's propylaeum and chapels, UNESCO component 1643-007 ([Wikipedia: The works of Jože Plečnik in Ljubljana](https://en.wikipedia.org/wiki/The_works_of_Jo%C5%BEe_Ple%C4%8Dnik_in_Ljubljana_%E2%80%93_Human_Centred_Urban_Design)), in place by 1940 or 1942; the street address is not given.
   - Maps: {{MAPS: Plečnikove Žale, Ljubljana}}
   - Commons: [Commons: Žale](https://commons.wikimedia.org/wiki/Category:%C5%BDale) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Plečnik Žale propylaeum Ljubljana}}

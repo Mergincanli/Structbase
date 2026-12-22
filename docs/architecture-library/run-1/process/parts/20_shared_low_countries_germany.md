@@ -209,7 +209,7 @@ Low German hall house: German *Niederdeutsches Hallenhaus*, built round a centra
 
 #### 11. Real examples
 
-- **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; its date is not given ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
+- **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; its date is not given. Brick walls under a saddle roof with half-hipped ends, red Dutch tiles and wooden bargeboards; at the back, high wagon doors between two small stable doors, all under basket arches, with guard stones at the jambs ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
   - Maps: {{MAPS: Nijenhuizerlaan 3, Diepenheim}}
   - Commons: none found: no Commons category for this place turned up in a search for "Nijenhuizerlaan Diepenheim" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: hallehuis boerderij Nijenhuizerlaan Diepenheim}}
@@ -333,15 +333,15 @@ Gulf house: German *Gulfhaus* or *Gulfhof*, named for the *Gulf*, the storage ba
 
 #### 11. Real examples
 
-- **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+- **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original. The front house is one storey high in grey plaster with corner pilasters, round-headed windows and black glazed Frisian pantiles; the barn is red-brown brick ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
   - Maps: {{MAPS: Beneden Westerdiep 89, Veendam}}
   - Commons: [Commons: Beneden Westerdiep 89, Veendam](https://commons.wikimedia.org/wiki/Category:Beneden_Westerdiep_89,_Veendam) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Oldambtster boerderij Beneden Westerdiep Veendam}}
-- **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568 ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+- **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568. Many older farms of this kind show a raised room over a half-sunk cellar, so their windows sit at different heights ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
   - Maps: {{MAPS: Gulfhof Rieken, Westerende-Kirchloog}}
   - Commons: none found: no Commons category for this place turned up in a search for "Gulfhof Rieken" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Gulfhaus Gulfhof Rieken Westerende-Kirchloog}}
-- **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored) ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+- **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored). Rings of trees shelter these farmhouses from the wind and weather ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
   - Maps: {{MAPS: Haus Paradies, Nesse, Dornum}}
   - Commons: none found: no Commons category for this place turned up in a search for "Haus Paradies Nesse" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Gulfhaus Haus Paradies Nesse}}
@@ -457,7 +457,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 #### 11. Real examples
 
-- **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+- **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)). The former spinning mill is two blocks of two and three storeys at right angles, with a tower where they meet ([nl.wikipedia: Fabriekscomplex Jannink](https://nl.wikipedia.org/wiki/Fabriekscomplex_Jannink)).
   - Maps: {{MAPS: De Museumfabriek, Enschede}}
   - Commons: [Commons: File:Fabriekscomplex Jannink, Bestanddeelnr 900-5264.jpg](https://commons.wikimedia.org/wiki/File:Fabriekscomplex_Jannink,_Bestanddeelnr_900-5264.jpg) (file; 1945, the works after the bombing) · [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Twente cotton mill Jannink Enschede}}
@@ -599,7 +599,7 @@ Ardennes schist-and-slate house. *Maison ardennaise* and *Eislécker Haus* are t
   - Maps: {{MAPS: Weicherdange, Clervaux, Luxembourg}}
   - Commons: [Commons: Weicherdange](https://commons.wikimedia.org/wiki/Category:Weicherdange) (category, 29 files and 2 subcategories; 2 dated before 1946, the latest 1927) (the village, not this farmstead; pick photographs from before 1945)
   - Images: {{IMAGES: Weicherdange Eislek farmhouse}}
-- **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945 (field 8); since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
+- **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945; since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
   - Maps: {{MAPS: Houffalize, Belgium}}
   - Commons: [Commons: Photograph of Damage Done in Houffalize, Belgium](https://commons.wikimedia.org/wiki/File:Photograph_of_Damage_Done_in_Houffalize,_Belgium_-_NARA_-_12010159.jpg) (file; NARA caption: shelling damage in Houffalize, retaken by the 2nd Armored Division; dated 18 January 1945)
   - Images: {{IMAGES: Houffalize January 1945 damage}}
@@ -723,7 +723,7 @@ Trier–Saar–Luxembourg rendered farmhouse. The Saarland source calls it the *
   - Maps: {{MAPS: Neckelshaus, 16 Kierchewee, Septfontaines}}
   - Commons: [Commons: File:Septfontaines, Kierchewee 20.jpg](https://commons.wikimedia.org/wiki/File:Septfontaines,_Kierchewee_20.jpg) (file; a neighbour, No. 20, in April 2013) · [Commons: Septfontaines (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Septfontaines_%28Luxembourg%29) (category, 29 files and 7 subcategories; 1 dated before 1946, the latest 1936; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945 where there are any)
   - Images: {{IMAGES: Neckelshaus Septfontaines}}
-- **Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)**. A listed classicist *Quereinhaus* of 1843, with two-leaf windows in an orderly grid and wooden barn and stable doors ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
+- **Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)**. A listed classicist *Quereinhaus* of 1843, with two-leaf windows in an orderly grid and wooden barn and stable doors. It has one continuous saddle roof pitched between 35 and 50 degrees and covered in natural slate ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
   - Maps: {{MAPS: Hauptstraße 9, Berglicht}}
   - Commons: [Commons: Berglicht](https://commons.wikimedia.org/wiki/Category:Berglicht) (category, 7 files and 1 subcategory; none dated before 1946) (the village, not this house; pick photographs from before 1945)
   - Images: {{IMAGES: Haus Gorges Berglicht Trierer Einhaus}}

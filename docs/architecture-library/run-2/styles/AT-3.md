@@ -80,7 +80,7 @@ Vienna, 1919 to 1934. The Social Democrats won the city council on 4 May 1919, a
 
 ## 11. Real examples
 
-- **Karl-Marx-Hof (the Heiligenstädter Hof from 1935), Heiligenstädter Straße 82–92, Vienna (19th district, Döbling)**. Ehn's superblock of 1927–30 ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)); bomb damage of 1945 repaired in the 1950s (field 8).
+- **Karl-Marx-Hof (the Heiligenstädter Hof from 1935), Heiligenstädter Straße 82–92, Vienna (19th district, Döbling)**. Ehn's superblock of 1927–30 ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)); bomb damage of 1945 repaired in the 1950s. The long middle block has four round-arched passages 12 m wide, with balconies and flag towers above them ([de.wikipedia: Karl-Marx-Hof](https://de.wikipedia.org/wiki/Karl-Marx-Hof)); every flat has a loggia to the courtyard ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)).
   - Maps: [Google Maps: Karl-Marx-Hof, Heiligenstädter Straße 82, Wien](https://www.google.com/maps/search/?api=1&query=Karl-Marx-Hof,+Heiligenst%C3%A4dter+Stra%C3%9Fe+82,+Wien)
   - Commons: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files; 2 dated before 1946, the latest 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
   - Images: [Google Images: Gemeindebau Karl-Marx-Hof Wien](https://www.google.com/search?tbm=isch&q=Gemeindebau+Karl-Marx-Hof+Wien)

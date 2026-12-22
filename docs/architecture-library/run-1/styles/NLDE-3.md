@@ -74,7 +74,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 ## 11. Real examples
 
-- **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
+- **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)). The former spinning mill is two blocks of two and three storeys at right angles, with a tower where they meet ([nl.wikipedia: Fabriekscomplex Jannink](https://nl.wikipedia.org/wiki/Fabriekscomplex_Jannink)).
   - Maps: [Google Maps: De Museumfabriek, Enschede](https://www.google.com/maps/search/?api=1&query=De+Museumfabriek,+Enschede)
   - Commons: [Commons: File:Fabriekscomplex Jannink, Bestanddeelnr 900-5264.jpg](https://commons.wikimedia.org/wiki/File:Fabriekscomplex_Jannink,_Bestanddeelnr_900-5264.jpg) (file; 1945, the works after the bombing) · [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Twente cotton mill Jannink Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Jannink+Enschede)

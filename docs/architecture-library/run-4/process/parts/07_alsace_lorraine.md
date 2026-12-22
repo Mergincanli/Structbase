@@ -221,11 +221,11 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
 
 #### 9. Real examples
 
-- **Riquewihr (Haut-Rhin)**. The intact reference: walls, gate tower and 16th- and 17th-century houses, untouched in 1944–45 ([Wikipedia: Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr)).
+- **Riquewihr (Haut-Rhin)**. The intact reference: walls, gate tower and 16th- and 17th-century houses, untouched in 1944–45 ([Wikipedia: Riquewihr](https://fr.wikipedia.org/wiki/Riquewihr)). Its landmark is the Dolder of 1291, a 25 m gate tower dressed in timber framing, among cobbled lanes of half-timbered houses ([de.wikipedia: Riquewihr](https://de.wikipedia.org/wiki/Riquewihr)).
   - Maps: {{MAPS: Riquewihr, Haut-Rhin, France}}
   - 1940s photos: [Commons: Vignerons de Riquewihr](https://commons.wikimedia.org/wiki/File:Vignerons_de_Riquewihr_-_btv1b10212810n.jpg) (Gallica press photo dated 1931) · [Commons: Riquewihr, scène de vendanges](https://commons.wikimedia.org/wiki/File:Riquewihr,_sc%C3%A8ne_de_vendanges_-_btv1b101120824.jpg) (Gallica press photo, 1930s)
   - Images: {{IMAGES: Riquewihr 1944}}
-- **Ammerschwihr (Haut-Rhin)**. A walled wine town burned in December 1944 and January 1945, with gate, towers, church and fountain left standing (field 7) ([Wikipedia: Ammerschwihr](https://fr.wikipedia.org/wiki/Ammerschwihr)).
+- **Ammerschwihr (Haut-Rhin)**. A walled wine town burned in December 1944 and January 1945, with gate, towers, church and fountain left standing ([Wikipedia: Ammerschwihr](https://fr.wikipedia.org/wiki/Ammerschwihr)).
   - Maps: {{MAPS: Ammerschwihr, Haut-Rhin, France}}
   - 1940s photos: [Archives d'Alsace: guide to the Stoskopf reconstruction](https://archives68.alsace.eu/document/pour-en-savoir-plus-sur-la-reconstruction-par-charles-gustave-stoskopf) (lists ten photographs of the town by J. Arnold, 1940; a list, images not seen) · [Commons: Category:Ammerschwihr](https://commons.wikimedia.org/wiki/Category:Ammerschwihr) (place category, 52 files and 21 subcategories; 25 dated before 1946, the latest 1938)
   - Images: {{IMAGES: Ammerschwihr 1944}}
@@ -357,11 +357,11 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
 
 #### 9. Real examples
 
-- **Haguenau (Bas-Rhin)**. The town case of fields 2, 3 and 7, on the front line from late January to mid-March 1945 ([Wikipedia: Haguenau](https://fr.wikipedia.org/wiki/Haguenau)).
+- **Haguenau (Bas-Rhin)**. The town case of the type, on the front line from late January to mid-March 1945 ([Wikipedia: Haguenau](https://fr.wikipedia.org/wiki/Haguenau)). Three gates remain of its medieval walls: the Knights' Tower, the Fishermen's Tower and the Wissembourg Gate ([en.wikipedia: Haguenau](https://en.wikipedia.org/wiki/Haguenau)); the war destroyed the bell towers of both Gothic churches ([Wikipedia: Haguenau](https://fr.wikipedia.org/wiki/Haguenau)).
   - Maps: {{MAPS: Haguenau, Bas-Rhin, France}}
   - 1940s photos: [Commons: Category:Haguenau](https://commons.wikimedia.org/wiki/Category:Haguenau) (place category, 9 files and 98 subcategories; 4 dated before 1946, the latest 1905) · [Commons: History of Haguenau](https://commons.wikimedia.org/wiki/Category:History_of_Haguenau) (subcategory, 31 files, old views by its title) · [Commons: Historical images of Haguenau](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haguenau) (subcategory, 6 files, old views by its title) · [ww2airborne.net: 463rd Parachute Field Artillery in Alsace](https://web.archive.org/web/20260414123034/https://ww2airborne.net/the-battalion-1/the-alsace.html) (cites US National Archives photograph 111SC-360950, near Haguenau, 12 February 1945; caption only)
   - Images: {{IMAGES: Haguenau 1945}}
-- **Hatten (Bas-Rhin)**. The Nordwind village fight, with Maginot blockhouses at its edge (field 7) ([Warfare History Network: Hatten](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/)).
+- **Hatten (Bas-Rhin)**. The Nordwind village fight, with Maginot blockhouses at its edge ([Warfare History Network: Hatten](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/)). After twelve days of fighting 350 of its 365 houses were gone ([fr.wikipedia: Hatten](https://fr.wikipedia.org/wiki/Hatten)).
   - Maps: {{MAPS: Hatten, Bas-Rhin, France}}
   - 1940s photos: [Commons: Category:Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Hatten_%28Bas-Rhin%29) (place category, 2 files and 14 subcategories; none dated before 1946) · [Commons: Historical images of Hatten (Bas-Rhin)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hatten_%28Bas-Rhin%29) (subcategory, 2 files, old views by its title) · [Warfare History Network: Hatten-Rittershoffen](https://warfarehistorynetwork.com/article/the-battle-of-hatten-rittershoffen-a-heroic-52-hours/) (captions: a foxhole near Hatten and a knocked-out Panzer IV, January 1945)
   - Images: {{IMAGES: Hatten 1945}}
@@ -369,7 +369,7 @@ Alsace-Lorraine was fought over from September 1944 to March 1945, mostly in rai
   - Maps: {{MAPS: Rittershoffen, Bas-Rhin, France}}
   - 1940s photos: [Commons: View of Rittershoffen during Operation Nordwind](https://commons.wikimedia.org/wiki/File:View_of_Rittershoffen,_France,_during_Operation_Nordwind,_13_January_1945_%28111-SC-332237%29.jpg) (US Signal Corps file dated 13 January 1945)
   - Images: {{IMAGES: Rittershoffen 1945}}
-- **Hunspach (Bas-Rhin)**. The intact white village, a protected site since 1969, with no war damage recorded ([DREAL: Hunspach](https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/67_drealgrandest_hunspach_web.pdf)).
+- **Hunspach (Bas-Rhin)**. The intact white village, a protected site since 1969, with no war damage recorded ([DREAL: Hunspach](https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/67_drealgrandest_hunspach_web.pdf)). All houses are limewashed white, with the timbers showing between the clay panels ([fr.wikipedia: Hunspach](https://fr.wikipedia.org/wiki/Hunspach)).
   - Maps: {{MAPS: Hunspach, Bas-Rhin, France}}
   - 1940s photos: [Commons: Hunspach](https://commons.wikimedia.org/wiki/Category:Hunspach) (category, 5 files and 21 subcategories; 3 dated before 1946, the latest 1931) · [Commons: Historical images of Hunspach](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Hunspach) (subcategory, 7 files, old views by its title) · For wartime photographs, look up yourself: Maison rurale de l'Outre-Forêt; Archives d'Alsace postcard collections.
   - Images: {{IMAGES: Hunspach 1944}}

@@ -82,7 +82,7 @@ Hamburg's free port, on a group of narrow islands in the Elbe 1.1 km long ([UNES
 
 ## 11. Real examples
 
-- **Block L, Speicherstadt, Hamburg (HafenCity)**. One of the three blocks least damaged in 1943 ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
+- **Block L, Speicherstadt, Hamburg (HafenCity)**. One of the three blocks least damaged in 1943 ([ICOMOS 2015](https://whc.unesco.org/document/152744)). The blocks wear a Neo-Gothic coat of red brick with small towers, niches and glazed terracotta over varying frames ([en.wikipedia: Speicherstadt](https://en.wikipedia.org/wiki/Speicherstadt)).
   - Maps: [Google Maps: Speicherstadt Block L, Hamburg](https://www.google.com/maps/search/?api=1&query=Speicherstadt+Block+L,+Hamburg)
   - Commons: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; none dated before 1946; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, the latest 1943) · [Commons: Historic photographs of Speicherstadt](https://commons.wikimedia.org/wiki/Category:Historic_photographs_of_Speicherstadt) (subcategory, 8 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Speicherstadt Block L Hamburg](https://www.google.com/search?tbm=isch&q=Speicherstadt+Block+L+Hamburg)

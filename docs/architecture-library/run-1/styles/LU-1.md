@@ -80,7 +80,7 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
 
 ## 11. Real examples
 
-- **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given. The guide gives the type: fronts of two, three or five bays of windows under steep, four-sided roofs, on the ramparts of the 17th century ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Chemin de la Corniche, Luxembourg](https://www.google.com/maps/search/?api=1&query=Chemin+de+la+Corniche,+Luxembourg)
   - Commons: [Commons: Chemin de la Corniche](https://commons.wikimedia.org/wiki/Category:Chemin_de_la_Corniche) (category, 34 files and 1 subcategory; 1 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: [Google Images: Luxembourg old quarters Chemin de la Corniche](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Chemin+de+la+Corniche)
@@ -88,7 +88,7 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
   - Maps: [Google Maps: 21 rue Munster, Luxembourg](https://www.google.com/maps/search/?api=1&query=21+rue+Munster,+Luxembourg)
   - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; 22 dated before 1946, the latest 1939; not specific to this house)
   - Images: [Google Images: Luxembourg old quarters rue Munster Grund](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+rue+Munster+Grund)
-- **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk. The casemates were cut into the sandstone in the 17th and 18th centuries ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: [Google Maps: Casemates du Bock, Montée de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Casemates+du+Bock,+Mont%C3%A9e+de+Clausen,+Luxembourg)
   - Commons: [Commons: File:06540-Luxemburg-1905-Rochers du Bock et pour du Stierchen-Brück & Sohn Kunstverlag.jpg](https://commons.wikimedia.org/wiki/File:06540-Luxemburg-1905-Rochers_du_Bock_et_pour_du_Stierchen-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (file; postcard of 1905, the Bock rock with its openings) · [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
   - Images: [Google Images: Luxembourg fortress Bock casemates Castle Bridge](https://www.google.com/search?tbm=isch&q=Luxembourg+fortress+Bock+casemates+Castle+Bridge)

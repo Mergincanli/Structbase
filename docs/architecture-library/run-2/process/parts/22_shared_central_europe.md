@@ -86,7 +86,7 @@ Village carpenters built them; no builder's name was found online. One client is
 
 #### 11. Real examples
 
-- **Schunkelhaus, Obercunnersdorf (Saxony)**. An original house of 1740 on a slope, noted for its decorated front ([Wikipedia (de)](https://de.wikipedia.org/wiki/Umgebindehaus)); a museum house, by its Commons categories.
+- **Schunkelhaus, Obercunnersdorf (Saxony)**. An original house of 1740 on a slope, noted for its decorated front ([Wikipedia (de)](https://de.wikipedia.org/wiki/Umgebindehaus)); a museum house, by its Commons categories. The type rests its upper floor and roof on a frame of wooden posts that shows outside as round arches, with the windows of the log-built room set under them; in this village the slate gables are laid in the "salt and pepper" pattern ([Wikipedia (de)](https://de.wikipedia.org/wiki/Umgebindehaus)).
   - Maps: {{MAPS: Schunkelhaus, Obercunnersdorf}}
   - Commons: [Commons: Schunkelhaus in Obercunnersdorf](https://commons.wikimedia.org/wiki/Category:Schunkelhaus_in_Obercunnersdorf) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Umgebindehaus Schunkelhaus Obercunnersdorf}}
@@ -229,7 +229,7 @@ Village carpenters; no names were found online. Dated beams give the building ye
   - Maps: {{MAPS: Milíkov 18, Milíkov}}
   - Commons: [Commons: Milíkov (Cheb District)](https://commons.wikimedia.org/wiki/Category:Mil%C3%ADkov_%28Cheb_District%29) (village category, 28 files and 10 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: chebský statek Milíkov}}
-- **Doubrava, Lipová (Cheb district, Czechia)**. A village heritage zone that "survived all historical upheavals", with the Rustler farmstead ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
+- **Doubrava, Lipová (Cheb district, Czechia)**. A village heritage zone that "survived all historical upheavals", with the Rustler farmstead. Farmhouses of this kind have white walls with timbers in dark ox-blood red and light blue, often in a lattice, and coloured boards on the upper floor ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
   - Maps: {{MAPS: Doubrava, Lipová}}
   - Commons: [Commons: Doubrava (Lipová)](https://commons.wikimedia.org/wiki/Category:Doubrava_%28Lipov%C3%A1%29) (31 files and 4 subcategories; none dated before 1946; a parent category is Timber framed buildings in Cheb District) (pick photographs from before 1945)
   - Images: {{IMAGES: hrázděný statek Doubrava Lipová}}
@@ -237,7 +237,7 @@ Village carpenters; no names were found online. Dated beams give the building ye
   - Maps: {{MAPS: Marktplatz 8, Bad Neualbenreuth}}
   - Commons: [Commons: File:Neualbenreuth - Marktpl Nr 8 u 10, Kirche v O.JPG](https://commons.wikimedia.org/wiki/File:Neualbenreuth_-_Marktpl_Nr_8_u_10,_Kirche_v_O.JPG) (file; Nos. 8 and 10 with the church) · [Commons: Cultural heritage monuments in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Bad_Neualbenreuth) (24 files, 8 subcategories; none dated before 1946) · [Commons: Buildings in Bad Neualbenreuth](https://commons.wikimedia.org/wiki/Category:Buildings_in_Bad_Neualbenreuth) (45 files; none dated before 1946) · [Commons: File:AK-Oberpfalz-Neualbenreuth-Gasthaus-Josef-Weidhas-Kreis-Tirschenreuth.jpg](https://commons.wikimedia.org/wiki/File:AK-Oberpfalz-Neualbenreuth-Gasthaus-Josef-Weidhas-Kreis-Tirschenreuth.jpg) (file; postcard of about 1910, the square in its lower right picture) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Egerländer Fachwerk Neualbenreuth}}
-- **Špalíček, Eger (Cheb) (Bohemia, Czechia)**. The town form of the style: eleven framed merchant houses in one block ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
+- **Špalíček, Eger (Cheb) (Bohemia, Czechia)**. The town form of the style: eleven framed merchant houses in one block ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)). The narrow Kramářská lane cuts the block in two ([cs.wikipedia: Špalíček (Cheb)](https://cs.wikipedia.org/wiki/%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29)); the fronts are coloured, the framed walls out of true, and the many attic floors once showed how rich the merchant was ([kudyznudy](https://www.kudyznudy.cz/aktivity/hrazdena-architektura-chebska-chebsky-statek)).
   - Maps: {{MAPS: Špalíček, Cheb}}
   - Commons: [Commons: Špalíček (Cheb)](https://commons.wikimedia.org/wiki/Category:%C5%A0pal%C3%AD%C4%8Dek_%28Cheb%29) (63 files and 8 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Špalíček Cheb}}
@@ -361,7 +361,7 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 
 #### 11. Real examples
 
-- **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945 (field 8), so check photo dates ([Wikipedia (de): Schloss Schönbrunn](https://de.wikipedia.org/wiki/Schloss_Sch%C3%B6nbrunn)).
+- **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945, so check photo dates. The Gloriette has worn the prototype "Schönbrunn yellow" since Joseph II's time and its columns were brought from an older palace gallery ([Wikipedia (de): Schloss Schönbrunn](https://de.wikipedia.org/wiki/Schloss_Sch%C3%B6nbrunn)).
   - Maps: {{MAPS: Schloss Schönbrunn, Wien}}
   - Commons: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated before 1946, the latest 1938) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; 24 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: Schloss Schönbrunn 1936}}
@@ -369,7 +369,7 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
   - Maps: {{MAPS: Stift Seitenstetten}}
   - Commons: [Commons: Stift Seitenstetten](https://commons.wikimedia.org/wiki/Category:Stift_Seitenstetten) (60 files, 8 subcategories; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: {{IMAGES: Stift Seitenstetten Fassade}}
-- **Josefov, Jaroměř (Bohemia, Czechia)**. The garrison town of 1780–87, a municipal monument reserve since 1971; its façade colours are not documented online ([Wikipedia (de): Josefov](https://de.wikipedia.org/wiki/Josefov_%28Jaroměř%29)).
+- **Josefov, Jaroměř (Bohemia, Czechia)**. The garrison town of 1780–87, a municipal monument reserve since 1971; its façade colours are not documented online ([Wikipedia (de): Josefov](https://de.wikipedia.org/wiki/Josefov_%28Jaroměř%29)). Octagonal bastioned walls of brick with earth ramparts surround it, above kilometres of underground galleries ([en.wikipedia: Josefov, Jaroměř](https://en.wikipedia.org/wiki/Josefov,_Jarom%C4%9B%C5%99)).
   - Maps: {{MAPS: Josefov, Jaroměř}}
   - Commons: [Commons: Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Josefov_%28Jarom%C4%9B%C5%99%29) (4 files, 14 subcategories; 2 dated before 1946, the latest 1898) · [Commons: History of Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:History_of_Josefov_%28Jarom%C4%9B%C5%99%29) (subcategory, 6 files, old views by its title) · [Commons: Military headquarters in Josefov (Jaroměř)](https://commons.wikimedia.org/wiki/Category:Military_headquarters_in_Josefov_%28Jarom%C4%9B%C5%99%29) (12 files; none dated before 1946; a parent category is Austro-Hungarian Army barracks in Josefov (Jaroměř)) (pick photographs from before 1945)
   - Images: {{IMAGES: Josefov pevnost kasárna}}
@@ -496,11 +496,11 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 
 #### 11. Real examples
 
-- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of 21 listed press houses side by side, the size of one kit row (field 7) ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
+- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of 21 listed press houses side by side, the size of one kit row ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
   - Maps: {{MAPS: Kellergasse Zipf, Mailberg}}
   - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Kellergasse Zipf Mailberg Presshaus}}
-- **Untere Kellergasse, Hadres (Weinviertel, Lower Austria)**. Named by the Land as the longest lane ([NÖ press, 4 November 2014](https://www.noe.gv.at/pdf/114344_kellergassen_54741_1732195698.pdf)); its length and count are in field 7.
+- **Untere Kellergasse, Hadres (Weinviertel, Lower Austria)**. Named by the Land as the longest lane ([NÖ press, 4 November 2014](https://www.noe.gv.at/pdf/114344_kellergassen_54741_1732195698.pdf)): 1,600 m with 400 cellars and press houses ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
   - Maps: {{MAPS: Untere Kellergasse, Hadres}}
   - Commons: [Commons: File:Hadres Kellergasse a.jpg](https://commons.wikimedia.org/wiki/File:Hadres_Kellergasse_a.jpg) (file; the cellar lane in April 2019) · [Commons: File:Hadres Kellergasse 22 1.jpg](https://commons.wikimedia.org/wiki/File:Hadres_Kellergasse_22_1.jpg) (file; press house No. 22 in April 2019) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Untere Kellergasse Hadres}}
@@ -508,7 +508,7 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
   - Maps: {{MAPS: Kellerviertel Heiligenbrunn}}
   - Commons: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Kellerviertel Heiligenbrunn strohgedeckt}}
-- **Plže, Petrov (South Moravia, Czechia)**. About 80 cellar and press buildings, a village monument reservation ([Wikipedia (en): Petrov](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29)), some fronts white and blue (field 5).
+- **Plže, Petrov (South Moravia, Czechia)**. About 80 cellar and press buildings, a village monument reservation ([Wikipedia (en): Petrov](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29)), some fronts white and blue. The gable walls are lime-plastered with fired-tile copings, in curves that recall country Baroque ([cs.wikipedia: Plže](https://cs.wikipedia.org/wiki/Pl%C5%BEe)).
   - Maps: {{MAPS: Plže, Petrov}}
   - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; none dated before 1946; a parent category is Kellergasse in the Czech Republic) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Plže vinné sklepy Petrov}}
@@ -638,7 +638,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 
 #### 11. Real examples
 
-- **Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. Josef Zítek's stone colonnade of 1871–81, planned with two levels and built with one for want of money (fields 5 and 7) ([Wikipedia (en): Mill Colonnade](https://en.wikipedia.org/wiki/Mill_Colonnade)).
+- **Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. Josef Zítek's stone colonnade of 1871–81, planned with two levels and built with one for want of money ([Wikipedia (en): Mill Colonnade](https://en.wikipedia.org/wiki/Mill_Colonnade)).
   - Maps: {{MAPS: Mlýnská kolonáda, Karlovy Vary}}
   - Commons: [Commons: Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (142 files; none dated before 1946) · [Commons: Historical images of Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (105 files; 97 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: {{IMAGES: Karlsbad Mill Colonnade old photograph}}
@@ -646,11 +646,11 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
   - Maps: {{MAPS: Lázeňská kolonáda, Mariánské Lázně}}
   - Commons: [Commons: Lázeňská kolonáda (Mariánské Lázně)](https://commons.wikimedia.org/wiki/Category:L%C3%A1ze%C5%88sk%C3%A1_kolon%C3%A1da_%28Mari%C3%A1nsk%C3%A9_L%C3%A1zn%C4%9B%29) (173 files; 18 dated before 1946, the latest 1927) · [Commons: 17645-Marienbad-1914-Kreuzbrunnen-Kolonnade](https://commons.wikimedia.org/wiki/File:17645-Marienbad-1914-Kreuzbrunnen-Kolonnade-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1914 in its metadata, not checked against the picture) (pick photographs from before 1945)
   - Images: {{IMAGES: Marienbad Kolonnade 1930}}
-- **Grandhotel Pupp, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. Fellner & Helmer's neo-Baroque block (field 3); called Grandhotel Moskva from 1950, restored and renamed back in 1989, so check photo dates ([Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp)).
+- **Grandhotel Pupp, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. Fellner & Helmer's neo-Baroque block; called Grandhotel Moskva from 1950, restored and renamed back in 1989, so check photo dates ([Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp)).
   - Maps: {{MAPS: Grandhotel Pupp, Karlovy Vary}}
   - Commons: [Commons: Grandhotel Pupp](https://commons.wikimedia.org/wiki/Category:Grandhotel_Pupp) (158 files; 67 dated before 1946, the latest 1944; some files are from a 2006 film shoot) · [Commons: 28067-Karlsbad-1944-Hotel Pupp](https://commons.wikimedia.org/wiki/File:28067-Karlsbad-1944-Hotel_Pupp-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1944 in its metadata, not checked against the picture)
   - Images: {{IMAGES: Hotel Pupp Karlsbad 1940}}
-- **Trinkhalle, Bad Ischl (Upper Austria)**. The pump room of 1829–31 with its 1838 promenade and 1853 wings, cut back in 1936 (fields 6 and 8) ([Tips: Trinkhalle, 190 years](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen)).
+- **Trinkhalle, Bad Ischl (Upper Austria)**. The pump room of 1829–31 with its 1838 promenade and 1853 wings, cut back in 1936 ([Tips: Trinkhalle, 190 years](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen)). Corinthian columns run round it, their palmettes and acanthus leaves picked out in gold ([de.wikipedia: Trinkhalle (Bad Ischl)](https://de.wikipedia.org/wiki/Trinkhalle_%28Bad_Ischl%29)).
   - Maps: {{MAPS: Trinkhalle, Auböckplatz, Bad Ischl}}
   - Commons: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; 1 dated before 1946, the latest 1845) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
   - Images: {{IMAGES: Trinkhalle Bad Ischl historisch}}

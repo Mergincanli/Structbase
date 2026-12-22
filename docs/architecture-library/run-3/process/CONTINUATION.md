@@ -98,3 +98,6 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 ## Pass 10, map pins and exact pictures (22 December 2026)
 - 391 pins compared with the coordinates on Commons; 19 examples now link the building itself, 21 have a new period picture. No example was added or removed. Details in `notes/depth_pass_10.md`; scripts in `research/depth-pass-10/` of the project files.
 - When a building has no Commons category under its own name, look through the files and subcategories of its street and town: about sixty exact pictures were hidden there.
+
+## Pass 11, what the buildings look like (22 December 2026)
+- 54 of 77 short example texts now describe the building; 23 stay short because their pages say no more. No example was added or removed, and no link to a map or a picture changed. Details in `notes/depth_pass_11.md`; scripts in `research/depth-pass-11/` of the project files.

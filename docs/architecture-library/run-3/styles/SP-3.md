@@ -64,7 +64,7 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 
 ## 11. Real examples
 
-- **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998 ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
+- **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998. They reuse the frames of German Zeppelin hangars, dressed in Neoclassical and Art Deco fronts ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
   - Maps: [Google Maps: Rīgas Centrāltirgus, Rīga](https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Centr%C4%81ltirgus,+R%C4%ABga)
   - Commons: [Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga) (category, 22 files; 1 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: [Google Images: Rīgas Centrāltirgus 1930s paviljoni](https://www.google.com/search?tbm=isch&q=R%C4%ABgas+Centr%C4%81ltirgus+1930s+paviljoni)

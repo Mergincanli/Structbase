@@ -82,11 +82,11 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 #### 11. Real examples
 
-- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687, built by Simon Vollant to Julien Destrée's plans ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
+- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687, built by Simon Vollant to Julien Destrée's plans ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)). Sandstone arches at street level carry three storeys of stone and brick under a mansard, to building rules of 1674 that fixed alignment and height ([fr.wikipedia: Rang de Beauregard](https://fr.wikipedia.org/wiki/Rang_de_Beauregard)).
   - Maps: {{MAPS: Rang du Beauregard, place du Théâtre, Lille}}
   - Commons: [Commons: Rang de Beauregard](https://commons.wikimedia.org/wiki/Category:Rang_de_Beauregard) (category, 13 files and 3 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: style lillois Rang du Beauregard Lille}}
-- **Vieille Bourse, Grand'Place, Lille (Hauts-de-France)**. Destrée's exchange of 1652–1653, restored in 1989–1998 ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
+- **Vieille Bourse, Grand'Place, Lille (Hauts-de-France)**. Destrée's exchange of 1652–1653, restored in 1989–1998 ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)). Colour and crowded ornament are its mark: fruit garlands, horns of plenty and pilasters carved as figures of trade, round an arcaded courtyard ([fr.wikipedia: Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse)).
   - Maps: {{MAPS: Vieille Bourse, Grand'Place, Lille}}
   - Commons: [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse) (category, 154 files and 6 subcategories named for the Vieille Bourse (Lille); 4 dated before 1946, the latest 1918) · [Commons: Postcards of Vieille Bourse (Lille)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Vieille_Bourse_%28Lille%29) (subcategory, 16 files, old views by its title) · [Commons: File:Lille — La Grand'place - Marchand de frites.jpg](https://commons.wikimedia.org/wiki/File:Lille_%E2%80%94_La_Grand'place_-_Marchand_de_frites.jpg) (file; a chip seller at the entrance about 1900) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: style lillois Vieille Bourse Lille}}
@@ -213,7 +213,7 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
 
 #### 11. Real examples
 
-- **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60 ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
+- **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60. The baths have a Flemish stepped gable, and the transformer house has balusters and bands of render that imitate cut stone ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
   - Maps: {{MAPS: Base 11/19, Loos-en-Gohelle}}
   - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
   - Images: {{IMAGES: chevalement fosse 11/19 Loos-en-Gohelle}}
@@ -354,7 +354,7 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
   - Maps: {{MAPS: Parc du haut-fourneau U4, Uckange}}
   - Commons: [Commons: Category:Usine sidérurgique d'Uckange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_d'Uckange) (category, 21 files and 1 subcategory; 2 dated before 1946, the latest 1920; parent categories not checked)
   - Images: {{IMAGES: Minette haut-fourneau U4 Uckange}}
-- **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+- **Cité Waldheim, Hagondange (Moselle, Grand Est)**. Thyssen's works garden city, begun in 1910; what stands today is not stated. Broken roof slopes and gables after the German Baroque set it apart from the region's own houses ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
   - Maps: {{MAPS: Cité Waldheim, Hagondange}}
   - Commons: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
   - Images: {{IMAGES: cité ouvrière Hagondange}}
@@ -480,7 +480,7 @@ Old tiles without engobe (a coloured slip) are preferred because they take on pa
   - Maps: {{MAPS: Maison Pfister, 11 rue des Marchands, Colmar}}
   - Commons: [Commons: Maison Pfister (Colmar)](https://commons.wikimedia.org/wiki/Category:Maison_Pfister_%28Colmar%29) (category, 107 files and 4 subcategories; 21 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: {{IMAGES: maison à colombages Maison Pfister Colmar}}
-- **Maison Kammerzell, 16 place de la Cathédrale, Strasbourg (Bas-Rhin, Grand Est)**. A 15th-century stone ground floor under carved timber floors of 1589 ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)).
+- **Maison Kammerzell, 16 place de la Cathédrale, Strasbourg (Bas-Rhin, Grand Est)**. A 15th-century stone ground floor under carved timber floors of 1589 ([Maison Kammerzell](https://fr.wikipedia.org/wiki/Maison_Kammerzell)). Three floors of slightly jettied, richly carved timber and three more in the roof were added in 1589 for the cheese merchant Martin Braun ([de.wikipedia: Haus Kammerzell](https://de.wikipedia.org/wiki/Haus_Kammerzell)).
   - Maps: {{MAPS: Maison Kammerzell, 16 place de la Cathédrale, Strasbourg}}
   - Commons: [Commons: Kammerzell House](https://commons.wikimedia.org/wiki/Category:Kammerzell_House) (category, 242 files and 4 subcategories; 6 dated before 1946, the latest 1930) · [Commons: Historical images of Kammerzell House](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kammerzell_House) (subcategory, 107 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: maison à colombages Maison Kammerzell Strasbourg}}
@@ -615,7 +615,7 @@ Not documented online beyond the front gardens and the avenue Foch's green strip
   - Maps: {{MAPS: 10 avenue Foch, Metz}}
   - Commons: [Commons: Chambre de commerce et d'industrie de Moselle](https://commons.wikimedia.org/wiki/Category:Chambre_de_commerce_et_d'industrie_de_Moselle) (category, 16 files; 1 dated before 1946, the latest 1921) · [Commons: Quartier impérial de Metz](https://commons.wikimedia.org/wiki/Category:Quartier_imp%C3%A9rial_de_Metz) (category, 5 files and 12 subcategories; none dated before 1946; the quarter) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Quartier impérial Metz avenue Foch grès rose}}
-- **Gare de Metz, place du Général-de-Gaulle, Metz (Moselle, Grand Est)**. Kröger's Rhenish-Romanesque station of 1905–08, with its 1908 water tower ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)).
+- **Gare de Metz, place du Général-de-Gaulle, Metz (Moselle, Grand Est)**. Kröger's Rhenish-Romanesque station of 1905–08, with its 1908 water tower ([en.wikipedia: Imperial Quarter of Metz](https://en.wikipedia.org/wiki/Imperial_Quarter_of_Metz)). It is built in pale grey-yellow Vosges sandstone, chosen as a break with the yellow Jaumont limestone of old Metz, and has a clock tower and an emperor's pavilion ([de.wikipedia: Bahnhof Metz-Ville](https://de.wikipedia.org/wiki/Bahnhof_Metz-Ville)).
   - Maps: {{MAPS: Gare de Metz-Ville, Metz}}
   - Commons: [Commons: Category:Gare de Metz](https://commons.wikimedia.org/wiki/Category:Gare_de_Metz) (category, 18 files and 7 subcategories; 10 dated before 1946, the latest 1920)
   - Images: {{IMAGES: Wilhelmine Gare de Metz}}
@@ -745,7 +745,7 @@ Anonymous masons, named with the year on Saarland door lintels ([memotransfront]
   - Maps: {{MAPS: Hemmersdorf, Saarland, Germany}}
   - Commons: [Commons: File:LothringerHaus.jpg](https://commons.wikimedia.org/wiki/File:LothringerHaus.jpg) (file; a Lorraine house in Hemmersdorf) · [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Lothringer Haus Hemmersdorf}}
-- **Row village with usoirs, Lamorteau (Gaume, Belgium)**. Named by the Gaume nature park as a row village with an usoir ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+- **Row village with usoirs, Lamorteau (Gaume, Belgium)**. Named by the Gaume nature park as a row village with an usoir. The park's guide describes the Gaume house: lime render in a pale tint such as off-white broken with ochre, a small stable window beside the house door, and a kitchen garden and orchard behind ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
   - Maps: {{MAPS: Lamorteau, Belgium}}
   - Commons: [Commons: Lamorteau](https://commons.wikimedia.org/wiki/Category:Lamorteau) (category, 9 files and 1 subcategory; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: {{IMAGES: maison lorraine usoir Lamorteau}}

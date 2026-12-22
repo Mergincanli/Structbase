@@ -63,11 +63,11 @@ Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https:/
 
 ## 11. Real examples
 
-- **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999 ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
+- **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999. Several of its brick and sandstone houses count as Brick Expressionism; the Paula Modersohn-Becker house of 1926 breaks with them in walls sculpted like a relief ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
   - Maps: [Google Maps: Böttcherstraße, Bremen](https://www.google.com/maps/search/?api=1&query=B%C3%B6ttcherstra%C3%9Fe,+Bremen)
   - Commons: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files; none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, 2 files and 10 subcategories; 1 dated before 1946, the latest 1939)
   - Images: [Google Images: Böttcherstraße Bremen Backsteinexpressionismus](https://www.google.com/search?tbm=isch&q=B%C3%B6ttcherstra%C3%9Fe+Bremen+Backsteinexpressionismus)
-- **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))).
+- **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))). Red-brick gabled fronts in Neo-Renaissance form stand either side of the round stair tower, where ten coloured wooden panels of seafarers and aviators turn past as the bells play ([en.wikipedia: Glockenspiel House](https://en.wikipedia.org/wiki/Glockenspiel_House)).
   - Maps: [Google Maps: Haus des Glockenspiels, Bremen](https://www.google.com/maps/search/?api=1&query=Haus+des+Glockenspiels,+Bremen)
   - Commons: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files; 1 dated before 1946, the latest 1934) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
   - Images: [Google Images: Haus des Glockenspiels Bremen](https://www.google.com/search?tbm=isch&q=Haus+des+Glockenspiels+Bremen)

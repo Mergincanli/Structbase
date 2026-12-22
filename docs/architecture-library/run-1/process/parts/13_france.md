@@ -85,7 +85,7 @@ The style runs from 1610 to 1661, with Paris and Amiens among its places, and it
 
 #### 11. Real examples
 
-- **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)). Red brick with stone quoins stands over vaulted arcades on square pillars, and steep blue slate roofs carry pedimented dormers with smaller ones above ([en.wikipedia: Place des Vosges](https://en.wikipedia.org/wiki/Place_des_Vosges)).
   - Maps: {{MAPS: Place des Vosges, Paris}}
   - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 238 files and 11 subcategories; 6 dated before 1946, the latest 1934; parent categories include Louis XIII style and Brick buildings in Paris) · [Commons: Historical images of Place des Vosges](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Place_des_Vosges) (subcategory, 50 files, old views by its title)
   - Images: {{IMAGES: brique et pierre Place des Vosges Paris}}
@@ -772,11 +772,11 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
 
 #### 11. Real examples
 
-- **Villa Majorelle, 1 rue Louis-Majorelle, Nancy (Lorraine)**. Henri Sauvage's villa of 1901–1902 ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)), its exterior restored in 1999, 2013 and 2016–2017 ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)).
+- **Villa Majorelle, 1 rue Louis-Majorelle, Nancy (Lorraine)**. Henri Sauvage's villa of 1901–1902 ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)), its exterior restored in 1999, 2013 and 2016–2017 ([Villa Majorelle](https://fr.wikipedia.org/wiki/Villa_Majorelle)). Its materials are Euville stone, millstone, flamed stoneware, ceramic, wood, ironwork, stained glass, brick and slate ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)); the house was badly damaged by a German air raid in 1916 ([en.wikipedia: Villa Majorelle](https://en.wikipedia.org/wiki/Villa_Majorelle)).
   - Maps: {{MAPS: Villa Majorelle, 1 rue Louis-Majorelle, Nancy}}
   - Commons: [Commons: Category:Villa Majorelle (Nancy)](https://commons.wikimedia.org/wiki/Category:Villa_Majorelle_%28Nancy%29) (category, 26 files; none dated before 1946) · [Commons: History of the Villa Majorelle](https://commons.wikimedia.org/wiki/Category:History_of_the_Villa_Majorelle) (subcategory, 24 files, old views by its title)
   - Images: {{IMAGES: Art nouveau École de Nancy Villa Majorelle}}
-- **Maison Huot, 92 quai Claude-le-Lorrain, Nancy (Lorraine)**. Émile André's town house of 1903–1904, with gables and a horseshoe arch in blue enamelled brick ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
+- **Maison Huot, 92 quai Claude-le-Lorrain, Nancy (Lorraine)**. Émile André's town house of 1903–1904, with gables and a horseshoe arch in blue enamelled brick. The pair is built of Euville stone, millstone, brick and glazed brick, with stained glass, wood, ironwork and slate ([Nancy pack](https://www.nancy.fr/fileadmin/NAN/culture/scolaires/2023/MEN_-_Architecture_art_nouveau.pdf)).
   - Maps: {{MAPS: 92 quai Claude-le-Lorrain, Nancy}}
   - Commons: [Commons: File:Maison Huot de style art nouveau (Nancy) (7965996816).jpg](https://commons.wikimedia.org/wiki/File:Maison_Huot_de_style_art_nouveau_%28Nancy%29_%287965996816%29.jpg) (file; caption: entrance of the Maison Huot, Émile André, 1903, 92–92 bis quai Claude-le-Lorrain, photo 23 August 2012)
   - Images: {{IMAGES: Art nouveau Maison Huot quai Claude-le-Lorrain Nancy}}

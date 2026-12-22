@@ -85,7 +85,7 @@ Destroyed and rebuilt: in the fighting of March 1945 the city was "almost comple
 
 ## 11. Real examples
 
-- **Złota Kamienica (Golden House), Długi Targ 41/42, Gdańsk (Pomerania)**. Abraham van den Blocke's front of 1609–18 with statues on the skyline; the house was rebuilt in 1950–55 behind a façade that either survived or was reassembled from its stones (see field 8) ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)).
+- **Złota Kamienica (Golden House), Długi Targ 41/42, Gdańsk (Pomerania)**. Abraham van den Blocke's front of 1609–18 with statues on the skyline; the house was rebuilt in 1950–55 behind a façade that either survived or was reassembled from its stones ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)).
   - Maps: [Google Maps: Złota Kamienica, Długi Targ 41, Gdańsk](https://www.google.com/maps/search/?api=1&query=Z%C5%82ota+Kamienica,+D%C5%82ugi+Targ+41,+Gda%C5%84sk)
   - Commons: [Commons: Golden House in Gdańsk](https://commons.wikimedia.org/wiki/Category:Golden_House_in_Gda%C5%84sk) (category, 62 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Danzig gabled burgher house Złota Kamienica Gdańsk](https://www.google.com/search?tbm=isch&q=Danzig+gabled+burgher+house+Z%C5%82ota+Kamienica+Gda%C5%84sk)

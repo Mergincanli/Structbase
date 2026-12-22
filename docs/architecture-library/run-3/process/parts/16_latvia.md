@@ -88,11 +88,11 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 #### 11. Real examples
 
-- **The Three Brothers, Mazā Pils iela 17, 19 and 21, Riga (Latvia)**. The defining group of three gable types (field 4); standing, but No. 17 was restored in 1955–57, so its present surface is post-war ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
+- **The Three Brothers, Mazā Pils iela 17, 19 and 21, Riga (Latvia)**. The defining group of three gable types; standing, but No. 17 was restored in 1955–57, so its present surface is post-war ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
   - Maps: {{MAPS: Mazā Pils iela 17, Rīga}}
   - Commons: [Commons: Three Brothers (Riga)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Riga%29) (category, 95 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Old Riga gabled house Three Brothers Mazā Pils iela}}
-- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7), part of regional monument No. 6592, "dwelling house and warehouse" ([VNĪ: monument instructions](https://sludinajumi.vni.lv/uploads/2025/05/Arhitekturas_pieminekla_noradijumi_6592.pdf)). Its date is uncertain: the survey made for its auction, since taken offline, said "1750", probably a typo; it noted a 1960s floor layer and no war damage.
+- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse, part of regional monument No. 6592, "dwelling house and warehouse" ([VNĪ: monument instructions](https://sludinajumi.vni.lv/uploads/2025/05/Arhitekturas_pieminekla_noradijumi_6592.pdf)). Its date is uncertain: the survey made for its auction, since taken offline, said "1750", probably a typo; it noted a 1960s floor layer and no war damage.
   - Maps: {{MAPS: Peitavas iela 10, Rīga}}
   - Commons: [Commons: File:RigaPeitavas10-12.jpg](https://commons.wikimedia.org/wiki/File:RigaPeitavas10-12.jpg) (file; Nos. 10 to 12 in September 2016) · [Commons: Peitavas iela](https://commons.wikimedia.org/wiki/Category:Peitavas_iela) (category, 19 files and 2 subcategories; none dated before 1946; the street) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Old Riga warehouse Peitavas iela}}
@@ -236,7 +236,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
   - Maps: {{MAPS: Kalnciema iela, Rīga}}
   - Commons: [Commons: Kalnciema iela (Riga)](https://commons.wikimedia.org/wiki/Category:Kalnciema_iela_%28Riga%29) (category, 104 files; 1 dated before 1946, the latest 1898) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga wooden architecture Kalnciema iela}}
-- **Hartmanis manor, Kalnciema iela 28/30, Riga (Latvia)**. The suburban-manor variant (fields 4 to 6), the oldest part with its mansard roof ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)); its present condition was not checked.
+- **Hartmanis manor, Kalnciema iela 28/30, Riga (Latvia)**. The suburban-manor variant, the oldest part with its mansard roof ([Deep Baltic: Āgenskalns](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)); its present condition was not checked.
   - Maps: {{MAPS: Kalnciema iela 28, Rīga}}
   - Commons: [Commons: Hartmanis Manor](https://commons.wikimedia.org/wiki/Category:Hartmanis_Manor) (category, 11 files; none dated before 1946) · [Commons: File:Kalnciema iela Rīgā 1898.jpg](https://commons.wikimedia.org/wiki/File:Kalnciema_iela_R%C4%ABg%C4%81_1898.jpg) (file; another stretch of the street, 1898) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Riga wooden manor Hartmanis Kalnciema iela}}
@@ -371,11 +371,11 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 #### 11. Real examples
 
-- **Alberta iela 4, Riga (Latvia)**. Eisenstein, 1904: the eclectic front at its most legible (fields 4 to 6); standing, renovated in 2007 ([Riga Art Nouveau Centre: Alberta iela 4](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta04)).
+- **Alberta iela 4, Riga (Latvia)**. Eisenstein, 1904: the eclectic front at its most legible; standing, renovated in 2007. An elliptical window with a balcony is its centrepiece, under three keyhole-shaped windows and a curved metal cornice ([Riga Art Nouveau Centre: Alberta iela 4](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta04)).
   - Maps: {{MAPS: Alberta iela 4, Rīga}}
   - Commons: [Commons: File:Alberta iela pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_pirms_1914.jpg) (file; about 1913, coloured postcard of the street) · [Commons: Alberta iela 4 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_4_%28Riga%29) (category, 93 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga Art Nouveau Alberta iela 4}}
-- **Alberta iela 2, Riga (Latvia)**. Eisenstein, 1906: the crowded version of the eclectic front (fields 4 to 6); standing, its façade restored after 2020 ([RNP: Alberta iela 2 façade](https://rnp.lv/en/facade-renovation-and-restoration-works-for-the-apartment-building-at-alberta-iela-2-riga/)).
+- **Alberta iela 2, Riga (Latvia)**. Eisenstein, 1906: the crowded version of the eclectic front; standing, its façade restored after 2020. Windows and balconies differ in size and shape and have carved railings ([RNP: Alberta iela 2 façade](https://rnp.lv/en/facade-renovation-and-restoration-works-for-the-apartment-building-at-alberta-iela-2-riga/)).
   - Maps: {{MAPS: Alberta iela 2, Rīga}}
   - Commons: [Commons: Alberta iela 2 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_2_%28Riga%29) (category, 11 files; none dated before 1946) · [Commons: File:Alberta iela Rīgā pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_R%C4%ABg%C4%81_pirms_1914.jpg) (file; before 1914, the street) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga Art Nouveau Alberta iela 2}}
@@ -383,7 +383,7 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
   - Maps: {{MAPS: Alberta iela 1, Rīga}}
   - Commons: [Commons: File:Alberta iela Rīgā pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_R%C4%ABg%C4%81_pirms_1914.jpg) (file; before 1914, the street) · [Commons: Alberta iela 1 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_1_%28Riga%29) (category, 14 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga Art Nouveau Alberta iela 1}}
-- **Stabu iela 19, Riga (Latvia)**. Alksnis, 1908: a perpendicular front, restored after its 1987 fire without its ethnographic friezes (field 8) ([Riga Art Nouveau Centre: Stabu iela 19](https://jugendstils.riga.lv/eng/JugendstilsRiga/stabu19)), so use photographs from before 1987 for the full front.
+- **Stabu iela 19, Riga (Latvia)**. Alksnis, 1908: a perpendicular front, restored after its 1987 fire without its ethnographic friezes ([Riga Art Nouveau Centre: Stabu iela 19](https://jugendstils.riga.lv/eng/JugendstilsRiga/stabu19)), so use photographs from before 1987 for the full front.
   - Maps: {{MAPS: Stabu iela 19, Rīga}}
   - Commons: [Commons: File:RigaStabu19.jpg](https://commons.wikimedia.org/wiki/File:RigaStabu19.jpg) (file; the house in September 2016) · [Commons: Stabu iela (Riga)](https://commons.wikimedia.org/wiki/Category:Stabu_iela_%28Riga%29) (category, 86 files and 4 subcategories; none dated before 1946; the street) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Riga perpendicular Art Nouveau Stabu iela 19}}
@@ -514,11 +514,11 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 #### 11. Real examples
 
-- **Alberta iela 11, Riga (Latvia)**. Laube, 1908, an apartment house the Centre calls "one of the masterpieces of National Romanticism", with the materials, colour, portal and sun bays of fields 5 and 6; standing ([Riga Art Nouveau Centre: Alberta iela 11](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta11/)).
+- **Alberta iela 11, Riga (Latvia)**. Laube, 1908, an apartment house the Centre calls "one of the masterpieces of National Romanticism", with the materials, colour, portal and sun bays typical of the style; standing ([Riga Art Nouveau Centre: Alberta iela 11](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta11/)).
   - Maps: {{MAPS: Alberta iela 11, Rīga}}
   - Commons: [Commons: File:Alberta iela Rīgā pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_R%C4%ABg%C4%81_pirms_1914.jpg) (file; before 1914, the street) · [Commons: Alberta iela 11 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_11_%28Riga%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga National Romanticism Alberta iela 11}}
-- **Brīvības iela 47, at the corner of Lāčplēša iela, Riga (Latvia)**. Laube, 1909, the best silhouette example (field 4); standing, restored in 2001 ([Riga Art Nouveau Centre: Brīvības iela 47](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas047)).
+- **Brīvības iela 47, at the corner of Lāčplēša iela, Riga (Latvia)**. Laube, 1909, the best silhouette example; standing, restored in 2001. Its projecting bays, oriels at different heights, steep roof planes and cone-topped corner give the outline; the Brīvības iela gable copies timber carpentry and the other one carries folk ornament in relief ([Riga Art Nouveau Centre: Brīvības iela 47](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas047)).
   - Maps: {{MAPS: Brīvības iela 47, Rīga}}
   - Commons: [Commons: File:Alexanderstrasse Riga.jpg](https://commons.wikimedia.org/wiki/File:Alexanderstrasse_Riga.jpg) (file; postcard of 1912, the street, then Alexanderstrasse) · [Commons: Brīvības iela, 47 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_47_%28Riga%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga National Romanticism Brīvības iela 47}}

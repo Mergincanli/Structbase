@@ -75,7 +75,7 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
 
 ## 11. Real examples
 
-- **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60 ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
+- **Fosse 11/19, Loos-en-Gohelle (Hauts-de-France)**. Pit 11's headframe and buildings were rebuilt in 1920–25; leave out pit 19's concrete tower of 1958–60. The baths have a Flemish stepped gable, and the transformer house has balusters and bands of render that imitate cut stone ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
   - Maps: [Google Maps: Base 11/19, Loos-en-Gohelle](https://www.google.com/maps/search/?api=1&query=Base+11%2F19,+Loos-en-Gohelle)
   - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: chevalement fosse 11/19 Loos-en-Gohelle](https://www.google.com/search?tbm=isch&q=chevalement+fosse+11%2F19+Loos-en-Gohelle)

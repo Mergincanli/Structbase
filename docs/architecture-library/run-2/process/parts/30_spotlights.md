@@ -149,11 +149,11 @@ Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https:/
 
 #### 11. Real examples
 
-- **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999 ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
+- **Böttcherstraße, Bremen-Mitte (Bremen)**. The whole street, restored again by 1999. Several of its brick and sandstone houses count as Brick Expressionism; the Paula Modersohn-Becker house of 1926 breaks with them in walls sculpted like a relief ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)).
   - Maps: {{MAPS: Böttcherstraße, Bremen}}
   - Commons: [Commons: Böttcherstraße, Bremen](https://commons.wikimedia.org/wiki/Category:B%C3%B6ttcherstra%C3%9Fe,_Bremen) (category, 77 files; none dated before 1946) · [Commons: Bremen in the 1930s](https://commons.wikimedia.org/wiki/Category:Bremen_in_the_1930s) (decade category, 2 files and 10 subcategories; 1 dated before 1946, the latest 1939)
   - Images: {{IMAGES: Böttcherstraße Bremen Backsteinexpressionismus}}
-- **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))).
+- **Haus des Glockenspiels, Böttcherstraße, Bremen (Bremen)**. The carillon house; its bells are the third set, of 1991 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))). Red-brick gabled fronts in Neo-Renaissance form stand either side of the round stair tower, where ten coloured wooden panels of seafarers and aviators turn past as the bells play ([en.wikipedia: Glockenspiel House](https://en.wikipedia.org/wiki/Glockenspiel_House)).
   - Maps: {{MAPS: Haus des Glockenspiels, Bremen}}
   - Commons: [Commons: Haus des Glockenspiels](https://commons.wikimedia.org/wiki/Category:Haus_des_Glockenspiels) (category, 86 files; 1 dated before 1946, the latest 1934) · [Commons: BremenHoetgerHdG01.jpg](https://commons.wikimedia.org/wiki/File:BremenHoetgerHdG01.jpg) (dated 1934 in its metadata)
   - Images: {{IMAGES: Haus des Glockenspiels Bremen}}
@@ -233,7 +233,7 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 #### 11. Real examples
 
-- **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)); its war damage is not described.
+- **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)); its war damage is not described. Dark-red clinker rises from a plastered, three-stepped base, with a sandstone relief over the door and five round merlons of three heights that look like the fingers of a raised hand; ribbon windows run round its corners ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
   - Maps: {{MAPS: Hochzeitsturm, Darmstadt}}
   - Commons: [Commons: File:Darmstadt, Hessen - Hochzeitsturm und Ausstellungsgebäude (Zeno Ansichtskarten).jpg](https://commons.wikimedia.org/wiki/File:Darmstadt,_Hessen_-_Hochzeitsturm_und_Ausstellungsgeb%C3%A4ude_%28Zeno_Ansichtskarten%29.jpg) (file; undated old postcard, tower and exhibition building) · [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Hochzeitsturm Mathildenhöhe Darmstadt}}
@@ -319,11 +319,11 @@ Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https:/
 
 #### 11. Real examples
 
-- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994 (field 2), so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)).
+- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994, so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)).
   - Maps: {{MAPS: Kapellbrücke, Luzern}}
   - Commons: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files; 32 dated before 1946, the latest 1933) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
   - Images: {{IMAGES: Kapellbrücke Luzern vor 1993}}
-- **Spreuerbrücke, Lucerne (Lucerne)**. Rebuilt after the flood of 1566 with hanging trusses ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
+- **Spreuerbrücke, Lucerne (Lucerne)**. Rebuilt after the flood of 1566 with hanging trusses ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)). A roofed wooden footbridge on stone piers, 81 m long ([en.wikipedia: Spreuer Bridge](https://en.wikipedia.org/wiki/Spreuer_Bridge)); 45 of its 67 painted boards of a Dance of Death still hang in the gable triangles ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
   - Maps: {{MAPS: Spreuerbrücke, Luzern}}
   - Commons: [Commons: Spreuerbrücke](https://commons.wikimedia.org/wiki/Category:Spreuerbr%C3%BCcke) (category, 104 files; 21 dated before 1946, the latest 1935) · [Commons: Gutersohn Ulrich Spreuerbrucke.jpg](https://commons.wikimedia.org/wiki/File:Gutersohn_Ulrich_Spreuerbrucke.jpg) (dated 1935 in its metadata)
   - Images: {{IMAGES: Spreuerbrücke Luzern}}

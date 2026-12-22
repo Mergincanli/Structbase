@@ -74,7 +74,7 @@ The Spring brothers' Geneva firm built over 600 buildings in the canton in 1903�
 
 ## 11. Real examples
 
-- **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
+- **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers. Nailed wooden shingles cover the roof ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)), and some 2,800 painted letters of pious text run across the front ([de.wikipedia: Grand Chalet](https://de.wikipedia.org/wiki/Grand_Chalet)).
   - Maps: [Google Maps: Grand Chalet, Rossinière](https://www.google.com/maps/search/?api=1&query=Grand+Chalet,+Rossini%C3%A8re)
   - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files; 5 dated before 1946, the latest 1899) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
   - Images: [Google Images: chalet Grand Chalet Rossinière](https://www.google.com/search?tbm=isch&q=chalet+Grand+Chalet+Rossini%C3%A8re)

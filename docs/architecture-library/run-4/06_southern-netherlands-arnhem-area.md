@@ -68,15 +68,15 @@ Operation Market Garden opened on 17 September 1944 with airborne landings at So
 
 ### 9. Real examples
 
-- **Elst (Gelderland)**. The round-village model; its Reformed church and tower were rebuilt only after 1953 ([De Betuwe (1968)](https://dbnl.org/tekst/beau018betu01_01/beau018betu01_01_0012.php)).
+- **Elst (Gelderland)**. The round-village model; its Reformed church was restored in 1949–53 and the tower after that. The village lay round inside an oval road until the war destroyed nearly all of it; the church is of brick, the lowest stage of its tower faced in tuff, with a long main nave, a lower and narrower north aisle, a porch on the south and a deep choir closed by three sides ([De Betuwe (1968)](https://dbnl.org/tekst/beau018betu01_01/beau018betu01_01_0012.php)).
   - Maps: [Google Maps: Elst, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Elst,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:Prikkeldraadversperring over spoorbaan Arnhem-Nijmegen bij Elst (Bestanddeelnr 900-5249)](https://commons.wikimedia.org/wiki/File:Prikkeldraadversperring_over_spoorbaan_Arnhem-Nijmegen_bij_Elst_Rechts_een_Nede,_Bestanddeelnr_900-5249.jpg) (file dated 1945, Nationaal Archief)
   - Images: [Google Images: Elst Gelderland 1944](https://www.google.com/search?tbm=isch&q=Elst+Gelderland+1944)
-- **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
+- **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944. Its Catholic church was destroyed and rebuilt in 1951 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
   - Maps: [Google Maps: Driel, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Driel,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:Overzicht vanuit het zuidoosten na de brand - Driel - 20064222 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuidoosten_na_de_brand_-_Driel_-_20064222_-_RCE.jpg) (file; June 1915, the church burnt out) · [Commons: File:Toren - Driel - 20064221 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Toren_-_Driel_-_20064221_-_RCE.jpg) (file; June 1915, the church tower) · [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
   - Images: [Google Images: Driel 1944](https://www.google.com/search?tbm=isch&q=Driel+1944)
-- **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945 ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
+- **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945. The 14th-century church tower was blown up in 1940, so in the war years the Reformed church stood without one ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
   - Maps: [Google Maps: Opheusden, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Opheusden,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:Toren voor en na het opblazen - Opheusden - 20177322 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Toren_voor_en_na_het_opblazen_-_Opheusden_-_20177322_-_RCE.jpg) (file dated May 1940: the tower before and after it was blown up)
   - Images: [Google Images: Opheusden 1944](https://www.google.com/search?tbm=isch&q=Opheusden+1944)
@@ -217,7 +217,7 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
 
 ### 9. Real examples
 
-- **Oosterbeek (Gelderland)**. The heart of the type; the heritage survey lists some 30 pre-1940 villas, houses and shops still standing ([DBNL: Monumenten in Nederland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php)).
+- **Oosterbeek (Gelderland)**. The heart of the type; the heritage survey lists some 30 pre-1940 villas, houses and shops still standing. The old church on Benedendorpsweg has a single nave and a three-stage tower with a tent roof, and St Bernulphus on Utrechtseweg is a three-aisled Neo-Gothic hall church with a four-stage tower ([DBNL: Monumenten in Nederland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php)).
   - Maps: [Google Maps: Oosterbeek, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Oosterbeek,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 20 dated before 1946, the latest 1944)
   - Images: [Google Images: Oosterbeek 1944](https://www.google.com/search?tbm=isch&q=Oosterbeek+1944)
@@ -225,7 +225,7 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
   - Maps: [Google Maps: Renkum, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Renkum,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:NIMH - 2011 - 0420 - Aerial photograph of Renkum, The Netherlands - 1920 - 1940.jpg](https://commons.wikimedia.org/wiki/File:NIMH_-_2011_-_0420_-_Aerial_photograph_of_Renkum,_The_Netherlands_-_1920_-_1940.jpg) (file; the village from the air, 1920 to 1940) · [Commons: File:C-47s dropping 1 Airborne Brigade at Renkum 1944.jpg](https://commons.wikimedia.org/wiki/File:C-47s_dropping_1_Airborne_Brigade_at_Renkum_1944.jpg) (file dated 17 September 1944) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Renkum 1944](https://www.google.com/search?tbm=isch&q=Renkum+1944)
-- **Heveadorp (Gelderland)**. The thatched factory-village face of the type, by Doorwerth ([nl.wikipedia: Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth)).
+- **Heveadorp (Gelderland)**. The thatched factory-village face of the type, by Doorwerth ([nl.wikipedia: Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth)). It was built as 83 workers' and 14 staff houses, most of them thatched, in a mix of cottage and Amsterdam School style; houses rebuilt after the war have tiles instead of thatch ([nl.wikipedia: Heveadorp](https://nl.wikipedia.org/wiki/Heveadorp)).
   - Maps: [Google Maps: Heveadorp, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Heveadorp,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: Heveadorp](https://commons.wikimedia.org/wiki/Category:Heveadorp) (category, 17 files and 7 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
   - Images: [Google Images: Heveadorp 1944](https://www.google.com/search?tbm=isch&q=Heveadorp+1944)
@@ -368,7 +368,7 @@ Season: late September 1944, the week of the battle.
   - Maps: [Google Maps: Son, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Son,+Noord-Brabant,+Netherlands)
   - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946) · [Commons: File:Standerdmolen tussen de schoven - Son - 20385019 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Standerdmolen_tussen_de_schoven_-_Son_-_20385019_-_RCE.jpg) (file; 28 July 1938, the post mill among the sheaves)
   - Images: [Google Images: Son 1944](https://www.google.com/search?tbm=isch&q=Son+1944)
-- **Overloon (Noord-Brabant)**. Destroyed in October 1944 and rebuilt, so what stands today is post-war ([DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php)).
+- **Overloon (Noord-Brabant)**. Destroyed in October 1944 and rebuilt, so what stands today is post-war. The church of 1818 was destroyed in 1944; the six-sided tower beside today's church belongs to its successor ([DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php)).
   - Maps: [Google Maps: Overloon, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Overloon,+Noord-Brabant,+Netherlands)
   - 1940s photos: [Commons: Category:Battle of Overloon](https://commons.wikimedia.org/wiki/Category:Battle_of_Overloon) (11 files; 10 dated before 1946, the latest 1945)
   - Images: [Google Images: Overloon 1944](https://www.google.com/search?tbm=isch&q=Overloon+1944)

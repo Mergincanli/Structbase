@@ -70,15 +70,15 @@ Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikip
 
 ## 11. Real examples
 
-- **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
+- **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches. It was probably built in 1517, with a crow-stepped gable ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
   - Maps: [Google Maps: Stengade 66, Helsingør](https://www.google.com/maps/search/?api=1&query=Stengade+66,+Helsing%C3%B8r)
   - Commons: [Commons: File:Butiker på Stensgade i Helsingör - TEK - TEKA0117043.tif](https://commons.wikimedia.org/wiki/File:Butiker_p%C3%A5_Stensgade_i_Helsing%C3%B6r_-_TEK_-_TEKA0117043.tif) (file; 1903, the shopfronts at No. 64 next door) · [Commons: Oxernes Gård](https://commons.wikimedia.org/wiki/Category:Oxernes_G%C3%A5rd) (category, 3 files; none dated before 1946; the house itself) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: gotisk kamtakket gavl Stengade Helsingør](https://www.google.com/search?tbm=isch&q=gotisk+kamtakket+gavl+Stengade+Helsing%C3%B8r)
-- **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
+- **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens. The late-Gothic tower and porch are of large medieval bricks ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
   - Maps: [Google Maps: Sandager Kirke, Sandager](https://www.google.com/maps/search/?api=1&query=Sandager+Kirke,+Sandager)
   - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; none dated before 1946; parent categories include White churches in Denmark)
   - Images: [Google Images: Sandager Kirke hvidkalket](https://www.google.com/search?tbm=isch&q=Sandager+Kirke+hvidkalket)
-- **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)).
+- **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)). It is built of red brick ([de.wikipedia: Nordertor](https://de.wikipedia.org/wiki/Nordertor)).
   - Maps: [Google Maps: Nordertor, Flensburg](https://www.google.com/maps/search/?api=1&query=Nordertor,+Flensburg)
   - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; none dated before 1946; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
   - Images: [Google Images: Nordertor Flensburg Treppengiebel](https://www.google.com/search?tbm=isch&q=Nordertor+Flensburg+Treppengiebel)

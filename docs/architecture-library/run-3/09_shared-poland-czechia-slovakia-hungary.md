@@ -89,7 +89,7 @@ Village carpenters built them; one is named, Koisa, who built a Chochołów cott
   - Maps: [Google Maps: Chochołów, gmina Czarny Dunajec](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w,+gmina+Czarny+Dunajec)
   - Commons: [Commons: Wooden architecture in Chochołów](https://commons.wikimedia.org/wiki/Category:Wooden_architecture_in_Chocho%C5%82%C3%B3w) (category, 12 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Goral log house Chochołów](https://www.google.com/search?tbm=isch&q=Goral+log+house+Chocho%C5%82%C3%B3w)
-- **Bafia cottage, Chochołów 75 (Lesser Poland, Poland)**. Crossbeam carved 1798, house rebuilt 1889, now the Chochołów Uprising Museum of the Tatra Museum ([zabytek.pl](https://zabytek.pl/en/obiekty/chocholow-wies); [visitmalopolska](https://visitmalopolska.pl/en/obiekt/-/poi/chocholow-zespol-budownictwa-ludowego)).
+- **Bafia cottage, Chochołów 75 (Lesser Poland, Poland)**. Crossbeam carved 1798, house rebuilt 1889, now the Chochołów Uprising Museum of the Tatra Museum ([zabytek.pl](https://zabytek.pl/en/obiekty/chocholow-wies); [visitmalopolska](https://visitmalopolska.pl/en/obiekt/-/poi/chocholow-zespol-budownictwa-ludowego)). Such houses are log-built on a rectangular plan under shingle roofs, with carved half-suns and pegs on the gables ([visitmalopolska](https://visitmalopolska.pl/en/obiekt/-/poi/chocholow-zespol-budownictwa-ludowego)).
   - Maps: [Google Maps: Chochołów 75, Chochołów](https://www.google.com/maps/search/?api=1&query=Chocho%C5%82%C3%B3w+75,+Chocho%C5%82%C3%B3w)
   - Commons: [Commons: Chochołów Uprising Museum in Chochołów](https://commons.wikimedia.org/wiki/Category:Chocho%C5%82%C3%B3w_Uprising_Museum_in_Chocho%C5%82%C3%B3w) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: chałupa góralska Chochołów Bafia](https://www.google.com/search?tbm=isch&q=cha%C5%82upa+g%C3%B3ralska+Chocho%C5%82%C3%B3w+Bafia)
@@ -97,7 +97,7 @@ Village carpenters built them; one is named, Koisa, who built a Chochołów cott
   - Maps: [Google Maps: Múzeum Ždiarsky dom, Ždiar](https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum+%C5%BDdiarsky+dom,+%C5%BDdiar)
   - Commons: [Commons: Ždiar](https://commons.wikimedia.org/wiki/Category:%C5%BDdiar) (category, 5 files; none dated before 1946) · [Commons: File:Hungary (1909) (14783935565).jpg](https://commons.wikimedia.org/wiki/File:Hungary_%281909%29_%2814783935565%29.jpg) (file; plate in a book of 1909, a painting of a thatched log house in Ždiar) (pick photographs from before 1945)
   - Images: [Google Images: ždiarsky dom Ždiar](https://www.google.com/search?tbm=isch&q=%C5%BEdiarsky+dom+%C5%BDdiar)
-- **Osturňa (Spiš, Slovakia)**. 157 structures in monument reserves, the farmsteads strung along about 9 km of brook ([slovakia.travel: Osturňa](https://slovakia.travel/en/osturna)).
+- **Osturňa (Spiš, Slovakia)**. 157 structures in monument reserves, the farmsteads strung along about 9 km of brook. In each yard a log house with a shingled saddle roof stands at the front, with the barn and stable behind it ([slovakia.travel: Osturňa](https://slovakia.travel/en/osturna)).
   - Maps: [Google Maps: Osturňa](https://www.google.com/maps/search/?api=1&query=Ostur%C5%88a)
   - Commons: [Commons: Pamiatková rezervácia ľudovej architektúry (Osturňa)](https://commons.wikimedia.org/wiki/Category:Pamiatkov%C3%A1_rezerv%C3%A1cia_%C4%BEudovej_architekt%C3%BAry_%28Ostur%C5%88a%29) (category, 135 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: goralský dom Osturňa](https://www.google.com/search?tbm=isch&q=goralsk%C3%BD+dom+Ostur%C5%88a)
@@ -221,7 +221,7 @@ Dušan Jurkovič designed them; the Skalica hall was Pavel Blaho's idea ([Wikipe
 
 ### 11. Real examples
 
-- **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild (field 8).
+- **Maměnka, Pustevny on Radhošť (Moravian Wallachia, Czechia)**. One of the two 1897–99 lodges, and the one saved from the 2014 fire ([Goethe-Institut](https://www.goethe.de/prj/jad/de/kul/21878787.html)), so the better pre-war fabric; its neighbour Libušín is a rebuild.
   - Maps: [Google Maps: Maměnka, Pustevny](https://www.google.com/maps/search/?api=1&query=Mam%C4%9Bnka,+Pustevny)
   - Commons: [Commons: Maměnka](https://commons.wikimedia.org/wiki/Category:Mam%C4%9Bnka) (category, 65 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jurkovič folk Secession Maměnka Pustevny](https://www.google.com/search?tbm=isch&q=Jurkovi%C4%8D+folk+Secession+Mam%C4%9Bnka+Pustevny)
@@ -359,7 +359,7 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
   - Maps: [Google Maps: Baťa Building 21, Zlín](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5a+Building+21,+Zl%C3%ADn)
   - Commons: [Commons: Svit Zlín](https://commons.wikimedia.org/wiki/Category:Svit_Zl%C3%ADn) (category, 7 files; none dated before 1946) · [Commons: Bata Building No. 21](https://commons.wikimedia.org/wiki/Category:Bata_Building_No._21) (category, 106 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Baťa factory Zlín 1930s](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+factory+Zl%C3%ADn+1930s)
-- **Zálešná housing estate, Zlín (Moravia, Czechia)**. Built in 1925–30 ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)), with gabled roofs on its brick houses ([Zlín guide](https://zlin.eu/file/66b0c50a8b152915b730fa13)).
+- **Zálešná housing estate, Zlín (Moravia, Czechia)**. Built in 1925–30 ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)), with gabled roofs on its brick houses ([Zlín guide](https://zlin.eu/file/66b0c50a8b152915b730fa13)). Bare jointed brick took the place of the earlier stucco in these years, and the mass-made double house "type 1927" came with either a flat or a gable roof ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)).
   - Maps: [Google Maps: Zálešná, Zlín](https://www.google.com/maps/search/?api=1&query=Z%C3%A1le%C5%A1n%C3%A1,+Zl%C3%ADn)
   - Commons: [Commons: Zálešná I](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_I) (category, 3 files and 1 subcategory; none dated before 1946) · [Commons: Zálešná VI](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_VI) (category, 1 file; none dated before 1946) · [Commons: Zálešná X](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_X) (category, 1 file; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: baťovské domky Zálešná Zlín](https://www.google.com/search?tbm=isch&q=ba%C5%A5ovsk%C3%A9+domky+Z%C3%A1le%C5%A1n%C3%A1+Zl%C3%ADn)

@@ -88,7 +88,7 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
   - Maps: [Google Maps: Oplenova hiša, Studor 16, Studor v Bohinju](https://www.google.com/maps/search/?api=1&query=Oplenova+hi%C5%A1a,+Studor+16,+Studor+v+Bohinju)
   - Commons: [Commons: Oplen House](https://commons.wikimedia.org/wiki/Category:Oplen_House) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oplenova hiša Studor v Bohinju](https://www.google.com/search?tbm=isch&q=Oplenova+hi%C5%A1a+Studor+v+Bohinju)
-- **Double hayrack at Ravne, Bohinjska Bistrica (Gorenjska)**. The measured, dated rack of fields 6 and 7: two bays with two tails, fully boarded gables and a board roof ([Bohinj book](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
+- **Double hayrack at Ravne, Bohinjska Bistrica (Gorenjska)**. The measured, dated rack: two bays with two tails, fully boarded gables and a board roof ([Bohinj book](https://www.mojaobcina.si/prenosi/novice/bohinj/193002_2021_01_19_knjiga_od_stoga_do_kozuca_compressed.pdf)).
   - Maps: [Google Maps: Ravne, Bohinjska Bistrica](https://www.google.com/maps/search/?api=1&query=Ravne,+Bohinjska+Bistrica)
   - Commons: none found: no Commons category for this place turned up in a search for "kozolec Ravne Bohinj" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: toplar Ravne Bohinjska Bistrica](https://www.google.com/search?tbm=isch&q=toplar+Ravne+Bohinjska+Bistrica)

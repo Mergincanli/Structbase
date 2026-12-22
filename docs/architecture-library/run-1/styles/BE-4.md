@@ -90,7 +90,7 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
   - Maps: [Google Maps: Rue Jenneval 15, Bruxelles](https://www.google.com/maps/search/?api=1&query=Rue+Jenneval+15,+Bruxelles)
   - Commons: none found: no Commons category for this place turned up in a search for "Rue Jenneval" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: maison bourgeoise Rue Jenneval Bruxelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Jenneval+Bruxelles)
-- **Rue Faider, Ixelles (Brussels-Capital Region)**. A street of *maisons bourgeoises* built in 1885–1900 in the Tenbosch quarter ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Rue Faider, Ixelles (Brussels-Capital Region)**. A street of *maisons bourgeoises* built in 1885–1900 in the Tenbosch quarter. At Nos. 35–37 stands the odd one out: a front of 1880 inspired by the Flemish Renaissance, wholly asymmetrical, with oriels, turrets and a half gable ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
   - Maps: [Google Maps: Rue Faider, Ixelles](https://www.google.com/maps/search/?api=1&query=Rue+Faider,+Ixelles)
   - Commons: [Commons: Rue Faider/Faiderstraat](https://commons.wikimedia.org/wiki/Category:Rue_Faider/Faiderstraat) (category, 2 files and 2 subcategories; 1 dated before 1946, the latest 1895) (pick photographs from before 1945)
   - Images: [Google Images: maison bourgeoise Rue Faider Ixelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Faider+Ixelles)

@@ -78,7 +78,7 @@ The style runs from 1610 to 1661, with Paris and Amiens among its places, and it
 
 ## 11. Real examples
 
-- **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)).
+- **Place des Vosges, Paris (Île-de-France)**. The founding ensemble of 1605–1612, protected as Mérimée PA00086476, with real and fake brick side by side ([Place des Vosges](https://fr.wikipedia.org/wiki/Place_des_Vosges)). Red brick with stone quoins stands over vaulted arcades on square pillars, and steep blue slate roofs carry pedimented dormers with smaller ones above ([en.wikipedia: Place des Vosges](https://en.wikipedia.org/wiki/Place_des_Vosges)).
   - Maps: [Google Maps: Place des Vosges, Paris](https://www.google.com/maps/search/?api=1&query=Place+des+Vosges,+Paris)
   - Commons: [Commons: Category:Place des Vosges (Paris)](https://commons.wikimedia.org/wiki/Category:Place_des_Vosges_%28Paris%29) (category, 238 files and 11 subcategories; 6 dated before 1946, the latest 1934; parent categories include Louis XIII style and Brick buildings in Paris) · [Commons: Historical images of Place des Vosges](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Place_des_Vosges) (subcategory, 50 files, old views by its title)
   - Images: [Google Images: brique et pierre Place des Vosges Paris](https://www.google.com/search?tbm=isch&q=brique+et+pierre+Place+des+Vosges+Paris)

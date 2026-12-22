@@ -90,7 +90,7 @@ The walled old town of Nuremberg, Sebald and Lorenz sides, in Middle Franconia (
   - Maps: {{MAPS: Fembohaus, Burgstraße 15, Nürnberg}}
   - Commons: [Commons: Fembohaus Nürnberg](https://commons.wikimedia.org/wiki/Category:Fembohaus_N%C3%BCrnberg) (category, 285 files; 3 dated before 1946, the latest 1906) · [Commons: File:Nürnberg (7499531186).jpg](https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_%287499531186%29.jpg) (file; the Burgstraße in 1910) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Nürnberger Bürgerhaus Fembohaus Nürnberg}}
-- **Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nuremberg (Bavaria)**. About 1420, the stone-and-timber type with a half-hipped roof; it survived severe damage and reopened in 1949 ([Wikipedia: Albrecht-Dürer-Haus](https://de.wikipedia.org/wiki/Albrecht-D%C3%BCrer-Haus)).
+- **Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nuremberg (Bavaria)**. About 1420, the stone-and-timber type with a half-hipped roof; it survived severe damage and reopened in 1949 ([Wikipedia: Albrecht-Dürer-Haus](https://de.wikipedia.org/wiki/Albrecht-D%C3%BCrer-Haus)). The two lower storeys are sandstone, the upper ones timber-framed; the large dormer dates from the restoration of 1909 ([en.wikipedia: Albrecht Dürer's House](https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer's_House)).
   - Maps: {{MAPS: Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nürnberg}}
   - Commons: [Commons: Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:Albrecht-D%C3%BCrer-Haus) (category, 69 files; 3 dated before 1946, the latest 1905) · [Commons: History of Albrecht-Dürer-Haus](https://commons.wikimedia.org/wiki/Category:History_of_Albrecht-D%C3%BCrer-Haus) (category, 44 files; 33 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: {{IMAGES: Nürnberger Bürgerhaus Albrecht-Dürer-Haus}}
@@ -232,7 +232,7 @@ Lower Saxony and the Harz towns now in Saxony-Anhalt, with Brunswick, Hildesheim
   - Maps: {{MAPS: Eickesches Haus, Marktstraße, Einbeck}}
   - Commons: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a postcard of 1900) (pick photographs from before 1945)
   - Images: {{IMAGES: niedersächsisches Fachwerkhaus Eickesches Haus Einbeck}}
-- **Brusttuch, Hoher Weg, Goslar (Lower Saxony)**. The carved corner house of 1521–1526 with its steep roof, standing in a town that came through the war intact ([Wikipedia: Brusttuch (Goslar)](https://de.wikipedia.org/wiki/Brusttuch_(Goslar)); [Wikipedia: Goslar](https://de.wikipedia.org/wiki/Goslar)).
+- **Brusttuch, Hoher Weg, Goslar (Lower Saxony)**. The carved corner house of 1521–1526 with its steep roof, standing in a town that came through the war intact ([Wikipedia: Brusttuch (Goslar)](https://de.wikipedia.org/wiki/Brusttuch_(Goslar)); [Wikipedia: Goslar](https://de.wikipedia.org/wiki/Goslar)). The upper floor is one carved picture frieze that mixes figures of ancient myth with popular ones such as the *Butterhanne*, a maid at her churn ([Wikipedia: Brusttuch (Goslar)](https://de.wikipedia.org/wiki/Brusttuch_(Goslar))).
   - Maps: {{MAPS: Brusttuch, Goslar}}
   - Commons: [Commons: File:Goslar- Brusttuch - LABW - Staatsarchiv Freiburg W 134 Nr. 007918.jpg](https://commons.wikimedia.org/wiki/File:Goslar-_Brusttuch_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._007918.jpg) (file; the house on 8 June 1935) · [Commons: Brusttuch](https://commons.wikimedia.org/wiki/Category:Brusttuch) (category, 46 files; 5 dated before 1946, the latest 1912) · [Commons: Schnitzarbeiten am Haus Brusttuch](https://commons.wikimedia.org/wiki/Category:Schnitzarbeiten_am_Haus_Brusttuch) (category, 8 files of the carvings; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Fachwerkhaus Brusttuch Goslar}}
@@ -379,7 +379,7 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
 
 #### 11. Real examples
 
-- **Königstraße, Innere Neustadt, Dresden (Saxony)**. Pöppelmann's street of 1722–1732 keeps nearly all its original Baroque houses, restored from 1990 (see the damage conflict in field 8) ([Wikipedia: Königstraße (Dresden)](https://de.wikipedia.org/wiki/K%C3%B6nigstra%C3%9Fe_(Dresden))).
+- **Königstraße, Innere Neustadt, Dresden (Saxony)**. Pöppelmann's street of 1722–1732 keeps nearly all its original Baroque houses, restored from 1990 ([Wikipedia: Königstraße (Dresden)](https://de.wikipedia.org/wiki/K%C3%B6nigstra%C3%9Fe_(Dresden))).
   - Maps: {{MAPS: Königstraße, Dresden}}
   - Commons: [Commons: Königstraße, Dresden](https://commons.wikimedia.org/wiki/Category:K%C3%B6nigstra%C3%9Fe,_Dresden) (category, 45 files; 4 dated before 1946, the latest 1913) · [Commons: File:Schumann-Dresden 187.jpg](https://commons.wikimedia.org/wiki/File:Schumann-Dresden_187.jpg) (file; the front of No. 5, from a book of 1909) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Dresdner Barock Königstraße Dresden}}
@@ -391,7 +391,7 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
   - Maps: {{MAPS: Frauenkirche, Neumarkt, Dresden}}
   - Commons: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; 16 dated before 1946, the latest 1945; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
   - Images: {{IMAGES: Dresdner Barock Frauenkirche Dresden vor 1945}}
-- **Rampische Straße 29, Dresden (Saxony)**. George Haase's burgher house of 1715–1720, the measured type of field 4; burned out in 1945, cleared in 1950–1956 and since rebuilt as a reconstruction on its original cellar ([GHND catalogue](https://archiv.neumarkt-dresden.de/rampische29/downloads/RampischeStrasse29_Bauteilekatalog.pdf)).
+- **Rampische Straße 29, Dresden (Saxony)**. George Haase's burgher house of 1715–1720, the type measured for this style; burned out in 1945, cleared in 1950–1956 and since rebuilt as a reconstruction on its original cellar ([GHND catalogue](https://archiv.neumarkt-dresden.de/rampische29/downloads/RampischeStrasse29_Bauteilekatalog.pdf)).
   - Maps: {{MAPS: Rampische Straße 29, Dresden}}
   - Commons: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 87 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
   - Images: {{IMAGES: Dresdner Barock Rampische Straße Neumarkt Dresden}}
@@ -533,7 +533,7 @@ Berlin and its then separate suburbs, after James Hobrecht's plan, approved on 1
   - Maps: {{MAPS: Hackesche Höfe, Rosenthaler Straße, Berlin}}
   - Commons: [Commons: File:Berlin, Hackesche Höfe & Hackescher Markt - 1910 (postcard).jpg](https://commons.wikimedia.org/wiki/File:Berlin,_Hackesche_H%C3%B6fe_%26_Hackescher_Markt_-_1910_%28postcard%29.jpg) (file; postcard of about 1910) · [Commons: File:Berlin, Hackesche Höfe - 1919 (postcard).jpg](https://commons.wikimedia.org/wiki/File:Berlin,_Hackesche_H%C3%B6fe_-_1919_%28postcard%29.jpg) (file; the damaged front in 1919) · [Commons: Hackesche Höfe](https://commons.wikimedia.org/wiki/Category:Hackesche_H%C3%B6fe) (category, 60 files; 1 dated before 1946, the latest 1915; parent categories include Art Nouveau architecture in Berlin) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Jugendstil Hackesche Höfe Berlin}}
-- **Ainmillerstraße 22, Munich (Bavaria)**. The Munich Jugendstil front, 1898, by Helbig and Haiger, with its shop of about 1904; it survives ([muenchenwiki: Ainmillerstraße 22](https://www.muenchenwiki.de/wiki/Ainmillerstra%C3%9Fe_22)).
+- **Ainmillerstraße 22, Munich (Bavaria)**. The Munich Jugendstil front, 1898, by Helbig and Haiger, with its shop of about 1904; it survives ([muenchenwiki: Ainmillerstraße 22](https://www.muenchenwiki.de/wiki/Ainmillerstra%C3%9Fe_22)). Four storeys under a hipped roof with a gabled centrepiece, a strongly modelled, many-coloured front with figures, and round-arched windows on the third floor only ([de.wikipedia: Mietshaus Ainmillerstraße 22](https://de.wikipedia.org/wiki/Mietshaus_Ainmillerstra%C3%9Fe_22)).
   - Maps: {{MAPS: Ainmillerstraße 22, München}}
   - Commons: [Commons: Ainmillerstraße 22 (München-Schwabing)](https://commons.wikimedia.org/wiki/Category:Ainmillerstra%C3%9Fe_22_%28M%C3%BCnchen-Schwabing%29) (category, 29 files; none dated before 1946; parent categories include Art Nouveau houses in Schwabing-Freimann) · [Commons: Römerstraße 11 (München)](https://commons.wikimedia.org/wiki/Category:R%C3%B6merstra%C3%9Fe_11_%28M%C3%BCnchen%29) (category, 14 files; none dated before 1946; the sister front of 1899)
   - Images: {{IMAGES: Münchner Jugendstil Ainmillerstraße 22}}
@@ -685,7 +685,7 @@ Mainly the 1920s, alongside the plain *Neues Bauen* but keeping ornament ([Wikip
   - Maps: {{MAPS: Chilehaus, Fischertwiete, Hamburg}}
   - Commons: [Commons: File:Das Chilehaus in Hamburg.jpg](https://commons.wikimedia.org/wiki/File:Das_Chilehaus_in_Hamburg.jpg) (file; the new building in 1925) · [Commons: Chilehaus](https://commons.wikimedia.org/wiki/Category:Chilehaus) (category, 264 files; 5 dated before 1946, the latest 1927) · [Commons: Kontorhausviertel](https://commons.wikimedia.org/wiki/Category:Kontorhausviertel) (category, 18 files, 23 subcategories; 3 dated before 1946, the latest 1916) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Backsteinexpressionismus Chilehaus Hamburg}}
-- **Sprinkenhof, Altstädter Straße 2, Hamburg (Altstadt)**. The district's largest block by floor area ([ICOMOS 2015](https://whc.unesco.org/document/152744)), with diamond-patterned clinker and Kunstmann's terracotta, its last wing of 1939–1943 (field 2); partly rebuilt in 1999–2002 ([hamburg.de](https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/themen/unesco-welterbe/welterbe-erklaert-kontorhausviertel-105904?view=); [Wikipedia (English): Sprinkenhof](https://en.wikipedia.org/wiki/Sprinkenhof)).
+- **Sprinkenhof, Altstädter Straße 2, Hamburg (Altstadt)**. The district's largest block by floor area ([ICOMOS 2015](https://whc.unesco.org/document/152744)), with diamond-patterned clinker and Kunstmann's terracotta, its last wing of 1939–1943; partly rebuilt in 1999–2002 ([hamburg.de](https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/themen/unesco-welterbe/welterbe-erklaert-kontorhausviertel-105904?view=); [Wikipedia (English): Sprinkenhof](https://en.wikipedia.org/wiki/Sprinkenhof)).
   - Maps: {{MAPS: Sprinkenhof, Altstädter Straße 2, Hamburg}}
   - Commons: [Commons: Sprinkenhof](https://commons.wikimedia.org/wiki/Category:Sprinkenhof) (category, 15 files; 1 dated before 1946, the latest 1931) · [Commons: Sprinkenhof facade decorations by Ludwig Kunstmann](https://commons.wikimedia.org/wiki/Category:Sprinkenhof_facade_decorations_by_Ludwig_Kunstmann) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Backsteinexpressionismus Sprinkenhof Hamburg}}
@@ -713,7 +713,7 @@ Mainly the 1920s, alongside the plain *Neues Bauen* but keeping ornament ([Wikip
   - Maps: {{MAPS: Behrensbau, Brüningstraße, Frankfurt-Höchst}}
   - Commons: [Commons: Behrensbau](https://commons.wikimedia.org/wiki/Category:Behrensbau) (category, 51 files; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Behrensbau Höchst Turm und Brücke}}
-- **Rathaus Wilhelmshaven, Rathausplatz, Wilhelmshaven (Lower Saxony)**. The town hall: Fritz Höger's long dark-brick front with a water tower rising out of the middle, opened in October 1929 ([Wikipedia (de): Rathaus Wilhelmshaven](https://de.wikipedia.org/wiki/Rathaus_Wilhelmshaven)).
+- **Rathaus Wilhelmshaven, Rathausplatz, Wilhelmshaven (Lower Saxony)**. The town hall: Fritz Höger's long dark-brick front with a water tower rising out of the middle, opened in October 1929. A concrete frame stands behind the hard-burned clinker, and the 48.2 m tower holds files as well as the water tank ([Wikipedia (de): Rathaus Wilhelmshaven](https://de.wikipedia.org/wiki/Rathaus_Wilhelmshaven)).
   - Maps: {{MAPS: Rathaus Wilhelmshaven, Rathausplatz, Wilhelmshaven}}
   - Commons: [Commons: Rathaus Wilhelmshaven](https://commons.wikimedia.org/wiki/Category:Rathaus_Wilhelmshaven) (category, 39 files and 1 subcategory; 2 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Rathaus Wilhelmshaven Höger Klinker}}
@@ -840,7 +840,7 @@ Württemberg, centred on Stuttgart's Technische Hochschule, where Paul Schmitthe
   - Maps: {{MAPS: Mustersiedlung Ramersdorf, München}}
   - Commons: [Commons: Mustersiedlung Ramersdorf](https://commons.wikimedia.org/wiki/Category:Mustersiedlung_Ramersdorf) (category, 40 files, 2 subcategories; none dated before 1946)
   - Images: {{IMAGES: Mustersiedlung Ramersdorf München 1934}}
-- **Haus der Kunst, Munich (Bavaria)**. The 175 m colonnaded limestone block of 1933–1937, almost undamaged in the war, its south steps reduced in 1971 ([Wikipedia: Haus der Kunst](https://de.wikipedia.org/wiki/Haus_der_Kunst)).
+- **Haus der Kunst, Munich (Bavaria)**. The 175 m colonnaded limestone block of 1933–1937, almost undamaged in the war, its south steps reduced in 1971. A portico of 21 bays stands before each long side, with plain unfluted giant columns the full height of the building between corner pillars ([Wikipedia: Haus der Kunst](https://de.wikipedia.org/wiki/Haus_der_Kunst)).
   - Maps: {{MAPS: Haus der Kunst, München}}
   - Commons: [Commons: Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Haus_der_Kunst_Munich) (category, 98 files; 2 dated before 1946, the latest 1945; keep every flag, banner and insignia blank) · [Commons: Historical images of Haus der Kunst Munich](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Haus_der_Kunst_Munich) (subcategory, 126 files; 115 dated before 1946, the latest 1938)
   - Images: {{IMAGES: Haus der Kunst München 1937}}
@@ -968,7 +968,7 @@ Hamburg's free port, on a group of narrow islands in the Elbe 1.1 km long ([UNES
 
 #### 11. Real examples
 
-- **Block L, Speicherstadt, Hamburg (HafenCity)**. One of the three blocks least damaged in 1943 ([ICOMOS 2015](https://whc.unesco.org/document/152744)).
+- **Block L, Speicherstadt, Hamburg (HafenCity)**. One of the three blocks least damaged in 1943 ([ICOMOS 2015](https://whc.unesco.org/document/152744)). The blocks wear a Neo-Gothic coat of red brick with small towers, niches and glazed terracotta over varying frames ([en.wikipedia: Speicherstadt](https://en.wikipedia.org/wiki/Speicherstadt)).
   - Maps: {{MAPS: Speicherstadt Block L, Hamburg}}
   - Commons: [Commons: Block L (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_L_%28Speicherstadt%29) (category, 25 files, 2 subcategories; none dated before 1946; parent categories include Am Sandtorkai) · [Commons: Speicherstadt](https://commons.wikimedia.org/wiki/Category:Speicherstadt) (category, 489 files; 16 dated before 1946, the latest 1943) · [Commons: Historic photographs of Speicherstadt](https://commons.wikimedia.org/wiki/Category:Historic_photographs_of_Speicherstadt) (subcategory, 8 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Speicherstadt Block L Hamburg}}

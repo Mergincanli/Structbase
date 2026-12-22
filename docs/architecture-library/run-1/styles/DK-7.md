@@ -87,7 +87,7 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
   - Maps: [Google Maps: Politigården, Polititorvet, Copenhagen](https://www.google.com/maps/search/?api=1&query=Politig%C3%A5rden,+Polititorvet,+Copenhagen)
   - Commons: [Commons: Category:Københavns Politigård](https://commons.wikimedia.org/wiki/Category:K%C3%B8benhavns_Politig%C3%A5rd) (category, 23 files, Copenhagen Police Headquarters; 3 dated before 1946, the latest 1924)
   - Images: [Google Images: Nordic Classicism Politigården Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Politig%C3%A5rden+Copenhagen)
-- **Faaborg Museum, Faaborg (Southern Denmark)**. Carl Petersen's museum of 1912–15 ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)); its street address and later alterations are not given there.
+- **Faaborg Museum, Faaborg (Southern Denmark)**. Carl Petersen's museum of 1912–15 ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)); its street address and later alterations are not given there. A one-storey grey front, set back from the street in a concave curve with a gabled entrance portal framed by columns; the rooms behind it are painted in different colours, a dark one after a bright one ([DAC: Neoclassicism](https://dac.dk/en/magazine/neoclassicism)).
   - Maps: [Google Maps: Faaborg Museum, Faaborg](https://www.google.com/maps/search/?api=1&query=Faaborg+Museum,+Faaborg)
   - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
   - Images: [Google Images: Nordic Classicism Faaborg Museum](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Faaborg+Museum)

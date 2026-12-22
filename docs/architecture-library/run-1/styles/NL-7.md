@@ -76,11 +76,11 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
 
 ## 11. Real examples
 
-- **Tuindorp Vreewijk, the Brink, Rotterdam (Zuid-Holland)**. The garden village of 1919 onward round its green square ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)); parts were demolished and rebuilt in the 1990s and 2003–04 (field 2), so check which streets keep their original houses.
+- **Tuindorp Vreewijk, the Brink, Rotterdam (Zuid-Holland)**. The garden village of 1919 onward round its green square ([Vreewijk](https://www.wikiwand.com/nl/Vreewijk_%28Rotterdam%29)); parts were demolished and rebuilt in the 1990s and 2003–04, so check which streets keep their original houses.
   - Maps: [Google Maps: Brink, Vreewijk, Rotterdam](https://www.google.com/maps/search/?api=1&query=Brink,+Vreewijk,+Rotterdam)
   - Commons: [Commons: Vreewijk](https://commons.wikimedia.org/wiki/Category:Vreewijk) (category, 50 files and 2 subcategories; 1 dated before 1946, the latest 1939; parent categories: Garden cities in the Netherlands, Feijenoord)
   - Images: [Google Images: tuindorp Vreewijk Rotterdam](https://www.google.com/search?tbm=isch&q=tuindorp+Vreewijk+Rotterdam)
-- **De Boogerd, 's Gravenweg 69, Rotterdam (Zuid-Holland)**. Granpré Molière's white-limewashed country house of 1929–30, described as Delft School and protected since 1985 ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
+- **De Boogerd, 's Gravenweg 69, Rotterdam (Zuid-Holland)**. Granpré Molière's white-limewashed country house of 1929–30, described as Delft School and protected since 1985. A closed brick body with a saddle roof and small windows, a garage under its own saddle roof on the left and the staff door on the right ([Rotterdam Woont](https://rotterdamwoont.nl/app/uploads/2018/01/2.1929.1-projectblad-De-Boogerd-3.pdf)).
   - Maps: [Google Maps: 's Gravenweg 69, Rotterdam](https://www.google.com/maps/search/?api=1&query=%27s+Gravenweg+69,+Rotterdam)
   - Commons: [Commons: De Boogerd (Kralingen)](https://commons.wikimedia.org/wiki/Category:De_Boogerd_%28Kralingen%29) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Delftse School De Boogerd Rotterdam](https://www.google.com/search?tbm=isch&q=Delftse+School+De+Boogerd+Rotterdam)

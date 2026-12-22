@@ -76,7 +76,7 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
 
 #### 11. Real examples
 
-- **Linescio, Valle Maggia (Ticino)**. A protected village of slab-roofed houses and stalls on terraces ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
+- **Linescio, Valle Maggia (Ticino)**. A protected village of slab-roofed houses and stalls on terraces. The federal inventory gives its siting and its spaces top marks: mostly stone-slab roofs above steep terraces held by walls of bare cut stone ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
   - Maps: {{MAPS: Linescio, Ticino}}
   - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
   - Images: {{IMAGES: tetto in piode Linescio}}
@@ -84,7 +84,7 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
   - Maps: {{MAPS: Sonogno, Ticino}}
   - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; 5 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: {{IMAGES: tetti in piode Sonogno}}
-- **Via Briona, Domodossola (Piedmont, Italy)**. The Italian side in a town: a street of houses with "tetti in piode" ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+- **Via Briona, Domodossola (Piedmont, Italy)**. The Italian side in a town: a street of houses with "tetti in piode". The nearby market square shows the same old town at its best: 15th-century arcades with carved capitals under houses with balconies and small loggias ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
   - Maps: {{MAPS: Via Briona, Domodossola}}
   - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects; none dated before 1946) · [Commons: Historical images of Domodossola](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Domodossola) (subcategory, 24 files, old views by its title) · [Commons: History of Domodossola](https://commons.wikimedia.org/wiki/Category:History_of_Domodossola) (subcategory, 5 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: tetti in piode Via Briona Domodossola}}
@@ -320,15 +320,15 @@ Carl Schwatlo with Wilhelm Tuckermann, and J. W. Schwedler for the iron dome: th
 
 #### 11. Real examples
 
-- **Former Prussian Royal Post, Stettin (Szczecin, West Pomerania)**. Between the Port Gate and the Royal Bastion, still a post office ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)).
+- **Former Prussian Royal Post, Stettin (Szczecin, West Pomerania)**. Between the Port Gate and the Royal Bastion, still a post office. Three storeys of red, partly glazed brick on a high stone base, richly decorated, with wrought-steel railings ([visitszczecin](https://visitszczecin.eu/en/culture/352-former-seat-prussian-royal-post-currently-polish-post)); the counter hall has columns and a glass roof ([de.wikipedia: Hauptpost (Stettin)](https://de.wikipedia.org/wiki/Hauptpost_%28Stettin%29)).
   - Maps: {{MAPS: Former Prussian Royal Post, Szczecin}}
   - Commons: [Commons: Post Office No 2 in Szczecin](https://commons.wikimedia.org/wiki/Category:Post_Office_No_2_in_Szczecin) (category, 27 files; none dated before 1946; check it is this building) (pick photographs from before 1945)
   - Images: {{IMAGES: Prussian red-brick post office Szczecin}}
-- **Main station, Danzig (Gdańsk Główny, Pomerania)**. Restored after 1945 and in 2017–2023, so not clean pre-war fabric ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
+- **Main station, Danzig (Gdańsk Główny, Pomerania)**. Restored after 1945 and in 2017–2023, so not clean pre-war fabric. A tall tower beside a hall with a sloping roof makes its outline, which German railways then copied as far as Luxembourg ([en.wikipedia: Gdańsk Główny](https://en.wikipedia.org/wiki/Gdańsk_Główny_railway_station)).
   - Maps: {{MAPS: Gdańsk Główny, Gdańsk}}
   - Commons: [Commons: Gdańsk Główny](https://commons.wikimedia.org/wiki/Category:Gda%C5%84sk_G%C5%82%C3%B3wny) (category, 117 files; 7 dated before 1946, the latest 1914) · [Commons: Danzig Vor dem Hauptbahnhof.JPG](https://commons.wikimedia.org/wiki/File:Danzig_Vor_dem_Hauptbahnhof.JPG) (dated 1905 in its metadata)
   - Images: {{IMAGES: Danzig Hauptbahnhof red brick station}}
-- **Postfuhramt, Oranienburger Straße, Berlin-Mitte (Berlin)**. The yellow-clinker variant in North Italian early Renaissance dress ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)).
+- **Postfuhramt, Oranienburger Straße, Berlin-Mitte (Berlin)**. The yellow-clinker variant in North Italian early Renaissance dress. Red and turquoise-blue bands, moulded bricks and terracotta stand out on the yellow walls under a dome of Byzantine cast ([en.wikipedia: Postfuhramt](https://en.wikipedia.org/wiki/Postfuhramt)); the wing on Oranienburger Straße burned out in 1944 down to the first floor ([de.wikipedia: Postfuhramt](https://de.wikipedia.org/wiki/Postfuhramt)).
   - Maps: {{MAPS: Postfuhramt, Oranienburger Straße, Berlin}}
   - Commons: [Commons: Postfuhramt (Berlin)](https://commons.wikimedia.org/wiki/Category:Postfuhramt_%28Berlin%29) (category, 97 files; 16 dated before 1946, the latest 1945) · [Commons: Fotothek df pk 0000139 019 Reportagen.jpg](https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000139_019_Reportagen.jpg) (dated 1945 in its metadata)
   - Images: {{IMAGES: Postfuhramt Berlin}}
@@ -453,7 +453,7 @@ The Wolgaster Actien-Gesellschaft für Holzbearbeitung: Villa Undine and Herings
 
 #### 11. Real examples
 
-- **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)).
+- **Villa Oechsler, Delbrückstraße 5, Heringsdorf (Usedom)**. A listed monument ([Heringsdorf monument list](https://de.wikipedia.org/wiki/Liste_der_Baudenkmale_in_Heringsdorf)). Each front has a portico with a triangular pediment; the one to the sea has Ionic columns of Swedish porphyry and a glass mosaic of bathing Graces by Antonio Salviati ([de.wikipedia: Villa Oechsler](https://de.wikipedia.org/wiki/Villa_Oechsler)).
   - Maps: {{MAPS: Delbrückstraße 5, Heringsdorf}}
   - Commons: [Commons: Villa Oechsler (Heringsdorf)](https://commons.wikimedia.org/wiki/Category:Villa_Oechsler_%28Heringsdorf%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Bäderarchitektur Villa Oechsler Heringsdorf}}

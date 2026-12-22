@@ -64,15 +64,15 @@ Data: the `NL-1` row of [run4_village_types.csv](../run4_village_types.csv) and 
 
 ## 9. Real examples
 
-- **Elst (Gelderland)**. The round-village model; its Reformed church and tower were rebuilt only after 1953 ([De Betuwe (1968)](https://dbnl.org/tekst/beau018betu01_01/beau018betu01_01_0012.php)).
+- **Elst (Gelderland)**. The round-village model; its Reformed church was restored in 1949–53 and the tower after that. The village lay round inside an oval road until the war destroyed nearly all of it; the church is of brick, the lowest stage of its tower faced in tuff, with a long main nave, a lower and narrower north aisle, a porch on the south and a deep choir closed by three sides ([De Betuwe (1968)](https://dbnl.org/tekst/beau018betu01_01/beau018betu01_01_0012.php)).
   - Maps: [Google Maps: Elst, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Elst,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:Prikkeldraadversperring over spoorbaan Arnhem-Nijmegen bij Elst (Bestanddeelnr 900-5249)](https://commons.wikimedia.org/wiki/File:Prikkeldraadversperring_over_spoorbaan_Arnhem-Nijmegen_bij_Elst_Rechts_een_Nede,_Bestanddeelnr_900-5249.jpg) (file dated 1945, Nationaal Archief)
   - Images: [Google Images: Elst Gelderland 1944](https://www.google.com/search?tbm=isch&q=Elst+Gelderland+1944)
-- **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
+- **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944. Its Catholic church was destroyed and rebuilt in 1951 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
   - Maps: [Google Maps: Driel, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Driel,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:Overzicht vanuit het zuidoosten na de brand - Driel - 20064222 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuidoosten_na_de_brand_-_Driel_-_20064222_-_RCE.jpg) (file; June 1915, the church burnt out) · [Commons: File:Toren - Driel - 20064221 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Toren_-_Driel_-_20064221_-_RCE.jpg) (file; June 1915, the church tower) · [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
   - Images: [Google Images: Driel 1944](https://www.google.com/search?tbm=isch&q=Driel+1944)
-- **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945 ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
+- **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945. The 14th-century church tower was blown up in 1940, so in the war years the Reformed church stood without one ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
   - Maps: [Google Maps: Opheusden, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Opheusden,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:Toren voor en na het opblazen - Opheusden - 20177322 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Toren_voor_en_na_het_opblazen_-_Opheusden_-_20177322_-_RCE.jpg) (file dated May 1940: the tower before and after it was blown up)
   - Images: [Google Images: Opheusden 1944](https://www.google.com/search?tbm=isch&q=Opheusden+1944)

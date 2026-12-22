@@ -78,11 +78,11 @@ Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) (
 
 ## 11. Real examples
 
-- **Hofgruppe Brandösch, Trub (Emmental, canton of Bern)**. A whole farm group in place: the dated farmhouses of field 2, a *Stöckli* and a double granary of 1851 ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
+- **Hofgruppe Brandösch, Trub (Emmental, canton of Bern)**. A whole farm group in place: dated farmhouses, a *Stöckli* and a double granary of 1851. The granary carries a painted Gothic-letter inscription on its beams and door heads, and the *Stöckli* (the old couple's house) dates from 1883 ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
   - Maps: [Google Maps: Brandösch, Trub](https://www.google.com/maps/search/?api=1&query=Brand%C3%B6sch,+Trub)
   - Commons: [Commons: Bauernhaus Ober-Brandösch](https://commons.wikimedia.org/wiki/Category:Bauernhaus_Ober-Brand%C3%B6sch) (category, 9 files, which house not checked; none dated before 1946; pick photographs from before 1945) · [Commons: Stöckli, 1883 (Ober Brandösch 146a, Trub)](https://commons.wikimedia.org/wiki/Category:St%C3%B6ckli,_1883_%28Ober_Brand%C3%B6sch_146a,_Trub%29) (category, 2 files; none dated before 1946)
   - Images: [Google Images: Bernese farmhouse Ründi Brandösch Trub](https://www.google.com/search?tbm=isch&q=Bernese+farmhouse+R%C3%BCndi+Brand%C3%B6sch+Trub)
-- **Farmhouse from Ostermundigen, Ballenberg Open-Air Museum no. 331, Hofstetten bei Brienz (canton of Bern)**. The grey-painted wealthy type of 1797 with the gable arch, moved here after the 1940s ([Ballenberg 331](https://ballenberg.ch/en/331/)).
+- **Farmhouse from Ostermundigen, Ballenberg Open-Air Museum no. 331, Hofstetten bei Brienz (canton of Bern)**. The grey-painted wealthy type of 1797 with the gable arch, moved here after the 1940s. Its whole timber body is painted grey to pass for stone from afar, the gable windows are painted on, and the front is one long wall of windows under wide eaves ([Ballenberg 331](https://ballenberg.ch/en/331/)).
   - Maps: [Google Maps: Freilichtmuseum Ballenberg, Hofstetten bei Brienz](https://www.google.com/maps/search/?api=1&query=Freilichtmuseum+Ballenberg,+Hofstetten+bei+Brienz)
   - Commons: [Commons: Ballenberg 331 - Farm of Ostermundigen](https://commons.wikimedia.org/wiki/Category:Ballenberg_331_-_Farm_of_Ostermundigen) (category, 8 files, the museum setting; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Ballenberg 331 Bauernhaus Ostermundigen](https://www.google.com/search?tbm=isch&q=Ballenberg+331+Bauernhaus+Ostermundigen)

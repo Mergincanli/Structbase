@@ -142,7 +142,7 @@ The tile works are named above; Louis Brossard remodelled the Château des Toure
 
 #### 11. Real examples
 
-- **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
+- **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles. Two-storey ranges with half-timbered galleries and dormered roofs stand round a stone courtyard ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
   - Maps: {{MAPS: Hôtel-Dieu, Hospices de Beaune, Beaune}}
   - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; 1 dated before 1946, the latest 1909; parent categories include Built in France in 1457) · [Commons: Historical images of Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:Historical_images_of_H%C3%B4tel-Dieu_de_Beaune) (subcategory, 41 files, old views by its title)
   - Images: {{IMAGES: toits vernissés Hôtel-Dieu Beaune}}
@@ -222,7 +222,7 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 #### 11. Real examples
 
-- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991 ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
+- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991. It is a reinforced-concrete frame in Art Deco form ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
   - Maps: {{MAPS: Hôtel de ville de Villeurbanne}}
   - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: {{IMAGES: Art Deco hôtel de ville Villeurbanne}}
@@ -303,11 +303,11 @@ P.V. Jensen-Klint, completed by Kaare Klint ([Wikipedia](https://en.wikipedia.or
 
 #### 11. Real examples
 
-- **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)).
+- **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)). The lower half of the tower is plain yellow brick, the upper half one rippling surface, like the front of a church organ ([en.wikipedia: Grundtvig's Church](https://en.wikipedia.org/wiki/Grundtvig's_Church)); the west front steps down from the middle, and the side chapels have crow-stepped gables with tall blind niches ([lex.dk](https://lex.dk/Grundtvigskirken)).
   - Maps: {{MAPS: Grundtvigs Kirke, På Bjerget 14B, København}}
   - Commons: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory; 1 dated before 1946, the latest 1926)
   - Images: {{IMAGES: Grundtvigs Kirke Bispebjerg}}
-- **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
+- **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front. Yellow brick and red-tiled roofs run through the housing around the church, with green front gardens and sight lines towards the church ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
   - Maps: {{MAPS: Bispebjerg Torv, København}}
   - Commons: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: {{IMAGES: På Bjerget Bispebjerg trappegavl}}

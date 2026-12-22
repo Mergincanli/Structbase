@@ -84,7 +84,7 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 
 ## 11. Real examples
 
-- **József Attila utca 39, Mezőberény (Békés county, Hungary)**. In 2000 "the town's only remaining reed-roofed" old-type peasant house ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked.
+- **József Attila utca 39, Mezőberény (Békés county, Hungary)**. In 2000 "the town's only remaining reed-roofed" old-type peasant house ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)); its state today was not checked. Its half-hipped roof sits over a limewashed mud gable with one small window and two vent holes, and a post porch runs along the yard side ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)).
   - Maps: [Google Maps: József Attila utca 39, Mezőberény](https://www.google.com/maps/search/?api=1&query=J%C3%B3zsef+Attila+utca+39,+Mez%C5%91ber%C3%A9ny)
   - Commons: [Commons: Vernacular architecture of Hungary by county](https://commons.wikimedia.org/wiki/Category:Vernacular_architecture_of_Hungary_by_county) (category of 17 subcategories, no files of its own) (pick photographs from before 1945)
   - Images: [Google Images: alföldi ház nádtető Mezőberény](https://www.google.com/search?tbm=isch&q=alf%C3%B6ldi+h%C3%A1z+n%C3%A1dtet%C5%91+Mez%C5%91ber%C3%A9ny)

@@ -67,7 +67,7 @@ Data: the `NL-2` row of [run4_village_types.csv](../run4_village_types.csv) and 
 
 ## 9. Real examples
 
-- **Oosterbeek (Gelderland)**. The heart of the type; the heritage survey lists some 30 pre-1940 villas, houses and shops still standing ([DBNL: Monumenten in Nederland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php)).
+- **Oosterbeek (Gelderland)**. The heart of the type; the heritage survey lists some 30 pre-1940 villas, houses and shops still standing. The old church on Benedendorpsweg has a single nave and a three-stage tower with a tent roof, and St Bernulphus on Utrechtseweg is a three-aisled Neo-Gothic hall church with a four-stage tower ([DBNL: Monumenten in Nederland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php)).
   - Maps: [Google Maps: Oosterbeek, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Oosterbeek,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: Category:1944 in Oosterbeek](https://commons.wikimedia.org/wiki/Category:1944_in_Oosterbeek) (21 files; 20 dated before 1946, the latest 1944)
   - Images: [Google Images: Oosterbeek 1944](https://www.google.com/search?tbm=isch&q=Oosterbeek+1944)
@@ -75,7 +75,7 @@ Data: the `NL-2` row of [run4_village_types.csv](../run4_village_types.csv) and 
   - Maps: [Google Maps: Renkum, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Renkum,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: File:NIMH - 2011 - 0420 - Aerial photograph of Renkum, The Netherlands - 1920 - 1940.jpg](https://commons.wikimedia.org/wiki/File:NIMH_-_2011_-_0420_-_Aerial_photograph_of_Renkum,_The_Netherlands_-_1920_-_1940.jpg) (file; the village from the air, 1920 to 1940) · [Commons: File:C-47s dropping 1 Airborne Brigade at Renkum 1944.jpg](https://commons.wikimedia.org/wiki/File:C-47s_dropping_1_Airborne_Brigade_at_Renkum_1944.jpg) (file dated 17 September 1944) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Renkum 1944](https://www.google.com/search?tbm=isch&q=Renkum+1944)
-- **Heveadorp (Gelderland)**. The thatched factory-village face of the type, by Doorwerth ([nl.wikipedia: Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth)).
+- **Heveadorp (Gelderland)**. The thatched factory-village face of the type, by Doorwerth ([nl.wikipedia: Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth)). It was built as 83 workers' and 14 staff houses, most of them thatched, in a mix of cottage and Amsterdam School style; houses rebuilt after the war have tiles instead of thatch ([nl.wikipedia: Heveadorp](https://nl.wikipedia.org/wiki/Heveadorp)).
   - Maps: [Google Maps: Heveadorp, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Heveadorp,+Gelderland,+Netherlands)
   - 1940s photos: [Commons: Heveadorp](https://commons.wikimedia.org/wiki/Category:Heveadorp) (category, 17 files and 7 subcategories; none dated before 1946) · For wartime photographs, look up yourself: Gelders Archief and NIOD Beeldbank WO2, search "Heveadorp 1944".
   - Images: [Google Images: Heveadorp 1944](https://www.google.com/search?tbm=isch&q=Heveadorp+1944)

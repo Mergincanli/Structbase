@@ -85,7 +85,7 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Maps: {{MAPS: Sainte-Mère-Église, Manche, France}}
   - 1940s photos: [Commons: SC 190593, US medics giving blood plasma to a wounded German soldier, St. Mere Eglise, 15 June 1944](https://commons.wikimedia.org/wiki/File:SC_190593_-_U.S._medics_giving_blood_plasma_to_a_wounded_German_soldier._St._Mere_Eglise,_Normandy,_15_June,_1944._%2849622011507%29.jpg) (file dated 15 June 1944; its title names people, not buildings)
   - Images: {{IMAGES: Sainte-Mère-Église 1944}}
-- **Saint-Côme-du-Mont (Manche)**. A marsh-edge village at the north end of the Carentan causeway, whose stone spire was rebuilt after 1944 ([fr.wikipedia: Saint-Côme-du-Mont](https://fr.wikipedia.org/wiki/Saint-C%C3%B4me-du-Mont)).
+- **Saint-Côme-du-Mont (Manche)**. A marsh-edge village at the north end of the Carentan causeway, whose stone spire was rebuilt after 1944. The church keeps Flamboyant windows, a round apse and a side door of the Renaissance, and two old manors stand in the commune ([fr.wikipedia: Saint-Côme-du-Mont](https://fr.wikipedia.org/wiki/Saint-C%C3%B4me-du-Mont)).
   - Maps: {{MAPS: Saint-Côme-du-Mont, Manche, France}}
   - 1940s photos: [Commons: Saint-Côme-du-Mont](https://commons.wikimedia.org/wiki/Category:Saint-C%C3%B4me-du-Mont) (category, 20 files and 9 subcategories; none dated before 1946) · [POP Mémoire: AP56K000600, Saint-Côme-du-Mont church](https://pop.culture.gouv.fr/notice/memoire/AP56K000600) (state photograph record of 1944–1945, captioned "Clocher et toiture endommagés")
   - Images: {{IMAGES: Saint-Côme-du-Mont 1944}}
@@ -397,11 +397,11 @@ Paratroopers landed on Sainte-Mère-Église in the night of 5–6 June 1944 ([fr
   - Maps: {{MAPS: Orbec, Calvados, France}}
   - 1940s photos: [Commons: Orbec](https://commons.wikimedia.org/wiki/Category:Orbec) (category, 16 files and 3 subcategories; 2 dated before 1946, the latest 1920) · For wartime photographs, look up yourself: the Archives du Calvados postcard series (série Fi) and the Imperial War Museum, search "Orbec 1944".
   - Images: {{IMAGES: Orbec 1944}}
-- **Lisieux (Calvados)**. The carved-timber town as it was before the bombing of 6–7 June 1944, and its two-thirds ruin afterwards ([fr.wikipedia: Lisieux](https://fr.wikipedia.org/wiki/Lisieux)).
+- **Lisieux (Calvados)**. The carved-timber town as it was before the bombing of 6–7 June 1944, and its two-thirds ruin afterwards. Before 1944 it was called the "capital of carved wood": narrow streets of medieval, jettied and carved timber houses with old shops in them; the Gothic cathedral is the rare survivor ([fr.wikipedia: Lisieux](https://fr.wikipedia.org/wiki/Lisieux)).
   - Maps: {{MAPS: Lisieux, Calvados, France}}
   - 1940s photos: [Commons: Category:World War II destructions in Lisieux](https://commons.wikimedia.org/wiki/Category:World_War_II_destructions_in_Lisieux) (category with 11 files; 11 dated before 1946, the latest 1944) · [Commons: Lisieux en ruines après les bombardements alliés de juin 1944](https://commons.wikimedia.org/wiki/File:Lisieux_en_ruines_apr%C3%A8s_les_bombardements_alli%C3%A9s_de_juin_1944.jpg) (dated 1944 or later) · [Commons: File:Lisieux entrée troupes alliées.jpg](https://commons.wikimedia.org/wiki/File:Lisieux_entr%C3%A9e_troupes_alli%C3%A9es.jpg) (file; tanks in the ruined town, 1944) · [Commons: File:Maison Plantefor Lisieux.jpg](https://commons.wikimedia.org/wiki/File:Maison_Plantefor_Lisieux.jpg) (file; a timber house before the war, postcard from before May 1899) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Lisieux 1944}}
-- **Pont-l'Évêque (Calvados)**. A Touques valley town, 65 per cent destroyed by the time it was liberated on 24 August 1944 ([fr.wikipedia: Pont-l'Évêque](https://fr.wikipedia.org/wiki/Pont-l'%C3%89v%C3%AAque_(Calvados))).
+- **Pont-l'Évêque (Calvados)**. A Touques valley town, 65 per cent destroyed by the time it was liberated on 24 August 1944. Timber-framed houses survive in the Vaucelles quarter and on the cobbled Rue Vieille ([fr.wikipedia: Pont-l'Évêque](https://fr.wikipedia.org/wiki/Pont-l'%C3%89v%C3%AAque_(Calvados))).
   - Maps: {{MAPS: Pont-l'Évêque, Calvados, France}}
   - 1940s photos: [Commons: Pont LEveque Bridge August 1944](https://commons.wikimedia.org/wiki/File:Pont_LEveque_Bridge_August_1944.jpg) (dated 23 August 1944; airborne troops crossing the remains of a bridge)
   - Images: {{IMAGES: Pont-l'Évêque 1944}}

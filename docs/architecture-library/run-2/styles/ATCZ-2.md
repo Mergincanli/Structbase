@@ -80,11 +80,11 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 
 ## 11. Real examples
 
-- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of 21 listed press houses side by side, the size of one kit row (field 7) ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
+- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of 21 listed press houses side by side, the size of one kit row ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
   - Maps: [Google Maps: Kellergasse Zipf, Mailberg](https://www.google.com/maps/search/?api=1&query=Kellergasse+Zipf,+Mailberg)
   - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kellergasse Zipf Mailberg Presshaus](https://www.google.com/search?tbm=isch&q=Kellergasse+Zipf+Mailberg+Presshaus)
-- **Untere Kellergasse, Hadres (Weinviertel, Lower Austria)**. Named by the Land as the longest lane ([NÖ press, 4 November 2014](https://www.noe.gv.at/pdf/114344_kellergassen_54741_1732195698.pdf)); its length and count are in field 7.
+- **Untere Kellergasse, Hadres (Weinviertel, Lower Austria)**. Named by the Land as the longest lane ([NÖ press, 4 November 2014](https://www.noe.gv.at/pdf/114344_kellergassen_54741_1732195698.pdf)): 1,600 m with 400 cellars and press houses ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
   - Maps: [Google Maps: Untere Kellergasse, Hadres](https://www.google.com/maps/search/?api=1&query=Untere+Kellergasse,+Hadres)
   - Commons: [Commons: File:Hadres Kellergasse a.jpg](https://commons.wikimedia.org/wiki/File:Hadres_Kellergasse_a.jpg) (file; the cellar lane in April 2019) · [Commons: File:Hadres Kellergasse 22 1.jpg](https://commons.wikimedia.org/wiki/File:Hadres_Kellergasse_22_1.jpg) (file; press house No. 22 in April 2019) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Untere Kellergasse Hadres](https://www.google.com/search?tbm=isch&q=Untere+Kellergasse+Hadres)
@@ -92,7 +92,7 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
   - Maps: [Google Maps: Kellerviertel Heiligenbrunn](https://www.google.com/maps/search/?api=1&query=Kellerviertel+Heiligenbrunn)
   - Commons: [Commons: Kellerviertel, Heiligenbrunn](https://commons.wikimedia.org/wiki/Category:Kellerviertel,_Heiligenbrunn) (176 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kellerviertel Heiligenbrunn strohgedeckt](https://www.google.com/search?tbm=isch&q=Kellerviertel+Heiligenbrunn+strohgedeckt)
-- **Plže, Petrov (South Moravia, Czechia)**. About 80 cellar and press buildings, a village monument reservation ([Wikipedia (en): Petrov](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29)), some fronts white and blue (field 5).
+- **Plže, Petrov (South Moravia, Czechia)**. About 80 cellar and press buildings, a village monument reservation ([Wikipedia (en): Petrov](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29)), some fronts white and blue. The gable walls are lime-plastered with fired-tile copings, in curves that recall country Baroque ([cs.wikipedia: Plže](https://cs.wikipedia.org/wiki/Pl%C5%BEe)).
   - Maps: [Google Maps: Plže, Petrov](https://www.google.com/maps/search/?api=1&query=Pl%C5%BEe,+Petrov)
   - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; none dated before 1946; a parent category is Kellergasse in the Czech Republic) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Plže vinné sklepy Petrov](https://www.google.com/search?tbm=isch&q=Pl%C5%BEe+vinn%C3%A9+sklepy+Petrov)

@@ -84,7 +84,7 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
 
 ## 11. Real examples
 
-- **Königstraße, Innere Neustadt, Dresden (Saxony)**. Pöppelmann's street of 1722–1732 keeps nearly all its original Baroque houses, restored from 1990 (see the damage conflict in field 8) ([Wikipedia: Königstraße (Dresden)](https://de.wikipedia.org/wiki/K%C3%B6nigstra%C3%9Fe_(Dresden))).
+- **Königstraße, Innere Neustadt, Dresden (Saxony)**. Pöppelmann's street of 1722–1732 keeps nearly all its original Baroque houses, restored from 1990 ([Wikipedia: Königstraße (Dresden)](https://de.wikipedia.org/wiki/K%C3%B6nigstra%C3%9Fe_(Dresden))).
   - Maps: [Google Maps: Königstraße, Dresden](https://www.google.com/maps/search/?api=1&query=K%C3%B6nigstra%C3%9Fe,+Dresden)
   - Commons: [Commons: Königstraße, Dresden](https://commons.wikimedia.org/wiki/Category:K%C3%B6nigstra%C3%9Fe,_Dresden) (category, 45 files; 4 dated before 1946, the latest 1913) · [Commons: File:Schumann-Dresden 187.jpg](https://commons.wikimedia.org/wiki/File:Schumann-Dresden_187.jpg) (file; the front of No. 5, from a book of 1909) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Dresdner Barock Königstraße Dresden](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+K%C3%B6nigstra%C3%9Fe+Dresden)
@@ -96,7 +96,7 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
   - Maps: [Google Maps: Frauenkirche, Neumarkt, Dresden](https://www.google.com/maps/search/?api=1&query=Frauenkirche,+Neumarkt,+Dresden)
   - Commons: [Commons: Ruin of the Frauenkirche, Dresden](https://commons.wikimedia.org/wiki/Category:Ruin_of_the_Frauenkirche,_Dresden) (category, 122 files; 16 dated before 1946, the latest 1945; the ruin after February 1945, a damage reference; no category of the pre-war church was verified)
   - Images: [Google Images: Dresdner Barock Frauenkirche Dresden vor 1945](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+Frauenkirche+Dresden+vor+1945)
-- **Rampische Straße 29, Dresden (Saxony)**. George Haase's burgher house of 1715–1720, the measured type of field 4; burned out in 1945, cleared in 1950–1956 and since rebuilt as a reconstruction on its original cellar ([GHND catalogue](https://archiv.neumarkt-dresden.de/rampische29/downloads/RampischeStrasse29_Bauteilekatalog.pdf)).
+- **Rampische Straße 29, Dresden (Saxony)**. George Haase's burgher house of 1715–1720, the type measured for this style; burned out in 1945, cleared in 1950–1956 and since rebuilt as a reconstruction on its original cellar ([GHND catalogue](https://archiv.neumarkt-dresden.de/rampische29/downloads/RampischeStrasse29_Bauteilekatalog.pdf)).
   - Maps: [Google Maps: Rampische Straße 29, Dresden](https://www.google.com/maps/search/?api=1&query=Rampische+Stra%C3%9Fe+29,+Dresden)
   - Commons: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 87 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
   - Images: [Google Images: Dresdner Barock Rampische Straße Neumarkt Dresden](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+Rampische+Stra%C3%9Fe+Neumarkt+Dresden)

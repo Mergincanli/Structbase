@@ -82,7 +82,7 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
 
 #### 11. Real examples
 
-- **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Chemin de la Corniche, Luxembourg City (Luxembourg)**. The row the walk singles out for the local house type; dates and later changes of single houses are not given. The guide gives the type: fronts of two, three or five bays of windows under steep, four-sided roofs, on the ramparts of the 17th century ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: {{MAPS: Chemin de la Corniche, Luxembourg}}
   - Commons: [Commons: Chemin de la Corniche](https://commons.wikimedia.org/wiki/Category:Chemin_de_la_Corniche) (category, 34 files and 1 subcategory; 1 dated before 1946, the latest 1917) (pick photographs from before 1945)
   - Images: {{IMAGES: Luxembourg old quarters Chemin de la Corniche}}
@@ -90,7 +90,7 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
   - Maps: {{MAPS: 21 rue Munster, Luxembourg}}
   - Commons: [Commons: Grund (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Grund_%28Luxembourg_City%29) (district category, 355 files and 20 subcategories; 22 dated before 1946, the latest 1939; not specific to this house)
   - Images: {{IMAGES: Luxembourg old quarters rue Munster Grund}}
-- **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
+- **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk. The casemates were cut into the sandstone in the 17th and 18th centuries ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: {{MAPS: Casemates du Bock, Montée de Clausen, Luxembourg}}
   - Commons: [Commons: File:06540-Luxemburg-1905-Rochers du Bock et pour du Stierchen-Brück & Sohn Kunstverlag.jpg](https://commons.wikimedia.org/wiki/File:06540-Luxemburg-1905-Rochers_du_Bock_et_pour_du_Stierchen-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (file; postcard of 1905, the Bock rock with its openings) · [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
   - Images: {{IMAGES: Luxembourg fortress Bock casemates Castle Bridge}}
@@ -222,7 +222,7 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Maps: {{MAPS: Spuerkeess, Place de Metz, Luxembourg}}
   - Commons: [Commons: Spuerkeess Building (Place de Metz)](https://commons.wikimedia.org/wiki/Category:Spuerkeess_Building_%28Place_de_Metz%29) (category, 120 files and 1 subcategory; none dated before 1946) · [Commons: Building ornaments on Banque et caisse d'épargne de l'État](https://commons.wikimedia.org/wiki/Category:Building_ornaments_on_Banque_et_caisse_d'%C3%A9pargne_de_l'%C3%89tat) (category, 12 files of ornament details; none dated before 1946)
   - Images: {{IMAGES: Belle Époque Luxembourg Spuerkeess Place de Metz}}
-- **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
+- **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed. Ashlar from Ernzen near Larochette on a basalt base, with a round tower set against the square one of the savings bank and a front modelled on Berlin office buildings ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
   - Maps: {{MAPS: 2 Place de Metz, Luxembourg}}
   - Commons: [Commons: Ancien siège CECA (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Ancien_si%C3%A8ge_CECA_%28Luxembourg%29) (category, 16 files; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Belle Époque Luxembourg railway administration Place de Metz}}

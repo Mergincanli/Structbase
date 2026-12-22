@@ -220,7 +220,7 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
 
 #### 11. Real examples
 
-- **St Nicholas Church (sv. Mikuláš), Malostranské náměstí, Prague (Bohemia)**. The dome and belfry that dominate Malá Strana, built 1703–1756 ([Wikipedia](https://en.wikipedia.org/wiki/St._Nicholas_Church_(Malá_Strana))); no war damage is documented.
+- **St Nicholas Church (sv. Mikuláš), Malostranské náměstí, Prague (Bohemia)**. The dome and belfry that dominate Malá Strana, built 1703–1756 ([Wikipedia](https://en.wikipedia.org/wiki/St._Nicholas_Church_(Malá_Strana))); no war damage is documented. The copper-covered dome and the slim belfry are the same height, 79 m, side by side ([de.wikipedia: St. Nikolaus auf der Kleinseite](https://de.wikipedia.org/wiki/St._Nikolaus_auf_der_Kleinseite)).
   - Maps: {{MAPS: Kostel svatého Mikuláše, Malostranské náměstí, Praha}}
   - Commons: [Commons: Church of Saint Nicholas in Malá Strana](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Nicholas_in_Mal%C3%A1_Strana) (category, 130 files; 8 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Baroque St Nicholas Malá Strana dome}}
@@ -228,11 +228,11 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
   - Maps: {{MAPS: Tomášská 26/4, Praha}}
   - Commons: [Commons: Dům U Zlatého jelena (Tomášská)](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Zlat%C3%A9ho_jelena_%28Tom%C3%A1%C5%A1sk%C3%A1%29) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Baroque house U Zlatého jelena Tomášská}}
-- **Nerudova, Malá Strana, Prague (Bohemia)**. A street of burgher houses and palaces with signs such as U Červeného lva ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)).
+- **Nerudova, Malá Strana, Prague (Bohemia)**. A street of burgher houses and palaces with signs such as U Červeného lva ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)). Most houses have medieval cores with vaulted Gothic cellars, were rebuilt after the fire of 1541 and wear Baroque or Classicist fronts ([fr.wikipedia: Rue Nerudova](https://fr.wikipedia.org/wiki/Rue_Nerudova)); one palace balcony rests on two carved Moors ([it.wikipedia: Nerudova](https://it.wikipedia.org/wiki/Nerudova)).
   - Maps: {{MAPS: Nerudova, Praha}}
   - Commons: [Commons: Nerudova (Prague)](https://commons.wikimedia.org/wiki/Category:Nerudova_%28Prague%29) (category, 268 files; 1 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Baroque house signs Nerudova}}
-- **U Tří pštrosů, by the Malá Strana bridge tower, Prague (Bohemia)**. A house named for its painted sign of three ostriches ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)).
+- **U Tří pštrosů, by the Malá Strana bridge tower, Prague (Bohemia)**. A house named for its painted sign of three ostriches ([Kudy z nudy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr)). Remnants of a wall painting of 1606 survive on the front ([fr.wikipedia: Maison Aux Trois Autruches](https://fr.wikipedia.org/wiki/Maison_Aux_Trois_Autruches)), under an early Baroque top floor with scrolled gables ([cs.wikipedia: Dům U Tří pštrosů](https://cs.wikipedia.org/wiki/D%C5%AFm_U_T%C5%99%C3%AD_p%C5%A1tros%C5%AF)).
   - Maps: {{MAPS: Dům U Tří pštrosů, Praha}}
   - Commons: [Commons: U tří pštrosů](https://commons.wikimedia.org/wiki/Category:U_t%C5%99%C3%AD_p%C5%A1tros%C5%AF) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Baroque house sign U Tří pštrosů}}
@@ -362,11 +362,11 @@ South Bohemian folk Baroque. Czech *selské baroko* ("peasant Baroque"), also *l
   - Maps: {{MAPS: Holašovice 3, Holašovice}}
   - Commons: [Commons: House No. 3 (Holašovice)](https://commons.wikimedia.org/wiki/Category:House_No._3_%28Hola%C5%A1ovice%29) (category, 9 files; none dated before 1946) · [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category, 77 files and 8 subcategories; none dated before 1946; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: selské baroko Holašovice farmstead gable}}
-- **Plástovice (South Bohemia)**. A village of stone, richly decorated and painted gables on once-wooden, thatched farms, a heritage reserve since 1995 ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
+- **Plástovice (South Bohemia)**. A village of stone, richly decorated and painted gables on once-wooden, thatched farms, a heritage reserve since 1995. Local master masons built the gables, called "farmers' Baroque" ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
   - Maps: {{MAPS: Plástovice, České Budějovice District}}
   - Commons: [Commons: Plástovice](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice) (category, 10 files; none dated before 1946) · [Commons: Plástovice čp. 14](https://commons.wikimedia.org/wiki/Category:Pl%C3%A1stovice_%C4%8Dp._14) (category, 1 file; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: selské baroko Plástovice gables}}
-- **Dolní Nakvasovice (Prachatice District)**. Bursa's most mature gables, with paintings, sayings and stucco reliefs ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)).
+- **Dolní Nakvasovice (Prachatice District)**. Bursa's most mature gables, with paintings, sayings and stucco reliefs. Bursa's marks are bulging columns, windows shaped like a double bass, shells at the gable top, scrolls and half-round pediments on pilasters ([archiweb](https://www.archiweb.cz/en/n/home/zednicky-mistr-jakub-bursa-patril-k-tvurcum-jihoceskeho-selskeho-baroka)).
   - Maps: {{MAPS: Dolní Nakvasovice, Prachatice District}}
   - Commons: [Commons: Dolní Nakvasovice](https://commons.wikimedia.org/wiki/Category:Doln%C3%AD_Nakvasovice) (category, 27 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: selské baroko Bursa gable Dolní Nakvasovice}}
@@ -495,7 +495,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 #### 11. Real examples
 
-- **Obecní dům (Municipal House), náměstí Republiky 5, Prague (Bohemia)**. Polívka and Balšánek's civic house with the mosaic arch, the dome and Šaloun's groups ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); standing, renovated in 1994–97 ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))).
+- **Obecní dům (Municipal House), náměstí Republiky 5, Prague (Bohemia)**. Polívka and Balšánek's civic house with the mosaic arch, the dome and Šaloun's groups ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); standing, renovated in 1994–97 ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))). The mosaic is Karel Špillar's *Homage to Prague*, over the entrance ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)).
   - Maps: {{MAPS: Obecní dům, náměstí Republiky 5, Praha}}
   - Commons: [Commons: Municipal House (Prague)](https://commons.wikimedia.org/wiki/Category:Municipal_House_%28Prague%29) (category, 197 files; 9 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Art Nouveau Obecní dům}}
@@ -640,7 +640,7 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
   - Maps: {{MAPS: Dům U Černé Matky Boží, Celetná 34, Praha}}
   - Commons: [Commons: House of the Black Madonna](https://commons.wikimedia.org/wiki/Category:House_of_the_Black_Madonna) (category, 55 files; 3 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: {{IMAGES: Czech Cubism House of the Black Madonna Prague}}
-- **Hodek house, Neklanova 98/30, Prague (Bohemia)**. A rental house of 1913–14 on the Vyšehrad slope, with diagonal surfaces, lozenges, a corner loggia and a corner pillar ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek); [pragitecture](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)).
+- **Hodek house, Neklanova 98/30, Prague (Bohemia)**. A rental house of 1913–14 on the Vyšehrad slope, with diagonal surfaces, lozenges, a corner loggia and a corner pillar ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek); [pragitecture](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)). It has five upper floors, and a garage gate was cut into the Neklanova side in 1939 ([cs.wikipedia: Kubistický dům v Neklanově ulici](https://cs.wikipedia.org/wiki/Kubistick%C3%BD_d%C5%AFm_v_Neklanov%C4%9B_ulici)).
   - Maps: {{MAPS: Neklanova 98/30, Praha}}
   - Commons: [Commons: Cubist house Vyšehrad č. p. 98](https://commons.wikimedia.org/wiki/Category:Cubist_house_Vy%C5%A1ehrad_%C4%8D._p._98) (category, 33 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Czech Cubism Hodek house Neklanova Vyšehrad}}
@@ -648,7 +648,7 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
   - Maps: {{MAPS: Kovařovicova vila, Libušina 3, Praha}}
   - Commons: [Commons: Kovařovicova vila](https://commons.wikimedia.org/wiki/Category:Kova%C5%99ovicova_vila) (category, 41 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: {{IMAGES: Czech Cubism Kovařovic villa Vyšehrad}}
-- **Diamant, corner of Spálená and Lazarská, Prague (Bohemia)**. A rental house of 1912–13 with two corner oriels and a Cubist aedicule on the street ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); [estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
+- **Diamant, corner of Spálená and Lazarská, Prague (Bohemia)**. A rental house of 1912–13 with two corner oriels and a Cubist aedicule on the street ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); [estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)). The name comes from fronts broken up like the facets of a cut diamond ([fr.wikipedia: Maison Diamant](https://fr.wikipedia.org/wiki/Maison_Diamant)).
   - Maps: {{MAPS: Dům Diamant, Spálená, Praha}}
   - Commons: [Commons: Diamant House (Prague)](https://commons.wikimedia.org/wiki/Category:Diamant_House_%28Prague%29) (category, 39 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Czech Cubism Diamant house Spálená Prague}}
@@ -779,7 +779,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
   - Maps: {{MAPS: Palác Adria, Jungmannova 31, Praha}}
   - Commons: [Commons: Adria Palace (Prague)](https://commons.wikimedia.org/wiki/Category:Adria_Palace_%28Prague%29) (category, 64 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Rondocubism Adria Palace Prague}}
-- **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)). Six upper floors fill a whole street block, with oriels, balconies and a strong main cornice ([cs.wikipedia: Radiopalác](https://cs.wikipedia.org/wiki/Radiopal%C3%A1c)).
   - Maps: {{MAPS: Radiopalác, Vinohradská 40, Praha}}
   - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category, 15 files; 2 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: {{IMAGES: Rondocubism Radiopalác Vinohradská Prague}}

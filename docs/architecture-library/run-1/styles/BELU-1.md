@@ -84,7 +84,7 @@ Ardennes schist-and-slate house. *Maison ardennaise* and *Eislécker Haus* are t
   - Maps: [Google Maps: Weicherdange, Clervaux, Luxembourg](https://www.google.com/maps/search/?api=1&query=Weicherdange,+Clervaux,+Luxembourg)
   - Commons: [Commons: Weicherdange](https://commons.wikimedia.org/wiki/Category:Weicherdange) (category, 29 files and 2 subcategories; 2 dated before 1946, the latest 1927) (the village, not this farmstead; pick photographs from before 1945)
   - Images: [Google Images: Weicherdange Eislek farmhouse](https://www.google.com/search?tbm=isch&q=Weicherdange+Eislek+farmhouse)
-- **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945 (field 8); since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
+- **Houffalize (Ourthe valley, Belgium)**. A ruin reference only: bombed in January 1945; since 350 houses were ruined, most of the present town is post-war ([Liberation Route: Houffalize](https://liberationroute.com/pois/804/houffalize-44-collateral-damage)).
   - Maps: [Google Maps: Houffalize, Belgium](https://www.google.com/maps/search/?api=1&query=Houffalize,+Belgium)
   - Commons: [Commons: Photograph of Damage Done in Houffalize, Belgium](https://commons.wikimedia.org/wiki/File:Photograph_of_Damage_Done_in_Houffalize,_Belgium_-_NARA_-_12010159.jpg) (file; NARA caption: shelling damage in Houffalize, retaken by the 2nd Armored Division; dated 18 January 1945)
   - Images: [Google Images: Houffalize January 1945 damage](https://www.google.com/search?tbm=isch&q=Houffalize+January+1945+damage)

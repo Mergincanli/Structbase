@@ -85,11 +85,11 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 ## 11. Real examples
 
-- **The Three Brothers, Mazā Pils iela 17, 19 and 21, Riga (Latvia)**. The defining group of three gable types (field 4); standing, but No. 17 was restored in 1955–57, so its present surface is post-war ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
+- **The Three Brothers, Mazā Pils iela 17, 19 and 21, Riga (Latvia)**. The defining group of three gable types; standing, but No. 17 was restored in 1955–57, so its present surface is post-war ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
   - Maps: [Google Maps: Mazā Pils iela 17, Rīga](https://www.google.com/maps/search/?api=1&query=Maz%C4%81+Pils+iela+17,+R%C4%ABga)
   - Commons: [Commons: Three Brothers (Riga)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Riga%29) (category, 95 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga gabled house Three Brothers Mazā Pils iela](https://www.google.com/search?tbm=isch&q=Old+Riga+gabled+house+Three+Brothers+Maz%C4%81+Pils+iela)
-- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7), part of regional monument No. 6592, "dwelling house and warehouse" ([VNĪ: monument instructions](https://sludinajumi.vni.lv/uploads/2025/05/Arhitekturas_pieminekla_noradijumi_6592.pdf)). Its date is uncertain: the survey made for its auction, since taken offline, said "1750", probably a typo; it noted a 1960s floor layer and no war damage.
+- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse, part of regional monument No. 6592, "dwelling house and warehouse" ([VNĪ: monument instructions](https://sludinajumi.vni.lv/uploads/2025/05/Arhitekturas_pieminekla_noradijumi_6592.pdf)). Its date is uncertain: the survey made for its auction, since taken offline, said "1750", probably a typo; it noted a 1960s floor layer and no war damage.
   - Maps: [Google Maps: Peitavas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Peitavas+iela+10,+R%C4%ABga)
   - Commons: [Commons: File:RigaPeitavas10-12.jpg](https://commons.wikimedia.org/wiki/File:RigaPeitavas10-12.jpg) (file; Nos. 10 to 12 in September 2016) · [Commons: Peitavas iela](https://commons.wikimedia.org/wiki/Category:Peitavas_iela) (category, 19 files and 2 subcategories; none dated before 1946; the street) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Old Riga warehouse Peitavas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Peitavas+iela)

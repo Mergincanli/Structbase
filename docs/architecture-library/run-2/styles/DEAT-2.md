@@ -85,11 +85,11 @@ Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 10 examp
 
 ## 11. Real examples
 
-- **Wieskirche, Steingaden (Upper Bavaria)**. The pink-and-white Rococo pilgrimage church, 1744–1754, its interior finished in 1757; no war damage is named ([de.wikipedia: Wieskirche](https://de.wikipedia.org/wiki/Wieskirche)).
+- **Wieskirche, Steingaden (Upper Bavaria)**. The pink-and-white Rococo pilgrimage church, 1744–1754, its interior finished in 1757; no war damage is named. The west front swells forward with limestone half-columns, and pilasters on a continuous base divide the long walls ([de.wikipedia: Wieskirche](https://de.wikipedia.org/wiki/Wieskirche)).
   - Maps: [Google Maps: Wieskirche, Steingaden](https://www.google.com/maps/search/?api=1&query=Wieskirche,+Steingaden)
   - Commons: [Commons: Wieskirche](https://commons.wikimedia.org/wiki/Category:Wieskirche) (category, 1 file, 5 subcategories that hold the photographs; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Wieskirche Steingaden Rokoko](https://www.google.com/search?tbm=isch&q=Wieskirche+Steingaden+Rokoko)
-- **St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald (Bavaria)**. A painted tower of 1746 with octagonal upper stages, in a painted-façade town; no war damage is named ([de.wikipedia: St. Peter und Paul (Mittenwald)](https://de.wikipedia.org/wiki/St._Peter_und_Paul_(Mittenwald))).
+- **St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald (Bavaria)**. A painted tower of 1746 with octagonal upper stages, in a painted-façade town; no war damage is named. The church stands beside the tower; Ionic pilasters frame the second stage and scrolls stand before the slanting sides of the third ([de.wikipedia: St. Peter und Paul (Mittenwald)](https://de.wikipedia.org/wiki/St._Peter_und_Paul_(Mittenwald))).
   - Maps: [Google Maps: St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald](https://www.google.com/maps/search/?api=1&query=St.+Peter+und+Paul,+Matthias-Klotz-Stra%C3%9Fe+2,+Mittenwald)
   - Commons: [Commons: St. Peter und Paul (Mittenwald)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Mittenwald%29) (category, 44 files; 1 dated before 1946, the latest 1938) · [Commons: File:CH-NB - Deutschland, Mittenwald- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-18-049.jpg](https://commons.wikimedia.org/wiki/File:CH-NB_-_Deutschland,_Mittenwald-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-18-049.jpg) (dated 1938; its title names houses in Mittenwald)
   - Images: [Google Images: St. Peter und Paul Mittenwald Kirchturm](https://www.google.com/search?tbm=isch&q=St.+Peter+und+Paul+Mittenwald+Kirchturm)
@@ -97,7 +97,7 @@ Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 10 examp
   - Maps: [Google Maps: Basilika Wilten, Innsbruck](https://www.google.com/maps/search/?api=1&query=Basilika+Wilten,+Innsbruck)
   - Commons: [Commons: Wiltener Basilika](https://commons.wikimedia.org/wiki/Category:Wiltener_Basilika) (category, 84 files; 5 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Basilika Wilten Innsbruck Türme](https://www.google.com/search?tbm=isch&q=Basilika+Wilten+Innsbruck+T%C3%BCrme)
-- **Pfarrkirche St. Nikolaus, Tannheim (Tyrol)**. The Tyrolean village type at full size, built in 1725–1729 and renovated in 1990–1997 ([de.wikipedia: Pfarrkirche Tannheim](https://de.wikipedia.org/wiki/Pfarrkirche_Tannheim)).
+- **Pfarrkirche St. Nikolaus, Tannheim (Tyrol)**. The Tyrolean village type at full size, built in 1725–1729 and renovated in 1990–1997. A massive nave under one saddle roof, a west tower, round-headed, half-round and oval windows, and wooden shingles on the west side of church and tower ([de.wikipedia: Pfarrkirche Tannheim](https://de.wikipedia.org/wiki/Pfarrkirche_Tannheim)).
   - Maps: [Google Maps: Pfarrkirche St. Nikolaus, Tannheim, Tirol](https://www.google.com/maps/search/?api=1&query=Pfarrkirche+St.+Nikolaus,+Tannheim,+Tirol)
   - Commons: [Commons: Pfarrkirche St. Nikolaus Tannheim (Tirol)](https://commons.wikimedia.org/wiki/Category:Pfarrkirche_St._Nikolaus_Tannheim_%28Tirol%29) (category, 14 files; none dated before 1946)
   - Images: [Google Images: Pfarrkirche Tannheim Tirol Zwiebelturm](https://www.google.com/search?tbm=isch&q=Pfarrkirche+Tannheim+Tirol+Zwiebelturm)

@@ -71,15 +71,15 @@ Gulf house: German *Gulfhaus* or *Gulfhof*, named for the *Gulf*, the storage ba
 
 ## 11. Real examples
 
-- **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
+- **Beneden Westerdiep 89, Veendam (Groningen, Netherlands)**. Rijksmonument 515389, a front house of 1874/75 whose barn was rebuilt in 1934, inside the era but not original. The front house is one storey high in grey plaster with corner pilasters, round-headed windows and black glazed Frisian pantiles; the barn is red-brown brick ([RM 515389](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/515389)).
   - Maps: [Google Maps: Beneden Westerdiep 89, Veendam](https://www.google.com/maps/search/?api=1&query=Beneden+Westerdiep+89,+Veendam)
   - Commons: [Commons: Beneden Westerdiep 89, Veendam](https://commons.wikimedia.org/wiki/Category:Beneden_Westerdiep_89,_Veendam) (category, 3 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Oldambtster boerderij Beneden Westerdiep Veendam](https://www.google.com/search?tbm=isch&q=Oldambtster+boerderij+Beneden+Westerdiep+Veendam)
-- **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568 ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
+- **Gulfhof Rieken, Westerende-Kirchloog (Lower Saxony, Germany)**. The oldest East Frisian example, its barn possibly of 1568. Many older farms of this kind show a raised room over a half-sunk cellar, so their windows sit at different heights ([de.wikipedia: Gulfhaus](https://de.wikipedia.org/wiki/Gulfhaus)).
   - Maps: [Google Maps: Gulfhof Rieken, Westerende-Kirchloog](https://www.google.com/maps/search/?api=1&query=Gulfhof+Rieken,+Westerende-Kirchloog)
   - Commons: none found: no Commons category for this place turned up in a search for "Gulfhof Rieken" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Gulfhof Rieken Westerende-Kirchloog](https://www.google.com/search?tbm=isch&q=Gulfhaus+Gulfhof+Rieken+Westerende-Kirchloog)
-- **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored) ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
+- **Haus Paradies, Nesse (Dornum, Lower Saxony, Germany)**. A Gulf house described as "vorbildlich instandgesetzt" (exemplarily restored). Rings of trees shelter these farmhouses from the wind and weather ([topagrar: Das Gulfhaus](https://www.topagrar.com/landleben/land-und-leute/typisch-ostfriesland-das-gulfhaus-ist-bauernhaus-des-jahres-20027468.html)).
   - Maps: [Google Maps: Haus Paradies, Nesse, Dornum](https://www.google.com/maps/search/?api=1&query=Haus+Paradies,+Nesse,+Dornum)
   - Commons: none found: no Commons category for this place turned up in a search for "Haus Paradies Nesse" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Gulfhaus Haus Paradies Nesse](https://www.google.com/search?tbm=isch&q=Gulfhaus+Haus+Paradies+Nesse)

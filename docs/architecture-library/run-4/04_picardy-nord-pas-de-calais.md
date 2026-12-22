@@ -80,7 +80,7 @@ Autumn and winter palette (September 1944 to May 1945): grey floodwater and sky,
 
 ### 9. Real examples
 
-- **Bergues (Nord)**. The walled town of the type, 80% destroyed in 1940–44; its ramparts and gates are the main 1940s fabric left ([fr.wikipedia: Bergues](https://fr.wikipedia.org/wiki/Bergues); [en.wikipedia: Bergues](https://en.wikipedia.org/wiki/Bergues)).
+- **Bergues (Nord)**. The walled town of the type, 80% destroyed in 1940–44; its ramparts and gates are the main 1940s fabric left ([fr.wikipedia: Bergues](https://fr.wikipedia.org/wiki/Bergues); [en.wikipedia: Bergues](https://en.wikipedia.org/wiki/Bergues)). The belfry burned in 1940, was blown up in 1944 and rebuilt in 1961, so take its older form from pictures before 1940 ([en.wikipedia: Bergues](https://en.wikipedia.org/wiki/Bergues)).
   - Maps: [Google Maps: Bergues, Nord, France](https://www.google.com/maps/search/?api=1&query=Bergues,+Nord,+France)
   - 1940s photos: [Commons: Porte fortifiée, entrée de la ville de Bergues](https://commons.wikimedia.org/wiki/File:Porte_fortifi%C3%A9e,_entr%C3%A9e_de_la_ville_de_Bergues_-_btv1b10588663c.jpg) (single Gallica press photo dated 1925 to the late 1930s; recorded as a fortified gate of Bergues before the war)
   - Images: [Google Images: Bergues 1944](https://www.google.com/search?tbm=isch&q=Bergues+1944)

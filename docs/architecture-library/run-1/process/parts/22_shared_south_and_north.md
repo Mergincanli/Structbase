@@ -81,7 +81,7 @@ The Spring brothers' Geneva firm built over 600 buildings in the canton in 1903�
 
 #### 11. Real examples
 
-- **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
+- **Grand Chalet, Rossinière (Vaud, Switzerland)**. The Vaud showpiece of 1752–56; dormers were added in 1953 and the roof renewed in 1994, so draw it without dormers. Nailed wooden shingles cover the roof ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)), and some 2,800 painted letters of pious text run across the front ([de.wikipedia: Grand Chalet](https://de.wikipedia.org/wiki/Grand_Chalet)).
   - Maps: {{MAPS: Grand Chalet, Rossinière}}
   - Commons: [Commons: Category:Grand Chalet Rossinière](https://commons.wikimedia.org/wiki/Category:Grand_Chalet_Rossini%C3%A8re) (category, 38 files; 5 dated before 1946, the latest 1899) · [Commons: File:Le Grand Chalet (cropped).jpg](https://commons.wikimedia.org/wiki/File:Le_Grand_Chalet_%28cropped%29.jpg) (file; caption "Le Grand Chalet (garden side)", photo 6 July 2025)
   - Images: {{IMAGES: chalet Grand Chalet Rossinière}}
@@ -342,11 +342,11 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
   - Maps: {{MAPS: Villa Arnaga, Cambo-les-Bains}}
   - Commons: [Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga) (category, 103 files; 7 dated before 1946, the latest 1922) (pick photographs from before 1945)
   - Images: {{IMAGES: néo-basque Villa Arnaga Cambo-les-Bains}}
-- **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
+- **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema. The style borrows the Labourd farmhouse: a symmetrical two-slope roof and half-timbering painted oxblood red, dark green or Prussian blue; the town hall front carries the carved head of a Basque man in a beret ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
   - Maps: {{MAPS: Mairie de Guéthary, Guéthary}}
   - Commons: [Commons: Town hall of Guethary](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Guethary) (category, 4 files; none dated before 1946) · [Commons: Postcards of Guétary](https://commons.wikimedia.org/wiki/Category:Postcards_of_Gu%C3%A9tary) (category, 7 files; 7 dated before 1946, the latest 1900; old postcards of the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: néo-basque Guéthary mairie}}
-- **Igartubeiti farmhouse, Ezkio (Gipuzkoa, Spain)**. A baserri of 1530 ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)), now a museum on the Ezkio road ([Igartubeiti museum](https://www.igartubeitibaserria.eus/es)).
+- **Igartubeiti farmhouse, Ezkio (Gipuzkoa, Spain)**. A baserri of 1530 ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)), now a museum on the Ezkio road ([Igartubeiti museum](https://www.igartubeitibaserria.eus/es)). An oak frame built round a huge cider press carries the house, and the front added in 1630 has a broad porch paved with black stone slabs under a boarded granary ([es.wikipedia: Caserío-Museo Igartubeiti](https://es.wikipedia.org/wiki/Caser%C3%ADo-Museo_Igartubeiti)).
   - Maps: {{MAPS: Igartubeiti, Gipuzkoa}}
   - Commons: [Commons: Igartubeiti baserria](https://commons.wikimedia.org/wiki/Category:Igartubeiti_baserria) (category, 34 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: caserío Igartubeiti}}
@@ -593,15 +593,15 @@ No builders are named. Haus Olesen is named after its last occupant ([museum.de]
 
 #### 11. Real examples
 
-- **Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)**. About 1748, a museum since 1951, with a thatched roof, brick arches over the windows and a green front door ([Kommandørgården museum](https://kommandoergaardmuseum.dk/en)).
+- **Kommandørgården, Juvrevej 60, Toftum, Rømø (Tønder, Region of Southern Denmark)**. About 1748, a museum since 1951, with a thatched roof, brick arches over the windows and a green front door ([Kommandørgården museum](https://kommandoergaardmuseum.dk/en)). The house is red brick, and the arches over its doors and windows are picked out in black- and white-painted bricks ([sv.wikipedia: Kommandørgården](https://sv.wikipedia.org/wiki/Kommand%C3%B8rg%C3%A5rden)).
   - Maps: {{MAPS: Kommandørgården, Juvrevej 60, Rømø}}
   - Commons: [Commons: Category:Kommandørgården Museum](https://commons.wikimedia.org/wiki/Category:Kommand%C3%B8rg%C3%A5rden_Museum) (category, 40 files, 3 subcategories; none dated before 1946)
   - Images: {{IMAGES: Kommandørgården Rømø stråtag}}
-- **Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)**. A red-brick house of 1804 with an *arkengab* and a bay window (*karnap*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **Sønderbyvej 32, Møgeltønder (Tønder, Region of Southern Denmark)**. A red-brick house of 1804 with an *arkengab* and a bay window (*karnap*). The atlas describes its kin along Slotsgade: symmetrical fronts of bare brick with a gabled dormer over the door, blind niches over the windows and whitewashed details ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
   - Maps: {{MAPS: Sønderbyvej 32, Møgeltønder}}
   - Commons: [Commons: Category:Møgeltønder](https://commons.wikimedia.org/wiki/Category:M%C3%B8gelt%C3%B8nder) (place category, 3 files, 3 subcategories; 1 dated before 1946, the latest 1920)
   - Images: {{IMAGES: vestslesvigsk gård arkengab Møgeltønder}}
-- **Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)**. A captain's house, built in 1739 by the page's text though its heading says "seit 1640" ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
+- **Altfriesisches Haus, Keitum, Sylt (Nordfriesland, Schleswig-Holstein)**. A captain's house, built in 1739 by the page's text though its heading says "seit 1640" ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)). Brick walls stand round two rows of wooden posts, and the pointed gable over the front door kept burning thatch from sliding down in front of it ([de.wikipedia: Altfriesisches Haus](https://de.wikipedia.org/wiki/Altfriesisches_Haus)).
   - Maps: {{MAPS: Altfriesisches Haus, Keitum}}
   - Commons: [Commons: Category:Altfriesisches Haus (Keitum)](https://commons.wikimedia.org/wiki/Category:Altfriesisches_Haus_%28Keitum%29) (category, 21 files; 1 dated before 1946, the latest 1882; parent categories include Am Kliff (Keitum) and Thatched roofs in Sylt) · [Commons: File:Sylt Postkarte 001.jpg](https://commons.wikimedia.org/wiki/File:Sylt_Postkarte_001.jpg) (file; another Frisian house in the village, postcard of about 1900) · [Commons: File:Sylt Postkarte 002.jpg](https://commons.wikimedia.org/wiki/File:Sylt_Postkarte_002.jpg) (file; the door of the Uven family house in the village, postcard of about 1900) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Altfriesisches Haus Keitum}}
@@ -717,15 +717,15 @@ Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikip
 
 #### 11. Real examples
 
-- **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
+- **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches. It was probably built in 1517, with a crow-stepped gable ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
   - Maps: {{MAPS: Stengade 66, Helsingør}}
   - Commons: [Commons: File:Butiker på Stensgade i Helsingör - TEK - TEKA0117043.tif](https://commons.wikimedia.org/wiki/File:Butiker_p%C3%A5_Stensgade_i_Helsing%C3%B6r_-_TEK_-_TEKA0117043.tif) (file; 1903, the shopfronts at No. 64 next door) · [Commons: Oxernes Gård](https://commons.wikimedia.org/wiki/Category:Oxernes_G%C3%A5rd) (category, 3 files; none dated before 1946; the house itself) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: gotisk kamtakket gavl Stengade Helsingør}}
-- **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
+- **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens. The late-Gothic tower and porch are of large medieval bricks ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
   - Maps: {{MAPS: Sandager Kirke, Sandager}}
   - Commons: [Commons: Category:Sandager Kirke](https://commons.wikimedia.org/wiki/Category:Sandager_Kirke) (category, 10 files; none dated before 1946; parent categories include White churches in Denmark)
   - Images: {{IMAGES: Sandager Kirke hvidkalket}}
-- **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)).
+- **Nordertor, Flensburg (Schleswig-Holstein, Germany)**. A gate of about 1595 with stepped gables and an archway, the town's northern limit ([en.wikipedia: Nordertor](https://en.wikipedia.org/wiki/Nordertor)). It is built of red brick ([de.wikipedia: Nordertor](https://de.wikipedia.org/wiki/Nordertor)).
   - Maps: {{MAPS: Nordertor, Flensburg}}
   - Commons: [Commons: Category:Nordertor](https://commons.wikimedia.org/wiki/Category:Nordertor) (category, 93 files; none dated before 1946; parent categories include Brick Gothic city gates in Schleswig-Holstein and Stepped gables in Schleswig-Holstein)
   - Images: {{IMAGES: Nordertor Flensburg Treppengiebel}}

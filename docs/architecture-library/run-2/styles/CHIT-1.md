@@ -71,7 +71,7 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
 
 ## 11. Real examples
 
-- **Linescio, Valle Maggia (Ticino)**. A protected village of slab-roofed houses and stalls on terraces ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
+- **Linescio, Valle Maggia (Ticino)**. A protected village of slab-roofed houses and stalls on terraces. The federal inventory gives its siting and its spaces top marks: mostly stone-slab roofs above steep terraces held by walls of bare cut stone ([ISOS 3963](https://api.isos.bak.admin.ch/ob/3963/doc/ISOS_3963.pdf)).
   - Maps: [Google Maps: Linescio, Ticino](https://www.google.com/maps/search/?api=1&query=Linescio,+Ticino)
   - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
   - Images: [Google Images: tetto in piode Linescio](https://www.google.com/search?tbm=isch&q=tetto+in+piode+Linescio)
@@ -79,7 +79,7 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
   - Maps: [Google Maps: Sonogno, Ticino](https://www.google.com/maps/search/?api=1&query=Sonogno,+Ticino)
   - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; 5 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: [Google Images: tetti in piode Sonogno](https://www.google.com/search?tbm=isch&q=tetti+in+piode+Sonogno)
-- **Via Briona, Domodossola (Piedmont, Italy)**. The Italian side in a town: a street of houses with "tetti in piode" ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
+- **Via Briona, Domodossola (Piedmont, Italy)**. The Italian side in a town: a street of houses with "tetti in piode". The nearby market square shows the same old town at its best: 15th-century arcades with carved capitals under houses with balconies and small loggias ([it.wikipedia: Domodossola](https://it.wikipedia.org/wiki/Domodossola)).
   - Maps: [Google Maps: Via Briona, Domodossola](https://www.google.com/maps/search/?api=1&query=Via+Briona,+Domodossola)
   - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects; none dated before 1946) · [Commons: Historical images of Domodossola](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Domodossola) (subcategory, 24 files, old views by its title) · [Commons: History of Domodossola](https://commons.wikimedia.org/wiki/Category:History_of_Domodossola) (subcategory, 5 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: tetti in piode Via Briona Domodossola](https://www.google.com/search?tbm=isch&q=tetti+in+piode+Via+Briona+Domodossola)

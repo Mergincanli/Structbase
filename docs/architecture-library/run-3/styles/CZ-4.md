@@ -82,7 +82,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 ## 11. Real examples
 
-- **Obecní dům (Municipal House), náměstí Republiky 5, Prague (Bohemia)**. Polívka and Balšánek's civic house with the mosaic arch, the dome and Šaloun's groups ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); standing, renovated in 1994–97 ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))).
+- **Obecní dům (Municipal House), náměstí Republiky 5, Prague (Bohemia)**. Polívka and Balšánek's civic house with the mosaic arch, the dome and Šaloun's groups ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); standing, renovated in 1994–97 ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))). The mosaic is Karel Špillar's *Homage to Prague*, over the entrance ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)).
   - Maps: [Google Maps: Obecní dům, náměstí Republiky 5, Praha](https://www.google.com/maps/search/?api=1&query=Obecn%C3%AD+d%C5%AFm,+n%C3%A1m%C4%9Bst%C3%AD+Republiky+5,+Praha)
   - Commons: [Commons: Municipal House (Prague)](https://commons.wikimedia.org/wiki/Category:Municipal_House_%28Prague%29) (category, 197 files; 9 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Obecní dům](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Obecn%C3%AD+d%C5%AFm)

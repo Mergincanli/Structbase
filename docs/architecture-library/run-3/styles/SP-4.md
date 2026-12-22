@@ -65,15 +65,15 @@ Village carpenters, unnamed in every source opened; Ryszard Brykowski defined th
 
 ## 11. Real examples
 
-- **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)).
+- **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)). It is a log-built church in three parts lying west to east ([pl.wikipedia: Cerkiew św. Paraskiewy w Kwiatoniu (prawosławna)](https://pl.wikipedia.org/wiki/Cerkiew_%C5%9Bw._Paraskiewy_w_Kwiatoniu_%28prawos%C5%82awna%29)), with wooden shingles on roofs and walls ([UNESCO 1424](https://whc.unesco.org/en/list/1424)).
   - Maps: [Google Maps: St Paraskeva church, Kwiatoń](https://www.google.com/maps/search/?api=1&query=St+Paraskeva+church,+Kwiato%C5%84)
   - Commons: [Commons: Saint Paraskevi Orthodox church in Kwiatoń](https://commons.wikimedia.org/wiki/Category:Saint_Paraskevi_Orthodox_church_in_Kwiato%C5%84) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: cerkiew Kwiatoń](https://www.google.com/search?tbm=isch&q=cerkiew+Kwiato%C5%84)
-- **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)).
+- **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)). Its shingle roof has three small towers, each with an onion dome and a wrought-iron cross, and the gate in the wooden fence has an onion dome of its own ([en.wikipedia: Church of Saint-Nicolas of Bodružal](https://en.wikipedia.org/wiki/Church_of_Saint-Nicolas_of_Bodru%C5%BEal)).
   - Maps: [Google Maps: St Nicholas church, Bodružal](https://www.google.com/maps/search/?api=1&query=St+Nicholas+church,+Bodru%C5%BEal)
   - Commons: [Commons: Temple of St Nicholas, Bodružal](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Nicholas,_Bodru%C5%BEal) (category, 59 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Bodružal drevený chrám](https://www.google.com/search?tbm=isch&q=Bodru%C5%BEal+dreven%C3%BD+chr%C3%A1m)
-- **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
+- **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade. Shingled domes with metal crosses sit over the separate parts of the church, and one tall tower dominates them ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
   - Maps: [Google Maps: St Michael the Archangel church, Ladomirová](https://www.google.com/maps/search/?api=1&query=St+Michael+the+Archangel+church,+Ladomirov%C3%A1)
   - Commons: [Commons: Temple of St Michael, Ladomirová](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Michael,_Ladomirov%C3%A1) (category, 32 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: [Google Images: Ladomirová drevený chrám](https://www.google.com/search?tbm=isch&q=Ladomirov%C3%A1+dreven%C3%BD+chr%C3%A1m)
