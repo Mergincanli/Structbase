@@ -74,11 +74,11 @@ Not documented online. Rain streaks below the wide cornices are likely (estimate
 
 - **Sokolniki Metro pavilion, Moscow (Russia)**. The best described of the family, 1935, between Rusakovskaya ulitsa and Sokolniki park; its cornice heights are protected ([Sokolniki expert report](https://www.mos.ru/upload/documents/files/5729/gMoskvastSokolnikiMoskvastSokolniki.pdf)).
   - Maps: {{MAPS: Sokolniki Metro station, Rusakovskaya ulitsa, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Sokolniki (Sokolnicheskaya Line)](https://commons.wikimedia.org/wiki/Category:Sokolniki_%28Sokolnicheskaya_Line%29) (category) · [Commons: Vestibules of Moscow Metro stations](https://commons.wikimedia.org/wiki/Category:Vestibules_of_Moscow_Metro_stations) (category for the type in Moscow) (pick photographs from before 1945)
   - Images: {{IMAGES: Sokolniki Metro pavilion 1935 Moscow}}
 - **Arbatskaya Metro pavilion, Moscow (Russia)**. The five-sided one, 1935, on the square of Arbatskiye Vorota, today's Filyovskaya line ([Wikipedia: Arbatskaya](https://en.wikipedia.org/wiki/Arbatskaya_(Filyovskaya_line))). The arch-shaped pavilion beside it is of 1953: leave it out ([Arbatskaya expert report](https://www.mos.ru/upload/documents/files/1144/Aktarbatskaya250623secp.pdf)).
   - Maps: {{MAPS: Arbatskaya Metro station Filyovskaya line, Arbatskiye Vorota, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Arbatskaya (Filyovskaya Line)](https://commons.wikimedia.org/wiki/Category:Arbatskaya_%28Filyovskaya_Line%29) (category) · [Commons: File:Metro MSK Line4 Arbatskaya Pavilion.jpg](https://commons.wikimedia.org/wiki/File:Metro_MSK_Line4_Arbatskaya_Pavilion.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Arbatskaya Filyovskaya line pavilion 1935 Moscow}}
 
 #### 12. Nano Banana 3 prompt
@@ -103,7 +103,7 @@ Not documented online. Rain streaks below the wide cornices are likely (estimate
 ### SP-2 · Shukhov's hyperboloid lattice towers (*Shukhovskaya bashnya*)
 
 **Category:** Industrial or infrastructure 1870–1939
-**At a glance:** An open net of straight steel bars between level rings, narrowing upwards; one net carries a water tank, six stacked on each other make a 150 m radio tower.
+**At a glance:** An open net of straight steel bars between level rings, narrowing upwards; one net carries a water tank, six stacked on each other make a radio tower of about 150 m.
 
 #### 1. Name and local term
 
@@ -143,7 +143,7 @@ Not documented online. Rain streaks below the wide cornices are likely (estimate
 
 - **Lookouts.** About 14 m at Lyakhovo, 26 m in ulitsa Kima ([NNGASU journal](https://pnj.nngasu.ru/word/articles/4-2025/22.pdf)).
 - **Water towers.** Mykolaiv is 25.6 m, or 32 m with its tank ([GMK: Shukhov's towers in Ukraine](https://gmk.center/posts/stal-kak-pamjat-vosem-ucelevshih-v-ukraine-konstrukcij-znamenitogo-inzhenera-shuhova/)). The 1896 tower is given as 25.6 m ([Etudes: Shukhov Tower](https://en.etudes.ru/etudes/shukhov-tower)) and 32 m ([NNGASU journal](https://pnj.nngasu.ru/word/articles/4-2025/22.pdf)), probably without and with the tank (estimate), and as 37 m (doubtful figure, check) ([Wikipedia: Polibino tower](https://en.wikipedia.org/wiki/Shukhov_Tower_in_Polibino)).
-- **Moscow.** Six sections of about 25 m on a base about 40 m across; 144 m high at present ([Meduza, 30 September 2026](https://meduza.io/en/feature/2026/09/30/moscow-is-about-to-restore-its-landmark-1922-shukhov-radio-tower-by-dismantling-it-and-replacing-almost-all-of-its-original-steel)). Use the 150 m of the design for the 1930s (6 × 25; [Etudes: Shukhov Tower](https://en.etudes.ru/etudes/shukhov-tower)); 160 m ([Wikipedia: Shukhov Tower](https://en.wikipedia.org/wiki/Shukhov_Tower)) probably counts masts (estimate).
+- **Moscow.** Six sections of about 25 m on a base about 40 m across; 144 m high at present ([Meduza, 30 September 2026](https://meduza.io/en/feature/2026/09/30/moscow-is-about-to-restore-its-landmark-1922-shukhov-radio-tower-by-dismantling-it-and-replacing-almost-all-of-its-original-steel)). Use about 150 m for the 1930s (estimate: 6 × 25, in line with [Etudes: Shukhov Tower](https://en.etudes.ru/etudes/shukhov-tower)); 160 m ([Wikipedia: Shukhov Tower](https://en.wikipedia.org/wiki/Shukhov_Tower)) probably counts masts (estimate).
 
 **Kit fit:** Lyakhovo is 4 kit storeys (14 ÷ 3.5), the handiest size. The 25.6 m shaft is 7.3 storeys on a pad of 3 × 3 bays (10.9 ÷ 4 = 2.7), with a ring about every 3.2 m (25.6 ÷ 8), close to one per storey. A Moscow section is about 7 storeys (25 ÷ 3.5) and its base 10 bays (40 ÷ 4). All estimates.
 
@@ -164,11 +164,11 @@ The engineer V. G. Shukhov, for example the tower of 1896 ([Etudes: Shukhov Towe
 
 - **Shukhov radio tower, Shabolovka 37, Moscow (Russia)**. Six stacked sections, 1920–22; dismantling and replacing several sections was approved in April 2026 ([Wikipedia: Shukhov Tower](https://en.wikipedia.org/wiki/Shukhov_Tower)). At the end of September 2026 work had not begun, but the plan was to take the tower down and rebuild it with new metal, so check whether it still stands. Leave out the steel props of 2016 ([Meduza, 30 September 2026](https://meduza.io/en/feature/2026/09/30/moscow-is-about-to-restore-its-landmark-1922-shukhov-radio-tower-by-dismantling-it-and-replacing-almost-all-of-its-original-steel)).
   - Maps: {{MAPS: Shukhov Tower, Shabolovka 37, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Shukhov tower (Moscow)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Moscow%29) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Shukhov radio tower Shabolovka Moscow 1930s}}
 - **Shukhov water tower, Riumina Street, Mykolaiv (Ukraine)**. The town size, begun in 1906, joined to the water network on 15 March 1907 and used until 1958; a monument of local significance ([MoreInfo: Mykolaiv tower](https://moreinfo.ua/en/nikolaev/place/vodonapornaja_bashnja_inzhenera_shuhova)). Partly a rebuild after 1944 (see field 8); its state since 2022 was not found.
   - Maps: {{MAPS: Shukhov water tower, Riumina Street, Mykolaiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Shukhov tower (Mykolaiv)](https://commons.wikimedia.org/wiki/Category:Shukhov_tower_%28Mykolaiv%29) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Shukhov water tower Mykolaiv}}
 
 #### 12. Nano Banana 3 prompt
@@ -229,7 +229,7 @@ The engineer V. G. Shukhov, for example the tower of 1896 ([Etudes: Shukhov Towe
 
 #### 7. Typical proportions
 
-- **Dam.** 760.5 m long and 60.47 m high ([Encyclopaedia of Modern Ukraine](https://www.esu.com.ua/pdf/file/22216.pdf)), with openings of 13.00 m between piers 3.25 m wide ([Znanie Russia: DniproHES](https://znanierussia.ru/articles/%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%B3%D1%8D%D1%81)). The page seems to count 47 piers, but 47 openings fit the length exactly (estimate: 47 × 13.00 + 46 × 3.25 = 760.5).
+- **Dam.** 760.5 m long and 60.47 m high ([Encyclopaedia of Modern Ukraine](https://www.esu.com.ua/pdf/file/22216.pdf)); a second page gives the same length, 60 or 64 m of height, and openings of 13.00 m between piers 3.25 m wide ([Znanie Russia: DniproHES](https://znanierussia.ru/articles/%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%B3%D1%8D%D1%81)). The page seems to count 47 piers, but 47 openings fit the length exactly (estimate: 47 × 13.00 + 46 × 3.25 = 760.5). A third page has 766 m for the spillway and 251 m for the dam, probably a mix-up (doubtful figure, check) ([GlobalSecurity: DniproHES](https://www.globalsecurity.org/military/world/ukraine/dnipro-hes.htm)).
 - **Locks.** Walls 52 m high ([GlobalSecurity: DniproHES](https://www.globalsecurity.org/military/world/ukraine/dnipro-hes.htm)).
 - **Power hall.** 231 × 22 × 20 m ([Smolenska, Docomomo Journal](https://docomomojournal.com/index.php/journal/article/download/549/450)). Another page gives 231 or 236 m long, 70 m wide and 50 m high ([Znanie Russia: DniproHES](https://znanierussia.ru/articles/%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%B3%D1%8D%D1%81)), probably the whole block with its foundation (estimate). Use 20 m for the visible hall (doubtful figure, check).
 
@@ -254,7 +254,7 @@ Viktor Vesnin with Nikolai Kolli; Georgy Orlov and Sergei Andrievsky as co-autho
 
 - **DniproHES, Zaporizhzhia (Ukraine)**. The only example, built 1927–32 ([Smolenska, Docomomo Journal](https://docomomojournal.com/index.php/journal/article/download/549/450)). Destroyed in part and rebuilt 1944–50 with changes, so for the hall's front use only pictures dated before August 1941.
   - Maps: {{MAPS: Dnipro Hydroelectric Station, Zaporizhzhia, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Dnieper Hydroelectric Station](https://commons.wikimedia.org/wiki/Category:Dnieper_Hydroelectric_Station) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: DniproHES Zaporizhzhia 1930s powerhouse Vesnin}}
 
 #### 12. Nano Banana 3 prompt
@@ -271,7 +271,7 @@ Viktor Vesnin with Nikolai Kolli; Georgy Orlov and Sergei Andrievsky as co-autho
 
 #### 14. Confidence
 
-**Confidence: Medium.** Dates, the dam's module and the hall's outline are sourced; the hall's front rests on one paper, and its roof, bays and exact colour are missing.
+**Confidence: Medium.** Dates, the dam's length and the hall's outline are sourced; the opening and pier widths rest on one page and the count of 47 openings on arithmetic, the hall's front rests on one paper, and its roof, bays and exact colour are missing.
 
 ### SP-4 · Many-domed and tented log church of the Russian north (*mnogoglavaya tserkov*, *shatrovaya tserkov*)
 
@@ -338,16 +338,16 @@ No builder is named in the sources read.
 
 - **Church of the Transfiguration, Kizhi (Karelia, Russia)**. The 22-domed church of 1714, restored from 2011 to 2021 with 36 per cent of its timber replaced ([The Art Newspaper: Kizhi](https://www.theartnewspaper.com/2021/07/16/nailed-it-kizhi-pogost-church-is-finally-restored-on-russian-island-of-remarkable-wooden-buildings)). Its bare walls are a look of the 1950s and after ([ICOMOS mission 2014: Kizhi](https://kizhi.karelia.ru:8080/media/info/files/attached/1501/final_icomos_report_eng_1.pdf)).
   - Maps: {{MAPS: Church of the Transfiguration, Kizhi, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Church of the Transfiguration (Kizhi)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Transfiguration_%28Kizhi%29) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Church of the Transfiguration Kizhi 1930s boarded walls}}
 - **Church of the Ascension, Piyala (Arkhangelsk region, Russia)**. The tented type, 1651–54 ([Sobory.ru: Piyala](https://sobory.ru/o/voznesenskaya-tserkov-piyala)), called the tallest surviving wooden church in Russia; emergency works of 2022–23 replaced the structure of the tent ([Interfax: Piyala](https://www.interfax.ru/culture/926445)).
   - Maps: {{MAPS: Church of the Ascension, Piyala, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Pogost Piyala, Arkhangelsk Oblast](https://commons.wikimedia.org/wiki/Category:Pogost_Piyala,_Arkhangelsk_Oblast) (category for the whole complex) · [Commons: File:PiyalaChurch 008 6335.jpg](https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Ascension Church Piyala wooden tented church}}
 
 #### 12. Nano Banana 3 prompt
 
-> The Church of the Transfiguration on Kizhi island in Lake Onega, Russia, as it stood in the late 1930s, before the war. Draw a very tall timber church that rises like a pyramid: 22 small domes climbing in three octagonal tiers over curved, barrel-shaped timber gables, with four stepped arms spreading at the foot. Cover the walls in smooth plain boarding, with one missing board showing the thick pine logs behind. Beside it stand a lower, longer church with nine domes and a separate tall bell tower on a small square base, with the lake behind. Leave out bare log walls, the log fence and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The Church of the Transfiguration on Kizhi island in Lake Onega, Russia, as it stood in the late 1930s, before the war. Draw a very tall timber church that rises like a pyramid: 22 small domes climbing in three octagonal tiers over curved, barrel-shaped timber gables, with four stepped arms spreading at the foot. Cover the walls in smooth plain boarding, with one missing board showing the thick pine logs behind. Beside it stand a lower, narrower church with nine domes and a separate tall bell tower on a small square base, with the lake behind. Leave out bare log walls, the log fence and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 

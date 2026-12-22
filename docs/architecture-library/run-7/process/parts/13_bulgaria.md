@@ -7,7 +7,7 @@ Bulgaria has five styles of its own. One is urban: the painted, mirror-symmetric
 | BG-1 | Plovdiv symmetrical Revival house (*plovdivska simetrichna kashta*) | Urban or civic | Painted, mirror-symmetrical house with jutting bays, a columned porch and a low curved pediment under a wide tiled roof | Close: about 320 to 330 cm on the main floor (estimate); about 280 cm in plain early houses (estimate) | Medium |
 | BG-2 | Bulgarian national style: striped masonry, small domes and majolica (*natsionalen romantizam*) | Expressive 1870–1939 | Long striped front with a central dome, two side domes on arched drums and bright ceramic friezes | Not documented for the style; 340 to 390 cm in one Sofia commercial house of the same years | Medium |
 | BG-3 | Balkan Mountain timber house with open gallery (*chardak*) | Regional or vernacular | Timber upper floor with an open gallery, overhanging a rubble base, under a very low roof with deep eaves | Much lower: about 230 to 250 cm (estimate) | Medium |
-| BG-4 | Rhodope stone house (*rodopska kashta*) | Regional or vernacular | Tall stone block of two to four low storeys with a light top floor jutting over it, on a steep lane | Much lower: about 210 to 230 cm (estimate) | Medium |
+| BG-4 | Rhodope stone house (*rodopska kashta*) | Regional or vernacular | Tall house of two to four low storeys, stone below with a light top floor jutting over it, on a steep lane | Much lower: about 210 to 230 cm (estimate) | Medium |
 | BG-5 | Black Sea boarded house on a stone ground floor (*chernomorska kashta*) | Regional or vernacular | Crooked stone ground floor carrying a squared-off, boarded upper floor with oriels | Lower: about 230 to 250 cm below and 280 to 310 cm above (estimates from one house) | Medium |
 
 ### BG-1 · Plovdiv symmetrical Revival house (*plovdivska simetrichna kashta*)
@@ -90,19 +90,19 @@ Style, not building type: one way of ordering and painting a wealthy house, by m
 
 - **Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv (Bulgaria)**. A symmetrical front on a slope, built in 1847 and now the Regional Ethnographic Museum ([Wikipedia: Plovdiv Regional Ethnographic Museum](https://en.wikipedia.org/wiki/Plovdiv_Regional_Ethnographic_Museum)).
   - Maps: {{MAPS: Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ethnographic museum in Plovdiv](https://commons.wikimedia.org/wiki/Category:Ethnographic_museum_in_Plovdiv) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Plovdiv symmetrical Revival house Kuyumdzhioglu}}
 - **Hindliyan House, 4 Artin Gidikov Street, Plovdiv (Bulgaria)**. Built in 1834–35; the best source for colour, painted columns and the yard ([Wander-Lush: Hindliyan House](https://wander-lush.org/bulgarian-architecture-hindliyan-house/)).
   - Maps: {{MAPS: Hindliyan House, 4 Artin Gidikov Street, Plovdiv, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Hindliyan house](https://commons.wikimedia.org/wiki/Category:Hindliyan_house) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Plovdiv symmetrical Revival house Hindliyan}}
 - **Todor Kableshkov House, Koprivshtitsa (Bulgaria)**. The Plovdiv style in a second town, 1845; a museum since 1954 ([Visit Bulgaria: Koprivshtitsa](https://visitbulgaria.com/the-town-of-koprivshtitsa-architectural-and-historical-reserve/)).
   - Maps: {{MAPS: Todor Kableshkov House, Koprivshtitsa, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Kableshkov House](https://commons.wikimedia.org/wiki/Category:Kableshkov_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Kableshkov house Koprivshtitsa}}
 - **Oslekov House, Koprivshtitsa (Bulgaria)**. Built in 1856, with richly painted walls and columns ([Visit Bulgaria: Koprivshtitsa](https://visitbulgaria.com/the-town-of-koprivshtitsa-architectural-and-historical-reserve/)); it has a large salon and a two-flight stair and is now a museum ([Cherneva 2024, TU Wien: types of the Bulgarian house](https://repositum.tuwien.at/bitstream/20.500.12708/198491/1/Cherneva%20Toni%20Georgieva%20-%202024%20-%20Typologie%20und%20Gestalt%20der%20Haeuser%20der...pdf)).
   - Maps: {{MAPS: Oslekov House, Koprivshtitsa, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Oslekov House](https://commons.wikimedia.org/wiki/Category:Oslekov_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Oslekov house Koprivshtitsa painted facade}}
 
 #### 12. Nano Banana 3 prompt
@@ -173,7 +173,7 @@ Style, not building type: it is one way of dressing a wall, in brick bands, reli
 
 #### 6. Signature details
 
-- **The lily frieze.** Blue lilies on an ochre ground, parted by a brown zigzag, with a blue ribbon framing the cornice ([Ivanova 2024, Facta Universitatis: ceramics of Sofia](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/12181/5020)).
+- **The lily frieze.** On the dome cornice: blue lilies on an ochre ground, parted by a brown zigzag, with a blue ribbon framing it ([Ivanova 2024, Facta Universitatis: ceramics of Sofia](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/12181/5020)).
 - **Relief.** Palmettes, lilies, stylised beasts, swans and water lilies, and female heads in niches between the windows ([Ivanova 2024, Facta Universitatis: ceramics of Sofia](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/12181/5020)).
 - **Fields to leave blank.** The two medallions beside the main entrance of the baths ([Ivanova 2024, Facta Universitatis: ceramics of Sofia](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/12181/5020)), the relief over the Market Hall entrance and the mosaic in the middle of the Synod front.
 
@@ -212,24 +212,24 @@ Style, not building type: it is one way of dressing a wall, in brick bands, reli
 
 - **Central Mineral Baths, Sofia (Bulgaria)**. The full set of domes, stripes and lily frieze. The main bath opened in May 1913 ([Nachev 2023, University of Sofia: Sofia's baths](https://periodicals.uni-sofia.bg/index.php/AR-NBg/en/article/download/1339/1207/1452)); it is now the Sofia history museum, with one side wing repaired after the war ([Wikipedia: Sofia Central Mineral Baths](https://en.wikipedia.org/wiki/Sofia_Central_Mineral_Baths)).
   - Maps: {{MAPS: Central Mineral Baths, Sofia, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Sofia Central Mineral Baths](https://commons.wikimedia.org/wiki/Category:Sofia_Central_Mineral_Baths) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Sofia Central Mineral Baths facade majolica}}
 - **Central Market Hall, 25 Maria Luisa Boulevard, Sofia (Bulgaria)**. Opened in 1911; the interior was greatly altered after the 1950s ([Wikipedia: Central Sofia Market Hall](https://en.wikipedia.org/wiki/Central_Sofia_Market_Hall)). A monument of national importance since 1955 ([Bulgarian National Radio: Central Market Hall](https://old-news.bnr.bg/en/post/101511071/sofias-central-market-hall-between-history-and-the-unknown-future)).
   - Maps: {{MAPS: Central Market Hall, 25 Maria Luisa Boulevard, Sofia, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Central Market Hall in Sofia](https://commons.wikimedia.org/wiki/Category:Central_Market_Hall_in_Sofia) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Central Market Hall Sofia facade clock tower}}
 - **Palace of the Holy Synod, 4 Oborishte Street, Sofia (Bulgaria)**. The red and gold version, dated 1908 ([In Your Pocket: Holy Synod](https://inyourpocket.com/sofia/holy-synod_77206v)) or 1904–10 ([Ivanova 2024, Facta Universitatis: ceramics of Sofia](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/12181/5020)). Colour samples for its tiles and plaster were ordered in 1922 ([Ivanova 2024, Facta Universitatis: ceramics of Sofia](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/12181/5020)), so part of the colour is probably later (inference).
   - Maps: {{MAPS: Holy Synod Palace, 4 Oborishte Street, Sofia, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Synodal Palace, Sofia](https://commons.wikimedia.org/wiki/Category:Synodal_Palace,_Sofia) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Holy Synod Palace Sofia majolica frieze}}
 - **Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven (Bulgaria)**. The domed type in a second town, 1903–07 ([Wikipedia: Pleven mausoleum](https://en.wikipedia.org/wiki/St_George_the_Conqueror_Chapel_Mausoleum)). Its walls are not described on any page opened, so check for stripes in a photograph first.
   - Maps: {{MAPS: Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Chapel of Saint George in Pleven](https://commons.wikimedia.org/wiki/Category:Chapel_of_Saint_George_in_Pleven) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Saint George Chapel Mausoleum Pleven dome}}
 
 #### 12. Nano Banana 3 prompt
 
-> The Central Mineral Baths in Sofia, Bulgaria, seen from one corner of an open square, in the late 1930s, before wartime damage. Draw a long, nearly symmetrical front in horizontal stripes of brick and white plaster; a central dome over a tall entrance and two side domes; domes standing on drums with round-arched windows and blind arches; brown tiles round the window arches and green relief discs between them; a ceramic frieze of blue lilies on ochre, parted by a brown zigzag, with a blue ribbon along the cornice; swans, palmettes and female heads in shallow relief; separate entrances at the left and right; two blank round medallions beside the main door; plain paving in front. Leave out post-war repairs, modern signs and parked cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The Central Mineral Baths in Sofia, Bulgaria, seen from one corner of an open square, in the late 1930s, before wartime damage. Draw a long, nearly symmetrical front in horizontal stripes of brick and white plaster; a central dome over a tall entrance and two side domes; domes standing on drums with round-arched windows and blind arches; brown tiles round the window arches and green relief discs between them; a ceramic frieze of blue lilies on ochre, parted by a brown zigzag, with a blue ribbon along the dome cornice; swans, palmettes and female heads in shallow relief; separate entrances at the left and right; two blank round medallions beside the main door; plain paving in front. Leave out post-war repairs, modern signs and parked cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -334,24 +334,24 @@ Style, not building type: it is one way of building, a planked or framed living 
 
 - **Daskalov House, Tryavna (Bulgaria)**. Built in 1804–08, with an open veranda, a wide yard and a high stone wall ([E-tours: Daskalov House](https://routes.e-tours.bg/en/place/daskalovata-kshcha)). Its walls and ceilings are carved, and it is listed ([Cherneva 2024, TU Wien: types of the Bulgarian house](https://repositum.tuwien.at/bitstream/20.500.12708/198491/1/Cherneva%20Toni%20Georgieva%20-%202024%20-%20Typologie%20und%20Gestalt%20der%20Haeuser%20der...pdf)). No street name was found.
   - Maps: {{MAPS: Daskalov House, Tryavna, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Daskalov House, Tryavna](https://commons.wikimedia.org/wiki/Category:Daskalov_House,_Tryavna) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Daskalov house Tryavna chardak}}
 - **Kozichkovi Houses, Galata quarter, Kotel (Bulgaria)**. Twin houses dated 1880 by an inscription, in the quarter that escaped the fire; restored in 1969 ([Kotel timber house study, traditionalarchitecturejournal.com](https://www.traditionalarchitecturejournal.com/index.php/home/article/download/771/215/4945)).
   - Maps: {{MAPS: Kozichkovi Houses, Galata quarter, Kotel, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Kotel](https://commons.wikimedia.org/wiki/Category:Kotel) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Kotel Galata quarter wooden house}}
 - **Doncho Popa House, Bozhentsi (Bulgaria)**. A house museum of 19th-century life in a village that has been a reserve since 1964 ([Visit Gabrovo: Bozhentsi reserve](https://visit.gabrovo.bg/en/site/museum-of-architectural-and-historical-reserve-bozhentsi/)). The page does not describe the house, so use it to find the lanes and walls.
   - Maps: {{MAPS: Doncho Popa House, Bozhentsi, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Bozhentsite](https://commons.wikimedia.org/wiki/Category:Bozhentsite) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Bozhentsi house chardak stone roof}}
 - **Sava Filaretov House, Zheravna (Bulgaria)**. Now a museum ([Visit Bulgaria: Zheravna](https://visitbulgaria.com/zheravna-architectural-historical-reserve/)), and named in the Kotel study ([Kotel timber house study, traditionalarchitecturejournal.com](https://www.traditionalarchitecturejournal.com/index.php/home/article/download/771/215/4945)). No page opened describes its front.
   - Maps: {{MAPS: Sava Filaretov House, Zheravna, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: House-museum of Sava Filaretov](https://commons.wikimedia.org/wiki/Category:House-museum_of_Sava_Filaretov) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Sava Filaretov house Zheravna}}
 
 #### 12. Nano Banana 3 prompt
 
-> The yard side of a pair of twin timber houses in the Galata quarter of Kotel, Bulgaria, in the late 1930s, before wartime damage. Draw a low ground floor of limestone rubble with dark horizontal timber bands; an overhanging upper floor of broad oak planks slotted between posts, with strips over the joints; an open gallery on square posts chamfered from mid-height; openings with horseshoe-shaped heads; a raised corner platform behind a timber railing; a stair up to the gallery; a very low, wide, split roof in clay tile with deep eaves; patches of old whitewash; a high stone yard wall with an oak door and forged iron fittings; uneven flagstones and a vine pergola. Leave out street lamps, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The yard side of a pair of twin timber houses in the Galata quarter of Kotel, Bulgaria, in the late 1930s, before wartime damage. Draw a low ground floor of limestone rubble with dark horizontal timber bands; an overhanging upper floor of broad oak planks slotted between posts, with strips over the joints; an open gallery on square posts chamfered from mid-height; openings with horseshoe-shaped heads; a raised corner platform behind a timber railing; a stair up to the gallery; a very low, wide, split roof in clay tile with deep eaves; patches of old whitewash; a high stone yard wall; uneven flagstones and a vine pergola. Leave out street lamps, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -373,7 +373,7 @@ Style, not building type: it is one way of building, a planked or framed living 
 ### BG-4 · Rhodope stone house (*rodopska kashta*)
 
 **Category:** Regional or vernacular
-**At a glance:** A tall stone block climbs a steep lane in two, three or four very low storeys, and a lighter plastered top floor leans out over it under a heavy stone roof.
+**At a glance:** A tall house climbs a steep lane in two, three or four very low storeys: stone below, and a lighter plastered top floor that leans out over it under a heavy stone roof.
 
 #### 1. Name and local term
 
@@ -447,19 +447,19 @@ No source describes it. Inference: lichen on roof plates and rubble, plaster kep
 
 - **Vladishka House, Shiroka Laka (Bulgaria)**. The "Bishop's" house: a front house of 1829 and a back house of 1868 ([ICOMOS Monumentum: Z. Ganeva on Rhodope houses](https://www.icomos.org/public/monumentum/vol15-16/vol15-16_25.pdf)).
   - Maps: {{MAPS: Vladishka House, Shiroka Laka, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Vladishka house, Shiroka Laka".
   - Images: {{IMAGES: Shiroka Laka Rhodope stone house}}
-- **Parashinkov House, Zlatograd (Bulgaria)**. Three storeys with a symmetrical front, built for brothers ([ICOMOS Monumentum: Z. Ganeva on Rhodope houses](https://www.icomos.org/public/monumentum/vol15-16/vol15-16_25.pdf)). No date is given.
+- **Parashinkov House, Zlatograd (Bulgaria)**. Three storeys, symmetrical, built for brothers ([ICOMOS Monumentum: Z. Ganeva on Rhodope houses](https://www.icomos.org/public/monumentum/vol15-16/vol15-16_25.pdf)). No date is given.
   - Maps: {{MAPS: Parashinkov House, Zlatograd, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Houses in Zlatograd](https://commons.wikimedia.org/wiki/Category:Houses_in_Zlatograd) (category for the type in Zlatograd) (pick photographs from before 1945)
   - Images: {{IMAGES: Zlatograd Rhodope house}}
 - **Cheshite Houses, Raykovo quarter, Smolyan (Bulgaria)**. A double house of stone and wood from the end of the 19th century ([Visit Bulgaria: Raykovo quarter, Smolyan](https://visitbulgaria.com/the-smolyan-architectural-complex-of-traditional-houses-in-the-raykovo-quarter/)).
   - Maps: {{MAPS: Cheshite Houses, Raykovo quarter, Smolyan, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Smolyan](https://commons.wikimedia.org/wiki/Category:Smolyan) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Raykovo Smolyan Cheshite houses}}
 - **Old School, Kovachevitsa (Bulgaria)**. A two-storey house, now a museum ([Wikipedia: Kovachevitsa](https://en.wikipedia.org/wiki/Kovachevitsa)), in the village whose lanes and storeys are described above.
   - Maps: {{MAPS: Old School, Kovachevitsa, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Kovachevitsa](https://commons.wikimedia.org/wiki/Category:Kovachevitsa) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Kovachevitsa stone houses}}
 
 #### 12. Nano Banana 3 prompt
@@ -497,7 +497,7 @@ Style, not building type: it is one way of protecting a light upper floor agains
 
 - **Nessebar.** 90 listed houses, mainly of the 18th and 19th centuries ([Nessebar municipality: heritage plan document](https://nesebar.bg/nasledstvo/2026_03%20BG_final_Values%20&%20attributes%20final.pdf)); a protected area since a decree of 1958 ([ICOMOS Monumentum: Nessebar](https://www.icomos.org/public/monumentum/vol23-24/vol23-24_11.pdf)).
 - **Sozopol.** Over 180 Revival houses, from the middle of the 18th to the beginning of the 19th century ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
-- **Pomorie.** A smaller group of old houses ([Visit Bulgaria: Old Pomorie houses](https://visitbulgaria.com/?p=174143)).
+- **Pomorie.** A reserve of old houses ([Visit Bulgaria: Old Pomorie houses](https://visitbulgaria.com/?p=174143)).
 
 #### 3. Building types
 
@@ -534,7 +534,7 @@ Style, not building type: it is one way of protecting a light upper floor agains
 
 #### 7. Typical proportions
 
-All sizes come from one house, that of Ivan Tulev in Nessebar, surveyed in 1954 ([University of Sofia: house of Ivan Tulev, Nessebar](https://periodicals.uni-sofia.bg/index.php/AR-NBg/article/download/1392/1255)).
+All sizes come from one house, that of Ivan Tulev in Nessebar, surveyed in 1954 ([University of Sofia: house of Ivan Tulev, Nessebar](https://periodicals.uni-sofia.bg/index.php/AR-NBg/article/download/1392/1255)); no page says whether it still stands.
 
 - **Cart doors.** Two, each 200 cm wide and 195 cm high ([University of Sofia: house of Ivan Tulev, Nessebar](https://periodicals.uni-sofia.bg/index.php/AR-NBg/article/download/1392/1255)).
 - **Other doors.** 185 cm ([University of Sofia: house of Ivan Tulev, Nessebar](https://periodicals.uni-sofia.bg/index.php/AR-NBg/article/download/1392/1255)).
@@ -564,19 +564,19 @@ No source describes ageing. Inference: salt wind turns the boards silver-grey, n
 
 - **Ethnographic Museum House, Nessebar (Bulgaria)**. Built in 1840 for a wealthy Greek merchant, with a carved salon ceiling and its old well ([Atlas Obscura: Nessebar Ethnographic Museum](https://atlasobscura.com/places/nessebar-ethnographic-museum)); two storeys, stone below and timber frame above ([The Old Nessebar: ethnographic museum](https://ancient-nessebar.com/html/main_en.php?menu=etno)).
   - Maps: {{MAPS: Ethnographic Museum, Nessebar, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ancient City of Nessebar](https://commons.wikimedia.org/wiki/Category:Ancient_City_of_Nessebar) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Nessebar Ethnographic Museum wooden house}}
 - **Kurdilis House, Sozopol (Bulgaria)**. One of the named boarded houses of the old town, now the Ethnographic Museum ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: {{MAPS: Kurdilis House, Sozopol, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Sozopol old wooden house Kurdilis}}
 - **Kurtidi House, Sozopol (Bulgaria)**. Known as the "Thracian Inn", with fretwork in a room on the second floor ([Visit Bulgaria: Sozopol](https://visitbulgaria.com/architectural-and-archaeological-reservation-antique-sozopol/)).
   - Maps: {{MAPS: Kurtidi House, Sozopol, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Sozopol](https://commons.wikimedia.org/wiki/Category:Sozopol) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Sozopol old wooden house Kurtidi}}
 - **Old Pomorie Houses, Pomorie (Bulgaria)**. A street scene: two storeys, stone below and horizontal pine planks above, cart doors and cobbles ([Visit Bulgaria: Old Pomorie houses](https://visitbulgaria.com/?p=174143)).
   - Maps: {{MAPS: Old Pomorie Houses, Pomorie, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Pomorie](https://commons.wikimedia.org/wiki/Category:Pomorie) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Pomorie old wooden houses}}
 
 #### 12. Nano Banana 3 prompt
@@ -598,11 +598,11 @@ No source describes ageing. Inference: salt wind turns the boards silver-grey, n
 
 #### 14. Confidence
 
-**Confidence: Medium.** The boards, stone base and oriels are sourced for three towns. All sizes come from one house, colours are not documented, and no street address was found for any example.
+**Confidence: Medium.** The boards and the stone base are sourced for three towns, the oriels for Nessebar only. All sizes come from one house, colours are not documented, and no street address was found for any example.
 
 ### Considered and not given a slot: Bulgaria
 
-**Tobacco warehouse street of Plovdiv** (*tyutyunev sklad*, 1900–35). Long, undivided brick warehouses side by side: three halls of one block have five, four and three storeys under gabled roofs, with plain fronts dressed in stucco garlands of flowers ([Margaritov 2025, TU Wien: tobacco warehouses in Plovdiv](https://repositum.tuwien.at/bitstream/20.500.12708/216609/1/Margaritov%20Georgi%20-%202025%20-%20Restaurierung%20Tabak-Lagerhaeuser%20in%20Plovdiv%20Bulgarien.pdf)). Ivan Vazov Street, on one side, is about 23 m wide ([Delgyanski 2023, TU Wien: reuse of the Plovdiv warehouses](https://repositum.tuwien.at/bitstream/20.500.12708/176794/1/Delgyanski%20Petar%20-%202023%20-%20Neunutzung%20der%20Tabaklagerhaeuser%20in%20Plovdiv.pdf)). It lost its slot in the last research round, because no page describes a window, a bay, a wall colour or a roof tile, and no warehouse outside Plovdiv could be sourced. Its fire of August 2016 is still a good ruin reference for RU-3 and RO-8. Hall 1, of 1923 by Dimitar Popov, is an empty brick shell held by a temporary frame. Hall 2, of about 1930, kept its concrete frame and walls but lost its roof and ceilings. Hall 3 had light roof damage ([Margaritov 2025, TU Wien: tobacco warehouses in Plovdiv](https://repositum.tuwien.at/bitstream/20.500.12708/216609/1/Margaritov%20Georgi%20-%202025%20-%20Restaurierung%20Tabak-Lagerhaeuser%20in%20Plovdiv%20Bulgarien.pdf)). The best survivor is the restored warehouse at Ekzarh Yosif 16 ([Delgyanski 2023, TU Wien: reuse of the Plovdiv warehouses](https://repositum.tuwien.at/bitstream/20.500.12708/176794/1/Delgyanski%20Petar%20-%202023%20-%20Neunutzung%20der%20Tabaklagerhaeuser%20in%20Plovdiv.pdf)). If you want the street anyway, its front has to be drawn from photographs.
+**Tobacco warehouse street of Plovdiv** (*tyutyunev sklad*, 1900–35). Long, undivided brick warehouses side by side ([Delgyanski 2023, TU Wien: reuse of the Plovdiv warehouses](https://repositum.tuwien.at/bitstream/20.500.12708/176794/1/Delgyanski%20Petar%20-%202023%20-%20Neunutzung%20der%20Tabaklagerhaeuser%20in%20Plovdiv.pdf)): three halls of one block have five, four and three storeys under gabled roofs, with plain fronts dressed in stucco garlands of flowers ([Margaritov 2025, TU Wien: tobacco warehouses in Plovdiv](https://repositum.tuwien.at/bitstream/20.500.12708/216609/1/Margaritov%20Georgi%20-%202025%20-%20Restaurierung%20Tabak-Lagerhaeuser%20in%20Plovdiv%20Bulgarien.pdf)). Ivan Vazov Street, on one side, is about 23 m wide ([Delgyanski 2023, TU Wien: reuse of the Plovdiv warehouses](https://repositum.tuwien.at/bitstream/20.500.12708/176794/1/Delgyanski%20Petar%20-%202023%20-%20Neunutzung%20der%20Tabaklagerhaeuser%20in%20Plovdiv.pdf)). It lost its slot in the last research round, because no page describes a window, a bay, a wall colour or a roof tile, and no warehouse outside Plovdiv could be sourced. Its fire of August 2016 is still a good ruin reference for RU-3 and RO-8. Hall 1, of 1923 by Dimitar Popov, is an empty brick shell held by a temporary frame. Hall 2, of about 1930, kept its concrete frame and walls but lost its roof and ceilings. Hall 3 had light roof damage ([Margaritov 2025, TU Wien: tobacco warehouses in Plovdiv](https://repositum.tuwien.at/bitstream/20.500.12708/216609/1/Margaritov%20Georgi%20-%202025%20-%20Restaurierung%20Tabak-Lagerhaeuser%20in%20Plovdiv%20Bulgarien.pdf)). The best survivor is the restored warehouse at Ekzarh Yosif 16 ([Delgyanski 2023, TU Wien: reuse of the Plovdiv warehouses](https://repositum.tuwien.at/bitstream/20.500.12708/176794/1/Delgyanski%20Petar%20-%202023%20-%20Neunutzung%20der%20Tabaklagerhaeuser%20in%20Plovdiv.pdf)). If you want the street anyway, its front has to be drawn from photographs.
 
 **Sofia's stone classicism of the 1930s.** Heavy blocks in pale stone. The Court House at 2 Vitosha Boulevard, 1929–40, has four storeys above ground, a dark syenite plinth, white limestone, 12 columns and five large gates ([Wikipedia: Sofia Court House](https://en.wikipedia.org/wiki/Sofia_Court_House)). The National Bank has a monumental tower and a colonnade of square-cut columns ([Anatoliev, Sledva 41: bank and library in Sofia](https://ojs.nbu.bg/index.php/sledva/article/download/373/312)). It was left out because the silhouette is close to PL-7 in Run 3 and DE-6 in Run 2, and no example outside Sofia was found.
 

@@ -1,6 +1,6 @@
 ## Romania
 
-Romania has eight styles of its own. Two are urban: the stuccoed "Little Paris" of Bucharest (RO-2) and the Saxon town house of Transylvania with its tall tiled roof (RO-5). Two are regional: the fortified tower house of Oltenia (RO-4) and the Saxon village street with its church castle (RO-6). Two are expressive styles of 1870 to 1939: the stepped Art Deco boulevard block (RO-1) and the towered Neo-Romanian villa (RO-3). Two are industrial: the Danube silo-warehouse (RO-7) and the interwar brick-pier works (RO-8). The log churches of Maramureș are shared with Ukraine, as ROUA-1.
+Romania has eight styles of its own. Two are urban: the stuccoed "Little Paris" of Bucharest (RO-2) and the Saxon town house of Transylvania with its tall tiled roof (RO-5). Two are regional: the fortified tower house of Oltenia (RO-4) and the Saxon village street with its church castle (RO-6). Two are expressive styles of 1870 to 1939: the stepped Art Deco boulevard block (RO-1) and the towered Neo-Romanian villa (RO-3). Two are industrial: the harbour silo-warehouse (RO-7) and the interwar brick-pier works (RO-8). The log churches of Maramureș are shared with Ukraine, as ROUA-1.
 
 | Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Art Deco, with a streamlined branch ([Bucharest.ro: ten Art Deco buildings](http
 - **Wall, then steps.** Today's protection rules for the boulevard describe a street wall of 21 to 24 m, then two set-back storeys inside an arc of 4 m radius and a 45° line ([Bucharest city: Brătianu–Magheru zone rules](https://doc.pmb.ro/servicii/urbanism/zone_protejate/docs/bratianu.pdf)). In surveyed blocks the upper storeys recede by about 1.2 m ([World Housing Encyclopedia: report 96](https://world-housing.net/wp-content/uploads/2024/09/record_96.pdf)).
 - **One accent.** One part may rise 3 m more, over at most a third of the front ([Bucharest city: Brătianu–Magheru zone rules](https://doc.pmb.ro/servicii/urbanism/zone_protejate/docs/bratianu.pdf)).
 - **Ziggurat.** The Telephone Palace has a stepped "ziggurat silhouette" ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)) with a taller corner volume ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
-- **Ship corner.** The Union Hotel, Strada Ion Câmpineanu 11, turns a rounded corner with long horizontal balconies like ship decks ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)).
+- **Ship corner.** The Union Hotel, Strada Ion Câmpineanu 11 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)), turns a rounded corner with long horizontal balconies like ship decks ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)).
 - **Flat roofs.** Concrete slabs ([World Housing Encyclopedia: report 96](https://world-housing.net/wp-content/uploads/2024/09/record_96.pdf)), used as terraces and marked by pergolas in Constanța ([Argument 8: interwar Constanța](https://argument.uauim.ro/f/a/ARG8_Teodorescu_qUnAcpF.pdf)). Late examples carry lightning rods as ornament ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)).
 - **Broken skyline.** In the old centre, interwar buildings of a ground floor plus seven to nine storeys stand beside older ones of a ground floor, two or three upper floors and an attic ([Bucharest historic centre plan: chapter II](https://doc.pmb.ro/servicii/urbanism/centrul_istoric/regulament/docs/capII.pdf)). Inference: a bare party wall shows above every low neighbour.
 
@@ -52,7 +52,7 @@ Art Deco, with a streamlined branch ([Bucharest.ro: ten Art Deco buildings](http
 - **Vertical or horizontal.** The Ambasador is a massive vertical front ruled by the rhythm of its windows ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)). Constanța's fronts are mainly horizontal, with moulded bands marking the storeys ([Argument 8: interwar Constanța](https://argument.uauim.ro/f/a/ARG8_Teodorescu_qUnAcpF.pdf)).
 - **Cut corner.** In Constanța the ground floor is cut at 45°, and the upper floors ride over it on brackets to meet at a right angle ([Argument 8: interwar Constanța](https://argument.uauim.ro/f/a/ARG8_Teodorescu_qUnAcpF.pdf)).
 
-**Palette:** dark green rough plaster, polished black cement stone ([Pro Patrimonio: Forgotten Textures 08](https://www.propatrimonio.org/series-08-forgotten-textures/?lang=en)) and black metal or chrome ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)); pale grey, cream and ochre for the main wall (reading of the sources: no page gives the street colour of a named block).
+**Palette:** green rough plaster, polished black cement mosaic ([Pro Patrimonio: Forgotten Textures 08](https://www.propatrimonio.org/series-08-forgotten-textures/?lang=en)) and black metal or chrome ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)); pale grey, cream and ochre for the main wall (reading of the sources: no page gives the street colour of a named block).
 
 #### 6. Signature details
 
@@ -95,21 +95,21 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
 
 #### 11. Real examples
 
-- **Telephone Palace, Calea Victoriei 37, Bucharest (Wallachia)**. The stepped top at full size, built from 5 September 1931 to 24 April 1933 and listed; this source gives the number as 35 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)). Another dates it 1929–1934 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)). It was enlarged in 1940 and 1946, and its front was duplicated in the rebuilding of 1997–2005 ([Wikipedia: Telephones Company Building](https://en.wikipedia.org/wiki/Telephones_Company_Building)).
+- **Telephone Palace, Calea Victoriei 37, Bucharest (Wallachia)**. The stepped top at full size, built from 5 September 1931 to 24 April 1933 and listed; this source gives the number as 35 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)). Another gives number 37 and the dates 1929–1934 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)); which number is right is not settled. It was enlarged in 1940 and 1946, and its front was duplicated in the rebuilding of 1997–2005 ([Wikipedia: Telephones Company Building](https://en.wikipedia.org/wiki/Telephones_Company_Building)); the first source dates the strengthening 1996–2004 ([Index Copernicus: Telephone Palace paper](https://journals.indexcopernicus.com/api/file/viewByFileId/2295470)).
   - Maps: {{MAPS: Telephone Palace, Calea Victoriei 37, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Palatul Telefoanelor](https://commons.wikimedia.org/wiki/Category:Palatul_Telefoanelor) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Palatul Telefoanelor Calea Victoriei Bucharest Art Deco}}
 - **ARO block with the Patria cinema, Bulevardul Magheru 12–14, Bucharest (Wallachia)**. Horia Creangă's listed boulevard block, in the highest seismic risk class and waiting to be strengthened ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)). Dates differ from 1930–31 ([Profit.ro: ten facts on Magheru](https://profit.ro/de-weekend/bucuresti-ro-10-lucruri-mai-putin-stiute-despre-bulevardul-magheru-22531230)) to 1935 ([Spotmedia: ARO block](https://spotmedia.ro/stiri/social/va-fi-consolidat-blocul-aro-cladire-emblematica-a-capitalei)); the cinema opened in January 1935 ([Bucharest.ro: ten Art Deco buildings](https://www.bucharest.ro/articles/10-art-deco-buildings-in-bucharest-and-their-impressive-history-1395)).
   - Maps: {{MAPS: Patria cinema, Bulevardul Magheru 12–14, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: ARO Building](https://commons.wikimedia.org/wiki/Category:ARO_Building) (category) · [Commons: Cinema Patria, Bucharest](https://commons.wikimedia.org/wiki/Category:Cinema_Patria,_Bucharest) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Blocul ARO Patria Bulevardul Magheru Bucharest 1930s}}
 - **Corner block, Strada Răscoala 1907 nr. 18, Constanța (Dobruja)**. The lower seaside version: a corner block of the 1930s with shops, on the corner of Strada Ștefan cel Mare ([Argument 8: interwar Constanța](https://argument.uauim.ro/f/a/ARG8_Teodorescu_qUnAcpF.pdf)). Its storey count is not given.
   - Maps: {{MAPS: Strada Răscoala 1907 nr. 18, Constanța, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Buildings in Constanța](https://commons.wikimedia.org/wiki/Category:Buildings_in_Constan%C8%9Ba) (category for the type in Constanța) · [Commons: Art Deco architecture in Romania](https://commons.wikimedia.org/wiki/Category:Art_Deco_architecture_in_Romania) (category for the type in Romania) (pick photographs from before 1945)
   - Images: {{IMAGES: Art Deco interbelic Constanța Strada Ștefan cel Mare}}
 - **ARO Palace hotel, Brașov (Transylvania)**. Horia Creangă, 1938 ([Argument 1: Creangă's ARO buildings](https://argument.uauim.ro/f/a/ARG1_Dinoiu.pdf)). A hotel with a cinema and a roof pool; it was extended later, so use only the original body ([Wall-street.ro: ARO Palace](https://www.wall-street.ro/articol/Turism/298565/galerie-foto-cum-mai-arata-astazi-aro-palace-bijuteria-art-deco-insuficient-exploatata-a-brasovului.html)). Its street number was not found.
   - Maps: {{MAPS: ARO Palace hotel, Brașov, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: ARO Palace, Brașov](https://commons.wikimedia.org/wiki/Category:ARO_Palace,_Bra%C8%99ov) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: ARO Palace hotel Brașov 1938 Art Deco}}
 
 #### 12. Nano Banana 3 prompt
@@ -139,7 +139,7 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
 - [Wall-street.ro: ARO Palace](https://www.wall-street.ro/articol/Turism/298565/galerie-foto-cum-mai-arata-astazi-aro-palace-bijuteria-art-deco-insuficient-exploatata-a-brasovului.html): the Brașov hotel and its later extension.
 - [Wikipedia: Telephones Company Building](https://en.wikipedia.org/wiki/Telephones_Company_Building): architects, height and rebuilding (Wikipedia).
 - [Wikipedia: Carlton Bloc](https://en.wikipedia.org/wiki/Carlton_Bloc): height, dates and collapse (Wikipedia).
-- [Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture): dates and lightning rods (Wikipedia).
+- [Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture): dates, lightning rods and the address of the Union Hotel (Wikipedia).
 
 #### 14. Confidence
 
@@ -157,7 +157,7 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
 #### 2. Regions and period
 
 - **Where.** Bucharest first, then Craiova ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)), Ploiești ([Ploiești city: what to visit](https://ploiesti.ro/en/discover-ploiesti-2/what-to-visit/)) and Brăila ([Ovidius University: houses in Brăila](https://revista-constructii.univ-ovidius.ro/wp-content/uploads/2025/05/10641-Volume24_Issue_1-15_paper.pdf)).
-- **When.** Dated houses run from 1877 ([Economica: villa of 1877](https://www.economica.net/o-vila-din-bucuresti-construita-la-sfarsitul-secolului-xix-cu-usi-pictate-ce-omagiaza-mari-artisti-scoasa-la-vanzare-11-milioane-de-euro_792070.html/amp)) to 1907–09 ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
+- **When.** Dated villas and palaces in Bucharest run from 1877 ([Economica: villa of 1877](https://www.economica.net/o-vila-din-bucuresti-construita-la-sfarsitul-secolului-xix-cu-usi-pictate-ce-omagiaza-mari-artisti-scoasa-la-vanzare-11-milioane-de-euro_792070.html/amp)) to 1907–09 ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
 - **Wagon houses.** Common in the towns of the south from the late 19th century to the Second World War ([World Housing Encyclopedia: report 85, 2002 version](https://www.world-housing.net/WHEReports/wh100093.pdf)).
 - **By the 1930s.** The interwar years brought the first big wave of taller building on the old plots ([Architectural Experiences 2025: wagon houses](https://architectural-experiences.uauim.ro/s/f/a/AE_Journal_2025_pp252-255.pdf)). Inference: a street of the late 1930s mixes these low houses with the new blocks of RO-1.
 
@@ -200,7 +200,7 @@ No source was found. Inference: dark streaks below sills and balcony slabs, rust
 - **Storeys.** Ground floor about 4.0 m; upper floors about 3.5 m in most zones of the centre and about 4.0 m near Calea Victoriei ([Bucharest historic centre plan: chapter II](https://doc.pmb.ro/servicii/urbanism/centrul_istoric/regulament/docs/capII.pdf)).
 - **Heights.** The limit on Bulevardul Elisabeta was 10 to 13 m in 1897 ([Bucharest city: Elisabeta zone rules](https://doc.pmb.ro/servicii/urbanism/zone_protejate/docs/elisabeta.pdf)). Today's rules for Bulevardul Dacia keep 13 to 16 m behind front gardens 4 m deep ([Bucharest city: Dacia zone rules](https://doc.pmb.ro/servicii/urbanism/zone_protejate/docs/dacia.pdf)).
 - **Fronts.** At least 15.0 m with five bays, or 6.0 m on narrow lots; houses 15 or 20 m deep (rules for new work) ([Bucharest historic centre plan: chapter VI](https://doc.pmb.ro/servicii/urbanism/centrul_istoric/regulament/docs/capVI.pdf)).
-- **Embassy of Greece.** Front about 14.1 m high over a semi-basement, two floors and an attic; the survey does not define the end points ([Greek embassy: roof survey 2026](https://www.mfa.gr/missionsabroad/images/stories/missions/romania/2026/608%20RO%20%CE%9A%CE%97%CE%9C%CE%94%CE%97%CE%A3%20%CE%A0%CF%81%CE%BF%CE%BA%CE%AE%CF%81%CF%85%CE%BE%CE%B7%20%CE%B3%CE%B9%CE%B1%20%CE%B5%CF%80%CE%B9%CF%83%CE%BA%CE%B5%CF%85%CE%AE%20%CF%83%CF%84%CE%AD%CE%B3%CE%B7%CF%82%20&%20%CF%83%CF%84%CE%B5%CE%B3%CE%B1%CE%BD%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7%CF%82.pdf.pdf)).
+- **Embassy of Greece.** Front about 14.1 m high on a house with a semi-basement, two floors and an attic; the survey does not define the end points ([Greek embassy: roof survey 2026](https://www.mfa.gr/missionsabroad/images/stories/missions/romania/2026/608%20RO%20%CE%9A%CE%97%CE%9C%CE%94%CE%97%CE%A3%20%CE%A0%CF%81%CE%BF%CE%BA%CE%AE%CF%81%CF%85%CE%BE%CE%B7%20%CE%B3%CE%B9%CE%B1%20%CE%B5%CF%80%CE%B9%CF%83%CE%BA%CE%B5%CF%85%CE%AE%20%CF%83%CF%84%CE%AD%CE%B3%CE%B7%CF%82%20&%20%CF%83%CF%84%CE%B5%CE%B3%CE%B1%CE%BD%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7%CF%82.pdf.pdf)).
 - **Brăila.** Outer walls of about 46 and 55 cm; two houses and a gate on 22.16 m of street ([Ovidius University: houses in Brăila](https://revista-constructii.univ-ovidius.ro/wp-content/uploads/2025/05/10641-Volume24_Issue_1-15_paper.pdf)).
 - **Wagon house.** 3.5 to 5 m wide and 20 to 25 m deep, storey about 3.5 m, outer walls 42 to 50 cm, main windows 1.2 m wide, floor about 0.5 m above ground ([World Housing Encyclopedia: report 85](https://world-housing.net/wp-content/uploads/2024/09/record_85.pdf)).
 - **Canopy.** No size was found. Over a double door of 1.4 m, 200 to 250 cm by 120 cm is a fair guess (estimate).
@@ -227,21 +227,21 @@ No source describes the 1930s surface. Inference: rust streaks under canopies, s
 
 #### 11. Real examples
 
-- **Filipescu-Cesianu House, corner of Calea Victoriei and Strada Sevastopol, Bucharest (Wallachia)**. The best-described roof of the style, in its present form since 1892, by Leonida Negrescu. Restored: the zinc replaces painted slate scales, the dormers were rebuilt and most of the ornament was renewed ([Arhitectura: Filipescu-Cesianu House](https://arhitectura-1906.ro/en/2015/10/filipescu-cesianu-house/)).
+- **Filipescu-Cesianu House, corner of Calea Victoriei and Strada Sevastopol, Bucharest (Wallachia)**. The best-described roof of the style, in its present form since 1892, by Leonida Negrescu. Restored: the zinc replaces painted slate scales, the dormers were rebuilt, and the ornament and most of the carpentry were renewed ([Arhitectura: Filipescu-Cesianu House](https://arhitectura-1906.ro/en/2015/10/filipescu-cesianu-house/)).
   - Maps: {{MAPS: Filipescu-Cesianu House, Calea Victoriei, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Casa Filipescu-Cesianu](https://commons.wikimedia.org/wiki/Category:Casa_Filipescu-Cesianu) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa Filipescu-Cesianu Calea Victoriei Bucharest}}
 - **Cantacuzino Palace, Calea Victoriei, Bucharest (Wallachia)**. The canopy to copy ([Bucharest.ro: awnings of Little Paris](https://www.bucharest.ro/articles/awnings-the-jewels-of-the-houses-of-little-paris-the-most-beautiful-buildings-with-awnings-in-bucharest-1493)): Ion D. Berindey, 1898–1906, now the George Enescu Museum ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)).
   - Maps: {{MAPS: Cantacuzino Palace, Calea Victoriei, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Cantacuzino palace (Bucharest)](https://commons.wikimedia.org/wiki/Category:Cantacuzino_palace_(Bucharest)) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Palatul Cantacuzino marchiză Calea Victoriei Bucharest}}
 - **Strada C.A. Rosetti 5, Brăila (Wallachia)**. Two low houses of 1856–67 and 1875 with fronts of about 1912. The second keeps two entrances under wrought-iron-and-glass canopies; the first has partly collapsed and is in danger of falling ([Ovidius University: houses in Brăila](https://revista-constructii.univ-ovidius.ro/wp-content/uploads/2025/05/10641-Volume24_Issue_1-15_paper.pdf)).
   - Maps: {{MAPS: Strada C.A. Rosetti 5, Brăila, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Houses in Brăila](https://commons.wikimedia.org/wiki/Category:Houses_in_Br%C4%83ila) (category for the type in Brăila) (pick photographs from before 1945)
   - Images: {{IMAGES: casă marchiză Strada C.A. Rosetti Brăila}}
 - **Casa Manu, Calea Victoriei 192, Bucharest (Wallachia)**. The only intact wagon house found with a street number, given as the model of the type and dated to the early 19th century ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
   - Maps: {{MAPS: Casa Manu, Calea Victoriei 192, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Gheorghe Manu House](https://commons.wikimedia.org/wiki/Category:Gheorghe_Manu_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: casă vagon Casa Manu Calea Victoriei Bucharest}}
 
 #### 12. Nano Banana 3 prompt
@@ -335,7 +335,7 @@ No source describes the 1930s surface. Inference: rust streaks under canopies, s
 
 #### 8. Damaged and ruined look
 
-- **How the arcade falls.** On the tower house at Groșerea, two gallery arches fell, a third was about to go and the top floor had come down before the repair of 2023 ([Tree-ring study: Groșerea and Zătreni](https://auash.uab.ro/up/AUASH/articles/analize_dendrocronologice_la_culele_din_groserea_gorj_si_zatreni_valcea-article-file-69f2a50f6a7fc.pdf)). Inference: the same thin arcades in RO-3 break one column at a time.
+- **How the arcade falls.** On the tower house at Groșerea, two gallery arches fell, a third was about to go and the top floor had come down before the repair of 2023 ([Tree-ring study: Groșerea and Zătreni](https://auash.uab.ro/up/AUASH/articles/analize_dendrocronologice_la_culele_din_groserea_gorj_si_zatreni_valcea-article-file-69f2a50f6a7fc.pdf)). Inference: the same kind of arcade in RO-3 breaks one column at a time.
 - **Earthquake.** The Palace of Culture in Ploiești was damaged in 1977 and strengthened ([Ploiești city: what to visit](https://ploiesti.ro/en/discover-ploiesti-2/what-to-visit/)).
 - **Inference.** The timber eaves and brackets burn first and leave a bare wall head. Glazed tiles drop in patches and show their mortar beds. Brick is the core under the plaster.
 
@@ -355,19 +355,19 @@ No source was found. Inference: the deep eaves keep the upper wall clean, while 
 
 - **Central Girls' School, Strada Icoanei 3–5, Bucharest (Wallachia)**. The early model, by Ion Mincu, 1890 ([Wikipedia: Romanian Revival architecture](https://en.wikipedia.org/wiki/Romanian_Revival_architecture)). Another source gives the number as 1–3 ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
   - Maps: {{MAPS: Central Girls' School, Strada Icoanei 3–5, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Central Girls' School](https://commons.wikimedia.org/wiki/Category:Central_Girls%27_School) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Școala Centrală de Fete Ion Mincu Strada Icoanei Bucharest}}
 - **Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest (Wallachia)**. The villa with the tower and loggia ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)). By Cristofi Cerchez, 1906–07 ([Wikipedia: Romanian architecture](https://en.wikipedia.org/wiki/Romanian_architecture)) or 1905 ([Guide to Bucharest styles (ACPV)](https://staticlb.didactic.ro/uploads/media/58/31/23//acpv_ghid_stiluri_arhitecturale_in_bucuresti.pdf)).
   - Maps: {{MAPS: Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Museum of Popular Art "Nicolae Minovici"](https://commons.wikimedia.org/wiki/Category:Museum_of_Popular_Art_%22Nicolae_Minovici%22) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Vila Minovici neoromânesc foișor Bucharest}}
 - **Former Communal Palace, Piața Ovidiu 12, Constanța (Dobruja)**. The civic version, by Victor Ștefănescu; listed, and now the National History and Archaeology Museum ([Wikipedia: Constanța museum](https://en.wikipedia.org/wiki/Constan%C8%9Ba_History_and_Archaeology_Museum)). Work began in May 1912, stopped in 1913 and in the First World War, and ended with the opening of 17 July 1921 ([Adevărul: the Communal Palace](https://adevarul.ro/stiri-locale/constanta/povestea-fabuloasa-a-palatului-ridicat-prin-1709000.html)).
   - Maps: {{MAPS: National History and Archaeology Museum, Piața Ovidiu 12, Constanța, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Constan%C8%9Ba_Museum_of_National_History) (category) · [Commons: Exterior of the Constanța Museum of National History](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Constan%C8%9Ba_Museum_of_National_History) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Palatul Comunal Piața Ovidiu Constanța neoromânesc}}
 - **Palace of Navigation, Strada Portului 34, Galați (Moldavia)**. The style on a Danube port office, 1912 ([Wikipedia: Romanian Revival architecture](https://en.wikipedia.org/wiki/Romanian_Revival_architecture)).
   - Maps: {{MAPS: Palace of Navigation, Strada Portului 34, Galați, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Navigation Palace, Galați](https://commons.wikimedia.org/wiki/Category:Navigation_Palace,_Gala%C8%9Bi) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Palatul Navigației Galați neoromânesc}}
 
 #### 12. Nano Banana 3 prompt
@@ -419,7 +419,7 @@ No source was found. Inference: the deep eaves keep the upper wall clean, while 
 - **Body.** An upright prism: a ground floor and one or two upper floors ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)).
 - **Roof.** At Groșerea, a pyramid on an oak frame, covered in split shingles (*șiță*) of uneven size laid on rough laths. An older roof had longer split boards (*draniță*) of about 90 cm ([Tree-ring study: Groșerea and Zătreni](https://auash.uab.ro/up/AUASH/articles/analize_dendrocronologice_la_culele_din_groserea_gorj_si_zatreni_valcea-article-file-69f2a50f6a7fc.pdf)).
 - **Pitch.** Not documented. About 43° is a fair guess (estimate: 12.50 m of height less three storeys of 2.85 m leaves 3.95 m of roof over a half-width of about 4.2 m, if the 12.50 m runs to the ridge).
-- **Three tops for one body.** An open arcade at Groșerea ([Tree-ring study: Groșerea and Zătreni](https://auash.uab.ro/up/AUASH/articles/analize_dendrocronologice_la_culele_din_groserea_gorj_si_zatreni_valcea-article-file-69f2a50f6a7fc.pdf)); a timber gallery on three sides of the second floor at Cernătești ([Kule.ro: Cula Cernăteștilor](https://www.kule.ro/en/cule/dolj/item/cula-cernatestilor)); no gallery at all at Ramodia ([Independența Română: culele din Oltenia](https://www.independentaromana.ro/read-offline/17533/culele-din-oltenia.pdf)).
+- **Three tops for one body.** An open arcade at Groșerea ([Tree-ring study: Groșerea and Zătreni](https://auash.uab.ro/up/AUASH/articles/analize_dendrocronologice_la_culele_din_groserea_gorj_si_zatreni_valcea-article-file-69f2a50f6a7fc.pdf)); a timber gallery on three sides of the second floor at Cernătești ([Kule.ro: Cula Cernăteștilor](https://www.kule.ro/en/cule/dolj/item/cula-cernatestilor)), where it replaced the older look-out ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)); no gallery at all at Ramodia ([Independența Română: culele din Oltenia](https://www.independentaromana.ro/read-offline/17533/culele-din-oltenia.pdf)).
 
 #### 5. Facade
 
@@ -431,7 +431,7 @@ No source was found. Inference: the deep eaves keep the upper wall clean, while 
 
 #### 6. Signature details
 
-- **Trefoil arches.** Also named at Brabova, Lupoaia and Vlădaia ([Independența Română: culele din Oltenia](https://www.independentaromana.ro/read-offline/17533/culele-din-oltenia.pdf)).
+- **Trefoil arches.** Also named at Brabova, Lupoaia and Vlădaia ([Independența Română: culele din Oltenia](https://www.independentaromana.ro/read-offline/17533/culele-din-oltenia.pdf)). The page does not say whether these towers, or Ramodia, still stand.
 - **Carved window frames.** Plants, fantastic animals and figures at Cula Duca, where a trapdoor closes the stair to the top and a three-level annexe at the back holds the privy ([Kule.ro: Cula Duca](https://www.kule.ro/en/cule/valcea/item/cula-duca)).
 - **Cellar.** At Cula Greceanu it has its own outside door; doors and windows are barred with timber ([Kule.ro: Cula Greceanu](https://www.kule.ro/en/cule/valcea/item/cula-greceanu)).
 - **Projecting room.** A windowed *sacnasiu* juts from the front at Glogova ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)).
@@ -444,13 +444,13 @@ All from Cula Crăsnaru, Groșerea, one building, unless another source is named
 
 - **Height.** 12.50 m; the study does not say whether to the ridge.
 - **Rooms, inside.** Ground floor 6.57 to 6.00 m by 4.67 to 4.27 m; first floor 5.47 by 4.50 m; top room 6.30 by 4.20 m.
-- **Outside.** About 8.4 by 6.5 m (estimate: 6.57 and 4.67 m plus two walls of 0.90 m). Cernătești is 9 by 7 m ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)).
+- **Outside.** About 8.4 m on the long side (estimate: 6.57 m plus two walls of 0.90 m). The depth is not given; the top room and the gallery together need about 7.8 m (estimate: 4.20 + 2.15 m plus two walls of 0.70 m). Cernătești is 9 by 7 m ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)).
 - **Gallery.** 6.30 by 2.15 m with four arches on the long side, so about 1.6 m from centre to centre (estimate).
 - **Walls.** About 90 cm on the ground floor, 70 to 75 cm at the top.
 - **Room height.** About 2.5 m clear in the *cule* in general ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)).
 - **Timbers.** Rafters 12 to 13 cm square, floor beams 24 by 25 cm.
 
-**Kit fit:** lower than the grid. A clear height of 2.5 m plus beam and boards gives about 280 to 300 cm floor to floor, so make a low storey piece of 280 cm (estimate: 2.50 + 0.25 + 0.05 m). The plan is two bays by about one and a half. Use a double kit wall of 80 cm at the base. For the gallery, five arches of 160 cm fill two bays.
+**Kit fit:** lower than the grid. A clear height of 2.5 m plus beam and boards gives about 280 to 300 cm floor to floor, so make a low storey piece of 280 cm (estimate: 2.50 + 0.25 + 0.05 m). The plan is about two bays by two. Use a double kit wall of 80 cm at the base. For the gallery, five arches of 160 cm fill two bays.
 
 #### 8. Damaged and ruined look
 
@@ -473,19 +473,19 @@ Owners are known, not architects.
 
 - **Cula Greceanu, Măldărești (Oltenia, Vâlcea county)**. An older core, altered in 1688, rebuilt 1780–90, restored in 1934 and 1966–67; listed ([Kule.ro: Cula Greceanu](https://www.kule.ro/en/cule/valcea/item/cula-greceanu)). L-shaped, with vaulted rooms and a loggia on the middle floor ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)). The repair of 1934 makes it a fair guide to the 1930s (inference).
   - Maps: {{MAPS: Cula Greceanu, Măldărești, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Cula Greceanu, sat Măldărești, jud. Vâlcea.jpg](https://commons.wikimedia.org/wiki/File:Cula_Greceanu,_sat_M%C4%83ld%C4%83re%C8%99ti,_jud._V%C3%A2lcea.jpg) (single file) · [Commons: Măldărești, Vâlcea](https://commons.wikimedia.org/wiki/Category:M%C4%83ld%C4%83re%C8%99ti,_V%C3%A2lcea) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Cula Greceanu Măldărești}}
 - **Cula Duca, Măldărești (Oltenia, Vâlcea county)**. A compact rectangle of three storeys, built in 1812 with reliefs dated 1827; restored 1966–67; listed ([Kule.ro: Cula Duca](https://www.kule.ro/en/cule/valcea/item/cula-duca)).
   - Maps: {{MAPS: Cula Duca, Măldărești, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Cula Duca](https://commons.wikimedia.org/wiki/Category:Cula_Duca) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Cula Duca Măldărești}}
 - **Cula Crăsnaru, Groșerea (Oltenia, Gorj county)**. The measured model. Its oak was felled in or just after the winter of 1814/15; the ground floor was altered about 1898–1902; restored 1966–67, with a new roof in 2023 ([Tree-ring study: Groșerea and Zătreni](https://auash.uab.ro/up/AUASH/articles/analize_dendrocronologice_la_culele_din_groserea_gorj_si_zatreni_valcea-article-file-69f2a50f6a7fc.pdf)).
   - Maps: {{MAPS: Cula Crăsnaru, Groșerea, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Tower houses in Romania](https://commons.wikimedia.org/wiki/Category:Tower_houses_in_Romania) (category for the type in Romania) (pick photographs from before 1945)
   - Images: {{IMAGES: Cula Crăsnaru Groșerea Gorj}}
 - **Cula Cornoiu, Curtișoara, Bumbești-Jiu (Oltenia, Gorj county)**. 18th century ([Wikipedia: Culă](https://en.wikipedia.org/wiki/Cul%C4%83)), with two upper floors ([ICSU: Ceaușescu on the cule of Oltenia](https://icsu.ro/wp-content/uploads/2024/04/A-Ceausescu_An-Architectural-Variety-Specific-to-Oltenia.pdf)).
   - Maps: {{MAPS: Cula Cornoiu, Curtișoara, Bumbești-Jiu, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Curtișoara, Gorj](https://commons.wikimedia.org/wiki/Category:Curti%C8%99oara,_Gorj) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Cula Cornoiu Curtișoara}}
 
 #### 12. Nano Banana 3 prompt
@@ -534,7 +534,7 @@ Owners are known, not architects.
 - **Eyes.** Attic vents in low, eyebrow-shaped dormers; most are trapezoid, others rounded or long ([Wikipedia: Eyes of Sibiu](https://en.wikipedia.org/wiki/Eyes_of_Sibiu)). Mediaș has them too ([RE/MAX: Rosenauer House](https://www.remax.ro/en/listing/130116/rosenauer-house-historical-monument-in-the-center-of-medias)). No size was found.
 - **Why so tall.** Cellars were damp, so food and hay went into the loft on two levels, one above the other ([Digi24: roof eyes](https://www.digi24.ro/stiri/actualitate/social/care-este-explicatia-ochilor-la-casele-din-sibiu-857522)). Inference: set two rows of eyes, one for each level.
 - **One roof for each house.** In Sibiu every house keeps its own ridge and eaves line ([Sibiu zone plan: report](https://www.turnulsfatului.ro/wp-content/uploads/2026/04/memoriu-general-puz-1-final.pdf)). Never run one ridge over two houses.
-- **A described example.** Strada Ocnei 3: a hipped roof with its ridge along the street, three dormers on the long side, clay tile throughout ([Dumitrescu 2014: inn in Sibiu](https://repositum.tuwien.at/bitstream/20.500.12708/3104/2/Dumitrescu%20Mihaela-Dana%20-%202014%20-%20Gasthof%20Zum%20weissen%20Lamm%20Bauaufnahme%20Analyse...pdf)).
+- **A described example.** Strada Ocnei 3: a hipped roof with its ridge along the street, three dormers on the long side (the part of the survey that was read does not call them eyes), clay tile throughout ([Dumitrescu 2014: inn in Sibiu](https://repositum.tuwien.at/bitstream/20.500.12708/3104/2/Dumitrescu%20Mihaela-Dana%20-%202014%20-%20Gasthof%20Zum%20weissen%20Lamm%20Bauaufnahme%20Analyse...pdf)).
 - **Brașov differs.** Towards the street the roof is two-pitched or a mansard; the yard side is usually a lean-to roof broken by fire gables (*pinioane de foc*) ([Stroe and Stroe 2009: Brașov](https://biblioteca-digitala.ro/reviste/revista-monumentelor-istorice/RMI_2009_1-2_005.pdf)).
 - **Covering and pitch.** Beaver-tail tile (*țiglă solz*) ([Sighișoara good-practice guide](https://implicat.sighisoara.org.ro/portal/mures/sighisoara/portal.nsf/atasament/B9619609C4C1868CC2258A0800328FE8/$FILE/ghidbunepractici.pdf)) in natural red-brown, at 45 to 55° in the design guide for the villages of the same region ([Order of Architects guide: Saxon zone](https://www.spatiulconstruit.ro/documentatie-tehnica/zona-saseasca-ghid-de-arhitectura-pentru-incadrarea-in-specificul-local-din-mediul-rural/72263)); its old farmhouses have about 52°, up to 60° ([Kartmann 2024: Ațel](https://repositum.tuwien.at/bitstream/20.500.12708/201130/1/Kartmann%20Denise%20-%202024%20-%20Eine%20neue%20Nachbarschaft%20Analyse%20und%20Perspektiven%20der...pdf)). No town roof was measured.
 
@@ -585,19 +585,19 @@ No source describes the 1930s surface. Inference: moss and lichen on north slope
 
 - **Former inn, Strada Ocnei 3, Sibiu (Transylvania)**. Two storeys on a Gothic core, in its form of the 16th and 17th centuries: four axes, dormered roofs, vaulted passage. Restored from 1991, with the roof repaired in 1996 ([Dumitrescu 2014: inn in Sibiu](https://repositum.tuwien.at/bitstream/20.500.12708/3104/2/Dumitrescu%20Mihaela-Dana%20-%202014%20-%20Gasthof%20Zum%20weissen%20Lamm%20Bauaufnahme%20Analyse...pdf)).
   - Maps: {{MAPS: Strada Ocnei 3, Sibiu, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Historical monuments in Sibiu](https://commons.wikimedia.org/wiki/Category:Historical_monuments_in_Sibiu) (category for the type in Sibiu) (pick photographs from before 1945)
   - Images: {{IMAGES: Sibiu Strada Ocnei case ochii Sibiului}}
 - **House at Strada Castelului 42, Brașov (Transylvania)**. The best model for an old roof: a beam dated 1581, and a tall roof and a gable with an arcade frieze, left unaltered because the house was never raised ([Stroe and Stroe 2009: Brașov](https://biblioteca-digitala.ro/reviste/revista-monumentelor-istorice/RMI_2009_1-2_005.pdf)).
   - Maps: {{MAPS: Strada Castelului 42, Brașov, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Brașov Historical Centre](https://commons.wikimedia.org/wiki/Category:Bra%C8%99ov_Historical_Centre) (category for the whole old town) (pick photographs from before 1945)
   - Images: {{IMAGES: casă săsească Strada Castelului Brașov}}
 - **Sugălete arcaded row, Piața Centrală 13, Bistrița (Transylvania)**. The arcaded variant, built around 1480; no. 13 is the first house of the row and has the dated stone gate ([Bistrița city hall: Sugălete](https://www.primariabistrita.ro/wp-content/uploads/2023/07/3.-Ansamblul-Sugalete.pdf)).
   - Maps: {{MAPS: Sugălete, Piața Centrală 13, Bistrița, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ansamblul urban „Șirul Sugălete”](https://commons.wikimedia.org/wiki/Category:Ansamblul_urban_%E2%80%9E%C8%98irul_Sug%C4%83lete%E2%80%9D) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Sugălete Piața Centrală Bistrița}}
 - **Stag House, Sighișoara (Transylvania)**. 17th century, in the citadel, called the best-preserved house of the town ([Wikipedia: Stag House](https://en.wikipedia.org/wiki/Stag_House)). Its street number is not on the page.
   - Maps: {{MAPS: Stag House, Casa cu Cerb, Sighișoara, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Stag House, Sighișoara](https://commons.wikimedia.org/wiki/Category:Stag_House,_Sighi%C8%99oara) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa cu Cerb Sighișoara}}
 
 #### 12. Nano Banana 3 prompt
@@ -673,7 +673,7 @@ No source describes the 1930s surface. Inference: moss and lichen on north slope
 #### 6. Signature details
 
 - **Gate wall.** High masonry with a carriage arch and a small door beside it ([ICOMOS: fortified churches](https://whc.unesco.org/document/153840)).
-- **Yard doors.** Partly moulded and carved, with solid oak block steps ([Kartmann 2024: Ațel](https://repositum.tuwien.at/bitstream/20.500.12708/201130/1/Kartmann%20Denise%20-%202024%20-%20Eine%20neue%20Nachbarschaft%20Analyse%20und%20Perspektiven%20der...pdf)).
+- **Yard doors.** The street door and the yard gate are partly moulded and carved, and the stairs have solid oak block steps ([Kartmann 2024: Ațel](https://repositum.tuwien.at/bitstream/20.500.12708/201130/1/Kartmann%20Denise%20-%202024%20-%20Eine%20neue%20Nachbarschaft%20Analyse%20und%20Perspektiven%20der...pdf)).
 - **Defences.** Covered wall-walk with a parapet and loopholes, and a vaulted gate passage at Prejmer; machicolations and gun slits under a shingled lean-to roof at Valea Viilor ([ICOMOS: fortified churches](https://whc.unesco.org/document/153840)).
 - **Rooms in the wall.** Prejmer has over 270 on four levels ([Wikipedia: Prejmer fortified church](https://en.wikipedia.org/wiki/Prejmer_fortified_church)), or 275 on three ([Kirchenburgen.org: church-castle leaflet](https://kirchenburgen.org/wp-content/uploads/2014/04/PDF-Unesco-Kirchenburgen.pdf)).
 
@@ -682,7 +682,7 @@ No source describes the 1930s surface. Inference: moss and lichen on north slope
 #### 7. Typical proportions
 
 - **Plot.** About 8 to 12 m wide on average ([Kartmann 2024: Ațel](https://repositum.tuwien.at/bitstream/20.500.12708/201130/1/Kartmann%20Denise%20-%202024%20-%20Eine%20neue%20Nachbarschaft%20Analyse%20und%20Perspektiven%20der...pdf)).
-- **House.** 4 to 8 m wide and 7 to 14 m long ([Dumitrescu 2014: inn in Sibiu](https://repositum.tuwien.at/bitstream/20.500.12708/3104/2/Dumitrescu%20Mihaela-Dana%20-%202014%20-%20Gasthof%20Zum%20weissen%20Lamm%20Bauaufnahme%20Analyse...pdf)). One measured house, Mittelgasse 35 in Câlnic, is 5.77 m wide, with two street windows about 1 m wide ([Kartmann 2024: Ațel](https://repositum.tuwien.at/bitstream/20.500.12708/201130/1/Kartmann%20Denise%20-%202024%20-%20Eine%20neue%20Nachbarschaft%20Analyse%20und%20Perspektiven%20der...pdf)).
+- **House.** 4 to 8 m wide and 7 to 14 m long ([Dumitrescu 2014: inn in Sibiu](https://repositum.tuwien.at/bitstream/20.500.12708/3104/2/Dumitrescu%20Mihaela-Dana%20-%202014%20-%20Gasthof%20Zum%20weissen%20Lamm%20Bauaufnahme%20Analyse...pdf)). One measured house of the early 16th century, Mittelgasse 35 in Câlnic (whether it still stands is not stated), is 5.77 m wide, with two street windows about 1 m wide ([Kartmann 2024: Ațel](https://repositum.tuwien.at/bitstream/20.500.12708/201130/1/Kartmann%20Denise%20-%202024%20-%20Eine%20neue%20Nachbarschaft%20Analyse%20und%20Perspektiven%20der...pdf)).
 - **Rooms.** In that house the living room is 2.69 m high (clear) over a cellar of 2.46 m ([Kartmann 2024: Ațel](https://repositum.tuwien.at/bitstream/20.500.12708/201130/1/Kartmann%20Denise%20-%202024%20-%20Eine%20neue%20Nachbarschaft%20Analyse%20und%20Perspektiven%20der...pdf)).
 - **Raised floor.** About 90 cm above the yard in Alma Vii (one house) ([Baciu and Moise: Alma Vii](https://argument.uauim.ro/f/argument/attachment/ARG7_Baciu_Moise.pdf)).
 - **Limits.** Eaves at most 5.5 m and ridge at most 11 m (design guide) ([Order of Architects guide: Saxon zone](https://www.spatiulconstruit.ro/documentatie-tehnica/zona-saseasca-ghid-de-arhitectura-pentru-incadrarea-in-specificul-local-din-mediul-rural/72263)).
@@ -712,19 +712,19 @@ Village masons and carpenters. No names were found on the pages opened.
 
 - **Fortified church and main street, Viscri (Transylvania, Brașov county)**. The measured keep and ring wall, with towers of 1630 to 1650; repaired in 1970–71 ([Burgenwelt: Viscri](https://www.burgenwelt.org/rumaenien/viscri/burgenwelt-viscri-rumaenien.pdf)). Do not use house no. 163, largely a rebuild after its fall in 2001 ([Mihai Eminescu Trust: 163 Viscri](https://mihaieminescutrust.org/Content/Projects/Buildings/Viscri.html)).
   - Maps: {{MAPS: Fortified church, Viscri, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Fortified church in Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Viscri,_Bra%C8%99ov) (category) · [Commons: Viscri, Brașov](https://commons.wikimedia.org/wiki/Category:Viscri,_Bra%C8%99ov) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Viscri sat săsesc biserică fortificată}}
-- **Fortified church, Prejmer (Transylvania, Brașov county)**. The highest ring wall, with storerooms inside it; listed, and brought back to an earlier form in 1960–70 ([Wikipedia: Prejmer fortified church](https://en.wikipedia.org/wiki/Prejmer_fortified_church)).
+- **Fortified church, Prejmer (Transylvania, Brașov county)**. The highest of the four ring walls given above, with storerooms inside it; listed, and brought back to an earlier form in 1960–70 ([Wikipedia: Prejmer fortified church](https://en.wikipedia.org/wiki/Prejmer_fortified_church)).
   - Maps: {{MAPS: Fortified church, Prejmer, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Fortified church in Prejmer, Brașov](https://commons.wikimedia.org/wiki/Category:Fortified_church_in_Prejmer,_Bra%C8%99ov) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Prejmer biserică fortificată zid}}
 - **Citadel and village, Câlnic (Transylvania, Alba county)**. A ring wall of 7 m round a four-storey dwelling tower, begun about 1270 and sold to the villagers in 1430 ([Kirchenburgen.org: church-castle leaflet](https://kirchenburgen.org/wp-content/uploads/2014/04/PDF-Unesco-Kirchenburgen.pdf)).
   - Maps: {{MAPS: Câlnic Citadel, Câlnic, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Câlnic fort](https://commons.wikimedia.org/wiki/Category:C%C3%A2lnic_fort) (category) · [Commons: Câlnic, Alba](https://commons.wikimedia.org/wiki/Category:C%C3%A2lnic,_Alba) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Cetatea Câlnic Alba}}
 - **Farmstead at Strada Principală 107, Alma Vii (Transylvania, Sibiu county)**. The numbered farm, with a main house of 1860, a barn, a second house and a summer kitchen ([Baciu and Moise: Alma Vii](https://argument.uauim.ro/f/argument/attachment/ARG7_Baciu_Moise.pdf)).
   - Maps: {{MAPS: Strada Principală 107, Alma Vii, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Alma Vii, Sibiu](https://commons.wikimedia.org/wiki/Category:Alma_Vii,_Sibiu) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Alma Vii casă săsească gospodărie}}
 
 #### 12. Nano Banana 3 prompt
@@ -772,19 +772,19 @@ Village masons and carpenters. No names were found on the pages opened.
 
 - **Grain silo with loading galleries.** It stands between water and rail. At Constanța a train of 14 wagons was to be unloaded in 10 minutes ([Navy Museum: port of Constanța in 1906](https://muzeulmarinei.ro/wp-content/uploads/2024/06/9-ok.-Dumitrascu-Lavinia.pdf)). Inference: one long side is a rail platform and the other a quay.
 - **Port neighbours, Constanța.** A power station of 1900–05 and the exchange of 1909 ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)).
-- **Port neighbours, Brăila.** The Lykiardopoulos mill, Strada Vadul Rizeriei 2, 1911–12, five storeys, and the Violatos mill, Strada Saligny, 1896, six levels on the river bank ([Arhitectura: the abandoned mills of Brăila](https://arhitectura-1906.ro/en/2018/11/the-abandoned-mills-of-braila-identity-benchmarks-or-ghosts-of-the-danubian-industrial-heritage/)).
+- **Port neighbours, Brăila.** The Lykiardopoulos mill, Strada Vadul Rizeriei 2, 1911–12, five storeys, and the Violatos mill, Strada Saligny, 1896 (1898 in the register), six levels on the river bank ([Arhitectura: the abandoned mills of Brăila](https://arhitectura-1906.ro/en/2018/11/the-abandoned-mills-of-braila-identity-benchmarks-or-ghosts-of-the-danubian-industrial-heritage/)).
 
 #### 4. Silhouette and roof
 
 - **Low version.** Brăila and Galați are one long box, 120 by 30 m and 18.15 m to the cornice ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
-- **Tall version.** Constanța is a slab of nearly the same footprint, 44.60 m high ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)), about 2.5 times the height of the others (estimate: 44.60 ÷ 18.15). Whether a tower is included in that figure is not stated.
-- **Roof.** Riveted steel trusses on two rows of columns, above a conveyor gallery that runs the whole length at 15.44 m ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)). Covering and pitch were not found in three rounds of research, so a low, plain roof is a design choice.
+- **Tall version.** Constanța is a slab of nearly the same footprint, 44.60 m high ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)), about 2.5 times the height of the others (estimate: 44.60 ÷ 18.15). A newspaper says over 45 m ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). Whether a tower is included is not stated.
+- **Roof.** At Brăila and Galați, riveted steel trusses on two rows of columns, above a conveyor gallery that runs the whole length at 15.44 m ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)). Covering and pitch were not found in three rounds of research, so a low, plain roof is a design choice.
 - **Skyline.** Inference: the five- and six-storey mills of Brăila stand about level with the low silo.
 
 #### 5. Facade
 
 - **Outer wall.** Solid brick, buttressed in places, from the quay to 18.15 m, on rubble stone in hydraulic lime mortar (Brăila and Galați) ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
-- **A conflict.** A newspaper calls the Galați silo concrete, not brick ([Puterea: Galați silo](https://www.puterea.ro/?p=173006)). An article on Constanța in 1906 says that all walls except the outer ones were to be of reinforced concrete ([Navy Museum: port of Constanța in 1906](https://muzeulmarinei.ro/wp-content/uploads/2024/06/9-ok.-Dumitrascu-Lavinia.pdf)). Inference: brick skin outside, concrete honeycomb inside, in all three ports.
+- **A conflict.** A newspaper calls the Galați silo concrete, not brick ([Puterea: Galați silo](https://www.puterea.ro/?p=173006)); the engineering study gives it the same solid brick outer walls as Brăila, and is the better source ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)). An article on Constanța in 1906 says that all walls except the outer ones were to be of reinforced concrete ([Navy Museum: port of Constanța in 1906](https://muzeulmarinei.ro/wp-content/uploads/2024/06/9-ok.-Dumitrascu-Lavinia.pdf)). Inference: brick skin outside, concrete honeycomb inside, in all three ports.
 - **Constanța's dress.** "Neoclassical influences" on a North American industrial model ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)).
 - **Windows, cornice and colours.** Not found. Leave the front mostly blank, with a buttress at each bay (a design choice, not a fact).
 
@@ -826,15 +826,15 @@ No source was found. Inference: river damp and salts at the foot of the brick, r
 
 - **Saligny silos, berths 17 and 18, Constanța (Dobruja)**. The tall version, 1906–09 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)), in industrial use ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). Two warehouses were planned in 1906 ([Navy Museum: port of Constanța in 1906](https://muzeulmarinei.ro/wp-content/uploads/2024/06/9-ok.-Dumitrascu-Lavinia.pdf)); a newspaper counts three today ([Puterea: port of Constanța](https://www.puterea.ro/?p=258806)). The third is undated, so draw a pair.
   - Maps: {{MAPS: Silozurile Saligny, Portul Constanța, Constanța, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Anghel Saligny silos](https://commons.wikimedia.org/wiki/Category:Anghel_Saligny_silos) (category for the type in Romania) (pick photographs from before 1945)
   - Images: {{IMAGES: silozuri Anghel Saligny Port Constanța}}
 - **Silo of the Brăila docks, Brăila (Wallachia)**. The low version, 1884–88 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: {{MAPS: Siloz Anghel Saligny, Docurile Brăila, Brăila, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Port of Brăila](https://commons.wikimedia.org/wiki/Category:Port_of_Br%C4%83ila) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: siloz Anghel Saligny docuri Brăila}}
 - **Silo of the Galați docks, Portul Docuri, Galați (Moldavia)**. Its twin, 1884–89 ([Noema 2019: Saligny silos](https://noema.crifst.ro/ARHIVA/2019_04_05.pdf)); listed and in use ([Croitoru: CRIFST study of the Danube silos](https://studii.crifst.ro/wp-content/uploads/2023/11/CROITORU1-18.pdf)).
   - Maps: {{MAPS: Siloz Anghel Saligny, Portul Docuri, Galați, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Port of Galați](https://commons.wikimedia.org/wiki/Category:Port_of_Gala%C8%9Bi) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: siloz Anghel Saligny Portul Docuri Galați}}
 
 #### 12. Nano Banana 3 prompt
@@ -927,15 +927,15 @@ All three are parts of one works.
 
 - **Pipe factory, Malaxa works, bulevardul Basarabia, Bucharest (Wallachia)**. The longest glass wall and the raised end bodies ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)); listed, and dated 1933 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)) or the second half of the 1930s ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: {{MAPS: Fabrica de țevi Malaxa, Bulevardul Basarabia, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: Uzinele Malaxa fabrica de țevi Horia Creangă Bucharest}}
 - **Laminor hall, bulevardul Basarabia, Bucharest (Wallachia)**. The rolling mill of 1938 ([Arhitectura: the rolling mill](https://arhitectura-1906.ro/en/2018/10/the-rolling-mill-hotbed-of-the-malaxa-factories-a-chance-for-the-restoration-of-the-interwar-industrial-heritage/)). Renovated as an events hall in 2017–22 ([Playtech: Hala Laminor](https://playtech.ro/2025/cum-a-aparut-hala-laminor-nucleul-industriei-bucurestene-de-la-colosul-malaxa-la-targul-de-craciun-de-astazi/)), so today's interior is no guide.
   - Maps: {{MAPS: Hala Laminor, Bulevardul Basarabia, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: Hala Laminor Malaxa Bucharest}}
 - **Works gate, by Titan railway station, Bucharest (Wallachia)**. The four lit brick pillars, 1930–31; whether the gate survives is not stated ([Arhitectura: Malaxa factories](https://arhitectura-1906.ro/en/2018/10/the-architecture-of-the-malaxa-factories/)).
   - Maps: {{MAPS: Poarta Uzinelor Malaxa, Gara Titan, Bucharest, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Faur](https://commons.wikimedia.org/wiki/Category:Faur) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: poarta Uzinele Malaxa Bucharest 1931 Horia Creangă}}
 
 #### 12. Nano Banana 3 prompt

@@ -38,7 +38,7 @@ Six styles stand on both sides of a border. Two are expressive 1870–1939: the 
 
 #### 4. Silhouette and roof
 
-- **Portico type.** The House of Soviets has 14 columns before its centre and a smaller portico on each wing ([Saint Petersburg guide: House of Soviets](https://st-petersburg.guide/ru/whattosee/dom-sovetov/)).
+- **Portico type.** The House of Soviets has 14 columns before its centre and a projecting portico on each wing ([Saint Petersburg guide: House of Soviets](https://st-petersburg.guide/ru/whattosee/dom-sovetov/)).
 - **Curved type.** The Government Building in Kyiv has a half-circular front, ten storeys in the main block and seven or eight at the sides ([Wikipedia: Government Building, Kyiv](https://en.wikipedia.org/wiki/Government_Building,_Kyiv)).
 - **Tower type.** Moscow's river terminal is a long block, two storeys to the highway and three to the piers, with a tower and spire of 75 m in all ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
 - **Stepped type.** Hotel Moskva stepped down from 14 storeys to 10, behind an eight-column portico six storeys high ([Wikipedia: Hotel Moskva](https://en.wikipedia.org/wiki/Hotel_Moskva_(Moscow))).
@@ -46,7 +46,7 @@ Six styles stand on both sides of a border. Two are expressive 1870–1939: the 
 
 #### 5. Facade
 
-- **Moscow.** Galleries with square piers of white Tarusa stone below and round columns with semicircular arches above; walls in grey, terrazzo-like plaster with marble and granite chips; triple-arched portals in green-grey diorite ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
+- **Moscow.** Galleries with square piers of white Tarusa stone below and round columns with semicircular arches above; walls in grey, terrazzo-like plaster with marble and granite chips; triple-arched portals in green-grey diorite; colonnades at both ends that curve into courtyards with fountains ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
 - **Kyiv.** On the Government Building, Corinthian columns evenly spaced across the whole front, lower storeys of large uncut labradorite blocks, and a plinth and portals of polished granite ([Wikipedia: Government Building, Kyiv](https://en.wikipedia.org/wiki/Government_Building,_Kyiv)).
 - **Ordinary street wall.** Arches, cornices, pilasters and recessed windows on yellow houses ([Nizhny Novgorod inventory: yellow Busygin quarter](https://m.vk.ru/@nnconstructivism-zheltyi-busyginskii-kvartal-195-206-avt)).
 
@@ -58,7 +58,7 @@ Six styles stand on both sides of a border. Two are expressive 1870–1939: the 
 - **Bare columns.** Columns without base or capital on the Nizhny Novgorod flats ([Nizhny Novgorod inventory: yellow Busygin quarter](https://m.vk.ru/@nnconstructivism-zheltyi-busyginskii-kvartal-195-206-avt)).
 - **Medallions and clocks.** Twelve majolica discs on each side of the terminal and a clock face on each side of its tower ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)). Leave the discs blank, and keep a blank relief field over the centre of any government house.
 
-**Street furniture:** in Moscow, asphalt in place of most paving stones ([Gateway to Russia: Moscow in the 1930s](https://gw2ru.com/history/1823-moscow-1930s-photos)), trolleybuses from 1933 ([RFE/RL: Moscow trolleybuses](https://www.rferl.org/a/end-of-the-line-for-moscow-s-trolleybuses/27670769.html)), and lamps with cast-iron bases and openwork brackets, known from modern replicas made after 1930s photographs ([M24: Moscow street lamps](https://www.m24.ru/articles/84797)). In Kyiv, trolleybuses replaced the trams of Khreshchatyk in 1934–35 ([Wikipedia: Khreshchatyk](https://en.wikipedia.org/wiki/Khreshchatyk)), or in 1936–41 by another page ([Obozrevatel: Khreshchatyk tram line](https://eng.obozrevatel.com/section-news/news-the-network-showed-how-the-tram-line-on-khreshchatyk-street-in-kyiv-was-destroyed-in-the-late-1930s-archival-photos-01-03-2024.html)). Kiosks and telephone boxes are not documented online.
+**Street furniture:** in Moscow, asphalt in place of most paving stones ([Gateway to Russia: Moscow in the 1930s](https://gw2ru.com/history/1823-moscow-1930s-photos)), trolleybuses from 1933 ([RFE/RL: Moscow trolleybuses](https://www.rferl.org/a/end-of-the-line-for-moscow-s-trolleybuses/27670769.html)), and lamps with cast-iron bases and openwork brackets, known from modern replicas made after 1930s photographs ([M24: Moscow street lamps](https://www.m24.ru/articles/84797)). In Kyiv, trolleybuses replaced the trams of Khreshchatyk in 1934–35 ([Wikipedia: Khreshchatyk](https://en.wikipedia.org/wiki/Khreshchatyk)), or in 1936–41 by another page ([Obozrevatel: Khreshchatyk tram line](https://eng.obozrevatel.com/section-news/news-the-network-showed-how-the-tram-line-on-khreshchatyk-street-in-kyiv-was-destroyed-in-the-late-1930s-archival-photos-01-03-2024.html)). The shapes of kiosks and telephone boxes are not documented online.
 
 #### 7. Typical proportions
 
@@ -89,21 +89,21 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 #### 11. Real examples
 
-- **Northern River Terminal, Leningradskoye shosse 51, Moscow (Russia)**. The tower type and the best-measured building of the style, finished in 1937, closed in 2010 and restored by September 2020 ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
+- **Northern River Terminal, Leningradskoye shosse 51, Moscow (Russia)**. The tower type and the best-measured example here, finished in 1937, closed in 2010 and restored by September 2020 ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)).
   - Maps: {{MAPS: Northern River Terminal, Leningradskoye shosse 51, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Moscow North River Terminal](https://commons.wikimedia.org/wiki/Category:Moscow_North_River_Terminal) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Northern River Terminal Moscow 1937}}
 - **House of Soviets, Moskovsky prospekt 212, Saint Petersburg (Russia)**. The giant portico, by Noi Trotsky, 1936–41 ([Wikipedia: House of Soviets](https://en.wikipedia.org/wiki/House_of_Soviets_(Saint_Petersburg))); it now holds offices and shops ([Otello: House of Soviets](https://otello.ru/hotels/sankt_peterburg/place/dom_sovetov)).
   - Maps: {{MAPS: House of Soviets, Moskovsky prospekt 212, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Dom Sovetov (House of Soviets), Saint Petersburg](https://commons.wikimedia.org/wiki/Category:Dom_Sovetov_(House_of_Soviets),_Saint_Petersburg) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: House of Soviets Moskovsky prospekt Saint Petersburg}}
 - **Government Building, Hrushevskoho Street 12/2, Kyiv (Ukraine)**. The curved columned front on rough dark stone, 1936–38, by Ivan Fomin; damaged in 2025 ([Wikipedia: Government Building, Kyiv](https://en.wikipedia.org/wiki/Government_Building,_Kyiv)).
   - Maps: {{MAPS: Government Building, Hrushevskoho Street 12/2, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Main building of Cabinet of Ministers of Ukraine](https://commons.wikimedia.org/wiki/Category:Main_building_of_Cabinet_of_Ministers_of_Ukraine) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Government Building Hrushevskoho Street Kyiv 1938}}
 - **Yellow Busygin quarter, prospekt Kirova 4, Nizhny Novgorod (Russia)**. The ordinary street wall of the style, 1933–38, with listed storey heights; the inventory calls its condition unchanged ([Nizhny Novgorod inventory: yellow Busygin quarter](https://m.vk.ru/@nnconstructivism-zheltyi-busyginskii-kvartal-195-206-avt)).
   - Maps: {{MAPS: prospekt Kirova 4, Nizhny Novgorod, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Apartment blocks in Nizhny Novgorod](https://commons.wikimedia.org/wiki/Category:Apartment_blocks_in_Nizhny_Novgorod) (category for the type in Nizhny Novgorod) (pick photographs from before 1945)
   - Images: {{IMAGES: Busygin quarter prospekt Kirova Nizhny Novgorod}}
 
 #### 12. Nano Banana 3 prompt
@@ -143,7 +143,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 #### 2. Regions and period
 
-- **Russia.** Leningrad, now Saint Petersburg, where the first estates date from 1924–26 ([Eco-Vector: Leningrad estates of 1924–26](https://journals.eco-vector.com/2542-0151/article/download/83470/63931)); Moscow, 1927–30 ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)); Ivanovo, 1929–30 ([Znanie Russia: Ship House](https://znanierussia.ru/articles/%D0%94%D0%BE%D0%BC-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29)); and Nizhny Novgorod, beside the car works ([Nizhny Novgorod inventory: Avtozavod quarter](https://m.vk.ru/@nnconstructivism-zhiloi-kvartal-socgoroda-129-154-avt)).
+- **Russia.** Leningrad, now Saint Petersburg, where the estates of Traktornaya and Serafimovsky are listed among the most important building works of 1924–26 ([Eco-Vector: Leningrad estates of 1924–26](https://journals.eco-vector.com/2542-0151/article/download/83470/63931)); Moscow, 1927–30 ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)); Ivanovo, 1929–30 ([Znanie Russia: Ship House](https://znanierussia.ru/articles/%D0%94%D0%BE%D0%BC-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29)); and Nizhny Novgorod, beside the car works ([Nizhny Novgorod inventory: Avtozavod quarter](https://m.vk.ru/@nnconstructivism-zhiloi-kvartal-socgoroda-129-154-avt)).
 - **Ukraine.** Zaporizhzhia, 1929–32, for the workers of the dam and heavy industry ([Radio Svoboda: Sotsmisto](https://www.radiosvoboda.org/a/socialne-misto-zaporizhzhia/29856816.html)), and New Kharkiv, 1930–32, for the tractor plant ([Constructivism Kharkiv: Social City](https://constructivism-kharkiv.com/en/objects/98-26-45-social-city-khtz)).
 - **Losses.** Of New Kharkiv's 97 buildings, one source says most were destroyed in the Second World War ([Constructivism Kharkiv: Social City](https://constructivism-kharkiv.com/en/objects/98-26-45-social-city-khtz)), another that many were destroyed or damaged ([Moniacs: KhTZ](https://moniacs.kh.ua/en/khtz/)).
 
@@ -159,7 +159,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 - **Open book.** At Khavsko-Shabolovsky two equal five-storey wings meet at a right angle in a six-storey centre, and the corner rises to seven. The blocks stand at 45 degrees to the streets ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)), round rectangular and triangular courts and a central alley ([Moskvich Mag: Khavsko-Shabolovsky](https://moskvichmag.ru/?p=178698)).
 - **Ship.** Ivanovo's Ship House has a five-storey body with a slightly curved front ([Tripster: Ship House](https://experience.tripster.ru/sights/36908-dom-korabl/)) and an eight-storey tower at the far end ([Znanie Russia: Ship House](https://znanierussia.ru/articles/%D0%94%D0%BE%D0%BC-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29)).
 - **Strict grid.** New Kharkiv has five quarters on a rigid grid with about 30% greenery ([Constructivism Kharkiv: Social City](https://constructivism-kharkiv.com/en/objects/98-26-45-social-city-khtz)).
-- **Roof.** Flat in Zaporizhzhia ([Radio Svoboda: Sotsmisto](https://www.radiosvoboda.org/a/socialne-misto-zaporizhzhia/29856816.html)). The Moscow report describes the roof of no. 24, building 2 as hipped, of iron on timber rafters, in one part and as "flat" in another ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)). The Kirov kitchen had an open roof meant for summer dining, built over later ([KudaGo: Kirov factory kitchen](https://kudago.com/spb/news/torgovyie-gigantyi-iz-sovetskoj/)).
+- **Roof.** Flat in Zaporizhzhia ([Radio Svoboda: Sotsmisto](https://www.radiosvoboda.org/a/socialne-misto-zaporizhzhia/29856816.html)). The Moscow report describes the roof of no. 24, building 2 as hipped, of iron on timber rafters, in one part and as "flat" in another. That house was raised in the 1970s and 1980s ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)), so neither reading proves the roof of the 1930s; a plain, very low roof fits both (estimate). The Kirov kitchen had an open roof meant for summer dining, built over later ([KudaGo: Kirov factory kitchen](https://kudago.com/spb/news/torgovyie-gigantyi-iz-sovetskoj/)).
 
 #### 5. Facade
 
@@ -209,24 +209,24 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Traktornaya Street estate, Traktornaya ulitsa 3–10, Saint Petersburg (Russia)**. The half-arch street, 1925–27, by Gegello, Nikolsky and Simonov ([ArchDaily: Leningrad avant-garde](https://www.archdaily.com/801577/hidden-history-of-st-saint-petersburgs-leningrad-era-avant-garde)); house numbers from a city guide ([t-j.ru: avant-garde Saint Petersburg](https://t-j.ru/avangard-spb-1/)).
   - Maps: {{MAPS: Traktornaya ulitsa 3, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Traktornaya Street](https://commons.wikimedia.org/wiki/Category:Traktornaya_Street) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Traktornaya ulitsa constructivist estate Saint Petersburg}}
 - **Ship House, prospekt Lenina 49, Ivanovo (Russia)**. The landmark block with a tower, 1929–30, by D. F. Fridman; a listed federal monument, never thoroughly repaired until works began in 2024 ([Znanie Russia: Ship House](https://znanierussia.ru/articles/%D0%94%D0%BE%D0%BC-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%28%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%29)).
   - Maps: {{MAPS: Ship House, prospekt Lenina 49, Ivanovo, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Lenin Avenue 49, Ivanovo](https://commons.wikimedia.org/wiki/Category:Lenin_Avenue_49,_Ivanovo) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Dom Korabl Ivanovo constructivism}}
 - **New Kharkiv, Myru Street 20, Kharkiv (Ukraine)**. A surviving house of the first stage, 1930–33, by Yevhen Lymar; with Biblyka Street 19 it fills one block ([Moniacs: KhTZ](https://moniacs.kh.ua/en/khtz/)).
   - Maps: {{MAPS: Myru Street 20, Kharkiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: KhTZ](https://commons.wikimedia.org/wiki/Category:KhTZ) (category for the whole complex) · [Commons: Constructivist architecture in Kharkiv](https://commons.wikimedia.org/wiki/Category:Constructivist_architecture_in_Kharkiv) (category for the type in Kharkiv) (pick photographs from before 1945)
   - Images: {{IMAGES: New Kharkiv KhTZ sotsmisto constructivism}}
 - **Khavsko-Shabolovsky estate, Serpukhovsky Val 22, building 2, Moscow (Russia)**. The angled estate in red and white; 24 houses were planned and 15 built ([Moskvich Mag: Khavsko-Shabolovsky](https://moskvichmag.ru/?p=178698)), in 1927–30 ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)). Do not copy the outline of no. 24, building 2, which was raised in the 1970s and 1980s ([Moscow expert report: Serpukhovsky Val 24](https://www.mos.ru/upload/documents/files/1283/SerpyhovskiiValyld24korp2pom1%2824102018%29.pdf)).
   - Maps: {{MAPS: Serpukhovsky Val 22, building 2, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Havsko-Shabolovskiy residential block](https://commons.wikimedia.org/wiki/Category:Havsko-Shabolovskiy_residential_block) (category for the whole estate) (pick photographs from before 1945)
   - Images: {{IMAGES: Khavsko-Shabolovsky estate Moscow}}
 
 #### 12. Nano Banana 3 prompt
 
-> A corner block of the Khavsko-Shabolovsky estate on Serpukhovsky Val, Moscow, as it stood in the late 1930s. Draw two equal five-storey wings that meet at a right angle in a six-storey centre, with the corner raised to seven storeys, like an open book turned 45 degrees to the street. Set panels of light plaster against bare red brick, over a grey plinth. Add large, almost square windows at the corner, small square ones on the lower floors and window bands above, all deep-set with brown frames. Put near-black railings on the balconies and a dark hipped metal roof on top. Show a triangular court, a second block with a different brick pattern and an asphalt street. Leave out yellow render, added floors and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> A corner block of the Khavsko-Shabolovsky estate on Serpukhovsky Val, Moscow, as it stood in the late 1930s. Draw two equal five-storey wings that meet at a right angle in a six-storey centre, with the corner raised to seven storeys, like an open book turned 45 degrees to the street. Set panels of light plaster against bare red brick, over a grey plinth. Add large, almost square windows at the corner, small square ones on the lower floors and window bands above, all deep-set with brown frames. Put near-black railings on the balconies and a plain, dark, very low roof on top. Show a triangular court, a second block with a different brick pattern and an asphalt street. Leave out yellow render, added floors and plastic windows. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -258,7 +258,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 #### 2. Regions and period
 
-- **Russia.** Saint Petersburg, 1859–61 and 1905 ([Ageeva and Dubov 2023: water towers](https://pnj.nngasu.ru/word/articles/1-2023/18.pdf)); a station tower in Moscow, 1898 ([Moskvich Mag: station tower](https://moskvichmag.ru/?p=393815)); Staraya Russa, begun in 1908 ([Tonkosti: Staraya Russa tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%B2_%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%B9_%D0%A0%D1%83%D1%81%D1%81%D0%B5)); Zaraysk, 1914–16 ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)); Vladimir, early 20th century ([Advantour: Vladimir tower](https://www.advantour.com/rus/russia/vladimir/water-tower.htm)).
+- **Russia.** Saint Petersburg, 1859–61 and 1905 ([Ageeva and Dubov 2023: water towers](https://pnj.nngasu.ru/word/articles/1-2023/18.pdf)); a station tower in Moscow, 1898 ([Moskvich Mag: station tower](https://moskvichmag.ru/?p=393815)); Staraya Russa, six-sided, begun in 1908 ([Tonkosti: Staraya Russa tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%B2_%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%B9_%D0%A0%D1%83%D1%81%D1%81%D0%B5)); Zaraysk, 1914–16 ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)); Vladimir, early 20th century ([Advantour: Vladimir tower](https://www.advantour.com/rus/russia/vladimir/water-tower.htm)).
 - **Ukraine.** Kyiv, 1871–72 and 1875–76 ([Kyiv Post: Museum of Water](https://www.kyivpost.com/post/21945)); Mariupol, 1909–10 ([Wikipedia: Old Tower, Mariupol](https://en.wikipedia.org/wiki/Old_Tower,_Mariupol)); Vinnytsia, 1912 ([Wikipedia: Vinnytsia water tower](https://en.wikipedia.org/wiki/Vinnytsia_water_tower)).
 
 #### 3. Building types
@@ -297,7 +297,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 - **Provincial towers.** 28 m at Vinnytsia, with seven floors ([Wikipedia: Vinnytsia water tower](https://en.wikipedia.org/wiki/Vinnytsia_water_tower)); 29 m at Zaraysk ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)); 29 m for Kyiv's tower of 1875–76 ([Kyiv Post: Museum of Water](https://www.kyivpost.com/post/21945)); 33 m at Mariupol ([Wikipedia: Old Tower, Mariupol](https://en.wikipedia.org/wiki/Old_Tower,_Mariupol)).
 - **Taller ones.** 46 m and 54 m in Saint Petersburg ([Ageeva and Dubov 2023: water towers](https://pnj.nngasu.ru/word/articles/1-2023/18.pdf)); 50 m at Staraya Russa, with the look-out at 38 m ([Novgorod Travel: Staraya Russa tower](https://novgorod.travel/en/guides/vodonapornaya-bashnya-v-staroy-russe)).
 - **Tier.** About 7.25 m at Zaraysk and 8.25 m at Mariupol, roof included (estimate: 29 ÷ 4 and 33 ÷ 4).
-- **Floor area.** About 20 m² a tier at Zaraysk ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)), so a regular octagon about 4.9 m across (estimate: the root of 20 ÷ 0.828).
+- **Floor area.** About 20 m² a tier at Zaraysk ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)), so, if that is the clear floor, a regular octagon about 4.9 m across inside (estimate: the root of 20 ÷ 0.828).
 - **Wall.** 125 cm at Staraya Russa, one tower only ([Novgorod Travel: Staraya Russa tower](https://novgorod.travel/en/guides/vodonapornaya-bashnya-v-staroy-russe)). Its page prints the inside as "5.1 metres" (doubtful figure, check) ([Novgorod Travel: Staraya Russa tower](https://novgorod.travel/en/guides/vodonapornaya-bashnya-v-staroy-russe)); read as a clear width, the shaft is about 7.6 m across (estimate: 5.1 + 2 × 1.25).
 
 **Kit fit:** build it eight kit storeys high, 28 m, as four tiers of two storeys (estimate: 8 × 3.5). Eight wall panels of 300 cm make an octagon about 7.2 m across, near the 7.6 m above; eight of 400 cm make one of about 9.7 m, which is too wide (estimate: panel ÷ 0.414). The one sourced wall, 125 cm, belongs to a 50 m tower, so a 28 m one may be thinner, but never as thin as 40 cm (estimate). No head diameter was found: 50–100 cm of overhang on each side is a guess (estimate).
@@ -324,19 +324,19 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 - **Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol (Ukraine)**. The fullest example, of 1910, by Victor Nielsen: four tiers, white bands and an overhanging roof; damaged in 2022 ([Wikipedia: Old Tower, Mariupol](https://en.wikipedia.org/wiki/Old_Tower,_Mariupol)).
   - Maps: {{MAPS: Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Old city watertower, Mariupol](https://commons.wikimedia.org/wiki/Category:Old_city_watertower,_Mariupol) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Old Tower water tower Mariupol}}
 - **Water tower, European Square, Vinnytsia (Ukraine)**. Built in 1912 by Hryhorii Artynov; out of use from 1920, a look-out in the Second World War, then flats, a museum since 1985 and listed in 1983 ([Wikipedia: Vinnytsia water tower](https://en.wikipedia.org/wiki/Vinnytsia_water_tower)).
   - Maps: {{MAPS: Water tower, European Square, Vinnytsia, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Water tower in Vinnytsia](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Vinnytsia) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Vinnytsia water tower 1912}}
-- **Water tower, corner of Krasnoarmeyskaya and Gulyayeva streets, Zaraysk (Russia)**. The eight-sided type, 1914–16, restored in 2016 with an open look-out ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)).
+- **Water tower, corner of Krasnoarmeyskaya and Gulyayeva streets, Zaraysk (Russia)**. The eight-sided type, 1914–16, restored in 2016, with a look-out open to visitors since then ([Tonkosti: Zaraysk tower](https://tonkosti.ru/%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%97%D0%B0%D1%80%D0%B0%D0%B9%D1%81%D0%BA%D0%B0)).
   - Maps: {{MAPS: Water tower, Krasnoarmeyskaya ulitsa, Zaraysk, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Zaraysk](https://commons.wikimedia.org/wiki/Category:Zaraysk) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Zaraysk water tower}}
 - **Water tower near the Golden Gate, Vladimir (Russia)**. The round red-brick type with the widening head, early 20th century, now an exhibition on the old town; the page gives no street number ([Advantour: Vladimir tower](https://www.advantour.com/rus/russia/vladimir/water-tower.htm)).
   - Maps: {{MAPS: Water tower near the Golden Gate, Vladimir, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Water tower, Vladimir](https://commons.wikimedia.org/wiki/Category:Water_tower,_Vladimir) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Vladimir water tower Old Vladimir museum}}
 
 #### 12. Nano Banana 3 prompt
@@ -392,7 +392,7 @@ No source describes it. Soot in recessed windows, streaks under cornices and rus
 
 #### 5. Facade
 
-- **Wall.** Horizontal logs of oak or pine, left bare, with V-, U- or T-shaped corner joints ([ICOMOS 1999: Maramureș](https://whc.unesco.org/document/154560)); oak in Ukraine ([Sobory.ru: Sokyrnytsia](https://sobory.ru/article/?object=08882)); elm at Rogoz ([Adevărul: wooden churches](https://adevarul.ro/stiri-locale/baia-mare/bisericile-din-lemn-din-maramures-obiective-care-1757265.html)).
+- **Wall.** Horizontal logs of oak or pine, left bare, with V-, U- or T-shaped corner joints ([ICOMOS 1999: Maramureș](https://whc.unesco.org/document/154560)); oak in Ukraine ([Sobory.ru: Sokyrnytsia](https://sobory.ru/article/?object=08882)); elm at Rogoz, by a newspaper ([Adevărul: wooden churches](https://adevarul.ro/stiri-locale/baia-mare/bisericile-din-lemn-din-maramures-obiective-care-1757265.html)).
 - **Porch.** A west porch, on two levels at Bârsana and Șurdești ([ICOMOS 1999: Maramureș](https://whc.unesco.org/document/154560)); a porch with a gallery at Sokyrnytsia ([Sobory.ru: Sokyrnytsia](https://sobory.ru/article/?object=08882)); an open arcaded one at Oleksandrivka ([Karpaty Rocks: Oleksandrivka](https://karpaty.rocks/en/church-st-paraskeva-oleksandrivka)).
 - **Base.** Stone blocks filled with pebbles ([ICOMOS 1999: Maramureș](https://whc.unesco.org/document/154560)).
 
@@ -414,9 +414,9 @@ The plan sizes are converted from old units in one study, and the pages read do 
 - **Small body.** 4.61 × 8.06 m at Călinești Căeni ([Baboș 2004, p. 292](https://library.hungaricana.hu/en/view/SzatmariMuzeumKiadvanyai_SK_Kozepkori_Egyhazi_Epiteszet_Erdelyben_III/?pg=292)).
 - **Nave height.** 6.62 m at Budești Josani, in a nave of 7.20 × 6.91 m, with one figure read from a poor scan; 7.78 m at Sârbi Josani, in one of 7.20 × 6.05 m ([Baboș 2004, p. 294](https://library.hungaricana.hu/en/view/SzatmariMuzeumKiadvanyai_SK_Kozepkori_Egyhazi_Epiteszet_Erdelyben_III/?pg=294)).
 - **Bottom logs.** 34–65 cm thick and 9.2 m long at Oleksandrivka ([Karpaty Rocks: Oleksandrivka](https://karpaty.rocks/en/church-st-paraskeva-oleksandrivka)).
-- **Height with spire.** 25 m at Krainykovo ([Landmarks in Ukraine: Maramureș Gothic](https://landmarks.in.ua/en/interesting/maramures-gothic-in-ukraine)), 35 m at Danylovo ([Landmarks in Ukraine: Maramureș Gothic](https://landmarks.in.ua/en/interesting/maramures-gothic-in-ukraine); [Ukrinform: Maramureș Gothic](https://www.ukrinform.ua/rubric-tourism/2622472-krasa-i-slozi-maramoroskoi-gotiki.html)), 38 m at Budești Josani and 54 m at Șurdești, the last two by a newspaper (doubtful figures, check) ([Adevărul: wooden churches](https://adevarul.ro/stiri-locale/baia-mare/bisericile-din-lemn-din-maramures-obiective-care-1757265.html)).
+- **Height with spire.** 25 m at Krainykovo ([Landmarks in Ukraine: Maramureș Gothic](https://landmarks.in.ua/en/interesting/maramures-gothic-in-ukraine)), 35 m at Danylovo ([Landmarks in Ukraine: Maramureș Gothic](https://landmarks.in.ua/en/interesting/maramures-gothic-in-ukraine); [Ukrinform: Maramureș Gothic](https://www.ukrinform.ua/rubric-tourism/2622472-krasa-i-slozi-maramoroskoi-gotiki.html)), 38 m at Budești Josani and 54 m at Șurdești, the last two by a newspaper (doubtful figures, check) ([Adevărul: wooden churches](https://adevarul.ro/stiri-locale/baia-mare/bisericile-din-lemn-din-maramures-obiective-care-1757265.html)); a Wikipedia list has the 54 m too ([Wikipedia: tallest wooden buildings](https://en.wikipedia.org/wiki/List_of_tallest_wooden_buildings)).
 
-**Kit fit:** the body is about two bays by three (estimate: 6.91 ÷ 4 and 12.10 ÷ 4), and the nave of Budești is 38 cm lower than two kit storeys (estimate: 700 − 662). The 40 cm wall fits the bottom logs. Make the spire its own piece in three sizes, 25, 35 and 54 m, or about 7, 10 and 15 kit storeys (estimate: height ÷ 3.5), over one body.
+**Kit fit:** the body is about two bays by three (estimate: 6.91 ÷ 4 and 12.10 ÷ 4), and the nave of Budești is 38 cm lower than two kit storeys (estimate: 700 − 662). The 40 cm wall fits the bottom logs. Make the spire its own piece in three sizes over one body, for churches 25, 35 and 54 m high from the ground to the tip, or about 7, 10 and 15 kit storeys (estimate: height ÷ 3.5); the 54 m is the doubtful figure above.
 
 #### 8. Damaged and ruined look
 
@@ -438,24 +438,24 @@ The plan sizes are converted from old units in one study, and the pages read do 
 
 - **Church of St Nicholas, Danylovo (Transcarpathia, Ukraine)**. Built in 1779, 35 m high; closed for over 45 years and reopened in 2006 ([Landmarks in Ukraine: Maramureș Gothic](https://landmarks.in.ua/en/interesting/maramures-gothic-in-ukraine); [Ukrinform: Maramureș Gothic](https://www.ukrinform.ua/rubric-tourism/2622472-krasa-i-slozi-maramoroskoi-gotiki.html)). Its shingles were renewed in 2004–05 or 2011–13, depending on the source.
   - Maps: {{MAPS: Church of St Nicholas, Danylovo, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Saint Nicholas church, Danylovo](https://commons.wikimedia.org/wiki/Category:Saint_Nicholas_church,_Danylovo) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Danylovo wooden church St Nicholas Khust}}
 - **Church of St Michael, Krainykovo (Transcarpathia, Ukraine)**. Dated 1668 by an inscription on the door post, with a gallery on the second tier; restored in 1971 ([Sobory.ru: Krainykovo](https://sobory.ru/article/?object=08883)).
   - Maps: {{MAPS: Church of St Michael, Krainykovo, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Saint Michael church, Krainykovo](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Krainykovo) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Krainykovo wooden church St Michael}}
 - **Wooden church of Budești Josani, Budești (Maramureș, Romania)**. Built in 1643, with four pinnacles at the foot of the spire; ICOMOS calls it a model for many other churches ([ICOMOS 1999: Maramureș](https://whc.unesco.org/document/154560)).
   - Maps: {{MAPS: Wooden church Budești Josani, Budești, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Josani wooden church of Saint Nicholas in Budești, Maramureș](https://commons.wikimedia.org/wiki/Category:Josani_wooden_church_of_Saint_Nicholas_in_Bude%C8%99ti,_Maramure%C8%99) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: biserica de lemn Budești Josani}}
 - **Church of the Archangels, Șurdești (Maramureș, Romania)**. Two eaves lines and a two-level porch, dated 1767 by ICOMOS ([ICOMOS 1999: Maramureș](https://whc.unesco.org/document/154560)) and 1766 by others ([Wikipedia: tallest wooden buildings](https://en.wikipedia.org/wiki/List_of_tallest_wooden_buildings); [Adevărul: wooden churches](https://adevarul.ro/stiri-locale/baia-mare/bisericile-din-lemn-din-maramures-obiective-care-1757265.html)).
   - Maps: {{MAPS: Church of the Archangels, Șurdești, Romania}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Greek Catholic wooden church in Șurdești, Maramureș](https://commons.wikimedia.org/wiki/Category:Greek_Catholic_wooden_church_in_%C8%98urde%C8%99ti,_Maramure%C8%99) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: biserica de lemn Șurdești Maramureș}}
 
 #### 12. Nano Banana 3 prompt
 
-> The wooden church of Budești Josani in Budești, Maramureș, as it stood in the late 1930s, before wartime damage. Draw a small church of dark, bare horizontal logs with notched corners, on a low base of stone blocks. Set a huge, steep, two-sided shingle roof over it, much taller than the log walls, with a smaller, lower part for the five-sided sanctuary at the back. Over the entrance raise a square tower that tapers into one very thin needle spire, 38 metres high, with four little pinnacles at its foot, all shingled in silver-grey. Add a low fence that a passer-by can see over and a roofed timber gate on dry-laid stones. Leave out metal roofs, taller new churches and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The wooden church of Budești Josani in Budești, Maramureș, as it stood in the late 1930s, before wartime damage. Draw a small church of dark, bare horizontal logs with notched corners, on a low base of stone blocks. Set a huge, steep, two-sided shingle roof over it, much taller than the log walls, with a smaller, lower part for the five-sided sanctuary at the back. Over the entrance raise a square tower that tapers into one very thin needle spire, its tip about 38 metres above the ground, with four little pinnacles at its foot, all shingled in silver-grey. Add a low fence that a passer-by can see over and a roofed timber gate on dry-laid stones. Leave out metal roofs, taller new churches and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -470,7 +470,7 @@ The plan sizes are converted from old units in one study, and the pages read do 
 
 #### 14. Confidence
 
-**Confidence: Medium.** Outline, dates and heights are well sourced on both banks; plan sizes come from one study, and roof pitch, shingle size and carpenters' names are missing.
+**Confidence: Medium.** Outline and dates are well sourced on both banks, but the Romanian heights rest on a newspaper and a Wikipedia list; plan sizes come from one study, and roof pitch, shingle size and carpenters' names are missing.
 
 **Poland and Ukraine**
 
@@ -514,7 +514,7 @@ The plan sizes are converted from old units in one study, and the pages read do 
 
 #### 6. Signature details
 
-- **Stacked eaves.** Two or three roof edges one above the other on each box ([ICOMOS 2013: Carpathian tserkvas](https://whc.unesco.org/document/152643)).
+- **Stacked eaves.** Several roof edges one above the other on each box ([ICOMOS 2013: Carpathian tserkvas](https://whc.unesco.org/document/152643)).
 - **Post arcade.** An open gallery on posts all round Radruż, with everything above it shingled ([Medieval Heritage: Radruż](https://medievalheritage.eu/en/main-page/heritage/poland/radruz-orthodox-church/)).
 - **Side choirs.** Drohobych got its onion domes, galleries and side choirs when it was rebuilt from 1657 ([Miliaieva 2010: Drohobych](https://www.sm.etnolog.org.ua/zmist/2010/4/72.pdf)).
 - **Belfry, Radruż.** Nine heavy posts, two storeys, an overhanging gallery, a four-sided lower roof and an eight-sided upper one ([Medieval Heritage: Radruż](https://medievalheritage.eu/en/main-page/heritage/poland/radruz-orthodox-church/)).
@@ -555,19 +555,19 @@ No size was found for a Halych church, and no log thickness, wall height, dome s
 
 - **Church of St Michael the Archangel, Smolnik (Poland)**. The measured Boyko church, 1791 ([digitalunesco.pl: Smolnik](https://digitalunesco.pl/?p=39829)). Its shingles were replaced by metal and boards in the 1920s and 1930s, and it was restored in 1969 ([ICOMOS 2013: Carpathian tserkvas](https://whc.unesco.org/document/152643)).
   - Maps: {{MAPS: Church of St Michael the Archangel, Smolnik, Poland}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Church of Saint Michael Archangel in Smolnik](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Michael_Archangel_in_Smolnik) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: cerkiew bojkowska Smolnik}}
 - **Church of the Synaxis of the Archangel Michael, Uzhok (Ukraine)**. The Boyko type with a stepped middle roof, 1745, and a separate belfry of 1927 ([Karpaty Rocks: Uzhok](https://karpaty.rocks/en/node/22485)).
   - Maps: {{MAPS: Church of the Archangel Michael, Uzhok, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Saint Michael church, Uzhok](https://commons.wikimedia.org/wiki/Category:Saint_Michael_church,_Uzhok) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Uzhok wooden church Archangel Michael}}
 - **Church of St George, Drohobych (Ukraine)**. The newer Halych type with onion domes, rebuilt from 1657 with a church bought at Nadiieve; bell tower of 1670 ([Miliaieva 2010: Drohobych](https://www.sm.etnolog.org.ua/zmist/2010/4/72.pdf)). Under restoration since 2015 ([Zaxid.net: Drohobych](https://zaxid.net/u_tserkvi_svyatogo_yura_v_drogobichi_vidnovlyuyut_restavratsiyni_roboti_n1563948)).
   - Maps: {{MAPS: Church of St George, Drohobych, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Saint George church, Drohobych](https://commons.wikimedia.org/wiki/Category:Saint_George_church,_Drohobych) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Drohobych St George wooden church}}
 - **Church of St Paraskeva, Radruż (Poland)**. The older Halych type, about 1583, restored in 1964–66 ([ICOMOS 2013: Carpathian tserkvas](https://whc.unesco.org/document/152643)); it shows one dome, not three ([Medieval Heritage: Radruż](https://medievalheritage.eu/en/main-page/heritage/poland/radruz-orthodox-church/)).
   - Maps: {{MAPS: Church of St Paraskeva, Radruż, Poland}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Paraskevi of Iconium church in Radruż](https://commons.wikimedia.org/wiki/Category:Paraskevi_of_Iconium_church_in_Radru%C5%BC) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: cerkiew Radruż św. Paraskewy}}
 
 #### 12. Nano Banana 3 prompt
@@ -642,11 +642,11 @@ No size was found for a Halych church, and no log thickness, wall height, dome s
 
 - **Frame.** At Vranje posts of 14 × 14 cm about 90 cm apart on a sill of 17 × 17 cm, over a plinth of about 80 cm ([Selamluk in Vranje, part II](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/2104/1741)); in Serbia generally posts of 12–18 cm at 1.0–1.5 m ([Milošević et al. 2019](https://reference-global.com/article/10.21307/acee-2019-003?tab=article)).
 - **Upper wall.** 12–16 cm with plaster in Bulgaria ([ICOMOS: strengthening of Revival houses](https://www.icomos.org/public/monumentum/vol15-16/vol15-16_34.pdf)); 20 cm or less for the frame at Vranje, over a west wall of 50 cm in stone ([Selamluk in Vranje, part II](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/2104/1741)).
-- **Room height, Bulgaria.** Clear height of about 2.00–2.20 m in early Revival houses and 3.00 m on the living floor of late ones ([Gekov 2016, TU Wien](https://repositum.tuwien.at/bitstream/20.500.12708/4758/2/Gekov%20Angel%20Vladimirov%20-%202016%20-%20Building%20traditions%20and%20identity%20of%20contemporary...pdf)).
+- **Room height, Bulgaria.** Clear height of about 2.00–2.20 m in early Revival houses and 3.00 m on the living floor of late ones, which the thesis calls a limit set for non-Muslim buildings ([Gekov 2016, TU Wien](https://repositum.tuwien.at/bitstream/20.500.12708/4758/2/Gekov%20Angel%20Vladimirov%20-%202016%20-%20Building%20traditions%20and%20identity%20of%20contemporary...pdf)).
 - **Storey, Vranje.** About 2.9–3.2 m floor to floor (estimate: 18 steps of 16 to 18 cm; one house only) ([Selamluk in Vranje, part II](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/2104/1741)).
 - **Footprint.** 255 m² at Vranje ([Selamluk in Vranje, part II](https://casopisi.junis.ni.ac.rs/index.php/FUArchCivEng/article/download/2104/1741)), about 500 m² for the Belgrade residence ([ICOMOS: konaks of Serbia](https://www.icomos.org/public/monumentum/vol15-16/vol15-16_17.pdf)).
 
-**Kit fit:** use a 300 cm storey, 50 cm below the kit's. Keep the 40 cm wall for the stone floor and make the upper wall 15–20 cm. Posts at 100 cm give four fields to a 400 cm bay (estimate: 400 ÷ 100). Vranje is about four bays square and Belgrade five to six (estimate: the roots of 255 and 500 are 16 and 22 m). No depth of the overhang is documented online; 60–100 cm is a guess that keeps it under eaves of 1 m (estimate).
+**Kit fit:** use a 300 cm storey, 50 cm below the kit's; a late Bulgarian living floor, 3.00 m clear, needs about 320–330 cm (estimate: 300 plus 20–30 cm of floor). Keep the 40 cm wall for the stone floor and make the upper wall 15–20 cm. Posts at 100 cm give four fields to a 400 cm bay (estimate: 400 ÷ 100). Vranje is about four bays square and Belgrade five to six (estimate: the roots of 255 and 500 are 16 and 22 m). No depth of the overhang is documented online; 60–100 cm is a guess that keeps it under eaves of 1 m (estimate).
 
 #### 8. Damaged and ruined look
 
@@ -671,19 +671,19 @@ No size was found for a Halych church, and no log thickness, wall height, dome s
 
 - **Old House of the Hristić family, Nikole Pašića 49, Pirot (Serbia)**. The white symmetrical type with a lookout, 1848; a monument of exceptional importance, now the Museum of Ponišavlje ([Wikipedia: Old House, Pirot](https://en.wikipedia.org/wiki/Old_House,_Pirot); [Vreme: Konak Malog Riste](https://vreme.com/kultura/izvolite-u-konak-malog-riste)).
   - Maps: {{MAPS: Muzej Ponišavlja, Nikole Pašića 49, Pirot, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Museum of Ponišavlje](https://commons.wikimedia.org/wiki/Category:Museum_of_Poni%C5%A1avlje) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Konak Malog Riste Pirot stara kuća}}
 - **Kordopulov House, Melnik (Bulgaria)**. The mansion of 1754 in the eastern part of the town, two stone floors under two living floors, renovated in 1974–80 ([Wikipedia: Kordopulov House](https://en.wikipedia.org/wiki/Kordopulov_House); [Ancient History Sites: Kordopulov House](https://www.ancient-history-sites.com/?p=196885)); no street number was found.
   - Maps: {{MAPS: Kordopulov House, Melnik, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Kordopulov House](https://commons.wikimedia.org/wiki/Category:Kordopulov_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Kordopulov House Melnik}}
 - **Residence of Princess Ljubica, Kneza Sime Markovića and Kralja Petra, Belgrade (Serbia)**. The city version with bays, dome and eight chimneys, 1829–30; a monument of exceptional importance ([Wikipedia: Princess Ljubica's Residence](https://en.wikipedia.org/wiki/Princess_Ljubica%27s_Residence)).
   - Maps: {{MAPS: Residence of Princess Ljubica, Kneza Sime Markovića, Belgrade, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Princess Ljubica's Residence](https://commons.wikimedia.org/wiki/Category:Princess_Ljubica's_Residence) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Konak kneginje Ljubice Belgrade}}
-- **Sarafka House, Veliko Tarnovo (Bulgaria)**. A town house of 1861 with eight timber columns; the page calls it five-storeyed (doubtful figure, check) and gives no address ([Wikipedia: Architecture of Veliko Tarnovo](https://en.wikipedia.org/wiki/Architecture_of_Veliko_Tarnovo)).
+- **Sarafka House, Veliko Tarnovo (Bulgaria)**. A town house of 1861 with eight timber columns; the page calls it five-storeyed (doubtful figure, check) and gives no address ([Wikipedia: Architecture of Veliko Tarnovo](https://en.wikipedia.org/wiki/Architecture_of_Veliko_Tarnovo)). It is the weakest example here: nothing read describes its overhang or says how it came through the earthquake of 1913.
   - Maps: {{MAPS: Sarafka House, Veliko Tarnovo, Bulgaria}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Sarafkina House](https://commons.wikimedia.org/wiki/Category:Sarafkina_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Sarafkina kashta Veliko Tarnovo}}
 
 #### 12. Nano Banana 3 prompt
@@ -709,11 +709,11 @@ No size was found for a Halych church, and no log thickness, wall height, dome s
 ### Not documented online: Shared styles
 
 - **RUUA-1 columns, bays, windows and wall thickness.** No figure was found for any building. The House of Soviets in Saint Petersburg and the Red Army Theatre in Moscow lack front length, column height and stone. Look in the protection files of the two cities' heritage departments, or scale straight-on photographs from a door.
-- **RUUA-1 roofs and wall colours in Kyiv.** Nothing above the stone base of the Government Building is described. Look at photographs from before 1941 and in the Kyiv heritage office.
+- **RUUA-1 roofs and wall colours in Kyiv.** For the Government Building no page describes the roof, or the colour of the wall above the stone base. Look at photographs from before 1941 and in the Kyiv heritage office.
 - **RUUA-1 buildings not reached.** The Lenin Library in Moscow and Voronezh.
 - **RUUA-2 block depth, window size and span of the half-arch.** Try the ICOMOS Heidelberg papers on the Leningrad estates, which open in a normal browser, or measure on Traktornaya.
 - **RUUA-2 house numbers in Zaporizhzhia's *sotsmisto*.** No page ties a number to the tuff-faced communal houses or to the round house. Ask a local museum.
-- **RUUA-2 wall colours on Traktornaya in the 1930s, and the length and height of the Ship House in Ivanovo.** Try the state heritage files.
+- **RUUA-2 wall colours on Traktornaya in the 1930s, the roof form of the Khavsko-Shabolovsky houses, and the length and height of the Ship House in Ivanovo.** Try the state heritage files.
 - **RUUA-3 head diameter, wall thickness in a second town and roof colours.** Try Kyiv's Water Museum and the state register cards of the towers.
 - **RUUA-3 street number in Vladimir, and the towers of Kolomna and Zvenyhorodka.** Nothing usable was found.
 - **ROUA-1 roof pitch, shingle size and log thickness above the base.** Try Baboș's book of 2004 and the Lund University study of the Maramureș churches.

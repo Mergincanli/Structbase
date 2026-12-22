@@ -31,7 +31,7 @@ Russia has eight styles of its own. Two are urban or civic: the income-house str
 #### 3. Building types
 
 - **Workers' club.** Three sizes: about 300 seats (Dorkhimzavod) ([Moscow heritage office: expert report, Berezhkovskaya 28](https://www.mos.ru/upload/documents/files/9621/Berejkovskayanab28AktGIKE271121okitog.pdf)), 700 to 834 (Burevestnik and Proletary) ([Afisha: ten clubs of the Moscow avant-garde](https://daily.afisha.ru/archive/gorod/archive/clubs-of-avantgarde/)), and up to 1,300 (Rusakov) ([Moskvich Mag: Rusakov club](https://moskvichmag.ru/?p=253318)).
-- **Palace of culture.** The ZIL palace fills a whole block and has a small theatre of 1,200 seats ([Moscow heritage office: expert report, ZIL palace](https://www.mos.ru/upload/documents/files/1855/AktGIKE_ZiL_161025.pdf)).
+- **Palace of culture.** The ZIL palace is as large as a city block and has a small theatre of 1,200 seats ([Moscow heritage office: expert report, ZIL palace](https://www.mos.ru/upload/documents/files/1855/AktGIKE_ZiL_161025.pdf)).
 - **Theatre.** Rostov's drama theatre had halls of 2,250 and 860 seats ([Archvuz, Tokarev: Rostov drama theatre](https://archvuz.ru/files/N43pp141-150Tokarev.pdf)).
 - **District council.** The one at prospekt Stachek 18 in Leningrad held offices, a bank, a post office and an assembly hall ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)).
 - **Bank.** Ivselbank in Ivanovo, a rounded three-storey corner building with shops at street level ([HSE journal: Ivselbank in Ivanovo](https://usp.hse.ru/article/download/12874/13010)).
@@ -43,7 +43,7 @@ Russia has eight styles of its own. Two are urban or civic: the income-house str
 - **Curved front.** The Gorky Palace of Culture in Leningrad wraps its auditorium in an arc of large windows ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). The Kauchuk club is a three-storey half circle with a round ticket hall ([Afisha: ten clubs of the Moscow avant-garde](https://daily.afisha.ru/archive/gorod/archive/clubs-of-avantgarde/)).
 - **Interlocked cubes.** The Dorkhimzavod club is two cubes set into one another ([Afisha: ten clubs of the Moscow avant-garde](https://daily.afisha.ru/archive/gorod/archive/clubs-of-avantgarde/)).
 - **Stepped mass.** At Povarskaya 33 in Moscow the roofs climb from 3.1 to 24.1 m, so single-storey parts stand beside a tall stage box ([Moscow heritage office: expert report, Povarskaya 33](https://www.mos.ru/upload/documents/files/2093/AktGIKEPovarskayayld33str1ITOGd33str1ITOG.pdf)).
-- **Roof.** Walkable flat roofs at Povarskaya 33 ([Moscow heritage office: expert report, Povarskaya 33](https://www.mos.ru/upload/documents/files/2093/AktGIKEPovarskayayld33str1ITOGd33str1ITOG.pdf)). The ZIL palace has flat roofs on several levels, a few pitched parts and a small observatory dome ([Moscow heritage office: expert report, ZIL palace](https://www.mos.ru/upload/documents/files/1855/AktGIKE_ZiL_161025.pdf)); a Leningrad school carries its dome on a rectangular tower ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). No pitch in degrees was found.
+- **Roof.** Walkable flat roofs at Povarskaya 33 ([Moscow heritage office: expert report, Povarskaya 33](https://www.mos.ru/upload/documents/files/2093/AktGIKEPovarskayayld33str1ITOGd33str1ITOG.pdf)). The ZIL palace has flat roofs on several levels, a few pitched parts and an observatory dome ([Moscow heritage office: expert report, ZIL palace](https://www.mos.ru/upload/documents/files/1855/AktGIKE_ZiL_161025.pdf)); a Leningrad school carries its dome on a rectangular tower ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). No pitch in degrees was found.
 
 #### 5. Facade
 
@@ -53,7 +53,7 @@ Russia has eight styles of its own. Two are urban or civic: the income-house str
 - **Stair glass.** The Dorkhimzavod club has stair towers with vertical strips of window ([Moscow heritage office: expert report, Berezhkovskaya 28](https://www.mos.ru/upload/documents/files/9621/Berejkovskayanab28AktGIKE271121okitog.pdf)); the Stachek council block has long ribbon windows ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)).
 - **Blind front.** The Rostov theatre sets a windowless "forehead" above panoramic foyer glass, between glazed stair towers ([Archvuz, Tokarev: Rostov drama theatre](https://archvuz.ru/files/N43pp141-150Tokarev.pdf)).
 
-**Palette:** red brick against white-grey painted brick (Dorkhimzavod, colours of a restoration project, not proven original) ([Moscow heritage office: expert report, Berezhkovskaya 28](https://www.mos.ru/upload/documents/files/9621/Berejkovskayanab28AktGIKE271121okitog.pdf)); or grey-violet to pinkish render, a reddish entrance bay, near-white columns on dark bases and grey window frames (Povarskaya 33) ([Moscow heritage office: expert report, Povarskaya 33](https://www.mos.ru/upload/documents/files/2093/AktGIKEPovarskayayld33str1ITOGd33str1ITOG.pdf)).
+**Palette:** red brick against white-grey painted brick (Dorkhimzavod, colours of a restoration project, not proven original) ([Moscow heritage office: expert report, Berezhkovskaya 28](https://www.mos.ru/upload/documents/files/9621/Berejkovskayanab28AktGIKE271121okitog.pdf)); or grey-violet to pinkish render, a reddish entrance bay, near-white columns on dark bases and grey window frames (Povarskaya 33; how these tones were dated is not stated) ([Moscow heritage office: expert report, Povarskaya 33](https://www.mos.ru/upload/documents/files/2093/AktGIKEPovarskayayld33str1ITOGd33str1ITOG.pdf)).
 
 #### 6. Signature details
 
@@ -72,11 +72,11 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - **ZIL palace.** 142 × 118 m in plan, parapet at 20.7 m, foyer three storeys high ([Moscow heritage office: expert report, ZIL palace](https://www.mos.ru/upload/documents/files/1855/AktGIKE_ZiL_161025.pdf)).
 - **Not found.** Cylinder diameter, depth of the cantilevers, window sizes, wall thickness, column spacing.
 
-**Kit fit:** the 350 cm storey can stay for club rooms: 3.0 to 3.8 m clear plus an assumed 0.3 to 0.4 m of floor gives 3.3 to 4.2 m (estimate). Use 400 cm for the ground floor, two storeys (700 cm) for a small hall and six storeys (21 m) for the stage box. The 20.2 m trusses span five 400 cm bays, one truss to a bay.
+**Kit fit:** the 350 cm storey can stay for club rooms: 3.0 to 3.8 m clear plus an assumed 0.3 to 0.4 m of floor gives 3.3 to 4.2 m (estimate). Use 400 cm for the ground floor and for the fourth floor with its 3.8 m rooms, two storeys (700 cm) for a small hall and six storeys (21 m) for the stage box. The 20.2 m trusses span five 400 cm bays, one truss to a bay.
 
 #### 8. Damaged and ruined look
 
-- **Dropped floors.** Bombing destroyed the floor slabs in the theatre part of the ZIL palace, whose frame mixes bearing walls, columns and beams ([Moscow heritage office: expert report, ZIL palace](https://www.mos.ru/upload/documents/files/1855/AktGIKE_ZiL_161025.pdf)). So a hit club can keep its walls round an empty well (inference).
+- **Dropped floors.** Bombing destroyed the floor slabs in the theatre part of the ZIL palace, whose frame mixes bearing walls, columns and beams; it was rebuilt after the war and again in 1966 to 1976 ([Moscow heritage office: expert report, ZIL palace](https://www.mos.ru/upload/documents/files/1855/AktGIKE_ZiL_161025.pdf)). So a hit club can keep its walls round an empty well (inference).
 - **Shells.** In Stalingrad in 1942 the Constructivist executive-committee building and its dormitory were left as "destroyed shells" and later pulled down ([Volgograd University journal: the central square of Stalingrad](https://hfrir.jvolsu.com/index.php/en/component/attachments/download/2477)).
 - **Rostov.** The drama theatre was partly destroyed in the war and restored smaller in 1963 ([New East Archive: Constructivism in Rostov](https://www.new-east-archive.org/features/show/10110/tractors-and-palaces-forgotten-constructivism-rostov)). Use only its form of 1935.
 - **Under the skin.** Ivselbank's stair bulge is a concrete skeleton clad in brick and filled with slag ([HSE journal: Ivselbank in Ivanovo](https://usp.hse.ru/article/download/12874/13010)); Povarskaya 33 has timber roof trusses over the hall and some timber floors ([Moscow heritage office: expert report, Povarskaya 33](https://www.mos.ru/upload/documents/files/2093/AktGIKEPovarskayayld33str1ITOGd33str1ITOG.pdf)). Inference: fire takes the hall roof, and posts, slabs and the stair drum stay up.
@@ -98,19 +98,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Rusakov Club, Stromynka 6, Moscow (Russia)**. The hanging-box type, 1927–29, by Konstantin Melnikov ([Moskvich Mag: Rusakov club](https://moskvichmag.ru/?p=253318)). Refurbished in 2015 ([Wikipedia: Rusakov Workers' Club](https://en.wikipedia.org/wiki/Rusakov_Workers%27_Club)).
   - Maps: {{MAPS: Rusakov Club, Stromynka 6, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rusakov Workers' Club](https://commons.wikimedia.org/wiki/Category:Rusakov_Workers%27_Club) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivist workers' club Rusakov Club Moscow}}
 - **Zuev Club, Lesnaya ulitsa 18, Moscow (Russia)**. The glass-cylinder type, 1927–29, by Ilya Golosov; the roof is now pitched and the balcony gone ([Afisha: ten clubs of the Moscow avant-garde](https://daily.afisha.ru/archive/gorod/archive/clubs-of-avantgarde/)).
   - Maps: {{MAPS: Zuev Club, Lesnaya ulitsa 18, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Zuev Workers' Club](https://commons.wikimedia.org/wiki/Category:Zuev_Workers%27_Club) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivist workers' club Zuev Club Moscow}}
 - **Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg (Russia)**. The curved-front type, a hall behind an arc of large windows ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). Its size was not found.
   - Maps: {{MAPS: Gorky Palace of Culture, ploshchad Stachek 4, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: DK Gorkogo](https://commons.wikimedia.org/wiki/Category:DK_Gorkogo) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivist palace of culture Gorky Palace Saint Petersburg}}
 - **Ivselbank, corner of ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo (Russia)**. The rounded corner in a provincial town, 1927–28; a federally protected monument. Its flat canopy was swapped for a pitched one in 1989 ([HSE journal: Ivselbank in Ivanovo](https://usp.hse.ru/article/download/12874/13010)).
   - Maps: {{MAPS: Ivselbank, ulitsa Krasnoy Armii and Teatralnaya ulitsa, Ivanovo, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Krasnoy Armii Street 10/1, Ivanovo](https://commons.wikimedia.org/wiki/Category:Krasnoy_Armii_Street_10/1,_Ivanovo) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism Ivselbank Ivanovo}}
 
 #### 12. Nano Banana 3 prompt
@@ -152,7 +152,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 #### 2. Regions and period
 
-- **Garages.** Moscow: the Bakhmetevsky garage of 1926–28 ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)), Novo-Ryazanskaya of 1926–29 ([Wikipedia: Novo-Ryazanskaya Street Garage](https://en.wikipedia.org/wiki/Novo-Ryazanskaya_Street_Garage)) or 1929–31 ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)), and the Gosplan garage of 1936 ([Moscow heritage office: expert report, Gosplan garage](https://www.mos.ru/upload/documents/files/8653/aktGIKE_Garaj_Gosplana01_.pdf)).
+- **Garages.** Moscow: the Bakhmetevsky garage of 1926–28 ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)) or 1926–27 ([Wikipedia: Bakhmetevsky Bus Garage](https://en.wikipedia.org/wiki/Bakhmetevsky_Bus_Garage)), Novo-Ryazanskaya of 1926–29 ([Wikipedia: Novo-Ryazanskaya Street Garage](https://en.wikipedia.org/wiki/Novo-Ryazanskaya_Street_Garage)) or 1929–31 ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)), and the Gosplan garage of 1936 ([Moscow heritage office: expert report, Gosplan garage](https://www.mos.ru/upload/documents/files/8653/aktGIKE_Garaj_Gosplana01_.pdf)).
 - **Ring bakeries.** Seven round plants stood by 1936, five in Moscow and two in Leningrad ([VK, Planned Economy: Marsakov's round bakeries](https://m.vk.ru/@planned_economy-kruglye-hlebzavody-marsakova)).
 - **Power station and water tower.** Leningrad, at the Red Banner and Krasny Gvozdilshchik works ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)).
 - **What has changed.** The ridge lanterns of the Bakhmetevsky garage are gone ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)), and its round windows were destroyed decades ago ([Wikipedia: Bakhmetevsky Bus Garage](https://en.wikipedia.org/wiki/Bakhmetevsky_Bus_Garage)). For the 1930s, draw both.
@@ -168,8 +168,8 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 #### 4. Silhouette and roof
 
 - **Slanted shed.** The Bakhmetevsky hall is a parallelogram on a rectangular plot, with workshops and offices filling the leftover corners ([Wikipedia: Bakhmetevsky Bus Garage](https://en.wikipedia.org/wiki/Bakhmetevsky_Bus_Garage)). Each gate portal steps back from the last ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)). That stepping is in the plan: it is not a sawtooth roof.
-- **Horseshoe.** Novo-Ryazanskaya bends one storey round a yard like a locomotive roundhouse, with triangular end walls ([Moskvich Mag: transport museum on Novoryazanskaya](https://moskvichmag.ru/gorod/dom-nedeli-muzej-transporta-moskvy-na-novoryazanskoj-ulitse/)) and a two-storey repair shop on its axis ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)).
-- **Garage roof.** Metal trusses, sloping strips of glass, a ridge lantern and bevelled gables ([Moskvich Mag: transport museum on Novoryazanskaya](https://moskvichmag.ru/gorod/dom-nedeli-muzej-transporta-moskvy-na-novoryazanskoj-ulitse/)). No pitch in degrees or 1930s covering was found.
+- **Horseshoe.** Novo-Ryazanskaya bends one storey into a curve like a locomotive roundhouse, with triangular end walls ([Moskvich Mag: transport museum on Novoryazanskaya](https://moskvichmag.ru/gorod/dom-nedeli-muzej-transporta-moskvy-na-novoryazanskoj-ulitse/)) and a two-storey repair shop on its axis ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)).
+- **Garage roof.** Metal trusses, sloping strips of glass, a roof lantern and bevelled gables ([Moskvich Mag: transport museum on Novoryazanskaya](https://moskvichmag.ru/gorod/dom-nedeli-muzej-transporta-moskvy-na-novoryazanskoj-ulitse/)). No pitch in degrees or 1930s covering was found.
 - **Drum.** Bakery No. 5 is a cylinder of four storeys and a basement; its two stair towers rise to six storeys ([Moscow heritage office: expert report, Bakery No. 5](https://www.mos.ru/upload/documents/files/8840/AktGIKEHlebozavod5Korrektirovka.pdf)).
 - **Drum roof.** A cut-off cone of sheet steel with standing seams, topped by a round brick lantern with windows; the steel is today's covering ([Moscow heritage office: expert report, Bakery No. 5](https://www.mos.ru/upload/documents/files/8840/AktGIKEHlebozavod5Korrektirovka.pdf)).
 - **Power station.** The Red Banner station sets horizontals against verticals ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). No source read describes it piece by piece.
@@ -178,14 +178,14 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Garage walls.** Plain red brickwork, ribbon windows along the whole length and upright glazed screens in the end walls ([Moskvich Mag: transport museum on Novoryazanskaya](https://moskvichmag.ru/gorod/dom-nedeli-muzej-transporta-moskvy-na-novoryazanskoj-ulitse/)). The Bakhmetevsky garage has tall end windows and round windows over the gates ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)).
 - **Side windows.** Timber windows ran under the trusses at Novo-Ryazanskaya; they were later closed ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)), so draw them open.
-- **Bakery walls.** Red-painted brick, window reveals plastered and painted white, a flat brick cornice, and upright glazing divided into small squares ([Moscow heritage office: expert report, Bakery No. 5](https://www.mos.ru/upload/documents/files/8840/AktGIKEHlebozavod5Korrektirovka.pdf)).
+- **Bakery walls.** Red-painted brick, window reveals plastered and painted white, a flat brick cornice, and upright glazing divided into squares ([Moscow heritage office: expert report, Bakery No. 5](https://www.mos.ru/upload/documents/files/8840/AktGIKEHlebozavod5Korrektirovka.pdf)).
 - **Plastered version.** The Gosplan garage of 1936 has smooth painted plaster beside painted brick ([Moscow heritage office: expert report, Gosplan garage](https://www.mos.ru/upload/documents/files/8653/aktGIKE_Garaj_Gosplana01_.pdf)).
 
-**Palette:** red brick with white reveals and dark window bars (bakery and bus garages; the dark bars are a reading of the sources). For the Gosplan garage, paint tests give walls close to RAL 1015, trim RAL 8011 and a plinth in RAL 7023 ([Moscow heritage office: expert report, Gosplan garage](https://www.mos.ru/upload/documents/files/8653/aktGIKE_Garaj_Gosplana01_.pdf)): in plain words light ivory, dark brown and grey.
+**Palette:** red brick with dark window bars for the bakery and the bus garages, with white reveals sourced for the bakery only (the dark bars are a reading of the sources). For the Gosplan garage, paint tests give walls close to RAL 1015, trim RAL 8011 and a plinth in RAL 7023 ([Moscow heritage office: expert report, Gosplan garage](https://www.mos.ru/upload/documents/files/8653/aktGIKE_Garaj_Gosplana01_.pdf)): in plain words light ivory, dark brown and grey (a reading of the RAL numbers, to be checked on a RAL fan).
 
 #### 6. Signature details
 
-- **Gate row.** One magazine counts seven gate portals at the Bakhmetevsky garage ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)); the museum inside counts six central openings, folded "like an open book" ([Jewish Museum, Moscow: the museum building](https://jewish-museum.ru/en/about-the-museum/museum-building)). Count them on a photograph.
+- **Gate row.** One magazine counts seven gate portals at the Bakhmetevsky garage ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)); the museum inside counts six central openings "resembling an open book" ([Jewish Museum, Moscow: the museum building](https://jewish-museum.ru/en/about-the-museum/museum-building)). Count them on a photograph.
 - **Stepped brackets.** At Novo-Ryazanskaya the trusses land on stepped brackets on the outer walls, with no posts inside ([Moskvich Mag: transport museum on Novoryazanskaya](https://moskvichmag.ru/gorod/dom-nedeli-muzej-transporta-moskvy-na-novoryazanskoj-ulitse/)).
 - **Thin columns.** Three aisles divided by slim metal columns ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)), 18 for the whole Bakhmetevsky roof ([Jewish Museum, Moscow: the museum building](https://jewish-museum.ru/en/about-the-museum/museum-building)), with two spiral stairs up to catwalks ([VK, Kannelury: article on the Moscow garages](https://m.vk.ru/@kulturnyshok-i-prochie-kannelury-alle-garazh)).
 - **Nail-head tower.** The water tower of the Krasny Gvozdilshchik works in Leningrad, at 25-ya liniya 6, looks like a giant nail, with the tank as its head ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)).
@@ -228,19 +228,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow (Russia)**. The slanted shed with stepped gates, 1926–28 ([Moskvich Mag: Bakhmetevsky garage](https://moskvichmag.ru/?p=253316)); listed in 1990, restored in 2007–08 ([Wikipedia: Bakhmetevsky Bus Garage](https://en.wikipedia.org/wiki/Bakhmetevsky_Bus_Garage)) and now a museum ([Jewish Museum, Moscow: the museum building](https://jewish-museum.ru/en/about-the-museum/museum-building)).
   - Maps: {{MAPS: Bakhmetevsky Bus Garage, ulitsa Obraztsova 11, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Bakhmetevsky Bus Garage](https://commons.wikimedia.org/wiki/Category:Bakhmetevsky_Bus_Garage) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivist garage Bakhmetevsky Bus Garage Moscow}}
 - **Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow (Russia)**. The horseshoe with the 35 m trusses. The dark brick attic and the underground storey are new ([Archi.ru: Novo-Ryazanskaya garage](https://archi.ru/en/98639/garage-garage)).
   - Maps: {{MAPS: Novo-Ryazanskaya Street Garage, Novoryazanskaya ulitsa 27, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Novo-Ryazanskaya Street Garage](https://commons.wikimedia.org/wiki/Category:Novo-Ryazanskaya_Street_Garage) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivist horseshoe garage Novoryazanskaya Moscow}}
 - **Bakery No. 5, Khodynskaya ulitsa 2, Moscow (Russia)**. The ring bakery, in red brick with white reveals ([Moscow heritage office: expert report, Bakery No. 5](https://www.mos.ru/upload/documents/files/8840/AktGIKEHlebozavod5Korrektirovka.pdf)); registered as a museum building in 2022 ([Russian fire-safety register: Bakery No. 5 declaration](https://digital.mchs.gov.ru/fgpn/declaration/77-08-2024-017629/pdf)).
   - Maps: {{MAPS: Bakery No. 5, Khodynskaya ulitsa 2, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Khlebozavod 5](https://commons.wikimedia.org/wiki/Category:Khlebozavod_5) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Marsakov ring bakery Khlebozavod 5 Khodynskaya Moscow}}
 - **Red Banner power station, ulitsa Krasnogo Kursanta 25, Saint Petersburg (Russia)**. The power house, by Erich Mendelsohn ([T-J: guide to the Leningrad avant-garde](https://t-j.ru/avangard-spb-1/)). No size was found, so model it from photographs.
   - Maps: {{MAPS: Red Banner Factory power station, ulitsa Krasnogo Kursanta 25, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Krasnoe Znamya factory - Power Plant building](https://commons.wikimedia.org/wiki/Category:Krasnoe_Znamya_factory_-_Power_Plant_building) (category) · [Commons: Krasnoe Znamya factory](https://commons.wikimedia.org/wiki/Category:Krasnoe_Znamya_factory) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: Mendelsohn Red Banner power station Saint Petersburg}}
 
 #### 12. Nano Banana 3 prompt
@@ -322,7 +322,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Barracks wall.** About 74 to 85 cm of brick ([E3S 2021: barracks of the Moscow region](https://www.e3s-conferences.org/articles/e3sconf/pdf/2021/57/e3sconf_catpid2021_02024.pdf)).
 - **Barracks room.** 12 to 14 m² for a family ([E3S 2021: barracks of the Moscow region](https://www.e3s-conferences.org/articles/e3sconf/pdf/2021/57/e3sconf_catpid2021_02024.pdf)). At about 3 × 4 m a room, the window spacing is near 3 m (estimate).
-- **Barracks storey.** Not measured online. About 3.1 to 3.6 m floor to floor (estimate: 9.7 m³ of air a head in the rules of 1892 ([HSE journal, Stepanov 2021: workers' housing](https://usp.hse.ru/article/download/12872/13007)), times an assumed four people, is 39 m³; over 12 to 14 m² that is 2.8 to 3.2 m clear, plus a floor).
+- **Barracks storey.** Not measured online. About 3.1 to 3.6 m floor to floor (estimate: one cubic *sazhen*, 9.7 m³, of air a head in the rules of 1892 ([HSE journal, Stepanov 2021: workers' housing](https://usp.hse.ru/article/download/12872/13007)), times an assumed four people, is 39 m³; over 12 to 14 m² that is 2.8 to 3.2 m clear, plus a floor).
 - **Mill storey.** Ceilings of 4.2 to 4.5 m at the Danilovskaya in Moscow, from a property page ([Novostroy-M: Danilovskaya lofts](https://www.novostroy-m.ru/baza/loft_danilovskaya_manufaktura)).
 - **Mill block.** Mid-19th century: 15 to 30 m wide and up to 25 m high. Later: 20 to 30 m wide, five storeys, 200 m and sometimes 300 m long ([RAASN: study of the Ivanovo mills](https://aac.raasn.ru/index.php/aac/article/download/602/460/1472)).
 - **Tomna.** Up to 23 m high along the fronts (the page does not say which part), chimney over 30 m ([Ivanovo region heritage order 146-o: Tomna mill](https://nasledie.ivanovoobl.ru/upload/medialibrary/b19/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2020.11.2023%20%E2%84%96%20146-%D0%BE%20m%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ej.pdf)).
@@ -348,25 +348,25 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - **Adolf Erichson, V. Nazarov and A. Fyodorov:** Tver; Tersky for the "Paris" barracks (attribution uncertain) ([Samokatus: Morozov town in Tver](https://samokatus.ru/morozovskij-gorodok-v-tveri)).
 - **Traugott Bardt:** mills of 1871 at Fryanovo, with arched windows, pediments and towers ([AMIT, Malaya 2021: Fryanovo mills](https://marhi.ru/AMIT/2021/4kvart21/PDF/20_malaya.pdf)).
 - **P. V. Troitsky:** the upper storey of the Yamanovsky mill, 1887 ([South Ural University: Yamanovsky mill, Ivanovo](https://aud.susu.ru/images/AGD42/AGD42_3-13.pdf)).
-- **S. Konovalov:** engraving works, Moscow, 1897 ([Moscow heritage office: engraving works, Rochdelskaya 15](https://www.mos.ru/upload/documents/files/6426/AKTRochdelskaya15s29.pdf)).
+- **S. Konovalov:** engraving works, Moscow, 1897, though the same report also says "in the 1900s" ([Moscow heritage office: engraving works, Rochdelskaya 15](https://www.mos.ru/upload/documents/files/6426/AKTRochdelskaya15s29.pdf)).
 
 #### 11. Real examples
 
 - **"Paris" barracks, ulitsa Dvor Proletarki 70, Tver (Russia)**. The landmark block: five storeys, with stair windows four storeys high; made into flats in 1970 ([Samokatus: Morozov town in Tver](https://samokatus.ru/morozovskij-gorodok-v-tveri)).
   - Maps: {{MAPS: Dvor Proletarki 70, Tver, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Morozovsky Gorodok, Tver](https://commons.wikimedia.org/wiki/Category:Morozovsky_Gorodok,_Tver) (category for the whole estate) · [Commons: File:Летняя атмосфера Казармы «Париж».jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D1%82%D0%BD%D1%8F%D1%8F_%D0%B0%D1%82%D0%BC%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0_%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D1%8B_%C2%AB%D0%9F%D0%B0%D1%80%D0%B8%D0%B6%C2%BB.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: red-brick workers' barracks Dvor Proletarki Tver}}
 - **Tomna mill with its barracks, ulitsa Aristarkha Makarova, Kineshma (Russia)**. Mill, tower, chimney, three barracks and staff houses in one place, late 19th to early 20th century; a listed municipal monument ([Ivanovo region heritage order 146-o: Tomna mill](https://nasledie.ivanovoobl.ru/upload/medialibrary/b19/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2020.11.2023%20%E2%84%96%20146-%D0%BE%20m%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ej.pdf)). The order gives no house number.
   - Maps: {{MAPS: Tomna mill, ulitsa Aristarkha Makarova, Kineshma, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Kineshma](https://commons.wikimedia.org/wiki/Category:Kineshma) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Tomna mill red brick Kineshma}}
 - **Danilovskaya Manufactory, Varshavskoye shosse 9, Moscow (Russia)**. Founded in 1867 and Moscow's largest weaving mill by the early 20th century; the outside has been restored ([Rambler: Danilovskaya Manufactory](https://weekend.rambler.ru/places/38912106-vtoraya-zhizn-krupneyshey-tkatskoy-fabriki-moskvy)).
   - Maps: {{MAPS: Danilovskaya Manufactory, Varshavskoye shosse 9, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Danilovskaja manufactura](https://commons.wikimedia.org/wiki/Category:Danilovskaja_manufactura) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: red-brick mill Danilovskaya Manufactory Moscow}}
 - **Novo-Tkatskaya weaving mill, Glukhovo, Noginsk (Russia)**. The hall with a field of roof lights, 1907; a regional monument ([RIAMO: Novo-Tkatskaya mill, Noginsk](https://riamo.ru/news/kultura/v-noginske-utverdili-predmet-ohrany-novo-tkatskoj-fabriki/)). No street number was found.
   - Maps: {{MAPS: Novo-Tkatskaya weaving mill, Glukhovo, Noginsk, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Glukhov factory (Noginsk)](https://commons.wikimedia.org/wiki/Category:Glukhov_factory_%28Noginsk%29) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: Bogorodsk-Glukhovo manufactory weaving mill Noginsk}}
 
 #### 12. Nano Banana 3 prompt
@@ -416,7 +416,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 #### 3. Building types
 
 - **Income house.** Shops and restaurants at street level, the best flats on the first two floors above ([Tripster: income houses of Saint Petersburg](https://experience.tripster.ru/journal/articles/znamenitye-dohodnye-doma-peterburga/); [Platforms: high ceilings of Petersburg](https://m.vk.ru/@diplatforms-rss-2043039601-705008119)).
-- **Small house.** Moskovsky prospekt 8: two storeys on a half-basement, nine windows wide ([Saint Petersburg heritage order: Moskovsky 8](https://www.gov.spb.ru/static/writable/documents/2024/03/27/%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_8.pdf)). Use it to break the wall.
+- **Small house.** Moskovsky prospekt 8: two storeys on a half-basement, nine windows wide below and eight above ([Saint Petersburg heritage order: Moskovsky 8](https://www.gov.spb.ru/static/writable/documents/2024/03/27/%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_8.pdf)). Use it to break the wall.
 - **Institution.** House of City Institutions, Sadovaya 55–57, 1904–06, with turrets and a well court ([T-J: Saint Petersburg Modern](https://t-j.ru/list/modern-spb/)).
 
 #### 4. Silhouette and roof
@@ -437,12 +437,12 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - **Northern Modern.** Red granite below, grey stone at the next floor, then plaster, tile and brick, with windows of different shapes on one front ([Visit Petersburg: Bubyr house](https://visit-petersburg.ru/en/leisure/places/dokhodnyy-dom-a-f-bubyrya/)). The Lidval house has ash-grey stone and matt brown render ([Znanie: Lidval house](https://znanierussia.ru/articles/Доходный_дом_Лидваль)).
 - **Neoclassical palace.** Cement render tooled like chiselled stone. The Margolin house is dark below and light above; the Ioffe house is one light grey ([Saint Petersburg University, Ignatyev 2014: neoclassical fronts](https://artsjournal.spbu.ru/article/download/4466/3953/7902)).
 
-**Palette:** the colours allowed in 1904: white, pale straw (*palevy*), pale yellow, yellow-grey, light grey, blue-grey (*diky*) and pale pink ([Demidovich 2023: income houses of Saint Petersburg](https://unecon.ru/wp-content/uploads/2025/09/demidovich-d.m.-dohodnye-doma-peterburga.-2023.pdf)); brown window frames ([Saint Petersburg heritage order: 1-ya liniya 38](https://www.gov.spb.ru/static/writable/documents/2024/03/28/1-%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_38._%D1%80._LekWpVW.pdf)); red granite and dark stucco with light peach and dark terracotta parts on Northern Modern ([Visit Petersburg: Bubyr house](https://visit-petersburg.ru/en/leisure/places/dokhodnyy-dom-a-f-bubyrya/); [T-J: Saint Petersburg Modern](https://t-j.ru/list/modern-spb/)).
+**Palette:** among the colours allowed in 1904: white, pale straw (*palevy*), pale yellow, yellow-grey, light grey, blue-grey (*diky*) and pale pink ([Demidovich 2023: income houses of Saint Petersburg](https://unecon.ru/wp-content/uploads/2025/09/demidovich-d.m.-dohodnye-doma-peterburga.-2023.pdf)); brown window frames ([Saint Petersburg heritage order: 1-ya liniya 38](https://www.gov.spb.ru/static/writable/documents/2024/03/28/1-%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_38._%D1%80._LekWpVW.pdf)); red granite and dark stucco with light peach and dark terracotta parts on Northern Modern ([Visit Petersburg: Bubyr house](https://visit-petersburg.ru/en/leisure/places/dokhodnyy-dom-a-f-bubyrya/); [T-J: Saint Petersburg Modern](https://t-j.ru/list/modern-spb/)).
 
 #### 6. Signature details
 
 - **Gate arch.** The rusticated *podvorotnya* leads from street to court ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)).
-- **Balconies.** Three on the embankment front of the Gorstkin house, and corner bays on brackets; its door canopies were gone by 1928 ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)), so leave them off.
+- **Balconies.** Three on the embankment front of the Gorstkin house, and corner bays with balconies on brackets; its door canopies were gone by 1928 ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)), so leave them off.
 - **Carved animals.** Owls, a raven, a hare and a spider in its web on the Lidval house ([Znanie: Lidval house](https://znanierussia.ru/articles/Доходный_дом_Лидваль)); stone owls at the Putilova house ([Tripster: income houses of Saint Petersburg](https://experience.tripster.ru/journal/articles/znamenitye-dohodnye-doma-peterburga/)).
 - **Heavy figures.** Atlantes, caryatids and cast cement sculpture on the grander houses ([Tripster: income houses of Saint Petersburg](https://experience.tripster.ru/journal/articles/znamenitye-dohodnye-doma-peterburga/); [Saint Petersburg University, Ignatyev 2014: neoclassical fronts](https://artsjournal.spbu.ru/article/download/4466/3953/7902)).
 
@@ -452,7 +452,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Ceilings, older house.** 6 *arshins*, about 4.2 m, up to 5.3 m in rich flats ([Platforms: high ceilings of Petersburg](https://m.vk.ru/@diplatforms-rss-2043039601-705008119)) (popular article).
 - **Ceilings, late house.** 3.4 m at the Tolstoy House, 1910–12 ([Fontanka: Tolstoy House](https://www.fontanka.ru/longreads/68673019/)).
-- **Outer walls.** 2.5 to 4 bricks at the Gorstkin house ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)), about 67 to 107 cm (estimate, with a 26 cm brick and 1 cm joints). Moscow examples: 78 to 94 cm in 1897 ([Moscow heritage office: Bolshaya Dmitrovka 5/6](https://www.mos.ru/upload/documents/files/2855/AktDmitrovkaBd56.pdf)) and 64 cm in a house begun in 1912 ([Moscow heritage office: Mosselprom house](https://www.mos.ru/upload/documents/files/6337/AktKalashniiperd210pdfsECPd210pdfsECP.pdf)).
+- **Outer walls.** 2.5 to 4 bricks at the Gorstkin house ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)), about 67 to 107 cm (estimate, with a 26 cm brick, a size sourced only in Moscow, and 1 cm joints). Moscow examples: 78 to 94 cm in 1897 ([Moscow heritage office: Bolshaya Dmitrovka 5/6](https://www.mos.ru/upload/documents/files/2855/AktDmitrovkaBd56.pdf)) and 64 cm in a house begun in 1912 ([Moscow heritage office: Mosselprom house](https://www.mos.ru/upload/documents/files/6337/AktKalashniiperd210pdfsECPd210pdfsECP.pdf)).
 - **Long front.** The Gorstkin house has 31 windows on the river and 17 on the side street, joined by a cut corner one window wide ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)) (doubtful figure, check: the page may be counting two blocks).
 - **Narrowest court.** Court wings had to stand at least 4.27 m apart ([Demidovich 2023: income houses of Saint Petersburg](https://unecon.ru/wp-content/uploads/2025/09/demidovich-d.m.-dohodnye-doma-peterburga.-2023.pdf)).
 - **Not found.** Floor-to-floor heights and window spacing of any named Petersburg house.
@@ -484,19 +484,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Gorstkin House, Fontanka embankment 91, Saint Petersburg (Russia)**. The plain stuccoed house of 1875 with rusticated base, cut corner and well court; a regional monument since 2016 ([Citywalls: Fontanka 91, Gorstkin house](https://www.citywalls.ru/house2376.html)).
   - Maps: {{MAPS: Fontanka embankment 91, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Fontanka Embankment](https://commons.wikimedia.org/wiki/Category:Fontanka_Embankment) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: income house Fontanka 91 Saint Petersburg}}
 - **Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg (Russia)**. The Northern Modern variant round an open garden court, 1900–04; a regional monument ([Znanie: Lidval house](https://znanierussia.ru/articles/Доходный_дом_Лидваль)).
   - Maps: {{MAPS: Lidval House, Kamennoostrovsky prospekt 1–3, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: House of Lidval](https://commons.wikimedia.org/wiki/Category:House_of_Lidval) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Northern Modern Lidval House Saint Petersburg}}
 - **House with Towers, Bolshoy prospekt of the Petrograd Side 75, Saint Petersburg (Russia)**. The neoclassical variant with the strongest skyline, 1912–15, also called the Rozenshteyn house ([Tripster: income houses of Saint Petersburg](https://experience.tripster.ru/journal/articles/znamenitye-dohodnye-doma-peterburga/)).
   - Maps: {{MAPS: House with Towers, Bolshoy prospekt Petrogradskoy storony 75, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rosenstein house (Saint Petersburg)](https://commons.wikimedia.org/wiki/Category:Rosenstein_house_%28Saint_Petersburg%29) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: House with Towers Rozenshteyn Bolshoy prospekt Saint Petersburg}}
-- **Tolstoy House, ulitsa Rubinshteyna 15–17, Saint Petersburg (Russia)**. Tall arches through a chain of courts ([Tripster: income houses of Saint Petersburg](https://experience.tripster.ru/journal/articles/znamenitye-dohodnye-doma-peterburga/)), 1910–12, and the only Petersburg house here with a sourced ceiling height ([Fontanka: Tolstoy House](https://www.fontanka.ru/longreads/68673019/)).
+- **Tolstoy House, ulitsa Rubinshteyna 15–17, Saint Petersburg (Russia)**. Tall arches through to the courts ([Tripster: income houses of Saint Petersburg](https://experience.tripster.ru/journal/articles/znamenitye-dohodnye-doma-peterburga/)), 1910–12, and the only Petersburg house here with a sourced ceiling height ([Fontanka: Tolstoy House](https://www.fontanka.ru/longreads/68673019/)).
   - Maps: {{MAPS: Tolstoy House, ulitsa Rubinshteyna 15–17, Saint Petersburg, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Tolstovsky House](https://commons.wikimedia.org/wiki/Category:Tolstovsky_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Tolstoy House courtyard arches Rubinshteyna Saint Petersburg}}
 
 #### 12. Nano Banana 3 prompt
@@ -559,8 +559,8 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - **One big tent.** Yaroslavl station has a high tent roof with a forged crest over an entrance set right of centre under one large arch ([VK, Tavolga foundation: Yaroslavl station](https://m.vk.ru/@fondtavolga-yaroslavskii-vokzal)).
 - **Tall gables.** The Pertsova house joins three wings of different height at one sharp and one blunt corner, with gables, balconies and bays placed irregularly ([Great Russian Encyclopedia: Pertsova house](https://bigenc.ru/c/poiski-natsional-nogo-stilia-dokhodnyi-dom-pertsovoi-v-moskve-fb8a80)). The attic behind the gables held artists' studios ([Moskvich Mag: Pertsova house](https://moskvichmag.ru/?p=241866)).
 - **Curved gables.** The Historical Museum mixes tents and small towers with rounded *zakomary* and a keel-shaped pediment ([Moskvich Mag: Historical Museum](https://moskvichmag.ru/?p=211425)); the Fair building has stepped ogee *kokoshniki* ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)).
-- **Landmark tower.** Kazan station follows the tower of the Kazan kremlin ([Moskvich Mag: Kazan station](https://moskvichmag.ru/?p=278447)), 73 m high ([Literaturnaya Gazeta: Kazan station](https://lgz.ru/article/sekret-akademika-shchuseva)). Inference: tiers that shrink towards a spire.
-- **Covering.** Painted galvanised iron on the Pertsova house. A repair project proposes copper, but nothing says copper was there first ([Moscow heritage office: Pertsova house, Kursovoy 1](https://www.mos.ru/upload/documents/files/4776/AktGIKEkyrsovoiper-1.pdf)). Pitch and paint colour were not found.
+- **Landmark tower.** The main tower of Kazan station is 73 m high ([Literaturnaya Gazeta: Kazan station](https://lgz.ru/article/sekret-akademika-shchuseva)) and follows the tower of the Kazan kremlin ([Moskvich Mag: Kazan station](https://moskvichmag.ru/?p=278447)). Inference: tiers that shrink towards a spire.
+- **Covering.** Mostly painted galvanised iron on the Pertsova house. A repair project proposes copper, but nothing says copper was there first ([Moscow heritage office: Pertsova house, Kursovoy 1](https://www.mos.ru/upload/documents/files/4776/AktGIKEkyrsovoiper-1.pdf)). Pitch and paint colour were not found.
 
 #### 5. Facade
 
@@ -615,19 +615,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Pertsova House, Soymonovsky proyezd 1, Moscow (Russia)**. The Neo-Russian block with tile pictures on its gables; a federal monument dated 1906–10 ([Moscow heritage office: Pertsova house, Kursovoy 1](https://www.mos.ru/upload/documents/files/4776/AktGIKEkyrsovoiper-1.pdf)).
   - Maps: {{MAPS: Pertsova House, Soymonovsky proyezd 1, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Pertsova House](https://commons.wikimedia.org/wiki/Category:Pertsova_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Neo-Russian style Pertsova House Moscow}}
 - **Igumnov House, Bolshaya Yakimanka 43, Moscow (Russia)**. The patterned-brick mansion with tent roofs, 1888–95; the French Embassy since 1938 ([Moskvich Mag: Igumnov house](https://moskvichmag.ru/?p=241873)).
   - Maps: {{MAPS: Igumnov House, Bolshaya Yakimanka 43, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Igumnov House](https://commons.wikimedia.org/wiki/Category:Igumnov_House) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Russian Revival Igumnov House Moscow}}
-- **State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod (Russia)**. The white-stone version with a tent roof over the porch, contracted in 1911 and opened on 14 May 1913 ([Bank of Russia: history of the Nizhny Novgorod branch](https://cbr.ru/nnov/history/)); address from a city guide ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)).
+- **State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod (Russia)**. The white-stone version with a tent roof over the porch, its stonework contracted in 1911, opened on 14 May 1913 ([Bank of Russia: history of the Nizhny Novgorod branch](https://cbr.ru/nnov/history/)); address from a city guide ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)).
   - Maps: {{MAPS: State Bank, Bolshaya Pokrovskaya ulitsa 26, Nizhny Novgorod, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: State Bank Building (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:State_Bank_Building_%28Nizhny_Novgorod%29) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Neo-Russian State Bank Bolshaya Pokrovskaya Nizhny Novgorod}}
 - **New Bread Exchange, Volzhskaya embankment 2, Rybinsk (Russia)**. "Old Russian chambers" above the Volga by A. V. Ivanov, 1912 ([Tonkosti: Rybinsk museum](https://tonkosti.ru/Рыбинский_музей-заповедник)); now a museum ([Visit Yaroslavia: Rybinsk museum](https://visityaroslavia.ru/en/places/766)). Its storeys and tiles are not sourced.
   - Maps: {{MAPS: Rybinsk Museum, Volzhskaya embankment 2, Rybinsk, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rybinsk Museum-Preserve](https://commons.wikimedia.org/wiki/Category:Rybinsk_Museum-Preserve) (category for the whole complex) · [Commons: Buildings in Rybinsk](https://commons.wikimedia.org/wiki/Category:Buildings_in_Rybinsk) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Neo-Russian New Bread Exchange Rybinsk}}
 
 #### 12. Nano Banana 3 prompt
@@ -714,7 +714,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Ceilings.** About 4 m in a large Moscow block of flats of 1906, Sretensky bulvar 6 ([Moskvich Mag: income houses of Moscow](https://moskvichmag.ru/gorod/dohodnye-doma-moskvy/)).
 - **Outer wall.** 64 cm in a tall Moscow block begun in 1912 ([Moscow heritage office: Mosselprom house](https://www.mos.ru/upload/documents/files/6337/AktKalashniiperd210pdfsECPd210pdfsECP.pdf)).
-- **Brick.** 26 × 13 × 7 cm at Shekhtel's house ([Moscow heritage office: Shekhtel's house, Yermolayevsky 28](https://www.mos.ru/upload/documents/files/6907/AktGIKEermolaevskiiintereriProtokol1ermolaevskiiintereriprotokol2ermolaevskiiintereriAktGIKEermolaevskiiintereridocprotokol2ermolaevskiiintereridocProtokol1ermolaevskiiintererido.pdf)).
+- **Brick.** 26 × 13 × 7 cm in the foundation of Shekhtel's house ([Moscow heritage office: Shekhtel's house, Yermolayevsky 28](https://www.mos.ru/upload/documents/files/6907/AktGIKEermolaevskiiintereriProtokol1ermolaevskiiintereriprotokol2ermolaevskiiintereriAktGIKEermolaevskiiintereridocprotokol2ermolaevskiiintereridocProtokol1ermolaevskiiintererido.pdf)).
 - **Small-town front.** The Terebin house is 21 m long and 16.6 m wide with six windows on the main block, and its half-basement and main floor together reach about 6 m to the cornice ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)).
 - **Five-window front.** 13.5 m long and 16.8 m deep, measured on the Troitsky house before it was pulled down ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)), so about 2.7 m a window on average (estimate).
 - **Not found.** Storey heights of any named Moscow house of the style, the reach of the big cornice, and window sizes.
@@ -725,7 +725,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **War damage.** None documented online for this style.
 - **Fire.** The shell of the Metropol burned out in 1901 and was rebuilt in reinforced concrete ([Wikipedia: Hotel Metropol Moscow](https://en.wikipedia.org/wiki/Hotel_Metropol_Moscow)).
-- **Small-town decay.** The Terebin house stands disused; plaster has fallen, a brick corner is broken, and canopy, grilles, doors and drums are gone ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)).
+- **Small-town decay.** The Terebin house stands disused; plaster has fallen, a brick corner pilaster is damaged, and canopy, grilles, doors and drums are gone ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)).
 - **Layers of a villa.** Glazed brick over plain brick, thin concrete *Monier* vaults on metal beams over the basement, flat plastered floors above, timber rafters ([Moscow heritage office: Shekhtel's house, Yermolayevsky 28](https://www.mos.ru/upload/documents/files/6907/AktGIKEermolaevskiiintereriProtokol1ermolaevskiiintereriprotokol2ermolaevskiiintereriAktGIKEermolaevskiiintereridocprotokol2ermolaevskiiintereridocProtokol1ermolaevskiiintererido.pdf)).
 - **Layers of a block.** Brick outer and cross walls on rubble footings ([Moscow heritage office: Isakov house, Prechistenka 28](https://www.mos.ru/upload/documents/files/8393/1AktGIKEECPPREChISTENKAot31032021%281%29.pdf)). Inference: a broken block looks like an egg box of brick cells, with the cornice's empty metal brackets sticking out of the wall head and mosaic falling in patches.
 
@@ -744,24 +744,24 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow (Russia)**. The villa type, 1900–02, in light glazed brick with bands of mosaic; a museum since 1965 ([Moskvich Mag: Ryabushinsky mansion](https://moskvichmag.ru/?p=212632)).
   - Maps: {{MAPS: Ryabushinsky Mansion, Malaya Nikitskaya ulitsa 6/2, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ryabushinsky House, Moscow](https://commons.wikimedia.org/wiki/Category:Ryabushinsky_House,_Moscow) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Moscow Modern Ryabushinsky Mansion Moscow}}
 - **Isakov House, ulitsa Prechistenka 28, Moscow (Russia)**. The block of flats with the deep cornice on metal brackets, 1906; a federal monument ([Moscow heritage office: Isakov house, Prechistenka 28](https://www.mos.ru/upload/documents/files/8393/1AktGIKEECPPREChISTENKAot31032021%281%29.pdf)).
   - Maps: {{MAPS: Isakov House, ulitsa Prechistenka 28, Moscow, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Isakov revenue house](https://commons.wikimedia.org/wiki/Category:Isakov_revenue_house) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Moscow Modern Isakov House Prechistenka Moscow}}
 - **Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod (Russia)**. Many-coloured tile and a gabled river front, dated 1913–16 by a specialist ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)) and 1910–14 by a travel page ([Tripster: architecture of Nizhny Novgorod](https://experience.tripster.ru/journal/articles/arhitektura-nizhnego-novgoroda/)). A project of 2022 changes its use and partly rebuilds the inside ([Nizhny Novgorod journal, Shumilkin 2022: Rukavishnikov bank](https://pnj.nngasu.ru/word/articles/4-2022/12.pdf)).
   - Maps: {{MAPS: Rukavishnikov Bank, Rozhdestvenskaya ulitsa 23, Nizhny Novgorod, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Rukavishnikov Trade House, Nizhny Novgorod](https://commons.wikimedia.org/wiki/Category:Rukavishnikov_Trade_House,_Nizhny_Novgorod) (category) · [Commons: Rozhdestvenskaya Street (Nizhny Novgorod)](https://commons.wikimedia.org/wiki/Category:Rozhdestvenskaya_Street_%28Nizhny_Novgorod%29) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Shekhtel Rukavishnikov Bank Nizhny Novgorod}}
 - **Terebin House, ulitsa Krupskoy 10, Pavlovo (Russia)**. The small-town version with a measured front, 1908–11; a regional monument, disused ([Nizhny Novgorod journal: Troitsky and Terebin houses](https://pnj.nngasu.ru/word/articles/4-2025/19.pdf)).
   - Maps: {{MAPS: Terebin House, ulitsa Krupskoy 10, Pavlovo, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Pavlovo, Nizhny Novgorod Oblast](https://commons.wikimedia.org/wiki/Category:Pavlovo,_Nizhny_Novgorod_Oblast) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Art Nouveau Terebin House Pavlovo Nizhny Novgorod}}
 
 #### 12. Nano Banana 3 prompt
 
-> The Ryabushinsky mansion on Malaya Nikitskaya ulitsa in Moscow, as it stood in the late 1930s, before wartime damage. Draw a free-standing villa built of plain blocks of uneven height; smooth walls of light glazed brick; a wide mosaic band of irises high on the wall; a cornice jutting out like a hat brim; large windows whose frames spread like tree branches; snail-shaped iron grilles; balcony rails like fish scales; an iron garden fence rolling like a wave; an asphalt street in front; a street lamp with a scrolled cast-iron base. Leave out museum signs, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The Ryabushinsky mansion on Malaya Nikitskaya ulitsa in Moscow, as it stood in the late 1930s, before wartime damage. Draw a free-standing villa in the shape of a plain cube; smooth walls of light glazed brick; a wide mosaic band of irises high on the wall; a cornice jutting out like a hat brim; large windows whose frames spread like tree branches; snail-shaped iron grilles; balcony rails like fish scales; an iron garden fence rolling like a wave; an asphalt street in front; a street lamp with a scrolled cast-iron base. Leave out museum signs, plastic windows and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -808,7 +808,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 #### 4. Silhouette and roof
 
-- **Early type.** A portico of four, six or eight columns and a pediment on a one-storey body ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)).
+- **Early type.** A portico of four, six or eight columns and a pediment on a body of one storey with a half-floor or mezzanine, or of two storeys ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)).
 - **Middle type.** A symmetrical box with a raised centre of three windows ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)), or two triangular pediments on one front ([Nizhny Novgorod journal, Gracheva 2024: wooden houses](https://pnj.nngasu.ru/word/articles/1-2024/21.pdf)).
 - **Late type.** Towers. The Shorin house in Gorokhovets has one timber storey on a high brick base, two mezzanines, and a square and a round corner tower ([Tourism33: wooden houses of Gorokhovets](https://www.tourism33.ru/en/guide/places/gorohovets/derevyannoe-zodchestvo/)). The Nagorsky house in Kineshma has an eight-sided tower with a tent roof ([Tripster: wooden towns of Russia](https://experience.tripster.ru/articles/gde-polyubovatsya-derevyannoj-arhitekturoj-v-rossii/)).
 - **Roof.** Hipped, on timber rafters, now in standing-seam steel on one Moscow house ([Moscow heritage office: Porokhovshchikov house](https://www.mos.ru/upload/documents/files/4856/AKTDomPorohovshikovasECP.pdf)). A Gorokhovets tower of 1915 wears patterned iron tiles and a spire ([Tourism33: wooden houses of Gorokhovets](https://www.tourism33.ru/en/guide/places/gorohovets/derevyannoe-zodchestvo/)). No pitch or old colour was found.
@@ -817,7 +817,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 #### 5. Facade
 
-- **Boarded front.** Horizontal boards over logs, with timber trim cut to look like stucco in Vologda ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)). In Nizhny Novgorod many log houses were plastered to look like stone after 1836 ([Nizhny Novgorod journal, Gracheva 2024: wooden houses](https://pnj.nngasu.ru/word/articles/1-2024/21.pdf)).
+- **Boarded front.** Horizontal boards over logs ([Russian Ministry of Culture, order 549: Leningradskaya 28](https://pravo.ppt.ru/prikaz/minkultury/n-549-163430)), with timber trim cut to look like stucco in Vologda ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)). In Nizhny Novgorod many log houses were plastered to look like stone after 1836 ([Nizhny Novgorod journal, Gracheva 2024: wooden houses](https://pnj.nngasu.ru/word/articles/1-2024/21.pdf)).
 - **Bare logs.** The Nagorsky house leaves its two storeys of dark brown logs bare, under a painted frieze of upright boards ([Tripster: wooden towns of Russia](https://experience.tripster.ru/articles/gde-polyubovatsya-derevyannoj-arhitekturoj-v-rossii/)).
 - **Windows.** Upright, with T-shaped bars: a top light of about one third of the height over two casements ([Ivanovo region heritage order 108-o: Rozhdestvenskaya ulitsa](https://nasledie.ivanovoobl.ru/upload/medialibrary/5e2/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2015.09.2023%20%E2%84%96%20108-%D0%BE%20%E2%84%96%20s%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Eo.pdf)). Classical fronts have an odd number of windows ([Nizhny Novgorod journal, Gracheva 2024: wooden houses](https://pnj.nngasu.ru/word/articles/1-2024/21.pdf)).
 - **Half-stone front.** Plaster below, painted boards above, dark brown frames and a bare red-brick firewall at the side ([Ivanovo region heritage order 108-o: Rozhdestvenskaya ulitsa](https://nasledie.ivanovoobl.ru/upload/medialibrary/5e2/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2015.09.2023%20%E2%84%96%20108-%D0%BE%20%E2%84%96%20s%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Eo.pdf)). At the Lakhanin house the lower windows have shallow arches in stone surrounds, the upper ones sawn openwork in wood ([Ivanovo region heritage act: Lakhanin estate](https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%BE%D1%82%2016.12.2025.pdf)).
@@ -829,7 +829,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - ***Nalichniki*.** Surrounds with a carved field and a small canopy above the window ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)); suns, lions and rosettes in Vologda ([Booksite: Vologda wooden architecture](https://www.booksite.ru/fulltext/vologdaderzodch/text.pdf)), grapes and mermaids in Gorokhovets ([Tourism33: wooden houses of Gorokhovets](https://www.tourism33.ru/en/guide/places/gorohovets/derevyannoe-zodchestvo/)).
 - **Two ways of carving.** Relief that does not pierce the board ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)), and pierced "lace" ([Booksite: Vologda wooden architecture](https://www.booksite.ru/fulltext/vologdaderzodch/text.pdf)).
 - **Porch.** After the mid-19th century it moved from the yard to the street, with a balcony above ([Sobory.ru, lecture 18: timber town houses](https://sobory.ru/lib/wooden-architecture-lectures/pdf/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%2018.%20%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0.pdf)).
-- **Hanging boards.** Carved "towels" (*polotentsa*) and fretwork valances (*podzory*) along the eaves in Moscow ([Moscow heritage office: Porokhovshchikov house](https://www.mos.ru/upload/documents/files/4856/AKTDomPorohovshikovasECP.pdf)).
+- **Hanging boards.** Carved "towels" (*polotentsa*) on the pilasters and fretwork valances (*podzory*) in Moscow ([Moscow heritage office: Porokhovshchikov house](https://www.mos.ru/upload/documents/files/4856/AKTDomPorohovshikovasECP.pdf)).
 
 **Street furniture:** timber fences and gates between the houses, protected as a type in Yelets ([Russian Ministry of Culture, order 175: Yelets](https://rulaws.ru/acts/Prikaz-Minkultury-Rossii-ot-14.02.2017-N-175)); a stamped-metal door canopy on scroll brackets and fluted downpipes on an early 20th-century house in Ivanovo ([Ivanovo region heritage order 145-o: ulitsa Baturina 13](https://nasledie.ivanovoobl.ru/upload/medialibrary/bef/buyf1upmucbgq4qppjwyagm9sz50dwbp/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2019.08.2026%20%E2%84%96%20145-%D0%BE%20k%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ea.pdf)). Paving, lamps and signs of the 1930s are not documented online.
 
@@ -839,7 +839,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - **Height.** Up to 6 m under the law of 1809, on a brick plinth of 70 to 150 cm ([Sobory.ru, lecture 18: timber town houses](https://sobory.ru/lib/wooden-architecture-lectures/pdf/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%2018.%20%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0.pdf)). Where the 6 m is measured from is not stated.
 - **One measured house.** Plyushchikha 62 in Moscow, timber on stone, 1838, part of two storeys: 18.7 × 11.4 m, 8.42 m to the highest point ([Moscow heritage office: Plyushchikha 62](https://www.mos.ru/upload/documents/files/9008/AktPlushiha62Meri-red170624Meri-red170624.pdf)).
 - **Storey.** About 2.9 to 3.2 m (estimate: 8.42 m less 0.5 to 0.7 m of footing and 1.5 to 2 m of roof, halved).
-- **Windows per front.** 5 to 9 in Vologda ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)); 3, 7, 8 or 10 on half-stone houses ([Nizhny Novgorod journal, 2024: stone-and-timber houses of Ryazan](https://pnj.nngasu.ru/word/articles/4-2024/31.pdf)).
+- **Windows per front.** 5 to 9 in Vologda ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)); 3, 7, 8 or 10 on the half-stone houses of Ryazan ([Nizhny Novgorod journal, 2024: stone-and-timber houses of Ryazan](https://pnj.nngasu.ru/word/articles/4-2024/31.pdf)).
 - **Logs.** No size for a town house. The church at Kizhi has about 30 courses in 8 m of wall ([ICOMOS mission report 2014: Kizhi](https://kizhi.karelia.ru:8080/media/info/files/attached/1501/final_icomos_report_eng_1.pdf)), so about 27 cm a course (estimate).
 - **Not found.** Window and *nalichnik* size, roof pitch.
 
@@ -869,24 +869,24 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Volkov House, Leningradskaya ulitsa 28, Vologda (Russia)**. The early classical type, early 19th century: one street storey, half-floor, six-column portico and pediment ([AMIT, Glibkina 2023: wooden houses of Vologda](https://marhi.ru/AMIT/2023/2kvart23/PDF/01_glibkina.pdf)).
   - Maps: {{MAPS: Leningradskaya ulitsa 28, Vologda, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Volkov`s House in Vologda](https://commons.wikimedia.org/wiki/Category:Volkov%60s_House_in_Vologda) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: wooden mansion portico Leningradskaya 28 Vologda}}
 - **Nagorsky House, Nagornaya ulitsa 2, Kineshma (Russia)**. Bare logs, green-blue openwork surrounds and an observatory tower ([Tripster: wooden towns of Russia](https://experience.tripster.ru/articles/gde-polyubovatsya-derevyannoj-arhitekturoj-v-rossii/)). It rests on one travel article, which gives no date.
   - Maps: {{MAPS: Nagornaya ulitsa 2, Kineshma, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Nagorsky House, Kineshma](https://commons.wikimedia.org/wiki/Category:Nagorsky_House,_Kineshma) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: wooden house nalichniki tower Nagorsky Kineshma}}
 - **Shorin House, Moskovskaya ulitsa 43, Gorokhovets (Russia)**. The late towered type, 1902 ([Sobory.ru, lecture 18: timber town houses](https://sobory.ru/lib/wooden-architecture-lectures/pdf/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%2018.%20%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0.pdf)), with large curved windows in carved surrounds; now a house of folk crafts ([Tourism33: wooden houses of Gorokhovets](https://www.tourism33.ru/en/guide/places/gorohovets/derevyannoe-zodchestvo/)).
   - Maps: {{MAPS: Shorin House, Moskovskaya ulitsa 43, Gorokhovets, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Shorin suburban house in Gorokhovets](https://commons.wikimedia.org/wiki/Category:Shorin_suburban_house_in_Gorokhovets) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: carved wooden Shorin House Gorokhovets}}
-- **Lakhanin House, ulitsa Yermaka 12/14, Ivanovo (Russia)**. The half-stone variant, 1879, in its final form by 1886 ([Ivanovo region heritage act: Lakhanin estate](https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%BE%D1%82%2016.12.2025.pdf)).
+- **Lakhanin House, ulitsa Yermaka 12/14, Ivanovo (Russia)**. The half-stone variant, 1879, in its final form by 1886 ([Ivanovo region heritage act: Lakhanin estate](https://nasledie.ivanovoobl.ru/upload/medialibrary/972/exfwicstsvg3fcrydj220ysyhb8phjrj/%D0%90%D0%BA%D1%82%20%D0%93%D0%98%D0%9A%D0%AD%20%D0%BE%D1%82%2016.12.2025.pdf)). The act does not say which of the two numbers is the main house.
   - Maps: {{MAPS: ulitsa Yermaka 12/14, Ivanovo, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Лаханин Иваново, улица Ермака 12".
   - Images: {{IMAGES: half-stone merchant house Yermaka Ivanovo}}
 
 #### 12. Nano Banana 3 prompt
 
-> The Nagorsky house on Nagornaya ulitsa in the Volga town of Kineshma, as it stood in the 1930s, before the war. Draw a two-storey timber town house of dark brown bare logs on a low brick plinth; green-blue carved window surrounds with pierced lace-like openwork; upright windows with T-shaped bars; a painted frieze of upright boards; a cornice with small wooden blocks; an eight-sided corner tower with a pointed tent roof; a hipped sheet-metal roof; brick chimneys; a wide gap beside the house closed by a plain timber fence and gate; logs greyed near the ground. Leave out plastic windows, satellite dishes and bright new boards. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The Nagorsky house on Nagornaya ulitsa in the Volga town of Kineshma, as it stood in the 1930s, before the war. Draw a two-storey timber town house of dark brown bare logs on a low brick plinth; green-blue carved window surrounds with pierced lace-like openwork; upright windows with T-shaped bars; a painted frieze of upright boards; a cornice with small wooden blocks; an eight-sided tower with a pointed tent roof; a hipped sheet-metal roof; brick chimneys; a wide gap beside the house closed by a plain timber fence and gate; logs greyed near the ground. Leave out plastic windows, satellite dishes and bright new boards. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -903,6 +903,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - [Tripster: wooden towns of Russia](https://experience.tripster.ru/articles/gde-polyubovatsya-derevyannoj-arhitekturoj-v-rossii/): Kineshma, Kolomna, Kostroma, Rybinsk (travel article).
 - [Booksite: Vologda wooden architecture](https://www.booksite.ru/fulltext/vologdaderzodch/text.pdf): carving motifs, chimney caps, the sunken house.
 - [Moscow heritage office: Porokhovshchikov house](https://www.mos.ru/upload/documents/files/4856/AKTDomPorohovshikovasECP.pdf): decay, roof, hanging boards, plinth.
+- [Russian Ministry of Culture, order 549: Leningradskaya 28](https://pravo.ppt.ru/prikaz/minkultury/n-549-163430): boards over logs on the Volkov house in Vologda.
 - [Russian Ministry of Culture, order 175: Yelets](https://rulaws.ru/acts/Prikaz-Minkultury-Rossii-ot-14.02.2017-N-175): protected fences and gates.
 - [Ivanovo region heritage order 145-o: ulitsa Baturina 13](https://nasledie.ivanovoobl.ru/upload/medialibrary/bef/buyf1upmucbgq4qppjwyagm9sz50dwbp/%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D1%82%2019.08.2026%20%E2%84%96%20145-%D0%BE%20k%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%9F%D0%9Ea.pdf): metal canopy and downpipes.
 - [ICOMOS mission report 2014: Kizhi](https://kizhi.karelia.ru:8080/media/info/files/attached/1501/final_icomos_report_eng_1.pdf): number of log courses.
@@ -915,7 +916,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 ### RU-8 · Volga trading rows and fire tower: the provincial classical centre (*torgovye ryady*, *pozharnaya kalancha*)
 
 **Category:** Urban or civic
-**At a glance:** A wide market square walled in by long, low, plastered arcades, one arch to each shop, with a single yellow fire tower on columns standing up out of the flat town like a chess piece.
+**At a glance:** A wide market square walled in by long, low, plastered arcades, one arch to each shop, with a single yellow fire tower on a columned base standing up out of the flat town like a chess piece.
 
 #### 1. Name and local term
 
@@ -996,19 +997,19 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 - **Red Rows and Large Flour Rows, Susaninskaya ploshchad, Kostroma (Russia)**. The largest sourced arcades, from 1775 and the early 19th century, still used as shops and market ([Tonkosti: trading rows of Kostroma](https://tonkosti.ru/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5_%D1%80%D1%8F%D0%B4%D1%8B_%D0%B2_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B5)).
   - Maps: {{MAPS: Trading Rows, Susaninskaya ploshchad, Kostroma, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Kostroma trade rows](https://commons.wikimedia.org/wiki/Category:Kostroma_trade_rows) (category) · [Commons: Susaninskaya Square](https://commons.wikimedia.org/wiki/Category:Susaninskaya_Square) (category for the whole square) (pick photographs from before 1945)
   - Images: {{IMAGES: trading rows arcade Susaninskaya Kostroma}}
 - **Fire Tower, ulitsa Simanovskogo 1/2, Kostroma (Russia)**. The columned tower of 1824–27, 35 m high; address from a travel guide ([Tonkosti: Kostroma fire tower](https://tonkosti.ru/%D0%9F%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%8B)). Today's lantern is a restoration of the 1950s ([Ermakvagus: Kostroma watchtower](https://ermakvagus.com/Europe/Russia/kostroma/watchtower.html)).
   - Maps: {{MAPS: Fire Tower, ulitsa Simanovskogo 1/2, Kostroma, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Fire lookout tower in Kostroma](https://commons.wikimedia.org/wiki/Category:Fire_lookout_tower_in_Kostroma) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: fire tower kalancha Kostroma}}
-- **Gostiny Dvor, ploshchad Stary Torg, Kaluga (Russia)**. Fourteen blocks from the late 18th century on, bright red, each front different ([Tonkosti: Kaluga Gostiny Dvor](https://tonkosti.ru/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80_%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B8)).
+- **Gostiny Dvor, ploshchad Stary Torg, Kaluga (Russia)**. Fourteen blocks from the late 18th century on, bright red today, each front different ([Tonkosti: Kaluga Gostiny Dvor](https://tonkosti.ru/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80_%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B8)).
   - Maps: {{MAPS: Gostiny Dvor, ploshchad Stary Torg, Kaluga, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Gostiny Dvor (Kaluga)](https://commons.wikimedia.org/wiki/Category:Gostiny_Dvor_%28Kaluga%29) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Gostiny Dvor trading rows Kaluga}}
 - **Fire Tower, ulitsa Gertsena 2, Rybinsk (Russia)**. The tall late variant of 1912, 48 m ([Tonkosti: Rybinsk fire tower](https://tonkosti.ru/%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0)). It is almost ninety years younger than Kostroma's and no source read gives its shape, so use it for height only.
   - Maps: {{MAPS: Fire Tower, ulitsa Gertsena 2, Rybinsk, Russia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Fire lookout tower in Rybinsk](https://commons.wikimedia.org/wiki/Category:Fire_lookout_tower_in_Rybinsk) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: fire tower kalancha Rybinsk}}
 
 #### 12. Nano Banana 3 prompt
@@ -1046,7 +1047,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 
 **Pskov merchant chambers** (*palaty*, 17th century). A heavy block with a limestone ground floor, once with timber rooms above, under a planked tent roof whose eaves stood out about 107 cm; the Sarpunov chambers of 1683 measure about 32 × 16 m, with upper outer walls 108 to 110 cm thick ([Pskov University, Postnikov 2011: Sarpunov chambers](https://pskgu.ru/projects/pgu/storage/PSKOV/ps35/ps_35_03.pdf)). An arson fire took their roof in 2009 ([Pskov University, Postnikov 2011: Sarpunov chambers](https://pskgu.ru/projects/pgu/storage/PSKOV/ps35/ps_35_03.pdf)). Only one building could be sourced, and its storey height, windows and colour are missing.
 
-**Moscow–Volga canal river station** (*rechnoy vokzal*, 1937). A 150 m long two-storey terminal with galleries, a stone-chip plaster skin and a tower and spire of 75 m ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)). Only one building of the kind was evidenced, so it is folded into RUUA-1.
+**Moscow–Volga canal river station** (*rechnoy vokzal*, 1937). A 150 m long terminal with galleries, two storeys on the road side and three on the water side, a stone-chip plaster skin and a tower and spire of 75 m ([Great Russian Encyclopedia: Northern River Terminal](https://bigenc.ru/c/severnyi-rechnoi-vokzal-v-moskve-34f68e)). Only one building of the kind was evidenced, so it is folded into RUUA-1.
 
 **House with Towers** (Saint Petersburg, 1912–15). High corner towers, arched windows and a zodiac clock ([Tripster: income houses of Saint Petersburg](https://experience.tripster.ru/journal/articles/znamenitye-dohodnye-doma-peterburga/)), with street fronts by A. Ye. Belogrud for the owner K. I. Rozenshteyn ([Peterburg2: Rozenshteyn house](https://peterburg2.ru/restplaces/dohodnyy-dom-k-i-rozenshteyna-25657.html)). Tower height and plan were not found. It is one building and serves as an example in RU-4.
 
@@ -1059,7 +1060,7 @@ All heights at Povarskaya 33 are clear room heights, not floor to floor ([Moscow
 - **Mill towns (RU-3).** Storey height and window size of a mill or barracks, roof pitch and colour. Try the state expert reports on the Trekhgornaya mill in Moscow and the *Svod pamyatnikov* volumes (the printed inventory of monuments) for the Ivanovo and Tver regions.
 - **Sawtooth halls.** No source shows one that stood in Russia in the 1930s. The nearest lead is the tram depot at Lesnaya 20 in Moscow, whose own protection file contradicts itself ([Moscow heritage office: Miussky tram depot](https://www.mos.ru/upload/documents/files/7033/AktLesnaya20%2813456%29%28gotovo%29.pdf)): look at old aerial photographs, the depot's drawings of 1901–05 and the photo archive pastvu.com.
 - **Green copper mansard.** No green copper roof on a Russian corner house could be dated to the 1930s. Try the colour guidance of the Saint Petersburg heritage committee (KGIOP).
-- **Petersburg income houses (RU-4).** Floor-to-floor heights, window spacing, roof paint, and photographs of houses split open by bombs. Try Yukhnyova's book *Peterburgskiye dokhodnye doma*, the drawing of 1874 for Fontanka 91 in the KGIOP archive, and the Museum of the Defence and Siege of Leningrad.
+- **Petersburg income houses (RU-4).** Floor-to-floor heights, window spacing, roof paint, and photographs of houses split open by bombs. Try Yukhnyova's book *Peterburgskiye dokhodnye doma*, the drawing of 1874 shown on the Citywalls page of Fontanka 91, the measured drawings in the KGIOP archive, and the Museum of the Defence and Siege of Leningrad.
 - **Russian Revival (RU-5).** Every size of the Igumnov house and the Historical Museum, the pitch of tent roofs, tile colours and the storeys of the Rybinsk exchange. Try *Pamyatniki arkhitektury Moskvy* and the museum in Rybinsk.
 - **Moscow Modern (RU-6).** Storey heights of the Ryabushinsky and Isakov houses, the reach of the big cornice, the colour of the glazed brick. The heritage reports keep their heights in separate drawings: ask the Moscow heritage department, or measure on the street.
 - **Carved houses (RU-7).** The size of windows and *nalichniki*, log diameter, roof pitch, a dated Kineshma house and an address in Gorodets. Try the measured drawings in the *Svod pamyatnikov* volumes for the Kostroma, Vologda and Ivanovo regions, or measure Leningradskaya 28 in Vologda.

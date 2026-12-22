@@ -92,19 +92,19 @@ Style, not building type: it is one way of dressing a front, used for a telephon
 
 - **Old Telephone Exchange, Kosovska 47, Belgrade (Serbia)**. Rosettes, chequers and the corner dome, 1908; protected since 1981 ([Castles of Serbia: Telephone Exchange](https://dvorcisrbije.rs/?p=24652)). A lecture dates it 1905–08 ([Academy of Arts, Novi Sad: lecture on the Secession in Serbia](https://dizajn.akademija.uns.ac.rs/wp-content/uploads/2024/12/102a-Secesija-u-Srbiji-2024.pdf)).
   - Maps: {{MAPS: Old Telephone Exchange, Kosovska 47, Belgrade, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Zgrada stare telefonske centrale](https://commons.wikimedia.org/wiki/Category:Zgrada_stare_telefonske_centrale) (category) · [Commons: Ulica Kosovska (Belgrade)](https://commons.wikimedia.org/wiki/Category:Ulica_Kosovska_(Belgrade)) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Old Telephone Exchange Belgrade Kosovska 47}}
 - **Old District Office, Peti kongres 1, Vranje (Serbia)**. The best banded brick front, 1908; conservation work in 1997, in good condition according to the page ([Castles of Serbia: Vranje district office](https://www.dvorcisrbije.rs/en/the-old-administration-building-vranje/?pismo=lat)).
   - Maps: {{MAPS: Old District Office, Peti kongres 1, Vranje, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Vranje](https://commons.wikimedia.org/wiki/Category:Vranje) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Načelstvo Vranje srpsko-vizantijski stil}}
 - **Bishop's Palace, Zmaj Jovina 27, Novi Sad (Serbia)**. Red brick with paired and triple windows, 1899–1901 ([Wikipedia: Bishop's Palace, Novi Sad](https://en.wikipedia.org/wiki/Bishop%27s_Palace,_Novi_Sad); [Ancient History Sites: Vladičanski dvor](https://www.ancient-history-sites.com/sites/vladicanski-dvor-novi-sad/)). It was under restoration when the article was written ([Novosti: tiles of the Bishop's Palace](https://www.novosti.rs/c/srbija/vesti/923705/polemika-zbog-plocica-1901-obnova-fasade-vladicanskog-dvora-novom-sadu-pretvorila-optuzbe-protiv-spc)), so compare new photographs with old ones.
   - Maps: {{MAPS: Bishop's Palace, Zmaj Jovina 27, Novi Sad, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Vladičanski dvor (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Vladi%C4%8Danski_dvor_(Novi_Sad)) (category) · [Commons: Ulica Zmaj Jovina (Novi Sad)](https://commons.wikimedia.org/wiki/Category:Ulica_Zmaj_Jovina_(Novi_Sad)) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Vladičanski dvor Novi Sad facade}}
 - **Grammar School, corner of Crkveni trg and Mutapova Street, Čačak (Serbia)**. The plain version, from the first half of the 20th century; the street names are those of the article ([Radovanović, Čačak museum: Čačak on old postcards](https://zbornik.cacakmuzej.org.rs/files/zbornik/34/ZRNMC_34_09.pdf)).
   - Maps: {{MAPS: Grammar School, Mutapova Street, Čačak, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Čačak](https://commons.wikimedia.org/wiki/Category:%C4%8Ca%C4%8Dak) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Gimnazija Čačak}}
 
 #### 12. Nano Banana 3 prompt
@@ -216,19 +216,19 @@ No page describes ordinary ageing. Part of the marble of Palace Albanija was rep
 
 - **Palace Albanija, Knez Mihailova 2–4, Belgrade (Serbia)**. The stone tower; it also fronts Kolarčeva 12. It survived the bomb of 1944; part of its marble is of 1958 ([Wikipedia: Palace Albania](https://en.wikipedia.org/wiki/Palace_Albania)).
   - Maps: {{MAPS: Palace Albanija, Knez Mihailova 2, Belgrade, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Palace Albania](https://commons.wikimedia.org/wiki/Category:Palace_Albania) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Palata Albanija Belgrade 1939}}
 - **Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad (Serbia)**. The white marble horseshoe with its tower, 1936–39. Reliefs at the north entrance were destroyed in the war and are copies of 2010 ([Wikipedia: Banovina Palace, Novi Sad](https://en.wikipedia.org/wiki/Banovina_Palace_%28Novi_Sad%29)).
   - Maps: {{MAPS: Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Zgrada Vlade Vojvodine](https://commons.wikimedia.org/wiki/Category:Zgrada_Vlade_Vojvodine) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Banovina Palace Novi Sad marble tower}}
 - **University Building, Univerzitetski trg, Niš (Serbia)**. The rendered, academic face: a block of 1886, raised in 1925 and enlarged in 1930–35 as the regional government seat ([Niš University library: history of the building](https://ubnt.ni.ac.rs/legacy/images/pdf/ZgradaUniverziteta/Zgrada_Univerziteta_u_Nisu_Istorija.pdf)). Its copper roofs are of 1976–77 ([Saopštenja 1988–89: University building in Niš](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-XX-XXI-1988-89/Saopstenje_XX-XXI_1988-89_Zgrada_Univerziteta_u_Nisu.pdf)).
   - Maps: {{MAPS: University of Niš, Univerzitetski trg, Niš, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: File:Niš University Building, Niš, Serbia.jpg](https://commons.wikimedia.org/wiki/File:Ni%C5%A1_University_Building,_Ni%C5%A1,_Serbia.jpg) (single file) · [Commons: Buildings in Niš](https://commons.wikimedia.org/wiki/Category:Buildings_in_Ni%C5%A1) (category for the type in Niš) (pick photographs from before 1945)
   - Images: {{IMAGES: Zgrada Univerziteta Niš Banovina}}
 - **Ministry of Finance, Nemanjina 11, Belgrade (Serbia)**. The academic face with the corner dome, 1926–28. Damaged in 1999 and renovated in 2000–02 ([Wikipedia: Ministry of Finance building, Belgrade](https://en.wikipedia.org/wiki/Ministry_of_Finance_of_Serbia_Building)).
   - Maps: {{MAPS: Ministry of Finance, Nemanjina 11, Belgrade, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Government Building (Belgrade)](https://commons.wikimedia.org/wiki/Category:Government_Building_(Belgrade)) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Ministry of Finance Nemanjina 11 Belgrade corner dome}}
 
 #### 12. Nano Banana 3 prompt
@@ -255,7 +255,7 @@ No page describes ordinary ageing. Part of the marble of Palace Albanija was rep
 
 #### 14. Confidence
 
-**Confidence: Medium.** Mass, stone, sizes and damage are sourced for all four buildings to some degree. Storey heights, window spacing and plot widths are not, and the pairing of the two faces is this library's own reading.
+**Confidence: Medium.** Mass, stone, sizes and damage are sourced, though not for every building: the Ministry has no size and no named stone. Storey heights, window spacing and plot widths are not, and the pairing of the two faces is this library's own reading.
 
 ### SR-3 · Dinaric log house (*brvnara*, *osaćanka*)
 
@@ -316,7 +316,7 @@ Style, not building type: it is one way of building, laid logs under a steep fou
 - **Small plans.** The Nenadović sleeping hut measures 4.70 × 3.25 m ([Saopštenja 1956: protecting decayed log buildings](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-I-1956/Saopstenje_I_1956_Zastita_oronulih_brvnara.pdf)); the earliest houses were 3–4 m square, with windows of about 30 × 40 cm ([Typology of Slavic houses in Serbia, dlib.si](https://dlib.si/stream/URN:NBN:SI:DOC-6FLLML8Y/95cbfc21-da75-498e-8a86-2db760cc5245/TEXT)). No plan of a full-size house was found.
 - **Parts, from log churches.** Wall planks 15–50 cm high, mixed in one building, and from 5 cm thick; stone footings 45–70 cm thick; oak shingles 70–100 cm long and 15–25 cm wide; doors lower than a grown person ([Saopštenja 1962: architectural elements of log churches](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-V-1962/Saopstenje_V_1962_Arhitektonski_elementi.pdf)). The scan is poor, so check these figures.
 
-**Kit fit:** nothing here fits a 350 cm storey. Make a 200 cm wall module of five to seven log courses of 30–40 cm (estimate: 200 ÷ 40 and 200 ÷ 30) and a separate roof. A house 6 m deep is one and a half bays, and its total height of about 5.6 m is 1.6 kit storeys (estimate). The logs are far thinner than the 40 cm wall.
+**Kit fit:** nothing here fits a 350 cm storey. Make a 200 cm wall module of five to seven log courses of 30–40 cm (estimate from the church planks: 200 ÷ 40 and 200 ÷ 30) and a separate roof. A house 6 m deep is one and a half bays, and its total height of about 5.6 m is 1.6 kit storeys (estimate). The 40 cm wall is far too thick if house logs are like the church planks, which start at 5 cm (estimate; no log size of a house was found).
 
 #### 8. Damaged and ruined look
 
@@ -339,19 +339,19 @@ Style, not building type: it is one way of building, laid logs under a steep fou
 
 - **Old Village Museum, Sirogojno (Serbia)**. An open-air museum on Zlatibor with two households of the late 19th and early 20th century ([Sirogojno museum: permanent exhibitions](https://sirogojno.rs/en/permanent-exhibitions)). The houses were gathered there and one paper calls them "reconstructed" ([Milošević and others 2019, second paper](https://reference-global.com/article/10.21307/acee-2019-033?tab=article)), so use it for parts, not as an untouched village.
   - Maps: {{MAPS: Old Village Museum Staro selo, Sirogojno, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Staro selo, Sirogojno](https://commons.wikimedia.org/wiki/Category:Staro_selo,_Sirogojno) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Staro selo Sirogojno brvnara}}
 - **Tucović House, Gostilj (Serbia)**. A two-part log house on Zlatibor, dated 1855; its shingles were renewed in 1953 ([Saopštenja 1956: protecting decayed log buildings](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-I-1956/Saopstenje_I_1956_Zastita_oronulih_brvnara.pdf)).
   - Maps: {{MAPS: Tucović House, Gostilj, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tucović house, Gostilj".
   - Images: {{IMAGES: brvnara Gostilj Zlatibor}}
 - **Feast Huts and Log Church, Donja Jablanica (Serbia)**. A ready-made group of the first half of the 19th century, on its original site on Zlatibor ([Saopštenja 1988–89: protected folk buildings](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-XX-XXI-1988-89/Saopstenje_XX-XXI_1988-89_Spomenici_narodnog_graditeljstva_zasticeni_na_mestu_nastanka_i_u_etnoparkovima.pdf)).
   - Maps: {{MAPS: Log Church, Donja Jablanica, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "log church, Donja Jablanica".
   - Images: {{IMAGES: crkva brvnara Donja Jablanica sobrašice}}
 - **Soldatović Homestead, Bastav (Serbia)**. A farmyard near Valjevo from the first half of the 19th century; the main house mixes logs with wattle and daub over a stone cellar ([Saopštenja 1988–89: protected folk buildings](https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-XX-XXI-1988-89/Saopstenje_XX-XXI_1988-89_Spomenici_narodnog_graditeljstva_zasticeni_na_mestu_nastanka_i_u_etnoparkovima.pdf)).
   - Maps: {{MAPS: Soldatović Homestead, Bastav, Serbia}}
-  - Commons: {{COMMONS}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Soldatović homestead, Bastav".
   - Images: {{IMAGES: Bastav brvnara Valjevo}}
 
 #### 12. Nano Banana 3 prompt

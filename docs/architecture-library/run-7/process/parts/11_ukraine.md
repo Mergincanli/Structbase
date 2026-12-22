@@ -9,7 +9,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 | UA-3 | Kyiv brick income house, yellow or painted red, with the brick-Gothic corner and Kyiv Modern as variants (*prybutkovyi budynok*) | Urban or civic | Tall brick street wall with gables, corner towers and spires, and narrow well courts behind | Taller: about 395 to 400 cm, top floor about 374 cm (estimates from one surveyed house) | Medium |
 | UA-4 | Odesa shell-limestone courtyard house (*odeskyi dvoryk*) | Urban or civic | Long, even stone street wall of two to four storeys, with an arch to a galleried court | Taller: about 382 to 420 cm (estimate from room heights in one listed house) | High |
 | UA-5 | Hutsul Secession of Lviv (*hutsulska setsesiia*) | Expressive 1870–1939 | Four-storey house under a high, broken tiled roof with pyramid caps, spires and a timber turret | Not documented | Medium |
-| UA-6 | Whitewashed thatched house (*khata*, *mazanka*) | Regional or vernacular | Low white box under a soft four-sided thatch as tall as the wall | Much lower: rooms 200 to 250 cm, so use a 250 cm wall | Medium |
+| UA-6 | Whitewashed thatched house (*khata*, *mazanka*) | Regional or vernacular | Low white box under a soft four-sided thatch as tall as the wall | Much lower: rooms 200 to 250 cm in the Poltava region, so use a 250 cm wall | Medium |
 | UA-7 | Cossack Baroque church and bell tower (*kozatske baroko*) | Regional or vernacular | White cross-shaped church with five domes on eight-sided drums, beside a tiered tower | Not comparable: towers of 50 and 58 m; storey heights not documented | Medium |
 
 ### UA-1 · Ukrainian Constructivism: Kharkiv, with Odesa and Kyiv (*kharkivskyi konstruktyvizm*)
@@ -69,7 +69,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 - **Height.** Derzhprom's roof is 63 m up ([Wikipedia: Derzhprom](https://en.wikipedia.org/wiki/Derzhprom)), or 65 m ([UPC, Palimpsesto: Derzhprom](https://revistes.upc.edu/index.php/Palimpsesto/article/view/11887/2195)).
 - **Office storey.** Not documented. The upper limit is 63 ÷ 13 = 4.85 m, because plinth and parapet are inside the 63 m (estimate).
 - **Floors.** Concrete, 38 cm thick ([Features of architecture of Ukraine in the 1920–30s](https://ejournals.eu/en/journal_article_files/full_text/018ecec9-cbb1-7203-a263-d4da458add6c/download)).
-- **Glass share.** 17,000 m² of glass against more than 74,000 m² of plaster ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)), about 19% glass if both cover the whole outside: 17 ÷ 91 (estimate). So most of the wall is solid.
+- **Glass share.** 17,000 m² of glass against more than 74,000 m² of plaster ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)), about 19% glass if both cover the whole outside: 17 ÷ 91 (estimate). So most of the wall is solid. A news page gives about 40,000 m² of glass ([Telegraf: Derzhprom, concrete, glass and bridges](https://news.telegraf.com.ua/obshhestvo/5956281-beton-steklo-i-perekhody-nad-ulitsami-kak-v-kharkove-sto-let-nazad-poyavilos-zdanie-iz-goroda-budushchego-foto)), which may count both panes of the double frames (inference).
 - **Flats.** Living rooms 3.28 m high at the Slovo house. At Red Ray the figure is 2.6 m a floor, and it is not clear whether that is clear height ([Zarch: Kharkiv housing](https://papiro.unizar.es/ojs/index.php/zarch/article/download/9105/7722/31999)).
 
 **Kit fit:** 350 cm fits the better flats: 3.28 m of room plus about 25 cm of floor (estimate). Cheap flats need about 300 cm. For Derzhprom use a 400 to 420 cm storey, a working guess: 13 × 4.2 = 54.6 m, which leaves 8.4 m for plinth and parapet. The upper bridges are five and seven bays of 400 cm long.
@@ -78,7 +78,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **1943.** Derzhprom was mined and set on fire. Its timber parts burned ([Telegraf: Derzhprom, concrete, glass and bridges](https://news.telegraf.com.ua/obshhestvo/5956281-beton-steklo-i-perekhody-nad-ulitsami-kak-v-kharkove-sto-let-nazad-poyavilos-zdanie-iz-goroda-budushchego-foto)), the concrete structure stood ([Telegraf 2025: history of Derzhprom](https://news.telegraf.com.ua/ukr/obshhestvo/2025-11-28/5926725-tut-znayshli-kistki-mamontiv-ta-zastrelivsya-golova-uryadu-ursr-shcho-prikhovue-istoriya-naybilshogo-budinku-u-kharkovi)), and it lost all its glass in the war ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)).
 - **March 2022.** Some windows and stair glass were lost, and the holes closed with plywood ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)).
-- **28 October 2024.** A guided bomb went through the roof at the seventh entrance and broke the floors between the second and third storeys over more than 100 m² ([Objectiv: damage to Derzhprom, 2024](https://www.objectiv.tv/?p=459286)). It was hit again in the night to 8 November ([Telegraf: Derzhprom, concrete, glass and bridges](https://news.telegraf.com.ua/obshhestvo/5956281-beton-steklo-i-perekhody-nad-ulitsami-kak-v-kharkove-sto-let-nazad-poyavilos-zdanie-iz-goroda-budushchego-foto)).
+- **28 October 2024.** A guided bomb went through the roof at the seventh entrance and broke the floors between the second and third storeys over more than 100 m² ([Objectiv: damage to Derzhprom, 2024](https://www.objectiv.tv/?p=459286); "guided" from [Telegraf 2025: history of Derzhprom](https://news.telegraf.com.ua/ukr/obshhestvo/2025-11-28/5926725-tut-znayshli-kistki-mamontiv-ta-zastrelivsya-golova-uryadu-ursr-shcho-prikhovue-istoriya-naybilshogo-budinku-u-kharkovi)). It was hit again in the night to 8 November ([Telegraf: Derzhprom, concrete, glass and bridges](https://news.telegraf.com.ua/obshhestvo/5956281-beton-steklo-i-perekhody-nad-ulitsami-kak-v-kharkove-sto-let-nazad-poyavilos-zdanie-iz-goroda-budushchego-foto)).
 - **Railway workers' palace.** It lost its windows in March 2022. On 18 August 2022 a missile destroyed the main hall, and fire covered about 4,200 m² ([Moniacs: Palace Zaliznychnyk](https://moniacs.kh.ua/en/palace-zaliznychnyk/)).
 - **Two ruin looks (inference).** Concrete: one narrow shaft through a standing frame, with plywood in the window holes. Brick club: the hall and timber floors go first, and the folded front stays up without its render.
 
@@ -98,19 +98,19 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Derzhprom, Svobody Square, Kharkiv (Ukraine)**. The bridges and stepped towers, 1925–28; a national monument, no. 200031 ([Wikipedia: Derzhprom](https://en.wikipedia.org/wiki/Derzhprom)). Render renewed without the mica, stair glass now clear ([Docomomo Journal: Derzhprom, its render and restoration](https://docomomojournal.com/index.php/journal/article/download/433/493/2115)); hit in 2024 ([Objectiv: damage to Derzhprom, 2024](https://www.objectiv.tv/?p=459286)).
   - Maps: {{MAPS: Derzhprom, Svobody Square, Kharkiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Derzhprom](https://commons.wikimedia.org/wiki/Category:Derzhprom) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism Derzhprom Kharkiv 1930s}}
 - **Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv (Ukraine)**. The folded front, 1928–32, listed ([Constructivism Kharkiv: Workers' Palace](https://constructivism-kharkiv.com/en/objects/74-03-45-workers-palace)). Its main hall was destroyed in August 2022 ([Moniacs: Palace Zaliznychnyk](https://moniacs.kh.ua/en/palace-zaliznychnyk/)), so use pictures from before then.
   - Maps: {{MAPS: Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Palace of culture of railroad workers in Kharkiv](https://commons.wikimedia.org/wiki/Category:Palace_of_culture_of_railroad_workers_in_Kharkiv) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism Palace of Railway Workers Zaliznychnyk Kharkiv}}
 - **Institute of Municipal Engineers, block 1, Didrikhsona Street 4, Odesa (Ukraine)**. Ochre render over shell limestone and a "thermometer" stair window, 1930; enlarged after the war ([LB.ua blog: Constructivist Odesa](https://lb.ua/blog/yuliya_manukyan/634448_odesa-misto_konstruktivizmu.html)).
   - Maps: {{MAPS: Didrikhsona Street 4, Odesa, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Architecture Academy in Odesa, main building](https://commons.wikimedia.org/wiki/Category:Architecture_Academy_in_Odesa,_main_building) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism Didrikhsona Street 4 Odesa}}
 - **First House of the Soviet Doctor, corner of Striletska and Velyka Zhytomyrska Streets, Kyiv (Ukraine)**. The four-storey town version, 1928–30: light plaster against dark red brick, bay windows, loggias and a roof terrace with seats ([Streamline or Constructivism: Kyiv in the late 1920s](https://cyberleninka.ru/article/n/streamline-or-constructivism-architecture-of-kyiv-in-the-late1920-s)).
   - Maps: {{MAPS: Velyka Zhytomyrska Street and Striletska Street, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: 17 Velyka Zhytomyrska Street, Kyiv](https://commons.wikimedia.org/wiki/Category:17_Velyka_Zhytomyrska_Street,_Kyiv) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism First House of the Soviet Doctor Kyiv}}
 
 #### 12. Nano Banana 3 prompt
@@ -155,7 +155,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 #### 2. Regions and period
 
-- **Where.** Poltava, Kharkiv, Kyiv and Lviv were the centres ([Docomomo Journal, Novoselchuk: Ukrainian Architectural Modern](https://docomomojournal.com/index.php/journal/article/download/552/453)). The villages of the Poltava region have the densest group: 59 schools are attributed to one designer, reaching the edges of the Chernihiv and Sumy regions ([Yatsenko: zemstvo schools](https://ijcs.ro/public/IJCS-24-SI_07_Yatsenko.pdf)). Other counts say about 70 built, 51 still there ([Texty: Slastion's village schools](https://texty.org.ua/articles/84244/Ukrajinskyj_arkhitekturnyj_modern_Silski_shkoly_arkhitektora_Slastiona-84244)), or 70 to 100 built ([ZN: Forgotten pearls of Ukrainian Modern](https://zn.ua/ukr/HISTORY/zabuti-perlini-ukrayinskogo-modernu-278209_.html)).
+- **Where.** Poltava, Kharkiv, Kyiv and Lviv were the centres ([Docomomo Journal, Novoselchuk: Ukrainian Architectural Modern](https://docomomojournal.com/index.php/journal/article/download/552/453)). The villages of the Poltava region have a large group: 59 buildings are attributed to one designer, reaching the edges of the Chernihiv and Sumy regions ([Yatsenko: zemstvo schools](https://ijcs.ro/public/IJCS-24-SI_07_Yatsenko.pdf)). Other counts say about 70 built, 51 still there ([Texty: Slastion's village schools](https://texty.org.ua/articles/84244/Ukrajinskyj_arkhitekturnyj_modern_Silski_shkoly_arkhitektora_Slastiona-84244)), or 70 to 100 built ([ZN: Forgotten pearls of Ukrainian Modern](https://zn.ua/ukr/HISTORY/zabuti-perlini-ukrayinskogo-modernu-278209_.html)).
 - **When.** 1903 to 1941 ([Docomomo Journal, Novoselchuk: Ukrainian Architectural Modern](https://docomomojournal.com/index.php/journal/article/download/552/453)). The village schools date from 1910 to 1916 ([ZN: Forgotten pearls of Ukrainian Modern](https://zn.ua/ukr/HISTORY/zabuti-perlini-ukrayinskogo-modernu-278209_.html)).
 - **Rebuilt.** The Poltava zemstvo, the model building, burned in 1943 and was rebuilt in the 1950s with changes to parts of the roof ([Wikipedia: Poltava Governorate Zemstvo Building](https://en.wikipedia.org/wiki/Poltava_Governorate_Zemstvo_Building)).
 
@@ -170,8 +170,8 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 #### 4. Silhouette and roof
 
 - **General.** Hipped roofs are commonest, with gables to the street, half-gables, attic windows and tower finishes ([Docomomo Journal, Novoselchuk: Ukrainian Architectural Modern](https://docomomojournal.com/index.php/journal/article/download/552/453)).
-- **Poltava.** A high roof of greenish-blue glazed tiles laid as a mosaic, and two tall, slender towers with folded tent roofs beside the central projection ([Wikipedia: Poltava Governorate Zemstvo Building](https://en.wikipedia.org/wiki/Poltava_Governorate_Zemstvo_Building)). The roof has many slopes, turns into a mansard in places, and carries two large skylights and a number of dormers ([State building register: Konstytutsii 2, Poltava](https://e-construction.gov.ua/document_detail/doc_id=3049488281575098345/optype=6)).
-- **Kharkiv.** A tiled roof with one tower under a spired tent ([Wikipedia: Kharkiv Art School building](https://en.wikipedia.org/wiki/Kharkiv_Art_School_building)), roof lanterns, and glazing set into the slope over the second-floor hall ([Moniacs: Kharkiv State Academy of Design and Arts](https://moniacs.kh.ua/en/kharkiv-state-academy-of-design-and-arts/)).
+- **Poltava.** A high roof of greenish-blue glazed tiles laid as a mosaic, and two tall, slender towers with folded tent roofs beside the central projection ([Wikipedia: Poltava Governorate Zemstvo Building](https://en.wikipedia.org/wiki/Poltava_Governorate_Zemstvo_Building)). Today, after the rebuilding, the roof has many slopes, turns into a mansard in places, and carries two large skylights and a number of dormers ([State building register: Konstytutsii 2, Poltava](https://e-construction.gov.ua/document_detail/doc_id=3049488281575098345/optype=6)).
+- **Kharkiv.** A tiled roof with one tower under a spired tent ([Wikipedia: Kharkiv Art School building](https://en.wikipedia.org/wiki/Kharkiv_Art_School_building)), roof lanterns, and glazing set into the slope over the second-floor hall ([Moniacs: Kharkiv State Academy of Design and Arts](https://moniacs.kh.ua/en/kharkiv-state-academy-of-design-and-arts/), which speaks of towers in the plural).
 - **Village school.** One storey, but its towers and projections dominate the village ([Texty: Slastion's village schools](https://texty.org.ua/articles/84244/Ukrajinskyj_arkhitekturnyj_modern_Silski_shkoly_arkhitektora_Slastiona-84244)). The towers have steep tent roofs, the main roof a broken slope (*zalom*) ([ZN: Forgotten pearls of Ukrainian Modern](https://zn.ua/ukr/HISTORY/zabuti-perlini-ukrayinskogo-modernu-278209_.html)).
 - **Town corner.** Khrennikov House turns a central tower with a spire to the crossing ([Wikipedia: Khrennikov House](https://en.wikipedia.org/wiki/Khrennikov_House)). Boiko House in Kharkiv has a domed corner tower; two storeys added in the 1930s destroyed its first roof and lantern ([Wikipedia: Boiko House](https://en.wikipedia.org/wiki/Boiko_House)).
 - **Not found.** The pitch of any of these roofs.
@@ -209,7 +209,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 #### 8. Damaged and ruined look
 
 - **Poltava, 1943.** Burned; the general forms survived into the rebuilding ([Wikipedia: Poltava Governorate Zemstvo Building](https://en.wikipedia.org/wiki/Poltava_Governorate_Zemstvo_Building)).
-- **Kharkiv, 2022 to 2025.** Shelling damaged the art school's tiled roof, stained glass and windows, more than 100 windows on 1 March 2025 ([Moniacs: Kharkiv State Academy of Design and Arts](https://moniacs.kh.ua/en/kharkiv-state-academy-of-design-and-arts/)). Missiles damaged the glazing and parts of the front of Boiko House in 2022 ([Wikipedia: Boiko House](https://en.wikipedia.org/wiki/Boiko_House)).
+- **Kharkiv, 2022 to 2025.** Shelling damaged the art school's tiled roof, stained glass and windows, more than 100 windows on 1 March 2025 ([Moniacs: Kharkiv State Academy of Design and Arts](https://moniacs.kh.ua/en/kharkiv-state-academy-of-design-and-arts/)); another page names a drone strike for that night ([Wikipedia: Kharkiv Art School building](https://en.wikipedia.org/wiki/Kharkiv_Art_School_building)). Missiles damaged the glazing and parts of the front of Boiko House in 2022 ([Wikipedia: Boiko House](https://en.wikipedia.org/wiki/Boiko_House)).
 - **Lost towers.** Many school towers were taken down in the 1930s ([ZN: Forgotten pearls of Ukrainian Modern](https://zn.ua/ukr/HISTORY/zabuti-perlini-ukrayinskogo-modernu-278209_.html)), so a village of about 1940 may show a school without one. Schools near Chornukhy mostly kept theirs ([Yatsenko: zemstvo schools](https://ijcs.ro/public/IJCS-24-SI_07_Yatsenko.pdf)).
 - **A sourced ruin.** Kharsiky has a leaking roof, ceilings and floors falling in and a crumbling brick front ([Telegraf: the school at Kharsiky](https://news.telegraf.com.ua/ukr/obshhestvo/5953570-z-bastockoiu-ta-vizerunkami-iakii-vigliad-maje-odna-z-unikalnix-skil-na-poltavshhini)).
 - **Under the surface.** In a village school a timber wall stands behind one skin of brick. In a town building, inference: solid brick behind lost facing, trapezoid holes still readable, heaps of glazed tile below.
@@ -231,24 +231,24 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Poltava Governorate Zemstvo, Konstytutsii Street 2, Poltava (Ukraine)**. The model building, 1903–08; a monument of national significance, no. 1475 ([State building register: Konstytutsii 2, Poltava](https://e-construction.gov.ua/document_detail/doc_id=3049488281575098345/optype=6)). Burned in 1943 and rebuilt in the 1950s ([Wikipedia: Poltava Governorate Zemstvo Building](https://en.wikipedia.org/wiki/Poltava_Governorate_Zemstvo_Building)): use pictures from before 1943 for the roof.
   - Maps: {{MAPS: Poltava Governorate Zemstvo Building, Konstytutsii Street 2, Poltava, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Poltava Zemstvo building](https://commons.wikimedia.org/wiki/Category:Poltava_Zemstvo_building) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Ukrainian Architectural Modern Poltava zemstvo building Krychevsky}}
 - **Kharkiv Art School, Mystetstv Street 8, Kharkiv (Ukraine)**. The civic size: two storeys, portico and tiled roof, 1911–13; damaged by shelling between 2022 and 2025 ([Moniacs: Kharkiv State Academy of Design and Arts](https://moniacs.kh.ua/en/kharkiv-state-academy-of-design-and-arts/)).
   - Maps: {{MAPS: Kharkiv State Academy of Design and Arts, Mystetstv Street 8, Kharkiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Main building of Kharkiv Academy of Design and Arts](https://commons.wikimedia.org/wiki/Category:Main_building_of_Kharkiv_Academy_of_Design_and_Arts) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Ukrainian Architectural Modern Kharkiv Art School}}
 - **Khrennikov House, corner of Dmytra Yavornytskoho Avenue and Korolenka Street, Dnipro (Ukraine)**. The town corner, 1913; badly damaged in the war and restored in the 1950s ([Wikipedia: Khrennikov House](https://en.wikipedia.org/wiki/Khrennikov_House)).
   - Maps: {{MAPS: Khrennikov House, Dmytra Yavornytskoho Avenue, Dnipro, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Hotel Ukrayina (Dnipro)](https://commons.wikimedia.org/wiki/Category:Hotel_Ukrayina_(Dnipro)) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Ukrainian Architectural Modern Khrennikov House Dnipro}}
 - **Zemstvo school, Kharsiky (Poltava region)**. The village version, 1913: three classes, U-shaped plan, small towers and white patterned brick; empty and decaying ([Telegraf: the school at Kharsiky](https://news.telegraf.com.ua/ukr/obshhestvo/5953570-z-bastockoiu-ta-vizerunkami-iakii-vigliad-maje-odna-z-unikalnix-skil-na-poltavshhini)).
   - Maps: {{MAPS: Zemstvo school, Kharsiky, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Zemstvo school in Kharsiky](https://commons.wikimedia.org/wiki/Category:Zemstvo_school_in_Kharsiky) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Ukrainian Architectural Modern zemstvo school Kharsiky Slastion}}
 
 #### 12. Nano Banana 3 prompt
 
-> The Poltava Governorate Zemstvo on Konstytutsii Street in Poltava, as it stood in the late 1930s, before wartime damage. Draw a symmetrical front of three storeys on a plinth of rough pink granite blocks; a high broken roof of greenish-blue glazed tiles with dormers and skylights; two tall slender towers with folded tent roofs beside the central projection; walls faced in light yellow and golden ochre ceramic with one wide orange stripe; slender round-headed windows in trapezoid niches; trapezoid windows above, their heads resting on twisted columns; a recessed trapezoid porch with a carved door and blue-and-white twisted columns; cornice brackets shaped like grasshoppers; flowerpot and tree-of-life ornament; blank majolica panels. Leave out post-war roof changes, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The Poltava Governorate Zemstvo on Konstytutsii Street in Poltava, as it stood in the late 1930s, before wartime damage. Draw a symmetrical front of three storeys on a plinth of rough pink granite blocks; a high broken roof of greenish-blue glazed tiles; two tall slender towers with folded tent roofs beside the central projection; walls faced in light yellow and golden ochre ceramic with one wide orange stripe; slender round-headed windows in trapezoid niches; trapezoid windows above, their heads resting on twisted columns; a recessed trapezoid porch with a carved door and blue-and-white twisted columns; cornice brackets shaped like grasshoppers; flowerpot and tree-of-life ornament; blank majolica panels. Leave out post-war roof changes, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -334,9 +334,9 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 #### 8. Damaged and ruined look
 
 - **Blast, 24 June 2023.** A strike a few houses away broke all the glass at Zhylianska 96, brought down part of the gable, cracked several rafters and broke one purlin ([State building register: Zhylianska 96, Kyiv](https://e-construction.gov.ua/document_detail/doc_id=3256205483370874639/optype=6)).
-- **Direct hit, October 2022.** A drone half destroyed the brick house at Zhylianska 116a ([Ivashko and Kuśnierz-Krupa 2026: preserving Kyiv income houses](https://repozytorium.biblos.pk.edu.pl/redo/resources/51755/file/resourceFiles/IvashkoY_PreservationRestoration.pdf)).
+- **Drone strike, October 2022.** A drone half destroyed the brick house at Zhylianska 116a ([Ivashko and Kuśnierz-Krupa 2026: preserving Kyiv income houses](https://repozytorium.biblos.pk.edu.pl/redo/resources/51755/file/resourceFiles/IvashkoY_PreservationRestoration.pdf)).
 - **Burnt shell.** Fire on 24 March 1904 left Richard's Castle as blackened, cracked bearing walls, before it was finished ([Gazeta.ua: Richard's Castle](https://gazeta.ua/ru/articles/history/_zabudovniki-z-minulogo-zamok-richarda-na-andrijivskomu-zvodili-bez-dozvolu/430988)).
-- **Spires go first.** The "gingerbread house" lost six of its seven spires after war damage ([Zaxid: nine Kyiv buildings](https://zaxid.net/naykrasivishi_budinki_kiyeva_yaki_varto_pobachiti_top_9_pamyatok_arhitekturi_foto_n1620992)).
+- **Spires go first.** The "gingerbread house" lost six of its seven spires after war damage and was restored in the 2000s ([Zaxid: nine Kyiv buildings](https://zaxid.net/naykrasivishi_budinki_kiyeva_yaki_varto_pobachiti_top_9_pamyatok_arhitekturi_foto_n1620992)).
 - **Layers at Zhylianska 96.** Paint, patterned red brick, solid brick, plaster. Partitions are timber frames with lath and plaster, floors are boards on timber beams ([State building register: Zhylianska 96, Kyiv](https://e-construction.gov.ua/document_detail/doc_id=3256205483370874639/optype=6)).
 - **Order of loss (inference).** Glass, then the free-standing gable, then the roof timbers; the thick lower walls stay.
 
@@ -358,19 +358,19 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Zhylianska Street 96, Kyiv (Ukraine)**. The house to measure the kit on: four storeys, 1908, painted patterned brick, listed as local monument no. 1581; damaged by a blast in 2023 ([State building register: Zhylianska 96, Kyiv](https://e-construction.gov.ua/document_detail/doc_id=3256205483370874639/optype=6)).
   - Maps: {{MAPS: Zhylianska Street 96, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Zhylianska Street](https://commons.wikimedia.org/wiki/Category:Zhylianska_Street) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Kyiv brick income house Zhylianska 96}}
 - **Oleksiia Honchara Street 60, Kyiv (Ukraine)**. The yellow Gothic front, 1908: eight storeys, two small towers, set back from the street ([Ivashko and Dmytrenko 2026: Kyiv income houses](https://reposit.nupp.edu.ua/files/original/27197849bc4f8fc13d1550097a0464e75e95d98c.pdf)).
   - Maps: {{MAPS: Oleksiia Honchara Street 60, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: 60 Olesia Honchara Street, Kyiv](https://commons.wikimedia.org/wiki/Category:60_Olesia_Honchara_Street,_Kyiv) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Kyiv yellow brick Gothic income house Honchara 60}}
 - **Richard's Castle, Andriivskyi uzviz 15, Kyiv (Ukraine)**. The castle variant, 1902–04, burned while being built and finished by 1905 ([Gazeta.ua: Richard's Castle](https://gazeta.ua/ru/articles/history/_zabudovniki-z-minulogo-zamok-richarda-na-andrijivskomu-zvodili-bez-dozvolu/430988)). In February 2025 it was described as neglected ([Telegraf 2025: Richard's Castle](https://news.telegraf.com.ua/ukr/kiev/2025-02-04/5896635-yak-viglyadae-nayromantichnisha-budivlya-u-kievi-ta-de-ii-znayti-foto)). Its brick colour was not found.
   - Maps: {{MAPS: Richard's Castle, Andriivskyi uzviz 15, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Castle of Richard the Lionheart, Kyiv](https://commons.wikimedia.org/wiki/Category:Castle_of_Richard_the_Lionheart,_Kyiv) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Kyiv brick Gothic Richard's Castle Andriivskyi uzviz}}
 - **Hoholivska Street 23, Kyiv (Ukraine)**. The Kyiv Modern corner, 1909: turret with a scaled spire and a dark green front ([KNUBA, Kosarevska: Hoholivska 23](https://repositary.knuba.edu.ua/bitstreams/8a5063ef-aee5-4f6e-a891-121025519a6b/download)).
   - Maps: {{MAPS: Hoholivska Street 23, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: House with Cats](https://commons.wikimedia.org/wiki/Category:House_with_Cats) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Kyiv Modern apartment house Hoholivska 23}}
 
 #### 12. Nano Banana 3 prompt
@@ -403,7 +403,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 ### UA-4 · Odesa shell-limestone courtyard house (*odeskyi dvoryk*)
 
 **Category:** Urban or civic
-**At a glance:** A long, even, plastered street wall of two to four storeys on a wide tree-lined street, with an arch that opens into a stone court ringed by wooden galleries.
+**At a glance:** A long, even, plastered street wall of two to four storeys on a wide tree-lined street, with an arch that opens into a stone court with galleries, read here as timber.
 
 #### 1. Name and local term
 
@@ -486,19 +486,19 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Shvarts income house, Dvorianska Street 8 and Sadova Street 9, Odesa (Ukraine)**. The corner house to measure the kit on: four storeys, U-shaped plan, shell stone and brick, 1887; listed, no. 209-Od ([State building register: Dvorianska 8, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2981263465827534739/optype=6)).
   - Maps: {{MAPS: Dvorianska Street 8, Odesa, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Vsevoloda Zmienka Street](https://commons.wikimedia.org/wiki/Category:Vsevoloda_Zmienka_Street) (category for the whole street) · [Commons: Dvorianska Street](https://commons.wikimedia.org/wiki/Category:Dvorianska_Street) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Odesa income house Dvorianska 8 Sadova 9 courtyard}}
 - **Burnazo income house, Hoholia Street 4, Odesa (Ukraine)**. Three storeys, plinth storey and mansard round a court, 1870; listed ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)). The record calls it 57% worn and unfit for normal use ([State building register: Hoholia 4, Odesa](https://e-construction.gov.ua/document_detail/doc_id=2937139019747689935/optype=6)).
   - Maps: {{MAPS: Hoholia Street 4, Odesa, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Hoholia Street, Odessa](https://commons.wikimedia.org/wiki/Category:Hoholia_Street,_Odessa) (category for the whole street) (pick photographs from before 1945)
   - Images: {{IMAGES: Odesa income house Hoholia 4 courtyard}}
 - **Courtyard at Bohdana Khmelnytskoho Street 23, Moldavanka, Odesa (Ukraine)**. The poor version: an old shell-stone arch and a narrow passage lead into the yard ([Telegraf: a Moldavanka yard](https://news.telegraf.com.ua/ukr/obshhestvo/5936922-tut-zhila-kokhanka-mishki-yaponchika-yak-zaraz-viglyadae-dvorik-korolya-banditskoi-odesi-foto/amp)). Date and storeys are not given.
   - Maps: {{MAPS: Bohdana Khmelnytskoho Street 23, Odesa, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Moldavanka (Odesa)](https://commons.wikimedia.org/wiki/Category:Moldavanka_(Odesa)) (category for the whole quarter) (pick photographs from before 1945)
   - Images: {{IMAGES: Odesa courtyard Moldavanka wooden galleries}}
 - **Falz-Fein house, Hoholia Street 5, Odesa (Ukraine)**. A variant skin for the mixed town: red brick with a mansard, 1895–97 ([UNESCO nomination dossier: Odesa](https://whc.unesco.org/document/196047)).
   - Maps: {{MAPS: Falz-Fein House, Hoholia Street 5, Odesa, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Falz-Fein apartament house](https://commons.wikimedia.org/wiki/Category:Falz-Fein_apartament_house) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Odesa Falz-Fein house red brick mansard}}
 
 #### 12. Nano Banana 3 prompt
@@ -522,7 +522,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 #### 14. Confidence
 
-**Confidence: High.** Room heights, walls, plans, streets and storeys come from state building records and the World Heritage papers. Plaster colours, gallery sizes and windows are missing.
+**Confidence: High.** Room heights, walls, plans, streets and storeys come from state building records and the World Heritage papers. Plaster colours, the material and sizes of the galleries, and windows are missing.
 
 ### UA-5 · Hutsul Secession of Lviv (*hutsulska setsesiia*)
 
@@ -537,7 +537,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Where.** Lviv. The style is also said to occur in Stanislaviv, now Ivano-Frankivsk, but no building there is named ([Forgotten Galicia: Hutsul Secession in Lviv](https://forgottengalicia.com/?p=3881)). Kolomyia has one tiled front ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)).
 - **When.** About 1904 to 1914 ([Wikipedia: Hutsul Secession](https://en.wikipedia.org/wiki/Hutsul_Secession)). Lviv was Habsburg until 1918 and Polish between the wars.
-- **What has changed.** The best roof, at Ruska 20, was stripped in the 1950s ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)), so use pictures from before 1950.
+- **What has changed.** The roof at Ruska 20 lost nearly all its original features in the 1950s ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)), so use pictures from before 1950.
 
 #### 3. Building types
 
@@ -583,7 +583,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 - **Regional guide only.** A four-storey house of 1937 in Ivano-Frankivsk, in another style, has clear rooms of 3.25 m, floor beams 25 cm deep and outer walls of 51 cm ([State building register: Hriunvaldska 15, Ivano-Frankivsk](https://e-construction.gov.ua/document_detail/doc_id=2754437980029454266/optype=6)).
 - **Not found.** Storey height, front width, window size, wall and roof pitch of any house in this style.
 
-**Kit fit:** no measured storey exists. The 1937 house comes to about 355 cm (3.25 m plus 25 cm of beam and about 5 cm of boards, an estimate), but a house of 1905 was probably taller. Start with 400 cm, the upper-floor piece of Run 2's AT-1 (also an estimate), and keep 350 cm for the top floor. A three-axis front is about 12 m, or three bays of 400 cm. Give the roof the height of one and a half to two storeys (a guess).
+**Kit fit:** no measured storey exists. The 1937 house comes to about 355 cm (3.25 m plus 25 cm of beam and about 5 cm of boards, an estimate), but a house of 1905 was probably taller. Start with 400 cm, the upper-floor piece of Run 2's AT-1 (also an estimate), and keep 350 cm for the top floor (a guess: AT-1 uses 350 cm only for its mezzanine, and 450 cm for the ground and main floors). A three-axis front is about 12 m, or three bays of 400 cm. Give the roof the height of one and a half to two storeys (a guess).
 
 #### 8. Damaged and ruined look
 
@@ -609,19 +609,19 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Dnister insurance building, Ruska Street 20, Lviv (Ukraine)**. The corner model, built 1904–06 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)) or 1905–06 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)). Its roof was stripped in the 1950s and partly restored in 2006 ([Lviv Interactive: Ruska 20](https://lia.lvivcenter.org/en/objects/ruska-20)).
   - Maps: {{MAPS: Ruska Street 20, Lviv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ruska Street, Lviv](https://commons.wikimedia.org/wiki/Category:Ruska_Street,_Lviv) (category for the whole street) · [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
   - Images: {{IMAGES: Hutsul Secession Dnister building Ruska 20 Lviv}}
 - **Narodnyi Dim dormitory, Lysenka Street 14–14a, Lviv (Ukraine)**. The fullest roof of the group, 1906–07 ([Lviv Interactive: Lysenka 14–14a](https://lia.lvivcenter.org/en/objects/lysenka-14-14a/)).
   - Maps: {{MAPS: Lysenka Street 14, Lviv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Lysenka Street, Lviv](https://commons.wikimedia.org/wiki/Category:Lysenka_Street,_Lviv) (category for the whole street) · [Commons: File:Львів. Лисенка 14.jpg](https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2._%D0%9B%D0%B8%D1%81%D0%B5%D0%BD%D0%BA%D0%B0_14.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Hutsul Secession dormitory Lysenka 14 Lviv}}
 - **Deacons' dormitory of St George's Cathedral, Ozarkevycha Street 2, Lviv (Ukraine)**. The simplest front to build: flat wall, four tile colours. Dated 1903–04 ([Forgotten Galicia: Hutsul Secession in Lviv](https://forgottengalicia.com/?p=3881)) or 1906 ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)).
   - Maps: {{MAPS: Ozarkevycha Street 2, Lviv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ukrainian modern in Lviv](https://commons.wikimedia.org/wiki/Category:Ukrainian_modern_in_Lviv) (category for the type in Lviv) (pick photographs from before 1945)
   - Images: {{IMAGES: Hutsul Secession Ozarkevycha 2 Lviv}}
 - **Pottery school, Kolomyia (Ukraine)**. For the tiled front only: two tile friezes and a tiled arch over the gate, end of the 19th to early 20th century ([Hryniuk and Khasanshyn-Samoliuk 2015: ceramics of the style](https://nz.lviv.ua/archiv/2015-4/25.pdf)). Its street and roof are not described.
   - Maps: {{MAPS: Pottery school, Kolomyia, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Kolomyia](https://commons.wikimedia.org/wiki/Category:Kolomyia) (category for the whole town) (pick photographs from before 1945)
   - Images: {{IMAGES: Kolomyia pottery school ceramic tile facade}}
 
 #### 12. Nano Banana 3 prompt
@@ -674,7 +674,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 #### 4. Silhouette and roof
 
 - **Four soft slopes.** The thatch comes down on all sides with rounded edges, and roof and wall are about equal in height ([Buniakina 2013: houses of the Poltava region](https://repositary.knuba.edu.ua/bitstreams/98022a63-41f5-44f1-a086-8f3b5195708d/download)). In Volhynia the roof is 1 to 1.5 times the visible wall ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf)).
-- **Pitch.** No page gives degrees. Rafters are two thirds to three quarters of the house width ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf)), which makes about 41° to 48° (estimate: half the width divided by the rafter gives the cosine, 0.75 and 0.67).
+- **Pitch.** No page gives degrees. In northern Volhynia rafters are two thirds to three quarters of the house width ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf)), which makes about 41° to 48° if the rafter is measured from wall to ridge (estimate: half the width divided by the rafter gives the cosine, 0.75 and 0.67).
 - **Eaves.** They reach well past the wall. Later, deeper overhangs stand on posts and make a gallery ([Buniakina 2013: houses of the Poltava region](https://repositary.knuba.edu.ua/bitstreams/98022a63-41f5-44f1-a086-8f3b5195708d/download)), usually along the main front in the Poltava region ([Tsymbalenko 2025: student paper on the khata](https://repositary.knuba.edu.ua/bitstreams/8ec44f52-6a5f-4640-a84d-7fc74ca2feb6/download), a student paper).
 - **Chimney.** Wicker and clay on a base of about 0.6 × 0.8 m in Volhynia ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf)), brick in the Ripky district ([Radovych 2018: houses of the Ripky district](https://nz.lviv.ua/archiv/2018-1/21.pdf)).
 - **Direction.** The long side is the front (reading of the sources).
@@ -705,13 +705,13 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
 
 - **Rooms.** 2.0 to 2.5 m high in the Poltava region ([Buniakina 2013: houses of the Poltava region](https://repositary.knuba.edu.ua/bitstreams/98022a63-41f5-44f1-a086-8f3b5195708d/download)).
 - **Clay walls.** Adobe 50 cm outside and 35 cm inside; wattle and daub 26 to 30 cm; poured clay up to 1 m at the foot and half that at the top ([Building methods of houses in the Dnipro region](https://cyberleninka.ru/article/n/construction-technology-of-ukrainian-national-housing-prydniprovsk-region-is-as-an-example), Dnipro region).
-- **Windows.** 55 × 70 cm for the main one and 45 × 45 cm by the stove, at Behen in Volhynia ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf)).
+- **Windows.** 55 × 70 cm for the main one and 45 × 45 cm by the stove, at Behen in Volhynia; the page does not say which figure is the width ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf)).
 - **Doors.** 0.80 × 1.35 m (about 1800) to 0.90 × 1.65 m (late 19th century), also in Volhynia ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf)).
 - **Roof frame.** Rafters about 1.5 m apart ([Radovych 2012: houses of northern Volhynia](https://nz.lviv.ua/archiv/2012-2/5.pdf); [Radovych 2018: houses of the Ripky district](https://nz.lviv.ua/archiv/2018-1/21.pdf)).
 - **Caution.** The window, door and rafter figures come from log houses of the north, not from Poltava's clay houses.
 - **Not found.** Depth of the eaves and thickness of the thatch.
 
-**Kit fit:** 350 cm is about a metre too high. Use a 250 cm wall with a base of about 60 cm (a quarter of 250). A 10 × 6 m house is 5 × 3 half bays of 200 cm. On a depth of 6 m the roof rises about 2.6 to 3.4 m, so the ridge is at 5.1 to 5.9 m (estimate). The 40 cm wall is thin for adobe and thick for wattle. Doors must be made larger than the real ones to let a player through.
+**Kit fit:** 350 cm is about a metre too high. Use a 250 cm wall with a base of about 60 cm (a quarter of 250). A 10 × 6 m house is 5 × 3 half bays of 200 cm. On a depth of 6 m the roof rises about 2.6 to 3.4 m, so the ridge is at 5.1 to 5.9 m (estimate: it joins a house plan from the Dnipro region, the rafter rule of Volhynia and the room height of the Poltava region). The 40 cm wall is thin for adobe and thick for wattle. Doors must be made larger than the real ones to let a player through.
 
 #### 8. Damaged and ruined look
 
@@ -732,17 +732,17 @@ Village builders and the owners themselves. No name was found.
 
 #### 11. Real examples
 
-- **Old hut of the Shevchenko museum, Shevchenkove (Cherkasy region)**. The only original building of the group, on its first site: walls original, roof renewed. The Shevchenko family house beside it is a rebuild ([Zaxid: the villages of Shevchenko's childhood](https://zaxid.net/nash_taras_u_ridnih_selah_tarasa_shevchenka_berezhut_togochasni_rariteti_n81835)).
+- **Old hut of the Shevchenko museum, Shevchenkove (Cherkasy region)**. The only original building of the group, on its first site: walls original, roof renewed. The Shevchenko family house in the same village is a rebuild ([Zaxid: the villages of Shevchenko's childhood](https://zaxid.net/nash_taras_u_ridnih_selah_tarasa_shevchenka_berezhut_togochasni_rariteti_n81835)).
   - Maps: {{MAPS: Shevchenko museum, Cherkasy region, Shevchenkove, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Batkivshchyna Tarasa Shevchenka](https://commons.wikimedia.org/wiki/Category:Batkivshchyna_Tarasa_Shevchenka) (category for the whole complex) · [Commons: Shevchenkove, Zvenyhorodka Raion](https://commons.wikimedia.org/wiki/Category:Shevchenkove,_Zvenyhorodka_Raion) (category for the whole village) (pick photographs from before 1945)
   - Images: {{IMAGES: Ukrainian khata Shevchenkove Kyrylivka old hut}}
 - **House from Velyka Pavlivka, Pyrohiv open-air museum, Kyiv (Ukraine)**. A Poltava house moved to the museum: thatch, daubed walls, timber ceiling. Students measured it, so drawings exist ([KNUBA 2023: study trip to the Pyrohiv museum](https://www.knuba.edu.ua/wp-content/uploads/2023/09/7-lypnya-2023-r.-ekskursiya-v-pyrogovo.pdf)).
   - Maps: {{MAPS: National Museum of Folk Architecture and Life, Pyrohiv, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Museum of Folk Architecture and Ethnography in Pyrohiv](https://commons.wikimedia.org/wiki/Category:Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: Pyrohiv museum Poltava region khata Velyka Pavlivka}}
 - **Farmstead from Leliukhivka, Pyrohiv open-air museum, Kyiv (Ukraine)**. The prosperous version, late 19th to early 20th century, also moved from the Poltava region ([KNUBA 2023: study trip to the Pyrohiv museum](https://www.knuba.edu.ua/wp-content/uploads/2023/09/7-lypnya-2023-r.-ekskursiya-v-pyrogovo.pdf)).
   - Maps: {{MAPS: Pyrohiv open-air museum, Kyiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Museum of Folk Architecture and Ethnography in Pyrohiv](https://commons.wikimedia.org/wiki/Category:Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: Pyrohiv museum Poltava region farmstead Leliukhivka}}
 
 #### 12. Nano Banana 3 prompt
@@ -777,7 +777,7 @@ Village builders and the owners themselves. No name was found.
 
 #### 2. Regions and period
 
-- **Where.** The lands of the Cossack Hetmanate, chiefly Chernihiv, Nizhyn, Kozelets, Hustynia, Pereiaslav and Kyiv ([Wikipedia: List of Ukrainian Baroque stone churches](https://en.wikipedia.org/wiki/List_of_Ukrainian_Baroque_stone_churches)).
+- **Where.** The lands of the Cossack Hetmanate, with churches at Chernihiv, Nizhyn, Kozelets, Hustynia, Pereiaslav and Kyiv ([Wikipedia: List of Ukrainian Baroque stone churches](https://en.wikipedia.org/wiki/List_of_Ukrainian_Baroque_stone_churches)).
 - **When.** 17th to 18th century ([Wikipedia: List of Ukrainian Baroque stone churches](https://en.wikipedia.org/wiki/List_of_Ukrainian_Baroque_stone_churches)). The examples below run from the 1690s to 1776.
 - **The 1930s look differs.** St Catherine's in Chernihiv then had a porch and a bell tower added in the 20th century; both were removed between 1947 and 1955 ([sobory.ru: St Catherine's, Chernihiv](https://sobory.ru/article/?object=01654)). Today's clean five-domed outline is not the one of 1939.
 
@@ -820,13 +820,13 @@ Village builders and the owners themselves. No name was found.
 #### 7. Typical proportions
 
 - **Trinity bell tower, Chernihiv.** 58 m high on a base of 17 × 17 m ([sobory.ru: Trinity Monastery, Chernihiv](https://sobory.ru/article/?object=01652)).
-- **Bell tower, Kozelets.** 50 m high in four tiers ([sobory.ru: Kozelets cathedral](https://sobory.ru/article/?object=01444)). The plan is given as 10 × 10 with no unit, surely metres (doubtful figure, check) ([castles.com.ua: Kozelets](https://castles.com.ua/kozelets.html)).
+- **Bell tower, Kozelets.** About 50 m high to the top of the cross ([castles.com.ua: Kozelets](https://castles.com.ua/kozelets.html)), in four tiers ([sobory.ru: Kozelets cathedral](https://sobory.ru/article/?object=01444)). The plan is given as 10 × 10 with no unit, surely metres (doubtful figure, check) ([castles.com.ua: Kozelets](https://castles.com.ua/kozelets.html)).
 - **Kozelets cathedral.** About 34 × 34 m, from a travel site (doubtful figure, check) ([castles.com.ua: Kozelets](https://castles.com.ua/kozelets.html)).
 - **Church height.** 55 m at St Nicholas in Nizhyn, on one page that does not say whether the cross is included (doubtful figure, check) ([Wikipedia: St. Nicholas Cathedral, Nizhyn](https://en.wikipedia.org/wiki/St._Nicholas_Cathedral,_Nizhyn)).
 - **Brick of the 1690s.** About 5 × 15 × 35 cm ([Chernihiv study: architecture of the 17th and 18th centuries](https://epub.chnpu.edu.ua/jspui/bitstream/123456789/3889/1/%d0%90%d1%80%d1%85%d1%96%d1%82%d0%b5%d0%ba%d1%82%d1%83%d1%80%d0%b0%20%d0%a7%d0%b5%d1%80%d0%bd%d1%96%d0%b3%d0%be%d0%b2%d0%b0%20%d0%b4%d1%80%d1%83%d0%b3%d0%be%d1%97%20%d0%bf%d0%be%d0%bb%d0%be%d0%b2%d0%b8%d0%bd%d0%b8%20XVII%e2%80%93%d0%bf%d0%be%d1%87%d0%b0%d1%82%d0%ba%d1%83%20XVIII%20%d1%81%d1%82%d0%be%d0%bb%d1%96%d1%82%d1%8c.pdf)), so roughly 16 thin courses to the metre with 1 cm joints (estimate).
 - **Walls.** No thickness was found for a church of this style. Older fortified churches in western Ukraine have up to 1.5 m, and about 2.1 m at Zinkiv ([Shevtsova: older masonry churches of western Ukraine](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-471533ac-a755-4685-b4ce-6068546127e2/c/ShevtsovaG_UkrainianMasonry.pdf)): a guide only.
 
-**Kit fit:** storey heights do not apply. The 58 m tower equals 16.6 kit storeys on 4.25 bays: build it on 4 × 4 bays, with tiers of three storeys (5 × 10.5 = 52.5 m) and the dome on top. The slim tower is 14.3 storeys on 2.5 bays. The cathedral of 34 m comes close to 8 × 8 bays (32 m). Use a double 40 cm wall at least (estimate).
+**Kit fit:** storey heights do not apply. The 58 m tower equals 16.6 kit storeys on 4.25 bays: build it on 4 × 4 bays, with tiers of three storeys (5 × 10.5 = 52.5 m) and the dome on top. The slim tower is 14.3 storeys, cross included, on 2.5 bays. The cathedral of 34 m comes close to 8 × 8 bays (32 m). Use a double 40 cm wall at least (estimate).
 
 #### 8. Damaged and ruined look
 
@@ -850,19 +850,19 @@ Village builders and the owners themselves. No name was found.
 
 - **St Catherine's Church, Prospekt Myru 6a, Chernihiv (Ukraine)**. The model outline, dated 1696 and consecrated in 1715 ([sobory.ru: St Catherine's, Chernihiv](https://sobory.ru/article/?object=01654)). Burned in the war, restored in 1947–55 and 1975–80, damaged in 2022 ([Wikipedia: Catherine's Church, Chernihiv](https://en.wikipedia.org/wiki/Catherine%27s_Church,_Chernihiv)).
   - Maps: {{MAPS: Saint Catherine's Church, Prospekt Myru 6a, Chernihiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: The Saint Catherine's Church (Chernihiv)](https://commons.wikimedia.org/wiki/Category:The_Saint_Catherine's_Church_(Chernihiv)) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Cossack Baroque Saint Catherine's Church Chernihiv}}
 - **Bell tower of the Trinity Monastery, Lva Tolstoho Street 92, Chernihiv (Ukraine)**. The broad tower, 1771–75, ochre and white; repaired after the bombing ([sobory.ru: Trinity Monastery, Chernihiv](https://sobory.ru/article/?object=01652)). The street may have a new name.
   - Maps: {{MAPS: Trinity Monastery bell tower, Chernihiv, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Bell tower of the Holy Trinity Cathedral, Chernihiv](https://commons.wikimedia.org/wiki/Category:Bell_tower_of_the_Holy_Trinity_Cathedral,_Chernihiv) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Cossack Baroque Trinity Monastery bell tower Chernihiv}}
 - **Cathedral of the Nativity of the Virgin with its bell tower, Kozelets (Chernihiv region)**. The diagonal five-dome plan, 1752–63, and the slim tower, begun in 1766 ([sobory.ru: Kozelets cathedral](https://sobory.ru/article/?object=01444)).
   - Maps: {{MAPS: Cathedral of the Nativity of the Virgin, Kozelets, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Cathedral of the Nativity of the Theotokos (Kozelets)](https://commons.wikimedia.org/wiki/Category:Cathedral_of_the_Nativity_of_the_Theotokos_(Kozelets)) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Cossack Baroque cathedral and bell tower Kozelets}}
 - **Ascension Cathedral and monastery bell tower, Pereiaslav (Kyiv region)**. The one-dome version and the tower that held water, 1695–1700 and 1770–76 ([Vovkodav 2022: the Pereiaslav reserve](https://bibliotekanauki.pl/articles/2177499.pdf)); a general list dates the cathedral 1704–09 ([Wikipedia: List of Ukrainian Baroque stone churches](https://en.wikipedia.org/wiki/List_of_Ukrainian_Baroque_stone_churches)). Restored in the 1950s and 1960s ([Vovkodav 2022: the Pereiaslav reserve](https://bibliotekanauki.pl/articles/2177499.pdf)).
   - Maps: {{MAPS: Ascension Cathedral, Pereiaslav, Ukraine}}
-  - Commons: {{COMMONS}}
+  - Commons: [Commons: Ascension monastery in Pereiaslav](https://commons.wikimedia.org/wiki/Category:Ascension_monastery_in_Pereiaslav) (category for the whole complex) (pick photographs from before 1945)
   - Images: {{IMAGES: Cossack Baroque Ascension Cathedral Pereiaslav bell tower}}
 
 #### 12. Nano Banana 3 prompt
