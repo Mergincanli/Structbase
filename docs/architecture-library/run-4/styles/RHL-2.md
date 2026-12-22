@@ -122,18 +122,18 @@ Data: the `RHL-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 - [Wikipedia (de): Liste der Baudenkmäler in Linnich](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Linnich): street farms, gateways, crosses, pumps, bay counts. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Titz](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Titz): courtyard farms, half-timber, obelisk, pebble yards. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Aldenhoven](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Aldenhoven): brick farms, pebble paving in yards and gateways. Read in full.
-- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024): dark-brown brick, street villages, skyline features. Read through a summarising tool.
-- [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): isolated four-sided farms, fire ponds, milestones. Read through a summarising tool.
-- [LVR KuLaDig: Hofanlage Hanselaer, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49305-20120605-7): the Lower Rhine T-house. Read through a summarising tool.
-- [LVR KuLaDig: Hofanlage Bennepstraße 8, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49304-20120605-6): a second T-house. Read through a summarising tool.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 22](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-22.html): Roer plain, village strongpoints, November weather. Read through a summarising tool.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): Wurm valley, Übach, camouflaged pillbox. Read through a summarising tool.
-- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Reichswald, floods, Kleve and Goch. Read through a summarising tool.
+- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024): dark-brown brick, street villages, skyline features. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): isolated four-sided farms, fire ponds, milestones. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Hofanlage Hanselaer, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49305-20120605-7): the Lower Rhine T-house. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Hofanlage Bennepstraße 8, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49304-20120605-6): a second T-house. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 22](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-22.html): Roer plain, village strongpoints, November weather. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): Wurm valley, Übach, camouflaged pillbox. Numbers compared with the page text, 22 December 2026.
+- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Reichswald, floods, Kleve and Goch. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Luftangriffe auf Düren](https://de.wikipedia.org/wiki/Luftangriffe_auf_D%C3%BCren): Düren raid figures and losses. Read in full.
 - [Wikipedia (de): Kleve](https://de.wikipedia.org/wiki/Kleve): raids, share destroyed, deaths. Read in full.
 - [Wikipedia (de): Jülich](https://de.wikipedia.org/wiki/J%C3%BClich): 97 per cent, Renaissance plan. Read in full.
-- [LVR KuLaDig: Stadt Düren](https://www.kuladig.de/Objektansicht/Drucken/KLD-296860): 99 per cent, 1950s rebuild. Read through a summarising tool.
-- [WW2 Aerial Recon Studies: The U.S. Army Roer River offensive, November 1944](https://www.ww2aerialreconstudies.com/western-front/the-u.s.-army-roer-river-offensive%2C-november-1944): mud, tank wrecks, captioned air photos. Read through a summarising tool.
+- [LVR KuLaDig: Stadt Düren](https://www.kuladig.de/Objektansicht/Drucken/KLD-296860): 99 per cent, 1950s rebuild. Numbers compared with the page text, 22 December 2026.
+- [WW2 Aerial Recon Studies: The U.S. Army Roer River offensive, November 1944](https://www.ww2aerialreconstudies.com/western-front/the-u.s.-army-roer-river-offensive%2C-november-1944): mud, tank wrecks, captioned air photos. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Hallenhaus](https://de.wikipedia.org/wiki/Hallenhaus): hall-house bays. Read in full.
 
 Further country-wide sources are cited in place; the common chapter lists them.

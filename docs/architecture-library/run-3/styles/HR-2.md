@@ -56,7 +56,7 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
 
 - **Jaruga II hall.** 13 × 35 m in plan and 14 m high ([Holjevac and Kuzle 2019](https://hrcak.srce.hr/file/346624)).
 - **Heads.** 10 m at Jaruga I and 26 m of the 46 m total drop at Jaruga II ([Wikipedia: Jaruga](https://en.wikipedia.org/wiki/Jaruga_Hydroelectric_Power_Plant)); 102 m at Miljacka ([Wikipedia: Miljacka](https://en.wikipedia.org/wiki/Miljacka_Hydroelectric_Power_Plant)).
-- **Miljacka tunnel.** 1,620 m long with a "diameter of 10.7 m" ([Renewable Energy World](https://www.renewableenergyworld.com/energy-business/energy-finance/hydro-review-miljacka-a-century-old-beauty-still-at-full-power/)) (doubtful figure, check: perhaps a cross-section in square metres).
+- **Miljacka tunnel.** 1,588 m long by the national park ([NP Krka](https://npkrka.hr/en_us/?p=2383)), 1,620 m by a trade magazine, whose "diameter of 10.7 m" is most likely a cross-section of 10.7 m², since the four turbines took only 16 m³ of water a second ([Renewable Energy World](https://www.renewableenergyworld.com/energy-business/energy-finance/hydro-review-miljacka-a-century-old-beauty-still-at-full-power/)).
 - **Not documented.** Ozalj's size and storeys, and the bay widths, window sizes and wall thicknesses of every station.
 
 **Kit fit:** Estimates, with the arithmetic. Jaruga II's hall spans 3.25 bays (1,300 ÷ 400), three bays plus 100 cm, and runs 8.75 bays long (3,500 ÷ 400), about nine bays; its 14 m height equals four kit storeys (1,400 ÷ 350 = 4), built as one tall volume with no floors inside (the notes' reading). Measure Ozalj from photographs, such as the museum photograph in field 11.

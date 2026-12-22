@@ -136,12 +136,12 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 - [de.wikipedia: Liste der Baudenkmäler in Leutershausen](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Leutershausen): town plan, village farmhouse and barn, paving, fountain, memorial, 1945 damage. Read in full.
 - [de.wikipedia: Liste der Baudenkmäler in Seinsheim](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Seinsheim): shrines, yard gates, inn sign, churchyard store-cells. Read in full.
 - [de.wikipedia: Liste der Baudenkmäler in Mainbernheim](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Mainbernheim): wheel-guard stones, market fountain. Read in full.
-- [Fränkisches Freilandmuseum: Stein (plain-language booklet)](https://freilandmuseum.de/fileadmin/dokumente/Publikationen_und_Hefte/Leichte_Sprache/Stein_Leichte_Sprache.pdf): stone colours by district, stone gables and details, stone roofs, yard slabs, troughs. Read through a summarising tool.
-- [Wikipedia: Rothenburg ob der Tauber](https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber): walls, town hall, raid of 31 March 1945, surrender, rebuilding. Read through a summarising tool.
-- [Bayerisches Landesamt für Denkmalpflege: Wendsdorf sale sheet](https://www.blfd.bayern.de/mam/information_und_service/denkmal_boerse/mittelfranken/mfr_fÜ-großhabersdorf-wendsdorf.pdf): two-storey farmhouse, vaulted byre, orchard, plot size. Read through a summarising tool.
-- [Bayerisches Landesamt für Denkmalpflege: Endsee sale sheet](https://blfd.bayern.de/mam/information_und_service/denkmal_boerse/mittelfranken/mfr_an-steinsfeld_-_endsee.pdf): single-storey farmhouse floor area. Read through a summarising tool.
-- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): campaign dates, spring landscape, late-April weather, roadblocks. Read through a summarising tool.
-- [inFranken.de: end of the war in the Fränkische Schweiz](https://www.infranken.de/inhaltefuerftde/so-ging-der-zweite-weltkrieg-in-der-fraenkischen-schweiz-zu-ende-art-4992236): barn quarter, burned barns and buildings, 13–15 April 1945. Read through a summarising tool.
+- [Fränkisches Freilandmuseum: Stein (plain-language booklet)](https://freilandmuseum.de/fileadmin/dokumente/Publikationen_und_Hefte/Leichte_Sprache/Stein_Leichte_Sprache.pdf): stone colours by district, stone gables and details, stone roofs, yard slabs, troughs. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Rothenburg ob der Tauber](https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber): walls, town hall, raid of 31 March 1945, surrender, rebuilding. Numbers compared with the page text, 22 December 2026.
+- [Bayerisches Landesamt für Denkmalpflege: Wendsdorf sale sheet](https://www.blfd.bayern.de/mam/information_und_service/denkmal_boerse/mittelfranken/mfr_fÜ-großhabersdorf-wendsdorf.pdf): two-storey farmhouse, vaulted byre, orchard, plot size. Numbers compared with the page text, 22 December 2026.
+- [Bayerisches Landesamt für Denkmalpflege: Endsee sale sheet](https://blfd.bayern.de/mam/information_und_service/denkmal_boerse/mittelfranken/mfr_an-steinsfeld_-_endsee.pdf): single-storey farmhouse floor area. Numbers compared with the page text, 22 December 2026.
+- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): campaign dates, spring landscape, late-April weather, roadblocks. Numbers compared with the page text, 22 December 2026.
+- [inFranken.de: end of the war in the Fränkische Schweiz](https://www.infranken.de/inhaltefuerftde/so-ging-der-zweite-weltkrieg-in-der-fraenkischen-schweiz-zu-ende-art-4992236): barn quarter, burned barns and buildings, 13–15 April 1945. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Bombenangriff auf Würzburg am 16. März 1945](https://de.wikipedia.org/wiki/Bombenangriff_auf_W%C3%BCrzburg_am_16._M%C3%A4rz_1945): raid figures and forecast. Read in full.
 - [de.wikipedia: Luftangriffe auf Nürnberg](https://de.wikipedia.org/wiki/Luftangriffe_auf_N%C3%BCrnberg): raid of 2 January 1945. Read in full.
 - [de.wikipedia: Gemünden am Main](https://de.wikipedia.org/wiki/Gem%C3%BCnden_am_Main): 65 per cent destroyed. Read in full.
@@ -151,10 +151,10 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 - [de.wikipedia: Liste der Baudenkmäler in Bad Windsheim](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bad_Windsheim): village pond at Oberntief. Read in full.
 - [de.wikipedia: Himmelkron](https://de.wikipedia.org/wiki/Himmelkron): refugee trek of March 1945. Read in full.
 - [de.wikipedia: Neuendettelsau](https://de.wikipedia.org/wiki/Neuendettelsau): dung heap rule, sewer date. Read in full.
-- [Stadt Wassertrüdingen: Wassertrüdingen im Jahr 1945](https://www.wassertruedingen.de/wassertruedingen-im-jahr-1945): roof tiles. Read through a summarising tool.
+- [Stadt Wassertrüdingen: Wassertrüdingen im Jahr 1945](https://www.wassertruedingen.de/wassertruedingen-im-jahr-1945): roof tiles. Numbers compared with the page text, 22 December 2026.
 - [Stadt Kitzingen: exhibition panel 13](https://web.archive.org/web/20260316032041/https://www.stadt-kitzingen.de/fileadmin/Tourismus/Stadtgeschichte/Ausstellung_Inferno_ueber_Kitzingen/Tafel-13-XS.pdf): white flags on 5 April 1945. Read through a summarising tool.
-- [Wikipedia: Leutershausen](https://en.wikipedia.org/wiki/Leutershausen): destroyed 19 April 1945. Read through a summarising tool.
-- [Third Reich in Ruins (private site): Main-Spessart](https://www.thirdreichruins.com/mainspessart.htm): Steinach an der Saale figure from a plaque. Read through a summarising tool.
+- [Wikipedia: Leutershausen](https://en.wikipedia.org/wiki/Leutershausen): destroyed 19 April 1945. Numbers compared with the page text, 22 December 2026.
+- [Third Reich in Ruins (private site): Main-Spessart](https://www.thirdreichruins.com/mainspessart.htm): Steinach an der Saale figure from a plaque. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Bildstock](https://de.wikipedia.org/wiki/Bildstock): shrine pillars concentrated in Franconia. Read in full.
 - [de.wikipedia: Maibaum](https://de.wikipedia.org/wiki/Maibaum): Franconian maypole colours. Read in full.
 - [Wikimedia Commons: Bild 37, Ortstafel (Vorderseite), StVO 1937](https://commons.wikimedia.org/wiki/File:Bild_37_-_Ortstafel_(Vorderseite),_StVO_1937.svg): place-name board size and redrawn colours (country-wide). Read in full.
@@ -283,15 +283,15 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 #### 11. Sources and confidence
 
-- [Bavarian State Office for Monument Protection: monument list Lenggries](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_173135.pdf): farmhouse formula, single-ridge farm, Bundwerk, 1935–36 frescoes, church, chapel, cross, shrine, Alm walls. Read through a summarising tool.
+- [Bavarian State Office for Monument Protection: monument list Lenggries](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_173135.pdf): farmhouse formula, single-ridge farm, Bundwerk, 1935–36 frescoes, church, chapel, cross, shrine, Alm walls. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Liste der Baudenkmäler in Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Garmisch-Partenkirchen): Werdenfels farmhouse, post-1863 stone houses, painted fronts, brook street, fountains. Read in full.
 - [de.wikipedia: Ludwigstraße (Garmisch-Partenkirchen)](https://de.wikipedia.org/wiki/Ludwigstra%C3%9Fe_(Garmisch-Partenkirchen)): fires of 1811 and 1865, parapet gables, Heimatstil fronts, narrow market street. Read in full.
 - [de.wikipedia: Liste der Baudenkmäler in Mittenwald](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Mittenwald): shared houses, last stone-weighted shingle roof, brook quarter. Read in full.
 - [de.wikipedia: Liste der Baudenkmäler in Bad Tölz](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bad_T%C3%B6lz): market street form and size, Seidl's remodelling, Khanturm and its 1969 replacement, memorial. Read in full.
 - [de.wikipedia: Bad Tölz](https://de.wikipedia.org/wiki/Bad_T%C3%B6lz): fighting, artillery damage, snowfall on 1–2 May 1945. Read in full.
-- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow on 3 May, valley road, mass surrender. Read through a summarising tool.
-- [TU Wien: Kirschner 2021, Itakerhöfe thesis](https://repositum.tuwien.at/bitstream/20.500.12708/18808/1/Kirschner%20Katrin%20Antje%20Josefa%20-%202021%20-%20Itakerhoefe%20-%20eine%20Einfirsthof-Typologie...pdf): measured large single-ridge farm, end of laid shingles. Read through a summarising tool.
-- [Bayerisches Landesamt für Umwelt: cultural-landscape unit 61, Berchtesgadener Land](https://www.lfu.bayern.de/natur/kulturlandschaft/gliederung/doc/61.pdf): pair farms, isolated farms, forest, meadows, pastures. Read through a summarising tool.
+- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow on 3 May, valley road, mass surrender. Numbers compared with the page text, 22 December 2026.
+- [TU Wien: Kirschner 2021, Itakerhöfe thesis](https://repositum.tuwien.at/bitstream/20.500.12708/18808/1/Kirschner%20Katrin%20Antje%20Josefa%20-%202021%20-%20Itakerhoefe%20-%20eine%20Einfirsthof-Typologie...pdf): measured large single-ridge farm, end of laid shingles. Numbers compared with the page text, 22 December 2026.
+- [Bayerisches Landesamt für Umwelt: cultural-landscape unit 61, Berchtesgadener Land](https://www.lfu.bayern.de/natur/kulturlandschaft/gliederung/doc/61.pdf): pair farms, isolated farms, forest, meadows, pastures. Numbers compared with the page text, 22 December 2026.
 - [US Army: Garmisch recounts "Day of the Tigers"](https://www.army.mil/article/10909/garmisch_recounts_day_of_the_tigers): arrival on 29 April 1945, hospital, hotels, weather. Read through a summarising tool.
 - [Erzbistum München und Freising: Die letzten und die ersten Tage](https://www.erzbistum-muenchen.de/cms-media/media-17669820.pdf): trunk barrier, white flags, abandoned cars, evacuees. Read through a summarising tool.
 - [de.wikipedia: Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen): handed over undamaged. Read in full.
@@ -299,9 +299,9 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 - [de.wikipedia: Lüftlmalerei](https://de.wikipedia.org/wiki/L%C3%BCftlmalerei): facade painting. Read in full.
 - [de.wikipedia: Schindel](https://de.wikipedia.org/wiki/Schindel): stone-weighted laid shingles. Read in full.
 - [de.wikipedia: Badgasse (Garmisch-Partenkirchen)](https://de.wikipedia.org/wiki/Badgasse_(Garmisch-Partenkirchen)): lane on the old brook course. Read in full.
-- [berchtesgaden.de: Bichleralm](https://www.berchtesgaden.de/bichleralm): the Zwiehof as separate house and stable. Read through a summarising tool.
-- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): mist and snow on 25 April 1945. Read through a summarising tool.
-- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): arrival at Berchtesgaden. Read through a summarising tool.
+- [berchtesgaden.de: Bichleralm](https://www.berchtesgaden.de/bichleralm): the Zwiehof as separate house and stable. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): mist and snow on 25 April 1945. Numbers compared with the page text, 22 December 2026.
+- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): arrival at Berchtesgaden. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Flurkreuz](https://de.wikipedia.org/wiki/Flurkreuz): Marterl and box crosses. Read in full.
 - [de.wikipedia: Maibaum](https://de.wikipedia.org/wiki/Maibaum): Bavarian maypole. Read in full.
 
@@ -314,7 +314,7 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 #### 1. Name, region and typifying places
 
 - **Local terms.** The monument list sorts houses into the *Giebelbau* (gable-front house) and *Traufseitbau* (eaves-front house), with *Stufengiebel* (stepped gables), *Schweifgiebel* (curved gables) and *Ohrwaschlgauben* (small "ear" dormers) ([Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf)).
-- **Places.** Landsberg am Lech, on a terrace above the right bank of the Lech, is the type site ([Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf)); Burghausen stands for the Inn–Salzach variant ([Burghausen: Inn–Salzach style](https://burghausen.de/en/art/art-history/in-salzach-construction/)). Wasserburg, Memmingen and the old town of Dachau were not verified.
+- **Places.** Landsberg am Lech, on a terrace above the right bank of the Lech, is the type site ([Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf)); Burghausen stands for the Inn–Salzach variant ([Burghausen: Inn–Salzach style](https://web.archive.org/web/20260906190137/https://www.burghausen.de/en/art/art-history/in-salzach-construction/)). Wasserburg, Memmingen and the old town of Dachau were not verified.
 - **Fighting.** Landsberg's bridges were blown on 27 April 1945 and US troops entered on 28 April ([Stadt Landsberg: Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf)); the official US history gives 26 April, with almost a hundred Hungarian troops surrendering ([MacDonald, ch. XVIII](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html)). Memmingen (26 April) and Augsburg (27 April) gave up under white flags ([same](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html)).
 - **On screen.** Band of Brothers depicts Landsberg (see the media check).
 
@@ -325,7 +325,7 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 - **Brewery inns.** Brewery inns are a leading building type on the squares and lanes, among them the four-storey "Zum Mohren" with a cross-gable and two ear dormers ([de.wikipedia: Landsberg list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Landsberg_am_Lech)).
 - **Walls and gates.** The town wall survives nearly complete with many towers; the Bayertor of 1425 is "one of the most important gate-tower works in Old Bavaria", the Schmalzturm on the Hauptplatz rises seven storeys, and the Bäckertor of 1435 is a low brick gate ([Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf)).
 - **Square, mill and weir.** The Hauptplatz, redesigned in the 17th–18th centuries, has the town hall on its west side; a single-storey corn hall stands over the mill stream; the Lech weir is 210 m long, slanting across the river in four steps, the fourth added in 1935 ([Landsberg monument list](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf); [de.wikipedia: Landsberg list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Landsberg_am_Lech)).
-- **Inn–Salzach variant.** After town fires Burghausen raised its party walls as parapets and ran the front wall up above the roof as a blind facade, hiding *Grabendächer* (trough roofs); the tops are straight, triangular, stepped or curved, the fronts pastel, each plot a front house, courtyard and rear house ([Burghausen: Inn–Salzach style](https://burghausen.de/en/art/art-history/in-salzach-construction/)). Only Burghausen was verified, so this variant rests on one page.
+- **Inn–Salzach variant.** After town fires Burghausen raised its party walls as parapets and ran the front wall up above the roof as a blind facade, hiding *Grabendächer* (trough roofs); the tops are straight, triangular, stepped or curved, the fronts pastel, each plot a front house, courtyard and rear house ([Burghausen: Inn–Salzach style](https://web.archive.org/web/20260906190137/https://www.burghausen.de/en/art/art-history/in-salzach-construction/)). Only Burghausen was verified, so this variant rests on one page.
 - **Post-war, do not copy.** The house filling the bomb gap at No. 169 dates from the 1980s ([de.wikipedia: Landsberg am Lech](https://de.wikipedia.org/wiki/Landsberg_am_Lech)).
 
 #### 3. Streets
@@ -380,7 +380,7 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
   - Maps: {{MAPS: Landsberg am Lech, Bavaria, Germany}}
   - 1940s photos: [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf) (city-archive publication with captioned 1945 photographs, among them the Karolinenbrücke under repair by a US Army unit in May 1945; captions read, images not seen) · [Commons: Category:Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:Landsberg_am_Lech) (place category with 126 files and 29 subcategories; 16 dated before 1946, the latest 1939; mostly modern) · [Commons: History of Landsberg am Lech](https://commons.wikimedia.org/wiki/Category:History_of_Landsberg_am_Lech) (subcategory, 17 files, old views by its title)
   - Images: {{IMAGES: Landsberg am Lech 1945}}
-- **Burghausen (Bavaria)**. The one verified town of the Inn–Salzach variant, with parapet walls hiding trough roofs; no 1945 role was found ([Burghausen: Inn–Salzach style](https://burghausen.de/en/art/art-history/in-salzach-construction/)).
+- **Burghausen (Bavaria)**. The one verified town of the Inn–Salzach variant, with parapet walls hiding trough roofs; no 1945 role was found ([Burghausen: Inn–Salzach style](https://web.archive.org/web/20260906190137/https://www.burghausen.de/en/art/art-history/in-salzach-construction/)).
   - Maps: {{MAPS: Burghausen, Bavaria, Germany}}
   - 1940s photos: [Commons: Burghausen](https://commons.wikimedia.org/wiki/Category:Burghausen) (category, 99 files and 26 subcategories; 1 dated before 1946, the latest 1862) · [Commons: History of Burghausen](https://commons.wikimedia.org/wiki/Category:History_of_Burghausen) (subcategory, 37 files, old views by its title) · [Commons: Burg Burghausen](https://commons.wikimedia.org/wiki/Category:Burg_Burghausen) (category, 259 files and 17 subcategories; 7 dated before 1946, the latest 1940) (the town and its castle) · For wartime photographs, look up yourself: bavarikon photo collections and the Bildarchiv Foto Marburg, search "Burghausen".
   - Images: {{IMAGES: Burghausen 1945}}
@@ -423,15 +423,15 @@ Bavaria was overrun in the last six weeks of the war in Europe. The US Seventh A
 
 #### 11. Sources and confidence
 
-- [Bavarian State Office for Monument Protection: monument list Landsberg am Lech](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf): site, house forms, gables, walls and gates, square, weir, storey counts. Read through a summarising tool.
-- [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf): 27–28 April 1945, bridges, damage, white flags, signs, prisoner marches, camp figures, captioned photographs. Read through a summarising tool.
+- [Bavarian State Office for Monument Protection: monument list Landsberg am Lech](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_181130.pdf): site, house forms, gables, walls and gates, square, weir, storey counts. Numbers compared with the page text, 22 December 2026.
+- [Stadt Landsberg: Landsberg – Ende und Anfang 1945](https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Kultur/Archiv/150416_Landsberg_Ende_und_Anfang_1945.pdf): 27–28 April 1945, bridges, damage, white flags, signs, prisoner marches, camp figures, captioned photographs. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Liste der Baudenkmäler in Landsberg am Lech](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Landsberg_am_Lech): brewery inns, corn hall, mill stream, fountains, inn signs, shrines. Read in full.
 - [de.wikipedia: Landsberg am Lech](https://de.wikipedia.org/wiki/Landsberg_am_Lech): house numbering, stray bomb and 1980s rebuilding, displaced-persons camp. Read in full.
-- [Wikipedia: Kaufering IV](https://en.wikipedia.org/wiki/Kaufering_IV): camp complex, liberation, figures, bunker, weather in the huts. Read through a summarising tool.
-- [US Holocaust Memorial Museum: photograph 49657](https://collections.ushmm.org/search/catalog/pa1167596): caption of 28 April 1945 at Kaufering I. Read through a summarising tool.
-- [Stadt Burghausen: Inn–Salzach construction](https://burghausen.de/en/art/art-history/in-salzach-construction/): parapet walls, trough roofs, plot plan. Read through a summarising tool.
-- [Amperland: Richardi, Das Ende des Konzentrationslagers Dachau (1995)](https://www.zeitschrift-amperland.de/wp-content/uploads/2025/08/1995-31_087_Richardi_Das_Ende_des_Konzentrationslagers_Dachau.pdf): fog, rain, meadows, Dachau rising, roadside scene of 29 April. Read through a summarising tool.
-- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): Landsberg date, Memmingen and Augsburg. Read through a summarising tool.
+- [Wikipedia: Kaufering IV](https://en.wikipedia.org/wiki/Kaufering_IV): camp complex, liberation, figures, bunker, weather in the huts. Numbers compared with the page text, 22 December 2026.
+- [US Holocaust Memorial Museum: photograph 49657](https://collections.ushmm.org/search/catalog/pa1167596): caption of 28 April 1945 at Kaufering I. Numbers compared with the page text, 22 December 2026.
+- [Stadt Burghausen: Inn–Salzach construction](https://web.archive.org/web/20260906190137/https://www.burghausen.de/en/art/art-history/in-salzach-construction/): parapet walls, trough roofs, plot plan. Read through a summarising tool.
+- [Amperland: Richardi, Das Ende des Konzentrationslagers Dachau (1995)](https://www.zeitschrift-amperland.de/wp-content/uploads/2025/08/1995-31_087_Richardi_Das_Ende_des_Konzentrationslagers_Dachau.pdf): fog, rain, meadows, Dachau rising, roadside scene of 29 April. Numbers compared with the page text, 22 December 2026.
+- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): Landsberg date, Memmingen and Augsburg. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Löschwasserteich](https://de.wikipedia.org/wiki/L%C3%B6schwasserteich): wartime fire ponds in squares (country-wide). Read in full.
 - [de.wikipedia: Straßenbeleuchtung](https://de.wikipedia.org/wiki/Stra%C3%9Fenbeleuchtung): lamps on span wires and brackets, gas lighting (country-wide). Read in full.
 - [Wikimedia Commons: Bild 37, Ortstafel (Vorderseite), StVO 1937](https://commons.wikimedia.org/wiki/File:Bild_37_-_Ortstafel_(Vorderseite),_StVO_1937.svg): place-name board size and redrawn colours (country-wide). Read in full.
@@ -563,10 +563,10 @@ For this country-house entry, this field covers the features in the grounds.
 
 #### 11. Sources and confidence
 
-- [Wikipedia: Berghof (house)](https://en.wikipedia.org/wiki/Berghof_(house)): Haus Wachenfeld, enlargement, rooms, compound, smoke generators, 4 May 1945, demolition. Read through a summarising tool.
-- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): raid of 25 April 1945, damage, casualties, weather. Read through a summarising tool.
-- [Dokumentation Obersalzberg: Historic Location](https://obersalzberg.de/en/?p=801): farming village and resort, cleared area, raid, occupation. Read through a summarising tool.
-- [Third Reich in Ruins (Geoff Walden, private site): Obersalzberg](https://www.thirdreichruins.com/obersalzberg.htm): layout, guard house, fence, camouflage, captions of 1945 air photographs, post-war changes. Read through a summarising tool.
+- [Wikipedia: Berghof (house)](https://en.wikipedia.org/wiki/Berghof_(house)): Haus Wachenfeld, enlargement, rooms, compound, smoke generators, 4 May 1945, demolition. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): raid of 25 April 1945, damage, casualties, weather. Numbers compared with the page text, 22 December 2026.
+- [Dokumentation Obersalzberg: Historic Location](https://obersalzberg.de/en/?p=801): farming village and resort, cleared area, raid, occupation. Numbers compared with the page text, 22 December 2026.
+- [Third Reich in Ruins (Geoff Walden, private site): Obersalzberg](https://www.thirdreichruins.com/obersalzberg.htm): layout, guard house, fence, camouflage, captions of 1945 air photographs, post-war changes. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Obersalzberg](https://de.wikipedia.org/wiki/Obersalzberg): bomb count. Read in full.
 - [de.wikipedia: Landhaus (Architektur)](https://de.wikipedia.org/wiki/Landhaus_(Architektur)): definition of the country house. Read in full.
 - [de.wikipedia: Heimatschutzarchitektur](https://de.wikipedia.org/wiki/Heimatschutzarchitektur): the Heimatschutz manner. Read in full.
@@ -583,7 +583,7 @@ For this country-house entry, this field covers the features in the grounds.
 - [de.wikipedia: Gut Kaltenbrunn](https://de.wikipedia.org/wiki/Gut_Kaltenbrunn): four-sided court and its ranges. Read in full.
 - [de.wikipedia: Schloss Wässerndorf](https://de.wikipedia.org/wiki/Schloss_W%C3%A4sserndorf): form, ring wall, bridge, fire of 5 April 1945. Read in full.
 - [de.wikipedia: Faberschloss](https://de.wikipedia.org/wiki/Faberschloss): link tower, use 1939–50. Read in full.
-- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow at Bad Tölz on 3 May. Read through a summarising tool.
+- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow at Bad Tölz on 3 May. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen): handed over undamaged. Read in full.
 - [de.wikipedia: Chaussee](https://de.wikipedia.org/wiki/Chaussee): country roads (country-wide). Read in full.
 - [de.wikipedia: Dachständer](https://de.wikipedia.org/wiki/Dachst%C3%A4nder): roof stanchions (country-wide). Read in full.

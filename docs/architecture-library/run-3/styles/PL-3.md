@@ -55,7 +55,7 @@ The Vistula delta (Żuławy Gdańskie, Wielkie Żuławy Malborskie, Małe Żuła
 All from seven measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en/download/142718-wplyw-stanu-zachowania-materialu-konstrukcyjnego-na-nosnosc-zabytkowych-drewnianych-slupow-w-zulawsk)), except where noted:
 - **Post height:** 200, 215, 230, 250, 250, 260 and 285 cm.
 - **Post section:** round, 14 to 17.5 cm in radius (about 28 to 35 cm across), or rectangular, 28 × 30 and 28 × 32.5 cm.
-- **Posts per arcade:** up to nine (type I), six or four (type III); round 1's magazine gave three to eight ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
+- **Posts per arcade:** up to nine (type I), six or four (type III); a building magazine gives three to eight ([muratordom](https://muratordom.pl/przed-budowa/prezentacje-domow/zulawskie-domy-podcieniowe-architektoniczne-dziedzictwo-delty-wisly-aa-q87R-wjHZ-YMAk.html)).
 - **Arcade wing:** walls 2.50 to 3.00 m high; gables 5.00 to 6.25 m high.
 - **Not documented:** roof pitch, post spacing, arcade depth.
 

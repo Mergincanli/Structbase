@@ -131,10 +131,10 @@ For this country-house entry, this field covers the features in the grounds.
 
 ## 11. Sources and confidence
 
-- [Wikipedia: Berghof (house)](https://en.wikipedia.org/wiki/Berghof_(house)): Haus Wachenfeld, enlargement, rooms, compound, smoke generators, 4 May 1945, demolition. Read through a summarising tool.
-- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): raid of 25 April 1945, damage, casualties, weather. Read through a summarising tool.
-- [Dokumentation Obersalzberg: Historic Location](https://obersalzberg.de/en/?p=801): farming village and resort, cleared area, raid, occupation. Read through a summarising tool.
-- [Third Reich in Ruins (Geoff Walden, private site): Obersalzberg](https://www.thirdreichruins.com/obersalzberg.htm): layout, guard house, fence, camouflage, captions of 1945 air photographs, post-war changes. Read through a summarising tool.
+- [Wikipedia: Berghof (house)](https://en.wikipedia.org/wiki/Berghof_(house)): Haus Wachenfeld, enlargement, rooms, compound, smoke generators, 4 May 1945, demolition. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): raid of 25 April 1945, damage, casualties, weather. Numbers compared with the page text, 22 December 2026.
+- [Dokumentation Obersalzberg: Historic Location](https://obersalzberg.de/en/?p=801): farming village and resort, cleared area, raid, occupation. Numbers compared with the page text, 22 December 2026.
+- [Third Reich in Ruins (Geoff Walden, private site): Obersalzberg](https://www.thirdreichruins.com/obersalzberg.htm): layout, guard house, fence, camouflage, captions of 1945 air photographs, post-war changes. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Obersalzberg](https://de.wikipedia.org/wiki/Obersalzberg): bomb count. Read in full.
 - [de.wikipedia: Landhaus (Architektur)](https://de.wikipedia.org/wiki/Landhaus_(Architektur)): definition of the country house. Read in full.
 - [de.wikipedia: Heimatschutzarchitektur](https://de.wikipedia.org/wiki/Heimatschutzarchitektur): the Heimatschutz manner. Read in full.
@@ -151,7 +151,7 @@ For this country-house entry, this field covers the features in the grounds.
 - [de.wikipedia: Gut Kaltenbrunn](https://de.wikipedia.org/wiki/Gut_Kaltenbrunn): four-sided court and its ranges. Read in full.
 - [de.wikipedia: Schloss Wässerndorf](https://de.wikipedia.org/wiki/Schloss_W%C3%A4sserndorf): form, ring wall, bridge, fire of 5 April 1945. Read in full.
 - [de.wikipedia: Faberschloss](https://de.wikipedia.org/wiki/Faberschloss): link tower, use 1939–50. Read in full.
-- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow at Bad Tölz on 3 May. Read through a summarising tool.
+- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow at Bad Tölz on 3 May. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen): handed over undamaged. Read in full.
 - [de.wikipedia: Chaussee](https://de.wikipedia.org/wiki/Chaussee): country roads (country-wide). Read in full.
 - [de.wikipedia: Dachständer](https://de.wikipedia.org/wiki/Dachst%C3%A4nder): roof stanchions (country-wide). Read in full.

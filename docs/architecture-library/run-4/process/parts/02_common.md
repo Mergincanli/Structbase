@@ -219,7 +219,7 @@ These facts cover both the Rhineland and Bavaria unless a bullet names one of th
 
 #### Roads and streets
 
-The official survey of 31 March 1939 gives carriageway widths by road class. Caution: the figures were read by a summarising tool from a noisy scan and the percentages are the researcher's arithmetic, so re-check them against the page before using them as hard dimensions.
+The official survey of 31 March 1939 gives carriageway widths by road class.
 
 | Road class and area | Under 4.5 m | 4.5 to 5.5 m | 5.5 to 6.5 m | 6.5 m and over |
 |---|---|---|---|---|
@@ -235,7 +235,7 @@ The official survey of 31 March 1939 gives carriageway widths by road class. Cau
 Sources: [Statistisches Jahrbuch 1939, tables 3 and 4](https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1939/pdf/514401303_0295.pdf); [tables 5 and 6](https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1939/pdf/514401303_0296.pdf).
 
 - **Village roads are narrow and unsealed.** 66 per cent of second-class roads in the Rhine Province and 45 per cent in Bavaria were under 4.5 m wide, and only 30.7 and 13.0 per cent had a dust-free surface ([Statistisches Jahrbuch 1939, tables 5 and 6](https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1939/pdf/514401303_0296.pdf)).
-- **Heavy surfaces.** Setts, concrete or heavy bitumen covered 55.5 per cent of Reichsstraßen (Rhine Province 63.7, Bavaria 41.0) and 21.9 per cent of first-class Landstraßen (Rhine Province 29.7, Bavaria 15.4) (doubtful figures, check) ([Statistisches Jahrbuch 1939, tables 3 and 4](https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1939/pdf/514401303_0295.pdf)).
+- **Heavy surfaces.** Heavy surfaces (setts, old cobbles, concrete, thick asphalt) covered 22 per cent of Reichsstraßen (Rhine Province 27, Bavaria 6) and 13 per cent of first-class Landstraßen (Rhine Province 7, Bavaria 2). With medium surfaces (thin tar or asphalt macadam) added, the shares are 55.5 per cent (63.7 and 41.0) and 21.9 per cent (29.7 and 15.4); the rest was plain or surface-dressed crushed stone ([Statistisches Jahrbuch 1939, tables 3 and 4](https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1939/pdf/514401303_0295.pdf)).
 - **Reading of the survey.** The researcher infers 5.5 to 6.5 m, about one and a half kit bays, for a village on a Reichsstraße, and under 4.5 m, about one kit bay and usually unsealed, for a village on a second-class road; Bavaria is the muddier and dustier region.
 - **Country-road section.** The classic *Chaussee* is a cambered metalled strip on a hand-packed stone base, flanked by drainage ditches, regular trees and milestones ([de.wikipedia: Chaussee](https://de.wikipedia.org/wiki/Chaussee)).
 - **Summer track.** Many country roads kept an unmetalled *Sommerweg* of sand, gravel or earth beside the hard strip into the 20th century ([de.wikipedia: Sommerweg](https://de.wikipedia.org/wiki/Sommerweg)).

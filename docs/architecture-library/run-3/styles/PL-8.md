@@ -59,7 +59,7 @@ The Upper Silesian coal basin: Nikiszowiec and Giszowiec in Katowice, built by t
 ## 7. Typical proportions
 
 - **Estate:** about 20 ha, planned for about 5,000 people ([slaskie.travel](https://slaskie.travel/poi/1715)); "some 1000 residences", a "standard residential tenement" of 165 flats, a typical flat "c. 63 m2" of two rooms and a kitchen, and a 4.4 ha park ([zabytek.pl: Nikiszowiec](https://zabytek.pl/en/obiekty/katowice-katowice-osiedle-robotnicze-nikiszowiec)).
-- **Block area:** "an average of 1300 m2" (same source) (doubtful figure, check: 165 flats of 63 m² on three storeys would need about 3,500 m² of footprint, 165 × 63 ÷ 3).
+- **Block area:** "an average of 1300 m2" (same source), which cannot be the built footprint: 165 flats of 63 m² on three storeys need about 3,500 m² (165 × 63 ÷ 3).
 - **Storeys:** three ([whitemad](https://www.whitemad.pl/en/nikiszowiec-an-unusual-workers-housing-estate-in-katowice/)).
 - **Not documented:** storey height, window sizes, axis spacing, block dimensions, brick format, roof pitch.
 

@@ -50,7 +50,7 @@ Danish Gothic runs from about 1250 to 1550, late Gothic from about 1400 ([lex.dk
 ## 7. Typical proportions
 
 - **Brick.** *Munkesten* about 27 × 13 × 9 cm ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)), "a little larger than modern bricks" ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
-- **Not measured.** Gable heights and widths and tower heights: not documented online. The Sassenpoort's "50. Meters" and "mostly trachyte and tuff" (doubtful figure, check) ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)).
+- **Not measured.** Gable heights and widths and tower heights: not documented online. The Sassenpoort is 50 m high in the English Wikipedia's data box, which gives no source ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)); much of its stone is trachyte and tuff ([nl.wikipedia: Sassenpoort](https://nl.wikipedia.org/wiki/Sassenpoort)).
 
 **Kit fit:** keep 350 cm storeys. Estimate: one stretcher plus one header is 27 + 13 = 40 cm, the kit wall, though no wall thickness was found; the stepped gable is a separate piece set on each gable bay.
 

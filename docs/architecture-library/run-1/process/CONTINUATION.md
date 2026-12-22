@@ -52,6 +52,10 @@
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
 
 ## Pass 8, source check (22 December 2026)
-- 537 cited pages requested again: 25 links repaired (11 of them to Internet Archive copies), 5 pages marked as removed, 22 passages corrected. No example was added or removed.
+- 537 cited pages requested again: 26 links repaired (11 of them to Internet Archive copies), 6 pages marked as removed, 22 passages corrected. No example was added or removed.
 - 42 pages could not be read from the cloud machine and are listed in `notes/depth_pass_8.md`, with every correction. The scripts are in `research/depth-pass-8/` of the project files.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 9, numbers in the style texts (22 December 2026)
+- 922 statements with a number compared with their cited pages, 9 passages corrected or settled, 2 working notes taken out. No example was added or removed. Details in `notes/depth_pass_9.md`; scripts in `research/depth-pass-9/` of the project files.
+- Numbers read from old scans deserve a look at the page image: the text layer misread one Dutch window pane (21½ for 27½ inches).

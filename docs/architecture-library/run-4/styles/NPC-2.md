@@ -52,7 +52,7 @@ Data: the `NPC-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 ## 6. Weather, atmosphere and palette
 
 - **May 1940.** At Calais fires were "fanned by a high wind" ([Ellis, ch. X](https://ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-10.html)).
-- **September 1944.** Weather held off the bombing of Calais until 24 September, made most Bomber Command sorties of 25 September abortive, and cut the opening air attack to 303 aircraft (doubtful figure, check) ([Stacey, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html)).
+- **September 1944.** Bad weather held off the bombing of Calais until the late afternoon of 24 September; on 25 September nearly 900 bombers set out, but most sorties were abortive and only 303 aircraft attacked ([Stacey, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html)).
 - **Climate.** The Artois heights behind the coast get over 1,000 mm of rain a year ([Atlas NPdC](https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/atlas-paysages-npdc.pdf)); against the south-westerly wind houses face south or south-east and turn a blind gable west ([Parc Opale guide](https://www.parc-opale.fr/bibliotheque/apprecier%20l'architecture%20traditionnelle%20-%20octobre%202018.pdf)).
 
 The two palette lines are a reading of the sources.
@@ -132,19 +132,19 @@ Late-spring palette (May 1940): fresh green hedges and orchards, white walls, re
 Type-specific sources, most important first; the country-wide lines in fields 3, 4 and 7 carry the common chapter's citations inline.
 
 - [Grand Site des Deux Caps: building and renovation guide (proreno.fr copy)](https://media.proreno.fr/storage/media/shares/pdf/00497/040_Construire_renover_2_Caps_Pas-de-Calais.pdf): the Wissant fisherman's house, farms, quarry-town houses, villas, banks and ditches, gates, relief. Read through a summarising tool.
-- [Parc naturel régional des Caps et Marais d'Opale: traditional architecture guide](https://www.parc-opale.fr/bibliotheque/apprecier%20l'architecture%20traditionnelle%20-%20octobre%202018.pdf): house form, windows, stone types, roofs, wind, roof pitch, chalk courses. Read through a summarising tool.
-- [Stacey: The Victory Campaign, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html): the September 1944 sieges, Boulogne's evacuation and bombing, the Gris-Nez batteries, Mimoyecques, weather, flooding, Mont Lambert's height. Read through a summarising tool.
+- [Parc naturel régional des Caps et Marais d'Opale: traditional architecture guide](https://www.parc-opale.fr/bibliotheque/apprecier%20l'architecture%20traditionnelle%20-%20octobre%202018.pdf): house form, windows, stone types, roofs, wind, roof pitch, chalk courses. Numbers compared with the page text, 22 December 2026.
+- [Stacey: The Victory Campaign, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html): the September 1944 sieges, Boulogne's evacuation and bombing, the Gris-Nez batteries, Mimoyecques, weather, flooding, Mont Lambert's height. Numbers compared with the page text, 22 December 2026.
 - [fr.wikipedia: Wissant](https://fr.wikipedia.org/wiki/Wissant): villas, German strongpoints, stakes, wreck, dunes and tides, liberation date. Read in full.
 - [fr.wikipedia: Batterie Todt](https://fr.wikipedia.org/wiki/Batterie_Todt): guns, dates, wall drawings. Read in full.
 - [fr.wikipedia: Audinghen](https://fr.wikipedia.org/wiki/Audinghen): 95% rebuilt, church of 1960, camouflage wood, garrison. Read in full.
 - [fr.wikipedia: Sangatte](https://fr.wikipedia.org/wiki/Sangatte): church of 1868, labour camp, Lindemann battery, shelling at the liberation. Read in full.
-- [en.wikipedia: Operation Wellhit](https://en.wikipedia.org/wiki/Operation_Wellhit): Boulogne terrain, defences, armour, Mont Lambert. Read through a summarising tool.
-- [Parc naturel régional des Caps et Marais d'Opale: bocage brochure](https://www.parc-opale.fr/bibliotheque/brochure%20bocage%20BD.pdf): bocage, orchards, livestock, sunken lanes, skittle alleys. Read through a summarising tool.
-- [Société géologique du Nord: sandstone teaching file](https://sgn.univ-lille.fr/fileadmin/user_upload/sgn/documents/Gres_-_Dossier_pedagogique.pdf): Boulonnais sandstone, ammonites, Marquise setts. Read through a summarising tool.
-- [Ellis: The War in France and Flanders, ch. X](https://ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-10.html): Boulogne and Calais in 1940, wind, rubble, ditches. Read through a summarising tool.
-- [en.wikipedia: Audinghen](https://en.wikipedia.org/wiki/Audinghen): the November 1943 bombing. Read through a summarising tool.
-- [en.wikipedia: Wissant](https://en.wikipedia.org/wiki/Wissant): location, flobarts. Read through a summarising tool.
-- [DREAL Hauts-de-France: Atlas des paysages NPdC](https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/atlas-paysages-npdc.pdf): the Boulonnais basin, Artois rainfall. Read through a summarising tool.
+- [en.wikipedia: Operation Wellhit](https://en.wikipedia.org/wiki/Operation_Wellhit): Boulogne terrain, defences, armour, Mont Lambert. Numbers compared with the page text, 22 December 2026.
+- [Parc naturel régional des Caps et Marais d'Opale: bocage brochure](https://www.parc-opale.fr/bibliotheque/brochure%20bocage%20BD.pdf): bocage, orchards, livestock, sunken lanes, skittle alleys. Numbers compared with the page text, 22 December 2026.
+- [Société géologique du Nord: sandstone teaching file](https://sgn.univ-lille.fr/fileadmin/user_upload/sgn/documents/Gres_-_Dossier_pedagogique.pdf): Boulonnais sandstone, ammonites, Marquise setts. Numbers compared with the page text, 22 December 2026.
+- [Ellis: The War in France and Flanders, ch. X](https://ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-10.html): Boulogne and Calais in 1940, wind, rubble, ditches. Numbers compared with the page text, 22 December 2026.
+- [en.wikipedia: Audinghen](https://en.wikipedia.org/wiki/Audinghen): the November 1943 bombing. Numbers compared with the page text, 22 December 2026.
+- [en.wikipedia: Wissant](https://en.wikipedia.org/wiki/Wissant): location, flobarts. Numbers compared with the page text, 22 December 2026.
+- [DREAL Hauts-de-France: Atlas des paysages NPdC](https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/atlas-paysages-npdc.pdf): the Boulonnais basin, Artois rainfall. Numbers compared with the page text, 22 December 2026.
 - [DREAL Hauts-de-France: Paris–Roubaix sett roads, phase 1](https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/phase-1-diagnostic-historique-et-paysage-reduit.pdf): regional sett-road dates. Read through a summarising tool.
 - [fr.wikipedia: Zone interdite (Seconde Guerre mondiale)](https://fr.wikipedia.org/wiki/Zone_interdite_(Seconde_Guerre_mondiale)): the coastal forbidden zone. Read in full.
 

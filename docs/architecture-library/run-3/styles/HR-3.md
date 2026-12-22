@@ -78,7 +78,7 @@ Fiume (Rijeka) port warehouse of 1881–1913. Croatian *lučko skladište* (port
 
 ## 10. Architects and builders
 
-- **Ferenc Pfaff.** Warehouse 17, for the Hungarian State Railways, built by the Budapest firm "Grunwald Testverek" (as relayed; Inference (the notes' reading): Grünwald testvérek, the Grünwald brothers) ([Rijeka Heritage: Warehouse no. 17](https://rijekaheritage.org/en/kj/luckoskladiste14)); the 1907 concrete skeleton of warehouse 31 ([Palinić and Bjelanović 2016](https://hrcak.srce.hr/file/251017)); "vjerojatno" (probably) the Metropolis concept ([Novi list](https://www.novilist.hr/?p=386613)) (attribution uncertain). His stations are in the shared HUHR-1.
+- **Ferenc Pfaff.** Warehouse 17, for the Hungarian State Railways, built by the Budapest firm "Grunwald Testverek" (probably Grünwald testvérek, the Grünwald brothers) ([Rijeka Heritage: Warehouse no. 17](https://rijekaheritage.org/en/kj/luckoskladiste14)); the 1907 concrete skeleton of warehouse 31 ([Palinić and Bjelanović 2016](https://hrcak.srce.hr/file/251017)); "vjerojatno" (probably) the Metropolis concept ([Novi list](https://www.novilist.hr/?p=386613)) (attribution uncertain). His stations are in the shared HUHR-1.
 - **Wahler (Wehler) and Rolberitz.** The MÁV engineers of Metropolis, 1909–13, with Ignác Bereny and Béla Enyedi linking its warehouses in 1914 ([Rijeka Heritage: Metropolis](https://rijekaheritage.org/en/kj/metropolis)).
 - **Lajos Luigi Burgstaller.** Warehouse 12; Vjenceslav Celligoi and István Bacsák designed warehouse 13 ([Rijeka Heritage: Port warehouses](https://rijekaheritage.org/en/kj/luckaskladista1315)).
 - **Richnitz.** Railway warehouse 31 (1881–82), altered by Gyula Hühn in 1895 ([Palinić and Bjelanović 2016](https://hrcak.srce.hr/file/251017)).

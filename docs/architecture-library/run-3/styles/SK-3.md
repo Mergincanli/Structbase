@@ -70,7 +70,7 @@ Central Slovakia, documented at Vlkolínec and Čičmany, both folk-architecture
 
 ## 10. Architects and builders
 
-Vlkolínec's houses are the work of anonymous village carpenters. At Čičmany the state supplied timber after 1921 on condition that houses followed the local style; Dušan Jurkovič supervised the rebuilding, František Faulhamer was the state supervisor, and the architects Merganc and Klimeš drew the 1923 type plans ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)); round 1's source said only that Jurkovič "enthusiastically contributed" ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)). The patterns were painted by the village women with straw brushes (same source).
+Vlkolínec's houses are the work of anonymous village carpenters. At Čičmany the state supplied timber after 1921 on condition that houses followed the local style; Dušan Jurkovič supervised the rebuilding, František Faulhamer was the state supervisor, and the architects Merganc and Klimeš drew the 1923 type plans ([Čičmany principles](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Cicmany/011_Cicmany_text.pdf)); another source says only that Jurkovič "enthusiastically contributed" ([Danglová 2013](https://www.sav.sk/journals/uploads/06071537dangl_cicm.pdf)). The patterns were painted by the village women with straw brushes (same source).
 
 ## 11. Real examples
 

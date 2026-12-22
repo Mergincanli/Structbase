@@ -120,18 +120,18 @@ Data: the `ARD-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 ## 11. Sources and confidence
 
 - [ULiège: Niessen, "Baukultur pour l'Eifel belge" (thesis)](https://matheo.uliege.be/bitstream/2268.2/5514/4/Anna%20NIESSEN_Baukultur%20pour%20l%27Eifel%20belge_TFE.pdf): farm share, the three farmhouse forms, roofs, village plans, hedges, damage to Recht and Mürringen, changed rebuilding. Read through a summarising tool (text read only to about p. 85).
-- [Parc naturel Hautes Fagnes–Eifel: landscape analysis, part II](https://botrange.be/wp-content/uploads/2021/11/2_Analyse-contextuelle_Partie-II_Anal._Evolutive_20.01.14.pdf): pasture, low hedges and wire, spruce planting, forest damage. Read through a summarising tool.
+- [Parc naturel Hautes Fagnes–Eifel: landscape analysis, part II](https://botrange.be/wp-content/uploads/2021/11/2_Analyse-contextuelle_Partie-II_Anal._Evolutive_20.01.14.pdf): pasture, low hedges and wire, spruce planting, forest damage. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Sankt Vith](https://de.wikipedia.org/wiki/Sankt_Vith): August and Christmas bombing, damage figures, Vennbahn, rebuilding. Read in full.
 - [Wikipedia (de): Rocherath-Krinkelt](https://de.wikipedia.org/wiki/Rocherath-Krinkelt): altitude, forests, church of 1907, two-thirds destroyed. Read in full.
 - [Wikipedia (en): Battle of Elsenborn Ridge](https://en.wikipedia.org/wiki/Battle_of_Elsenborn_Ridge): 16 December snowstorm, temperatures, frozen ground, roofed foxholes, Lanzerath. Read in full.
-- [Heritage Days 2023, East Belgium (brochure)](https://www.journeesdupatrimoine.be/wp-content/uploads/2023/08/jp2023-ostbelgien-bdef-6.pdf): white-plastered houses at Burg-Reuland, Recht-slate surrounds, straw roof. Read through a summarising tool.
-- [Heritage Days 2022, East Belgium (brochure)](https://www.journeesdupatrimoine.be/wp-content/uploads/2022/08/jp-2022-ostbelgien-brochure.pdf): Thommen church, St. Vith provisional housing and cinema. Read through a summarising tool.
-- [Heritage Days 2025, East Belgium (brochure)](https://www.journeesdupatrimoine.be/wp-content/uploads/2025/08/JP2025-brochure-web-ostbelgien.pdf): St. Vith church of 1954–59. Read through a summarising tool.
-- [Liberation Route: Hail of bombs for Christmas (St. Vith)](https://www.liberationroute.com/pois/1911/hale-of-bombs-for-christmas): August raid, liberation, Christmas bombing, casualties, Millionenberg. Read through a summarising tool.
-- [Wikipedia (en): St. Vith](https://en.wikipedia.org/wiki/St._Vith): road and rail junction, RAF raid, Büchel tower. Read through a summarising tool.
+- [Heritage Days 2023, East Belgium (brochure)](https://www.journeesdupatrimoine.be/wp-content/uploads/2023/08/jp2023-ostbelgien-bdef-6.pdf): white-plastered houses at Burg-Reuland, Recht-slate surrounds, straw roof. Numbers compared with the page text, 22 December 2026.
+- [Heritage Days 2022, East Belgium (brochure)](https://www.journeesdupatrimoine.be/wp-content/uploads/2022/08/jp-2022-ostbelgien-brochure.pdf): Thommen church, St. Vith provisional housing and cinema. Numbers compared with the page text, 22 December 2026.
+- [Heritage Days 2025, East Belgium (brochure)](https://www.journeesdupatrimoine.be/wp-content/uploads/2025/08/JP2025-brochure-web-ostbelgien.pdf): St. Vith church of 1954–59. Numbers compared with the page text, 22 December 2026.
+- [Liberation Route: Hail of bombs for Christmas (St. Vith)](https://www.liberationroute.com/pois/1911/hale-of-bombs-for-christmas): August raid, liberation, Christmas bombing, casualties, Millionenberg. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia (en): St. Vith](https://en.wikipedia.org/wiki/St._Vith): road and rail junction, RAF raid, Büchel tower. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Hohes Venn](https://de.wikipedia.org/wiki/Hohes_Venn): roofs down to the ground, house-high hedges, climate figures. Read in full.
 - [Wikipedia (de): Monschauer Heckenland](https://de.wikipedia.org/wiki/Monschauer_Heckenland): beech hedge size and winter leaves, arched gateways. Read in full.
-- [Naturpark Nordeifel: Monschau hedge country leaflet](https://www.naturpark-eifel.de/cache/dl-Faltblatt-Monschauer-Heckenlandschaft-fa9c8ce17f82ffdde647a4ae2db33f8c.pdf): the lower hedge heights. Read through a summarising tool.
+- [Naturpark Nordeifel: Monschau hedge country leaflet](https://www.naturpark-eifel.de/cache/dl-Faltblatt-Monschauer-Heckenlandschaft-fa9c8ce17f82ffdde647a4ae2db33f8c.pdf): the lower hedge heights. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (fr): Sourbrodt](https://fr.wikipedia.org/wiki/Sourbrodt): hornbeam house hedges, station, wayside cross. Read in full.
 - [Wikipedia (de): Recht](https://de.wikipedia.org/wiki/Recht_(Sankt_Vith)): Recht slate, bake-house, onion-domed tower, railway. Read in full.
 - [Wikipedia (de): Büllingen](https://de.wikipedia.org/wiki/B%C3%BCllingen): villages almost wholly destroyed. Read in full.
@@ -140,12 +140,12 @@ Data: the `ARD-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 - [Wikipedia (de): Wirtzfeld](https://de.wikipedia.org/wiki/Wirtzfeld): altitude. Read in full.
 - [Wikipedia (en): Battle of St. Vith](https://en.wikipedia.org/wiki/Battle_of_St._Vith): Andler streets, snow, ice and mud. Read in full.
 - [Wikipedia (de): Ardennenoffensive](https://de.wikipedia.org/wiki/Ardennenoffensive): mild opening week. Read in full.
-- [Geological Survey of Belgium: schist heritage around Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf): Recht lintels and grave crosses. Read through a summarising tool.
-- [HyperWar: Cole, The Ardennes, ch. III](https://ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-3.html): the High Fens tableland. Read through a summarising tool.
-- [HyperWar: Cole, The Ardennes, ch. XXV](https://ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-25.html): 22 December rain and mud, weather sequence. Read through a summarising tool.
-- [Sons of Liberty Museum: Cole, ch. XXV, second copy](https://www.sonsoflibertymuseum.org/wwii-ardennes-battle-of-the-bulge-ch25.html): St. Vith in the open. Read through a summarising tool.
-- [HyperWar: MacDonald, The Last Offensive, ch. II](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-2.html): High Fens height, re-entry into St. Vith, January snow. Read through a summarising tool.
-- [Willems, ULiège thesis on Ardennes destruction and reconstruction](https://matheo.uliege.be/bitstream/2268.2/18267/7/M%c3%a9moire_MattiaWillems_s181432.pdf): the 98% figure for St. Vith. Read through a summarising tool.
+- [Geological Survey of Belgium: schist heritage around Vielsalm](https://gsb.naturalsciences.be/wp-content/uploads/2026/03/4-7-Le-patrimoine-en-schiste-dans-la-region-de-Vielsalm.pdf): Recht lintels and grave crosses. Numbers compared with the page text, 22 December 2026.
+- [HyperWar: Cole, The Ardennes, ch. III](https://ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-3.html): the High Fens tableland. Numbers compared with the page text, 22 December 2026.
+- [HyperWar: Cole, The Ardennes, ch. XXV](https://ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-25.html): 22 December rain and mud, weather sequence. Numbers compared with the page text, 22 December 2026.
+- [Sons of Liberty Museum: Cole, ch. XXV, second copy](https://www.sonsoflibertymuseum.org/wwii-ardennes-battle-of-the-bulge-ch25.html): St. Vith in the open. Numbers compared with the page text, 22 December 2026.
+- [HyperWar: MacDonald, The Last Offensive, ch. II](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-2.html): High Fens height, re-entry into St. Vith, January snow. Numbers compared with the page text, 22 December 2026.
+- [Willems, ULiège thesis on Ardennes destruction and reconstruction](https://matheo.uliege.be/bitstream/2268.2/18267/7/M%c3%a9moire_MattiaWillems_s181432.pdf): the 98% figure for St. Vith. Numbers compared with the page text, 22 December 2026.
 - Country-wide lines in fields 3, 4 and 7, and the 95% figure for St. Vith, come from the common chapter and carry its citations.
 
 **Confidence: Medium.** Farmhouse forms, village plans, hedges and the destruction of St. Vith and Krinkelt-Rocherath are well sourced; wall finish and colour are documented only for the southern villages, and no building, hedge or street dimension was found on the Belgian side.

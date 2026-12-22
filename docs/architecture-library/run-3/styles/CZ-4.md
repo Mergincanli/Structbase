@@ -140,7 +140,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 - [Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží): the Fanta building, dome sculpture, train shed figures and makers.
 - [Wikipedia (de): Praha hlavní nádraží](https://de.wikipedia.org/wiki/Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD): the renovation from 2006.
 - [ÚÚR: stavební regulace](https://www.uur.cz/media/l5cllrc2/06-stavebni-regulace.pdf): the 1886 Prague building code: floors, height rules, clear room height, street widths.
-- [ZČU thesis: Pražské stavební předpisy](https://dspace5.zcu.cz/bitstream/11025/57021/1/DP_ZCU_Praz_ske_%20stavebni_%20pr_edpisy.pdf): the same code read in round 1.
+- [ZČU thesis: Pražské stavební předpisy](https://dspace5.zcu.cz/bitstream/11025/57021/1/DP_ZCU_Praz_ske_%20stavebni_%20pr_edpisy.pdf): the same building code.
 - [Wikipedia: Bombing of Prague](https://en.wikipedia.org/wiki/Bombing_of_Prague): districts hit on 14 February 1945.
 - [Prague City Gallery (GHMP): kandelábry](https://www.ghmp.cz/wp-content/uploads/2020/12/kandelabry.pdf): 9,000 gas lamps in 1940.
 - [Radio Prague International: traffic cops and semaphores](https://english.radio.cz/node/8110195): traffic lights, the Wenceslas Square tram platform, the wartime change to signals on posts.

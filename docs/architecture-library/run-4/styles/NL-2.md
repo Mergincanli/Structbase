@@ -116,13 +116,13 @@ Season: late September 1944, the week of the battle.
 
 ## 11. Sources and confidence
 
-- [DBNL: Monumenten in Nederland, Gelderland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php): country houses, villas, shops, farm, water tower, memorials, parks, street names, 1944 losses, post-war infill. Read through a summarising tool.
+- [DBNL: Monumenten in Nederland, Gelderland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php): country houses, villas, shops, farm, water tower, memorials, parks, street names, 1944 losses, post-war infill. Numbers compared with the page text, 22 December 2026.
 - [RCE: Rapport wederopbouwkernen, deel II (2007)](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf): Renkum damage and its 1950 plan. Read through a summarising tool.
-- [Airborne Museum: De Slag om Arnhem](https://www.airbornemuseum.nl/app/uploads/De-Slag-om-Arnhem.pdf): evacuation, looting, return in May 1945. Read through a summarising tool.
-- [Imperial War Museums: The story of Operation Market Garden in photos](https://www.iwm.org.uk/history/the-story-of-operation-market-garden-in-photos): captions for the drop, Oosterbeek and the bridge ramp; photos not viewed. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): town sizes, hill mass, weather on 17 September. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): weather by day, perimeter size. Read through a summarising tool.
-- [DBNL: Dutch farm-type study, ch. V, De hallehuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0046.php): the small Veluwe farm. Read through a summarising tool.
+- [Airborne Museum: De Slag om Arnhem](https://www.airbornemuseum.nl/app/uploads/De-Slag-om-Arnhem.pdf): evacuation, looting, return in May 1945. Numbers compared with the page text, 22 December 2026.
+- [Imperial War Museums: The story of Operation Market Garden in photos](https://www.iwm.org.uk/history/the-story-of-operation-market-garden-in-photos): captions for the drop, Oosterbeek and the bridge ramp; photos not viewed. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): town sizes, hill mass, weather on 17 September. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): weather by day, perimeter size. Numbers compared with the page text, 22 December 2026.
+- [DBNL: Dutch farm-type study, ch. V, De hallehuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0046.php): the small Veluwe farm. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Evacuatie van Arnhem](https://nl.wikipedia.org/wiki/Evacuatie_van_Arnhem): order date, numbers, looting, return. Read in full.
 - [Wikipedia (nl): Arnhemse tram](https://nl.wikipedia.org/wiki/Arnhemse_tram): gauge, Oosterbeek lines, end of service, depot fire. Read in full.
 - [Wikipedia (nl): Arnhemse trolleybus](https://nl.wikipedia.org/wiki/Arnhemse_trolleybus): trolleybuses from 1949. Read in full.
@@ -133,12 +133,12 @@ Season: late September 1944, the week of the battle.
 - [Wikipedia (nl): Wolfheze](https://nl.wikipedia.org/wiki/Wolfheze): institutions, hospital bombed. Read in full.
 - [Wikipedia (nl): Renkum (plaats)](https://nl.wikipedia.org/wiki/Renkum_(plaats)): paper mills, brickworks. Read in full.
 - [Wikipedia (nl): Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth): Heveadorp in the Seelbeek valley. Read in full.
-- [Wikipedia (en): Battle of Arnhem](https://en.wikipedia.org/wiki/Arnhem_1944): perimeter, terrain, named buildings, evacuation dates, civilian deaths, bridge. Read through a summarising tool.
-- [Wikipedia (en): Oosterbeek](https://en.wikipedia.org/wiki/Oosterbeek): Lower and Upper Village, higher ground. Read through a summarising tool.
+- [Wikipedia (en): Battle of Arnhem](https://en.wikipedia.org/wiki/Arnhem_1944): perimeter, terrain, named buildings, evacuation dates, civilian deaths, bridge. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia (en): Oosterbeek](https://en.wikipedia.org/wiki/Oosterbeek): Lower and Upper Village, higher ground. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Klinker (steen)](https://nl.wikipedia.org/wiki/Klinker_(steen)): paving brick. Read in full.
 - [Wikipedia (nl): Fietspad](https://nl.wikipedia.org/wiki/Fietspad): no red cycle paths before about 1980. Read in full.
-- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): signposts hidden in 1940 and put back. Read through a summarising tool.
-- [ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/de-paddenstoel-wegwijzericoon-in-het-landschap): mushroom signpost history. Read through a summarising tool.
+- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): signposts hidden in 1940 and put back. Numbers compared with the page text, 22 December 2026.
+- [ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/de-paddenstoel-wegwijzericoon-in-het-landschap): mushroom signpost history. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Paddenstoel (wegwijzer)](https://nl.wikipedia.org/wiki/Paddenstoel_(wegwijzer)): mushroom dates and post-war models. Read in full.
 - [Wikipedia (nl): Verduistering (oorlog)](https://nl.wikipedia.org/wiki/Verduistering_(oorlog)): blackout. Cited through the common chapter; reading method not recorded there.
 - [Lone Sentry: TM-E 30-451, defense of towns](https://lonesentry.com/manuals/tme30/ch4sec5sub4.html): German house defence. Cited through the common chapter; reading method not recorded there.

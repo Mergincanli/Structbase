@@ -61,7 +61,7 @@ Great Plain (Alföld) peasant and market-town house: Hungarian *középmagyar h�
 - **Porch parapet.** 120–140 cm high (same source).
 - **Plots.** Rákóczi sugárút 20 is 30 m wide and 70–75 m long; plots ran to 150–600 *négyszögöl* (square fathoms) (same source); estimate: at 3.6 m² each, 540–2,160 m².
 - **Wall lifts.** Swallow walling rose in lifts of about 1 m ([Balassa and Ortutay: walling](https://mek.oszk.hu/02700/02790/html/41.html)).
-- **Sunken floor.** The lower room lies some 30–40 cm below ground ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)) (doubtful figure, check: garbled in the scan).
+- **Sunken floor.** The lower room lies some 30–40 cm below ground ([Csete 2000](https://www.epa.oszk.hu/01500/01577/00021/pdf/bmmk_2000_197-222.pdf)).
 - **Not documented online.** Roof pitch, eaves height, wall thickness, column spacing and porch depth.
 
 **Kit fit:** One storey whose wall height is not documented online: measure eaves and ridge at the Szentendre open-air museum before setting it. The depths do not fit a 400 cm bay: build a 500 cm body piece plus a 100–200 cm porch strip (together the documented 6–7 m), room walls of 450 and 650 cm, a 200 cm kitchen piece and a 120–140 cm parapet between porch columns; rotate houses 10–20° for a sawtooth street; a 30 m plot is 7.5 bays of frontage (30 m ÷ 4 m).

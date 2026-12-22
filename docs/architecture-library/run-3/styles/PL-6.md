@@ -34,7 +34,7 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
 
 - **Talowski's skyline:** Pod Pająkiem's flat front is "topped with crenellation and a parapet with two gables", with a polygonal corner turret under a tented sheet-metal roof, a bay window under a tiled roof and a main roof of ceramic tiles on a timber queen-post truss ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
 - **Globe tower:** Pod Globusem has a "corner tower with an illuminated clock and an openwork globe on its top" ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)) and a gable with the Zakopane sun motif ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)).
-- **Art pavilion:** the Palace of Art is a rectangular pavilion with two projecting bays (*ryzality*) on its long sides, its main hall lit by "a glazed mansard roof" ([Gellner 2015, Krzysztofory](https://muzeumkrakowa.pl/plik-do-pobrania/567)), "inspired by ancient Greek grand temples" ([krakow-info: Palace of Art](https://www.krakow-info.com/ArtPalac.htm)); round 1's dome is not confirmed by any source.
+- **Art pavilion:** the Palace of Art is a rectangular pavilion with two projecting bays (*ryzality*) on its long sides, its main hall lit by "a glazed mansard roof" ([Gellner 2015, Krzysztofory](https://muzeumkrakowa.pl/plik-do-pobrania/567)), "inspired by ancient Greek grand temples" ([krakow-info: Palace of Art](https://www.krakow-info.com/ArtPalac.htm)); no source confirms a dome.
 
 ## 5. Facade
 

@@ -45,7 +45,7 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
 
 ## 6. Signature details
 
-- **Sculpture.** Hildo Krop's stone and brick details ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)) and "small, carved windmills and other flourishes" set into Het Schip's front ([Getty: Het Schip](https://www.getty.edu/foundation/pdfs/kim/het_schip_amsterdam_english.pdf)); captions on its Wikipedia page name a brick sculpture at the Spaarndammerplantsoen corner, a brick emblem of the housing society Eigen Haard and a post-office telephone cell marked "Spreek" ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)).
+- **Sculpture.** Hildo Krop's stone and brick details ([Brick Bulletin: Het Schip](https://www.brick.org.uk/brick-bulletin/het-schip-amsterdam)) and "small, carved windmills and other flourishes" set into Het Schip's front ([Getty: Het Schip](https://media.getty.edu/Text/1acebb74-1da7-5375-9846-436417e25640.pdf)); captions on its Wikipedia page name a brick sculpture at the Spaarndammerplantsoen corner, a brick emblem of the housing society Eigen Haard and a post-office telephone cell marked "Spreek" ([Het Schip, Wikipedia](https://en.wikipedia.org/wiki/Het_Schip)).
 
 **Street furniture:** Piet Kramer's brick canal bridges, more than 500 drawn and 220 built, often with his own bridge houses, ironwork and landscaping and sculpture by Hildo Krop ([Piet Kramer, Wikipedia](https://en.wikipedia.org/wiki/Piet_Kramer)); the 1915 cast-iron *Amsterdammertje* bollard ([Amsterdammertje, Wikipedia](https://en.wikipedia.org/wiki/Amsterdammertje)); the state telephone kiosk designed in 1932 ([nl.wikipedia: Telefooncel](https://nl.wikipedia.org/wiki/Telefooncel)); windowless brick transformer houses with heavy steel doors ([nl.wikipedia: Transformatorhuisje](https://nl.wikipedia.org/wiki/Transformatorhuisje)).
 
@@ -60,7 +60,7 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
 ## 8. Damaged and ruined look
 
 - **Layers.** Housing stands on load-bearing brick walls; the Scheepvaarthuis has a concrete skeleton by Bureau Van Gendt with brick as decoration; cavity walls and steel or concrete let fronts be shaped freely ([KNB Baksteen 68](https://www.knb-keramiek.nl/media/192744/baksteen_68_100_jaar_amsterdamse_school.pdf)).
-- **Repairs.** Het Schip's conservation plan covered the "restoration of damaged and missing elements" ([Getty: Het Schip](https://www.getty.edu/foundation/pdfs/kim/het_schip_amsterdam_english.pdf)).
+- **Repairs.** Het Schip's conservation plan covered the "restoration of damaged and missing elements" ([Getty: Het Schip](https://media.getty.edu/Text/1acebb74-1da7-5375-9846-436417e25640.pdf)).
 - **War damage.** Not documented online. Estimate: a burnt block loses its timber floors and roofs and leaves thin, highly decorated brick skins with unbraced towers and corner bays; the Scheepvaarthuis would keep its concrete frame with the brick skin torn away.
 
 ## 9. Weathering and vegetation
@@ -129,7 +129,7 @@ Active from about 1910 to about 1930: the Scheepvaarthuis (1912) counts as its s
 - [Monumenten in Nederland: Noord-Holland, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php): barrel corner bays, ladder windows, brick volumes, Andijk.
 - [Het Schip (Wikipedia)](https://en.wikipedia.org/wiki/Het_Schip): address, uses, register number, captions.
 - [Piet Kramer (Wikipedia)](https://en.wikipedia.org/wiki/Piet_Kramer): bridges, De Dageraad, Bijenkorf, Plan Zuid and West.
-- [Getty Foundation: Het Schip (Keeping It Modern, PDF)](https://www.getty.edu/foundation/pdfs/kim/het_schip_amsterdam_english.pdf) and [Getty: Het Schip report page](https://getty.edu/foundation/initiatives/current/keeping_it_modern/report_library/het_schip.html): carved flourishes, repairs, dates.
+- [Getty Foundation: Het Schip (Keeping It Modern, PDF)](https://media.getty.edu/Text/1acebb74-1da7-5375-9846-436417e25640.pdf) and [Getty: Het Schip report page](https://getty.edu/foundation/initiatives/current/keeping_it_modern/report_library/het_schip.html): carved flourishes, repairs, dates.
 - [funda: Henriëtte Ronnerstraat 17-4](https://www.funda.nl/detail/koop/amsterdam/appartement-henriette-ronnerstraat-17-4/43234076/print) and [funda: Henriëtte Ronnerplein 5-2](https://www.funda.nl/en/detail/koop/amsterdam/appartement-henriette-ronnerplein-5-2/43829351): 1923 date, levels, combination roof (single buildings).
 - [Monumenten in Nederland: Overijssel, style introduction (DBNL)](https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0004.php): Deventer cinema, Enschede bank.
 - [PIE 08: Watertorens in Nederland (PDF)](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_08_watertorens_in_nederland.pdf): Amsterdam School water towers.

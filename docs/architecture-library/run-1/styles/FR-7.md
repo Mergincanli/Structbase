@@ -55,7 +55,7 @@ Towns of the 1914–18 front in Marne, Aisne and Pas-de-Calais. Reims saw the st
 
 - **Storeys and bays.** Shop plus two storeys and an attic, or shop plus three storeys under a terrace; three bays at 10 rue Saint-Aubert, six at the Maison Bleue ([POP IA62001383](https://pop.culture.gouv.fr/notice/merimee/IA62001383); [POP IA62001469](https://pop.culture.gouv.fr/notice/merimee/IA62001469); [POP IA62001419](https://pop.culture.gouv.fr/notice/merimee/IA62001419)).
 - **Widened streets.** Arras's plan under the Cornudet law of April 1919 widened and straightened 60 streets, squares and boulevards and was approved in 1924 ([Arras dossier](https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/cc6af489-d314-4e31-8772-e8e9b642d642/recensement-du-patrimoine-art-deco-d-arras-dossier-de-presentation.pdf)).
-- **Department store.** The Nouvelles Galeries is R+3 and about 26 m tall, an estimate on a crowd-sourced database (doubtful figure, check) ([pss-archi](https://www.pss-archi.eu/immeubles/FR-02691-72234.html)).
+- **Department store.** The Nouvelles Galeries is R+3 and, by the estimate of a crowd-sourced database, about 26 m tall ([pss-archi](https://www.pss-archi.eu/immeubles/FR-02691-72234.html)).
 - **Not found.** Storey heights, bay widths and plot widths in metres.
 
 **Kit fit:** Use the 350 cm storey for three or four storeys with three interchangeable caps: slate mansard, pitched roof with dormer, flat terrace. Estimate: three 400 cm bays make a 12 m front, wide for Arras, so real bays are probably narrower. The store's 26 m over four levels is 6.5 m a level (26 ÷ 4), so the figure probably includes a roof feature; measure before making a tall shop storey.

@@ -121,17 +121,17 @@ Data: the `RHL-1` row of [run4_village_types.csv](../run4_village_types.csv) and
 - [Wikipedia (de): Liste der Baudenkmäler in Hürtgenwald](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%BCrtgenwald): surviving houses, crosses, chapels, well, Bergstein church. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Simmerath](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Simmerath): Winkelhof farms by village, Westwall items. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Höfen](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%B6fen): house-and-hedge units, crosses, bunkers, 1944 field positions. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 15](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-15.html): terrain, forest, weather, field works, photo captions. Read through a summarising tool.
-- [US Army in WWII: Three Battles, "Objective: Schmidt"](https://ibiblio.org/hyperwar/USA/USA-SS-Three/USA-SS-Three-III-1.html): Vossenack on 2 November 1944. Read through a summarising tool.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 26](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-26.html): Monschau corridor, December weather. Read through a summarising tool.
-- [LVR KuLaDig: Erinnerungslandschaft Hürtgenwald](https://www.kuladig.de/Objektansicht/Drucken/O-101001-20140825-2): destroyed villages, battle dates, 1947 fires. Read through a summarising tool.
-- [LVR KuLaDig: Pfarrkirche St. Josef, Vossenack](https://www.kuladig.de/Objektansicht/Drucken/KLD-332600): street village, church and its rebuild. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 15](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-15.html): terrain, forest, weather, field works, photo captions. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: Three Battles, "Objective: Schmidt"](https://ibiblio.org/hyperwar/USA/USA-SS-Three/USA-SS-Three-III-1.html): Vossenack on 2 November 1944. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 26](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-26.html): Monschau corridor, December weather. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Erinnerungslandschaft Hürtgenwald](https://www.kuladig.de/Objektansicht/Drucken/O-101001-20140825-2): destroyed villages, battle dates, 1947 fires. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Pfarrkirche St. Josef, Vossenack](https://www.kuladig.de/Objektansicht/Drucken/KLD-332600): street village, church and its rebuild. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Winkelhof (Haustyp)](https://de.wikipedia.org/wiki/Winkelhof_(Haustyp)): the L-shaped farm and its Eifel type. Read in full.
 - [Wikipedia (de): Großhau](https://de.wikipedia.org/wiki/Gro%C3%9Fhau): 90 per cent destruction, slate pits, slate edging. Read in full.
 - Städteregion Aachen: Unterwegs in Höfen, Heckenweg (page since removed): hedge dimensions, field hedges. Read through a summarising tool.
-- [Naturpark Eifel: Monschauer Heckenlandschaft leaflet](https://www.naturpark-eifel.de/cache/dl-Faltblatt-Monschauer-Heckenlandschaft-fa9c8ce17f82ffdde647a4ae2db33f8c.pdf): hedge dimensions and species. Read through a summarising tool.
-- [Wikipedia: Monschau Hedge Land](https://en.wikipedia.org/wiki/Monschau_Hedge_Land): hedge villages, winter leaves. Read through a summarising tool.
-- [Stadt Mechernich: Geschichte der Straßen des Kernortes](https://www.mechernich.de/fileadmin/user_upload/stadt-mechernich/rathaus-und-politik/dienstleistungen-der-verwaltung/Archiv/Geschichte_der_Stra%C3%9Fen_des_Kernortes_Mechernich_Dorfstra%C3%9Fe_Turmhofstra%C3%9Fe_Bilder.pdf): 1925 basalt street, 1846 roof coverings. Read through a summarising tool.
+- [Naturpark Eifel: Monschauer Heckenlandschaft leaflet](https://www.naturpark-eifel.de/cache/dl-Faltblatt-Monschauer-Heckenlandschaft-fa9c8ce17f82ffdde647a4ae2db33f8c.pdf): hedge dimensions and species. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Monschau Hedge Land](https://en.wikipedia.org/wiki/Monschau_Hedge_Land): hedge villages, winter leaves. Numbers compared with the page text, 22 December 2026.
+- [Stadt Mechernich: Geschichte der Straßen des Kernortes](https://www.mechernich.de/fileadmin/user_upload/stadt-mechernich/rathaus-und-politik/dienstleistungen-der-verwaltung/Archiv/Geschichte_der_Stra%C3%9Fen_des_Kernortes_Mechernich_Dorfstra%C3%9Fe_Turmhofstra%C3%9Fe_Bilder.pdf): 1925 basalt street, 1846 roof coverings. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Höckerlinie](https://de.wikipedia.org/wiki/H%C3%B6ckerlinie): dragon's-teeth models. Read in full.
 - [Wikimedia Commons: Bild 37, Ortstafel (Vorderseite), StVO 1937](https://commons.wikimedia.org/wiki/File:Bild_37_-_Ortstafel_(Vorderseite),_StVO_1937.svg): place-name board size and redrawn colours. Read in full.
 

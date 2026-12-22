@@ -124,17 +124,17 @@ The German Rhineland was fought over from the first breach of the Westwall in Se
 - [Wikipedia (de): Liste der Baudenkmäler in Hürtgenwald](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%BCrtgenwald): surviving houses, crosses, chapels, well, Bergstein church. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Simmerath](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Simmerath): Winkelhof farms by village, Westwall items. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Höfen](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%B6fen): house-and-hedge units, crosses, bunkers, 1944 field positions. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 15](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-15.html): terrain, forest, weather, field works, photo captions. Read through a summarising tool.
-- [US Army in WWII: Three Battles, "Objective: Schmidt"](https://ibiblio.org/hyperwar/USA/USA-SS-Three/USA-SS-Three-III-1.html): Vossenack on 2 November 1944. Read through a summarising tool.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 26](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-26.html): Monschau corridor, December weather. Read through a summarising tool.
-- [LVR KuLaDig: Erinnerungslandschaft Hürtgenwald](https://www.kuladig.de/Objektansicht/Drucken/O-101001-20140825-2): destroyed villages, battle dates, 1947 fires. Read through a summarising tool.
-- [LVR KuLaDig: Pfarrkirche St. Josef, Vossenack](https://www.kuladig.de/Objektansicht/Drucken/KLD-332600): street village, church and its rebuild. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 15](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-15.html): terrain, forest, weather, field works, photo captions. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: Three Battles, "Objective: Schmidt"](https://ibiblio.org/hyperwar/USA/USA-SS-Three/USA-SS-Three-III-1.html): Vossenack on 2 November 1944. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 26](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-26.html): Monschau corridor, December weather. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Erinnerungslandschaft Hürtgenwald](https://www.kuladig.de/Objektansicht/Drucken/O-101001-20140825-2): destroyed villages, battle dates, 1947 fires. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Pfarrkirche St. Josef, Vossenack](https://www.kuladig.de/Objektansicht/Drucken/KLD-332600): street village, church and its rebuild. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Winkelhof (Haustyp)](https://de.wikipedia.org/wiki/Winkelhof_(Haustyp)): the L-shaped farm and its Eifel type. Read in full.
 - [Wikipedia (de): Großhau](https://de.wikipedia.org/wiki/Gro%C3%9Fhau): 90 per cent destruction, slate pits, slate edging. Read in full.
 - Städteregion Aachen: Unterwegs in Höfen, Heckenweg (page since removed): hedge dimensions, field hedges. Read through a summarising tool.
-- [Naturpark Eifel: Monschauer Heckenlandschaft leaflet](https://www.naturpark-eifel.de/cache/dl-Faltblatt-Monschauer-Heckenlandschaft-fa9c8ce17f82ffdde647a4ae2db33f8c.pdf): hedge dimensions and species. Read through a summarising tool.
-- [Wikipedia: Monschau Hedge Land](https://en.wikipedia.org/wiki/Monschau_Hedge_Land): hedge villages, winter leaves. Read through a summarising tool.
-- [Stadt Mechernich: Geschichte der Straßen des Kernortes](https://www.mechernich.de/fileadmin/user_upload/stadt-mechernich/rathaus-und-politik/dienstleistungen-der-verwaltung/Archiv/Geschichte_der_Stra%C3%9Fen_des_Kernortes_Mechernich_Dorfstra%C3%9Fe_Turmhofstra%C3%9Fe_Bilder.pdf): 1925 basalt street, 1846 roof coverings. Read through a summarising tool.
+- [Naturpark Eifel: Monschauer Heckenlandschaft leaflet](https://www.naturpark-eifel.de/cache/dl-Faltblatt-Monschauer-Heckenlandschaft-fa9c8ce17f82ffdde647a4ae2db33f8c.pdf): hedge dimensions and species. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Monschau Hedge Land](https://en.wikipedia.org/wiki/Monschau_Hedge_Land): hedge villages, winter leaves. Numbers compared with the page text, 22 December 2026.
+- [Stadt Mechernich: Geschichte der Straßen des Kernortes](https://www.mechernich.de/fileadmin/user_upload/stadt-mechernich/rathaus-und-politik/dienstleistungen-der-verwaltung/Archiv/Geschichte_der_Stra%C3%9Fen_des_Kernortes_Mechernich_Dorfstra%C3%9Fe_Turmhofstra%C3%9Fe_Bilder.pdf): 1925 basalt street, 1846 roof coverings. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Höckerlinie](https://de.wikipedia.org/wiki/H%C3%B6ckerlinie): dragon's-teeth models. Read in full.
 - [Wikimedia Commons: Bild 37, Ortstafel (Vorderseite), StVO 1937](https://commons.wikimedia.org/wiki/File:Bild_37_-_Ortstafel_(Vorderseite),_StVO_1937.svg): place-name board size and redrawn colours. Read in full.
 
@@ -258,18 +258,18 @@ Further country-wide sources are cited in place; the common chapter lists them.
 - [Wikipedia (de): Liste der Baudenkmäler in Linnich](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Linnich): street farms, gateways, crosses, pumps, bay counts. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Titz](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Titz): courtyard farms, half-timber, obelisk, pebble yards. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Aldenhoven](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Aldenhoven): brick farms, pebble paving in yards and gateways. Read in full.
-- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024): dark-brown brick, street villages, skyline features. Read through a summarising tool.
-- [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): isolated four-sided farms, fire ponds, milestones. Read through a summarising tool.
-- [LVR KuLaDig: Hofanlage Hanselaer, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49305-20120605-7): the Lower Rhine T-house. Read through a summarising tool.
-- [LVR KuLaDig: Hofanlage Bennepstraße 8, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49304-20120605-6): a second T-house. Read through a summarising tool.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 22](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-22.html): Roer plain, village strongpoints, November weather. Read through a summarising tool.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): Wurm valley, Übach, camouflaged pillbox. Read through a summarising tool.
-- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Reichswald, floods, Kleve and Goch. Read through a summarising tool.
+- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024): dark-brown brick, street villages, skyline features. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): isolated four-sided farms, fire ponds, milestones. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Hofanlage Hanselaer, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49305-20120605-7): the Lower Rhine T-house. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Hofanlage Bennepstraße 8, Kalkar](https://www.kuladig.de/Objektansicht/Drucken/O-49304-20120605-6): a second T-house. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 22](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-22.html): Roer plain, village strongpoints, November weather. Numbers compared with the page text, 22 December 2026.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): Wurm valley, Übach, camouflaged pillbox. Numbers compared with the page text, 22 December 2026.
+- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Reichswald, floods, Kleve and Goch. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Luftangriffe auf Düren](https://de.wikipedia.org/wiki/Luftangriffe_auf_D%C3%BCren): Düren raid figures and losses. Read in full.
 - [Wikipedia (de): Kleve](https://de.wikipedia.org/wiki/Kleve): raids, share destroyed, deaths. Read in full.
 - [Wikipedia (de): Jülich](https://de.wikipedia.org/wiki/J%C3%BClich): 97 per cent, Renaissance plan. Read in full.
-- [LVR KuLaDig: Stadt Düren](https://www.kuladig.de/Objektansicht/Drucken/KLD-296860): 99 per cent, 1950s rebuild. Read through a summarising tool.
-- [WW2 Aerial Recon Studies: The U.S. Army Roer River offensive, November 1944](https://www.ww2aerialreconstudies.com/western-front/the-u.s.-army-roer-river-offensive%2C-november-1944): mud, tank wrecks, captioned air photos. Read through a summarising tool.
+- [LVR KuLaDig: Stadt Düren](https://www.kuladig.de/Objektansicht/Drucken/KLD-296860): 99 per cent, 1950s rebuild. Numbers compared with the page text, 22 December 2026.
+- [WW2 Aerial Recon Studies: The U.S. Army Roer River offensive, November 1944](https://www.ww2aerialreconstudies.com/western-front/the-u.s.-army-roer-river-offensive%2C-november-1944): mud, tank wrecks, captioned air photos. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Hallenhaus](https://de.wikipedia.org/wiki/Hallenhaus): hall-house bays. Read in full.
 
 Further country-wide sources are cited in place; the common chapter lists them.
@@ -330,7 +330,7 @@ Further country-wide sources are cited in place; the common chapter lists them.
 
 #### 7. Wartime state, 1944–45
 
-- **No town-wide figure.** No source gives a share of houses destroyed for any of these towns. Remagen was heavily bombed for its rail junction ([KuLaDig: Stadt Remagen](https://www.kuladig.de/Objektansicht/Drucken/O-98153-20140805-3)) but spared "even worse damage" by its quick capture ([Remagen history extract](https://www.remagen.de/images/004_2019_Tourismus/GeschichteUNESCOWelterbe/An_extract_from_the_history_of_Remagen.pdf)); the researcher infers scattered rather than area destruction.
+- **No town-wide figure.** No source gives a share of houses destroyed for any of these towns. Remagen was heavily bombed for its rail junction ([KuLaDig: Stadt Remagen](https://www.kuladig.de/Objektansicht/Drucken/O-98153-20140805-3)) but spared "even worse damage" by its quick capture ([Remagen history extract](https://web.archive.org/web/20240529115331/https://www.remagen.de/images/004_2019_Tourismus/GeschichteUNESCOWelterbe/An_extract_from_the_history_of_Remagen.pdf)); the researcher infers scattered rather than area destruction.
 - **Bombs.** A heavy bomb hit the bridge on 19 October 1944, and raids resumed from 29 December ([Ludendorff-Brücke](https://de.wikipedia.org/wiki/Ludendorff-Br%C3%BCcke)).
 - **7 March 1945.** Retreating vehicles were "filling Remagen's streets" and the bridge was "full of soldiers, civilians, vehicles, and livestock", with planks over the rails; no ditches, mines or wire guarded the approach; a charge blew a 9.1 m crater in the ramp ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)). White-phosphorus shells laid "a heavy, eye-stinging smoke screen" over Erpel ([MacDonald, Last Offensive ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-11.html)), and civilians sheltering in the tunnel under the Erpeler Ley "fashioned a white flag" and came out ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)).
 - **Shelling and the V-2.** Shelling destroyed many buildings in Remagen from 8 to 17 March ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)). On 17 March a V-2 hit the hotel "Zum Sankt Josef" and three houses on the Apollinarisberg and stripped almost the whole roof of the Apollinaris church ([Heimatjahrbuch 2015](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/06/hjb2015.71.pdf)). The bridge fell that afternoon, killing 33 engineers by English Wikipedia's count ([Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen)) and 30 by a local yearbook's ([Heimatjahrbuch 2010](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/07/hjb2010.69.pdf)).
@@ -399,19 +399,19 @@ Further country-wide sources are cited in place; the common chapter lists them.
 - [Wikipedia (de): Liste der Kulturdenkmäler in Linz am Rhein](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Linz_am_Rhein): basalt-and-slate gates, half-timber, Marian column. Read in full.
 - [Wikipedia (de): Liste der Kulturdenkmäler in Unkel](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Unkel): yard gates, town hall, fountain. Read in full.
 - [Wikipedia (de): Liste der Kulturdenkmäler in Bad Neuenahr-Ahrweiler](https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Bad_Neuenahr-Ahrweiler): Ahrweiler market houses, vineyard terraces. Read in full.
-- [US Army in WWII: MacDonald, The Last Offensive, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-11.html): bridge, gorge, haze, smoke, places fought over. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Last Offensive, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-11.html): bridge, gorge, haze, smoke, places fought over. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia: Battle of Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen): the approach on 7 March, crater, tunnel, shelling, collapse, ferries, weather. Read in full.
 - [Wikipedia (de): Ludendorff-Brücke](https://de.wikipedia.org/wiki/Ludendorff-Br%C3%BCcke): bombing dates, towers, facing, tunnel. Read in full.
-- [Heimatjahrbuch Kreis Ahrweiler 2015 (Schmitz)](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/06/hjb2015.71.pdf): the V-2 of 17 March 1945. Read through a summarising tool.
-- [KuLaDig: Unteres Mittelrheintal](https://www.kuladig.de/Objektansicht/Drucken/KLD-290206): valley strip, vineyards, land cover. Read through a summarising tool.
-- [KuLaDig: Stadt Remagen](https://www.kuladig.de/Objektansicht/Drucken/O-98153-20140805-3): end of vine growing, bombing of the rail junction. Read through a summarising tool.
-- [KuLaDig: Ahrtor, Ahrweiler](https://www.kuladig.de/Objektansicht/Drucken/O-57859-20121202-3): bombing of 1945 and rebuild of 1958. Read through a summarising tool.
-- [KuLaDig: Rolandswerth](https://www.kuladig.de/Objektansicht/Drucken/O-98418-20140806-3): Rhine road of 1817. Read through a summarising tool.
-- [Town of Remagen: An extract from the history of Remagen](https://www.remagen.de/images/004_2019_Tourismus/GeschichteUNESCOWelterbe/An_extract_from_the_history_of_Remagen.pdf): damage spared by the quick capture. Read through a summarising tool.
-- [Stadt Bad Neuenahr-Ahrweiler: Gestaltungssatzung Ahrweiler](https://bad-neuenahr-ahrweiler.de/medien/pdf/ortsrechtsammlung/gestaltungssatzung-ahrweiler-neu.pdf?cid=u1): timber and roof colours, eaves and window rules (a modern statute). Read through a summarising tool.
-- [museum-digital Rheinland-Pfalz: Gückelhorn study of the Bodendorf attack](https://rlp.museum-digital.de/data/rlp/resources/documents/202002/09092359125.pdf): tank barriers and bedsheets. Read through a summarising tool.
-- [Heimatjahrbuch Kreis Ahrweiler 2021 (Gückelhorn)](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/06/hjb2021.56.pdf): frost and snow on 23 January 1945. Read through a summarising tool.
-- [Heimatjahrbuch Kreis Ahrweiler 2010 (Kleemann)](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/07/hjb2010.69.pdf): death toll of the collapse. Read through a summarising tool.
+- [Heimatjahrbuch Kreis Ahrweiler 2015 (Schmitz)](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/06/hjb2015.71.pdf): the V-2 of 17 March 1945. Numbers compared with the page text, 22 December 2026.
+- [KuLaDig: Unteres Mittelrheintal](https://www.kuladig.de/Objektansicht/Drucken/KLD-290206): valley strip, vineyards, land cover. Numbers compared with the page text, 22 December 2026.
+- [KuLaDig: Stadt Remagen](https://www.kuladig.de/Objektansicht/Drucken/O-98153-20140805-3): end of vine growing, bombing of the rail junction. Numbers compared with the page text, 22 December 2026.
+- [KuLaDig: Ahrtor, Ahrweiler](https://www.kuladig.de/Objektansicht/Drucken/O-57859-20121202-3): bombing of 1945 and rebuild of 1958. Numbers compared with the page text, 22 December 2026.
+- [KuLaDig: Rolandswerth](https://www.kuladig.de/Objektansicht/Drucken/O-98418-20140806-3): Rhine road of 1817. Numbers compared with the page text, 22 December 2026.
+- [Town of Remagen: An extract from the history of Remagen](https://web.archive.org/web/20240529115331/https://www.remagen.de/images/004_2019_Tourismus/GeschichteUNESCOWelterbe/An_extract_from_the_history_of_Remagen.pdf): damage spared by the quick capture. Numbers compared with the page text, 22 December 2026.
+- [Stadt Bad Neuenahr-Ahrweiler: Gestaltungssatzung Ahrweiler](https://bad-neuenahr-ahrweiler.de/medien/pdf/ortsrechtsammlung/gestaltungssatzung-ahrweiler-neu.pdf?cid=u1): timber and roof colours, eaves and window rules (a modern statute). Numbers compared with the page text, 22 December 2026.
+- [museum-digital Rheinland-Pfalz: Gückelhorn study of the Bodendorf attack](https://rlp.museum-digital.de/data/rlp/resources/documents/202002/09092359125.pdf): tank barriers and bedsheets. Numbers compared with the page text, 22 December 2026.
+- [Heimatjahrbuch Kreis Ahrweiler 2021 (Gückelhorn)](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/06/hjb2021.56.pdf): frost and snow on 23 January 1945. Numbers compared with the page text, 22 December 2026.
+- [Heimatjahrbuch Kreis Ahrweiler 2010 (Kleemann)](https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/07/hjb2010.69.pdf): death toll of the collapse. Numbers compared with the page text, 22 December 2026.
 - [National WWII Museum: photo 82865, Engers](https://ww2online.org/node/82865): white flags, 25 March 1945. Read through a summarising tool.
 - [Wikipedia (de): Unkel](https://de.wikipedia.org/wiki/Unkel), [Linz am Rhein](https://de.wikipedia.org/wiki/Linz_am_Rhein), [Ahrweiler](https://de.wikipedia.org/wiki/Ahrweiler) and [Basaltkreuz](https://de.wikipedia.org/wiki/Basaltkreuz): capture of Unkel, exposed half-timber, Wied bridges, gates, niche crosses. Read in full.
 
@@ -543,25 +543,25 @@ For a country house, this field covers features in the grounds.
 #### 11. Sources and confidence
 
 - [Wikipedia (de): Schloss Moyland](https://de.wikipedia.org/wiki/Schloss_Moyland): building, storeys, approach, avenues, state in 1945, later decay. Read in full.
-- [Museum Schloss Moyland: The castle](https://moyland.de/en/castle-and-garden/castle/): baileys and gatehouse, statues, occupation and plunder, 1956 fire. Read through a summarising tool.
-- [LVR KuLaDig: Schloss Moyland](https://www.kuladig.de/Objektansicht/Drucken/KLD-258392): towers, interiors, damage by soldiers. Read through a summarising tool.
-- [European Garden Heritage Network: Park Schloss Moyland](https://www.eghn.org/nl/park-schloss-moyland-4/): moats, bridges, avenues, oldest oak. Read through a summarising tool.
-- [Wikipedia: Moyland Castle](https://en.wikipedia.org/wiki/Moyland_Castle): neo-Gothic windows. Read through a summarising tool.
+- [Museum Schloss Moyland: The castle](https://moyland.de/en/castle-and-garden/castle/): baileys and gatehouse, statues, occupation and plunder, 1956 fire. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Schloss Moyland](https://www.kuladig.de/Objektansicht/Drucken/KLD-258392): towers, interiors, damage by soldiers. Numbers compared with the page text, 22 December 2026.
+- [European Garden Heritage Network: Park Schloss Moyland](https://www.eghn.org/nl/park-schloss-moyland-4/): moats, bridges, avenues, oldest oak. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Moyland Castle](https://en.wikipedia.org/wiki/Moyland_Castle): neo-Gothic windows. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips): layout, house, farm courts, bridges, avenues, losses of 1944. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): fighting at Rimburg, weather, wood and banks. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): fighting at Rimburg, weather, wood and banks. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Rimburg](https://de.wikipedia.org/wiki/Schloss_Rimburg): layout, 1899 façade, war damage, mills. Read in full.
-- [LVR KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527): terms, ring wall, repair. Read through a summarising tool.
-- [LVR KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19): materials, 1901–03 restoration, post-war rebuild. Read through a summarising tool.
+- [LVR KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527): terms, ring wall, repair. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19): materials, 1901–03 restoration, post-war rebuild. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Merode](https://de.wikipedia.org/wiki/Schloss_Merode): extent of destruction. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 25](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-25.html): capture of Merode, mud. Read through a summarising tool.
-- [Wikipedia: Operation Queen](https://en.wikipedia.org/wiki/Operation_Queen): the other Merode date. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 25](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-25.html): capture of Merode, mud. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Operation Queen](https://en.wikipedia.org/wiki/Operation_Queen): the other Merode date. Numbers compared with the page text, 22 December 2026.
 - [National WWII Museum: American jeep can be seen through damaged medieval castle](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944): Merode on 12 December 1944. Read through a summarising tool.
 - [Wikipedia (de): Schloss Leerodt](https://de.wikipedia.org/wiki/Schloss_Leerodt) and [Schloss Kalbeck](https://de.wikipedia.org/wiki/Schloss_Kalbeck): further houses and their fate. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Hürtgenwald](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%BCrtgenwald): Haus Gronau. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Bedburg-Hau](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bedburg-Hau): Moyland estate buildings. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Aldenhoven](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Aldenhoven): pebble-paved estate yard. Read in full.
-- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Moyland in February 1945. Read through a summarising tool.
-- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024) and [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): setting, estates, mill. Read through a summarising tool.
+- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Moyland in February 1945. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024) and [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): setting, estates, mill. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Linnich](https://de.wikipedia.org/wiki/Linnich): Burg Breitenbend. Read in full.
 
 Further country-wide sources are cited in place; the common chapter lists them.

@@ -71,7 +71,7 @@ Data: the `NOR-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 ## 8. Proportions
 
 - **Roads.** The Omaha coastal road was 4.6 m (15 ft) wide ([Omaha Beachhead, ch. 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html)) and one beach exit track 3.7 m (12 ft) ([Omaha Beachhead, Advance Inland](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-5.html)).
-- **Fields and hedges behind Omaha.** Fields ran from 4–6 ha (10–15 acres) to over 40 ha (100 acres), with an average of "50 to 75 acres" (doubtful figure, check); hedges stood 1.5–1.8 m (5–6 ft), or up to 3 m (10 ft) with trees, on banks up to 1.8 m (6 ft) ([Omaha Beachhead, ch. 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html)). The researcher places the official 200 × 400 yard field (NOR-1, field 8) in this coastal belt.
+- **Fields and hedges behind Omaha.** Fields ran from 4–6 ha (10–15 acres) to over 40 ha (100 acres), most of them, by the US Army's history, probably 20–30 ha (50–75 acres); hedges stood 1.5–1.8 m (5–6 ft), or up to 3 m (10 ft) with trees, on banks up to 1.8 m (6 ft) ([Omaha Beachhead, ch. 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html)). The researcher places the official 200 × 400 yard field (NOR-1, field 8) in this coastal belt.
 - **Buildings.** Roofs at 40° or more, slates about 20 × 30 cm, about 65 flat tiles per m² ([DRAC sheet](https://www.calvados.gouv.fr/index.php/contenu/telechargement/6917/83973/file/fiche_maisons.pdf), modern guidance); manor-farm houses of one upper floor plus attic and four to six bays ([fr.wikipedia: Ferme de la Rançonnière](https://fr.wikipedia.org/wiki/Ferme_de_la_Ran%C3%A7onni%C3%A8re); [fr.wikipedia: Manoir de Crémel](https://fr.wikipedia.org/wiki/Manoir_de_Cr%C3%A9mel)); Rots church 40 m long ([fr.wikipedia: Église Saint-Ouen de Rots](https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Ouen_de_Rots)); Chambois keep 21.4 × 15.4 m and 25.7 m high ([fr.wikipedia: Château de Chambois](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambois)).
 - **Kit.** No storey, gateway or wall size was found; the common chapter's 2.35–2.60 m floor to floor for pre-1880 houses is about 1 m under the kit's 350 cm storey, and the Chambois keep is about seven kit storeys high.
 
@@ -124,18 +124,18 @@ Data: the `NOR-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 ## 11. Sources and confidence
 
-- [DREAL Normandie: Atlas des paysages du Calvados, unit 10, Plaine de Caen](https://webissimo.developpement-durable.gouv.fr/IMG/pdf/up10_plainecaencopil_cle7c1c31.pdf): stone, closed farms, village plans, spires, open fields. Read through a summarising tool.
-- [DREAL Normandie: Atlas des paysages du Calvados, unit 18, Bessin](https://webissimo.developpement-durable.gouv.fr/IMG/pdf/up18_cle54e4c1.pdf): village list, manor-farms, towers, hedges and lanes. Read through a summarising tool.
-- [DREAL Normandie: Atlas des paysages de l'Orne, unit 6, plaine d'Argentan](https://www.donnees.normandie.developpement-durable.gouv.fr/pdf/UP/UP_ORNE_6.pdf): pocket villages, materials, paddock fences, open fields, 1955 re-parcelling. Read through a summarising tool.
-- [DREAL Normandie: Atlas des paysages du Calvados, unit 9, Argentan and Falaise plain](https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/up09_plaineargentanfalaisecopil.pdf): street-villages along the river. Read through a summarising tool.
-- [US Army: Omaha Beachhead, chapter 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html): Bessin villages, roads, fields, hedges, farms as strongpoints. Read through a summarising tool.
-- [US Army: Omaha Beachhead, Advance Inland](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-5.html): width of a beach exit track. Read through a summarising tool.
-- [US Army: Blumenson, Breakout and Pursuit, chapter I](https://ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-1.html): plain terrain, June rain. Read through a summarising tool.
-- [US Army: Blumenson, Breakout and Pursuit, chapter XXVII](https://ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-27.html): the meeting at Chambois, the pocket on 19–20 August. Read through a summarising tool.
-- [Imperial War Museums: film A70 52-2](https://www.iwm.org.uk/collections/item/object/1060019463): Tilly's crossroads on 18 June 1944 (catalogue text). Read through a summarising tool.
-- [Imperial War Museums: film A70 58-1](https://www.iwm.org.uk/collections/item/object/1060008127): wrecks at Fontenay-le-Pesnel (catalogue text). Read through a summarising tool.
-- [Imperial War Museums: B 5938](https://www.iwm.org.uk/collections/item/object/205415621): dead cattle at Fontenay-le-Pesnel, 25 June 1944 (caption). Read through a summarising tool.
-- [Imperial War Museums: B 6162](https://www.iwm.org.uk/collections/item/object/205415772): blocked road near Condé-sur-Seulles, lineman on a pole near Tilly (caption). Read through a summarising tool.
+- [DREAL Normandie: Atlas des paysages du Calvados, unit 10, Plaine de Caen](https://webissimo.developpement-durable.gouv.fr/IMG/pdf/up10_plainecaencopil_cle7c1c31.pdf): stone, closed farms, village plans, spires, open fields. Numbers compared with the page text, 22 December 2026.
+- [DREAL Normandie: Atlas des paysages du Calvados, unit 18, Bessin](https://webissimo.developpement-durable.gouv.fr/IMG/pdf/up18_cle54e4c1.pdf): village list, manor-farms, towers, hedges and lanes. Numbers compared with the page text, 22 December 2026.
+- [DREAL Normandie: Atlas des paysages de l'Orne, unit 6, plaine d'Argentan](https://www.donnees.normandie.developpement-durable.gouv.fr/pdf/UP/UP_ORNE_6.pdf): pocket villages, materials, paddock fences, open fields, 1955 re-parcelling. Numbers compared with the page text, 22 December 2026.
+- [DREAL Normandie: Atlas des paysages du Calvados, unit 9, Argentan and Falaise plain](https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/up09_plaineargentanfalaisecopil.pdf): street-villages along the river. Numbers compared with the page text, 22 December 2026.
+- [US Army: Omaha Beachhead, chapter 2](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-2.html): Bessin villages, roads, fields, hedges, farms as strongpoints. Numbers compared with the page text, 22 December 2026.
+- [US Army: Omaha Beachhead, Advance Inland](https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-5.html): width of a beach exit track. Numbers compared with the page text, 22 December 2026.
+- [US Army: Blumenson, Breakout and Pursuit, chapter I](https://ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-1.html): plain terrain, June rain. Numbers compared with the page text, 22 December 2026.
+- [US Army: Blumenson, Breakout and Pursuit, chapter XXVII](https://ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-27.html): the meeting at Chambois, the pocket on 19–20 August. Numbers compared with the page text, 22 December 2026.
+- [Imperial War Museums: film A70 52-2](https://www.iwm.org.uk/collections/item/object/1060019463): Tilly's crossroads on 18 June 1944 (catalogue text). Numbers compared with the page text, 22 December 2026.
+- [Imperial War Museums: film A70 58-1](https://www.iwm.org.uk/collections/item/object/1060008127): wrecks at Fontenay-le-Pesnel (catalogue text). Numbers compared with the page text, 22 December 2026.
+- [Imperial War Museums: B 5938](https://www.iwm.org.uk/collections/item/object/205415621): dead cattle at Fontenay-le-Pesnel, 25 June 1944 (caption). Numbers compared with the page text, 22 December 2026.
+- [Imperial War Museums: B 6162](https://www.iwm.org.uk/collections/item/object/205415772): blocked road near Condé-sur-Seulles, lineman on a pole near Tilly (caption). Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (fr): Ferme-manoir de Douville](https://fr.wikipedia.org/wiki/Ferme-manoir_de_Douville): the manor-farm term and form. Read in full.
 - [Wikipedia (fr): Manoir de Crémel](https://fr.wikipedia.org/wiki/Manoir_de_Cr%C3%A9mel): manor-farm sizes. Read in full.
 - [Wikipedia (fr): Ferme de la Rançonnière](https://fr.wikipedia.org/wiki/Ferme_de_la_Ran%C3%A7onni%C3%A8re): manor-farm form and sizes. Read in full.
@@ -152,9 +152,9 @@ Data: the `NOR-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 - [Wikipedia (en): Saint-Lambert-sur-Dive](https://en.wikipedia.org/wiki/Saint-Lambert-sur-Dive): the stone bridge and ford. Read in full.
 - [Wikipedia (fr): Saint-Lambert-sur-Dive](https://fr.wikipedia.org/wiki/Saint-Lambert-sur-Dive): the only two vehicle crossings in the gap. Read in full.
 - [Wikipedia (fr): Pierre de Caen](https://fr.wikipedia.org/wiki/Pierre_de_Caen): colour and quarries of Caen stone. Read in full.
-- [POP Mérimée: IA00121792](https://www.pop.culture.gouv.fr/notice/merimee/IA00121792): Bazenville farm of 1759. Read through a summarising tool.
-- [POP Mérimée: IA00121744](https://pop.culture.gouv.fr/notice/merimee/IA00121744): Asnelles wash-house. Read through a summarising tool.
-- [DRAC Normandie: advice sheet on houses in Calvados](https://www.calvados.gouv.fr/index.php/contenu/telechargement/6917/83973/file/fiche_maisons.pdf): house form, roof pitch, slate and tile sizes (modern guidance). Read through a summarising tool.
+- [POP Mérimée: IA00121792](https://www.pop.culture.gouv.fr/notice/merimee/IA00121792): Bazenville farm of 1759. Numbers compared with the page text, 22 December 2026.
+- [POP Mérimée: IA00121744](https://pop.culture.gouv.fr/notice/merimee/IA00121744): Asnelles wash-house. Numbers compared with the page text, 22 December 2026.
+- [DRAC Normandie: advice sheet on houses in Calvados](https://www.calvados.gouv.fr/index.php/contenu/telechargement/6917/83973/file/fiche_maisons.pdf): house form, roof pitch, slate and tile sizes (modern guidance). Numbers compared with the page text, 22 December 2026.
 
 **Confidence: Medium.** Stone, farm and manor-farm forms, landscape and village-by-village damage are well sourced for all three sub-variants; the plain villages were not checked against an atlas commune list, the built-up street and its furniture rest on scattered mentions, and the pocket villages' materials come from the atlas unit as a whole.
 

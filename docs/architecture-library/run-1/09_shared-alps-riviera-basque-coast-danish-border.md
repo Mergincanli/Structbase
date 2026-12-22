@@ -62,7 +62,7 @@ The chalets of Valais, the Vaud Pre-Alps, the Bernese Oberland, Fribourg and Sav
 
 - **Timber.** *Madriers* of 10 × 10 to 10 × 20 cm ([Magland](https://www.magland.fr/IMG/pdf/plaquette_chalets_d_alpage_74_compressed.pdf)).
 - **Shingles.** *Tavaillon* 33 × 8 cm; *bardeau* 40–45 × 15 cm; *ancelle* 60–80 × 10–20 cm ([Saint-Gervais roof guide](https://www.saintgervais.com/app/uploads/saint-gervais/2023/09/06_toiture.pdf)).
-- **Big chalet.** The Grand Chalet's front is "27.0 m by 19.5 m" (the second figure probably the height: doubtful figure, check), 15.0 m deep, with five floors and 113 windows ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
+- **Big chalet.** The Grand Chalet's south front is 27 m wide and about 19.5 m high ([swissinfo](https://www.swissinfo.ch/eng/culture/a-home-for-aristocratic-artists/31198)); the house is 15.0 m deep, with five floors and 113 windows ([en.wikipedia: Grand Chalet](https://en.wikipedia.org/wiki/Grand_Chalet)).
 - **Small chalet.** The ski chalet could cover under 50 m² ([CAUE 74](https://ilot-s.caue74.fr/wp-content/uploads/2021/03/HJLM-JOURNAL.pdf)).
 
 **Kit fit:** no storey, eaves or balcony figure was found, so keep 350 cm until a chalet is measured. Estimates: the Grand Chalet is about 6.75 bays wide (27.0 ÷ 4.0); the ski chalet is about 7 × 7 m, under two bays square; log walls of 10–20 cm are far thinner than the 40 cm kit wall, so model them as a skin over a 40 cm stone base.
@@ -698,7 +698,7 @@ Danish Gothic runs from about 1250 to 1550, late Gothic from about 1400 ([lex.dk
 ### 7. Typical proportions
 
 - **Brick.** *Munkesten* about 27 × 13 × 9 cm ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)), "a little larger than modern bricks" ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
-- **Not measured.** Gable heights and widths and tower heights: not documented online. The Sassenpoort's "50. Meters" and "mostly trachyte and tuff" (doubtful figure, check) ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)).
+- **Not measured.** Gable heights and widths and tower heights: not documented online. The Sassenpoort is 50 m high in the English Wikipedia's data box, which gives no source ([en.wikipedia: Sassenpoort](https://en.wikipedia.org/wiki/Sassenpoort)); much of its stone is trachyte and tuff ([nl.wikipedia: Sassenpoort](https://nl.wikipedia.org/wiki/Sassenpoort)).
 
 **Kit fit:** keep 350 cm storeys. Estimate: one stretcher plus one header is 27 + 13 = 40 cm, the kit wall, though no wall thickness was found; the stepped gable is a separate piece set on each gable bay.
 

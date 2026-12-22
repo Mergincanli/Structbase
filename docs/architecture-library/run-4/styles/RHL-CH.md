@@ -130,25 +130,25 @@ For a country house, this field covers features in the grounds.
 ## 11. Sources and confidence
 
 - [Wikipedia (de): Schloss Moyland](https://de.wikipedia.org/wiki/Schloss_Moyland): building, storeys, approach, avenues, state in 1945, later decay. Read in full.
-- [Museum Schloss Moyland: The castle](https://moyland.de/en/castle-and-garden/castle/): baileys and gatehouse, statues, occupation and plunder, 1956 fire. Read through a summarising tool.
-- [LVR KuLaDig: Schloss Moyland](https://www.kuladig.de/Objektansicht/Drucken/KLD-258392): towers, interiors, damage by soldiers. Read through a summarising tool.
-- [European Garden Heritage Network: Park Schloss Moyland](https://www.eghn.org/nl/park-schloss-moyland-4/): moats, bridges, avenues, oldest oak. Read through a summarising tool.
-- [Wikipedia: Moyland Castle](https://en.wikipedia.org/wiki/Moyland_Castle): neo-Gothic windows. Read through a summarising tool.
+- [Museum Schloss Moyland: The castle](https://moyland.de/en/castle-and-garden/castle/): baileys and gatehouse, statues, occupation and plunder, 1956 fire. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Schloss Moyland](https://www.kuladig.de/Objektansicht/Drucken/KLD-258392): towers, interiors, damage by soldiers. Numbers compared with the page text, 22 December 2026.
+- [European Garden Heritage Network: Park Schloss Moyland](https://www.eghn.org/nl/park-schloss-moyland-4/): moats, bridges, avenues, oldest oak. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Moyland Castle](https://en.wikipedia.org/wiki/Moyland_Castle): neo-Gothic windows. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Trips](https://de.wikipedia.org/wiki/Schloss_Trips): layout, house, farm courts, bridges, avenues, losses of 1944. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): fighting at Rimburg, weather, wood and banks. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 11](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-11.html): fighting at Rimburg, weather, wood and banks. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Rimburg](https://de.wikipedia.org/wiki/Schloss_Rimburg): layout, 1899 façade, war damage, mills. Read in full.
-- [LVR KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527): terms, ring wall, repair. Read through a summarising tool.
-- [LVR KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19): materials, 1901–03 restoration, post-war rebuild. Read through a summarising tool.
+- [LVR KuLaDig: Schloss Rimburg](https://www.kuladig.de/Objektansicht/Drucken/KLD-343527): terms, ring wall, repair. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Schloss Merode](https://www.kuladig.de/Objektansicht/Drucken/O-56146-20121029-19): materials, 1901–03 restoration, post-war rebuild. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Schloss Merode](https://de.wikipedia.org/wiki/Schloss_Merode): extent of destruction. Read in full.
-- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 25](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-25.html): capture of Merode, mud. Read through a summarising tool.
-- [Wikipedia: Operation Queen](https://en.wikipedia.org/wiki/Operation_Queen): the other Merode date. Read through a summarising tool.
+- [US Army in WWII: MacDonald, The Siegfried Line Campaign, ch. 25](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-25.html): capture of Merode, mud. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Operation Queen](https://en.wikipedia.org/wiki/Operation_Queen): the other Merode date. Numbers compared with the page text, 22 December 2026.
 - [National WWII Museum: American jeep can be seen through damaged medieval castle](https://ww2online.org/image/american-jeep-can-be-seen-through-damaged-medieval-castle-d%C3%BCren-germany-12-december-1944): Merode on 12 December 1944. Read through a summarising tool.
 - [Wikipedia (de): Schloss Leerodt](https://de.wikipedia.org/wiki/Schloss_Leerodt) and [Schloss Kalbeck](https://de.wikipedia.org/wiki/Schloss_Kalbeck): further houses and their fate. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Hürtgenwald](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_H%C3%BCrtgenwald): Haus Gronau. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Bedburg-Hau](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bedburg-Hau): Moyland estate buildings. Read in full.
 - [Wikipedia (de): Liste der Baudenkmäler in Aldenhoven](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Aldenhoven): pebble-paved estate yard. Read in full.
-- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Moyland in February 1945. Read through a summarising tool.
-- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024) and [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): setting, estates, mill. Read through a summarising tool.
+- [Canadian Army official history: Stacey, The Victory Campaign, ch. 18](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-18.html): Moyland in February 1945. Numbers compared with the page text, 22 December 2026.
+- [LVR KuLaDig: Jülicher Börde – Selfkant](https://www.kuladig.de/Objektansicht/Drucken/A-EK-20080619-0024) and [LVR KuLaDig: Höfe bei Stetternich](https://www.kuladig.de/Objektansicht/Drucken/KLD-252053): setting, estates, mill. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (de): Linnich](https://de.wikipedia.org/wiki/Linnich): Burg Breitenbend. Read in full.
 
 Further country-wide sources are cited in place; the common chapter lists them.

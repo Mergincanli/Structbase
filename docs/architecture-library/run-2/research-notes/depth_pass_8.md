@@ -1,6 +1,6 @@
 # Run 2: pass 8, source check, 22 December 2026
 
-Every page cited by the examples that were here before the depth passes (160 addresses) and every other page cited in the style texts (305) was requested again. 20 addresses that no longer worked now point to the page's new address (4) or to its copy in the Internet Archive (16; the archive confirmed that the copy exists, but it could not be opened from the cloud machine). 3 pages are gone without a copy: the source keeps its name, marked "page since removed". 44 pages refused automated visits or were down for maintenance and were left as they are. The numbers, dates and names in the older examples were compared with the pages, and 14 passages were corrected, listed below.
+Every page cited by the examples that were here before the depth passes (160 addresses) and every other page cited in the style texts (305) was requested again. 20 addresses that no longer worked now point to the page's new address (4) or to its copy in the Internet Archive (16; the archive confirmed that the copy exists, but it could not be opened from the cloud machine). 4 pages are gone without a copy: the source keeps its name, marked "page since removed". 44 pages refused automated visits or were down for maintenance and were left as they are. The numbers, dates and names in the older examples were compared with the pages, and 14 passages were corrected, listed below.
 
 ## Corrected passages
 
@@ -82,6 +82,7 @@ The original page answers "not found". The copy was confirmed through the archiv
 - https://www.austria-architects.com/en/projects/view/stadtbahn-arches
 - https://www.ir.at/de/immobilien/expose/id/1638288
 - https://ir.at/de/immobilien/expose/id/1375520
+- https://ai.ch/feuerschaugemeinde/ortsplanung/aktuelle-planauflagen/revision-ortsplanung-2-auflage/downloads/i-rev-inventarblaetter-baugruppen-kulturobjekte.pdf/download
 
 ## Not readable from the cloud machine
 

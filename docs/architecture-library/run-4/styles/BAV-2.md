@@ -128,15 +128,15 @@ Data: the `BAV-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 ## 11. Sources and confidence
 
-- [Bavarian State Office for Monument Protection: monument list Lenggries](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_173135.pdf): farmhouse formula, single-ridge farm, Bundwerk, 1935–36 frescoes, church, chapel, cross, shrine, Alm walls. Read through a summarising tool.
+- [Bavarian State Office for Monument Protection: monument list Lenggries](https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_173135.pdf): farmhouse formula, single-ridge farm, Bundwerk, 1935–36 frescoes, church, chapel, cross, shrine, Alm walls. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Liste der Baudenkmäler in Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Garmisch-Partenkirchen): Werdenfels farmhouse, post-1863 stone houses, painted fronts, brook street, fountains. Read in full.
 - [de.wikipedia: Ludwigstraße (Garmisch-Partenkirchen)](https://de.wikipedia.org/wiki/Ludwigstra%C3%9Fe_(Garmisch-Partenkirchen)): fires of 1811 and 1865, parapet gables, Heimatstil fronts, narrow market street. Read in full.
 - [de.wikipedia: Liste der Baudenkmäler in Mittenwald](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Mittenwald): shared houses, last stone-weighted shingle roof, brook quarter. Read in full.
 - [de.wikipedia: Liste der Baudenkmäler in Bad Tölz](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Bad_T%C3%B6lz): market street form and size, Seidl's remodelling, Khanturm and its 1969 replacement, memorial. Read in full.
 - [de.wikipedia: Bad Tölz](https://de.wikipedia.org/wiki/Bad_T%C3%B6lz): fighting, artillery damage, snowfall on 1–2 May 1945. Read in full.
-- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow on 3 May, valley road, mass surrender. Read through a summarising tool.
-- [TU Wien: Kirschner 2021, Itakerhöfe thesis](https://repositum.tuwien.at/bitstream/20.500.12708/18808/1/Kirschner%20Katrin%20Antje%20Josefa%20-%202021%20-%20Itakerhoefe%20-%20eine%20Einfirsthof-Typologie...pdf): measured large single-ridge farm, end of laid shingles. Read through a summarising tool.
-- [Bayerisches Landesamt für Umwelt: cultural-landscape unit 61, Berchtesgadener Land](https://www.lfu.bayern.de/natur/kulturlandschaft/gliederung/doc/61.pdf): pair farms, isolated farms, forest, meadows, pastures. Read through a summarising tool.
+- [Texas Military Forces Museum: 141st Infantry Regiment history, May 1945](https://www.texasmilitaryforcesmuseum.org/36division/archives/141/141113.htm): snow on 3 May, valley road, mass surrender. Numbers compared with the page text, 22 December 2026.
+- [TU Wien: Kirschner 2021, Itakerhöfe thesis](https://repositum.tuwien.at/bitstream/20.500.12708/18808/1/Kirschner%20Katrin%20Antje%20Josefa%20-%202021%20-%20Itakerhoefe%20-%20eine%20Einfirsthof-Typologie...pdf): measured large single-ridge farm, end of laid shingles. Numbers compared with the page text, 22 December 2026.
+- [Bayerisches Landesamt für Umwelt: cultural-landscape unit 61, Berchtesgadener Land](https://www.lfu.bayern.de/natur/kulturlandschaft/gliederung/doc/61.pdf): pair farms, isolated farms, forest, meadows, pastures. Numbers compared with the page text, 22 December 2026.
 - [US Army: Garmisch recounts "Day of the Tigers"](https://www.army.mil/article/10909/garmisch_recounts_day_of_the_tigers): arrival on 29 April 1945, hospital, hotels, weather. Read through a summarising tool.
 - [Erzbistum München und Freising: Die letzten und die ersten Tage](https://www.erzbistum-muenchen.de/cms-media/media-17669820.pdf): trunk barrier, white flags, abandoned cars, evacuees. Read through a summarising tool.
 - [de.wikipedia: Garmisch-Partenkirchen](https://de.wikipedia.org/wiki/Garmisch-Partenkirchen): handed over undamaged. Read in full.
@@ -144,9 +144,9 @@ Data: the `BAV-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 - [de.wikipedia: Lüftlmalerei](https://de.wikipedia.org/wiki/L%C3%BCftlmalerei): facade painting. Read in full.
 - [de.wikipedia: Schindel](https://de.wikipedia.org/wiki/Schindel): stone-weighted laid shingles. Read in full.
 - [de.wikipedia: Badgasse (Garmisch-Partenkirchen)](https://de.wikipedia.org/wiki/Badgasse_(Garmisch-Partenkirchen)): lane on the old brook course. Read in full.
-- [berchtesgaden.de: Bichleralm](https://www.berchtesgaden.de/bichleralm): the Zwiehof as separate house and stable. Read through a summarising tool.
-- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): mist and snow on 25 April 1945. Read through a summarising tool.
-- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): arrival at Berchtesgaden. Read through a summarising tool.
+- [berchtesgaden.de: Bichleralm](https://www.berchtesgaden.de/bichleralm): the Zwiehof as separate house and stable. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia: Bombing of Obersalzberg](https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg): mist and snow on 25 April 1945. Numbers compared with the page text, 22 December 2026.
+- [HyperWar: The Last Offensive, ch. XVIII (US Army official history)](https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html): arrival at Berchtesgaden. Numbers compared with the page text, 22 December 2026.
 - [de.wikipedia: Flurkreuz](https://de.wikipedia.org/wiki/Flurkreuz): Marterl and box crosses. Read in full.
 - [de.wikipedia: Maibaum](https://de.wikipedia.org/wiki/Maibaum): Bavarian maypole. Read in full.
 

@@ -1,6 +1,6 @@
 # Run 1: pass 8, source check, 22 December 2026
 
-Every page cited by the examples that were here before the depth passes (185 addresses) and every other page cited in the style texts (352) was requested again. 25 addresses that no longer worked now point to the page's new address (14) or to its copy in the Internet Archive (11; the archive confirmed that the copy exists, but it could not be opened from the cloud machine). 5 pages are gone without a copy: the source keeps its name, marked "page since removed". 42 pages refused automated visits or were down for maintenance and were left as they are. The numbers, dates and names in the older examples were compared with the pages, and 22 passages were corrected, listed below.
+Every page cited by the examples that were here before the depth passes (185 addresses) and every other page cited in the style texts (352) was requested again. 26 addresses that no longer worked now point to the page's new address (15) or to its copy in the Internet Archive (11; the archive confirmed that the copy exists, but it could not be opened from the cloud machine). 6 pages are gone without a copy: the source keeps its name, marked "page since removed". 42 pages refused automated visits or were down for maintenance and were left as they are. The numbers, dates and names in the older examples were compared with the pages, and 22 passages were corrected, listed below.
 
 ## Corrected passages
 
@@ -89,6 +89,7 @@ Links are left out here; they stand in the data.
 - https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf → https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf
 - https://proreno.fr/storage/media/shares/pdf/00086/FicheTypologie-MI4a.pdf → https://media.proreno.fr/storage/media/shares/pdf/00086/FicheTypologie-MI4a.pdf
 - https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf → https://media.proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf
+- https://www.getty.edu/foundation/pdfs/kim/het_schip_amsterdam_english.pdf → https://media.getty.edu/Text/1acebb74-1da7-5375-9846-436417e25640.pdf
 
 ## Links to the Internet Archive
 
@@ -113,6 +114,7 @@ The original page answers "not found". The copy was confirmed through the archiv
 - https://kglakademi.dk/sites/default/files/imported-file/project-downloads/landsbyens_industriminder_-_astrid_asmussen_4252_christa_elnegaard_4250.pdf
 - https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf
 - https://mva.nl/en/koop/woningen/herengracht-538
+- https://www.sik.dk/sites/default/files/2025-11/Infom%C3%B8der%20Bindingsv%C3%A6rkshuse%20-%20Historik%2C%20skader%20og%20opm%C3%A6rksomhedspunkter.pdf
 
 ## Not readable from the cloud machine
 

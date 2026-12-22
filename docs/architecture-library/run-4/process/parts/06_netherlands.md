@@ -61,7 +61,7 @@ Operation Market Garden opened on 17 September 1944 with airborne landings at So
 
 #### 8. Proportions
 
-- **Measured.** Levees 1–1.5 m high, orchard trees 3–10 m, garden hedges up to 1.2 m ([Neder-Betuwe brochure](https://www.nederbetuwe.nl/fileadmin/Bestanden_Nederbetuwe/Afbeeldingen/Bekendmakingen/Beleid_Openbare_Ruimte/Brochure_Landschapstypen.pdf)); dikes "about seven metres high" (doubtful figure, check) ([Battlefield Tours](https://battlefieldtours.nu/?p=7735)); rivers 180–370 m (200–400 yards) wide ([Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html)); 6 m carriageways in the 1927 national road plan ([De Gids 1928](https://dbnl.org/tekst/_gid001192801_01/_gid001192801_01_0036.php)).
+- **Measured.** Levees 1–1.5 m high, orchard trees 3–10 m, garden hedges up to 1.2 m ([Neder-Betuwe brochure](https://www.nederbetuwe.nl/fileadmin/Bestanden_Nederbetuwe/Afbeeldingen/Bekendmakingen/Beleid_Openbare_Ruimte/Brochure_Landschapstypen.pdf)); river dikes seven metres high ("zeven meter hoog"), by a battlefield guide ([Battlefield Tours](https://battlefieldtours.nu/?p=7735)); rivers 180–370 m (200–400 yards) wide ([Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html)); 6 m carriageways in the 1927 national road plan ([De Gids 1928](https://dbnl.org/tekst/_gid001192801_01/_gid001192801_01_0036.php)).
 - **Kit.** No storey, eaves or street-width figure exists for the Betuwe, so the 350 cm storey and 400 cm bay cannot be checked; measured Brabant farm bays run 3.15–5.25 m ([DBNL: Jaarboek Monumentenzorg 1996](https://www.dbnl.org/tekst/_jaa030199601_01/_jaa030199601_01_0023.php)).
 
 #### 9. Real examples
@@ -115,23 +115,23 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
 
 #### 11. Sources and confidence
 
-- [Monument survey 1850–1940: Heteren](https://020apps.nl/mip/beschrijvingen/Heteren.pdf): village plans, ferries, T-farm variants, brickworks, electricity, post-war houses. Read through a summarising tool.
-- [Monument survey 1850–1940: Dodewaard](https://020apps.nl/mip/beschrijvingen/Dodewaard.pdf): dike-foot ribbons, large T-farms, orchards, dike store, pumping station. Read through a summarising tool.
-- [Neder-Betuwe municipality: Brochure Landschapstypen](https://www.nederbetuwe.nl/fileadmin/Bestanden_Nederbetuwe/Afbeeldingen/Bekendmakingen/Beleid_Openbare_Ruimte/Brochure_Landschapstypen.pdf): levees, basins, floodplains, orchards, mounds, ponds, yard planting, heights. Read through a summarising tool.
-- [DBNL: De Beaufort and Van den Berg, De Betuwe (1968), Elst](https://dbnl.org/tekst/beau018betu01_01/beau018betu01_01_0012.php): Elst's round plan and destruction, the Lent cross, the Elden mill. Read through a summarising tool.
-- [Archimon: churches of Overbetuwe](https://www.archimon.nl/gelderland/overbetuwe.html): church forms, 1944 losses and post-war replacements. Read through a summarising tool.
+- [Monument survey 1850–1940: Heteren](https://020apps.nl/mip/beschrijvingen/Heteren.pdf): village plans, ferries, T-farm variants, brickworks, electricity, post-war houses. Numbers compared with the page text, 22 December 2026.
+- [Monument survey 1850–1940: Dodewaard](https://020apps.nl/mip/beschrijvingen/Dodewaard.pdf): dike-foot ribbons, large T-farms, orchards, dike store, pumping station. Numbers compared with the page text, 22 December 2026.
+- [Neder-Betuwe municipality: Brochure Landschapstypen](https://www.nederbetuwe.nl/fileadmin/Bestanden_Nederbetuwe/Afbeeldingen/Bekendmakingen/Beleid_Openbare_Ruimte/Brochure_Landschapstypen.pdf): levees, basins, floodplains, orchards, mounds, ponds, yard planting, heights. Numbers compared with the page text, 22 December 2026.
+- [DBNL: De Beaufort and Van den Berg, De Betuwe (1968), Elst](https://dbnl.org/tekst/beau018betu01_01/beau018betu01_01_0012.php): Elst's round plan and destruction, the Lent cross, the Elden mill. Numbers compared with the page text, 22 December 2026.
+- [Archimon: churches of Overbetuwe](https://www.archimon.nl/gelderland/overbetuwe.html): church forms, 1944 losses and post-war replacements. Numbers compared with the page text, 22 December 2026.
 - [RCE: Rapport wederopbouwkernen, deel II (2007)](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf): Gendt and Ochten plans and damage figures. Read through a summarising tool.
-- [DBNL: Dutch farm-type study, ch. V, De hallehuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0046.php): brick working part, blue pantiles. Read through a summarising tool.
-- [DBNL: Uilkema farm survey, river area](https://dbnl.org/tekst/olst003uilk03_01/olst003uilk03_01_0060.php): two Betuwe farms of 1921 and their yard buildings. Read through a summarising tool.
+- [DBNL: Dutch farm-type study, ch. V, De hallehuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0046.php): brick working part, blue pantiles. Numbers compared with the page text, 22 December 2026.
+- [DBNL: Uilkema farm survey, river area](https://dbnl.org/tekst/olst003uilk03_01/olst003uilk03_01_0060.php): two Betuwe farms of 1921 and their yard buildings. Numbers compared with the page text, 22 December 2026.
 - [Netherlands Open Air Museum: Boerderij Varik](https://www.openluchtmuseum.nl/en/locaties/boerderij-varik): roof overhang and hay hatch. Read through a summarising tool.
-- [Waterschap Rivierenland: heritage study of the Waal dike](https://www.waterschaprivierenland.nl/_flysystem/media/cultuurhistorisch_onderzoek.pdf): trenches, shelters and living bunkers in the dike, 1944–45. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): dike roads, tree-lined roads, river widths. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): September weather, foxhole depth. Read through a summarising tool.
-- [Liberation Route (Europe Remembers): Water as a weapon](https://www.europeremembers.com/pois/511/water-as-a-weapon): breach width, barges, boats and amphibians, evacuation start. Read through a summarising tool.
+- [Waterschap Rivierenland: heritage study of the Waal dike](https://www.waterschaprivierenland.nl/_flysystem/media/cultuurhistorisch_onderzoek.pdf): trenches, shelters and living bunkers in the dike, 1944–45. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): dike roads, tree-lined roads, river widths. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): September weather, foxhole depth. Numbers compared with the page text, 22 December 2026.
+- [Liberation Route (Europe Remembers): Water as a weapon](https://www.europeremembers.com/pois/511/water-as-a-weapon): breach width, barges, boats and amphibians, evacuation start. Numbers compared with the page text, 22 December 2026.
 - [Liberation Route (Europe Remembers): Battle for Elst](https://www.europeremembers.com/pois/2076/battle-for-elst): Elst under fire, tower set alight. Read through a summarising tool.
-- [NOS: liberation-year article on 2 December 1944](https://nos.nl/bevrijdingsjaar/bericht/2312926): floating debris, carts and livestock, prior rain. Read through a summarising tool.
-- [Battlefield Tours: Opheusden, October 1944](https://battlefieldtours.nu/?p=7735): fighting, railway front, crops, weather, dike height. Read through a summarising tool.
-- [Exciting History: Lent, Men's Island](https://www.excitinghistory.com/?p=1622): the nickname, breach placed at Driel. Read through a summarising tool.
+- [NOS: liberation-year article on 2 December 1944](https://nos.nl/bevrijdingsjaar/bericht/2312926): floating debris, carts and livestock, prior rain. Numbers compared with the page text, 22 December 2026.
+- [Battlefield Tours: Opheusden, October 1944](https://battlefieldtours.nu/?p=7735): fighting, railway front, crops, weather, dike height. Numbers compared with the page text, 22 December 2026.
+- [Exciting History: Lent, Men's Island](https://www.excitinghistory.com/?p=1622): the nickname, breach placed at Driel. Numbers compared with the page text, 22 December 2026.
 - [Wikimedia Commons: Elst railway barrier, 1945 (Nationaal Archief)](https://commons.wikimedia.org/wiki/File:Prikkeldraadversperring_over_spoorbaan_Arnhem-Nijmegen_bij_Elst_Rechts_een_Nede,_Bestanddeelnr_900-5249.jpg): record of a barbed-wire barrier; photo not viewed. Read in full.
 - [Wikipedia (nl): Fall Storch](https://nl.wikipedia.org/wiki/Fall_Storch): breach time and place, ice, thaw and snow sequence. Read in full.
 - [Wikipedia (nl): Operatie Noah (Betuwe)](https://nl.wikipedia.org/wiki/Operatie_Noah_(Betuwe)): evacuation dates and numbers, extent of the flood. Read in full.
@@ -142,10 +142,10 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
 - [Wikipedia (nl): Driel](https://nl.wikipedia.org/wiki/Driel): liberation, damage, mines, church rebuilt. Read in full.
 - [Wikipedia (nl): Heteren](https://nl.wikipedia.org/wiki/Heteren): front line, Randwijk dike mill. Read in full.
 - [Wikipedia (nl): Betuwe](https://nl.wikipedia.org/wiki/Betuwe): fruit crops and orchard paths. Read in full.
-- [Wikipedia (en): Battle of the Nijmegen salient](https://en.wikipedia.org/wiki/Battle_of_the_Nijmegen_salient): fighting by place and date, Huissen, terrain, "total devastation". Read through a summarising tool.
+- [Wikipedia (en): Battle of the Nijmegen salient](https://en.wikipedia.org/wiki/Battle_of_the_Nijmegen_salient): fighting by place and date, Huissen, terrain, "total devastation". Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Klinker (steen)](https://nl.wikipedia.org/wiki/Klinker_(steen)): paving-brick period, formats, colour, bonds. Read in full.
 - [Wikipedia (nl): Fietspad](https://nl.wikipedia.org/wiki/Fietspad): no red cycle paths before about 1980. Read in full.
-- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): ANWB signposts, hidden in 1940 and put back. Read through a summarising tool.
+- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): ANWB signposts, hidden in 1940 and put back. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Paddenstoel (wegwijzer)](https://nl.wikipedia.org/wiki/Paddenstoel_(wegwijzer)): mushroom signpost dates and form. Read in full.
 - [Wikipedia (nl): Verduistering (oorlog)](https://nl.wikipedia.org/wiki/Verduistering_(oorlog)): blackout under the occupation. Cited through the common chapter; reading method not recorded there.
 - [Lone Sentry: TM-E 30-451, defense of towns](https://lonesentry.com/manuals/tme30/ch4sec5sub4.html): German village defence. Cited through the common chapter; reading method not recorded there.
@@ -264,13 +264,13 @@ Season: late September 1944, the week of the battle.
 
 #### 11. Sources and confidence
 
-- [DBNL: Monumenten in Nederland, Gelderland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php): country houses, villas, shops, farm, water tower, memorials, parks, street names, 1944 losses, post-war infill. Read through a summarising tool.
+- [DBNL: Monumenten in Nederland, Gelderland, Oosterbeek](https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0163.php): country houses, villas, shops, farm, water tower, memorials, parks, street names, 1944 losses, post-war infill. Numbers compared with the page text, 22 December 2026.
 - [RCE: Rapport wederopbouwkernen, deel II (2007)](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf): Renkum damage and its 1950 plan. Read through a summarising tool.
-- [Airborne Museum: De Slag om Arnhem](https://www.airbornemuseum.nl/app/uploads/De-Slag-om-Arnhem.pdf): evacuation, looting, return in May 1945. Read through a summarising tool.
-- [Imperial War Museums: The story of Operation Market Garden in photos](https://www.iwm.org.uk/history/the-story-of-operation-market-garden-in-photos): captions for the drop, Oosterbeek and the bridge ramp; photos not viewed. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): town sizes, hill mass, weather on 17 September. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): weather by day, perimeter size. Read through a summarising tool.
-- [DBNL: Dutch farm-type study, ch. V, De hallehuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0046.php): the small Veluwe farm. Read through a summarising tool.
+- [Airborne Museum: De Slag om Arnhem](https://www.airbornemuseum.nl/app/uploads/De-Slag-om-Arnhem.pdf): evacuation, looting, return in May 1945. Numbers compared with the page text, 22 December 2026.
+- [Imperial War Museums: The story of Operation Market Garden in photos](https://www.iwm.org.uk/history/the-story-of-operation-market-garden-in-photos): captions for the drop, Oosterbeek and the bridge ramp; photos not viewed. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): town sizes, hill mass, weather on 17 September. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): weather by day, perimeter size. Numbers compared with the page text, 22 December 2026.
+- [DBNL: Dutch farm-type study, ch. V, De hallehuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0046.php): the small Veluwe farm. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Evacuatie van Arnhem](https://nl.wikipedia.org/wiki/Evacuatie_van_Arnhem): order date, numbers, looting, return. Read in full.
 - [Wikipedia (nl): Arnhemse tram](https://nl.wikipedia.org/wiki/Arnhemse_tram): gauge, Oosterbeek lines, end of service, depot fire. Read in full.
 - [Wikipedia (nl): Arnhemse trolleybus](https://nl.wikipedia.org/wiki/Arnhemse_trolleybus): trolleybuses from 1949. Read in full.
@@ -281,12 +281,12 @@ Season: late September 1944, the week of the battle.
 - [Wikipedia (nl): Wolfheze](https://nl.wikipedia.org/wiki/Wolfheze): institutions, hospital bombed. Read in full.
 - [Wikipedia (nl): Renkum (plaats)](https://nl.wikipedia.org/wiki/Renkum_(plaats)): paper mills, brickworks. Read in full.
 - [Wikipedia (nl): Doorwerth](https://nl.wikipedia.org/wiki/Doorwerth): Heveadorp in the Seelbeek valley. Read in full.
-- [Wikipedia (en): Battle of Arnhem](https://en.wikipedia.org/wiki/Arnhem_1944): perimeter, terrain, named buildings, evacuation dates, civilian deaths, bridge. Read through a summarising tool.
-- [Wikipedia (en): Oosterbeek](https://en.wikipedia.org/wiki/Oosterbeek): Lower and Upper Village, higher ground. Read through a summarising tool.
+- [Wikipedia (en): Battle of Arnhem](https://en.wikipedia.org/wiki/Arnhem_1944): perimeter, terrain, named buildings, evacuation dates, civilian deaths, bridge. Numbers compared with the page text, 22 December 2026.
+- [Wikipedia (en): Oosterbeek](https://en.wikipedia.org/wiki/Oosterbeek): Lower and Upper Village, higher ground. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Klinker (steen)](https://nl.wikipedia.org/wiki/Klinker_(steen)): paving brick. Read in full.
 - [Wikipedia (nl): Fietspad](https://nl.wikipedia.org/wiki/Fietspad): no red cycle paths before about 1980. Read in full.
-- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): signposts hidden in 1940 and put back. Read through a summarising tool.
-- [ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/de-paddenstoel-wegwijzericoon-in-het-landschap): mushroom signpost history. Read through a summarising tool.
+- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): signposts hidden in 1940 and put back. Numbers compared with the page text, 22 December 2026.
+- [ANWB: de paddenstoel](https://www.anwb.nl/over-anwb/geschiedenis/de-paddenstoel-wegwijzericoon-in-het-landschap): mushroom signpost history. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Paddenstoel (wegwijzer)](https://nl.wikipedia.org/wiki/Paddenstoel_(wegwijzer)): mushroom dates and post-war models. Read in full.
 - [Wikipedia (nl): Verduistering (oorlog)](https://nl.wikipedia.org/wiki/Verduistering_(oorlog)): blackout. Cited through the common chapter; reading method not recorded there.
 - [Lone Sentry: TM-E 30-451, defense of towns](https://lonesentry.com/manuals/tme30/ch4sec5sub4.html): German house defence. Cited through the common chapter; reading method not recorded there.
@@ -408,30 +408,30 @@ Season: 22 September 1944, a day of heavy rain on the corridor.
 #### 11. Sources and confidence
 
 - [Wikiwand (mirror of Dutch Wikipedia): Langgevelboerderij](https://wikiwand.com/nl/articles/Langgevelboerderij): the long-gable farm's range, rooms, walls, roof, yard buildings and tile foot. Read through a summarising tool.
-- [DBNL: Dutch farm-type study, ch. VI, De Dwarshuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0047.php): the straw roof with sod ridge and tile foot. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): Hell's Highway, weather by day, Eerde dunes, Koevering, the Son Bailey bridge. Read through a summarising tool.
-- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): corridor places, terrain, Eindhoven's size, weather on 17 September. Read through a summarising tool.
+- [DBNL: Dutch farm-type study, ch. VI, De Dwarshuisgroep](https://dbnl.org/tekst/fock001duiz01_01/fock001duiz01_01_0047.php): the straw roof with sod ridge and tile foot. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VIII](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-8.html): Hell's Highway, weather by day, Eerde dunes, Koevering, the Son Bailey bridge. Numbers compared with the page text, 22 December 2026.
+- [US Army official history, The Siegfried Line Campaign, ch. VI](https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html): corridor places, terrain, Eindhoven's size, weather on 17 September. Numbers compared with the page text, 22 December 2026.
 - [RCE: Rapport wederopbouwkernen, deel II (2007)](https://archisarchief.cultureelerfgoed.nl/e-bibliotheek/extern/Urban%20Fabric%20en%20Steenhuis%20stedenbouw%20landschap_Rapport%20wederopbouwkernen%20%28deel%20II%29%7B%5B2007%5D.pdf): Venray's damage and its 1948 plan. Read through a summarising tool.
-- [Omroep Brabant: Veghel in de vuurlinie](https://www.omroepbrabant.nl/nieuws/3067317/veghel-in-de-vuurlinie-luchtaanvallen-op-erp): the shelling of Veghel on 22 September 1944. Read through a summarising tool.
-- [DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php): Overloon's post-war church and its destruction. Read through a summarising tool.
+- [Omroep Brabant: Veghel in de vuurlinie](https://www.omroepbrabant.nl/nieuws/3067317/veghel-in-de-vuurlinie-luchtaanvallen-op-erp): the shelling of Veghel on 22 September 1944. Numbers compared with the page text, 22 December 2026.
+- [DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php): Overloon's post-war church and its destruction. Numbers compared with the page text, 22 December 2026.
 - [DBNL: Jaarboek Monumentenzorg 1996](https://www.dbnl.org/tekst/_jaa030199601_01/_jaa030199601_01_0023.php): Brabant farm bays and spans. Cited through the common chapter; reading method not recorded there.
-- [Overloon War Museum: The battle of Overloon](https://www.oorlogsmuseum.nl/en/the-museum/history/the-battle-of-overloon/): the 300-gun shelling, Overloon "shot to pieces". Read through a summarising tool.
+- [Overloon War Museum: The battle of Overloon](https://www.oorlogsmuseum.nl/en/the-museum/history/the-battle-of-overloon/): the 300-gun shelling, Overloon "shot to pieces". Numbers compared with the page text, 22 December 2026.
 - [TracesOfWar: Overloon 7, ruined church](https://tracesofwar.com/sights/73692/Traces-of-War-Overloon-7-Ruined-Church.htm): the church as last strongpoint, 14 October. Read through a summarising tool.
-- [Imperial War Museums: The story of Operation Market Garden in photos](https://www.iwm.org.uk/history/the-story-of-operation-market-garden-in-photos): paratroopers beside a convoy, 20 September; photo not viewed. Read through a summarising tool.
-- [Tijdschrift voor Historische Geografie: Cuijpers, De hoofdstraat van Wouwse Plantage (1995)](https://journal-archive.aup.nl/tijdschrift-voor-historische-geografie/1995/Cuijpers_J._-_In_de_geest_van_de_metropool_De_hoofdstraat_van_Wouwse_Plantage_-_jaargang_1995-2.pdf): a Brabant main street in section. Read through a summarising tool.
+- [Imperial War Museums: The story of Operation Market Garden in photos](https://www.iwm.org.uk/history/the-story-of-operation-market-garden-in-photos): paratroopers beside a convoy, 20 September; photo not viewed. Numbers compared with the page text, 22 December 2026.
+- [Tijdschrift voor Historische Geografie: Cuijpers, De hoofdstraat van Wouwse Plantage (1995)](https://journal-archive.aup.nl/tijdschrift-voor-historische-geografie/1995/Cuijpers_J._-_In_de_geest_van_de_metropool_De_hoofdstraat_van_Wouwse_Plantage_-_jaargang_1995-2.pdf): a Brabant main street in section. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Langgevelboerderij](https://nl.wikipedia.org/wiki/Langgevelboerderij): why the farm is narrow and long. Read in full.
 - [Wikipedia (nl): Son (Nederland)](https://nl.wikipedia.org/wiki/Son_(Nederland)): town hall and old tower. Read in full.
 - [Wikipedia (nl): Sint-Petrus'-Bandenkerk (Son)](https://nl.wikipedia.org/wiki/Sint-Petrus'-Bandenkerk_(Son)): the church of 1960. Read in full.
 - [Wikipedia (nl): Son en Breugel](https://nl.wikipedia.org/wiki/Son_en_Breugel): landings, canal bridge blown. Read in full.
 - [Wikipedia (nl): Sint-Oedenrode](https://nl.wikipedia.org/wiki/Sint-Oedenrode): elongated market, cigar factory. Read in full.
-- [Wikipedia (en): Sint-Oedenrode](https://en.wikipedia.org/wiki/Sint-Oedenrode): town hall, church, mansions, poplars. Read through a summarising tool.
+- [Wikipedia (en): Sint-Oedenrode](https://en.wikipedia.org/wiki/Sint-Oedenrode): town hall, church, mansions, poplars. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Schijndel](https://nl.wikipedia.org/wiki/Schijndel): village form, mills. Read in full.
 - [Wikipedia (nl): Veghel (plaats)](https://nl.wikipedia.org/wiki/Veghel_(plaats)): Markt and Aa bridge, 1940 blast. Read in full.
 - [Wikipedia (nl): Best](https://nl.wikipedia.org/wiki/Best): poplars for clog-making. Read in full.
 - [Wikipedia (nl): Nuenen](https://nl.wikipedia.org/wiki/Nuenen): bandstand of 1904. Read in full.
-- [Wikipedia (en): Eerde](https://en.wikipedia.org/wiki/Eerde): Eerde changing hands, severely damaged. Read through a summarising tool.
+- [Wikipedia (en): Eerde](https://en.wikipedia.org/wiki/Eerde): Eerde changing hands, severely damaged. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Eerde (Noord-Brabant)](https://nl.wikipedia.org/wiki/Eerde_(Noord-Brabant)): church and mills damaged. Read in full.
-- [Wikipedia (en): Overloon](https://en.wikipedia.org/wiki/Overloon): Peel-edge setting, battle dates, moorland and dunes. Read through a summarising tool.
+- [Wikipedia (en): Overloon](https://en.wikipedia.org/wiki/Overloon): Peel-edge setting, battle dates, moorland and dunes. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Overloon](https://nl.wikipedia.org/wiki/Overloon): over 2,000 dead. Read in full.
 - [Wikipedia (nl): Slag om Overloon](https://nl.wikipedia.org/wiki/Slag_om_Overloon): terrain, rain on 25 September, church tower as registration mark, minefield. Read in full.
 - [Wikipedia (en): Battle of Overloon](https://en.wikipedia.org/wiki/Battle_of_Overloon): Loobeek, Peel bogs, about 2,500 dead. Read in full.
@@ -446,7 +446,7 @@ Season: 22 September 1944, a day of heavy rain on the corridor.
 - [Wikipedia (nl): Heilig Hartbeeld](https://nl.wikipedia.org/wiki/Heilig_Hartbeeld): Sacred Heart statues. Read in full.
 - [Wikipedia (nl): Klinker (steen)](https://nl.wikipedia.org/wiki/Klinker_(steen)): paving brick. Read in full.
 - [Wikipedia (nl): Fietspad](https://nl.wikipedia.org/wiki/Fietspad): first cycle path, no red paths before about 1980. Read in full.
-- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): signposts hidden in 1940 and put back. Read through a summarising tool.
+- [Gemeentearchief Goes: Wegwijzers en straatmeubilair](https://www.gemeentearchiefgoes.nl/sites/gemeentearchiefgoes/files/2021-10/05%20Wegwijzers%20en%20straatmeubilair.pdf): signposts hidden in 1940 and put back. Numbers compared with the page text, 22 December 2026.
 - [Wikipedia (nl): Paddenstoel (wegwijzer)](https://nl.wikipedia.org/wiki/Paddenstoel_(wegwijzer)): mushroom signpost. Read in full.
 - [Wikipedia (nl): Verduistering (oorlog)](https://nl.wikipedia.org/wiki/Verduistering_(oorlog)): blackout. Cited through the common chapter; reading method not recorded there.
 - [Lone Sentry: TM-E 30-451, minefields](https://lonesentry.com/manuals/tme30/ch4sec7.html): German minefield boards. Cited through the common chapter; reading method not recorded there.

@@ -146,7 +146,7 @@ Village carpenters built them; one is named, Koisa, who built a Chochołów cott
 
 What the research could not find for this entry, and where to look instead:
 
-- **Goral house measurements (PLSK-1): log width and thickness, wall and ceiling heights, roof pitch, Chochołów's plot widths.** Scale the drawn roofs and wall sections on Matlakowski's plates XII–XIII; ask the Chochołów Uprising Museum in the Bafia cottage (a Tatra Museum branch) and the Múzeum Ždiarsky dom; read the last part of the Ždiar urban-historical survey at pamiatky.sk, which should also confirm the relayed "five rows of logs, the sixth under the windows" of the *izba*; or measure on site.
+- **Goral house measurements (PLSK-1): log width and thickness, wall and ceiling heights, roof pitch, Chochołów's plot widths.** Scale the drawn roofs and wall sections on Matlakowski's plates XII–XIII; ask the Chochołów Uprising Museum in the Bafia cottage (a Tatra Museum branch) and the Múzeum Ždiarsky dom; read the last part of the Ždiar urban-historical survey at pamiatky.sk, which should also confirm the "five rows of logs, the sixth under the windows" of the *izba*; or measure on site.
 - **Podhale colours and the Polish term (PLSK-1).** No colour source for the Polish side beyond the scrubbed logs, and *chałupa góralska* was not seen on an opened page. Look in the Tatra Museum in Zakopane and Matlakowski's book.
 - **Street furniture of all four styles.** Only Ždiar's picket fence (PLSK-1) and Zlín's hedge rules (CZSK-2) are documented; lamps, signs, fences elsewhere, benches and paving are not. Look at dated 1930s photographs and postcards in the regional museums named above, and fortepan.hu for the Hungarian side.
 

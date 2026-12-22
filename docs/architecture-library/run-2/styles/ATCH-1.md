@@ -71,7 +71,7 @@ Data: the `ATCH-1` row of [run2_styles.csv](../run2_styles.csv) and its 10 examp
 ## 10. Architects and builders
 
 - **Craftsmen from the Como area.** The builders after 1499 ([atlas 08](https://kulturforschung.ch/storage/atlasgr/seiten/08_haus--und-stallbauten.pdf)); Lombard workers rebuilt Lavin after 1869 ([SRF: Lavin 1869](https://www.srf.ch/news/vor-150-jahren-ein-verheerender-nachmittag-in-lavin)).
-- **Iachen Ulrich Könz (1899–1980).** His main work was the restoration of Guarda in 1939–45, after a concept of 1937, paid by canton and Confederation to support "eine verarmte Berggemeinde" (an impoverished mountain village); he also rebuilt burned houses in Sent (1921) and Susch (1925) and wrote *Das Engadiner Haus* ([de.wikipedia: Iachen Ulrich Könz](https://de.wikipedia.org/wiki/Iachen_Ulrich_K%C3%B6nz)). Round 1 marked the Guarda restoration unsourced; round 2 confirms it.
+- **Iachen Ulrich Könz (1899–1980).** His main work was the restoration of Guarda in 1939–45, after a concept of 1937, paid by canton and Confederation to support "eine verarmte Berggemeinde" (an impoverished mountain village); he also rebuilt burned houses in Sent (1921) and Susch (1925) and wrote *Das Engadiner Haus* ([de.wikipedia: Iachen Ulrich Könz](https://de.wikipedia.org/wiki/Iachen_Ulrich_K%C3%B6nz)).
 
 ## 11. Real examples
 

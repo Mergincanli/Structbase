@@ -1,6 +1,6 @@
 # Run 4: pass 8, source check, 22 December 2026
 
-Every page cited by the examples that were here before the depth passes (102 addresses) and every other page cited in the style texts (704) was requested again. 20 addresses that no longer worked now point to the page's new address (7) or to its copy in the Internet Archive (13; the archive confirmed that the copy exists, but it could not be opened from the cloud machine). 3 pages are gone without a copy: the source keeps its name, marked "page since removed". 48 pages refused automated visits or were down for maintenance and were left as they are. The numbers, dates and names in the older examples were compared with the pages, and 13 passages were corrected, listed below.
+Every page cited by the examples that were here before the depth passes (102 addresses) and every other page cited in the style texts (704) was requested again. 22 addresses that no longer worked now point to the page's new address (7) or to its copy in the Internet Archive (15; the archive confirmed that the copy exists, but it could not be opened from the cloud machine). 3 pages are gone without a copy: the source keeps its name, marked "page since removed". 48 pages refused automated visits or were down for maintenance and were left as they are. The numbers, dates and names in the older examples were compared with the pages, and 13 passages were corrected, listed below.
 
 ## Corrected passages
 
@@ -73,6 +73,8 @@ The original page answers "not found". The copy was confirmed through the archiv
 - https://web.archive.org/web/20240517231113/https://www.aknw.de/fileadmin/user_upload/AKNW-Broschueren/2016_Regionaltypisches_Bauen_160915_2_FINAL.pdf
 - https://web.archive.org/web/20260316032041/https://www.stadt-kitzingen.de/fileadmin/Tourismus/Stadtgeschichte/Ausstellung_Inferno_ueber_Kitzingen/Tafel-13-XS.pdf
 - https://web.archive.org/web/20240419225855/https://www.parcs-naturels-regionaux.fr/sites/federationpnr/files/document/parcs/terresdebatisseurs72dpi.pdf
+- https://web.archive.org/web/20260906190137/https://www.burghausen.de/en/art/art-history/in-salzach-construction/
+- https://web.archive.org/web/20240529115331/https://www.remagen.de/images/004_2019_Tourismus/GeschichteUNESCOWelterbe/An_extract_from_the_history_of_Remagen.pdf
 
 ## Pages removed, no copy found
 

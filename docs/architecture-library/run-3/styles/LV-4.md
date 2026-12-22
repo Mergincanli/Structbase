@@ -73,7 +73,7 @@ Data: the `LV-4` row of [run3_styles.csv](../run3_styles.csv) and its 10 example
 
 ## 10. Architects and builders
 
-- **The three most active.** "E. Laube, A. Vanags and J. Alksnis were the most active" in the trend ([Antenišķe 2006](https://ortus.rtu.lv/science/en/publications/32314)). Round 1 had marked Aleksandrs Vanags's link to the trend uncertain, since the Centre counts his 70 Art Nouveau buildings without naming a trend ([Riga Art Nouveau Centre: Architecture](https://jugendstils.riga.lv/eng/JugendstilsRiga/Architecture/)); Antenišķe settles the link, but no single National Romantic work of his is named.
+- **The three most active.** "E. Laube, A. Vanags and J. Alksnis were the most active" in the trend ([Antenišķe 2006](https://ortus.rtu.lv/science/en/publications/32314)). The Riga Art Nouveau Centre counts Aleksandrs Vanags's 70 Art Nouveau buildings without naming a trend ([Riga Art Nouveau Centre: Architecture](https://jugendstils.riga.lv/eng/JugendstilsRiga/Architecture/)); Antenišķe settles the link, but no single National Romantic work of his is named.
 - **Eižens Laube:** Alberta iela 11, 1908 ([Riga Art Nouveau Centre: Alberta iela 11](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta11/)), and Brīvības iela 47, 1909 ([Riga Art Nouveau Centre: Brīvības iela 47](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas047)).
 - **Konstantīns Pēkšēns:** a National Romantic house of 1908, address not given ([Wikipedia: Art Nouveau architecture in Riga](https://en.wikipedia.org/wiki/Art_Nouveau_architecture_in_Riga)), and Alberta iela 12 with Laube ([Wikipedia: Albert Street, Riga](https://en.wikipedia.org/wiki/Albert_Street,_Riga)).
 

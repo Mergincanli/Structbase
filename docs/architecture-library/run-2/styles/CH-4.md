@@ -55,7 +55,7 @@ Lake and mountain resorts: Lake Geneva, Lake Lucerne, the Bernese Oberland lakes
 ## 7. Typical proportions
 
 - **Lucerne National.** Planned front 84 m long and 27 m high ([en.wikipedia: Grand Hotel National](https://en.wikipedia.org/wiki/Grand_Hotel_National)).
-- **Grand Hotel St. Moritz.** 100 m long, 500 beds and 13 storeys (doubtful figure, check) ([Flückiger-Seiler: Smoke on the hotel](https://www.historischehotels.ch/wp-content/uploads/2025_T3_KA-SMOKE-ON-THE-HOTEL-Text-RF-2.pdf)).
+- **Grand Hotel St. Moritz.** 100 m long, with 500 guest beds and 300 staff places on 13 storeys ([Flückiger-Seiler: Smoke on the hotel](https://www.historischehotels.ch/wp-content/uploads/2025_T3_KA-SMOKE-ON-THE-HOTEL-Text-RF-2.pdf)).
 - **Montreux Palace.** Seven floors, 236 rooms and suites ([en.wikipedia: Montreux Palace](https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace)).
 - **A plan to measure.** Commons holds the Suvretta House ground-floor plan with a section through the ballroom, dated 1917 ([Commons: Suvretta House Grundriss Erdgeschoss](https://commons.wikimedia.org/wiki/File:Suvretta_House_Grundriss_Erdgeschoss.jpg)).
 - **Not found.** Storey heights, window sizes, roof pitches.

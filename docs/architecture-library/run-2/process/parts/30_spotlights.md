@@ -47,7 +47,7 @@ Four one-off places, each a single structure or ensemble rather than a style, th
 
 #### 7. Typical proportions
 
-- **Spans and stations.** Spans of 33, 30, 27, 24 or 21 m (another source: 18–24 m over the street, 24–30 m over the river); platforms about 3 m wide; stations 25 m long ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)); Kluse station hung between supports 268 and 269 ([de.wikipedia: Kluse](https://de.wikipedia.org/wiki/Schwebebahnstation_Kluse)).
+- **Spans and stations.** Spans of 33, 30, 27, 24 or 21 m (another source: 18–24 m over the street, 24–30 m over the river); platforms about 3 m wide; stations 25 m long ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)); Kluse station hung between supports 266 and 267 ([de.wikipedia: Kluse](https://de.wikipedia.org/wiki/Schwebebahnstation_Kluse)).
 
 **Kit fit:** A span is 5 to 8 bays (estimate: 2,100–3,300 ÷ 400), a station about 6 bays filling one span; the rail sits 2½ to 4 storeys up (estimate: 800–1,400 ÷ 350).
 

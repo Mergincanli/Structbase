@@ -22,7 +22,7 @@ Viennese Ringstraße and Gründerzeit apartment house: the *Zinshaus* (rent hous
 
 #### 2. Regions and period
 
-Vienna, built to the codes of 1829 to 1883 and the zoning plan of 24 March 1893, which allowed five storeys in the inner city and former suburbs, four in the western outer districts and three beyond ([FFG Annex I](https://nachhaltigwirtschaften.at/resources/sdz_pdf/FFG873475-Anhang-I-Gruenderzeit.pdf)). Pointers: Brno (Brünn) began its 2.5 km ring "on the model of Vienna" in 1861 by one account and 1863 by another ([Tugendhat archive](https://archiv.tugendhat.eu/en/brno-ringstrasse.html); [Guzdek 2024](https://architektura-urbanizmus.sk/wp-content/uploads/WEB_SCIENTIFIC-STUDY_GUZDEK_AU_58_3-4_2024.pdf)); Pressburg (Bratislava) has Fellner & Helmer's City Theatre, opened on 22 September 1886 ([Wikipedia: Slovak National Theatre](https://en.wikipedia.org/wiki/Slovak_National_Theatre)), not in 1900 as round 1 had it. The raids of 1944–45 cleared several Ring blocks (field 8).
+Vienna, built to the codes of 1829 to 1883 and the zoning plan of 24 March 1893, which allowed five storeys in the inner city and former suburbs, four in the western outer districts and three beyond ([FFG Annex I](https://nachhaltigwirtschaften.at/resources/sdz_pdf/FFG873475-Anhang-I-Gruenderzeit.pdf)). Pointers: Brno (Brünn) began its 2.5 km ring "on the model of Vienna" in 1861 by one account and 1863 by another ([Tugendhat archive](https://archiv.tugendhat.eu/en/brno-ringstrasse.html); [Guzdek 2024](https://architektura-urbanizmus.sk/wp-content/uploads/WEB_SCIENTIFIC-STUDY_GUZDEK_AU_58_3-4_2024.pdf)); Pressburg (Bratislava) has Fellner & Helmer's City Theatre, opened on 22 September 1886 ([Wikipedia: Slovak National Theatre](https://en.wikipedia.org/wiki/Slovak_National_Theatre)), not in 1900. The raids of 1944–45 cleared several Ring blocks (field 8).
 
 #### 3. Building types
 
@@ -89,7 +89,7 @@ Vienna, built to the codes of 1829 to 1883 and the zoning plan of 24 March 1893,
   - Maps: {{MAPS: Opernring 1, Wien}}
   - Commons: [Commons: Heinrichhof](https://commons.wikimedia.org/wiki/Category:Heinrichhof) (category, 9 files; 8 dated before 1946, the latest 1945; parent categories say built 1863, destroyed 1954)
   - Images: {{IMAGES: Ringstraßenstil Heinrichhof Wien}}
-- **Palais Ephrussi, Dr.-Karl-Lueger-Ring 14 (as the page gives it), Vienna (1st district)**. Hansen's Ring palace of 1872–73, with the owner's salon on the main floor ([Austria-Forum: Ringstraßenpalais](https://austria-forum.org/af/Heimatlexikon/Ringstra%C3%9Fenpalais)); war damage not checked.
+- **Palais Ephrussi, Dr.-Karl-Lueger-Ring 14 (as the page gives it), Vienna (1st district)**. Hansen's Ring palace of 1872–73, with the owner's salon on the main floor ([Austria-Forum: Ringstraßenpalais](https://austria-forum.org/af/Heimatlexikon/Ringstra%C3%9Fenpalais)). In use through the 1940s, as Nazi offices from 1938 and by the US occupation army after the war ([de.wikipedia: Palais Ephrussi](https://de.wikipedia.org/wiki/Palais_Ephrussi)).
   - Maps: {{MAPS: Palais Ephrussi, Wien}}
   - Commons: [Commons: Palais Ephrussi](https://commons.wikimedia.org/wiki/Category:Palais_Ephrussi) (category, 30 files; 2 dated before 1946, the latest 1915; pick photographs from before 1945) · [Commons: File:Palais Ephrussi 1888.jpeg](https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_1888.jpeg) (file, date field 1888)
   - Images: {{IMAGES: Ringstraßenpalais Palais Ephrussi Wien}}
@@ -230,7 +230,7 @@ Vienna, about 1897 to 1914: the Secession building of 1898 ([Secession: The buil
   - Maps: {{MAPS: Linke Wienzeile 40, Wien}}
   - Commons: [Commons: Majolikahaus](https://commons.wikimedia.org/wiki/Category:Majolikahaus) (category, 123 files; 1 dated before 1946, the latest 1899) · [Commons: Linke Wienzeile 38](https://commons.wikimedia.org/wiki/Category:Linke_Wienzeile_38) (category, 141 files; none dated before 1946)
   - Images: {{IMAGES: Wiener Secession Majolikahaus Linke Wienzeile Wien}}
-- **Postsparkasse, Georg-Coch-Platz 2, Vienna (1st district)**. Wagner's bank of 1904–06, extended 1910–12, a concrete block under a bolted marble skin ([Wikipedia: Austrian Postal Savings Bank](https://en.wikipedia.org/wiki/Austrian_Postal_Savings_Bank)); war damage not checked.
+- **Postsparkasse, Georg-Coch-Platz 2, Vienna (1st district)**. Wagner's bank of 1904–06, extended 1910–12, a concrete block under a bolted marble skin ([Wikipedia: Austrian Postal Savings Bank](https://en.wikipedia.org/wiki/Austrian_Postal_Savings_Bank)). The bank was working again on 26 April 1945 ([Wien Geschichte Wiki: Postsparkasse](https://www.geschichtewiki.wien.gv.at/Postsparkasse)).
   - Maps: {{MAPS: Georg-Coch-Platz 2, Wien}}
   - Commons: [Commons: Österreichische Postsparkasse (building by Otto Wagner)](https://commons.wikimedia.org/wiki/Category:%C3%96sterreichische_Postsparkasse_%28building_by_Otto_Wagner%29) (category, 78 files; none dated before 1946) · [Commons: Historical plans of the Oesterreichische Postsparkasse](https://commons.wikimedia.org/wiki/Category:Historical_plans_of_the_Oesterreichische_Postsparkasse) (subcategory, 7 files; 7 dated before 1946, the latest 1904)
   - Images: {{IMAGES: Wagnerschule Postsparkasse Wien}}
@@ -309,7 +309,7 @@ Vienna, 1919 to 1934. The Social Democrats won the city council on 4 May 1919, a
 
 #### 4. Silhouette and roof
 
-- **Very long front.** The Karl-Marx-Hof extends over 1,100 m along Heiligenstädter Straße, the owner's figure ([Wiener Wohnen: municipal housing brochure](https://www.wienerwohnen.at/dam/jcr:5168c464-cbe2-47bf-a8b5-51ef7d42ae0e/WW10720-Wiener-Gemeindebau-WEB-english.pdf)), across four tram stops ([Wikipedia: Karl-Marx-Hof](https://en.wikipedia.org/wiki/Karl-Marx-Hof)); round 1 had nearly 1,200 m ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)) and 1.2 km ([wien.info: 100 years of Red Vienna](https://www.wien.info/en/art-culture/red-vienna/100-years-of-red-vienna-337622)), and the German Wikipedia gives about 1,050 m ([Wikipedia (de): Karl-Marx-Hof](https://de.wikipedia.org/wiki/Karl-Marx-Hof)).
+- **Very long front.** The Karl-Marx-Hof extends over 1,100 m along Heiligenstädter Straße, the owner's figure ([Wiener Wohnen: municipal housing brochure](https://www.wienerwohnen.at/dam/jcr:5168c464-cbe2-47bf-a8b5-51ef7d42ae0e/WW10720-Wiener-Gemeindebau-WEB-english.pdf)), across four tram stops ([Wikipedia: Karl-Marx-Hof](https://en.wikipedia.org/wiki/Karl-Marx-Hof)); others give nearly 1,200 m ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)) and 1.2 km ([wien.info: 100 years of Red Vienna](https://www.wien.info/en/art-culture/red-vienna/100-years-of-red-vienna-337622)), and the German Wikipedia gives about 1,050 m ([Wikipedia (de): Karl-Marx-Hof](https://de.wikipedia.org/wiki/Karl-Marx-Hof)).
 - **Stepped heights.** Five storeys in the towered central section, three and four alternating along the wings ([Wikipedia (de): Karl-Marx-Hof](https://de.wikipedia.org/wiki/Karl-Marx-Hof)).
 - **Towers over gates.** Six towers on the central section ([Wien Geschichte Wiki: Karl-Marx-Hof](https://www.geschichtewiki.wien.gv.at/Karl-Marx-Hof)), with "mighty flagpoles" and "massive oriels" ([wien.info: 100 years of Red Vienna](https://www.wien.info/en/art-culture/red-vienna/100-years-of-red-vienna-337622)), over four semicircular passages 12 m wide ([Wikipedia (de): Karl-Marx-Hof](https://de.wikipedia.org/wiki/Karl-Marx-Hof)).
 - **Courts, not streets.** Large courtyards; stairs entered from the court; the street reached only through one or more large gates ([Wien Geschichte Wiki: Wohnbaupolitik](https://www.geschichtewiki.wien.gv.at/Wohnbaupolitik_des_%22Roten_Wien%22)).
@@ -366,7 +366,7 @@ Vienna, 1919 to 1934. The Social Democrats won the city council on 4 May 1919, a
   - Maps: {{MAPS: Karl-Marx-Hof, Heiligenstädter Straße 82, Wien}}
   - Commons: [Commons: Karl-Marx-Hof](https://commons.wikimedia.org/wiki/Category:Karl-Marx-Hof) (category, 138 files; 2 dated before 1946, the latest 1930; pick photographs from before 1945) · [Commons: File:Karl Marx Hof (ca. 1930).jpg](https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_%28ca._1930%29.jpg) (file, dated 1930 in its metadata)
   - Images: {{IMAGES: Gemeindebau Karl-Marx-Hof Wien}}
-- **Reumannhof, Margaretengürtel 100–110, Vienna (5th district, Margareten)**. Gessner's symmetrical superblock of 1924–26 ([Wien Geschichte Wiki: Reumannhof](https://www.geschichtewiki.wien.gv.at/Reumannhof)); damage of 1945 not checked.
+- **Reumannhof, Margaretengürtel 100–110, Vienna (5th district, Margareten)**. Gessner's symmetrical superblock of 1924–26 ([Wien Geschichte Wiki: Reumannhof](https://www.geschichtewiki.wien.gv.at/Reumannhof)); neither that page nor [de.wikipedia](https://de.wikipedia.org/wiki/Reumannhof) mentions war damage.
   - Maps: {{MAPS: Margaretengürtel 100, Wien}}
   - Commons: [Commons: Reumannhof](https://commons.wikimedia.org/wiki/Category:Reumannhof) (category, 28 files; none dated before 1946)
   - Images: {{IMAGES: Gemeindebau Reumannhof Margaretengürtel Wien}}
@@ -607,7 +607,7 @@ Semmering, southern Lower Austria by the Styrian border, on the eastern slopes o
 
 #### 10. Architects and builders
 
-- **Wilhelm von Flattich** (1826–1900): the original Südbahnhotel, opened on 15 July 1882 ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel); [meinbezirk.at: Glanz vergangener Zeiten](https://www.meinbezirk.at/muerztal/c-freizeit/glanz-vergangener-zeiten_a2906255)); round 1 had "Franz Wilhelm", which these two sources correct.
+- **Wilhelm von Flattich** (1826–1900): the original Südbahnhotel, opened on 15 July 1882 ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel); [meinbezirk.at: Glanz vergangener Zeiten](https://www.meinbezirk.at/muerztal/c-freizeit/glanz-vergangener-zeiten_a2906255)).
 - **Alfred Wildhack and Robert von Morpurgo:** the 1901–03 extension and the 1912–13 hall wing; **Emil Hoppe and Otto Schönthal:** the 1929–34 additions ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel)).
 - **Fellner & Helmer:** the Panhans wing of 1912–13 ([Wikipedia (de): Hotel Panhans](https://de.wikipedia.org/wiki/Hotel_Panhans)); **Franz von Krauß and Josef Tölk:** the Kurhaus ([Wikipedia (de): Kurhaus Semmering](https://de.wikipedia.org/wiki/Kurhaus_Semmering)).
 - **Villa builders:** Franz von Neumann the Younger, a leading shaper of the villas ([Wikipedia (de): Semmering](https://de.wikipedia.org/wiki/Semmering_(Nieder%C3%B6sterreich))); Josef Daum and Joseph Urban ([NÖ Landeskunde: Semmering](https://noe.gv.at/noe/LandeskundlicheForschung/11-semmering.pdf)).
@@ -799,11 +799,11 @@ Vienna. The Gürtel line and the Vorortelinie were built in 1892–98, the Wient
 
 ### Considered and not given a slot: Austria
 
-**Graz and Styrian Renaissance arcade-court town house (*Grazer Bürgerhaus*, *Arkadenhof*).** Not researched: no page on it was opened, so no sourced description is given here. Round 1 kept it as an alternate, judging that its key feature, the arcaded courtyard, sits inside the block, so its street silhouette is weak.
+**Graz and Styrian Renaissance arcade-court town house (*Grazer Bürgerhaus*, *Arkadenhof*).** Not researched: no page on it was opened, so no sourced description is given here. It was kept as an alternate: its key feature, the arcaded courtyard, sits inside the block, so its street silhouette is weak.
 
-**Viennese Biedermeier suburban house (*Vorstadthaus*, *Pawlatschenhaus*).** Not researched: no page on it was opened. Round 1 kept it as an alternate, judging it a lower and plainer cousin of AT-1.
+**Viennese Biedermeier suburban house (*Vorstadthaus*, *Pawlatschenhaus*).** Not researched: no page on it was opened. It was kept as an alternate, a lower and plainer cousin of AT-1.
 
-**Wachau wine-town house (*Wachauer Lesehof*, *Hauerhaus*).** Not researched: the one page opened, on the Teisenhoferhof at Weißenkirchen, gave nothing usable. Round 1 suggested merging it with the wine-cellar lanes (now ATCZ-2) as one "Lower Austrian wine country" entry.
+**Wachau wine-town house (*Wachauer Lesehof*, *Hauerhaus*).** Not researched: the one page opened, on the Teisenhoferhof at Weißenkirchen, gave nothing usable. It could be merged with the wine-cellar lanes (ATCZ-2) as one "Lower Austrian wine country" entry.
 
 **Tyrolean and Salzburg Alpine farms (*Einhof*, *Mittertennhof*, *Paarhof*).** The Tirol-Atlas maps the single-ridge *Mittertennhof* in the Inn valley between Telfs and the mouth of the Ziller, and *Bundwerk* timber-frame gables from the Lech to the Isar and round Innsbruck ([Tirol-Atlas: house forms](https://tirolatlas.uibk.ac.at/analog/docs/h1_h6.pdf)). No slot: these single-ridge and pair farms are near-duplicates of Run 4's BAV-2, which already has the Upper Bavarian single-ridge farm and the Berchtesgaden pair farm; their painted fronts are DEAT-3's façade kit.
 

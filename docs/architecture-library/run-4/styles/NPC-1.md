@@ -127,23 +127,23 @@ Autumn and winter palette (September 1944 to May 1945): grey floodwater and sky,
 Type-specific sources, most important first; the country-wide lines in fields 3, 4 and 7 carry the common chapter's citations inline.
 
 - [fr.wikipedia: Bergues](https://fr.wikipedia.org/wiki/Bergues): 1940 burning, the 16 September 1944 siege, dynamiting and booby-trapped houses, rue Nationale, flood sluices, 80% destroyed. Read in full.
-- [Dunkirk tourist office: Guide mémoire](https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2026/06/Guide-memoire_FR.pdf): occupation works, the 1944–45 pocket. Read through a summarising tool.
+- [Dunkirk tourist office: Guide mémoire](https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2026/06/Guide-memoire_FR.pdf): occupation works, the 1944–45 pocket. Numbers compared with the page text, 22 December 2026.
 - [fr.wikipedia: Hofstède](https://fr.wikipedia.org/wiki/Hofst%C3%A8de): farm layout from an 1896 description at Ledringhem; named farms. Read in full.
-- [CAUE du Nord: Les mutations du bâti agricole en Flandre](https://cdn.s-pass.org/SPASSDATA/attachments/2014_10/09/5f7f3c0761063-d21920.pdf): farm parts, through cart shed, dates on fronts, roof pitch. Read through a summarising tool.
-- [Pays des Moulins de Flandre: farm-building guide](https://cdn.s-pass.org/SPASSDATA/attachments/2014_07/21/5f7f3d28182d3-d21187.pdf): farm orientation, thatched barns, joinery colours, farm setting. Read through a summarising tool.
+- [CAUE du Nord: Les mutations du bâti agricole en Flandre](https://cdn.s-pass.org/SPASSDATA/attachments/2014_10/09/5f7f3c0761063-d21920.pdf): farm parts, through cart shed, dates on fronts, roof pitch. Numbers compared with the page text, 22 December 2026.
+- [Pays des Moulins de Flandre: farm-building guide](https://cdn.s-pass.org/SPASSDATA/attachments/2014_07/21/5f7f3d28182d3-d21187.pdf): farm orientation, thatched barns, joinery colours, farm setting. Numbers compared with the page text, 22 December 2026.
 - [DREAL Hauts-de-France: Paris–Roubaix sett roads, phase 1](https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/phase-1-diagnostic-historique-et-paysage-reduit.pdf): paving and tarring dates, road section. Read through a summarising tool.
-- [140th Field Regiment RA 1940: Cassel aftermath](https://140th-field-regiment-ra-1940.co.uk/?p=820): 1940 photo captions, tram station, ruins through the occupation, 6 September 1944. Read through a summarising tool.
-- [Prisoners of War Museum: The defence of Cassel, 25–29 May 1940](https://prisonersofwarmuseum.com/the-defence-of-cassel-25-29th-may-1940-by-145-infantry-brigade): bombing, shelling and rain at Cassel. Read through a summarising tool.
-- [Stacey: The Victory Campaign, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html): flooding round Bergues, Bourbourg, pocket outposts. Read through a summarising tool.
+- [140th Field Regiment RA 1940: Cassel aftermath](https://140th-field-regiment-ra-1940.co.uk/?p=820): 1940 photo captions, tram station, ruins through the occupation, 6 September 1944. Numbers compared with the page text, 22 December 2026.
+- [Prisoners of War Museum: The defence of Cassel, 25–29 May 1940](https://prisonersofwarmuseum.com/the-defence-of-cassel-25-29th-may-1940-by-145-infantry-brigade): bombing, shelling and rain at Cassel. Numbers compared with the page text, 22 December 2026.
+- [Stacey: The Victory Campaign, ch. XIV](https://ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-14.html): flooding round Bergues, Bourbourg, pocket outposts. Numbers compared with the page text, 22 December 2026.
 - [fr.wikipedia: Hondschoote](https://fr.wikipedia.org/wiki/Hondschoote): tower, town hall, mills. Read in full.
-- [en.wikipedia: Cassel](https://en.wikipedia.org/wiki/Cassel,_Nord): monuments, windmill dates, 1940 barricades, hill height. Read through a summarising tool.
-- [en.wikipedia: Bergues](https://en.wikipedia.org/wiki/Bergues): fall on 2 June 1940, ramparts, belfry dates, 80% ruined. Read through a summarising tool.
-- [en.wikipedia: Hondschoote](https://en.wikipedia.org/wiki/Hondschoote): surviving church, town hall and mills, no war content. Read through a summarising tool.
-- [French Moments: Bergues](https://frenchmoments.eu/bergues/): post-war church tower, extent of rebuilding. Read through a summarising tool.
-- [Parc naturel régional des Caps et Marais d'Opale: traditional architecture guide](https://www.parc-opale.fr/bibliotheque/apprecier%20l'architecture%20traditionnelle%20-%20octobre%202018.pdf): Flemish roof and gable terms. Read through a summarising tool.
-- [CAUE du Nord: Grand Pays, La Flandre (1993)](https://cdn.s-pass.org/SPASSDATA/attachments/2017_03/14/5f7f42fc0cf50-d43502.pdf): polder, drainage, sluices, screw pumps, dunes. Read through a summarising tool.
-- [DREAL Hauts-de-France: Atlas des paysages NPdC](https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/atlas-paysages-npdc.pdf): Blootland and Houtland, Monts de Flandre, hill height. Read through a summarising tool.
-- [Ellis: The War in France and Flanders, ch. XIII](https://ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-13.html): 1940 terrain, rain, Wormhout burning. Read through a summarising tool.
+- [en.wikipedia: Cassel](https://en.wikipedia.org/wiki/Cassel,_Nord): monuments, windmill dates, 1940 barricades, hill height. Numbers compared with the page text, 22 December 2026.
+- [en.wikipedia: Bergues](https://en.wikipedia.org/wiki/Bergues): fall on 2 June 1940, ramparts, belfry dates, 80% ruined. Numbers compared with the page text, 22 December 2026.
+- [en.wikipedia: Hondschoote](https://en.wikipedia.org/wiki/Hondschoote): surviving church, town hall and mills, no war content. Numbers compared with the page text, 22 December 2026.
+- [French Moments: Bergues](https://frenchmoments.eu/bergues/): post-war church tower, extent of rebuilding. Numbers compared with the page text, 22 December 2026.
+- [Parc naturel régional des Caps et Marais d'Opale: traditional architecture guide](https://www.parc-opale.fr/bibliotheque/apprecier%20l'architecture%20traditionnelle%20-%20octobre%202018.pdf): Flemish roof and gable terms. Numbers compared with the page text, 22 December 2026.
+- [CAUE du Nord: Grand Pays, La Flandre (1993)](https://cdn.s-pass.org/SPASSDATA/attachments/2017_03/14/5f7f42fc0cf50-d43502.pdf): polder, drainage, sluices, screw pumps, dunes. Numbers compared with the page text, 22 December 2026.
+- [DREAL Hauts-de-France: Atlas des paysages NPdC](https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/atlas-paysages-npdc.pdf): Blootland and Houtland, Monts de Flandre, hill height. Numbers compared with the page text, 22 December 2026.
+- [Ellis: The War in France and Flanders, ch. XIII](https://ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-13.html): 1940 terrain, rain, Wormhout burning. Numbers compared with the page text, 22 December 2026.
 - [fr.wikipedia: Zone interdite (Seconde Guerre mondiale)](https://fr.wikipedia.org/wiki/Zone_interdite_(Seconde_Guerre_mondiale)): the coastal forbidden zone. Read in full.
 - [fr.wikipedia: Estaminet](https://fr.wikipedia.org/wiki/Estaminet): the estaminet. Read in full.
 - [fr.wikipedia: Église-halle](https://fr.wikipedia.org/wiki/%C3%89glise-halle): the hall church. Read in full.
@@ -153,8 +153,8 @@ Type-specific sources, most important first; the country-wide lines in fields 3,
 - [fr.wikipedia: Commonwealth War Graves Commission](https://fr.wikipedia.org/wiki/Commonwealth_War_Graves_Commission): British cemeteries. Read in full.
 - [fr.wikipedia: Croix du Sacrifice](https://fr.wikipedia.org/wiki/Croix_du_Sacrifice): the Cross of Sacrifice. Read in full.
 - [fr.wikipedia: Houblon](https://fr.wikipedia.org/wiki/Houblon): hops in the Nord. Read in full.
-- [france.fr: Le pavé du Nord](https://www.france.fr/fr/hauts-de-france/article/pave-nord-tous-ses-etats): road width and look of the setts. Read through a summarising tool.
-- [WeatherWorks: Dunkirk evacuation weather](https://weatherworksinc.com/news/Dunkirk-Evacuation-Weather): late-May 1940 overcast and smoke. Read through a summarising tool.
+- [france.fr: Le pavé du Nord](https://www.france.fr/fr/hauts-de-france/article/pave-nord-tous-ses-etats): road width and look of the setts. Numbers compared with the page text, 22 December 2026.
+- [WeatherWorks: Dunkirk evacuation weather](https://weatherworksinc.com/news/Dunkirk-Evacuation-Weather): late-May 1940 overcast and smoke. Numbers compared with the page text, 22 December 2026.
 
 **Confidence: Medium.** War events, the farm layout and the sett roads are well sourced; town houses, village streets, street furniture and every dimension below the roof are thin.
 

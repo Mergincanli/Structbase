@@ -68,7 +68,7 @@ Semmering, southern Lower Austria by the Styrian border, on the eastern slopes o
 
 ## 10. Architects and builders
 
-- **Wilhelm von Flattich** (1826–1900): the original Südbahnhotel, opened on 15 July 1882 ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel); [meinbezirk.at: Glanz vergangener Zeiten](https://www.meinbezirk.at/muerztal/c-freizeit/glanz-vergangener-zeiten_a2906255)); round 1 had "Franz Wilhelm", which these two sources correct.
+- **Wilhelm von Flattich** (1826–1900): the original Südbahnhotel, opened on 15 July 1882 ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel); [meinbezirk.at: Glanz vergangener Zeiten](https://www.meinbezirk.at/muerztal/c-freizeit/glanz-vergangener-zeiten_a2906255)).
 - **Alfred Wildhack and Robert von Morpurgo:** the 1901–03 extension and the 1912–13 hall wing; **Emil Hoppe and Otto Schönthal:** the 1929–34 additions ([Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel)).
 - **Fellner & Helmer:** the Panhans wing of 1912–13 ([Wikipedia (de): Hotel Panhans](https://de.wikipedia.org/wiki/Hotel_Panhans)); **Franz von Krauß and Josef Tölk:** the Kurhaus ([Wikipedia (de): Kurhaus Semmering](https://de.wikipedia.org/wiki/Kurhaus_Semmering)).
 - **Villa builders:** Franz von Neumann the Younger, a leading shaper of the villas ([Wikipedia (de): Semmering](https://de.wikipedia.org/wiki/Semmering_(Nieder%C3%B6sterreich))); Josef Daum and Joseph Urban ([NÖ Landeskunde: Semmering](https://noe.gv.at/noe/LandeskundlicheForschung/11-semmering.pdf)).
