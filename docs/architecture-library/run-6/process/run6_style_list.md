@@ -2,7 +2,7 @@
 
 Fixed from the round-1 notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country (Musti lifted this for Italy alone, see below), at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 5. Musti's own wishes for this run all have a slot: Liberty, Stripped Classicism and Rationalism, the Tuscan, Venetian and Alpine town, Modernisme, Regionalism and Neo-Mudéjar, the Pombaline block and azulejo houses, and the seaside *Kursaal*.
 
-**First round, 29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final. **Later on 22 December 2026 Musti raised Italy to 32 styles**, with 24 new historical types from the Bronze Age to 1900, and 8 to 10 examples for each. IT-9 to IT-15 (ancient Italy) are the first seven, IT-16 to IT-22 (the Middle Ages) the next seven, IT-23 to IT-27 (the Renaissance) the next five and IT-28 to IT-32 (1600 to 1911) the last five. IT-33 to IT-37 are regional everyday types outside the list of 32, with twenty examples each. That makes 58 entries.
+**First round, 29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final. **Later on 22 December 2026 Musti raised Italy to 32 styles**, with 24 new historical types from the Bronze Age to 1900, and 8 to 10 examples for each. IT-9 to IT-15 (ancient Italy) are the first seven, IT-16 to IT-22 (the Middle Ages) the next seven, IT-23 to IT-27 (the Renaissance) the next five and IT-28 to IT-32 (1600 to 1911) the last five. IT-33 to IT-38 are regional everyday types outside the list of 32, with twenty examples each, and so has the trullo town (SP-1). That makes 59 entries.
 
 ## Old codes and final codes
 
@@ -74,7 +74,7 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 | IT-31 | Neoclassical | U | italy_depth_5 |
 | IT-32 | Grand city block and glass arcade | U | italy_depth_5 |
 
-### Italy, regional everyday types: Rome, Naples, Turin, Liguria and Umbria (5)
+### Italy, regional everyday types: Rome, Naples, Turin, Liguria, Umbria and Matera (6)
 
 | ID | Style | Cat. | Notes |
 |---|---|---|---|
@@ -83,6 +83,7 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 | IT-35 | Turin arcaded street | V | italy_depth_6 |
 | IT-36 | Genoa and Liguria painted house | V | italy_depth_7 |
 | IT-37 | Umbrian hill town house | V | italy_depth_7 |
+| IT-38 | Matera cave house | V | italy_depth_8 |
 
 ## Spain (8)
 
