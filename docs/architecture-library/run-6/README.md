@@ -2,7 +2,7 @@
 
 # Run 6: Italy, Spain and Portugal
 
-Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 58 styles and 506 example places.
+Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 59 styles and 544 example places.
 
 The report's own title is "Reference library Run 6: building styles of Italy, Spain and Portugal".
 
@@ -68,6 +68,7 @@ The report's own title is "Reference library Run 6: building styles of Italy, Sp
 | [IT-35](styles/IT-35.md) | Turin arcaded street (*portici di Torino*) | Regional or vernacular | Italy | High |  |
 | [IT-36](styles/IT-36.md) | Genoa and Liguria painted house (*casa a schiera ligure, palazzata*) | Regional or vernacular | Italy | High |  |
 | [IT-37](styles/IT-37.md) | Umbrian hill town house (*casa a schiera umbra*) | Regional or vernacular | Italy | High |  |
+| [IT-38](styles/IT-38.md) | Matera cave house (*casa grotta*) | Regional or vernacular | Italy | High |  |
 | [ES-1](styles/ES-1.md) | Catalan Modernisme apartment house on the chamfered Eixample block (*casa modernista*) | Expressive 1870–1939 | Spain | High | 2 |
 | [ES-2](styles/ES-2.md) | Catalan brick-vault industry: the vaulted sawtooth mill and the "wine cathedral" (*vapor*, *celler cooperatiu*) | Industrial or infrastructure 1870–1939 | Spain | High | 1 |
 | [ES-3](styles/ES-3.md) | Atlantic glazed-gallery front (*galería*, *mirador*) | Urban or civic | Spain | Medium |  |

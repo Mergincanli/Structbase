@@ -282,12 +282,14 @@ def main():
                 problems.append(f'{c}: no {col} line')
         n_ex = len(e['examples'])
         # Italy was widened to 8 to 10 examples a style after delivery, and its regional everyday types
-        # (IT-33 on) have 20 each; the other countries keep 2 to 4.
-        if c.startswith('IT-'):
+        # (IT-33 on, and the trulli, SP-1) have 20 each; the other countries keep 2 to 4.
+        if c == 'SP-1':
+            lo, hi = 20, 20
+        elif c.startswith('IT-'):
             lo, hi = (20, 20) if int(c[3:]) >= 33 else (8, 10)
         else:
             lo, hi = 2, 4
-        if not lo <= n_ex <= hi and not c.startswith('SP-'):
+        if not lo <= n_ex <= hi and (c == 'SP-1' or not c.startswith('SP-')):
             problems.append(f'{c}: {n_ex} examples (want {lo} to {hi})')
         for x in e['examples']:
             if not urls(x['maps']) or not urls(x['images']) or not x['commons']:
