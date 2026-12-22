@@ -23,6 +23,7 @@ import { KIT, kitClass } from './lib/kit.mjs';
 import { seasonPalettes, swatches } from './lib/palette.mjs';
 import { draw } from './lib/draw.mjs';
 import { describe as autoDrawing } from './lib/draw-auto.mjs';
+import { share } from './lib/arcs.mjs';
 import { drawMap, project, zoneShape } from './lib/map.mjs';
 import { oddAddress } from './photos.mjs';
 import { cardScore, choose } from '../src/photo-choice.ts';
@@ -385,8 +386,12 @@ for (const iso of covered) {
     taken.push(at);
   }
 }
+for (const mark of map.landmarks) { // its height as a part of its width
+  const [, wide, tall] = /viewBox="\S+ \S+ (\S+) (\S+)"/.exec(readFileSync(join(OUT, 'draw', `${mark[0]}.svg`), 'utf8'));
+  mark.push(Math.round((tall / wide) * 1e4) / 1e4);
+}
 map.towns = townList;
-write('map.json', map);
+write('map.json', share(map));
 
 const runInfo = runs.map((run) => {
   const m = manifest.runs.find((x) => x.run === run.run) ?? {};

@@ -33,8 +33,12 @@ const track = (t: number, from: number, ...steps: Step[]) => steps.reduce((v, [a
 
 export const HANDOVER = 3.2; // seconds: from here on the real page shows
 
+/** The sheet's height for a window of height 1, in the still picture that shows while the page loads. Other windows have a slightly wider
+ *  or narrower margin; the camera makes up for it at the start, so that the moving picture begins exactly where the still is. */
+export const still = (narrow: boolean) => (narrow ? 1.066 : 1.11);
+
 /** The opening after `seconds`. It rolls open towards you and flops flat, while the camera rises until the map is the page. */
-export function moment(seconds: number, SH: number, narrow: boolean): Moment {
+export function moment(seconds: number, H: number, SH: number, narrow: boolean): Moment {
   const t = seconds - 0.35; // a breath before it starts
   const camera = (from: number, wide: number, last: number) => track(t, from, [0.05, 1.55, wide, soft], [1.7, 1.15, last, firm]);
   const fade = (from: number) => track(t, from, [1.85, 0.95, 0, soft]);
@@ -45,7 +49,7 @@ export function moment(seconds: number, SH: number, narrow: boolean): Moment {
     lift: track(t, 0, [0, 0.55, 0.032, even], [1.4, 0.7, 0, bounce]),
     wave: track(t, 0, [0, 0.55, 0.012, even], [1.3, 0.6, 0, even]),
     mood: fade(0.55), worn: fade(1),
-    camera: { y: SH * camera(0.476 + LIP * ROLL.outer, 0.02, 0), far: camera(narrow ? 0.8 : 0.88, 1.32, 1), tilt: camera(58.8, 40, 0), turn: camera(narrow ? -9 : -11, -4, 0) },
+    camera: { y: SH * camera(0.476 + LIP * ROLL.outer, 0.02, 0), far: camera(((narrow ? 0.8 : 0.88) * SH) / H / still(narrow), 1.32, 1), tilt: camera(58.8, 40, 0), turn: camera(narrow ? -9 : -11, -4, 0) },
   };
 }
 

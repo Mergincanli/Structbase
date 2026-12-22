@@ -53,7 +53,19 @@ npm run e2e        # clicks through the build on a desktop and a phone (after np
 - `scripts/prerender.mjs` writes a real page for every address, so links and refreshes answer 200. `404.html` is the app too.
 - `scripts/photos.mjs` keeps `data/photos.json`: which Commons pictures belong to which link, with year, author and licence. A page missing from it is looked up live in the visitor's browser. Refresh it with the **Photo index** workflow.
 - `scripts/look.mjs` runs after it and keeps `data/looks.json`: what each picture shows. See below.
+- `scripts/sprite.mjs` prints the small buildings of the map on one picture, in two sizes.
 - `src/` is Preact and plain CSS. The map is one SVG with no map library.
+
+## How it stays fast
+
+Drawing the map was once nine tenths of all the work, so a slow computer stuttered. Keep these when you change something:
+
+- **Short lines.** A browser draws in tiles, and for every tile it works through each line that touches it from end to end. The map file holds every stretch of line once, shared by the countries on both sides (`scripts/lib/arcs.mjs`). `src/atlas/shapes.ts` cuts the coasts, borders and rivers into short pieces, so a tile only meets the pieces around it.
+- **Three layers.** The printed map, a clear film with the highlights and small buildings, and the names (`styles/atlas.css`). Pointing at a country redraws the film only. The film itself must never move or grow, or its lines turn soft: what lies on it does.
+- **Load what is looked at.** The front page loads the small buildings as one picture of 140 KB. A building's own drawing (10 KB) loads when somebody zooms in on it or opens its country, a style's text and photos when it is opened, the search list at the first search, and the front page's buildings not at all for a visitor who comes for one country.
+- **Redraw what changed.** Moving the pointer or the map does not run the components again; `memo` keeps the map, the buildings and the cards as they are while their input is the same.
+
+The test `the first visit stays light` prints what a first visit weighs.
 
 ## Only photos that show a building
 
@@ -73,7 +85,9 @@ A capital letter was given by eye, by Claude on contact sheets; a small one by a
 The front page starts with a paper map that rolls out over a wooden floor and becomes the page (`src/opening/`, plain WebGL 2, 13 KB, loaded on its own).
 
 - It plays when the front page itself is opened or refreshed, and lasts 3.2 seconds. Any click, key, scroll or touch ends it at once.
-- It stays away on every other address, after the back button, for visitors who asked their computer for less movement, without a graphics card, and when the page needs more than 4 seconds to load. A slow graphics card first gets a softer picture; if that is not enough, the page shows early.
+- A still of its first moment, the closed roll, covers the page from the start, ahead of everything else that loads. The moving picture starts exactly where the still is, in any window. `npm run still` takes the two stills (`roll-wide.avif`, `roll-tall.avif`) again; do that after a change to how the opening starts.
+- It waits for a page that loads slowly, up to 8 seconds, and a page that is ready waits at most 5 seconds for it: on a first visit some graphics cards need a while to translate the programs. Nothing in its preparation holds up the page.
+- It stays away on every other address, after the back button, and for visitors who asked their computer for less movement. Without a graphics card the still fades into the page. A slow graphics card gets a softer picture; if that is not enough, the page shows early.
 - The page is ready underneath from the start. `paper.ts` prints it on the sheet as it is at that moment, so a new country or drawing needs no work here. A change to the header or the frame of the map does: look at the last frame and the page after it.
 - `roll.ts` holds the movement and the shadows, `shaders.ts` the paper, the floor and the light, `scene.ts` the drawing, `play.ts` when it starts and stops. The script in `index.html` covers the page until it starts.
 

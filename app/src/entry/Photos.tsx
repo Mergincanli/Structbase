@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Detail, Example, Photo } from '../data';
 import { photoPage, photoTitle, photoUrl, usePhotos } from '../commons';
 import { score } from '../photo-choice.ts';
@@ -13,11 +13,14 @@ const REFUSED = 8; // this many failures before the first photo shows means Wiki
 export function useShots(detail: Detail | undefined): { shots: Shot[]; searching: boolean } {
   const pages = detail?.examples.flatMap((e) => e.p) ?? [];
   const { photos, searching } = usePhotos(pages);
-  const piles = (detail?.examples ?? []).map((e, example) => photos.filter(({ page }) => e.p.includes(page)).map(({ photo }): Shot => ({ photo, example })));
-  const shots: Shot[] = [];
-  for (let i = 0; piles.some((p) => i < p.length); i++) {
-    shots.push(...piles.flatMap((p) => p[i] ?? []).sort((a, b) => score(b.photo) - score(a.photo)));
-  }
+  const shots = useMemo(() => {
+    const piles = (detail?.examples ?? []).map((e, example) => photos.filter(({ page }) => e.p.includes(page)).map(({ photo }): Shot => ({ photo, example })));
+    const dealt: Shot[] = [];
+    for (let i = 0; piles.some((p) => i < p.length); i++) {
+      dealt.push(...piles.flatMap((p) => p[i] ?? []).sort((a, b) => score(b.photo) - score(a.photo)));
+    }
+    return dealt;
+  }, [detail, photos]);
   return { shots, searching: searching && !!detail };
 }
 
@@ -29,7 +32,9 @@ export function PhotoStrip({ shots, searching, examples }: { shots: Shot[]; sear
   const [edge, setEdge] = useState({ start: true, end: false });
   const measure = () => {
     const el = strip.current;
-    if (el) setEdge({ start: el.scrollLeft < 8, end: el.scrollLeft + el.clientWidth > el.scrollWidth - 8 });
+    if (!el) return;
+    const start = el.scrollLeft < 8, end = el.scrollLeft + el.clientWidth > el.scrollWidth - 8;
+    setEdge((now) => (now.start === start && now.end === end ? now : { start, end })); // not a redraw for every step of a scroll
   };
   // a failed photo makes room for the next one, but only so often: a busy Wikimedia is not asked for hundreds
   const refused = !loaded && broken.length >= REFUSED;

@@ -1,13 +1,15 @@
 // Draws the paper and the floor with WebGL 2, without a library.
 import { backOfRoll, fibres, frontOfSheet, type Sheet } from './paper';
-import { bend, moment, ROLL, shade, shadows, shape, SLICES, SPOTS, STEPS } from './roll';
+import { bend, moment, ROLL, shade, shadows, shape, SLICES, SPOTS, STEPS, still } from './roll';
 import { COVER_VS, DEPTH_FS, PAPER_FS, SHEET_FS, SHEET_VS, TABLE_FS, TABLE_VS, WEAR_FS, WOOD_FS } from './shaders';
 
 const rad = Math.PI / 180;
 const LENS = 38 * rad;
 const COLUMNS = 72;
+const pause = (ms = 0) => new Promise<void>((done) => { setTimeout(done, ms); });
 
 interface Program { p: WebGLProgram; at: Record<string, { type: number; place: WebGLUniformLocation }> }
+type Task = 'sheet' | 'depth' | 'table' | 'paper' | 'wear' | 'wood';
 interface Mesh { vao: WebGLVertexArrayObject; count: number }
 type Values = Record<string, number | number[]>;
 /** The pictures, and the slot each one keeps on the graphics card. */
@@ -19,7 +21,7 @@ export class Scene {
   sharpness = 1;
   private sheet!: Sheet;
   private pictures = {} as Record<Picture, WebGLTexture>;
-  private programs: Record<'sheet' | 'depth' | 'table' | 'paper' | 'wear' | 'wood', Program>;
+  private programs: Record<Task, Program>;
   private roll: Mesh;
   private table: Mesh;
   private view = new Float32Array(16);
@@ -36,11 +38,6 @@ export class Scene {
       paper: this.program(COVER_VS, PAPER_FS), wear: this.program(COVER_VS, WEAR_FS), wood: this.program(COVER_VS, WOOD_FS),
     };
     for (const name of ['shade', 'shape'] as const) { this.hold(name); this.sampling(name === 'shade' ? gl.LINEAR : gl.NEAREST, gl.CLAMP_TO_EDGE); }
-    const small = innerWidth <= 760, px = small ? 1024 : 2048;
-    this.print('fibre', fibres(px), gl.REPEAT);
-    this.bake('paper', px, px);
-    this.bake('wood', 2048, Math.min(gl.getParameter(gl.MAX_TEXTURE_SIZE), small ? 2048 : 4096));
-
     const uv: number[] = [], index: number[] = [];
     for (let j = 0; j <= STEPS; j++) for (let q = 0; q <= COLUMNS; q++) {
       uv.push(q / COLUMNS, j / STEPS);
@@ -50,16 +47,28 @@ export class Scene {
     this.table = this.mesh([-1, 1, 1, 1, -1, -1, 1, -1], [0, 2, 1, 1, 2, 3]);
   }
 
-  /** Prints the page that is ready underneath on the sheet. */
-  async lay(sheet: Sheet) {
+  /** Makes the paper and the wood, in small steps: the page itself is loading at the same time. */
+  async prepare() {
+    const { gl } = this, small = innerWidth <= 760, px = small || devicePixelRatio <= 1 ? 1024 : 2048;
+    const fibre = await fibres(px);
+    await this.translated();
+    this.print('fibre', fibre, gl.REPEAT);
+    this.bake('paper', px, px);
+    this.bake('wood', 2048, Math.min(gl.getParameter(gl.MAX_TEXTURE_SIZE), small ? 2048 : 4096));
+  }
+
+  /** Prints the page that is ready underneath on the sheet, as soon as the paper is made, and has the first picture ready. */
+  async lay(sheet: Sheet, made: Promise<void>) {
     const { gl } = this, { W, SW, SH } = sheet;
     this.sheet = sheet;
     this.resize();
     const most = Math.min(4096, gl.getParameter(gl.MAX_TEXTURE_SIZE)), res = Math.min(this.canvas.width / W, most / SW, most / SH);
-    this.print('front', await frontOfSheet(sheet, res));
+    const [front] = await Promise.all([frontOfSheet(sheet, res), made]);
+    this.print('front', front);
     this.print('back', backOfRoll(sheet, res));
     const w = Math.round(Math.min(1024, SW));
     this.bake('wear', w, Math.round((w * SH) / SW), { size: [SW, SH] }, gl.CLAMP_TO_EDGE);
+    await this.warm();
   }
 
   resize() {
@@ -70,14 +79,14 @@ export class Scene {
   /** Draws the opening as it is after so many seconds. */
   draw(seconds: number) {
     const { gl, sheet: { SW, SH, H, narrow }, programs: p } = this;
-    const now = moment(seconds, SH, narrow), touch = SH / 2 - SH * (1 - ROLL.tail) * now.s; // where the roll touches the floor
+    const now = moment(seconds, H, SH, narrow), touch = SH / 2 - SH * (1 - ROLL.tail) * now.s; // where the roll touches the floor
     bend(this.sheet, now);
     this.hold('shape'); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, (SLICES + 1) * 2, STEPS + 1, 0, gl.RGBA, gl.FLOAT, shape);
     const reach = shadows(SH, now);
     this.hold('shade'); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, SPOTS, 1, 0, gl.RGBA, gl.FLOAT, shade);
     const radius = Math.sqrt((SH * ROLL.inner) ** 2 + Math.min(SH, SH / 2 + touch) * SH * (ROLL.outer ** 2 - ROLL.inner ** 2));
     const values: Values = {
-      eye: this.look(now.camera), size: [SW, SH], unit: H, reach, lamp: [-SW * 0.06, SH * 0.2], mood: now.mood, worn: now.worn, skew: now.skew, flat_: SH / 2 - touch,
+      eye: this.look(now.camera), size: [SW, SH], unit: SH / still(narrow), reach, lamp: [SH * (narrow ? -0.03 : -0.1), SH * 0.2], mood: now.mood, worn: now.worn, skew: now.skew, flat_: SH / 2 - touch,
       tube: [touch, radius, Math.min(1, Math.max(0, now.curl * 1.5 - 0.5))],
       lying: [-SW / 2, now.curl > 0.02 ? touch : -SH / 2, SW / 2, SH / 2], raised: 4 + now.lift * SH * 0.6, wide: Math.max(SW, SH) * 5,
     };
@@ -87,6 +96,18 @@ export class Scene {
     gl.colorMask(false, false, false, false); this.paint(this.roll, p.depth, values); gl.colorMask(true, true, true, true);
     this.paint(this.roll, p.sheet, values);
     this.paint(this.table, p.table, values); // the floor last: most of it is covered
+  }
+
+  /** Draws the first picture until the graphics card has everything at hand. A slow card gets a softer picture from the start. */
+  private async warm() {
+    let took = Infinity;
+    for (let i = 0; i < 3; i++) {
+      const from = performance.now();
+      this.draw(0);
+      await this.drawn();
+      if (i) took = Math.min(took, performance.now() - from);
+    }
+    if (took > 30) { this.sharpness = Math.max(0.5, Math.sqrt(20 / took)); this.resize(); this.draw(0); }
   }
 
   /** Gives the graphics card its memory back. */
@@ -106,6 +127,7 @@ export class Scene {
 
   // ------------------------------------------------------------ WebGL chores
 
+  /** Hands a program to the graphics card, which translates it in the background: on a first visit that can take seconds. */
   private program(vertex: string, fragment: string): Program {
     const { gl } = this, p = gl.createProgram()!;
     for (const [type, text] of [[gl.VERTEX_SHADER, vertex], [gl.FRAGMENT_SHADER, fragment]] as const) {
@@ -113,13 +135,28 @@ export class Scene {
       gl.shaderSource(shader, text); gl.compileShader(shader); gl.attachShader(p, shader);
     }
     gl.linkProgram(p);
-    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(`The opening cannot be drawn here: ${gl.getProgramInfoLog(p)}`);
-    const at: Program['at'] = {};
-    for (let i = 0; i < gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i++) {
-      const { name, type } = gl.getActiveUniform(p, i)!;
-      at[name] = { type, place: gl.getUniformLocation(p, name)! };
+    return { p, at: {} };
+  }
+
+  /** Waits for all programs without holding up the page. Asking for one that is not ready would. */
+  private async translated() {
+    const { gl } = this, side = gl.getExtension('KHR_parallel_shader_compile'), all = Object.values(this.programs);
+    while (side && !all.every(({ p }) => gl.getProgramParameter(p, side.COMPLETION_STATUS_KHR))) await pause(10);
+    for (const { p, at } of all) {
+      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(`The opening cannot be drawn here: ${gl.getProgramInfoLog(p)}`);
+      for (let i = 0; i < gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i++) {
+        const { name, type } = gl.getActiveUniform(p, i)!;
+        at[name] = { type, place: gl.getUniformLocation(p, name)! };
+      }
     }
-    return { p, at };
+  }
+
+  /** Waits until the graphics card has done all that was asked so far. */
+  private async drawn() {
+    const { gl } = this, mark = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0)!;
+    gl.flush();
+    while (gl.clientWaitSync(mark, 0, 0) === gl.TIMEOUT_EXPIRED) await pause(1);
+    gl.deleteSync(mark);
   }
 
   private mesh(points: number[], index: number[]): Mesh {

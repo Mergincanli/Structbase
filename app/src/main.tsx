@@ -17,6 +17,9 @@ addEventListener('vite:preloadError', (e) => {
   location.reload();
 });
 
+declare global { interface Window { /** Settles once the still that covers the front page is there (scripts/prerender.mjs). */ still?: Promise<void> } }
+const wait = (ms: number) => new Promise((done) => { setTimeout(done, ms); });
+
 interceptLinks();
 // A sheet starts loading while the pointer rests on its link, so it opens at once.
 let rest = 0;
@@ -27,9 +30,11 @@ document.addEventListener('pointerover', (e) => {
   if (route?.view === 'entry') rest = window.setTimeout(() => void Promise.allSettled([load(`entry/${route.id}.json`), Entry.fetch()]), 70);
 });
 const root = document.getElementById('app')!;
-const rendered = prepare().then(() => {
+const page = document.documentElement.classList;
+const rendered = prepare().then(async () => {
+  // drawing the map keeps a slow computer busy for a moment, so the closed roll that covers it goes first
+  if (page.contains('opening') && window.still) { await Promise.race([window.still, wait(800)]); await wait(40); }
   root.textContent = ''; // the pre-rendered page has done its work
   render(<App />, root);
 });
-const page = document.documentElement.classList;
-if (page.contains('opening')) import('./opening/play').then((o) => o.play(rendered)).catch(() => page.remove('opening', 'held'));
+if (page.contains('opening')) import('./opening/play').then((o) => o.play(rendered)).catch(() => page.remove('opening', 'held', 'roll'));

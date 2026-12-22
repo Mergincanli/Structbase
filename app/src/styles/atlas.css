@@ -8,8 +8,12 @@
 .neatline { inset: 9px; z-index: 2; background-position: 0 6px, 0 calc(100% - 6px), 6px 0, calc(100% - 6px) 0; }
 
 /* ---- the printed plate ---- */
-.plate { position: absolute; left: 0; top: 0; transform-origin: 0 0; --z: 1; }
-.plate.moving { will-change: transform; }
+/* Three layers: the printed map, a clear film over it with the highlights and the small buildings, and the names. A change in one
+   does not draw the others again. While the map moves, the browser only shifts and stretches the finished layers.
+   The film itself never moves or grows, only what lies on it: that keeps the lines on it as sharp as the print. */
+.plate, .overlay { position: absolute; left: 0; top: 0; transform-origin: 0 0; --z: 1; }
+.film { position: absolute; inset: 0; pointer-events: none; will-change: transform; }
+.moving :is(.plate, .overlay, .marks) { will-change: transform; }
 .plate-svg { overflow: visible; }
 .plate-svg.over { position: absolute; left: 0; top: 0; pointer-events: none; }
 .plate-svg path, .plate-svg use { stroke-linejoin: round; stroke-linecap: round; }
@@ -55,11 +59,13 @@
 .zone.lit .zone-edge { fill: rgb(176 74 52 / .26); }
 
 /* ---- marks that float over the plate at a constant size ---- */
-.marks { position: absolute; inset: 0; pointer-events: none; }
-.mark { position: absolute; left: 0; top: 0; pointer-events: auto; color: var(--ink); text-decoration: none; transform: translate(-50%, -50%) translate(calc(var(--mx) * var(--k) * 1px + var(--x) + var(--dx, 0px)), calc(var(--my) * var(--k) * 1px + var(--y) + var(--dy, 0px))) scale(var(--pop, 1)); }
-.landmarks { transition: opacity .3s; }
+.marks { position: absolute; inset: 0; pointer-events: none; transform-origin: 0 0; }
+.mark { position: absolute; left: 0; top: 0; pointer-events: auto; color: var(--ink); text-decoration: none; transform: translate(-50%, -50%) translate(calc(var(--mx) * var(--k) * 1px + var(--dx, 0px)), calc(var(--my) * var(--k) * 1px + var(--dy, 0px))) scale(var(--pop, 1)); }
+.landmarks { position: absolute; left: 0; top: 0; pointer-events: none; transition: opacity .3s; --grow: .82; }
 .focused .landmarks { opacity: 0; }
-.landmark { position: absolute; left: 0; top: 0; width: 86px; height: auto; transform-origin: 0 0; transform: translate(calc(var(--mx) * var(--k) * 1px + var(--x)), calc(var(--my) * var(--k) * 1px + var(--y))) scale(calc(var(--s) * var(--k) * .82)) translate(-50%, -62%); }
+.landmark { position: absolute; left: 0; top: 0; width: 86px; background: var(--sprite) 0 0 / var(--sprite-width) auto no-repeat; transform-origin: 0 0; transform: translate(calc(var(--mx) * 1px), calc(var(--my) * 1px)) scale(calc(var(--s) * var(--grow))) translate(-50%, -62%); }
+.landmark.drawn { background: none; }
+.landmark img { width: 100%; height: 100%; }
 .country-label { display: grid; justify-items: center; font: 800 calc(1.28rem * var(--size))/1 var(--head); text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 0 3px var(--halo), 0 0 3px var(--halo), 0 0 3px var(--halo), 0 0 5px var(--halo); --halo: rgb(251 245 228 / .95); }
 .country-label small { font: 700 calc(.52rem + .4rem * var(--size))/1 var(--body); letter-spacing: 0; color: var(--ink-2); }
 .country-label.lit b { color: var(--brick-dark); }
@@ -88,7 +94,7 @@
 .building.quiet.named span { opacity: 0; }
 .building.quiet img { opacity: .55; }
 @keyframes raise { from { opacity: 0; translate: 0 14px; scale: .7; } }
-.town { display: flex; align-items: center; pointer-events: none; font-weight: 700; font-size: .98rem; line-height: 1; white-space: nowrap; padding: 4px 8px 5px 4px; background: var(--sheet); border-radius: 12px; box-shadow: 0 0 0 1.4px var(--ink); transform: translate(-9.5px, -50%) translate(calc(var(--mx) * var(--k) * 1px + var(--x)), calc(var(--my) * var(--k) * 1px + var(--y))); z-index: 9; gap: 6px; }
+.town { display: flex; align-items: center; pointer-events: none; font-weight: 700; font-size: .98rem; line-height: 1; white-space: nowrap; padding: 4px 8px 5px 4px; background: var(--sheet); border-radius: 12px; box-shadow: 0 0 0 1.4px var(--ink); transform: translate(-9.5px, -50%) translate(calc(var(--mx) * var(--k) * 1px), calc(var(--my) * var(--k) * 1px)); z-index: 9; gap: 6px; }
 .town i { width: 11px; height: 11px; border-radius: 50%; background: var(--brick); border: 1.5px solid var(--ink); }
 
 /* ---- panels ---- */
@@ -130,7 +136,7 @@
 .scale-bar span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
 .scale-bar span:first-of-type { left: 1px; }
 
-.preview { position: absolute; left: 0; top: 0; z-index: 12; width: 250px; padding: 13px 14px; pointer-events: none; line-height: 1.32; }
+.preview { position: absolute; left: 0; top: 0; z-index: 12; width: 250px; padding: 13px 14px; pointer-events: none; line-height: 1.32; will-change: transform; }
 .preview .picture { margin: -13px -14px 10px; border-bottom: 1.5px solid var(--ink); aspect-ratio: 16 / 9; }
 .preview-name { font: 800 1.5rem/1.02 var(--head); margin-bottom: 3px; }
 .preview-row { display: flex; justify-content: space-between; margin-top: 9px; }
@@ -165,7 +171,7 @@
   .country-label { font-size: 1rem; letter-spacing: .03em; }
   .country-label small { font-size: .8rem; }
   .country-label.tiny { font-size: .82rem; }
-  .landmark { transform: translate(calc(var(--mx) * var(--k) * 1px + var(--x)), calc(var(--my) * var(--k) * 1px + var(--y))) scale(calc(var(--s) * var(--k) * .95)) translate(-50%, -62%); }
+  .landmarks { --grow: .95; }
   .drawer { inset: auto 8px calc(66px + env(safe-area-inset-bottom)); width: auto; height: 56%; transition: height .3s cubic-bezier(.2, .8, .3, 1); animation-name: rise; }
   .drawer.tall { height: calc(100% - 82px - env(safe-area-inset-bottom)); }
   @keyframes rise { from { transform: translateY(80px); opacity: 0; } }

@@ -1,5 +1,5 @@
 // Pan, zoom and fly-to for the map plate. Works on a plain element: the plate is moved with one CSS
-// transform, and the marks above it read --k, --x and --y.
+// transform, the marks above it with another, and the marks read the scale from --k.
 export interface View { k: number; x: number; y: number }
 export interface Padding { top: number; right: number; bottom: number; left: number }
 type Box = readonly [number, number, number, number];

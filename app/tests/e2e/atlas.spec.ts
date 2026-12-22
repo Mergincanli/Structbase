@@ -165,3 +165,28 @@ test('keyboard users can reach a region and open it', async ({ page }) => {
   await expect(page.locator('.drawer h2')).toHaveText('Poland');
   await expect(page.locator('.drawer h2')).toBeFocused();
 });
+
+test('the buildings on the map come as one picture, and their drawings only where somebody looks', async ({ page }) => {
+  const asked: string[] = [];
+  page.on('request', (r) => { const name = /data\/(draw\/[\w-]+\.svg|landmarks-\d+\.webp)/.exec(r.url())?.[1]; if (name) asked.push(name); });
+  await page.goto('', { waitUntil: 'networkidle' });
+  await settled(page);
+  const small = page.locator('.landmark'), all = await small.count();
+  expect(all).toBeGreaterThan(30);
+  expect(asked, 'the whole map asks for one picture').toEqual(['landmarks-64.webp']);
+
+  await page.mouse.move(700, 480);
+  for (let i = 0; i < 16; i++) await page.mouse.wheel(0, -120);
+  await expect(page.locator('.landmark.drawn').first()).toBeVisible();
+  await page.waitForLoadState('networkidle');
+  const drawings = asked.filter((a) => a.startsWith('draw/')).length;
+  expect(drawings, 'close by, their own drawings take over, and those out of sight stay away').toBeLessThan(all);
+
+  asked.length = 0;
+  await page.goto('region/portugal/', { waitUntil: 'networkidle' }); // a visitor who comes for one country
+  await settled(page);
+  expect(asked.filter((a) => a.startsWith('landmarks'))).toEqual([]);
+  expect(asked.length).toBeGreaterThan(0);
+  await page.keyboard.press('Escape');
+  await expect(small).toHaveCount(all);
+});
