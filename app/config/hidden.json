@@ -1,0 +1,37 @@
+{
+  "about": "Countries the research covers and the site leaves out. The research files keep them: take a name off this list and the country is back. A style shared with a neighbour stays as the neighbour's own, with the neighbour's buildings only; its text below loses what is about the hidden country.",
+  "countries": ["Bulgaria"],
+  "text": {
+    "7:SR-1": {
+      "drop": ["- **Against BG-2.**"],
+      "swap": [[" For the bands borrow the 21–28 cm of BG-2 \\(estimate\\)\\.", ""]]
+    },
+    "7:BGRS-1": {
+      "drop": [
+        "- **Bulgaria.**", "- **Losses.**", "- **Mansion.**", "- **Inn.**", "- **Two-tier salon, Melnik.**", "- **Room height, Bulgaria.**",
+        "- **Under the plaster, Bulgaria.**", "- **Stone floor.** Levelling timbers lie in Bulgarian walls", "- **Wall.** Bulgarian outside plaster",
+        "- [Wikipedia: Kordopulov House]", "- [Wikipedia: Architecture of Veliko Tarnovo]", "- [Gekov 2016", "- [ICOMOS: strengthening of Revival houses]"
+      ],
+      "swap": [
+        ["\\(Bulgarian \\*chardak\\*, Serbian \\*doksat\\*\\)", "(*doksat*)"],
+        ["^Bulgarian chardak, Serbian doksat$", "doksat"],
+        [" In Bulgarian the \\*chardak\\* .*? never the street .*?\\)\\)?\\.(?= Style, not)", ""],
+        [" For the painted symmetrical front see this run's BG-1, and for planks and open galleries BG-3\\.", ""],
+        ["covers town houses, official residences and an inn", "covers town houses and official residences"],
+        ["The mark of this side is a crown", "The mark of these houses is a crown"],
+        ["; 18 to 22 degrees for tiled Bulgarian houses .*(?=\\.$)", ""],
+        ["Stone with arched entrances in Veliko Tarnovo .*?; sandstone", "Sandstone"],
+        ["; \\[Wikipedia: Architecture of Veliko Tarnovo\\]\\([^)]*\\)", ""],
+        ["; carved railings in Veliko Tarnovo .*(?=\\.$)", ""],
+        ["high stone yard walls with small doors, .*? in Bulgarian yards .*?; in the villages", "in the villages"],
+        ["12–16 cm with plaster in Bulgaria .*?; 20 cm", "20 cm"],
+        ["; a late Bulgarian living floor, .*? of floor\\)", ""],
+        ["\\*\\*Under the plaster, Serbia\\.\\*\\*", "**Under the plaster.**"],
+        [", and the depth of the overhang, front widths and Bulgarian addresses are missing", ", and the depth of the overhang and the front widths are missing"],
+        ["the old town of Veliko Tarnovo, Bulgaria", "the old town of Pirot, Serbia"],
+        ["a stone ground floor, an arched stone entrance and", "a stone ground floor and"],
+        ["porch with a carved railing, a high stone yard wall with a small door, a vine pergola behind it and", "porch with carved posts, a picket yard fence with a tall gate and"]
+      ]
+    }
+  }
+}

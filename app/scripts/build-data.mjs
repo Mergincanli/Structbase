@@ -13,6 +13,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { APP, commonsTitle, readManifest, readRuns } from './lib/library.mjs';
+import { withoutHidden } from './lib/hidden.mjs';
 import { splitCell } from './lib/csv.mjs';
 import { blocks, brief, fold, plain, toHtml } from './lib/text.mjs';
 import { COUNTRY, gazetteer, ISO, locate, mapsQuery } from './lib/places.mjs';
@@ -61,7 +62,7 @@ function withoutPromptTalk(row) {
   }));
 }
 
-const runs = readRuns().map((run) => ({ ...run, entries: run.entries.map(withoutPromptTalk), examples: run.examples.map(withoutPromptTalk) }));
+const runs = withoutHidden(readRuns(), { warn }).map((run) => ({ ...run, entries: run.entries.map(withoutPromptTalk), examples: run.examples.map(withoutPromptTalk) }));
 const manifest = readManifest();
 const byName = gazetteer();
 const rows = [];

@@ -25,6 +25,7 @@ The build stops if a row would be dropped or could not go on the map. It prints 
 | `regions.json` | Country colours and label positions, names of border regions, front zones, the buildings on the overview (`landmarks` by hand, or `faces`: which styles stand for a country that places its own) |
 | `photos.json` | The photo each card opens with, picked by eye, and pictures that never show |
 | `unsaid.json` | Remarks about the AI prompts that the pages leave out |
+| `hidden.json` | Countries the site leaves out although the research covers them. Take a name off the list and it is back |
 | `drawings.json` | One line per entry that describes its inked building, such as `row n=3 s=4 roof=neck wall=brick top=tile`. The words are listed in [`scripts/lib/draw/README.md`](scripts/lib/draw/README.md) |
 
 An entry without a line in `drawings.json` is drawn from the words in its silhouette and façade text.
