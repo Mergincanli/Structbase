@@ -6,7 +6,7 @@ This is Run 6 of the reference library: the most distinctive real building style
 
 ### What is in it
 
-- **Three country chapters.** Italy (22 styles), Spain (8) and Portugal (7). Each style has the same fourteen fields: name and local term; regions and period; building types; silhouette and roof; facade, with its palette; signature details, with street furniture; typical proportions against the kit grid; damaged and ruined look; weathering and vegetation; architects; three or four real examples with links (ten for each Italian style, one to eight for the spotlights); a Nano Banana 3 prompt; sources; and confidence. Each country chapter ends with the candidates that were considered and not given a slot.
+- **Three country chapters.** Italy (27 styles), Spain (8) and Portugal (7). Each style has the same fourteen fields: name and local term; regions and period; building types; silhouette and roof; facade, with its palette; signature details, with street furniture; typical proportions against the kit grid; damaged and ruined look; weathering and vegetation; architects; three or four real examples with links (ten for each Italian style, one to eight for the spotlights); a Nano Banana 3 prompt; sources; and confidence. Each country chapter ends with the candidates that were considered and not given a slot.
 - **One chapter of shared styles.** Two styles that cross the border of Spain and Portugal, each listed once: the white limewashed hill and border town (ESPT-1), and the sherry bodega with its cousin, the port wine lodge (ESPT-2).
 - **Local spotlights.** Four places with a look of their own: the trullo town of Alberobello, the seaside bathing palace, the hydropower palace of the Alps and the Adda, and the Vizcaya transporter bridge.
 - **Finish.** Which styles combine in one believable town, which mixes to avoid, and a sample town; the ten styles to build first and why; and for each of the ten a Nano Banana 3 concept-sheet prompt and an Astra kit prompt with the kit rules.
@@ -39,6 +39,11 @@ This is Run 6 of the reference library: the most distinctive real building style
 | IT-20 | Gothic church and cathedral (*gotico italiano*) | Urban or civic | Italy | Hero piece: fronts up to 51 m high | High |  |
 | IT-21 | Medieval town hall (*palazzo pubblico, palazzo comunale*) | Urban or civic | Italy | Taller: about 760 cm a storey at Udine (own arithmetic) | High |  |
 | IT-22 | Medieval castle (*castello, rocca*) | Urban or civic | Italy | Hero piece: towers of 30 to 47 m | High |  |
+| IT-23 | Early Renaissance (*primo Rinascimento, Quattrocento*) | Urban or civic | Italy | Taller: an arcade floor of about 880 cm in Florence (own arithmetic) | High |  |
+| IT-24 | High Renaissance (*Rinascimento maturo, Cinquecento*) | Urban or civic | Italy | Taller: about two kit storeys a floor (estimate) | High |  |
+| IT-25 | Mannerism (*Manierismo*) | Urban or civic | Italy | Taller: main floors of one and a half to two kit storeys (estimate) | Medium |  |
+| IT-26 | Palladian villa (*villa palladiana*) | Regional or vernacular | Italy | Base of 340 cm and barns fit, main floor two storeys (estimate) | High |  |
+| IT-27 | Star fort (*fortezza bastionata, fortificazione alla moderna*) | Urban or civic | Italy | No storeys, a hero piece: walls 5 to 12 m thick | High |  |
 | ES-1 | Catalan Modernisme apartment house on the chamfered Eixample block (*casa modernista*) | Expressive 1870–1939 | Spain | Close: 340 cm upper floors; the 420 cm ground floor needs its own piece | High | 2 |
 | ES-2 | Catalan brick-vault industry: the vaulted sawtooth mill and the "wine cathedral" (*vapor*, *celler cooperatiu*) | Industrial or infrastructure 1870–1939 | Spain | One tall floor of about 650 cm at Terrassa: two kit storeys | High | 1 |
 | ES-3 | Atlantic glazed-gallery front (*galería*, *mirador*) | Urban or civic | Spain | Lower in old ports, about 280 to 300 cm; about 360 cm in San Sebastián (estimates) | Medium |  |
@@ -83,27 +88,30 @@ This is Run 6 of the reference library: the most distinctive real building style
 
 ### Links
 
-- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 3,787 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
+- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 4,364 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from building names or addresses. They were not opened, and the Maps links never use coordinates.
 - **Photo links: found by search, then checked by the app.** Wikimedia Commons could not be opened during this run. Instead, 114 web searches limited to Commons returned the exact titles of real Commons pages, and the app's own photo index then read the Commons database for each of them on 22 December. Every link used here exists and holds pictures. Where the index found pictures dated between 1850 and 1945, the line gives the years; there are 32 such links. Of the first 108 examples, 55 link to the building's own category, 35 to a wider one (its street, square, quarter, town or type) and 11 to a single photograph; the line says which. Seven have no link, and their line says what to search for: Carrer de Viladomat 122 in Barcelona (ES-1), Avenida de la Constitución 24–26 in Seville (ES-7), Rua Alexandre Herculano 169 in Porto (PT-2), the Algarve Exportador cannery and Casa Belo-Ar (PT-6), A Napolitana (PT-7) and Graham's lodge (ESPT-2). A few categories do not name the town in their title; the doubtful ones are listed in `research-notes/commons_verified.md`. Unlike in Run 5, no file counts are given. **Nobody has looked at these photographs themselves, so open one before you rely on it, and pick photographs from before 1945.**
 - **Italy was widened on the same day.** Every Italian style went from four examples to ten, and the bathing palaces and power stations got five more Italian examples each: 58 in all. For these, Wikimedia Commons could be opened. Every link was checked through its database, the line gives the number of files and how many are dated before 1946, and the first picture of each example was looked at and compared with the text. The older Italian examples got a first picture of the building itself in the same way, where Commons has one.
 - **Seven ancient Italian styles came next (IT-9 to IT-15).** They have ten examples each and were checked in the same way. They show the buildings as the ruins they were around 1940, not as rebuilt in ancient dress. Where a famous ruin looked different then, the text says so: Su Nuraxi was still under its mound, and Temple E at Selinunte was still a field of fallen columns.
 - **Seven medieval Italian styles followed (IT-16 to IT-22).** Early Christian, Byzantine, Romanesque, Arab-Norman and Gothic churches, town halls and castles, with ten examples each and the same checks. Restorers of 1880 to 1940 changed many of them, and the texts say what they did.
+- **Five Renaissance Italian styles followed (IT-23 to IT-27).** Early and High Renaissance, Mannerism, Palladian villas and star forts, with ten examples each and the same checks.
 
 ### Confidence, gaps and the kit grid
 
-- **Ratings.** Field 14 rates each entry. Eighteen are High: twelve of the older Italian styles (IT-11 to IT-22), Catalan Modernisme (ES-1), Catalan brick-vault industry (ES-2), Cádiz's merchant house (ES-5), the Pombaline block (PT-1), the trullo town (SP-1) and the Vizcaya bridge (SP-4). One is Low: the Portuguese brick-and-iron works (PT-7), whose halls were never found measured. The other 24 are Medium. Each rating comes with a sentence on which fields are solid and which are thin.
+- **Ratings.** Field 14 rates each entry. Twenty-two are High: sixteen of the older Italian styles (IT-11 to IT-24, IT-26 and IT-27), Catalan Modernisme (ES-1), Catalan brick-vault industry (ES-2), Cádiz's merchant house (ES-5), the Pombaline block (PT-1), the trullo town (SP-1) and the Vizcaya bridge (SP-4). One is Low: the Portuguese brick-and-iron works (PT-7), whose halls were never found measured. The other 25 are Medium. Each rating comes with a sentence on which fields are solid and which are thin.
 - **Thin everywhere.** Window sizes, window spacing and roof pitches are the weakest figures of this run, and street furniture of the 1930s is thinner than the architecture. Where an entry gives a figure without a measured source, it is marked as an estimate, with the arithmetic.
 - **Gaps in the target scene.** The red-brick sawtooth factory is sourced twice (ES-2 in Catalonia, IT-8 at Crespi d'Adda), and setts with tram rails are sourced for Madrid and Milan. **No green copper mansard was found** in the three countries. The finish says which entries of Runs 1 and 2 to borrow it from.
 - **The kit grid.** The kit uses a 400 cm bay, a 350 cm storey and a 40 cm wall. The styles that fit it best are Lisbon's tiled apartment house, at a measured 3.60 m (PT-3); the Pombaline block at 3.5 to 4 m (PT-1); the Catalan apartment house, at 3.40 m above a 4.20 m shop floor (ES-1); the Algarve cube (PT-4); and Italian Liberty at about 3.67 m on average (IT-5). Taller pieces are needed for a Tuscan palace, at about 8 m a floor (IT-1); Venice's noble floors, at 4.87 to 6.26 m (IT-2); Rationalist public floors of about 5 m (IT-7); Brescia's tower at about 4.4 m (IT-6); and the Terrassa mill's single hall of 6.5 m (ES-2). Lower ones are needed for Venice's ordinary floors, at 2.43 to 2.78 m (IT-2), the white towns at about 2.65 to 3.20 m (ESPT-1) and the trullo's walls of 1.5 to 1.8 m (SP-1). Walls run from 30 cm in an upper floor of the Eixample to 120 cm at the foot of a Pombaline block and 1 m or more in a trullo. Many of these figures are estimates. Where no storey height is documented, the entry keeps 350 cm as a placeholder until someone measures.
 
 ## Italy
 
-Italy has twenty-two entries: eight from the first round (IT-1 to IT-8), seven that show ancient Italy (IT-9 to IT-15) and seven for the Middle Ages (IT-16 to IT-22). Of the first eight, three are urban: the palazzo street and tower town of Tuscany (IT-1), the canal palazzo of Venice (IT-2) and the arcaded, painted towns of the north-east (IT-3). One is regional, the golden limestone Baroque town of south-east Sicily (IT-4). Three belong to the expressive years of 1870 to 1939: Liberty in Milan, Turin and Palermo (IT-5), the great plain arches and towers of Stripped Classicism (IT-6), and the low brick-and-travertine post offices, stations and new towns of the 1930s (IT-7). One is industrial, the Lombard cotton mill whose sawtooth gables face the street (IT-8), the closest match in Italy to the red-brick factory of the target scene. Trulli, the seaside bathing palace and the hydropower palace stand in the local spotlights (SP-1, SP-2, SP-3). For Bolzano and Merano, see Run 2's DEAT-1.
+Italy has twenty-seven entries: eight from the first round (IT-1 to IT-8), seven that show ancient Italy (IT-9 to IT-15), seven for the Middle Ages (IT-16 to IT-22) and five for the Renaissance (IT-23 to IT-27). Of the first eight, three are urban: the palazzo street and tower town of Tuscany (IT-1), the canal palazzo of Venice (IT-2) and the arcaded, painted towns of the north-east (IT-3). One is regional, the golden limestone Baroque town of south-east Sicily (IT-4). Three belong to the expressive years of 1870 to 1939: Liberty in Milan, Turin and Palermo (IT-5), the great plain arches and towers of Stripped Classicism (IT-6), and the low brick-and-travertine post offices, stations and new towns of the 1930s (IT-7). One is industrial, the Lombard cotton mill whose sawtooth gables face the street (IT-8), the closest match in Italy to the red-brick factory of the target scene. Trulli, the seaside bathing palace and the hydropower palace stand in the local spotlights (SP-1, SP-2, SP-3). For Bolzano and Merano, see Run 2's DEAT-1.
 
 The ancient seven are drawn as they stood around 1940: ruins in fields and town squares, gates with traffic running through, temples used as churches, and digs that had only just been cleared. They run from the stone towers of Sardinia (IT-9) and the gates and tomb streets of the Etruscans (IT-10) to the Greek temples of the south (IT-11). Four show Rome: temples and forums (IT-12), arenas and theatres (IT-13), baths, aqueducts and gates (IT-14), and ordinary houses and flats (IT-15).
 
 The medieval seven run from the first churches to the castles. Plain brick basilicas (IT-16) and the churches of Ravenna, Venice and the south under Constantinople (IT-17) come first. Romanesque churches (IT-18), the Arab-Norman mix of Sicily (IT-19) and the wide Gothic churches (IT-20) follow. Town halls (IT-21) and castles (IT-22) show who ruled. All are drawn as they stood around 1940, often freshly restored, and several as the air raids of 1943 to 1945 left them.
+
+The Renaissance five cover the years from 1419 to about 1600, and the forts a little longer. Early palaces and arcades from Florence (IT-23), the heavy Roman manner (IT-24) and the playful, rule-breaking late form (IT-25) are for towns. Palladio's farm villas (IT-26) stand in the country of the Veneto. Star forts (IT-27) close the edge of a map.
 
 | Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
 |---|---|---|---|---|---|
@@ -129,6 +137,11 @@ The medieval seven run from the first churches to the castles. Plain brick basil
 | IT-20 | Gothic church and cathedral | Urban or civic | A wide front of striped marble, or of raw brick that was never finished, with pointed windows | Hero piece: fronts up to 51 m high | High |
 | IT-21 | Medieval town hall | Urban or civic | A tall block with battlements, twin and triple pointed windows, street arches and a very high tower | Taller: about 760 cm a storey at Udine (own arithmetic) | High |
 | IT-22 | Medieval castle | Urban or civic | Thick, almost blank walls between big towers, with battlements and one high keep | Hero piece: towers of 30 to 47 m | High |
+| IT-23 | Early Renaissance | Urban or civic | Calm, even fronts with round twin windows, rough stone below and smooth above, and light arcades on slim columns | Taller: an arcade floor of about 880 cm in Florence (own arithmetic) | High |
+| IT-24 | High Renaissance | Urban or civic | Heavy, balanced blocks with framed and gabled windows, strong corners, a big cornice, and churches under one dome | Taller: about two kit storeys a floor (estimate) | High |
+| IT-25 | Mannerism | Urban or civic | Renaissance parts used against the rules: rough blocks, sliding stones, giants, masks and bent fronts | Taller: main floors of one and a half to two kit storeys (estimate) | Medium |
+| IT-26 | Palladian villa | Regional or vernacular | A plain plaster house with a temple porch, broad stairs and low arcaded barns on both sides | Base of 340 cm and barns fit, main floor two storeys (estimate) | High |
+| IT-27 | Star fort | Urban or civic | Low, thick, sloping walls with arrowhead corners, a wide ditch, grass and trees on top | No storeys, a hero piece: walls 5 to 12 m thick | High |
 
 ### IT-1 · Tuscan palazzo street and tower-house town (*palazzo*, *casa-torre*)
 
@@ -3242,6 +3255,707 @@ Riccardo da Lentini worked for Frederick II at Catania ([it.wikipedia: Castello 
 #### 14. Confidence
 
 **Confidence: High.** Sizes, dates, repairs and war damage are recorded. The advice on kit walls is my own arithmetic and estimate.
+
+### IT-23 · Early Renaissance (*primo Rinascimento, Quattrocento*)
+
+**Category:** Urban or civic
+**At a glance:** Calm, even fronts with round twin windows, a heavy top cornice, rough stone below and smoother stone above, and light arcades on slim columns.
+
+#### 1. Name and local term
+
+*Rinascimento* means rebirth: builders went back to round arches, columns and simple shapes of ancient Rome. *Quattrocento* is the 1400s ([it.wikipedia: Architettura del Rinascimento](https://it.wikipedia.org/wiki/Architettura_del_Rinascimento)). Useful words are *bugnato* for rough blocks, *bifora* for a twin window and *pietra serena* for the grey stone of Florence ([it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi); [it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti)).
+
+#### 2. Regions and period
+
+- **Where.** Florence first, then the courts of Urbino, Rimini, Ferrara and Milan, and later Venice and Naples ([it.wikipedia: Architettura del Rinascimento](https://it.wikipedia.org/wiki/Architettura_del_Rinascimento); [it.wikipedia: Palazzo Ducale (Urbino)](https://it.wikipedia.org/wiki/Palazzo_Ducale_(Urbino)); [it.wikipedia: Tempio Malatestiano](https://it.wikipedia.org/wiki/Tempio_Malatestiano); [it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti); [it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda); [it.wikipedia: Chiesa di Santa Maria dei Miracoli (Venezia)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Venezia)); [Wikipedia: Palazzo Como, Naples](https://en.wikipedia.org/wiki/Palazzo_Como,_Naples)).
+- **When.** From about 1420 to 1500. The children's home in Florence was begun in 1419, Palazzo Medici in 1444, Pienza in 1459, and the Diamond Palace in Ferrara in 1493 ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti); [it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi); [it.wikipedia: Urbanistica di Pienza](https://it.wikipedia.org/wiki/Urbanistica_di_Pienza); [it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti)).
+- **What the 1940s showed.** Old palaces used as offices, museums, schools and hospitals. Ca' Granda in Milan was a hospital until the year the war began ([it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda); [it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi)).
+
+#### 3. Building types
+
+- **City palace.** A stone cube with a square court inside, shut towards the street ([it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi)).
+- **Public arcade.** A home, hospital or walk behind a row of arches along a square ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti)).
+- **Church with a marble or a missing front.** Venice got the marble, San Lorenzo in Florence never did ([it.wikipedia: Chiesa di Santa Maria dei Miracoli (Venezia)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Venezia)); [it.wikipedia: Basilica di San Lorenzo (Firenze)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Firenze))).
+- **Palace of a prince.** Urbino, built round older houses on a cliff ([it.wikipedia: Palazzo Ducale (Urbino)](https://it.wikipedia.org/wiki/Palazzo_Ducale_(Urbino))).
+- **Model town.** Pienza, with church, palaces and square planned as one ([it.wikipedia: Urbanistica di Pienza](https://it.wikipedia.org/wiki/Urbanistica_di_Pienza)).
+
+#### 4. Silhouette and roof
+
+- **Flat top line.** One straight, deep cornice hides the low tiled roof ([it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi); [Commons photograph](https://commons.wikimedia.org/wiki/File:The_Medici_Palace,_exterior._Wellcome_M0002471.jpg)).
+- **Wide wooden eaves.** Cheaper houses in Tuscany have rafters and tiles sticking out over the street (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:Spedale_degli_Innocenti.JPG))).
+- **Simple gables.** Churches end in a triangle in Florence and a half circle in Venice ([Commons photograph](https://commons.wikimedia.org/wiki/File:Facciata_principale_San_Lorenzo_Firenze.jpg)) ([it.wikipedia: Chiesa di Santa Maria dei Miracoli (Venezia)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Venezia))).
+
+#### 5. Facade
+
+- **Rough to smooth.** Blocks stick out at street level, lie flat on the first floor and nearly vanish above ([it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi)).
+- **Twin windows.** Two small round arches on a thin column under one big arch, in even rows ([it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi); [it.wikipedia: Urbanistica di Pienza](https://it.wikipedia.org/wiki/Urbanistica_di_Pienza)).
+- **Flat grid.** The other Florentine idea: pilasters and thin cornices laid over smooth stone, first at Palazzo Rucellai ([it.wikipedia: Palazzo Rucellai](https://it.wikipedia.org/wiki/Palazzo_Rucellai); [it.wikipedia: Architettura del Rinascimento](https://it.wikipedia.org/wiki/Architettura_del_Rinascimento)).
+- **Arcade.** Round arches straight on columns, with a round relief between the arches ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti)).
+- **Local coat.** Diamond-cut marble in Ferrara, terracotta in Milan, coloured marble sheets in Venice ([it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti); [it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda); [it.wikipedia: Chiesa di Santa Maria dei Miracoli (Venezia)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Venezia))).
+
+**Palette:** ochre-brown stone, grey *pietra serena* and cream plaster in Florence, pale brick and white stone at Urbino, brick red in Milan, white and pink marble in Ferrara, dark grey stone in Naples (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Palazzo_dei_Diamanti_(Ferrara)_-_External_facade))).
+
+#### 6. Signature details
+
+- **Street bench.** A stone seat runs along the foot of the palace ([it.wikipedia: Urbanistica di Pienza](https://it.wikipedia.org/wiki/Urbanistica_di_Pienza); [it.wikipedia: Palazzo Rucellai](https://it.wikipedia.org/wiki/Palazzo_Rucellai)).
+- **Iron rings and torch holders.** Fixed to the rough blocks on both sides of the door ([Commons photograph](https://commons.wikimedia.org/wiki/File:The_Medici_Palace,_exterior._Wellcome_M0002471.jpg)).
+- **Grey on white.** Thin stone lines round doors, arches and windows on plain plaster ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti)).
+- **Corner piece.** A coat of arms or a small carved balcony on the street corner ([it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti)). Leave shields blank in the game.
+
+**Street furniture:** a low stone step along the front, a fountain or statue on the square, horse carts and handcarts, bicycles against the bench (estimate, after ([Commons photograph](https://commons.wikimedia.org/wiki/File:The_Medici_Palace,_exterior._Wellcome_M0002471.jpg))).
+
+#### 7. Typical proportions
+
+- **One measure for everything.** At the children's home columns are about 5.84 m high, and the arches are as wide and the walk as deep ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti)).
+- **Length.** The arcade of nine bays is 71 m long, the front of Ca' Granda nearly 300 m ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti); [it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda)).
+- **Proportion.** Each upper floor of a palace is lower than the one below (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:The_Medici_Palace,_exterior._Wellcome_M0002471.jpg))).
+
+**Kit fit:** taller than the kit. An arch of 5.84 m on a column of 5.84 m makes a ground floor of about 8.8 m, or two and a half 350 cm storeys (5.84 + 2.92, own arithmetic). Make a tall ground floor piece with rough blocks and one with an arch on columns. The twin window can sit in ordinary upper walls.
+
+#### 8. Damaged and ruined look
+
+- **Milan, August 1943.** Whole wings of Ca' Granda came down round their courtyards, and arcades and terracotta were later pieced together again ([it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda)).
+- **Rimini, 1944.** The end of the Tempio was gone, most of its roof too, and the marble shell leaned away from the brick behind it ([it.wikipedia: Tempio Malatestiano](https://it.wikipedia.org/wiki/Tempio_Malatestiano)).
+- **Ferrara, 1944.** The Diamond Palace was damaged in the raids on the city ([it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti)).
+- **How it breaks.** The outer stone falls off in sheets and shows brick and rubble behind. Columns stay standing with broken arches on top (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Flaking stone.** Grey *pietra serena* peels in layers near the ground (estimate).
+- **Raw fronts.** Rows of rough stone on an unfinished church hold dust, soot and pigeons ([Commons photograph](https://commons.wikimedia.org/wiki/File:Facciata_principale_San_Lorenzo_Firenze.jpg)).
+- **Terracotta.** Red edges wear round, with grey streaks below the sills (estimate).
+
+#### 10. Architects and builders
+
+Filippo Brunelleschi for the first arcades ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti)), Michelozzo for Palazzo Medici ([it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi)), Leon Battista Alberti in Florence and Rimini ([it.wikipedia: Palazzo Rucellai](https://it.wikipedia.org/wiki/Palazzo_Rucellai); [it.wikipedia: Tempio Malatestiano](https://it.wikipedia.org/wiki/Tempio_Malatestiano)), Bernardo Rossellino at Pienza ([it.wikipedia: Urbanistica di Pienza](https://it.wikipedia.org/wiki/Urbanistica_di_Pienza)), Luciano Laurana at Urbino ([it.wikipedia: Palazzo Ducale (Urbino)](https://it.wikipedia.org/wiki/Palazzo_Ducale_(Urbino))), Biagio Rossetti in Ferrara ([it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti)), Filarete in Milan ([it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda)) and Pietro Lombardo in Venice ([it.wikipedia: Chiesa di Santa Maria dei Miracoli (Venezia)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Venezia))).
+
+#### 11. Real examples
+
+- **Spedale degli Innocenti, Florence (Tuscany, Italy)**. The arcade the style begins with: nine round arches on slim grey stone columns, along one side of a square. Filippo Brunelleschi started this children's home in 1419, and its porch is 71 metres long. One measure of about 5.84 metres sets the height of the columns, the width of the arches and the depth of the walk ([it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti)). Above it runs a plain plaster wall with small windows under little gables and a low tiled roof ([Commons photograph](https://commons.wikimedia.org/wiki/File:Spedale_degli_Innocenti.JPG)).
+  - Maps: [Google Maps: Ospedale degli Innocenti, Florence, Italy](https://www.google.com/maps/search/?api=1&query=Ospedale+degli+Innocenti,+Florence,+Italy)
+  - Commons: [Commons: File:Spedale degli Innocenti.JPG](https://commons.wikimedia.org/wiki/File:Spedale_degli_Innocenti.JPG) (file; the long arcade on its square) · [Commons: Spedale degli Innocenti - Exterior arcade](https://commons.wikimedia.org/wiki/Category:Spedale_degli_Innocenti_-_Exterior_arcade) (category, 133 files and 3 subcategories; 1 dated before 1946, the latest 1890) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Spedale degli Innocenti Firenze loggiato](https://www.google.com/search?tbm=isch&q=Spedale+degli+Innocenti+Firenze+loggiato)
+- **Palazzo Medici Riccardi, Florence (Tuscany, Italy)**. The model town palace, built for Cosimo de' Medici by Michelozzo from 1444. The stone blocks stick far out at street level, lie flatter on the first floor and are almost smooth at the top. Rows of round twin windows and a heavy cornice finish the block. It was cleared of later additions between 1911 and 1929, and the Tuscan liberation committee moved in on 11 August 1944 ([it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi)). An old photograph shows the whole street corner with its barred windows and stone bench ([Commons photograph](https://commons.wikimedia.org/wiki/File:The_Medici_Palace,_exterior._Wellcome_M0002471.jpg)).
+  - Maps: [Google Maps: Palazzo Medici Riccardi, Florence, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Medici+Riccardi,+Florence,+Italy)
+  - Commons: [Commons: File:The Medici Palace, exterior. Wellcome M0002471.jpg](https://commons.wikimedia.org/wiki/File:The_Medici_Palace,_exterior._Wellcome_M0002471.jpg) (file; old photograph of the street corner) · [Commons: Historical images of Palazzo Medici-Riccardi](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Palazzo_Medici-Riccardi) (category, 24 files; 17 dated before 1946, the latest 1927) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Medici Riccardi Firenze 1940](https://www.google.com/search?tbm=isch&q=Palazzo+Medici+Riccardi+Firenze+1940)
+- **San Lorenzo, Florence (Tuscany, Italy)**. The unfinished front. Michelangelo was asked for a marble one in 1518, but it was never built, so the church still shows rows of rough brown stone, ready to hold a covering. The steps in front of it date from 1912 and 1913 ([it.wikipedia: Basilica di San Lorenzo (Firenze)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Firenze))). The wall climbs in broad steps to a gable, with three doors and one walled-up round arch ([Commons photograph](https://commons.wikimedia.org/wiki/File:Facciata_principale_San_Lorenzo_Firenze.jpg)). It suits a poorer square better than the polished churches do.
+  - Maps: [Google Maps: Basilica di San Lorenzo, Florence, Italy](https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Lorenzo,+Florence,+Italy)
+  - Commons: [Commons: File:Facciata principale San Lorenzo Firenze.jpg](https://commons.wikimedia.org/wiki/File:Facciata_principale_San_Lorenzo_Firenze.jpg) (file; the raw stone front) · [Commons: Facade of the Basilica of San Lorenzo (Florence)](https://commons.wikimedia.org/wiki/Category:Facade_of_the_Basilica_of_San_Lorenzo_(Florence)) (category, 47 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: San Lorenzo Firenze facciata](https://www.google.com/search?tbm=isch&q=San+Lorenzo+Firenze+facciata)
+- **Palazzo Piccolomini, Pienza (Tuscany, Italy)**. Part of a whole Renaissance town centre on a small scale. Pope Pius II had his home village rebuilt from 1459, and Bernardo Rossellino designed cathedral, palace and square together. The square is paved with brick between strips of travertine. The palace has flat joints, pilasters and round twin windows, a stone bench along the street, and open galleries on three floors at the back, facing the garden and the valley ([it.wikipedia: Urbanistica di Pienza](https://it.wikipedia.org/wiki/Urbanistica_di_Pienza)).
+  - Maps: [Google Maps: Palazzo Piccolomini, Pienza, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Piccolomini,+Pienza,+Italy)
+  - Commons: [Commons: File:3072PienzaPalPiccolomini.JPG](https://commons.wikimedia.org/wiki/File:3072PienzaPalPiccolomini.JPG) (file; street front and garden galleries) · [Commons: File:Il palazzo Piccolomini a Pienza.jpg](https://commons.wikimedia.org/wiki/File:Il_palazzo_Piccolomini_a_Pienza.jpg) (file; print from a magazine of 1900) · [Commons: Palazzo Piccolomini (Pienza)](https://commons.wikimedia.org/wiki/Category:Palazzo_Piccolomini_(Pienza)) (category, 46 files; 2 dated before 1946, the latest 1900) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Piccolomini Pienza](https://www.google.com/search?tbm=isch&q=Palazzo+Piccolomini+Pienza)
+- **Palazzo Ducale, Urbino (Marche, Italy)**. A palace that looks like a castle from below and a palace from inside. Luciano Laurana worked on it from about 1464 to 1472, followed by Francesco di Giorgio. The famous side looks out over the valley and not into the town ([it.wikipedia: Palazzo Ducale (Urbino)](https://it.wikipedia.org/wiki/Palazzo_Ducale_(Urbino))). Two slim round towers with pointed caps stand left and right of white stone balconies set one above the other, on a tall wall of pale brick ([Commons photograph](https://commons.wikimedia.org/wiki/File:Torricini_Palazzo_Ducale_Urbino.jpg)).
+  - Maps: [Google Maps: Palazzo Ducale, Urbino, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Ducale,+Urbino,+Italy)
+  - Commons: [Commons: File:Torricini Palazzo Ducale Urbino.jpg](https://commons.wikimedia.org/wiki/File:Torricini_Palazzo_Ducale_Urbino.jpg) (file; the two towers and balconies) · [Commons: Palazzo Ducale (Urbino) - Exterior](https://commons.wikimedia.org/wiki/Category:Palazzo_Ducale_(Urbino)_-_Exterior) (category, 99 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Palazzo Ducale Urbino torricini](https://www.google.com/search?tbm=isch&q=Palazzo+Ducale+Urbino+torricini)
+- **Palazzo dei Diamanti, Ferrara (Emilia-Romagna, Italy)**. A corner building with a wall no one forgets. About 8,500 blocks of white marble with pink veins are cut into points like diamonds, and they catch the light at different angles. Biagio Rossetti built it between 1493 and 1503. A small carved balcony sits on the corner of the crossing, probably added later. Bombs damaged the palace in 1944 ([it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti)).
+  - Maps: [Google Maps: Palazzo dei Diamanti, Ferrara, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+dei+Diamanti,+Ferrara,+Italy)
+  - Commons: [Commons: File:DiamondPalace.jpg](https://commons.wikimedia.org/wiki/File:DiamondPalace.jpg) (file; the diamond blocks and corner balcony) · [Commons: Palazzo dei Diamanti (Ferrara) - External facade](https://commons.wikimedia.org/wiki/Category:Palazzo_dei_Diamanti_(Ferrara)_-_External_facade) (category, 82 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Palazzo dei Diamanti Ferrara](https://www.google.com/search?tbm=isch&q=Palazzo+dei+Diamanti+Ferrara)
+- **Tempio Malatestiano, Rimini (Emilia-Romagna, Italy)**. A marble shell by Leon Battista Alberti round an older brick church, never finished. Three round arches on the front copy the Roman arch of the same town. In 1944 the round end and much of the roof were destroyed, and front and sides were pushed out of true. The marble was later numbered, taken down and put back block by block, and the end was rebuilt in bare brick ([it.wikipedia: Tempio Malatestiano](https://it.wikipedia.org/wiki/Tempio_Malatestiano)). The broken-off upper wall still shows brick behind white stone ([Commons photograph](https://commons.wikimedia.org/wiki/File:Rimini_Tempio_Malatestiano_Esterno_Facciata_4.jpg)).
+  - Maps: [Google Maps: Tempio Malatestiano, Rimini, Italy](https://www.google.com/maps/search/?api=1&query=Tempio+Malatestiano,+Rimini,+Italy)
+  - Commons: [Commons: File:Rimini Tempio Malatestiano Esterno Facciata 4.jpg](https://commons.wikimedia.org/wiki/File:Rimini_Tempio_Malatestiano_Esterno_Facciata_4.jpg) (file; the unfinished marble front) · [Commons: Tempio Malatestiano - Exterior](https://commons.wikimedia.org/wiki/Category:Tempio_Malatestiano_-_Exterior) (category, 6 files and 2 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Tempio Malatestiano Rimini 1944](https://www.google.com/search?tbm=isch&q=Tempio+Malatestiano+Rimini+1944)
+- **Ca' Granda, Milan (Lombardy, Italy)**. The great hospital of Milan, and the northern version in brick and terracotta. Filarete began it in 1456. The long front has round arches below, and richly framed windows that local builders turned back into pointed pairs. It worked as a hospital until 1939, and the raids of August 1943 destroyed whole wings round its courtyards ([it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda)). A photograph from before 1890 shows the full front on an empty paved street ([Commons photograph](https://commons.wikimedia.org/wiki/File:Milano,_Ca'_Granda_01.jpg)).
+  - Maps: [Google Maps: Università degli Studi di Milano Ca' Granda, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Universit%C3%A0+degli+Studi+di+Milano+Ca%27+Granda,+Milan,+Italy)
+  - Commons: [Commons: File:Milano, Ca' Granda 01.jpg](https://commons.wikimedia.org/wiki/File:Milano,_Ca'_Granda_01.jpg) (file; the terracotta front, before 1890) · [Commons: Historical images of Ca' Granda (Milan)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ca'_Granda_(Milan)) (category, 32 files; 17 dated before 1946, the latest 1906) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Ca' Granda Ospedale Maggiore Milano bombardamento 1943](https://www.google.com/search?tbm=isch&q=Ca%27+Granda+Ospedale+Maggiore+Milano+bombardamento+1943)
+- **Santa Maria dei Miracoli, Venice (Veneto, Italy)**. A small church like a jewel box, built by Pietro Lombardo from 1481 to 1489. Sheets of coloured marble cover every wall, set in panels, crosses and wheels, and a half-round gable closes the front. A canal washes the left side and a narrow lane runs along the right ([it.wikipedia: Chiesa di Santa Maria dei Miracoli (Venezia)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Venezia))). It is one piece of about two storeys, so it fits between ordinary canal houses ([Commons photograph](https://commons.wikimedia.org/wiki/File:3582_-_Venezia_-_Santa_Maria_dei_Miracoli_-_Foto_Giovanni_Dall'Orto_-_8-Dec-2007.jpg)).
+  - Maps: [Google Maps: Santa Maria dei Miracoli, Venice, Italy](https://www.google.com/maps/search/?api=1&query=Santa+Maria+dei+Miracoli,+Venice,+Italy)
+  - Commons: [Commons: File:3582 - Venezia - Santa Maria dei Miracoli - Foto Giovanni Dall'Orto - 8-Dec-2007.jpg](https://commons.wikimedia.org/wiki/File:3582_-_Venezia_-_Santa_Maria_dei_Miracoli_-_Foto_Giovanni_Dall'Orto_-_8-Dec-2007.jpg) (file; marble walls beside the canal) · [Commons: Exterior of Santa Maria dei Miracoli (Venice)](https://commons.wikimedia.org/wiki/Category:Exterior_of_Santa_Maria_dei_Miracoli_(Venice)) (category, 34 files and 4 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Santa Maria dei Miracoli Venezia](https://www.google.com/search?tbm=isch&q=Santa+Maria+dei+Miracoli+Venezia)
+- **Palazzo Como, Naples (Campania, Italy)**. The Florentine palace in dark southern stone, finished in 1490. It was a brewery in the nineteenth century. When Via Duomo was widened, the front was taken down in 1881 and 1882 and put up again about 20 metres back, and it became a museum in 1888 ([it.wikipedia: Palazzo Como](https://it.wikipedia.org/wiki/Palazzo_Como)). On 30 September 1943 German troops burned the villa outside the city where its best pieces had been hidden ([it.wikipedia: Museo civico Gaetano Filangieri](https://it.wikipedia.org/wiki/Museo_civico_Gaetano_Filangieri)). An old picture shows rough blocks below and smoother stone above ([Commons photograph](https://commons.wikimedia.org/wiki/File:Napoli,_Palazzo_Como_2.jpg)).
+  - Maps: [Google Maps: Museo Civico Gaetano Filangieri, Via Duomo, Naples, Italy](https://www.google.com/maps/search/?api=1&query=Museo+Civico+Gaetano+Filangieri,+Via+Duomo,+Naples,+Italy)
+  - Commons: [Commons: File:Napoli, Palazzo Como 2.jpg](https://commons.wikimedia.org/wiki/File:Napoli,_Palazzo_Como_2.jpg) (file; nineteenth-century picture) · [Commons: Palazzo Como (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_Como_(Naples)) (category, 11 files and 1 subcategory; 2 dated before 1946, the latest 1894) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Como Museo Filangieri Napoli](https://www.google.com/search?tbm=isch&q=Palazzo+Como+Museo+Filangieri+Napoli)
+
+#### 12. Nano Banana 3 prompt
+
+> A Florentine street corner around 1940 with a fifteenth-century palace of three storeys. The ground floor is built of rough bulging ochre-brown stone blocks with one tall round doorway and small barred windows, the first floor of flatter blocks, the top floor almost smooth. Rows of round twin windows with a thin column in the middle run round both sides, and a very deep stone cornice closes the top. Along the foot runs a stone bench with iron rings above it. Next door stands a loggia of five round arches on slim grey columns with cream plaster above and a low tiled roof. Add worn paving, a handcart, bicycles, a street lamp and closed wooden shutters. Colours are ochre, grey, cream and tile red. Leave out modern cars, signs and awnings. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Architettura del Rinascimento](https://it.wikipedia.org/wiki/Architettura_del_Rinascimento): dates, ideas and the two kinds of palace front.
+- [it.wikipedia: Spedale degli Innocenti](https://it.wikipedia.org/wiki/Spedale_degli_Innocenti): dates, the shared measure and length of the arcade.
+- [it.wikipedia: Palazzo Medici Riccardi](https://it.wikipedia.org/wiki/Palazzo_Medici_Riccardi): date, graded stone, windows and later use.
+- [it.wikipedia: Palazzo Rucellai](https://it.wikipedia.org/wiki/Palazzo_Rucellai): flat grid of pilasters and street bench.
+- [it.wikipedia: Basilica di San Lorenzo (Firenze)](https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Firenze)): unfinished front.
+- [it.wikipedia: Urbanistica di Pienza](https://it.wikipedia.org/wiki/Urbanistica_di_Pienza): planned town, bench and windows.
+- [it.wikipedia: Palazzo Ducale (Urbino)](https://it.wikipedia.org/wiki/Palazzo_Ducale_(Urbino)): dates and the towers on the valley side.
+- [it.wikipedia: Palazzo dei Diamanti](https://it.wikipedia.org/wiki/Palazzo_dei_Diamanti): stone points, balcony and bomb damage.
+- [it.wikipedia: Tempio Malatestiano](https://it.wikipedia.org/wiki/Tempio_Malatestiano): marble shell and the damage of 1944.
+- [it.wikipedia: Ca' Granda](https://it.wikipedia.org/wiki/Ca%27_Granda): terracotta front, length and the raids of 1943.
+- [it.wikipedia: Chiesa di Santa Maria dei Miracoli (Venezia)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Venezia)): marble covering and gable.
+- [Wikipedia: Palazzo Como, Naples](https://en.wikipedia.org/wiki/Palazzo_Como,_Naples): date in Naples.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, stone, measures of the arcade and war damage are recorded. The storey height is worked out from one arcade.
+
+### IT-24 · High Renaissance (*Rinascimento maturo, Cinquecento*)
+
+**Category:** Urban or civic
+**At a glance:** Heavy, balanced blocks in the Roman manner, with a small temple front round every main window, strong corner stones, a big cornice, and churches with one dome in the middle.
+
+#### 1. Name and local term
+
+The second step of the Renaissance, led by Rome under popes who pulled in the best builders. *Cinquecento* is the 1500s ([it.wikipedia: Architettura del Rinascimento](https://it.wikipedia.org/wiki/Architettura_del_Rinascimento)). Words to know: *piano nobile*, the tall main floor, *cantonale*, the strong stone corner, and *serliana*, an arch between two flat openings ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma)); [it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)).
+
+#### 2. Regions and period
+
+- **Where.** Rome above all, then Umbria and Tuscany for the domed churches, Lombardy, the Veneto and Naples ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma)); [it.wikipedia: Tempio di Santa Maria della Consolazione](https://it.wikipedia.org/wiki/Tempio_di_Santa_Maria_della_Consolazione); [it.wikipedia: Chiesa di San Biagio (Montepulciano)](https://it.wikipedia.org/wiki/Chiesa_di_San_Biagio_(Montepulciano)); [it.wikipedia: Chiesa di Santa Maria delle Grazie (Milano)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_delle_Grazie_(Milano)); [it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana); [it.wikipedia: Palazzo Orsini di Gravina](https://it.wikipedia.org/wiki/Palazzo_Orsini_di_Gravina)).
+- **When.** From about 1486 to 1550. The Cancelleria was begun about 1486, the Tempietto soon after 1500, Palazzo Farnese in 1514 and San Biagio in 1518 ([it.wikipedia: Palazzo della Cancelleria](https://it.wikipedia.org/wiki/Palazzo_della_Cancelleria); [it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio); [it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma)); [it.wikipedia: Chiesa di San Biagio (Montepulciano)](https://it.wikipedia.org/wiki/Chiesa_di_San_Biagio_(Montepulciano))).
+- **What the 1940s showed.** Palaces used as embassies, academies and schools: the French in Palazzo Farnese, the Italian Academy in the Farnesina, students of architecture in Palazzo Gravina ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma)); [it.wikipedia: Villa Farnesina](https://it.wikipedia.org/wiki/Villa_Farnesina); [it.wikipedia: Palazzo Orsini di Gravina](https://it.wikipedia.org/wiki/Palazzo_Orsini_di_Gravina)).
+
+#### 3. Building types
+
+- **Block palace.** Free on all sides, three storeys, court in the middle ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma))).
+- **Domed church.** Round, or the same from four sides, often alone outside the town ([it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio); [it.wikipedia: Tempio di Santa Maria della Consolazione](https://it.wikipedia.org/wiki/Tempio_di_Santa_Maria_della_Consolazione); [it.wikipedia: Chiesa di San Biagio (Montepulciano)](https://it.wikipedia.org/wiki/Chiesa_di_San_Biagio_(Montepulciano))).
+- **Garden villa.** Two low storeys with an open hall between two wings ([it.wikipedia: Villa Farnesina](https://it.wikipedia.org/wiki/Villa_Farnesina)).
+- **Town hall on arches.** Brescia and Vicenza, with market and shops below ([it.wikipedia: Palazzo della Loggia](https://it.wikipedia.org/wiki/Palazzo_della_Loggia); [it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)).
+
+#### 4. Silhouette and roof
+
+- **Big cornice.** Michelangelo gave Palazzo Farnese a cornice that crowns the whole block ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma))).
+- **Dome on a drum.** With a small lantern on top, about 50 m high at Todi ([it.wikipedia: Tempio di Santa Maria della Consolazione](https://it.wikipedia.org/wiki/Tempio_di_Santa_Maria_della_Consolazione)).
+- **Hull roof.** Brescia and Vicenza have a curved metal roof like a ship turned over ([it.wikipedia: Palazzo della Loggia](https://it.wikipedia.org/wiki/Palazzo_della_Loggia); [it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)).
+- **Quiet roofs.** Behind the cornice the tiles hardly show from the street (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_Farnese_Rome_Italy.jpg))).
+
+#### 5. Facade
+
+- **Framed windows.** Each main window has two small columns or strips and a gable, straight and curved by turns ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma))).
+- **Smooth wall.** Brick or plaster stays flat. Rough stone is kept for the corners and the door ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma)); [it.wikipedia: Architettura del Rinascimento](https://it.wikipedia.org/wiki/Architettura_del_Rinascimento)).
+- **Paired pilasters.** At the Cancelleria flat strips divide the upper floors into a wide and a narrow beat ([Commons photograph](https://commons.wikimedia.org/wiki/File:043PalazzoDellaCancelleria.JPG)).
+- **Double arcade.** In Vicenza each bay has a round arch in the middle and a narrow flat opening on both sides ([it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)).
+
+**Palette:** yellow-brown brick and cream travertine in Rome, honey stone at Montepulciano, white marble at Brescia and Vicenza, red brick in Milan, dark grey lava stone in Naples (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:San_Biagio_(Montepulciano)_-_Exterior))).
+
+#### 6. Signature details
+
+- **Doric frieze.** Upright grooves and square panels in turn, on the ring above the columns ([it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio)).
+- **Balustrade.** A row of stone balusters on a terrace or balcony ([it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio); [Commons photograph](https://commons.wikimedia.org/wiki/File:0948TodiSMariaDellaConsolazione.JPG)).
+- **Children and garlands.** A band of relief under the eaves of the Farnesina ([it.wikipedia: Villa Farnesina](https://it.wikipedia.org/wiki/Villa_Farnesina)).
+- **Court of arches.** Two floors of arches on columns behind the front door ([Commons photograph](https://commons.wikimedia.org/wiki/File:Cortile_del_Palazzo_della_Cancelleria,_disegno_del_Bramante,_RP-F-F02060.jpg)).
+
+**Street furniture:** a big fountain basin on the square, stone bollards, cab horses and carts, café chairs on the square ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_Farnese_Rome_Italy.jpg)) ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori,_a_v%C3%A1rosh%C3%A1za_vagy_-_Fortepan_70326.jpg)).
+
+#### 7. Typical proportions
+
+- **Rome.** Palazzo Farnese is 56 m wide with thirteen windows to each floor ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma))), so one bay is about 4.3 m (own arithmetic).
+- **Vicenza.** The hall inside the arches measures 52 by 22 m and is 24 m high ([it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)).
+- **Small and round.** The room in the Tempietto is only about 4.5 m across ([it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio)).
+
+**Kit fit:** taller than the kit. A bay of 4.3 m is close to a 400 cm kit wall, but the storeys look nearly twice as high as those of ordinary houses next to them (estimate from ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo-Gravina-facciata.jpg))). Two 350 cm storeys can stand for one palace floor, with one framed window that runs through both. The domed churches are single hero pieces.
+
+#### 8. Damaged and ruined look
+
+- **Milan, 1943.** At Santa Maria delle Grazie the cloister was lost, and the dining hall lost its roof and long walls. Two end walls stood alone, one with the Last Supper ([it.wikipedia: Chiesa di Santa Maria delle Grazie (Milano)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_delle_Grazie_(Milano))).
+- **Vicenza, 18 March 1945.** A fire bomb burned off the great copper roof, and the white arches stayed ([it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)).
+- **How it breaks.** Brick walls stand with empty window frames and gables still in place, while the heavy cornice lies in the street (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Travertine.** Grey and black streaks under the cornice, pale where the rain washes it ([Commons photograph](https://commons.wikimedia.org/wiki/File:S03_06_01_023_image_2950.jpg)).
+- **Dark lava stone.** Naples fronts turn almost black, with white rings where water has run (estimate).
+- **Lead and copper.** Domes and hull roofs go grey or green (estimate).
+
+#### 10. Architects and builders
+
+Donato Bramante in Rome and Milan ([it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio); [it.wikipedia: Chiesa di Santa Maria delle Grazie (Milano)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_delle_Grazie_(Milano))), Antonio da Sangallo the Elder at Montepulciano and the Younger in Rome ([it.wikipedia: Chiesa di San Biagio (Montepulciano)](https://it.wikipedia.org/wiki/Chiesa_di_San_Biagio_(Montepulciano)); [it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma))), Michelangelo at Palazzo Farnese ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma))), Baldassarre Peruzzi at the Farnesina ([it.wikipedia: Villa Farnesina](https://it.wikipedia.org/wiki/Villa_Farnesina)), Cola da Caprarola at Todi ([it.wikipedia: Tempio di Santa Maria della Consolazione](https://it.wikipedia.org/wiki/Tempio_di_Santa_Maria_della_Consolazione)) and Andrea Palladio in Vicenza ([it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)).
+
+#### 11. Real examples
+
+- **Tempietto, Rome (Lazio, Italy)**. The smallest and purest one: a round chapel in a tight square courtyard on the Janiculum hill, designed by Donato Bramante soon after 1500. Sixteen columns of grey granite stand on steps round a drum of travertine, with a balustrade and a dome above. The room inside is only about 4.5 metres across ([it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio)). A slide from before 1923 shows two people at the door, which gives the scale at once ([Commons photograph](https://commons.wikimedia.org/wiki/File:S03_06_01_023_image_2950.jpg)).
+  - Maps: [Google Maps: Tempietto del Bramante, San Pietro in Montorio, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Tempietto+del+Bramante,+San+Pietro+in+Montorio,+Rome,+Italy)
+  - Commons: [Commons: File:S03 06 01 023 image 2950.jpg](https://commons.wikimedia.org/wiki/File:S03_06_01_023_image_2950.jpg) (file; slide from before 1923) · [Commons: Tempietto del Bramante (Rome)](https://commons.wikimedia.org/wiki/Category:Tempietto_del_Bramante_(Rome)) (category, 69 files and 3 subcategories; 3 dated before 1946, the latest 1923) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Tempietto del Bramante Roma](https://www.google.com/search?tbm=isch&q=Tempietto+del+Bramante+Roma)
+- **Palazzo Farnese, Rome (Lazio, Italy)**. The model palace of Rome: a free-standing block 56 metres wide with three storeys of thirteen windows. Antonio da Sangallo the Younger began it in 1514, and Michelangelo took over in 1546 and gave it the great cornice. The walls are brick with travertine corners, and the main windows carry gables that are straight and curved by turns. Italy bought it in 1936 and let it to France for its embassy ([it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma))).
+  - Maps: [Google Maps: Palazzo Farnese, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Farnese,+Rome,+Italy)
+  - Commons: [Commons: File:Palazzo Farnese Rome Italy.jpg](https://commons.wikimedia.org/wiki/File:Palazzo_Farnese_Rome_Italy.jpg) (file; old tinted slide with the fountain) · [Commons: Historical images of Palazzo Farnese (Rome)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Palazzo_Farnese_(Rome)) (category, 34 files and 1 subcategory; 17 dated before 1946, the latest 1923) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Farnese Roma 1930](https://www.google.com/search?tbm=isch&q=Palazzo+Farnese+Roma+1930)
+- **Villa Farnesina, Rome (Lazio, Italy)**. A light garden house by the Tiber for the banker Agostino Chigi, built by Baldassarre Peruzzi from 1506 to 1512. It has two storeys and a horseshoe plan, with an open hall of five arches between the wings and a band of carved children and garlands under the eaves. In 1884 the new river road cut off part of the garden. The state repaired the house between 1929 and 1942 ([it.wikipedia: Villa Farnesina](https://it.wikipedia.org/wiki/Villa_Farnesina)).
+  - Maps: [Google Maps: Villa Farnesina, Via della Lungara, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Farnesina,+Via+della+Lungara,+Rome,+Italy)
+  - Commons: [Commons: File:La villa Farnesina (Rome) (34029492720).jpg](https://commons.wikimedia.org/wiki/File:La_villa_Farnesina_(Rome)_(34029492720).jpg) (file; the garden side with five arches) · [Commons: Villa Farnesina (Rome)](https://commons.wikimedia.org/wiki/Category:Villa_Farnesina_(Rome)) (category, 45 files and 3 subcategories; 2 dated before 1946, the latest 1880) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Villa Farnesina Roma facciata](https://www.google.com/search?tbm=isch&q=Villa+Farnesina+Roma+facciata)
+- **Palazzo della Cancelleria, Rome (Lazio, Italy)**. A very long, flat street front that hides a church. It was built mostly between 1486 and 1496 for Cardinal Riario, and the church of San Lorenzo in Damaso sits behind the same wall. The building still belongs to the Holy See ([it.wikipedia: Palazzo della Cancelleria](https://it.wikipedia.org/wiki/Palazzo_della_Cancelleria)). Even rows of round-headed windows stand between flat paired pilasters in pale stone, with a separate doorway for the church ([Commons photograph](https://commons.wikimedia.org/wiki/File:043PalazzoDellaCancelleria.JPG)). The court has two floors of open arches on columns ([Commons photograph](https://commons.wikimedia.org/wiki/File:Cortile_del_Palazzo_della_Cancelleria,_disegno_del_Bramante,_RP-F-F02060.jpg)).
+  - Maps: [Google Maps: Palazzo della Cancelleria, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+della+Cancelleria,+Rome,+Italy)
+  - Commons: [Commons: File:043PalazzoDellaCancelleria.JPG](https://commons.wikimedia.org/wiki/File:043PalazzoDellaCancelleria.JPG) (file; the long street front) · [Commons: File:Cortile del Palazzo della Cancelleria, disegno del Bramante, RP-F-F02060.jpg](https://commons.wikimedia.org/wiki/File:Cortile_del_Palazzo_della_Cancelleria,_disegno_del_Bramante,_RP-F-F02060.jpg) (file; the court in an old photograph) · [Commons: Palazzo della Cancelleria (Rome)](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Cancelleria_(Rome)) (category, 35 files and 5 subcategories; 2 dated before 1946, the latest 1920) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo della Cancelleria Roma cortile](https://www.google.com/search?tbm=isch&q=Palazzo+della+Cancelleria+Roma+cortile)
+- **Santa Maria della Consolazione, Todi (Umbria, Italy)**. A church that is the same from every side, alone on a lawn below the hill town. Four round arms lean on a square block, and a drum with a dome rises in the middle, about 50 metres high in all. Work began in 1508 and ended with an iron cross on top in 1607 ([it.wikipedia: Tempio di Santa Maria della Consolazione](https://it.wikipedia.org/wiki/Tempio_di_Santa_Maria_della_Consolazione)). It is pale stone all over, with small gabled windows and a flat terrace round the dome ([Commons photograph](https://commons.wikimedia.org/wiki/File:0948TodiSMariaDellaConsolazione.JPG)).
+  - Maps: [Google Maps: Tempio di Santa Maria della Consolazione, Todi, Italy](https://www.google.com/maps/search/?api=1&query=Tempio+di+Santa+Maria+della+Consolazione,+Todi,+Italy)
+  - Commons: [Commons: File:0948TodiSMariaDellaConsolazione.JPG](https://commons.wikimedia.org/wiki/File:0948TodiSMariaDellaConsolazione.JPG) (file; the domed church on its lawn) · [Commons: Santa Maria della Consolazione (Todi)](https://commons.wikimedia.org/wiki/Category:Santa_Maria_della_Consolazione_(Todi)) (category, 222 files and 7 subcategories; 3 dated before 1946, the latest 1905, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Santa Maria della Consolazione Todi](https://www.google.com/search?tbm=isch&q=Santa+Maria+della+Consolazione+Todi)
+- **San Biagio, Montepulciano (Tuscany, Italy)**. A domed church in honey-coloured travertine at the end of a country road under Montepulciano. Antonio da Sangallo the Elder began it in 1518. Two towers were planned in the corners beside the front, but only one was ever finished, in 1564, and it ends in a stone point ([it.wikipedia: Chiesa di San Biagio (Montepulciano)](https://it.wikipedia.org/wiki/Chiesa_di_San_Biagio_(Montepulciano))). The other corner stops at roof height, which gives the building its lopsided charm ([Commons photograph](https://commons.wikimedia.org/wiki/File:Montepulciano,_tempio_di_san_biagio,_02.jpg)).
+  - Maps: [Google Maps: Tempio di San Biagio, Montepulciano, Italy](https://www.google.com/maps/search/?api=1&query=Tempio+di+San+Biagio,+Montepulciano,+Italy)
+  - Commons: [Commons: File:Montepulciano, tempio di san biagio, 02.jpg](https://commons.wikimedia.org/wiki/File:Montepulciano,_tempio_di_san_biagio,_02.jpg) (file; dome and single tower) · [Commons: San Biagio (Montepulciano) - Exterior](https://commons.wikimedia.org/wiki/Category:San_Biagio_(Montepulciano)_-_Exterior) (category, 53 files; 1 dated before 1946, the latest 1905) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: San Biagio Montepulciano](https://www.google.com/search?tbm=isch&q=San+Biagio+Montepulciano)
+- **Santa Maria delle Grazie, Milan (Lombardy, Italy)**. Brick church and war story in one. In 1492 Bramante's huge sixteen-sided lantern was added to a plain Gothic nave. The Allied bombs of 1943 destroyed the cloister beside it and brought down the roof and long walls of the dining hall. The end wall with Leonardo's Last Supper stayed standing ([it.wikipedia: Chiesa di Santa Maria delle Grazie (Milano)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_delle_Grazie_(Milano))). A colour print from the 1890s shows red brick, white marble door and the great drum behind ([Commons photograph](https://commons.wikimedia.org/wiki/File:Church_of_St._Mary_the_Gracious,_Milan,_Italy-LCCN2001700888.jpg)).
+  - Maps: [Google Maps: Santa Maria delle Grazie, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Santa+Maria+delle+Grazie,+Milan,+Italy)
+  - Commons: [Commons: File:Church of St. Mary the Gracious, Milan, Italy-LCCN2001700888.jpg](https://commons.wikimedia.org/wiki/File:Church_of_St._Mary_the_Gracious,_Milan,_Italy-LCCN2001700888.jpg) (file; colour print from the 1890s) · [Commons: Historical images of Santa Maria delle Grazie (Milan)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Santa_Maria_delle_Grazie_(Milan)) (category, 39 files and 1 subcategory; 18 dated before 1946, the latest 1933) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Santa Maria delle Grazie Milano bombardamento 1943](https://www.google.com/search?tbm=isch&q=Santa+Maria+delle+Grazie+Milano+bombardamento+1943)
+- **Palazzo della Loggia, Brescia (Lombardy, Italy)**. A town hall open at the bottom. It was begun in 1492 in white Botticino marble, with three broad arches to the square and a closed upper floor of framed windows. The first roof burned in 1575. In 1914 a great lead-covered roof shaped like a ship's hull replaced the flat attic of 1769 ([it.wikipedia: Palazzo della Loggia](https://it.wikipedia.org/wiki/Palazzo_della_Loggia)). A picture printed about 1910 still shows the attic, with market stalls under white awnings beside the arches ([Commons photograph](https://commons.wikimedia.org/wiki/File:Bergamo_e_sue_valli,_Brescia_e_sue_valli,_Lago_d'Iseo,_Valcamonica_p112.jpg)).
+  - Maps: [Google Maps: Palazzo della Loggia, Brescia, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+della+Loggia,+Brescia,+Italy)
+  - Commons: [Commons: File:Bergamo e sue valli, Brescia e sue valli, Lago d'Iseo, Valcamonica p112.jpg](https://commons.wikimedia.org/wiki/File:Bergamo_e_sue_valli,_Brescia_e_sue_valli,_Lago_d'Iseo,_Valcamonica_p112.jpg) (file; printed about 1910, before the new roof) · [Commons: Palazzo della Loggia (Brescia)](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Loggia_(Brescia)) (category, 91 files and 7 subcategories; 1 dated before 1946, the latest 1910) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo della Loggia Brescia 1930](https://www.google.com/search?tbm=isch&q=Palazzo+della+Loggia+Brescia+1930)
+- **Basilica Palladiana, Vicenza (Veneto, Italy)**. An old Gothic hall wrapped by Andrea Palladio in two storeys of white arches, with shops on the ground floor. Each bay is an arch between two narrow openings, so it can be repeated for a whole street side. On 18 March 1945 a fire bomb burned the big hull-shaped copper roof ([it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana)). A photograph of 1914 shows café chairs on the square and the very slim brick tower next door ([Commons photograph](https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori,_a_v%C3%A1rosh%C3%A1za_vagy_-_Fortepan_70326.jpg)).
+  - Maps: [Google Maps: Basilica Palladiana, Vicenza, Italy](https://www.google.com/maps/search/?api=1&query=Basilica+Palladiana,+Vicenza,+Italy)
+  - Commons: [Commons: File:Piazza dei Signori, a városháza vagy - Fortepan 70326.jpg](https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori,_a_v%C3%A1rosh%C3%A1za_vagy_-_Fortepan_70326.jpg) (file; the arches in 1914) · [Commons: Historical images of the Basilica Palladiana](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Basilica_Palladiana) (category, 15 files; 2 dated before 1946, the latest 1934) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Basilica Palladiana Vicenza 1945 bombardamento](https://www.google.com/search?tbm=isch&q=Basilica+Palladiana+Vicenza+1945+bombardamento)
+- **Palazzo Orsini di Gravina, Naples (Campania, Italy)**. Naples in grey lava stone, built from 1513 to a design by Gabriele d'Agnolo. The ground floor has blocks like cushions, and the main floor has pilasters and marble window frames. Shops were cut into the front in the nineteenth century, and the palace burned on 15 May 1848. In 1933 an added top floor was taken off again, and the architecture school has used it since 1936 ([it.wikipedia: Palazzo Orsini di Gravina](https://it.wikipedia.org/wiki/Palazzo_Orsini_di_Gravina)). It stands on a slope between ordinary plastered houses with iron balconies ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo-Gravina-facciata.jpg)).
+  - Maps: [Google Maps: Palazzo Gravina, Via Monteoliveto, Naples, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Gravina,+Via+Monteoliveto,+Naples,+Italy)
+  - Commons: [Commons: File:Palazzo-Gravina-facciata.jpg](https://commons.wikimedia.org/wiki/File:Palazzo-Gravina-facciata.jpg) (file; street front in dark stone) · [Commons: Palazzo Gravina (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_Gravina_(Naples)) (category, 35 files and 1 subcategory; 1 dated before 1946, the latest 1599) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Gravina Napoli Via Monteoliveto](https://www.google.com/search?tbm=isch&q=Palazzo+Gravina+Napoli+Via+Monteoliveto)
+
+#### 12. Nano Banana 3 prompt
+
+> A Roman square around 1940 with a huge sixteenth-century palace: three tall storeys, a plain yellow-brown brick wall, cream travertine corners of large blocks, a rough stone arched doorway with a balcony above it. Every main floor window has its own small stone frame with a gable, straight and curved by turns, and a very deep carved cornice runs round the top. In front stands a round stone fountain in a long basin. Beside the palace a narrow street of ordinary ochre houses with brown shutters reaches only to the second row of windows, which shows how big it is. Add worn cobbles, two horse cabs, a handcart, a few people in hats and a bicycle. Colours are yellow-brown, cream, ochre and grey. Leave out parked cars and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Architettura del Rinascimento](https://it.wikipedia.org/wiki/Architettura_del_Rinascimento): dates and the new kind of palace front.
+- [it.wikipedia: Tempietto di San Pietro in Montorio](https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio): date, columns and size.
+- [it.wikipedia: Palazzo Farnese (Roma)](https://it.wikipedia.org/wiki/Palazzo_Farnese_(Roma)): size, windows, builders and use as embassy.
+- [it.wikipedia: Villa Farnesina](https://it.wikipedia.org/wiki/Villa_Farnesina): plan, frieze and repairs.
+- [it.wikipedia: Palazzo della Cancelleria](https://it.wikipedia.org/wiki/Palazzo_della_Cancelleria): dates and the church inside the front.
+- [it.wikipedia: Tempio di Santa Maria della Consolazione](https://it.wikipedia.org/wiki/Tempio_di_Santa_Maria_della_Consolazione): height, plan and dates.
+- [it.wikipedia: Chiesa di San Biagio (Montepulciano)](https://it.wikipedia.org/wiki/Chiesa_di_San_Biagio_(Montepulciano)): date and the single tower.
+- [it.wikipedia: Chiesa di Santa Maria delle Grazie (Milano)](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_delle_Grazie_(Milano)): Bramante's part and the bombs of 1943.
+- [it.wikipedia: Palazzo della Loggia](https://it.wikipedia.org/wiki/Palazzo_della_Loggia): marble, fire and new roof.
+- [it.wikipedia: Basilica Palladiana](https://it.wikipedia.org/wiki/Basilica_Palladiana): arches, sizes and the fire of 1945.
+- [it.wikipedia: Palazzo Orsini di Gravina](https://it.wikipedia.org/wiki/Palazzo_Orsini_di_Gravina): stone, fire and later use.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, sizes, builders and war damage are recorded. No measured storey height was found, so the kit advice is an estimate.
+
+### IT-25 · Mannerism (*Manierismo*)
+
+**Category:** Urban or civic
+**At a glance:** Renaissance parts used against the rules: rough blocks over smooth pilasters, sliding stones, giants, masks and mouths, bent fronts and long streets like stage sets.
+
+#### 1. Name and local term
+
+From *maniera*, an artist's own hand or style. The word *manierismo* came much later and was meant as a sneer; now it names the years between the Renaissance and the Baroque ([it.wikipedia: Architettura manierista](https://it.wikipedia.org/wiki/Architettura_manierista)). *Telamoni* are stone men who carry a wall, and *mascheroni* are big stone faces ([it.wikipedia: Casa degli Omenoni](https://it.wikipedia.org/wiki/Casa_degli_Omenoni); [it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi)).
+
+#### 2. Regions and period
+
+- **Where.** Mantua, Rome and Florence first, then Milan, Genoa, Parma and the hill towns round Rome ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te); [it.wikipedia: Palazzo Massimo alle Colonne](https://it.wikipedia.org/wiki/Palazzo_Massimo_alle_Colonne); [it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi); [it.wikipedia: Palazzo Marino](https://it.wikipedia.org/wiki/Palazzo_Marino); [it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi); [it.wikipedia: Palazzo della Pilotta](https://it.wikipedia.org/wiki/Palazzo_della_Pilotta); [it.wikipedia: Villa Farnese](https://it.wikipedia.org/wiki/Villa_Farnese)).
+- **When.** From about 1524 to 1600. Palazzo Te was built from 1524 to 1534, Palazzo Massimo after 1532, the Uffizi from 1560, Palazzo Doria-Tursi from 1565 ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te); [it.wikipedia: Palazzo Massimo alle Colonne](https://it.wikipedia.org/wiki/Palazzo_Massimo_alle_Colonne); [it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi); [it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi)).
+- **What the 1940s showed.** Town halls in Milan and Genoa, museums in Florence and Parma ([it.wikipedia: Palazzo Marino](https://it.wikipedia.org/wiki/Palazzo_Marino); [it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi); [it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi); [it.wikipedia: Palazzo della Pilotta](https://it.wikipedia.org/wiki/Palazzo_della_Pilotta)).
+
+#### 3. Building types
+
+- **Pleasure house.** Low and wide, outside the walls, with a court and garden ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te)).
+- **Street palace.** Fronts made to be seen at an angle in a narrow street ([it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi); [it.wikipedia: Via Garibaldi (Genova)](https://it.wikipedia.org/wiki/Via_Garibaldi_(Genova))).
+- **Offices.** Two endless equal wings on a court like a street ([it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi)).
+- **Artist's house.** Small, odd and personal: Leoni in Milan, Zuccari in Rome ([it.wikipedia: Casa degli Omenoni](https://it.wikipedia.org/wiki/Casa_degli_Omenoni); [it.wikipedia: Palazzo Zuccari (Roma)](https://it.wikipedia.org/wiki/Palazzo_Zuccari_(Roma))).
+- **Palace fort.** Five sides, terraces and stairs above a village ([it.wikipedia: Villa Farnese](https://it.wikipedia.org/wiki/Villa_Farnese)).
+
+#### 4. Silhouette and roof
+
+- **Long and level.** Palazzo Te is only a quarter as high as it is wide ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te)).
+- **Deep eaves.** Low tiled roofs behind a strong edge ([Commons photograph](https://commons.wikimedia.org/wiki/File:It-roma-pal_massimo_colonne-150813-pp-2406.jpg)).
+- **Terraces.** Flat walks with balustrades take the place of roofs on the lower parts ([it.wikipedia: Villa Farnese](https://it.wikipedia.org/wiki/Villa_Farnese); [it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi)).
+
+#### 5. Facade
+
+- **Mixed stone.** Rough blocks and smooth pilasters in one wall, and even the window frames are rough ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te)).
+- **Slipped pieces.** Here and there a stone of the frieze hangs lower, as if the building were giving way ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te)).
+- **Small framed windows.** Rows of flat little windows in fancy frames above the tall ones ([Commons photograph](https://commons.wikimedia.org/wiki/File:It-roma-pal_massimo_colonne-150813-pp-2406.jpg)).
+- **Two colours.** Dark grey stone lines on white plaster in Florence, three colours of stone in Genoa ([it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi); [it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi)).
+- **Bent wall.** Palazzo Massimo follows the curve of the Roman theatre under it ([it.wikipedia: Palazzo Massimo alle Colonne](https://it.wikipedia.org/wiki/Palazzo_Massimo_alle_Colonne)).
+
+**Palette:** grey-cream plaster at Mantua, warm grey false stone in Rome, dark grey on white in Florence, pink, black and white in Genoa, dark brown brick in Parma, yellow plaster on grey stone at Caprarola (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Palazzo_Farnese_(Caprarola)))).
+
+#### 6. Signature details
+
+- **Mouth door.** At Palazzo Zuccari the way in is a giant's open mouth ([it.wikipedia: Palazzo Zuccari (Roma)](https://it.wikipedia.org/wiki/Palazzo_Zuccari_(Roma)); [Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_Zuccari,_Portal_in_der_Via_Gregoriana,_1984.jpg)).
+- **Stone giants.** Eight big men lean out of a Milan house front ([it.wikipedia: Casa degli Omenoni](https://it.wikipedia.org/wiki/Casa_degli_Omenoni)).
+- **Grinning masks.** Faces with animal grimaces over the windows ([it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi)).
+- **Water garden.** Steps, basins, grottoes and rows of jets below the palace at Tivoli ([Wikipedia: Villa d'Este](https://en.wikipedia.org/wiki/Villa_d%27Este)).
+- **Covered passage.** A private walk on arches from palace to palace, over streets and river ([it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi)).
+
+**Street furniture:** stone steps and benches, iron lamps on brackets, big flower pots on terraces, dripping fountains (estimate, after ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Piazzale_degli_Uffizi))).
+
+#### 7. Typical proportions
+
+- **Genoa.** Palace street 250 m long and 7.5 m wide ([it.wikipedia: Via Garibaldi (Genova)](https://it.wikipedia.org/wiki/Via_Garibaldi_(Genova))).
+- **Mantua.** One main floor and small windows above it, height a quarter of the width ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te)).
+- **Rome.** Palazzo Massimo puts a porch, one row of tall windows and two rows of small ones into about the height of the ordinary houses next door (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:It-roma-pal_massimo_colonne-150813-pp-2406.jpg))).
+
+**Kit fit:** taller than the kit. No measured storey height was found. Next to ordinary houses the main floor takes about one and a half to two 350 cm storeys, and the small framed windows above it fit one (estimate from the same photograph). The giants, mouths and masks work best as separate pieces to put on plain kit walls.
+
+#### 8. Damaged and ruined look
+
+- **Milan, August 1943.** Palazzo Marino stood as a shell with empty windows, and San Fedele beside it had lost its roof. Beams and rubble filled the square ([it.wikipedia: Palazzo Marino](https://it.wikipedia.org/wiki/Palazzo_Marino); [Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_marino_bombings.jpg)).
+- **Parma, May 1944.** Bombs tore open the Pilotta and wrecked the duke's palace, whose remains were later cleared away ([it.wikipedia: Palazzo della Pilotta](https://it.wikipedia.org/wiki/Palazzo_della_Pilotta)).
+- **Tivoli, 1944.** Painted ceilings near the entrance of Villa d'Este were lost ([Wikipedia: Villa d'Este](https://en.wikipedia.org/wiki/Villa_d%27Este)).
+- **Florence.** The pictures left the Uffizi for country houses during the war and came back in July 1945 ([it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi)).
+
+#### 9. Weathering and vegetation
+
+- **Soft plaster blocks.** False stone made of stucco cracks and falls, and brick shows below (estimate).
+- **Moss.** Fountains, giants and grottoes wear green beards ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Villa_d'Este_(Tivoli))).
+- **Climbers.** Ivy round the mouth door in Rome ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_Zuccari,_Portal_in_der_Via_Gregoriana,_1984.jpg)).
+
+#### 10. Architects and builders
+
+Giulio Romano at Mantua ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te)), Baldassarre Peruzzi at Palazzo Massimo ([it.wikipedia: Palazzo Massimo alle Colonne](https://it.wikipedia.org/wiki/Palazzo_Massimo_alle_Colonne)), Giorgio Vasari in Florence ([it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi)), Vignola at Caprarola ([it.wikipedia: Villa Farnese](https://it.wikipedia.org/wiki/Villa_Farnese)), Galeazzo Alessi in Milan ([it.wikipedia: Palazzo Marino](https://it.wikipedia.org/wiki/Palazzo_Marino)), the Ponzello brothers in Genoa ([it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi)) and Pirro Ligorio at Tivoli ([Wikipedia: Villa d'Este](https://en.wikipedia.org/wiki/Villa_d%27Este)).
+
+#### 11. Real examples
+
+- **Palazzo Te, Mantua (Lombardy, Italy)**. The rule-breaker. Giulio Romano built this pleasure house for the Gonzaga between 1524 and 1534. It is one low, wide block round a square court, only about a quarter as high as it is wide. Rough stone blocks are set round smooth pilasters, and in the court some pieces of the frieze seem to slip down on purpose ([it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te)). Seen from the lawn it is a long grey wall with three round arches and a low tiled roof ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_del_T%C3%A9.JPG)).
+  - Maps: [Google Maps: Palazzo Te, Mantua, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Te,+Mantua,+Italy)
+  - Commons: [Commons: File:Palazzo del Té.JPG](https://commons.wikimedia.org/wiki/File:Palazzo_del_T%C3%A9.JPG) (file; the long low front) · [Commons: Palazzo Te (Mantua)](https://commons.wikimedia.org/wiki/Category:Palazzo_Te_(Mantua)) (category, 119 files and 7 subcategories; 4 dated before 1946, the latest 1850) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Te Mantova cortile](https://www.google.com/search?tbm=isch&q=Palazzo+Te+Mantova+cortile)
+- **Palazzo Massimo alle Colonne, Rome (Lazio, Italy)**. A street front that bends. Baldassarre Peruzzi built it after 1532 on the remains of a Roman theatre, and the curved wall follows the old shape ([it.wikipedia: Palazzo Massimo alle Colonne](https://it.wikipedia.org/wiki/Palazzo_Massimo_alle_Colonne)). At street level there is a dark open porch on heavy columns. Above it lie one row of tall windows and two rows of small framed ones, all in smooth false stone blocks ([Commons photograph](https://commons.wikimedia.org/wiki/File:It-roma-pal_massimo_colonne-150813-pp-2406.jpg)). It is squeezed between ordinary ochre houses on a busy road.
+  - Maps: [Google Maps: Palazzo Massimo alle Colonne, Corso Vittorio Emanuele II, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Massimo+alle+Colonne,+Corso+Vittorio+Emanuele+II,+Rome,+Italy)
+  - Commons: [Commons: File:It-roma-pal massimo colonne-150813-pp-2406.jpg](https://commons.wikimedia.org/wiki/File:It-roma-pal_massimo_colonne-150813-pp-2406.jpg) (file; the curved front) · [Commons: Palazzo Massimo alle Colonne (Rome)](https://commons.wikimedia.org/wiki/Category:Palazzo_Massimo_alle_Colonne_(Rome)) (category, 18 files and 2 subcategories; 2 dated before 1946, the latest 1816) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Massimo alle Colonne Roma](https://www.google.com/search?tbm=isch&q=Palazzo+Massimo+alle+Colonne+Roma)
+- **Uffizi, Florence (Tuscany, Italy)**. Offices as a street. Giorgio Vasari designed two long matching wings from 1560 for thirteen departments of the duke, with grey stone columns and frames on white plaster. In 1565 a covered passage was added that crosses the river over the Ponte Vecchio ([it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi)). A photograph of 1930 shows the narrow paved court, wet and almost empty, with the town hall tower at the end ([Commons photograph](https://commons.wikimedia.org/wiki/File:Uffizi_k%C3%A9pt%C3%A1r_(Galleria_degli_Uffizi)_udvara,_szemben_a_Palazzo_Vecchio_Fortepan_59634.jpg)).
+  - Maps: [Google Maps: Piazzale degli Uffizi, Florence, Italy](https://www.google.com/maps/search/?api=1&query=Piazzale+degli+Uffizi,+Florence,+Italy)
+  - Commons: [Commons: File:Uffizi képtár (Galleria degli Uffizi) udvara, szemben a Palazzo Vecchio Fortepan 59634.jpg](https://commons.wikimedia.org/wiki/File:Uffizi_k%C3%A9pt%C3%A1r_(Galleria_degli_Uffizi)_udvara,_szemben_a_Palazzo_Vecchio_Fortepan_59634.jpg) (file; the court in 1930) · [Commons: Piazzale degli Uffizi](https://commons.wikimedia.org/wiki/Category:Piazzale_degli_Uffizi) (category, 159 files and 6 subcategories; 10 dated before 1946, the latest 1937, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Piazzale degli Uffizi 1944](https://www.google.com/search?tbm=isch&q=Piazzale+degli+Uffizi+1944)
+- **Palazzo Zuccari, Rome (Lazio, Italy)**. The house of monsters. The painter Federico Zuccari bought the plot near the Spanish Steps in 1590 and built his own home there. On Via Gregoriana the door and the windows are open mouths of stone giants. The complex was heavily rebuilt in 1904 ([it.wikipedia: Palazzo Zuccari (Roma)](https://it.wikipedia.org/wiki/Palazzo_Zuccari_(Roma))). The rest of the wall is quiet reddish plaster, so the faces come as a shock on a normal street ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_Zuccari,_Portal_in_der_Via_Gregoriana,_1984.jpg)).
+  - Maps: [Google Maps: Palazzo Zuccari, Via Gregoriana, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Zuccari,+Via+Gregoriana,+Rome,+Italy)
+  - Commons: [Commons: File:Palazzo Zuccari, Portal in der Via Gregoriana, 1984.jpg](https://commons.wikimedia.org/wiki/File:Palazzo_Zuccari,_Portal_in_der_Via_Gregoriana,_1984.jpg) (file; the mouth doorway, 1984) · [Commons: File:Roma - Bibliotheca Hertziana Palazzetto Zuccari (29023641238).jpg](https://commons.wikimedia.org/wiki/File:Roma_-_Bibliotheca_Hertziana_Palazzetto_Zuccari_(29023641238).jpg) (file; the front on Via Gregoriana) · [Commons: Palazzo Zuccari, Rome](https://commons.wikimedia.org/wiki/Category:Palazzo_Zuccari,_Rome) (category, 62 files and 2 subcategories; 9 dated before 1946, the latest 1935) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Zuccari Via Gregoriana Roma](https://www.google.com/search?tbm=isch&q=Palazzo+Zuccari+Via+Gregoriana+Roma)
+- **Palazzo Farnese, Caprarola (Lazio, Italy)**. A fortress that turned into a palace. The first plan was a five-sided fort with corner bastions. From 1559 Vignola kept the five sides, made terraces of the bastions, put a round court in the middle and cut great flights of stairs into the hill. It was practically finished when he died in 1573 ([it.wikipedia: Villa Farnese](https://it.wikipedia.org/wiki/Villa_Farnese)). Yellow plaster walls rise in steps above a grey stone base with two crossing ramps ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Farnese_-_Caprarola,_Italy_-_DSC02205.jpg)).
+  - Maps: [Google Maps: Palazzo Farnese, Caprarola, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Farnese,+Caprarola,+Italy)
+  - Commons: [Commons: File:Villa Farnese - Caprarola, Italy - DSC02205.jpg](https://commons.wikimedia.org/wiki/File:Villa_Farnese_-_Caprarola,_Italy_-_DSC02205.jpg) (file; ramps, terraces and palace) · [Commons: Palazzo Farnese (Caprarola)](https://commons.wikimedia.org/wiki/Category:Palazzo_Farnese_(Caprarola)) (category, 90 files and 9 subcategories; 2 dated before 1946, the latest 1830) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Farnese Caprarola](https://www.google.com/search?tbm=isch&q=Palazzo+Farnese+Caprarola)
+- **Palazzo Marino, Milan (Lombardy, Italy)**. The city hall of Milan, and the war ruin of the group. Galeazzo Alessi built it from 1557 to 1563 for a rich banker, and Luca Beltrami finished the front to the opera square in 1892. Bombs hit it badly in 1943 ([it.wikipedia: Palazzo Marino](https://it.wikipedia.org/wiki/Palazzo_Marino)). A photograph of that time shows it from Piazza San Fedele: walls whole, windows empty, roof partly gone, and a hill of beams and rubble round the statue of Manzoni ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_marino_bombings.jpg)).
+  - Maps: [Google Maps: Palazzo Marino, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Marino,+Milan,+Italy)
+  - Commons: [Commons: File:Palazzo marino bombings.jpg](https://commons.wikimedia.org/wiki/File:Palazzo_marino_bombings.jpg) (file; after the raids of 1943) · [Commons: File:Palais Marino - Milan (IT25) - 2022-09-02 - 1.jpg](https://commons.wikimedia.org/wiki/File:Palais_Marino_-_Milan_(IT25)_-_2022-09-02_-_1.jpg) (file; the palace today) · [Commons: Palazzo Marino (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Marino_(Milan)) (category, 47 files and 5 subcategories; 2 dated before 1946, the latest 1945) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Marino Milano 1943 bombardamento](https://www.google.com/search?tbm=isch&q=Palazzo+Marino+Milano+1943+bombardamento)
+- **Casa degli Omenoni, Milan (Lombardy, Italy)**. A side-street house guarded by eight stone giants. The sculptor Leone Leoni rebuilt it from 1565 as his own home, and Antonio Abondio carved the figures. Milan calls them *omenoni*, big men ([it.wikipedia: Casa degli Omenoni](https://it.wikipedia.org/wiki/Casa_degli_Omenoni)). They stand bent between the ground floor windows and hold up the floor above. The upper storey has tall shuttered windows and later iron balconies ([Commons photograph](https://commons.wikimedia.org/wiki/File:Casa_Omenoni_Mil%C3%A1n_01.JPG)).
+  - Maps: [Google Maps: Casa degli Omenoni, Via degli Omenoni, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Casa+degli+Omenoni,+Via+degli+Omenoni,+Milan,+Italy)
+  - Commons: [Commons: File:Casa Omenoni Milán 01.JPG](https://commons.wikimedia.org/wiki/File:Casa_Omenoni_Mil%C3%A1n_01.JPG) (file; the giants along the street) · [Commons: Casa degli Omenoni (Milan)](https://commons.wikimedia.org/wiki/Category:Casa_degli_Omenoni_(Milan)) (category, 58 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Casa degli Omenoni Milano](https://www.google.com/search?tbm=isch&q=Casa+degli+Omenoni+Milano)
+- **Palazzo Doria-Tursi, Genoa (Liguria, Italy)**. The biggest palace on Genoa's richest street, which is only 7.5 metres wide ([it.wikipedia: Via Garibaldi (Genova)](https://it.wikipedia.org/wiki/Via_Garibaldi_(Genova))). The Ponzello brothers began it in 1565, and open galleries were added left and right in 1597. Pink stone, grey-black slate and white marble take turns on the front, and grinning masks look down from above the windows ([it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi)). It is the town hall, so flags hang over the door ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palazzo_Doria_Tursi_3.JPG)). Leave them blank in the game.
+  - Maps: [Google Maps: Palazzo Doria-Tursi, Via Garibaldi, Genoa, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Doria-Tursi,+Via+Garibaldi,+Genoa,+Italy)
+  - Commons: [Commons: File:Palazzo Doria Tursi 3.JPG](https://commons.wikimedia.org/wiki/File:Palazzo_Doria_Tursi_3.JPG) (file; pink, black and white front) · [Commons: File:Genova e i suoi monumenti. Il Palazzo Tursi, sede del municipio (xilografia).jpg](https://commons.wikimedia.org/wiki/File:Genova_e_i_suoi_monumenti._Il_Palazzo_Tursi,_sede_del_municipio_(xilografia).jpg) (file; print from 1892) · [Commons: Palazzo Doria Tursi (Genoa)](https://commons.wikimedia.org/wiki/Category:Palazzo_Doria_Tursi_(Genoa)) (category, 136 files and 7 subcategories; 3 dated before 1946, the latest 1892) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo Doria Tursi Genova Via Garibaldi](https://www.google.com/search?tbm=isch&q=Palazzo+Doria+Tursi+Genova+Via+Garibaldi)
+- **Palazzo della Pilotta, Parma (Emilia-Romagna, Italy)**. The rough one: a huge bare brick service palace by the river, begun about 1580 and never finished. It was planned for a great hall, soon made into a theatre, a riding hall, stables and rooms for the grooms. In May 1944 bombs tore away parts of it and the ducal palace next to it ([it.wikipedia: Palazzo della Pilotta](https://it.wikipedia.org/wiki/Palazzo_della_Pilotta)). The photograph of about 1860 shows a towering patched wall, a jumble of tiled roofs and an old bridge over a half-dry river ([Commons photograph](https://commons.wikimedia.org/wiki/File:Parma._Farnese_Palace_LCCN91783723.jpg)).
+  - Maps: [Google Maps: Palazzo della Pilotta, Parma, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+della+Pilotta,+Parma,+Italy)
+  - Commons: [Commons: File:Parma. Farnese Palace LCCN91783723.jpg](https://commons.wikimedia.org/wiki/File:Parma._Farnese_Palace_LCCN91783723.jpg) (file; from the river, about 1860) · [Commons: File:Paolo Monti - Servizio fotografico (Parma, 1976) - BEIC 6329275.jpg](https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Parma,_1976)_-_BEIC_6329275.jpg) (file; photograph of 1976) · [Commons: Historical images of the Palazzo della Pilotta (Parma)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Palazzo_della_Pilotta_(Parma)) (category, 10 files; 7 dated before 1946, the latest 1860) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palazzo della Pilotta Parma 1944 bombardamento](https://www.google.com/search?tbm=isch&q=Palazzo+della+Pilotta+Parma+1944+bombardamento)
+- **Villa d'Este, Tivoli (Lazio, Italy)**. A plain long palace above the most famous water garden of Italy. Pirro Ligorio laid out terraces, stairs and fountains on the slope below for Cardinal Ippolito d'Este. The state took it over after the First World War and began repairs in 1922, and bombs damaged it in 1944 ([Wikipedia: Villa d'Este](https://en.wikipedia.org/wiki/Villa_d%27Este)). A coloured glass slide of 1925 shows the usual view: a dark path between giant cypresses, with the pale house at the top ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_d'Este,_Tivoli,_Lazio,_Italy._LOC_7419838302.jpg)).
+  - Maps: [Google Maps: Villa d'Este, Tivoli, Italy](https://www.google.com/maps/search/?api=1&query=Villa+d%27Este,+Tivoli,+Italy)
+  - Commons: [Commons: File:Tivoli - Villa d'Este vista dai Giardini - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Tivoli_-_Villa_d'Este_vista_dai_Giardini_-_panoramio.jpg) (file; the house above its garden) · [Commons: File:Villa d'Este, Tivoli, Lazio, Italy. LOC 7419838302.jpg](https://commons.wikimedia.org/wiki/File:Villa_d'Este,_Tivoli,_Lazio,_Italy._LOC_7419838302.jpg) (file; coloured glass slide, 1925) · [Commons: Historical images of Villa d'Este (Tivoli)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Villa_d'Este_(Tivoli)) (category, 32 files and 3 subcategories; 25 dated before 1946, the latest 1938) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Villa d'Este Tivoli 1944](https://www.google.com/search?tbm=isch&q=Villa+d%27Este+Tivoli+1944)
+
+#### 12. Nano Banana 3 prompt
+
+> A narrow Milan street around 1940 with the house of a sixteenth-century sculptor. Eight huge bearded stone men stand along the ground floor between barred windows and a dark arched door, bent forward under the weight of the floor above. The upper storey has tall shuttered windows in carved frames, niches, small columns and two iron balconies, and a frieze with animals runs under the eaves. The stone is warm grey and soot-stained, with pale streaks where rain has run. On the left stands a plain ochre house with green shutters, on the right a wall with a mask fountain. Add worn stone paving with two smooth wheel tracks, a street lamp on a bracket, a bicycle and a handcart. Leave out cars, wires and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Architettura manierista](https://it.wikipedia.org/wiki/Architettura_manierista): name, dates and ideas of the style.
+- [it.wikipedia: Palazzo Te](https://it.wikipedia.org/wiki/Palazzo_Te): dates, proportions, rough blocks and slipped stones.
+- [it.wikipedia: Palazzo Massimo alle Colonne](https://it.wikipedia.org/wiki/Palazzo_Massimo_alle_Colonne): date and curved front.
+- [it.wikipedia: Galleria degli Uffizi](https://it.wikipedia.org/wiki/Galleria_degli_Uffizi): dates, stone, passage and the war years.
+- [it.wikipedia: Palazzo Zuccari (Roma)](https://it.wikipedia.org/wiki/Palazzo_Zuccari_(Roma)): dates and mouth door.
+- [it.wikipedia: Villa Farnese](https://it.wikipedia.org/wiki/Villa_Farnese): plan, terraces and dates.
+- [it.wikipedia: Palazzo Marino](https://it.wikipedia.org/wiki/Palazzo_Marino): dates, builders and bombs.
+- [it.wikipedia: Casa degli Omenoni](https://it.wikipedia.org/wiki/Casa_degli_Omenoni): date and the eight giants.
+- [it.wikipedia: Palazzo Doria-Tursi](https://it.wikipedia.org/wiki/Palazzo_Doria-Tursi): dates, coloured stone and masks.
+- [it.wikipedia: Via Garibaldi (Genova)](https://it.wikipedia.org/wiki/Via_Garibaldi_(Genova)): length and width of the street.
+- [it.wikipedia: Palazzo della Pilotta](https://it.wikipedia.org/wiki/Palazzo_della_Pilotta): date, use and bombs.
+- [Wikipedia: Villa d'Este](https://en.wikipedia.org/wiki/Villa_d%27Este): garden, works of 1922 and the damage of 1944.
+
+#### 14. Confidence
+
+**Confidence: Medium.** Dates, builders and war damage are recorded, but no storey height or building width was found on the pages read. Those sizes are estimates from photographs.
+
+### IT-26 · Palladian villa (*villa palladiana*)
+
+**Category:** Regional or vernacular
+**At a glance:** A plain, balanced plaster house with a temple porch in the middle, broad outside stairs, and low arcaded barns stretched out to both sides.
+
+#### 1. Name and local term
+
+Named after Andrea Palladio, who built for landowners round Vicenza. A villa here means the head house of a farm. The farm wings are called *barchesse* and the pigeon towers *colombare* ([it.wikipedia: Ville palladiane](https://it.wikipedia.org/wiki/Ville_palladiane); [it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo)). The group is on the world heritage list together with the city of Vicenza ([it.wikipedia: Ville palladiane](https://it.wikipedia.org/wiki/Ville_palladiane)).
+
+#### 2. Regions and period
+
+- **Where.** The plain and low hills of the Veneto, most of them in the province of Vicenza ([it.wikipedia: Ville palladiane](https://it.wikipedia.org/wiki/Ville_palladiane)), others near Treviso, Padua, Rovigo, Verona and on the Brenta canal ([it.wikipedia: Villa Barbaro](https://it.wikipedia.org/wiki/Villa_Barbaro); [it.wikipedia: Villa Pisani (Montagnana)](https://it.wikipedia.org/wiki/Villa_Pisani_(Montagnana)); [it.wikipedia: Villa Badoer](https://it.wikipedia.org/wiki/Villa_Badoer); [it.wikipedia: Villa Serego](https://it.wikipedia.org/wiki/Villa_Serego); [it.wikipedia: Villa Foscari](https://it.wikipedia.org/wiki/Villa_Foscari)).
+- **When.** From 1537 to about 1580. Villa Godi was built from 1537 to 1542, Villa Pisani from 1553 to 1555, Villa Badoer from 1556 to 1563, and La Rotonda was begun about 1567 ([it.wikipedia: Villa Godi](https://it.wikipedia.org/wiki/Villa_Godi); [it.wikipedia: Villa Pisani (Montagnana)](https://it.wikipedia.org/wiki/Villa_Pisani_(Montagnana)); [it.wikipedia: Villa Badoer](https://it.wikipedia.org/wiki/Villa_Badoer); [it.wikipedia: Villa Almerico Capra](https://it.wikipedia.org/wiki/Villa_Almerico_Capra)).
+- **What the 1940s showed.** Very mixed. Some had rich new owners who mended them, others had been used as plain farm stores until shortly before ([it.wikipedia: Villa Barbaro](https://it.wikipedia.org/wiki/Villa_Barbaro); [Wikipedia: Villa Foscari](https://en.wikipedia.org/wiki/Villa_Foscari)).
+
+#### 3. Building types
+
+- **House with straight wings.** Villa Emo and Villa Barbaro, one long line ([it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo); [Wikipedia: Villa Barbaro](https://en.wikipedia.org/wiki/Villa_Barbaro)).
+- **House with curved wings.** Villa Badoer, arms round a yard ([Wikipedia: Villa Badoer](https://en.wikipedia.org/wiki/Villa_Badoer)).
+- **Single block.** La Rotonda, and Villa Foscari after its outbuildings were pulled down ([it.wikipedia: Villa Almerico Capra](https://it.wikipedia.org/wiki/Villa_Almerico_Capra); [it.wikipedia: Villa Foscari](https://it.wikipedia.org/wiki/Villa_Foscari)).
+- **Small farm.** Villa Saraceno and Villa Pojana, with old barns beside them ([it.wikipedia: Villa Saraceno](https://it.wikipedia.org/wiki/Villa_Saraceno); [it.wikipedia: Villa Pojana](https://it.wikipedia.org/wiki/Villa_Pojana)).
+- **Villa in a street.** Villa Pisani, half town house ([it.wikipedia: Villa Pisani (Montagnana)](https://it.wikipedia.org/wiki/Villa_Pisani_(Montagnana))).
+
+#### 4. Silhouette and roof
+
+- **Low hipped roof.** Red-brown tiles over a square block, with tall chimneys ([Commons photograph](https://commons.wikimedia.org/wiki/File:VillaFoscari_2007_07_10_03.jpg)).
+- **Gable in the middle.** The porch pushes a triangle in front of the roof, often with three statues on it ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Pojana_photo_by_Marcok_2009-08-08_n13_rect.jpg)).
+- **Low dome.** Only at La Rotonda, stepped and tiled ([Commons photograph](https://commons.wikimedia.org/wiki/File:01-Villa-Rotonda-Palladio.jpg)).
+- **Towers at the ends.** Dovecotes close the wings of Villa Emo ([it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo)).
+
+#### 5. Facade
+
+- **Temple porch.** Four or six columns under a gable, set in front of the wall or sunk into it ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Badoer_Fratta_Polesine_facciata_by_Marcok_2009-08-16_n01.jpg)) ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Emo_Fanzolo_fronte_2009-07-18_f04.jpg)).
+- **Three-arch porch.** The cheaper form: three plain arches below a gable, or an arch between two flat openings ([it.wikipedia: Villa Saraceno](https://it.wikipedia.org/wiki/Villa_Saraceno); [it.wikipedia: Villa Pojana](https://it.wikipedia.org/wiki/Villa_Pojana)).
+- **Bare walls.** Few windows, often with no frame at all ([it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo)).
+- **Cheap stuff, grand look.** Brick and plaster nearly everywhere, even for columns. Only bases and heads are stone ([it.wikipedia: Villa Foscari](https://it.wikipedia.org/wiki/Villa_Foscari)).
+
+**Palette:** cream, grey-white and pale yellow plaster, red-brown roof tiles, dark green or brown shutters, grey stone steps (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:Villa_Emo_(Fanzolo)))).
+
+#### 6. Signature details
+
+- **High base.** Kitchens and stores sit under the main floor, half above ground ([it.wikipedia: Villa Foscari](https://it.wikipedia.org/wiki/Villa_Foscari); [it.wikipedia: Villa Badoer](https://it.wikipedia.org/wiki/Villa_Badoer)).
+- **Broad stairs.** One wide flight in the middle, or two at the sides. Villa Emo has a ramp for carts and barrows ([Wikipedia: Villa Emo](https://en.wikipedia.org/wiki/Villa_Emo)).
+- **Arcaded barn.** Round arches on square piers, or plain round columns, open to the south ([it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo); [Wikipedia: Villa Badoer](https://en.wikipedia.org/wiki/Villa_Badoer)).
+- **Sundials.** On the end pavilions of Villa Barbaro ([Wikipedia: Villa Barbaro](https://en.wikipedia.org/wiki/Villa_Barbaro)).
+- **Rough columns.** Stacked stone drums at Villa Serego ([it.wikipedia: Villa Serego](https://it.wikipedia.org/wiki/Villa_Serego)).
+
+**Street furniture:** a paved or gravel threshing yard, gate posts with stone balls, a well, statues on low walls, hay carts, lemon trees in pots ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Badoer_Fratta_Polesine_facciata_by_Marcok_2009-08-16_n01.jpg)) ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Emo_Fanzolo_fronte_2009-07-18_f04.jpg)).
+
+#### 7. Typical proportions
+
+- **Base.** The one of Villa Foscari is 3.4 m high, more than twice what Palladio mostly used ([Wikipedia: Villa Foscari](https://en.wikipedia.org/wiki/Villa_Foscari)).
+- **Base at Villa Badoer.** Palladio himself gives five feet ([it.wikipedia: Villa Badoer](https://it.wikipedia.org/wiki/Villa_Badoer)).
+- **Outline.** House about as wide as it is deep, wings several times longer than the house (reading of ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_di_Maser_-_panoramio.jpg))).
+
+**Kit fit:** the base and the barns fit. A base of 3.4 m is almost one 350 cm kit storey ([Wikipedia: Villa Foscari](https://en.wikipedia.org/wiki/Villa_Foscari)), and a barn arch stands about one storey high (estimate). The main floor with the porch needs two kit storeys. Plain walls, tiled roofs and shutters can come from the village kit, so only the porch, the stairs and the arcade are new.
+
+#### 8. Damaged and ruined look
+
+- **Lisiera, Second World War.** Villa Valmarana was almost wiped out by Allied bombs and was rebuilt after the war ([it.wikipedia: Villa Valmarana (Lisiera)](https://it.wikipedia.org/wiki/Villa_Valmarana_(Lisiera))).
+- **Malcontenta, 1920s.** Without doors or windows, and farm goods piled under painted ceilings ([Wikipedia: Villa Foscari](https://en.wikipedia.org/wiki/Villa_Foscari)).
+- **Montecchio Precalcino.** Villa Forni Cerato stood empty for almost fifty years later in the twentieth century ([it.wikipedia: Villa Forni Cerato](https://it.wikipedia.org/wiki/Villa_Forni_Cerato)).
+- **How it breaks.** The plaster falls first and shows brick columns with stone heads. Then the porch roof goes, and the gable stays up alone (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Damp line.** Brown and green stains climb from the wet ground up the base ([Commons photograph](https://commons.wikimedia.org/wiki/File:VillaFoscari_2007_07_10_03.jpg)).
+- **Grey plaster.** Black streaks under window sills and cornices ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palladio_Villa_Godi_photo.jpg)).
+- **Green frame.** Rows of poplars and cypresses, vines on wires, high grass in the yard (estimate).
+
+#### 10. Architects and builders
+
+Andrea Palladio designed all ten examples. Vincenzo Scamozzi finished La Rotonda ([it.wikipedia: Villa Almerico Capra](https://it.wikipedia.org/wiki/Villa_Almerico_Capra)). Giovanni Battista Zelotti painted rooms in several of them ([it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo)). The owners were noble families of Venice and Vicenza ([it.wikipedia: Ville palladiane](https://it.wikipedia.org/wiki/Ville_palladiane)).
+
+#### 11. Real examples
+
+- **Villa La Rotonda, Vicenza (Veneto, Italy)**. The most copied house in the world: a square block on a hill with the same temple porch on all four sides and a low dome in the middle. A retired churchman ordered it from Andrea Palladio in 1566 or 1567, and Vincenzo Scamozzi finished it after Palladio's death ([it.wikipedia: Villa Almerico Capra](https://it.wikipedia.org/wiki/Villa_Almerico_Capra)). Each porch has six Ionic columns and a wide flight of steps, and statues stand on the gables ([Commons photograph](https://commons.wikimedia.org/wiki/File:01-Villa-Rotonda-Palladio.jpg)). Palladio listed it with his town palaces and not with his farm villas ([it.wikipedia: Villa Almerico Capra](https://it.wikipedia.org/wiki/Villa_Almerico_Capra)).
+  - Maps: [Google Maps: Villa Almerico Capra La Rotonda, Vicenza, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Almerico+Capra+La+Rotonda,+Vicenza,+Italy)
+  - Commons: [Commons: File:01-Villa-Rotonda-Palladio.jpg](https://commons.wikimedia.org/wiki/File:01-Villa-Rotonda-Palladio.jpg) (file; two of the four porches) · [Commons: Villa Capra "La Rotonda"](https://commons.wikimedia.org/wiki/Category:Villa_Capra_%22La_Rotonda%22) (category, 77 files and 8 subcategories; 1 dated before 1946, the latest 1605) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Villa La Rotonda Vicenza 1900](https://www.google.com/search?tbm=isch&q=Villa+La+Rotonda+Vicenza+1900)
+- **Villa Foscari La Malcontenta, Mira (Veneto, Italy)**. A tall villa on the Brenta canal with its porch raised high above the damp ground. Walls and even columns are brick under a coat of plaster drawn like stone blocks ([it.wikipedia: Villa Foscari](https://it.wikipedia.org/wiki/Villa_Foscari)). In the 1920s Bertie Landsberg found it without doors or windows, full of farm produce, and slowly made it livable. He had to flee in 1939 and came back in 1947 ([Wikipedia: Villa Foscari](https://en.wikipedia.org/wiki/Villa_Foscari)). The bare, patched plaster on photographs suits a 1940s scene well ([Commons photograph](https://commons.wikimedia.org/wiki/File:VillaFoscari_2007_07_10_03.jpg)).
+  - Maps: [Google Maps: Villa Foscari La Malcontenta, Mira Taglio, Mira, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Foscari+La+Malcontenta,+Mira+Taglio,+Mira,+Italy)
+  - Commons: [Commons: File:VillaFoscari 2007 07 10 03.jpg](https://commons.wikimedia.org/wiki/File:VillaFoscari_2007_07_10_03.jpg) (file; porch and worn side wall) · [Commons: Villa Foscari](https://commons.wikimedia.org/wiki/Category:Villa_Foscari) (category, 24 files and 2 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Foscari Malcontenta 1930](https://www.google.com/search?tbm=isch&q=Villa+Foscari+Malcontenta+1930)
+- **Villa Barbaro, Maser (Veneto, Italy)**. House and farm in one straight line at the foot of a hill. The middle looks like a temple with four big half-columns and a gable full of figures. Low arcaded wings run left and right of it ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Barbaro_Maser_fronte_2009-07-18_f01.jpg)). They end in tall gabled pavilions with sundials, which held dovecotes above ([Wikipedia: Villa Barbaro](https://en.wikipedia.org/wiki/Villa_Barbaro)). An Italian general had his headquarters here in the First World War, and the Volpi family bought it in 1934 ([it.wikipedia: Villa Barbaro](https://it.wikipedia.org/wiki/Villa_Barbaro)).
+  - Maps: [Google Maps: Villa Barbaro, Maser, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Barbaro,+Maser,+Italy)
+  - Commons: [Commons: File:Villa Barbaro Maser fronte 2009-07-18 f01.jpg](https://commons.wikimedia.org/wiki/File:Villa_Barbaro_Maser_fronte_2009-07-18_f01.jpg) (file; the temple front) · [Commons: File:Villa di Maser - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Villa_di_Maser_-_panoramio.jpg) (file; house and wings together) · [Commons: Villa Barbaro (Maser)](https://commons.wikimedia.org/wiki/Category:Villa_Barbaro_(Maser)) (category, 65 files and 5 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Barbaro Maser 1935](https://www.google.com/search?tbm=isch&q=Villa+Barbaro+Maser+1935)
+- **Villa Emo, Vedelago (Veneto, Italy)**. The working farm at its plainest and best, at Fanzolo near Vedelago. A small house with a Doric porch stands on a base, and two long straight arcades of barns run out from it to a tall dovecote at each end ([it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo)). In place of steps there is a stone ramp as wide as the porch, so that grain could be wheeled up to the lofts ([Wikipedia: Villa Emo](https://en.wikipedia.org/wiki/Villa_Emo)). Plain windows without frames make it cheap to model.
+  - Maps: [Google Maps: Villa Emo, Fanzolo, Vedelago, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Emo,+Fanzolo,+Vedelago,+Italy)
+  - Commons: [Commons: File:Villa Emo Fanzolo fronte 2009-07-18 f04.jpg](https://commons.wikimedia.org/wiki/File:Villa_Emo_Fanzolo_fronte_2009-07-18_f04.jpg) (file; the ramp and arcaded barns) · [Commons: Villa Emo (Fanzolo)](https://commons.wikimedia.org/wiki/Category:Villa_Emo_(Fanzolo)) (category, 42 files and 2 subcategories; 2 dated before 1946, the latest 1895) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Villa Emo Fanzolo barchesse](https://www.google.com/search?tbm=isch&q=Villa+Emo+Fanzolo+barchesse)
+- **Villa Godi, Lugo di Vicenza (Veneto, Italy)**. Palladio's first documented villa, built from 1537 to 1542, and the most castle-like. It has no columns and no temple gable ([it.wikipedia: Villa Godi](https://it.wikipedia.org/wiki/Villa_Godi)). Three heavy plastered blocks stand side by side, the middle one set back, with a short stair up to three open arches. The plaster is stained and flaking, with dark shutters and stout chimneys ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palladio_Villa_Godi_photo.jpg)). It works as a plain manor for any hill village north of Vicenza.
+  - Maps: [Google Maps: Villa Godi Malinverni, Lonedo, Lugo di Vicenza, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Godi+Malinverni,+Lonedo,+Lugo+di+Vicenza,+Italy)
+  - Commons: [Commons: File:Palladio Villa Godi photo.jpg](https://commons.wikimedia.org/wiki/File:Palladio_Villa_Godi_photo.jpg) (file; the plain early front) · [Commons: Villa Godi](https://commons.wikimedia.org/wiki/Category:Villa_Godi) (category, 23 files and 3 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Godi Lonedo Lugo di Vicenza](https://www.google.com/search?tbm=isch&q=Villa+Godi+Lonedo+Lugo+di+Vicenza)
+- **Villa Pojana, Pojana Maggiore (Veneto, Italy)**. Hardly any ornament, and still easy to know again. The entrance is a wide arch between two flat openings with five round holes set round it, under a gable that is broken open at the bottom. Walls and mouldings are plastered brick, with almost no cut stone. A deep yard with brick walls lies in front, and two statues of 1658 stand by the steps ([it.wikipedia: Villa Pojana](https://it.wikipedia.org/wiki/Villa_Pojana)).
+  - Maps: [Google Maps: Villa Pojana, Poiana Maggiore, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Pojana,+Poiana+Maggiore,+Italy)
+  - Commons: [Commons: File:Villa Pojana photo by Marcok 2009-08-08 n13 rect.jpg](https://commons.wikimedia.org/wiki/File:Villa_Pojana_photo_by_Marcok_2009-08-08_n13_rect.jpg) (file; the arch with five holes) · [Commons: Villa Pojana (Pojana Maggiore)](https://commons.wikimedia.org/wiki/Category:Villa_Pojana_(Pojana_Maggiore)) (category, 27 files and 2 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Pojana Pojana Maggiore](https://www.google.com/search?tbm=isch&q=Villa+Pojana+Pojana+Maggiore)
+- **Villa Badoer, Fratta Polesine (Veneto, Italy)**. The villa of the flat land near the Po, built from 1556 to 1563 ([it.wikipedia: Villa Badoer](https://it.wikipedia.org/wiki/Villa_Badoer)). The house stands on a high base behind a porch of six Ionic columns ([Commons photograph](https://commons.wikimedia.org/wiki/File:Villa_Badoer_Fratta_Polesine_facciata_by_Marcok_2009-08-16_n01.jpg)). Two curved barns with plain columns reach forward like arms round the yard and hide the stables. Broad stairs in several flights lead down to the yard and to the barns ([Wikipedia: Villa Badoer](https://en.wikipedia.org/wiki/Villa_Badoer)).
+  - Maps: [Google Maps: Villa Badoer, Fratta Polesine, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Badoer,+Fratta+Polesine,+Italy)
+  - Commons: [Commons: File:Villa Badoer Fratta Polesine facciata by Marcok 2009-08-16 n01.jpg](https://commons.wikimedia.org/wiki/File:Villa_Badoer_Fratta_Polesine_facciata_by_Marcok_2009-08-16_n01.jpg) (file; porch, stairs and garden wall) · [Commons: Villa Badoer](https://commons.wikimedia.org/wiki/Category:Villa_Badoer) (category, 48 files and 3 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Badoer Fratta Polesine barchesse](https://www.google.com/search?tbm=isch&q=Villa+Badoer+Fratta+Polesine+barchesse)
+- **Villa Pisani, Montagnana (Veneto, Italy)**. A villa that behaves like a town house. It was built from 1553 to 1555 on a crossing just outside the walls of Montagnana, and its front follows the street to the town gate ([it.wikipedia: Villa Pisani (Montagnana)](https://it.wikipedia.org/wiki/Villa_Pisani_(Montagnana))). Two rows of half-columns, one above the other, carry a small gable, and a carved band with ox skulls and discs runs round the block ([Wikipedia: Villa Pisani, Montagnana](https://en.wikipedia.org/wiki/Villa_Pisani,_Montagnana)). The plaster is grey and cracked, with green shutters ([Commons photograph](https://commons.wikimedia.org/wiki/File:VillaPisani_Montagnana2007_07_11_1.jpg)).
+  - Maps: [Google Maps: Villa Pisani, Montagnana, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Pisani,+Montagnana,+Italy)
+  - Commons: [Commons: File:VillaPisani Montagnana2007 07 11 1.jpg](https://commons.wikimedia.org/wiki/File:VillaPisani_Montagnana2007_07_11_1.jpg) (file; the front on the street corner) · [Commons: Villa Pisani (Montagnana)](https://commons.wikimedia.org/wiki/Category:Villa_Pisani_(Montagnana)) (category, 37 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Pisani Montagnana Palladio](https://www.google.com/search?tbm=isch&q=Villa+Pisani+Montagnana+Palladio)
+- **Villa Saraceno, Agugliaro (Veneto, Italy)**. A small gentleman's farm of about 1548, and the easiest of the group to copy. Low steps lead to three round arches under a simple gable, with one framed window on each side ([Commons photograph](https://commons.wikimedia.org/wiki/File:VillaSaraCeno2007_07_11_1.jpg)). The planned barns were never built as drawn: older farm buildings still stand on the right of the yard, and a long barn was added in the early nineteenth century. A British trust repaired it by 1994 ([it.wikipedia: Villa Saraceno](https://it.wikipedia.org/wiki/Villa_Saraceno)).
+  - Maps: [Google Maps: Villa Saraceno, Finale di Agugliaro, Agugliaro, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Saraceno,+Finale+di+Agugliaro,+Agugliaro,+Italy)
+  - Commons: [Commons: File:VillaSaraCeno2007 07 11 1.jpg](https://commons.wikimedia.org/wiki/File:VillaSaraCeno2007_07_11_1.jpg) (file; the three-arch front) · [Commons: Villa Saraceno](https://commons.wikimedia.org/wiki/Category:Villa_Saraceno) (category, 36 files and 4 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Saraceno Agugliaro](https://www.google.com/search?tbm=isch&q=Villa+Saraceno+Agugliaro)
+- **Villa Serego, San Pietro in Cariano (Veneto, Italy)**. The rough one, in the wine hills near Verona. Giant columns are piled up from barely shaped blocks of local limestone, like stacks of cheeses, and carry a balcony between them. Palladio planned a whole rectangular court from 1565, but less than half was built ([it.wikipedia: Villa Serego](https://it.wikipedia.org/wiki/Villa_Serego)). The yellowish stone, balustrades and gravel court would suit a rich wine estate ([Commons photograph](https://commons.wikimedia.org/wiki/File:VillaSarego20110707-1.jpg)).
+  - Maps: [Google Maps: Villa Serego, Santa Sofia di Pedemonte, San Pietro in Cariano, Italy](https://www.google.com/maps/search/?api=1&query=Villa+Serego,+Santa+Sofia+di+Pedemonte,+San+Pietro+in+Cariano,+Italy)
+  - Commons: [Commons: File:VillaSarego20110707-1.jpg](https://commons.wikimedia.org/wiki/File:VillaSarego20110707-1.jpg) (file; the court with stacked columns) · [Commons: Villa Serego](https://commons.wikimedia.org/wiki/Category:Villa_Serego) (category, 4 files and 1 subcategory; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Serego Santa Sofia Pedemonte](https://www.google.com/search?tbm=isch&q=Villa+Serego+Santa+Sofia+Pedemonte)
+
+#### 12. Nano Banana 3 prompt
+
+> A sixteenth-century farm villa on the flat Veneto plain around 1940. In the middle stands a cream plaster block with a low red-brown tiled roof and a porch of four plain columns under a triangular gable. A wide stone ramp leads up to it. Left and right run long low barns with eleven round arches each, open to the front, ending in small square pigeon towers. Large patches of plaster have fallen and show brick, brown damp climbs up the base, and the green shutters hang unevenly. Draw a paved yard with weeds, a hay cart with two white oxen, sacks under the arches, chickens, a well, a bicycle, and a line of poplars. Colours are cream, brick red, brown and dull green. Leave out lawns and cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Ville palladiane](https://it.wikipedia.org/wiki/Ville_palladiane): what a Palladian villa is, farm wings, owners and area.
+- [it.wikipedia: Villa Almerico Capra](https://it.wikipedia.org/wiki/Villa_Almerico_Capra): dates, plan and builder who finished it.
+- [it.wikipedia: Villa Foscari](https://it.wikipedia.org/wiki/Villa_Foscari): brick and plaster, lost outbuildings.
+- [Wikipedia: Villa Foscari](https://en.wikipedia.org/wiki/Villa_Foscari): height of the base and state in the 1920s.
+- [it.wikipedia: Villa Barbaro](https://it.wikipedia.org/wiki/Villa_Barbaro): owners and use.
+- [Wikipedia: Villa Barbaro](https://en.wikipedia.org/wiki/Villa_Barbaro): end pavilions with sundials and dovecotes.
+- [it.wikipedia: Villa Emo](https://it.wikipedia.org/wiki/Villa_Emo): wings, dovecotes and plain windows.
+- [Wikipedia: Villa Emo](https://en.wikipedia.org/wiki/Villa_Emo): the ramp.
+- [it.wikipedia: Villa Godi](https://it.wikipedia.org/wiki/Villa_Godi): dates and the plain front.
+- [it.wikipedia: Villa Pojana](https://it.wikipedia.org/wiki/Villa_Pojana): arch, brick and yard.
+- [it.wikipedia: Villa Badoer](https://it.wikipedia.org/wiki/Villa_Badoer): dates and height of the base.
+- [Wikipedia: Villa Badoer](https://en.wikipedia.org/wiki/Villa_Badoer): curved barns and stairs.
+- [it.wikipedia: Villa Pisani (Montagnana)](https://it.wikipedia.org/wiki/Villa_Pisani_(Montagnana)): dates and the street front.
+- [it.wikipedia: Villa Saraceno](https://it.wikipedia.org/wiki/Villa_Saraceno): dates and unbuilt barns.
+- [it.wikipedia: Villa Serego](https://it.wikipedia.org/wiki/Villa_Serego): stone columns and unfinished court.
+- [it.wikipedia: Villa Valmarana (Lisiera)](https://it.wikipedia.org/wiki/Villa_Valmarana_(Lisiera)): bombs and rebuilding.
+- [it.wikipedia: Villa Forni Cerato](https://it.wikipedia.org/wiki/Villa_Forni_Cerato): years of neglect.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, plans, materials and the state of several houses before the war are recorded. The heights of barns and porches are estimates.
+
+### IT-27 · Star fort (*fortezza bastionata, fortificazione alla moderna*)
+
+**Category:** Urban or civic
+**At a glance:** Low, very thick sloping walls with pointed corners like arrowheads, a wide ditch in front, grass and trees on top, and one decorated gate.
+
+#### 1. Name and local term
+
+Italians call it *fortificazione alla moderna* or *all'italiana*, the modern or Italian way of building forts ([it.wikipedia: Fortificazione alla moderna](https://it.wikipedia.org/wiki/Fortificazione_alla_moderna)). A *bastione* or *baluardo* is the pointed corner, a *cortina* the straight wall between two of them, a *fossato* the ditch ([it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca); [it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria)). Building type, answer to the cannon.
+
+#### 2. Regions and period
+
+- **Where.** All over the country: Venetian forts at Bergamo and Palmanova, Medici forts in Tuscany, Spanish ones at Naples, L'Aquila and Barletta, Genoese at Savona, Savoy at Alessandria ([it.wikipedia: Mura venete di Bergamo](https://it.wikipedia.org/wiki/Mura_venete_di_Bergamo); [it.wikipedia: Palmanova](https://it.wikipedia.org/wiki/Palmanova); [it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso); [it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo); [it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo); [it.wikipedia: Castello di Barletta](https://it.wikipedia.org/wiki/Castello_di_Barletta); [it.wikipedia: Fortezza del Priamar](https://it.wikipedia.org/wiki/Fortezza_del_Priamar); [it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria)).
+- **When.** From about 1519 to 1745. Livorno was begun in 1519, Florence and L'Aquila in 1534, Lucca in 1544, Bergamo in 1561, Palmanova in 1593 and Alessandria in 1732 ([it.wikipedia: Fortezza Vecchia](https://it.wikipedia.org/wiki/Fortezza_Vecchia); [it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso); [it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo); [it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca); [it.wikipedia: Mura venete di Bergamo](https://it.wikipedia.org/wiki/Mura_venete_di_Bergamo); [it.wikipedia: Palmanova](https://it.wikipedia.org/wiki/Palmanova); [it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria)).
+- **What the 1940s showed.** Many were still barracks, prisons and stores. Lucca had turned its walls into a public walk long before ([it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo); [it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria); [it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca)).
+
+#### 3. Building types
+
+- **Ring round a town.** Lucca, Bergamo and Palmanova ([it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca); [it.wikipedia: Mura venete di Bergamo](https://it.wikipedia.org/wiki/Mura_venete_di_Bergamo); [it.wikipedia: Fortezza di Palmanova](https://it.wikipedia.org/wiki/Fortezza_di_Palmanova)).
+- **Fort above or beside a town.** Naples, Savona, L'Aquila and Florence, often aimed at the citizens ([it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo); [it.wikipedia: Fortezza del Priamar](https://it.wikipedia.org/wiki/Fortezza_del_Priamar); [it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo); [it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso)).
+- **Harbour fort.** Livorno, and the pope's fort at Civitavecchia ([it.wikipedia: Fortezza Vecchia](https://it.wikipedia.org/wiki/Fortezza_Vecchia); [it.wikipedia: Forte Michelangelo](https://it.wikipedia.org/wiki/Forte_Michelangelo)).
+- **Garrison fort.** Alessandria, a small town of barracks inside six bastions ([it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria)).
+
+#### 4. Silhouette and roof
+
+- **Low and flat.** Walls are thick and low, because a high wall is an easy target ([Wikipedia: Bastion fort](https://en.wikipedia.org/wiki/Bastion_fort)).
+- **Arrowheads.** Each corner sticks out as a point, so that the guns cover the next wall ([Wikipedia: Bastion fort](https://en.wikipedia.org/wiki/Bastion_fort)).
+- **Earth on top.** Broad banks with grass and rows of trees ([it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca)).
+- **Little boxes.** Round or square stone sentry boxes on the corners ([Commons photograph](https://commons.wikimedia.org/wiki/File:Porta_Udine_(Palmanova)_01.jpg)).
+
+#### 5. Facade
+
+- **Sloping foot.** The wall leans back up to a round stone moulding and then rises straight ([Commons photograph](https://commons.wikimedia.org/wiki/File:Castel_Sant'Elmo,_Naples_20230622_01.jpg)).
+- **Almost no windows.** Only gun openings, low in the hollow corners ([it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo)).
+- **Brick or local stone.** Brick at Lucca, Florence and Livorno, tuff at Naples, limestone at Barletta ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lucca,_Baluardo_della_Libert%C3%A0.jpg)) ([it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso); [it.wikipedia: Fortezza Vecchia](https://it.wikipedia.org/wiki/Fortezza_Vecchia); [it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo); [it.wikipedia: Castello di Barletta](https://it.wikipedia.org/wiki/Castello_di_Barletta)).
+- **One rich gate.** A carved stone doorway in a bare wall, reached by a bridge ([it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo)).
+
+**Palette:** brown-red brick, yellow-grey tuff, near white limestone, grey field stone, and a lot of green (reading of the photographs ([Commons photographs](https://commons.wikimedia.org/wiki/Category:City_walls_of_Lucca))).
+
+#### 6. Signature details
+
+- **Balls and diamonds.** The town side of the Fortezza da Basso is studded with stone balls and points ([it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso)).
+- **Coat of arms over the gate.** Huge at L'Aquila and Naples ([Commons photograph](https://commons.wikimedia.org/wiki/File:L'Aquila,_Forte_Spagnolo_2007_by-RaBoe.jpg)). Leave it blank in the game.
+- **Outer works.** Lone triangles of earth and wall in the ditch, three rings of them at Palmanova ([it.wikipedia: Fortezza di Palmanova](https://it.wikipedia.org/wiki/Fortezza_di_Palmanova)).
+- **Long barracks.** Brick blocks with vaults against bombs round a drill ground ([it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria)).
+
+**Street furniture:** guard huts, benches under plane trees, wooden bridges, barriers, stacks of crates and carts in the yard (estimate).
+
+#### 7. Typical proportions
+
+- **L'Aquila.** A square with sides of 130 m. The walls are 10 m thick at the foot and 5 m at the top ([it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo)).
+- **Barletta.** Walls 5 to 12 m thick ([it.wikipedia: Castello di Barletta](https://it.wikipedia.org/wiki/Castello_di_Barletta)).
+- **Rings.** 4,223 m round Lucca, about 6,200 m round Bergamo, 7 km round Palmanova ([it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca); [it.wikipedia: Mura venete di Bergamo](https://it.wikipedia.org/wiki/Mura_venete_di_Bergamo); [it.wikipedia: Fortezza di Palmanova](https://it.wikipedia.org/wiki/Fortezza_di_Palmanova)).
+- **Civitavecchia.** A small one of about 100 by 120 m ([it.wikipedia: Forte Michelangelo](https://it.wikipedia.org/wiki/Forte_Michelangelo)).
+
+**Kit fit:** a hero piece with no storeys. Build it from a few large parts: a straight wall, a pointed corner, a hollow corner and a gate, all with the same slope. The barracks inside can be plain kit houses of two storeys in brick (estimate).
+
+#### 8. Damaged and ruined look
+
+- **Livorno, Second World War.** Bombs destroyed nearly all buildings on top of the fort. The brick bastions held ([it.wikipedia: Fortezza Vecchia](https://it.wikipedia.org/wiki/Fortezza_Vecchia)).
+- **L'Aquila.** Badly damaged while German troops used it as a command post and prison ([it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo)).
+- **Alessandria, 5 September 1944.** The raid did little harm inside, but it destroyed a shelter just outside the walls and killed 39 people ([it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria)).
+- **How it breaks.** Thick walls do not fall. A bomb leaves a crater on top, a slide of bricks and earth in the ditch, and wrecked roofs inside (estimate).
+
+#### 9. Weathering and vegetation
+
+- **Plants in the joints.** Capers, ivy and grass grow all over the sloping wall ([Commons photograph](https://commons.wikimedia.org/wiki/File:La_fortezza_del_Priamar.jpg)).
+- **Yellow lichen.** Orange and yellow spots on brick ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lucca,_Baluardo_della_Libert%C3%A0.jpg)).
+- **Sea line.** Dark wet band and rust stains along the harbour wall at Livorno ([Commons photograph](https://commons.wikimedia.org/wiki/File:Fortezza_Vecchia,_lato_mare,_02,_2022.jpg)).
+
+#### 10. Architects and builders
+
+Antonio da Sangallo the Elder at Livorno ([it.wikipedia: Fortezza Vecchia](https://it.wikipedia.org/wiki/Fortezza_Vecchia)), Antonio da Sangallo the Younger and Pier Francesco da Viterbo in Florence ([it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso)), Pedro Luis Escrivà at L'Aquila and Naples ([it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo); [it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo)), Giovanni Maria Olgiati at Savona ([it.wikipedia: Fortezza del Priamar](https://it.wikipedia.org/wiki/Fortezza_del_Priamar)), and Evangelista Menga at Barletta ([it.wikipedia: Castello di Barletta](https://it.wikipedia.org/wiki/Castello_di_Barletta)).
+
+#### 11. Real examples
+
+- **Porta Udine, Palmanova (Friuli-Venezia Giulia, Italy)**. One of three gates into a town built as a perfect nine-pointed star. Venice founded it in 1593 against the Ottomans, with straight streets running to a six-sided square ([it.wikipedia: Palmanova](https://it.wikipedia.org/wiki/Palmanova); [Wikipedia: Palmanova](https://en.wikipedia.org/wiki/Palmanova)). The gate is a low block of pale stone with a rough arch, obelisks and two small sentry boxes on top ([Commons photograph](https://commons.wikimedia.org/wiki/File:Porta_Udine_(Palmanova)_01.jpg)). A photograph from 1918 shows the plain two-storey houses inside, on a wide dusty street ([Commons photograph](https://commons.wikimedia.org/wiki/File:Palmanova,_Via_Aquileja_15.3.18._(BildID_15616421).jpg)).
+  - Maps: [Google Maps: Porta Udine, Palmanova, Italy](https://www.google.com/maps/search/?api=1&query=Porta+Udine,+Palmanova,+Italy)
+  - Commons: [Commons: File:Porta Udine (Palmanova) 01.jpg](https://commons.wikimedia.org/wiki/File:Porta_Udine_(Palmanova)_01.jpg) (file; the gate from outside) · [Commons: File:Palmanova, Via Aquileja 15.3.18. (BildID 15616421).jpg](https://commons.wikimedia.org/wiki/File:Palmanova,_Via_Aquileja_15.3.18._(BildID_15616421).jpg) (file; a street inside, March 1918) · [Commons: Porta Udine (Palmanova)](https://commons.wikimedia.org/wiki/Category:Porta_Udine_(Palmanova)) (category, 11 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palmanova Porta Udine 1918](https://www.google.com/search?tbm=isch&q=Palmanova+Porta+Udine+1918)
+- **City walls, Lucca (Tuscany, Italy)**. The friendly version: a complete ring of brick walls that never saw a siege. It was built from 1544 to 1648, is 4,223 metres long and has eleven bastions. Trees were planted on top from early on, partly as firewood for a siege, and in the early nineteenth century it became a public walk ([it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca)). Outside lies a broad green field with a ditch, and the brown brick slopes back gently ([Commons photograph](https://commons.wikimedia.org/wiki/File:Lucca,_Baluardo_della_Libert%C3%A0.jpg)).
+  - Maps: [Google Maps: Mura di Lucca, Lucca, Italy](https://www.google.com/maps/search/?api=1&query=Mura+di+Lucca,+Lucca,+Italy)
+  - Commons: [Commons: File:Lucca, Baluardo della Libertà.jpg](https://commons.wikimedia.org/wiki/File:Lucca,_Baluardo_della_Libert%C3%A0.jpg) (file; brick wall, ditch and trees) · [Commons: City walls of Lucca](https://commons.wikimedia.org/wiki/Category:City_walls_of_Lucca) (category, 131 files and 24 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Mura di Lucca baluardo](https://www.google.com/search?tbm=isch&q=Mura+di+Lucca+baluardo)
+- **Venetian walls, Bergamo (Lombardy, Italy)**. A star fort draped over a hill. Venice built about 6,200 metres of pale stone wall round the upper town between 1561 and 1588, with fourteen bastions and four gates ([it.wikipedia: Mura venete di Bergamo](https://it.wikipedia.org/wiki/Mura_venete_di_Bergamo)). The road runs along the top under rows of trees, with tall old houses behind and gardens falling away below ([Commons photograph](https://commons.wikimedia.org/wiki/File:Bergamo_alta_city_walls.jpg)). It gives a map two levels: old town above, modern town in the plain.
+  - Maps: [Google Maps: Mura Veneziane, Porta San Giacomo, Bergamo, Italy](https://www.google.com/maps/search/?api=1&query=Mura+Veneziane,+Porta+San+Giacomo,+Bergamo,+Italy)
+  - Commons: [Commons: File:Bergamo alta city walls.jpg](https://commons.wikimedia.org/wiki/File:Bergamo_alta_city_walls.jpg) (file; walls below the upper town) · [Commons: Mura Venete (Bergamo)](https://commons.wikimedia.org/wiki/Category:Mura_Venete_(Bergamo)) (category, 125 files and 5 subcategories; 10 dated before 1946, the latest 1931) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Mura Veneziane Bergamo Porta San Giacomo](https://www.google.com/search?tbm=isch&q=Mura+Veneziane+Bergamo+Porta+San+Giacomo)
+- **Castel Sant'Elmo, Naples (Campania, Italy)**. The fortress above Naples, with six points and walls partly cut from the yellow tuff of the hill itself. The Spanish engineer Pedro Luis Escrivà rebuilt it from 1537. In 1587 lightning struck the powder store and killed 150 men. It stayed a military prison until 1952 ([it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo)). From the square below you see one huge sharp corner, grey-brown and almost without openings ([Commons photograph](https://commons.wikimedia.org/wiki/File:Castel_Sant'Elmo,_Naples_20230622_01.jpg)).
+  - Maps: [Google Maps: Castel Sant'Elmo, Naples, Italy](https://www.google.com/maps/search/?api=1&query=Castel+Sant%27Elmo,+Naples,+Italy)
+  - Commons: [Commons: File:Castel Sant'Elmo, Naples 20230622 01.jpg](https://commons.wikimedia.org/wiki/File:Castel_Sant'Elmo,_Naples_20230622_01.jpg) (file; the sharp corner from below) · [Commons: Castel Sant'Elmo (Naples)](https://commons.wikimedia.org/wiki/Category:Castel_Sant'Elmo_(Naples)) (category, 188 files and 5 subcategories; 1 dated before 1946, the latest 1927, among the first 150 read) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Castel Sant'Elmo Napoli 1943](https://www.google.com/search?tbm=isch&q=Castel+Sant%27Elmo+Napoli+1943)
+- **Forte Spagnolo, L'Aquila (Abruzzo, Italy)**. The textbook square fort with a spear-shaped bastion on each corner. Escrivà designed it in 1534, and building stopped in 1567 with only the military parts done. German troops used it as a command post and prison in the Second World War, and it was badly damaged. It was repaired in 1951 as a museum ([it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo)). A stone bridge crosses the wide dry ditch to a tall white doorway with carved scrolls above it ([Commons photograph](https://commons.wikimedia.org/wiki/File:L'Aquila,_Forte_Spagnolo_2007_by-RaBoe.jpg)).
+  - Maps: [Google Maps: Forte Spagnolo, L'Aquila, Italy](https://www.google.com/maps/search/?api=1&query=Forte+Spagnolo,+L%27Aquila,+Italy)
+  - Commons: [Commons: File:L'Aquila, Forte Spagnolo 2007 by-RaBoe.jpg](https://commons.wikimedia.org/wiki/File:L'Aquila,_Forte_Spagnolo_2007_by-RaBoe.jpg) (file; bridge and doorway) · [Commons: Forte Spagnolo](https://commons.wikimedia.org/wiki/Category:Forte_Spagnolo) (category, 114 files and 2 subcategories; 2 dated before 1946, the latest 1899) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Forte Spagnolo L'Aquila 1944](https://www.google.com/search?tbm=isch&q=Forte+Spagnolo+L%27Aquila+1944)
+- **Fortezza da Basso, Florence (Tuscany, Italy)**. A fort pointed at its own city. Antonio da Sangallo the Younger and Pier Francesco da Viterbo built it from 1534 to 1537 for Alessandro de' Medici, as much to frighten Florence as to guard it. Plan and walls are five-sided and mostly cheap brick. Only the main tower towards the town is stone, carved all over with balls and diamond points ([it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso)). A brick gateway stands beside it, with a small white sentry box on the wall ([Commons photograph](https://commons.wikimedia.org/wiki/File:Fortezza_da_basso,_ingresso_01.JPG)).
+  - Maps: [Google Maps: Fortezza da Basso, Florence, Italy](https://www.google.com/maps/search/?api=1&query=Fortezza+da+Basso,+Florence,+Italy)
+  - Commons: [Commons: File:Fortezza da basso, ingresso 01.JPG](https://commons.wikimedia.org/wiki/File:Fortezza_da_basso,_ingresso_01.JPG) (file; brick gate and studded stone tower) · [Commons: Fortezza da Basso (Florence)](https://commons.wikimedia.org/wiki/Category:Fortezza_da_Basso_(Florence)) (category, 115 files and 4 subcategories; 1 dated before 1946, the latest 1899) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Fortezza da Basso Firenze mastio](https://www.google.com/search?tbm=isch&q=Fortezza+da+Basso+Firenze+mastio)
+- **Fortezza Vecchia, Livorno (Tuscany, Italy)**. Red brick rising straight out of harbour water. Antonio da Sangallo the Elder's fort was built from 1519 to 1534 round an older round tower. The bombing of Livorno in the Second World War destroyed the duke's palace and most other buildings inside it, and the outer walls remained ([it.wikipedia: Fortezza Vecchia](https://it.wikipedia.org/wiki/Fortezza_Vecchia)). Sloping brick bastions, a few grey plaster houses on top and moored boats make a ready harbour scene ([Commons photograph](https://commons.wikimedia.org/wiki/File:Fortezza_Vecchia,_lato_mare,_02,_2022.jpg)).
+  - Maps: [Google Maps: Fortezza Vecchia, Livorno, Italy](https://www.google.com/maps/search/?api=1&query=Fortezza+Vecchia,+Livorno,+Italy)
+  - Commons: [Commons: File:Fortezza Vecchia, lato mare, 02, 2022.jpg](https://commons.wikimedia.org/wiki/File:Fortezza_Vecchia,_lato_mare,_02,_2022.jpg) (file; brick bastions in the harbour) · [Commons: Fortezza Vecchia](https://commons.wikimedia.org/wiki/Category:Fortezza_Vecchia) (category, 30 files and 11 subcategories; 3 dated before 1946, the latest 1887) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Fortezza Vecchia Livorno 1943 bombardamenti](https://www.google.com/search?tbm=isch&q=Fortezza+Vecchia+Livorno+1943+bombardamenti)
+- **Fortezza del Priamar, Savona (Liguria, Italy)**. A fort built against the town it stands in. Genoa raised it from 1542 to 1544 on the hill where the oldest quarter of Savona had been, to keep the city down, and enlarged it several times. Giuseppe Mazzini was locked up here, and it stayed a military prison until 1901. In 1940 it was nearly given to a steel company to be pulled down ([it.wikipedia: Fortezza del Priamar](https://it.wikipedia.org/wiki/Fortezza_del_Priamar)). Grey sloping walls and one long ramp with a gate lead up to it ([Commons photograph](https://commons.wikimedia.org/wiki/File:La_fortezza_del_Priamar.jpg)).
+  - Maps: [Google Maps: Fortezza del Priamar, Savona, Italy](https://www.google.com/maps/search/?api=1&query=Fortezza+del+Priamar,+Savona,+Italy)
+  - Commons: [Commons: File:La fortezza del Priamar.jpg](https://commons.wikimedia.org/wiki/File:La_fortezza_del_Priamar.jpg) (file; ramp, gate and sloping walls) · [Commons: Fortezza del Priamar](https://commons.wikimedia.org/wiki/Category:Fortezza_del_Priamar) (category, 78 files and 5 subcategories; 1 dated before 1946, the latest 1888) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Fortezza del Priamar Savona](https://www.google.com/search?tbm=isch&q=Fortezza+del+Priamar+Savona)
+- **Cittadella, Alessandria (Piedmont, Italy)**. The late, big, military one: six bastions round a parade ground of about 22,000 square metres, begun in 1732 across the river from the town. The whole site covers some 60 hectares. The barracks were built with thick vaults to stand up to bombs. Allied planes hit the area on 5 September 1944, with little damage inside the walls ([it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria)). Long brick barracks with tiled roofs and rows of plain windows face the lawn ([Commons photograph](https://commons.wikimedia.org/wiki/File:Ospedale-militare.jpg)).
+  - Maps: [Google Maps: Cittadella di Alessandria, Alessandria, Italy](https://www.google.com/maps/search/?api=1&query=Cittadella+di+Alessandria,+Alessandria,+Italy)
+  - Commons: [Commons: File:Ospedale-militare.jpg](https://commons.wikimedia.org/wiki/File:Ospedale-militare.jpg) (file; barracks on the parade ground) · [Commons: Cittadella of Alessandria](https://commons.wikimedia.org/wiki/Category:Cittadella_of_Alessandria) (category, 19 files and 6 subcategories; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Cittadella di Alessandria caserma piazza d armi](https://www.google.com/search?tbm=isch&q=Cittadella+di+Alessandria+caserma+piazza+d+armi)
+- **Barletta Castle, Barletta (Apulia, Italy)**. An old castle packed in a new skin. From 1532 the Spanish wrapped it in walls of 5 to 12 metres thick with four spear-shaped bastions, using limestone blocks taken partly from houses wrecked in the sack of 1528. An Austrian warship shelled it in 1915 ([it.wikipedia: Castello di Barletta](https://it.wikipedia.org/wiki/Castello_di_Barletta)). The walls are nearly white, sharp-edged and bare, above a wide grassy ditch crossed by a bridge on arches ([Commons photograph](https://commons.wikimedia.org/wiki/File:Barletta_Castello_SE_2008_Ott21.jpeg)).
+  - Maps: [Google Maps: Castello Svevo di Barletta, Barletta, Italy](https://www.google.com/maps/search/?api=1&query=Castello+Svevo+di+Barletta,+Barletta,+Italy)
+  - Commons: [Commons: File:Barletta Castello SE 2008 Ott21.jpeg](https://commons.wikimedia.org/wiki/File:Barletta_Castello_SE_2008_Ott21.jpeg) (file; the white corner bastion and ditch) · [Commons: Castle of Barletta](https://commons.wikimedia.org/wiki/Category:Castle_of_Barletta) (category, 150 files and 3 subcategories; 2 dated before 1946, the latest 1930) (checked through the Commons API and looked at on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Castello di Barletta 1915](https://www.google.com/search?tbm=isch&q=Castello+di+Barletta+1915)
+
+#### 12. Nano Banana 3 prompt
+
+> A corner of an old Italian star fort around 1940, seen from above. Two very thick brown-red brick walls lean back and meet in one sharp arrowhead bastion with a rounded stone moulding near the top and a small stone sentry box on the point. The top is a broad grass bank with a row of plane trees, a path and two benches. In front lies a wide dry ditch with rough grass, crossed by a stone bridge on low arches to a pale stone gate with a blank shield over it. Behind the wall stand two long brick barracks with tiled roofs, a drill yard and a covered cart. Add weeds, orange lichen and damp stains. Colours are brick red, cream, grey and green. Leave out weapons and modern cars. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+
+#### 13. Sources
+
+- [it.wikipedia: Fortificazione alla moderna](https://it.wikipedia.org/wiki/Fortificazione_alla_moderna): Italian name and origin.
+- [Wikipedia: Bastion fort](https://en.wikipedia.org/wiki/Bastion_fort): why walls are low and corners pointed.
+- [it.wikipedia: Fortezza di Palmanova](https://it.wikipedia.org/wiki/Fortezza_di_Palmanova): rings, dates and length.
+- [it.wikipedia: Palmanova](https://it.wikipedia.org/wiki/Palmanova): founding and town plan.
+- [it.wikipedia: Mura di Lucca](https://it.wikipedia.org/wiki/Mura_di_Lucca): dates, length, trees and walk.
+- [it.wikipedia: Mura venete di Bergamo](https://it.wikipedia.org/wiki/Mura_venete_di_Bergamo): dates, length, bastions and gates.
+- [it.wikipedia: Castel Sant'Elmo](https://it.wikipedia.org/wiki/Castel_Sant%27Elmo): star plan, tuff, gun openings and prison.
+- [it.wikipedia: Forte spagnolo](https://it.wikipedia.org/wiki/Forte_spagnolo): size, wall thickness, dates and war use.
+- [it.wikipedia: Fortezza da Basso](https://it.wikipedia.org/wiki/Fortezza_da_Basso): dates, brick and studded tower.
+- [it.wikipedia: Fortezza Vecchia](https://it.wikipedia.org/wiki/Fortezza_Vecchia): dates, brick and bombs.
+- [it.wikipedia: Fortezza del Priamar](https://it.wikipedia.org/wiki/Fortezza_del_Priamar): dates and engineer.
+- [it.wikipedia: Cittadella di Alessandria](https://it.wikipedia.org/wiki/Cittadella_di_Alessandria): bastions, barracks and the raid of 1944.
+- [it.wikipedia: Castello di Barletta](https://it.wikipedia.org/wiki/Castello_di_Barletta): bastions, limestone and wall thickness.
+- [it.wikipedia: Forte Michelangelo](https://it.wikipedia.org/wiki/Forte_Michelangelo): size of the fort at Civitavecchia.
+
+#### 14. Confidence
+
+**Confidence: High.** Dates, lengths, wall thicknesses and war damage are recorded. How the barracks fit the kit is an estimate.
 
 ### Considered and not given a slot: Italy
 
