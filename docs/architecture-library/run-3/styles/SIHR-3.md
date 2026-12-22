@@ -20,7 +20,7 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
 - **Croatia.** Opatija (Abbazia) and Lovran, joined by the Lungomare promenade from Volosko ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija)), with Lovran's villas ([Hrčak: Lovran villas, abstract](https://hrcak.srce.hr/clanak/218659)).
 - **Slovenia.** Portorož (Portorose), ranked with Opatija, the Lido and Grado among the grandest Adriatic resorts ([Wikipedia: Portorož](https://en.wikipedia.org/wiki/Portoro%C5%BE)).
 - **Opatija's dates.** Villa Angiolina 1844, the railway from Pivka to Rijeka 1873, the villa bought by the Southern Railway company in 1882 ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija)); the golden age 1880–1914 ([Marjanović 2023](https://repositum.tuwien.at/bitstream/20.500.12708/189397/1/Marjanovic%20Ines%20-%202023%20-%20Die%20Entwicklung%20der%20Architektur%20in%20Opatija%20Die%20Villa.pdf)).
-- **Portorož's dates.** Salt-water and *salina*-mud treatments from 1879, villas from 1885, a sanatorium in 1908 ([Wikipedia: Portorož](https://en.wikipedia.org/wiki/Portoro%C5%BE)); the Palace Hotel begun in 1908, opened on 20 August 1910 and completed in 1912 ([Wikipedia: Hotel Palace Portorož](https://en.wikipedia.org/wiki/Hotel_Palace_Portoro%C5%BE); [Portorož–Piran: heritage](https://portoroz.si/en/2806)), although the Portorož article gives 1909 ([Wikipedia: Portorož](https://en.wikipedia.org/wiki/Portoro%C5%BE)).
+- **Portorož's dates.** Salt-water and *salina*-mud treatments from 1879, villas from 1885, a sanatorium in 1908 ([Wikipedia: Portorož](https://en.wikipedia.org/wiki/Portoro%C5%BE)); the Palace Hotel begun in 1908, opened on 20 August 1910 and completed in 1912 ([Wikipedia: Hotel Palace Portorož](https://en.wikipedia.org/wiki/Hotel_Palace_Portoro%C5%BE); Portorož–Piran: heritage (page since removed)), although the Portorož article gives 1909 ([Wikipedia: Portorož](https://en.wikipedia.org/wiki/Portoro%C5%BE)).
 - **Between the wars.** Italian from 1920; Opatija lost its *Kurort* status and saw little investment ([Marjanović 2023](https://repositum.tuwien.at/bitstream/20.500.12708/189397/1/Marjanovic%20Ines%20-%202023%20-%20Die%20Entwicklung%20der%20Architektur%20in%20Opatija%20Die%20Villa.pdf)); Villa Amalia gained an upper floor in 1930 as a summer residence of the House of Savoy ([Wikipedia: Opatija](https://en.wikipedia.org/wiki/Opatija)); Portorož added electric therapy in 1928 ([Wikipedia: Portorož](https://en.wikipedia.org/wiki/Portoro%C5%BE)).
 
 ## 3. Building types
@@ -142,7 +142,7 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
 - [Wikipedia: Hotel Palace Portorož](https://en.wikipedia.org/wiki/Hotel_Palace_Portoro%C5%BE): Eustacchio, the 1908–12 dates, the 2008 rebuild.
 - [Wikipedia: Portorož](https://en.wikipedia.org/wiki/Portoro%C5%BE): the resort's rank and dates, the Italian years, the Second World War.
 - [Hrčak: Lovran villas, abstract](https://hrcak.srce.hr/clanak/218659): Venetian floral Gothic.
-- [Portorož–Piran: heritage](https://portoroz.si/en/2806): the Palace's opening day.
+- Portorož–Piran: heritage (page since removed): the Palace's opening day.
 - [eVRD expert basis, Piran 2008 (Slovenian heritage register)](https://situla.gov.si/SZ/eVRD_SZ_Piran_2008_02_00.pdf): the Palace's register numbers.
 
 ## 14. Confidence

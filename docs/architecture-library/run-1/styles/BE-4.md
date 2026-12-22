@@ -13,17 +13,17 @@ Data: the `BE-4` row of [run1_styles.csv](../run1_styles.csv) and its 9 example 
 
 ## 1. Name and local term
 
-The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maître* in French and the *burgerhuis* or *herenhuis* in Dutch; its raised main floor of reception rooms is the *bel-étage*, over a *cuisine-cave* (half-buried kitchen-cellar), with a *cour basse* (sunken back yard) behind ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)). Style, not building type: one envelope and front order cover the single terraced house, mirrored twin houses and, on avenues, wider *hôtels particuliers* (detached-scale town mansions) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maître* in French and the *burgerhuis* or *herenhuis* in Dutch; its raised main floor of reception rooms is the *bel-étage*, over a *cuisine-cave* (half-buried kitchen-cellar), with a *cour basse* (sunken back yard) behind ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)). Style, not building type: one envelope and front order cover the single terraced house, mirrored twin houses and, on avenues, wider *hôtels particuliers* (detached-scale town mansions) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 
 ## 2. Regions and period
 
-- **Where and when.** Brussels and its communes, from the second half of the 19th century until the First World War ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)); in Ixelles's Tenbosch quarter mainly from the late 1870s ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Where and when.** Brussels and its communes, from the second half of the 19th century until the First World War ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)); in Ixelles's Tenbosch quarter mainly from the late 1870s ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **How common.** About 140,000 Brussels houses were built before 1918 ([UCLouvain: Living Utopia](https://research.dial.uclouvain.be/bitstreams/dd9d9c35-c0f6-48e3-83d4-0e1174e6a8d4/download)), so this is the city's bulk street fabric.
 - **Antwerp and Ghent equivalents.** Not documented online in the sources opened.
 
 ## 3. Building types
 
-- **Terraced house.** Avenue Jules de Trooz 12 is a single-family house ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Terraced house.** Avenue Jules de Trooz 12 is a single-family house ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
 - **Twin pair.** No. 12 is mirrored by No. 14 (same source).
 - **Town mansion.** Plots of 12–16 m on avenues carry larger *hôtels particuliers* ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 - **Picturesque variant.** Rue Faider 35–37 is an asymmetric, Flemish-Renaissance-inspired pair with oriels (*logettes*, *bretèches*), turrets and a half-gable ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
@@ -36,9 +36,9 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 ## 5. Facade
 
-- **Floor order.** A half-buried kitchen-cellar at street level, the raised bel-étage with the reception rooms, private floors above; "ceiling height and window size decrease with each floor up" ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Floor order.** A half-buried kitchen-cellar at street level, the raised bel-étage with the reception rooms, private floors above; "ceiling height and window size decrease with each floor up" ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
 - **Two unequal bays.** A narrow bay for the staircase and a wide bay for two or three rooms in a row (same source), split about one third to two thirds ([UCLouvain: Porotto and Ledent](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download)).
-- **Materials, one dated example.** "White brick façades with blue-limestone elements" for the base, window surrounds, stringcourses and balcony, with curving iron railings on the first floor (1914) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)); decorative stone in Tenbosch is "pierre blanche ou bleue" (white or blue stone) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Materials, one dated example.** "White brick façades with blue-limestone elements" for the base, window surrounds, stringcourses and balcony, with curving iron railings on the first floor (1914) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)); decorative stone in Tenbosch is "pierre blanche ou bleue" (white or blue stone) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **Relief.** The main bay projects 5–10 cm; projections over 12 cm were banned below 2.50 m above the pavement ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 - **Render.** Colours of *cimentage* (cement render) fronts are not documented online.
 
@@ -47,7 +47,7 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 ## 6. Signature details
 
 - **Raised main floor.** Front steps up to a bel-étage about 1.80 m above the pavement in the classic type, 60 cm in 1827 and 0.5–2 m in the 1870s–80s ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
-- **Iron balcony and blue-stone bands.** One balcony on the first floor, stringcourses tying the front together ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Iron balcony and blue-stone bands.** One balcony on the first floor, stringcourses tying the front together ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
 
 **Street furniture:** About 10,000 near-identical *réverbères* (street lamps) lit the city around 1900, and a lamp by Frietz Meyer won the 1897 competition; streets also had news kiosks, tram shelters, tram poles with overhead wires, horse troughs, advertising columns, electric clock dials and wrought-iron shop signs ([Bruxelles Patrimoines 32: La rue vue par les artistes](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7)); setts of Quenast porphyry ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)); the square red post box with a lion ([Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html)). The lamp's shape is not documented online.
 
@@ -55,7 +55,7 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 - **Plot.** 5.8–7.2 m on streets, about 6 m on average, 12–16 m on avenues; 10–15 m deep; party walls about 6 m apart because of the timber floor span ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 - **Bays.** Main bay 3–4.5 m; stair bay 1.6–2.1 m (same source).
-- **Ceilings.** The legal minimum was 3 m, but real ceilings "often reach 4–5 m", and the hall above the raised floor exceeds 5 m (same source); at Avenue Jules de Trooz 12 the bel-étage rooms are 3.8 m high and a room in the stair extension 2.6 m ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Ceilings.** The legal minimum was 3 m, but real ceilings "often reach 4–5 m", and the hall above the raised floor exceeds 5 m (same source); at Avenue Jules de Trooz 12 the bel-étage rooms are 3.8 m high and a room in the stair extension 2.6 m ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
 - **Not found.** Floor-by-floor heights with an address, window and door sizes, roof pitch.
 
 **Kit fit:** Real storeys are taller than 350 cm. Estimate, assuming three storeys above the half-basement and floors 20–40 cm thick (both unsourced): the average storey is (12 − 1.8) ÷ 3 ≈ 3.4 m to (14 − 1.8) ÷ 3 ≈ 4.1 m; the bel-étage is about 3.8 m + 0.3 m ≈ 410–420 cm; the two upper floors share the rest, (10.2 − 4.1) ÷ 2 ≈ 305 cm to (12.2 − 4.1) ÷ 2 ≈ 405 cm each. So add a 420 cm bel-étage storey on a 180 cm plinth piece with steps, keep 350 cm for the upper floors, and build the 6 m front as one 400 cm bay plus one 200 cm stair bay.
@@ -75,18 +75,18 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 ## 10. Architects and builders
 
-- **Josse Van Kriekinge.** Rue Jenneval 15, 1902 ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Josse Van Kriekinge.** Rue Jenneval 15, 1902 ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
 - **Frans Hemelsoet.** Boulevard Lambermont 73, Schaerbeek, 1908 ([UCLouvain: Porotto and Ledent](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download)).
 - **A. Buissonet and the Carsoel brothers.** Rue Faider 35–37 (1880) and terraces on rue Paul-Émile Janson (1900–03), Ixelles ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **Speculative builders.** Not identified in the sources opened.
 
 ## 11. Real examples
 
-- **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
   - Maps: [Google Maps: Avenue Jules de Trooz 12, Woluwe-Saint-Pierre](https://www.google.com/maps/search/?api=1&query=Avenue+Jules+de+Trooz+12,+Woluwe-Saint-Pierre)
   - Commons: [Commons: File:Woluwe-Saint-Pierre avenue-Jules-de-Trooz 01.jpg](https://commons.wikimedia.org/wiki/File:Woluwe-Saint-Pierre_avenue-Jules-de-Trooz_01.jpg) (file; the avenue in August 2007) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: maison bourgeoise bel-étage Avenue Jules de Trooz Woluwe-Saint-Pierre](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+bel-%C3%A9tage+Avenue+Jules+de+Trooz+Woluwe-Saint-Pierre)
-- **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
   - Maps: [Google Maps: Rue Jenneval 15, Bruxelles](https://www.google.com/maps/search/?api=1&query=Rue+Jenneval+15,+Bruxelles)
   - Commons: none found: no Commons category for this place turned up in a search for "Rue Jenneval" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: maison bourgeoise Rue Jenneval Bruxelles](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+Rue+Jenneval+Bruxelles)
@@ -126,8 +126,8 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 ## 13. Sources
 
 - [UCLouvain: La maison mitoyenne bruxelloise (chapter)](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download): plot widths, depth, bays, ceilings, bel-étage height, cornice heights, relief rules, structure, regulations.
-- [bdt (Brussels Housing atlas): Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477): 1914 twin houses, white brick and blue limestone, iron balcony, 3.8 m and 2.6 m rooms.
-- [erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf): floor order, unequal bays, shrinking windows, Rue Jenneval 15.
+- [bdt (Brussels Housing atlas): Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/): 1914 twin houses, white brick and blue limestone, iron balcony, 3.8 m and 2.6 m rooms.
+- [erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf): floor order, unequal bays, shrinking windows, Rue Jenneval 15.
 - [UCLouvain: Porotto and Ledent, ISUF 2020](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download): one-third and two-thirds split, Hemelsoet.
 - [UCLouvain: Ledent and Masson, Living Utopia – Leaving Utopia](https://research.dial.uclouvain.be/bitstreams/dd9d9c35-c0f6-48e3-83d4-0e1174e6a8d4/download): heights of 10–15 m, 140,000 pre-1918 houses.
 - [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): street dates, plan, white or blue stone, Rue Faider 35–37, Carsoel brothers.

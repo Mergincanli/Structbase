@@ -302,7 +302,7 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 
 - **Range.** Baroque yellow is found across the whole area "from Bavaria to Bohemia, Hungary and Slovenia" ([Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb)). Austria holds the dated record, Czechia the garrison town of Josefov; Slovenia and Hungary give pointers only (fields 10 and 11), Slovakia nothing.
 - **Decree.** In the 1780s Joseph II ordered all buildings of the Austrian state and the House of Habsburg painted in this ochre (same page); the Vienna study also records a decree for ochre on all state and imperial buildings ([MA 18, p. 40](https://www.digital.wienbibliothek.at/download/pdf/4170517.pdf)), its date not yet checked.
-- **Schönbrunn's sequence.** Light orange and brick red under Fischer von Erlach; gold ochre, then light ochre with white or light-beige members in the 1770s; light grey after Johann Aman's remodelling of 1817–19; two yellow and yellow-ochre tones from the middle of the 19th century ([Schönbrunn: building history](https://schoenbrunn.at/ueber-schoenbrunn/das-schloss/geschichte/baugeschichte-19-jahrhundert)). Round 1 also cited yellow "from about 1830" after grey-green and pink ([Secret Vienna](https://secretvienna.org/?p=2022)); the palace's own account is preferred here.
+- **Schönbrunn's sequence.** Light orange and brick red under Fischer von Erlach; gold ochre, then light ochre with white or light-beige members in the 1770s; light grey after Johann Aman's remodelling of 1817–19; two yellow and yellow-ochre tones from the middle of the 19th century ([Schönbrunn: building history](https://schoenbrunn.at/ueber-schoenbrunn/das-schloss/geschichte/baugeschichte-19-jahrhundert)).
 - **The 1930s look.** Reading of the sources: the mid-19th-century two-tone scheme, by then about 80 years old at Schönbrunn and about 150 on state buildings (estimate from the dates above).
 
 ### 3. Building types
@@ -363,7 +363,7 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 
 ### 11. Real examples
 
-- **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945 (field 8), so check photo dates.
+- **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945 (field 8), so check photo dates ([Wikipedia (de): Schloss Schönbrunn](https://de.wikipedia.org/wiki/Schloss_Sch%C3%B6nbrunn)).
   - Maps: [Google Maps: Schloss Schönbrunn, Wien](https://www.google.com/maps/search/?api=1&query=Schloss+Sch%C3%B6nbrunn,+Wien)
   - Commons: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated before 1946, the latest 1938) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; 24 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Schloss Schönbrunn 1936](https://www.google.com/search?tbm=isch&q=Schloss+Sch%C3%B6nbrunn+1936)
@@ -413,7 +413,6 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 - [Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb): names, range, Joseph II's decree, building types, pigment and sources of ochre, screen values, white *Faschen*, greys, reddening in fire, the Seitenstetten and Aschbach-Markt examples.
 - [City of Vienna, MA 18: Werkstattbericht 85, Farbgestaltung historischer Fassaden in Wien (2008)](https://www.digital.wienbibliothek.at/download/pdf/4170517.pdf): *Böhmischer Ocker*, the undated decree, Schönbrunn's tones, NCS values, other lime colours, plinths, green windows.
 - [Schloss Schönbrunn: Baugeschichte 19. Jahrhundert](https://schoenbrunn.at/ueber-schoenbrunn/das-schloss/geschichte/baugeschichte-19-jahrhundert): Schönbrunn's colour sequence and Aman's remodelling.
-- [Secret Vienna: Schönbrunn yellow](https://secretvienna.org/?p=2022): the conflicting "about 1830" date.
 - [TU Wien, Denkmalpflege: Vorlesung 7, Pigmente](https://denkmalpflege.tuwien.ac.at/wp-content/uploads/2009/09/Vorlesung-7-Pigmente-Linke.pdf): Dürnstein's blue Baroque, fire colouring of ochre.
 - [Hungarian Historical Review: Trifa 2026](https://hunghist.org/images/HHR_2026-1_Trifa.pdf): Schlimp's brick stations and size classes, Novák's templates, Pfaff's MÁV stations.
 - [Innsbruck Tourismus: Historic train stations along the Arlberg route](https://www.innsbruck.info/blog/en/people-stories/pure-nostalgia-historic-train-stations-along-the-arlberg-route/): k.k. standard station sizes, stone construction, interiors.
@@ -458,7 +457,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 ### 5. Facade
 
 - **Door and grape hatch.** Beside the entrance a second large opening, the *Geittür*, through which grapes are tipped into a stone basin inside ([Wikipedia (de): Presshaus](https://de.wikipedia.org/wiki/Presshaus)); Lower Austria's 2025 guideline calls it the *Gait-Türl*, beside the cellar door and windows ([Land NÖ: Richtlinien 2025](https://noe.gv.at/noe/Sanieren-Renovieren/Richtlinien-Kellergassen-Sanierung.pdf)).
-- **Walls.** "Weiß gekalkt", whitewashed ([Schütt](https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/Expertise_Schuett_Kellerkultur.pdf)); wooden doors and windows at Maissau ([NÖ press 2025](https://www.noe.gv.at/noe/pressAnnouncement/getPdf/116535)); bare old brick at one press house in Mittergrabern ([ir.at listing](https://ir.at/de/immobilien/expose/id/1375520)).
+- **Walls.** "Weiß gekalkt", whitewashed ([Schütt](https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/Expertise_Schuett_Kellerkultur.pdf)); wooden doors and windows at Maissau ([NÖ press 2025](https://www.noe.gv.at/noe/pressAnnouncement/getPdf/116535)); bare old brick at one press house in Mittergrabern (ir.at listing (page since removed)).
 - **Czech doors.** Two-leaf doors of horizontal boards in a segmental-arched reveal ([Památkový katalog 15131672](https://www.pamatkovykatalog.cz/vinny-sklep-15131672)).
 - **Log walls.** Clay-daubed and whitewashed, with drop-bolt doors (*Fallriegeltüren*), often oak, some carved with dates ([Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn)).
 
@@ -469,7 +468,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 - **Vent pipes.** *Dunströhren* rise from the slope over the cellar tubes; the cellar-neck door closes the *Kellerhals* ([Land NÖ: Bauberatung](https://noel.gv.at/noe/Sanieren-Renovieren/Folder_Kellergassenbauberatung.pdf)).
 - **Beam press.** An 18th-century beam press (*Baumpresse*) inside ([Schütt](https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/Expertise_Schuett_Kellerkultur.pdf)).
 - **Vaults.** Behind a Czech front, a brick barrel-vaulted press room with round-headed niches, then a narrow vaulted passage to a transverse cellar on rubble-stone walls ([Památkový katalog 15131672](https://www.pamatkovykatalog.cz/vinny-sklep-15131672)).
-- **Lane squares.** Plže forms a street with two small squares, the upper part a natural amphitheatre above the oldest cellars ([kudyznudy](https://www.kudyznudy.cz/aktivity/areal-vinnych-sklepu-petrov-plze); [Slovácko](https://slovacko.cz/en/misto/plze-wine-cellars)).
+- **Lane squares.** Plže forms a street with two small squares, the upper part a natural amphitheatre above the oldest cellars ([kudyznudy](https://www.kudyznudy.cz/aktivity/areal-vinnych-sklepu-petrov-plze); [Slovácko](https://web.archive.org/web/20251224183220/https://www.slovacko.cz/en/misto/plze-wine-cellars/)).
 
 **Street furniture:** Not documented online for this style.
 
@@ -477,7 +476,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 
 - **Lane density.** Hadres runs 1,600 m with 400 cellars and press houses; the Zipf at Mailberg has 21 press houses side by side ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)); estimate: about 4 m of frontage per unit if one-sided, 8 m if two-sided (1,600 ÷ 400).
 - **Heiligenbrunn.** A main lane of about 500 m with 57 protected buildings and 34 more along the L401 ([Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn)); estimate: about 8.8 m of lane per building (500 ÷ 57).
-- **One press house.** About 25 m², with a brick-vaulted cellar tube about 10 m long ([ir.at listing](https://ir.at/de/immobilien/expose/id/1375520); one building only).
+- **One press house.** About 25 m², with a brick-vaulted cellar tube about 10 m long (ir.at listing (page since removed); one building only).
 - **Not documented.** Door, *Geittür* and gable sizes, and any storey height.
 
 **Kit fit:** a 25 m² press house is about 5 × 5 m (estimate), just over one 400 cm bay, so make a 500 cm gable module, single-storey and probably well under 350 cm (estimate: it sits just below lane level), set against a loess bank; add the Maissau two-storey granary variant and three roof skins (*Wiener Tasche* tile, beaver tail, thatch), and set modules on 4 to 9 m centres.
@@ -485,7 +484,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 ### 8. Damaged and ruined look
 
 - **Damp.** Roofs relaid on underlay that traps humid air, closed vents, missing vent pipes, windows cut in, raised road levels, cement render and leaky cellar-neck doors ([Land NÖ: Bauberatung](https://noel.gv.at/noe/Sanieren-Renovieren/Folder_Kellergassenbauberatung.pdf)).
-- **Under the whitewash.** Reading of the sources: brick, as on the bare Mittergrabern press house ([ir.at listing](https://ir.at/de/immobilien/expose/id/1375520)) and in the Czech vaults (field 6), or clay-daubed logs in Burgenland (field 5).
+- **Under the whitewash.** Reading of the sources: brick, as on the bare Mittergrabern press house (ir.at listing (page since removed)) and in the Czech vaults (field 6), or clay-daubed logs in Burgenland (field 5).
 - **Not documented.** Any damage of 1939–45.
 
 ### 9. Weathering and vegetation
@@ -499,7 +498,7 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 
 ### 11. Real examples
 
-- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of press houses side by side, the size of one kit row (field 7).
+- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of 21 listed press houses side by side, the size of one kit row (field 7) ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
   - Maps: [Google Maps: Kellergasse Zipf, Mailberg](https://www.google.com/maps/search/?api=1&query=Kellergasse+Zipf,+Mailberg)
   - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kellergasse Zipf Mailberg Presshaus](https://www.google.com/search?tbm=isch&q=Kellergasse+Zipf+Mailberg+Presshaus)
@@ -556,10 +555,10 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 - [Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn): log cellars, thatch, roofs, doors, layout, protection and show cellars.
 - [Památkový katalog: vinný sklep, record 15131672](https://www.pamatkovykatalog.cz/vinny-sklep-15131672): Czech gable, beaver tails, doors and vaults.
 - [kudyznudy.cz: Areál vinných sklepů Petrov – Plže](https://www.kudyznudy.cz/aktivity/areal-vinnych-sklepu-petrov-plze): Czech term, builders, layout, white-and-blue fronts.
-- [Slovácko: Plže wine cellars](https://slovacko.cz/en/misto/plze-wine-cellars): about 80 cellars on a street with two small squares.
+- [Slovácko: Plže wine cellars](https://web.archive.org/web/20251224183220/https://www.slovacko.cz/en/misto/plze-wine-cellars/): about 80 cellars on a street with two small squares.
 - [Wikipedia (en): Petrov (Hodonín District)](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29): *búdy*, 80 buildings, monument reservation, 15th-century origin.
 - [Magyar Néprajzi Lexikon: présházas lyukpince](https://mek.oszk.hu/02100/02115/html/4-740.html): Hungarian press house and pit cellar, Kajárpéc.
-- [ir.at: Presshaus Mittergrabern (listing)](https://ir.at/de/immobilien/expose/id/1375520): floor area, cellar-tube length, bare brick, clay tiles.
+- ir.at: Presshaus Mittergrabern (listing) (page since removed): floor area, cellar-tube length, bare brick, clay tiles.
 
 ### 14. Confidence
 
@@ -583,7 +582,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 ### 3. Building types
 
 - **Spa set.** Baths, pump rooms, drinking halls, treatment houses and colonnades; assembly rooms, casinos, theatres, hotels and villas; parks and promenades ([UNESCO 1613](https://whc.unesco.org/en/list/1613)).
-- **Grand hotels.** Karlsbad's Pupp, enlarged by Fellner & Helmer in 1896–1907 into a neo-Baroque showpiece of 228 rooms ([Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp)); at Franzensbad the Drei Lilien of 1794, the oldest, and the luxury Imperial of 1878 ([HDO: Reise 12](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
+- **Grand hotels.** Karlsbad's Pupp, enlarged by Fellner & Helmer in 1896–1907 into a neo-Baroque showpiece of 228 rooms ([Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp)); at Franzensbad the Drei Lilien of 1794, the oldest, and the luxury Imperial of 1878 ([HDO: Reise 12](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
 - **Social house and theatre.** Franzensbad's Neo-Renaissance Social House (1877) dominates the spa centre; its theatre of 1868 was rebuilt in 1927–28, Neoclassical with Art Deco interiors ([Wikipedia (en): Františkovy Lázně](https://en.wikipedia.org/wiki/Františkovy_Lázně); HDO).
 
 ### 4. Silhouette and roof
@@ -596,11 +595,11 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 
 ### 5. Facade
 
-- **Empire and classicism.** An Empire colonnade at the Sprudel (Hot Spring) in 1826 ([Karlovy Vary: Hot Spring Colonnade](https://www.karlovyvary.cz/en/hot-spring-colonnade-0)) and an Empire pavilion over the Franzensquelle in 1832 ([Františkovy Lázně: spring pavilion](https://www.frantiskovy-lazne.info/en/interesting-places/the-frantisek-spring-pavilion_279)); at Franzensbad "classicism dominated" ([HDO: Reise 12](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
+- **Empire and classicism.** An Empire colonnade at the Sprudel (Hot Spring) in 1826 ([Karlovy Vary: Hot Spring Colonnade](https://www.karlovyvary.cz/en/hot-spring-colonnade-0)) and an Empire pavilion over the Franzensquelle in 1832 ([Františkovy Lázně: spring pavilion](https://www.frantiskovy-lazne.info/en/interesting-places/the-frantisek-spring-pavilion_279)); at Franzensbad "classicism dominated" ([HDO: Reise 12](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
 - **Stone.** The Mill Colonnade (1871–81) is "Pseudo-Renaissance" stone (Karlovy Vary: Hot Spring Colonnade) with Corinthian columns ([Wikipedia (en): Mill Colonnade](https://en.wikipedia.org/wiki/Mill_Colonnade)).
 - **Cast iron.** Marienbad's neo-Baroque colonnade (1888–89) was cast at the Blansko ironworks and "brought by train in pieces" ([Mariánské Lázně: The Colonnade](https://marianskelazne.cz/en/about-city/highlights/the-colonnade)).
 - **Carved timber.** Karlsbad's Market Colonnade (1882–83) is "richly carved wooden", "in Swiss style" ([Karlovy Vary: Market Colonnade](https://www.karlovyvary.cz/en/market-colonnade)).
-- **Art Nouveau and Art Deco.** Karlsbad's Castle Colonnade (1910–12) (Karlovy Vary: Hot Spring Colonnade); Baden bei Wien's Art Deco drinking hall, an annex to the Kurhaus, built in 1928 by its text and 1926 by its title ([Baden tourist board](https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926)).
+- **Art Nouveau and Art Deco.** Karlsbad's Castle Colonnade (1910–12) (Karlovy Vary: Hot Spring Colonnade); Baden bei Wien's Art Deco drinking hall, an annex to the Kurhaus, built in 1928 by its text and 1926 by its title ([Baden tourist board](https://web.archive.org/web/20240719022656/https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926)).
 
 **Palette:** not documented online for any colonnade, spa house or hotel; a yellow-and-white scheme for Franzensbad's classicism was searched for again and not found.
 
@@ -625,7 +624,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 ### 8. Damaged and ruined look
 
 - **Sprudel, 1939.** "The corroded colonnade had to be disassembled in 1939", and a "temporary wooden structure" stood there "for the next 27 years"; the Functionalist colonnade of 1975 is post-war ([Karlovy Vary: Hot Spring Colonnade](https://www.karlovyvary.cz/en/hot-spring-colonnade-0)). So the 1940s Sprudel had a timber shelter of undocumented form, not the iron hall of 1878–79.
-- **Standstill.** At Franzensbad the spa and baths were "so gut wie eingestellt" (all but stopped) during the Second World War ([HDO: Reise 12](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
+- **Standstill.** At Franzensbad the spa and baths were "so gut wie eingestellt" (all but stopped) during the Second World War ([HDO: Reise 12](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
 - **Changes before the war.** Bad Ischl's pump room got a central bath in 1931 and lost its southern part in 1936 ([Tips](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen)).
 - **Not documented.** War damage to any spa building; reading of the sources: the 1940s look is a spa near standstill, not a ruin.
 
@@ -641,7 +640,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 
 ### 11. Real examples
 
-- **Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. The stone colonnade of 1871–81 (fields 5 and 7).
+- **Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. Josef Zítek's stone colonnade of 1871–81, planned with two levels and built with one for want of money (fields 5 and 7) ([Wikipedia (en): Mill Colonnade](https://en.wikipedia.org/wiki/Mill_Colonnade)).
   - Maps: [Google Maps: Mlýnská kolonáda, Karlovy Vary](https://www.google.com/maps/search/?api=1&query=Ml%C3%BDnsk%C3%A1+kolon%C3%A1da,+Karlovy+Vary)
   - Commons: [Commons: Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (142 files; none dated before 1946) · [Commons: Historical images of Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (105 files; 97 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: Karlsbad Mill Colonnade old photograph](https://www.google.com/search?tbm=isch&q=Karlsbad+Mill+Colonnade+old+photograph)
@@ -653,7 +652,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
   - Maps: [Google Maps: Grandhotel Pupp, Karlovy Vary](https://www.google.com/maps/search/?api=1&query=Grandhotel+Pupp,+Karlovy+Vary)
   - Commons: [Commons: Grandhotel Pupp](https://commons.wikimedia.org/wiki/Category:Grandhotel_Pupp) (158 files; 67 dated before 1946, the latest 1944; some files are from a 2006 film shoot) · [Commons: 28067-Karlsbad-1944-Hotel Pupp](https://commons.wikimedia.org/wiki/File:28067-Karlsbad-1944-Hotel_Pupp-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1944 in its metadata, not checked against the picture)
   - Images: [Google Images: Hotel Pupp Karlsbad 1940](https://www.google.com/search?tbm=isch&q=Hotel+Pupp+Karlsbad+1940)
-- **Trinkhalle, Bad Ischl (Upper Austria)**. The pump room of 1829–31 with its 1838 promenade and 1853 wings, cut back in 1936 (fields 6 and 8).
+- **Trinkhalle, Bad Ischl (Upper Austria)**. The pump room of 1829–31 with its 1838 promenade and 1853 wings, cut back in 1936 (fields 6 and 8) ([Tips: Trinkhalle, 190 years](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen)).
   - Maps: [Google Maps: Trinkhalle, Auböckplatz, Bad Ischl](https://www.google.com/maps/search/?api=1&query=Trinkhalle,+Aub%C3%B6ckplatz,+Bad+Ischl)
   - Commons: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; 1 dated before 1946, the latest 1845) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
   - Images: [Google Images: Trinkhalle Bad Ischl historisch](https://www.google.com/search?tbm=isch&q=Trinkhalle+Bad+Ischl+historisch)
@@ -698,10 +697,10 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 - [Wikipedia (en): Františkovy Lázně](https://en.wikipedia.org/wiki/Františkovy_Lázně): founding, plan, Social House, theatre.
 - [Františkovy Lázně info: The František Spring pavilion](https://www.frantiskovy-lazne.info/en/interesting-places/the-frantisek-spring-pavilion_279): roofing decided in 1789, Esch's Empire pavilion of 1832.
 - [FLinfo: Salt and Meadow Spring Colonnade](https://www.flinfo.cz/en/points-of-interest/salt-and-meadow-spring-colonnade-in-frantiskovy-lazne): three linked pavilions of 1843.
-- [Haus des Deutschen Ostens: Reise 12, Franzensbad](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf): classicism, hotels, theatre, the spa's wartime standstill.
+- [Haus des Deutschen Ostens: Reise 12, Franzensbad](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf): classicism, hotels, theatre, the spa's wartime standstill.
 - [Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp): Fellner & Helmer's enlargement, 228 rooms, renamings.
 - [Tips: Bad Ischler Trinkhalle feiert 190-jähriges Bestehen](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen): Trinkhalle dates, planners, columns, area, promenade, wings, 1931 and 1936 changes.
-- [Baden tourist board: Pump rooms (Trinkhalle)](https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926): Art Deco annex to the Kurhaus, 1926 or 1928.
+- [Baden tourist board: Pump rooms (Trinkhalle)](https://web.archive.org/web/20240719022656/https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926): Art Deco annex to the Kurhaus, 1926 or 1928.
 - [Wikipedia (de): Fellner & Helmer](https://de.wikipedia.org/wiki/Fellner_%26_Helmer): the Panhans and the Baden theatre.
 
 ### 14. Confidence
@@ -786,7 +785,7 @@ Village builders and farmers; no names were found online. The 18th-century build
   - Maps: [Google Maps: Pinkagasse 22, Oberwart](https://www.google.com/maps/search/?api=1&query=Pinkagasse+22,+Oberwart)
   - Commons: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; none dated before 1946; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland) (pick photographs from before 1945)
   - Images: [Google Images: Arkadenhaus Oberwart Streckhof](https://www.google.com/search?tbm=isch&q=Arkadenhaus+Oberwart+Streckhof)
-- **Unterwart (Alsóőr) No. 20 (Burgenland)**. A Hakenhof of about 1829 (Meyer 1990); the Hungarian lexicon names the village, as Alsóőr, for the western house type.
+- **Unterwart (Alsóőr) No. 20 (Burgenland)**. A Hakenhof of about 1829 ([Meyer 1990](https://www.zobodat.at/pdf/Wiss-Arbeiten-Burgenland_085_0341-0398.pdf)); the Hungarian lexicon names the village, as Alsóőr, for the western house type ([Magyar Néprajzi Lexikon: nyugati háztípus](https://mek.oszk.hu/02100/02115/html/4-140.html)).
   - Maps: [Google Maps: Unterwart 20, Burgenland](https://www.google.com/maps/search/?api=1&query=Unterwart+20,+Burgenland)
   - Commons: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; none dated before 1946; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects) (pick photographs from before 1945)
   - Images: [Google Images: Unterwart Hakenhof Arkaden](https://www.google.com/search?tbm=isch&q=Unterwart+Hakenhof+Arkaden)

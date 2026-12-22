@@ -85,3 +85,8 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - 23 of the 253 examples that linked only modern pictures now link period pictures (33 files), first in the photo line where they show the whole building or street. 11 examples that had no Commons picture at all now link one. No example was added or removed, and no other column changed.
 - The search results, the picks and the scripts are in `research/depth-pass-7/` of the project files; the list, with the examples that still have none, is in `notes/depth_pass_7.md`.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 8, source check (22 December 2026)
+- 510 cited pages requested again: 10 links repaired (5 of them to Internet Archive copies), 7 pages marked as removed, 17 passages corrected. No example was added or removed.
+- 75 pages could not be read from the cloud machine and are listed in `notes/depth_pass_8.md`, with every correction. The scripts are in `research/depth-pass-8/` of the project files.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

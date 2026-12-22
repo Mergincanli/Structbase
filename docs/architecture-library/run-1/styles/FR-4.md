@@ -17,7 +17,7 @@ Haussmannian apartment block: *immeuble haussmannien*, a form of the *immeuble d
 
 ## 2. Regions and period
 
-Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)) and 57,157 buildings went up between 1851 and 1914 ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)), on streets such as the boulevards Haussmann and Saint-Michel ([Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne)). Such blocks, built before 1915, stand in all major French cities ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)). The bow-window variant follows rule changes of 1882, 1884, 1893 and 1902 ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)), and a city façade competition from 1897 rewarded its showpieces ([Concours de façades](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris)).
+Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)) and 57,157 buildings went up between 1851 and 1914 ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)), on streets such as the boulevards Haussmann and Saint-Michel ([Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne)). Such blocks, built before 1915, stand in all major French cities ([proreno LC-4](https://media.proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)). The bow-window variant follows rule changes of 1882, 1884, 1893 and 1902 ([techno-science](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris)), and a city façade competition from 1897 rewarded its showpieces ([Concours de façades](https://fr.wikipedia.org/wiki/Concours_de_fa%C3%A7ades_de_la_ville_de_Paris)).
 
 ## 3. Building types
 
@@ -37,7 +37,7 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 
 - **Stone front, rubble behind.** Cut-stone (*pierre de taille*) street fronts, largely from the Saint-Maximin quarries in the Oise, with rubble (*moellons*) party walls ([Arsenal press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf)).
 - **Floor order.** Shops on the ground floor; a low entresol; the second-floor *étage noble* with a balcony and the richest window surrounds; plainer third and fourth floors; a continuous balcony on the fifth, there for symmetry; maids' rooms in the mansard ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris); [pariszigzag](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/)).
-- **Openings.** Windows make up 25–35 % of the front, with single-glazed timber windows and carved surrounds, hoods and recessed joints (*encadrements*, *dais*, *joints creux*) ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)).
+- **Openings.** Windows make up 25–35 % of the front, with single-glazed timber windows and carved surrounds, hoods and recessed joints (*encadrements*, *dais*, *joints creux*) ([proreno LC-4](https://media.proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)).
 - **Post-Haussmann front.** Bow-windows, loggias, ceramics, exposed brick and plant-motif wrought iron, with freer balconies ([homeselect blog](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference)).
 
 **Palette:** cream Lutetian limestone ([Haussmann's renovation](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris)); grey zinc, slate and green verdigris roofs with clay chimney pots ([Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris)); deep green (*vert profond*) street cast iron ([Fontaine Wallace](https://fr.wikipedia.org/wiki/Fontaine_Wallace)). Balcony ironwork colour is not documented.
@@ -51,8 +51,8 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 
 ## 7. Typical proportions
 
-- **Ceilings.** 2.80–3.20 m on the noble floors, up to 3.50 m on the boulevard Haussmann, and 2.50–2.70 m under the roof (an estate agency's guide) ([homeselect: immeuble haussmannien](https://homeselect.paris/immeuble-haussmannien/)); mouldings at 3.40 m in one second-floor flat ([Espaces Atypiques listing](https://espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675)).
-- **Walls and fronts.** A 45 cm stone front in the typology's sample ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); a stone front of over 80 m at 106 boulevard Haussmann ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
+- **Ceilings.** 2.80–3.20 m on the noble floors, up to 3.50 m on the boulevard Haussmann, and 2.50–2.70 m under the roof (an estate agency's guide) ([homeselect: immeuble haussmannien](https://homeselect.paris/immeuble-haussmannien/)); mouldings at 3.40 m in one second-floor flat ([Espaces Atypiques listing](https://web.archive.org/web/20240812224811/https://www.espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675/)).
+- **Walls and fronts.** A 45 cm stone front in the typology's sample ([proreno LC-4](https://media.proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); a stone front of over 80 m at 106 boulevard Haussmann ([106 Haussmann brochure](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf)).
 - **Projections.** The 1882 oriel's "largeur maximale" is 40 cm, most likely its projection ([Règlements d'urbanisme](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris)); a garbled copy of the 1902 decree seems to give balconies 0.80 m and shop awnings 3.00 m (doubtful figure, check) ([La Construction moderne 1902](https://citedelarchitecture.fr/sites/default/files/documents/2025-02/1902.pdf)).
 - **Not found.** Floor-by-floor heights, window-axis spacing, window sizes and balcony depth.
 
@@ -60,7 +60,7 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 
 ## 8. Damaged and ruined look
 
-- **Layers.** Cut-stone street front, rubble party walls, timber or iron floors, cellars vaulted in masonry or in brick jack-arches on iron, and a timber roof frame under zinc, slate or tile over an unheated attic ([proreno LC-4](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); some courtyard fronts are rendered timber frame ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
+- **Layers.** Cut-stone street front, rubble party walls, timber or iron floors, cellars vaulted in masonry or in brick jack-arches on iron, and a timber roof frame under zinc, slate or tile over an unheated attic ([proreno LC-4](https://media.proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf)); some courtyard fronts are rendered timber frame ([feuxdeforet](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/)).
 - **No Paris war ruin.** None was documented; for a ruined stone town of the period use FR-7.
 - **Ruin look (estimate).** Inference from those layers: the zinc mansard and its timber frame burn first, floors drop, and the stone front stands as a screen of empty windows with balcony rails still anchored, beside rubble party walls marked with flues and room outlines.
 
@@ -131,7 +131,7 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 - [Pavillon de l'Arsenal: Paris Haussmann press kit](https://www.pavillon-arsenal.com/data/expositions_fbcdd/fiche/9340/dp_parishaussman_86b70.pdf): stone, party walls, building count.
 - [techno-science.net, mirror of Wikipedia (fr): Règlements d'urbanisme de Paris](https://www.techno-science.net/fr/definitions/reglements-d-urbanisme-de-paris): height and roof rules, oriels, bow-windows, minimum storey.
 - [Wikipedia (fr): Règlements d'urbanisme de Paris](https://fr.wikipedia.org/wiki/R%C3%A8glements_d%27urbanisme_de_Paris): 1884 set-back storey, 1882 oriel width.
-- [proreno: typology LC-4, grand collectif haussmannien](https://proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf): national spread, openings, 45 cm stone, layers.
+- [proreno: typology LC-4, grand collectif haussmannien](https://media.proreno.fr/storage/media/shares/pdf/00113/FicheTypologie-LC4.pdf): national spread, openings, 45 cm stone, layers.
 - [Wikipedia (en): Haussmann's renovation of Paris](https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris): uniform fronts, 45° mansard, floor order, limestone, Davioud, gaslights, 1852 decree.
 - [Wikipedia (fr): Architecture haussmannienne](https://fr.wikipedia.org/wiki/Architecture_haussmannienne): streets and reference models.
 - [Wikipedia (fr): Toits de Paris](https://fr.wikipedia.org/wiki/Toits_de_Paris): zinc, slate, verdigris, chimney pots, dormers.
@@ -139,7 +139,7 @@ Paris, where the Haussmann works ran from 1852 to 1870 ([pariszigzag](https://ww
 - [106 boulevard Haussmann sales brochure (2019)](https://assets.tina.io/4f437a8b-78af-4c4f-b451-4782d7d6e3b9/106haussmann-brochure-page-a-page-vdef.pdf): 80 m front, zinc, slate and copper roof.
 - [homeselect: immeuble haussmannien](https://homeselect.paris/immeuble-haussmannien/): ceiling heights by floor (estate agency).
 - [homeselect: style haussmannien et post-haussmannien](https://www.homeselect.paris/blog/style-haussmannien-post-haussmannien-difference): zinc mansard, post-Haussmann features (estate agency).
-- [Espaces Atypiques: noble-floor listing near the Parc Monceau](https://espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675): 3.40 m mouldings.
+- [Espaces Atypiques: noble-floor listing near the Parc Monceau](https://web.archive.org/web/20240812224811/https://www.espaces-atypiques.com/en/for-sale/75008-paris-renovated-haussmannian-noble-floor-with-balcony-near-parc-monceau-5675/): 3.40 m mouldings.
 - [pariszigzag: reconnaître un immeuble haussmannien](https://www.pariszigzag.fr/insolite/histoire-insolite-paris/reconnaitre-immeuble-haussmannien/): dates, storeys, balconies, floor uses.
 - [feuxdeforet: immeubles haussmanniens, le décryptage d'un pompier de Paris](https://feuxdeforet.fr/en/2018/06/01/immeubles-haussmanniens-le-decryptage-dun-pompier-de-paris/): classes, storey cap, rendered timber rear fronts.
 - [Cité de l'architecture: La Construction moderne, 22 November 1902](https://citedelarchitecture.fr/sites/default/files/documents/2025-02/1902.pdf): 1902 decree table (garbled).

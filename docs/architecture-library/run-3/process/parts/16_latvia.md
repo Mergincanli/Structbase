@@ -28,7 +28,7 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 #### 3. Building types
 
 - **Dwelling with a storage attic.** No. 17 was "one large room plus an attic used for storage" ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
-- **Warehouse.** Peitavas iela 10's warehouse has cargo-receiving doors (*kravas pieņemšanas durvis*) and stands beside an office building in use since 1870 ([izsoles.ta.gov.lv: technical surveys, Peitavas iela 10](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse.** Peitavas iela 10's warehouse has cargo-receiving doors (*kravas pieņemšanas durvis*) and stands beside an office building in use since 1870 (izsoles.ta.gov.lv: technical surveys, Peitavas iela 10 (page since removed)).
 - **Houses and warehouses in one block.** The Vecpilsētas iela group (field 11).
 - **Merchants' hall.** The House of the Blackheads, built in 1334 as a warehouse and meeting place for merchants, Riga's biggest public building ([Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga))).
 - **Gate and barracks.** The Swedish Gate of 1698, the only surviving town gate, and Jacob's Barracks (18th century) on the old wall line ([Live Riga](https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t)).
@@ -37,13 +37,13 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 - **Three gables side by side.** No. 17 has a Gothic crow-stepped gable, No. 19 shows Dutch Mannerist influence and No. 21 is a "narrow Baroque building" ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
 - **Mannerist showpiece.** Most of the House of the Blackheads' Mannerist ornament came from early-17th-century works ([Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga))).
-- **Warehouse roof.** At Peitavas iela 10 a two-pitch roof (*divslīpju jumts*) runs between brick gables at both ends under clay pantiles (*māla kārniņi*); the office building has sheet metal ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse roof.** At Peitavas iela 10 a two-pitch roof (*divslīpju jumts*) runs between brick gables at both ends under clay pantiles (*māla kārniņi*); the office building has sheet metal (Peitavas iela 10 surveys (page since removed)).
 - **Clay to the street, metal to the yard.** Smilšu iela 7, a later five-storey house, has clay tiles (*māla dakstiņi*) on its street roofs and sheet metal towards the courtyard ([izsoles.ta.gov.lv: technical survey, Smilšu iela 7](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
 - **Not documented online.** Roof pitch, dormers and chimneys.
 
 #### 5. Facade
 
-- **Walls.** Brick (*ķieģeļu mūris*) on footings of split dolomite stones in lime mortar, with lime-sand render (*kaļķa smilšu javas apmetums*), at Peitavas iela 10 ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)); brick with lime-cement render, thicker on the lower storeys, at Smilšu iela 7 ([Smilšu iela 7 survey](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
+- **Walls.** Brick (*ķieģeļu mūris*) on footings of split dolomite stones in lime mortar, with lime-sand render (*kaļķa smilšu javas apmetums*), at Peitavas iela 10 (Peitavas iela 10 surveys (page since removed)); brick with lime-cement render, thicker on the lower storeys, at Smilšu iela 7 ([Smilšu iela 7 survey](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
 - **Not documented online.** Storey counts and window sizes of the gabled houses, and any paint colour: no paint research was found for any Old Riga house.
 
 **Palette:** reading of the sources: lime render over brick in an undocumented colour, red-brown clay pantiles to the street, grey sheet metal to the yards, rough dolomite stone at the footings.
@@ -60,9 +60,9 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 #### 7. Typical proportions
 
-- **Warehouse storeys.** 2.20, 2.20, 2.15 and 2.10 m for storeys 2 to 5 at Peitavas iela 10, not stated whether clear or floor to floor ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse storeys.** 2.20, 2.20, 2.15 and 2.10 m for storeys 2 to 5 at Peitavas iela 10, not stated whether clear or floor to floor (Peitavas iela 10 surveys (page since removed)).
 - **Walls.** 64–90 cm in the warehouse, about 51–88 cm in the office building (same); inner walls about 50 cm at Smilšu iela 7 ([Smilšu iela 7 survey](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
-- **Timbers.** Joists of 34 × 34 and 20 × 37 cm on 40 × 40 cm posts, 5 cm boards; rafters of 20 × 25 cm at 85–90 cm centres ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Timbers.** Joists of 34 × 34 and 20 × 37 cm on 40 × 40 cm posts, 5 cm boards; rafters of 20 × 25 cm at 85–90 cm centres (Peitavas iela 10 surveys (page since removed)).
 - **Not documented online.** Gable widths, storeys of the gabled houses, roof pitch.
 
 **Kit fit:** warehouse storeys are far below 350 cm. Estimate: if 2.20 m is clear, floor to floor is about 2.20 + 0.37 (joist) + 0.05 (boards) ≈ 2.62 m, so four warehouse floors (4 × 262.5 = 1,050 cm) match three kit storeys (3 × 350 = 1,050 cm): a 262.5 cm "warehouse storey" piece meets the grid every third kit storey. The 40 cm kit wall is too thin here: give openings 60–90 cm reveals. Gable widths are unmeasured: borrow PL-2's narrow-bay estimate or measure the Three Brothers before fitting gables to the 400 cm bay.
@@ -92,7 +92,7 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
   - Maps: {{MAPS: Mazā Pils iela 17, Rīga}}
   - Commons: [Commons: Three Brothers (Riga)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Riga%29) (category, 95 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Old Riga gabled house Three Brothers Mazā Pils iela}}
-- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7); its date is uncertain (the survey says "1750", probably a typo), a 1960s floor layer is noted and no war damage is recorded ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7), part of regional monument No. 6592, "dwelling house and warehouse" ([VNĪ: monument instructions](https://sludinajumi.vni.lv/uploads/2025/05/Arhitekturas_pieminekla_noradijumi_6592.pdf)). Its date is uncertain: the survey made for its auction, since taken offline, said "1750", probably a typo; it noted a 1960s floor layer and no war damage.
   - Maps: {{MAPS: Peitavas iela 10, Rīga}}
   - Commons: [Commons: Peitavas iela](https://commons.wikimedia.org/wiki/Category:Peitavas_iela) (category, 19 files and 2 subcategories; none dated before 1946; the street, not this warehouse) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Old Riga warehouse Peitavas iela}}
@@ -135,7 +135,7 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 #### 13. Sources
 
-- [izsoles.ta.gov.lv: technical surveys of Peitavas iela 10](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf): walls, footings, render, gables, pantiles, timbers, storey heights and cargo doors of a warehouse.
+- izsoles.ta.gov.lv: technical surveys of Peitavas iela 10 (page since removed): walls, footings, render, gables, pantiles, timbers, storey heights and cargo doors of a warehouse.
 - [oldlvi.lu.lv: Mintaurs, the Monuments Board's work (LVIZ 2013/2)](https://oldlvi.lu.lv/lv/LVIZ_2013_files/2numurs/M_Mintaurs_Piemineklu_valdes_darbs_LVIZ_2013_2.pdf): interwar restyling, the June 1941 damage and its counts, the 1941–44 shells, October 1944.
 - [Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga): dates, gable types, portal, storage attic, the 1955–57 restoration.
 - [Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)): the hall of 1334, Mannerist ornament, Volz's sculptures, the 1941 ruin, 1948 demolition and 1996–2000 rebuild.
@@ -167,7 +167,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 
 - **Riga, dates.** Timber building began in the 17th century and went on until the Second World War ([redzet.lv: Wooden architecture of Riga](https://www.redzet.lv/en/info/Wooden_architecture_of_Riga)); the suburbs flourished in the 1760s–1790s with manors mostly of wood, and most surviving wooden buildings are 19th-century ([Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)), mostly late 19th and early 20th century by Deep Baltic's account ([Deep Baltic](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)).
 - **Riga, districts and numbers.** Ķīpsala, Āgenskalns, Grīziņkalns and the Moscow suburb (*Maskavas forštate*) ([Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)), Sarkandaugava, and Pārdaugava on the left bank, "the centre of the style"; about 12,000 wooden buildings stood "less than a century ago", about 4,000 today ([redzet.lv](https://www.redzet.lv/en/info/Wooden_architecture_of_Riga)).
-- **Why wood.** Until the mid-19th century the fortress rules allowed only wooden buildings outside the walls, so that the suburbs could be burnt in war; after the walls came down in 1857–63 wood stayed cheaper and quicker ([Deep Baltic](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)). The 1904 code split the city into a masonry zone (the centre to the railway), a timber zone (industrial areas and the left bank) and suburbs ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3)). In the early 20th century multi-storey masonry replaced many wooden houses ([Riga Art Nouveau Centre: urban development](https://jugendstils.riga.lv/eng/muzejs/14/db/14/)).
+- **Why wood.** Until the mid-19th century the fortress rules allowed only wooden buildings outside the walls, so that the suburbs could be burnt in war; after the walls came down in 1857–63 wood stayed cheaper and quicker ([Deep Baltic](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)). The 1904 code split the city into a masonry zone (the centre to the railway), a timber zone (industrial areas and the left bank) and suburbs ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101)). In the early 20th century multi-storey masonry replaced many wooden houses ([Riga Art Nouveau Centre: urban development](https://jugendstils.riga.lv/eng/muzejs/14/db/14/)).
 - **The 1939 ban.** The canon cites a 1939 headline, "Rīgā nevarēs celt koka ēkas" ("Wooden buildings will not be allowed to be built in Riga") ([Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)); the rule itself was not found, only the 1939 law on city municipalities that let councils issue building rules ([apgads.lu.lv: Bruģe 2021](https://www.apgads.lu.lv/fileadmin/user_upload/lu_portal/apgads/PDF/Juridiskas-konferences/JUZK-79-2021/juzk.79.37_Bruge.pdf)).
 - **Jūrmala.** Seasonal residences of local wood in Vaivari, Asari, Melluži, Dubulti, Majori, Dzintari, Bulduri and Lielupe, with 385 listed monuments and over 700 other valuable buildings ([Visit Jūrmala: wooden architecture guide](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/)). The dated villas run from 1908 to 1926 (field 11), so the resort form was still built between the wars.
 
@@ -182,7 +182,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 
 #### 4. Silhouette and roof
 
-- **Height.** The 1819 fortification rules limited timber houses to one storey (the same thesis elsewhere allows two) ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3)); later two storeys were common (field 3), and a two-storey house in Āgenskalns dates from the late 18th century ([Deep Baltic](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)).
+- **Height.** The 1819 fortification rules limited timber houses to one storey (the same thesis elsewhere allows two) ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101)); later two storeys were common (field 3), and a two-storey house in Āgenskalns dates from the late 18th century ([Deep Baltic](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)).
 - **Manor roof.** The oldest part of the Hartmanis manor has a mansard roof, "a high, massive roof with two storeys", round a central chimney (same).
 - **Street-house roof.** Kapseļu iela 18 has a many-pitched roof (*daudzslīpju jumts*) of sheet metal laid on boards ([Kapseļu iela 18 survey](https://sludinajumi.vni.lv/uploads/2025/11/TAA_2020_Kapselu18_Riga.pdf)), the only documented covering.
 - **Jūrmala skyline.** "Tower-like constructions" on Meža prospekts and ornate villas on Jūras iela ([Visit Jūrmala: Majori route](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/the-majori-route)); towers come in symmetrical pairs or set off-centre, as in Pilsoņu iela 1's "asymmetrical volume with a cylindrical tower and semi-circular veranda" ([Visit Jūrmala: stay in historic wooden villas](https://visitjurmala.lv/en/whats-on/season-news/stay-in-historic-wooden-villas-in-jurmala/)).
@@ -208,7 +208,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 #### 7. Typical proportions
 
 - **One measured building, Kapseļu iela 18 (1910).** Timber outer walls about 250 mm thick (500–530 mm with the later brick lining), timber partitions 200–250 mm, a brick stairwell with walls of 510–640 mm, rafters of 100 × 150 mm, a plan of at most 25.5 × 31.1 m and a height of about 7.1 m for two storeys over a basement ([Kapseļu iela 18 survey](https://sludinajumi.vni.lv/uploads/2025/11/TAA_2020_Kapselu18_Riga.pdf)).
-- **Not documented online.** Storey heights of houses, window sizes, log sizes, frontage widths and roof pitches; the TU Delft thesis gives none for wooden houses ([Kivlinieks](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3)).
+- **Not documented online.** Storey heights of houses, window sizes, log sizes, frontage widths and roof pitches; the TU Delft thesis gives none for wooden houses ([Kivlinieks](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101)).
 
 **Kit fit:** estimate: if the 7.1 m is the eaves height of the two storeys, each is about 7.1 / 2 ≈ 3.55 m, right on the 350 cm grid; the survey does not say whether it measures to the eaves or the ridge, so measure a Kalnciema iela house before modelling. The 25 cm timber wall is thinner than the kit's 40 cm wall: make a 25 cm timber wall module. Bay widths are not documented.
 
@@ -225,7 +225,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 
 #### 10. Architects and builders
 
-- **Owners.** Many Riga houses were built by their owners ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3)).
+- **Owners.** Many Riga houses were built by their owners ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101)).
 - **Eižens Laube:** Baldones iela 14, Āgenskalns, 1911; **Matias von Holst:** the neo-Renaissance villa Schwarzhof (*Švarcmuiža*), 1872 ([Deep Baltic](https://deepbaltic.com/2016/09/12/agenskalns-rigas-preserved-wooden-heart/)).
 - **Jānis Alksnis and Aleksandrs Vanags:** named by the canon with Laube, with no wooden work named ([Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)) (attribution uncertain).
 - **Jūrmala.** Arthur Moedlinger, Wilhelm Bockslaff, Heinrich Scheel and Laube, among Baltic German, Latvian, Russian and Finnish architects ([Visit Jūrmala: wooden architecture guide](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/)); no single villa is tied to them.
@@ -244,7 +244,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
   - Maps: {{MAPS: Pilsoņu iela 8, Jūrmala}}
   - Commons: [Commons: Pilsoņu iela (Jūrmala)](https://commons.wikimedia.org/wiki/Category:Pilso%C5%86u_iela_%28J%C5%ABrmala%29) (category, 14 files; none dated before 1946) (for the street, not the villa; pick photographs from before 1945)
   - Images: {{IMAGES: Jūrmala wooden villa Pilsoņu iela}}
-- **Boarding house, Rēzeknes pulka iela 20 k-1, Bulduri, Jūrmala (Latvia)**. "A 1926 wooden boarding house with towers and an asymmetrical composition", the interwar form of the resort villa (same source).
+- **Boarding house, Rēzeknes pulka iela 20 k-1, Bulduri, Jūrmala (Latvia)**. "A 1926 wooden boarding house with towers and an asymmetrical composition", the interwar form of the resort villa ([Visit Jūrmala: stay in historic wooden villas](https://visitjurmala.lv/en/whats-on/season-news/stay-in-historic-wooden-villas-in-jurmala/)).
   - Maps: {{MAPS: Rēzeknes pulka iela 20, Jūrmala}}
   - Commons: [Commons: File:Rēzeknes pulka iela 5, Jūrmala.jpg](https://commons.wikimedia.org/wiki/File:R%C4%93zeknes_pulka_iela_5,_J%C5%ABrmala.jpg) (file; a neighbour, No. 5, in September 2023) · [Commons: Rēzeknes pulka iela](https://commons.wikimedia.org/wiki/Category:R%C4%93zeknes_pulka_iela) (category, 5 files and 1 subcategory; none dated before 1946; the street, not this house) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Jūrmala wooden boarding house Bulduri}}
@@ -285,7 +285,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
 - [Visit Jūrmala: stay in historic wooden villas in Jūrmala](https://visitjurmala.lv/en/whats-on/season-news/stay-in-historic-wooden-villas-in-jurmala/): villa addresses, dates, towers, verandas, balconies.
 - [Visit Jūrmala: wooden architecture guide](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/): numbers, areas, building types, styles, architects.
 - [redzet.lv: Wooden architecture of Riga](https://www.redzet.lv/en/info/Wooden_architecture_of_Riga): dates, numbers, districts, two-storey houses, the Church of Jesus.
-- [Kivlinieks, TU Delft thesis on 19th-century Riga](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3): the 1819 and 1904 rules, owner-builders.
+- [Kivlinieks, TU Delft thesis on 19th-century Riga](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101): the 1819 and 1904 rules, owner-builders.
 - [Visit Jūrmala: the Majori route](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/the-majori-route): tower-like constructions on Meža prospekts, villas on Jūras iela.
 - [Riga Art Nouveau Centre: urban development](https://jugendstils.riga.lv/eng/muzejs/14/db/14/): masonry replacing wooden houses.
 - [apgads.lu.lv: Bruģe, building-plan approval in Latvia in 1920–1940 (2021)](https://www.apgads.lu.lv/fileadmin/user_upload/lu_portal/apgads/PDF/Juridiskas-konferences/JUZK-79-2021/juzk.79.37_Bruge.pdf): the 1939 law on city municipalities.
@@ -345,7 +345,7 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 #### 7. Typical proportions
 
 - **Ceiling heights.** 3.40 m at Alberta iela 1, 1901 ([Cityreal: Alberta 1](https://www.cityreal.lv/en/new-projects/projekts/alberta-1/?no_cache=1)), and 3.35 m in a second-floor flat of the 1911 house on Alberta iela ([Latvia Sotheby's Realty](https://latviasothebysrealty.com/en/object/pardod-dzivokli-riga-alberta-iela-208256/)); two property listings, one building each.
-- **Codes, as a TU Delft thesis summarises them.** From the late 1880s, buildings of three or more storeys needed streets "wider than 7.5m" and residential depth was capped at "12.2m"; courtyards of "approximately 8.5m x10,5m" and a "block length along the street" of "approximately 15m" are also given, code and meaning unclear ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3)).
+- **Codes, as a TU Delft thesis summarises them.** From the late 1880s, buildings of three or more storeys needed streets "wider than 7.5m" and residential depth was capped at "12.2m"; courtyards of "approximately 8.5m x10,5m" and a "block length along the street" of "approximately 15m" are also given, code and meaning unclear ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101)).
 - **Floors, a proxy only.** A five-storey brick house of unknown date in Old Riga has timber floors with plaster and brick-vaulted cellars ([izsoles.ta.gov.lv: technical survey, Smilšu iela 7](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)); no survey of a dated Art Nouveau block was found.
 - **Not documented online.** Bay widths (window-axis spacing), window sizes and wall thickness.
 
@@ -430,7 +430,7 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 - [Riga Art Nouveau Centre: Tipāne, nature motifs in Riga's Art Nouveau architecture](https://jugendstils.riga.lv/eng/muzejs/14/db/25/): the start of Alberta iela, 1901.
 - [Wikipedia: Albert Street, Riga](https://en.wikipedia.org/wiki/Albert_Street,_Riga): houses, uses, architects and years on Alberta iela.
 - [UNESCO: Historic Centre of Riga](https://whc.unesco.org/en/list/852): counts of Art Nouveau buildings.
-- [Kivlinieks, TU Delft thesis on 19th-century Riga](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3): street width, depth, courtyard and frontage figures.
+- [Kivlinieks, TU Delft thesis on 19th-century Riga](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101): street width, depth, courtyard and frontage figures.
 - [izsoles.ta.gov.lv: technical survey of Smilšu iela 7](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf): floor construction (proxy).
 - [Wikipedia: Attack on Riga (1941)](https://en.wikipedia.org/wiki/Attack_on_Riga_(1941)): the coastal guns of 29 June 1941.
 - [Wikipedia: Trams in Riga](https://en.wikipedia.org/wiki/Trams_in_Riga): electric trams from 1901, operators to 1931.
@@ -586,7 +586,7 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 **Riga's boulevard-ring apartment houses.** The canon dates "stone boulevards with five- to six-storey buildings" to 1857–63 ([Kultūras kanons](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)), on the line of the cleared ramparts ([Live Riga: medieval Riga](https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t)). No slot: the same Ringstraße-type block as Run 2's AT-1, where Riga is a variant.
 
-**The Spīķeri warehouses.** Nineteenth-century brick warehouses for hemp, timber and grain, "just behind" the Central Market between Maskavas, Purvīša and Krasta streets ([Live Riga: the Spīķeri quarter](https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)). No slot: a smaller cousin of Run 2's DE-7, the Hamburg Speicherstadt canal warehouse; their number, storeys and gables are not documented online.
+**The Spīķeri warehouses.** Nineteenth-century brick warehouses for hemp, timber and grain, "just behind" the Central Market between Maskavas, Purvīša and Krasta streets ([Live Riga: the Spīķeri quarter](https://web.archive.org/web/20260808101906/https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)). No slot: a smaller cousin of Run 2's DE-7, the Hamburg Speicherstadt canal warehouse; their number, storeys and gables are not documented online.
 
 **Ķegums hydroelectric station and Liepāja's Karosta.** Ķegums was designed by Eižens Laube and begun in 1936, with its first unit in 1939 ([Celotajs: Ķegums HES and energy museum](https://www.celotajs.lv/en/e/kegumahesunenergetikasmuzejs)); the first plant was "built from 1936 to 1940" and fully renovated in 1998–2001, and the second plant (1976–79) is post-war ([Wikipedia: Ķegums Hydro Power Plant](https://en.wikipedia.org/wiki/%C4%B6egums_Hydro_Power_Plant)). Karosta, Liepāja's naval port of 1890–1906, is listed building by building on Wikipedia with no description of their look ([Wikipedia: Karosta](https://en.wikipedia.org/wiki/Karosta)). No slot: neither look is documented online.
 

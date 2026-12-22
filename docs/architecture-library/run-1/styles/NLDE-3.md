@@ -31,15 +31,15 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 - **Block and towers.** Lancashire mills were mostly three or four storeys, with water and dust towers at the corners rising well above the main block; the 1850s type had side-by-side pitched roofs, and flat roofs became standard later ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
 - **Central tower.** At Jannink in Enschede, three-storey side mills flank a central tower that held the engine and the sprinkler tank ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
-- **Spired corner tower.** At Rigtersbleek, Memphis (1929) has four storeys under a flat roof and a tall brick corner tower under a four-sided spire ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Spired corner tower.** At Rigtersbleek, Memphis (1929) has four storeys under a flat roof and a tall brick corner tower under a four-sided spire ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
 
 ## 5. Facade
 
-- **Rigtersbleek brick.** A concrete skeleton stands behind red machine-made brick in cross bond, with flat pilasters ending in brick pinnacles with stone caps, heavy corner buttresses, yellow brick dogtooth courses (*muizentanden*) and corner blocks, a high brick plinth under a stone water table, and stone name-signs over the entrances ("GOOL KATE", "MEMPHIS"); the original windows were probably four- or nine-pane ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Rigtersbleek brick.** A concrete skeleton stands behind red machine-made brick in cross bond, with flat pilasters ending in brick pinnacles with stone caps, heavy corner buttresses, yellow brick dogtooth courses (*muizentanden*) and corner blocks, a high brick plinth under a stone water table, and stone name-signs over the entrances ("GOOL KATE", "MEMPHIS"); the original windows were probably four- or nine-pane ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
 - **Arched windows.** The Laren weaving mill has cast-iron windows with semicircular heads ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
 - **Show tower.** Decoration was concentrated on the water tower ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Bocholt's 1907 mill has a "grand façade" and "an imposing water tower" ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/)).
 
-**Palette:** red brick with yellow brick accents and stone caps ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); dark iron for windows, columns and fire escapes is a reading of the sources.
+**Palette:** red brick with yellow brick accents and stone caps ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); dark iron for windows, columns and fire escapes is a reading of the sources.
 
 ## 6. Signature details
 
@@ -52,7 +52,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 ## 7. Typical proportions
 
 - **Stott grid.** A double-girder bay grid of 6.75 × 4.57 m, with brick jack arches spanning 2.70–3.30 m between T-beams on hollow cast-iron columns one storey high ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
-- **Window axes.** The 1850s type was four storeys, 12–15 axes long and 6 deep ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Memphis has 13 and 14 bays on its long fronts and 4 on its short ones ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Window axes.** The 1850s type was four storeys, 12–15 axes long and 6 deep ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Memphis has 13 and 14 bays on its long fronts and 4 on its short ones ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
 - **Not found.** Storey heights and window sizes.
 
 **Kit fit:** A 4.57 m (15 ft) bay is about 1.14 kit bays (4.57 ÷ 4), so give the mill a 457 cm bay variant. Estimate for storeys: the Roubaix Motte-Bossut mill is 25 m high over five storeys and an attic ([ANMT: Motte-Bossut](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf); [Mérimée IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)), about 4.2 m per level (25 ÷ 6), so plan a 420–450 cm mill storey until a Twente mill is measured.
@@ -78,7 +78,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
   - Maps: [Google Maps: De Museumfabriek, Enschede](https://www.google.com/maps/search/?api=1&query=De+Museumfabriek,+Enschede)
   - Commons: [Commons: File:Fabriekscomplex Jannink, Bestanddeelnr 900-5264.jpg](https://commons.wikimedia.org/wiki/File:Fabriekscomplex_Jannink,_Bestanddeelnr_900-5264.jpg) (file; 1945, the works after the bombing) · [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Twente cotton mill Jannink Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Jannink+Enschede)
-- **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
+- **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
   - Maps: [Google Maps: Rigtersbleek, Enschede](https://www.google.com/maps/search/?api=1&query=Rigtersbleek,+Enschede)
   - Commons: [Commons: File:Noord- en oostgevel gebouw 2 - Enschede - 20398012 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Noord-_en_oostgevel_gebouw_2_-_Enschede_-_20398012_-_RCE.jpg) (file; building 2 of the Rigtersbleek mill, July 2004) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Twente cotton mill Rigtersbleek Memphis Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Rigtersbleek+Memphis+Enschede)
@@ -123,7 +123,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 - [LWL: Stott cotton mills (PDF)](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf): spread of the Lancashire type, towers, roofs, grid, axes, fires, layers, Stott and other designers.
 - [PIE: rapport 29, Katoenindustrie (PDF)](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf): Dutch terms, towns, building types, sheds, Almelo towers, Laren windows.
-- [Cultureel erfgoed Enschede: redengevende omschrijving Rigtersbleek (PDF)](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf): Memphis and Goolkate, brickwork, tower, axes, concrete frame.
+- [Cultureel erfgoed Enschede: redengevende omschrijving Rigtersbleek (PDF)](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf): Memphis and Goolkate, brickwork, tower, axes, concrete frame.
 - [Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek): Jannink mill, central tower, Sidney Stott.
 - [LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/): Bocholt 1907 mill, façade and tower.
 - [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum): shed-roofed weaving hall, belt drive.

@@ -81,7 +81,7 @@ Lower Saxony and the Harz towns now in Saxony-Anhalt, with Brunswick, Hildesheim
 
 ## 11. Real examples
 
-- **Eickesches Haus, Marktstraße, Einbeck (Lower Saxony)**. The most richly carved front of the type, about 1612, eaves to the street; stabilised in 2002–2006, with no war damage reported, but repainted since 1940 ([Wikipedia: Eickesches Haus](https://de.wikipedia.org/wiki/Eickesches_Haus)).
+- **Eickesches Haus, Marktstraße, Einbeck (Lower Saxony)**. The most richly carved front of the type, about 1612, eaves to the street; stabilised in 2002–2006, with no war damage reported. In the 1940s its carvings showed the colours of 1902; since 2007–08 the wood is only oiled, after its look in 1888, so take the colours from old pictures ([Wikipedia: Eickesches Haus](https://de.wikipedia.org/wiki/Eickesches_Haus)).
   - Maps: [Google Maps: Eickesches Haus, Marktstraße, Einbeck](https://www.google.com/maps/search/?api=1&query=Eickesches+Haus,+Marktstra%C3%9Fe,+Einbeck)
   - Commons: [Commons: Eickesches Haus](https://commons.wikimedia.org/wiki/Category:Eickesches_Haus) (category, 12 files; 1 dated before 1946, a postcard of 1900) (pick photographs from before 1945)
   - Images: [Google Images: niedersächsisches Fachwerkhaus Eickesches Haus Einbeck](https://www.google.com/search?tbm=isch&q=nieders%C3%A4chsisches+Fachwerkhaus+Eickesches+Haus+Einbeck)

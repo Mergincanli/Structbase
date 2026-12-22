@@ -44,7 +44,7 @@ The Italian side has the fullest painted scheme: Camogli, Portofino, Santa Margh
 
 - **Painted architecture.** In rising richness: a thin white string course and painted frames; a darker base band; painted rustication (*finto bugnato*), balconies, pediments and moulded cornices; a cushion or diamond-point painted base; false windows and false shutters ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)).
 - **Trompe-l'œil.** Painted bands, window surrounds and trompe-l'œil shutters in Menton ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)); false stone courses with stuccoed joints in Nice ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
-- **Plaster and iron.** Painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)); painted railings of scrolls, volutes and interlaced flat iron ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+- **Plaster and iron.** Painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)); painted railings of scrolls, volutes and interlaced flat iron ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
 
 **Street furniture:** on the French side, Run 4's blue post boxes, the ornate cast "Mougeotte" from 1900 and the plain Art Deco Foulon box from 1929 ([fr.wikipedia: Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres)); the Italian side is not documented online.
 
@@ -68,7 +68,7 @@ The Italian side has the fullest painted scheme: Camogli, Portofino, Santa Margh
 
 ## 10. Architects and builders
 
-No architect is named. Nice's World Heritage brochure credits unnamed Italian artisans with bringing coloured plasterwork, painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+No architect is named. Nice's World Heritage brochure credits unnamed Italian artisans with bringing coloured plasterwork, painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 
 ## 11. Real examples
 
@@ -123,7 +123,7 @@ No architect is named. Nice's World Heritage brochure credits unnamed Italian ar
 - [Ville de Menton: PSMV regulation](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf): pitch, tiles, eaves, ochres, trompe-l'œil, shutters, sills, shopfronts, street names.
 - [Métropole Nice Côte d'Azur: AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf): Nice coverings, panes by period, shutters, balcony slabs.
 - [Ville de Nice: guide pratique du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice): periods, render and wash, windows, false stone courses, the 1817 colours, ironwork.
-- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf): Italian artisans, plasterwork, friezes, sgraffito.
+- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf): Italian artisans, plasterwork, friezes, sgraffito.
 - [immobiliare.it: painted windows in Liguria](https://www.immobiliare.it/news/vivere-a/italia/perche-in-liguria-alcune-finestre-sono-dipinte-sulle-facciate-135627/): *finestre dipinte*, the window tax, Ligurian towns.
 - [DRAC PACA: débords de toiture](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture): the name of the *génoise*.
 - [POP (Mérimée): Château Eza, IA06000897](https://pop.culture.gouv.fr/notice/merimee/IA06000897): the 1931 and 1938 pastiche at Èze.

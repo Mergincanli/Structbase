@@ -39,7 +39,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 ## 5. Facade
 
 - **Door and grape hatch.** Beside the entrance a second large opening, the *Geittür*, through which grapes are tipped into a stone basin inside ([Wikipedia (de): Presshaus](https://de.wikipedia.org/wiki/Presshaus)); Lower Austria's 2025 guideline calls it the *Gait-Türl*, beside the cellar door and windows ([Land NÖ: Richtlinien 2025](https://noe.gv.at/noe/Sanieren-Renovieren/Richtlinien-Kellergassen-Sanierung.pdf)).
-- **Walls.** "Weiß gekalkt", whitewashed ([Schütt](https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/Expertise_Schuett_Kellerkultur.pdf)); wooden doors and windows at Maissau ([NÖ press 2025](https://www.noe.gv.at/noe/pressAnnouncement/getPdf/116535)); bare old brick at one press house in Mittergrabern ([ir.at listing](https://ir.at/de/immobilien/expose/id/1375520)).
+- **Walls.** "Weiß gekalkt", whitewashed ([Schütt](https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/Expertise_Schuett_Kellerkultur.pdf)); wooden doors and windows at Maissau ([NÖ press 2025](https://www.noe.gv.at/noe/pressAnnouncement/getPdf/116535)); bare old brick at one press house in Mittergrabern (ir.at listing (page since removed)).
 - **Czech doors.** Two-leaf doors of horizontal boards in a segmental-arched reveal ([Památkový katalog 15131672](https://www.pamatkovykatalog.cz/vinny-sklep-15131672)).
 - **Log walls.** Clay-daubed and whitewashed, with drop-bolt doors (*Fallriegeltüren*), often oak, some carved with dates ([Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn)).
 
@@ -50,7 +50,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 - **Vent pipes.** *Dunströhren* rise from the slope over the cellar tubes; the cellar-neck door closes the *Kellerhals* ([Land NÖ: Bauberatung](https://noel.gv.at/noe/Sanieren-Renovieren/Folder_Kellergassenbauberatung.pdf)).
 - **Beam press.** An 18th-century beam press (*Baumpresse*) inside ([Schütt](https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/Expertise_Schuett_Kellerkultur.pdf)).
 - **Vaults.** Behind a Czech front, a brick barrel-vaulted press room with round-headed niches, then a narrow vaulted passage to a transverse cellar on rubble-stone walls ([Památkový katalog 15131672](https://www.pamatkovykatalog.cz/vinny-sklep-15131672)).
-- **Lane squares.** Plže forms a street with two small squares, the upper part a natural amphitheatre above the oldest cellars ([kudyznudy](https://www.kudyznudy.cz/aktivity/areal-vinnych-sklepu-petrov-plze); [Slovácko](https://slovacko.cz/en/misto/plze-wine-cellars)).
+- **Lane squares.** Plže forms a street with two small squares, the upper part a natural amphitheatre above the oldest cellars ([kudyznudy](https://www.kudyznudy.cz/aktivity/areal-vinnych-sklepu-petrov-plze); [Slovácko](https://web.archive.org/web/20251224183220/https://www.slovacko.cz/en/misto/plze-wine-cellars/)).
 
 **Street furniture:** Not documented online for this style.
 
@@ -58,7 +58,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 
 - **Lane density.** Hadres runs 1,600 m with 400 cellars and press houses; the Zipf at Mailberg has 21 press houses side by side ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)); estimate: about 4 m of frontage per unit if one-sided, 8 m if two-sided (1,600 ÷ 400).
 - **Heiligenbrunn.** A main lane of about 500 m with 57 protected buildings and 34 more along the L401 ([Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn)); estimate: about 8.8 m of lane per building (500 ÷ 57).
-- **One press house.** About 25 m², with a brick-vaulted cellar tube about 10 m long ([ir.at listing](https://ir.at/de/immobilien/expose/id/1375520); one building only).
+- **One press house.** About 25 m², with a brick-vaulted cellar tube about 10 m long (ir.at listing (page since removed); one building only).
 - **Not documented.** Door, *Geittür* and gable sizes, and any storey height.
 
 **Kit fit:** a 25 m² press house is about 5 × 5 m (estimate), just over one 400 cm bay, so make a 500 cm gable module, single-storey and probably well under 350 cm (estimate: it sits just below lane level), set against a loess bank; add the Maissau two-storey granary variant and three roof skins (*Wiener Tasche* tile, beaver tail, thatch), and set modules on 4 to 9 m centres.
@@ -66,7 +66,7 @@ German *Kellergasse* (cellar lane), also *Kellertrift*, *Kellerzeile*, *Kellervi
 ## 8. Damaged and ruined look
 
 - **Damp.** Roofs relaid on underlay that traps humid air, closed vents, missing vent pipes, windows cut in, raised road levels, cement render and leaky cellar-neck doors ([Land NÖ: Bauberatung](https://noel.gv.at/noe/Sanieren-Renovieren/Folder_Kellergassenbauberatung.pdf)).
-- **Under the whitewash.** Reading of the sources: brick, as on the bare Mittergrabern press house ([ir.at listing](https://ir.at/de/immobilien/expose/id/1375520)) and in the Czech vaults (field 6), or clay-daubed logs in Burgenland (field 5).
+- **Under the whitewash.** Reading of the sources: brick, as on the bare Mittergrabern press house (ir.at listing (page since removed)) and in the Czech vaults (field 6), or clay-daubed logs in Burgenland (field 5).
 - **Not documented.** Any damage of 1939–45.
 
 ## 9. Weathering and vegetation
@@ -80,7 +80,7 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 
 ## 11. Real examples
 
-- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of press houses side by side, the size of one kit row (field 7).
+- **Kellergasse Zipf, Mailberg (Weinviertel, Lower Austria)**. A short lane of 21 listed press houses side by side, the size of one kit row (field 7) ([Wikipedia (de): Kellergasse](https://de.wikipedia.org/wiki/Kellergasse)).
   - Maps: [Google Maps: Kellergasse Zipf, Mailberg](https://www.google.com/maps/search/?api=1&query=Kellergasse+Zipf,+Mailberg)
   - Commons: [Commons: Kellergasse Hundsschupfen/Zipf, Mailberg](https://commons.wikimedia.org/wiki/Category:Kellergasse_Hundsschupfen/Zipf,_Mailberg) (35 files, 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Kellergasse Zipf Mailberg Presshaus](https://www.google.com/search?tbm=isch&q=Kellergasse+Zipf+Mailberg+Presshaus)
@@ -137,10 +137,10 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
 - [Wikipedia (de): Kellerviertel Heiligenbrunn](https://de.wikipedia.org/wiki/Kellerviertel_Heiligenbrunn): log cellars, thatch, roofs, doors, layout, protection and show cellars.
 - [Památkový katalog: vinný sklep, record 15131672](https://www.pamatkovykatalog.cz/vinny-sklep-15131672): Czech gable, beaver tails, doors and vaults.
 - [kudyznudy.cz: Areál vinných sklepů Petrov – Plže](https://www.kudyznudy.cz/aktivity/areal-vinnych-sklepu-petrov-plze): Czech term, builders, layout, white-and-blue fronts.
-- [Slovácko: Plže wine cellars](https://slovacko.cz/en/misto/plze-wine-cellars): about 80 cellars on a street with two small squares.
+- [Slovácko: Plže wine cellars](https://web.archive.org/web/20251224183220/https://www.slovacko.cz/en/misto/plze-wine-cellars/): about 80 cellars on a street with two small squares.
 - [Wikipedia (en): Petrov (Hodonín District)](https://en.wikipedia.org/wiki/Petrov_%28Hodonín_District%29): *búdy*, 80 buildings, monument reservation, 15th-century origin.
 - [Magyar Néprajzi Lexikon: présházas lyukpince](https://mek.oszk.hu/02100/02115/html/4-740.html): Hungarian press house and pit cellar, Kajárpéc.
-- [ir.at: Presshaus Mittergrabern (listing)](https://ir.at/de/immobilien/expose/id/1375520): floor area, cellar-tube length, bare brick, clay tiles.
+- ir.at: Presshaus Mittergrabern (listing) (page since removed): floor area, cellar-tube length, bare brick, clay tiles.
 
 ## 14. Confidence
 

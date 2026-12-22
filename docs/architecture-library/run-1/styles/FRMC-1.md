@@ -13,21 +13,21 @@ Data: the `FRMC-1` row of [run1_styles.csv](../run1_styles.csv) and its 10 examp
 
 ## 1. Name and local term
 
-English: Riviera Belle Époque resort. French *villégiature d'hiver* (winter resort); holiday blocks were named "palais", "palace" or "palazzo", and *immeubles d'agrément* ([Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)). Style, not building type: one dress of stucco, belvederes and iron canopies covers hotels, villas, flats, a casino, an opera and churches.
+English: Riviera Belle Époque resort. French *villégiature d'hiver* (winter resort); holiday blocks were named "palais", "palace" or "palazzo", and *immeubles d'agrément* ([Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)). Style, not building type: one dress of stucco, belvederes and iron canopies covers hotels, villas, flats, a casino, an opera and churches.
 
 ## 2. Regions and period
 
-The winter resort was Nice's main activity from 1760 to 1939, and its listed hotels date from 1835 to 1949 (drop the post-1945 ones) ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)). Nice's own periods are eclecticism 1850–85, Belle Époque 1885–1914, then the 1920s and 1930s ([Nice: guide du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)). France has the Nice sea front and Menton's palace row of 1898–1914 ([culture.gouv.fr: Menton, Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)). Monaco has the Monte-Carlo square of casino, opera and hotel: Charles Garnier's casino of 1878–79, extended in 1889–90 and finished about 1910 ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+The winter resort shaped Nice from 1760 to 1939 ([UNESCO: Nice](https://whc.unesco.org/en/list/1635)), and its historic hotels date from 1835 to 1939 ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)). Nice's own periods are eclecticism 1850–85, Belle Époque 1885–1914, then the 1920s and 1930s ([Nice: guide du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)). France has the Nice sea front and Menton's palace row of 1898–1914 ([culture.gouv.fr: Menton, Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)). Monaco has the Monte-Carlo square of casino, opera and hotel: Charles Garnier's casino of 1878–79, extended in 1889–90 and finished about 1910 ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
 
 ## 3. Building types
 
-- **Palace hotels.** Over 450 historic hotels in Nice, a third still hotels ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
-- **Villas and rental blocks.** Seaside villas, mostly about 1900 ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)), and rental blocks (*immeubles de rapport*) on the planned streets ([Nice AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
-- **Leisure and worship.** Foreign churches, an opera, a casino (the Palais de la Méditerranée) and department stores ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Palace hotels.** Nearly 400 historic hotels stand inside Nice's World Heritage area, a third of them still hotels ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
+- **Villas and rental blocks.** Seaside villas, mostly about 1900 ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)), and rental blocks (*immeubles de rapport*) on the planned streets ([Nice AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Leisure and worship.** Foreign churches, an opera, a casino (the Palais de la Méditerranée) and department stores ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 
 ## 4. Silhouette and roof
 
-- **Skyline.** Belvederes, large roof overhangs, bow windows and loggias ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Skyline.** Belvederes, large roof overhangs, bow windows and loggias ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 - **Palace blocks.** The Negresco: four wings of equal height round an elliptical courtyard under a glass roof, on a lozenge-shaped site ([culture.gouv.fr: Nice, Hôtel Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)); the Régina: domes, colonnades, oriels and a wrought-iron crown ([Architecture de Collection: the Régina](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/)).
 - **Grown in stages.** Menton's Riviera Palace was raised by two storeys and given two towers in 1910–14 ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
 - **Roof dress.** Fish-scale tiles, faience cabochons, decorated ridges and terracotta finials in Nice, 1885–1923 ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
@@ -46,7 +46,7 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 - **Iron and glass.** Curved cast-iron balcony railings, Art Nouveau doors, gates crowned with cartouches or fleurs-de-lys, glass canopies (*marquises*) and winter gardens on iron frames ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
 - **Murals.** Façade murals by Cerutti-Maori on Menton's Riviera Palace ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
 
-**Street furniture:** a double row of palms on the Promenade des Anglais, private beaches and a diving board at La Réserve ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)); at Monte-Carlo the 1865 casino garden with a fountain and palms ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+**Street furniture:** a double row of palms on the Promenade des Anglais, private beaches and a diving board at La Réserve ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)); at Monte-Carlo the 1865 casino garden with a fountain and palms ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
 
 ## 7. Typical proportions
 
@@ -63,7 +63,7 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 
 ## 9. Weathering and vegetation
 
-- **Gardens.** Palms, pines and exotic gardens ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Gardens.** Palms, pines and exotic gardens ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 - **Washes.** Not documented online. Inference: sun-faded washes and salt bloom.
 
 ## 10. Architects and builders
@@ -119,7 +119,7 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 
 ## 13. Sources
 
-- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf): terms, dates, building types, skyline features, promenade, gardens.
+- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf): terms, dates, building types, skyline features, promenade, gardens.
 - [Métropole Nice Côte d'Azur: AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf): 1885–1923 render, colours, sgraffito, ironwork, canopies, roof dress.
 - [Ville de Nice: guide pratique du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice): Nice periods, 1930s colours.
 - [Ministère de la Culture: Nice, Hôtel Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR): plan, style, architect, dates, rooms, listing.

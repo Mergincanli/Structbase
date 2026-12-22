@@ -103,7 +103,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NPC-2 | Boulonnais and Opal Coast stone-and-limewash village | Wissant, Audinghen, Sangatte, Marquise, the heights round Boulogne | May 1940 (Boulogne, Calais); 17 to 30 September 1944 (Boulogne, Cap Gris-Nez, Calais) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:137, 2:285, 3:122, 4:150, 5:165, 6:145, 7:357, 8:111, 9:1056, 10:177, 11:345
+- Words per field (citation URLs removed): 1:137, 2:285, 3:122, 4:150, 5:165, 6:145, 7:357, 8:111, 9:1076, 10:177, 11:345
 - Field 1 (full, links removed):
 
 - **Local names.** The *bocage boulonnais* (the hedged country of the Boulonnais) and the *site des Deux Caps* (the coast of Cap Gris-Nez and Cap Blanc-Nez) ([Atlas NPdC]; [Deux Caps building guide]).
@@ -128,12 +128,12 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ARD-1 | Central Ardenne plateau farm hamlet and crossroads village (Bastogne perimeter) | Bastogne, Noville, Foy, Bizory, Marvie, Champs, Recogne; Éislek variant: Hosingen, Marnach | Bastogne's ring villages, 18 December 1944 to January 1945; the Luxembourg ridge road from 16 December 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Medal of Honor: Allied Assault and Spearhead (2002), Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:249, 8:128, 9:1064, 10:173, 11:703
+- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:260, 8:128, 9:1065, 10:173, 11:702
 - Field 1 (full, links removed):
 
 - **Setting.** No local name for the type was found. Its farm is the *ferme à logis dominant* (a farm whose dwelling outweighs its byre and barn), on a plateau mostly above 500 m where villages shelter at valley heads or on valley slopes, near water ([Haute-Sûre park charter]).
 - **Places and fighting.** Bastogne, its market town, was liberated on 10 September 1944 ([fr.wikipedia: Bastogne]). The ring of villages round it was fought over from the attack on Noville on 18 December ([en.wikipedia: Noville]) to the January 1945 battles for Marvie, Wardin, Mageret, Longvilly and Longchamps ([MacDonald, ch. II]); Foy, Recogne and Rachamps are hamlets of Noville ([fr.wikipedia: Noville])).
-- **Éislek variant.** The ridge farm villages of the *Éislek* (the Oesling, northern Luxembourg), on plateaus of 400–500 m cut by deep valleys ([de.wikipedia: Ösling]), such as Hosingen and Marnach on "Skyline Drive", the American name for the ridge road along the Our, attacked on 16 December 1944 ([en.wikipedia: Battle of Hosingen]; [de.wikipedia: Marnach]). Its valley castle towns belong to ARD-3.
+- **Éislek variant.** The ridge farm villages of the *Éislek* (the Oesling, northern Luxembourg), on plateaus of 400–500 m cut by deep valleys ([de.wikipedia: Ösling]), such as Hosingen and Marnach on "Skyline Drive", the American name for the ridge road along the Our, attacked on 16 December 1944 ([Warfare History Network: Hosingen]; [de.wikipedia: Marnach]). Its valley castle towns belong to ARD-3.
 - **On screen.** Band of Brothers, Medal of Honor: Allied Assault and Spearhead, the early Call of Duty games, Company of Heroes 2: Ardennes Assault and Hell Let Loose all set scenes or maps in this type's places (see the media check).
 
 - Field 2. Buildings: lead-ins: White, not grey; The Bastogne form; Survivors; Not confirmed; Post-war, do not copy; Éislek variant
@@ -272,7 +272,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ALS-1 | Lorraine street-village with usoirs | Prévocourt, Gravelotte, Distroff; Dabo as the forest-valley variant | September to November 1944 (Lorraine campaign, Saverne Gap) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:159, 5:93, 6:134, 7:161, 8:155, 9:1162, 10:166, 11:392
+- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:168, 5:93, 6:134, 7:161, 8:155, 9:1162, 10:166, 11:393
 - Field 1 (full, links removed):
 
 - **Names.** A *village-rue* (street-village), fronted by the *usoir*, the open public strip between façades and roadway ([Wikipedia: Usoir]).
@@ -297,7 +297,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ALS-2 | Alsace wine village of the Vosges foothills | Riquewihr (intact), Kaysersberg, Ammerschwihr, Bennwihr, Mittelwihr, Sigolsheim | December 1944 to February 1945 (Colmar Pocket) | Medium |
 - Reference works matched to this ID in the media table: Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:187, 5:74, 6:122, 7:221, 8:103, 9:1142, 10:179, 11:278
+- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:189, 5:74, 6:122, 7:221, 8:103, 9:1144, 10:179, 11:282
 - Field 1 (full, links removed):
 
 - **Names.** A *village viticole* (wine village) of the Vosges foothills, on the Alsace wine road in the Haut-Rhin ([Wikipedia: Mittelwihr]).
@@ -320,7 +320,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | ALS-3 | Alsace plain and Outre-Forêt half-timbered courtyard-farm village, with Haguenau | Hatten, Rittershoffen, Drusenheim, Jebsheim, Hunspach (intact); Haguenau; Wingen-sur-Moder as the forest-valley variant | January to March 1945 (Nordwind, the Moder front, the Colmar plain) | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1103, 10:177, 11:341
+- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1107, 10:177, 11:341
 - Field 1 (full, links removed):
 
 - **Names and where.** The *maison cour* (courtyard house) farm ([PNR maison cour]) of the Lower Alsace plain round Haguenau, the Outre-Forêt north of its forest ([Wikipedia: Outre-Forêt]), the Rhine-side *ried* (reed country) ([Wikipedia: Bischwiller]) and the Colmar plain.
@@ -347,7 +347,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | RHL-1 | North Eifel ridge-top street village (Hürtgen type), with the Monschau hedge country as a variant | Vossenack, Schmidt, Kommerscheidt, Hürtgen, Großhau, Kesternich; Höfen and Kalterherberg for the hedge variant | September 1944 to February 1945; the villages mainly in November and December 1944 | Medium |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:112, 2:225, 3:138, 4:171, 5:123, 6:97, 7:208, 8:186, 9:1189, 10:170, 11:320
+- Words per field (citation URLs removed): 1:112, 2:228, 3:138, 4:172, 5:123, 6:97, 7:208, 8:189, 9:1193, 10:170, 11:323
 - Field 1 (full, links removed):
 
 - **Terms.** Vossenack is a *Straßendorf* (street village: houses strung along one road) ([KuLaDig: Vossenack church]); the farm is the *Winkelhof* (L-shaped farmstead), "typical of the North Eifel" ([Simmerath list]).
@@ -510,7 +510,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Country house
 - Chapter table row: | BAV-CH | Bavarian country house: the Obersalzberg Landhaus compound and three wider variants | Obersalzberg; villas at Garmisch and Tegernsee; Schloss Hirschberg; Gut Kaltenbrunn; Schloss Wässerndorf | Obersalzberg bombed 25 April and burned 4 May 1945; Wässerndorf burned 5 April 1945 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), The Boy in the Striped Pyjamas (2008), Call of Duty, United Offensive, Call of Duty 2 (2003–2005)
-- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:1088, 10:176, 11:377
+- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:1095, 10:176, 11:377
 - Field 1 (full, links removed):
 
 - **Local terms.** A *Landhaus* (country house) is a detached rural-style house in a garden for a well-off family with servants ([Landhaus])); the *Heimatschutz* (homeland-protection) manner used local materials, wood in the Alps, and in simplified form was the regime's preferred style for housing ([Heimatschutzarchitektur]). A *Gutshof* is an estate farm.

@@ -66,7 +66,7 @@ Data: the `RHL-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 ## 8. Proportions
 
 - **Farm houses.** Two storeys, three to eight window bays on the eaves front; gable-on houses two bays wide ([Linnich list](https://de.wikipedia.org/wiki/Liste_der_Baudenkm%C3%A4ler_in_Linnich)); the T-house front block is single-storey, four or five bays wide ([KuLaDig: Kalkar farm](https://www.kuladig.de/Objektansicht/Drucken/O-49304-20120605-6)).
-- **Hall house and town house.** The older Lower Rhine *Hallenhaus* (hall house) has bays of about 2.5 m, up to ten of them and about 25 m long ([Hallenhaus](https://de.wikipedia.org/wiki/Hallenhaus)); the *Dreifensterhaus* (three-window town house) has a front of 7 to 9 m ([AKNW](https://www.aknw.de/fileadmin/user_upload/AKNW-Broschueren/2016_Regionaltypisches_Bauen_160915_2_FINAL.pdf)).
+- **Hall house and town house.** The older Lower Rhine *Hallenhaus* (hall house) has bays of about 2.5 m, up to ten of them and about 25 m long ([Hallenhaus](https://de.wikipedia.org/wiki/Hallenhaus)); the *Dreifensterhaus* (three-window town house) has a front of 7 to 9 m ([AKNW](https://web.archive.org/web/20240517231113/https://www.aknw.de/fileadmin/user_upload/AKNW-Broschueren/2016_Regionaltypisches_Bauen_160915_2_FINAL.pdf)).
 - **Anti-tank ditch.** Between Puffendorf and Ederen, about 4.6 m wide and 3 m deep (15 and 10 ft) ([MacDonald ch. 22](https://ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-22.html)).
 - **Against the kit.** The 2.5 m hall-house bay is well under the 400 cm kit bay, and a 7 to 9 m town house is about two kit bays wide; no storey height was measured for this type.
 

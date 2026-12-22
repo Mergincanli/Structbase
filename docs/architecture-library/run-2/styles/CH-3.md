@@ -48,7 +48,7 @@ Both Appenzell cantons. The flat-roofed house dates from the 16th century, the c
 - **Shutter boxes.** Parapet panels with applied blind arcades or diamonds; on the side walls the boxes curve out over the windows as rain drips; strong window canopies and corbels of the early 18th century, mostly on the upper floor of the gable front ([AR: Zug- und Fallläden](https://ar.ch/fileadmin/user_upload/Departement_Bildung_Kultur/Amt_fuer_Kultur/Denkmalpflege/Dokumente/Recherche/Recherche_Zug-Falllaeden.pdf)).
 - **No wrap-around balcony.** Unlike many log houses ([de.wikipedia: Appenzellerhaus](https://de.wikipedia.org/wiki/Appenzellerhaus)); Brülisau has a front gallery (*Vorbrugg*) instead ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
 - **Corner pilasters.** On the panelled village fronts ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)).
-- **Inn turrets.** The Ochsen at Gais has a hip roof with an onion turret ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)), the Haus zum Neuen Ochsen a hooded turret (*Haubenturm*) ([KGS sheet 407](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)).
+- **Inn turrets.** The Ochsen at Gais has a hip roof with an onion turret ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)), the Haus zum Neuen Ochsen a hooded turret (*Haubenturm*) ([KGS sheet 407](https://web.archive.org/web/20240901140322/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)).
 
 **Street furniture:** Not documented online for this style.
 
@@ -71,7 +71,7 @@ Both Appenzell cantons. The flat-roofed house dates from the 16th century, the c
 
 ## 10. Architects and builders
 
-Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncertain) ([KGS sheet 407](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)); Johann Konrad Bischofberger, the plan of Heiden's rebuilt centre, 1839–40 ([ISOS 409](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf)); Anton Josef Inauen, the Brülisau house (attribution uncertain) ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
+Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncertain) ([KGS sheet 407](https://web.archive.org/web/20240901140322/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)); Johann Konrad Bischofberger, the plan of Heiden's rebuilt centre, 1839–40 ([ISOS 409](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf)); Anton Josef Inauen, the Brülisau house (attribution uncertain) ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
 
 ## 11. Real examples
 
@@ -129,7 +129,7 @@ Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncerta
 - [ISOS 409: Heiden](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf): the 1838 fire and rebuild, hip roofs, shingled rows, storeys, the planner.
 - [Ballenberg documentation 911 (University of Bern repository): Bauernhaus Brülisau](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf): measured plan, logs, window bands, gallery, white trim, builder, move.
 - [Appenzell Innerrhoden: inventory sheets of building groups](https://ai.ch/feuerschaugemeinde/ortsplanung/aktuelle-planauflagen/revision-ortsplanung-2-auflage/downloads/i-rev-inventarblaetter-baugruppen-kulturobjekte.pdf/download): ochre, brown and umber paint, the Pfauengässli houses, triple windows.
-- [Swiss KGS inventory: sheet 407, Haus zum Neuen Ochsen](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf): the hooded turret and its builder.
+- [Swiss KGS inventory: sheet 407, Haus zum Neuen Ochsen](https://web.archive.org/web/20240901140322/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf): the hooded turret and its builder.
 - [Wikipedia (de): Appenzellerhaus](https://de.wikipedia.org/wiki/Appenzellerhaus): ridge angles, window bands, colours, earliest dated house.
 - [Zurich University of the Arts: polychromy in Appenzell building culture](https://www.zhdk.ch/en/research/ifcar/vera-marke-the-historicity-of-polychromy-in-appenzell-building-culture-23651): oil paint, the 1850–1950 colour study.
 - [Wikipedia (de): Bregenzerwälderhaus](https://de.wikipedia.org/wiki/Bregenzerw%C3%A4lderhaus): the Austrian cousin.

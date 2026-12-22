@@ -17,23 +17,23 @@ Data: the `SP-4` row of [run2_styles.csv](../run2_styles.csv) and its 2 example 
 
 ## 2. Regions and period
 
-- **Built.** Between 1356 and 1367, about 1360 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/); [KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); de.wikipedia's 1332 does not fit the tree-ring date ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
+- **Built.** Between 1356 and 1367, about 1360 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/); [KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); de.wikipedia's 1332 does not fit the tree-ring date ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
 - **Shortened.** From 279 m to 205 m in 1833–1898 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)): 74 m, matching de.wikipedia's "about 75 m" ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)) better than the KGS sheet's 85 m.
 - **Rebuilt twice.** Taken down and rebuilt in 1968/69 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)); burned on 18 August 1993 and reopened on 14 April 1994 ([en.wikipedia: Kapellbrücke](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)). The 1940s bridge was the older, pre-1968 fabric.
 
 ## 3. Building types
 
-- **Bridge and tower.** The Wasserturm served as treasury, archive, prison and interrogation tower ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
+- **Bridge and tower.** The Wasserturm served as treasury, archive, prison and interrogation tower ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
 
 ## 4. Silhouette and roof
 
-- **Gallery.** 28 piers, 20 of wood and 8 of stone, and 27 spans ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)); an open roof truss and a higher parapet on the lake side, from its role in the defences ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
+- **Gallery.** 28 piers, 20 of wood and 8 of stone, and 27 spans ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)); an open roof truss and a higher parapet on the lake side, from its role in the defences ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
 - **Roof.** A gable roof that "comes far down", in a student description without sources ([HSLU student description, 2021](https://blog.hslu.ch/mur-hs21/files/2021/10/Raumbeschreibung-Kappelbruecke_patricia-halter.pdf)); pitch and covering are not documented online, and the panels suggest about 47° (estimate: atan(90 ÷ 82.5) for a 165 × 90 cm panel).
-- **Tower.** Octagonal, of sandstone, with a steep pyramid roof of about 1339 and a timber top storey ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)); 34.5 m tall ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
+- **Tower.** Octagonal, of sandstone, with a steep pyramid roof of about 1339 and a timber top storey ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)); 34.5 m tall ([en.wikipedia](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke)).
 
 ## 5. Facade
 
-- **Panels.** Painted from 1607 (KGS sheet) or 1614 (bridge site) by Hans Heinrich Wägmann ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)) and his sons ([de.wikipedia](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)); 111 hung on the bridge before the fire ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)).
+- **Panels.** Painted from 1607 (KGS sheet) or 1614 (bridge site) by Hans Heinrich Wägmann ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf); [kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)) and his sons ([de.wikipedia](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)); 111 hung on the bridge before the fire ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)).
 
 **Palette:** not documented online beyond sandstone, timber and the painted panels.
 
@@ -53,7 +53,7 @@ Data: the `SP-4` row of [run2_styles.csv](../run2_styles.csv) and its 2 example 
 
 ## 8. Damaged and ruined look
 
-- **The 1993 fire.** Half the bridge burned in ten minutes; roof and bearing beams went, bridgeheads and substructure survived, and the tower's sandstone was pitted up to 20 cm deep; 86 of the 111 panels burned ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)), 85 by the KGS sheet ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
+- **The 1993 fire.** Half the bridge burned in ten minutes; roof and bearing beams went, bridgeheads and substructure survived, and the tower's sandstone was pitted up to 20 cm deep; 86 of the 111 panels burned ([kapellbruecke.com: fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/)), 85 by the KGS sheet ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)).
 
 ## 9. Weathering and vegetation
 
@@ -61,7 +61,7 @@ Data: the `SP-4` row of [run2_styles.csv](../run2_styles.csv) and its 2 example 
 
 ## 10. Architects and builders
 
-Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)), with verses by Cysat and Hans Rudolf Sonnenberg ([KGS 03729](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); Joseph Ritter built the Spreuerbrücke's north part in 1803 ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
+Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke)), with verses by Cysat and Hans Rudolf Sonnenberg ([KGS 03729](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf)); Joseph Ritter built the Spreuerbrücke's north part in 1803 ([de.wikipedia: Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke)).
 
 ## 11. Real examples
 
@@ -83,7 +83,7 @@ Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https:/
 - [kapellbruecke.com: The Chapel Bridge](https://www.kapellbruecke.com/en/chapel-bridge/): dates, length and cuts, 1968/69 rebuild, panel date.
 - [kapellbruecke.com: A landmark is on fire](https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/): the 1993 fire, panels on the bridge, tower sandstone.
 - [kapellbruecke.com: Floral decoration](https://www.kapellbruecke.com/en/stories/floral-decoration-chapel-bridge/): flowers from 1940–1950, boxes from 1978.
-- [KGS inventory sheet 03729: Kapellbrücke and Wasserturm](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf): date, truss, parapets, tower, panels, verses, fire count.
+- [KGS inventory sheet 03729: Kapellbrücke and Wasserturm](https://web.archive.org/web/20230622031739/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_03729_gsk-d.pdf): date, truss, parapets, tower, panels, verses, fire count.
 - [Wikipedia (de): Kapellbrücke](https://de.wikipedia.org/wiki/Kapellbr%C3%BCcke): length, 1835 cut, 1332 date, panel sizes, Wägmann's sons, Cysat's programme.
 - [Wikipedia (en): Kapellbrücke](https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke): piers, spans, tower height, fire and reopening dates.
 - [Wikipedia (de): Spreuerbrücke](https://de.wikipedia.org/wiki/Spreuerbr%C3%BCcke): 1566 rebuild, trusses, panels, chapel, Ritter.

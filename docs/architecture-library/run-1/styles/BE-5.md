@@ -30,13 +30,13 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 ## 4. Silhouette and roof
 
-- **Tall and narrow.** Saint-Cyr's front is 4 m wide and of "extraordinary height" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hôtel Tassel's four-storey front has bow-window openings that "become increasingly large as the floors go up" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Tall and narrow.** Saint-Cyr's front is 4 m wide and of "extraordinary height" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hôtel Tassel's four-storey front has bow-window openings that "become increasingly large as the floors go up" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)).
 - **Asymmetric, offset bays.** At the Hankar House the entrance-and-stair third is set half a storey off the two-thirds of reception rooms; a three-storey box bay on stone corbels forms a fourth-floor balcony, and curving iron columns carry an overhanging roof ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
 - **Roof.** Beyond Hankar's overhanging eaves, roof forms are not documented online.
 
 ## 5. Facade
 
-- **Stone or coloured brick.** Tassel is "white stone with some blue-limestone elements" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)); Saint-Cyr polychrome brick with ornate balustrades on every floor ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hankar "different shades and colours of brick and stone" ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)); Ixelles fronts add metal and *brique émaillée* (glazed brick) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Stone or coloured brick.** Tassel is "white stone with some blue-limestone elements" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)); Saint-Cyr polychrome brick with ornate balustrades on every floor ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hankar "different shades and colours of brick and stone" ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)); Ixelles fronts add metal and *brique émaillée* (glazed brick) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **Iron on show.** Tassel's front columns are iron, with large brackets and exposed rivets, carrying the bay window ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
 - **Glass and tile.** Bow windows, stained-glass door lights and skylights, and ceramic tiles on Old England ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)).
 
@@ -52,7 +52,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 ## 7. Typical proportions
 
-- **Fronts.** Saint-Cyr 4 m wide ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Tassel on a plot "8 m by 27 m", the frontage side not stated, four storeys and 619 m² of floor ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Fronts.** Saint-Cyr 4 m wide ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Tassel on a plot "8 m by 27 m", the frontage side not stated, four storeys and 619 m² of floor ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)).
 - **Sgraffito coats.** A levelling coat of about 10 mm, a dark coat of 10–15 mm and a light coat of 1–2 mm; designs drawn at 1:10 and transferred at full size ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
 - **Not found.** Storey heights and window sizes.
 
@@ -60,7 +60,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 ## 8. Damaged and ruined look
 
-- **Structure.** Tassel is "Solid Construction", with elaborate stone and iron work ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)), and its bay hangs on iron columns ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
+- **Structure.** Tassel is "Solid Construction", with elaborate stone and iron work ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)), and its bay hangs on iron columns ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
 - **How sgraffito fails.** Frost lifts the coats, driving rain pits the surface, and crystallising salts cause crumbling, flaking and cavities ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)); estimate: where the thin light coat flakes, the near-black coat shows as dark patches.
 - **Estimate for a shelled front.** Bent whiplash railings, empty bow-window frames, rust-streaked iron columns and brick backing behind broken stone.
 - **War record.** No war damage to these houses is documented online.
@@ -78,7 +78,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 ## 11. Real examples
 
-- **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)).
   - Maps: [Google Maps: Hôtel Tassel, Rue Paul-Émile Janson 6, Bruxelles](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Tassel,+Rue+Paul-%C3%89mile+Janson+6,+Bruxelles)
   - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files; none dated before 1946)
   - Images: [Google Images: Art Nouveau Hôtel Tassel Bruxelles](https://www.google.com/search?tbm=isch&q=Art+Nouveau+H%C3%B4tel+Tassel+Bruxelles)
@@ -129,7 +129,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 - [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House): asymmetric front, offset stair bay, box bay, iron columns, materials, painted panels, attribution.
 - [Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel): iron columns carrying the bay.
 - [Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House): 4 m front, polychrome brick, wrought iron, restoration.
-- [bdt (Brussels Housing atlas): Hôtel Tassel](https://bdt.degruyter.com/?p=22483): plot, storeys, stone, structure.
+- [bdt (Brussels Housing atlas): Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/): plot, storeys, stone, structure.
 - [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite): sgraffito coats, decay, artists, school example.
 - [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade): black and light mortars, water glass, gold leaf, placement, motifs, the 1882 front, Cauchie on rue des Francs.
 - [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): glazed brick, Hankar and Horta addresses.

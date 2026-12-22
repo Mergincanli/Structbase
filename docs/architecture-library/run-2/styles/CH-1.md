@@ -53,7 +53,7 @@ Bern's old town on its peninsula in the Aare, with about six kilometres of arcad
 
 ## 7. Typical proportions
 
-- **Plots and streets.** Founding plots (*Hofstätten*) of 100 × 60 Swiss feet (*Fuss*), streets up to 90 *Fuss* or 27 m ([KGS sheet 09554](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf)); estimate: 27 m ÷ 90 = 0.30 m a foot, so a plot was about 30 × 18 m.
+- **Plots and streets.** Founding plots (*Hofstätten*) of 100 × 60 Swiss feet (*Fuss*), streets up to 90 *Fuss* or 27 m ([KGS sheet 09554](https://web.archive.org/web/20250426133446/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf)); estimate: 27 m ÷ 90 = 0.30 m a foot, so a plot was about 30 × 18 m.
 - **Arcade depth.** The Gerechtigkeitsgasse narrowed from about 26 m to 18 m when the arcades were built ([en.wikipedia: Gerechtigkeitsgasse](https://en.wikipedia.org/wiki/Gerechtigkeitsgasse)); estimate: arcades about 4 m deep, one bay.
 - **Plinth.** At least 45 cm ([Bern sheet 08](https://www.bern.ch/themen/planen-und-bauen/baubewilligung/unesco-managementplan-praxisblaetter-architektur/praxisblaetter-architektur-unesco-managementplan/08_Praxisblatt_Lauben_und_Schaufenster.pdf/at_download/file)).
 - **Not found.** Arcade height and span, storey heights, roof pitch, wall thickness, frontages.
@@ -134,7 +134,7 @@ Hans Gieng carved most fountain figures in the 1540s, and Niklaus Hebler and Lud
 - [City of Bern: UNESCO practice sheet 01, Fenster](https://www.bern.ch/themen/planen-und-bauen/baubewilligung/unesco-managementplan-praxisblaetter-architektur/praxisblaetter-architektur-unesco-managementplan/01_Praxisblatt_Fenster.pdf/download): timber windows and glazing bars.
 - [City of Bern: council report on the arcade storeys](https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/zwei-teilrevisionen-der-bauordnung-verabschiedet/dokumente/stadtratsvortrag-teilrevision-bauordnung-1.pdf/download): once-closed arcade fronts and fold-down counters.
 - [Bern building inventory: Obere Altstadt](https://bkm-bauinv.bern.ch/gruppen/obere-altstadt.pdf): front periods, storey counts, addresses, construction, the 1575 fire.
-- [Swiss KGS inventory: sheet 09554, Altstadt Bern](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf): founding plots and street widths.
+- [Swiss KGS inventory: sheet 09554, Altstadt Bern](https://web.archive.org/web/20250426133446/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf): founding plots and street widths.
 - [Wikipedia (de): Berner Sandstein](https://de.wikipedia.org/wiki/Berner_Sandstein): stone colour, rebuilding in stone, weathering.
 - [Wikipedia (de): Altstadt von Bern](https://de.wikipedia.org/wiki/Altstadt_von_Bern): six kilometres of arcades, the 1405 fire.
 - [Wikipedia (en): Old City of Bern](https://en.wikipedia.org/wiki/Old_City_of_Bern): towers, fountains, architects.

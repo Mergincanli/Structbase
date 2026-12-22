@@ -33,12 +33,12 @@ In Lille this is the *style lillois* ("Lille style") ([VPAH](https://vpah-hauts-
 - **Row houses.** Fourteen houses in one design at the Rang du Beauregard ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
 - **Exchange.** The Vieille Bourse: 24 identical houses in four galleries round a courtyard ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
 - **Guardhouse.** The Grand'Garde ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
-- **Town house.** Lille-area houses between party walls, three or four levels high ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Town house.** Lille-area houses between party walls, three or four levels high ([IPAP](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
 
 #### 4. Silhouette and roof
 
 - **Skyline.** Rows of "tall, narrow gables" ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)); no source gives the Lille roof form, pitch or covering.
-- **Height and dormers.** About 18 m to the Beauregard roof, a crowd-sourced estimate ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); one or two dormers per town house ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Height and dormers.** About 18 m to the Beauregard roof, a crowd-sourced estimate ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); one or two dormers per town house ([IPAP](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
 - **Tower piece.** The Vieille Bourse's campanile, topped by Mercury ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
 - **Tournai.** Slate with three pedimented dormers over a cornice on mutules (small block brackets), or tile ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01); [Tournai inventory 0661](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01)).
 
@@ -60,7 +60,7 @@ In Lille this is the *style lillois* ("Lille style") ([VPAH](https://vpah-hauts-
 
 #### 7. Typical proportions
 
-- **Plots.** 4–7 m wide and 10–20 m or more deep ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Plots.** 4–7 m wide and 10–20 m or more deep ([IPAP](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
 - **Beauregard.** About 18 m over five levels ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); the brochure's "three storeys" probably leaves out the ground floor and attic (inference).
 
 **Kit fit:** About 3.6 m a level (estimate: 18 ÷ 5), close to 350 cm. Two bays on a 4–7 m plot are 2.0–3.5 m each (estimate: 4 ÷ 2 to 7 ÷ 2), so use a narrow bay of about 350 cm. Window sizes and wall thickness: measure on the place du Théâtre.
@@ -82,7 +82,7 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 #### 11. Real examples
 
-- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687 by Simon Vollant; fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
+- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687, built by Simon Vollant to Julien Destrée's plans ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
   - Maps: {{MAPS: Rang du Beauregard, place du Théâtre, Lille}}
   - Commons: [Commons: Rang de Beauregard](https://commons.wikimedia.org/wiki/Category:Rang_de_Beauregard) (category, 13 files and 3 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: style lillois Rang du Beauregard Lille}}
@@ -135,7 +135,7 @@ Not documented online for this style; dated photographs from before the 1989–1
 - [Walloon heritage inventory: 57081-INV-0661-01, 21–23 rue des Jésuites, Tournai](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01): mixed walls, whitewash, string courses, quoins, tile roofs.
 - [Wikipedia (fr): Vieille Bourse de Lille](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille): 24 houses, galleries, campanile, ornament, Destrée, restorations.
 - [Wikipedia (fr): Vieux-Lille](https://fr.wikipedia.org/wiki/Vieux-Lille): house families, the 1670 extension, restoration.
-- [Métropole européenne de Lille: PLU heritage inventory (IPAP)](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf): plot sizes, levels and dormers of the Lille-area town house.
+- [Métropole européenne de Lille: PLU heritage inventory (IPAP)](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf): plot sizes, levels and dormers of the Lille-area town house.
 - [pss-archi (crowd-sourced): Rang du Beauregard](https://www.pss-archi.eu/immeubles/FR-59350-3258.html): five levels, about 18 m, Vollant after Destrée.
 - [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse): photo category.
 - [Guillerme, PIARC 2007](https://proceedings-paris2007.piarc.org/ressources/files/4/HS283-Guillerme-F.pdf), [Wikipedia (fr): Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e), [Wikipedia (fr): Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres), [Wikipedia (nl): Kassei](https://nl.wikipedia.org/wiki/Kassei), [Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html): street furniture, as cited in Run 4's common chapter.
@@ -158,7 +158,7 @@ The sources' terms: *fosse* (pit), *chevalement* (headframe), *terril* (spoil he
 - **France.** The Nord–Pas-de-Calais basin, about 120 km long, with 600 shafts and 18 companies in 1939 ([Mission Bassin Minier](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf)).
 - **Belgium.** Bois-du-Luc and Bois du Cazier in Hainaut, Blegny and Cheratte near Liège ([Major Mining Sites of Wallonia](https://en.wikipedia.org/wiki/Major_Mining_Sites_of_Wallonia); [AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)).
 - **Housing periods.** *Corons* 1800–1890, paired-house estates 1890–1939, garden cities 1904–1939 ([Mission Bassin Minier](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf)); another guide starts the first two in 1820 and 1860 ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)).
-- **Rebuilt after 1918.** The occupied part of the French basin was rebuilt to the same design (*à l'identique*) by 1925 ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf); [CHM Lewarde](https://www.chm-lewarde.com/wp-content/uploads/2019/02/catalogue-paysage-aneanti.pdf)); Lens's cités date from 1921–27, Cité 1 rebuilt "almost identically" ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+- **Rebuilt after 1918.** The occupied part of the French basin was rebuilt to the same design (*à l'identique*) by 1925 ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf); [CHM Lewarde](https://www.chm-lewarde.com/wp-content/uploads/2019/02/catalogue-paysage-aneanti.pdf)); Lens's cités date from 1921–27, Cité 1 rebuilt "almost identically" ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
 
 #### 3. Building types
 
@@ -175,7 +175,7 @@ The sources' terms: *fosse* (pit), *chevalement* (headframe), *terril* (spoil he
 
 #### 5. Facade
 
-- **Terrace rows.** Repetitive brick fronts on straight paved streets ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)); in Lens, bare or rendered brick with white-painted sills and lintels, one storey later raised, three-storey central pavilions ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+- **Terrace rows.** Repetitive brick fronts on straight paved streets ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)); in Lens, bare or rendered brick with white-painted sills and lintels, one storey later raised, three-storey central pavilions ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
 - **Garden cities.** White-brick bands, red-and-white patterns, relief faux half-timbering, sometimes blue glazed brick ([Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
 - **Pithead.** Concrete-and-brick machine hall; baths with a Flemish-style stepped gable ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
 
@@ -186,7 +186,7 @@ The sources' terms: *fosse* (pit), *chevalement* (headframe), *terril* (spoil he
 - **House trim.** Relief cornices and friezes, cement faux half-timbering and joints struck with an iron ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)); half-moon porches forming an alcove ([Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
 - **Landmarks.** Twisted brick chimneys and a slate spire on the Clochette parish hall ([La Clochette](https://www.bassinminier-patrimoinemondial.org/wp-content/uploads/2015/03/Le-quartier-de-la-Clochette.pdf)).
 
-**Street furniture:** low concrete rails (*lisses basses en béton*) with hedges between gardens and street, lean-to sheds for hens and tools, mine railways on embankments and subsidence ponds ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf); [Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf); [ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)).
+**Street furniture:** low concrete rails (*lisses basses en béton*) with hedges between gardens and street, lean-to sheds for hens and tools, mine railways on embankments and subsidence ponds ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf); [Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf); [ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)).
 
 #### 7. Typical proportions
 
@@ -217,7 +217,7 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
   - Maps: {{MAPS: Base 11/19, Loos-en-Gohelle}}
   - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
   - Images: {{IMAGES: chevalement fosse 11/19 Loos-en-Gohelle}}
-- **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+- **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
   - Maps: {{MAPS: Cité 2, Lens}}
   - Commons: [Commons: Cité n° 2 de Lens (Lens)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_n%C2%B0_2_de_Lens_%28Lens%29) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: coron cité 2 Lens}}
@@ -262,7 +262,7 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
 
 - [ICOMOS: evaluation of the Nord–Pas-de-Calais Mining Basin (French)](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf): terms, materials, company buildings, rebuild to the same design, 1940.
 - [VPAH Hauts-de-France: brochure on the 11/19 base](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf): headframe size and build, pithead buildings, heaps, post-war parts.
-- [Ville de Lens: planning rules, Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf): cités, rebuild dates, storeys, finishes, concrete rails.
+- [Ville de Lens: planning rules, Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf): cités, rebuild dates, storeys, finishes, concrete rails.
 - [Ville de Douai: mining OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf): Aniche cités, brick patterns, porches.
 - [Porte du Hainaut: guide UNESCO](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf): housing types, roofs, brick decoration, row lengths, sheds, Anzin.
 - [Mission Bassin Minier: booklet](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf): basin size, shafts, companies, housing periods.
@@ -306,12 +306,12 @@ The landscape of the *minette*, an oolitic iron ore mined from hillside gallerie
 - **Other halls.** A metal barrel vault on the gas-turbine hall, round-arched brick gables on the foundry halls, a mansard nave with lean-to aisles on the 1913 workshop ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
 - **Towers.** A spherical tank on an octagonal steel lattice (1920) and a concrete cooling cylinder (1937) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
 - **Longwy.** Pitched, hipped, sawtooth, curved and lantern roofs on exposed metal frames ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
-- **Housing.** Briey miners' terraces under two pitches of terracotta tile ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)); at Hagondange, broken roof pitches and Baroque-style pediments on curved streets laid out after Camillo Sitte ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+- **Housing.** Briey miners' terraces under two pitches of terracotta tile ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)); at Hagondange, broken roof pitches and Baroque-style pediments on curved streets laid out after Camillo Sitte ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
 
 #### 5. Facade
 
 - **Works.** Red-brown brick (1871), red brick panels with window bands in steel frames, concrete frames with brick infill (about 1913) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); sand-lime brick, limestone, rubble and render at Longwy ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
-- **Miners' house.** Ground floor, one upper floor and an attic; rendered limestone rubble or brick with plinth and cornice; timber windows taller than wide with two casements and shutters ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+- **Miners' house.** Ground floor, one upper floor and an attic; rendered limestone rubble or brick with plinth and cornice; timber windows taller than wide with two casements and shutters ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
 
 **Palette:** red-brown and red brick, a green tank on a grey lattice, sand-lime brick and render ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf); [POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)); house render colours are not given.
 
@@ -325,14 +325,14 @@ The landscape of the *minette*, an oolitic iron ore mined from hillside gallerie
 #### 7. Typical proportions
 
 - **Works.** Mill halls about 280 m long (hall 4 about 320 m) and 30 m wide, in 20 bays of 14 m; cooling tower over 20 m high and 25 m across ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
-- **Miners' house.** Rubble walls 50 cm thick; four rooms in 65 m² ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+- **Miners' house.** Rubble walls 50 cm thick; four rooms in 65 m² ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
 
 **Kit fit:** A 14 m frame bay is 3.5 kit bays (14 ÷ 4), so clad it in 350 or 700 cm panels, and add a tall industrial wall module (eaves heights were not found). The house is about 32 m² a floor (estimate: 65 ÷ 2), one to two bays wide, and its 50 cm wall needs a deeper-reveal variant of the 40 cm kit wall.
 
 #### 8. Damaged and ruined look
 
 - **Wars.** Germany mined Briey throughout 1914–18 ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)), and Uckange was largely rebuilt after 1918 ([Memotransfront: Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf)); in 1944 some mines became underground factories, Tiercelet making V1 flying bombs ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)). Physical war damage to the works was not found.
-- **Layers.** Brick panels in steel frames and concrete frames with brick infill ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); cement render over rubble in the houses ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+- **Layers.** Brick panels in steel frames and concrete frames with brick infill ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); cement render over rubble in the houses ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
 
 #### 9. Weathering and vegetation
 
@@ -393,7 +393,7 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
 - [POP (Mérimée): PA00135420, Uckange steelworks](https://pop.culture.gouv.fr/notice/merimee/PA00135420): campaigns 1890–1969 and protected parts.
 - [POP (Mérimée): IA00079829, Longwy works at Mont-Saint-Martin](https://pop.culture.gouv.fr/notice/merimee/IA00079829): dates, materials, roof forms.
 - [Académie de Nancy-Metz: teachers' dossier on the Neufchef iron mine](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf): terms, mine counts, wagons, both wars.
-- [Proreno: the Lorraine miners' house](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf): walls, roof, windows, size.
+- [Proreno: the Lorraine miners' house](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf): walls, roof, windows, size.
 - [Memotransfront (Saarland University): Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf): works town, Sitte layout, Wilhelmine style, counts.
 - [Memotransfront (Saarland University): Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf): 1920–30 rebuilding.
 - [Ville d'Esch-sur-Alzette: architectural walk](https://citylife.esch.lu/wp-content/uploads/sites/3/2018/02/promenade_architecturale_esch.pdf): Maison Sichel reliefs.
@@ -677,7 +677,7 @@ French *maison lorraine*, lining a *village-rue* ("street-village") ([Usoirs gui
 
 #### 2. Regions and period
 
-- **France.** Most of Lorraine ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); the low hollow-tile roof reaches east to about Saint-Avold and Sarrebourg ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)).
+- **France.** Most of Lorraine ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); the low hollow-tile roof reaches east to about Saint-Avold and Sarrebourg ([Maisons Paysannes](https://web.archive.org/web/20260509201851/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)).
 - **Germany (Saarland).** The Saargau and the land north-west of Merzig ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); further north, as in south-east and east Luxembourg, stands the south-west German *Einhaus* instead ([KuLaDig KLD-252664](https://www.kuladig.de/Objektansicht/Drucken/KLD-252664); [memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
 - **Belgium (Gaume).** Row villages with usoirs, such as Lamorteau, Ethe-Belmont and Chantemelle, with houses of the 18th–19th centuries ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)); Wallonia's rural building rules keep a "Lorraine" zone ([Wallonia: RGBSR list](https://lampspw.wallonie.be/dgo4/site_thema/index.php/dossier/listing/RGBSR/RGBSR.pdf)).
 - **Dates.** Villages were replanned along straight streets after 1648, with knee-wall storeys from the 18th century ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); machine tiles came in the late 19th century ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); Bioncourt was rebuilt after 1918 on the old plan, in brick with metal lintels ([CAUE Moselle](https://core.ac.uk/download/15520754.pdf)).
@@ -690,18 +690,18 @@ French *maison lorraine*, lining a *village-rue* ("street-village") ([Usoirs gui
 #### 4. Silhouette and roof
 
 - **Row.** Ridge and eaves along the street, houses joined in a continuous row ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)) under two symmetrical slopes ([DRAC Grand Est](https://www.culture.gouv.fr/en/mc/content/download/61893/file/Implantation%20et%20volum%C3%A9trie.pdf?version=3)), with gable walls longer than the street front ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)).
-- **Pitch, two figures.** About 20–25° ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)), or under a 30% slope (about 17°) in the Meuse ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)).
-- **Covering.** Hollow tiles (*tuiles creuses*) ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)); half-round "Mönch" and "Nonne" tiles in the Saarland ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); slate or tile in the Gaume ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+- **Pitch, two figures.** About 20–25° ([Maisons Paysannes](https://web.archive.org/web/20260509201851/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)), or under a 30% slope (about 17°) in the Meuse ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)).
+- **Covering.** Hollow tiles (*tuiles creuses*) ([Maisons Paysannes](https://web.archive.org/web/20260509201851/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)); half-round "Mönch" and "Nonne" tiles in the Saarland ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)); slate or tile in the Gaume ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
 - **Knee wall.** A half-storey (*Drempel*) with small vent hatches above the upper windows ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)).
-- **Roof parts.** Street gutter, masonry chimney and a glazed pyramid skylight (*flamande*) over the middle kitchen ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)).
+- **Roof parts.** Street gutter, masonry chimney and a glazed pyramid skylight (*flamande*) over the middle kitchen ([DREAL Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)).
 
 #### 5. Facade
 
-- **Walls.** Rendered rubble on a dressed-stone plinth ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); sandstone or limestone surrounds "picked out in relief and colour" ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)).
+- **Walls.** Rendered rubble on a dressed-stone plinth ([DREAL Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); sandstone or limestone surrounds "picked out in relief and colour" ([en.wikipedia: Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house)).
 - **Doors.** A carriage gate, often arched; a monumental barn door; a lower stable door; a small kitchen door ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); Saarland barn arches have keystones ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)).
-- **Windows.** Timber, taller than wide, small-paned, with wooden shutters ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); Gaume fronts add a poultry hatch and a window for passing in sheaves ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
+- **Windows.** Timber, taller than wide, small-paned, with wooden shutters ([DREAL Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); Gaume fronts add a poultry hatch and a window for passing in sheaves ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
 
-**Palette:** off-white or cream lime render on the street front in the Saarland ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)), off-white ochre in the Gaume ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)), ochre-tinted or limewashed with bright doors in the Meuse ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)); pink sandstone in the Vosges, ochre Jaumont stone round Metz ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); tiles yellow to orange-red in the west, an even red in the east ([Maisons Paysannes](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)).
+**Palette:** off-white or cream lime render on the street front in the Saarland ([memotransfront](https://www.memotransfront.uni-saarland.de/pdf/bauernhaustypen.pdf)), off-white ochre in the Gaume ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)), ochre-tinted or limewashed with bright doors in the Meuse ([Meuse Grand Sud](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf)); pink sandstone in the Vosges, ochre Jaumont stone round Metz ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); tiles yellow to orange-red in the west, an even red in the east ([Maisons Paysannes](https://web.archive.org/web/20260509201851/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%206%20La%20tuile%20creuse%20de%20Lorraine.pdf)).
 
 #### 6. Signature details
 
@@ -716,7 +716,7 @@ French *maison lorraine*, lining a *village-rue* ("street-village") ([Usoirs gui
 - **Bays.** 4–5 m wide and 15–20 m deep, three to a farm, so a 12–15 m front ([Ferme lorraine sheet](https://static1.squarespace.com/static/6234c8b8a6088153a743dd5c/t/6255b535fe72663bfb12c636/1649784121586/L185_A2_PDF+NOUVELLE+VAGUE+SUR+LA+FERME+LORRAINE.pdf)).
 - **Plots.** About 17 m by 150–200 m for a big farmer, 8.5 m by 70–100 m for a day labourer ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)).
 - **Usoir.** 3–7 m deep ([fr.wikipedia: Usoir](https://fr.wikipedia.org/wiki/Usoir)), up to 20 m in eastern villages ([PNR maison bloc](https://parc-vosges-nord.fr/01-maisonbloc)).
-- **Height.** Two storeys, with 50 cm walls in a Meuse example ([DREAL Lorraine](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); a late-17th-century timber-framed house at Hambach is about 5 m high for two floors, with ceilings of about 2.20 m ([Hambach](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2014/01/Hambach-description-de-la-maison.pdf)).
+- **Height.** Two storeys, with 50 cm walls in a Meuse example ([DREAL Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf)); a late-17th-century timber-framed house at Hambach is about 5 m high for two floors, with ceilings of about 2.20 m ([Hambach](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2014/01/Hambach-description-de-la-maison.pdf)).
 
 **Kit fit:** Eaves height and barn-door size were not found. Inference: a 4–5 m bay is about one kit bay, so a farm is three kit bays wide and four to five deep (15–20 m ÷ 4 m); storeys of about 250 cm (5 m ÷ 2) need a low-storey variant; 50 cm walls need deeper reveals; the usoir is one to two kit bays deep.
 
@@ -790,8 +790,8 @@ Anonymous masons, named with the year on Saarland door lintels ([memotransfront]
 - [Wikipedia (en): Lorraine house](https://en.wikipedia.org/wiki/Lorraine_house): row and ridge, plan, knee wall, coloured surrounds.
 - [Wikipedia (fr): Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain): deep plan, doors, ramée, local stones, machine tiles, plots, Hemmersdorf.
 - [CAUE de la Moselle and Collège de Delme: villages of the Delme area](https://core.ac.uk/download/15520754.pdf): ranks, Prévocourt, Bioncourt, Lemoncourt, war losses, ducal replanning.
-- [DREAL Lorraine: ferme lorraine typology sheet](https://proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf): walls, plinth, windows, roof parts, flamande, two storeys, 50 cm walls.
-- [Maisons Paysannes de France: La tuile creuse de Lorraine](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%206%20La%20tuile%20creuse%20de%20Lorraine.pdf): pitch, tile colours, tile boundary.
+- [DREAL Lorraine: ferme lorraine typology sheet](https://media.proreno.fr/storage/media/shares/pdf/00535/1-fiche-lorraine-web.pdf): walls, plinth, windows, roof parts, flamande, two storeys, 50 cm walls.
+- [Maisons Paysannes de France: La tuile creuse de Lorraine](https://web.archive.org/web/20260509201851/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%206%20La%20tuile%20creuse%20de%20Lorraine.pdf): pitch, tile colours, tile boundary.
 - [Meuse Grand Sud: Faire durer les façades rurales meusiennes](https://www.meusegrandsud.fr/fileadmin/user_upload/mediatheque/agglo/Faire_durer_les_facades_rurales_meusiennes.pdf): Meuse roof slope, render and door colours.
 - [Nouvelle vague sur la ferme lorraine (architecture project sheet)](https://static1.squarespace.com/static/6234c8b8a6088153a743dd5c/t/6255b535fe72663bfb12c636/1649784121586/L185_A2_PDF+NOUVELLE+VAGUE+SUR+LA+FERME+LORRAINE.pdf), [Maisons Paysannes de Lorraine: Hambach](https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2014/01/Hambach-description-de-la-maison.pdf), [PNR des Vosges du Nord: La maison bloc](https://parc-vosges-nord.fr/01-maisonbloc) and [PNR des Vosges du Nord: Les abords](https://parc-vosges-nord.fr/13-abords): bay size, height and ceilings, eastern usoirs, orchards, as cited in Run 4's Alsace-Lorraine chapter.
 - [DRAC Grand Est: Implantation et volumétrie](https://www.culture.gouv.fr/en/mc/content/download/61893/file/Implantation%20et%20volum%C3%A9trie.pdf?version=3): symmetrical slopes, unfenced usoirs.

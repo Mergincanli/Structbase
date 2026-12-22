@@ -25,7 +25,7 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 ## 3. Building types
 
 - **Dwelling with a storage attic.** No. 17 was "one large room plus an attic used for storage" ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
-- **Warehouse.** Peitavas iela 10's warehouse has cargo-receiving doors (*kravas pieņemšanas durvis*) and stands beside an office building in use since 1870 ([izsoles.ta.gov.lv: technical surveys, Peitavas iela 10](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse.** Peitavas iela 10's warehouse has cargo-receiving doors (*kravas pieņemšanas durvis*) and stands beside an office building in use since 1870 (izsoles.ta.gov.lv: technical surveys, Peitavas iela 10 (page since removed)).
 - **Houses and warehouses in one block.** The Vecpilsētas iela group (field 11).
 - **Merchants' hall.** The House of the Blackheads, built in 1334 as a warehouse and meeting place for merchants, Riga's biggest public building ([Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga))).
 - **Gate and barracks.** The Swedish Gate of 1698, the only surviving town gate, and Jacob's Barracks (18th century) on the old wall line ([Live Riga](https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t)).
@@ -34,13 +34,13 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 - **Three gables side by side.** No. 17 has a Gothic crow-stepped gable, No. 19 shows Dutch Mannerist influence and No. 21 is a "narrow Baroque building" ([Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga)).
 - **Mannerist showpiece.** Most of the House of the Blackheads' Mannerist ornament came from early-17th-century works ([Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga))).
-- **Warehouse roof.** At Peitavas iela 10 a two-pitch roof (*divslīpju jumts*) runs between brick gables at both ends under clay pantiles (*māla kārniņi*); the office building has sheet metal ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse roof.** At Peitavas iela 10 a two-pitch roof (*divslīpju jumts*) runs between brick gables at both ends under clay pantiles (*māla kārniņi*); the office building has sheet metal (Peitavas iela 10 surveys (page since removed)).
 - **Clay to the street, metal to the yard.** Smilšu iela 7, a later five-storey house, has clay tiles (*māla dakstiņi*) on its street roofs and sheet metal towards the courtyard ([izsoles.ta.gov.lv: technical survey, Smilšu iela 7](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
 - **Not documented online.** Roof pitch, dormers and chimneys.
 
 ## 5. Facade
 
-- **Walls.** Brick (*ķieģeļu mūris*) on footings of split dolomite stones in lime mortar, with lime-sand render (*kaļķa smilšu javas apmetums*), at Peitavas iela 10 ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)); brick with lime-cement render, thicker on the lower storeys, at Smilšu iela 7 ([Smilšu iela 7 survey](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
+- **Walls.** Brick (*ķieģeļu mūris*) on footings of split dolomite stones in lime mortar, with lime-sand render (*kaļķa smilšu javas apmetums*), at Peitavas iela 10 (Peitavas iela 10 surveys (page since removed)); brick with lime-cement render, thicker on the lower storeys, at Smilšu iela 7 ([Smilšu iela 7 survey](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
 - **Not documented online.** Storey counts and window sizes of the gabled houses, and any paint colour: no paint research was found for any Old Riga house.
 
 **Palette:** reading of the sources: lime render over brick in an undocumented colour, red-brown clay pantiles to the street, grey sheet metal to the yards, rough dolomite stone at the footings.
@@ -57,9 +57,9 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 ## 7. Typical proportions
 
-- **Warehouse storeys.** 2.20, 2.20, 2.15 and 2.10 m for storeys 2 to 5 at Peitavas iela 10, not stated whether clear or floor to floor ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse storeys.** 2.20, 2.20, 2.15 and 2.10 m for storeys 2 to 5 at Peitavas iela 10, not stated whether clear or floor to floor (Peitavas iela 10 surveys (page since removed)).
 - **Walls.** 64–90 cm in the warehouse, about 51–88 cm in the office building (same); inner walls about 50 cm at Smilšu iela 7 ([Smilšu iela 7 survey](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)).
-- **Timbers.** Joists of 34 × 34 and 20 × 37 cm on 40 × 40 cm posts, 5 cm boards; rafters of 20 × 25 cm at 85–90 cm centres ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Timbers.** Joists of 34 × 34 and 20 × 37 cm on 40 × 40 cm posts, 5 cm boards; rafters of 20 × 25 cm at 85–90 cm centres (Peitavas iela 10 surveys (page since removed)).
 - **Not documented online.** Gable widths, storeys of the gabled houses, roof pitch.
 
 **Kit fit:** warehouse storeys are far below 350 cm. Estimate: if 2.20 m is clear, floor to floor is about 2.20 + 0.37 (joist) + 0.05 (boards) ≈ 2.62 m, so four warehouse floors (4 × 262.5 = 1,050 cm) match three kit storeys (3 × 350 = 1,050 cm): a 262.5 cm "warehouse storey" piece meets the grid every third kit storey. The 40 cm kit wall is too thin here: give openings 60–90 cm reveals. Gable widths are unmeasured: borrow PL-2's narrow-bay estimate or measure the Three Brothers before fitting gables to the 400 cm bay.
@@ -89,7 +89,7 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
   - Maps: [Google Maps: Mazā Pils iela 17, Rīga](https://www.google.com/maps/search/?api=1&query=Maz%C4%81+Pils+iela+17,+R%C4%ABga)
   - Commons: [Commons: Three Brothers (Riga)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Riga%29) (category, 95 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga gabled house Three Brothers Mazā Pils iela](https://www.google.com/search?tbm=isch&q=Old+Riga+gabled+house+Three+Brothers+Maz%C4%81+Pils+iela)
-- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7); its date is uncertain (the survey says "1750", probably a typo), a 1960s floor layer is noted and no war damage is recorded ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
+- **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7), part of regional monument No. 6592, "dwelling house and warehouse" ([VNĪ: monument instructions](https://sludinajumi.vni.lv/uploads/2025/05/Arhitekturas_pieminekla_noradijumi_6592.pdf)). Its date is uncertain: the survey made for its auction, since taken offline, said "1750", probably a typo; it noted a 1960s floor layer and no war damage.
   - Maps: [Google Maps: Peitavas iela 10, Rīga](https://www.google.com/maps/search/?api=1&query=Peitavas+iela+10,+R%C4%ABga)
   - Commons: [Commons: Peitavas iela](https://commons.wikimedia.org/wiki/Category:Peitavas_iela) (category, 19 files and 2 subcategories; none dated before 1946; the street, not this warehouse) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Old Riga warehouse Peitavas iela](https://www.google.com/search?tbm=isch&q=Old+Riga+warehouse+Peitavas+iela)
@@ -132,7 +132,7 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
 
 ## 13. Sources
 
-- [izsoles.ta.gov.lv: technical surveys of Peitavas iela 10](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf): walls, footings, render, gables, pantiles, timbers, storey heights and cargo doors of a warehouse.
+- izsoles.ta.gov.lv: technical surveys of Peitavas iela 10 (page since removed): walls, footings, render, gables, pantiles, timbers, storey heights and cargo doors of a warehouse.
 - [oldlvi.lu.lv: Mintaurs, the Monuments Board's work (LVIZ 2013/2)](https://oldlvi.lu.lv/lv/LVIZ_2013_files/2numurs/M_Mintaurs_Piemineklu_valdes_darbs_LVIZ_2013_2.pdf): interwar restyling, the June 1941 damage and its counts, the 1941–44 shells, October 1944.
 - [Wikipedia: Three Brothers, Riga](https://en.wikipedia.org/wiki/Three_Brothers,_Riga): dates, gable types, portal, storage attic, the 1955–57 restoration.
 - [Wikipedia: House of the Blackheads (Riga)](https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)): the hall of 1334, Mannerist ornament, Volz's sculptures, the 1941 ruin, 1948 demolition and 1996–2000 rebuild.

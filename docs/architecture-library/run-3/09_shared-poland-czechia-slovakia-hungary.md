@@ -363,7 +363,7 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
   - Maps: [Google Maps: Zálešná, Zlín](https://www.google.com/maps/search/?api=1&query=Z%C3%A1le%C5%A1n%C3%A1,+Zl%C3%ADn)
   - Commons: [Commons: Zálešná I](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_I) (category, 3 files and 1 subcategory; none dated before 1946) · [Commons: Zálešná VI](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_VI) (category, 1 file; none dated before 1946) · [Commons: Zálešná X](https://commons.wikimedia.org/wiki/Category:Z%C3%A1le%C5%A1n%C3%A1_X) (category, 1 file; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: baťovské domky Zálešná Zlín](https://www.google.com/search?tbm=isch&q=ba%C5%A5ovsk%C3%A9+domky+Z%C3%A1le%C5%A1n%C3%A1+Zl%C3%ADn)
-- **Baťa works and Námestie práce, Partizánske (Slovakia)**. Factories 40, 41, 60 and 61 and the town of 1938–43, "a well-preserved and highly liveable instance of an original Baťa Company garden city" ([Register architektúry: Partizánske](https://register-architektury.sk/en/objekt/250-batove-zavody)).
+- **Baťa works and Námestie práce, Partizánske (Slovakia)**. The factory, its first three-storey hall built in 1939, and the town of 1938–43, "a well-preserved and highly liveable instance of an original Baťa Company garden city" ([Register architektúry: Partizánske](https://register-architektury.sk/en/objekt/250-batove-zavody)).
   - Maps: [Google Maps: Baťove závody, Partizánske](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5ove+z%C3%A1vody,+Partiz%C3%A1nske)
   - Commons: [Commons: Partizánske](https://commons.wikimedia.org/wiki/Category:Partiz%C3%A1nske) (category, 16 files; none dated before 1946) (for the town, not the works; pick photographs from before 1945)
   - Images: [Google Images: Baťa company town Partizánske](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+company+town+Partiz%C3%A1nske)
@@ -494,7 +494,7 @@ Anonymous village builders. The board gables were made by carpenters from Kozár
   - Maps: [Google Maps: Herencsény](https://www.google.com/maps/search/?api=1&query=Herencs%C3%A9ny)
   - Commons: [Commons: Herencsény](https://commons.wikimedia.org/wiki/Category:Herencs%C3%A9ny) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: deszkaoromzat Herencsény](https://www.google.com/search?tbm=isch&q=deszkaoromzat+Herencs%C3%A9ny)
-- **Palóc Museum yard, Balassagyarmat (Nógrád, Hungary)**. A moved house from Bocsárlapujtő, a barn from Litke and a press from Patvarc (same source): good for details, not for street context.
+- **Palóc Museum yard, Balassagyarmat (Nógrád, Hungary)**. A moved house from Bocsárlapujtő, a barn from Litke and a press from Patvarc ([Geopark ethnography](https://www.bnpi.hu/msite/194/neprajzi-ertekek-a-novohrad-nograd-geopark-magyar-oldalanak-keleti-reszen.pdf)): good for details, not for street context.
   - Maps: [Google Maps: Palóc Múzeum, Balassagyarmat](https://www.google.com/maps/search/?api=1&query=Pal%C3%B3c+M%C3%BAzeum,+Balassagyarmat)
   - Commons: [Commons: Palóc Museum](https://commons.wikimedia.org/wiki/Category:Pal%C3%B3c_Museum) (category, 30 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: palóc ház Balassagyarmat skanzen](https://www.google.com/search?tbm=isch&q=pal%C3%B3c+h%C3%A1z+Balassagyarmat+skanzen)

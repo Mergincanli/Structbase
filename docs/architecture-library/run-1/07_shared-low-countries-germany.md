@@ -18,7 +18,7 @@ Six styles shared across the borders of the Netherlands, Belgium, Luxembourg and
 ## NLBE-1 · Mosan (Maasland) Renaissance (Dutch *Maaslandse renaissance*, French *Renaissance mosane*)
 
 **Category:** Regional or vernacular
-**At a glance:** Broad red-brick fronts striped with pale stone bands that run through stone cross windows, under a high, steep roof with its ridge along the street and stepped or scrolled side gables ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf); [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
+**At a glance:** Broad red-brick fronts striped with pale stone bands that run through stone cross windows, under a high, steep roof with its ridge along the street and stepped or scrolled side gables ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf); [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
 
 ### 1. Name and local term
 
@@ -31,28 +31,28 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 ### 3. Building types
 
-- **Town houses.** Broad-fronted houses in Maaseik ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)) and mansions such as Maison Curtius in Liège ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)).
+- **Town houses.** Broad-fronted houses in Maaseik ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)) and mansions such as Maison Curtius in Liège ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)).
 - **Civic halls.** The town hall of Visé (1574–1612) and the butchers' hall of Namur (1588–90) ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
 - **Castles and convents.** Limbricht, Eijsden, Neubourg and Hoensbroek castles of about 1630–40 in Dutch Limburg, and convents in Maastricht ([DBNL: Limburg style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
 
 ### 4. Silhouette and roof
 
-- **Broad front.** In Maaseik's "Maasstijl" the ridge runs parallel to the street and a high, steep roof rests on ornamented wooden consoles; stepped gables close the side walls, and scrolled gables (*krulgevels*) also occur ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Broad front.** In Maaseik's "Maasstijl" the ridge runs parallel to the street and a high, steep roof rests on ornamented wooden consoles; stepped gables close the side walls, and scrolled gables (*krulgevels*) also occur ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
 - **Walloon roofs.** Slate pitched roofs, often with a *coyau* (a flared foot of the slope), lead or iron ridge finials and, on grander buildings, mansards ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
 - **Spires and dormers.** Grand buildings have "square pavilions topped with ornate roof spires" ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); Curtius has four levels of staggered dormers in its steep slate roof ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)). No pitch in degrees was found.
 
 ### 5. Facade
 
-- **Banded brick.** Red brick contrasts with courses of bluish Namur limestone and marl (*mergel*) ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); in Maaseik, red-brown field-kiln brick fills the walls and Namur stone forms plinth, surrounds, crosses and lintels ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Banded brick.** Red brick contrasts with courses of bluish Namur limestone and marl (*mergel*) ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); in Maaseik, red-brown field-kiln brick fills the walls and Namur stone forms plinth, surrounds, crosses and lintels ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
 - **Bands through the windows.** Stone bands run along sills, transoms and lintels and down the jambs of the stone cross windows, over a stone plinth; blue stone replaced brick in the 18th century ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
 
-**Palette:** red to red-brown brick, blue-grey Namur stone and pale marl ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture); [Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); a slate roof with gilded ornament at Curtius ([Grand Curtius](https://www.grandcurtius.be/en/node/220)). Blue-black slate is a reading of the sources.
+**Palette:** red to red-brown brick, blue-grey Namur stone and pale marl ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture); [Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); a slate roof with gilded ornament at Curtius ([Grand Curtius](https://www.grandcurtius.be/en/node/220)). Blue-black slate is a reading of the sources.
 
 ### 6. Signature details
 
 - **Relief squares.** Plain stone squares in the brick, "sometimes carrying reliefs of an animal or head", and round-arched doorways ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
 - **Maas capitals.** Capitals with water-lily and iris leaves ([DBNL: Limburg style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
-- **Curled anchors.** Wrought, curled wall anchors ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Curled anchors.** Wrought, curled wall anchors ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
 
 **Street furniture:** Belgian main roads were paved with *kasseien* (small dressed setts), mostly porphyry from Quenast ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)), and Walloon house fronts and corners carry the *potale*, a niche with a statuette of the Virgin or a saint ([fr.wikipedia: Potale](https://fr.wikipedia.org/wiki/Potale)); both from Run 4's common chapter.
 
@@ -66,7 +66,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 ### 8. Damaged and ruined look
 
 - **Crosses removed.** At Tongersestraat 10, Maastricht, a 17th-century house in this manner, the stone window crosses have been taken out ([RM 27634](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/27634)).
-- **Render over brick.** After a fire destroyed 172 houses in 1684, Maaseik was slowly rebuilt in brick and stone, and in the 19th century many fronts were plastered ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); estimate: falling render shows banded brick.
+- **Render over brick.** After a fire destroyed 172 houses in 1684, Maaseik was slowly rebuilt in brick and stone, and in the 19th century many fronts were plastered ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); estimate: falling render shows banded brick.
 - **Dinant, 1914.** Sacked on 21–28 August 1914, the Meuse town lost about 750 buildings, two-thirds of it; the page does not say its houses were Mosan ([Wikipedia: Sack of Dinant](https://en.wikipedia.org/wiki/Sack_of_Dinant)).
 - **How it fails.** Timber framing survived on rear walls in Liège and Verviers ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)); estimate: fire takes those walls, the floors and the roof, while the banded front stands with empty stone-framed windows.
 
@@ -89,7 +89,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
   - Maps: [Google Maps: Boschstraat 69, Maastricht](https://www.google.com/maps/search/?api=1&query=Boschstraat+69,+Maastricht)
   - Commons: [Commons: Refugie van Hocht](https://commons.wikimedia.org/wiki/Category:Refugie_van_Hocht) (category, 23 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Refugie van Hocht Maastricht](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Refugie+van+Hocht+Maastricht)
-- **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A house of about 1695 in Maaseik's protected centre ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A double house in the Meuse style, three bays wide and three storeys high under a slate saddle roof; a pharmacy opened here in 1704, when the house was probably built ([Inventaris 73429: Apotheek Van Venckenray](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/73429)), though the town's management plan dates it to about 1695 ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
   - Maps: [Google Maps: Markt 46, Maaseik](https://www.google.com/maps/search/?api=1&query=Markt+46,+Maaseik)
   - Commons: [Commons: Markt (Maaseik)](https://commons.wikimedia.org/wiki/Category:Markt_%28Maaseik%29) (category, 49 files and 4 subcategories; 8 dated before 1946, the latest 1944) (the square, not this house; pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Markt Maaseik](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Markt+Maaseik)
@@ -128,7 +128,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 ### 13. Sources
 
-- [Maaseik: beheersplan stadscentrum (PDF)](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf): Maasstijl plan and roof, gables, brick and stone, anchors, 1684 fire and render, Markt 46.
+- [Maaseik: beheersplan stadscentrum (PDF)](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf): Maasstijl plan and roof, gables, brick and stone, anchors, 1684 fire and render, Markt 46.
 - [Wallonie: architecture civile 16e–18e siècles (PDF)](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf): building types, Walloon roofs, bands, cross windows, rear timber walls, masters.
 - [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture): regions, dates, materials, relief squares, spires, revival, Aachen.
 - [Walloon inventory: Maison Curtius (PDF)](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02): Curtius roof, walls, levels, dates.
@@ -416,15 +416,15 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 - **Block and towers.** Lancashire mills were mostly three or four storeys, with water and dust towers at the corners rising well above the main block; the 1850s type had side-by-side pitched roofs, and flat roofs became standard later ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
 - **Central tower.** At Jannink in Enschede, three-storey side mills flank a central tower that held the engine and the sprinkler tank ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
-- **Spired corner tower.** At Rigtersbleek, Memphis (1929) has four storeys under a flat roof and a tall brick corner tower under a four-sided spire ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Spired corner tower.** At Rigtersbleek, Memphis (1929) has four storeys under a flat roof and a tall brick corner tower under a four-sided spire ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
 
 ### 5. Facade
 
-- **Rigtersbleek brick.** A concrete skeleton stands behind red machine-made brick in cross bond, with flat pilasters ending in brick pinnacles with stone caps, heavy corner buttresses, yellow brick dogtooth courses (*muizentanden*) and corner blocks, a high brick plinth under a stone water table, and stone name-signs over the entrances ("GOOL KATE", "MEMPHIS"); the original windows were probably four- or nine-pane ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Rigtersbleek brick.** A concrete skeleton stands behind red machine-made brick in cross bond, with flat pilasters ending in brick pinnacles with stone caps, heavy corner buttresses, yellow brick dogtooth courses (*muizentanden*) and corner blocks, a high brick plinth under a stone water table, and stone name-signs over the entrances ("GOOL KATE", "MEMPHIS"); the original windows were probably four- or nine-pane ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
 - **Arched windows.** The Laren weaving mill has cast-iron windows with semicircular heads ([PIE 29: Katoenindustrie](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf)).
 - **Show tower.** Decoration was concentrated on the water tower ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Bocholt's 1907 mill has a "grand façade" and "an imposing water tower" ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/)).
 
-**Palette:** red brick with yellow brick accents and stone caps ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); dark iron for windows, columns and fire escapes is a reading of the sources.
+**Palette:** red brick with yellow brick accents and stone caps ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); dark iron for windows, columns and fire escapes is a reading of the sources.
 
 ### 6. Signature details
 
@@ -437,7 +437,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 ### 7. Typical proportions
 
 - **Stott grid.** A double-girder bay grid of 6.75 × 4.57 m, with brick jack arches spanning 2.70–3.30 m between T-beams on hollow cast-iron columns one storey high ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)).
-- **Window axes.** The 1850s type was four storeys, 12–15 axes long and 6 deep ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Memphis has 13 and 14 bays on its long fronts and 4 on its short ones ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
+- **Window axes.** The 1850s type was four storeys, 12–15 axes long and 6 deep ([LWL: Stott cotton mills](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf)); Memphis has 13 and 14 bays on its long fronts and 4 on its short ones ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)).
 - **Not found.** Storey heights and window sizes.
 
 **Kit fit:** A 4.57 m (15 ft) bay is about 1.14 kit bays (4.57 ÷ 4), so give the mill a 457 cm bay variant. Estimate for storeys: the Roubaix Motte-Bossut mill is 25 m high over five storeys and an attic ([ANMT: Motte-Bossut](https://archives-nationales-travail.culture.gouv.fr/content/download/4328/file/T%C3%A9l%C3%A9charger%20l%27ouvrage.pdf); [Mérimée IA59001508](https://www.pop.culture.gouv.fr/notice/merimee/IA59001508)), about 4.2 m per level (25 ÷ 6), so plan a 420–450 cm mill storey until a Twente mill is measured.
@@ -463,7 +463,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
   - Maps: [Google Maps: De Museumfabriek, Enschede](https://www.google.com/maps/search/?api=1&query=De+Museumfabriek,+Enschede)
   - Commons: [Commons: File:Fabriekscomplex Jannink, Bestanddeelnr 900-5264.jpg](https://commons.wikimedia.org/wiki/File:Fabriekscomplex_Jannink,_Bestanddeelnr_900-5264.jpg) (file; 1945, the works after the bombing) · [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Twente cotton mill Jannink Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Jannink+Enschede)
-- **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
+- **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
   - Maps: [Google Maps: Rigtersbleek, Enschede](https://www.google.com/maps/search/?api=1&query=Rigtersbleek,+Enschede)
   - Commons: [Commons: File:Noord- en oostgevel gebouw 2 - Enschede - 20398012 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Noord-_en_oostgevel_gebouw_2_-_Enschede_-_20398012_-_RCE.jpg) (file; building 2 of the Rigtersbleek mill, July 2004) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Twente cotton mill Rigtersbleek Memphis Enschede](https://www.google.com/search?tbm=isch&q=Twente+cotton+mill+Rigtersbleek+Memphis+Enschede)
@@ -508,7 +508,7 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 - [LWL: Stott cotton mills (PDF)](https://www.lwl.org/wim-download/pdf/stott_inhalt_screen.pdf): spread of the Lancashire type, towers, roofs, grid, axes, fires, layers, Stott and other designers.
 - [PIE: rapport 29, Katoenindustrie (PDF)](https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_29_katoenindustrie.pdf): Dutch terms, towns, building types, sheds, Almelo towers, Laren windows.
-- [Cultureel erfgoed Enschede: redengevende omschrijving Rigtersbleek (PDF)](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf): Memphis and Goolkate, brickwork, tower, axes, concrete frame.
+- [Cultureel erfgoed Enschede: redengevende omschrijving Rigtersbleek (PDF)](https://cultureelerfgoedenschede.nl/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf): Memphis and Goolkate, brickwork, tower, axes, concrete frame.
 - [Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek): Jannink mill, central tower, Sidney Stott.
 - [LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/): Bocholt 1907 mill, façade and tower.
 - [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum): shed-roofed weaving hall, belt drive.

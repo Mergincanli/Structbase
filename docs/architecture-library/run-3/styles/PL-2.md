@@ -21,7 +21,7 @@ Style, not building type: the gabled front and its terrace run through burgher h
 
 Danzig's Main Town (*Rechtstadt*); the *Beischlag* spread from the 14th century "mainly in the Baltic region", also to Elbing (Elbląg) and Thorn (Toruń) ([Wikipedia (German): Beischlag (Gebäude)](https://de.wikipedia.org/wiki/Beischlag_%28Geb%C3%A4ude%29)). Gables are dated from the Gothic period to about 1840 ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)). Danzig was a Free City until 1939 and has been Polish Gdańsk since 1945. Fronts were still being restored in the 1930s: Chlebnicka 36 in the early 1930s and Garbary 1 in 1940 ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
 
-Destroyed and rebuilt: in the fighting of March 1945 the city was "almost completely" destroyed ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)), about 90% of the centre ([Kurzacz 2023](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1)). The Main Town was rebuilt from 1949, the Royal Route (Długa, Długi Targ) from 1952 (same source) and ul. Mariacka in the 1960s ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)). Every example below is a rebuild.
+Destroyed and rebuilt: in the fighting of March 1945 the city was "almost completely" destroyed ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)), about 90% of the centre ([Kurzacz 2023](https://repository.tudelft.nl/file/File_d1672d74-87ae-4d9e-bb9b-a2d2b494ee03)). The Main Town was rebuilt from 1949, the Royal Route (Długa, Długi Targ) from 1952 (same source) and ul. Mariacka in the 1960s ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)). Every example below is a rebuild.
 
 ## 3. Building types
 
@@ -58,7 +58,7 @@ Destroyed and rebuilt: in the fighting of March 1945 the city was "almost comple
 ## 7. Typical proportions
 
 - **Axes and storeys:** two or three window axes; three storeys below the gable ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
-- **Depth:** 14 to 20 m, more on patrician plots ([Kurzacz 2023](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1)).
+- **Depth:** 14 to 20 m, more on patrician plots ([Kurzacz 2023](https://repository.tudelft.nl/file/File_d1672d74-87ae-4d9e-bb9b-a2d2b494ee03)).
 - **Block cover:** up to 100% built over before 1945 ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
 - **Armoury:** 40 × 60 m, two storeys over a basement ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
 - **Not documented:** plot widths, *Diele* and storey heights, roof pitch, terrace depth, height and steps.
@@ -70,7 +70,7 @@ Destroyed and rebuilt: in the fighting of March 1945 the city was "almost comple
 - **What was underneath:** masonry fronts between brick fire walls (*Brandmauern*), early houses of timber or skeleton frame, plastered or stuccoed ceilings ([Kizik](https://www.historiaurbium.org/wp-content/uploads/2018/11/Attachment1.Information.Grants.Das-Danziger-Brgerhaus.-1.pdf)).
 - **Armoury, 1945:** interiors "destroyed and gutted by fire", only the outer walls standing, the tower domes and some gables lost ([zabytek.pl: Great Armoury](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia)).
 - **Golden House, 1945:** Wikipedia says all but the façade was destroyed ([Wikipedia: Steffens House](https://en.wikipedia.org/wiki/Steffens_House)), while Stankiewicz says the façade was rebuilt from every stone recovered, "not without mistakes" ([Stankiewicz 1979](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1979-tom-32-numer-3-126/ochrona_zabytkow-r1979-t32-n3_126-s177-191.pdf)).
-- **Ruined street:** the ruins still stood in 1946 ([Kurzacz 2023](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1)); estimate: rows of freestanding fire walls and stone-trimmed fronts with empty windows, gable tops broken off, the *Diele* open to the sky and terrace balustrades fallen into the street.
+- **Ruined street:** the ruins still stood in 1946 ([Kurzacz 2023](https://repository.tudelft.nl/file/File_d1672d74-87ae-4d9e-bb9b-a2d2b494ee03)); estimate: rows of freestanding fire walls and stone-trimmed fronts with empty windows, gable tops broken off, the *Diele* open to the sky and terrace balustrades fallen into the street.
 
 ## 9. Weathering and vegetation
 
@@ -137,7 +137,7 @@ Destroyed and rebuilt: in the fighting of March 1945 the city was "almost comple
 - [zabytek.pl: Great Armoury, Gdańsk](https://zabytek.pl/en/obiekty/gdansk-wielka-zbrojownia): fronts, roofs, towers, materials, size, 1945 damage and rebuild dates, architects.
 - [Politechnika Gdańska: terrace panels from the meat stalls](https://pub.pg.edu.pl/en/download/160441-plyty-przedprozowe-z-elewacji-dawnego-budynku-jatek-miesnych-w-gdansku): carved balustrade panels and posts, Mariacka 52's moved balustrade.
 - [Darecka 2017, Wiadomości Konserwatorskie](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-37d533ab-25ad-42a4-977b-47d5762fc939/c/DareckaK_DetaleArchitektury.pdf): colours and glazing in Möller's painting, cheek slabs.
-- [Kurzacz 2023, TU Delft](https://repository.tudelft.nl/file/File_15df1397-745e-4e80-ad6f-dcf87e3c3716?preview=1): house depth, 90% destruction, rebuild sequence.
+- [Kurzacz 2023, TU Delft](https://repository.tudelft.nl/file/File_d1672d74-87ae-4d9e-bb9b-a2d2b494ee03): house depth, 90% destruction, rebuild sequence.
 - [Friedrich: the texture of rebuilt Gdańsk](https://sztuka.historia.ug.edu.pl/upload/files/311/14_friedrich.pdf): the term *przedproża*, historic colours.
 - [UG Projekt Miejski: Ulica Mariacka](https://projektmiejski.ug.edu.pl/wp-content/uploads/2013/03/Ulica-Mariacka.pdf): gargoyle spouts and terraces, Michel's invented rebuild.
 - [Wikipedia (German): Beischlag (Gebäude)](https://de.wikipedia.org/wiki/Beischlag_%28Geb%C3%A4ude%29): definition, spread, Frauengasse.

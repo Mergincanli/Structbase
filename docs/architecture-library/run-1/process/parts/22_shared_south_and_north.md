@@ -182,7 +182,7 @@ The Italian side has the fullest painted scheme: Camogli, Portofino, Santa Margh
 
 - **Painted architecture.** In rising richness: a thin white string course and painted frames; a darker base band; painted rustication (*finto bugnato*), balconies, pediments and moulded cornices; a cushion or diamond-point painted base; false windows and false shutters ([Boero](https://www.boero.it/wp-content/uploads/2021/10/piano-del-colore-boero-per-finale-ligure.pdf)).
 - **Trompe-l'œil.** Painted bands, window surrounds and trompe-l'œil shutters in Menton ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)); false stone courses with stuccoed joints in Nice ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
-- **Plaster and iron.** Painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)); painted railings of scrolls, volutes and interlaced flat iron ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
+- **Plaster and iron.** Painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)); painted railings of scrolls, volutes and interlaced flat iron ([Nice guide](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)).
 
 **Street furniture:** on the French side, Run 4's blue post boxes, the ornate cast "Mougeotte" from 1900 and the plain Art Deco Foulon box from 1929 ([fr.wikipedia: Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres)); the Italian side is not documented online.
 
@@ -206,7 +206,7 @@ The Italian side has the fullest painted scheme: Camogli, Portofino, Santa Margh
 
 #### 10. Architects and builders
 
-No architect is named. Nice's World Heritage brochure credits unnamed Italian artisans with bringing coloured plasterwork, painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+No architect is named. Nice's World Heritage brochure credits unnamed Italian artisans with bringing coloured plasterwork, painted friezes and sgraffito ([Nice UNESCO brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 
 #### 11. Real examples
 
@@ -261,7 +261,7 @@ No architect is named. Nice's World Heritage brochure credits unnamed Italian ar
 - [Ville de Menton: PSMV regulation](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf): pitch, tiles, eaves, ochres, trompe-l'œil, shutters, sills, shopfronts, street names.
 - [Métropole Nice Côte d'Azur: AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf): Nice coverings, panes by period, shutters, balcony slabs.
 - [Ville de Nice: guide pratique du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice): periods, render and wash, windows, false stone courses, the 1817 colours, ironwork.
-- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf): Italian artisans, plasterwork, friezes, sgraffito.
+- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf): Italian artisans, plasterwork, friezes, sgraffito.
 - [immobiliare.it: painted windows in Liguria](https://www.immobiliare.it/news/vivere-a/italia/perche-in-liguria-alcune-finestre-sono-dipinte-sulle-facciate-135627/): *finestre dipinte*, the window tax, Ligurian towns.
 - [DRAC PACA: débords de toiture](https://www.culture.gouv.fr/Media/Regions/Drac-Paca/Files/Aides-demarches/Demarches-et-conseils-architecture-patrimoine/Fiches-conseil/Stap-des-Bouches-du-Rhone/les-debords-de-toiture): the name of the *génoise*.
 - [POP (Mérimée): Château Eza, IA06000897](https://pop.culture.gouv.fr/notice/merimee/IA06000897): the 1931 and 1938 pastiche at Èze.
@@ -405,21 +405,21 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
 
 #### 1. Name and local term
 
-English: Riviera Belle Époque resort. French *villégiature d'hiver* (winter resort); holiday blocks were named "palais", "palace" or "palazzo", and *immeubles d'agrément* ([Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)). Style, not building type: one dress of stucco, belvederes and iron canopies covers hotels, villas, flats, a casino, an opera and churches.
+English: Riviera Belle Époque resort. French *villégiature d'hiver* (winter resort); holiday blocks were named "palais", "palace" or "palazzo", and *immeubles d'agrément* ([Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)). Style, not building type: one dress of stucco, belvederes and iron canopies covers hotels, villas, flats, a casino, an opera and churches.
 
 #### 2. Regions and period
 
-The winter resort was Nice's main activity from 1760 to 1939, and its listed hotels date from 1835 to 1949 (drop the post-1945 ones) ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)). Nice's own periods are eclecticism 1850–85, Belle Époque 1885–1914, then the 1920s and 1930s ([Nice: guide du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)). France has the Nice sea front and Menton's palace row of 1898–1914 ([culture.gouv.fr: Menton, Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)). Monaco has the Monte-Carlo square of casino, opera and hotel: Charles Garnier's casino of 1878–79, extended in 1889–90 and finished about 1910 ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+The winter resort shaped Nice from 1760 to 1939 ([UNESCO: Nice](https://whc.unesco.org/en/list/1635)), and its historic hotels date from 1835 to 1939 ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)). Nice's own periods are eclecticism 1850–85, Belle Époque 1885–1914, then the 1920s and 1930s ([Nice: guide du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice)). France has the Nice sea front and Menton's palace row of 1898–1914 ([culture.gouv.fr: Menton, Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)). Monaco has the Monte-Carlo square of casino, opera and hotel: Charles Garnier's casino of 1878–79, extended in 1889–90 and finished about 1910 ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
 
 #### 3. Building types
 
-- **Palace hotels.** Over 450 historic hotels in Nice, a third still hotels ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
-- **Villas and rental blocks.** Seaside villas, mostly about 1900 ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)), and rental blocks (*immeubles de rapport*) on the planned streets ([Nice AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
-- **Leisure and worship.** Foreign churches, an opera, a casino (the Palais de la Méditerranée) and department stores ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Palace hotels.** Nearly 400 historic hotels stand inside Nice's World Heritage area, a third of them still hotels ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
+- **Villas and rental blocks.** Seaside villas, mostly about 1900 ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)), and rental blocks (*immeubles de rapport*) on the planned streets ([Nice AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
+- **Leisure and worship.** Foreign churches, an opera, a casino (the Palais de la Méditerranée) and department stores ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 
 #### 4. Silhouette and roof
 
-- **Skyline.** Belvederes, large roof overhangs, bow windows and loggias ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Skyline.** Belvederes, large roof overhangs, bow windows and loggias ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 - **Palace blocks.** The Negresco: four wings of equal height round an elliptical courtyard under a glass roof, on a lozenge-shaped site ([culture.gouv.fr: Nice, Hôtel Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR)); the Régina: domes, colonnades, oriels and a wrought-iron crown ([Architecture de Collection: the Régina](https://www.architecturedecollection.fr/en/the-regina-emblem-of-the-belle-epoque-in-nice/)).
 - **Grown in stages.** Menton's Riviera Palace was raised by two storeys and given two towers in 1910–14 ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
 - **Roof dress.** Fish-scale tiles, faience cabochons, decorated ridges and terracotta finials in Nice, 1885–1923 ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
@@ -438,7 +438,7 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 - **Iron and glass.** Curved cast-iron balcony railings, Art Nouveau doors, gates crowned with cartouches or fleurs-de-lys, glass canopies (*marquises*) and winter gardens on iron frames ([Nice AVAP](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf)).
 - **Murals.** Façade murals by Cerutti-Maori on Menton's Riviera Palace ([culture.gouv.fr: Riviera-Palace](https://www.culture.gouv.fr/switchToLanguage/40691/fre-FR)).
 
-**Street furniture:** a double row of palms on the Promenade des Anglais, private beaches and a diving board at La Réserve ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)); at Monte-Carlo the 1865 casino garden with a fountain and palms ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+**Street furniture:** a double row of palms on the Promenade des Anglais, private beaches and a diving board at La Réserve ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)); at Monte-Carlo the 1865 casino garden with a fountain and palms ([fr.wikipedia: Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
 
 #### 7. Typical proportions
 
@@ -455,7 +455,7 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 
 #### 9. Weathering and vegetation
 
-- **Gardens.** Palms, pines and exotic gardens ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf)).
+- **Gardens.** Palms, pines and exotic gardens ([Nice brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf)).
 - **Washes.** Not documented online. Inference: sun-faded washes and salt bloom.
 
 #### 10. Architects and builders
@@ -511,7 +511,7 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
 
 #### 13. Sources
 
-- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_EN.pdf): terms, dates, building types, skyline features, promenade, gardens.
+- [Ville de Nice: World Heritage brochure](https://patrimoinemondial.nice.fr/files/Brochure_MNPM_2025_FR.pdf): terms, dates, building types, skyline features, promenade, gardens.
 - [Métropole Nice Côte d'Azur: AVAP regulation](https://immobilier.nicecotedazur.org/system/documents/pdfs/000/001/296/original/AVAP_reglmt_site_patrimone_remarquable.pdf): 1885–1923 render, colours, sgraffito, ironwork, canopies, roof dress.
 - [Ville de Nice: guide pratique du ravalement](https://www.nice.fr/ressources/guide-pratique-du-ravalement-et-de-la-restauration-a-nice): Nice periods, 1930s colours.
 - [Ministère de la Culture: Nice, Hôtel Negresco](https://www.culture.gouv.fr/switchToLanguage/40739/fre-FR): plan, style, architect, dates, rooms, listing.
@@ -540,39 +540,39 @@ English: Uthland-Frisian house; German *Uthlandfriesisches Haus* ([en.wikipedia:
 
 #### 2. Regions and period
 
-Germany has the island houses of the Uthlande (the North Frisian Islands, the Halligen and the marshes): Haus Olesen of 1617 is the oldest, Tadsen dates from 1741 ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Haus Olesen, "the oldest house on Föhr", was moved from Alkersum and rebuilt in the garden of the Dr.-Carl-Haeberlin-Friesenmuseum ([museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN)). Denmark has the Tønder marsh, Højer, Møgeltønder, Rømø and Fanø, a tradition credited to Frisian settlers of the 1100s ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Caveat: the article sets the islands' pointed gable against a wider mainland gable ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Højer has a steep front dormer (*frontkvist*) instead of the rounded *arkengab* ([Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+Germany has the island houses of the Uthlande (the North Frisian Islands, the Halligen and the marshes): Haus Olesen of 1617 is the oldest, Tadsen dates from 1741 ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Haus Olesen, "the oldest house on Föhr", was moved from Alkersum and rebuilt in the garden of the Dr.-Carl-Haeberlin-Friesenmuseum ([museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN)). Denmark has the Tønder marsh, Højer, Møgeltønder, Rømø and Fanø, a tradition credited to Frisian settlers of the 1100s ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Caveat: the article sets the islands' pointed gable against a wider mainland gable ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Højer has a tall front dormer (*frontkvist*, which the town's local plan also calls *arkengab*) instead of the rounded island one ([Højer local plan: style sheets](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)).
 
 #### 3. Building types
 
 - **Farmhouse.** Haus Olesen's loft held hay and grain, and its window sizes showed which end housed people ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
 - **Captain's house.** The Altfriesisches Haus at Keitum, Sylt ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
-- **Town house.** Single long ranges on Højer's streets ([Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf)).
+- **Town house.** Single long ranges on Højer's streets ([Realdania: Grænselandets arkitektur](https://web.archive.org/web/20240702022431/https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf)).
 
 #### 4. Silhouette and roof
 
 - **Long and low.** An east–west range with its doors on the sheltered south side; the pointed entrance gable reaches just under the ridge ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
-- **Thatch.** Steep reed thatch with turf or heather ridges and eaves cut level ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); hipped ends, brick chimneys in the ridge, the thatch curving round the *arkengab* ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
-- **Variants.** Fanø has round-arched or triangular gable dormers and boarded gables; some street houses have red pantiles (*vingetegl*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); Højer adds slate about 1875–1900 and red interlocking tiles on Bedre Byggeskik (Better Building) houses ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Thatch.** Steep hipped reed thatch with turf or heather ridges and eaves cut level ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)); hipped ends, brick chimneys in the ridge, the thatch curving round the *arkengab* ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **Variants.** Fanø has round-arched or triangular gable dormers and boarded gables; some street houses have red pantiles (*vingetegl*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); Højer adds a few slate roofs from about 1900, and pantiles or cement tiles on the Bedre Byggeskik (Better Building) houses, after the movement of 1915 ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)).
 
 #### 5. Facade
 
 - **Brick skin.** Red brick round an internal post-and-beam frame, not load-bearing, on field-boulder foundations, usually without a cellar; a split half door (*Klöntür*) ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
-- **Brick and joints.** Large old bricks in cross bond, with scraped lime joints sometimes struck white ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); brick arches over the windows ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **Brick and joints.** Large old bricks in cross bond (Stilblade Højer (page since removed)), red and laid in clay or lime mortar, sometimes with drawn joint lines (*opstregede fuger*), with scraped joints on the houses after 1915 ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)); brick arches over the windows ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
 - **German variants.** Whitewashed brick or red clinker; some round-arched window heads ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)).
 
-**Palette:** brick from dark brown-violet to light red ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); white-limed cornices and door surrounds, white windows ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); doors and frames mostly blue or green ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)); green, black and white at Sønderho on Fanø ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+**Palette:** brick from dark brown-violet to light red ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); white-limed cornices and window reveals, white windows ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)); doors and frames mostly blue or green ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)); green, black and white at Sønderho on Fanø ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
 
 #### 6. Signature details
 
 - **Fire gable.** The entrance gable let burning thatch slide off to both sides and kept the way out clear ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
 - **Fire mop.** A long pole with a cloth mop hung on the front to beat out thatch fires ([museum.de](https://www.museum.de/audioguide/80/20/EN)): the kit's signature prop.
-- **Green double door.** A green double panel door of 1670 at Søndergade 11, Højer ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Green double door.** A green double panel door of 1670 at Søndergade 11, Højer (Stilblade Højer (page since removed)).
 
 **Street furniture:** not documented online for this style.
 
 #### 7. Typical proportions
 
-- **Windows.** Thin glazing bars, 6–8 panes per sash on older windows, some 3 ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Windows.** Two-sash windows with glazing bars; on the Bedre Byggeskik houses very thin bars and 6 or 8 panes per sash ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)).
 - **Not measured.** Length, depth, eaves height, roof pitch and wall thickness: not documented online.
 
 **Kit fit:** keep 350 cm and 40 cm until a house is measured. Inference: one storey of brick under a tall thatch module, with the entrance gable as a dormer piece the full height of the roof.
@@ -584,7 +584,7 @@ Germany has the island houses of the Uthlande (the North Frisian Islands, the Ha
 
 #### 9. Weathering and vegetation
 
-- **Lime trim.** Cornice and door-surround limewash is renewed every 5–8 years ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)). Inference: greyed, flaking trim between coats.
+- **Lime trim.** Cornice and door-surround limewash is renewed every 5–8 years (Stilblade Højer (page since removed)). Inference: greyed, flaking trim between coats.
 - **Vegetation.** Not documented online.
 
 #### 10. Architects and builders
@@ -642,10 +642,10 @@ No builders are named. Haus Olesen is named after its last occupant ([museum.de]
 
 - [Wikipedia (en): Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house): name, region, dates, layout, gable, construction, door, colours.
 - [SLKS (Danish Agency for Culture and Palaces): Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf): *arkengab*, Danish range, roofs, brick, colours, Sønderbyvej 32.
-- [Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf): thatch, later roofs, brick and joints, lime trim, windows, Søndergade 11.
+- [Tønder Kommune: local plan 070-210, style sheets 1–3](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf): thatch, later roofs, brick and joints, lime trim, windows. An older style sheet of the town, since taken offline, gave the brick bond, the door of Søndergade 11 and the limewash interval.
 - [museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN): fire gable, fire mop, loft, frame, windows, re-erection.
 - [sanier.de: Friesisch herb, das Friesenhaus](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus): *Friesengiebel*, German wall and door variants (general building guide).
-- [Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf): Højer long ranges.
+- [Realdania: Grænselandets arkitektur](https://web.archive.org/web/20240702022431/https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf): Højer long ranges.
 - [Kommandørgården museum](https://kommandoergaardmuseum.dk/en): date, museum, thatch, arches, green door.
 - [Sylt Marketing: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640): captain's house, conflicting dates, C.P. Hansen.
 

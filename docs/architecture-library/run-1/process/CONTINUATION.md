@@ -50,3 +50,8 @@
 - 35 of the 247 examples that linked only modern pictures now link period pictures (48 files), first in the photo line where they show the whole building or street. 10 examples that had no Commons picture at all now link one. No example was added or removed, and no other column changed.
 - The search results, the picks and the scripts are in `research/depth-pass-7/` of the project files; the list, with the examples that still have none, is in `notes/depth_pass_7.md`.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 8, source check (22 December 2026)
+- 537 cited pages requested again: 25 links repaired (11 of them to Internet Archive copies), 5 pages marked as removed, 22 passages corrected. No example was added or removed.
+- 42 pages could not be read from the cloud machine and are listed in `notes/depth_pass_8.md`, with every correction. The scripts are in `research/depth-pass-8/` of the project files.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

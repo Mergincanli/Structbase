@@ -188,7 +188,7 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 ### 2. Regions and period
 
 - **Riga, 1924–30.** Decided on 18 December 1922 ([centraltirgus.lv: history](https://centraltirgus.lv/en/about-the-market/history/)); built from June 1924 to autumn 1930 with a halt in 1926–28, and opened on 10 or 2 November 1930 by two accounts ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
-- **Neighbours.** The Spīķeri brick warehouses stand "just behind" ([LiveRiga: Spīķeri](https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)), a cousin of Run 2's DE-7.
+- **Neighbours.** The Spīķeri brick warehouses stand "just behind" ([LiveRiga: Spīķeri](https://web.archive.org/web/20260808101906/https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)), a cousin of Run 2's DE-7.
 
 ### 3. Building types
 
@@ -255,7 +255,7 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 - [LV portāls: Vegetable pavilion roof, 2024](https://lvportals.lv/dienaskartiba/362673-pabeigta-rigas-centraltirgus-saknu-paviljona-jumta-seguma-nomaina-2024): sheet-metal re-covering (the roof conflict).
 - [LV portāls: milk pavilion roof, 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025): pavilion term, address, monument status, 2025 work.
 - [Atlas Obscura: Zeppelin hangars turned markets](https://atlasobscura.com/places/zeppelin-hangers-turned-markets): wartime shutdown.
-- [LiveRiga: the Spīķeri quarter](https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade): warehouses behind the market.
+- [LiveRiga: the Spīķeri quarter](https://web.archive.org/web/20260808101906/https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade): warehouses behind the market.
 - [neighborhood.lv: Riga's kiosks](https://neighborhood.lv/?p=35629): interwar kiosks.
 
 ### 14. Confidence

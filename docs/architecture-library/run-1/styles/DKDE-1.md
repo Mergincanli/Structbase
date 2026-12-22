@@ -17,39 +17,39 @@ English: Uthland-Frisian house; German *Uthlandfriesisches Haus* ([en.wikipedia:
 
 ## 2. Regions and period
 
-Germany has the island houses of the Uthlande (the North Frisian Islands, the Halligen and the marshes): Haus Olesen of 1617 is the oldest, Tadsen dates from 1741 ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Haus Olesen, "the oldest house on Föhr", was moved from Alkersum and rebuilt in the garden of the Dr.-Carl-Haeberlin-Friesenmuseum ([museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN)). Denmark has the Tønder marsh, Højer, Møgeltønder, Rømø and Fanø, a tradition credited to Frisian settlers of the 1100s ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Caveat: the article sets the islands' pointed gable against a wider mainland gable ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Højer has a steep front dormer (*frontkvist*) instead of the rounded *arkengab* ([Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+Germany has the island houses of the Uthlande (the North Frisian Islands, the Halligen and the marshes): Haus Olesen of 1617 is the oldest, Tadsen dates from 1741 ([en.wikipedia: Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Haus Olesen, "the oldest house on Föhr", was moved from Alkersum and rebuilt in the garden of the Dr.-Carl-Haeberlin-Friesenmuseum ([museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN)). Denmark has the Tønder marsh, Højer, Møgeltønder, Rømø and Fanø, a tradition credited to Frisian settlers of the 1100s ([SLKS: Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)). Caveat: the article sets the islands' pointed gable against a wider mainland gable ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)), and Højer has a tall front dormer (*frontkvist*, which the town's local plan also calls *arkengab*) instead of the rounded island one ([Højer local plan: style sheets](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)).
 
 ## 3. Building types
 
 - **Farmhouse.** Haus Olesen's loft held hay and grain, and its window sizes showed which end housed people ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
 - **Captain's house.** The Altfriesisches Haus at Keitum, Sylt ([Sylt: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640)).
-- **Town house.** Single long ranges on Højer's streets ([Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf)).
+- **Town house.** Single long ranges on Højer's streets ([Realdania: Grænselandets arkitektur](https://web.archive.org/web/20240702022431/https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf)).
 
 ## 4. Silhouette and roof
 
 - **Long and low.** An east–west range with its doors on the sheltered south side; the pointed entrance gable reaches just under the ridge ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
-- **Thatch.** Steep reed thatch with turf or heather ridges and eaves cut level ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); hipped ends, brick chimneys in the ridge, the thatch curving round the *arkengab* ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
-- **Variants.** Fanø has round-arched or triangular gable dormers and boarded gables; some street houses have red pantiles (*vingetegl*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); Højer adds slate about 1875–1900 and red interlocking tiles on Bedre Byggeskik (Better Building) houses ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Thatch.** Steep hipped reed thatch with turf or heather ridges and eaves cut level ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)); hipped ends, brick chimneys in the ridge, the thatch curving round the *arkengab* ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **Variants.** Fanø has round-arched or triangular gable dormers and boarded gables; some street houses have red pantiles (*vingetegl*) ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); Højer adds a few slate roofs from about 1900, and pantiles or cement tiles on the Bedre Byggeskik (Better Building) houses, after the movement of 1915 ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)).
 
 ## 5. Facade
 
 - **Brick skin.** Red brick round an internal post-and-beam frame, not load-bearing, on field-boulder foundations, usually without a cellar; a split half door (*Klöntür*) ([en.wikipedia](https://en.wikipedia.org/wiki/Uthland-Frisian_house)).
-- **Brick and joints.** Large old bricks in cross bond, with scraped lime joints sometimes struck white ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); brick arches over the windows ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+- **Brick and joints.** Large old bricks in cross bond (Stilblade Højer (page since removed)), red and laid in clay or lime mortar, sometimes with drawn joint lines (*opstregede fuger*), with scraped joints on the houses after 1915 ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)); brick arches over the windows ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
 - **German variants.** Whitewashed brick or red clinker; some round-arched window heads ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)).
 
-**Palette:** brick from dark brown-violet to light red ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); white-limed cornices and door surrounds, white windows ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)); doors and frames mostly blue or green ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)); green, black and white at Sønderho on Fanø ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
+**Palette:** brick from dark brown-violet to light red ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)); white-limed cornices and window reveals, white windows ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)); doors and frames mostly blue or green ([sanier.de](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus)); green, black and white at Sønderho on Fanø ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf)).
 
 ## 6. Signature details
 
 - **Fire gable.** The entrance gable let burning thatch slide off to both sides and kept the way out clear ([museum.de](https://www.museum.de/audioguide/80/20/EN)).
 - **Fire mop.** A long pole with a cloth mop hung on the front to beat out thatch fires ([museum.de](https://www.museum.de/audioguide/80/20/EN)): the kit's signature prop.
-- **Green double door.** A green double panel door of 1670 at Søndergade 11, Højer ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Green double door.** A green double panel door of 1670 at Søndergade 11, Højer (Stilblade Højer (page since removed)).
 
 **Street furniture:** not documented online for this style.
 
 ## 7. Typical proportions
 
-- **Windows.** Thin glazing bars, 6–8 panes per sash on older windows, some 3 ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)).
+- **Windows.** Two-sash windows with glazing bars; on the Bedre Byggeskik houses very thin bars and 6 or 8 panes per sash ([Højer local plan](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf)).
 - **Not measured.** Length, depth, eaves height, roof pitch and wall thickness: not documented online.
 
 **Kit fit:** keep 350 cm and 40 cm until a house is measured. Inference: one storey of brick under a tall thatch module, with the entrance gable as a dormer piece the full height of the roof.
@@ -61,7 +61,7 @@ Germany has the island houses of the Uthlande (the North Frisian Islands, the Ha
 
 ## 9. Weathering and vegetation
 
-- **Lime trim.** Cornice and door-surround limewash is renewed every 5–8 years ([Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf)). Inference: greyed, flaking trim between coats.
+- **Lime trim.** Cornice and door-surround limewash is renewed every 5–8 years (Stilblade Højer (page since removed)). Inference: greyed, flaking trim between coats.
 - **Vegetation.** Not documented online.
 
 ## 10. Architects and builders
@@ -119,10 +119,10 @@ No builders are named. Haus Olesen is named after its last occupant ([museum.de]
 
 - [Wikipedia (en): Uthland-Frisian house](https://en.wikipedia.org/wiki/Uthland-Frisian_house): name, region, dates, layout, gable, construction, door, colours.
 - [SLKS (Danish Agency for Culture and Palaces): Vadehavets atlas](https://slks.dk/fileadmin/user_upload/kulturarv/vadehavets_atlas/s114_130.pdf): *arkengab*, Danish range, roofs, brick, colours, Sønderbyvej 32.
-- [Tønder Kommune: Stilblade Højer](https://www.toender.dk/media/nytbib5w/stilblade_hoejer_byfond_web.pdf): thatch, later roofs, brick and joints, lime trim, windows, Søndergade 11.
+- [Tønder Kommune: local plan 070-210, style sheets 1–3](https://grundsalg.toender.dk/media/hqjgsy55/bilag-3-lokalplan.pdf): thatch, later roofs, brick and joints, lime trim, windows. An older style sheet of the town, since taken offline, gave the brick bond, the door of Søndergade 11 and the limewash interval.
 - [museum.de: Haus Olesen audio guide](https://www.museum.de/audioguide/80/20/EN): fire gable, fire mop, loft, frame, windows, re-erection.
 - [sanier.de: Friesisch herb, das Friesenhaus](https://www.sanier.de/bauen/gebauedetypologie/friesisch-herb-das-friesenhaus): *Friesengiebel*, German wall and door variants (general building guide).
-- [Realdania: Grænselandets arkitektur](https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf): Højer long ranges.
+- [Realdania: Grænselandets arkitektur](https://web.archive.org/web/20240702022431/https://realdania.dk/-/media/realdaniadk/publikationer/faglige-publikationer/graenselandets-arkitektur/rd_postkortbog_juni_digital2020.pdf): Højer long ranges.
 - [Kommandørgården museum](https://kommandoergaardmuseum.dk/en): date, museum, thatch, arches, green door.
 - [Sylt Marketing: Altfriesisches Haus](https://www.sylt.de/en/poi/altfriesisches-haus-seit-1640): captain's house, conflicting dates, C.P. Hansen.
 

@@ -39,7 +39,7 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
 ## 5. Facade
 
 - **Bare brick:** Pod Pająkiem is "not plastered": "dark-red clinker brick", "nearly vitrified brick" and ordinary brick, with "white stone details", three storeys, two wings and an asymmetrical front ([zabytek.pl: Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem)).
-- **Dark brown:** the original colour of Pod Śpiewającą Żabą's front is "dark brown" ([Radio Kraków: Pod Śpiewającą Żabą](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/)).
+- **Dark brown:** the original colour of Pod Śpiewającą Żabą's front is "dark brown" ([Radio Kraków: Pod Śpiewającą Żabą](https://radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/21788)).
 - **Bochnia variant:** over-fired brick with glazed bosses and cast-stone portals and gables ([Sołtysik 2012](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf)).
 - **Secession fronts:** Pod Globusem has brick details and stained-glass windows with industrial motifs ([whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/)); the Palace of Art keeps classical pilasters and columns under a gable over its main entrance ([Stefański](https://teologiapolityczna.pl/krzysztof-stefanski-secesja-w-architekturze-polskiej/pdf)).
 
@@ -84,7 +84,7 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
   - Maps: [Google Maps: Kamienica Pod Pająkiem, Karmelicka 35, Kraków](https://www.google.com/maps/search/?api=1&query=Kamienica+Pod+Paj%C4%85kiem,+Karmelicka+35,+Krak%C3%B3w)
   - Commons: [Commons: House under the spider in Kraków](https://commons.wikimedia.org/wiki/Category:House_under_the_spider_in_Krak%C3%B3w) (category, 87 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Talowski clinker brick Pod Pająkiem Kraków](https://www.google.com/search?tbm=isch&q=Talowski+clinker+brick+Pod+Paj%C4%85kiem+Krak%C3%B3w)
-- **Talowski's row, ul. Retoryka 1, 7, 9 and 15, Kraków (Lesser Poland)**. Named houses of 1887–91, Festina Lente (No. 7, 1887) to Pod Osłem (No. 9, 1891); No. 1, Pod Śpiewającą Żabą, was dark brown ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [Radio Kraków](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/)).
+- **Talowski's row, ul. Retoryka 1, 7, 9 and 15, Kraków (Lesser Poland)**. Named houses of 1887–91, Festina Lente (No. 7, 1887) to Pod Osłem (No. 9, 1891); No. 1, Pod Śpiewającą Żabą, was dark brown ([Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski); [Radio Kraków](https://radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/21788)).
   - Maps: [Google Maps: Retoryka 7, Kraków](https://www.google.com/maps/search/?api=1&query=Retoryka+7,+Krak%C3%B3w)
   - Commons: [Commons: Retoryka Street in Kraków](https://commons.wikimedia.org/wiki/Category:Retoryka_Street_in_Krak%C3%B3w) (category, 26 files; none dated before 1946) · [Commons: 7 Retoryka street in Kraków](https://commons.wikimedia.org/wiki/Category:7_Retoryka_street_in_Krak%C3%B3w) (category, 24 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Talowski houses Retoryka Kraków](https://www.google.com/search?tbm=isch&q=Talowski+houses+Retoryka+Krak%C3%B3w)
@@ -130,7 +130,7 @@ As it stood in 1940: German troops entered on 6 September 1939, the mayor asking
 - [zabytek.pl: Kamienica Pod Pająkiem](https://zabytek.pl/en/obiekty/krakow-kamienica-pod-pajakiem): bricks, stone, roofs, turret, emblems, vines, storeys.
 - [Wikipedia: Teodor Talowski](https://en.wikipedia.org/wiki/Teodor_Talowski): his training, houses, mottoes, dates and other works.
 - [Sołtysik 2012, Przestrzeń i Forma](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPS1-0037-0054/c/Soltysik.pdf): Talowski's dates, over-fired brick and glazed bosses, the Bochnia villa.
-- [Radio Kraków: Pod Śpiewającą Żabą](https://www.radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/): the original dark-brown front.
+- [Radio Kraków: Pod Śpiewającą Żabą](https://radiokrakow.pl/wiadomosci/krakow/zdewastowana-fasada-kamienicy-pod-spiewajaca-zaba-bedzie-interwencja-konserwatora-zabytkow/21788): the original dark-brown front.
 - [whitemad: Pod Globusem](https://www.whitemad.pl/en/art-nouveau-artistry-the-pod-globusem-house-is-a-showpiece-of-krakow/): tower, clock, globe, glass, reliefs, hall colours, architects.
 - [Gellner 2015, Krzysztofory (Museum of Kraków)](https://muzeumkrakowa.pl/plik-do-pobrania/567): Palace of Art competition, plan, glazed mansard, opening, busts.
 - [krakow-info: Palace of Art](https://www.krakow-info.com/ArtPalac.htm): frieze, Apollo head, busts in niches, temple model.

@@ -75,7 +75,7 @@ Data: the `NOR-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 - **Brick and trim.** Fine brick joints of 12 mm; door and window surrounds stand 1–2 cm proud of the wall ([Sap-en-Auge sheet](https://www.cdcvam.fr/sites/default/files/inline-files/A-restauration-facades.pdf)).
 - **Landscape.** Tall hedge trees about every 10 m; valley floors 500–800 m wide; about 100 m between valley and plateau ([Orne atlas, unit 04](https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/atlas_paysages_orne-up04-auge-v2022.pdf)).
 - **Not found.** Timber sizes and post spacing, storey and eaves heights, jetty depth, street widths.
-- **Kit.** No storey height was found; a timber-framed wall is about 15 cm thick ([Proreno: Longères](https://proreno.fr/storage/media/shares/pdf/00778/RENOSTANDARD-F_TYPO_Longeres-Milieu-Rural-1.pdf)), far thinner than the kit's 40 cm, while the plinth alone can reach a third of a 350 cm kit storey.
+- **Kit.** No storey height was found; a timber-framed wall is about 15 cm thick ([Proreno: Longères](https://media.proreno.fr/storage/media/shares/pdf/00778/RENOSTANDARD-F_TYPO_Longeres-Milieu-Rural-1.pdf)), far thinner than the kit's 40 cm, while the plinth alone can reach a third of a 350 cm kit storey.
 
 ## 9. Real examples
 

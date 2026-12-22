@@ -13,43 +13,43 @@ Data: the `PL-7` row of [run3_styles.csv](../run3_styles.csv) and its 10 example
 
 ## 1. Name and local term
 
-English: Warsaw's interwar reduced classicism and Art Deco. The ministry on Aleja Szucha is "klasycyzm redukcyjny" (reduced classicism) outside and Art Deco inside ([gov.pl: Historia gmachu przy al. J. Ch. Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); a historian also uses "a classicising version of modernism", "the style of 1937" (*styl 1937 r.*) and "soft functionalism" ([Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); BGK is a work of the "Warsaw school of architecture", combining constructivism and classicism ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)); the Prudential is Art Deco ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)). Treated here as architecture only.
+English: Warsaw's interwar reduced classicism and Art Deco. The ministry on Aleja Szucha is "klasycyzm redukcyjny" (reduced classicism) outside and Art Deco inside ([gov.pl: Historia gmachu przy al. J. Ch. Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); a historian also uses "a classicising version of modernism", "the style of 1937" (*styl 1937 r.*) and "soft functionalism" ([Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)); BGK is a work of the "Warsaw school of architecture", combining constructivism and classicism ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)); the Prudential is Art Deco ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)). Treated here as architecture only.
 
 Style, not building type: the same stone grid dresses ministries, a state bank, a chamber of commerce and an office tower with flats (field 3). For Germany's stone-built interwar traditionalism, see Run 2's DE-6; Warsaw's version is light sandstone with flat pilaster grids, black-granite porticoes and a steel-framed tower (reading of the sources below). Riga's 1930s civic buildings are the same kit in another stone (see Latvia's considered list).
 
 ## 2. Regions and period
 
-Warsaw, 1925 to 1939: the Szucha ministry, sketched in 1925 and built in 1927–30 ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); BGK, 1928–31 ([Warsaw Insider: BGK](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential, 1931–33 by Wikipedia ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)) or 1931–34 by its restoration report ([baunetz: Prudential Warschau](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)); the Chamber of Industry and Commerce, 1933–34 and 1938–39 ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+Warsaw, 1925 to 1939: the Szucha ministry, sketched in 1925 and built in 1927–30 ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)); BGK, 1928–31 ([Warsaw Insider: BGK](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential, 1931–33 by Wikipedia ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)) or 1931–34 by its restoration report ([baunetz: Prudential Warschau](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)); the Chamber of Industry and Commerce, 1933–34 and 1938–39 ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
 
-War years: from 1 October 1939 the Szucha building was held by the German security police ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)) as the Gestapo's headquarters, with a prison on the ground floor and in the basement, and it came through the war unchanged ([gov.pl: Gmach MEiN pomnikiem historii](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)); BGK "survived WWII" ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential was wrecked in 1944 (field 8); the Chamber's exhibition wing is gone, replaced by a post-war annexe ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+War years: from 1 October 1939 the Szucha building was held by the German security police ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)) as the Gestapo's headquarters, with a prison on the ground floor and in the basement, and it came through the war unchanged ([gov.pl: Gmach MEiN pomnikiem historii](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii)); BGK "survived WWII" ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/)); the Prudential was wrecked in 1944 (field 8); the Chamber's exhibition wing is gone, replaced by a post-war annexe ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
 
 ## 3. Building types
 
 - **Ministry:** al. Szucha 25, with a portico seen from the street and the courtyard ([zabytek.pl: former Ministry WRiOP](https://zabytek.pl/en/obiekty/warszawa-gmach-dawnego-Ministerstwa-WRiOP)).
 - **State bank:** BGK, its ground-floor halls divided by columns ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
-- **Chamber of commerce:** offices on floors 2 to 4 and exhibition halls ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Chamber of commerce:** offices on floors 2 to 4 and exhibition halls ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
 - **Office tower with flats:** the Prudential insurance building, luxury flats above ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
 
 ## 4. Silhouette and roof
 
-- **Three-part front:** "rusticated plinth, central giant order, high attic-like crown" at the Chamber of Industry and Commerce ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); estimate: flat roofs out of sight behind the crown.
+- **Three-part front:** "rusticated plinth, central giant order, high attic-like crown" at the Chamber of Industry and Commerce ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)); estimate: flat roofs out of sight behind the crown.
 - **The tower:** the Prudential rises 66 m in 17 storeys above ground ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)), "18-story" in Wikipedia's text, with a radio antenna added in 1936 ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
 - **Vertical stress:** on the Prudential, vertical recesses and horizontal bands stress the height ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
 
 ## 5. Facade
 
-- **Stone where it shows:** the Chamber is clad in stone on its two street fronts only, the rest in *terrazyt*, a textured render; its walls are "a light shade of sandstone" ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Stone where it shows:** the Chamber is clad in stone on its two street fronts only, the rest in *terrazyt*, a textured render; its walls are "a light shade of sandstone" ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
 - **Pilaster grid:** flat pilaster strips (*lizeny*) in varied rhythms (same source).
 - **Entrance:** a recessed portico with doubled pilasters on the curved street line, its columns of "polished black granite" (same source).
 - **Steel-frame front:** the Prudential's steel skeleton sets a fixed façade grid, each window bay split into "four equal vertical window areas" ([baunetz](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf)).
 
-**Palette:** light sandstone, polished black granite, textured render on the back walls ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)); inside, brown Racławice, dark Dębnik and light Zalas marble with alabaster (same source) and BGK's multicoloured stucco ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
+**Palette:** light sandstone, polished black granite, textured render on the back walls ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)); inside, brown Racławice, dark Dębnik and light Zalas marble with alabaster (same source) and BGK's multicoloured stucco ([JEMS: BGK](https://jems.pl/en/projects/all-works/bgk-1.html)).
 
 ## 6. Signature details
 
-- **Reliefs and lettering:** Józef Below's two allegorical bas-reliefs over the Chamber's entrance, one showing a worker, and a lettered frieze with the institution's name on the entablature ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Reliefs and lettering:** Józef Below's two allegorical bas-reliefs over the Chamber's entrance, one showing a worker, and a lettered frieze with the institution's name on the entablature ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
 - **Art Deco interiors:** Wojciech Jastrzębowski's rooms in the Szucha ministry ([gov.pl: Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25)).
-- **Warsaw lineage:** the reduced forms recall Warsaw's own classicists, Aigner, Corazzi and Kubicki ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Warsaw lineage:** the reduced forms recall Warsaw's own classicists, Aigner, Corazzi and Kubicki ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
 
 **Street furniture:** about 1930 shop names were painted straight onto the walls, as "Broń i amunicja" ("arms and ammunition") on a corner of ul. Bednarska; a newspaper booth stood outside the Hotel Europejski from after 1915; railings and fences were removed in the occupation ([State Archive in Warsaw: Krakowskie Przedmieście](https://1939.warszawa.ap.gov.pl/container/publikacje/KrakowskiePrzedmiescie.pdf)). Gas lamps were lit from 1856 ([warszawa19115: gas lamps](https://warszawa19115.pl/en/-/latarnie-gazowe)) and electric lamps were chosen from a 1933 catalogue of the A. Marciniak works, whose form is not documented online ([se.pl: lamps of 1933](https://www.se.pl/warszawa/na-warszawskie-ulice-wracaja-latarnie-z-1933-roku-i-wiadomo-juz-gdzie-sie-pojawia-aa-htmm-2ZYJ-h5Wx.html)).
 
@@ -72,7 +72,7 @@ War years: from 1 October 1939 the Szucha building was held by the German securi
 
 ## 10. Architects and builders
 
-- **Zdzisław Mączeński:** professor of architecture and head of the ministry's school-building department; Szucha 25 and the Chamber of Industry and Commerce ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii); [Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Zdzisław Mączeński:** professor of architecture and head of the ministry's school-building department; Szucha 25 and the Chamber of Industry and Commerce ([gov.pl: Gmach MEiN](https://www.gov.pl/web/nauka/gmach-mein-przedwojenna-siedziba-ministerstwa-wyznan-religijnych-i-oswiecenia-publicznego-uznany-za-pomnik-historii); [Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
 - **Rudolf Świerczyński:** BGK ([Warsaw Insider](https://warsawinsider.pl/renovation-for-architectural-icon/)).
 - **Marcin Weinfeld:** the Prudential, with Stefan Bryła and Wenczesław Poniż for its frame ([Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House)).
 - **Artists:** Józef Below (the Chamber's reliefs) and Wojciech Jastrzębowski with a group of young artists (the ministry's interiors) (sources above).
@@ -87,7 +87,7 @@ War years: from 1 October 1939 the Szucha building was held by the German securi
   - Maps: [Google Maps: Bank Gospodarstwa Krajowego, Warszawa](https://www.google.com/maps/search/?api=1&query=Bank+Gospodarstwa+Krajowego,+Warszawa)
   - Commons: [Commons: Bank Gospodarstwa Krajowego building in Warsaw](https://commons.wikimedia.org/wiki/Category:Bank_Gospodarstwa_Krajowego_building_in_Warsaw) (category, 53 files; 12 dated before 1946, the latest 1940) (pick photographs from before 1945)
   - Images: [Google Images: Warsaw interwar classicism BGK building](https://www.google.com/search?tbm=isch&q=Warsaw+interwar+classicism+BGK+building)
-- **Former Chamber of Industry and Commerce, ul. Wiejska at ul. Senacka, Warsaw (Masovia)**. The best-described front of the style, 1933–34 and 1938–39; its exhibition wing was replaced after the war ([Szmitkowska](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf)).
+- **Former Chamber of Industry and Commerce, ul. Wiejska at ul. Senacka, Warsaw (Masovia)**. The best-described front of the style, 1933–34 and 1938–39; its exhibition wing was replaced after the war ([Szmitkowska](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf)).
   - Maps: [Google Maps: Izba Przemysłowo-Handlowa, Wiejska, Warszawa](https://www.google.com/maps/search/?api=1&query=Izba+Przemys%C5%82owo-Handlowa,+Wiejska,+Warszawa)
   - Commons: [Commons: File:Kancelaria Prezydenta Rzeczypospolitej 01.jpg](https://commons.wikimedia.org/wiki/File:Kancelaria_Prezydenta_Rzeczypospolitej_01.jpg) (file; the front in June 2011, now the President's office) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Warsaw reduced classicism Izba Przemysłowo-Handlowa Wiejska](https://www.google.com/search?tbm=isch&q=Warsaw+reduced+classicism+Izba+Przemys%C5%82owo-Handlowa+Wiejska)
@@ -126,7 +126,7 @@ War years: from 1 October 1939 the Szucha building was held by the German securi
 
 ## 13. Sources
 
-- [Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://kaiu.pan.pl:443/images/stories/12011_pdf/A.Szmitkowska.pdf): the Chamber of Industry and Commerce: dates, terms, front, stone, granite, pilasters, reliefs, marbles, lineage.
+- [Szmitkowska, Kwartalnik Architektury i Urbanistyki](https://oldkaiu.pan.pl/images/stories/12011_pdf/A.Szmitkowska.pdf): the Chamber of Industry and Commerce: dates, terms, front, stone, granite, pilasters, reliefs, marbles, lineage.
 - [baunetz: Prudential Warschau](https://www.baunetz.de/dl/2167526/Prudential_Warschau_-_Seite_B.pdf): height, storeys, grid, window bays, dates.
 - [Wikipedia: Prudential House](https://en.wikipedia.org/wiki/Prudential_House): style, dates, frame, antenna, 1944 damage, rebuilding.
 - [gov.pl: Historia gmachu przy al. J. Ch. Szucha 25](https://www.gov.pl/web/edukacja/historia-gmachu-przy-al-jchszucha-25): style terms, dates, interiors.

@@ -84,7 +84,7 @@ The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095
 
 ## 11. Real examples
 
-- **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)**. Wouda's complete station of 1916–20, listed with its original engines ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); pre-war fabric, with later boilers and roof tiles.
+- **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)**. Wouda's complete steam pumping station, designed in 1913, built in 1917–18 and listed with its engines of 1919 and pumps of 1920 ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); pre-war fabric, with later boilers and roof tiles.
   - Maps: [Google Maps: Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer](https://www.google.com/maps/search/?api=1&query=Ir.+D.F.+Woudagemaal,+Gemaalweg+1,+Lemmer)
   - Commons: [Commons: File:Woudagemaal Lemmer UNESCO Werelderfgoed, 31-05-1920, archiefnr 2086.jpg](https://commons.wikimedia.org/wiki/File:Woudagemaal_Lemmer_UNESCO_Werelderfgoed,_31-05-1920,_archiefnr_2086.jpg) (file; 1920) · [Commons: File:Bouwfoto ir. D.F. Woudagemaal te Tacozijl (1918), 04-12-1918, archiefnr 45.jpg](https://commons.wikimedia.org/wiki/File:Bouwfoto_ir._D.F._Woudagemaal_te_Tacozijl_%281918%29,_04-12-1918,_archiefnr_45.jpg) (file; under construction, December 1918) · [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: stoomgemaal Woudagemaal Lemmer](https://www.google.com/search?tbm=isch&q=stoomgemaal+Woudagemaal+Lemmer)

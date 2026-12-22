@@ -26,12 +26,12 @@ In Lille this is the *style lillois* ("Lille style") ([VPAH](https://vpah-hauts-
 - **Row houses.** Fourteen houses in one design at the Rang du Beauregard ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
 - **Exchange.** The Vieille Bourse: 24 identical houses in four galleries round a courtyard ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
 - **Guardhouse.** The Grand'Garde ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
-- **Town house.** Lille-area houses between party walls, three or four levels high ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Town house.** Lille-area houses between party walls, three or four levels high ([IPAP](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
 
 ## 4. Silhouette and roof
 
 - **Skyline.** Rows of "tall, narrow gables" ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)); no source gives the Lille roof form, pitch or covering.
-- **Height and dormers.** About 18 m to the Beauregard roof, a crowd-sourced estimate ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); one or two dormers per town house ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Height and dormers.** About 18 m to the Beauregard roof, a crowd-sourced estimate ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); one or two dormers per town house ([IPAP](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
 - **Tower piece.** The Vieille Bourse's campanile, topped by Mercury ([Vieille Bourse](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille)).
 - **Tournai.** Slate with three pedimented dormers over a cornice on mutules (small block brackets), or tile ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01); [Tournai inventory 0661](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01)).
 
@@ -53,7 +53,7 @@ In Lille this is the *style lillois* ("Lille style") ([VPAH](https://vpah-hauts-
 
 ## 7. Typical proportions
 
-- **Plots.** 4–7 m wide and 10–20 m or more deep ([IPAP](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
+- **Plots.** 4–7 m wide and 10–20 m or more deep ([IPAP](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf)).
 - **Beauregard.** About 18 m over five levels ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); the brochure's "three storeys" probably leaves out the ground floor and attic (inference).
 
 **Kit fit:** About 3.6 m a level (estimate: 18 ÷ 5), close to 350 cm. Two bays on a 4–7 m plot are 2.0–3.5 m each (estimate: 4 ÷ 2 to 7 ÷ 2), so use a narrow bay of about 350 cm. Window sizes and wall thickness: measure on the place du Théâtre.
@@ -75,7 +75,7 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 ## 11. Real examples
 
-- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687 by Simon Vollant; fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
+- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille (Hauts-de-France)**. Fourteen houses of 1685–1687, built by Simon Vollant to Julien Destrée's plans ([pss-archi](https://www.pss-archi.eu/immeubles/FR-59350-3258.html)); fronts and roofs listed on 8 June 1966 ([POP PA00107664](https://pop.culture.gouv.fr/notice/merimee/PA00107664)).
   - Maps: [Google Maps: Rang du Beauregard, place du Théâtre, Lille](https://www.google.com/maps/search/?api=1&query=Rang+du+Beauregard,+place+du+Th%C3%A9%C3%A2tre,+Lille)
   - Commons: [Commons: Rang de Beauregard](https://commons.wikimedia.org/wiki/Category:Rang_de_Beauregard) (category, 13 files and 3 subcategories; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: style lillois Rang du Beauregard Lille](https://www.google.com/search?tbm=isch&q=style+lillois+Rang+du+Beauregard+Lille)
@@ -128,7 +128,7 @@ Not documented online for this style; dated photographs from before the 1989–1
 - [Walloon heritage inventory: 57081-INV-0661-01, 21–23 rue des Jésuites, Tournai](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0661-01): mixed walls, whitewash, string courses, quoins, tile roofs.
 - [Wikipedia (fr): Vieille Bourse de Lille](https://fr.wikipedia.org/wiki/Vieille_Bourse_de_Lille): 24 houses, galleries, campanile, ornament, Destrée, restorations.
 - [Wikipedia (fr): Vieux-Lille](https://fr.wikipedia.org/wiki/Vieux-Lille): house families, the 1670 extension, restoration.
-- [Métropole européenne de Lille: PLU heritage inventory (IPAP)](https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf): plot sizes, levels and dormers of the Lille-area town house.
+- [Métropole européenne de Lille: PLU heritage inventory (IPAP)](https://web.archive.org/web/20230604094117/https://www.lillemetropole.fr/sites/plu/files/2018-10/IPAP.pdf): plot sizes, levels and dormers of the Lille-area town house.
 - [pss-archi (crowd-sourced): Rang du Beauregard](https://www.pss-archi.eu/immeubles/FR-59350-3258.html): five levels, about 18 m, Vollant after Destrée.
 - [Commons: Category:Vieille Bourse](https://commons.wikimedia.org/wiki/Category:Vieille_Bourse): photo category.
 - [Guillerme, PIARC 2007](https://proceedings-paris2007.piarc.org/ressources/files/4/HS283-Guillerme-F.pdf), [Wikipedia (fr): Plaque émaillée](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e), [Wikipedia (fr): Boîte aux lettres](https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres), [Wikipedia (nl): Kassei](https://nl.wikipedia.org/wiki/Kassei), [Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html): street furniture, as cited in Run 4's common chapter.

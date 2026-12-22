@@ -20,7 +20,7 @@ The sources' terms: *fosse* (pit), *chevalement* (headframe), *terril* (spoil he
 - **France.** The Nord–Pas-de-Calais basin, about 120 km long, with 600 shafts and 18 companies in 1939 ([Mission Bassin Minier](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf)).
 - **Belgium.** Bois-du-Luc and Bois du Cazier in Hainaut, Blegny and Cheratte near Liège ([Major Mining Sites of Wallonia](https://en.wikipedia.org/wiki/Major_Mining_Sites_of_Wallonia); [AWaP 62108-INV-0095-02](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62108-INV-0095-02)).
 - **Housing periods.** *Corons* 1800–1890, paired-house estates 1890–1939, garden cities 1904–1939 ([Mission Bassin Minier](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf)); another guide starts the first two in 1820 and 1860 ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)).
-- **Rebuilt after 1918.** The occupied part of the French basin was rebuilt to the same design (*à l'identique*) by 1925 ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf); [CHM Lewarde](https://www.chm-lewarde.com/wp-content/uploads/2019/02/catalogue-paysage-aneanti.pdf)); Lens's cités date from 1921–27, Cité 1 rebuilt "almost identically" ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+- **Rebuilt after 1918.** The occupied part of the French basin was rebuilt to the same design (*à l'identique*) by 1925 ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf); [CHM Lewarde](https://www.chm-lewarde.com/wp-content/uploads/2019/02/catalogue-paysage-aneanti.pdf)); Lens's cités date from 1921–27, Cité 1 rebuilt "almost identically" ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
 
 ## 3. Building types
 
@@ -37,7 +37,7 @@ The sources' terms: *fosse* (pit), *chevalement* (headframe), *terril* (spoil he
 
 ## 5. Facade
 
-- **Terrace rows.** Repetitive brick fronts on straight paved streets ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)); in Lens, bare or rendered brick with white-painted sills and lintels, one storey later raised, three-storey central pavilions ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+- **Terrace rows.** Repetitive brick fronts on straight paved streets ([ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)); in Lens, bare or rendered brick with white-painted sills and lintels, one storey later raised, three-storey central pavilions ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
 - **Garden cities.** White-brick bands, red-and-white patterns, relief faux half-timbering, sometimes blue glazed brick ([Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
 - **Pithead.** Concrete-and-brick machine hall; baths with a Flemish-style stepped gable ([VPAH 11/19](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf)).
 
@@ -48,7 +48,7 @@ The sources' terms: *fosse* (pit), *chevalement* (headframe), *terril* (spoil he
 - **House trim.** Relief cornices and friezes, cement faux half-timbering and joints struck with an iron ([Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf)); half-moon porches forming an alcove ([Douai OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf)).
 - **Landmarks.** Twisted brick chimneys and a slate spire on the Clochette parish hall ([La Clochette](https://www.bassinminier-patrimoinemondial.org/wp-content/uploads/2015/03/Le-quartier-de-la-Clochette.pdf)).
 
-**Street furniture:** low concrete rails (*lisses basses en béton*) with hedges between gardens and street, lean-to sheds for hens and tools, mine railways on embankments and subsidence ponds ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf); [Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf); [ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)).
+**Street furniture:** low concrete rails (*lisses basses en béton*) with hedges between gardens and street, lean-to sheds for hens and tools, mine railways on embankments and subsidence ponds ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf); [Porte du Hainaut](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf); [ICOMOS](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf)).
 
 ## 7. Typical proportions
 
@@ -79,7 +79,7 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
   - Maps: [Google Maps: Base 11/19, Loos-en-Gohelle](https://www.google.com/maps/search/?api=1&query=Base+11%2F19,+Loos-en-Gohelle)
   - Commons: [Commons: Category:Fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, 203 files; 4 dated before 1946, the latest 1930) · [Commons: Category:Cités de la fosse n° 11 - 19 des mines de Lens](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9s_de_la_fosse_n%C2%B0_11_-_19_des_mines_de_Lens) (category, miners' housing, 2 files and 3 subcategories; none dated before 1946)
   - Images: [Google Images: chevalement fosse 11/19 Loos-en-Gohelle](https://www.google.com/search?tbm=isch&q=chevalement+fosse+11%2F19+Loos-en-Gohelle)
-- **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
+- **Cité 2, Lens (Hauts-de-France)**. The plainest *coron*: bare brick with white sills and lintels; rebuilt 1921–24 ([Lens Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf)).
   - Maps: [Google Maps: Cité 2, Lens](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+2,+Lens)
   - Commons: [Commons: Cité n° 2 de Lens (Lens)](https://commons.wikimedia.org/wiki/Category:Cit%C3%A9_n%C2%B0_2_de_Lens_%28Lens%29) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: coron cité 2 Lens](https://www.google.com/search?tbm=isch&q=coron+cit%C3%A9+2+Lens)
@@ -124,7 +124,7 @@ Not documented online: soot, coal dust and greening heaps need dated photographs
 
 - [ICOMOS: evaluation of the Nord–Pas-de-Calais Mining Basin (French)](https://cdn.s-pass.org/SPASSDATA/attachments/2024_01/02/166974-rapport-icomos-franc-ais.pdf): terms, materials, company buildings, rebuild to the same design, 1940.
 - [VPAH Hauts-de-France: brochure on the 11/19 base](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/08/brochure11-19-fr-web1.pdf): headframe size and build, pithead buildings, heaps, post-war parts.
-- [Ville de Lens: planning rules, Annex 1](https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf): cités, rebuild dates, storeys, finishes, concrete rails.
+- [Ville de Lens: planning rules, Annex 1](https://web.archive.org/web/20220704223343/https://villedelens.fr/documents/628/5.2_R%C3%A8glement_%C3%A9crit_Annexe_1_compressed.pdf): cités, rebuild dates, storeys, finishes, concrete rails.
 - [Ville de Douai: mining OAP](https://www.douai.fr/sites/default/files/2023-03/2_oap_minier.pdf): Aniche cités, brick patterns, porches.
 - [Porte du Hainaut: guide UNESCO](https://geo.agglo-porteduhainaut.fr/documents/plui/guide_unesco.pdf): housing types, roofs, brick decoration, row lengths, sheds, Anzin.
 - [Mission Bassin Minier: booklet](https://cdn.s-pass.org/SPASSDATA/attachments/2023_05/09/150064-livret-17x24-1.pdf): basin size, shafts, companies, housing periods.

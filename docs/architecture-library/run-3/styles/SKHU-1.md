@@ -83,7 +83,7 @@ Anonymous village builders. The board gables were made by carpenters from Kozár
   - Maps: [Google Maps: Herencsény](https://www.google.com/maps/search/?api=1&query=Herencs%C3%A9ny)
   - Commons: [Commons: Herencsény](https://commons.wikimedia.org/wiki/Category:Herencs%C3%A9ny) (category, 2 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: deszkaoromzat Herencsény](https://www.google.com/search?tbm=isch&q=deszkaoromzat+Herencs%C3%A9ny)
-- **Palóc Museum yard, Balassagyarmat (Nógrád, Hungary)**. A moved house from Bocsárlapujtő, a barn from Litke and a press from Patvarc (same source): good for details, not for street context.
+- **Palóc Museum yard, Balassagyarmat (Nógrád, Hungary)**. A moved house from Bocsárlapujtő, a barn from Litke and a press from Patvarc ([Geopark ethnography](https://www.bnpi.hu/msite/194/neprajzi-ertekek-a-novohrad-nograd-geopark-magyar-oldalanak-keleti-reszen.pdf)): good for details, not for street context.
   - Maps: [Google Maps: Palóc Múzeum, Balassagyarmat](https://www.google.com/maps/search/?api=1&query=Pal%C3%B3c+M%C3%BAzeum,+Balassagyarmat)
   - Commons: [Commons: Palóc Museum](https://commons.wikimedia.org/wiki/Category:Pal%C3%B3c_Museum) (category, 30 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: palóc ház Balassagyarmat skanzen](https://www.google.com/search?tbm=isch&q=pal%C3%B3c+h%C3%A1z+Balassagyarmat+skanzen)

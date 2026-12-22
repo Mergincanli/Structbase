@@ -19,7 +19,7 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 
 - **Range.** Baroque yellow is found across the whole area "from Bavaria to Bohemia, Hungary and Slovenia" ([Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb)). Austria holds the dated record, Czechia the garrison town of Josefov; Slovenia and Hungary give pointers only (fields 10 and 11), Slovakia nothing.
 - **Decree.** In the 1780s Joseph II ordered all buildings of the Austrian state and the House of Habsburg painted in this ochre (same page); the Vienna study also records a decree for ochre on all state and imperial buildings ([MA 18, p. 40](https://www.digital.wienbibliothek.at/download/pdf/4170517.pdf)), its date not yet checked.
-- **Schönbrunn's sequence.** Light orange and brick red under Fischer von Erlach; gold ochre, then light ochre with white or light-beige members in the 1770s; light grey after Johann Aman's remodelling of 1817–19; two yellow and yellow-ochre tones from the middle of the 19th century ([Schönbrunn: building history](https://schoenbrunn.at/ueber-schoenbrunn/das-schloss/geschichte/baugeschichte-19-jahrhundert)). Round 1 also cited yellow "from about 1830" after grey-green and pink ([Secret Vienna](https://secretvienna.org/?p=2022)); the palace's own account is preferred here.
+- **Schönbrunn's sequence.** Light orange and brick red under Fischer von Erlach; gold ochre, then light ochre with white or light-beige members in the 1770s; light grey after Johann Aman's remodelling of 1817–19; two yellow and yellow-ochre tones from the middle of the 19th century ([Schönbrunn: building history](https://schoenbrunn.at/ueber-schoenbrunn/das-schloss/geschichte/baugeschichte-19-jahrhundert)).
 - **The 1930s look.** Reading of the sources: the mid-19th-century two-tone scheme, by then about 80 years old at Schönbrunn and about 150 on state buildings (estimate from the dates above).
 
 ## 3. Building types
@@ -80,7 +80,7 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 
 ## 11. Real examples
 
-- **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945 (field 8), so check photo dates.
+- **Schönbrunn Palace and the Gloriette, Vienna (Austria)**. The type site in its mid-19th-century yellows; partly repaired after the bombs of 1945 (field 8), so check photo dates ([Wikipedia (de): Schloss Schönbrunn](https://de.wikipedia.org/wiki/Schloss_Sch%C3%B6nbrunn)).
   - Maps: [Google Maps: Schloss Schönbrunn, Wien](https://www.google.com/maps/search/?api=1&query=Schloss+Sch%C3%B6nbrunn,+Wien)
   - Commons: [Commons: Palace of Schönbrunn](https://commons.wikimedia.org/wiki/Category:Palace_of_Sch%C3%B6nbrunn) (400 files; 11 dated before 1946, the latest 1938) · [Commons: Vienne Schönbrunn 1936.jpg](https://commons.wikimedia.org/wiki/File:Vienne_Sch%C3%B6nbrunn_1936.jpg) (dated 1936 in its metadata, not checked against the picture) · [Commons: Gloriette, Vienna](https://commons.wikimedia.org/wiki/Category:Gloriette,_Vienna) (346 files; 24 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: [Google Images: Schloss Schönbrunn 1936](https://www.google.com/search?tbm=isch&q=Schloss+Sch%C3%B6nbrunn+1936)
@@ -130,7 +130,6 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
 - [Wikipedia (de): Schönbrunner Gelb](https://de.wikipedia.org/wiki/Sch%C3%B6nbrunner_Gelb): names, range, Joseph II's decree, building types, pigment and sources of ochre, screen values, white *Faschen*, greys, reddening in fire, the Seitenstetten and Aschbach-Markt examples.
 - [City of Vienna, MA 18: Werkstattbericht 85, Farbgestaltung historischer Fassaden in Wien (2008)](https://www.digital.wienbibliothek.at/download/pdf/4170517.pdf): *Böhmischer Ocker*, the undated decree, Schönbrunn's tones, NCS values, other lime colours, plinths, green windows.
 - [Schloss Schönbrunn: Baugeschichte 19. Jahrhundert](https://schoenbrunn.at/ueber-schoenbrunn/das-schloss/geschichte/baugeschichte-19-jahrhundert): Schönbrunn's colour sequence and Aman's remodelling.
-- [Secret Vienna: Schönbrunn yellow](https://secretvienna.org/?p=2022): the conflicting "about 1830" date.
 - [TU Wien, Denkmalpflege: Vorlesung 7, Pigmente](https://denkmalpflege.tuwien.ac.at/wp-content/uploads/2009/09/Vorlesung-7-Pigmente-Linke.pdf): Dürnstein's blue Baroque, fire colouring of ochre.
 - [Hungarian Historical Review: Trifa 2026](https://hunghist.org/images/HHR_2026-1_Trifa.pdf): Schlimp's brick stations and size classes, Novák's templates, Pfaff's MÁV stations.
 - [Innsbruck Tourismus: Historic train stations along the Arlberg route](https://www.innsbruck.info/blog/en/people-stories/pure-nostalgia-historic-train-stations-along-the-arlberg-route/): k.k. standard station sizes, stone construction, interiors.

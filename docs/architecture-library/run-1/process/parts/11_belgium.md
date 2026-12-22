@@ -438,17 +438,17 @@ The Brussels Baroque guildhouse is the *maison de corporation* (French) or *gild
 
 #### 1. Name and local term
 
-The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maître* in French and the *burgerhuis* or *herenhuis* in Dutch; its raised main floor of reception rooms is the *bel-étage*, over a *cuisine-cave* (half-buried kitchen-cellar), with a *cour basse* (sunken back yard) behind ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)). Style, not building type: one envelope and front order cover the single terraced house, mirrored twin houses and, on avenues, wider *hôtels particuliers* (detached-scale town mansions) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
+The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maître* in French and the *burgerhuis* or *herenhuis* in Dutch; its raised main floor of reception rooms is the *bel-étage*, over a *cuisine-cave* (half-buried kitchen-cellar), with a *cour basse* (sunken back yard) behind ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)). Style, not building type: one envelope and front order cover the single terraced house, mirrored twin houses and, on avenues, wider *hôtels particuliers* (detached-scale town mansions) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/); [UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 
 #### 2. Regions and period
 
-- **Where and when.** Brussels and its communes, from the second half of the 19th century until the First World War ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)); in Ixelles's Tenbosch quarter mainly from the late 1870s ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Where and when.** Brussels and its communes, from the second half of the 19th century until the First World War ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)); in Ixelles's Tenbosch quarter mainly from the late 1870s ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **How common.** About 140,000 Brussels houses were built before 1918 ([UCLouvain: Living Utopia](https://research.dial.uclouvain.be/bitstreams/dd9d9c35-c0f6-48e3-83d4-0e1174e6a8d4/download)), so this is the city's bulk street fabric.
 - **Antwerp and Ghent equivalents.** Not documented online in the sources opened.
 
 #### 3. Building types
 
-- **Terraced house.** Avenue Jules de Trooz 12 is a single-family house ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Terraced house.** Avenue Jules de Trooz 12 is a single-family house ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
 - **Twin pair.** No. 12 is mirrored by No. 14 (same source).
 - **Town mansion.** Plots of 12–16 m on avenues carry larger *hôtels particuliers* ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 - **Picturesque variant.** Rue Faider 35–37 is an asymmetric, Flemish-Renaissance-inspired pair with oriels (*logettes*, *bretèches*), turrets and a half-gable ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
@@ -461,9 +461,9 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 #### 5. Facade
 
-- **Floor order.** A half-buried kitchen-cellar at street level, the raised bel-étage with the reception rooms, private floors above; "ceiling height and window size decrease with each floor up" ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Floor order.** A half-buried kitchen-cellar at street level, the raised bel-étage with the reception rooms, private floors above; "ceiling height and window size decrease with each floor up" ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
 - **Two unequal bays.** A narrow bay for the staircase and a wide bay for two or three rooms in a row (same source), split about one third to two thirds ([UCLouvain: Porotto and Ledent](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download)).
-- **Materials, one dated example.** "White brick façades with blue-limestone elements" for the base, window surrounds, stringcourses and balcony, with curving iron railings on the first floor (1914) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)); decorative stone in Tenbosch is "pierre blanche ou bleue" (white or blue stone) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Materials, one dated example.** "White brick façades with blue-limestone elements" for the base, window surrounds, stringcourses and balcony, with curving iron railings on the first floor (1914) ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)); decorative stone in Tenbosch is "pierre blanche ou bleue" (white or blue stone) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **Relief.** The main bay projects 5–10 cm; projections over 12 cm were banned below 2.50 m above the pavement ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 - **Render.** Colours of *cimentage* (cement render) fronts are not documented online.
 
@@ -472,7 +472,7 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 #### 6. Signature details
 
 - **Raised main floor.** Front steps up to a bel-étage about 1.80 m above the pavement in the classic type, 60 cm in 1827 and 0.5–2 m in the 1870s–80s ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
-- **Iron balcony and blue-stone bands.** One balcony on the first floor, stringcourses tying the front together ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Iron balcony and blue-stone bands.** One balcony on the first floor, stringcourses tying the front together ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
 
 **Street furniture:** About 10,000 near-identical *réverbères* (street lamps) lit the city around 1900, and a lamp by Frietz Meyer won the 1897 competition; streets also had news kiosks, tram shelters, tram poles with overhead wires, horse troughs, advertising columns, electric clock dials and wrought-iron shop signs ([Bruxelles Patrimoines 32: La rue vue par les artistes](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-32/article-32-7)); setts of Quenast porphyry ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)); the square red post box with a lion ([Belgian Senate: letter box](https://senaat.be/virtualtour/brievenbus_en.html)). The lamp's shape is not documented online.
 
@@ -480,7 +480,7 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 - **Plot.** 5.8–7.2 m on streets, about 6 m on average, 12–16 m on avenues; 10–15 m deep; party walls about 6 m apart because of the timber floor span ([UCLouvain: maison mitoyenne bruxelloise](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download)).
 - **Bays.** Main bay 3–4.5 m; stair bay 1.6–2.1 m (same source).
-- **Ceilings.** The legal minimum was 3 m, but real ceilings "often reach 4–5 m", and the hall above the raised floor exceeds 5 m (same source); at Avenue Jules de Trooz 12 the bel-étage rooms are 3.8 m high and a room in the stair extension 2.6 m ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Ceilings.** The legal minimum was 3 m, but real ceilings "often reach 4–5 m", and the hall above the raised floor exceeds 5 m (same source); at Avenue Jules de Trooz 12 the bel-étage rooms are 3.8 m high and a room in the stair extension 2.6 m ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
 - **Not found.** Floor-by-floor heights with an address, window and door sizes, roof pitch.
 
 **Kit fit:** Real storeys are taller than 350 cm. Estimate, assuming three storeys above the half-basement and floors 20–40 cm thick (both unsourced): the average storey is (12 − 1.8) ÷ 3 ≈ 3.4 m to (14 − 1.8) ÷ 3 ≈ 4.1 m; the bel-étage is about 3.8 m + 0.3 m ≈ 410–420 cm; the two upper floors share the rest, (10.2 − 4.1) ÷ 2 ≈ 305 cm to (12.2 − 4.1) ÷ 2 ≈ 405 cm each. So add a 420 cm bel-étage storey on a 180 cm plinth piece with steps, keep 350 cm for the upper floors, and build the 6 m front as one 400 cm bay plus one 200 cm stair bay.
@@ -500,18 +500,18 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 #### 10. Architects and builders
 
-- **Josse Van Kriekinge.** Rue Jenneval 15, 1902 ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Josse Van Kriekinge.** Rue Jenneval 15, 1902 ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
 - **Frans Hemelsoet.** Boulevard Lambermont 73, Schaerbeek, 1908 ([UCLouvain: Porotto and Ledent](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download)).
 - **A. Buissonet and the Carsoel brothers.** Rue Faider 35–37 (1880) and terraces on rue Paul-Émile Janson (1900–03), Ixelles ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **Speculative builders.** Not identified in the sources opened.
 
 #### 11. Real examples
 
-- **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
+- **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/)).
   - Maps: {{MAPS: Avenue Jules de Trooz 12, Woluwe-Saint-Pierre}}
   - Commons: [Commons: File:Woluwe-Saint-Pierre avenue-Jules-de-Trooz 01.jpg](https://commons.wikimedia.org/wiki/File:Woluwe-Saint-Pierre_avenue-Jules-de-Trooz_01.jpg) (file; the avenue in August 2007) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: maison bourgeoise bel-étage Avenue Jules de Trooz Woluwe-Saint-Pierre}}
-- **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
+- **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
   - Maps: {{MAPS: Rue Jenneval 15, Bruxelles}}
   - Commons: none found: no Commons category for this place turned up in a search for "Rue Jenneval" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: maison bourgeoise Rue Jenneval Bruxelles}}
@@ -551,8 +551,8 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 #### 13. Sources
 
 - [UCLouvain: La maison mitoyenne bruxelloise (chapter)](https://research.dial.uclouvain.be/bitstreams/2d2ca46b-c3fa-48ce-8e72-3378b7ee5de8/download): plot widths, depth, bays, ceilings, bel-étage height, cornice heights, relief rules, structure, regulations.
-- [bdt (Brussels Housing atlas): Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477): 1914 twin houses, white brick and blue limestone, iron balcony, 3.8 m and 2.6 m rooms.
-- [erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf): floor order, unequal bays, shrinking windows, Rue Jenneval 15.
+- [bdt (Brussels Housing atlas): Avenue Jules de Trooz 12](https://bdt.degruyter.com/entry/bdt_28_006-terraced-house-trooz-12/): 1914 twin houses, white brick and blue limestone, iron balcony, 3.8 m and 2.6 m rooms.
+- [erfgoedklassen.brussels: Façade synthèse](https://web.archive.org/web/20200930022405/https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf): floor order, unequal bays, shrinking windows, Rue Jenneval 15.
 - [UCLouvain: Porotto and Ledent, ISUF 2020](https://research.dial.uclouvain.be/bitstreams/6f586d79-dc65-465e-86a2-c007e2e6e56b/download): one-third and two-thirds split, Hemelsoet.
 - [UCLouvain: Ledent and Masson, Living Utopia – Leaving Utopia](https://research.dial.uclouvain.be/bitstreams/dd9d9c35-c0f6-48e3-83d4-0e1174e6a8d4/download): heights of 10–15 m, 140,000 pre-1918 houses.
 - [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): street dates, plan, white or blue stone, Rue Faider 35–37, Carsoel brothers.
@@ -592,13 +592,13 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 #### 4. Silhouette and roof
 
-- **Tall and narrow.** Saint-Cyr's front is 4 m wide and of "extraordinary height" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hôtel Tassel's four-storey front has bow-window openings that "become increasingly large as the floors go up" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Tall and narrow.** Saint-Cyr's front is 4 m wide and of "extraordinary height" ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hôtel Tassel's four-storey front has bow-window openings that "become increasingly large as the floors go up" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)).
 - **Asymmetric, offset bays.** At the Hankar House the entrance-and-stair third is set half a storey off the two-thirds of reception rooms; a three-storey box bay on stone corbels forms a fourth-floor balcony, and curving iron columns carry an overhanging roof ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)).
 - **Roof.** Beyond Hankar's overhanging eaves, roof forms are not documented online.
 
 #### 5. Facade
 
-- **Stone or coloured brick.** Tassel is "white stone with some blue-limestone elements" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)); Saint-Cyr polychrome brick with ornate balustrades on every floor ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hankar "different shades and colours of brick and stone" ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)); Ixelles fronts add metal and *brique émaillée* (glazed brick) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
+- **Stone or coloured brick.** Tassel is "white stone with some blue-limestone elements" ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)); Saint-Cyr polychrome brick with ornate balustrades on every floor ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Hankar "different shades and colours of brick and stone" ([Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House)); Ixelles fronts add metal and *brique émaillée* (glazed brick) ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 - **Iron on show.** Tassel's front columns are iron, with large brackets and exposed rivets, carrying the bay window ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
 - **Glass and tile.** Bow windows, stained-glass door lights and skylights, and ceramic tiles on Old England ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels)).
 
@@ -614,7 +614,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 #### 7. Typical proportions
 
-- **Fronts.** Saint-Cyr 4 m wide ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Tassel on a plot "8 m by 27 m", the frontage side not stated, four storeys and 619 m² of floor ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Fronts.** Saint-Cyr 4 m wide ([Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House)); Tassel on a plot "8 m by 27 m", the frontage side not stated, four storeys and 619 m² of floor ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)).
 - **Sgraffito coats.** A levelling coat of about 10 mm, a dark coat of 10–15 mm and a light coat of 1–2 mm; designs drawn at 1:10 and transferred at full size ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)).
 - **Not found.** Storey heights and window sizes.
 
@@ -622,7 +622,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 #### 8. Damaged and ruined look
 
-- **Structure.** Tassel is "Solid Construction", with elaborate stone and iron work ([bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)), and its bay hangs on iron columns ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
+- **Structure.** Tassel is "Solid Construction", with elaborate stone and iron work ([bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)), and its bay hangs on iron columns ([Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel)).
 - **How sgraffito fails.** Frost lifts the coats, driving rain pits the surface, and crystallising salts cause crumbling, flaking and cavities ([patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite)); estimate: where the thin light coat flakes, the near-black coat shows as dark patches.
 - **Estimate for a shelled front.** Bent whiplash railings, empty bow-window frames, rust-streaked iron columns and brick backing behind broken stone.
 - **War record.** No war damage to these houses is documented online.
@@ -640,7 +640,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 
 #### 11. Real examples
 
-- **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/?p=22483)).
+- **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels (Brussels-Capital Region)**. Horta's iron-columned bay front in white and blue stone, dated 1892–93 by Wikipedia and 1894 by the Brussels housing atlas ([Wikipedia: Art Nouveau in Brussels](https://en.wikipedia.org/wiki/Art_Nouveau_in_Brussels); [bdt: Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/)).
   - Maps: {{MAPS: Hôtel Tassel, Rue Paul-Émile Janson 6, Bruxelles}}
   - Commons: [Commons: Category:Hotel Tassel](https://commons.wikimedia.org/wiki/Category:Hotel_Tassel) (category, 27 files; none dated before 1946)
   - Images: {{IMAGES: Art Nouveau Hôtel Tassel Bruxelles}}
@@ -691,7 +691,7 @@ Brussels Art Nouveau is *Art nouveau* in both French and Dutch ([Wikipedia: Art 
 - [Wikipedia: Hankar House](https://en.wikipedia.org/wiki/Hankar_House): asymmetric front, offset stair bay, box bay, iron columns, materials, painted panels, attribution.
 - [Wikipedia: Hôtel Tassel](https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel): iron columns carrying the bay.
 - [Wikipedia: Saint-Cyr House](https://en.wikipedia.org/wiki/Saint-Cyr_House): 4 m front, polychrome brick, wrought iron, restoration.
-- [bdt (Brussels Housing atlas): Hôtel Tassel](https://bdt.degruyter.com/?p=22483): plot, storeys, stone, structure.
+- [bdt (Brussels Housing atlas): Hôtel Tassel](https://bdt.degruyter.com/entry/bdt_28_012-hotel-tassel/): plot, storeys, stone, structure.
 - [patrimoine.brussels: Le sgraffite](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/le-sgraffite): sgraffito coats, decay, artists, school example.
 - [patrimoine.brussels: Un sgraffite sur votre façade](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/carnets-pratiques/un-sgraffite-sur-votre-facade): black and light mortars, water glass, gold leaf, placement, motifs, the 1882 front, Cauchie on rue des Francs.
 - [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): glazed brick, Hankar and Horta addresses.
@@ -846,13 +846,13 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
 
 #### 3. Building types
 
-- **Blocks of flats and *résidences*.** The Résidence Palace held 180 flats ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); it is dated from 1923 in the Brussels book but 1927 in the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
+- **Blocks of flats and *résidences*.** The Résidence Palace held 180 flats ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); it is dated from 1923 in the Brussels book but 1927 in the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/entry/bdt_28_007-perpetuating-or-opposing-the-terraced-house-in-brussels/)).
 - **Corner blocks.** Corner plots favoured rental blocks ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)), and the Dens block has a large corner shop ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
 - **Theatre and town house.** La Luna theatre (1929), in white render ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)), and Jean-Jules Eggericx's house for the widow Petrucci-Wolfers, rue De Praetere 18–20, Ixelles ([Brussels inventory: Tenbosch introduction](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf)).
 
 #### 4. Silhouette and roof
 
-- **Height.** From three or four levels to nine storeys at the Résidence du Floréal ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); the Résidence de la Cambre has 17 storeys according to Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 18 floors according to the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)) and the Brussels book.
+- **Height.** From three or four levels to nine storeys at the Résidence du Floréal ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)); the Résidence de la Cambre has 17 storeys according to Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 18 floors according to the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/entry/bdt_28_007-perpetuating-or-opposing-the-terraced-house-in-brussels/)) and the Brussels book.
 - **Stepped crowns.** The Cambre tower has a symmetrically stepped profile and was nicknamed "la tour Chicago" ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)); Marcel Peeters's Pavillons Français step back in tiers (*gradins*) after American skyscrapers ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
 - **Star and mansard crowns.** A star-shaped crown tops the Palais de la Folle Chanson, and round porthole windows light the mansard of the Résidence Solbosch (1937) (same source); the Dens block has a pseudo-mansard of about ten attic rooms, its centre crowned by a gable-shaped top on spiral ornaments ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
 - **Corners.** Corner rotundas by Jean-Florian Collin and Alphonse Malcorps ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
@@ -877,7 +877,7 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
 #### 7. Typical proportions
 
 - **The Dens block.** Eight bays wide and eight storeys high, with permission to rise 6.5 m above the maximum height ([Inventaris 6912: Jan Van Rijswijcklaan 1–3](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912)).
-- **Low variant.** Early social housing blocks stopped at four or five floors because lifts were not yet affordable in the social sector ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
+- **Low variant.** Early social housing blocks stopped at four or five floors because lifts were not yet affordable in the social sector ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/entry/bdt_28_007-perpetuating-or-opposing-the-terraced-house-in-brussels/)).
 - **Not found.** Storey heights, bay widths, window sizes and the figures of the communes' height rules, which Stanislas Jasinski criticised ([patrimoine.brussels: Immeubles à appartements](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres)).
 
 **Kit fit:** No storey height is documented; as an estimate keep 350 cm (unverified), which makes the Dens front about 32 m (8 × 400 cm), its extra 6.5 m about two storeys (6.5 ÷ 3.5 ≈ 1.9) and the Cambre tower 60–63 m (17 or 18 × 3.5 m). Add three-sided and two-sided oriel pieces on stepped corbels, a corner rotunda, a pseudo-mansard with porthole windows and stepped crown stages.
@@ -904,7 +904,7 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
   - Maps: {{MAPS: Jan Van Rijswijcklaan 1, Antwerpen}}
   - Commons: [Commons: Category:Jan Van Rijswijcklaan (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Jan_Van_Rijswijcklaan_%28Antwerpen%29) (street category found by search, 65 files and 6 subcategories; none dated before 1946; not checked for this block)
   - Images: {{IMAGES: art deco Jan Van Rijswijcklaan 1 Antwerpen}}
-- **Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles (Brussels-Capital Region)**. Peeters's tower, protected on 14 July 2005, is dated 1938–39 by Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 1937 by the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/?p=22478)).
+- **Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles (Brussels-Capital Region)**. Peeters's tower, protected on 14 July 2005, is dated 1938–39 by Wikipedia ([Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre)) but 1937 by the atlas essay ([bdt: Perpetuating or Opposing the Terraced House](https://bdt.degruyter.com/entry/bdt_28_007-perpetuating-or-opposing-the-terraced-house-in-brussels/)).
   - Maps: {{MAPS: Boulevard Général Jacques 20, Ixelles}}
   - Commons: [Commons: Category:Résidence de La Cambre](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_de_La_Cambre) (15 files; none dated before 1946; parent categories include Art Deco architecture in Brussels-Capital Region, Modernist architecture in Belgium and Built in Belgium in 1935)
   - Images: {{IMAGES: Résidence de la Cambre art deco Ixelles}}
@@ -946,7 +946,7 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
 - [patrimoine.brussels: Immeubles à appartements de l'entre-deux-guerres](https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/bvah/immeubles-a-appartements-de-lentre-deux-guerres): local terms, Brussels dates, building types, crowns, mansards, rotundas, wall materials, windows, ornament, architects.
 - [Inventaris Onroerend Erfgoed: Jan Van Rijswijcklaan 1–3 / Karel Oomsstraat 2–2A, Antwerpen (6912)](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/6912): Dens 1928, eight bays by eight storeys, height excess, Hennebique frame, oriels, pseudo-mansard, railings, corner shop.
 - [Wikipedia: Résidence de la Cambre](https://en.wikipedia.org/wiki/R%C3%A9sidence_de_la_Cambre): 1938–39, Peeters, 17 storeys, stepped profile, concrete, Boom brick and stones, protection in 2005.
-- [bdt (Brussels Housing atlas): Perpetuating or Opposing the Terraced House in Brussels](https://bdt.degruyter.com/?p=22478): 18 floors and 1937 for the Cambre, 1927 for the Résidence Palace, four-to-five-floor social blocks.
+- [bdt (Brussels Housing atlas): Perpetuating or Opposing the Terraced House in Brussels](https://bdt.degruyter.com/entry/bdt_28_007-perpetuating-or-opposing-the-terraced-house-in-brussels/): 18 floors and 1937 for the Cambre, 1927 for the Résidence Palace, four-to-five-floor social blocks.
 - [Brussels inventory: Introduction architecturale, quartier Tenbosch (Ixelles)](https://monument.heritage.brussels/files/cities/1050/documents/Introduction_architecturale_tenbosch_ixelles.pdf): Art Deco sporadic in the quarter, Eggericx house, sober Blomme blocks.
 - [nl.wikipedia: Telefooncel](https://nl.wikipedia.org/wiki/Telefooncel): RTT telephone kiosks from 1932.
 - [nl.wikipedia: Stella Artois](https://nl.wikipedia.org/wiki/Stella_Artois): lager on the market from 1926.

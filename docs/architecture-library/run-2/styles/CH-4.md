@@ -39,14 +39,14 @@ Lake and mountain resorts: Lake Geneva, Lake Lucerne, the Bernese Oberland lakes
 
 - **Rendered masonry.** The Bella Tola at St-Luc (1882–83) and the Riffelalp (1877–84) ([GSK](https://www.historischehotels.ch/wp-content/uploads/2018_T3_Bauen-in-den-Alpen-GSK_def.pdf)).
 - **Sandstone ornament.** Lucerne's National kept its neo-Baroque sandstone ornament until it was stripped in 1957–58 ([en.wikipedia: Grand Hotel National](https://en.wikipedia.org/wiki/Grand_Hotel_National)).
-- **Five-part front.** The Montreux Palace's west wing has five blocks (*corps*) with balconies, loggias and metal bow windows on a stone base ([KGS sheet 06243: Montreux-Palace](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
+- **Five-part front.** The Montreux Palace's west wing has five blocks (*corps*) with balconies, loggias and metal bow windows on a stone base ([KGS sheet 06243: Montreux-Palace](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
 
 **Palette:** cream and rust at the Paxmontana ([swissinfo: grand hotels](https://www.swissinfo.ch/eng/grand-hotels-provide-a-flavour-of-the-belle-epoque/2733368)); sandstone ornament at the National; no other façade colours were found.
 
 ## 6. Signature details
 
 - **Funicular and boat landing.** Giessbach's private funicular of 1879 ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)).
-- **Glass-roofed ballroom.** At the Montreux Palace ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
+- **Glass-roofed ballroom.** At the Montreux Palace ([KGS sheet 06243](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
 - **Hotel village.** Post and telegraph office, chapel and tennis court at the Hotel Jungfrau, Eggishorn ([KGS Forum](https://www.historischehotels.ch/wp-content/uploads/2019_T4_BABS_Tourismus-und-Hotelgeschichte_9-17.pdf)); a sports pavilion of 1911 with tea room, skating rink and shooting range at Montreux ([en.wikipedia: Montreux Palace](https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace)).
 - **Interwar pools.** Open-air pools by Beda Hefti at the Gstaad Palace (1927) and the Waldhaus Vulpera (1930) ([GSK](https://www.historischehotels.ch/wp-content/uploads/2018_T3_Bauen-in-den-Alpen-GSK_def.pdf)).
 
@@ -75,7 +75,7 @@ Lake and mountain resorts: Lake Geneva, Lake Lucerne, the Bernese Oberland lakes
 
 ## 10. Architects and builders
 
-Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbach) ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)); Eugène Jost (Montreux Palace, 1906) ([en.wikipedia: Montreux Palace](https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace)), with the glass roof by Drevard-Wavre and paintings by Otto Haberer ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); Chiodera & Tschudy (Badrutt's Palace) ([en.wikipedia: Badrutt's Palace](https://en.wikipedia.org/wiki/Badrutt%27s_Palace_Hotel)); Karl Koller (Suvretta House) ([Graubünden heritage record](https://portacultura.gr.ch/api/records/building-163/export)); Jules Rau with Alexander Kuoni (Maloja Palace, 1896) and Nicolaus Hartmann (Waldhaus Vulpera, 1897) ([Graubünden in 100 Geschichten](https://www.historischehotels.ch/wp-content/uploads/2021_T1_Graubunden-in-100-Geschichten_PDF-aus-dem-Buch.pdf)). Commons files the National under Emil Vogt, but the page opened names no architect (attribution uncertain).
+Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbach) ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)); Eugène Jost (Montreux Palace, 1906) ([en.wikipedia: Montreux Palace](https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace)), with the glass roof by Drevard-Wavre and paintings by Otto Haberer ([KGS sheet 06243](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); Chiodera & Tschudy (Badrutt's Palace) ([en.wikipedia: Badrutt's Palace](https://en.wikipedia.org/wiki/Badrutt%27s_Palace_Hotel)); Karl Koller (Suvretta House) ([Graubünden heritage record](https://portacultura.gr.ch/api/records/building-163/export)); Jules Rau with Alexander Kuoni (Maloja Palace, 1896) and Nicolaus Hartmann (Waldhaus Vulpera, 1897) ([Graubünden in 100 Geschichten](https://www.historischehotels.ch/wp-content/uploads/2021_T1_Graubunden-in-100-Geschichten_PDF-aus-dem-Buch.pdf)). Commons files the National under Emil Vogt, but the page opened names no architect (attribution uncertain).
 
 ## 11. Real examples
 
@@ -87,7 +87,7 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
   - Maps: [Google Maps: Suvretta House, St. Moritz](https://www.google.com/maps/search/?api=1&query=Suvretta+House,+St.+Moritz)
   - Commons: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files; 15 dated before 1946, the latest 1923)
   - Images: [Google Images: Suvretta House St. Moritz 1920](https://www.google.com/search?tbm=isch&q=Suvretta+House+St.+Moritz+1920)
-- **Le Montreux Palace, Grand-Rue 100, Montreux (Vaud)**. An east wing of 1864 and a five-block west wing of 1904–06, recast by Jost in a neo-Baroque manner ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); it stands.
+- **Le Montreux Palace, Grand-Rue 100, Montreux (Vaud)**. An east wing of 1864 and a five-block west wing of 1904–06, recast by Jost in a neo-Baroque manner ([KGS sheet 06243](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); Jost joined the older Hôtel du Cygne to the new house by a great hall, and it opened on 19 March 1906 ([fr.wikipedia: Montreux Palace](https://fr.wikipedia.org/wiki/Montreux_Palace); [HLS: Eugène Jost](https://hls-dhs-dss.ch/fr/articles/045624/)); it stands.
   - Maps: [Google Maps: Grand-Rue 100, Montreux](https://www.google.com/maps/search/?api=1&query=Grand-Rue+100,+Montreux)
   - Commons: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; 3 dated before 1946, the latest 1911; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
   - Images: [Google Images: Montreux Palace Belle Époque](https://www.google.com/search?tbm=isch&q=Montreux+Palace+Belle+%C3%89poque)
@@ -127,7 +127,7 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
 ## 13. Sources
 
 - [Graubünden heritage record: Suvretta House](https://portacultura.gr.ch/api/records/building-163/export): stepped hipped roof, curved gable, round towers, wood, architect.
-- [Swiss KGS inventory: sheet 06243, Montreux-Palace](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf): wings and dates, five-block front, bow windows, ballroom, decorators.
+- [Swiss KGS inventory: sheet 06243, Montreux-Palace](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf): wings and dates, five-block front, bow windows, ballroom, decorators.
 - [Historical Dictionary of Switzerland (HLS): Hotellerie](https://hls-dhs-dss.ch/de/articles/027824/): the name, building waves, types, 1914 to the 1950s.
 - [KGS Forum (Flückiger-Seiler, on historischehotels.ch): Tourismus- und Hotelgeschichte](https://www.historischehotels.ch/wp-content/uploads/2019_T4_BABS_Tourismus-und-Hotelgeschichte_9-17.pdf): styles, castle forms, Davos, hotel services, the 1943 study.
 - [GSK (Flückiger-Seiler): Bauen in den Alpen](https://www.historischehotels.ch/wp-content/uploads/2018_T3_Bauen-in-den-Alpen-GSK_def.pdf): block types, rendered masonry, *Holzstil*, Hefti's pools.

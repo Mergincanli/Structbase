@@ -180,7 +180,7 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
 ### 5. Facade
 
 - **Central projecting bay.** U Zlatého jelena's symmetrical front has a central risalit (a projecting middle section) with two identical stone portals with segmental heads; banded rustication along the ground floor; first-floor windows in moulded stone surrounds under cornices with cartouches and lion heads; drapery motifs (*chabrak*), volutes and mascarons under the second-floor parapet cornices; a stucco cartouche with a figure in the middle; and at the right a wide stone-jambed portal, "originally probably a shop" ([Dientzenhofer houses](https://www.dientzenhofers.cz/en/domy/estates/detail/29-praha-dum-u-zlateho-jelena)). The number of window axes is not given.
-- **Lime render.** Lime renders and paints are the norm; render can be coloured in the mass, and one palace's was tinted with crushed cobalt-blue glass ([Prague façade methodology](https://m.praha.eu/documents/d/pamatky/metodicky_material_pro_obnovu_fasad_doc_940877)); Lázeňská 11 has textured render ([praha.eu: Lázeňská 11](https://praha.eu/web/pamatky/w/lazenska_11_cp_285_mala_strana_lesser_1035222)).
+- **Lime render.** Lime renders and paints are the norm; render can be coloured in the mass, and one palace's was tinted with crushed cobalt-blue glass ([Prague façade methodology](https://m.praha.eu/documents/d/pamatky/metodicky_material_pro_obnovu_fasad_doc_940877)); Lázeňská 11 has textured render (praha.eu: Lázeňská 11 (page since removed)).
 - **The church front.** St Nicholas's façade is "brownish" ([Wikipedia](https://en.wikipedia.org/wiki/St._Nicholas_Church_(Malá_Strana))).
 
 **Palette:** Prague's own "ochres and yellows" (*pražský kolorit okrů a žlutí*) ([Prague façade methodology](https://m.praha.eu/documents/d/pamatky/metodicky_material_pro_obnovu_fasad_doc_940877)); Baroque schemes of red and white, usually a white wall with red or coloured members, and ochre imitating sandstone, darker in early Baroque and pink, pale blue and green in late Baroque ([Srdínková 2021](https://dspace.cuni.cz/bitstream/handle/20.500.11956/152609/130314766.pdf?sequence=1&isAllowed=y)). For the 1940s the same thesis points to plain repaints: "most older houses" were green in the 1840s, Troja palace got a medium-grey oil coat about 1900, St Francis's drum was ochre in the early 20th century; so 1940s fronts were mostly one-colour grey, ochre or green, not today's restored two-tone schemes (reading of the source).
@@ -205,7 +205,7 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
 ### 8. Damaged and ruined look
 
 - **Vaults below, timber above.** U Zlatého jelena has a Renaissance core, brick-vaulted cellars, a vaulted ground floor and a passage with alternating Bohemian (*placky*) and groin vaults ([Dientzenhofer houses](https://www.dientzenhofers.cz/en/domy/estates/detail/29-praha-dum-u-zlateho-jelena)); reading of the source: a hit opens vaulted brick and rubble below and timber floors and mansard trusses above.
-- **Joined houses.** Lázeňská 11 grew from several medieval houses joined under one front over Gothic cellars ([praha.eu](https://praha.eu/web/pamatky/w/lazenska_11_cp_285_mala_strana_lesser_1035222)).
+- **Joined houses.** Lázeňská 11 grew from several medieval houses joined under one front over Gothic cellars (praha.eu (page since removed)).
 - **14 February 1945.** About 152 tons of bombs fell on Vyšehrad, Zlíchov, Karlovo náměstí, Nusle, Vinohrady, Vršovice and Pankrác, destroying about 100 houses and historic sites and badly damaging about 200, among them the Faust House on Karlovo náměstí; Malá Strana is not among the districts named ([Wikipedia: Bombing of Prague](https://en.wikipedia.org/wiki/Bombing_of_Prague)).
 - **May 1945 fire ruin.** In the Prague uprising the Old Town Hall's east wing and an added north wing burned out, its hall and tower chapel "completely destroyed" but for the chapel portal ([Wikipedia: Old Town Hall (Prague)](https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague))). It is Gothic with later wings, not Baroque, but it is the old centre's one big 1945 ruin, a set piece beside these streets (reading of the source).
 
@@ -274,7 +274,7 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
 - [Charles University: Srdínková 2021, thesis on Prague Baroque colour](https://dspace.cuni.cz/bitstream/handle/20.500.11956/152609/130314766.pdf?sequence=1&isAllowed=y): colour schemes by phase, 19th- and early-20th-century repaints, St Francis's patina.
 - [Charles University: Srdínková 2021, thesis record](https://dspace.cuni.cz/handle/20.500.11956/152609): the abstract and the list of restored cases.
 - [Kudy z nudy: domovní znamení Staré Prahy](https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-domovni-znameni-stare-pr): house-sign types, placements, named signs, the 1767 numbering.
-- [praha.eu heritage record: Lázeňská 11](https://praha.eu/web/pamatky/w/lazenska_11_cp_285_mala_strana_lesser_1035222): joined medieval houses, Gothic cellars, textured render.
+- praha.eu heritage record: Lázeňská 11 (page since removed): joined medieval houses, Gothic cellars, textured render.
 - [Wikipedia: St. Nicholas Church (Malá Strana)](https://en.wikipedia.org/wiki/St._Nicholas_Church_(Malá_Strana)): dates, dome and belfry heights, architects, brownish front.
 - [Wikipedia: Bombing of Prague](https://en.wikipedia.org/wiki/Bombing_of_Prague): the raid of 14 February 1945.
 - [Wikipedia: Old Town Hall (Prague)](https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague)): the fire of May 1945.
@@ -432,13 +432,13 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 ### 2. Regions and period
 
-- **Prague, 1901–14.** The Fanta building of the main station, 1901–09 ([Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)); the U Nováků store, 1901–04 ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)); Hotel Paříž 1904, Hotel Evropa 1903–05 and Hotel Imperial 1913–14, late Art Nouveau turning to Art Deco ([prague.eu: Art Nouveau hotels](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); rental houses of about 1900–1913 ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
+- **Prague, 1901–14.** The Fanta building of the main station, 1901–09 ([Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)); the U Nováků store, 1901–04 ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)); Hotel Paříž 1904, Hotel Evropa 1903–05 and Hotel Imperial 1913–14, late Art Nouveau turning to Art Deco ([prague.eu: Art Nouveau hotels](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); rental houses of about 1900–1913 ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
 - **Municipal House dates.** Begun on 9 August 1905 and finished in 1911 ([prague.eu: Municipal House](https://prague.eu/en/objevujte/municipal-house-obecni-dum/)); German Wikipedia gives 1906–12 ([Wikipedia (de): Gemeindehaus (Prag)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))) and English Wikipedia 1905–12 ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)).
 
 ### 3. Building types
 
 - **Civic house and station.** The Municipal House, whose Smetana Hall has a glass dome ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); the Fanta building, a domed hall before a steel train shed ([Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
-- **Hotels and store.** Paříž, Evropa, Central and Imperial ([prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); U Nováků in Vodičkova ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)).
+- **Hotels and store.** Paříž, Evropa, Central and Imperial ([prague.eu](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); U Nováků in Vodičkova ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)).
 - **Bank extension.** The Zemská banka extension, Na Příkopě 857/18, 1911–12 ([Czech mosaics, record 374](https://ceskemozaiky.cz/printpdf/tisk/374)).
 - **Rental houses.** In Vinohrady, Vršovice, Vyšehrad and the New Town ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
 
@@ -446,7 +446,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 - **Angled front, dome above.** The Municipal House's main front is two wings meeting at an obtuse angle, the portal and a balcony under a large semicircular arch that holds the mosaic, with a dome above ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))); it has twelve roofs, a covered corridor to the Powder Tower at first-floor level, an attic figure on that corner and a "Large Gable" to Powder Tower street ([prague.eu](https://prague.eu/en/objevujte/municipal-house-obecni-dum/)).
 - **Broken-pediment corner gables.** U Nováků has a mansard roof between corner gables shaped as broken pediments (*prolomený fronton*) over tripartite windows, topped with vases, and a glazed studio roof with a terrace in the middle ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)).
-- **Statues against the sky.** Hotel Evropa carries a statue group with a globe at its top ([prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); the Fanta building's dome carries sculptures of Czech cities ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
+- **Statues against the sky.** Hotel Evropa carries a statue group with a globe at its top ([prague.eu](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); the Fanta building's dome carries sculptures of Czech cities ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
 - **Train shed.** Behind the Fanta building, a two-nave arched steel shed of 1905–06 (same source; figures in field 7).
 - **Not documented.** Dome heights and coverings, and the corner towers of Hotel Paříž and the Fanta building.
 
@@ -491,7 +491,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 - **Osvald Polívka.** The Municipal House with Antonín Balšánek ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)), U Nováků ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)) and the Zemská banka extension ([Czech mosaics](https://ceskemozaiky.cz/printpdf/tisk/374)).
 - **Josef Fanta.** The main station; its shed by Jaroslav Marjanko and Rudolf Kornfeld, built by the S. Bondy bridge works ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
-- **Hotel architects.** Jan Vejrych and Antonín Pfeiffer (Paříž); Alois Dryák and Bedřich Bendelmayer (Evropa, Central); Jaroslav Benedikt (Imperial) ([prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
+- **Hotel architects.** Jan Vejrych and Antonín Pfeiffer (Paříž); Alois Dryák and Bedřich Bendelmayer (Evropa, Central); Jaroslav Benedikt (Imperial) ([prague.eu](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
 - **Artists and makers.** Sculptors Ladislav Šaloun and Stanislav Sucharda and mosaicist Karel Špillar ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); Jan Preisler's bank mosaics were made by the Tiroler Glasmalerei of Innsbruck in 1909–10 ([Czech mosaics](https://ceskemozaiky.cz/printpdf/tisk/374)); builders František Schlaffer and Josef Šebek ([prague.eu](https://prague.eu/en/objevujte/municipal-house-obecni-dum/)).
 - **Rental houses (attribution uncertain).** Antonín Belada, Josef Bertl, Ladislav Čapek, Hynek Sýkora, Adolf Foehr and others, named by stylistic analogy ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
 
@@ -509,7 +509,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
   - Maps: [Google Maps: Dům U Nováků, Vodičkova, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+Nov%C3%A1k%C5%AF,+Vodi%C4%8Dkova,+Praha)
   - Commons: [Commons: Dům U Nováků](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Nov%C3%A1k%C5%AF) (category, 44 files; 1 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau U Nováků Vodičkova mosaic](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+U+Nov%C3%A1k%C5%AF+Vodi%C4%8Dkova+mosaic)
-- **Hotel Paříž, U Obecního domu 1, Prague (Bohemia)**. Vejrych and Pfeiffer's hotel, opened in 1904, "a neo-Gothic building" with Art Nouveau details, listed in 1984 ([Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)); [prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
+- **Hotel Paříž, U Obecního domu 1, Prague (Bohemia)**. Vejrych and Pfeiffer's hotel, opened in 1904, "a neo-Gothic building" with Art Nouveau details, listed in 1984 ([Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)); [prague.eu](https://prague.eu/en/ubytovani/hotel-paris-prague/)).
   - Maps: [Google Maps: Hotel Paříž, U Obecního domu 1, Praha](https://www.google.com/maps/search/?api=1&query=Hotel+Pa%C5%99%C3%AD%C5%BE,+U+Obecn%C3%ADho+domu+1,+Praha)
   - Commons: [Commons: Hotel Paříž (Prague)](https://commons.wikimedia.org/wiki/Category:Hotel_Pa%C5%99%C3%AD%C5%BE_%28Prague%29) (category, 38 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Hotel Paříž](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Hotel+Pa%C5%99%C3%AD%C5%BE)
@@ -550,7 +550,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 - [Staletá Praha 2016/1: U Nováků](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf): dates, axes, granite, mosaic, corner gables, iron frame.
 - [Staletá Praha 2012/1: Svoboda on Prague rental houses](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf): rental-house surfaces, attributions, the lost house č.p. 1981.
 - [Czech mosaics: record 374, Zemská banka](https://ceskemozaiky.cz/printpdf/tisk/374): Preisler's panels, sizes, cubes, maker, placement.
-- [prague.eu: Art Nouveau hotels in Prague](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599): Paříž, Evropa, Central and Imperial, dates and architects.
+- [prague.eu: Art Nouveau hotels in Prague](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599): Paříž, Evropa, Central and Imperial, dates and architects.
 - [Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)): address, opening, listing.
 - [Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží): the Fanta building, dome sculpture, train shed figures and makers.
 - [Wikipedia (de): Praha hlavní nádraží](https://de.wikipedia.org/wiki/Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD): the renovation from 2006.
@@ -571,7 +571,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 ### 1. Name and local term
 
-Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, and crystalline shapes", with pyramid and crystal forms as the signature ([Wikipedia: Czech Cubism](https://en.wikipedia.org/wiki/Czech_Cubism)). Style, not building type: it shapes a department store, rental houses, villas, a triplex house, a spa bath house, chapels, a cemetery wall and gate, and street furniture ([prague.eu: Prague's Cubist architecture](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); Wikipedia). Its round 1920s successor is CZ-6.
+Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, and crystalline shapes", with pyramid and crystal forms as the signature ([Wikipedia: Czech Cubism](https://en.wikipedia.org/wiki/Czech_Cubism)). Style, not building type: it shapes a department store, rental houses, villas, a triplex house, a spa bath house, chapels, a cemetery wall and gate, and street furniture ([prague.eu: Prague's Cubist architecture](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); Wikipedia). Its round 1920s successor is CZ-6.
 
 ### 2. Regions and period
 
@@ -583,35 +583,35 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
 
 - **Department store.** The Black Madonna, built for the wholesaler František Josef Herbst on the site of three older buildings ([archiweb](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)).
 - **Rental houses.** The Hodek house ([archiweb: Rental House Hodek](https://www.archiweb.cz/en/b/najemni-dum-hodek)) and Diamant ([estav.cz: Diamant](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
-- **Villa and triplex.** The Kovařovic villa ([archiweb: Vila Kovařovic](https://archiweb.cz/en/b/vila-kovarovic)) and the triplex on Rašínovo nábřeží ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Villa and triplex.** The Kovařovic villa ([archiweb: Vila Kovařovic](https://archiweb.cz/en/b/vila-kovarovic)) and the triplex on Rašínovo nábřeží ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 
 ### 4. Silhouette and roof
 
 - **Stepped mansard.** The Black Madonna's 1911 design had "a broken facade, a stepped mansard roof, and pointed coverings for the mansard windows"; the provincial conservator objected that the windows were too large, the cornice projected too far, the third-floor columns were too angular and "the roof too little slanted" ([archiweb](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)). Reading of the source: a low stepped mansard with pointed dormer hoods, flatter than its Baroque neighbours.
-- **Broken crown cornice.** The Hodek house has a gabled roof, a corner loggia and "a slender corner pillar supporting the broken crown cornice" ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek)), with inset enclosed balconies in its crown moulding ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); its south-east front climbs the steep slope of Přemyslova towards Vyšehrad ([pragitecture: Přemyslova 98/11 and Neklanova 98/30](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)).
-- **Polygonal gables.** The Rašínovo nábřeží triplex has a central polygonal gable over a big bay window above the entrance, and the Kovařovic villa a polygonal central projection and gable walls of diagonal surfaces ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Broken crown cornice.** The Hodek house has a gabled roof, a corner loggia and "a slender corner pillar supporting the broken crown cornice" ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek)), with inset enclosed balconies in its crown moulding ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)); its south-east front climbs the steep slope of Přemyslova towards Vyšehrad ([pragitecture: Přemyslova 98/11 and Neklanova 98/30](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)).
+- **Polygonal gables.** The Rašínovo nábřeží triplex has a central polygonal gable over a big bay window above the entrance, and the Kovařovic villa a polygonal central projection and gable walls of diagonal surfaces ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 
 ### 5. Facade
 
-- **Folded wall.** The Hodek front "is made of diagonal surfaces", with prismatic ornaments between the windows ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); its "classical articulation" is "set off by Chochol's trademark lozenges", converging diagonals that read strongly in sunlight ([pragitecture](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)).
+- **Folded wall.** The Hodek front "is made of diagonal surfaces", with prismatic ornaments between the windows ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)); its "classical articulation" is "set off by Chochol's trademark lozenges", converging diagonals that read strongly in sunlight ([pragitecture](https://pragitecture.eu/premyslova-9811-and-neklanova-9830/)).
 - **Faceted bays.** The January 1912 revision of the Black Madonna added a Cubist entrance, Cubist balcony railings, Cubist capitals between the window columns, and "broken" (faceted) bay windows instead of flat panes ([archiweb](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)).
 - **Concrete frame.** The Black Madonna stands on a reinforced-concrete skeleton inspired by the Chicago School, with column-free floors ([Wikipedia](https://en.wikipedia.org/wiki/House_of_the_Black_Madonna)).
-- **Villa and plain fronts.** The Kovařovic villa has "a white lime plaster façade" and Neklanova 2 a flat front under a Cubist crown moulding ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); the villa's street front stands in a row on Libušina, while its show front faces the garden with a semicircular terrace ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
+- **Villa and plain fronts.** The Kovařovic villa has "a white lime plaster façade" and Neklanova 2 a flat front under a Cubist crown moulding ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)); the villa's street front stands in a row on Libušina, while its show front faces the garden with a semicircular terrace ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
 - **Portal and sculpture.** Diamant has a Cubist portal and sculpture by Antonín Waigant ([estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
 
-**Palette:** grey on the Black Madonna's front until its 1990s restoration, though the source does not say whether the grey was the 1912 coat, and a gilded grille over the Madonna ([archiweb](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)); white lime plaster on the Kovařovic villa ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); the colours of other Cubist houses are not documented (reading of the sources).
+**Palette:** grey on the Black Madonna's front until its 1990s restoration, though the source does not say whether the grey was the 1912 coat, and a gilded grille over the Madonna ([archiweb](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)); white lime plaster on the Kovařovic villa ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)); the colours of other Cubist houses are not documented (reading of the sources).
 
 ### 6. Signature details
 
-- **Corner oriels.** Diamant has "two monumental corner oriels and a segmented façade with portals, cornices, sculptures" ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Corner oriels.** Diamant has "two monumental corner oriels and a segmented façade with portals, cornices, sculptures" ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 - **A Baroque sign kept.** The small Black Madonna and Child sits on the first-floor corner behind a golden grille (prague.eu); it "was already the house sign of the earlier Baroque building" ([Wikipedia (de)](https://de.wikipedia.org/wiki/Haus_zur_Schwarzen_Muttergottes)), so CZ-2's house signs carry on in a Cubist front.
 - **Cubist fence.** The Kovařovic villa's fence turns the corner of Rašínovo nábřeží and Vnislavova ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
 
-**Street furniture:** the Cubist lamp post on Jungmannovo náměstí, beside the Gothic gate of Our Lady of the Snows, of stacked truncated pyramids in artificial stone ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); a Cubist aedicule by Králíček framing Brokoff's statue of St John of Nepomuk, on the street between Diamant and the Baroque Holy Trinity church ([estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
+**Street furniture:** the Cubist lamp post on Jungmannovo náměstí, beside the Gothic gate of Our Lady of the Snows, of stacked truncated pyramids in artificial stone ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)); a Cubist aedicule by Králíček framing Brokoff's statue of St John of Nepomuk, on the street between Diamant and the Baroque Holy Trinity church ([estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
 
 ### 7. Typical proportions
 
-- **Hodek storeys.** "A four-story building" ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek)) against "five storeys" ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)): a ground floor plus four floors in the Czech count, the 1886 code's maximum for rental houses (CZ-4, field 7) (reading of the sources).
+- **Hodek storeys.** "A four-story building" ([archiweb](https://www.archiweb.cz/en/b/najemni-dum-hodek)) against "five storeys" ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)): a ground floor plus four floors in the Czech count, the 1886 code's maximum for rental houses (CZ-4, field 7) (reading of the sources).
 - **Black Madonna.** "Five exhibition floors" since 1994 ([archiweb](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)); storey heights not given.
 - **Kovařovic villa.** Three storeys; a terrace joined to the lower garden by five flights of five steps; a garden of about 300 m² ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
 - **Not documented.** Window sizes, storey heights and bay widths of all these houses; the conservator's "too large" windows are the only clue to window size.
@@ -638,7 +638,7 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
 
 ### 11. Real examples
 
-- **Dům U Černé Matky Boží (House of the Black Madonna), Celetná 569/34, Prague (Bohemia)**. Gočár's department store of 1911–12 on an Old Town corner, with faceted bays and the Baroque Madonna ([Wikipedia](https://en.wikipedia.org/wiki/House_of_the_Black_Madonna); archiweb gives the address as [Ovocný trh 19](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)); standing, its original state reconstructed in 1993–94.
+- **Dům U Černé Matky Boží (House of the Black Madonna), Celetná 569/34, Prague (Bohemia)**. Gočár's department store of 1911–12 on an Old Town corner, with faceted bays and the Baroque Madonna ([Wikipedia](https://en.wikipedia.org/wiki/House_of_the_Black_Madonna); archiweb gives the address as [Ovocný trh 19](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi)); standing, fully restored and reopened in October 1994.
   - Maps: [Google Maps: Dům U Černé Matky Boží, Celetná 34, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+%C4%8Cern%C3%A9+Matky+Bo%C5%BE%C3%AD,+Celetn%C3%A1+34,+Praha)
   - Commons: [Commons: House of the Black Madonna](https://commons.wikimedia.org/wiki/Category:House_of_the_Black_Madonna) (category, 55 files; 3 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism House of the Black Madonna Prague](https://www.google.com/search?tbm=isch&q=Czech+Cubism+House+of+the+Black+Madonna+Prague)
@@ -646,11 +646,11 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
   - Maps: [Google Maps: Neklanova 98/30, Praha](https://www.google.com/maps/search/?api=1&query=Neklanova+98%2F30,+Praha)
   - Commons: [Commons: Cubist house Vyšehrad č. p. 98](https://commons.wikimedia.org/wiki/Category:Cubist_house_Vy%C5%A1ehrad_%C4%8D._p._98) (category, 33 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Hodek house Neklanova Vyšehrad](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Hodek+house+Neklanova+Vy%C5%A1ehrad)
-- **Kovařovic villa, Libušina 49/3, Prague (Bohemia)**. Chochol's villa of 1912–13, in white lime plaster, with its polygonal projection and Cubist fence ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)); standing, its garden restored in 1995 ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
+- **Kovařovic villa, Libušina 49/3, Prague (Bohemia)**. Chochol's villa of 1912–13, in white lime plaster, with its polygonal projection and Cubist fence ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)); standing, its garden restored in 1995 ([archiweb](https://archiweb.cz/en/b/vila-kovarovic)).
   - Maps: [Google Maps: Kovařovicova vila, Libušina 3, Praha](https://www.google.com/maps/search/?api=1&query=Kova%C5%99ovicova+vila,+Libu%C5%A1ina+3,+Praha)
   - Commons: [Commons: Kovařovicova vila](https://commons.wikimedia.org/wiki/Category:Kova%C5%99ovicova_vila) (category, 41 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Kovařovic villa Vyšehrad](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Kova%C5%99ovic+villa+Vy%C5%A1ehrad)
-- **Diamant, corner of Spálená and Lazarská, Prague (Bohemia)**. A rental house of 1912–13 with two corner oriels and a Cubist aedicule on the street ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
+- **Diamant, corner of Spálená and Lazarská, Prague (Bohemia)**. A rental house of 1912–13 with two corner oriels and a Cubist aedicule on the street ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); [estav.cz](https://www.estav.cz/cz/12396.kubisticky-klenot-kdyz-se-sejde-osviceny-stavebnik-a-sikovny-architekt-vznikne-diamant)).
   - Maps: [Google Maps: Dům Diamant, Spálená, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+Diamant,+Sp%C3%A1len%C3%A1,+Praha)
   - Commons: [Commons: Diamant House (Prague)](https://commons.wikimedia.org/wiki/Category:Diamant_House_%28Prague%29) (category, 39 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Czech Cubism Diamant house Spálená Prague](https://www.google.com/search?tbm=isch&q=Czech+Cubism+Diamant+house+Sp%C3%A1len%C3%A1+Prague)
@@ -686,7 +686,7 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
 ### 13. Sources
 
 - [archiweb: House at the Black Madonna](https://www.archiweb.cz/en/b/dum-u-cerne-matky-bozi): client, approvals, the stepped mansard and the conservator's objections, the 1912 revisions, the grey front, later uses.
-- [prague.eu: Prague's Cubist architecture is like no other in the world](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world): forms and addresses, polygonal gables, oriels, white lime plaster, the lamp post.
+- [prague.eu: Prague's Cubist architecture is like no other in the world](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/): forms and addresses, polygonal gables, oriels, white lime plaster, the lamp post.
 - [Wikipedia: Czech Cubism](https://en.wikipedia.org/wiki/Czech_Cubism): definition, dates, architects, the turn to Rondocubism.
 - [Wikipedia: House of the Black Madonna](https://en.wikipedia.org/wiki/House_of_the_Black_Madonna): the concrete frame, the 1941 steel frames, the address.
 - [Wikipedia (de): Haus zur Schwarzen Muttergottes](https://de.wikipedia.org/wiki/Haus_zur_Schwarzen_Muttergottes): the Baroque house sign, the 1993–94 reconstruction.
@@ -708,7 +708,7 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
 
 ### 1. Name and local term
 
-Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovakia ([Wikipedia: Rondocubism](https://en.wikipedia.org/wiki/Rondocubism)). Style, not building type: it fronts a bank, office and insurance palaces, a radio house, a crematorium, an anatomy institute, a boarding school, a villa and a newspaper kiosk (same source; [prague.eu: Prague's Cubist architecture](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)). It shares architects with Cubism (CZ-5) but no kit pieces: Cubism folds the wall into facets, while Rondocubism keeps the wall flat and adds arcs, cylinders and colour (reading of the sources).
+Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovakia ([Wikipedia: Rondocubism](https://en.wikipedia.org/wiki/Rondocubism)). Style, not building type: it fronts a bank, office and insurance palaces, a radio house, a crematorium, an anatomy institute, a boarding school, a villa and a newspaper kiosk (same source; [prague.eu: Prague's Cubist architecture](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)). It shares architects with Cubism (CZ-5) but no kit pieces: Cubism folds the wall into facets, while Rondocubism keeps the wall flat and adds arcs, cylinders and colour (reading of the sources).
 
 ### 2. Regions and period
 
@@ -720,7 +720,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 - **Bank palaces.** Legiobanka, with a three-nave banking hall in its courtyard ([archiweb: Legiobanka](https://www.archiweb.cz/en/b/legiobanka)), and Gočár's Anglobanka ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
 - **Insurance palace.** The Adria Palace, commissioned in 1922 by the Riunione Adriatica di Sicurtà of Trieste, with a shopping passage and a café ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)).
-- **Radio house.** Radiopalác, Vinohradská 40 ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Radio house.** Radiopalác, Vinohradská 40 ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 - **First Czech crematorium.** Pardubice, the first Czech crematorium ([Wikipedia: Pardubice Crematorium](https://en.wikipedia.org/wiki/Pardubice_Crematorium)).
 
 ### 4. Silhouette and roof
@@ -733,7 +733,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 - **Arcs and cylinders.** Legiobanka's five-bay front has "weighty arcs and cylindrical pilasters" in "a blend of red and white stone", chosen to echo the national colours ([pragitecture: Bank of Legions](https://pragitecture.eu/na-porici-104624-bank-of-legions)).
 - **Round forms, much colour.** Semicircles, circles and ovals, with "a striking wealth of colour and profusion of ornaments, probably derived from folklore sources" ([Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
-- **Rounds and prisms.** The Adria Palace and Radiopalác mix "rounded and prismatic elements" ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Rounds and prisms.** The Adria Palace and Radiopalác mix "rounded and prismatic elements" ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 
 **Palette:** red and white stone at Legiobanka, its stone types not documented ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions)); sandstone for the frieze ([archiweb](https://www.archiweb.cz/en/b/legiobanka)) and metal for the Adria's roof group; red and white named as typical of the style in general, not as the Adria's colours ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)); deep blue with bands of stars inside the crematorium hall ([Novinky: crematorium](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900)); the Adria's cladding and the crematorium's outside colours are not documented (reading of the sources).
 
@@ -743,7 +743,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 - **Roof and door sculpture.** At the Adria's Jungmannova entrance stand Karel Dvořák's allegories of a sailor with a ship and a peasant woman reaper; over the café terrace stands Štursa's metal group *Adria – Seafaring*, "over three tonnes" ([Novinky: Palác Adria](https://www.novinky.cz/clanek/bydleni-palac-adria-v-dobe-vzniku-kritizovali-dnes-je-dokonalou-ukazkou-stylu-art-deco-40431487)).
 - **Adria's skylit passage.** The Adria's passage from Jungmannova to Národní has a skylit hall open to a glazed circular gallery, a mosaic floor of insured mishaps such as a burning house, and a zodiac clock (same source).
 
-**Street furniture:** a Rondocubist wooden tobacco and newspaper kiosk of the First Republic in Vrchlického sady, at the corner of Bolzanova and Opletalova ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+**Street furniture:** a Rondocubist wooden tobacco and newspaper kiosk of the First Republic in Vrchlického sady, at the corner of Bolzanova and Opletalova ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
 
 ### 7. Typical proportions
 
@@ -773,7 +773,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 
 ### 11. Real examples
 
-- **Legiobanka (Bank of the Czechoslovak Legions), Na Poříčí 1046/24, Prague (Bohemia)**. Gočár's bank of 1921–23, five bays of arcs and cylinders in red and white stone with Štursa's figures and Gutfreund's frieze ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions); [archiweb](https://www.archiweb.cz/en/b/legiobanka)); standing, reconstructed in 1992–94 and now part of the Archa Palace ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world)).
+- **Legiobanka (Bank of the Czechoslovak Legions), Na Poříčí 1046/24, Prague (Bohemia)**. Gočár's bank of 1921–23, five bays of arcs and cylinders in red and white stone with Štursa's figures and Gutfreund's frieze ([pragitecture](https://pragitecture.eu/na-porici-104624-bank-of-legions); [archiweb](https://www.archiweb.cz/en/b/legiobanka)); standing, reconstructed in 1992–94 and now part of the Archa Palace ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/)).
   - Maps: [Google Maps: Legiobanka, Na Poříčí 24, Praha](https://www.google.com/maps/search/?api=1&query=Legiobanka,+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+24,+Praha)
   - Commons: [Commons: Bank of the Czechoslovak Legions, Prague](https://commons.wikimedia.org/wiki/Category:Bank_of_the_Czechoslovak_Legions,_Prague) (category, 75 files; 3 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Legiobanka Na Poříčí Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Legiobanka+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+Prague)
@@ -781,7 +781,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
   - Maps: [Google Maps: Palác Adria, Jungmannova 31, Praha](https://www.google.com/maps/search/?api=1&query=Pal%C3%A1c+Adria,+Jungmannova+31,+Praha)
   - Commons: [Commons: Adria Palace (Prague)](https://commons.wikimedia.org/wiki/Category:Adria_Palace_%28Prague%29) (category, 64 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Adria Palace Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Adria+Palace+Prague)
-- **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
+- **Radiopalác, Vinohradská 40, Prague (Bohemia)**. Alois Dryák's radio house, with rounded and prismatic elements on its front ([prague.eu](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/); [Wikipedia](https://en.wikipedia.org/wiki/Rondocubism)).
   - Maps: [Google Maps: Radiopalác, Vinohradská 40, Praha](https://www.google.com/maps/search/?api=1&query=Radiopal%C3%A1c,+Vinohradsk%C3%A1+40,+Praha)
   - Commons: [Commons: Radiopalác, Prague](https://commons.wikimedia.org/wiki/Category:Radiopal%C3%A1c,_Prague) (category, 15 files; 2 dated before 1946, the latest 1924) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism Radiopalác Vinohradská Prague](https://www.google.com/search?tbm=isch&q=Rondocubism+Radiopal%C3%A1c+Vinohradsk%C3%A1+Prague)
@@ -828,7 +828,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
 - [archiweb: Adria Palace](https://www.archiweb.cz/en/b/palac-adria-byv-pojistovna-riunione-adriatica-di-sicurta): address, dates, architects, sculptors, the 1958–59 adaptation.
 - [Novinky: the Pardubice crematorium at 100](https://www.novinky.cz/clanek/bydleni-tipy-a-trendy-krematorium-ze-spalovace-mrtvol-vypada-jako-pernikova-chaloupka-letos-slavi-sto-let-40444900): competition and dates, gable, round window, stair, starred vault, later annex.
 - [Wikipedia: Pardubice Crematorium](https://en.wikipedia.org/wiki/Pardubice_Crematorium): 1921–23, the first Czech crematorium, the 2010 listing.
-- [prague.eu: Prague's Cubist architecture is like no other in the world](https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world): Adria and Radiopalác forms, Legiobanka today, the Rondocubist kiosk.
+- [prague.eu: Prague's Cubist architecture is like no other in the world](https://web.archive.org/web/20250313012711/https://prague.eu/en/2024/03/20/pragues-cubist-architecture-is-like-no-other-in-the-world/): Adria and Radiopalác forms, Legiobanka today, the Rondocubist kiosk.
 
 ### 14. Confidence
 

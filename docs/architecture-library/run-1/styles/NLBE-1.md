@@ -9,7 +9,7 @@
 Data: the `NLBE-1` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
-**At a glance:** Broad red-brick fronts striped with pale stone bands that run through stone cross windows, under a high, steep roof with its ridge along the street and stepped or scrolled side gables ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf); [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
+**At a glance:** Broad red-brick fronts striped with pale stone bands that run through stone cross windows, under a high, steep roof with its ridge along the street and stepped or scrolled side gables ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf); [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
 
 ## 1. Name and local term
 
@@ -22,28 +22,28 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 ## 3. Building types
 
-- **Town houses.** Broad-fronted houses in Maaseik ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)) and mansions such as Maison Curtius in Liège ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)).
+- **Town houses.** Broad-fronted houses in Maaseik ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)) and mansions such as Maison Curtius in Liège ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)).
 - **Civic halls.** The town hall of Visé (1574–1612) and the butchers' hall of Namur (1588–90) ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
 - **Castles and convents.** Limbricht, Eijsden, Neubourg and Hoensbroek castles of about 1630–40 in Dutch Limburg, and convents in Maastricht ([DBNL: Limburg style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
 
 ## 4. Silhouette and roof
 
-- **Broad front.** In Maaseik's "Maasstijl" the ridge runs parallel to the street and a high, steep roof rests on ornamented wooden consoles; stepped gables close the side walls, and scrolled gables (*krulgevels*) also occur ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Broad front.** In Maaseik's "Maasstijl" the ridge runs parallel to the street and a high, steep roof rests on ornamented wooden consoles; stepped gables close the side walls, and scrolled gables (*krulgevels*) also occur ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
 - **Walloon roofs.** Slate pitched roofs, often with a *coyau* (a flared foot of the slope), lead or iron ridge finials and, on grander buildings, mansards ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
 - **Spires and dormers.** Grand buildings have "square pavilions topped with ornate roof spires" ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); Curtius has four levels of staggered dormers in its steep slate roof ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02)). No pitch in degrees was found.
 
 ## 5. Facade
 
-- **Banded brick.** Red brick contrasts with courses of bluish Namur limestone and marl (*mergel*) ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); in Maaseik, red-brown field-kiln brick fills the walls and Namur stone forms plinth, surrounds, crosses and lintels ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Banded brick.** Red brick contrasts with courses of bluish Namur limestone and marl (*mergel*) ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)); in Maaseik, red-brown field-kiln brick fills the walls and Namur stone forms plinth, surrounds, crosses and lintels ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
 - **Bands through the windows.** Stone bands run along sills, transoms and lintels and down the jambs of the stone cross windows, over a stone plinth; blue stone replaced brick in the 18th century ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)).
 
-**Palette:** red to red-brown brick, blue-grey Namur stone and pale marl ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture); [Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); a slate roof with gilded ornament at Curtius ([Grand Curtius](https://www.grandcurtius.be/en/node/220)). Blue-black slate is a reading of the sources.
+**Palette:** red to red-brown brick, blue-grey Namur stone and pale marl ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture); [Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); a slate roof with gilded ornament at Curtius ([Grand Curtius](https://www.grandcurtius.be/en/node/220)). Blue-black slate is a reading of the sources.
 
 ## 6. Signature details
 
 - **Relief squares.** Plain stone squares in the brick, "sometimes carrying reliefs of an animal or head", and round-arched doorways ([Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture)).
 - **Maas capitals.** Capitals with water-lily and iris leaves ([DBNL: Limburg style introduction](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0004.php)).
-- **Curled anchors.** Wrought, curled wall anchors ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Curled anchors.** Wrought, curled wall anchors ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
 
 **Street furniture:** Belgian main roads were paved with *kasseien* (small dressed setts), mostly porphyry from Quenast ([nl.wikipedia: Kassei](https://nl.wikipedia.org/wiki/Kassei)), and Walloon house fronts and corners carry the *potale*, a niche with a statuette of the Virgin or a saint ([fr.wikipedia: Potale](https://fr.wikipedia.org/wiki/Potale)); both from Run 4's common chapter.
 
@@ -57,7 +57,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 ## 8. Damaged and ruined look
 
 - **Crosses removed.** At Tongersestraat 10, Maastricht, a 17th-century house in this manner, the stone window crosses have been taken out ([RM 27634](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/27634)).
-- **Render over brick.** After a fire destroyed 172 houses in 1684, Maaseik was slowly rebuilt in brick and stone, and in the 19th century many fronts were plastered ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); estimate: falling render shows banded brick.
+- **Render over brick.** After a fire destroyed 172 houses in 1684, Maaseik was slowly rebuilt in brick and stone, and in the 19th century many fronts were plastered ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)); estimate: falling render shows banded brick.
 - **Dinant, 1914.** Sacked on 21–28 August 1914, the Meuse town lost about 750 buildings, two-thirds of it; the page does not say its houses were Mosan ([Wikipedia: Sack of Dinant](https://en.wikipedia.org/wiki/Sack_of_Dinant)).
 - **How it fails.** Timber framing survived on rear walls in Liège and Verviers ([Wallonie: architecture civile](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf)); estimate: fire takes those walls, the floors and the roof, while the banded front stands with empty stone-framed windows.
 
@@ -80,7 +80,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
   - Maps: [Google Maps: Boschstraat 69, Maastricht](https://www.google.com/maps/search/?api=1&query=Boschstraat+69,+Maastricht)
   - Commons: [Commons: Refugie van Hocht](https://commons.wikimedia.org/wiki/Category:Refugie_van_Hocht) (category, 23 files; 2 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Refugie van Hocht Maastricht](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Refugie+van+Hocht+Maastricht)
-- **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A house of about 1695 in Maaseik's protected centre ([Maaseik: beheersplan stadscentrum](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
+- **Apotheek Van Venckenray, Markt 46, Maaseik (Limburg, Belgium)**. A double house in the Meuse style, three bays wide and three storeys high under a slate saddle roof; a pharmacy opened here in 1704, when the house was probably built ([Inventaris 73429: Apotheek Van Venckenray](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/73429)), though the town's management plan dates it to about 1695 ([Maaseik: beheersplan stadscentrum](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf)).
   - Maps: [Google Maps: Markt 46, Maaseik](https://www.google.com/maps/search/?api=1&query=Markt+46,+Maaseik)
   - Commons: [Commons: Markt (Maaseik)](https://commons.wikimedia.org/wiki/Category:Markt_%28Maaseik%29) (category, 49 files and 4 subcategories; 8 dated before 1946, the latest 1944) (the square, not this house; pick photographs from before 1945)
   - Images: [Google Images: Maaslandse renaissance Markt Maaseik](https://www.google.com/search?tbm=isch&q=Maaslandse+renaissance+Markt+Maaseik)
@@ -119,7 +119,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 ## 13. Sources
 
-- [Maaseik: beheersplan stadscentrum (PDF)](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf): Maasstijl plan and roof, gables, brick and stone, anchors, 1684 fire and render, Markt 46.
+- [Maaseik: beheersplan stadscentrum (PDF)](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf): Maasstijl plan and roof, gables, brick and stone, anchors, 1684 fire and render, Markt 46.
 - [Wallonie: architecture civile 16e–18e siècles (PDF)](https://connaitrelawallonie.wallonie.be/sites/wallonie/files/livres/fichiers/wph_culture_tii_p195-204_0.pdf): building types, Walloon roofs, bands, cross windows, rear timber walls, masters.
 - [Wikipedia: Mosan Renaissance architecture](https://en.wikipedia.org/wiki/Mosan_Renaissance_architecture): regions, dates, materials, relief squares, spires, revival, Aachen.
 - [Walloon inventory: Maison Curtius (PDF)](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02): Curtius roof, walls, levels, dates.
@@ -139,7 +139,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 What the research could not find for this entry, and where to look instead:
 
-- **Mosan sizes (NLBE-1).** Storey heights, window sizes and roof pitches for any named house, and the address of De Bonte Os in Maaseik. Look in the Flemish Inventaris Onroerend Erfgoed for the Markt in Maaseik and in the unread last parts of the [Maaseik plan](https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf) and the [DBNL Maastricht entry](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php), or measure on site.
+- **Mosan sizes (NLBE-1).** Storey heights, window sizes and roof pitches for any named house, and the address of De Bonte Os in Maaseik. Look in the Flemish Inventaris Onroerend Erfgoed for the Markt in Maaseik and in the unread last parts of the [Maaseik plan](https://web.archive.org/web/20230205134316/https://www.maaseik.be/316528-190916-beheersplan_stadscentrumpdf) and the [DBNL Maastricht entry](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php), or measure on site.
 - **Mosan open questions (NLBE-1).** Whether the front of Maison Curtius is limestone alone or stone and brick (field 11); whether "Lenculenstraat 34" (about 1640) on one DBNL page and Lenculenstraat 33, the former Reformed orphanage whose gable was set back about a metre in 1913, on another are different houses; and how Dinant was rebuilt after 1914. Check the Rijksmonumentenregister and the Walloon inventory.
 - **Weathering (all six).** Moss, lichen, soot and render staining are not documented for any of these styles beyond the blue-stone note (NLBE-1) and the whitewash cycles (BELU-1). Check dated period photographs.
 

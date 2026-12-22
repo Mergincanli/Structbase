@@ -82,7 +82,7 @@ Village builders and farmers; no names were found online. The 18th-century build
   - Maps: [Google Maps: Pinkagasse 22, Oberwart](https://www.google.com/maps/search/?api=1&query=Pinkagasse+22,+Oberwart)
   - Commons: [Commons: Streckhof](https://commons.wikimedia.org/wiki/Category:Streckhof) (22 files, 7 subcategories; none dated before 1946; a generic type category whose parents include Farmhouses in Germany by type, so not limited to Burgenland) (pick photographs from before 1945)
   - Images: [Google Images: Arkadenhaus Oberwart Streckhof](https://www.google.com/search?tbm=isch&q=Arkadenhaus+Oberwart+Streckhof)
-- **Unterwart (Alsóőr) No. 20 (Burgenland)**. A Hakenhof of about 1829 (Meyer 1990); the Hungarian lexicon names the village, as Alsóőr, for the western house type.
+- **Unterwart (Alsóőr) No. 20 (Burgenland)**. A Hakenhof of about 1829 ([Meyer 1990](https://www.zobodat.at/pdf/Wiss-Arbeiten-Burgenland_085_0341-0398.pdf)); the Hungarian lexicon names the village, as Alsóőr, for the western house type ([Magyar Néprajzi Lexikon: nyugati háztípus](https://mek.oszk.hu/02100/02115/html/4-140.html)).
   - Maps: [Google Maps: Unterwart 20, Burgenland](https://www.google.com/maps/search/?api=1&query=Unterwart+20,+Burgenland)
   - Commons: [Commons: Unterwart](https://commons.wikimedia.org/wiki/Category:Unterwart) (13 files, 14 subcategories; none dated before 1946; a parent category is Populated places in Vas County (Kingdom of Hungary); mixed subjects) (pick photographs from before 1945)
   - Images: [Google Images: Unterwart Hakenhof Arkaden](https://www.google.com/search?tbm=isch&q=Unterwart+Hakenhof+Arkaden)

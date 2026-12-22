@@ -61,7 +61,7 @@ Bern's old town on its peninsula in the Aare, with about six kilometres of arcad
 
 ### 7. Typical proportions
 
-- **Plots and streets.** Founding plots (*Hofstätten*) of 100 × 60 Swiss feet (*Fuss*), streets up to 90 *Fuss* or 27 m ([KGS sheet 09554](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf)); estimate: 27 m ÷ 90 = 0.30 m a foot, so a plot was about 30 × 18 m.
+- **Plots and streets.** Founding plots (*Hofstätten*) of 100 × 60 Swiss feet (*Fuss*), streets up to 90 *Fuss* or 27 m ([KGS sheet 09554](https://web.archive.org/web/20250426133446/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf)); estimate: 27 m ÷ 90 = 0.30 m a foot, so a plot was about 30 × 18 m.
 - **Arcade depth.** The Gerechtigkeitsgasse narrowed from about 26 m to 18 m when the arcades were built ([en.wikipedia: Gerechtigkeitsgasse](https://en.wikipedia.org/wiki/Gerechtigkeitsgasse)); estimate: arcades about 4 m deep, one bay.
 - **Plinth.** At least 45 cm ([Bern sheet 08](https://www.bern.ch/themen/planen-und-bauen/baubewilligung/unesco-managementplan-praxisblaetter-architektur/praxisblaetter-architektur-unesco-managementplan/08_Praxisblatt_Lauben_und_Schaufenster.pdf/at_download/file)).
 - **Not found.** Arcade height and span, storey heights, roof pitch, wall thickness, frontages.
@@ -142,7 +142,7 @@ Hans Gieng carved most fountain figures in the 1540s, and Niklaus Hebler and Lud
 - [City of Bern: UNESCO practice sheet 01, Fenster](https://www.bern.ch/themen/planen-und-bauen/baubewilligung/unesco-managementplan-praxisblaetter-architektur/praxisblaetter-architektur-unesco-managementplan/01_Praxisblatt_Fenster.pdf/download): timber windows and glazing bars.
 - [City of Bern: council report on the arcade storeys](https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/zwei-teilrevisionen-der-bauordnung-verabschiedet/dokumente/stadtratsvortrag-teilrevision-bauordnung-1.pdf/download): once-closed arcade fronts and fold-down counters.
 - [Bern building inventory: Obere Altstadt](https://bkm-bauinv.bern.ch/gruppen/obere-altstadt.pdf): front periods, storey counts, addresses, construction, the 1575 fire.
-- [Swiss KGS inventory: sheet 09554, Altstadt Bern](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf): founding plots and street widths.
+- [Swiss KGS inventory: sheet 09554, Altstadt Bern](https://web.archive.org/web/20250426133446/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_09554_gsk-d.pdf): founding plots and street widths.
 - [Wikipedia (de): Berner Sandstein](https://de.wikipedia.org/wiki/Berner_Sandstein): stone colour, rebuilding in stone, weathering.
 - [Wikipedia (de): Altstadt von Bern](https://de.wikipedia.org/wiki/Altstadt_von_Bern): six kilometres of arcades, the 1405 fire.
 - [Wikipedia (en): Old City of Bern](https://en.wikipedia.org/wiki/Old_City_of_Bern): towers, fountains, architects.
@@ -172,7 +172,7 @@ The Emmental and the Bernese Mittelland around Bern and Thun, with dated houses 
 - **Farmhouse with barn.** Living part facing the sun, barn part (threshing floor, stable, hay loft) under the same roof ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)).
 - **Retirement house (*Stöckli*).** A small two-storey framed house under a half-hip roof, with a boarded gable and galleries ([Ballenberg 382](https://boris.unibe.ch/188383/1/382_Stoeckli_Wabern_BE_web.pdf)).
 - **Granary (*Speicher*).** Part of the farm group, beside farmhouse and *Stöckli* ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
-- **Village tavern.** Rapperswil's farmhouse gained a tavern room in 1834 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); a double farmhouse of 1775 with a "sehr weit gespannter Ründi" (very wide *Ründi*) and a 16-axis front is an inn today ([KGS sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
+- **Village tavern.** Rapperswil's farmhouse gained a tavern room in 1834 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); a double farmhouse of 1775 with a "sehr weit gespannter Ründi" (very wide *Ründi*) and a 16-axis front is an inn today ([KGS sheet 1160](https://web.archive.org/web/20250221165320/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
 
 ### 4. Silhouette and roof
 
@@ -222,7 +222,7 @@ The Emmental and the Bernese Mittelland around Bern and Thun, with dated houses 
 
 ### 10. Architects and builders
 
-Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); Niklaus Althaus of Vechingen (Ostermundigen, 1797) ([Ballenberg 331](https://ballenberg.ch/en/331/)); master carpenter Ullerich Hapbegger of Trub (Brandösch no. 146, 1786) ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)); Daniel Schober (the double farmhouse of 1775) ([KGS sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
+Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); Niklaus Althaus of Vechingen (Ostermundigen, 1797) ([Ballenberg 331](https://ballenberg.ch/en/331/)); master carpenter Ullerich Hapbegger of Trub (Brandösch no. 146, 1786) ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)); Daniel Schober (the double farmhouse of 1775) ([KGS sheet 1160](https://web.archive.org/web/20250221165320/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
 
 ### 11. Real examples
 
@@ -280,7 +280,7 @@ Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) (
 - [Ballenberg Open-Air Museum: 331, Farmhouse from Ostermundigen](https://ballenberg.ch/en/331/): the *Ründi*, grey paint, sham windows, width, garden, 1797 fire, builder.
 - [Municipality of Oberdiessbach: Bauernhaus 1771](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1): the *Ründi* gallery, inscriptions, gardens.
 - [Municipality of Trub: art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf): the Brandösch farm group, *Ründi* dates, a carpenter.
-- [Swiss KGS inventory: sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf): the 1775 double farmhouse and its builder.
+- [Swiss KGS inventory: sheet 1160](https://web.archive.org/web/20250221165320/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf): the 1775 double farmhouse and its builder.
 
 ### 14. Confidence
 
@@ -328,7 +328,7 @@ Both Appenzell cantons. The flat-roofed house dates from the 16th century, the c
 - **Shutter boxes.** Parapet panels with applied blind arcades or diamonds; on the side walls the boxes curve out over the windows as rain drips; strong window canopies and corbels of the early 18th century, mostly on the upper floor of the gable front ([AR: Zug- und Fallläden](https://ar.ch/fileadmin/user_upload/Departement_Bildung_Kultur/Amt_fuer_Kultur/Denkmalpflege/Dokumente/Recherche/Recherche_Zug-Falllaeden.pdf)).
 - **No wrap-around balcony.** Unlike many log houses ([de.wikipedia: Appenzellerhaus](https://de.wikipedia.org/wiki/Appenzellerhaus)); Brülisau has a front gallery (*Vorbrugg*) instead ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
 - **Corner pilasters.** On the panelled village fronts ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)).
-- **Inn turrets.** The Ochsen at Gais has a hip roof with an onion turret ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)), the Haus zum Neuen Ochsen a hooded turret (*Haubenturm*) ([KGS sheet 407](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)).
+- **Inn turrets.** The Ochsen at Gais has a hip roof with an onion turret ([ISOS 402](https://api.isos.bak.admin.ch/ob/402/doc/ISOS_0402.pdf)), the Haus zum Neuen Ochsen a hooded turret (*Haubenturm*) ([KGS sheet 407](https://web.archive.org/web/20240901140322/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)).
 
 **Street furniture:** Not documented online for this style.
 
@@ -351,7 +351,7 @@ Both Appenzell cantons. The flat-roofed house dates from the 16th century, the c
 
 ### 10. Architects and builders
 
-Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncertain) ([KGS sheet 407](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)); Johann Konrad Bischofberger, the plan of Heiden's rebuilt centre, 1839–40 ([ISOS 409](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf)); Anton Josef Inauen, the Brülisau house (attribution uncertain) ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
+Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncertain) ([KGS sheet 407](https://web.archive.org/web/20240901140322/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf)); Johann Konrad Bischofberger, the plan of Heiden's rebuilt centre, 1839–40 ([ISOS 409](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf)); Anton Josef Inauen, the Brülisau house (attribution uncertain) ([Ballenberg 911](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf)).
 
 ### 11. Real examples
 
@@ -409,7 +409,7 @@ Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncerta
 - [ISOS 409: Heiden](https://api.isos.bak.admin.ch/ob/409/doc/ISOS_0409.pdf): the 1838 fire and rebuild, hip roofs, shingled rows, storeys, the planner.
 - [Ballenberg documentation 911 (University of Bern repository): Bauernhaus Brülisau](https://boris.unibe.ch/157783/1/911_Bauernhaus_Bru_lisau_AI-low.pdf): measured plan, logs, window bands, gallery, white trim, builder, move.
 - [Appenzell Innerrhoden: inventory sheets of building groups](https://ai.ch/feuerschaugemeinde/ortsplanung/aktuelle-planauflagen/revision-ortsplanung-2-auflage/downloads/i-rev-inventarblaetter-baugruppen-kulturobjekte.pdf/download): ochre, brown and umber paint, the Pfauengässli houses, triple windows.
-- [Swiss KGS inventory: sheet 407, Haus zum Neuen Ochsen](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf): the hooded turret and its builder.
+- [Swiss KGS inventory: sheet 407, Haus zum Neuen Ochsen](https://web.archive.org/web/20240901140322/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_00407_gsk-d.pdf): the hooded turret and its builder.
 - [Wikipedia (de): Appenzellerhaus](https://de.wikipedia.org/wiki/Appenzellerhaus): ridge angles, window bands, colours, earliest dated house.
 - [Zurich University of the Arts: polychromy in Appenzell building culture](https://www.zhdk.ch/en/research/ifcar/vera-marke-the-historicity-of-polychromy-in-appenzell-building-culture-23651): oil paint, the 1850–1950 colour study.
 - [Wikipedia (de): Bregenzerwälderhaus](https://de.wikipedia.org/wiki/Bregenzerw%C3%A4lderhaus): the Austrian cousin.
@@ -451,14 +451,14 @@ Lake and mountain resorts: Lake Geneva, Lake Lucerne, the Bernese Oberland lakes
 
 - **Rendered masonry.** The Bella Tola at St-Luc (1882–83) and the Riffelalp (1877–84) ([GSK](https://www.historischehotels.ch/wp-content/uploads/2018_T3_Bauen-in-den-Alpen-GSK_def.pdf)).
 - **Sandstone ornament.** Lucerne's National kept its neo-Baroque sandstone ornament until it was stripped in 1957–58 ([en.wikipedia: Grand Hotel National](https://en.wikipedia.org/wiki/Grand_Hotel_National)).
-- **Five-part front.** The Montreux Palace's west wing has five blocks (*corps*) with balconies, loggias and metal bow windows on a stone base ([KGS sheet 06243: Montreux-Palace](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
+- **Five-part front.** The Montreux Palace's west wing has five blocks (*corps*) with balconies, loggias and metal bow windows on a stone base ([KGS sheet 06243: Montreux-Palace](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
 
 **Palette:** cream and rust at the Paxmontana ([swissinfo: grand hotels](https://www.swissinfo.ch/eng/grand-hotels-provide-a-flavour-of-the-belle-epoque/2733368)); sandstone ornament at the National; no other façade colours were found.
 
 ### 6. Signature details
 
 - **Funicular and boat landing.** Giessbach's private funicular of 1879 ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)).
-- **Glass-roofed ballroom.** At the Montreux Palace ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
+- **Glass-roofed ballroom.** At the Montreux Palace ([KGS sheet 06243](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)).
 - **Hotel village.** Post and telegraph office, chapel and tennis court at the Hotel Jungfrau, Eggishorn ([KGS Forum](https://www.historischehotels.ch/wp-content/uploads/2019_T4_BABS_Tourismus-und-Hotelgeschichte_9-17.pdf)); a sports pavilion of 1911 with tea room, skating rink and shooting range at Montreux ([en.wikipedia: Montreux Palace](https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace)).
 - **Interwar pools.** Open-air pools by Beda Hefti at the Gstaad Palace (1927) and the Waldhaus Vulpera (1930) ([GSK](https://www.historischehotels.ch/wp-content/uploads/2018_T3_Bauen-in-den-Alpen-GSK_def.pdf)).
 
@@ -487,7 +487,7 @@ Lake and mountain resorts: Lake Geneva, Lake Lucerne, the Bernese Oberland lakes
 
 ### 10. Architects and builders
 
-Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbach) ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)); Eugène Jost (Montreux Palace, 1906) ([en.wikipedia: Montreux Palace](https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace)), with the glass roof by Drevard-Wavre and paintings by Otto Haberer ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); Chiodera & Tschudy (Badrutt's Palace) ([en.wikipedia: Badrutt's Palace](https://en.wikipedia.org/wiki/Badrutt%27s_Palace_Hotel)); Karl Koller (Suvretta House) ([Graubünden heritage record](https://portacultura.gr.ch/api/records/building-163/export)); Jules Rau with Alexander Kuoni (Maloja Palace, 1896) and Nicolaus Hartmann (Waldhaus Vulpera, 1897) ([Graubünden in 100 Geschichten](https://www.historischehotels.ch/wp-content/uploads/2021_T1_Graubunden-in-100-Geschichten_PDF-aus-dem-Buch.pdf)). Commons files the National under Emil Vogt, but the page opened names no architect (attribution uncertain).
+Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbach) ([de.wikipedia: Grandhotel Giessbach](https://de.wikipedia.org/wiki/Grandhotel_Giessbach)); Eugène Jost (Montreux Palace, 1906) ([en.wikipedia: Montreux Palace](https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace)), with the glass roof by Drevard-Wavre and paintings by Otto Haberer ([KGS sheet 06243](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); Chiodera & Tschudy (Badrutt's Palace) ([en.wikipedia: Badrutt's Palace](https://en.wikipedia.org/wiki/Badrutt%27s_Palace_Hotel)); Karl Koller (Suvretta House) ([Graubünden heritage record](https://portacultura.gr.ch/api/records/building-163/export)); Jules Rau with Alexander Kuoni (Maloja Palace, 1896) and Nicolaus Hartmann (Waldhaus Vulpera, 1897) ([Graubünden in 100 Geschichten](https://www.historischehotels.ch/wp-content/uploads/2021_T1_Graubunden-in-100-Geschichten_PDF-aus-dem-Buch.pdf)). Commons files the National under Emil Vogt, but the page opened names no architect (attribution uncertain).
 
 ### 11. Real examples
 
@@ -499,7 +499,7 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
   - Maps: [Google Maps: Suvretta House, St. Moritz](https://www.google.com/maps/search/?api=1&query=Suvretta+House,+St.+Moritz)
   - Commons: [Commons: Suvretta House](https://commons.wikimedia.org/wiki/Category:Suvretta_House) (category, 22 files; 15 dated before 1946, the latest 1923)
   - Images: [Google Images: Suvretta House St. Moritz 1920](https://www.google.com/search?tbm=isch&q=Suvretta+House+St.+Moritz+1920)
-- **Le Montreux Palace, Grand-Rue 100, Montreux (Vaud)**. An east wing of 1864 and a five-block west wing of 1904–06, recast by Jost in a neo-Baroque manner ([KGS sheet 06243](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); it stands.
+- **Le Montreux Palace, Grand-Rue 100, Montreux (Vaud)**. An east wing of 1864 and a five-block west wing of 1904–06, recast by Jost in a neo-Baroque manner ([KGS sheet 06243](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf)); Jost joined the older Hôtel du Cygne to the new house by a great hall, and it opened on 19 March 1906 ([fr.wikipedia: Montreux Palace](https://fr.wikipedia.org/wiki/Montreux_Palace); [HLS: Eugène Jost](https://hls-dhs-dss.ch/fr/articles/045624/)); it stands.
   - Maps: [Google Maps: Grand-Rue 100, Montreux](https://www.google.com/maps/search/?api=1&query=Grand-Rue+100,+Montreux)
   - Commons: [Commons: Hôtel Montreux-Palace](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Montreux-Palace) (category, 43 files; 3 dated before 1946, the latest 1911; pick photographs from before 1945) · [Commons: Photoglob-Wehrli EAD-WEHR-12350-B](https://commons.wikimedia.org/wiki/File:CH-NB_Photoglob-Wehrli_EAD-WEHR-12350-B.tif) (file dated 1910 in its metadata)
   - Images: [Google Images: Montreux Palace Belle Époque](https://www.google.com/search?tbm=isch&q=Montreux+Palace+Belle+%C3%89poque)
@@ -539,7 +539,7 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
 ### 13. Sources
 
 - [Graubünden heritage record: Suvretta House](https://portacultura.gr.ch/api/records/building-163/export): stepped hipped roof, curved gable, round towers, wood, architect.
-- [Swiss KGS inventory: sheet 06243, Montreux-Palace](https://api3.geo.admin.ch/featureattachments/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf): wings and dates, five-block front, bow windows, ballroom, decorators.
+- [Swiss KGS inventory: sheet 06243, Montreux-Palace](https://web.archive.org/web/20241130111901/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/KGS_06243_GSK-f.pdf): wings and dates, five-block front, bow windows, ballroom, decorators.
 - [Historical Dictionary of Switzerland (HLS): Hotellerie](https://hls-dhs-dss.ch/de/articles/027824/): the name, building waves, types, 1914 to the 1950s.
 - [KGS Forum (Flückiger-Seiler, on historischehotels.ch): Tourismus- und Hotelgeschichte](https://www.historischehotels.ch/wp-content/uploads/2019_T4_BABS_Tourismus-und-Hotelgeschichte_9-17.pdf): styles, castle forms, Davos, hotel services, the 1943 study.
 - [GSK (Flückiger-Seiler): Bauen in den Alpen](https://www.historischehotels.ch/wp-content/uploads/2018_T3_Bauen-in-den-Alpen-GSK_def.pdf): block types, rendered masonry, *Holzstil*, Hefti's pools.
@@ -564,11 +564,11 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
 
 ### 1. Name and local term
 
-English: Jura watchmaking-town house. French *urbanisme horloger* (watchmaking town planning), with "immeubles d'habitation conçus pour le travail à domicile", apartment houses designed for work at home ([BAK factsheet: La Chaux-de-Fonds / Le Locle](https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf)). Style, not building type: one narrow, many-windowed block on a contour strip makes the home-workshop house, the employer's house (*maison patronale*), the workshop and the factory ([BAK factsheet](https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf)). Its fir-tree ornament, the *Style Sapin*, is under CH-6.
+English: Jura watchmaking-town house. French *urbanisme horloger* (watchmaking town planning), with "immeubles d'habitation conçus pour le travail à domicile", apartment houses designed for work at home ([BAK factsheet: La Chaux-de-Fonds / Le Locle](https://web.archive.org/web/20220619003429/https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf)). Style, not building type: one narrow, many-windowed block on a contour strip makes the home-workshop house, the employer's house (*maison patronale*), the workshop and the factory ([BAK factsheet](https://web.archive.org/web/20220619003429/https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf)). Its fir-tree ornament, the *Style Sapin*, is under CH-6.
 
 ### 2. Regions and period
 
-La Chaux-de-Fonds and Le Locle in the Neuchâtel Jura, both at about 1,000 m. Fires at La Chaux-de-Fonds in 1794 and at Le Locle in 1833 and 1844 set off the planned rebuilding ([ICOMOS evaluation 1302](https://whc.unesco.org/archive/advisory_body_evaluation/1302.pdf)), which settles round 1's "1794 / 1833". La Chaux-de-Fonds was laid out first as a chequerboard, from 1835 as parallel strips, with Charles-Henri Junod's plan adopted in 1841, about ten parallel streets in all ([BFH: La Chaux-de-Fonds](https://www.bfh.ch/de/aktuell/storys/2024/la-chaux-de-fonds-grosse-flexibilitaet/)). Populations peaked before 1914 at about 40,000 and 13,000, and 87 and 88.5 per cent of the buildings older than 1930 are not substantially altered ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1302.pdf)), so the 1940s towns stand, taller buildings of the 1930s included ([BAK factsheet](https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf)). No war damage is recorded.
+La Chaux-de-Fonds and Le Locle in the Neuchâtel Jura, both at about 1,000 m. Fires at La Chaux-de-Fonds in 1794 and at Le Locle in 1833 and 1844 set off the planned rebuilding ([ICOMOS evaluation 1302](https://whc.unesco.org/archive/advisory_body_evaluation/1302.pdf)), which settles round 1's "1794 / 1833". La Chaux-de-Fonds was laid out first as a chequerboard, from 1835 as parallel strips, with Charles-Henri Junod's plan adopted in 1841, about ten parallel streets in all ([BFH: La Chaux-de-Fonds](https://www.bfh.ch/de/aktuell/storys/2024/la-chaux-de-fonds-grosse-flexibilitaet/)). Populations peaked before 1914 at about 40,000 and 13,000, and 87 and 88.5 per cent of the buildings older than 1930 are not substantially altered ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1302.pdf)), so the 1940s towns stand, taller buildings of the 1930s included ([BAK factsheet](https://web.archive.org/web/20220619003429/https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf)). No war damage is recorded.
 
 ### 3. Building types
 
@@ -675,7 +675,7 @@ Moïse Perret-Gentil (the plan for La Chaux-de-Fonds) and the engineer Charles-H
 - [EPFL: master's brief on watchmaking buildings (2021)](https://infoscience.epfl.ch/record/289394/files/2021_059_husi_enonce_enonce_01.pdf?version=1): depths, lengths, storeys, window bands, walls and floors, the Angelus factory (student work, a secondary source).
 - [Town of Le Locle: Règlement d'aménagement](https://lelocle.ch/wp-content/uploads/2022/02/Reglement_d_amenagement_19_septembre.pdf): modern rules on storeys, cornice, pitch, tiles, windows, shutters, colours.
 - [Town of Le Locle: solar strategy report (2024)](https://www.lelocle.ch/wp-content/uploads/2024/10/24-4702_Rapport_Plan-strategique-solaire-compresse.pdf): the 1833 rule on tiles or slates.
-- [Federal Office of Culture (BAK): factsheet La Chaux-de-Fonds / Le Locle](https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf): building types and the 1930s buildings.
+- [Federal Office of Culture (BAK): factsheet La Chaux-de-Fonds / Le Locle](https://web.archive.org/web/20220619003429/https://www.bak.admin.ch/dam/bak/fr/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-la-chaux-de-fonds-le-locle.pdf.download.pdf/40_50_00_07-La%20Chaux-de-Fonds%20%20Le%20Locle,%20urbanisme%20horloger%20FR.pdf): building types and the 1930s buildings.
 - [Bern University of Applied Sciences (BFH): La Chaux-de-Fonds](https://www.bfh.ch/de/aktuell/storys/2024/la-chaux-de-fonds-grosse-flexibilitaet/): the strip plan, gardens, workshop windows, snow streets, addresses.
 
 ### 14. Confidence

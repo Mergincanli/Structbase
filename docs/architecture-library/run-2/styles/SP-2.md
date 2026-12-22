@@ -36,7 +36,7 @@ Data: the `SP-2` row of [run2_styles.csv](../run2_styles.csv) and its 2 example 
 
 ## 6. Signature details
 
-- **Carillon.** Thirty porcelain bells of 1934 linked to ten carved wooden panels by Hoetger, with a mosaic clock face by Eduard Scotland ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)); [boettcherstrasse.de](https://www.boettcherstrasse.de/architecture/?lang=en)).
+- **Carillon.** Thirty porcelain bells of 1934 linked to ten carved wooden panels by Hoetger, with a mosaic clock face by Eduard Scotland ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)); [boettcherstrasse.de](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en)).
 - **Tree of Life.** Hoetger's carved wooden *Lebensbaum* over Atlantis's entrance ([en.wikipedia: Atlantis House](https://en.wikipedia.org/wiki/Atlantis_House)).
 - **Bronze relief.** Hoetger's *Lichtbringer* over the street entrance, 1936, at first "nicht vergoldet" (not gilded) ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))); its dedication was political ([en.wikipedia](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe)), so draw a plain dark-bronze figure with no emblem.
 
@@ -59,7 +59,7 @@ Data: the `SP-2` row of [run2_styles.csv](../run2_styles.csv) and its 2 example 
 
 ## 10. Architects and builders
 
-Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))); Eduard Scotland and Runge (Haus der Sieben Faulen, 1924–1927 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))), so named only in 1954); Karl von Weihe (Robinson-Crusoe-Haus) ([boettcherstrasse.de](https://www.boettcherstrasse.de/architecture/?lang=en)). Runge is Alfred in de.wikipedia ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))) and Eduard on the street's own site ([boettcherstrasse.de](https://www.boettcherstrasse.de/architecture/?lang=en)).
+Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))); Eduard Scotland and Runge (Haus der Sieben Faulen, 1924–1927 ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))), so named only in 1954); Karl von Weihe (Robinson-Crusoe-Haus) ([boettcherstrasse.de](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en)). Runge is Alfred in de.wikipedia ([de.wikipedia](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen))) and Eduard on the street's own site ([boettcherstrasse.de](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en)).
 
 ## 11. Real examples
 
@@ -79,7 +79,7 @@ Bernhard Hoetger (Paula-Becker-Modersohn-Haus, Atlantis) ([de.wikipedia](https:/
 ## 13. Sources
 
 - [Wikipedia (de): Böttcherstraße (Bremen)](https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)): length, dates, houses, materials, carillon, relief, 1944 damage, rebuilding, Runge.
-- [boettcherstrasse.de: Architecture](https://www.boettcherstrasse.de/architecture/?lang=en): carillon panels and clock, architects, Haus der Sieben Faulen, Runge.
+- [boettcherstrasse.de: Architecture](https://web.archive.org/web/20241006093857/https://www.boettcherstrasse.de/architecture/?lang=en): carillon panels and clock, architects, Haus der Sieben Faulen, Runge.
 - [Wikipedia (en): Atlantis House](https://en.wikipedia.org/wiki/Atlantis_House): steel-gridded front, Tree of Life, post-war fronts.
 - [Wikipedia (en): Böttcherstraße](https://en.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe): length, relief dedication, 1999 restoration.
 - [Brick Bulletin: Riotous assembly](https://www.brick.org.uk/brick-bulletin/riotous-assembly): building dates.

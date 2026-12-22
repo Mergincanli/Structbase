@@ -24,7 +24,7 @@ The Emmental and the Bernese Mittelland around Bern and Thun, with dated houses 
 - **Farmhouse with barn.** Living part facing the sun, barn part (threshing floor, stable, hay loft) under the same roof ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)).
 - **Retirement house (*Stöckli*).** A small two-storey framed house under a half-hip roof, with a boarded gable and galleries ([Ballenberg 382](https://boris.unibe.ch/188383/1/382_Stoeckli_Wabern_BE_web.pdf)).
 - **Granary (*Speicher*).** Part of the farm group, beside farmhouse and *Stöckli* ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)).
-- **Village tavern.** Rapperswil's farmhouse gained a tavern room in 1834 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); a double farmhouse of 1775 with a "sehr weit gespannter Ründi" (very wide *Ründi*) and a 16-axis front is an inn today ([KGS sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
+- **Village tavern.** Rapperswil's farmhouse gained a tavern room in 1834 ([Ballenberg 311](https://boris.unibe.ch/156979/1/311_Bauernhaus_Rapperswil_BE_Ba_ren-low.pdf)); a double farmhouse of 1775 with a "sehr weit gespannter Ründi" (very wide *Ründi*) and a 16-axis front is an inn today ([KGS sheet 1160](https://web.archive.org/web/20250221165320/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
 
 ## 4. Silhouette and roof
 
@@ -74,7 +74,7 @@ The Emmental and the Bernese Mittelland around Bern and Thun, with dated houses 
 
 ## 10. Architects and builders
 
-Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); Niklaus Althaus of Vechingen (Ostermundigen, 1797) ([Ballenberg 331](https://ballenberg.ch/en/331/)); master carpenter Ullerich Hapbegger of Trub (Brandösch no. 146, 1786) ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)); Daniel Schober (the double farmhouse of 1775) ([KGS sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
+Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) ([Ballenberg 351](https://boris.unibe.ch/156799/1/351_Bauernhaus_Eggiwil_BE.pdf)); Niklaus Althaus of Vechingen (Ostermundigen, 1797) ([Ballenberg 331](https://ballenberg.ch/en/331/)); master carpenter Ullerich Hapbegger of Trub (Brandösch no. 146, 1786) ([Trub art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf)); Daniel Schober (the double farmhouse of 1775) ([KGS sheet 1160](https://web.archive.org/web/20250221165320/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf)).
 
 ## 11. Real examples
 
@@ -132,7 +132,7 @@ Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) (
 - [Ballenberg Open-Air Museum: 331, Farmhouse from Ostermundigen](https://ballenberg.ch/en/331/): the *Ründi*, grey paint, sham windows, width, garden, 1797 fire, builder.
 - [Municipality of Oberdiessbach: Bauernhaus 1771](https://www.oberdiessbach.ch/public/upload/assets/1070/Schrift_Bauernhaus%201771_Oberdiessbach.pdf?fp=1): the *Ründi* gallery, inscriptions, gardens.
 - [Municipality of Trub: art guide](https://www.trub.ch/assets/files/downloads/gemeinde/Kunstfuehrer.pdf): the Brandösch farm group, *Ründi* dates, a carpenter.
-- [Swiss KGS inventory: sheet 1160](https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf): the 1775 double farmhouse and its builder.
+- [Swiss KGS inventory: sheet 1160](https://web.archive.org/web/20250221165320/https://data.geo.admin.ch/ch.babs.kulturgueter/PDF/kgs_01160_gsk-d.pdf): the 1775 double farmhouse and its builder.
 
 ## 14. Confidence
 

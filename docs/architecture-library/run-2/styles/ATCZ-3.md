@@ -24,7 +24,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 ## 3. Building types
 
 - **Spa set.** Baths, pump rooms, drinking halls, treatment houses and colonnades; assembly rooms, casinos, theatres, hotels and villas; parks and promenades ([UNESCO 1613](https://whc.unesco.org/en/list/1613)).
-- **Grand hotels.** Karlsbad's Pupp, enlarged by Fellner & Helmer in 1896–1907 into a neo-Baroque showpiece of 228 rooms ([Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp)); at Franzensbad the Drei Lilien of 1794, the oldest, and the luxury Imperial of 1878 ([HDO: Reise 12](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
+- **Grand hotels.** Karlsbad's Pupp, enlarged by Fellner & Helmer in 1896–1907 into a neo-Baroque showpiece of 228 rooms ([Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp)); at Franzensbad the Drei Lilien of 1794, the oldest, and the luxury Imperial of 1878 ([HDO: Reise 12](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
 - **Social house and theatre.** Franzensbad's Neo-Renaissance Social House (1877) dominates the spa centre; its theatre of 1868 was rebuilt in 1927–28, Neoclassical with Art Deco interiors ([Wikipedia (en): Františkovy Lázně](https://en.wikipedia.org/wiki/Františkovy_Lázně); HDO).
 
 ## 4. Silhouette and roof
@@ -37,11 +37,11 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 
 ## 5. Facade
 
-- **Empire and classicism.** An Empire colonnade at the Sprudel (Hot Spring) in 1826 ([Karlovy Vary: Hot Spring Colonnade](https://www.karlovyvary.cz/en/hot-spring-colonnade-0)) and an Empire pavilion over the Franzensquelle in 1832 ([Františkovy Lázně: spring pavilion](https://www.frantiskovy-lazne.info/en/interesting-places/the-frantisek-spring-pavilion_279)); at Franzensbad "classicism dominated" ([HDO: Reise 12](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
+- **Empire and classicism.** An Empire colonnade at the Sprudel (Hot Spring) in 1826 ([Karlovy Vary: Hot Spring Colonnade](https://www.karlovyvary.cz/en/hot-spring-colonnade-0)) and an Empire pavilion over the Franzensquelle in 1832 ([Františkovy Lázně: spring pavilion](https://www.frantiskovy-lazne.info/en/interesting-places/the-frantisek-spring-pavilion_279)); at Franzensbad "classicism dominated" ([HDO: Reise 12](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
 - **Stone.** The Mill Colonnade (1871–81) is "Pseudo-Renaissance" stone (Karlovy Vary: Hot Spring Colonnade) with Corinthian columns ([Wikipedia (en): Mill Colonnade](https://en.wikipedia.org/wiki/Mill_Colonnade)).
 - **Cast iron.** Marienbad's neo-Baroque colonnade (1888–89) was cast at the Blansko ironworks and "brought by train in pieces" ([Mariánské Lázně: The Colonnade](https://marianskelazne.cz/en/about-city/highlights/the-colonnade)).
 - **Carved timber.** Karlsbad's Market Colonnade (1882–83) is "richly carved wooden", "in Swiss style" ([Karlovy Vary: Market Colonnade](https://www.karlovyvary.cz/en/market-colonnade)).
-- **Art Nouveau and Art Deco.** Karlsbad's Castle Colonnade (1910–12) (Karlovy Vary: Hot Spring Colonnade); Baden bei Wien's Art Deco drinking hall, an annex to the Kurhaus, built in 1928 by its text and 1926 by its title ([Baden tourist board](https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926)).
+- **Art Nouveau and Art Deco.** Karlsbad's Castle Colonnade (1910–12) (Karlovy Vary: Hot Spring Colonnade); Baden bei Wien's Art Deco drinking hall, an annex to the Kurhaus, built in 1928 by its text and 1926 by its title ([Baden tourist board](https://web.archive.org/web/20240719022656/https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926)).
 
 **Palette:** not documented online for any colonnade, spa house or hotel; a yellow-and-white scheme for Franzensbad's classicism was searched for again and not found.
 
@@ -66,7 +66,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 ## 8. Damaged and ruined look
 
 - **Sprudel, 1939.** "The corroded colonnade had to be disassembled in 1939", and a "temporary wooden structure" stood there "for the next 27 years"; the Functionalist colonnade of 1975 is post-war ([Karlovy Vary: Hot Spring Colonnade](https://www.karlovyvary.cz/en/hot-spring-colonnade-0)). So the 1940s Sprudel had a timber shelter of undocumented form, not the iron hall of 1878–79.
-- **Standstill.** At Franzensbad the spa and baths were "so gut wie eingestellt" (all but stopped) during the Second World War ([HDO: Reise 12](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
+- **Standstill.** At Franzensbad the spa and baths were "so gut wie eingestellt" (all but stopped) during the Second World War ([HDO: Reise 12](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf)).
 - **Changes before the war.** Bad Ischl's pump room got a central bath in 1931 and lost its southern part in 1936 ([Tips](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen)).
 - **Not documented.** War damage to any spa building; reading of the sources: the 1940s look is a spa near standstill, not a ruin.
 
@@ -82,7 +82,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 
 ## 11. Real examples
 
-- **Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. The stone colonnade of 1871–81 (fields 5 and 7).
+- **Mill Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. Josef Zítek's stone colonnade of 1871–81, planned with two levels and built with one for want of money (fields 5 and 7) ([Wikipedia (en): Mill Colonnade](https://en.wikipedia.org/wiki/Mill_Colonnade)).
   - Maps: [Google Maps: Mlýnská kolonáda, Karlovy Vary](https://www.google.com/maps/search/?api=1&query=Ml%C3%BDnsk%C3%A1+kolon%C3%A1da,+Karlovy+Vary)
   - Commons: [Commons: Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (142 files; none dated before 1946) · [Commons: Historical images of Mlýnská kolonáda](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Ml%C3%BDnsk%C3%A1_kolon%C3%A1da) (105 files; 97 dated before 1946, the latest 1944) (pick photographs from before 1945)
   - Images: [Google Images: Karlsbad Mill Colonnade old photograph](https://www.google.com/search?tbm=isch&q=Karlsbad+Mill+Colonnade+old+photograph)
@@ -94,7 +94,7 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
   - Maps: [Google Maps: Grandhotel Pupp, Karlovy Vary](https://www.google.com/maps/search/?api=1&query=Grandhotel+Pupp,+Karlovy+Vary)
   - Commons: [Commons: Grandhotel Pupp](https://commons.wikimedia.org/wiki/Category:Grandhotel_Pupp) (158 files; 67 dated before 1946, the latest 1944; some files are from a 2006 film shoot) · [Commons: 28067-Karlsbad-1944-Hotel Pupp](https://commons.wikimedia.org/wiki/File:28067-Karlsbad-1944-Hotel_Pupp-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (dated 1944 in its metadata, not checked against the picture)
   - Images: [Google Images: Hotel Pupp Karlsbad 1940](https://www.google.com/search?tbm=isch&q=Hotel+Pupp+Karlsbad+1940)
-- **Trinkhalle, Bad Ischl (Upper Austria)**. The pump room of 1829–31 with its 1838 promenade and 1853 wings, cut back in 1936 (fields 6 and 8).
+- **Trinkhalle, Bad Ischl (Upper Austria)**. The pump room of 1829–31 with its 1838 promenade and 1853 wings, cut back in 1936 (fields 6 and 8) ([Tips: Trinkhalle, 190 years](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen)).
   - Maps: [Google Maps: Trinkhalle, Auböckplatz, Bad Ischl](https://www.google.com/maps/search/?api=1&query=Trinkhalle,+Aub%C3%B6ckplatz,+Bad+Ischl)
   - Commons: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; 1 dated before 1946, the latest 1845) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
   - Images: [Google Images: Trinkhalle Bad Ischl historisch](https://www.google.com/search?tbm=isch&q=Trinkhalle+Bad+Ischl+historisch)
@@ -139,10 +139,10 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
 - [Wikipedia (en): Františkovy Lázně](https://en.wikipedia.org/wiki/Františkovy_Lázně): founding, plan, Social House, theatre.
 - [Františkovy Lázně info: The František Spring pavilion](https://www.frantiskovy-lazne.info/en/interesting-places/the-frantisek-spring-pavilion_279): roofing decided in 1789, Esch's Empire pavilion of 1832.
 - [FLinfo: Salt and Meadow Spring Colonnade](https://www.flinfo.cz/en/points-of-interest/salt-and-meadow-spring-colonnade-in-frantiskovy-lazne): three linked pavilions of 1843.
-- [Haus des Deutschen Ostens: Reise 12, Franzensbad](https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf): classicism, hotels, theatre, the spa's wartime standstill.
+- [Haus des Deutschen Ostens: Reise 12, Franzensbad](https://web.archive.org/web/20241010133150/https://www.hdo.bayern.de/imperia/md/content/hdo/reise_12.pdf): classicism, hotels, theatre, the spa's wartime standstill.
 - [Wikipedia (de): Grandhotel Pupp](https://de.wikipedia.org/wiki/Grandhotel_Pupp): Fellner & Helmer's enlargement, 228 rooms, renamings.
 - [Tips: Bad Ischler Trinkhalle feiert 190-jähriges Bestehen](https://www.tips.at/nachrichten/gmunden/kultur/530515-bad-ischler-trinkhalle-feiert-190-jaehriges-bestehen): Trinkhalle dates, planners, columns, area, promenade, wings, 1931 and 1936 changes.
-- [Baden tourist board: Pump rooms (Trinkhalle)](https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926): Art Deco annex to the Kurhaus, 1926 or 1928.
+- [Baden tourist board: Pump rooms (Trinkhalle)](https://web.archive.org/web/20240719022656/https://www.tourismus.baden.at/en/pump-rooms-trinkhalle-1926): Art Deco annex to the Kurhaus, 1926 or 1928.
 - [Wikipedia (de): Fellner & Helmer](https://de.wikipedia.org/wiki/Fellner_%26_Helmer): the Panhans and the Baden theatre.
 
 ## 14. Confidence

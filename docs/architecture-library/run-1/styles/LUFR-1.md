@@ -33,12 +33,12 @@ The landscape of the *minette*, an oolitic iron ore mined from hillside gallerie
 - **Other halls.** A metal barrel vault on the gas-turbine hall, round-arched brick gables on the foundry halls, a mansard nave with lean-to aisles on the 1913 workshop ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
 - **Towers.** A spherical tank on an octagonal steel lattice (1920) and a concrete cooling cylinder (1937) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
 - **Longwy.** Pitched, hipped, sawtooth, curved and lantern roofs on exposed metal frames ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
-- **Housing.** Briey miners' terraces under two pitches of terracotta tile ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)); at Hagondange, broken roof pitches and Baroque-style pediments on curved streets laid out after Camillo Sitte ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
+- **Housing.** Briey miners' terraces under two pitches of terracotta tile ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)); at Hagondange, broken roof pitches and Baroque-style pediments on curved streets laid out after Camillo Sitte ([Memotransfront: Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf)).
 
 ## 5. Facade
 
 - **Works.** Red-brown brick (1871), red brick panels with window bands in steel frames, concrete frames with brick infill (about 1913) ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); sand-lime brick, limestone, rubble and render at Longwy ([POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)).
-- **Miners' house.** Ground floor, one upper floor and an attic; rendered limestone rubble or brick with plinth and cornice; timber windows taller than wide with two casements and shutters ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+- **Miners' house.** Ground floor, one upper floor and an attic; rendered limestone rubble or brick with plinth and cornice; timber windows taller than wide with two casements and shutters ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
 
 **Palette:** red-brown and red brick, a green tank on a grey lattice, sand-lime brick and render ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf); [POP IA00079829](https://pop.culture.gouv.fr/notice/merimee/IA00079829)); house render colours are not given.
 
@@ -52,14 +52,14 @@ The landscape of the *minette*, an oolitic iron ore mined from hillside gallerie
 ## 7. Typical proportions
 
 - **Works.** Mill halls about 280 m long (hall 4 about 320 m) and 30 m wide, in 20 bays of 14 m; cooling tower over 20 m high and 25 m across ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
-- **Miners' house.** Rubble walls 50 cm thick; four rooms in 65 m² ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+- **Miners' house.** Rubble walls 50 cm thick; four rooms in 65 m² ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
 
 **Kit fit:** A 14 m frame bay is 3.5 kit bays (14 ÷ 4), so clad it in 350 or 700 cm panels, and add a tall industrial wall module (eaves heights were not found). The house is about 32 m² a floor (estimate: 65 ÷ 2), one to two bays wide, and its 50 cm wall needs a deeper-reveal variant of the 40 cm kit wall.
 
 ## 8. Damaged and ruined look
 
 - **Wars.** Germany mined Briey throughout 1914–18 ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)), and Uckange was largely rebuilt after 1918 ([Memotransfront: Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf)); in 1944 some mines became underground factories, Tiercelet making V1 flying bombs ([Neufchef dossier](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf)). Physical war damage to the works was not found.
-- **Layers.** Brick panels in steel frames and concrete frames with brick infill ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); cement render over rubble in the houses ([Proreno: Lorraine](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+- **Layers.** Brick panels in steel frames and concrete frames with brick infill ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)); cement render over rubble in the houses ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
 
 ## 9. Weathering and vegetation
 
@@ -120,7 +120,7 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
 - [POP (Mérimée): PA00135420, Uckange steelworks](https://pop.culture.gouv.fr/notice/merimee/PA00135420): campaigns 1890–1969 and protected parts.
 - [POP (Mérimée): IA00079829, Longwy works at Mont-Saint-Martin](https://pop.culture.gouv.fr/notice/merimee/IA00079829): dates, materials, roof forms.
 - [Académie de Nancy-Metz: teachers' dossier on the Neufchef iron mine](https://sites.ac-nancy-metz.fr/ien57yutz/IMG/pdf/Dossier_enseignant_Mines_de_Neufchef.pdf): terms, mine counts, wagons, both wars.
-- [Proreno: the Lorraine miners' house](https://proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf): walls, roof, windows, size.
+- [Proreno: the Lorraine miners' house](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf): walls, roof, windows, size.
 - [Memotransfront (Saarland University): Hagondange](https://www.memotransfront.uni-saarland.de/pdf/hagondange.pdf): works town, Sitte layout, Wilhelmine style, counts.
 - [Memotransfront (Saarland University): Uckange](https://www.memotransfront.uni-saarland.de/pdf/uckange.pdf): 1920–30 rebuilding.
 - [Ville d'Esch-sur-Alzette: architectural walk](https://citylife.esch.lu/wp-content/uploads/sites/3/2018/02/promenade_architecturale_esch.pdf): Maison Sichel reliefs.

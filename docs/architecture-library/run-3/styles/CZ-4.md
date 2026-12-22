@@ -17,13 +17,13 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 ## 2. Regions and period
 
-- **Prague, 1901–14.** The Fanta building of the main station, 1901–09 ([Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)); the U Nováků store, 1901–04 ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)); Hotel Paříž 1904, Hotel Evropa 1903–05 and Hotel Imperial 1913–14, late Art Nouveau turning to Art Deco ([prague.eu: Art Nouveau hotels](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); rental houses of about 1900–1913 ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
+- **Prague, 1901–14.** The Fanta building of the main station, 1901–09 ([Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)); the U Nováků store, 1901–04 ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)); Hotel Paříž 1904, Hotel Evropa 1903–05 and Hotel Imperial 1913–14, late Art Nouveau turning to Art Deco ([prague.eu: Art Nouveau hotels](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); rental houses of about 1900–1913 ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
 - **Municipal House dates.** Begun on 9 August 1905 and finished in 1911 ([prague.eu: Municipal House](https://prague.eu/en/objevujte/municipal-house-obecni-dum/)); German Wikipedia gives 1906–12 ([Wikipedia (de): Gemeindehaus (Prag)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))) and English Wikipedia 1905–12 ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)).
 
 ## 3. Building types
 
 - **Civic house and station.** The Municipal House, whose Smetana Hall has a glass dome ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); the Fanta building, a domed hall before a steel train shed ([Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
-- **Hotels and store.** Paříž, Evropa, Central and Imperial ([prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); U Nováků in Vodičkova ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)).
+- **Hotels and store.** Paříž, Evropa, Central and Imperial ([prague.eu](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); U Nováků in Vodičkova ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)).
 - **Bank extension.** The Zemská banka extension, Na Příkopě 857/18, 1911–12 ([Czech mosaics, record 374](https://ceskemozaiky.cz/printpdf/tisk/374)).
 - **Rental houses.** In Vinohrady, Vršovice, Vyšehrad and the New Town ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
 
@@ -31,7 +31,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 - **Angled front, dome above.** The Municipal House's main front is two wings meeting at an obtuse angle, the portal and a balcony under a large semicircular arch that holds the mosaic, with a dome above ([Wikipedia (de)](https://de.wikipedia.org/wiki/Gemeindehaus_(Prag))); it has twelve roofs, a covered corridor to the Powder Tower at first-floor level, an attic figure on that corner and a "Large Gable" to Powder Tower street ([prague.eu](https://prague.eu/en/objevujte/municipal-house-obecni-dum/)).
 - **Broken-pediment corner gables.** U Nováků has a mansard roof between corner gables shaped as broken pediments (*prolomený fronton*) over tripartite windows, topped with vases, and a glazed studio roof with a terrace in the middle ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)).
-- **Statues against the sky.** Hotel Evropa carries a statue group with a globe at its top ([prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); the Fanta building's dome carries sculptures of Czech cities ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
+- **Statues against the sky.** Hotel Evropa carries a statue group with a globe at its top ([prague.eu](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)); the Fanta building's dome carries sculptures of Czech cities ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
 - **Train shed.** Behind the Fanta building, a two-nave arched steel shed of 1905–06 (same source; figures in field 7).
 - **Not documented.** Dome heights and coverings, and the corner towers of Hotel Paříž and the Fanta building.
 
@@ -76,7 +76,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 
 - **Osvald Polívka.** The Municipal House with Antonín Balšánek ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)), U Nováků ([Staletá Praha 2016](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf)) and the Zemská banka extension ([Czech mosaics](https://ceskemozaiky.cz/printpdf/tisk/374)).
 - **Josef Fanta.** The main station; its shed by Jaroslav Marjanko and Rudolf Kornfeld, built by the S. Bondy bridge works ([Wikipedia](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží)).
-- **Hotel architects.** Jan Vejrych and Antonín Pfeiffer (Paříž); Alois Dryák and Bedřich Bendelmayer (Evropa, Central); Jaroslav Benedikt (Imperial) ([prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
+- **Hotel architects.** Jan Vejrych and Antonín Pfeiffer (Paříž); Alois Dryák and Bedřich Bendelmayer (Evropa, Central); Jaroslav Benedikt (Imperial) ([prague.eu](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
 - **Artists and makers.** Sculptors Ladislav Šaloun and Stanislav Sucharda and mosaicist Karel Špillar ([Wikipedia](https://en.wikipedia.org/wiki/Municipal_House)); Jan Preisler's bank mosaics were made by the Tiroler Glasmalerei of Innsbruck in 1909–10 ([Czech mosaics](https://ceskemozaiky.cz/printpdf/tisk/374)); builders František Schlaffer and Josef Šebek ([prague.eu](https://prague.eu/en/objevujte/municipal-house-obecni-dum/)).
 - **Rental houses (attribution uncertain).** Antonín Belada, Josef Bertl, Ladislav Čapek, Hynek Sýkora, Adolf Foehr and others, named by stylistic analogy ([Staletá Praha 2012](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf)).
 
@@ -94,7 +94,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
   - Maps: [Google Maps: Dům U Nováků, Vodičkova, Praha](https://www.google.com/maps/search/?api=1&query=D%C5%AFm+U+Nov%C3%A1k%C5%AF,+Vodi%C4%8Dkova,+Praha)
   - Commons: [Commons: Dům U Nováků](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Nov%C3%A1k%C5%AF) (category, 44 files; 1 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau U Nováků Vodičkova mosaic](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+U+Nov%C3%A1k%C5%AF+Vodi%C4%8Dkova+mosaic)
-- **Hotel Paříž, U Obecního domu 1, Prague (Bohemia)**. Vejrych and Pfeiffer's hotel, opened in 1904, "a neo-Gothic building" with Art Nouveau details, listed in 1984 ([Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)); [prague.eu](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599)).
+- **Hotel Paříž, U Obecního domu 1, Prague (Bohemia)**. Vejrych and Pfeiffer's hotel, opened in 1904, "a neo-Gothic building" with Art Nouveau details, listed in 1984 ([Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)); [prague.eu](https://prague.eu/en/ubytovani/hotel-paris-prague/)).
   - Maps: [Google Maps: Hotel Paříž, U Obecního domu 1, Praha](https://www.google.com/maps/search/?api=1&query=Hotel+Pa%C5%99%C3%AD%C5%BE,+U+Obecn%C3%ADho+domu+1,+Praha)
   - Commons: [Commons: Hotel Paříž (Prague)](https://commons.wikimedia.org/wiki/Category:Hotel_Pa%C5%99%C3%AD%C5%BE_%28Prague%29) (category, 38 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Prague Art Nouveau Hotel Paříž](https://www.google.com/search?tbm=isch&q=Prague+Art+Nouveau+Hotel+Pa%C5%99%C3%AD%C5%BE)
@@ -135,7 +135,7 @@ Prague Art Nouveau; Czech *secese* ("Secession") is the word for Art Nouveau, an
 - [Staletá Praha 2016/1: U Nováků](https://www.staletapraha.cz/pdfs/pha/2016/01/05.pdf): dates, axes, granite, mosaic, corner gables, iron frame.
 - [Staletá Praha 2012/1: Svoboda on Prague rental houses](https://www.staletapraha.cz/pdfs/pha/2012/01/04.pdf): rental-house surfaces, attributions, the lost house č.p. 1981.
 - [Czech mosaics: record 374, Zemská banka](https://ceskemozaiky.cz/printpdf/tisk/374): Preisler's panels, sizes, cubes, maker, placement.
-- [prague.eu: Art Nouveau hotels in Prague](https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599): Paříž, Evropa, Central and Imperial, dates and architects.
+- [prague.eu: Art Nouveau hotels in Prague](https://web.archive.org/web/20220412153924/https://www.prague.eu/en/articles/art-nouveau-hotels-in-prague-10599): Paříž, Evropa, Central and Imperial, dates and architects.
 - [Wikipedia: Hotel Paris (Prague)](https://en.wikipedia.org/wiki/Hotel_Paris_(Prague)): address, opening, listing.
 - [Wikipedia: Praha hlavní nádraží](https://en.wikipedia.org/wiki/Praha_hlavní_nádraží): the Fanta building, dome sculpture, train shed figures and makers.
 - [Wikipedia (de): Praha hlavní nádraží](https://de.wikipedia.org/wiki/Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD): the renovation from 2006.

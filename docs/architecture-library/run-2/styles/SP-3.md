@@ -27,12 +27,12 @@ The *Künstlerkolonie* (artists' colony) on the Mathildenhöhe and its *Hochzeit
 ## 4. Silhouette and roof
 
 - **Five fingers.** "Five crenellations of three heights in a wedge-like stagger, rounded like fingers", clad in copper ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
-- **House roofs.** Haus Behrens has tall curved gables on the north and west ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Haus Olbrich a red hip roof carried down over the ground floor on the north; Haus Habich a flat roof ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
+- **House roofs.** Haus Behrens has tall curved gables on the north and west ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Haus Olbrich a red hip roof carried down over the ground floor on the north; Haus Habich a flat roof ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
 
 ## 5. Facade
 
 - **Tower.** Dark red peat-fired clinker (*Torfbrandklinker*), sandstone reliefs under the windows, window bands wrapping the corners on the 4th and 5th floors ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
-- **Houses.** Behrens: red-brown iron clinker and green-glazed bricks with light, plain plaster between ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Olbrich: white and blue tiles; the Blue House: blue-glazed ground-floor tiles; the Grey House: dark rough plaster ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
+- **Houses.** Behrens: red-brown iron clinker and green-glazed bricks with light, plain plaster between ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)); Olbrich: white and blue tiles; the Blue House: blue-glazed ground-floor tiles; the Grey House: dark rough plaster ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
 
 **Palette:** dark red clinker and copper; red-brown clinker, green glaze and pale plaster; white and blue tiles under a red roof; the Grey House's dark rough render (grey by its name, reading of the sources); gilding (sources above and field 6).
 
@@ -40,19 +40,19 @@ The *Künstlerkolonie* (artists' colony) on the Mathildenhöhe and its *Hochzeit
 
 - **Clock and sundial.** A gilded 4 × 4 m clock dial on the north face and a mosaic sundial on the south, both 1914 ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)).
 - **Portal figures.** Two 6 m statues by Ludwig Habich at the Ernst-Ludwig-Haus, its entrance niche with gold-plated flowers ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
-- **Deep portal.** Haus Behrens has a dark portal set deep into a stepped clinker frame, ornamented with "stylised eagle wings" ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)), which the prompt leaves out.
+- **Deep portal.** Haus Behrens has a dark portal set deep into a stepped clinker frame, ornamented with "stylised eagle wings" ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)), which the prompt leaves out.
 
 **Street furniture:** a lily pool with colourful floor tiles ([mathildenhoehe.de](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe)), the pergola of 1914 and the plane-tree grove ([de.wikipedia: Mathildenhöhe](https://de.wikipedia.org/wiki/Mathildenh%C3%B6he)).
 
 ## 7. Typical proportions
 
-- **Tower.** 48.5 m high ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)); Haus Behrens three storeys on an almost square plan ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)). No other dimensions are documented online.
+- **Tower.** 48.5 m high ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm)); Haus Behrens three storeys on an almost square plan ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)). No other dimensions are documented online.
 
 **Kit fit:** The tower is about 14 storeys (estimate: 4,850 ÷ 350), its clock one 400 cm bay wide; the portal statues stand almost two storeys (estimate: 600 ÷ 350 = 1.7).
 
 ## 8. Damaged and ruined look
 
-- **Shell.** Haus Behrens burnt in 1944 but kept its outer walls, clinker strips and green ceramics ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
+- **Shell.** Haus Behrens burnt in 1944 but kept its outer walls, clinker strips and green ceramics ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
 - **Losses.** Haus Christiansen destroyed; Haus Olbrich rebuilt in 1950–51, changed above the ground floor; the Grey House replaced; Haus Deiters unscathed ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
 
 ## 9. Weathering and vegetation
@@ -61,7 +61,7 @@ The *Künstlerkolonie* (artists' colony) on the Mathildenhöhe and its *Hochzeit
 
 ## 10. Architects and builders
 
-Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin Müller (clock, pergola, lily pool) ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm); [mathildenhoehe.de](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe)); Peter Behrens (his own house, 1901) ([Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
+Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin Müller (clock, pergola, lily pool) ([de.wikipedia: Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm); [mathildenhoehe.de](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe)); Peter Behrens (his own house, 1901) ([Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/)).
 
 ## 11. Real examples
 
@@ -82,7 +82,7 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 - [Wikipedia (de): Hochzeitsturm](https://de.wikipedia.org/wiki/Hochzeitsturm): height, crown, clinker, reliefs, window bands, clock, sundial, Olbrich, Müller.
 - [Wikipedia (en): Darmstadt Artists' Colony](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony): houses, roofs, tiles, render, statues, gilding, war fate.
-- [Mathildenhöhe Darmstadt: Behrens House](https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/): storeys, plan, clinker and glazed brick, gables, portal, 1944 shell.
+- [Mathildenhöhe Darmstadt: Behrens House](https://web.archive.org/web/20200922082404/https://www.mathildenhoehe-darmstadt.de/en/mathildenhoehe/gebaeude-objekte/haus-behrens-12/show/): storeys, plan, clinker and glazed brick, gables, portal, 1944 shell.
 - [Wikipedia (de): Mathildenhöhe](https://de.wikipedia.org/wiki/Mathildenh%C3%B6he): exhibitions, houses, pergola, plane trees.
 - [mathildenhoehe.de: World Heritage Mathildenhöhe](https://mathildenhoehe.de/en/worldheritagesite/worldheritage-mathildenhoehe): 1914 end, lily pool, Müller.
 - [Mathildenhöhe glossary (PDF)](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf): tower inscription.

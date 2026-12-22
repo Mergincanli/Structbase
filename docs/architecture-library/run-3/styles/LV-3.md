@@ -57,7 +57,7 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 ## 7. Typical proportions
 
 - **Ceiling heights.** 3.40 m at Alberta iela 1, 1901 ([Cityreal: Alberta 1](https://www.cityreal.lv/en/new-projects/projekts/alberta-1/?no_cache=1)), and 3.35 m in a second-floor flat of the 1911 house on Alberta iela ([Latvia Sotheby's Realty](https://latviasothebysrealty.com/en/object/pardod-dzivokli-riga-alberta-iela-208256/)); two property listings, one building each.
-- **Codes, as a TU Delft thesis summarises them.** From the late 1880s, buildings of three or more storeys needed streets "wider than 7.5m" and residential depth was capped at "12.2m"; courtyards of "approximately 8.5m x10,5m" and a "block length along the street" of "approximately 15m" are also given, code and meaning unclear ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3)).
+- **Codes, as a TU Delft thesis summarises them.** From the late 1880s, buildings of three or more storeys needed streets "wider than 7.5m" and residential depth was capped at "12.2m"; courtyards of "approximately 8.5m x10,5m" and a "block length along the street" of "approximately 15m" are also given, code and meaning unclear ([Kivlinieks, TU Delft thesis](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101)).
 - **Floors, a proxy only.** A five-storey brick house of unknown date in Old Riga has timber floors with plaster and brick-vaulted cellars ([izsoles.ta.gov.lv: technical survey, Smilšu iela 7](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf)); no survey of a dated Art Nouveau block was found.
 - **Not documented online.** Bay widths (window-axis spacing), window sizes and wall thickness.
 
@@ -142,7 +142,7 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 - [Riga Art Nouveau Centre: Tipāne, nature motifs in Riga's Art Nouveau architecture](https://jugendstils.riga.lv/eng/muzejs/14/db/25/): the start of Alberta iela, 1901.
 - [Wikipedia: Albert Street, Riga](https://en.wikipedia.org/wiki/Albert_Street,_Riga): houses, uses, architects and years on Alberta iela.
 - [UNESCO: Historic Centre of Riga](https://whc.unesco.org/en/list/852): counts of Art Nouveau buildings.
-- [Kivlinieks, TU Delft thesis on 19th-century Riga](https://repository.tudelft.nl/file/File_9edd8670-4c8e-46a6-8872-fa70efc1bab3): street width, depth, courtyard and frontage figures.
+- [Kivlinieks, TU Delft thesis on 19th-century Riga](https://repository.tudelft.nl/file/File_0f1e2a6a-cdcc-4039-a7e0-f5222e7d8101): street width, depth, courtyard and frontage figures.
 - [izsoles.ta.gov.lv: technical survey of Smilšu iela 7](https://izsoles.ta.gov.lv/attachments/0045af89-0cad-4085-a4ce-98e571cb54c8/00158d48-fd56-44d4-8baa-a10650bf96f8/Tehniskas_apsekosanas_atzinums_Smilsu7.pdf): floor construction (proxy).
 - [Wikipedia: Attack on Riga (1941)](https://en.wikipedia.org/wiki/Attack_on_Riga_(1941)): the coastal guns of 29 June 1941.
 - [Wikipedia: Trams in Riga](https://en.wikipedia.org/wiki/Trams_in_Riga): electric trams from 1901, operators to 1931.

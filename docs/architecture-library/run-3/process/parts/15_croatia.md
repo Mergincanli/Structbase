@@ -358,7 +358,7 @@ Fiume (Rijeka) port warehouse of 1881–1913. Croatian *lučko skladište* (port
 
 #### 11. Real examples
 
-- **Warehouses 12 and 13, Budapest wharf, Fiume (Rijeka, Croatia)**. The pilastered pair of 1893–98, No. 13 of 1897 and its mouldings repeated on No. 12, "categorised as cultural heritage" ([Rijeka Heritage: Port warehouses](https://rijekaheritage.org/en/kj/luckaskladista1315)); the page's title says "13 and 15", its text and Golob's thesis "12 and 13" ([Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view)). None of the three examples has a Commons category of its own, so the lines below give harbour-wide ones.
+- **Warehouses 12 and 13, Budapest wharf, Fiume (Rijeka, Croatia)**. The pilastered pair of 1893–98, No. 13 of 1897 and its mouldings repeated on No. 12, "categorised as cultural heritage" ([Rijeka Heritage: Port warehouses](https://rijekaheritage.org/en/kj/luckaskladista1315)); the page's title says "13 and 15", its text and Golob's thesis "12 and 13" ([Golob 2020](https://repository.gradri.uniri.hr/islandora/object/gradri%3A1030/datastream/PDF/view)). The pair has no Commons category of its own, so its pictures are harbour-wide ones.
   - Maps: {{MAPS: Budimpeštansko pristanište, Rijeka}}
   - Commons: [Commons: Historical images of Rijeka harbour](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Rijeka_harbour) (category, 29 files; 18 dated before 1946, the latest 1933) (pick photographs from before 1945)
   - Images: {{IMAGES: lučka skladišta 12 13 Rijeka}}
