@@ -1,6 +1,17 @@
-# Run 6 style list (fixed after round 1, 22 December 2026; round 2 may still drop or merge the entries marked "provisional")
+# Run 6 style list, final (after round 2, 22 December 2026)
 
 Fixed from the round-1 notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country, at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 5. Musti's own wishes for this run all have a slot: Liberty, Stripped Classicism and Rationalism, the Tuscan, Venetian and Alpine town, Modernisme, Regionalism and Neo-Mudéjar, the Pombaline block and azulejo houses, and the seaside *Kursaal*.
+
+**29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final.
+
+## Old codes and final codes
+
+The round-2 notes were written with provisional codes. **Read this table before you open them.** Entries that are not listed kept their code.
+
+| In the round-2 notes | Final |
+|---|---|
+| ESPT-2 granite house with raised granary | no slot: a building type, not a style (use the granary as a prop) |
+| ESPT-3 sherry *bodega* and port lodge | **ESPT-2**, one entry with two façade variants: limewashed Jerez, granite Gaia |
 
 Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive 1870–1939; **I** Industrial or infrastructure 1870–1939.
 
@@ -40,17 +51,16 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 | PT-2 | Porto narrow tiled house | U | PT-2 | portugal_r2 |
 | PT-3 | Lisbon azulejo-fronted apartment house (*gaioleiro*) | U | PT-3 | portugal_r2 |
 | PT-4 | Algarve flat-roof town (Olhão) | V | PT-5 | portugal_r2 |
-| PT-5 | Aveiro Arte Nova canal house (provisional: does it differ from FR-6 and BE-5?) | X | PT-6 | iberia_shared_r2 |
+| PT-5 | Aveiro Arte Nova house: flat limestone-and-tile fronts on adobe houses, without the oriels of FR-6 and BE-5 | X | PT-6 | iberia_shared_r2 |
 | PT-6 | Portuguese Streamline and Art Deco, with the Matosinhos canneries | X | PT-7, IN-PT2 | iberia_shared_r2 |
-| PT-7 | Portuguese brick-and-iron works and power stations (provisional: needs examples beyond Lisbon's Central Tejo) | I | IN-PT1 | iberia_shared_r2 |
+| PT-7 | Portuguese brick-and-iron works and power stations: Lisbon, Porto, Aveiro (the thinnest entry; confidence Low to Medium) | I | IN-PT1 | iberia_shared_r2 |
 
 ## Shared styles
 
 | ID | Style | Cat. | From | R2 |
 |---|---|---|---|---|
 | ESPT-1 | White limewashed hill and border town: Andalusia, Extremadura and the Alentejo | V | AN-1, ESPT-1 | spain_south_r2 |
-| ESPT-2 | Granite house with raised granary, Galicia and Minho (provisional) | V | ESPT-2 | spain_north_r2 |
-| ESPT-3 | Sherry *bodega* and port wine lodge: long white gabled ageing halls, Jerez and Vila Nova de Gaia (provisional: is it one archetype?) | I | AN-5 | iberia_shared_r2 |
+| ESPT-2 | Sherry *bodega* and port wine lodge: long parallel gabled ageing halls, limewashed in Jerez and granite in Vila Nova de Gaia | I | AN-5 | iberia_shared_r2 (ESPT-3 there) |
 
 ## Local spotlights (4)
 
@@ -66,4 +76,4 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 **Italy.** Turin's arcaded avenues (NW-1; the best numbers of the round; could be swapped in for IT-3 or IT-4); Roman ochre street house (CE-2; could be swapped in); Neapolitan courtyard palazzo with open stair (SO-1; could be swapped in); Milanese *casa di ringhiera* (NW-2; close to HU-1); Umbertine block and *galleria* (NW-3, CE-4); Lombard terracotta palace (NW-4); *cascina* (NW-5); Venetian villa with farm wings (NE-5); Trieste merchant block (NE-4; close to AT-1); Umbrian hill town (CE-5); Tuscan farmhouse with dovecote tower (CE-6); vaulted lime-washed coast house of Capri and Procida (SO-4); Messina's low earthquake-proof city (SO-6); Lecce (SO-7); Matera (SO-8); Sardinian adobe house (SO-9); Garbatella and *barocchetto* (IX-5); Quartiere Coppedè (IX-6); *colonie* (IX-7); Milanese *Novecento* (IX-8).
 **Spain.** Aragonese brick palace and Mudéjar tower (EA-3; could be swapped in); Catalan Gothic stone town (EA-5); Cabanyal tiled house (EA-6); Valencian *barraca* (EA-7); Madrid balcony block and *corrala* (NC-2; could be swapped in); Cantabrian *casona* (NC-4) with its revival (SX-5); emigrant's villa, *casa de indianos* (NC-5); Santiago's granite *rúas* (NC-6); Segovia's *esgrafiado* (NC-7); Extremaduran granite town house (AN-4); La Mancha and Almagro (AN-6); Toledo (AN-7); Guadix caves (AN-9); windmills (AN-10); *colonias* (SX-7).
 **Portugal.** Minho jettied timber house, Guimarães (PT-4 in round 1; one source, no sizes); schist mountain house (PT-8); *Casa Portuguesa* and *Português Suave* (mostly after 1940); Porto workers' *ilha* (IN-S1); Costa Nova's striped *palheiros*; Rossio station.
-**Shared Spain and Portugal.** Granite-doorway border house (AN-S1); Pyrite Belt mining town (IN-ESPT1).
+**Shared Spain and Portugal.** Granite house with raised granary, Galicia and Minho (`spain_north_r2.md`, ESPT-2 there); granite-doorway border house (AN-S1); Pyrite Belt mining town (IN-ESPT1).
