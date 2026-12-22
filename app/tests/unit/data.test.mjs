@@ -8,11 +8,13 @@ import { before, describe, test } from 'node:test';
 import { withoutHidden } from '../../scripts/lib/hidden.mjs';
 import { LIBRARY, readManifest, readRuns } from '../../scripts/lib/library.mjs';
 import { ISO } from '../../scripts/lib/places.mjs';
+import { yearsText } from '../../src/years.ts';
 import { build } from './helpers.mjs';
 
 const research = readRuns();
 const runs = withoutHidden(research); // without the countries in config/hidden.json
 const print = () => createHash('md5').update(readdirSync(LIBRARY, { recursive: true }).filter((f) => /^run-\d.*\.(csv|md)$/.test(f)).sort().map((f) => readFileSync(join(LIBRARY, f)).toString('base64')).join()).digest('hex');
+const older = JSON.parse(readFileSync(new URL('../../config/years.json', import.meta.url), 'utf8')).built;
 const entries = runs.reduce((n, r) => n + r.entries.length, 0);
 const examples = runs.reduce((n, r) => n + r.examples.length, 0);
 const squash = (t) => t.replace(/\s+/g, ' ').trim();
@@ -138,13 +140,23 @@ describe('the built data', () => {
 
   test('dates styles as the research browser does', () => {
     const { derived } = readManifest();
-    // library.json only knows the runs that publish_library.py has added
-    const styles = site.index.entries.filter((e) => e.cat !== 'village' && derived[`${e.run}:${e.code}`]);
+    // library.json only knows the runs that publish_library.py has added, and no year before 1000
+    const styles = site.index.entries.filter((e) => e.cat !== 'village' && derived[`${e.run}:${e.code}`] && !older[`${e.run}:${e.code}`]);
     assert.ok(styles.length >= 145);
     for (const e of styles) {
       const theirs = derived[`${e.run}:${e.code}`];
       assert.deepEqual([e.years, e.eras.map((i) => site.index.eras[i])], [theirs.years, theirs.eras], e.id);
     }
+  });
+
+  test('dates the styles older than the year 1000 by hand', () => {
+    for (const [key, years] of Object.entries(older)) {
+      const e = site.index.entries.find((x) => `${x.run}:${x.code}` === key);
+      assert.ok(e, `config/years.json: ${key} is not an entry`);
+      assert.ok(years[0] < 1000 && years[0] < years[1], key);
+      assert.deepEqual([e.years, e.eras.map((i) => site.index.eras[i])], [years, ['Before 1700']], key);
+    }
+    assert.deepEqual([[1890, 1914], [1905, 1905], [-600, -400], [-100, 200], [313, 600]].map(yearsText), ['1890–1914', '1905', '600–400 BC', '100 BC–AD 200', 'AD 313–600']);
   });
 
   test('is the same every time', () => {

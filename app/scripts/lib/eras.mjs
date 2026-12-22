@@ -3,7 +3,7 @@
 import { plain } from './text.mjs';
 
 export const ERAS = ['Before 1700', '1700–1869', '1870–1913', '1914–1939', '1944–45 front line'];
-const BOUNDS = [[0, 1699], [1700, 1869], [1870, 1913], [1914, 1939]];
+const BOUNDS = [[-Infinity, 1699], [1700, 1869], [1870, 1913], [1914, 1939]];
 export const FRONT_LINE = 4;
 
 const YEAR = /(?<![\d./])(1\d{3})(?!\d)(?!\s?(?:m|mm|cm|km|ha|m²|kg|t|ft)(?![\p{L}\p{N}_]))/gu;
@@ -32,7 +32,7 @@ export function yearSpan(text, cap = 1939) {
 
 export const erasFor = (span) => (span ? BOUNDS.flatMap(([a, b], i) => (span[0] <= b && span[1] >= a ? [i] : [])) : []);
 
-/** Years in the style's own name win; otherwise those in its "regions and period" field. */
+/** Only years from 1000 on are read; config/years.json has the older styles. Years in the style's own name win; otherwise those in its "regions and period" field. */
 export function styleYears(row) {
   return yearSpan(plain(row.style_name)) ?? yearSpan(`${plain(row.style_name)}\n${plain(row.f02_regions_period ?? '')}`);
 }

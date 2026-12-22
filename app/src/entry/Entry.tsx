@@ -3,6 +3,7 @@ import '../styles/entry.css';
 import { useLoaded, type Card, type Detail, type Index } from '../data';
 import { go, href } from '../router';
 import { aiPrompts, fullText } from '../store';
+import { yearsText } from '../years';
 import { Drawing, EntryCard, Failed, Medal, PinButton, Swatches, Waiting, useMedia, useTitle } from '../ui/bits';
 import { CategoryIcon, Icon, KitIcon } from '../ui/icons';
 import { usePromptParts } from '../ui/promptParts';
@@ -79,7 +80,7 @@ function Sheet({ index, at }: { index: Index; at: number }) {
 
 function Facts({ card, index, detail }: { card: Card; index: Index; detail?: Detail }) {
   const sure = { High: 3, Medium: 2, Low: 1 }[card.conf] ?? 0;
-  const when = card.years ? (card.years[0] === card.years[1] ? `${card.years[0]}` : `${card.years[0]}–${card.years[1]}`) : card.eras.map((e) => index.eras[e]).join(', ');
+  const when = card.years ? yearsText(card.years) : card.eras.map((e) => index.eras[e]).join(', ');
   return (
     <dl class="facts">
       <div><dt>Where</dt><dd>{card.iso.map((c) => index.countries[c]).join(', ')}</dd></div>

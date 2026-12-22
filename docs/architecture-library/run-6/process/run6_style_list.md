@@ -2,7 +2,7 @@
 
 Fixed from the round-1 notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country (Musti lifted this for Italy alone, see below), at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 5. Musti's own wishes for this run all have a slot: Liberty, Stripped Classicism and Rationalism, the Tuscan, Venetian and Alpine town, Modernisme, Regionalism and Neo-Mudéjar, the Pombaline block and azulejo houses, and the seaside *Kursaal*.
 
-**First round, 29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final. **Later on 22 December 2026 Musti raised Italy to 32 styles**, with 24 new historical types from the Bronze Age to 1900, and 8 to 10 examples for each. IT-9 to IT-15 (ancient Italy) are the first seven, which makes 36 entries.
+**First round, 29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final. **Later on 22 December 2026 Musti raised Italy to 32 styles**, with 24 new historical types from the Bronze Age to 1900, and 8 to 10 examples for each. IT-9 to IT-15 (ancient Italy) are the first seven and IT-16 to IT-22 (the Middle Ages) the next seven, which makes 43 entries.
 
 ## Old codes and final codes
 
@@ -41,6 +41,18 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 | IT-13 | Roman arena and theatre | U | italy_depth_2 |
 | IT-14 | Roman baths, aqueducts and gates | U | italy_depth_2 |
 | IT-15 | Roman houses and apartment blocks | U | italy_depth_2 |
+
+### Italy, third round: early Christian to medieval (7)
+
+| ID | Style | Cat. | Notes |
+|---|---|---|---|
+| IT-16 | Early Christian basilica | U | italy_depth_3 |
+| IT-17 | Byzantine church of Ravenna, Venice and the south | U | italy_depth_3 |
+| IT-18 | Romanesque church and bell tower | U | italy_depth_3 |
+| IT-19 | Arab-Norman church and palace of Sicily | U | italy_depth_3 |
+| IT-20 | Gothic church and cathedral | U | italy_depth_3 |
+| IT-21 | Medieval town hall | U | italy_depth_3 |
+| IT-22 | Medieval castle | U | italy_depth_3 |
 
 ## Spain (8)
 

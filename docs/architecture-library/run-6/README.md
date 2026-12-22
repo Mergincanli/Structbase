@@ -2,7 +2,7 @@
 
 # Run 6: Italy, Spain and Portugal
 
-Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 36 styles and 236 example places.
+Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 43 styles and 306 example places.
 
 The report's own title is "Reference library Run 6: building styles of Italy, Spain and Portugal".
 
@@ -46,6 +46,13 @@ The report's own title is "Reference library Run 6: building styles of Italy, Sp
 | [IT-13](styles/IT-13.md) | Roman arena and theatre (*anfiteatro e teatro romano*) | Urban or civic | Italy | High |  |
 | [IT-14](styles/IT-14.md) | Roman baths, aqueducts and gates (*terme, acquedotti e porte romane*) | Urban or civic | Italy | High |  |
 | [IT-15](styles/IT-15.md) | Roman houses and apartment blocks (*domus e insula*) | Urban or civic | Italy | High |  |
+| [IT-16](styles/IT-16.md) | Early Christian basilica (*basilica paleocristiana*) | Urban or civic | Italy | High |  |
+| [IT-17](styles/IT-17.md) | Byzantine church of Ravenna, Venice and the south (*chiesa bizantina*) | Urban or civic | Italy | High |  |
+| [IT-18](styles/IT-18.md) | Romanesque church and bell tower (*romanico*) | Urban or civic | Italy | High |  |
+| [IT-19](styles/IT-19.md) | Arab-Norman church and palace of Sicily (*arabo-normanno*) | Urban or civic | Italy | High |  |
+| [IT-20](styles/IT-20.md) | Gothic church and cathedral (*gotico italiano*) | Urban or civic | Italy | High |  |
+| [IT-21](styles/IT-21.md) | Medieval town hall (*palazzo pubblico, palazzo comunale*) | Urban or civic | Italy | High |  |
+| [IT-22](styles/IT-22.md) | Medieval castle (*castello, rocca*) | Urban or civic | Italy | High |  |
 | [ES-1](styles/ES-1.md) | Catalan Modernisme apartment house on the chamfered Eixample block (*casa modernista*) | Expressive 1870–1939 | Spain | High | 2 |
 | [ES-2](styles/ES-2.md) | Catalan brick-vault industry: the vaulted sawtooth mill and the "wine cathedral" (*vapor*, *celler cooperatiu*) | Industrial or infrastructure 1870–1939 | Spain | High | 1 |
 | [ES-3](styles/ES-3.md) | Atlantic glazed-gallery front (*galería*, *mirador*) | Urban or civic | Spain | Medium |  |
