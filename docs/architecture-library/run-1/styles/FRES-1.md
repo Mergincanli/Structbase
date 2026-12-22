@@ -77,9 +77,9 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
   - Images: [Google Images: néo-basque Villa Arnaga Cambo-les-Bains](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Villa+Arnaga+Cambo-les-Bains)
 - **Town hall and village centre, Guéthary (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. A neo-Basque village centre of 1909–39: villas, hotel, town hall, post office and cinema ([Google Arts & Culture](https://artsandculture.google.com/story/6gWBMvVsOMTbLA)).
   - Maps: [Google Maps: Mairie de Guéthary, Guéthary](https://www.google.com/maps/search/?api=1&query=Mairie+de+Gu%C3%A9thary,+Gu%C3%A9thary)
-  - Commons: [Commons: Category:Labourd](https://commons.wikimedia.org/wiki/Category:Labourd) (category for the province, 39 files; 1 dated before 1946, the latest 1873; Guéthary not checked)
+  - Commons: [Commons: Town hall of Guethary](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Guethary) (category, 4 files; none dated before 1946) · [Commons: Postcards of Guétary](https://commons.wikimedia.org/wiki/Category:Postcards_of_Gu%C3%A9tary) (category, 7 files; 7 dated before 1946, the latest 1900; old postcards of the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: néo-basque Guéthary mairie](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Gu%C3%A9thary+mairie)
-- **Igartubeiti farmhouse, town not stated (Gipuzkoa, Spain)**. A baserri of 1530, now a museum ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
+- **Igartubeiti farmhouse, Ezkio (Gipuzkoa, Spain)**. A baserri of 1530 ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)), now a museum on the Ezkio road ([Igartubeiti museum](https://www.igartubeitibaserria.eus/es)).
   - Maps: [Google Maps: Igartubeiti, Gipuzkoa](https://www.google.com/maps/search/?api=1&query=Igartubeiti,+Gipuzkoa)
   - Commons: [Commons: Igartubeiti baserria](https://commons.wikimedia.org/wiki/Category:Igartubeiti_baserria) (category, 34 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: caserío Igartubeiti](https://www.google.com/search?tbm=isch&q=caser%C3%ADo+Igartubeiti)

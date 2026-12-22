@@ -83,7 +83,7 @@ Anonymous masons, named with the year on Saarland door lintels ([memotransfront]
   - Images: [Google Images: maison lorraine usoir Prévocourt](https://www.google.com/search?tbm=isch&q=maison+lorraine+usoir+Pr%C3%A9vocourt)
 - **Maison Lorraine, Hemmersdorf (Saarland)**. A Lorraine house on the German side ([Habitat lorrain](https://fr.wikipedia.org/wiki/Habitat_lorrain)); no street address was found.
   - Maps: [Google Maps: Hemmersdorf, Saarland, Germany](https://www.google.com/maps/search/?api=1&query=Hemmersdorf,+Saarland,+Germany)
-  - Commons: [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939) (the village, not this house; pick photographs from before 1945)
+  - Commons: [Commons: File:LothringerHaus.jpg](https://commons.wikimedia.org/wiki/File:LothringerHaus.jpg) (file; a Lorraine house in Hemmersdorf) · [Commons: Hemmersdorf](https://commons.wikimedia.org/wiki/Category:Hemmersdorf) (category, 20 files and 6 subcategories; 2 dated before 1946, the latest 1939; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Lothringer Haus Hemmersdorf](https://www.google.com/search?tbm=isch&q=Lothringer+Haus+Hemmersdorf)
 - **Row village with usoirs, Lamorteau (Gaume, Belgium)**. Named by the Gaume nature park as a row village with an usoir ([Parc naturel de Gaume](https://parc-naturel-gaume.be/wp-content/uploads/JC_Janvier-17-Batir-rural.pdf)).
   - Maps: [Google Maps: Lamorteau, Belgium](https://www.google.com/maps/search/?api=1&query=Lamorteau,+Belgium)

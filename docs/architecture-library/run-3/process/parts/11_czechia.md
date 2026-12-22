@@ -113,7 +113,7 @@ Bohemian and Moravian Renaissance burgher house with sgraffito and show gables. 
   - Maps: {{MAPS: Dům U Rytířů, Smetanovo náměstí, Litomyšl}}
   - Commons: [Commons: Dům U Rytířů (Litomyšl)](https://commons.wikimedia.org/wiki/Category:D%C5%AFm_U_Ryt%C3%AD%C5%99%C5%AF_%28Litomy%C5%A1l%29) (category, 46 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Dům U Rytířů Litomyšl podloubí}}
-- **Plzeň town hall, náměstí Republiky 1, Plzeň (West Bohemia)**. The town-hall version: rebuilt in Italian Renaissance form by Giovanni de Statia, with sgraffito that Jan Koula designed and largely scratched himself in September and October 1910, so it was thirty years old in 1940 ([Wikipedia (cs): Plzeňská radnice](https://cs.wikipedia.org/wiki/Plze%C5%88sk%C3%A1_radnice)).
+- **Plzeň town hall, náměstí Republiky 1, Plzeň (Pilsen) (West Bohemia)**. The town-hall version: rebuilt in Italian Renaissance form by Giovanni de Statia, with sgraffito that Jan Koula designed and largely scratched himself in September and October 1910, so it was thirty years old in 1940 ([Wikipedia (cs): Plzeňská radnice](https://cs.wikipedia.org/wiki/Plze%C5%88sk%C3%A1_radnice)).
   - Maps: {{MAPS: Radnice, náměstí Republiky 1, Plzeň}}
   - Commons: [Commons: Town Hall (Plzeň)](https://commons.wikimedia.org/wiki/Category:Town_Hall_%28Plze%C5%88%29) (category, 87 files; 2 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Plzeňská radnice sgrafita náměstí Republiky}}
@@ -360,7 +360,7 @@ South Bohemian folk Baroque. Czech *selské baroko* ("peasant Baroque"), also *l
 
 - **Farmstead No. 3, Holašovice (South Bohemia)**. The type case: a double-gabled front with a big and a small gate, the granary gable dated 1857 and the farmhouse gable 1863 ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/861.pdf)); the village was restored after 1990, so some fabric is renewed ([Wikipedia (de)](https://de.wikipedia.org/wiki/Holašovice)).
   - Maps: {{MAPS: Holašovice 3, Holašovice}}
-  - Commons: [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category, 80 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: House No. 3 (Holašovice)](https://commons.wikimedia.org/wiki/Category:House_No._3_%28Hola%C5%A1ovice%29) (category, 9 files; none dated before 1946) · [Commons: Holašovice](https://commons.wikimedia.org/wiki/Category:Hola%C5%A1ovice) (category, 77 files and 8 subcategories; none dated before 1946; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: selské baroko Holašovice farmstead gable}}
 - **Plástovice (South Bohemia)**. A village of stone, richly decorated and painted gables on once-wooden, thatched farms, a heritage reserve since 1995 ([Kudy z nudy](https://www.kudyznudy.cz/aktivity/plastovice-u-ceskych-budejovic-pamatkova-obec-sels)).
   - Maps: {{MAPS: Plástovice, České Budějovice District}}
@@ -797,7 +797,7 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
   - Images: {{IMAGES: Švehlova kolej Žižkov rondokubismus}}
 - **Anglobanka, Masarykovo náměstí, Hradec Králové (East Bohemia)**. The square front: Gočár took over a half-built bank in 1923 and stretched one crown of repeated arches over it and the houses next door, so the whole north side reads as one building ([Wikipedia (cs): Anglobanka](https://cs.wikipedia.org/wiki/Anglobanka)).
   - Maps: {{MAPS: Anglobanka, Masarykovo náměstí, Hradec Králové}}
-  - Commons: [Commons: Anglobanka (Hradec Králové)](https://commons.wikimedia.org/wiki/Category:Anglobanka_%28Hradec_Kr%C3%A1lov%C3%A9%29) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: File:Hradec Králové pomník TGM 1926.png](https://commons.wikimedia.org/wiki/File:Hradec_Kr%C3%A1lov%C3%A9_pomn%C3%ADk_TGM_1926.png) (file; the unveiling of the Masaryk monument on 28 October 1926, with the bank behind) · [Commons: Anglobanka (Hradec Králové)](https://commons.wikimedia.org/wiki/Category:Anglobanka_%28Hradec_Kr%C3%A1lov%C3%A9%29) (category, 4 files; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Anglobanka Hradec Králové Gočár}}
 - **UP furniture factory, Třebíč (Vysočina)**. The factory: Gočár's works for a large furniture maker, finished in 1922, long rows of workshop windows between flat bands and pilasters under a round company sign ([Wikipedia (cs): Továrna UP závodů](https://cs.wikipedia.org/wiki/Tov%C3%A1rna_UP_z%C3%A1vod%C5%AF_(T%C5%99eb%C3%AD%C4%8D))).
   - Maps: {{MAPS: Továrna UP závodů, Třebíč}}

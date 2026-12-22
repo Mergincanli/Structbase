@@ -235,7 +235,7 @@ Joseph Maria Olbrich (tower, Ernst-Ludwig-Haus, Drei-Häuser-Gruppe) and Albin M
 
 - **Hochzeitsturm, Mathildenhöhe, Darmstadt (Hesse)**. Inscribed "ANNO 1907-1908", built by the city for the grand duke's wedding ([Mathildenhöhe glossary](https://mathildenhoehe.de/assets/Glossar/Glossar_021024.pdf)); its war damage is not described.
   - Maps: {{MAPS: Hochzeitsturm, Darmstadt}}
-  - Commons: [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata)
+  - Commons: [Commons: File:Darmstadt, Hessen - Hochzeitsturm und Ausstellungsgebäude (Zeno Ansichtskarten).jpg](https://commons.wikimedia.org/wiki/File:Darmstadt,_Hessen_-_Hochzeitsturm_und_Ausstellungsgeb%C3%A4ude_%28Zeno_Ansichtskarten%29.jpg) (file; undated old postcard, tower and exhibition building) · [Commons: Hochzeitsturm](https://commons.wikimedia.org/wiki/Category:Hochzeitsturm) (category, 122 files; 1 dated before 1946, the latest 1916) · [Commons: Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg](https://commons.wikimedia.org/wiki/File:Hochzeitsturm-und-russische-Kapelle,-Darmstadt.jpg) (dated 1916 in its metadata) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Hochzeitsturm Mathildenhöhe Darmstadt}}
 - **Haus Behrens, Mathildenhöhe, Darmstadt (Hesse)**. Exterior largely restored to its original state ([en.wikipedia](https://en.wikipedia.org/wiki/Darmstadt_Artists%27_Colony)).
   - Maps: {{MAPS: Haus Behrens, Darmstadt}}

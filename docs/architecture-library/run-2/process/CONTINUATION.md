@@ -83,3 +83,7 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 ## Pass 9, numbers in the style texts (22 December 2026)
 - 723 statements with a number compared with their cited pages, 11 passages corrected or settled, 27 working notes taken out. No example was added or removed. Details in `notes/depth_pass_9.md`; scripts in `research/depth-pass-9/` of the project files.
 - Numbers read from old scans deserve a look at the page image: the text layer misread one Dutch window pane (21½ for 27½ inches).
+
+## Pass 10, map pins and exact pictures (22 December 2026)
+- 375 pins compared with the coordinates on Commons; 11 examples now link the building itself, 28 have a new period picture. No example was added or removed. Details in `notes/depth_pass_10.md`; scripts in `research/depth-pass-10/` of the project files.
+- When a building has no Commons category under its own name, look through the files and subcategories of its street and town: about sixty exact pictures were hidden there.

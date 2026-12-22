@@ -224,7 +224,7 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Images: {{IMAGES: Belle Époque Luxembourg Spuerkeess Place de Metz}}
 - **Railway administration, 2 Place de Metz, Luxembourg City (Luxembourg)**. Planned from 1905 and built in 1910–13 on a three-wing plan; its present use is not confirmed ([Uni Saarland: Eisenbahnverwaltung](https://www.memotransfront.uni-saarland.de/pdf/eisenbahnverwaltung_luxemburg.pdf)).
   - Maps: {{MAPS: 2 Place de Metz, Luxembourg}}
-  - Commons: [Commons: Place de Metz](https://commons.wikimedia.org/wiki/Category:Place_de_Metz) (category, 20 files and 5 subcategories; none dated before 1946) (the square, not this building; pick photographs from before 1945)
+  - Commons: [Commons: Ancien siège CECA (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Ancien_si%C3%A8ge_CECA_%28Luxembourg%29) (category, 16 files; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Belle Époque Luxembourg railway administration Place de Metz}}
 - **Former ARBED headquarters, Avenue de la Liberté, Luxembourg City (Luxembourg)**. The steel company's palace, listed as a national monument on 4 April 2013, bought by the BCEE in 2014 and reopened in July 2016; its house number is not given on the pages opened ([Wikipedia: ARBED building](https://en.wikipedia.org/wiki/ARBED_building)).
   - Maps: {{MAPS: ARBED building, Avenue de la Liberté, Luxembourg}}
@@ -236,7 +236,7 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Images: {{IMAGES: Belle Époque Luxembourg Hotel Molitor}}
 - **Cercle Municipal (Cercle Cité), Place d'Armes, Luxembourg City (Luxembourg)**. The civic palace on the main square: neo-baroque, by Pierre and Paul Funck, opened in 1910, with a corner turret and a carved frieze of the town receiving its charter of 1244 ([Wikipedia: Cercle Municipal](https://en.wikipedia.org/wiki/Cercle_Municipal)).
   - Maps: {{MAPS: Cercle Cité, Place d'Armes, Luxembourg}}
-  - Commons: [Commons: Cercle municipal](https://commons.wikimedia.org/wiki/Category:Cercle_municipal) (category, 51 files and 5 subcategories; 1 dated before 1946, the latest 1927) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Commons: [Commons: File:Place d'Armes Luxembourg liberation.jpg](https://commons.wikimedia.org/wiki/File:Place_d'Armes_Luxembourg_liberation.jpg) (file; the crowd before the building on 10 September 1944) · [Commons: Cercle municipal](https://commons.wikimedia.org/wiki/Category:Cercle_municipal) (category, 51 files and 5 subcategories; 1 dated before 1946, the latest 1927) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Cercle Municipal Place d'Armes Luxembourg 1930}}
 - **Hôtel des Postes, Luxembourg City (Luxembourg)**. The state variant: Sosthène Weis's neo-Renaissance main post office of 1908–1910, a long block in pale stone with corner pavilions, high slate roofs and carved trade emblems ([Wikipedia (fr): Hôtel des Postes de Luxembourg](https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Postes_de_Luxembourg)).
   - Maps: {{MAPS: Hôtel des Postes, Rue Aldringen, Luxembourg}}
@@ -252,11 +252,11 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Images: {{IMAGES: Rue de l'Alzette Esch-sur-Alzette carte postale 1930}}
 - **Hotel Alfa, Place de la Gare, Luxembourg City (Luxembourg)**. The late, Art Deco end of the style: a stone hotel of 1930 by Léon Bouvart facing the station, with arcaded ground floor, iron balconies and a tall mansard; Patton, Bradley and Eisenhower stayed here at the end of 1944 ([Wikipedia (lb): Hotel Alfa](https://lb.wikipedia.org/wiki/Hotel_Alfa)). The old postcard in the category is labelled about 1900, which cannot be right for a building of 1930.
   - Maps: {{MAPS: Hotel Alfa, Place de la Gare, Luxembourg}}
-  - Commons: [Commons: Hotel Alfa](https://commons.wikimedia.org/wiki/Category:Hotel_Alfa) (category, 7 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Commons: [Commons: Hotel Alfa](https://commons.wikimedia.org/wiki/Category:Hotel_Alfa) (category, 7 files; 1 dated before 1946, the latest 1900) · [Commons: File:Luxembourg, Hotel Kons (vers 1939).jpeg](https://commons.wikimedia.org/wiki/File:Luxembourg,_Hotel_Kons_%28vers_1939%29.jpeg) (file; the Hôtel Kons on the same square, about 1939) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Hotel Alfa Luxembourg gare 1930}}
 - **Villa Pauly, 57 Boulevard de la Pétrusse, Luxembourg City (Luxembourg)**. The rich private villa on the valley edge: a surgeon's house of 1923 by Mathias Martin with castle-like corner towers in rough stone; from August 1940 to September 1944 it was the Gestapo's headquarters in Luxembourg ([Wikipedia: Villa Pauly](https://en.wikipedia.org/wiki/Villa_Pauly)).
   - Maps: {{MAPS: Villa Pauly, 57 Boulevard de la Pétrusse, Luxembourg}}
-  - Commons: [Commons: Villa Pauly](https://commons.wikimedia.org/wiki/Category:Villa_Pauly) (category, 41 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: Villa Pauly](https://commons.wikimedia.org/wiki/Category:Villa_Pauly) (category, 41 files and 3 subcategories; none dated before 1946) · [Commons: File:Boulevard de Hollerich, 24 janvier 1918.jpg](https://commons.wikimedia.org/wiki/File:Boulevard_de_Hollerich,_24_janvier_1918.jpg) (file; a house on the same boulevard after the air raid of 24 January 1918) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Villa Pauly Boulevard de la Pétrusse Luxembourg}}
 
 #### 12. Nano Banana 3 prompt

@@ -94,3 +94,7 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 ## Pass 9, numbers in the style texts (22 December 2026)
 - 844 statements with a number compared with their cited pages, 5 passages corrected or settled, 33 working notes taken out. No example was added or removed. Details in `notes/depth_pass_9.md`; scripts in `research/depth-pass-9/` of the project files.
 - Numbers read from old scans deserve a look at the page image: the text layer misread one Dutch window pane (21½ for 27½ inches).
+
+## Pass 10, map pins and exact pictures (22 December 2026)
+- 391 pins compared with the coordinates on Commons; 19 examples now link the building itself, 21 have a new period picture. No example was added or removed. Details in `notes/depth_pass_10.md`; scripts in `research/depth-pass-10/` of the project files.
+- When a building has no Commons category under its own name, look through the files and subcategories of its street and town: about sixty exact pictures were hidden there.

@@ -86,7 +86,7 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
 
 - **Königstraße, Innere Neustadt, Dresden (Saxony)**. Pöppelmann's street of 1722–1732 keeps nearly all its original Baroque houses, restored from 1990 (see the damage conflict in field 8) ([Wikipedia: Königstraße (Dresden)](https://de.wikipedia.org/wiki/K%C3%B6nigstra%C3%9Fe_(Dresden))).
   - Maps: [Google Maps: Königstraße, Dresden](https://www.google.com/maps/search/?api=1&query=K%C3%B6nigstra%C3%9Fe,+Dresden)
-  - Commons: [Commons: Königstraße, Dresden](https://commons.wikimedia.org/wiki/Category:K%C3%B6nigstra%C3%9Fe,_Dresden) (category, 45 files; 4 dated before 1946, the latest 1913) (pick photographs from before 1945)
+  - Commons: [Commons: Königstraße, Dresden](https://commons.wikimedia.org/wiki/Category:K%C3%B6nigstra%C3%9Fe,_Dresden) (category, 45 files; 4 dated before 1946, the latest 1913) · [Commons: File:Schumann-Dresden 187.jpg](https://commons.wikimedia.org/wiki/File:Schumann-Dresden_187.jpg) (file; the front of No. 5, from a book of 1909) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: [Google Images: Dresdner Barock Königstraße Dresden](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+K%C3%B6nigstra%C3%9Fe+Dresden)
 - **Zwinger, Dresden (Saxony)**. Pöppelmann and Permoser's festival court of 1711–1728; burned out in 1945 and restored on its shells between 1945 and 1963, the Kronentor by 1951 and the Wallpavillon by 1963 ([Wikipedia: Zwinger (Dresden)](https://de.wikipedia.org/wiki/Zwinger_(Dresden))).
   - Maps: [Google Maps: Zwinger, Dresden](https://www.google.com/maps/search/?api=1&query=Zwinger,+Dresden)

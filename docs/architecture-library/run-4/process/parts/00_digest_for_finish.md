@@ -8,7 +8,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and market bourg
 - Chapter table row: | NOR-1 | Cotentin hedgerow-and-marsh stone village and market bourg | Sainte-Mère-Église, Saint-Côme-du-Mont, Carentan, Périers, La Haye-du-Puits, Villers-Bocage | June and July 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Medal of Honor: Allied Assault and Spearhead (2002), Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:208, 2:311, 3:144, 4:171, 5:239, 6:148, 7:271, 8:240, 9:1106, 10:170, 11:800
+- Words per field (citation URLs removed): 1:208, 2:311, 3:144, 4:171, 5:239, 6:148, 7:271, 8:240, 9:1161, 10:170, 11:800
 - Field 1 (full, links removed):
 
 - **Local terms.** *Bocage* is country of small fields closed by hedges, often on earth banks ([fr.wikipedia: Bocage]). Its settlements are the *bourg* (market village), the *hameau* (hamlet) and the *bordage* (a hamlet strung along the marsh edge) ([Regional park booklet: Sainte-Mère-Église]).
@@ -31,7 +31,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NOR-2 | Caen-plain limestone village with closed farms | Authie, Buron, Cheux, Tilly-sur-Seulles, Trévières, Colleville-sur-Mer, Trun, Chambois, Saint-Lambert-sur-Dive | June to August 1944 | Medium |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:204, 2:336, 3:179, 4:176, 5:224, 6:128, 7:306, 8:215, 9:1084, 10:179, 11:628
+- Words per field (citation URLs removed): 1:204, 2:336, 3:179, 4:176, 5:224, 6:128, 7:306, 8:215, 9:1179, 10:179, 11:628
 - Field 1 (full, links removed):
 
 - **Local terms.** The plain is *campagne* (open-field country), its farms *fermes closes* (closed farms) or *fermes fortifiées* (fortified farms) ([Calvados landscape atlas, unit 10]); in the Bessin the farm is a *ferme-manoir* (manor-farm) ([fr.wikipedia: Ferme-manoir de Douville]).
@@ -54,7 +54,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and bourg
 - Chapter table row: | NOR-3 | Pays d'Auge half-timbered farmstead country and bourg | Orbec, Lisieux, Pont-l'Évêque, Livarot, Vimoutiers | Bombing of 6–7 June 1944; retreat of late August 1944 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:115, 9:1066, 10:175, 11:329
+- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:115, 9:1116, 10:175, 11:329
 - Field 1 (full, links removed):
 
 - **Local terms.** *Pan de bois* is the timber frame; *colombage* comes from *colombes*, the full-height upright studs; *torchis* is earth-and-straw daub; *tuileau* is thin tile-brick infill; *essentage* is slate or timber cladding on a wall ([UDAP 14: timber-framing sheet]).
@@ -80,7 +80,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and countryside
 - Chapter table row: | NPC-1 | Flemish brick town and drained plain | Bergues, Cassel, Wormhout, Bourbourg, Hondschoote | 25 May to 4 June 1940 (round Dunkirk); September 1944 to 9 May 1945 (Dunkirk pocket) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1178, 10:169, 11:588
+- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1198, 10:169, 11:588
 - Field 1 (full, links removed):
 
 - **Local names.** *Flandre maritime* (maritime Flanders): the *Blootland* ("bare land", the sandy coastal plain) and the *Houtland* ("wood country", inner Flanders) ([Atlas NPdC]). Its farm is the *hofstède*, the open-courtyard Flemish farm ([fr.wikipedia: Hofstède]).
@@ -151,7 +151,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | ARD-2 | East Cantons border farm village and plateau market town | St. Vith, Krinkelt-Rocherath, Büllingen, Bütgenbach, Elsenborn, Lanzerath, Burg-Reuland | Northern shoulder from 16 December 1944; St. Vith bombed 25–26 December 1944 and re-entered 23 January 1945 | Medium |
 - Reference works matched to this ID in the media table: Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:136, 9:1013, 10:172, 11:582
+- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:136, 9:1074, 10:172, 11:582
 - Field 1 (full, links removed):
 
 - **Setting.** The Belgian Eifel round St. Vith and the foreland of the *Hohes Venn* (High Fens), a long tableland "topped with lakes and marshes" whose highest point is 694 m (2,276 ft) ([Cole, ch. III]; [MacDonald, ch. II]). No single type name was found; the farmhouse forms carry German names (field 2).
@@ -174,7 +174,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town
 - Chapter table row: | ARD-3 | Gorge-and-bridge small town of the Ourthe, Amblève and Salm valleys | Houffalize, La Roche-en-Ardenne, Hotton, Stavelot, Stoumont, La Gleize, Malmedy; Luxembourg variant: Clervaux, Wiltz, Vianden | Peiper's column, 18–19 December 1944; bombing of the towns, 23 December 1944 to 6 January 1945; Houffalize link-up, 16 January 1945 | Medium |
 - Reference works matched to this ID in the media table: Company of Heroes 2: Ardennes Assault (2014)
-- Words per field (citation URLs removed): 1:225, 2:401, 3:215, 4:166, 5:121, 6:220, 7:451, 8:136, 9:1000, 10:179, 11:732
+- Words per field (citation URLs removed): 1:225, 2:401, 3:215, 4:166, 5:121, 6:220, 7:451, 8:136, 9:1017, 10:179, 11:732
 - Field 1 (full, links removed):
 
 - **Setting.** No local type name was found. The Ourthe, in a narrow defile between Ortheuville and La Roche, was "the most severe military obstacle east of the Meuse", and the Amblève and Salm had to be crossed by anyone moving west from St. Vith, Malmedy or Spa ([Cole, ch. III]); La Roche lies "at the bottom of a gorge with access only through deep defiles" ([Cole, ch. XXV, second copy]).
@@ -222,7 +222,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NL-2 | Veluwe-edge villa village (Oosterbeek, Wolfheze, Renkum) | Oosterbeek, Wolfheze, Heelsum, Renkum, Heveadorp; the Arnhem bridge quarter as an annex | 17–25 September 1944; emptied and looted until April 1945 | Medium (annex Low) |
 - Reference works matched to this ID in the media table: Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:185, 2:262, 3:167, 4:102, 5:122, 6:120, 7:277, 8:92, 9:1053, 10:179, 11:507
+- Words per field (citation URLs removed): 1:185, 2:262, 3:167, 4:102, 5:122, 6:120, 7:277, 8:92, 9:1124, 10:179, 11:507
 - Field 1 (full, links removed):
 
 - **Name and place.** No Dutch name for the type was found. Oosterbeek, about 5 km west of Arnhem, has an old *Benedendorp* (Lower Village) on the Neder Rijn bank and a *Bovendorp* (Upper Village) on the higher ground behind ([en.wikipedia: Oosterbeek]).
@@ -246,7 +246,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NL-3 | Brabant sand village on Hell's Highway and the Peel edge | Son, Sint-Oedenrode, Veghel, Schijndel, Eerde, Overloon, Venray | 17 September to 18 October 1944; Venray an empty front-line town all winter | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:167, 2:271, 3:219, 4:126, 5:151, 6:129, 7:298, 8:90, 9:956, 10:186, 11:763
+- Words per field (citation URLs removed): 1:167, 2:271, 3:219, 4:126, 5:151, 6:129, 7:298, 8:90, 9:1042, 10:186, 11:763
 - Field 1 (full, links removed):
 
 - **Name and region.** No local name was found. This is the brick village of the Brabant sandy soils along "Hell's Highway", a corridor road 24 km (15 miles) long and pressed from east and west ([Siegfried Line Campaign, ch. VIII]), and of the Peel edge further east ([en.wikipedia: Overloon]).
@@ -297,7 +297,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ALS-2 | Alsace wine village of the Vosges foothills | Riquewihr (intact), Kaysersberg, Ammerschwihr, Bennwihr, Mittelwihr, Sigolsheim | December 1944 to February 1945 (Colmar Pocket) | Medium |
 - Reference works matched to this ID in the media table: Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:189, 5:74, 6:122, 7:221, 8:103, 9:1144, 10:179, 11:306
+- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:189, 5:74, 6:122, 7:221, 8:103, 9:1187, 10:179, 11:306
 - Field 1 (full, links removed):
 
 - **Names.** A *village viticole* (wine village) of the Vosges foothills, on the Alsace wine road in the Haut-Rhin ([Wikipedia: Mittelwihr]).
@@ -370,7 +370,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | RHL-2 | Brick farming village and small town of the Roer plain and Lower Rhine | Gereonsweiler, Ederen, Puffendorf, Setterich, Linnich, Jülich, Düren; Kleve, Goch, Kalkar | October 1944 to March 1945 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:133, 2:233, 3:153, 4:152, 5:93, 6:120, 7:290, 8:140, 9:1140, 10:170, 11:361
+- Words per field (citation URLs removed): 1:133, 2:233, 3:153, 4:152, 5:93, 6:120, 7:290, 8:140, 9:1193, 10:170, 11:361
 - Field 1 (full, links removed):
 
 - **Terms.** The *Jülicher Börde* (the fertile loess plain round Jülich) is a land of *Straßendörfer* (street villages) and single farms ([KuLaDig: Jülicher Börde]); the big farm is the *Vierkanthof* (four-sided courtyard farm).
@@ -393,7 +393,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town
 - Chapter table row: | RHL-3 | Middle Rhine and Ahr river town (Remagen, Erpel, Ahrweiler) | Remagen, Erpel, Linz, Unkel, Ahrweiler | Air attacks from October 1944; ground fighting 7–24 March 1945 | Medium (low for damage) |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:136, 2:241, 3:123, 4:157, 5:119, 6:110, 7:333, 8:149, 9:1083, 10:173, 11:464
+- Words per field (citation URLs removed): 1:136, 2:241, 3:123, 4:157, 5:119, 6:110, 7:333, 8:149, 9:1129, 10:173, 11:464
 - Field 1 (full, links removed):
 
 - **Region.** The *Unteres Mittelrheintal* (lower Middle Rhine valley), a strip 1 to 3 km wide taking in Remagen, Sinzig, Erpel, Linz and Unkel; in its northern part the towns stand directly on the river ([KuLaDig: Unteres Mittelrheintal]); Ahrweiler is the walled town of the Ahr ([Ahrweiler]).

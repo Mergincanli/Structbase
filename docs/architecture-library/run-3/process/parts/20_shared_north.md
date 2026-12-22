@@ -367,7 +367,7 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
   - Images: {{IMAGES: Baťa company town Partizánske}}
 - **Stara Kolonia, Chełmek (Lesser Poland, Poland)**. Sixteen unplastered red-brick houses of the 1930s, the manager's villa (now Dom Rencisty) and the former office on Plac Kilińskiego ([Chełmek](https://moksir.chelmek.pl/wp-content/uploads/2019/01/dziedzictwo-baty-chelmek-prawie-jak-czeski-zlin.pdf)).
   - Maps: {{MAPS: Plac Kilińskiego, Chełmek}}
-  - Commons: [Commons: Chełmek](https://commons.wikimedia.org/wiki/Category:Che%C5%82mek) (category, 38 files; none dated before 1946) (for the town, not Stara Kolonia; pick photographs from before 1945)
+  - Commons: [Commons: File:Chełmek - osiedle Bata (2).jpg](https://commons.wikimedia.org/wiki/File:Che%C5%82mek_-_osiedle_Bata_%282%29.jpg) (file; brick houses of the Baťa estate in October 2022) · [Commons: File:Chełmek - osiedle Bata (9).jpg](https://commons.wikimedia.org/wiki/File:Che%C5%82mek_-_osiedle_Bata_%289%29.jpg) (file; brick houses of the Baťa estate in October 2022) · [Commons: Chełmek](https://commons.wikimedia.org/wiki/Category:Che%C5%82mek) (category, 38 files and 3 subcategories; none dated before 1946; the town) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Bata Stara Kolonia Chełmek}}
 - **Kotěrova street, Letná estate, Zlín (Moravia, Czechia)**. The everyday street of brick house cubes behind hedges: Letná was Baťa's first colony, begun by Jan Kotěra with mansard roofs and plastered walls; F. L. Gahura then changed to flat roofs and bare jointed brick ([ArchiWeb](https://www.archiweb.cz/en/news/socialni-bydleni-v-batovskem-zline)).
   - Maps: {{MAPS: Kotěrova, Letná, Zlín}}
@@ -391,7 +391,7 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
   - Images: {{IMAGES: Bataville Moussey usine Bata cité ouvrière}}
 - **Borovo Naselje, Vukovar (Slavonia, Croatia)**. The Danube version: a works founded on the edge of Vukovar in June 1931, with a workers' estate of 1932–38 planned by Gahura, Antonín Vítek and Karfík ([Wikipedia (de): Borovo Naselje](https://de.wikipedia.org/wiki/Borovo_Naselje)); use the pre-war picture, as recent ones show few original fronts.
   - Maps: {{MAPS: Borovo Naselje, Vukovar, Croatia}}
-  - Commons: [Commons: Borovo Naselje](https://commons.wikimedia.org/wiki/Category:Borovo_Naselje) (category, 7 files and 1 subcategory; 1 dated before 1946, the latest 1938) · [Commons: File:Borovo bata hsd.jpg](https://commons.wikimedia.org/wiki/File:Borovo_bata_hsd.jpg) (file: a pre-war picture postcard of the Bata hotel and shops) (checked through the Commons API and against sample photos on 21 December 2026; pick photographs from before 1945)
+  - Commons: [Commons: File:ETH-BIB-Bata-Fabrik am rechten Donau-Ufer oberhalb Vukovar-Dia 247-09949.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Bata-Fabrik_am_rechten_Donau-Ufer_oberhalb_Vukovar-Dia_247-09949.tif) (file; the works across the Danube in 1936) · [Commons: Borovo Naselje](https://commons.wikimedia.org/wiki/Category:Borovo_Naselje) (category, 7 files and 1 subcategory; 1 dated before 1946, the latest 1938) · [Commons: File:Borovo bata hsd.jpg](https://commons.wikimedia.org/wiki/File:Borovo_bata_hsd.jpg) (file: a pre-war picture postcard of the Bata hotel and shops) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Borovo Bata tvornica 1930s Vukovar}}
 
 #### 12. Nano Banana 3 prompt
@@ -498,7 +498,7 @@ Anonymous village builders. The board gables were made by carpenters from Kozár
   - Images: {{IMAGES: palóc ház Balassagyarmat skanzen}}
 - **Parish house, Polichno (Novohrad, Slovakia)**. Named only in a caption, with its *gánok* ([Ľudové staviteľstvo](https://www.pamiatky.sk/fileadmin/documents/PAMIS/metodiky/B/07_Stavebna_cast_-_typologicke_druhy/Ludove_stavitelstvo.pdf)); the weakest example, standing for the Slovak side until a village is checked on the ground.
   - Maps: {{MAPS: Polichno, okres Lučenec}}
-  - Commons: [Commons: Polichno, Slovakia](https://commons.wikimedia.org/wiki/Category:Polichno,_Slovakia) (category, 27 files; none dated before 1946) (for the village, not the parish house; pick photographs from before 1945)
+  - Commons: [Commons: Lutheran rectory in Polichno](https://commons.wikimedia.org/wiki/Category:Lutheran_rectory_in_Polichno) (category, 2 files; none dated before 1946) · [Commons: Polichno, Slovakia](https://commons.wikimedia.org/wiki/Category:Polichno,_Slovakia) (category, 27 files and 2 subcategories; none dated before 1946; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: gánok Polichno Novohrad}}
 - **Stará Hora wine village, Sebechleby (near Krupina) (Hont, Slovakia)**. The wine-cellar version: small vineyard houses of one or two rooms with a columned porch, built in front of cellars cut into soft volcanic rock. They stand round a small spindle-shaped square with a chapel of 1737 ([Wikipedia (sk): Sebechleby](https://sk.wikipedia.org/wiki/Sebechleby)).
   - Maps: {{MAPS: Stará Hora, Sebechleby}}
