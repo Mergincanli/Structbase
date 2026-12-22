@@ -76,6 +76,10 @@ None is named; Middleport was laid out for Burgess and Leigh ([Historic England 
   - Maps: {{MAPS: Sutherland Works, Normacot Road, Longton, Stoke-on-Trent, United Kingdom}}
   - Commons: [Commons: Bottle ovens in Stoke-on-Trent](https://commons.wikimedia.org/wiki/Category:Bottle_ovens_in_Stoke-on-Trent) (category for the city's bottle ovens, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: bottle ovens Longton Stoke-on-Trent}}
+- **Gladstone Pottery Museum, Uttoxeter Road, Longton, Stoke-on-Trent (England, United Kingdom)**. The former Gladstone and Roslyn works, Grade II*: a three-storey front of about 1860 with a wide carriage entry, and late-19th-century kilns with circular hovels in the yard ([Historic England 1195854: Gladstone and Roslyn works](https://historicengland.org.uk/listing/the-list/list-entry/1195854)).
+  - Maps: {{MAPS: Gladstone Pottery Museum, Uttoxeter Road, Longton, Stoke-on-Trent, United Kingdom}}
+  - Commons: [Commons: Gladstone Pottery Museum](https://commons.wikimedia.org/wiki/Category:Gladstone_Pottery_Museum) (category, 51 files; none dated before 1946) · [Commons: Gladstone Pottery Museum bottle ovens](https://commons.wikimedia.org/wiki/Category:Gladstone_Pottery_Museum_bottle_ovens) (category for the ovens, 22 files; none dated before 1946) (pick photographs from before 1945)
+  - Images: {{IMAGES: Gladstone Pottery Museum bottle ovens Longton}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -86,6 +90,7 @@ None is named; Middleport was laid out for Burgess and Leigh ([Historic England 
 - [Archaeology Data Service: Eagle Pottery excavation report](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-1205-1/dissemination/pdf/6076410_Eagle_Pottery_report.pdf): oven diameters, walls, flues.
 - [Historic England 1297939: Middleport Pottery](https://historicengland.org.uk/listing/the-list/list-entry/1297939): works front, arch, date.
 - [Historic England 1195814: Sutherland Works](https://historicengland.org.uk/listing/the-list/list-entry/1195814): Longton front.
+- [Historic England 1195854: Gladstone and Roslyn works](https://historicengland.org.uk/listing/the-list/list-entry/1195854): Longton front of about 1860, hovels.
 - [Historic England 1291067: Johnson's Pottery](https://historicengland.org.uk/listing/the-list/list-entry/1291067): early 20th-century ovens at Hanley.
 - [bottleoven.blogspot: construction](https://bottleoven.blogspot.com/p/construction.html): hovel, height, hoops, two skins.
 - [bottleoven.blogspot: how many](https://bottleoven.blogspot.com/p/how-many.html): other heights, smoke, 1938 count.
@@ -234,7 +239,7 @@ Siemens-Schuckertwerke of Germany, engineers ([NIAH: Ardnacrusha power station](
 
 #### 11. Real examples
 
-- **Ardnacrusha power station, Ardnacrusha (County Clare, Ireland)**. Still standing; the interior was finished about 1940–50 ([NIAH: Ardnacrusha power station](https://www.buildingsofireland.ie/buildings-search/building/20405308/ardnacrusha-power-station-ballykeelaun-ardnacrusha-co-clare)), and the copper-clad control room is later ([Roaringwater Journal: Ardnacrusha](https://roaringwaterjournal.com/2023/07/16/ardnacrusha/)).
+- **Ardnacrusha power station, Ardnacrusha (County Clare, Ireland)**. The interior was finished about 1940–50 ([NIAH: Ardnacrusha power station](https://www.buildingsofireland.ie/buildings-search/building/20405308/ardnacrusha-power-station-ballykeelaun-ardnacrusha-co-clare)), and the copper-clad control room is later ([Roaringwater Journal: Ardnacrusha](https://roaringwaterjournal.com/2023/07/16/ardnacrusha/)).
   - Maps: {{MAPS: Ardnacrusha power station, Ardnacrusha, Ireland}}
   - Commons: [Commons: Ardnacrusha power plant](https://commons.wikimedia.org/wiki/Category:Ardnacrusha_power_plant) (category, 30 files; 15 dated before 1946, the latest 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: Ardnacrusha power station 1930s}}
@@ -312,14 +317,18 @@ William Arrol's firm built the crane, with Stothert & Pitt machinery ([HES LB229
 
 #### 11. Real examples
 
-- **Titan crane and fitting-out dock, Clydebank (Scotland, United Kingdom)**. Crane of 1907 at the former John Brown yard, Category A and standing ([HES LB22993: Clydebank dock and crane](https://portal.historicenvironment.scot/designation/LB22993)).
+- **Titan crane and fitting-out dock, Clydebank (Scotland, United Kingdom)**. Crane of 1907 at the former John Brown yard, Category A (the notes record only that it came through the raids of 1941) ([HES LB22993: Clydebank dock and crane](https://portal.historicenvironment.scot/designation/LB22993)).
   - Maps: {{MAPS: Titan crane, Clydebank, United Kingdom}}
   - Commons: [Commons: Titan Clydebank](https://commons.wikimedia.org/wiki/Category:Titan_Clydebank) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Titan crane Clydebank shipyard}}
-- **Former Fairfield engine works, 1048 Govan Road, Glasgow (Scotland, United Kingdom)**. Brick engine shops of 1868–71, Category A and standing ([HES LB33357: Fairfield engine works](https://portal.historicenvironment.scot/designation/LB33357)).
+- **Former Fairfield engine works, 1048 Govan Road, Glasgow (Scotland, United Kingdom)**. Brick engine shops of 1868–71, Category A ([HES LB33357: Fairfield engine works](https://portal.historicenvironment.scot/designation/LB33357)).
   - Maps: {{MAPS: 1048 Govan Road, Glasgow, United Kingdom}}
   - Commons: [Commons: Fairfield Shipbuilding and Engineering Company](https://commons.wikimedia.org/wiki/Category:Fairfield_Shipbuilding_and_Engineering_Company) (category for the whole yard, 11 files; 8 dated before 1946, the latest 1945) · [Commons: Fairfield Offices](https://commons.wikimedia.org/wiki/Category:Fairfield_Offices) (category for the yard's offices, 41 files; 12 dated before 1946, the latest 1910) (pick photographs from before 1945)
   - Images: {{IMAGES: Fairfield engine works Govan Glasgow}}
+- **Finnieston Crane, Stobcross Quay, Glasgow (Scotland, United Kingdom)**. The 1930s version, built on a town quay in 1926–31 by Cowans Sheldon: a 175-ton crane on a lattice tower with a lift inside, Category A ([HES LB33285: Finnieston Crane](https://portal.historicenvironment.scot/designation/LB33285)).
+  - Maps: {{MAPS: Finnieston Crane, Stobcross Quay, Glasgow, United Kingdom}}
+  - Commons: [Commons: Finnieston Crane](https://commons.wikimedia.org/wiki/Category:Finnieston_Crane) (category, 145 files; 1 dated before 1946, the latest 1943) (pick photographs from before 1945)
+  - Images: {{IMAGES: Finnieston Crane Glasgow Stobcross Quay}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -329,6 +338,7 @@ William Arrol's firm built the crane, with Stothert & Pitt machinery ([HES LB229
 
 - [HES LB22993: Clydebank dock and crane](https://portal.historicenvironment.scot/designation/LB22993): crane, dock, quay, builders.
 - [HES LB33357: Fairfield engine works](https://portal.historicenvironment.scot/designation/LB33357): engine works, front, roofs, spans.
+- [HES LB33285: Finnieston Crane](https://portal.historicenvironment.scot/designation/LB33285): the crane of 1926–31.
 - [Wikipedia: Titan Clydebank](https://en.wikipedia.org/wiki/Titan_Clydebank): tower size, crane undamaged in 1941.
 - [National Records of Scotland: the Clydebank Blitz](https://nrscotland.gov.uk/learning-and-events/the-clydebank-blitz-13-15-march-1941): raid losses.
 - [Wikipedia: Harland & Wolff](https://en.wikipedia.org/wiki/Harland_%26_Wolff): dates of the later Belfast cranes.

@@ -86,15 +86,15 @@ Ireland's register says *terraced house over basement* ([NIAH: 75 Merrion Square
 
 #### 11. Real examples
 
-- **75 Merrion Square, Dublin (Ireland)**. The full Dublin type of about 1790: three windows wide, Ionic doorcase; standing, with later sashes ([NIAH: 75 Merrion Square](https://www.buildingsofireland.ie/buildings-search/building/50100413/75-merrion-square-dublin-2-dublin)).
+- **75 Merrion Square, Dublin (Ireland)**. The full Dublin type of about 1790: three windows wide, Ionic doorcase, with later sashes. The register files it as No. 75, but its own text says No. 77, so check on the street ([NIAH: 75 Merrion Square](https://www.buildingsofireland.ie/buildings-search/building/50100413/75-merrion-square-dublin-2-dublin)).
   - Maps: {{MAPS: 75 Merrion Square, Dublin, Ireland}}
   - Commons: [Commons: Merrion Square South, Dublin](https://commons.wikimedia.org/wiki/Category:Merrion_Square_South,_Dublin) (category for one side of the square, 15 files; none dated before 1946) · [Commons: Merrion Square](https://commons.wikimedia.org/wiki/Category:Merrion_Square) (category for the whole square, 89 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Georgian terrace Merrion Square Dublin}}
-- **3 Pery Square, Limerick (Ireland)**. One of six uniform houses of 1835–38, brick above limestone; standing ([NIAH: 3 Pery Square](https://www.buildingsofireland.ie/buildings-search/building/21517184/3-pery-square-limerick-limerick)).
+- **3 Pery Square, Limerick (Ireland)**. One of six uniform houses of 1835–38, brick above limestone; on the register, with no loss recorded in the pages opened ([NIAH: 3 Pery Square](https://www.buildingsofireland.ie/buildings-search/building/21517184/3-pery-square-limerick-limerick)).
   - Maps: {{MAPS: 3 Pery Square, Limerick, Ireland}}
   - Commons: [Commons: Georgian House, Limerick](https://commons.wikimedia.org/wiki/Category:Georgian_House,_Limerick) (category for a neighbouring house of the row by its title, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Georgian terrace Pery Square Limerick}}
-- **22 Bedford Square, London (England, United Kingdom)**. Yellow stock brick and slate mansard on the north side; Grade I, standing ([Historic assessment: 22 Bedford Square](https://camdocs.camden.gov.uk/CMWebDrawer/Record/7980745/file/document)).
+- **22 Bedford Square, London (England, United Kingdom)**. Yellow stock brick and slate mansard on the north side; Grade I ([Historic assessment: 22 Bedford Square](https://camdocs.camden.gov.uk/CMWebDrawer/Record/7980745/file/document)).
   - Maps: {{MAPS: 22 Bedford Square, London, United Kingdom}}
   - Commons: [Commons: 12-27 Bedford Square](https://commons.wikimedia.org/wiki/Category:12-27_Bedford_Square) (category for the north side with this house, 48 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Georgian terrace Bedford Square London}}

@@ -272,7 +272,7 @@ The timber-framed town house of the Welsh border; its 19th-century comeback is c
 #### 2. Regions and period
 
 - **Where.** The richly patterned type belongs to the Welsh border and the north-west (Chester, Shrewsbury, Ludlow); East Anglia and the south-east have plainer frames ([Historic England: Domestic 1, Vernacular Houses](https://historicengland.org.uk/images-books/publications/dlsg-vernacular-houses/heag102-domestic1-vernacular-houses-lsg)).
-- **When.** Close studding dates from the decades either side of 1500, curved and quatrefoil (four-lobed) patterns from the late 16th to mid 17th century, square panels from the 17th ([Historic England: Domestic 1, Vernacular Houses](https://historicengland.org.uk/images-books/publications/dlsg-vernacular-houses/heag102-domestic1-vernacular-houses-lsg)).
+- **When.** Close studding dates from the decades either side of 1500, quadrant (quarter-circle) patterns from the late 16th to mid 17th century, square panels from the 17th ([Historic England: Domestic 1, Vernacular Houses](https://historicengland.org.uk/images-books/publications/dlsg-vernacular-houses/heag102-domestic1-vernacular-houses-lsg)).
 - **Revival.** Chester's revival fronts run from 1857 to 1912 ([British History Online: Chester, The Rows](https://prod.british-history.ac.uk/node/48989)), so its 1930s streets mix old and new timber.
 - **See also.** Run 1's FR-2 (Norman timber frame) and Run 2's DE-2 (Lower Saxon half-timbering). Inference: the row of equal gables and the dense two-tone pattern set the English type apart.
 
@@ -343,7 +343,7 @@ The timber-framed town house of the Welsh border; its 19th-century comeback is c
   - Maps: {{MAPS: Ireland's Mansion, High Street, Shrewsbury, United Kingdom}}
   - Commons: [Commons: Ireland's Mansion, Shrewsbury](https://commons.wikimedia.org/wiki/Category:Ireland's_Mansion,_Shrewsbury) (category, 10 files; 3 dated before 1946, the latest 1905) (pick photographs from before 1945)
   - Images: {{IMAGES: timber-framed Ireland's Mansion High Street Shrewsbury}}
-- **The Feathers Hotel, Bull Ring, Ludlow (England)**. The richest carving: an early-17th-century front on an older core, standing ([Historic England: Feathers Hotel](https://historicengland.org.uk/listing/the-list/list-entry/1282026)).
+- **The Feathers Hotel, Bull Ring, Ludlow (England)**. The richest carving: an early-17th-century front on an older core; listed, with no loss recorded in the pages opened ([Historic England: Feathers Hotel](https://historicengland.org.uk/listing/the-list/list-entry/1282026)).
   - Maps: {{MAPS: The Feathers Hotel, Bull Ring, Ludlow, United Kingdom}}
   - Commons: [Commons: Feathers Hotel, Ludlow](https://commons.wikimedia.org/wiki/Category:Feathers_Hotel,_Ludlow) (category, 68 files; 1 dated before 1946, the latest 1865) (pick photographs from before 1945)
   - Images: {{IMAGES: timber-framed Feathers Hotel Ludlow}}
@@ -366,7 +366,7 @@ The timber-framed town house of the Welsh border; its 19th-century comeback is c
 - [Historic England: Ireland's Mansion](https://historicengland.org.uk/listing/the-list/list-entry/1254479): the four-gabled front, framing, windows, shopfronts.
 - [Historic England: Feathers Hotel](https://historicengland.org.uk/listing/the-list/list-entry/1282026): the three-gabled front, balcony, glazing.
 - [Historic England: 11 and 13 Northgate Street](https://historicengland.org.uk/listing/the-list/list-entry/1376338): the revival arcade, quatrefoil panels, slate.
-- [Historic England: Three Old Arches](https://historicengland.org.uk/listing/the-list/list-entry/1376095): the oldest Row front, its levels and materials.
+- [Historic England: Three Old Arches](https://historicengland.org.uk/listing/the-list/list-entry/1376095): a Row building with a core of about 1200, its levels and materials.
 - [Cheshire West and Chester Council: Chester Rows Design Guide 2022](https://www.cheshirewestandchester.gov.uk/asset-library/2022-Chester-Rows-Design-Guide.pdf): paint colours, Row floors, signs.
 - [Chester Archaeological Society Journal 69](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-2910-1/dissemination/pdf/JCAS_ns_069/JCAS_ns_069_115-146.pdf): undercroft widths, walls, floor depth, joists.
 - [Historic England: Domestic 1, Vernacular Houses](https://historicengland.org.uk/images-books/publications/dlsg-vernacular-houses/heag102-domestic1-vernacular-houses-lsg): regions, framing patterns by date, pargeting.
@@ -972,7 +972,7 @@ Style, not building type: this is an industrial archetype built around the steam
 
 #### 11. Real examples
 
-- **Butts Mill, Butts Street, Leigh (Greater Manchester, England)**. The model for the copper-domed tower, dated 1905 and still standing; its mirror half was never built ([Historic England: Butts Mill](https://historicengland.org.uk/listing/the-list/list-entry/1253426)).
+- **Butts Mill, Butts Street, Leigh (Greater Manchester, England)**. The model for the copper-domed tower, dated 1905; listed, with no loss recorded in the pages opened. Its mirror half was never built ([Historic England: Butts Mill](https://historicengland.org.uk/listing/the-list/list-entry/1253426)).
   - Maps: {{MAPS: Butts Mill, Butts Street, Leigh, United Kingdom}}
   - Commons: [Commons: Butts Mill, Leigh](https://commons.wikimedia.org/wiki/Category:Butts_Mill,_Leigh) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Lancashire cotton mill Butts Mill Leigh}}

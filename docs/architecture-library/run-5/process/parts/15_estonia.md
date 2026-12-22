@@ -92,7 +92,7 @@ The gabled stone merchant house of medieval Tallinn. No Estonian name for the st
   - Maps: {{MAPS: Lai 23, Tallinn, Estonia}}
   - Commons: [Commons: Lai 23 (Tallinn)](https://commons.wikimedia.org/wiki/Category:Lai_23_%28Tallinn%29) (category, 30 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Tallinn Gothic merchant house Lai 23}}
-- **Three Brothers, Lai 38, Tallinn (Estonia)**. A second group of three medieval houses, standing ([medievalheritage.eu](https://medievalheritage.eu/en/main-page/heritage/estonia/tallinn-gothic-houses/)).
+- **Three Brothers, Lai 38, Tallinn (Estonia)**. A second group of three medieval houses; no loss is recorded in the pages opened ([medievalheritage.eu](https://medievalheritage.eu/en/main-page/heritage/estonia/tallinn-gothic-houses/)).
   - Maps: {{MAPS: Lai 38, Tallinn, Estonia}}
   - Commons: [Commons: Three Brothers (Tallinn)](https://commons.wikimedia.org/wiki/Category:Three_Brothers_%28Tallinn%29) (category, 8 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Tallinn medieval gabled houses Three Brothers Lai 38}}

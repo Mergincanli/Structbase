@@ -5,6 +5,7 @@ Checked on 21 December 2026 (about 23:00 to 23:59 UTC) through the live Wikimedi
 Each example has one ready-made line. **Copy the text after "Commons: " exactly.** Lines marked "(reserve)" and "in general" are spares.
 
 Notes from the check:
+- Three categories were added on 22 December, about 00:20 UTC, in the same way: Gladstone Pottery Museum (two) and Finnieston Crane.
 - Commons files **Villa Rognli** in Trondheim ("Rognli, Villa Schüren") under the dragon style, and gives Karl Norum as its architect; the round-1 source calls it Swiss style. Say so in the entry.
 - **Vindlausloftet** and Stålekleivloftet are the same building, now at the Vest-Telemark Museum in Eidsborg ([Norwegian Wikipedia: Vindlausloftet](https://no.wikipedia.org/wiki/Vindlausloftet), read through its API): timber felled about 1167.
 - The Commons category "Pienocentras building" exists but is empty, and a search for the avenue brought up a category of deleted Lithuanian panorama-freedom cases. Inference: photographs of newer Kaunas fronts were probably removed for copyright reasons, so expect few free pictures of them.
@@ -644,6 +645,8 @@ Notes from the check:
   - Commons: [Commons: Middleport Pottery](https://commons.wikimedia.org/wiki/Category:Middleport_Pottery) (category, 32 files; none dated before 1946) · [Commons: Bottle oven at Middleport Pottery](https://commons.wikimedia.org/wiki/Category:Bottle_oven_at_Middleport_Pottery) (category for the oven, 20 files; none dated before 1946) (pick photographs from before 1945)
 - **Sutherland Works, Normacot Road, Longton, Stoke-on-Trent**
   - Commons: [Commons: Bottle ovens in Stoke-on-Trent](https://commons.wikimedia.org/wiki/Category:Bottle_ovens_in_Stoke-on-Trent) (category for the city's bottle ovens, 15 files; none dated before 1946) (pick photographs from before 1945)
+- **Gladstone Pottery Museum, Uttoxeter Road, Longton, Stoke-on-Trent**
+  - Commons: [Commons: Gladstone Pottery Museum](https://commons.wikimedia.org/wiki/Category:Gladstone_Pottery_Museum) (category, 51 files; none dated before 1946) · [Commons: Gladstone Pottery Museum bottle ovens](https://commons.wikimedia.org/wiki/Category:Gladstone_Pottery_Museum_bottle_ovens) (category for the ovens, 22 files; none dated before 1946) (pick photographs from before 1945)
 
 ## SP-2 Tallinn's seaplane hangars, 1916–17
 
@@ -661,9 +664,14 @@ Notes from the check:
   - Commons: [Commons: Titan Clydebank](https://commons.wikimedia.org/wiki/Category:Titan_Clydebank) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
 - **Former Fairfield engine works, 1048 Govan Road, Glasgow**
   - Commons: [Commons: Fairfield Shipbuilding and Engineering Company](https://commons.wikimedia.org/wiki/Category:Fairfield_Shipbuilding_and_Engineering_Company) (category for the whole yard, 11 files; 8 dated before 1946, the latest 1945) · [Commons: Fairfield Offices](https://commons.wikimedia.org/wiki/Category:Fairfield_Offices) (category for the yard's offices, 41 files; 12 dated before 1946, the latest 1910) (pick photographs from before 1945)
+- **Finnieston Crane, Stobcross Quay, Glasgow**
+  - Commons: [Commons: Finnieston Crane](https://commons.wikimedia.org/wiki/Category:Finnieston_Crane) (category, 145 files; 1 dated before 1946, the latest 1943) (pick photographs from before 1945)
 
 ## LINK LOG — OPENED
 
+- https://commons.wikimedia.org/wiki/Category:Finnieston_Crane
+- https://commons.wikimedia.org/wiki/Category:Gladstone_Pottery_Museum
+- https://commons.wikimedia.org/wiki/Category:Gladstone_Pottery_Museum_bottle_ovens
 - https://commons.wikimedia.org/wiki/Category:1-29_Brunswick_Square,_Hove,_East_Sussex
 - https://commons.wikimedia.org/wiki/Category:12-27_Bedford_Square
 - https://commons.wikimedia.org/wiki/Category:235-287_High_Street,_Glasgow

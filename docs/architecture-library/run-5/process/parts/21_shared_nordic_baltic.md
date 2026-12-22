@@ -58,7 +58,7 @@ Norwegian *sveitserstil* (Swiss style), whose models were mainly German and Engl
 
 #### 7. Typical proportions
 
-- **Storeys.** One storey plus attic over a stone basement at Karlskrona ([Callerholmska villa](https://www.lansstyrelsen.se/blekinge/besoksmal/kulturmiljoer/callerholmska-schweizervillan.html)); one and a half at the country house Litjtrøa, Røros, of about 1880 ([Riksantikvaren: Litjtrøa](https://riksantikvaren.no/content/uploads/2019/12/Dokumentasjon-Finneg%C3%A5rden-og-Litr%C3%B8ja.pdf)).
+- **Storeys.** One storey plus attic over a stone basement at Karlskrona ([Callerholmska villa](https://www.lansstyrelsen.se/blekinge/besoksmal/kulturmiljoer/callerholmska-schweizervillan.html)); one and a half at the country house Litjtrøa, Røros, of about 1880 but rebuilt about 1915, so not a clean example ([Riksantikvaren: Litjtrøa](https://riksantikvaren.no/content/uploads/2019/12/Dokumentasjon-Finneg%C3%A5rden-og-Litr%C3%B8ja.pdf)).
 - **Sizes and pitch.** No measured dimensions were found online for this style: measure Magnus Lagabøtes gate 3 in Tønsberg.
 
 **Kit fit:** the sources say only "good" or "large" storey height ([Stavanger brochure](https://www.stavanger.kommune.no/siteassets/bolig-og-bygg/byantikvaren/trehusbykampanje-2021/trehusbyen-brosjyre-2021.pdf); [Tønsberg guide](https://www.tonsberg.kommune.no/_f/p1/i541d302c-66fa-4dd5-821b-37838b5c2eb5/byggeskikkveileder-for-tonsberg.pdf)), so use the full 350 cm storey, a half-storey knee-wall piece of about 175 cm (350 ÷ 2) and one window or veranda bay per 400 cm, all estimates.
