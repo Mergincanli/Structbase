@@ -87,7 +87,7 @@ As it stood in 1940: the named villas came through the occupation intact (field 
 
 ## 11. Real examples
 
-- **Willa Koliba, ul. Kościeliska 18, Zakopane (Podhale)**. The first building of the style, 1892–94, with the west wing of 1901; undamaged in the war, now the Museum of Zakopane Style ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363); [zabytek.pl: Koliba](https://zabytek.pl/en/obiekty/zakopane-willa-koliba)).
+- **Willa Koliba, ul. Kościeliska 18, Zakopane (Podhale)**. The first building of the style, 1892–94, with the west wing of 1901; undamaged in the war, now the Museum of Zakopane Style ([Tatra Museum: Koliba](https://muzeumtatrzanskie.pl/?p=15363); [zabytek.pl: Koliba](https://zabytek.pl/en/obiekty/zakopane-willa-koliba)). It is a log villa of brown horizontal beams on a grey stone base, with steep shingled roofs, half-round and pointed dormers, carved gables and a glazed veranda ([Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane)).
   - Maps: [Google Maps: Willa Koliba, Kościeliska 18, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Koliba,+Ko%C5%9Bcieliska+18,+Zakopane)
   - Commons: [Commons: Villa Koliba in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Koliba_in_Zakopane) (category, 41 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Koliba](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Koliba)

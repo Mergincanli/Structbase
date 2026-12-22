@@ -71,7 +71,7 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
 
 ## 11. Real examples
 
-- **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)).
+- **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)). White walls with dark red timbers and shutters, under one broad low gable of the Basque farmhouse kind, on a stone ground floor, face long formal gardens with clipped cones and a pool ([Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga)).
   - Maps: [Google Maps: Villa Arnaga, Cambo-les-Bains](https://www.google.com/maps/search/?api=1&query=Villa+Arnaga,+Cambo-les-Bains)
   - Commons: [Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga) (category, 103 files; 7 dated before 1946, the latest 1922) (pick photographs from before 1945)
   - Images: [Google Images: néo-basque Villa Arnaga Cambo-les-Bains](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Villa+Arnaga+Cambo-les-Bains)

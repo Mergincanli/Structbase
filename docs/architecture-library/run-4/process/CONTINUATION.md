@@ -113,3 +113,6 @@ Four research runs in one thread. Full prompts are in the thread's first message
 
 ## Pass 13, building records (22 December 2026)
 - 314 linked Commons categories compared with the texts; 2 texts and 4 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.
+
+## Pass 14, what the photographs show (22 December 2026)
+- 40 example texts gained a sentence on materials, colours, roof and shape, written from the linked photographs; 8 photo lines changed. No example was added or removed. Details in `notes/depth_pass_14.md`; scripts in `research/depth-pass-14/` of the project files.

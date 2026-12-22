@@ -76,7 +76,7 @@ František Lydie Gahura, Vladimír Karfík, Jiří Voženílek and Vladimír Kub
 
 ## 11. Real examples
 
-- **Baťa factory area and Building No. 21, Zlín (Moravia, Czechia)**. Numbered blocks of the 1927 system and the headquarters of 1937–38, now the regional authority; the eastern part was bombed in 1944 and partly rebuilt after the war ([Modernism in Architecture](https://modernism-in-architecture.org/buildings/batas-plants/)).
+- **Baťa factory area and Building No. 21, Zlín (Moravia, Czechia)**. Numbered blocks of the 1927 system and the headquarters of 1937–38, now the regional authority; the eastern part was bombed in 1944 and partly rebuilt after the war ([Modernism in Architecture](https://modernism-in-architecture.org/buildings/batas-plants/)). No. 21 is a slab of brick panels and wide steel windows between white concrete columns, and the lower factory blocks repeat the same grid in red brick ([Commons: Bata Building No. 21](https://commons.wikimedia.org/wiki/Category:Bata_Building_No._21); [Commons: Svit Zlín](https://commons.wikimedia.org/wiki/Category:Svit_Zl%C3%ADn)).
   - Maps: [Google Maps: Baťa Building 21, Zlín](https://www.google.com/maps/search/?api=1&query=Ba%C5%A5a+Building+21,+Zl%C3%ADn)
   - Commons: [Commons: Svit Zlín](https://commons.wikimedia.org/wiki/Category:Svit_Zl%C3%ADn) (category, 7 files; none dated before 1946) · [Commons: Bata Building No. 21](https://commons.wikimedia.org/wiki/Category:Bata_Building_No._21) (category, 106 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Baťa factory Zlín 1930s](https://www.google.com/search?tbm=isch&q=Ba%C5%A5a+factory+Zl%C3%ADn+1930s)

@@ -65,7 +65,7 @@ Renward Cysat drew up the panel programme ([de.wikipedia: Kapellbrücke](https:/
 
 ## 11. Real examples
 
-- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994, so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)).
+- **Kapellbrücke and Wasserturm, Lucerne (Lucerne)**. Rebuilt in 1968/69 and in 1994, so use photographs from before 1993 ([kapellbruecke.com](https://www.kapellbruecke.com/en/chapel-bridge/)). The bridge is a long, bent wooden gallery with a tiled gable roof on groups of timber posts, and the tower beside it is eight-sided grey stone with a pointed tiled cap; a coloured slide shows both in 1937 ([Commons: File:Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Ka…](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif)).
   - Maps: [Google Maps: Kapellbrücke, Luzern](https://www.google.com/maps/search/?api=1&query=Kapellbr%C3%BCcke,+Luzern)
   - Commons: [Commons: Historical images of Kappelbrücke](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kappelbr%C3%BCcke) (subcategory, 58 files; 32 dated before 1946, the latest 1933) · [Commons: Kappelbrücke in 1937, Leo Wehrli (ETH-BIB-Luzern, Kappelbrücke-Dia 247-10815).tif](https://commons.wikimedia.org/wiki/File:Kappelbr%C3%BCcke_in_1937,_Leo_Wehrli_%28ETH-BIB-Luzern,_Kappelbr%C3%BCcke-Dia_247-10815%29.tif) (dated 1937 in its metadata)
   - Images: [Google Images: Kapellbrücke Luzern vor 1993](https://www.google.com/search?tbm=isch&q=Kapellbr%C3%BCcke+Luzern+vor+1993)

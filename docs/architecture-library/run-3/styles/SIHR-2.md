@@ -88,7 +88,7 @@ Slovene *kraška hiša* ([ZVKDS: Karst house handbook](https://zvkds.si/wp-conte
 
 ## 11. Real examples
 
-- **Škratelj Homestead (*Škrateljnova domačija*), Kraška cesta 26, Divača (Karst, Slovenia)**. "The peak of the spontaneous folk architecture in the region", its *borjač* "a well-preserved monument of 17th-century Karst architecture"; a museum since 1998 ([Culture.si: Škratelj Homestead](https://culture.gov.si/en/%C5%A0kratelj_Homestead)).
+- **Škratelj Homestead (*Škrateljnova domačija*), Kraška cesta 26, Divača (Karst, Slovenia)**. "The peak of the spontaneous folk architecture in the region", its *borjač* "a well-preserved monument of 17th-century Karst architecture"; a museum since 1998 ([Culture.si: Škratelj Homestead](https://culture.gov.si/en/%C5%A0kratelj_Homestead)). The house is a tall white plastered gable with a tapering square chimney, a dark carved wooden balcony, and roofs of grey stone slabs and red tiles ([Commons: File:Traditional countryside house, Divača.jpg](https://commons.wikimedia.org/wiki/File:Traditional_countryside_house,_Diva%C4%8Da.jpg)).
   - Maps: [Google Maps: Škratelj Homestead, Kraška cesta 26, Divača](https://www.google.com/maps/search/?api=1&query=%C5%A0kratelj+Homestead,+Kra%C5%A1ka+cesta+26,+Diva%C4%8Da)
   - Commons: [Commons: File:Traditional countryside house, Divača.jpg](https://commons.wikimedia.org/wiki/File:Traditional_countryside_house,_Diva%C4%8Da.jpg) (file; the homestead in October 2013) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Karst stone house Divača Škratelj Homestead](https://www.google.com/search?tbm=isch&q=Karst+stone+house+Diva%C4%8Da+%C5%A0kratelj+Homestead)

@@ -107,3 +107,6 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 
 ## Pass 13, building records (22 December 2026)
 - 467 linked Commons categories compared with the texts; 8 texts and 3 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.
+
+## Pass 14, what the photographs show (22 December 2026)
+- 58 example texts gained a sentence on materials, colours, roof and shape, written from the linked photographs; 2 photo lines changed. No example was added or removed. Details in `notes/depth_pass_14.md`; scripts in `research/depth-pass-14/` of the project files.
