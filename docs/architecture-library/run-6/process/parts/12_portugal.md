@@ -31,7 +31,7 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 - **Shop with flats.** Trade on the ground floor, sometimes with a mezzanine (*sobreloja*), and flats above ([Gago 2007](https://scholar.tecnico.ulisboa.pt/api/records/bM6WCecg3n5JJzd8YlpHSbe8Vlq8BhUfAuQf/file/c1bbdad009c966d77f83abd25cbae61f070c8dfc62540f96dcaf28eb3134c889.pdf)).
 - **Civic buildings.** The town hall and old customs house of Vila Real de Santo António ([plan article](https://estudogeral.sib.uc.pt/bitstream/10316/20015/1/VRSA%20Planeamento%20de%20Pormenor%20e%20Salvaguarda.pdf)).
-- **Small types.** Square corner towers (*torreões*) and one-storey houses (*casas térreas*) in the same town ([conservation rules 2008](https://files.diariodarepublica.pt/2s/2008/12/239000000/4984149851.pdf)).
+- **Small types.** Towers at the corners of the square (*torreões*) and one-storey houses (*casas térreas*) in the same town ([conservation rules 2008](https://files.diariodarepublica.pt/2s/2008/12/239000000/4984149851.pdf)).
 
 #### 4. Silhouette and roof
 
@@ -45,7 +45,7 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 #### 5. Facade
 
 - **One window, repeated.** Shops below, balconies (*sacadas*) on the first main floor and sill-height windows above, all at one spacing, three to seven across ([Gago 2007](https://scholar.tecnico.ulisboa.pt/api/records/bM6WCecg3n5JJzd8YlpHSbe8Vlq8BhUfAuQf/file/c1bbdad009c966d77f83abd25cbae61f070c8dfc62540f96dcaf28eb3134c889.pdf)).
-- **Heavier upwards.** On one front with six openings, openings fill about 50% of the wall at street level, then 38% where they are doors and 26% where they are windows ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)).
+- **Heavier upwards (inference).** On one front with six openings, openings fill about 50% of the wall at street level, then 38% where they are doors and 26% where they are windows ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)).
 - **Doors.** An arched shop door beside a narrower arched stair door ([Penn, Wild and Mascarenhas 1996](https://www.arct.cam.ac.uk/system/files/documents/chs-vol.11-pp.3-to-17.pdf)).
 - **Stone frames.** Lime render between flat frames. In Vila Real de Santo António the frame is one *palmo* wide (about 22 cm) and stands out about 2 cm, in unpainted *lioz* limestone or a mortar copy ([conservation rules 2008](https://files.diariodarepublica.pt/2s/2008/12/239000000/4984149851.pdf)).
 
@@ -59,10 +59,10 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 #### 7. Typical proportions
 
-- **Storeys.** 3.5 to 4 m as a rule ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)); ceilings of about 4 m on the main floor and 3 m above ([Cruz](https://fenix.tecnico.ulisboa.pt/downloadFile/1689244997258352/TESE%20-%20Jose%20Miguel%20Cruz.pdf)). Two theses give 16 palms, stated as 3.70 m, for the ground and first floors ([Gago 2007](https://scholar.tecnico.ulisboa.pt/api/records/bM6WCecg3n5JJzd8YlpHSbe8Vlq8BhUfAuQf/file/c1bbdad009c966d77f83abd25cbae61f070c8dfc62540f96dcaf28eb3134c889.pdf); [Miranda 2011](https://run.unl.pt/server/api/core/bitstreams/46e1c94c-e6d6-4838-8e7d-23b61f73c202/content)); at 22.5 cm a palm ([Penn, Wild and Mascarenhas 1996](https://www.arct.cam.ac.uk/system/files/documents/chs-vol.11-pp.3-to-17.pdf)) that is 3.60 m (estimate).
+- **Storeys.** 3.5 to 4 m as a rule ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)); ceilings of about 4 m on the main floor and 3 m above ([Cruz](https://fenix.tecnico.ulisboa.pt/downloadFile/1689244997258352/TESE%20-%20Jose%20Miguel%20Cruz.pdf)). Two theses give 16 palms of clear height, stated as 3.70 m, for the ground and first floors ([Gago 2007](https://scholar.tecnico.ulisboa.pt/api/records/bM6WCecg3n5JJzd8YlpHSbe8Vlq8BhUfAuQf/file/c1bbdad009c966d77f83abd25cbae61f070c8dfc62540f96dcaf28eb3134c889.pdf); [Miranda 2011](https://run.unl.pt/server/api/core/bitstreams/46e1c94c-e6d6-4838-8e7d-23b61f73c202/content)); at 22.5 cm a palm ([Penn, Wild and Mascarenhas 1996](https://www.arct.cam.ac.uk/system/files/documents/chs-vol.11-pp.3-to-17.pdf)) that is 3.60 m (estimate).
 - **House front.** 8 to 16 m long and 10 to 12 m deep ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)).
 - **Openings.** Shop door 1.35 × 2.25 m and stair door 0.90 × 1.91 m, both plus the arch; first-floor French window 1.35 × 2.70 m; upper window 1.13 × 1.35 m ([Penn, Wild and Mascarenhas 1996](https://www.arct.cam.ac.uk/system/files/documents/chs-vol.11-pp.3-to-17.pdf)).
-- **Outer walls.** Lisbon 1.0 to 1.2 m at ground level, 0.5 to 0.8 m at the top ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)); Vila Real de Santo António 0.70 and 0.59 m ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
+- **Outer walls.** Lisbon 1.0 to 1.2 m at ground level, 0.5 to 0.8 m at the top ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)), or about 0.90 m at ground level ([Miranda 2011](https://run.unl.pt/server/api/core/bitstreams/46e1c94c-e6d6-4838-8e7d-23b61f73c202/content)); Vila Real de Santo António 0.70 and 0.59 m ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
 - **Blocks.** Lisbon about 70 × 25 m ([Gago 2007](https://scholar.tecnico.ulisboa.pt/api/records/bM6WCecg3n5JJzd8YlpHSbe8Vlq8BhUfAuQf/file/c1bbdad009c966d77f83abd25cbae61f070c8dfc62540f96dcaf28eb3134c889.pdf)); Vila Real de Santo António about 55 × 21 m on the square, with streets of 9 m ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
 
 **Kit fit:** 350 cm fits. The Algarve version is two storeys of 3.4 m (estimate: 6.8 ÷ 2). For Lisbon add one 400 cm main floor. Window axes stand about 2.67 m apart (estimate: 8 m ÷ 3), so put three windows in two 400 cm bays. Real walls are up to three times the 40 cm grid wall: show that depth in the window reveals.
@@ -72,7 +72,7 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 - **What fails.** Leaking roofs, ground-floor pillars cut out for shopfronts, diagonals sawn from the cage and added floors ([Gago 2007](https://scholar.tecnico.ulisboa.pt/api/records/bM6WCecg3n5JJzd8YlpHSbe8Vlq8BhUfAuQf/file/c1bbdad009c966d77f83abd25cbae61f070c8dfc62540f96dcaf28eb3134c889.pdf)).
 - **Standing lattice.** Cage posts stand about 0.90 m apart ([Penn, Wild and Mascarenhas 1996](https://www.arct.cam.ac.uk/system/files/documents/chs-vol.11-pp.3-to-17.pdf)). Inference: when a stone front falls, the cage stays up behind it as a lattice of diagonals and rubble fill.
 - **Vaulted base.** Lisbon ground floors can have tile vaults on stone arches ([World Housing Encyclopedia, report 92](https://world-housing.net/wp-content/uploads/2024/09/record_92.pdf)). Inference: this falls last.
-- **Broken wall.** Vila Real de Santo António has schist rubble outside and solid brick inside ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
+- **Broken wall.** Vila Real de Santo António has outer walls of schist rubble and inner walls of solid brick ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
 
 #### 9. Weathering and vegetation
 
@@ -374,7 +374,7 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 #### 4. Silhouette and roof
 
-- **Flat terrace.** The *açoteia* covers the house. On it stand a stair hood (*pangaio*), a balloon-shaped chimney (*chaminé de balão*), a look-out (*mirante*) and sometimes a second, higher one (*contramirante*) ([Ospina Gómez 2020](https://core.ac.uk/download/385856374.pdf)).
+- **Flat terrace.** The *açoteia* covers the house. On it stand a stair hood (*pangaio*), a balloon-shaped chimney (*chaminé de balão*), a look-out (*mirante*) and sometimes a second one (*contramirante*) ([Ospina Gómez 2020](https://core.ac.uk/download/385856374.pdf)).
 - **Storeys.** One thesis calls the houses mostly one-storey (same); the architecture walk lists many old ones with two floors and a set-back piece on top ([ArchiTour Algarve](https://stqry.app/projects/1674/tour/54898/preview)). Inference: one floor for the lanes, two for the merchants' streets.
 - **Parapet.** A *platibanda* about 1 m high hides the eaves ([CCDR Algarve](https://www.ccdr-alg.pt/site/sites/default/files/publicacoes/casa_popular.pdf)) or the curve of the vault behind it ([Ospina Gómez 2020](https://core.ac.uk/download/385856374.pdf)).
 - **Treasure roof.** The *telhado de tesouro* is a small tiled roof over one room, generally steeper than 45 degrees in Tavira, in light tiles with limewashed joints ([Santos, pp. 124–125](https://sapientia.ualg.pt/bitstreams/5458ef43-3257-444d-b182-5941f090ec57/download)). In Fuseta it often covers the front room with the terrace behind ([Pacheco 2009](https://fenix.tecnico.ulisboa.pt/downloadFile/395139480735/a%20evolu%C3%A7ao%20urbana%20e%20arquitectonica%20da%20fuseta%20Resumo%20PT%20ING.pdf)); Olhão has one in Rua da Verdade ([Romba 2008](https://sapientia.ualg.pt/bitstreams/a04fa2d9-b130-479e-9e74-e7dce6f867d4/download)). Some sources write *tesoura* ("scissor") instead (check).
@@ -648,7 +648,7 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
 
 #### 10. Architects and builders
 
-- **Cassiano Branco.** Hotel Vitória and the first design of the Éden, finished by Carlos Florêncio Dias ([Wikipedia: Cineteatro Éden](https://en.wikipedia.org/wiki/Cineteatro_%C3%89den)); the Coliseu, from 1939, with Júlio de Brito ([Wikipedia: Coliseu do Porto](https://en.wikipedia.org/wiki/Coliseu_do_Porto)).
+- **Cassiano Branco.** Hotel Vitória ([Lisbon Triennale](https://www.trienaldelisboa.com/ohl/en/espaco/antigo-hotel-vitoria/)) and the first design of the Éden, finished by Carlos Florêncio Dias ([Wikipedia: Cineteatro Éden](https://en.wikipedia.org/wiki/Cineteatro_%C3%89den)); the Coliseu, from 1939, with Júlio de Brito ([Wikipedia: Coliseu do Porto](https://en.wikipedia.org/wiki/Coliseu_do_Porto)).
 - **Rogério de Azevedo.** Garagem do Comércio do Porto ([Infopédia](https://www.infopedia.pt/artigos/$garagem-do-comercio-do-porto)).
 - **António Varela.** Algarve Exportador ([Fernandes, p. 55](https://ler.letras.up.pt/uploads/ficheiros/11895.pdf)).
 - **Januário Godinho.** Bolsa do Pescado, Massarelos ([Movimento Moderno survey](https://estudogeral.sib.uc.pt/bitstream/10316/15829/1/PATRIM%c3%93NIO%20INDUSTRIAL%20PORTUGU%c3%8aS%20DA%20%c3%89POCA%20DO%20MOVIMENTO%20MODERNO.pdf)).
@@ -710,7 +710,7 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
 - **Lisbon, Alcântara.** The pasta factory A Napolitana, from the end of the first decade of the 20th century ([Idealista](https://www.idealista.pt/news/node/47414)).
 - **Porto.** The Massarelos tram power station, completed in 1911 and fully working in 1915 by the museum's own account ([Tram Museum, Porto](https://www.museudocarroelectrico.pt/en/o-museu/)); another page says completed in 1915 ([Wikipedia: Porto Tram Museum](https://en.wikipedia.org/wiki/Porto_Tram_Museum)).
 - **Aveiro.** The Campos brick and tile works, 1915–17 ([Ryo](https://ryo.co/en/destinations/portugal/places/the-former-jeronimo-pereira-campos-ceramics-factory/)).
-- **Not Covilhã.** That wool town built mainly in granite ([UBI thesis on Covilhã factories, p. 14](https://ubibliorum.ubi.pt/bitstreams/e70d2d0f-7afb-42eb-9035-ec9b66463e50/download)), with brick only in its many chimneys ([Dias 2022](https://run.unl.pt/bitstream/10362/140852/1/Rodrigo%20Dias%20-%20disserta%c3%a7%c3%a3o.pdf)).
+- **Not Covilhã.** That wool town built mainly in granite ([UBI thesis on Covilhã factories, p. 14](https://ubibliorum.ubi.pt/bitstreams/e70d2d0f-7afb-42eb-9035-ec9b66463e50/download)), with many brick chimneys ([Dias 2022](https://run.unl.pt/bitstream/10362/140852/1/Rodrigo%20Dias%20-%20disserta%c3%a7%c3%a3o.pdf)).
 
 #### 3. Building types
 
@@ -724,7 +724,7 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
 - **Row of gables.** The low boiler house of Central Tejo has four gabled naves side by side, three alike and one larger; two more stand to the east, the last without a gable ([Wikipedia: Tejo ensemble](https://en.wikipedia.org/wiki/Tejo_Power_Station_(architectural_ensemble))).
 - **Roof.** Pitched, in Marseille tile with skylights ([Capelas 2016, p. 41](https://fenix.tecnico.ulisboa.pt/downloadFile/1689244997256799/TeseRui.pdf)). The pitch is not documented online.
 - **Tall block.** A flat-roofed box (same) with four chimneys and a water tank on top ([Wikipedia: Tejo ensemble](https://en.wikipedia.org/wiki/Tejo_Power_Station_(architectural_ensemble))).
-- **Stepped skyline.** A Napolitana has a main block of three floors, a mill of four and silos of five ([Idealista](https://www.idealista.pt/news/node/47414)).
+- **Stepped skyline.** A Napolitana has a main block of three floors with mezzanines, a mill of four and silos of five ([Idealista](https://www.idealista.pt/news/node/47414)).
 - **No sawtooth.** No sawtooth roof was sourced for Portugal; take one from this run's IT-8 or ES-2.
 
 #### 5. Facade
@@ -734,7 +734,7 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
 - **Long side.** Three bays between big pilasters, each with three tall windows and small square ones above (same).
 - **Brickwork.** Solid exposed brick in an interlocking bond with lime mortar ([Capelas 2016, pp. 40–41](https://fenix.tecnico.ulisboa.pt/downloadFile/1689244997256799/TeseRui.pdf)); white and grey brick together at A Napolitana ([Idealista](https://www.idealista.pt/news/node/47414)).
 
-**Palette:** red brick at Belém and Aveiro ([Ryo](https://ryo.co/en/destinations/portugal/places/the-former-jeronimo-pereira-campos-ceramics-factory/)), white and grey brick at Alcântara, pale stone trim, dark iron glazing bars (reading of the sources).
+**Palette:** red brick at Aveiro ([Ryo](https://ryo.co/en/destinations/portugal/places/the-former-jeronimo-pereira-campos-ceramics-factory/)) and Belém, white and grey brick at Alcântara, pale stone trim, dark iron glazing bars (reading of the sources).
 
 #### 6. Signature details
 
@@ -775,7 +775,7 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
   - Maps: {{MAPS: Central Tejo, Belém, Lisbon, Portugal}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Central Tejo power station Lisbon brick}}
-- **A Napolitana, Rua Maria Luísa Holstein, Lisbon (Portugal)**. The stacked version in white and grey brick, with an entrance also at Travessa Teixeira Júnior 1; listed in 2021 ([Idealista](https://www.idealista.pt/news/node/47414)).
+- **A Napolitana, Rua Maria Luísa Holstein, Lisbon (Portugal)**. The stacked version in white and grey brick, also given the address Travessa Teixeira Júnior 1; listed in 2021 ([Idealista](https://www.idealista.pt/news/node/47414)).
   - Maps: {{MAPS: Fábrica A Napolitana, Rua Maria Luísa Holstein, Lisbon, Portugal}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Fábrica A Napolitana Alcântara Lisbon brick}}

@@ -11,7 +11,7 @@ Italy has eight entries. Three are urban: the palazzo street and tower town of T
 | IT-5 | Italian Liberty | Expressive 1870–1939 | A tall, flat-topped city block with a rough stone base and flowers in cement, tile and iron | About 367 cm on average (estimate from Turin's 1905 limit): close | Medium |
 | IT-6 | Stripped Classicism | Expressive 1870–1939 | Square-cut blocks and towers cut by rows of identical plain round arches | About 440 cm on average (estimate): add a 450 cm storey and an 880 cm arch tier | Medium |
 | IT-7 | Brick-and-travertine Rationalism | Expressive 1870–1939 | Long, low brick ranges with one tall plain tower | About 500 cm a level (estimate); halls 7 m high fit two storeys | Medium |
-| IT-8 | Lombard brick-and-terracotta cotton mill with sawtooth street front | Industrial or infrastructure 1870–1939 | A street row of brick sawtooth gables with terracotta stars, a gate and a 70 m chimney | Shed columns 250–300 cm high: one 350 cm storey fits | Medium |
+| IT-8 | Lombard brick-and-terracotta cotton mill with sawtooth street front | Industrial or infrastructure 1870–1939 | A street row of brick sawtooth gables with terracotta stars, a gate and a 70 m chimney | Shed columns 250–300 cm high in Friuli, none measured in Lombardy: one 350 cm storey fits (estimate) | Medium |
 
 ### IT-1 · Tuscan palazzo street and tower-house town (*palazzo*, *casa-torre*)
 
@@ -49,7 +49,7 @@ Florence's *palazzo* is a family town palace with *bugnato* (rusticated, rough-f
 - **A complete Sienese front.** Via San Martino 14 is brick, three bays wide: three pointed arches below, each framing a lower arch; two floors of three pointed arches filled with paired lights on thin travertine columns; three small windows on top ([SIGEC: via San Martino 14](https://sigecweb.beniculturali.it/sigec/item/print/ICCD10189800)).
 - **A complete tower.** Torre dei Cugnanesi has large rough blocks up to the first floor and smaller cut stone above, one blind side, and one or two openings on others ([SIGEC: Torre dei Cugnanesi](https://sigecweb.beniculturali.it/sigec/item/print/ICCD13916807)).
 
-**Palette:** yellow-grey *pietraforte* stone ([Centauro, colour article](https://flore.unifi.it/bitstream/2158/1073245/1/Articolo_Centauro.pdf)), red-brown brick, cream travertine, clay-red tiles; pale plaster on row houses (reading of the sources: no page names the paints).
+**Palette:** yellow-grey *pietraforte* stone ([Centauro, colour article](https://flore.unifi.it/bitstream/2158/1073245/1/Articolo_Centauro.pdf)), red-brown brick, cream travertine, clay-red tiles; pale plaster on row houses (reading of the sources: no page names the paints in words, and Centauro's article lists them only as codes).
 
 #### 6. Signature details
 
@@ -57,7 +57,7 @@ Florence's *palazzo* is a family town palace with *bugnato* (rusticated, rough-f
 - **Ironwork.** Corner torch holders and a horse tether at Palazzo Strozzi ([Architecture Around the World: Palazzo Strozzi](https://buffaloah.com/a/virtual/italy/flor/strozzi/index.html)).
 - **Paired lights.** The *bifora*, with three-lobed tracery at Palazzo Tolomei, where stone corbels also mark lost timber balconies ([SIGEC: Palazzo Tolomei](https://sigecweb.beniculturali.it/sigec/item/print/ICCD10189246)).
 
-**Street furniture:** stone benches along the foot of Palazzo Rucellai ([Traveling in Tuscany](https://www.travelingintuscany.com/engels/firenze/palazzi.htm)), and Florence's cast-iron lamp candelabra of 1846 to the early 1900s ([Bassi 2024](https://rivisteopen.unimc.it/index.php/cap-cult/article/download/3606/7236/27296)). Large stone slabs (*lastronate*) are the traditional paving in Arezzo ([Arezzo building rules 2013](https://www.comune.arezzo.it/sites/default/files/regolamento_edilizio_2013.pdf)).
+**Street furniture:** stone benches along the foot of Palazzo Rucellai ([Traveling in Tuscany](https://www.travelingintuscany.com/engels/firenze/palazzi.htm)), and Florence's cast-iron lamp candelabra of 1846 to the early 1900s ([Bassi 2024](https://rivisteopen.unimc.it/index.php/cap-cult/article/download/3606/7236/27296)). By today's city rules, large stone slabs (*lastronate*) are the traditional paving in Arezzo ([Arezzo building rules 2013](https://www.comune.arezzo.it/sites/default/files/regolamento_edilizio_2013.pdf)).
 
 #### 7. Typical proportions
 
@@ -66,7 +66,7 @@ Florence's *palazzo* is a family town palace with *bugnato* (rusticated, rough-f
 - **Towers.** Over 20 m in Volterra ([Terre di Pisa](https://www.terredipisa.it/en/attrazione/volterra-medieval-house-towers/)); 51 m at Torre Rognosa ([Wikipedia: Torre Rognosa](https://en.wikipedia.org/wiki/Torre_Rognosa)); San Gimignano's own limit was 54 m ([UNESCO: San Gimignano](https://whc.unesco.org/en/documents/9444)).
 - **Not found.** Roof pitch, window sizes, wall thickness and the storey height of a plaster house.
 
-**Kit fit:** Palazzo Medici averages 8.0 m a floor, cornice included (24.00 / 3, estimate), or 2.3 kit storeys, so add a 700 cm storey piece and a cornice piece half a bay deep. The row house can keep 350 cm (an assumption) on a 500 cm front (1.25 bays). A street tower takes about six storeys. The 40 cm wall is too thin for a tower base : San Gimignano's tower walls are extremely thick ([Giorgi and Matracchi](https://issuu.com/dida-unifi/docs/giorgi-matracchi_libroweb)).
+**Kit fit:** Palazzo Medici averages 8.0 m a floor (24.00 / 3, estimate; it is not clear whether the height includes the cornice), or 2.3 kit storeys, so add a 700 cm storey piece and a cornice piece half a bay deep. The row house can keep 350 cm (an assumption) on a 500 cm front (1.25 bays). A street tower takes about six storeys. The 40 cm wall is too thin for a tower base: San Gimignano's tower walls are extremely thick ([Giorgi and Matracchi](https://issuu.com/dida-unifi/docs/giorgi-matracchi_libroweb)).
 
 #### 8. Damaged and ruined look
 
@@ -151,7 +151,7 @@ The Venetian *palazzo* and the smaller *casa* share one plan: a long hall (*port
 #### 3. Building types
 
 - **Merchant's palace.** Three cells wide or more, with the hall in the middle and often a mezzanine ([Venice city plan, house types](https://www.comune.venezia.it/sites/default/files/cartanet/VPRG_Citta_Antica/NTA_Appendice_1.pdf)).
-- **Small house.** One or two cells wide, two to three storeys, with two to four windows across ([Venice city plan, house types](https://www.comune.venezia.it/sites/default/files/cartanet/VPRG_Citta_Antica/NTA_Appendice_1.pdf)).
+- **Small house.** One or two cells wide, two to three storeys, with two to five windows across ([Venice city plan, house types](https://www.comune.venezia.it/sites/default/files/cartanet/VPRG_Citta_Antica/NTA_Appendice_1.pdf)).
 - **Warehouse.** One cell, one to three storeys, one large central door ([Venice city plan, house types](https://www.comune.venezia.it/sites/default/files/cartanet/VPRG_Citta_Antica/NTA_Appendice_1.pdf)).
 
 #### 4. Silhouette and roof
@@ -291,14 +291,14 @@ The Venetian *palazzo* and the smaller *casa* share one plan: a long hall (*port
 - **Raised floor.** The walk lies about 30 cm above the street at the Baraccano, Bologna ([UNESCO nomination, Bologna](https://whc.unesco.org/document/181034)).
 - **Portico floors.** Terrazzo with marble chips, brick on edge, cobbles or granite slabs ([Bologna portico guidelines](https://portici.comune.bologna.it/sites/default/files/2023-11/Linee%20guida%20per%20interventi%20nelle%20aree%20del%20centro%20storico%20con%20portici.pdf)).
 
-**Street furniture:** two historic lamp types hang inside Bologna's porticoes, the *gonnella* ("little skirt") and the lantern ([Bologna portico guidelines](https://portici.comune.bologna.it/sites/default/files/2023-11/Linee%20guida%20per%20interventi%20nelle%20aree%20del%20centro%20storico%20con%20portici.pdf)). An iron, wood and glass newspaper kiosk of 1882 on an octagonal masonry base stood in Piazza Canossa, Mantua, from 1925 ([FAI: Mantua kiosk](https://fondoambiente.it/luoghi/antica-edicola-dei-giornali)).
+**Street furniture:** two historic lamp types hang inside Bologna's porticoes, the *gonnella* ("little skirt") and the lantern, with no date given ([Bologna portico guidelines](https://portici.comune.bologna.it/sites/default/files/2023-11/Linee%20guida%20per%20interventi%20nelle%20aree%20del%20centro%20storico%20con%20portici.pdf)). An iron, wood and glass newspaper kiosk of 1882 on an octagonal masonry base stood in Piazza Canossa, Mantua, from 1925 ([FAI: Mantua kiosk](https://fondoambiente.it/luoghi/antica-edicola-dei-giornali)).
 
 #### 7. Typical proportions
 
 - **Portico rule.** At least 10 Bolognese feet, about 3.80 m, high and wide, from 1363; before that 7 feet, about 2.66 m ([Il portico bolognese](https://cris.unibo.it/retrieve/e1dcb338-ebab-7715-e053-1705fe0a6cc9/IlPorticoBolognese_completo.pdf)).
 - **Bay.** About 3.8 m, one span per small house, in Via Santa Caterina, Bologna ([UNESCO nomination, Bologna](https://whc.unesco.org/document/181034)).
 - **House plot.** 10 or 12 feet wide in Castel Bolognese ([Mochi and Predari](https://in-bo.unibo.it/article/download/3479/2839/8814)), about 3.8 or 4.6 m (estimate at 0.38 m a foot).
-- **Tall ones.** Posts of 8.25 m at Casa Isolani and 7.60 m under Palazzo d'Accursio ([Il portico bolognese](https://cris.unibo.it/retrieve/e1dcb338-ebab-7715-e053-1705fe0a6cc9/IlPorticoBolognese_completo.pdf)).
+- **Tall ones.** Posts of 8.25 m at Casa Isolani, and a ceiling at about 7.60 m under Palazzo d'Accursio ([Il portico bolognese](https://cris.unibo.it/retrieve/e1dcb338-ebab-7715-e053-1705fe0a6cc9/IlPorticoBolognese_completo.pdf)).
 - **Openings.** Doors of 1.38 × 2.30 m and a portal about 2.10 × 3.10 m at Padua's Monte di Pietà ([Brogiolo](https://www.research.unipd.it/bitstream/11577/2572952/1/BROGIOLO%20Monte%20Pieta%20PD.pdf)).
 - **Wall.** 44.3 cm on the San Luca portico, Bologna ([UNESCO nomination, Bologna](https://whc.unesco.org/document/181034)).
 - **Not found.** Roof pitch, storey heights above the portico, and any arcade size in Treviso, Conegliano or Trento.
@@ -314,7 +314,7 @@ The Venetian *palazzo* and the smaller *casa* share one plan: a long hall (*port
 
 #### 9. Weathering and vegetation
 
-Trento's frescoes survive in fragments, and several fronts were uncovered only from the 1970s on ([Chini](https://www.italianostra.org/wp-content/uploads/Chini_Art-e-Dossier.pdf)). Inference: in the 1930s they were duller or plastered over.
+Trento's frescoes survive in fragments, and several fronts were uncovered or restored only from the 1970s on ([Chini](https://www.italianostra.org/wp-content/uploads/Chini_Art-e-Dossier.pdf)). Inference: in the 1930s they were duller or plastered over.
 
 #### 10. Architects and builders
 
@@ -331,7 +331,7 @@ Trento's frescoes survive in fragments, and several fronts were uncovered only f
   - Maps: {{MAPS: Piazza dei Signori 11, Treviso, Italy}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Piazza dei Signori Treviso painted house arcade}}
-- **House, Via Calmaggiore 25 and 27, Treviso (Veneto, Italy)**. A 15th-century arcade on stone columns with three upper floors, an attic and painted flowers and figures; protected since 1926, repaired in 1971 ([SIGEC: Via Calmaggiore](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15275274)).
+- **House, Via Calmaggiore 25 and 27, Treviso (Veneto, Italy)**. A 15th-century arcade on stone columns with three upper floors, an attic and painted flowers and figures; protected since 1926, repaired in 1971 ([SIGEC: Via Calmaggiore](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15275274)). The card does not mention war damage.
   - Maps: {{MAPS: Via Calmaggiore 25, Treviso, Italy}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Calmaggiore Treviso frescoed arcaded house}}
@@ -342,7 +342,7 @@ Trento's frescoes survive in fragments, and several fronts were uncovered only f
 
 #### 12. Nano Banana 3 prompt
 
-> A street corner in Treviso, Italy, near Piazza dei Signori, as it stood in the late 1930s, before wartime damage. Draw a closed row of narrow four-storey houses standing on a continuous arcade: pointed and round arches on square stone piers and columns, shops and shutters deep in the shade behind. One front is covered in a faded painted tapestry pattern with a border under the eaves; its neighbours are bare red brick with yellowish stone trim, and salmon-orange limewash. Add small pale stone balconies with iron rails, shallow eaves on timber brackets, clay tiles, hanging lanterns inside the arcade, a stone edge slab and a cobbled street. Leave painted shields blank. Leave out post-war rebuilding, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> A street corner in Treviso, Italy, near Piazza dei Signori, as it stood in the late 1930s, before wartime damage. Draw a closed row of narrow four-storey houses whose ground floor is a continuous arcade: pointed and round arches on square stone piers and columns, shops and shutters deep in the shade behind. One front is covered in a faded painted tapestry pattern with a border under the eaves; its neighbours are bare red brick with yellowish stone trim, and salmon-orange limewash. Add small pale stone balconies with iron rails, shallow eaves on timber brackets, clay tiles, hanging lanterns inside the arcade, a stone edge slab and a cobbled street. Leave painted shields blank. Leave out post-war rebuilding, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -394,13 +394,13 @@ Late Baroque of the Val di Noto, *tardobarocco* in Italian; also called Sicilian
 #### 4. Silhouette and roof
 
 - **Long and low.** Palaces in upper Ragusa have two storeys and long fronts ([Wikipedia: Sicilian Baroque](https://en.wikipedia.org/wiki/Sicilian_Baroque)); elsewhere two to four ([SIGEC: Palazzo Trigona](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14546751); [SIGEC: Palazzo Landolina](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14576896)).
-- **Two roofs on one house.** Palazzo Trigona has flat walkable terraces of terracotta tiles on its main body and pitched roofs of curved clay tiles (*coppi*) on the wings ([SIGEC: Palazzo Trigona](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14546751)). Palazzo Landolina mixes them too ([SIGEC: Palazzo Landolina](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14576896)).
-- **Church fronts as peaks.** Canted, concave or convex, compared to wedding cakes ([Wikipedia: Sicilian Baroque](https://en.wikipedia.org/wiki/Sicilian_Baroque)); the tallest accents are San Domenico in Noto and the two churches of San Giorgio in Ragusa Ibla and Modica ([ICOMOS evaluation](https://win.lasiciliainrete.it/VALDINOTO/1024rev.pdf)).
+- **Two roofs on one house.** Palazzo Trigona has flat walkable terraces of terracotta tiles on its main body and west wing, and pitched roofs of curved clay tiles (*coppi*) on the other wings ([SIGEC: Palazzo Trigona](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14546751)). Palazzo Landolina mixes them too ([SIGEC: Palazzo Landolina](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14576896)).
+- **Church fronts as peaks.** Canted, concave or convex, compared to wedding cakes ([Wikipedia: Sicilian Baroque](https://en.wikipedia.org/wiki/Sicilian_Baroque)); the high points of the type are San Domenico in Noto and the two churches of San Giorgio in Ragusa Ibla and Modica ([ICOMOS evaluation](https://win.lasiciliainrete.it/VALDINOTO/1024rev.pdf)).
 - **Steps.** About 250 climb to Ragusa's cathedral ([Wikipedia: Sicilian Baroque](https://en.wikipedia.org/wiki/Sicilian_Baroque)).
 
 #### 5. Facade
 
-- **Wall.** Squared limestone or calcarenite (soft shelly limestone) on the show front; plainer walls are plastered, with cut stone at corners, base and trim ([SIGEC: Palazzo Nicolaci, Marzamemi](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14957665)).
+- **Wall.** Squared limestone or calcarenite (soft shelly limestone) on the show front ([SIGEC: Sant'Eligio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14226547)); plainer walls are plastered, with cut stone at corners, base and trim ([SIGEC: Palazzo Nicolaci, Marzamemi](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14957665)).
 - **Balcony front.** Palazzo Nicolaci, Noto, has a large portal between two Ionic columns, one balcony over it and three smaller ones on each side, all on large brackets ([Wikipedia: Palazzo Nicolaci](https://en.wikipedia.org/wiki/Palazzo_Nicolaci_di_Villadorata)).
 - **Lava variant.** Dark basalt plinth, pilasters, corner stones and window frames against lime plaster ([SIGEC: Palazzo Puglisi Cosentino](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14047919)); the mortar of Catania's better lava walls holds red volcanic grit (*ghiara*) ([University of Catania, Asilo Sant'Agata](https://www.iris.unict.it/retrieve/dfe4d227-24aa-bb0a-e053-d805fe0a78d9/sustainability-08-00394.pdf)).
 
@@ -412,7 +412,7 @@ Late Baroque of the Val di Noto, *tardobarocco* in Italian; also called Sicilian
 - **Diamond-cut corner.** At Palazzo Beneventano a strip of faceted stones turns the corner, with carved heads above, and masks serve as keystones and brackets ([Enjoy Sicilia](https://www.enjoysicilia.it/en/ragusa-area/scicli/palazzo-beneventano-scicli/)). Leave its crest a blank shield.
 - **Rustication like cake icing.** Blocks carved with leaves, fish scales, sweets and shells ([Wikipedia: Sicilian Baroque](https://en.wikipedia.org/wiki/Sicilian_Baroque)).
 
-**Street furniture:** hard limestone paving, with asphalt stone (*pietra asfaltica*) also on Ragusa's list ([Ragusa plan rules](https://www2.comune.ragusa.it/amministrazione/attigenerali/ppe/_allegati/norme_attuazione.pdf)). Lamps and signs were not found for these towns.
+**Street furniture:** hard limestone paving, with asphalt stone (*pietra asfaltica*) also on the list in today's Ragusa plan ([Ragusa plan rules](https://www2.comune.ragusa.it/amministrazione/attigenerali/ppe/_allegati/norme_attuazione.pdf)). Lamps and signs were not found for these towns.
 
 #### 7. Typical proportions
 
@@ -422,7 +422,7 @@ Late Baroque of the Val di Noto, *tardobarocco* in Italian; also called Sicilian
 - **Balcony limits, today's Ragusa rule.** At most 1.00 m out, and at least 3.50 m above a pavement ([Ragusa plan rules](https://www2.comune.ragusa.it/amministrazione/attigenerali/ppe/_allegati/norme_attuazione.pdf)).
 - **Not found.** Roof pitch, and the storey height, window size and front length of any named palace.
 
-**Kit fit:** Real storeys were probably taller than 350 cm, but only indirect figures exist. One 19th-century house in Catania has a mezzanine 2.40 m above the main floor ([Catania Project](https://emidius.mi.ingv.it/GNDT2/Pubblicazioni/Faccioli/pdf9.pdf)); with a 20 cm floor and 2 m of headroom that storey is at least 460 cm (estimate: 240 + 20 + 200). Add a 450 cm storey piece. Seven balcony axes make a 28 m front at 400 cm a bay (estimate). Outer walls need 60 cm, not 40 cm.
+**Kit fit:** Real storeys were probably taller than 350 cm, but only indirect figures exist. One 19th-century house in Catania has a mezzanine 2.40 m above the main floor ([Catania Project](https://emidius.mi.ingv.it/GNDT2/Pubblicazioni/Faccioli/pdf9.pdf)); with a 20 cm floor and 2 m of headroom that storey is at least 460 cm (estimate: 240 + 20 + 200). Add a 450 cm storey piece, 10 cm under that estimate. Seven balcony axes make a 28 m front at 400 cm a bay (estimate). Outer walls need about 65 cm (the Catania average), not 40 cm.
 
 #### 8. Damaged and ruined look
 
@@ -498,7 +498,7 @@ Italian Art Nouveau, called *stile Liberty* or *stile floreale* ("floral style")
 
 #### 2. Regions and period
 
-- **Milan and Turin.** About 1900 to 1914; the named houses here were built between 1901 and 1906 ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196); [Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)).
+- **Milan and Turin.** About 1900 to 1914; the dated houses here were built between 1901 and 1906 ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196); [Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)).
 - **Palermo, the southern variant.** About 1889 to 1914 ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)). Its street blocks have the same parts in warmer colours; its turreted villas are a different, landmark outline.
 - **Elsewhere.** Pesaro's Villino Ruggeri, 1902–07, is a free-standing villa ([Arte Liberty: Villino Ruggeri](https://www.arteliberty.it/pesaro_villino_ruggeri_ing.html)).
 
@@ -518,7 +518,7 @@ Italian Art Nouveau, called *stile Liberty* or *stile floreale* ("floral style")
 
 - **Rough stone type, Milan.** Palazzo Castiglioni has a high *serizzo* stone base with heavy, rock-like rustication, lush stucco and iron, and tall narrow windows framed by putti; its single balcony sits off-centre ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196)).
 - **Tile type, Milan.** Casa Galimberti has a base of *ceppo gentile* (a pebbly conglomerate stone), walls clad in ceramic tiles, cement flowers and wrought iron ([Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393)).
-- **Bay-window type, Turin.** Shaped cement and an oriel with many-coloured glass ([Wikipedia: Casa Fenoglio-Lafleur](https://en.wikipedia.org/wiki/Casa_Fenoglio-Lafleur)). Ordinary Turin blocks were plastered or bare brick, with tall narrow windows, shutters and iron-railed balconies ([MuseoTorino, house types](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf)).
+- **Bay-window type, Turin.** Shaped cement and an oriel with many-coloured glass ([Wikipedia: Casa Fenoglio-Lafleur](https://en.wikipedia.org/wiki/Casa_Fenoglio-Lafleur)). Ordinary Turin blocks of the late 1800s were plastered or bare brick, with tall narrow windows, shutters and iron-railed balconies ([MuseoTorino, house types](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf)).
 - **Palermo type.** Grey stone base, red brick courses, plaster made to look like stone, painted friezes that imitate tiles ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)).
 
 **Palette:** in Palermo grey *Billiemi* stone, brick red, straw yellow, and ochre, yellow and red on blue panels ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)). For Milan and Turin, grey-brown stone, warm grey cement and dark iron (reading of the sources: no page names the colours).
@@ -538,7 +538,7 @@ Italian Art Nouveau, called *stile Liberty* or *stile floreale* ("floral style")
 - **Fronts.** Casa Galimberti 68 m long ([Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393)); Palazzo Utveggio 5 bays by 3 ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)); cheaper Turin houses 4 or 5 windows ([MuseoTorino, house types](https://www.museotorino.it/resources/pdf/books/151/files/assets/common/downloads/page0264.pdf)).
 - **Not found.** Storey heights, roof pitch, window sizes, bay widths and wall thickness of any named house.
 
-**Kit fit:** Turin's limit averages 3.67 m a storey (22 / 6, estimate), so 350 cm works for upper floors. A fair stack is one 500 cm ground floor and five floors of 340 cm (500 + 1,700 = 2,200, estimate; the 500 is an assumption). Rich Milan houses average 5.5 m a storey (22 / 4, estimate): use a 500 cm main-floor piece. Palazzo Utveggio becomes 5 × 3 kit bays.
+**Kit fit:** Turin's limit averages 3.67 m a storey (22 / 6, estimate), so 350 cm works for upper floors. A fair stack is one 500 cm ground floor and five floors of 340 cm (500 + 1,700 = 2,200, estimate; the 500 is an assumption). The one rich Milan house with a sourced height averages 5.5 m a storey (22 / 4, estimate): for that type use a 500 cm main-floor piece. Palazzo Utveggio becomes 5 × 3 kit bays.
 
 #### 8. Damaged and ruined look
 
@@ -572,14 +572,14 @@ Not documented online. Inference, for painting only: soot settles in deep relief
   - Maps: {{MAPS: Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin, Italy}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Casa Fenoglio-Lafleur Turin Liberty}}
-- **Palazzo Utveggio, via XX Settembre, Palermo (Sicily, Italy)**. The southern street block, 1901–03, with sourced bays and colours. Its second front is on via Siracusa ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)) or via Carducci ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
+- **Palazzo Utveggio, via XX Settembre, Palermo (Sicily, Italy)**. The southern street block, 1901–03, with sourced bays and colours. Its second front, three bays, is on via Siracusa by the study of the building itself ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)); the regional guide says via Carducci ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
   - Maps: {{MAPS: Palazzo Utveggio, via XX Settembre, Palermo, Italy}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Palazzo Utveggio Palermo Liberty Basile}}
 
 #### 12. Nano Banana 3 prompt
 
-> A street corner on via Malpighi, Milan, Italy, with a Liberty apartment house as it stood in the late 1930s, before wartime damage. Draw a tall, flat-topped corner block: a rough, pebbly stone base with shops, upper walls covered in painted ceramic tiles with flowers, cement garlands round tall narrow windows, curling wrought-iron balconies and a strong projecting cornice. Next door stands a grey stone palace with rock-like blocks at street level and putti round the windows. Add a glazed oriel with coloured glass, two large cement figures beside a carved wooden door, a cast-iron lamp post, a zinc-roofed kiosk, granite and reddish porphyry setts, tram rails and one overhead wire. Leave out post-war buildings, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> A street corner on via Malpighi, Milan, Italy, with a Liberty apartment house as it stood in the late 1930s, before wartime damage. Draw a tall, flat-topped corner block: a rough, pebbly stone base with shops, upper walls covered in painted ceramic tiles with flowers, cement garlands round tall narrow windows, curling wrought-iron balconies and a strong projecting cornice. Next door stands a grey stone palace with rock-like blocks at street level and putti round the windows. Add a glazed oriel with coloured glass, two large cement figures beside a carved wooden door, a cast-iron lamp post, a zinc-covered kiosk, granite and reddish porphyry setts, tram rails and one overhead wire. Leave out post-war buildings, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -649,7 +649,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 #### 6. Signature details
 
 - **Plain round arch.** Repeated without any moulding, in tiers.
-- **Deep square piers.** 120 cm wide and about 2 m deep at EUR ([Wikipedia: Palazzo della Civiltà Italiana](https://en.wikipedia.org/wiki/Palazzo_della_Civilt%C3%A0_Italiana)), so each opening is a dark, deep box.
+- **Deep, square-cut piers.** 120 cm wide and about 2 m deep at EUR ([Wikipedia: Palazzo della Civiltà Italiana](https://en.wikipedia.org/wiki/Palazzo_della_Civilt%C3%A0_Italiana)), so each opening is a dark, deep box.
 - **Tall stair window.** A single high cut in Bergamo's side wall ([Lombardia Beni Culturali: Bergamo post office](https://lombardiabeniculturali.it/architetture/schede-complete/7q030-00018)).
 - **Columns with statues.** Five on Bergamo's main front ([Lombardia Beni Culturali: Bergamo post office](https://lombardiabeniculturali.it/architetture/schede-complete/7q030-00018)).
 
@@ -663,11 +663,11 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 - **Stone slabs.** 150 × 90 cm on average and 5 cm thick on the EUR offices, 15 cm on pillars ([Bertolazzi, University of Padua](https://research.unipd.it/retrieve/e14fb26f-43a0-3de1-e053-1705fe0ac030/2018_MD_06_Bertolazzi.pdf)).
 - **Not found.** Window sizes, wall thickness, and arch sizes outside Brescia and EUR.
 
-**Kit fit:** Brescia averages 4.4 m a storey (57.25 / 13, estimate), so add a 450 cm storey piece. Two arch pieces cover the style: EUR's arches stand about 5.7 m apart (51.6 / 9) in tiers of about 8.3 m (50 / 6), and Brescia's at most about 7.5 m apart in tiers of about 8.8 m (2 × 4.4), all estimates. On the grid that is 600 cm and 800 cm wide, two to two and a half storeys high. Three slabs across and four up fill one 400 × 350 cm bay.
+**Kit fit:** Brescia averages 4.4 m a storey (57.25 / 13, estimate), so add a 450 cm storey piece. Two arch pieces cover the style: EUR's arches stand about 5.7 m apart (51.6 / 9) in tiers of at most about 8.3 m (50 / 6, base and top band included), and Brescia's at most about 7.5 m apart in tiers of about 8.8 m (2 × 4.4), all estimates. On the grid that is 600 cm and 800 cm wide, two to two and a half storeys high. Three slabs across and four up fill one 400 × 350 cm bay.
 
 #### 8. Damaged and ruined look
 
-- **Naples, 1943.** The post office survived Allied bombs, then a German dynamite attack; the destroyed parts were rebuilt ([Poste Italiane](https://www.posteitaliane.it/files/1476502928712/fabbrica-innovazione-de-palma.pdf)). The explosion was on 7 October 1943 ([Wikipedia: Naples post office](https://en.wikipedia.org/wiki/Palazzo_delle_Poste,_Naples)).
+- **Naples, 1943.** The post office survived Allied bombs, then a German dynamite attack; the destroyed parts were rebuilt ([Poste Italiane](https://www.posteitaliane.it/files/1476502928712/fabbrica-innovazione-de-palma.pdf)). The explosion, thought to come from timed mines, was on 7 October 1943 ([Wikipedia: Naples post office](https://en.wikipedia.org/wiki/Palazzo_delle_Poste,_Naples)).
 - **Under the stone.** Slabs on iron clamps over concrete and brick piers, with hollow brick filling the gaps at EUR ([Wikipedia: Palazzo della Civiltà Italiana](https://en.wikipedia.org/wiki/Palazzo_della_Civilt%C3%A0_Italiana)); solid brick in a concrete frame at Naples ([SIGEC: Naples post office](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14831831)).
 - **Loose slabs.** Milan's marble had to be fixed again in 2005–06 ([Lombardia Beni Culturali: Milan courthouse](https://lombardiabeniculturali.it/architetture/schede-complete/3m080-00054)). Inference: damage takes off whole rectangles and shows clamps, brick and grey concrete, while the arches stay up as an empty cage.
 
@@ -703,7 +703,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 #### 12. Nano Banana 3 prompt
 
-> The corner of Piazza della Vittoria in Brescia, Italy, as it stood in the late 1930s, before wartime damage. Draw a square red-brown brick tower of thirteen storeys with a flat terrace top, rising from a wider block whose lower floors open in tiers of large, plain round arches in pale stone, each arch two floors high, with deep square piers and dark shadow behind. Beside it runs a long marble-faced post office with tall plain openings and a sharp, straight roof edge. Add smooth relief panels left completely blank, a broad stone arcade, polished paving in two contrasting marbles, plain wall lamps and a row of posting slots framed in green marble. Leave out lettering, statues and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The corner of Piazza della Vittoria in Brescia, Italy, as it stood in the late 1930s, before wartime damage. Draw a square red-brown brick tower of thirteen storeys with a flat terrace top, rising from a wider block whose lower floors open in tiers of large, plain round arches in pale stone, each arch two floors high, with deep, square-cut piers and dark shadow behind. Beside it runs a long marble-faced post office with tall plain openings and a sharp, straight roof edge. Add smooth relief panels left completely blank, a broad stone arcade, polished paving in two contrasting marbles, plain wall lamps and a row of posting slots framed in green marble. Leave out lettering, statues and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -750,7 +750,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 #### 4. Silhouette and roof
 
 - **Low body, tall tower.** Sabaudia's tower stands beside the town hall, joined to it by a balcony ([Wikipedia: Sabaudia town hall](https://en.wikipedia.org/wiki/Sabaudia_Town_Hall)). Latina's rises from the middle of a two-storey range with a ground-floor portico and carries a glazed lantern ([Comune di Latina](https://www.comune.latina.it/wp-content/uploads/2018/12/ALL.01_RELAZIONE-STORICA-ESECUTIVO.pdf)).
-- **Curved accent.** Grosseto has an elliptical stair tower between two nearly equal wings ([Wikipedia: Grosseto post office](https://en.wikipedia.org/wiki/Palazzo_delle_Poste,_Grosseto)); Sabaudia's post office is two joined, streamlined bodies with an outside stair ([Regione Lazio](https://regione.lazio.it/sites/default/files/2021-03/Somm-prog-citta-fondazione-26-01-2017.pdf)).
+- **Curved accent.** Grosseto has an elliptical stair tower and two nearly equal wings ([Wikipedia: Grosseto post office](https://en.wikipedia.org/wiki/Palazzo_delle_Poste,_Grosseto)); Sabaudia's post office is two joined, streamlined bodies with an outside stair ([Regione Lazio](https://regione.lazio.it/sites/default/files/2021-03/Somm-prog-citta-fondazione-26-01-2017.pdf)).
 - **Clock tower.** Tall, beside brick walls, at Massa ([Basili, Costruire in Laterizio](https://flore.unifi.it/retrieve/b324d0e4-bc40-46c5-80a9-9a50d7935496/CIL_175-min.pdf)).
 - **Long station.** Florence is one low, level block with a projecting canopy ([OASE 101](https://oasejournal.nl/en/Downloads/5e6e53b0f9582b1879000003/OASE%20101%20-%2038%20La%20stazione%20di%20Firenze%20bellissima.pdf)).
 - **Roof.** Inference: flat throughout. No page states it, except for a metal-and-glass roof over Florence's concourse ([Wikipedia: Florence station](https://en.wikipedia.org/wiki/Firenze_Santa_Maria_Novella_railway_station)).
@@ -787,7 +787,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 - **Siena station.** Partly destroyed in the war and rebuilt unfaithfully ([Basili, Costruire in Laterizio](https://flore.unifi.it/retrieve/b324d0e4-bc40-46c5-80a9-9a50d7935496/CIL_175-min.pdf)): do not use it as a reference. Pistoia's post office was also almost completely changed ([Basili, Costruire in Laterizio](https://flore.unifi.it/retrieve/b324d0e4-bc40-46c5-80a9-9a50d7935496/CIL_175-min.pdf)).
 - **Latina.** A hotel on the town hall's square reopened in 1957 after rebuilding ([Regione Lazio](https://regione.lazio.it/sites/default/files/2021-03/Somm-prog-citta-fondazione-26-01-2017.pdf)), so the square is not all of 1932.
-- **Under the skin.** Concrete columns with solid brick between them and ribbed roof slabs at Forlì ([In_bo, Forlì](https://in-bo.unibo.it/article/download/3488/2848/8850)); travertine blocks more than 10 cm thick on Latina's tower ([Comune di Latina](https://www.comune.latina.it/wp-content/uploads/2018/12/ALL.01_RELAZIONE-STORICA-ESECUTIVO.pdf)). Inference: a hit wall shows grey frame, red brick and thick cream stone edges.
+- **Under the skin.** Concrete columns with solid brick between them and ribbed roof slabs at Forlì ([In_bo, Forlì](https://in-bo.unibo.it/article/download/3488/2848/8850)); travertine blocks, estimated at more than 10 cm thick, on Latina's tower ([Comune di Latina](https://www.comune.latina.it/wp-content/uploads/2018/12/ALL.01_RELAZIONE-STORICA-ESECUTIVO.pdf)). Inference: a hit wall shows grey frame, red brick and thick cream stone edges.
 
 #### 9. Weathering and vegetation
 
@@ -823,7 +823,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 #### 12. Nano Banana 3 prompt
 
-> The corner of the post office on Piazza Fratelli Rosselli in Grosseto, Italy, as it stood in the late 1930s, before wartime damage. Draw a broad, flat-topped building with a cream travertine main front and long side walls of red-brown brick with thin travertine bands: large arched windows at street level, small square windows above them, plain upright windows on top, and two very large three-part windows with half-round heads. An elliptical stair tower curves out between two wings. Behind it rises one bare, square stone tower with a single balcony and a blank clock face. Add a thin ground-floor portico, a big empty stone panel at a corner, a cast-iron lamp post, a wide pale square and young trees. Leave out lettering, cars and glass office blocks. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The corner of the post office on Piazza Fratelli Rosselli in Grosseto, Italy, as it stood in the late 1930s, before wartime damage. Draw a broad, flat-topped building with a cream travertine main front and long side walls of red-brown brick with thin travertine bands: large arched windows at street level, small square windows above them, plain upright windows on top, and two very large three-part windows with half-round heads. An elliptical stair tower curves out; two wings match. Behind it rises one bare, square stone tower with a single balcony and a blank clock face. Add a thin ground-floor portico, a big empty stone panel at a corner, a cast-iron lamp post, a wide pale square and young trees. Leave out lettering, cars and glass office blocks. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -879,7 +879,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 #### 5. Facade
 
 - **Star gables.** Eight-pointed terracotta ornaments sit on Crespi's shed fronts ([Crespi d'Adda booklet](https://crespidadda.it/wp-content/uploads/2024/08/Crespi-dAdda-La-storia-del-villaggio-operaio-Unesco.pdf)).
-- **Windows.** Segmental-arched at Fara ([Casazza thesis](https://www.politesi.polimi.it/retrieve/a81cb05a-16f2-616b-e053-1605fe0a889a/RELAZIONE%20FINALE%20TESI%20CASAZZA.pdf)); large pointed ones between battlements at Busto Arsizio ([Milanofree](https://www.milanofree.it/milano/turismo/museo-del-tessile-e-della-tradizione-industriale-di-busto-arsizio.html)).
+- **Windows.** Segmental-arched at Fara ([Casazza thesis](https://www.politesi.polimi.it/retrieve/a81cb05a-16f2-616b-e053-1605fe0a889a/RELAZIONE%20FINALE%20TESI%20CASAZZA.pdf)); large pointed ones, on a front with battlements, at Busto Arsizio ([Milanofree](https://www.milanofree.it/milano/turismo/museo-del-tessile-e-della-tradizione-industriale-di-busto-arsizio.html)).
 - **After 1900.** Gallarate's mills frame windows and doors in clean cement on bare brick, and their long walls form the street ([Fossa, Politecnico di Milano](https://re.public.polimi.it/retrieve/e0c31c0e-7850-4599-e053-1705fe0aef77/Fossa%20G%20%20saggio%20l%27industria%20fa%20bella%20la%20citt%c3%a0%20testo%20pagg%20228-245.pdf)).
 - **Workers' houses.** The north and south walls were blind, with painted false windows framed in brick ([Gasparoli](https://altralineaedizioni.it/wordpress/wp-content/uploads/2016/09/GASPAROLI-CRESPI-anteprima.pdf)). A terracotta band ran round them until the 1940s ([Isola Bergamasca](https://www.isolabergamasca.org/prodotto/case-operaie/?lang=en)), so keep it.
 
@@ -897,7 +897,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 - **Shed columns.** 2.50 to 3.00 m tall and 14 to 20 cm thick in Friuli ([Croatto and others 2018](https://www.research.unipd.it/retrieve/e14fb26b-514d-3de1-e053-1705fe0ac030/TEMA_01-2018_Croatto-Bertolazzi-Turrini.pdf)).
 - **Tooth width.** Friuli's timber shed roofs had "openings" of 4.50 to 7.50 m ([Croatto and others 2018](https://www.research.unipd.it/retrieve/e14fb26b-514d-3de1-e053-1705fe0ac030/TEMA_01-2018_Croatto-Bertolazzi-Turrini.pdf)), probably clear spans (doubtful figure, check).
-- **Turin grids.** 6.5 × 7.5 m and 7.5 × 13 m at the demolished Locati-Torretta works ([Pozzati 2019](https://iris.polito.it/retrieve/e384c431-a43a-d4b2-e053-9f05fe0a1d67/ART_LXXIII_2_pozzati.pdf)).
+- **Turin grids.** 6.5 × 7.5 m and 7.5 × 13 m at the demolished Locati-Torretta works ([Pozzati 2019](https://iris.polito.it/retrieve/e384c431-a43a-d4b2-e053-9f05fe0a1d67/ART_LXXIII_2_pozzati.pdf)); whether these halls had the sawtooth roof is not clear.
 - **Footprint.** 166 × 83 m at Fara ([Casazza thesis](https://www.politesi.polimi.it/retrieve/a81cb05a-16f2-616b-e053-1605fe0a889a/RELAZIONE%20FINALE%20TESI%20CASAZZA.pdf)).
 - **Chimney.** 70 m at Crespi ([Crespi d'Adda booklet](https://crespidadda.it/wp-content/uploads/2024/08/Crespi-dAdda-La-storia-del-villaggio-operaio-Unesco.pdf)).
 - **Not found.** Crespi's own shed span, height, wall thickness and window sizes.
@@ -978,7 +978,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 **Milanese *casa di ringhiera*.** A plain, dark-yellow street front hides a court ringed on every floor by narrow open galleries with iron railings ([Wikipedia: Casa di ringhiera](https://en.wikipedia.org/wiki/Casa_di_ringhiera)); Ripa di Porta Ticinese 83 has five storeys and a single-slope timber roof ([Lombardia Beni Culturali: Ripa di Porta Ticinese 83](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00988)). One flat of the 1920s has ceilings of about 310 cm ([Cose di Casa](https://www.cosedicasa.com/case/bilocale/bilocale-mini-45-mq-rinnovati-in-giallo-e-blu-97590)). It has no slot because Run 3's Budapest gallery house (HU-1) already covers the gallery court.
 
-**Umbertine block and *galleria*.** Milan's Galleria is a cross of glass vaults, 14.50 m wide and 32 m high, with a dome 47 m up ([Lombardia Beni Culturali: Galleria](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00142)); bombs in August 1943 nearly destroyed the glass roof ([Gasparoli on the Galleria](https://re.public.polimi.it/bitstream/11311/1071909/1/imp%20Gasparoli_BOZZA03.pdf)). Rome's plaster blocks of the same decades reached 24 m and seven storeys by the rules of 1907–09 ([beim Graben 2008](https://ediss.sub.uni-hamburg.de/bitstream/ediss/2095/1/Dissertation_beimGraben.pdf)). The galleria is close to one building, and the street block has no look that Run 1's FR-4 and Run 2's AT-1 lack.
+**Umbertine block and *galleria*.** Milan's Galleria is a cross of glass vaults, 14.50 m wide and 32 m high, with a dome 47 m up ([Lombardia Beni Culturali: Galleria](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00142)); bombs in August 1943 nearly destroyed the glass roof ([Gasparoli on the Galleria](https://re.public.polimi.it/bitstream/11311/1071909/1/imp%20Gasparoli_BOZZA03.pdf)). Rome's rules of 1907–09 allowed blocks of 24 m and seven storeys ([beim Graben 2008](https://ediss.sub.uni-hamburg.de/bitstream/ediss/2095/1/Dissertation_beimGraben.pdf)); the rules of 1873 and 1887, under which most of its plaster blocks were built, were not found. The galleria is close to one building, and the street block has no look that Run 1's FR-4 and Run 2's AT-1 lack.
 
 **Lombard terracotta palace (*architettura in cotto*).** Low, broad palaces of 1376 to 1494 carry moulded terracotta bands, roundels and arched windows: Palazzo Fodri in Cremona ([Lombardia Beni Culturali: Palazzo Fodri](https://lombardiabeniculturali.it/architetture/schede-complete/CR080-00007)) and Palazzo dei Diversi in Pavia ([Lombardia Beni Culturali: Palazzo dei Diversi](https://lombardiabeniculturali.it/architetture/schede-complete/PV240-00066)). Vigevano's painted Piazza Ducale measures 134 × 48 m on 84 columns ([Lombardia Beni Culturali: Piazza Ducale](https://lombardiabeniculturali.it/architetture/schede-complete/PV230-00228)). It has no slot because no storey height or roof was found.
 
@@ -1006,7 +1006,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 **Quartiere Coppedè, Rome.** Fantasy palaces and villas of 1915–27 by Gino Coppedè, entered under a decorated arch with a large iron chandelier ([Turismo Roma: Coppedè](https://turismoroma.it/it/luoghi/il-quartiere-copped%C3%A8)). It has no slot because it is one quarter by one designer; the arch is a good single landmark.
 
-**Seaside holiday colonies (*colonie*).** Marina di Massa's Torre Fiat of 1933 is a white spiral of 17 storeys, 52 m high ([Museo Galileo: Torre Fiat](https://brunelleschi.imss.fi.it/itineraries/place/ColoniaMarinaEdoardoAgnelliTorreFIAT.html)); Cattolica's Le Navi of 1934 looks like a fleet of ships, but most of its pavilions were demolished in the 1960s ([University of Florence: Le Navi](https://flore.unifi.it/bitstream/2158/799280/1/2012.SR.LE%20NAVI.PdF)). They have no slot because they are a building type and come close to white-box modernism.
+**Seaside holiday colonies (*colonie*).** Marina di Massa's Torre Fiat of 1933 is a white spiral of 17 storeys, 52 m high ([Museo Galileo: Torre Fiat](https://brunelleschi.imss.fi.it/itineraries/place/ColoniaMarinaEdoardoAgnelliTorreFIAT.html)); Cattolica's Le Navi of 1934 looks like a fleet of ships, but about six and a half of its pavilions were demolished in the early 1960s ([University of Florence: Le Navi](https://flore.unifi.it/bitstream/2158/799280/1/2012.SR.LE%20NAVI.PdF)). They have no slot because they are a building type and come close to white-box modernism.
 
 **Milanese *Novecento* block.** Ca' Brutta on via Moscova, 1919–23, is six floors in three bands, travertine, cement and marble plaster, with an arch over a private street ([Lombardia Beni Culturali: Ca' Brutta](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00303)). It has no slot because only this one building was opened.
 
@@ -1019,7 +1019,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 - **Burano's colours in the 1930s (IT-2).** Look for dated postcards and ask Venice's civic museums.
 - **Portico sizes in Treviso, Padua, Bassano and Conegliano, and anything measured in Trento (IT-3).** Measure on the street, or ask the municipal planning offices.
 - **Bologna's storeys above the portico and roof pitch (IT-3).** The "Misure" appendix of the Tamerlani thesis, in a browser.
-- **Storey heights, window sizes, roof pitch and lava-town plaster colours (IT-4).** Ragusa's repair project for Palazzo Cosentini, on the city's website, opens only in a browser.
+- **Storey heights, window sizes, roof pitch and lava-town plaster colours (IT-4).** Ragusa's repair project for Palazzo Cosentini, on the city's website, may open in a browser.
 - **Liberty storey heights, window spacing and stone colours (IT-5).** Permit drawings in the city archives of Turin and Milan, and the plates of *Edilizia Moderna* 1905 and 1910, in a browser.
 - **War damage to named Liberty houses in 1943 (IT-5).** Milan's and Turin's photographic archives.
 - **Brescia's post office, and arch sizes in Genoa and Bergamo (IT-6).** Ask Brescia's city archive, and a stone supplier for samples of Valle Strona marble and Baveno diorite; the drawings in the *Disegnarecon* paper on Genoa have a scale. Bolzano, Trieste and Livorno were not reached.

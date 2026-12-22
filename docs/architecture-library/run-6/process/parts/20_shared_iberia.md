@@ -143,7 +143,7 @@ Anonymous local builders; marks they left date some of Extremadura's chimneys ([
 
 #### 3. Building types
 
-- **Jerez quarter.** Ageing hall, wine shop (*tabanco*), cooperage yard and offices ([Madrid thesis on bodegas](https://oa.upm.es/80938/1/EDUARDO_GALAN_NAVIA_OSORIO_01.pdf)). The halls stand in ordinary streets of the old town beside patio houses ([Jerez catalogue, sector 4](https://www.jerez.es/fileadmin/pgou_casco_historico/FICHAS/SECTOR%204.pdf)); for those houses see this run's ES-5.
+- **Jerez quarter.** Ageing hall, wine shop (*tabanco*), cooperage yard and offices. The halls stand in ordinary streets of the old town beside patio houses ([Jerez catalogue, sector 4](https://www.jerez.es/fileadmin/pgou_casco_historico/FICHAS/SECTOR%204.pdf)); for those houses see this run's ES-5.
 - **Gaia compound.** One lodge can be a district block: Graham's has a plot of about 11,500 m² ([Architizer: Graham's 1890 lodge](https://architizer.com/projects/grahams-1890-port-wine-lodge)).
 
 #### 4. Silhouette and roof

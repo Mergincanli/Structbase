@@ -1,0 +1,36 @@
+PT-1 | Rua da Conceição 75, Lisbon
+PT-1 | Rua do Ouro 60, Lisbon
+PT-1 | Rua de São Nicolau 110, Lisbon
+PT-1 | Block on Praça Marquês de Pombal, Vila Real de Santo António
+PT-2 | Rua Alexandre Herculano 169, Porto
+PT-2 | Rua das Fontainhas 191, Porto
+PT-2 | Casa Manuel Espregueira e Oliveira, Rua Manuel Espregueira 190, Viana do Castelo
+PT-2 | Rua do Almada 255, Porto
+PT-3 | Avenida Almirante Reis 2, Lisbon
+PT-3 | Viúva Lamego ceramic works, Largo do Intendente 25, Lisbon
+PT-3 | Edifício do Ferreira das Tabuletas, Rua da Trindade 28–34, Lisbon
+PT-4 | Casa Pires, Rua Teófilo Braga 19–23, Olhão
+PT-4 | Rua dos Micanos 26, Olhão
+PT-4 | Casa Artística, Rua das Lavadeiras 46–50, Olhão
+PT-4 | Rua Nova Grande, Tavira
+PT-5 | Casa do Major Pessoa, Rua Barbosa de Magalhães 9–11, Aveiro
+PT-5 | Edifício da Cooperativa Agrícola, Rua João Mendonça 5–7, Aveiro
+PT-5 | Vila Africana, Rua Vasco da Gama 135, Ílhavo
+PT-5 | Casa de Francisco Maria de Oliveira Simões, Largo da Igreja 4, Salreu, Estarreja
+PT-6 | Hotel Vitória, Avenida da Liberdade 170, Lisbon
+PT-6 | Garagem do Comércio do Porto, Praça Dona Filipa de Lencastre, Porto
+PT-6 | Algarve Exportador cannery, factory no. 6, Matosinhos
+PT-6 | Casa Belo-Ar, Rua Afonso de Albuquerque 3, Estoril
+PT-7 | Central Tejo, Belém, Lisbon
+PT-7 | A Napolitana, Rua Maria Luísa Holstein, Lisbon
+PT-7 | Former Massarelos power station, Alameda de Basílio Teles 51, Porto
+PT-7 | Former Jerónimo Pereira Campos works, Cais da Fonte Nova, Aveiro
+ESPT-1 | Rua Egas Moniz 5–9, Évora
+ESPT-1 | Rua da Barbacã 23, Serpa
+ESPT-1 | Calle Torre, Jerez de los Caballeros
+ESPT-1 | Calle Bóvedas 9, Arcos de la Frontera
+ESPT-2 | San Patricio, Calle Santísimo Cristo de la Defensión 3, Jerez de la Frontera
+ESPT-2 | Bodega La Arboledilla, Sanlúcar de Barrameda
+ESPT-2 | Graham's 1890 Lodge, Rua Rei Ramiro, Vila Nova de Gaia
+ESPT-2 | Sandeman, Largo Miguel Bombarda 3, Vila Nova de Gaia
+SP-4 | Puente de Vizcaya, Portugalete

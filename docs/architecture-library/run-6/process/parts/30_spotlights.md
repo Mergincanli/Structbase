@@ -22,7 +22,7 @@ Four places or one-off building forms that no other kit in this run covers, each
 
 - **Italy.** Apulia, in Alberobello and the Itria valley. The town trulli that survive date from the 18th to the 20th century ([Wikipedia: Trullo](https://en.wikipedia.org/wiki/Trullo)).
 - **Still built between the wars.** The trullo-shaped church of Sant'Antonio in Alberobello went up in 1926–27 ([Wikivoyage: Alberobello](https://it.wikivoyage.org/wiki/Alberobello)).
-- **Protected early.** The Monti quarter became a national monument in 1928, so by the late 1930s it was already a protected town ([ICOMOS evaluation 787](https://whc.unesco.org/document/154272)).
+- **Protected early.** The Monti quarter became a national monument in 1928 ([ICOMOS evaluation 787](https://whc.unesco.org/document/154272)), or already in 1909 or 1910 ([Wikivoyage: Alberobello](https://it.wikivoyage.org/wiki/Alberobello)), so by the late 1930s it was a protected town.
 
 #### 3. Building types
 
@@ -37,7 +37,7 @@ Four places or one-off building forms that no other kit in this run covers, each
 
 #### 5. Facade
 
-- **Walls.** Limewashed limestone with one doorway and few small windows ([ICOMOS evaluation 787](https://whc.unesco.org/document/154272)), leaning in by 3–5 % ([Wikipedia: Trullo](https://en.wikipedia.org/wiki/Trullo)).
+- **Walls.** Limewashed limestone with few small windows ([ICOMOS evaluation 787](https://whc.unesco.org/document/154272)) and one doorway, leaning in by 3–5 % ([Wikipedia: Trullo](https://en.wikipedia.org/wiki/Trullo)).
 - **Second front.** The newer part of Casa Pezzolla has a tall, narrow two-storey front under a triangular pediment, before the cones ([Italia.it: Casa Pezzolla](https://www.italia.it/it/puglia/alberobello/musei/museo-del-territorio-casa-dottor-giacomo-giuseppe-pezzolla)).
 
 **Palette:** lime white, bare grey limestone, moss and lichen tones ([ICOMOS evaluation 787](https://whc.unesco.org/document/154272)).
@@ -135,7 +135,7 @@ Anonymous masons; the pinnacle was often the mason's signature ([Wikipedia: Trul
 #### 6. Signature details
 
 - **Sea creatures.** Dolphins on the colonnade piers and ribbon-like reptiles along the frame at Mondello ([Sessa: *Vocazione ludica*](https://iris.unipa.it/bitstream/10447/55336/2/SESSA%20VOCAZIONE%20LUDICA.pdf)).
-- **Scale tiles.** Viareggio's domes are tiled like fish scales ([Catalogo generale ICCD15487508](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15487508)), over green ceramic balusters ([Turismo Lucca: Gran Caffè Margherita](https://wwwold.turismo.lucca.it/en/gran-caffe-margherita)).
+- **Scale tiles.** Viareggio's domes are tiled like fish scales ([Catalogo generale ICCD15487508](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15487508)), with green ceramic balusters on the terrace ([Turismo Lucca: Gran Caffè Margherita](https://wwwold.turismo.lucca.it/en/gran-caffe-margherita)).
 
 **Street furniture:** light-blue name signs at the foot of the Viareggio domes ([Catalogo generale ICCD15487508](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15487508)); lamps and benches are not documented online.
 
@@ -144,7 +144,7 @@ Anonymous masons; the pinnacle was often the mason's signature ([Wikipedia: Trul
 - **Royal pavilion.** About 24 × 13.5 m and 8.6 m high, two storeys over a service basement ([UPM thesis: royal bathing pavilions](https://oa.upm.es/91196/2/TFG_ALBA_C_A.pdf)).
 - **Mondello.** 173 piers of mixed size ([University of Palermo: survey introduction](https://iris.unipa.it/bitstream/10447/238572/1/introduzione%20stabilimento.pdf)).
 
-**Kit fit:** the royal pavilion is 6 × 3½ bays (estimate: 24 and 13.5 ÷ 4) with storeys of up to 430 cm (estimate: 8.6 ÷ 2), so add a 430 cm storey variant. The Bagno Amedeo front fits five 400 cm bays (estimate).
+**Kit fit:** the royal pavilion is 6 × about 3.4 bays (estimate: 24 and 13.5 ÷ 4) with storeys of up to 430 cm (estimate: 8.6 ÷ 2), so add a 430 cm storey variant. The Bagno Amedeo front fits five 400 cm bays (estimate).
 
 #### 8. Damaged and ruined look
 
@@ -244,7 +244,7 @@ Not documented online. Salt air would rust and split thin concrete, while glazed
 
 #### 8. Damaged and ruined look
 
-- **Shaken apart.** At Grosotto, turbine vibration and the thrust of the pipes cracked the transformer house; its two top storeys came down and the roof became flat ([Politecnico di Milano: *I luoghi dell'acqua*](https://re.public.polimi.it/retrieve/handle/11311/1051478/279363/I%20luoghi%20dell%27acqua.pdf)).
+- **Shaken apart.** At Grosotto, turbine vibration and the thrust of the pipes cracked the transformer house; its two top storeys were taken down and the roof became flat ([Politecnico di Milano: *I luoghi dell'acqua*](https://re.public.polimi.it/retrieve/handle/11311/1051478/279363/I%20luoghi%20dell%27acqua.pdf)).
 - **Broken skin.** Lost cladding at Taccani would show grey concrete (estimate). No war damage was found.
 
 #### 9. Weathering and vegetation
@@ -274,7 +274,7 @@ Taccani was in fair condition in 1993 ([Lombardia Beni Culturali MI100-09081](ht
 
 #### 12. Nano Banana 3 prompt
 
-> The Taccani hydroelectric station at Trezzo sull'Adda, Lombardy, as it stood in the late 1930s, before wartime damage. Draw a long, low river palace clad in rough buff conglomerate stone, with a taller central body, a long left wing of repeating tall windows and a shorter right wing, so the front is lopsided. Add battlements along the skyline, narrow slits, half-moon lunettes, string courses, gargoyle spouts beside buttresses and wrought-iron window frames. In front, a stone basin and a long weir; above and behind, a ruined medieval castle. Leave out modern pylons, cars and visitor signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> The Taccani hydroelectric station at Trezzo sull'Adda, Lombardy, as it stood in the late 1930s, before the war. Draw a long, low river palace clad in rough buff conglomerate stone, with a taller central body, a long left wing of repeating tall windows and a shorter right wing, so the front is lopsided. Add battlements along the skyline, narrow slits, half-moon lunettes, string courses, gargoyle spouts beside buttresses and wrought-iron window frames. In front, a stone basin and a long weir; above and behind, a ruined medieval castle. Leave out modern pylons, cars and visitor signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 
@@ -322,7 +322,7 @@ Taccani was in fair condition in 1993 ([Lombardia Beni Culturali MI100-09081](ht
 
 #### 6. Signature details
 
-- **Gondola.** It carried about 200 people with animals and wagons ([Aguiló: Fabrikart](https://ojs.ehu.eus/index.php/Fabrikart/article/view/2692/2278)), had a driving cabin on board until 1945 ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)) and stops level with the quays ([Basque Government: Vizcaya Bridge](https://www.euskadi.eus/puente-colgante-de-bizkaia/patrimonio-mundial-euskadi/web01-a1donjak/es)).
+- **Gondola.** It was designed for about 200 people with animals and wagons ([Aguiló: Fabrikart](https://ojs.ehu.eus/index.php/Fabrikart/article/view/2692/2278)), had a driving cabin on board until 1945 ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)) and stops level with the quays ([Basque Government: Vizcaya Bridge](https://www.euskadi.eus/puente-colgante-de-bizkaia/patrimonio-mundial-euskadi/web01-a1donjak/es)).
 - **Lattice corbels.** "Capitals" on the towers spread the load of the beam ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)).
 
 **Street furniture:** Not documented online for this style.
@@ -333,7 +333,7 @@ Taccani was in fair condition in 1993 ([Lombardia Beni Culturali MI100-09081](ht
 - **Length.** A beam of 160 m ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)) or a span of 164 m ([Aguiló: Fabrikart](https://ojs.ehu.eus/index.php/Fabrikart/article/view/2692/2278)).
 - **Hangers.** 70 steel hangers carry the beam ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)).
 
-**Kit fit:** 40 beam pieces of 400 cm (estimate: 160 ÷ 4), each about 200 cm deep, with one hanger pair per bay (estimate). Towers are about 17½ kit storeys (estimate: 61 ÷ 3.5) and the beam sits 13 storeys up (estimate: 45 ÷ 3.5).
+**Kit fit:** 40 beam pieces of 400 cm (estimate: 160 ÷ 4), each about 200 cm deep, with a hanger pair about every 4.6 m if evenly spaced, so not quite one per bay (estimate: 70 hangers in two rows, 160 ÷ 35). Towers are about 17½ kit storeys (estimate: 61 ÷ 3.5) and the beam sits 13 storeys up (estimate: 45 ÷ 3.5).
 
 #### 8. Damaged and ruined look
 
