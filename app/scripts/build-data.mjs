@@ -346,6 +346,7 @@ for (const iso of covered) { // a country that runs off the plate, such as Russi
   const c = map.countries[iso], at = townList.filter((t) => t[3] === iso);
   if (c.box[2] <= map.width) continue;
   c.box[2] = Math.max(map.width, ...at.map((t) => Math.ceil(t[1]) + 60));
+  c.box[1] = Math.max(c.box[1], Math.min(...at.map((t) => Math.floor(t[2]) - 60))); // else Russia's Arctic islands shrink the whole of Europe
   c.centre = [1, 2].map((axis) => Math.round(at.reduce((sum, t) => sum + t[axis], 0) / at.length));
 }
 const label = (iso) => { const at = regionsConfig.countries[iso]?.label; return at ? project(at) : map.countries[iso].centre; };

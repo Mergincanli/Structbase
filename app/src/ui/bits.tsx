@@ -7,7 +7,7 @@ import { board, togglePin, toast } from '../store';
 import { CategoryIcon, Icon, KitIcon, StarIcon } from './icons';
 
 /** A Commons photo that never shows a broken frame: it retries once, then gives way to the drawing. */
-export function CommonsPhoto({ photo, alt, width, sizes, eager, onFail }: { photo: Photo; alt: string; width: number; sizes?: string; eager?: boolean; onFail?: () => void }) {
+export function CommonsPhoto({ photo, alt, width, sizes, eager, onShow, onFail }: { photo: Photo; alt: string; width: number; sizes?: string; eager?: boolean; onShow?: () => void; onFail?: () => void }) {
   const [tries, setTries] = useState(0);
   const [shown, setShown] = useState(false);
   const timer = useRef(0);
@@ -26,7 +26,7 @@ export function CommonsPhoto({ photo, alt, width, sizes, eager, onFail }: { phot
       loading={eager ? 'eager' : 'lazy'}
       decoding="async"
       referrerpolicy="no-referrer-when-downgrade"
-      onLoad={() => setShown(true)}
+      onLoad={() => { setShown(true); onShow?.(); }}
       onError={() => {
         if (tries) { setTries(2); onFail?.(); return; }
         timer.current = window.setTimeout(() => setTries(1), 1800 + Math.random() * 1500);
