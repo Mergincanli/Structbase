@@ -1,0 +1,14 @@
+{
+  "about": "When a style older than the year 1000 was built: [first year, last year], years before Christ negative. The build reads later years from the research text itself. Keys are run:code. Rounded; the style's own page has the details.",
+  "built": {
+    "6:IT-9": [-1900, -750],
+    "6:IT-10": [-900, -27],
+    "6:IT-11": [-550, -400],
+    "6:IT-12": [-300, 300],
+    "6:IT-13": [-100, 200],
+    "6:IT-14": [-100, 500],
+    "6:IT-15": [-200, 200],
+    "6:IT-16": [320, 600],
+    "6:IT-17": [425, 1200]
+  }
+}

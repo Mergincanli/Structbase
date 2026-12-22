@@ -1,5 +1,6 @@
 import type { Card, Detail, Index, Prompts } from '../data';
 import { href } from '../router';
+import { yearsText } from '../years';
 import { PROMPTS, promptText } from '../entry/prompts';
 
 export interface Pinned { card: Card; detail: Detail; prompts?: Prompts }
@@ -8,7 +9,7 @@ export interface ExportOptions { title: string; prompts: boolean; preamble: bool
 
 export const points = (d: Detail, ...keys: string[]) =>
   d.sections.filter((s) => keys.includes(s.key)).flatMap((s) => s.list).map((c) => (c.l ? { lead: c.l, text: c.b } : { text: c.b }));
-export const builtText = (c: Card, index: Index) => (c.years ? (c.years[0] === c.years[1] ? `${c.years[0]}` : `${c.years[0]}–${c.years[1]}`) : c.eras.map((e) => index.eras[e]).join(', '));
+export const builtText = (c: Card, index: Index) => (c.years ? yearsText(c.years) : c.eras.map((e) => index.eras[e]).join(', '));
 export const placeText = (c: Card, index: Index) => c.iso.map((i) => index.countries[i]).join(', ');
 export const furnitureOf = (d: Detail) => d.furniture?.b ?? points(d, 'furniture').map((p) => (p.lead ? `${p.lead}: ${p.text}` : p.text));
 const paletteOf = (d: Detail) => d.palette.list ?? d.palette.seasons?.flatMap((s) => s.list.map((x) => ({ ...x, n: `${x.n} (${s.season})` }))) ?? [];

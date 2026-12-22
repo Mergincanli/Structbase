@@ -35,6 +35,7 @@ const regionsConfig = config('regions.json');
 const { leads, never } = config('photos.json');
 const drawings = config('drawings.json');
 const unsaid = config('unsaid.json');
+const olderThan1000 = config('years.json').built;
 const photoFile = join(APP, 'data', 'photos.json');
 const photos = existsSync(photoFile) ? JSON.parse(readFileSync(photoFile, 'utf8')) : {};
 
@@ -325,7 +326,7 @@ const cards = rows.map((r) => {
   if (best) photoCount++;
   const category = r.village ? 'village' : CATEGORIES.find((c) => c.match?.test(r.row.category))?.key;
   if (!category) throw new Error(`${r.key}: unknown category "${r.row.category}"`);
-  const years = r.village ? null : styleYears(r.row);
+  const years = r.village ? null : olderThan1000[r.key] ?? styleYears(r.row);
   const first = d.sections.find((s) => s.tab === 'look')?.list[0];
   const kitText = r.village ? blocks(r.row.f08_proportions).filter((b) => /kit/i.test(b.lead)).map((b) => plain(b.text)).join(' ') : plain(r.row.real_storey_vs_350cm);
   const colours = d.palette.list ?? d.palette.seasons[0]?.list ?? [];
