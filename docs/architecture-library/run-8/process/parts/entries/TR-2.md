@@ -1,8 +1,8 @@
-<!-- row: | TR-2 | Istanbul national-style office block | Expressive 1870–1939 | Tall, tight stone or rendered block: arched base, bay on consoles, tile panels, very deep eaves, sometimes a corner dome or tower | Upper floors fit (about 350 cm); ground floor is 480 to 500 cm, or about 840 cm with mezzanine | High | -->
+<!-- row: | TR-2 | Istanbul national-style office block | Expressive 1870–1939 | Tall, tight stone or rendered block: arched base, bay on consoles, tile panels, deep eaves, sometimes a corner dome or tower | Upper floors fit (about 350 cm, estimate); ground floor 480 to 500 cm (estimate), or about 840 cm at the First Vakıf Han, probably with its mezzanine | High | -->
 ### TR-2 · Istanbul national-style office block (*han*)
 
 **Category:** Expressive 1870–1939
-**At a glance:** A tall office block in a narrow business street, with a high arched base, a bay on consoles, turquoise and blue tile and very deep eaves; big corner blocks add a dome or tower.
+**At a glance:** A tall office block in a narrow business street, with a high arched base, a bay on consoles, turquoise and blue tile and deep eaves; some corner blocks add a dome or tower.
 
 #### 1. Name and local term
 - **Turkish terms.** *Han* here means a block of offices, not a caravan inn. The movement is called *I. Ulusal Mimarlık Akımı*, First National architecture ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
@@ -18,14 +18,14 @@
 - **Civic relatives.** The Grand Post Office and the land registry (*Defter-i Hakani*), four storeys each ([Erdoğan & Eynallı, Architect Vedat Tek](https://acikerisim.fsm.edu.tr/bitstreams/33b8f4d2-be66-4cc4-b7e0-d24e31e9a8e0/download)).
 
 #### 4. Silhouette and roof
-- **Outline A, narrow han.** Muradiye Han has a ground floor and five upper floors. Zinc-clad timber eaves crown the fourth upper floor; the fifth stands above them. The first roof was a flat terrace with a hipped roof on the lift shaft; the tiled slope is later ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)).
+- **Outline A, narrow han.** When surveyed, Muradiye Han had a ground floor and five upper floors. Zinc-clad timber eaves crown the fourth upper floor; the fifth stands above them. The first roof was a flat terrace with a hipped roof on the lift shaft; the tiled slope is later ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)). One storey was also added later, and the text read does not say which. The fifth is the likely one, since it stands above the eaves on thinner walls, but that is an estimate.
 - **Outline B, corner han.** The Fourth Vakıf Han has six floors above a basement, a hipped roof on steel trusses, and domes on its top-floor corners ([Şuta & Zencirkıran 2024, 4th Vakıf Han](https://dergipark.org.tr/en/download/article-file/3799938)). Tütün Han has a taller corner tower with a lead-covered, dome-like roof ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
 - **Pitch and eaves (*saçak*).** The First Vakıf Han's hipped concrete roof slopes at about 45%, or about 24 degrees; a wide eaves band on steel brackets runs round every front ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)). No source gives its depth.
 - **Original height.** Before additions, four storeys at Tütün Han and five at Ankara Han ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
 
 #### 5. Facade
 - **Stone skin.** Limestone (*küfeki*) over brick on the First Vakıf Han ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)); cut stone in front and plain brick behind on the Fourth ([Şuta & Zencirkıran 2024, 4th Vakıf Han](https://dergipark.org.tr/en/download/article-file/3799938)).
-- **Rendered skin.** Muradiye Han has a marble-faced ground floor and render above with string courses; when surveyed the render was painted yellow and the marble white ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)).
+- **Rendered skin.** Muradiye Han has a marble-faced ground floor and render above with string courses; when surveyed the render was painted yellow and the marble white ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)). The original paint colour is not given.
 - **Ground floor.** Three flattened arches at Muradiye Han ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)); five pointed arches at the Ottoman Insurance han; a wide goods door at Ankara Han ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
 - **Colours today.** Photographs show pale grey-beige stone on the Fourth Vakıf Han ([Commons: Istanbul 4th Vakıf Han, Istanbul](https://commons.wikimedia.org/wiki/Category:Istanbul_4th_Vak%C4%B1f_Han,_Istanbul)), cream stone with red-and-white shop arches on Liman Han ([Commons: Liman Han, Hobyar](https://commons.wikimedia.org/wiki/Category:Liman_Han,_Hobyar)), and blue-grey render with white trim on the Third Vakıf Han ([Commons: Üçüncü Vakıf Han](https://commons.wikimedia.org/wiki/Category:%C3%9C%C3%A7%C3%BCnc%C3%BC_Vak%C4%B1f_Han)).
 
@@ -33,7 +33,7 @@
 
 #### 6. Signature details
 - **Tile (*çini*) panels.** Muradiye Han has small square tiles in dark blue, turquoise and yellow at street level, and turquoise panels between the bay windows. Its lettered panel on the fourth floor should become a blank one ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)). Tütün Han's panels are blue and white ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
-- **Bay on consoles (*cumba*).** One central bay with cut corners at Muradiye Han, starting at the first upper floor ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)); two bays on each front of the First Vakıf Han ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)).
+- **Bay on consoles (*cumba*).** One central bay with cut corners at Muradiye Han, starting at the first upper floor ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)); two bays on each street front of the First Vakıf Han ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)).
 - **Stalactite capitals (*mukarnas*).** On the pilasters of Ankara Han. Copper-clad bosses (*kabara*) stud Tütün Han, which also carries Art Nouveau garlands, so mixed ornament is right ([Aktemur & Arslan, First National style in Karaköy](https://dergipark.org.tr/en/download/article-file/28492)).
 
 **Street furniture:** Gas lamps (3,238 in the old city and 1,988 in Beyoğlu in 1912), probably still in side streets in the early 1920s; single strong electric lamps at Sirkeci from 1924; no overhead tram wire before 11 February 1914 ([History of Istanbul, electric lighting](https://istanbultarihi.ist/assets/uploads/pdf/istanbulun-aydinlatilmasinda-elektrik-donemi-357.pdf)); trams in dark red and lead grey by a decision of 1912, later red and green ([Arısal 2022, trams by class 1920–30](https://openaccess.marmara.edu.tr/bitstreams/8bf116aa-4479-495d-a87d-f022c0305951/download)).
@@ -41,24 +41,24 @@
 #### 7. Typical proportions
 Muradiye Han has the fullest figures, so it is the kit model ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)):
 
-| Element | Muradiye Han, 1914 |
+| Element | Muradiye Han (1914), as surveyed for the thesis of 2007 |
 |---|---|
 | Clear ceiling, ground floor | 4.50 m; 4.74 m in one shop |
 | Clear ceiling, floors 1 to 5 | 3.18 to 3.20 m |
 | Windows | 95 to 175 cm wide, 196 to 210 cm high; side windows on the front 190 cm wide |
 | Bay glazing | 125 cm in front, 50 cm on each slanted side |
 | One room | 378 × 406 cm |
-| Outer walls | front 75 cm at street level with its marble; floors 1 to 4 36 cm |
+| Outer walls | front 75 cm at street level with its marble; floors 1 to 4 36 cm; floor 5 25 cm |
 
 - **First Vakıf Han.** Footprint about 22 × 20 m, ground floor about 8.40 m high (probably with its mezzanine), bays 0.90 m deep ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)).
 - **Fourth Vakıf Han.** Load-bearing walls of 70 cm ([Şuta & Zencirkıran 2024, 4th Vakıf Han](https://dergipark.org.tr/en/download/article-file/3799938)).
 
-**Kit fit:** Upper floors fit the 350 cm storey (estimate: 3.20 m clear height + about 0.30 m of floor, a thickness worked out from [a measured house in Yeşilköy](https://polen.itu.edu.tr/bitstream/11527/4322/1/8827.pdf), = 3.50 m). The ground floor needs a 480 to 500 cm variant (4.50 to 4.74 + 0.30 = 4.80 to 5.04 m). Eaves then stand near 18.8 m (4.80 + 4 × 3.50). One room matches one 400 cm bay. The 40 cm wall is close to the real 36 cm; add a 75 cm base.
+**Kit fit:** Upper floors fit the 350 cm storey (estimate: 3.20 m clear height + about 0.30 m of floor, a thickness worked out from [a measured house in Yeşilköy](https://polen.itu.edu.tr/bitstream/11527/4322/1/8827.pdf), = 3.50 m). The ground floor needs a 480 to 500 cm variant (4.50 to 4.74 + 0.30 = 4.80 to 5.04 m). Eaves then stand near 18.8 m (estimate: 4.80 + 4 × 3.50). One room matches one 400 cm bay. The 40 cm wall is close to the real 36 cm; add a 75 cm base.
 
 #### 8. Damaged and ruined look
 - **Cracks at every floor line.** At Muradiye Han the render has burst in level lines because the steel behind it rusts, and tiles have fallen from the fourth-floor cornice ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)).
 - **What lies under the skin.** Brick walls with steel beams at Muradiye Han ([Karahan 2007, Muradiye Han thesis](https://polen.itu.edu.tr/bitstream/11527/4308/1/7561.pdf)); a concrete frame with brick infill at Liman Han ([Erdoğan & Eynallı, Architect Vedat Tek](https://acikerisim.fsm.edu.tr/bitstreams/33b8f4d2-be66-4cc4-b7e0-d24e31e9a8e0/download)).
-- **Broken roof slab.** On the First Vakıf Han concrete has fallen, bars are bare and the skylight glass is gone ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)).
+- **Corroded roof slab.** On the First Vakıf Han some of the concrete cover has fallen, bars are bare and the skylight glass is gone ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)).
 - **A leaning block.** Liman Han slid towards the water on poor ground before its restoration ([DHA 2022, Liman Han restored](https://www.dha.com.tr/kultur-sanat/tarihi-liman-hanin-restorasyonu-tamamlandi-2128136)).
 
 #### 9. Weathering and vegetation
@@ -78,7 +78,7 @@ Only damaged zinc on Muradiye Han's eaves is recorded ([Karahan 2007, Muradiye H
   - Maps: {{MAPS: Liman Han, Yalı Köşkü Caddesi, Eminönü, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Liman Han Eminönü Istanbul}}
-- **First Vakıf Han, Vakıf Han Sokağı, Istanbul**. Paired bays and deep eaves, drawn by Kemaleddin in 1911 and 1917 and finished not before 1918. Largely original; its conversion to a hotel began in 2019 ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)).
+- **First Vakıf Han, Vakıf Han Sokağı, Istanbul**. Paired bays and deep eaves, drawn by Kemaleddin in 1911 and 1917 and finished not before 1918 by the study's estimate. Largely original; its conversion to a hotel began in 2019 ([Dabanlı 2021, 1st Vakıf Han and Hennebique](https://core.ac.uk/download/484977036.pdf)).
   - Maps: {{MAPS: Birinci Vakıf Han, Vakıf Han Sokağı, Eminönü, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Birinci Vakıf Han Istanbul}}
@@ -132,11 +132,11 @@ Only damaged zinc on Muradiye Han's eaves is recorded ([Karahan 2007, Muradiye H
 - [Commons: Üçüncü Vakıf Han](https://commons.wikimedia.org/wiki/Category:%C3%9C%C3%A7%C3%BCnc%C3%BC_Vak%C4%B1f_Han): outline and colour today.
 
 #### 14. Confidence
-**Confidence: High.** Look, dates, addresses and construction are solid. Window and storey figures come from one building, Muradiye Han; eaves depth, paving and plants are not documented.
+**Confidence: High.** Look, dates, addresses and construction are solid. Window and storey figures come from one building, Muradiye Han, where one storey is a later addition; eaves depth, paving and plants are not documented.
 
 <!-- notdoc:
 - Eaves depth, axis spacing and front length of any han: look in the drawings of the Muradiye Han thesis (Karahan 2007, ITU), or measure on the street.
-- Which storey of Muradiye Han is the later one: the thesis text read here reports an added storey and a raised roof without making the order clear; look in its restitution chapter.
+- Which storey of Muradiye Han is the later one: the thesis text read here reports an added storey and a raised roof without saying which storey is meant; look in the full thesis and its drawings.
 - Original paint colour of the rendered fronts: look in Salt Research postcards and in the restoration files of the Foundations Directorate (*Vakıflar Genel Müdürlüğü*).
 - Street of the Third Vakıf Han: look in the Kadir Has University thesis *İstanbul Vakıf Hanları ve Koruma Sorunları*.
 - Paving, kiosks and lamp-post sizes in Karaköy and Eminönü: look in the collections of the tram company İETT and the Rahmi M. Koç Museum.

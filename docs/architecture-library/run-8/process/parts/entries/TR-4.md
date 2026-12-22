@@ -1,4 +1,4 @@
-<!-- row: | TR-4 | Istanbul Art Nouveau apartment house | Expressive 1870–1939 | Five or six tall storeys in one flat masonry wall, broken by bays and iron balconies, plant relief above a stone ground floor, often a rounded corner | About 348 cm per level in the one measured house (406 cm if its basement is not counted) | Medium | -->
+<!-- row: | TR-4 | Istanbul Art Nouveau apartment house | Expressive 1870–1939 | Five or six storeys in one flat masonry wall, broken by bays and iron balconies, plant relief above a stone ground floor, sometimes a rounded corner | About 348 cm per level in the one measured house, or 406 cm if its basement is not counted (both estimates) | Medium | -->
 ### TR-4 · Istanbul Art Nouveau apartment house (*Art Nouveau apartmanı*)
 
 **Category:** Expressive 1870–1939
@@ -6,7 +6,7 @@
 
 #### 1. Name and local term
 - **Turkish terms.** *Apartman* is an apartment house, *han* an office block. Vlora Han is also called *Feruh Han* ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)).
-- **Mixed labels.** Some houses are called eclectic, because Art Nouveau ornament sits on a Baroque frame ([ITU record, Tevfik Tura Apartmanı](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab)).
+- **Mixed labels.** Tevfik Tura Apartmanı is called eclectic, because it mixes Art Nouveau with Baroque ([ITU record, Tevfik Tura Apartmanı](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab)).
 - Style, not building type: it is a skin of plant relief and ironwork, mostly on rental flats over shops and, at Vlora Han, on an office block.
 
 #### 2. Regions and period
@@ -20,7 +20,7 @@
 
 #### 4. Silhouette and roof
 - **Height.** Azaryan Palas shows five storeys to the street ([Günhan 2023, the Azaryan family](https://dergipark.org.tr/tr/download/article-file/3441830)). Tevfik Tura has a basement, a ground floor, four equal floors and a roof level ([ITU record, Tevfik Tura Apartmanı](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab)).
-- **Mısır Apartmanı, then and now.** It was designed with six storeys; the two terraced ones on top are later ([Taşer, buildings of Mehmed Reşad's reign](https://dergipark.org.tr/tr/download/article-file/5579451)).
+- **Mısır Apartmanı, then and now.** It was designed with six storeys; the two terraced ones on top are later ([Taşer, buildings of Mehmed Reşad's reign](https://dergipark.org.tr/tr/download/article-file/5579451)). Another study counts a ground floor, a mezzanine, five floors and a set-back floor with a terrace ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)).
 - **Outline.** One flat front, symmetrical at Mısır ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)) and at the Italian Apartmanı; Kehribarcı takes a corner ([Kayhan Tunalı 2026, Yeldeğirmeni apartments](https://dergipark.org.tr/tr/download/article-file/4675135)). Photographs show rounded corners on Frej Apartmanı ([Commons: Frej Apartment](https://commons.wikimedia.org/wiki/Category:Frej_Apartment)) and Vlora Han ([Commons: Vlora Han](https://commons.wikimedia.org/wiki/Category:Vlora_Han)).
 - **Roof.** No source read gives a roof covering, pitch or chimney. A plain cornice with a roof hidden from the street is an estimate, not a finding.
 
@@ -35,7 +35,7 @@
 
 #### 6. Signature details
 - **Roses.** Stone roses and large female heads on Casa Botter ([Daily Sabah 2016, Art Nouveau in Beyoğlu](https://www.dailysabah.com/feature/2016/01/30/stories-from-the-art-nouveau-buildings-of-beyoglu)); high rose reliefs, round medallions and French balconies on Vlora Han ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)).
-- **Ironwork.** An elliptical balcony with a floral railing on Casa Botter; angular, Vienna-type iron on Baudouy ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)).
+- **Ironwork.** An elliptical balcony with a floral railing on Casa Botter; angular, Vienna-type iron on Baudouy ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)); wrought railings on Mısır ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)).
 - **Bay window (*cumba*).** Kehribarcı joins the local bay to Art Nouveau carving and has a recessed, half-private entrance ([Kayhan Tunalı 2026, Yeldeğirmeni apartments](https://dergipark.org.tr/tr/download/article-file/4675135)). This is the most local version. At Mısır one bay runs only from the second to the fourth floor ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)).
 - **A new dress per floor.** At Maksud Şahbaz the first floor is Art Nouveau, the second neoclassical, the third Baroque ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)).
 
@@ -56,7 +56,7 @@
 
 #### 9. Weathering and vegetation
 - **Damp and rust.** Tevfik Tura shows damp, salt bloom, rust stains from its metal, damaged render and surface dirt ([ITU record, Tevfik Tura Apartmanı](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab)).
-- **Soot-dark stone.** Vlora Han's grey stone is blackened today, as photographs show ([Commons: Vlora Han](https://commons.wikimedia.org/wiki/Category:Vlora_Han)). Plants are not documented online.
+- **Blackened stone.** Vlora Han's grey stone is blackened today, as photographs show ([Commons: Vlora Han](https://commons.wikimedia.org/wiki/Category:Vlora_Han)). Plants are not documented online.
 
 #### 10. Architects and builders
 - **Hovsep Aznavur.** Mısır Apartmanı ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)); Baudouy Apartmanı (attribution uncertain) ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)).
@@ -81,7 +81,7 @@
   - Maps: {{MAPS: Gümüşsuyu Palas, İnönü Caddesi 18, Gümüşsuyu, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Gümüşsuyu Palas Azaryan Istanbul}}
-- **Mısır Apartmanı, İstiklal Caddesi, Istanbul**. The landmark version, 1910, at İstiklal Caddesi 303–305 ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)). It holds restaurants, galleries and offices ([Daily Sabah 2016, Art Nouveau in Beyoğlu](https://www.dailysabah.com/feature/2016/01/30/stories-from-the-art-nouveau-buildings-of-beyoglu)).
+- **Mısır Apartmanı, İstiklal Caddesi, Istanbul**. The landmark version, 1910, at İstiklal Caddesi 303–305 ([Bayram & Turgut 2021, Mısır and Ceylan apartments](https://dergipark.org.tr/tr/download/article-file/1646427)); another address list gives no. 163. A newspaper says it was begun in 1905 and took 5 to 10 years, and that in 2016 it held restaurants, galleries and offices ([Daily Sabah 2016, Art Nouveau in Beyoğlu](https://www.dailysabah.com/feature/2016/01/30/stories-from-the-art-nouveau-buildings-of-beyoglu)).
   - Maps: {{MAPS: Mısır Apartmanı, İstiklal Caddesi, Beyoğlu, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Mısır Apartmanı Beyoğlu Istanbul}}
@@ -107,7 +107,7 @@
   - Images: {{IMAGES: Vlora Han Sirkeci Istanbul}}
 
 #### 12. Nano Banana 3 prompt
-> One Art Nouveau apartment house in İstiklal Caddesi, Beyoğlu, Istanbul, in 1912, modelled on Mısır Apartmanı, with the roses and floral balcony railings of Casa Botter in the same street. A flat, symmetrical street wall of six storeys in pale grey stone. Ground floor of cut stone with strong horizontal joints and shopfronts with blank signs. Moulded plaster ornament and roses above. One repeated window arrangement, with arched windows on the third floor. A bay window running only from the second to the fourth floor on one side. Wrought-iron balconies, slim pilasters and a top cornice. A little stained glass. A plain street surface with gas lamps. Leave out the two later terraced storeys, overhead tram wires, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> One Art Nouveau apartment house in İstiklal Caddesi, Beyoğlu, Istanbul, in 1912, modelled on Mısır Apartmanı alone. A flat, symmetrical street wall of six storeys in grey stone. Ground floor of cut stone with strong horizontal joints, any sign left blank. Moulded plaster ornament on the floors above. One repeated window arrangement, with arched windows on the third floor. A bay window running only from the second to the fourth floor on the north-east side. Wrought-iron balcony railings, pilasters and a top cornice. A little stained glass. A plain street surface with gas lamps. Leave out the two later terraced storeys, overhead tram wires, plastic windows and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 - [ITU record: Tevfik Tura Apartmanı, conservation project](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab): height, levels, structure and decay of the only measured house.
@@ -124,7 +124,7 @@
 - [History of Istanbul: electric lighting](https://istanbultarihi.ist/assets/uploads/pdf/istanbulun-aydinlatilmasinda-elektrik-donemi-357.pdf): lamps, poles and tram dates.
 - [History of Istanbul: architecture in the Republic](https://istanbultarihi.ist/assets/uploads/pdf/cumhuriyet-doneminde-istanbulda-mimarlik-326.pdf): the change to Art Deco north of Taksim.
 - [ArtDog Istanbul: Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/): Vlora Han, Casa Botter, Baudouy and Şahbaz.
-- [Daily Sabah 2016: Art Nouveau in Beyoğlu](https://www.dailysabah.com/feature/2016/01/30/stories-from-the-art-nouveau-buildings-of-beyoglu): newspaper; Casa Botter's ornament and use of Mısır today.
+- [Daily Sabah 2016: Art Nouveau in Beyoğlu](https://www.dailysabah.com/feature/2016/01/30/stories-from-the-art-nouveau-buildings-of-beyoglu): newspaper; Casa Botter's ornament, and the use of Mısır in 2016.
 - [Grande Flânerie: Art Nouveau in Istanbul](https://grandeflanerie.com/istanbulartnouveau/): traveller's list with addresses, dates and architects.
 - [Commons: Vlora Han](https://commons.wikimedia.org/wiki/Category:Vlora_Han): windows, corner and blackened stone today.
 - [Commons: Frej Apartment](https://commons.wikimedia.org/wiki/Category:Frej_Apartment): rounded corner.

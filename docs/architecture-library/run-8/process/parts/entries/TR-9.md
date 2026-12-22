@@ -1,4 +1,4 @@
-<!-- row: | TR-9 | Istanbul Art Deco apartment house | Expressive 1870–1939 | Five-floor rendered block with a stepped parapet, a closed bay stack set off the axis, cut corners and an ornamental iron-and-glass door | No storey height documented; keep 350 cm (five floors = 17.5 m, estimate) | Medium | -->
+<!-- row: | TR-9 | Istanbul Art Deco apartment house | Expressive 1870–1939 | Five-floor rendered block with a stepped parapet, a closed bay stack that is often off the axis, cut corners and an ornamental iron-and-glass door | No storey height documented; keep 350 cm (five floors = 17.5 m, estimate) | Medium | -->
 ### TR-9 · Istanbul Art Deco apartment house (*Art Deco apartmanı*)
 
 **Category:** Expressive 1870–1939
@@ -6,14 +6,14 @@
 
 #### 1. Name and local term
 - **Names.** *Art Deco* is used in Turkish studies too; Cihangir's houses are often called a mix of Art Deco and Bauhaus ([gzt Arkitekt, Art Deco in Cihangir](https://www.gzt.com/arkitekt/cihangir-mahallesindeki-art-deco-konutlar-3713554)). A rental block was a *kira evi*, a rental house, from 1934 ([Tezer 2017, Istanbul apartment façades 1930–40](https://tezara.org/theses/485221)).
-- Style, not building type: it is a set of ornaments on the front and side walls of ordinary rental flats, while the plans stay plain ([Gülbahar 1995, Art Deco in Taksim and Ayazpaşa](https://polen.itu.edu.tr/handle/11527/17024)).
+- Style, not building type: it is a set of ornaments on the front and side walls of ordinary rental flats, while the plans do not show it ([Gülbahar 1995, Art Deco in Taksim and Ayazpaşa](https://polen.itu.edu.tr/handle/11527/17024)).
 - **Test, rule 1: ornament is cut into the front.** Look for relief panels, stylised pilasters, a stepped parapet or a half-round piece above it ([Gülbahar 1995, Art Deco in Taksim and Ayazpaşa](https://polen.itu.edu.tr/handle/11527/17024)). A straight parapet and a bare wall mean a plain 1930s flat, which stays out.
 - **Test, rule 2: openings are shaped.** Upper corners are cut off diagonally, the door is ornate and the railings are worked metal ([Gülbahar 1995, Art Deco in Taksim and Ayazpaşa](https://polen.itu.edu.tr/handle/11527/17024)). Square openings point to a plain flat.
-- **Test, rule 3: the bay sits off the axis,** as a rule before 1934 ([Tezer 2017, Istanbul apartment façades 1930–40](https://tezara.org/theses/485221)). Rules 1 and 2 decide; rule 3 only helps to date the front.
+- **Test, rule 3: the bay tends to sit off the axis** before 1934 ([Tezer 2017, Istanbul apartment façades 1930–40](https://tezara.org/theses/485221)). This is a tendency, not a rule: Marmara Apartmanı, about 1928–32, has its bay in the middle ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)). Rules 1 and 2 decide; rule 3 only helps to date the front.
 
 #### 2. Regions and period
 - **Where.** Taksim, Cihangir, Nişantaşı, Kurtuluş and Şişli ([Dikbaş 1996, Istanbul Art Deco](https://polen.itu.edu.tr/items/3b6188e6-c274-456a-9226-788e836f6066)), with early examples in Talimhane and Gümüşsuyu ([History of Istanbul, architecture in the Republic](https://istanbultarihi.ist/assets/uploads/pdf/cumhuriyet-doneminde-istanbulda-mimarlik-326.pdf)).
-- **When.** Mainly 1927 to 1940, says a study of 123 buildings ([Dikbaş 1996, Istanbul Art Deco](https://polen.itu.edu.tr/items/3b6188e6-c274-456a-9226-788e836f6066)); this entry uses the part up to 1935.
+- **When.** Mainly 1927 to 1940, says a study of 123 buildings, whose percentages below come from the 80 it analysed ([Dikbaş 1996, Istanbul Art Deco](https://polen.itu.edu.tr/items/3b6188e6-c274-456a-9226-788e836f6066)); this entry uses the part up to 1935.
 
 #### 3. Building types
 - **Corner apartment house.** Pistikas Apartmanı and Meşrutiyet Caddesi 108 ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
@@ -30,7 +30,7 @@
 #### 5. Facade
 - **Render.** Combed marble render (*taraklanmış*) at Mühendis Derviş Bey ([gzt Arkitekt, Art Deco in Cihangir](https://www.gzt.com/arkitekt/cihangir-mahallesindeki-art-deco-konutlar-3713554)); render combed to imitate cut stone at Meşrutiyet Caddesi 108 ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
 - **Windows.** Timber frames, and corner windows on 42.5% of the buildings ([Dikbaş 1996, Istanbul Art Deco](https://polen.itu.edu.tr/items/3b6188e6-c274-456a-9226-788e836f6066)). Cihangir also has cut-off window heads and round windows ([gzt Arkitekt, Art Deco in Cihangir](https://www.gzt.com/arkitekt/cihangir-mahallesindeki-art-deco-konutlar-3713554)).
-- **Balconies.** French balconies flank the bay at Marmara Apartmanı ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
+- **Balconies.** French balconies stand beside the bay at Marmara Apartmanı ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
 - **Colour rules.** Law no. 2290 of 1933 dealt with building colours and balcony heights ([Yaman & Rezafar 2025, Voyvoda and Okçu Musa streets](https://modular.gedik.edu.tr/en/download/article-file/4361602)); its figures were not found.
 
 **Palette:** grey at Pertev Apartmanı ([Commons: Pertev Apartment](https://commons.wikimedia.org/wiki/Category:Pertev_Apartment)) and brown-grey stone at Maçka Palas ([Commons: Maçka Palas](https://commons.wikimedia.org/wiki/Category:Ma%C3%A7ka_Palas)), both from photographs; no source names a render or paint colour, so sand and ochre renders with dark iron doors are an estimate.
@@ -50,12 +50,12 @@ No measured dimensions were found online for this style: no storey height, front
 - **Front pattern.** Of 55 apartments of 1930 to 1940, those before 1934 set a balcony beside a closed bay, off the axis; from 1934 the group turns symmetrical, and the bay disappears after 1935 ([Tezer 2017, Istanbul apartment façades 1930–40](https://tezara.org/theses/485221)).
 - **Bay stacks.** First to fourth floor at Marmara Apartmanı, three floors at Yeşil Palas ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
 
-**Kit fit:** The real storey and bay are unknown, so keep the 350 cm storey and the 400 cm bay (estimates: five floors × 3.50 = 17.5 m to the parapet, on a street of about 17.5 / 2 = 8.75 m). Before 1934, build a front of two bays, one open and one closed (2 × 4 = 8 m); from 1934, three bays with the closed one in the middle (3 × 4 = 12 m).
+**Kit fit:** The real storey and bay are unknown, so keep the 350 cm storey and the 400 cm bay (estimates: five floors × 3.50 = 17.5 m to the parapet, on a street of about 17.5 / 2 = 8.75 m). As a default, build a front of two bays before 1934, one open and one closed (2 × 4 = 8 m), and of three bays from 1934, with the closed one in the middle (3 × 4 = 12 m); Marmara Apartmanı has a central bay earlier.
 
 #### 8. Damaged and ruined look
 - **No ruin is documented.** Under the render stand block masonry walls ([Dikbaş 1996, Istanbul Art Deco](https://polen.itu.edu.tr/items/3b6188e6-c274-456a-9226-788e836f6066)). Render falling in sheets, with the combed pattern broken at the edges, is an estimate.
 - **What gets changed first.** About 8% of the doors had been replaced ([Dikbaş 1996, Istanbul Art Deco](https://polen.itu.edu.tr/items/3b6188e6-c274-456a-9226-788e836f6066)); ground-floor windows were enlarged at Meşrutiyet Caddesi 108 ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
-- **Lost scale.** Hotels of about ten storeys now stand among Talimhane's houses ([Yıldız & Kerestecioğlu 2011, Talimhane](https://pdf.journalagent.com/megaron/pdfs/MEGARON_6_3_193_209.pdf)).
+- **Lost scale.** By 2011 hotels of about ten storeys stood among Talimhane's houses ([Yıldız & Kerestecioğlu 2011, Talimhane](https://pdf.journalagent.com/megaron/pdfs/MEGARON_6_3_193_209.pdf)).
 
 #### 9. Weathering and vegetation
 Not documented online for this style.
@@ -75,7 +75,7 @@ Not documented online for this style.
   - Maps: {{MAPS: Mühendis Derviş Bey Apartmanı, Kumrulu Yokuşu, Cihangir, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Mühendis Derviş Bey Apartmanı Cihangir Istanbul}}
-- **Marmara Apartmanı, İnönü Caddesi 45, Istanbul**. A central bay between French balconies, about 1928–32, by Apostolos Pistikas ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
+- **Marmara Apartmanı, İnönü Caddesi 45, Istanbul**. A central bay with French balconies beside it, about 1928–32, by Apostolos Pistikas ([Gümüş 2025, architect Apostolos Pistikas](https://dergipark.org.tr/en/download/article-file/4161380)).
   - Maps: {{MAPS: Marmara Apartmanı, İnönü Caddesi 45, Gümüşsuyu, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Marmara Apartmanı Gümüşsuyu Istanbul}}
@@ -122,7 +122,7 @@ Not documented online for this style.
 - [Commons: Maçka Palas](https://commons.wikimedia.org/wiki/Category:Ma%C3%A7ka_Palas): colour.
 
 #### 14. Confidence
-**Confidence: Medium.** Outline, doors, motifs and the test are solid, resting on theses and one article. Dates are fair, but no metric size, wall colour or weathering is documented, and two examples are undated.
+**Confidence: Medium.** Outline, doors, motifs and the test are solid, but rest on the records and abstracts of three theses and on articles. Dates are fair, but no metric size, wall colour or weathering is documented, and two examples are undated.
 
 <!-- notdoc:
 - Storey height, front width, bay depth and window sizes: look in the full theses of Mine Dikbaş (ITU 1996) and Işın Gülbahar (ITU 1995), of which only the records were read, or measure on the street in Cihangir.

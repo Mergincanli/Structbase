@@ -91,7 +91,7 @@ Style, not building type: national-style eaves, arches and ornament on a tall st
   - Maps: {{MAPS: Hasan Fehmi Ataç Apartmanı, Anafartalar Caddesi, Ulus, Ankara, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Hasan Fehmi Ataç Apartmanı Ankara}}
-- **Alataş Street 1, Hisarönü, Ankara**. The plain stone-walled version of 1924 to 1926, architect unknown, photographed in 2019 ([Avcı Hosanlı 2021, first apartments of Ankara](https://repository.bilkent.edu.tr/bitstreams/7e468e1d-f928-4707-82cf-a5db8d139ae8/download)).
+- **Alataş Street 1, Hisarönü, Ankara**. The stone-walled version of 1924 to 1926, architect unknown, photographed in 2019 ([Avcı Hosanlı 2021, first apartments of Ankara](https://repository.bilkent.edu.tr/bitstreams/7e468e1d-f928-4707-82cf-a5db8d139ae8/download)).
   - Maps: {{MAPS: Alataş Sokak 1, Ulus, Ankara, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Alataş Sokak Ulus Ankara}}

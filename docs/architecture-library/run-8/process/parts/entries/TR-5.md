@@ -12,7 +12,7 @@ Style, not building type: boards, a broken roof and hanging fretwork make it a s
 
 #### 2. Regions and period
 - **Where:** the garden suburbs of the Kadıköy side, such as Erenköy, Göztepe and Bostancı ([Erarslan 2023, Kadıköy summerhouses](https://www.az.itu.edu.tr/jfa/article/download/712/656/3893)), the Maden quarter of Büyükada ([Selvi 2020, Büyükada Maden façades](https://openaccess.gedik.edu.tr/bitstreams/266520c2-de00-4eb0-b41f-52dab25f0239/download)) and the Bosphorus shore at Yeniköy ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)).
-- **When:** the six examples with firm dates were finished between 1906 and about 1910 (sources in field 11). Many Büyükada houses have no date and may be older; the study that describes them covers 19th-century façades by its title ([Selvi 2020, Büyükada Maden façades](https://openaccess.gedik.edu.tr/bitstreams/266520c2-de00-4eb0-b41f-52dab25f0239/download)).
+- **When:** the six examples with a building year were finished between 1906 and about 1910 (sources in field 11). Many Büyükada houses have no date and may be older; the study that describes them covers 19th-century façades by its title ([Selvi 2020, Büyükada Maden façades](https://openaccess.gedik.edu.tr/bitstreams/266520c2-de00-4eb0-b41f-52dab25f0239/download)).
 
 #### 3. Building types
 - **Garden villa:** the kiosks (*köşk*) of Kadıköy ([Erarslan 2023, Kadıköy summerhouses](https://www.az.itu.edu.tr/jfa/article/download/712/656/3893)).
@@ -24,7 +24,7 @@ Style, not building type: boards, a broken roof and hanging fretwork make it a s
 - **Mass:** one or two boarded timber floors plus an attic, over a masonry basement or ground floor ([Erarslan 2023, Kadıköy summerhouses](https://www.az.itu.edu.tr/jfa/article/download/712/656/3893); [Sağıroğlu Gökçınar 2015, Gezeryan Köşkü](https://polen.itu.edu.tr/bitstream/11527/14394/1/10067010.pdf)). Ziyaeddin Efendi Köşkü rises to a ground floor, three upper floors and an attic ([Bildiş 2023, Ziyaeddin Efendi Köşkü](https://ada.atilim.edu.tr/bitstreams/ff2a96de-a503-46da-b457-391bb4c6bf7d/download)).
 - **Broken roof:** Gezeryan Köşkü has a barrel roof over the main mass and hipped roofs over two side wings ([Sağıroğlu Gökçınar 2015, Gezeryan Köşkü](https://polen.itu.edu.tr/bitstream/11527/14394/1/10067010.pdf)). Usulcuoğlu Köşkü II has a steep pointed roof with a curved, lace-worked eave ([Selvi 2020, Büyükada Maden façades](https://openaccess.gedik.edu.tr/bitstreams/266520c2-de00-4eb0-b41f-52dab25f0239/download)). No source gives a pitch in degrees.
 - **Turrets and lookouts:** Mihran Efendi's kiosk in Erenköy has a mansard roof and a lookout room (*cihannüma*) under a crested cone ([Erarslan 2023, Kadıköy summerhouses](https://www.az.itu.edu.tr/jfa/article/download/712/656/3893)). Photographs show a red metal mansard cap with iron cresting on Ragıp Paşa Köşkü ([Commons: Ragıp Pasha Mansion](https://commons.wikimedia.org/wiki/Category:Rag%C4%B1p_Pasha_Mansion)) and two octagonal turrets on the undated Ahmed Afif Paşa Yalısı ([Commons: Ahmed Afif Paşa Yalısı](https://commons.wikimedia.org/wiki/Category:Ahmed_Afif_Pa%C5%9Fa_Yal%C4%B1s%C4%B1)).
-- **Covering:** Marseille tile (flat interlocking clay tile), with zinc on the balcony roofs, at Ziyaeddin Efendi ([Bildiş 2023, Ziyaeddin Efendi Köşkü](https://ada.atilim.edu.tr/bitstreams/ff2a96de-a503-46da-b457-391bb4c6bf7d/download)); lead at Abdülmecid Efendi Köşkü ([Serhadoğlu 1987, Abdülmecid Efendi Köşkü](https://nek.istanbul.edu.tr/ekos/TEZ/18212.pdf)).
+- **Covering:** Marseille tile (flat interlocking clay tile), with zinc on the balcony roofs, at Ziyaeddin Efendi, laid new in 2012 and 2013 to match the old tiles ([Bildiş 2023, Ziyaeddin Efendi Köşkü](https://ada.atilim.edu.tr/bitstreams/ff2a96de-a503-46da-b457-391bb4c6bf7d/download)); lead at Abdülmecid Efendi Köşkü ([Serhadoğlu 1987, Abdülmecid Efendi Köşkü](https://nek.istanbul.edu.tr/ekos/TEZ/18212.pdf)).
 - **Eaves:** at Gezeryan 90 to 120 cm on the hipped roofs and 100, 150 and 200 cm on the sides of the barrel roof ([Sağıroğlu Gökçınar 2015, Gezeryan Köşkü](https://polen.itu.edu.tr/bitstream/11527/14394/1/10067010.pdf)).
 
 #### 5. Facade
@@ -41,7 +41,7 @@ Style, not building type: boards, a broken roof and hanging fretwork make it a s
 - **Balconies:** wide arched ones on the Yeniköy twins ([ArtDog Istanbul, Art Nouveau heritage](https://artdogistanbul.com/en/istanbul-and-its-art-nouveau-heritage/)), arched attic balconies on timber posts in Kadıköy ([Erarslan 2023, Kadıköy summerhouses](https://www.az.itu.edu.tr/jfa/article/download/712/656/3893)), and S and C curves in the railings on Büyükada ([Selvi 2020, Büyükada Maden façades](https://openaccess.gedik.edu.tr/bitstreams/266520c2-de00-4eb0-b41f-52dab25f0239/download)).
 - **Glazed porch (*rüzgârlık*):** Ziyaeddin Efendi has a marble T-shaped stair under a canopy with square panes in four colours and a zinc roof ([Bildiş 2023, Ziyaeddin Efendi Köşkü](https://ada.atilim.edu.tr/bitstreams/ff2a96de-a503-46da-b457-391bb4c6bf7d/download)).
 
-**Street furniture:** gas lamps, 2,644 of them in Üsküdar and Kadıköy in 1912; strong single electric lamps on the quays of Büyükdere and Sarıyer in 1924; electric lighting on the Anatolian side from 1927 ([History of Istanbul, electric lighting](https://istanbultarihi.ist/assets/uploads/pdf/istanbulun-aydinlatilmasinda-elektrik-donemi-357.pdf)). Garden walls, gates and paving are not documented online.
+**Street furniture:** gas lamps, 2,644 of them in Üsküdar and Kadıköy in 1912 (the district figures of the source do not add up to its total); strong single electric lamps on the quays of Büyükdere and Sarıyer in 1924; electric lighting on the Anatolian side from 1927 ([History of Istanbul, electric lighting](https://istanbultarihi.ist/assets/uploads/pdf/istanbulun-aydinlatilmasinda-elektrik-donemi-357.pdf)). Garden walls, gates and paving are not documented online.
 
 #### 7. Typical proportions
 Ceilings are clear heights. The house figures without another name are Gezeryan's ([Sağıroğlu Gökçınar 2015, Gezeryan Köşkü](https://polen.itu.edu.tr/bitstream/11527/14394/1/10067010.pdf)).
@@ -99,7 +99,7 @@ Ceilings are clear heights. The house figures without another name are Gezeryan'
   - Maps: {{MAPS: Ahmet Ratip Paşa Köşkü, Çamlıca, Üsküdar, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Ahmet Ratip Paşa Köşkü Çamlıca}}
-- **Gezeryan Köşkü, Tüccarbaşı Sokak, Istanbul**. The measured house, dated to the first quarter of the 20th century but without a building year. It was decayed when a thesis of 2015 surveyed it ([Sağıroğlu Gökçınar 2015, Gezeryan Köşkü](https://polen.itu.edu.tr/bitstream/11527/14394/1/10067010.pdf)).
+- **Gezeryan Köşkü, Tüccarbaşı Sokak, Istanbul**. The measured house, dated to the first quarter of the 20th century, or more loosely between 1909 and 1942, without a building year. It was decayed when a thesis of 2015 surveyed it ([Sağıroğlu Gökçınar 2015, Gezeryan Köşkü](https://polen.itu.edu.tr/bitstream/11527/14394/1/10067010.pdf)).
   - Maps: {{MAPS: Tüccarbaşı Sokak, 19 Mayıs Mahallesi, Kadıköy, Istanbul, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Gezeryan Köşkü Kadıköy}}
@@ -135,7 +135,7 @@ Ceilings are clear heights. The house figures without another name are Gezeryan'
 - [Wikimedia Commons, Houses in Büyükada](https://commons.wikimedia.org/wiki/Category:Houses_in_B%C3%BCy%C3%BCkada): bare and painted boards.
 
 #### 14. Confidence
-**Confidence: High.** Outline, ornament, dates and colours rest on several theses and photographs. Room heights and opening sizes come from one timber house, and roof pitch and street furniture are thin.
+**Confidence: High.** Outline, ornament and colours rest on several theses and photographs; the dates come from two theses, a web article and, for two houses, Wikipedia. Room heights and opening sizes come from one timber house, and roof pitch and street furniture are thin.
 
 <!-- notdoc:
 - Roof pitch in degrees: the section drawings in the Gezeryan Köşkü thesis (Istanbul Technical University, 2015).

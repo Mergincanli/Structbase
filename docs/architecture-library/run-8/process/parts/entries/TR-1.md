@@ -2,7 +2,7 @@
 ### TR-1 · National-style civic palace, Ankara and the provinces (*Birinci Ulusal Mimarlık*, *hükümet konağı*)
 
 **Category:** Expressive 1870–1939
-**At a glance:** A long, symmetrical public block with a stepped-forward centre, pointed arches, turquoise tile and a low tiled roof on very wide eaves; in Ankara a dome or corner towers sit on top.
+**At a glance:** A long, symmetrical public block with a stepped-forward centre, pointed arches, turquoise tile and a low tiled roof on very wide eaves; in Ankara a dome or corner towers can sit on top.
 
 #### 1. Name and local term
 - **Names in use:** *Birinci Ulusal Mimarlık Dönemi* (First National Architecture Period) and, in the provinces, *hükümet konağı* (government house) ([Trabzon Government House article](https://dergipark.org.tr/en/download/article-file/3978295); [Aşit Büyükkırcalı 2021, HKU thesis](https://openaccess.hku.edu.tr/bitstreams/28cb3c8e-5eef-417e-9af8-dd056e8002bb/download)).
@@ -10,7 +10,7 @@
 Style, not building type: one body, wide eaves, pointed arches and tile inserts make the style, and it covers parliaments, museums, hotels, banks, schools and government houses.
 
 #### 2. Regions and period
-- **Ankara:** 1920 to 1930, the domed and towered palaces ([Gür 2019, Periodica Polytechnica](https://pp.bme.hu/ar/article/download/12159/8313); [Aşit Büyükkırcalı 2021, HKU thesis](https://openaccess.hku.edu.tr/bitstreams/28cb3c8e-5eef-417e-9af8-dd056e8002bb/download)).
+- **Ankara:** 1920 to 1930, among them the domed and towered palaces ([Gür 2019, Periodica Polytechnica](https://pp.bme.hu/ar/article/download/12159/8313); [Aşit Büyükkırcalı 2021, HKU thesis](https://openaccess.hku.edu.tr/bitstreams/28cb3c8e-5eef-417e-9af8-dd056e8002bb/download)).
 - **Provinces:** from Mesudiye, 1907 to 1910 ([Mesudiye Government House](https://dergipark.org.tr/tr/download/article-file/5293517)), to Trabzon, opened on 29 October 1933 ([Trabzon Government House article](https://dergipark.org.tr/en/download/article-file/3978295)).
 - **Peak:** eight of the ten examples in field 11 date from 1923 to 1933.
 
@@ -39,7 +39,7 @@ Style, not building type: one body, wide eaves, pointed arches and tile inserts 
 - ***Mukarnas* (stalactite) capitals:** at Konya's high school ([Küçükköroğlu 2014, Konya tiles](https://dergipark.org.tr/download/article-file/260952)) and the Eskişehir bank ([Eskişehir Ziraat Bankası article](https://dergipark.org.tr/en/download/article-file/1233420)).
 - **Medallion over the door:** leave it as a blank relief field.
 
-**Street furniture:** Ankara's streets were mostly unpaved about 1920, trees were planted around the town from that year, and in 1923 only 200 lamps could be lit ([TÜBA chapter on Ankara 1919–23](https://tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-74-0_ch07.pdf)). Estimate for the 1920s: rolled earth, stone kerbs, young trees, very few lamps.
+**Street furniture:** Ankara's streets were mostly unpaved about 1920, trees were planted around the town from that year, and in 1923 only 200 lamps could be lit ([TÜBA chapter on Ankara 1919–23](https://tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-74-0_ch07.pdf)). Estimate for the 1920s: rolled earth, stone kerbs on the main street only, young trees, very few lamps.
 
 #### 7. Typical proportions
 
@@ -47,9 +47,9 @@ Style, not building type: one body, wide eaves, pointed arches and tile inserts 
 |---|---|---|
 | Front width | about 21 m | Bandırma drawing, never built ([Bandırma Government House design](https://acikerisim.alanya.edu.tr/bitstreams/8a6870cd-915f-46aa-b768-9118f6590404/download)) |
 | Front width | 24.7 m | Mesudiye ([Mesudiye Government House](https://dergipark.org.tr/tr/download/article-file/5293517)) |
-| Overall size | 43 × 33 m, 12 m high, three levels | Survey Directorate ([Sunay 2018, Harita Umum Müdürlüğü](https://dergipark.org.tr/en/download/article-file/2153745)) |
-| Eaves; ground-floor wall | about 100 cm; 50 cm | Bandırma drawing ([Bandırma Government House design](https://acikerisim.alanya.edu.tr/bitstreams/8a6870cd-915f-46aa-b768-9118f6590404/download)) |
-| Plinth | about 60 cm; 75 cm | Bandırma drawing ([Bandırma Government House design](https://acikerisim.alanya.edu.tr/bitstreams/8a6870cd-915f-46aa-b768-9118f6590404/download)); Balıkesir school ([Ağan 2025, Balıkesir](https://acikerisim.balikesir.edu.tr/bitstreams/34fb4931-6884-4148-b9c3-d5090020e1bd/download)) |
+| Overall size | about 43 × 33 m, 12 m high, three levels | Survey Directorate ([Sunay 2018, Harita Umum Müdürlüğü](https://dergipark.org.tr/en/download/article-file/2153745)) |
+| Eaves; ground-floor wall | about 100 cm; 50 cm | Bandırma drawing, never built ([Bandırma Government House design](https://acikerisim.alanya.edu.tr/bitstreams/8a6870cd-915f-46aa-b768-9118f6590404/download)) |
+| Plinth | about 60 cm; 75 cm | Bandırma drawing, never built ([Bandırma Government House design](https://acikerisim.alanya.edu.tr/bitstreams/8a6870cd-915f-46aa-b768-9118f6590404/download)); Balıkesir school ([Ağan 2025, Balıkesir](https://acikerisim.balikesir.edu.tr/bitstreams/34fb4931-6884-4148-b9c3-d5090020e1bd/download)) |
 | Step in the front | centre back 150 cm, sides forward 150 cm | Konya high school ([Küçükköroğlu 2014, Konya tiles](https://dergipark.org.tr/download/article-file/260952)) |
 | Porch columns | 455 cm high, 252 cm between capitals | Ethnography Museum ([Ceylan & Aydın 2024, Ethnography Museum columns](https://dergipark.org.tr/en/download/article-file/3905083)) |
 | Main door | 230 cm wide | Mesudiye ([Mesudiye Government House](https://dergipark.org.tr/tr/download/article-file/5293517)) |
@@ -61,7 +61,7 @@ No window size is documented online for this style. For comparison only: the neo
 #### 8. Damaged and ruined look
 - **Ruin model, a comparison:** the Greek school in Kırklareli burned on 14 December 2005. The timber roof went completely, most timber floors fell in, and stone and brick walls stand over rubble and soil ([Demirli 2010, Kırklareli Greek school](https://polen.itu.edu.tr/bitstream/11527/4395/1/11173.pdf)).
 - **Under the surface:** brick at the Survey Directorate ([Sunay 2018, Harita Umum Müdürlüğü](https://dergipark.org.tr/en/download/article-file/2153745)), a concrete frame at Ankara Palas ([Gür 2019, Periodica Polytechnica](https://pp.bme.hu/ar/article/download/12159/8313)).
-- **First losses:** chipped, cracked and spalling tiles on Konya's post office ([Küçükköroğlu 2014, Konya tiles](https://dergipark.org.tr/download/article-file/260952)); a missing cornice in Eskişehir ([Eskişehir Ziraat Bankası article](https://dergipark.org.tr/en/download/article-file/1233420)).
+- **First losses:** chipped, cracked and spalling tiles on Konya's post office ([Küçükköroğlu 2014, Konya tiles](https://dergipark.org.tr/download/article-file/260952)); in Eskişehir the cornice was later removed ([Eskişehir Ziraat Bankası article](https://dergipark.org.tr/en/download/article-file/1233420)).
 
 #### 9. Weathering and vegetation
 - **Patched tiles:** Konya's high school had tiles replaced over time in another turquoise ([Küçükköroğlu 2014, Konya tiles](https://dergipark.org.tr/download/article-file/260952)).
@@ -91,15 +91,15 @@ No window size is documented online for this style. For comparison only: the neo
   - Maps: {{MAPS: Ankara Resim ve Heykel Müzesi, Ankara, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Ankara Resim ve Heykel Müzesi Ankara}}
-- **Old Foreign Ministry, Atatürk Bulvarı, Ankara**. A plain two-storey block with an arcaded entrance, by Koyunoğlu, 1926 to 1927, still used as a ministry ([five Ankara works of Koyunoğlu](https://dergipark.org.tr/tr/download/article-file/2692468)).
+- **Old Foreign Ministry, Atatürk Bulvarı, Ankara**. A plain two-storey block with an arcaded entrance, by Koyunoğlu, 1926 to 1927, still used as a ministry ([five Ankara works of Koyunoğlu](https://dergipark.org.tr/tr/download/article-file/2692468)); a photograph of the 1930s shows it white, with a taller middle and a stepped top ([Commons: Headquarter of the Ministry of Culture and Tourism (Turkey)](https://commons.wikimedia.org/wiki/Category:Headquarter_of_the_Ministry_of_Culture_and_Tourism_%28Turkey%29)).
   - Maps: {{MAPS: Kültür ve Turizm Bakanlığı, Atatürk Bulvarı, Ankara, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: eski Hariciye Vekaleti binası Ankara}}
-- **Government House, Hükümet Meydanı, Aksaray**. Stone, three storeys over a basement with a false dome, 1927 to 1929, restored in 2014 ([Aksaray city buildings 2017](https://fbe.cu.edu.tr/storage/fbeyedek/makaleler/2017/AKSARAY%20%C4%B0L%C4%B0%20KENT.pdf)). That it belongs to this style is a reading of its ornament, not the paper's statement.
+- **Government House, Hükümet Meydanı, Aksaray**. Stone, three storeys over a basement with a false dome, 1927 to 1929, restored in 2014 ([Aksaray city buildings 2017](https://fbe.cu.edu.tr/storage/fbeyedek/makaleler/2017/AKSARAY%20%C4%B0L%C4%B0%20KENT.pdf)). That it belongs to this style is an estimate from the ornament and tile panels the paper mentions at some entrances, not the paper's statement, and needs checking on photographs.
   - Maps: {{MAPS: Aksaray Valiliği, Hükümet Meydanı, Aksaray, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Aksaray Hükümet Konağı Aksaray}}
-- **Old Government House, Oktay Ekşi Caddesi, Mesudiye**. The best-measured provincial body, 1907 to 1910, now a vocational school ([Mesudiye Government House](https://dergipark.org.tr/tr/download/article-file/5293517)). Its Corinthian capitals make it a forerunner: use the body, not the ornament.
+- **Old Government House, Oktay Ekşi Caddesi, Mesudiye**. The best-measured provincial body, 1907 to 1910, now a vocational school ([Mesudiye Government House](https://dergipark.org.tr/tr/download/article-file/5293517)). Reading of the source: Corinthian capitals, and no pointed arch or tile mentioned, make it a forerunner, so use the body, not the ornament.
   - Maps: {{MAPS: Oktay Ekşi Caddesi, Mesudiye, Ordu, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Mesudiye Hükümet Konağı Mesudiye}}
@@ -135,7 +135,7 @@ No window size is documented online for this style. For comparison only: the neo
 - [Ağan 2025, Balıkesir](https://acikerisim.balikesir.edu.tr/bitstreams/34fb4931-6884-4148-b9c3-d5090020e1bd/download): plinth of the Gazi school.
 - [Demirli 2010, Kırklareli Greek school](https://polen.itu.edu.tr/bitstream/11527/4395/1/11173.pdf): fire damage and window widths, for comparison.
 - [TÜBA chapter on Ankara 1919–23](https://tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-74-0_ch07.pdf): lamps, streets and trees.
-- [Commons: Ankara Palas](https://commons.wikimedia.org/wiki/Category:Ankara_Palas) and [Commons: Museum of the Republic](https://commons.wikimedia.org/wiki/Category:Museum_of_the_Republic): outline and colours in photographs.
+- [Commons: Ankara Palas](https://commons.wikimedia.org/wiki/Category:Ankara_Palas), [Commons: Museum of the Republic](https://commons.wikimedia.org/wiki/Category:Museum_of_the_Republic) and [Commons: Headquarter of the Ministry of Culture and Tourism (Turkey)](https://commons.wikimedia.org/wiki/Category:Headquarter_of_the_Ministry_of_Culture_and_Tourism_%28Turkey%29): outline and colours in photographs.
 
 #### 14. Confidence
 **Confidence: Medium.** Look, dates and materials rest on several articles and theses. Window sizes and roof pitch are missing, storey height is an estimate, and the eaves depth comes from a drawing that was never built.

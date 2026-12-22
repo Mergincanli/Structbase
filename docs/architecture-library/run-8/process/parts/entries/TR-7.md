@@ -83,7 +83,7 @@ Roof pitch, ridge direction and eaves depth were not found.
   - Maps: {{MAPS: Anadolu Apartmanı, Mithatpaşa Caddesi, Göztepe, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Anadolu Apartmanı Mithatpaşa Caddesi İzmir}}
-- **1120 Sokak 20, Hilal, İzmir**. Stand-in, 1901, the date on its fanlight grille. A basement and two floors with a central hall; its state today is not given ([Uçar and Bubur 2018, Hilal houses](https://dergipark.org.tr/tr/download/article-file/510456)).
+- **1120 Sokak 20, Hilal, İzmir**. Stand-in, 1901, the date on its fanlight grille. A basement and two floors with a central hall; its state today is not given, and the article once prints the street as 1220 ([Uçar and Bubur 2018, Hilal houses](https://dergipark.org.tr/tr/download/article-file/510456)).
   - Maps: {{MAPS: 1120 Sokak 20, Hilal, Konak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Hilal 1120 Sokak eski evler İzmir}}
@@ -91,7 +91,7 @@ Roof pitch, ridge direction and eaves depth were not found.
   - Maps: {{MAPS: 1226 Sokak 4, Hilal, Konak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Hilal 1226 Sokak eski evler İzmir}}
-- **Muzaffer İzgü Sokak 7, Alsancak, İzmir**. Stand-in, beginning of the 20th century, no exact year. The door is at the side and the bay in the centre; it is a café and bar ([Tepe 2018, Alsancak row houses](https://izmirkentbellegi.yasar.edu.tr/wp-content/uploads/2021/08/Tez_3.pdf)).
+- **Muzaffer İzgü Sokak 7, Alsancak, İzmir**. Stand-in, beginning of the 20th century, no exact year. The door is at the side and the bay in the centre; it is a café and bar. The street is 1482 Sokak, which the thesis also prints as 1453 ([Tepe 2018, Alsancak row houses](https://izmirkentbellegi.yasar.edu.tr/wp-content/uploads/2021/08/Tez_3.pdf)).
   - Maps: {{MAPS: Muzaffer İzgü Sokak 7, Alsancak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Muzaffer İzgü Sokak Alsancak cumbalı ev}}

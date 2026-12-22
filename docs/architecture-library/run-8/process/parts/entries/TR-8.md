@@ -16,13 +16,13 @@ Style, not building type: a low street-line block with an accented corner, stone
 - **When:** the National Cinema and the library were begun in 1915, and the library opened in 1933 ([Özel 2015](https://dergipark.org.tr/tr/download/article-file/593614)). Peak: 1925 to 1930, when most examples in field 11 were built.
 
 #### 3. Building types
-- **Bank and office han:** mostly three storeys, with a basement at the Ottoman Bank ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)).
+- **Bank and office han:** mostly three storeys (field 7), with a basement at the Ottoman Bank ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)).
 - **Cinema and library:** neighbours, the library with two storeys ([Özel 2015](https://dergipark.org.tr/tr/download/article-file/593614)).
 - **Club house:** two floors over a basement ([İzmir Türk Ocağı tiles](https://dergipark.org.tr/en/download/article-file/3338155)).
 
 #### 4. Silhouette and roof
-- **Corner dome:** at Akseki Han the corner is cut off and raised into an octagonal, pointed dome ([Akseki Han tiles](https://dergipark.org.tr/tr/download/article-file/409943)). Büyük Kardıçalı Han has two metal domes on its corners, with glazed tile panels below them ([İzmir culture directorate](https://izmir.ktb.gov.tr/EN-243129/izmirs-inns.html)). Photographs show an onion dome on the corner of the Exchange ([Commons: Stock Exchange Palace, İzmir](https://commons.wikimedia.org/wiki/Category:Stock_Exchange_Palace,_%C4%B0zmir)).
-- **Corner tower:** the Ottoman Bank has an octagonal tower with a loggia at its top, a pyramidal tiled cap and a chimney on each side ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)). Silahçıoğlu Han has a round tower with wide eaves, as photographs show ([Commons: Silahçıoğlu Han](https://commons.wikimedia.org/wiki/Category:Silah%C3%A7%C4%B1o%C4%9Flu_Han)).
+- **Corner dome:** at Akseki Han the corner is cut off and raised into a dome, octagonal and pointed in the study of its tiles ([Akseki Han tiles](https://dergipark.org.tr/tr/download/article-file/409943)), but photographs show it small and round ([Commons: Akseki Han](https://commons.wikimedia.org/wiki/Category:Akseki_Han)). Büyük Kardıçalı Han has two metal domes on its corners, with glazed tile panels below them ([İzmir culture directorate](https://izmir.ktb.gov.tr/EN-243129/izmirs-inns.html)). Photographs show an onion dome on the corner of the Exchange ([Commons: Stock Exchange Palace, İzmir](https://commons.wikimedia.org/wiki/Category:Stock_Exchange_Palace,_%C4%B0zmir)).
+- **Corner tower:** the Ottoman Bank has an octagonal tower with a loggia at its top, a pyramidal tiled cap and a chimney on each side ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)); in photographs the cap looks flat ([Commons: Ottoman Bank Building (İzmir)](https://commons.wikimedia.org/wiki/Category:Ottoman_Bank_Building_%28%C4%B0zmir%29)). Silahçıoğlu Han has a round tower with wide eaves, as photographs show ([Commons: Silahçıoğlu Han](https://commons.wikimedia.org/wiki/Category:Silah%C3%A7%C4%B1o%C4%9Flu_Han)).
 - **Long low front:** the Banca Commerciale Italiana has two storeys, five bays and wide eaves ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)).
 - **Screen front:** the National Cinema rises in the middle as a screen wall with a false dome behind it, over a hipped tile roof; the library has two corner towers with lead pyramids and a hipped roof in Marseille tiles ([Özel 2015](https://dergipark.org.tr/tr/download/article-file/593614)).
 
@@ -80,7 +80,7 @@ Style, not building type: a low street-line block with an accented corner, stone
   - Maps: {{MAPS: İzmir Ticaret Borsası, Gazi Bulvarı, Konak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: İzmir Ticaret Borsası tarihi bina İzmir}}
-- **Büyük Kardıçalı Han, Mimar Kemalettin Caddesi, İzmir**. The two-domed han of 1928, among the first concrete buildings in Turkey, with art centres inside ([İzmir culture directorate](https://izmir.ktb.gov.tr/EN-243129/izmirs-inns.html)).
+- **Büyük Kardıçalı Han, Mimar Kemalettin Caddesi, İzmir**. The two-domed han of 1928, among the first concrete buildings in Turkey, with art centres inside ([İzmir culture directorate](https://izmir.ktb.gov.tr/EN-243129/izmirs-inns.html)); its state today needs checking.
   - Maps: {{MAPS: Büyük Kardıçalı Han, Mimar Kemalettin Caddesi, Konak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Büyük Kardıçalı Han İzmir}}
@@ -88,11 +88,11 @@ Style, not building type: a low street-line block with an accented corner, stone
   - Maps: {{MAPS: Silahçıoğlu Han, Gazi Bulvarı 48, Konak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Silahçıoğlu Han İzmir}}
-- **Türk Ocağı, now the State Theatre, Mithatpaşa Caddesi 10, İzmir**. A main dome, a second dome over the entrance and a domed corner tower, 1925 to 1927; a theatre in good condition ([İzmir Türk Ocağı tiles](https://dergipark.org.tr/en/download/article-file/3338155)).
+- **Türk Ocağı, now the State Theatre, Mithatpaşa Caddesi 10, İzmir**. A main dome, a second dome over the entrance and a domed corner tower, 1925 to 1927; a theatre in good condition ([İzmir Türk Ocağı tiles](https://dergipark.org.tr/en/download/article-file/3338155)). Photographs show the tower eight-sided under a wide-eaved cap, not a dome ([Commons: Exterior of Konak Stage](https://commons.wikimedia.org/wiki/Category:Exterior_of_Konak_Stage)).
   - Maps: {{MAPS: Konak Sahnesi, Mithatpaşa Caddesi 10, Konak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Konak Sahnesi Türk Ocağı binası İzmir}}
-- **Elhamra, the National Cinema, Milli Kütüphane Caddesi, İzmir**. The screen-front type, begun on 14 May 1915 and finished in 1926; now a stage of the State Opera and Ballet ([Özel 2015](https://dergipark.org.tr/tr/download/article-file/593614)).
+- **Elhamra, the National Cinema, Milli Kütüphane Caddesi, İzmir**. The screen-front type, begun on 14 May 1915 and finished in 1926; now a stage of the State Opera and Ballet; the study gives the street as Nadir Nadi Caddesi ([Özel 2015](https://dergipark.org.tr/tr/download/article-file/593614)).
   - Maps: {{MAPS: Elhamra Sahnesi, Milli Kütüphane Caddesi, Konak, İzmir, Turkey}}
   - Commons: {{COMMONS}}
   - Images: {{IMAGES: Elhamra Sineması İzmir}}
@@ -106,7 +106,7 @@ Style, not building type: a low street-line block with an accented corner, stone
   - Images: {{IMAGES: Banca Commerciale Italiana binası İzmir}}
 
 #### 12. Nano Banana 3 prompt
-> Akseki Han, a national-style office block with shops on a corner of Mimar Kemalettin Caddesi, İzmir, in 1928. Draw a three-storey corner building; a cut corner raised into a small octagonal pointed dome; white render with grey trim; a recessed ground-floor entrance between relief panels; triple windows on the two upper floors; balconies on brackets; tiled window pediments in turquoise, cobalt, yellow, red and green; a large tile panel right under the dome; patterned eaves; blank shop signs; a plain street surface. Leave out plastic windows, wedding-dress displays and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
+> Akseki Han, a national-style office block with shops on a corner of Mimar Kemalettin Caddesi, İzmir, in 1928. Draw a three-storey corner building; a cut corner raised into a small round dome; white render with grey trim; a recessed ground-floor entrance between relief panels; triple windows on the two upper floors; balconies on brackets; tiled window pediments in turquoise, cobalt, yellow, red and green; a large tile panel right under the dome; patterned eaves; blank shop signs; a plain street surface. Leave out plastic windows, wedding-dress displays and modern signs. Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.
 
 #### 13. Sources
 - [Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543): the Ottoman, Italian and İş banks: fronts, dates, changes and losses.
@@ -121,7 +121,7 @@ Style, not building type: a low street-line block with an accented corner, stone
 - [Visit İzmir: Commodity Exchange](https://www.visitizmir.org/en/Destinasyon/12699): the Exchange and its move.
 - [gzt, Ottoman Bank İzmir](https://www.gzt.com/mimari/izmir-osmanli-bankasi-subesi-mongerinin-tasarimi-ve-tarihi-yolculugu-3772821): later changes to the Ottoman Bank.
 - [Wikipedia: Trams in İzmir](https://en.wikipedia.org/wiki/Trams_in_%C4%B0zmir): tram date and colour.
-- [Commons: Akseki Han](https://commons.wikimedia.org/wiki/Category:Akseki_Han), [Commons: Ottoman Bank Building (İzmir)](https://commons.wikimedia.org/wiki/Category:Ottoman_Bank_Building_%28%C4%B0zmir%29), [Commons: Silahçıoğlu Han](https://commons.wikimedia.org/wiki/Category:Silah%C3%A7%C4%B1o%C4%9Flu_Han), [Commons: Stock Exchange Palace, İzmir](https://commons.wikimedia.org/wiki/Category:Stock_Exchange_Palace,_%C4%B0zmir), [Commons: İzmir National Library](https://commons.wikimedia.org/wiki/Category:%C4%B0zmir_National_Library) and [Commons: Çatalkaya Hanı](https://commons.wikimedia.org/wiki/Category:%C3%87atalkaya_Han%C4%B1): colours and outlines in photographs.
+- [Commons: Akseki Han](https://commons.wikimedia.org/wiki/Category:Akseki_Han), [Commons: Ottoman Bank Building (İzmir)](https://commons.wikimedia.org/wiki/Category:Ottoman_Bank_Building_%28%C4%B0zmir%29), [Commons: Silahçıoğlu Han](https://commons.wikimedia.org/wiki/Category:Silah%C3%A7%C4%B1o%C4%9Flu_Han), [Commons: Stock Exchange Palace, İzmir](https://commons.wikimedia.org/wiki/Category:Stock_Exchange_Palace,_%C4%B0zmir), [Commons: İzmir National Library](https://commons.wikimedia.org/wiki/Category:%C4%B0zmir_National_Library), [Commons: Exterior of Konak Stage](https://commons.wikimedia.org/wiki/Category:Exterior_of_Konak_Stage) and [Commons: Çatalkaya Hanı](https://commons.wikimedia.org/wiki/Category:%C3%87atalkaya_Han%C4%B1): colours and outlines in photographs.
 
 #### 14. Confidence
 **Confidence: Medium.** Silhouettes, dates, architects and tile colours are well sourced. No building has been measured online, so every height and window size is borrowed from an Istanbul han, and wall colours come from photographs.
