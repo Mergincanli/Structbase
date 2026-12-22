@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Portugal | Medium | No |
 
-Data: the `PT-4` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `PT-4` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Whitewashed cubes of one or two floors packed along narrow streets, with walkable flat roofs, stair hoods, balloon-shaped chimneys and small look-out boxes stepping up on top.

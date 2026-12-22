@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | Medium | No |
 
-Data: the `ES-7` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `ES-7` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Red brick and white plaster fronts trimmed with bright glazed tile, arcades and iron grilles, ending at the corner in a round or square lookout tower with a coloured tile roof.
@@ -88,7 +88,7 @@ Spanish *regionalismo sevillano* or *andaluz*: a revival of local brick, tile an
 
 - **Plaza de España, Parque de María Luisa, Seville (Andalusia)**. Aníbal González, 1914–28 ([IAPH: a hundred years of architecture in Andalusia](https://repositorio.iaph.es/bitstream/11532/266174/1/Cien_a%c3%b1os_arquitectura_Andalucia_E-PHCuadernos3RAAC.pdf)): the grand version, with two tall towers and tiled alcoves. Much of its ceramic was renewed by 2010 ([Hispanopedia: Plaza de España, Seville](https://es.hispanopedia.com/wiki/Plaza_de_Espa%C3%B1a_%28Sevilla%29)).
   - Maps: [Google Maps: Plaza de España, Parque de María Luisa, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+de+Espa%C3%B1a,+Parque+de+Mar%C3%ADa+Luisa,+Seville,+Spain)
-  - Commons: [Commons: Plaza de España, Seville](https://commons.wikimedia.org/wiki/Category:Plaza_de_Espa%C3%B1a,_Seville) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Plaza de España, Seville](https://commons.wikimedia.org/wiki/Category:Plaza_de_Espa%C3%B1a,_Seville) (category, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: Plaza de España regionalismo Sevilla](https://www.google.com/search?tbm=isch&q=Plaza+de+Espa%C3%B1a+regionalismo+Sevilla)
 - **Avenida de la Constitución 24–26, Seville (Andalusia)**. An ordinary apartment house by José Espiau y Muñoz, built from December 1927 to December 1929 ([Laboratorio de Arte 24: Espiau's apartment house](https://institucional.us.es/revistas/arte/24/t2_art_12.pdf)).
   - Maps: [Google Maps: Avenida de la Constitución 24, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Avenida+de+la+Constituci%C3%B3n+24,+Seville,+Spain)
@@ -96,7 +96,7 @@ Spanish *regionalismo sevillano* or *andaluz*: a revival of local brick, tile an
   - Images: [Google Images: regionalismo Avenida de la Constitución Sevilla](https://www.google.com/search?tbm=isch&q=regionalismo+Avenida+de+la+Constituci%C3%B3n+Sevilla)
 - **El Gallo Azul, Calle Larga 2, Jerez de la Frontera (Andalusia)**. Aníbal González, project of 1927, registered in 2023. The neon signs are of the 1960s: leave them off ([BOJA 119, 2023: listing of El Gallo Azul](https://www.juntadeandalucia.es/boja/2023/119/BOJA23-119-00005-10747-01_00285770.pdf)).
   - Maps: [Google Maps: El Gallo Azul, Calle Larga 2, Jerez de la Frontera, Spain](https://www.google.com/maps/search/?api=1&query=El+Gallo+Azul,+Calle+Larga+2,+Jerez+de+la+Frontera,+Spain)
-  - Commons: [Commons: Gallo Azul](https://commons.wikimedia.org/wiki/Category:Gallo_Azul) (category) · [Commons: Calle Larga, Jerez de la Frontera](https://commons.wikimedia.org/wiki/Category:Calle_Larga,_Jerez_de_la_Frontera) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Gallo Azul](https://commons.wikimedia.org/wiki/Category:Gallo_Azul) (category) · [Commons: Calle Larga, Jerez de la Frontera](https://commons.wikimedia.org/wiki/Category:Calle_Larga,_Jerez_de_la_Frontera) (category for the whole street, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: El Gallo Azul Jerez de la Frontera](https://www.google.com/search?tbm=isch&q=El+Gallo+Azul+Jerez+de+la+Frontera)
 - **Casas de Félix Sáenz, Paseo de Reding 37–39, Málaga (Andalusia)**. Fernando Guerrero Strachan, 1922: brick bands, tiled arch corners, green eaves and four towers, with no alterations noted. The listing calls it historicist ([BOJA 30, 2013: listed buildings in Málaga](https://juntadeandalucia.es/boja/2013/30/BOJA13-030-00016-2123-01_00021214.pdf)); it is placed here by its look (inference).
   - Maps: [Google Maps: Casas de Félix Sáenz, Paseo de Reding 37, Málaga, Spain](https://www.google.com/maps/search/?api=1&query=Casas+de+F%C3%A9lix+S%C3%A1enz,+Paseo+de+Reding+37,+M%C3%A1laga,+Spain)

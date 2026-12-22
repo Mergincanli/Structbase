@@ -10,7 +10,7 @@ State on 22 December 2026: research, chapters, fact check, CSVs and style files 
 
 Never edit the chapters, `styles/` or CSVs at the top of `run-6/` by hand: they are generated.
 
-**Commons.** The categories were found by web searches limited to Commons (`tools/commons_brief.md` explains how), because the container cannot reach Commons and the desktop app's browser was offline. File counts and dates of the pictures are therefore missing; `research-notes/commons_verified.md` lists the doubtful matches. If someone runs the check through the Commons API, add the counts there and refill the "Commons:" lines of `parts/` (`fill_commons.py` matches on code and example name).
+**Commons.** The categories were found by web searches limited to Commons (`tools/commons_brief.md` explains how), because the container cannot reach Commons and the desktop app's browser was offline. The app's Photo index workflow then read the Commons API for every link of the CSVs, and `tools/note_photo_index.py` folded its result into `research-notes/commons_verified.md` (empty redirects dropped, years of old pictures added). After new links: push the CSVs, wait for the workflow, run that script and `fill_commons.py`, then build again. The doubtful matches are listed in `commons_verified.md`.
 
 **Left for whoever owns the shared files** (Run 6 was not allowed to touch them): add Run 6 to `RUNS` and its three countries to `COUNTRIES` in `docs/architecture-library/process/publish_library.py` (copy `RUN` from `tools/run6_publish.py`) and run it, so that `library.json`, the library README and the root README name the run; short card names, border name ES-PT and a drawing line per entry in `app/config/`.
 

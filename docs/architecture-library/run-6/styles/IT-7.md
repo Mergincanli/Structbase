@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Italy | Medium | No |
 
-Data: the `IT-7` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `IT-7` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Long, low blocks of red brick and cream travertine with plain openings and a thin ground-floor arcade, beside one tall, bare tower.
@@ -87,7 +87,7 @@ Data: the `IT-7` row of [run6_styles.csv](../run6_styles.csv) and its 4 example 
 
 - **Santa Maria Novella station, Piazza della Stazione, Florence (Tuscany, Italy)**. The long stone wall cut by glass falls, by the Gruppo Toscano; competition won in March 1933, opened in October 1935 ([OASE 101](https://oasejournal.nl/en/Downloads/5e6e53b0f9582b1879000003/OASE%20101%20-%2038%20La%20stazione%20di%20Firenze%20bellissima.pdf)).
   - Maps: [Google Maps: Santa Maria Novella station, Piazza della Stazione, Florence, Italy](https://www.google.com/maps/search/?api=1&query=Santa+Maria+Novella+station,+Piazza+della+Stazione,+Florence,+Italy)
-  - Commons: [Commons: Firenze Santa Maria Novella train station - Station building](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station_-_Station_building) (category) · [Commons: Firenze Santa Maria Novella train station](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Firenze Santa Maria Novella train station - Station building](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station_-_Station_building) (category) · [Commons: Firenze Santa Maria Novella train station](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station) (category, some pictures dated 1900 to 1938) (pick photographs from before 1945)
   - Images: [Google Images: Santa Maria Novella station Florence 1930s Rationalism](https://www.google.com/search?tbm=isch&q=Santa+Maria+Novella+station+Florence+1930s+Rationalism)
 - **Palazzo delle Poste, Piazza Fratelli Rosselli, Grosseto (Tuscany, Italy)**. Travertine front, brick sides and elliptical stair tower, by Angiolo Mazzoni; dated 1930–32 ([Basili, Costruire in Laterizio](https://flore.unifi.it/retrieve/b324d0e4-bc40-46c5-80a9-9a50d7935496/CIL_175-min.pdf)) or 1931–32 ([Wikipedia: Grosseto post office](https://en.wikipedia.org/wiki/Palazzo_delle_Poste,_Grosseto)).
   - Maps: [Google Maps: Palazzo delle Poste, Piazza Fratelli Rosselli, Grosseto, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+delle+Poste,+Piazza+Fratelli+Rosselli,+Grosseto,+Italy)
@@ -95,7 +95,7 @@ Data: the `IT-7` row of [run6_styles.csv](../run6_styles.csv) and its 4 example 
   - Images: [Google Images: Palazzo delle Poste Grosseto Mazzoni](https://www.google.com/search?tbm=isch&q=Palazzo+delle+Poste+Grosseto+Mazzoni)
 - **Town hall and civic tower, Piazza del Comune, Sabaudia (Lazio, Italy)**. Brick over travertine with the all-stone tower ([Wikipedia: Sabaudia town hall](https://en.wikipedia.org/wiki/Sabaudia_Town_Hall)). The square's name, the architects and the date of 1933–34 come from the record of a neighbouring building ([SIGEC: Sabaudia, Combatants' building](https://sigecweb.beniculturali.it/sigec/item/print/ICCD12347539)).
   - Maps: [Google Maps: Town hall, Piazza del Comune, Sabaudia, Italy](https://www.google.com/maps/search/?api=1&query=Town+hall,+Piazza+del+Comune,+Sabaudia,+Italy)
-  - Commons: [Commons: Sabaudia Town Hall](https://commons.wikimedia.org/wiki/Category:Sabaudia_Town_Hall) (category) · [Commons: Town hall in Sabaudia](https://commons.wikimedia.org/wiki/Category:Town_hall_in_Sabaudia) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Sabaudia Town Hall](https://commons.wikimedia.org/wiki/Category:Sabaudia_Town_Hall) (category) (pick photographs from before 1945)
   - Images: [Google Images: Sabaudia town hall tower Rationalism](https://www.google.com/search?tbm=isch&q=Sabaudia+town+hall+tower+Rationalism)
 - **Town hall and Torre Civica, Piazza del Popolo, Latina (Lazio, Italy)**. The two-storey range with portico and central tower, inaugurated in 1932, by Oriolo Frezzotti ([Comune di Latina](https://www.comune.latina.it/wp-content/uploads/2018/12/ALL.01_RELAZIONE-STORICA-ESECUTIVO.pdf)).
   - Maps: [Google Maps: Municipio, Piazza del Popolo, Latina, Italy](https://www.google.com/maps/search/?api=1&query=Municipio,+Piazza+del+Popolo,+Latina,+Italy)

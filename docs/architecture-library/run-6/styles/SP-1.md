@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Local spotlights | High | No |
 
-Data: the `SP-1` row of [run6_styles.csv](../run6_styles.csv) and its 2 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `SP-1` row of [run6_styles.csv](../run6_styles.csv) and its 2 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Clusters of bare grey stone cones, one over each room, sitting on thick white walls no taller than a person.
@@ -72,7 +72,7 @@ Anonymous masons; the pinnacle was often the mason's signature ([Wikipedia: Trul
 
 - **Trullo Sovrano, Piazza Sacramento, Alberobello (Apulia, Italy)**. The two-storey landmark of the 18th century, dated to its middle ([Buildings 2023](https://mdpi.com/2075-5309/13/2/340)) or to 1780, and restored in the 1990s ([Wikivoyage: Alberobello](https://it.wikivoyage.org/wiki/Alberobello)).
   - Maps: [Google Maps: Trullo Sovrano, Piazza Sacramento, Alberobello, Italy](https://www.google.com/maps/search/?api=1&query=Trullo+Sovrano,+Piazza+Sacramento,+Alberobello,+Italy)
-  - Commons: [Commons: Trullo Sovrano](https://commons.wikimedia.org/wiki/Category:Trullo_Sovrano) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Trullo Sovrano](https://commons.wikimedia.org/wiki/Category:Trullo_Sovrano) (category, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: trullo Trullo Sovrano Alberobello](https://www.google.com/search?tbm=isch&q=trullo+Trullo+Sovrano+Alberobello)
 - **Casa Pezzolla, Piazza XXVII Maggio, Alberobello (Apulia, Italy)**. Fifteen linked trulli behind a pedimented front, now the *Museo del Territorio*; restored 1993–97 ([Italia.it: Casa Pezzolla](https://www.italia.it/it/puglia/alberobello/musei/museo-del-territorio-casa-dottor-giacomo-giuseppe-pezzolla)).
   - Maps: [Google Maps: Casa Pezzolla, Piazza XXVII Maggio, Alberobello, Italy](https://www.google.com/maps/search/?api=1&query=Casa+Pezzolla,+Piazza+XXVII+Maggio,+Alberobello,+Italy)

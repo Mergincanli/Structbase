@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Italy | Medium | No |
 
-Data: the `IT-4` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `IT-4` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Long, low palaces in honey-coloured limestone, with iron balconies carried by carved lions, sirens and grotesque masks, climbing in terraces to churches whose front is also their bell tower.
@@ -94,7 +94,7 @@ Late Baroque of the Val di Noto, *tardobarocco* in Italian; also called Sicilian
   - Images: [Google Images: Palazzo Beneventano Scicli baroque corner](https://www.google.com/search?tbm=isch&q=Palazzo+Beneventano+Scicli+baroque+corner)
 - **Palazzo Puglisi Cosentino, via Collegio Pennisi 59, Acireale (Sicily, Italy)**. The dark variant: two storeys with lava corners and window frames on plaster. The card rejects the family's date of 1782 ([SIGEC: Palazzo Puglisi Cosentino](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14047919)).
   - Maps: [Google Maps: Palazzo Puglisi Cosentino, via Collegio Pennisi 59, Acireale, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Puglisi+Cosentino,+via+Collegio+Pennisi+59,+Acireale,+Italy)
-  - Commons: [Commons: Acireale](https://commons.wikimedia.org/wiki/Category:Acireale) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Acireale](https://commons.wikimedia.org/wiki/Category:Acireale) (category for the whole town, some pictures dated 1879 to 1892) (pick photographs from before 1945)
   - Images: [Google Images: Acireale palazzo lava stone baroque](https://www.google.com/search?tbm=isch&q=Acireale+palazzo+lava+stone+baroque)
 
 ## 12. Nano Banana 3 prompt

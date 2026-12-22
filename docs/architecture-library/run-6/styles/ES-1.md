@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | High | Rank 2 |
 
-Data: the `ES-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `ES-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A six-storey, flat-roofed street wall whose corners are cut off at 45°, with coloured and scratched stucco, a glazed bay on the main floor and a pointed turret or a wavy crest where the block turns.
@@ -94,7 +94,7 @@ Catalan *casa modernista*, the regional form of Art Nouveau. *Eixample* ("extens
   - Images: [Google Images: Modernisme Eixample house Carrer de Viladomat Barcelona](https://www.google.com/search?tbm=isch&q=Modernisme+Eixample+house+Carrer+de+Viladomat+Barcelona)
 - **Casa Navàs, Plaça del Mercadal 5–7, Reus (Catalonia)**. A shop of 1905 behind the square's arcade, a dwelling of 1908 above, and rounded corner balconies ([Arquitectura Catalana: Casa Navàs](https://www.arquitecturacatalana.cat/en/works/casa-navas)). The turret was lost to a bomb in 1938; today's is a rebuild of 2025–26 ([Wikipedia: Casa Navàs](https://en.wikipedia.org/wiki/Casa_Nav%C3%A0s)).
   - Maps: [Google Maps: Casa Navàs, Plaça del Mercadal 5–7, Reus, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Nav%C3%A0s,+Pla%C3%A7a+del+Mercadal+5%E2%80%937,+Reus,+Spain)
-  - Commons: [Commons: Casa Navàs](https://commons.wikimedia.org/wiki/Category:Casa_Nav%C3%A0s) (category) · [Commons: Plaça del Mercadal (Reus)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_del_Mercadal_(Reus)) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Navàs](https://commons.wikimedia.org/wiki/Category:Casa_Nav%C3%A0s) (category, some pictures dated 1901 to 1918) · [Commons: Plaça del Mercadal (Reus)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_del_Mercadal_(Reus)) (category for the whole square, some pictures dated 1904 to 1920) (pick photographs from before 1945)
   - Images: [Google Images: Modernisme Casa Navàs Reus](https://www.google.com/search?tbm=isch&q=Modernisme+Casa+Nav%C3%A0s+Reus)
 - **Edificio Chapa, Gran Vía Marqués del Turia 69, Valencia (Valencian Community)**. Emilio Ferrer, 1911: ground floor, main floor, three more storeys and an attic; listed and in good condition ([City of Valencia: Edificio Chapa sheet](https://www.valencia.es/documents/20142/629631/2.21+Gran+V%EDa+Marqu%E9s+del+Turia%2C+69_firmado.pdf/63c808ce-aefd-02bd-724c-7f93181e2429)).
   - Maps: [Google Maps: Edificio Chapa, Gran Vía Marqués del Turia 69, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Chapa,+Gran+V%C3%ADa+Marqu%C3%A9s+del+Turia+69,+Valencia,+Spain)

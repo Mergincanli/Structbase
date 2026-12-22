@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Italy | Medium | Rank 5 |
 
-Data: the `IT-5` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `IT-5` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A tall, flat-topped city block on a base of rough, rock-like stone, its upper walls grown over with cement flowers, painted tiles and curling iron, and in Turin a glazed bay window down the middle.
@@ -85,15 +85,15 @@ Not documented online. Inference, for painting only: soot settles in deep relief
   - Images: [Google Images: Casa Galimberti Milan Liberty tiles](https://www.google.com/search?tbm=isch&q=Casa+Galimberti+Milan+Liberty+tiles)
 - **Palazzo Castiglioni, corso Venezia 47–49, Milan (Lombardy, Italy)**. The rough-stone type, 1901–04, renovated in the 1970s; listed ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196)).
   - Maps: [Google Maps: Palazzo Castiglioni, corso Venezia 47, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Castiglioni,+corso+Venezia+47,+Milan,+Italy)
-  - Commons: [Commons: Palazzo Castiglioni (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Castiglioni_(Milan)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Castiglioni (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Castiglioni_(Milan)) (category, some pictures dated 1905) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Castiglioni Milan Liberty](https://www.google.com/search?tbm=isch&q=Palazzo+Castiglioni+Milan+Liberty)
 - **Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin (Piedmont, Italy)**. The bay-window type, 1902; protected in 1974, with work on the fronts from 2020 ([SIGEC: Casa Fenoglio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444)).
   - Maps: [Google Maps: Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin, Italy](https://www.google.com/maps/search/?api=1&query=Casa+Fenoglio-Lafleur,+via+Principi+d%27Acaja+11,+Turin,+Italy)
-  - Commons: [Commons: Casa Fenoglio-Lafleur](https://commons.wikimedia.org/wiki/Category:Casa_Fenoglio-Lafleur) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Fenoglio-Lafleur](https://commons.wikimedia.org/wiki/Category:Casa_Fenoglio-Lafleur) (category, some pictures dated 1910) (pick photographs from before 1945)
   - Images: [Google Images: Casa Fenoglio-Lafleur Turin Liberty](https://www.google.com/search?tbm=isch&q=Casa+Fenoglio-Lafleur+Turin+Liberty)
 - **Palazzo Utveggio, via XX Settembre, Palermo (Sicily, Italy)**. The southern street block, 1901–03, with sourced bays and colours. Its second front, three bays, is on via Siracusa by the study of the building itself ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)); the regional guide says via Carducci ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
   - Maps: [Google Maps: Palazzo Utveggio, via XX Settembre, Palermo, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Utveggio,+via+XX+Settembre,+Palermo,+Italy)
-  - Commons: [Commons: Art Nouveau architecture in Palermo](https://commons.wikimedia.org/wiki/Category:Art_Nouveau_architecture_in_Palermo) (category for the type in Palermo) (pick photographs from before 1945)
+  - Commons: [Commons: Art Nouveau architecture in Palermo](https://commons.wikimedia.org/wiki/Category:Art_Nouveau_architecture_in_Palermo) (category for the type in Palermo, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Utveggio Palermo Liberty Basile](https://www.google.com/search?tbm=isch&q=Palazzo+Utveggio+Palermo+Liberty+Basile)
 
 ## 12. Nano Banana 3 prompt

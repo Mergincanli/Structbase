@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Italy | Medium | No |
 
-Data: the `IT-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `IT-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A flat-topped stone block with rough stone below, smooth stone above and a cornice that hangs far over the street, set among narrow plaster houses and, in the hill towns, square stone towers.
@@ -84,7 +84,7 @@ Not documented online. Inference, for painting only: *pietraforte* turns yellow-
   - Images: [Google Images: Palazzo Strozzi Florence rusticated palazzo](https://www.google.com/search?tbm=isch&q=Palazzo+Strozzi+Florence+rusticated+palazzo)
 - **Palazzo Tolomei, Piazza Tolomei 1, Siena (Tuscany, Italy)**. The Sienese type with two rows of traceried paired windows, rebuilt after 1269. The ground floor was changed in the restoration of 1964–71, so use the two upper window rows ([SIGEC: Palazzo Tolomei](https://sigecweb.beniculturali.it/sigec/item/print/ICCD10189246)).
   - Maps: [Google Maps: Palazzo Tolomei, Piazza Tolomei 1, Siena, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Tolomei,+Piazza+Tolomei+1,+Siena,+Italy)
-  - Commons: [Commons: Palazzo Tolomei (Siena)](https://commons.wikimedia.org/wiki/Category:Palazzo_Tolomei_(Siena)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Tolomei (Siena)](https://commons.wikimedia.org/wiki/Category:Palazzo_Tolomei_(Siena)) (category, some pictures dated 1888 to 1901) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Tolomei Siena Gothic palazzo](https://www.google.com/search?tbm=isch&q=Palazzo+Tolomei+Siena+Gothic+palazzo)
 - **Torre dei Cugnanesi, via San Giovanni, San Gimignano (Tuscany, Italy)**. A tower-house of the late 12th to early 13th century; protected by decree in 1988 ([SIGEC: Torre dei Cugnanesi](https://sigecweb.beniculturali.it/sigec/item/print/ICCD13916807)).
   - Maps: [Google Maps: Torre dei Cugnanesi, via San Giovanni, San Gimignano, Italy](https://www.google.com/maps/search/?api=1&query=Torre+dei+Cugnanesi,+via+San+Giovanni,+San+Gimignano,+Italy)

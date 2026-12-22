@@ -90,11 +90,11 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
   - Images: {{IMAGES: Pombaline building Rua da Conceição Lisbon}}
 - **Rua do Ouro 60, Lisbon (Portugal)**. Posts at four, five and six palms (0.90, 1.13 and 1.35 m), so the window rhythm follows the timber (same).
   - Maps: {{MAPS: Rua do Ouro 60, Lisbon, Portugal}}
-  - Commons: [Commons: Rua do Ouro (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_do_Ouro_(Lisbon)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Rua do Ouro (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_do_Ouro_(Lisbon)) (category for the whole street, some pictures dated 1900 to 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Pombaline building Rua do Ouro Lisbon}}
 - **Rua de São Nicolau 110, Lisbon (Portugal)**. A cross-street house on a slightly tighter module of 0.83 m (same).
   - Maps: {{MAPS: Rua de São Nicolau 110, Lisbon, Portugal}}
-  - Commons: [Commons: Baixa Pombalina](https://commons.wikimedia.org/wiki/Category:Baixa_Pombalina) (category for the whole quarter) (pick photographs from before 1945)
+  - Commons: [Commons: Baixa Pombalina](https://commons.wikimedia.org/wiki/Category:Baixa_Pombalina) (category for the whole quarter, some pictures dated 1907) (pick photographs from before 1945)
   - Images: {{IMAGES: Pombaline building Rua de São Nicolau Lisbon}}
 - **Block on Praça Marquês de Pombal, Vila Real de Santo António (Portugal)**. The low version of the late 18th century: two floors and an attic, with shops below. Altered since, with a floor added on several sides ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
   - Maps: {{MAPS: Praça Marquês de Pombal, Vila Real de Santo António, Portugal}}
@@ -309,7 +309,7 @@ Portugal has seven styles. Three are urban or civic: the Pombaline block (PT-1),
 
 - **Avenida Almirante Reis 2, Lisbon (Portugal)**. The domed corner block with peacock tile panels, by Adães Bermudes: built in 1905 by one page ([lifecooler](https://lifecooler.com/artigo/comer/edifcio-na-avenida-almirante-reis-2-2k/296311)) and from 1908 by another ([Pardal Monteiro](https://pardalmonteiro.com/en/portfolio_page/hotel1908-avenida-almirante-reis/)). It won the Prémio Valmor of 1908 and is listed. Now Hotel 1908, restored in 2016–17 with later additions removed.
   - Maps: {{MAPS: Avenida Almirante Reis 2, Lisbon, Portugal}}
-  - Commons: [Commons: Avenida Almirante Reis, 2-2K](https://commons.wikimedia.org/wiki/Category:Avenida_Almirante_Reis,_2-2K) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Avenida Almirante Reis, 2-2K](https://commons.wikimedia.org/wiki/Category:Avenida_Almirante_Reis,_2-2K) (category, some pictures dated 1908) (pick photographs from before 1945)
   - Images: {{IMAGES: Hotel 1908 Avenida Almirante Reis 2 Lisbon Art Nouveau}}
 - **Viúva Lamego ceramic works, Largo do Intendente 25, Lisbon (Portugal)**. Built in 1865 with its whole front in picture tiles; listed in 1978 ([lifecooler: Viúva Lamego](https://lifecooler.com/artigo/comer/edifcio-da-fbrica-de-cermica-da-viva-lamego/296326)). On the same square as the block above.
   - Maps: {{MAPS: Largo do Intendente 25, Lisbon, Portugal}}
@@ -542,11 +542,11 @@ Casa Major Pessoa covers about 120 m² ([Oliveira, Varum and Guerreiro](https://
 
 - **Casa do Major Pessoa, Rua Barbosa de Magalhães 9–11, Aveiro (Portugal)**. The type piece on the central canal, 1907–09, now the Arte Nova museum ([Center of Portugal](https://centerofportugal.com/tour/art-nouveau-tour-aveiro)). Rebuilt behind its front: a repair after 2005 kept the front, the rear facade and the adobe side walls, with a new metal structure inside ([Oliveira, Varum and Guerreiro](https://core.ac.uk/download/15567042.pdf)).
   - Maps: {{MAPS: Rua Barbosa de Magalhães 9, Aveiro, Portugal}}
-  - Commons: [Commons: Casa do Major Pessoa](https://commons.wikimedia.org/wiki/Category:Casa_do_Major_Pessoa) (category) · [Commons: Edifício Arte Nova, também denominado «Casa do Major Pessoa»](https://commons.wikimedia.org/wiki/Category:Edif%C3%ADcio_Arte_Nova,_tamb%C3%A9m_denominado_%C2%ABCasa_do_Major_Pessoa%C2%BB) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Edifício Arte Nova, também denominado «Casa do Major Pessoa»](https://commons.wikimedia.org/wiki/Category:Edif%C3%ADcio_Arte_Nova,_tamb%C3%A9m_denominado_%C2%ABCasa_do_Major_Pessoa%C2%BB) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Casa do Major Pessoa Arte Nova Aveiro}}
 - **Edifício da Cooperativa Agrícola, Rua João Mendonça 5–7, Aveiro (Portugal)**. The tiled variant: many-coloured panels, carved Ançã stone and iron ([Center of Portugal](https://centerofportugal.com/tour/art-nouveau-tour-aveiro)), with tiles of 1913 ([Europeana](https://www.europeana.eu/en/blog/art-nouveau-in-aveiro-a-walk-through-the-city)).
   - Maps: {{MAPS: Rua João Mendonça 5, Aveiro, Portugal}}
-  - Commons: [Commons: File:Casa da Cooperativa Agrícola em Aveiro.jpg](https://commons.wikimedia.org/wiki/File:Casa_da_Cooperativa_Agr%C3%ADcola_em_Aveiro.jpg) (single file) · [Commons: Buildings in Aveiro](https://commons.wikimedia.org/wiki/Category:Buildings_in_Aveiro) (category for the type in Aveiro) (pick photographs from before 1945)
+  - Commons: [Commons: File:Casa da Cooperativa Agrícola em Aveiro.jpg](https://commons.wikimedia.org/wiki/File:Casa_da_Cooperativa_Agr%C3%ADcola_em_Aveiro.jpg) (single file) · [Commons: Buildings in Aveiro](https://commons.wikimedia.org/wiki/Category:Buildings_in_Aveiro) (category for the type in Aveiro, some pictures dated 1936) (pick photographs from before 1945)
   - Images: {{IMAGES: Cooperativa Agrícola Arte Nova Aveiro azulejo}}
 - **Vila Africana, Rua Vasco da Gama 135, Ílhavo (Portugal)**. The villa variant, 1911–17, its front heavily covered in colourful tile, with iron railings and carved stone ([Aveiro region architecture route](https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/document/file/1251/rota_20da_20arquitetura.pdf); [Oliveira 2011](https://estudogeral.sib.uc.pt/bitstream/10316/20204/1/Tese.pdf)).
   - Maps: {{MAPS: Vila Africana, Rua Vasco da Gama 135, Ílhavo, Portugal}}
@@ -781,7 +781,7 @@ The usual labels are *modernismo* and *Art Déco*; the Coliseu do Porto is descr
   - Images: {{IMAGES: Fábrica A Napolitana Alcântara Lisbon brick}}
 - **Former Massarelos power station, Alameda de Basílio Teles 51, Porto (Portugal)**. Twin halls and a chimney, now the Tram Museum, "inspired by French factory structures" ([Tram Museum, Porto](https://www.museudocarroelectrico.pt/en/o-museu/)). No opened page names its wall material: check a photograph.
   - Maps: {{MAPS: Museu do Carro Eléctrico, Alameda de Basílio Teles 51, Porto, Portugal}}
-  - Commons: [Commons: Museu do Carro Elétrico (STCP)](https://commons.wikimedia.org/wiki/Category:Museu_do_Carro_El%C3%A9trico_(STCP)) (category) · [Commons: File:Former Massarelos Power Station building, now part of the Museu do Carro Eléctrico in Porto, Portugal. The historic power station supplied electricity for Porto's tramway system.jpg](https://commons.wikimedia.org/wiki/File:Former_Massarelos_Power_Station_building,_now_part_of_the_Museu_do_Carro_El%C3%A9ctrico_in_Porto,_Portugal._The_historic_power_station_supplied_electricity_for_Porto's_tramway_system.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Museu do Carro Elétrico (STCP)](https://commons.wikimedia.org/wiki/Category:Museu_do_Carro_El%C3%A9trico_(STCP)) (category, some pictures dated 1914) · [Commons: File:Former Massarelos Power Station building, now part of the Museu do Carro Eléctrico in Porto, Portugal. The historic power station supplied electricity for Porto's tramway system.jpg](https://commons.wikimedia.org/wiki/File:Former_Massarelos_Power_Station_building,_now_part_of_the_Museu_do_Carro_El%C3%A9ctrico_in_Porto,_Portugal._The_historic_power_station_supplied_electricity_for_Porto's_tramway_system.jpg) (single file) (pick photographs from before 1945)
   - Images: {{IMAGES: Massarelos power station Museu do Carro Eléctrico Porto}}
 - **Former Jerónimo Pereira Campos works, Cais da Fonte Nova, Aveiro (Portugal)**. A brick front with a crowning chimney, 1915–17 ([Aveiro region architecture route](https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/document/file/1251/rota_20da_20arquitetura.pdf); [Ryo](https://ryo.co/en/destinations/portugal/places/the-former-jeronimo-pereira-campos-ceramics-factory/)). Partly demolished; the fronts were restored.
   - Maps: {{MAPS: Fábrica Jerónimo Pereira Campos, Cais da Fonte Nova, Aveiro, Portugal}}

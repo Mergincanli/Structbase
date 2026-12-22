@@ -93,7 +93,7 @@ Not documented online. Inference, for painting only: *pietraforte* turns yellow-
   - Images: [Google Images: Palazzo Strozzi Florence rusticated palazzo](https://www.google.com/search?tbm=isch&q=Palazzo+Strozzi+Florence+rusticated+palazzo)
 - **Palazzo Tolomei, Piazza Tolomei 1, Siena (Tuscany, Italy)**. The Sienese type with two rows of traceried paired windows, rebuilt after 1269. The ground floor was changed in the restoration of 1964–71, so use the two upper window rows ([SIGEC: Palazzo Tolomei](https://sigecweb.beniculturali.it/sigec/item/print/ICCD10189246)).
   - Maps: [Google Maps: Palazzo Tolomei, Piazza Tolomei 1, Siena, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Tolomei,+Piazza+Tolomei+1,+Siena,+Italy)
-  - Commons: [Commons: Palazzo Tolomei (Siena)](https://commons.wikimedia.org/wiki/Category:Palazzo_Tolomei_(Siena)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Tolomei (Siena)](https://commons.wikimedia.org/wiki/Category:Palazzo_Tolomei_(Siena)) (category, some pictures dated 1888 to 1901) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Tolomei Siena Gothic palazzo](https://www.google.com/search?tbm=isch&q=Palazzo+Tolomei+Siena+Gothic+palazzo)
 - **Torre dei Cugnanesi, via San Giovanni, San Gimignano (Tuscany, Italy)**. A tower-house of the late 12th to early 13th century; protected by decree in 1988 ([SIGEC: Torre dei Cugnanesi](https://sigecweb.beniculturali.it/sigec/item/print/ICCD13916807)).
   - Maps: [Google Maps: Torre dei Cugnanesi, via San Giovanni, San Gimignano, Italy](https://www.google.com/maps/search/?api=1&query=Torre+dei+Cugnanesi,+via+San+Giovanni,+San+Gimignano,+Italy)
@@ -211,7 +211,7 @@ The Venetian *palazzo* and the smaller *casa* share one plan: a long hall (*port
 
 - **Ca' d'Oro, Grand Canal, Venice (Veneto, Italy)**. The best-measured front of the style, begun in 1421: about fifteen years in building ([Concina thesis 2016](https://iris.unive.it/retrieve/c478ecf2-d9cc-45f6-bcdd-2909999b84d6/804998-1178806.pdf)), or its walls up by 1431 ([Squassina, IUAV](https://air.iuav.it/retrieve/de164c2b-af34-60ee-e053-3a05fe0a7787/squassina%20murature%20e%20finiture%20veneziane%20AdA%20lt%201.2%20.pdf)). Partly a 19th-century work after the restoration of 1845–50; a museum from 1927 ([Concina thesis 2016](https://iris.unive.it/retrieve/c478ecf2-d9cc-45f6-bcdd-2909999b84d6/804998-1178806.pdf)).
   - Maps: [Google Maps: Ca' d'Oro, Venice, Italy](https://www.google.com/maps/search/?api=1&query=Ca%27+d%27Oro,+Venice,+Italy)
-  - Commons: [Commons: Ca' d'oro (Venice)](https://commons.wikimedia.org/wiki/Category:Ca%27_d%27oro_(Venice)) (category) · [Commons: Ca' d'oro (Venice) - Facade](https://commons.wikimedia.org/wiki/Category:Ca'_d'oro_(Venice)_-_Facade) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ca' d'oro (Venice)](https://commons.wikimedia.org/wiki/Category:Ca%27_d%27oro_(Venice)) (category) · [Commons: Ca' d'oro (Venice) - Facade](https://commons.wikimedia.org/wiki/Category:Ca'_d'oro_(Venice)_-_Facade) (category, some pictures dated 1898 to 1919) (pick photographs from before 1945)
   - Images: [Google Images: Ca' d'Oro Venice Venetian Gothic palazzo](https://www.google.com/search?tbm=isch&q=Ca%27+d%27Oro+Venice+Venetian+Gothic+palazzo)
 - **Palazzo Granaio, Corso del Popolo 1299–1306, Chioggia (Veneto, Italy)**. Brick and *coppi* over stone piers, protected in 1926. Its seven open bays were closed for shops in 1913, so draw shopfronts between the piers ([SIGEC: Palazzo Granaio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14532739)).
   - Maps: [Google Maps: Palazzo Granaio, Corso del Popolo, Chioggia, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Granaio,+Corso+del+Popolo,+Chioggia,+Italy)
@@ -327,19 +327,19 @@ Trento's frescoes survive in fragments, and several fronts were uncovered or res
 
 - **Casa Isolani, Strada Maggiore 19, Bologna (Emilia-Romagna, Italy)**. The tallest surviving timber portico; its restoration seems to have added nothing arbitrary ([Il portico bolognese](https://cris.unibo.it/retrieve/e1dcb338-ebab-7715-e053-1705fe0a6cc9/IlPorticoBolognese_completo.pdf)).
   - Maps: [Google Maps: Casa Isolani, Strada Maggiore 19, Bologna, Italy](https://www.google.com/maps/search/?api=1&query=Casa+Isolani,+Strada+Maggiore+19,+Bologna,+Italy)
-  - Commons: [Commons: Casa Isolani (Bologna)](https://commons.wikimedia.org/wiki/Category:Casa_Isolani_(Bologna)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Isolani (Bologna)](https://commons.wikimedia.org/wiki/Category:Casa_Isolani_(Bologna)) (category, some pictures dated 1887 to 1900) (pick photographs from before 1945)
   - Images: [Google Images: Casa Isolani Bologna timber portico](https://www.google.com/search?tbm=isch&q=Casa+Isolani+Bologna+timber+portico)
 - **House, Piazza dei Signori 11/12, Treviso (Veneto, Italy)**. Arcade and painted wall on one front: two older houses joined, repainted in the early 1900s ([Heritage report, Piazza dei Signori](https://sigecweb.beniculturali.it/images/fullsize/ICCD1068354/ICCD15347031_00143788_rel.pdf)). The report does not mention war damage.
   - Maps: [Google Maps: Piazza dei Signori 11, Treviso, Italy](https://www.google.com/maps/search/?api=1&query=Piazza+dei+Signori+11,+Treviso,+Italy)
-  - Commons: [Commons: Piazza dei Signori (Treviso)](https://commons.wikimedia.org/wiki/Category:Piazza_dei_Signori_(Treviso)) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Piazza dei Signori (Treviso)](https://commons.wikimedia.org/wiki/Category:Piazza_dei_Signori_(Treviso)) (category for the whole square, some pictures dated 1892) (pick photographs from before 1945)
   - Images: [Google Images: Piazza dei Signori Treviso painted house arcade](https://www.google.com/search?tbm=isch&q=Piazza+dei+Signori+Treviso+painted+house+arcade)
 - **House, Via Calmaggiore 25 and 27, Treviso (Veneto, Italy)**. A 15th-century arcade on stone columns with three upper floors, an attic and painted flowers and figures; protected since 1926, repaired in 1971 ([SIGEC: Via Calmaggiore](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15275274)). The card does not mention war damage.
   - Maps: [Google Maps: Via Calmaggiore 25, Treviso, Italy](https://www.google.com/maps/search/?api=1&query=Via+Calmaggiore+25,+Treviso,+Italy)
-  - Commons: [Commons: Treviso](https://commons.wikimedia.org/wiki/Category:Treviso) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Treviso](https://commons.wikimedia.org/wiki/Category:Treviso) (category for the whole town, some pictures dated 1860) (pick photographs from before 1945)
   - Images: [Google Images: Calmaggiore Treviso frescoed arcaded house](https://www.google.com/search?tbm=isch&q=Calmaggiore+Treviso+frescoed+arcaded+house)
 - **Palazzo Quetta Alberti-Colico, via Belenzani 32/36, Trento (Trentino, Italy)**. The painted variant without a sourced arcade: two houses joined in 1532, with painted flowers and friezes and a balcony with a triple window over the portal ([Visit Trento](https://www.visittrento.it/en/points-of-interest/palazzo-alberti-colico)).
   - Maps: [Google Maps: Palazzo Quetta Alberti-Colico, via Belenzani 32, Trento, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Quetta+Alberti-Colico,+via+Belenzani+32,+Trento,+Italy)
-  - Commons: [Commons: Palazzo Quetta Alberti-Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_Alberti-Colico_(Trento)) (category) · [Commons: Palazzo Quetta - Alberti Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_-_Alberti_Colico_(Trento)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Quetta - Alberti Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_-_Alberti_Colico_(Trento)) (category) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Quetta Alberti Colico Trento frescoed facade](https://www.google.com/search?tbm=isch&q=Palazzo+Quetta+Alberti+Colico+Trento+frescoed+facade)
 
 ### 12. Nano Banana 3 prompt
@@ -460,7 +460,7 @@ Late Baroque of the Val di Noto, *tardobarocco* in Italian; also called Sicilian
   - Images: [Google Images: Palazzo Beneventano Scicli baroque corner](https://www.google.com/search?tbm=isch&q=Palazzo+Beneventano+Scicli+baroque+corner)
 - **Palazzo Puglisi Cosentino, via Collegio Pennisi 59, Acireale (Sicily, Italy)**. The dark variant: two storeys with lava corners and window frames on plaster. The card rejects the family's date of 1782 ([SIGEC: Palazzo Puglisi Cosentino](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14047919)).
   - Maps: [Google Maps: Palazzo Puglisi Cosentino, via Collegio Pennisi 59, Acireale, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Puglisi+Cosentino,+via+Collegio+Pennisi+59,+Acireale,+Italy)
-  - Commons: [Commons: Acireale](https://commons.wikimedia.org/wiki/Category:Acireale) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Acireale](https://commons.wikimedia.org/wiki/Category:Acireale) (category for the whole town, some pictures dated 1879 to 1892) (pick photographs from before 1945)
   - Images: [Google Images: Acireale palazzo lava stone baroque](https://www.google.com/search?tbm=isch&q=Acireale+palazzo+lava+stone+baroque)
 
 ### 12. Nano Banana 3 prompt
@@ -568,15 +568,15 @@ Not documented online. Inference, for painting only: soot settles in deep relief
   - Images: [Google Images: Casa Galimberti Milan Liberty tiles](https://www.google.com/search?tbm=isch&q=Casa+Galimberti+Milan+Liberty+tiles)
 - **Palazzo Castiglioni, corso Venezia 47–49, Milan (Lombardy, Italy)**. The rough-stone type, 1901–04, renovated in the 1970s; listed ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196)).
   - Maps: [Google Maps: Palazzo Castiglioni, corso Venezia 47, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Castiglioni,+corso+Venezia+47,+Milan,+Italy)
-  - Commons: [Commons: Palazzo Castiglioni (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Castiglioni_(Milan)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Castiglioni (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Castiglioni_(Milan)) (category, some pictures dated 1905) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Castiglioni Milan Liberty](https://www.google.com/search?tbm=isch&q=Palazzo+Castiglioni+Milan+Liberty)
 - **Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin (Piedmont, Italy)**. The bay-window type, 1902; protected in 1974, with work on the fronts from 2020 ([SIGEC: Casa Fenoglio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444)).
   - Maps: [Google Maps: Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin, Italy](https://www.google.com/maps/search/?api=1&query=Casa+Fenoglio-Lafleur,+via+Principi+d%27Acaja+11,+Turin,+Italy)
-  - Commons: [Commons: Casa Fenoglio-Lafleur](https://commons.wikimedia.org/wiki/Category:Casa_Fenoglio-Lafleur) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Fenoglio-Lafleur](https://commons.wikimedia.org/wiki/Category:Casa_Fenoglio-Lafleur) (category, some pictures dated 1910) (pick photographs from before 1945)
   - Images: [Google Images: Casa Fenoglio-Lafleur Turin Liberty](https://www.google.com/search?tbm=isch&q=Casa+Fenoglio-Lafleur+Turin+Liberty)
 - **Palazzo Utveggio, via XX Settembre, Palermo (Sicily, Italy)**. The southern street block, 1901–03, with sourced bays and colours. Its second front, three bays, is on via Siracusa by the study of the building itself ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)); the regional guide says via Carducci ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
   - Maps: [Google Maps: Palazzo Utveggio, via XX Settembre, Palermo, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Utveggio,+via+XX+Settembre,+Palermo,+Italy)
-  - Commons: [Commons: Art Nouveau architecture in Palermo](https://commons.wikimedia.org/wiki/Category:Art_Nouveau_architecture_in_Palermo) (category for the type in Palermo) (pick photographs from before 1945)
+  - Commons: [Commons: Art Nouveau architecture in Palermo](https://commons.wikimedia.org/wiki/Category:Art_Nouveau_architecture_in_Palermo) (category for the type in Palermo, some pictures dated 1930) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Utveggio Palermo Liberty Basile](https://www.google.com/search?tbm=isch&q=Palazzo+Utveggio+Palermo+Liberty+Basile)
 
 ### 12. Nano Banana 3 prompt
@@ -688,15 +688,15 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 - **Torrione INA, Piazza della Vittoria 11, Brescia (Lombardy, Italy)**. The brick tower over a stone arcade, opened on 1 November 1932, by Piacentini ([Lombardia Beni Culturali: Torrione INA](https://lombardiabeniculturali.it/architetture/schede-complete/BS400-00610)).
   - Maps: [Google Maps: Torrione INA, Piazza della Vittoria 11, Brescia, Italy](https://www.google.com/maps/search/?api=1&query=Torrione+INA,+Piazza+della+Vittoria+11,+Brescia,+Italy)
-  - Commons: [Commons: Torrione INA (Brescia)](https://commons.wikimedia.org/wiki/Category:Torrione_INA_(Brescia)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Torrione INA (Brescia)](https://commons.wikimedia.org/wiki/Category:Torrione_INA_(Brescia)) (category, some pictures dated 1935) (pick photographs from before 1945)
   - Images: [Google Images: Torrione INA Brescia Piazza della Vittoria](https://www.google.com/search?tbm=isch&q=Torrione+INA+Brescia+Piazza+della+Vittoria)
 - **Palazzo della Civiltà Italiana, EUR, Rome (Lazio, Italy)**. The stacked arches in travertine, 1938–43 ([Wikipedia: Palazzo della Civiltà Italiana](https://en.wikipedia.org/wiki/Palazzo_della_Civilt%C3%A0_Italiana)), so in a street of the late 1930s it is still a building site (inference).
   - Maps: [Google Maps: Palazzo della Civiltà Italiana, EUR, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+della+Civilt%C3%A0+Italiana,+EUR,+Rome,+Italy)
-  - Commons: [Commons: Palazzo della Civiltà Italiana](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Civilt%C3%A0_Italiana) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo della Civiltà Italiana](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Civilt%C3%A0_Italiana) (category, some pictures dated 1940) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo della Civiltà Italiana EUR Rome arches](https://www.google.com/search?tbm=isch&q=Palazzo+della+Civilt%C3%A0+Italiana+EUR+Rome+arches)
 - **Palazzo delle Poste, Piazza Matteotti, Naples (Campania, Italy)**. The curved marble front of 1928–36 ([Bertolazzi, University of Padua](https://research.unipd.it/retrieve/e14fb26f-43a0-3de1-e053-1705fe0ac030/2018_MD_06_Bertolazzi.pdf)). Partly destroyed in 1943 and rebuilt; which parts is not stated ([Poste Italiane](https://www.posteitaliane.it/files/1476502928712/fabbrica-innovazione-de-palma.pdf)).
   - Maps: [Google Maps: Palazzo delle Poste, Piazza Matteotti, Naples, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+delle+Poste,+Piazza+Matteotti,+Naples,+Italy)
-  - Commons: [Commons: Palazzo delle Poste (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Naples)) (category) · [Commons: Palazzo delle Poste (Napoli)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Napoli)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo delle Poste (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Naples)) (category, some pictures dated 1938) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo delle Poste Naples curved marble facade](https://www.google.com/search?tbm=isch&q=Palazzo+delle+Poste+Naples+curved+marble+facade)
 - **Palazzo di Giustizia, Corso di Porta Vittoria, Milan (Lombardy, Italy)**. The marble block with triple portal and tower, begun in 1932–33 and finished about July 1940; listed in 2008 ([Lombardia Beni Culturali: Milan courthouse](https://lombardiabeniculturali.it/architetture/schede-complete/3m080-00054)).
   - Maps: [Google Maps: Palazzo di Giustizia, Corso di Porta Vittoria, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+di+Giustizia,+Corso+di+Porta+Vittoria,+Milan,+Italy)
@@ -808,7 +808,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 - **Santa Maria Novella station, Piazza della Stazione, Florence (Tuscany, Italy)**. The long stone wall cut by glass falls, by the Gruppo Toscano; competition won in March 1933, opened in October 1935 ([OASE 101](https://oasejournal.nl/en/Downloads/5e6e53b0f9582b1879000003/OASE%20101%20-%2038%20La%20stazione%20di%20Firenze%20bellissima.pdf)).
   - Maps: [Google Maps: Santa Maria Novella station, Piazza della Stazione, Florence, Italy](https://www.google.com/maps/search/?api=1&query=Santa+Maria+Novella+station,+Piazza+della+Stazione,+Florence,+Italy)
-  - Commons: [Commons: Firenze Santa Maria Novella train station - Station building](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station_-_Station_building) (category) · [Commons: Firenze Santa Maria Novella train station](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Firenze Santa Maria Novella train station - Station building](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station_-_Station_building) (category) · [Commons: Firenze Santa Maria Novella train station](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station) (category, some pictures dated 1900 to 1938) (pick photographs from before 1945)
   - Images: [Google Images: Santa Maria Novella station Florence 1930s Rationalism](https://www.google.com/search?tbm=isch&q=Santa+Maria+Novella+station+Florence+1930s+Rationalism)
 - **Palazzo delle Poste, Piazza Fratelli Rosselli, Grosseto (Tuscany, Italy)**. Travertine front, brick sides and elliptical stair tower, by Angiolo Mazzoni; dated 1930–32 ([Basili, Costruire in Laterizio](https://flore.unifi.it/retrieve/b324d0e4-bc40-46c5-80a9-9a50d7935496/CIL_175-min.pdf)) or 1931–32 ([Wikipedia: Grosseto post office](https://en.wikipedia.org/wiki/Palazzo_delle_Poste,_Grosseto)).
   - Maps: [Google Maps: Palazzo delle Poste, Piazza Fratelli Rosselli, Grosseto, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+delle+Poste,+Piazza+Fratelli+Rosselli,+Grosseto,+Italy)
@@ -816,7 +816,7 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
   - Images: [Google Images: Palazzo delle Poste Grosseto Mazzoni](https://www.google.com/search?tbm=isch&q=Palazzo+delle+Poste+Grosseto+Mazzoni)
 - **Town hall and civic tower, Piazza del Comune, Sabaudia (Lazio, Italy)**. Brick over travertine with the all-stone tower ([Wikipedia: Sabaudia town hall](https://en.wikipedia.org/wiki/Sabaudia_Town_Hall)). The square's name, the architects and the date of 1933–34 come from the record of a neighbouring building ([SIGEC: Sabaudia, Combatants' building](https://sigecweb.beniculturali.it/sigec/item/print/ICCD12347539)).
   - Maps: [Google Maps: Town hall, Piazza del Comune, Sabaudia, Italy](https://www.google.com/maps/search/?api=1&query=Town+hall,+Piazza+del+Comune,+Sabaudia,+Italy)
-  - Commons: [Commons: Sabaudia Town Hall](https://commons.wikimedia.org/wiki/Category:Sabaudia_Town_Hall) (category) · [Commons: Town hall in Sabaudia](https://commons.wikimedia.org/wiki/Category:Town_hall_in_Sabaudia) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Sabaudia Town Hall](https://commons.wikimedia.org/wiki/Category:Sabaudia_Town_Hall) (category) (pick photographs from before 1945)
   - Images: [Google Images: Sabaudia town hall tower Rationalism](https://www.google.com/search?tbm=isch&q=Sabaudia+town+hall+tower+Rationalism)
 - **Town hall and Torre Civica, Piazza del Popolo, Latina (Lazio, Italy)**. The two-storey range with portico and central tower, inaugurated in 1932, by Oriolo Frezzotti ([Comune di Latina](https://www.comune.latina.it/wp-content/uploads/2018/12/ALL.01_RELAZIONE-STORICA-ESECUTIVO.pdf)).
   - Maps: [Google Maps: Municipio, Piazza del Popolo, Latina, Italy](https://www.google.com/maps/search/?api=1&query=Municipio,+Piazza+del+Popolo,+Latina,+Italy)

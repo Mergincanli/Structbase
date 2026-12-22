@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Italy | Medium | No |
 
-Data: the `IT-2` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `IT-2` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Tall, narrow brick and stucco blocks that rise straight out of the water, plain at the sides and opened in the middle by a cluster of pointed or round arched windows.
@@ -83,7 +83,7 @@ The Venetian *palazzo* and the smaller *casa* share one plan: a long hall (*port
 
 - **Ca' d'Oro, Grand Canal, Venice (Veneto, Italy)**. The best-measured front of the style, begun in 1421: about fifteen years in building ([Concina thesis 2016](https://iris.unive.it/retrieve/c478ecf2-d9cc-45f6-bcdd-2909999b84d6/804998-1178806.pdf)), or its walls up by 1431 ([Squassina, IUAV](https://air.iuav.it/retrieve/de164c2b-af34-60ee-e053-3a05fe0a7787/squassina%20murature%20e%20finiture%20veneziane%20AdA%20lt%201.2%20.pdf)). Partly a 19th-century work after the restoration of 1845–50; a museum from 1927 ([Concina thesis 2016](https://iris.unive.it/retrieve/c478ecf2-d9cc-45f6-bcdd-2909999b84d6/804998-1178806.pdf)).
   - Maps: [Google Maps: Ca' d'Oro, Venice, Italy](https://www.google.com/maps/search/?api=1&query=Ca%27+d%27Oro,+Venice,+Italy)
-  - Commons: [Commons: Ca' d'oro (Venice)](https://commons.wikimedia.org/wiki/Category:Ca%27_d%27oro_(Venice)) (category) · [Commons: Ca' d'oro (Venice) - Facade](https://commons.wikimedia.org/wiki/Category:Ca'_d'oro_(Venice)_-_Facade) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ca' d'oro (Venice)](https://commons.wikimedia.org/wiki/Category:Ca%27_d%27oro_(Venice)) (category) · [Commons: Ca' d'oro (Venice) - Facade](https://commons.wikimedia.org/wiki/Category:Ca'_d'oro_(Venice)_-_Facade) (category, some pictures dated 1898 to 1919) (pick photographs from before 1945)
   - Images: [Google Images: Ca' d'Oro Venice Venetian Gothic palazzo](https://www.google.com/search?tbm=isch&q=Ca%27+d%27Oro+Venice+Venetian+Gothic+palazzo)
 - **Palazzo Granaio, Corso del Popolo 1299–1306, Chioggia (Veneto, Italy)**. Brick and *coppi* over stone piers, protected in 1926. Its seven open bays were closed for shops in 1913, so draw shopfronts between the piers ([SIGEC: Palazzo Granaio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14532739)).
   - Maps: [Google Maps: Palazzo Granaio, Corso del Popolo, Chioggia, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Granaio,+Corso+del+Popolo,+Chioggia,+Italy)

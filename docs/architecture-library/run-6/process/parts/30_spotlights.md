@@ -75,7 +75,7 @@ Anonymous masons; the pinnacle was often the mason's signature ([Wikipedia: Trul
 
 - **Trullo Sovrano, Piazza Sacramento, Alberobello (Apulia, Italy)**. The two-storey landmark of the 18th century, dated to its middle ([Buildings 2023](https://mdpi.com/2075-5309/13/2/340)) or to 1780, and restored in the 1990s ([Wikivoyage: Alberobello](https://it.wikivoyage.org/wiki/Alberobello)).
   - Maps: {{MAPS: Trullo Sovrano, Piazza Sacramento, Alberobello, Italy}}
-  - Commons: [Commons: Trullo Sovrano](https://commons.wikimedia.org/wiki/Category:Trullo_Sovrano) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Trullo Sovrano](https://commons.wikimedia.org/wiki/Category:Trullo_Sovrano) (category, some pictures dated 1930) (pick photographs from before 1945)
   - Images: {{IMAGES: trullo Trullo Sovrano Alberobello}}
 - **Casa Pezzolla, Piazza XXVII Maggio, Alberobello (Apulia, Italy)**. Fifteen linked trulli behind a pedimented front, now the *Museo del Territorio*; restored 1993–97 ([Italia.it: Casa Pezzolla](https://www.italia.it/it/puglia/alberobello/musei/museo-del-territorio-casa-dottor-giacomo-giuseppe-pezzolla)).
   - Maps: {{MAPS: Casa Pezzolla, Piazza XXVII Maggio, Alberobello, Italy}}
@@ -172,7 +172,7 @@ Not documented online. Salt air would rust and split thin concrete, while glazed
   - Images: {{IMAGES: Gran Caffè Margherita Viareggio domes}}
 - **Real Pabellón de Baños, Paseo de la Concha, San Sebastián (Basque Country, Spain)**. Designed in 1910 and built in 1912 by Ramón Cortázar; protected, with its original look kept ([San Sebastián protection sheet C-74](https://donostia.eus/ide/PLANEAMENDUA_PLANEAMIENTO/shp/HOEBPB_2021_PEPPUC/pdf/ES/Grado%20C/GR%20C-74.pdf)).
   - Maps: {{MAPS: Real Pabellón de Baños, Paseo de la Concha, San Sebastián, Spain}}
-  - Commons: [Commons: Caseta Real (Donostia-San Sebastián)](https://commons.wikimedia.org/wiki/Category:Caseta_Real_(Donostia-San_Sebasti%C3%A1n)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Caseta Real (Donostia-San Sebastián)](https://commons.wikimedia.org/wiki/Category:Caseta_Real_(Donostia-San_Sebasti%C3%A1n)) (category, some pictures dated 1915 to 1920) (pick photographs from before 1945)
   - Images: {{IMAGES: Caseta Real de Baños La Concha San Sebastián}}
 
 #### 12. Nano Banana 3 prompt
@@ -352,7 +352,7 @@ Alberto de Palacio; the rebuilding was by José Juan Aracil ([Aguiló: Fabrikart
 
 - **Puente de Vizcaya, Portugalete (Basque Country, Spain)**. The original of its type, 1893, a World Heritage Site since 2006 ([Wikipedia: Vizcaya Bridge](https://en.wikipedia.org/wiki/Vizcaya_Bridge)). Its beam, cables and gondola were replaced in 1941 or later ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)).
   - Maps: {{MAPS: Puente de Vizcaya, Portugalete, Spain}}
-  - Commons: [Commons: Transporter bridge of Biscay](https://commons.wikimedia.org/wiki/Category:Transporter_bridge_of_Biscay) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Transporter bridge of Biscay](https://commons.wikimedia.org/wiki/Category:Transporter_bridge_of_Biscay) (category, some pictures dated 1888 to 1937) (pick photographs from before 1945)
   - Images: {{IMAGES: Puente de Vizcaya transporter bridge Portugalete}}
 
 #### 12. Nano Banana 3 prompt

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | Medium | Rank 4 |
 
-Data: the `ES-6` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `ES-6` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Low, symmetrical red-brick buildings whose only ornament is the brick itself, laid in stepped cornices, diamonds, herringbone and Moorish arches, with one slim tower on the grand ones.
@@ -96,7 +96,7 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
   - Images: [Google Images: Escuelas Aguirre neomudéjar Madrid](https://www.google.com/search?tbm=isch&q=Escuelas+Aguirre+neomud%C3%A9jar+Madrid)
 - **Plaza de Armas station, Seville (Andalusia)**. Works of 1899–1901, with brick relief and tiled arch heads round an iron hall; a monument since 1987. Shops and a leisure centre since 1997–98 ([Junta de Andalucía 1998: Plaza de Armas station, Seville](https://juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17265/1/AAA_1998_106_mercadohervas_plazadearmas_sevilla.pdf)).
   - Maps: [Google Maps: Estación de Plaza de Armas, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Estaci%C3%B3n+de+Plaza+de+Armas,+Seville,+Spain)
-  - Commons: [Commons: Plaza de Armas train station](https://commons.wikimedia.org/wiki/Category:Plaza_de_Armas_train_station) (category) · [Commons: File:Sevilla - Centro Comercial Plaza de Armas 03.jpg](https://commons.wikimedia.org/wiki/File:Sevilla_-_Centro_Comercial_Plaza_de_Armas_03.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Plaza de Armas train station](https://commons.wikimedia.org/wiki/Category:Plaza_de_Armas_train_station) (category, some pictures dated 1900 to 1917) · [Commons: File:Sevilla - Centro Comercial Plaza de Armas 03.jpg](https://commons.wikimedia.org/wiki/File:Sevilla_-_Centro_Comercial_Plaza_de_Armas_03.jpg) (single file) (pick photographs from before 1945)
   - Images: [Google Images: estación Plaza de Armas neomudéjar Sevilla](https://www.google.com/search?tbm=isch&q=estaci%C3%B3n+Plaza+de+Armas+neomud%C3%A9jar+Sevilla)
 - **Calle Avelino Montero Ríos 19–27, Madrid (Community of Madrid)**. The small-house model: a two-storey brick terrace of 1876, with window hoods, bands and cornices ([Madrid city: Neo-Mudéjar in Tetuán](https://madrid.es/UnidadWeb/NxC/RecorridosTetuan/ficheros/folletomudejar.pdf)).
   - Maps: [Google Maps: Calle de Avelino Montero Ríos 19, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Calle+de+Avelino+Montero+R%C3%ADos+19,+Madrid,+Spain)

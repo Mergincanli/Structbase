@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Portugal | Medium | No |
 
-Data: the `PT-2` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `PT-2` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A thin, tall front in one strong tile colour, three openings wide and usually four storeys high, squeezed between its neighbours under a hipped roof with a round skylight.

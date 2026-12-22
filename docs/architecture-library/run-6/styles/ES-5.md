@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Spain | High | No |
 
-Data: the `ES-5` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `ES-5` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A tall, pale house of four levels with a flat roof, glass boxes for balconies and one small lookout tower standing on the terrace.
@@ -100,7 +100,7 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
   - Images: [Google Images: Casa de las Cadenas Vizarrón El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=Casa+de+las+Cadenas+Vizarr%C3%B3n+El+Puerto+de+Santa+Mar%C3%ADa)
 - **Calle Barrionuevo 10, Córdoba (Andalusia)**. The patio house variant, built in 1908, with a gallery cantilevered over the court ([Revista de Humanidades 46: courtyard houses of Córdoba](https://dialnet.unirioja.es/descarga/articulo/8746098.pdf)).
   - Maps: [Google Maps: Calle Barrionuevo 10, Córdoba, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Barrionuevo+10,+C%C3%B3rdoba,+Spain)
-  - Commons: [Commons: Patios in Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Patios_in_C%C3%B3rdoba,_Spain) (category for the type in Córdoba) (pick photographs from before 1945)
+  - Commons: [Commons: Patios in Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Patios_in_C%C3%B3rdoba,_Spain) (category for the type in Córdoba, some pictures dated 1905 to 1932) (pick photographs from before 1945)
   - Images: [Google Images: casa patio Calle Barrionuevo Córdoba](https://www.google.com/search?tbm=isch&q=casa+patio+Calle+Barrionuevo+C%C3%B3rdoba)
 
 ## 12. Nano Banana 3 prompt

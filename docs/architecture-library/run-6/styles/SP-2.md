@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Local spotlights | Medium | No |
 
-Data: the `SP-2` row of [run6_styles.csv](../run6_styles.csv) and its 3 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `SP-2` row of [run6_styles.csv](../run6_styles.csv) and its 3 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A low, symmetrical pleasure front with twin turrets or domes and one wide terrace, standing on piers in the sea or along the promenade.
@@ -78,7 +78,7 @@ Not documented online. Salt air would rust and split thin concrete, while glazed
   - Images: [Google Images: Gran Caffè Margherita Viareggio domes](https://www.google.com/search?tbm=isch&q=Gran+Caff%C3%A8+Margherita+Viareggio+domes)
 - **Real Pabellón de Baños, Paseo de la Concha, San Sebastián (Basque Country, Spain)**. Designed in 1910 and built in 1912 by Ramón Cortázar; protected, with its original look kept ([San Sebastián protection sheet C-74](https://donostia.eus/ide/PLANEAMENDUA_PLANEAMIENTO/shp/HOEBPB_2021_PEPPUC/pdf/ES/Grado%20C/GR%20C-74.pdf)).
   - Maps: [Google Maps: Real Pabellón de Baños, Paseo de la Concha, San Sebastián, Spain](https://www.google.com/maps/search/?api=1&query=Real+Pabell%C3%B3n+de+Ba%C3%B1os,+Paseo+de+la+Concha,+San+Sebasti%C3%A1n,+Spain)
-  - Commons: [Commons: Caseta Real (Donostia-San Sebastián)](https://commons.wikimedia.org/wiki/Category:Caseta_Real_(Donostia-San_Sebasti%C3%A1n)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Caseta Real (Donostia-San Sebastián)](https://commons.wikimedia.org/wiki/Category:Caseta_Real_(Donostia-San_Sebasti%C3%A1n)) (category, some pictures dated 1915 to 1920) (pick photographs from before 1945)
   - Images: [Google Images: Caseta Real de Baños La Concha San Sebastián](https://www.google.com/search?tbm=isch&q=Caseta+Real+de+Ba%C3%B1os+La+Concha+San+Sebasti%C3%A1n)
 
 ## 12. Nano Banana 3 prompt

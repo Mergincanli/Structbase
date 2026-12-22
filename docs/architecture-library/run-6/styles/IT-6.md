@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Italy | Medium | Rank 8 |
 
-Data: the `IT-6` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `IT-6` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Big square-cut blocks and towers, cut by rows of identical plain round arches without mouldings, in brick over stone or all in pale travertine.
@@ -87,15 +87,15 @@ Stripped Classicism; *stile littorio* is the Italian name for this public archit
 
 - **Torrione INA, Piazza della Vittoria 11, Brescia (Lombardy, Italy)**. The brick tower over a stone arcade, opened on 1 November 1932, by Piacentini ([Lombardia Beni Culturali: Torrione INA](https://lombardiabeniculturali.it/architetture/schede-complete/BS400-00610)).
   - Maps: [Google Maps: Torrione INA, Piazza della Vittoria 11, Brescia, Italy](https://www.google.com/maps/search/?api=1&query=Torrione+INA,+Piazza+della+Vittoria+11,+Brescia,+Italy)
-  - Commons: [Commons: Torrione INA (Brescia)](https://commons.wikimedia.org/wiki/Category:Torrione_INA_(Brescia)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Torrione INA (Brescia)](https://commons.wikimedia.org/wiki/Category:Torrione_INA_(Brescia)) (category, some pictures dated 1935) (pick photographs from before 1945)
   - Images: [Google Images: Torrione INA Brescia Piazza della Vittoria](https://www.google.com/search?tbm=isch&q=Torrione+INA+Brescia+Piazza+della+Vittoria)
 - **Palazzo della Civiltà Italiana, EUR, Rome (Lazio, Italy)**. The stacked arches in travertine, 1938–43 ([Wikipedia: Palazzo della Civiltà Italiana](https://en.wikipedia.org/wiki/Palazzo_della_Civilt%C3%A0_Italiana)), so in a street of the late 1930s it is still a building site (inference).
   - Maps: [Google Maps: Palazzo della Civiltà Italiana, EUR, Rome, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+della+Civilt%C3%A0+Italiana,+EUR,+Rome,+Italy)
-  - Commons: [Commons: Palazzo della Civiltà Italiana](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Civilt%C3%A0_Italiana) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo della Civiltà Italiana](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Civilt%C3%A0_Italiana) (category, some pictures dated 1940) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo della Civiltà Italiana EUR Rome arches](https://www.google.com/search?tbm=isch&q=Palazzo+della+Civilt%C3%A0+Italiana+EUR+Rome+arches)
 - **Palazzo delle Poste, Piazza Matteotti, Naples (Campania, Italy)**. The curved marble front of 1928–36 ([Bertolazzi, University of Padua](https://research.unipd.it/retrieve/e14fb26f-43a0-3de1-e053-1705fe0ac030/2018_MD_06_Bertolazzi.pdf)). Partly destroyed in 1943 and rebuilt; which parts is not stated ([Poste Italiane](https://www.posteitaliane.it/files/1476502928712/fabbrica-innovazione-de-palma.pdf)).
   - Maps: [Google Maps: Palazzo delle Poste, Piazza Matteotti, Naples, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+delle+Poste,+Piazza+Matteotti,+Naples,+Italy)
-  - Commons: [Commons: Palazzo delle Poste (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Naples)) (category) · [Commons: Palazzo delle Poste (Napoli)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Napoli)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo delle Poste (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Naples)) (category, some pictures dated 1938) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo delle Poste Naples curved marble facade](https://www.google.com/search?tbm=isch&q=Palazzo+delle+Poste+Naples+curved+marble+facade)
 - **Palazzo di Giustizia, Corso di Porta Vittoria, Milan (Lombardy, Italy)**. The marble block with triple portal and tower, begun in 1932–33 and finished about July 1940; listed in 2008 ([Lombardia Beni Culturali: Milan courthouse](https://lombardiabeniculturali.it/architetture/schede-complete/3m080-00054)).
   - Maps: [Google Maps: Palazzo di Giustizia, Corso di Porta Vittoria, Milan, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+di+Giustizia,+Corso+di+Porta+Vittoria,+Milan,+Italy)

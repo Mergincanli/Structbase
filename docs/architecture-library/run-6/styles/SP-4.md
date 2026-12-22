@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | High | No |
 
-Data: the `SP-4` row of [run6_styles.csv](../run6_styles.csv) and its 1 example place in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `SP-4` row of [run6_styles.csv](../run6_styles.csv) and its 1 example place in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Two pairs of black iron lattice towers on either side of an estuary, a thin beam 45 m up between them, and a small ferry-like gondola hanging from it on cables.
@@ -67,7 +67,7 @@ Alberto de Palacio; the rebuilding was by José Juan Aracil ([Aguiló: Fabrikart
 
 - **Puente de Vizcaya, Portugalete (Basque Country, Spain)**. The original of its type, 1893, a World Heritage Site since 2006 ([Wikipedia: Vizcaya Bridge](https://en.wikipedia.org/wiki/Vizcaya_Bridge)). Its beam, cables and gondola were replaced in 1941 or later ([bridge operator: technical aspects](https://puente-colgante.com/en/aspectos-tecnicos-e-innovacion/)).
   - Maps: [Google Maps: Puente de Vizcaya, Portugalete, Spain](https://www.google.com/maps/search/?api=1&query=Puente+de+Vizcaya,+Portugalete,+Spain)
-  - Commons: [Commons: Transporter bridge of Biscay](https://commons.wikimedia.org/wiki/Category:Transporter_bridge_of_Biscay) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Transporter bridge of Biscay](https://commons.wikimedia.org/wiki/Category:Transporter_bridge_of_Biscay) (category, some pictures dated 1888 to 1937) (pick photographs from before 1945)
   - Images: [Google Images: Puente de Vizcaya transporter bridge Portugalete](https://www.google.com/search?tbm=isch&q=Puente+de+Vizcaya+transporter+bridge+Portugalete)
 
 ## 12. Nano Banana 3 prompt

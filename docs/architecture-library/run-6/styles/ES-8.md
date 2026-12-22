@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | Medium | Rank 6 |
 
-Data: the `ES-8` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `ES-8` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A big-city street wall about 25 m high on a tall shop base, where every corner competes for attention: a gilded or slate dome around 1910, a stepped or curved tower with long horizontal bands by the 1930s.
@@ -93,15 +93,15 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
 
 - **Edificio Metrópolis, Calle de Alcalá 39, Madrid (Community of Madrid)**. The dome end of the type: Jules and Raymond Février, 1907–10, opened in January 1911 ([Wikipedia: Metropolis Building, Madrid](https://en.wikipedia.org/wiki/Metropolis_Building,_Madrid)).
   - Maps: [Google Maps: Edificio Metrópolis, Calle de Alcalá 39, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Metr%C3%B3polis,+Calle+de+Alcal%C3%A1+39,+Madrid,+Spain)
-  - Commons: [Commons: Edificio Metrópolis](https://commons.wikimedia.org/wiki/Category:Edificio_Metr%C3%B3polis) (category) · [Commons: Calle de Alcalá, Madrid](https://commons.wikimedia.org/wiki/Category:Calle_de_Alcal%C3%A1,_Madrid) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Edificio Metrópolis](https://commons.wikimedia.org/wiki/Category:Edificio_Metr%C3%B3polis) (category) · [Commons: Calle de Alcalá, Madrid](https://commons.wikimedia.org/wiki/Category:Calle_de_Alcal%C3%A1,_Madrid) (category for the whole street, some pictures dated 1885) (pick photographs from before 1945)
   - Images: [Google Images: Edificio Metrópolis Gran Vía Madrid](https://www.google.com/search?tbm=isch&q=Edificio+Metr%C3%B3polis+Gran+V%C3%ADa+Madrid)
 - **Edificio Capitol, Gran Vía 41, Madrid (Community of Madrid)**. The rounded end of the type: begun in April 1931, opened in October 1933, listed in 2018. The corner shopfront has been rebuilt to match the original ([Community of Madrid: Edificio Capitol](https://www.comunidad.madrid/patrimonio-cultural/edificio-capitol)).
   - Maps: [Google Maps: Edificio Capitol, Gran Vía 41, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Capitol,+Gran+V%C3%ADa+41,+Madrid,+Spain)
-  - Commons: [Commons: Edificio Carrión](https://commons.wikimedia.org/wiki/Category:Edificio_Carri%C3%B3n) (category) · [Commons: Gran Vía, Madrid](https://commons.wikimedia.org/wiki/Category:Gran_V%C3%ADa,_Madrid) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Edificio Carrión](https://commons.wikimedia.org/wiki/Category:Edificio_Carri%C3%B3n) (category, some pictures dated 1930 to 1934) · [Commons: Gran Vía, Madrid](https://commons.wikimedia.org/wiki/Category:Gran_V%C3%ADa,_Madrid) (category for the whole street, some pictures dated 1910 to 1931) (pick photographs from before 1945)
   - Images: [Google Images: Edificio Capitol Carrión Madrid](https://www.google.com/search?tbm=isch&q=Edificio+Capitol+Carri%C3%B3n+Madrid)
 - **Edificio Gil, Plaza del Ayuntamiento 8, Valencia (Valencian Community)**. Joaquín Rieta, 1930 or 1931 (the thesis gives both): brick, ceramic, bay windows and a triangular corner tower. Its 16 planned pinnacles were never built ([UPV, Núñez: Edificio Gil, Valencia](https://riunet.upv.es/bitstream/handle/10251/167153/N%C3%BA%C3%B1ez%20-%20La%20arqutectura%20resdencal%20de%20Joaqu%C3%ADn%20Reta%20S%C3%ADster.%20El%20Edfco%20Gl..pdf?sequence=2)).
   - Maps: [Google Maps: Edificio Gil, Plaza del Ayuntamiento 8, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Gil,+Plaza+del+Ayuntamiento+8,+Valencia,+Spain)
-  - Commons: [Commons: Plaça de l'Ajuntament (València)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_de_l'Ajuntament_(Val%C3%A8ncia)) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Plaça de l'Ajuntament (València)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_de_l'Ajuntament_(Val%C3%A8ncia)) (category for the whole square, some pictures dated 1910) (pick photographs from before 1945)
   - Images: [Google Images: Edificio Gil Plaza del Ayuntamiento Valencia](https://www.google.com/search?tbm=isch&q=Edificio+Gil+Plaza+del+Ayuntamiento+Valencia)
 - **Alameda de Urquijo 58–64, Bilbao (Basque Country)**. Tomás Bilbao, 1933–35: a plain street block, largely of red brick ([Muñoz 2004: Bilbao flats of the 1930s](https://ojs.ehu.eus/index.php/Bidebarrieta/article/view/18569/16416)).
   - Maps: [Google Maps: Alameda de Urquijo 58, Bilbao, Spain](https://www.google.com/maps/search/?api=1&query=Alameda+de+Urquijo+58,+Bilbao,+Spain)

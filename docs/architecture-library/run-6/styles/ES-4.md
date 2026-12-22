@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Spain | Medium | No |
 
-Data: the `ES-4` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `ES-4` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A ring of low, plastered houses with tiled roofs at uneven heights, their upper floors resting on stone columns or timber posts, so that a shadowed walkway runs round the whole square.
@@ -85,7 +85,7 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
 
 - **Plaza Mayor 7, Aranda de Duero (Castile and León)**. Three levels, rendered, tiled, with five arches on granite columns; in good condition ([Aranda de Duero: building catalogue, volume 1](https://transparencia.arandadeduero.es/wp-content/uploads/2019/01/TOMO_IV_DN_CT_CATALOGO-1.pdf)). The sheet seems to put the arches on the first floor (*planta primera*); the street arcade is probably meant (inference), so check a photograph. Date and builder are not given.
   - Maps: [Google Maps: Plaza Mayor 7, Aranda de Duero, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor+7,+Aranda+de+Duero,+Spain)
-  - Commons: [Commons: Aranda de Duero](https://commons.wikimedia.org/wiki/Category:Aranda_de_Duero) (category for the whole town) · [Commons: File:Wikiencuentro Aranda de Duero, plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:Wikiencuentro_Aranda_de_Duero,_plaza_Mayor.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Aranda de Duero](https://commons.wikimedia.org/wiki/Category:Aranda_de_Duero) (category for the whole town, some pictures dated 1930) · [Commons: File:Wikiencuentro Aranda de Duero, plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:Wikiencuentro_Aranda_de_Duero,_plaza_Mayor.jpg) (single file) (pick photographs from before 1945)
   - Images: [Google Images: soportales Plaza Mayor Aranda de Duero](https://www.google.com/search?tbm=isch&q=soportales+Plaza+Mayor+Aranda+de+Duero)
 - **Plaza Mayor, Tordesillas (Castile and León)**. The classic set of the 16th and 17th centuries: Tuscan columns, timber brackets and open joists ([Castile and León tourism: Plaza Mayor, Tordesillas](https://www.turismocastillayleon.com/es/patrimonio-cultura/plazas-mayores/plaza-mayor-tordesillas)).
   - Maps: [Google Maps: Plaza Mayor, Tordesillas, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor,+Tordesillas,+Spain)

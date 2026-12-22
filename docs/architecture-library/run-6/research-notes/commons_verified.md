@@ -2,14 +2,14 @@
 
 Checked on 22 December 2026 (about 02:55 to 03:00 UTC) with 114 web searches limited to commons.wikimedia.org. The container and the page reader cannot open Commons, and the browser of Musti's desktop app was offline that night, so the check of Run 5 (file counts and dates through the Commons API) could not be repeated. Such a search returns the exact titles of real Commons pages; every title below is copied from a result. **The pages were not opened, and nobody has looked at any photograph.** "Category for the whole street" (square, town) means that no category for the building itself came back, so the building may or may not be among the pictures. "Single file" is one photograph whose title names the building or its street.
 
-Two addresses came back with a language setting at the end (`?uselang=`); it was removed. The app's own photo index reads the Commons API for every link in the CSV files when they are pushed, and is a second check on the titles.
+Two addresses came back with a language setting at the end (`?uselang=`); it was removed. **Second check, 22 December 2026, 03:28 UTC:** the app's own photo index read the Commons API for every link of the CSV files (it lists up to 14 usable pictures from the first 100 files of a category). All 136 links exist. Four of them hold no picture, because they only point to another name of the same building; those four were taken out of the lines below. "Some pictures dated 1898 to 1919" gives the years between 1850 and 1945 that the index found; such a date is what the uploader typed. A line without it may still hold old pictures beyond the index's reach.
 
 ## IT-1 · Tuscan palazzo street and tower-house town (*palazzo*, *casa-torre*)
 
 - **Palazzo Strozzi, Florence**
   - Commons: [Commons: Palazzo Strozzi](https://commons.wikimedia.org/wiki/Category:Palazzo_Strozzi) (category) (pick photographs from before 1945)
 - **Palazzo Tolomei, Piazza Tolomei 1, Siena**
-  - Commons: [Commons: Palazzo Tolomei (Siena)](https://commons.wikimedia.org/wiki/Category:Palazzo_Tolomei_(Siena)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Tolomei (Siena)](https://commons.wikimedia.org/wiki/Category:Palazzo_Tolomei_(Siena)) (category, some pictures dated 1888 to 1901) (pick photographs from before 1945)
 - **Torre dei Cugnanesi, via San Giovanni, San Gimignano**
   - Commons: [Commons: Torre dei Cugnanesi](https://commons.wikimedia.org/wiki/Category:Torre_dei_Cugnanesi) (category) (pick photographs from before 1945)
 - **Casa Torre Toscano, via Matteotti, Volterra**
@@ -18,7 +18,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 ## IT-2 · Venetian canal palazzo and lagoon-city house (*palazzo*, *casa veneziana*)
 
 - **Ca' d'Oro, Grand Canal, Venice**
-  - Commons: [Commons: Ca' d'oro (Venice)](https://commons.wikimedia.org/wiki/Category:Ca%27_d%27oro_(Venice)) (category) · [Commons: Ca' d'oro (Venice) - Facade](https://commons.wikimedia.org/wiki/Category:Ca'_d'oro_(Venice)_-_Facade) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Ca' d'oro (Venice)](https://commons.wikimedia.org/wiki/Category:Ca%27_d%27oro_(Venice)) (category) · [Commons: Ca' d'oro (Venice) - Facade](https://commons.wikimedia.org/wiki/Category:Ca'_d'oro_(Venice)_-_Facade) (category, some pictures dated 1898 to 1919) (pick photographs from before 1945)
 - **Palazzo Granaio, Corso del Popolo 1299–1306, Chioggia**
   - Commons: [Commons: Chioggia](https://commons.wikimedia.org/wiki/Category:Chioggia) (category for the whole town) (pick photographs from before 1945)
 - **House, Calle San Mauro 81, Burano**
@@ -29,13 +29,13 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 ## IT-3 · Arcaded and painted town of the north-east (*portici*, *case affrescate*)
 
 - **Casa Isolani, Strada Maggiore 19, Bologna**
-  - Commons: [Commons: Casa Isolani (Bologna)](https://commons.wikimedia.org/wiki/Category:Casa_Isolani_(Bologna)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Isolani (Bologna)](https://commons.wikimedia.org/wiki/Category:Casa_Isolani_(Bologna)) (category, some pictures dated 1887 to 1900) (pick photographs from before 1945)
 - **House, Piazza dei Signori 11/12, Treviso**
-  - Commons: [Commons: Piazza dei Signori (Treviso)](https://commons.wikimedia.org/wiki/Category:Piazza_dei_Signori_(Treviso)) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Piazza dei Signori (Treviso)](https://commons.wikimedia.org/wiki/Category:Piazza_dei_Signori_(Treviso)) (category for the whole square, some pictures dated 1892) (pick photographs from before 1945)
 - **House, Via Calmaggiore 25 and 27, Treviso**
-  - Commons: [Commons: Treviso](https://commons.wikimedia.org/wiki/Category:Treviso) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Treviso](https://commons.wikimedia.org/wiki/Category:Treviso) (category for the whole town, some pictures dated 1860) (pick photographs from before 1945)
 - **Palazzo Quetta Alberti-Colico, via Belenzani 32/36, Trento**
-  - Commons: [Commons: Palazzo Quetta Alberti-Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_Alberti-Colico_(Trento)) (category) · [Commons: Palazzo Quetta - Alberti Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_-_Alberti_Colico_(Trento)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Quetta - Alberti Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_-_Alberti_Colico_(Trento)) (category) (pick photographs from before 1945)
 
 ## IT-4 · Late Baroque golden-stone town of south-east Sicily (*tardobarocco del Val di Noto*)
 
@@ -46,38 +46,38 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 - **Palazzo Beneventano, via Beneventano 17, Scicli**
   - Commons: [Commons: File:Palazzo Beneventano (Scicli) 3.jpg](https://commons.wikimedia.org/wiki/File:Palazzo_Beneventano_(Scicli)_3.jpg) (single file) · [Commons: Scicli](https://commons.wikimedia.org/wiki/Category:Scicli) (category for the whole town) (pick photographs from before 1945)
 - **Palazzo Puglisi Cosentino, via Collegio Pennisi 59, Acireale**
-  - Commons: [Commons: Acireale](https://commons.wikimedia.org/wiki/Category:Acireale) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Acireale](https://commons.wikimedia.org/wiki/Category:Acireale) (category for the whole town, some pictures dated 1879 to 1892) (pick photographs from before 1945)
 
 ## IT-5 · Italian Liberty (*stile Liberty*, *stile floreale*)
 
 - **Casa Galimberti, via Malpighi 3, Milan**
   - Commons: [Commons: Casa Galimberti (Milan)](https://commons.wikimedia.org/wiki/Category:Casa_Galimberti_(Milan)) (category) (pick photographs from before 1945)
 - **Palazzo Castiglioni, corso Venezia 47–49, Milan**
-  - Commons: [Commons: Palazzo Castiglioni (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Castiglioni_(Milan)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Castiglioni (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_Castiglioni_(Milan)) (category, some pictures dated 1905) (pick photographs from before 1945)
 - **Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin**
-  - Commons: [Commons: Casa Fenoglio-Lafleur](https://commons.wikimedia.org/wiki/Category:Casa_Fenoglio-Lafleur) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Fenoglio-Lafleur](https://commons.wikimedia.org/wiki/Category:Casa_Fenoglio-Lafleur) (category, some pictures dated 1910) (pick photographs from before 1945)
 - **Palazzo Utveggio, via XX Settembre, Palermo**
-  - Commons: [Commons: Art Nouveau architecture in Palermo](https://commons.wikimedia.org/wiki/Category:Art_Nouveau_architecture_in_Palermo) (category for the type in Palermo) (pick photographs from before 1945)
+  - Commons: [Commons: Art Nouveau architecture in Palermo](https://commons.wikimedia.org/wiki/Category:Art_Nouveau_architecture_in_Palermo) (category for the type in Palermo, some pictures dated 1930) (pick photographs from before 1945)
 
 ## IT-6 · Stripped Classicism (*stile littorio*)
 
 - **Torrione INA, Piazza della Vittoria 11, Brescia**
-  - Commons: [Commons: Torrione INA (Brescia)](https://commons.wikimedia.org/wiki/Category:Torrione_INA_(Brescia)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Torrione INA (Brescia)](https://commons.wikimedia.org/wiki/Category:Torrione_INA_(Brescia)) (category, some pictures dated 1935) (pick photographs from before 1945)
 - **Palazzo della Civiltà Italiana, EUR, Rome**
-  - Commons: [Commons: Palazzo della Civiltà Italiana](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Civilt%C3%A0_Italiana) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo della Civiltà Italiana](https://commons.wikimedia.org/wiki/Category:Palazzo_della_Civilt%C3%A0_Italiana) (category, some pictures dated 1940) (pick photographs from before 1945)
 - **Palazzo delle Poste, Piazza Matteotti, Naples**
-  - Commons: [Commons: Palazzo delle Poste (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Naples)) (category) · [Commons: Palazzo delle Poste (Napoli)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Napoli)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo delle Poste (Naples)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Naples)) (category, some pictures dated 1938) (pick photographs from before 1945)
 - **Palazzo di Giustizia, Corso di Porta Vittoria, Milan**
   - Commons: [Commons: Palazzo di Giustizia (Milan)](https://commons.wikimedia.org/wiki/Category:Palazzo_di_Giustizia_(Milan)) (category) (pick photographs from before 1945)
 
 ## IT-7 · Brick-and-travertine Rationalism (*razionalismo*, *città di fondazione*)
 
 - **Santa Maria Novella station, Piazza della Stazione, Florence**
-  - Commons: [Commons: Firenze Santa Maria Novella train station - Station building](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station_-_Station_building) (category) · [Commons: Firenze Santa Maria Novella train station](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Firenze Santa Maria Novella train station - Station building](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station_-_Station_building) (category) · [Commons: Firenze Santa Maria Novella train station](https://commons.wikimedia.org/wiki/Category:Firenze_Santa_Maria_Novella_train_station) (category, some pictures dated 1900 to 1938) (pick photographs from before 1945)
 - **Palazzo delle Poste, Piazza Fratelli Rosselli, Grosseto**
   - Commons: [Commons: Palazzo delle Poste (Grosseto)](https://commons.wikimedia.org/wiki/Category:Palazzo_delle_Poste_(Grosseto)) (category) (pick photographs from before 1945)
 - **Town hall and civic tower, Piazza del Comune, Sabaudia**
-  - Commons: [Commons: Sabaudia Town Hall](https://commons.wikimedia.org/wiki/Category:Sabaudia_Town_Hall) (category) · [Commons: Town hall in Sabaudia](https://commons.wikimedia.org/wiki/Category:Town_hall_in_Sabaudia) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Sabaudia Town Hall](https://commons.wikimedia.org/wiki/Category:Sabaudia_Town_Hall) (category) (pick photographs from before 1945)
 - **Town hall and Torre Civica, Piazza del Popolo, Latina**
   - Commons: [Commons: Latina (Italy)](https://commons.wikimedia.org/wiki/Category:Latina_(Italy)) (category for the whole town) (pick photographs from before 1945)
 
@@ -99,7 +99,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 - **Carrer de Viladomat 122, Barcelona**
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Carrer de Viladomat 122, Barcelona".
 - **Casa Navàs, Plaça del Mercadal 5–7, Reus**
-  - Commons: [Commons: Casa Navàs](https://commons.wikimedia.org/wiki/Category:Casa_Nav%C3%A0s) (category) · [Commons: Plaça del Mercadal (Reus)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_del_Mercadal_(Reus)) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Navàs](https://commons.wikimedia.org/wiki/Category:Casa_Nav%C3%A0s) (category, some pictures dated 1901 to 1918) · [Commons: Plaça del Mercadal (Reus)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_del_Mercadal_(Reus)) (category for the whole square, some pictures dated 1904 to 1920) (pick photographs from before 1945)
 - **Edificio Chapa, Gran Vía Marqués del Turia 69, Valencia**
   - Commons: [Commons: Cases Chapa (València)](https://commons.wikimedia.org/wiki/Category:Cases_Chapa_(Val%C3%A8ncia)) (category) · [Commons: Gran Via del Marqués del Túria](https://commons.wikimedia.org/wiki/Category:Gran_Via_del_Marqu%C3%A9s_del_T%C3%BAria) (category for the whole street) (pick photographs from before 1945)
 
@@ -128,7 +128,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 ## ES-4 Castilian arcaded plaza house (casa con soportales)
 
 - **Plaza Mayor 7, Aranda de Duero**
-  - Commons: [Commons: Aranda de Duero](https://commons.wikimedia.org/wiki/Category:Aranda_de_Duero) (category for the whole town) · [Commons: File:Wikiencuentro Aranda de Duero, plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:Wikiencuentro_Aranda_de_Duero,_plaza_Mayor.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Aranda de Duero](https://commons.wikimedia.org/wiki/Category:Aranda_de_Duero) (category for the whole town, some pictures dated 1930) · [Commons: File:Wikiencuentro Aranda de Duero, plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:Wikiencuentro_Aranda_de_Duero,_plaza_Mayor.jpg) (single file) (pick photographs from before 1945)
 - **Plaza Mayor, Tordesillas**
   - Commons: [Commons: Plaza Mayor, Tordesillas](https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Tordesillas) (category) (pick photographs from before 1945)
 - **Plaza Mayor, La Alberca**
@@ -145,7 +145,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 - **Casa Vizarrón, Plaza del Polvorista 10, El Puerto de Santa María**
   - Commons: [Commons: Casa Vizarrón](https://commons.wikimedia.org/wiki/Category:Casa_Vizarr%C3%B3n) (category) · [Commons: Conjunto histórico artístico de El Puerto de Santa María](https://commons.wikimedia.org/wiki/Category:Conjunto_hist%C3%B3rico_art%C3%ADstico_de_El_Puerto_de_Santa_Mar%C3%ADa) (category for the whole town) (pick photographs from before 1945)
 - **Calle Barrionuevo 10, Córdoba**
-  - Commons: [Commons: Patios in Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Patios_in_C%C3%B3rdoba,_Spain) (category for the type in Córdoba) (pick photographs from before 1945)
+  - Commons: [Commons: Patios in Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Patios_in_C%C3%B3rdoba,_Spain) (category for the type in Córdoba, some pictures dated 1905 to 1932) (pick photographs from before 1945)
 
 ## ES-6 Neo-Mudéjar patterned brick
 
@@ -154,29 +154,29 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 - **Escuelas Aguirre, Calle de Alcalá, Madrid**
   - Commons: [Commons: Casa Árabe, Madrid](https://commons.wikimedia.org/wiki/Category:Casa_%C3%81rabe,_Madrid) (category) (pick photographs from before 1945)
 - **Plaza de Armas station, Seville**
-  - Commons: [Commons: Plaza de Armas train station](https://commons.wikimedia.org/wiki/Category:Plaza_de_Armas_train_station) (category) · [Commons: File:Sevilla - Centro Comercial Plaza de Armas 03.jpg](https://commons.wikimedia.org/wiki/File:Sevilla_-_Centro_Comercial_Plaza_de_Armas_03.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Plaza de Armas train station](https://commons.wikimedia.org/wiki/Category:Plaza_de_Armas_train_station) (category, some pictures dated 1900 to 1917) · [Commons: File:Sevilla - Centro Comercial Plaza de Armas 03.jpg](https://commons.wikimedia.org/wiki/File:Sevilla_-_Centro_Comercial_Plaza_de_Armas_03.jpg) (single file) (pick photographs from before 1945)
 - **Calle Avelino Montero Ríos 19–27, Madrid**
   - Commons: [Commons: File:Calle de Avelino Montero Ríos, Madrid.JPG](https://commons.wikimedia.org/wiki/File:Calle_de_Avelino_Montero_R%C3%ADos,_Madrid.JPG) (single file) · [Commons: Historicist architecture in Madrid](https://commons.wikimedia.org/wiki/Category:Historicist_architecture_in_Madrid) (category for the type in Madrid) (pick photographs from before 1945)
 
 ## ES-7 Andalusian Regionalism (regionalismo sevillano / andaluz)
 
 - **Plaza de España, Parque de María Luisa, Seville**
-  - Commons: [Commons: Plaza de España, Seville](https://commons.wikimedia.org/wiki/Category:Plaza_de_Espa%C3%B1a,_Seville) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Plaza de España, Seville](https://commons.wikimedia.org/wiki/Category:Plaza_de_Espa%C3%B1a,_Seville) (category, some pictures dated 1930) (pick photographs from before 1945)
 - **Avenida de la Constitución 24–26, Seville**
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Avenida de la Constitución 24–26, Seville".
 - **El Gallo Azul, Calle Larga 2, Jerez de la Frontera**
-  - Commons: [Commons: Gallo Azul](https://commons.wikimedia.org/wiki/Category:Gallo_Azul) (category) · [Commons: Calle Larga, Jerez de la Frontera](https://commons.wikimedia.org/wiki/Category:Calle_Larga,_Jerez_de_la_Frontera) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Gallo Azul](https://commons.wikimedia.org/wiki/Category:Gallo_Azul) (category) · [Commons: Calle Larga, Jerez de la Frontera](https://commons.wikimedia.org/wiki/Category:Calle_Larga,_Jerez_de_la_Frontera) (category for the whole street, some pictures dated 1930) (pick photographs from before 1945)
 - **Casas de Félix Sáenz, Paseo de Reding 37–39, Málaga**
   - Commons: [Commons: Casas de Félix Sáenz](https://commons.wikimedia.org/wiki/Category:Casas_de_F%C3%A9lix_S%C3%A1enz) (category) · [Commons: Paseo de Reding](https://commons.wikimedia.org/wiki/Category:Paseo_de_Reding) (category for the whole street) (pick photographs from before 1945)
 
 ## ES-8 Gran Vía block
 
 - **Edificio Metrópolis, Calle de Alcalá 39, Madrid**
-  - Commons: [Commons: Edificio Metrópolis](https://commons.wikimedia.org/wiki/Category:Edificio_Metr%C3%B3polis) (category) · [Commons: Calle de Alcalá, Madrid](https://commons.wikimedia.org/wiki/Category:Calle_de_Alcal%C3%A1,_Madrid) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Edificio Metrópolis](https://commons.wikimedia.org/wiki/Category:Edificio_Metr%C3%B3polis) (category) · [Commons: Calle de Alcalá, Madrid](https://commons.wikimedia.org/wiki/Category:Calle_de_Alcal%C3%A1,_Madrid) (category for the whole street, some pictures dated 1885) (pick photographs from before 1945)
 - **Edificio Capitol, Gran Vía 41, Madrid**
-  - Commons: [Commons: Edificio Carrión](https://commons.wikimedia.org/wiki/Category:Edificio_Carri%C3%B3n) (category) · [Commons: Gran Vía, Madrid](https://commons.wikimedia.org/wiki/Category:Gran_V%C3%ADa,_Madrid) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Edificio Carrión](https://commons.wikimedia.org/wiki/Category:Edificio_Carri%C3%B3n) (category, some pictures dated 1930 to 1934) · [Commons: Gran Vía, Madrid](https://commons.wikimedia.org/wiki/Category:Gran_V%C3%ADa,_Madrid) (category for the whole street, some pictures dated 1910 to 1931) (pick photographs from before 1945)
 - **Edificio Gil, Plaza del Ayuntamiento 8, Valencia**
-  - Commons: [Commons: Plaça de l'Ajuntament (València)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_de_l'Ajuntament_(Val%C3%A8ncia)) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Plaça de l'Ajuntament (València)](https://commons.wikimedia.org/wiki/Category:Pla%C3%A7a_de_l'Ajuntament_(Val%C3%A8ncia)) (category for the whole square, some pictures dated 1910) (pick photographs from before 1945)
 - **Alameda de Urquijo 58–64, Bilbao**
   - Commons: [Commons: Alameda de Urquijo](https://commons.wikimedia.org/wiki/Category:Alameda_de_Urquijo) (category for the whole street) · [Commons: Apartment buildings in Bilbao](https://commons.wikimedia.org/wiki/Category:Apartment_buildings_in_Bilbao) (category for the type in Bilbao) (pick photographs from before 1945)
 
@@ -185,9 +185,9 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 - **Rua da Conceição 75, Lisbon**
   - Commons: [Commons: Rua da Conceição (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_da_Concei%C3%A7%C3%A3o_(Lisbon)) (category for the whole street) (pick photographs from before 1945)
 - **Rua do Ouro 60, Lisbon**
-  - Commons: [Commons: Rua do Ouro (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_do_Ouro_(Lisbon)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Rua do Ouro (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_do_Ouro_(Lisbon)) (category for the whole street, some pictures dated 1900 to 1911) (pick photographs from before 1945)
 - **Rua de São Nicolau 110, Lisbon**
-  - Commons: [Commons: Baixa Pombalina](https://commons.wikimedia.org/wiki/Category:Baixa_Pombalina) (category for the whole quarter) (pick photographs from before 1945)
+  - Commons: [Commons: Baixa Pombalina](https://commons.wikimedia.org/wiki/Category:Baixa_Pombalina) (category for the whole quarter, some pictures dated 1907) (pick photographs from before 1945)
 - **Block on Praça Marquês de Pombal, Vila Real de Santo António**
   - Commons: [Commons: Núcleo histórico pombalino de Vila Real de Santo António](https://commons.wikimedia.org/wiki/Category:N%C3%BAcleo_hist%C3%B3rico_pombalino_de_Vila_Real_de_Santo_Ant%C3%B3nio) (category for the whole quarter) (pick photographs from before 1945)
 
@@ -205,7 +205,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 ## PT-3 Lisbon azulejo-fronted apartment house
 
 - **Avenida Almirante Reis 2, Lisbon**
-  - Commons: [Commons: Avenida Almirante Reis, 2-2K](https://commons.wikimedia.org/wiki/Category:Avenida_Almirante_Reis,_2-2K) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Avenida Almirante Reis, 2-2K](https://commons.wikimedia.org/wiki/Category:Avenida_Almirante_Reis,_2-2K) (category, some pictures dated 1908) (pick photographs from before 1945)
 - **Viúva Lamego ceramic works, Largo do Intendente 25, Lisbon**
   - Commons: [Commons: Fábrica de Cerâmica da Viúva Lamego](https://commons.wikimedia.org/wiki/Category:F%C3%A1brica_de_Cer%C3%A2mica_da_Vi%C3%BAva_Lamego) (category) (pick photographs from before 1945)
 - **Edifício do Ferreira das Tabuletas, Rua da Trindade 28–34, Lisbon**
@@ -225,9 +225,9 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 ## PT-5 Aveiro Arte Nova house
 
 - **Casa do Major Pessoa, Rua Barbosa de Magalhães 9–11, Aveiro**
-  - Commons: [Commons: Casa do Major Pessoa](https://commons.wikimedia.org/wiki/Category:Casa_do_Major_Pessoa) (category) · [Commons: Edifício Arte Nova, também denominado «Casa do Major Pessoa»](https://commons.wikimedia.org/wiki/Category:Edif%C3%ADcio_Arte_Nova,_tamb%C3%A9m_denominado_%C2%ABCasa_do_Major_Pessoa%C2%BB) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Edifício Arte Nova, também denominado «Casa do Major Pessoa»](https://commons.wikimedia.org/wiki/Category:Edif%C3%ADcio_Arte_Nova,_tamb%C3%A9m_denominado_%C2%ABCasa_do_Major_Pessoa%C2%BB) (category) (pick photographs from before 1945)
 - **Edifício da Cooperativa Agrícola, Rua João Mendonça 5–7, Aveiro**
-  - Commons: [Commons: File:Casa da Cooperativa Agrícola em Aveiro.jpg](https://commons.wikimedia.org/wiki/File:Casa_da_Cooperativa_Agr%C3%ADcola_em_Aveiro.jpg) (single file) · [Commons: Buildings in Aveiro](https://commons.wikimedia.org/wiki/Category:Buildings_in_Aveiro) (category for the type in Aveiro) (pick photographs from before 1945)
+  - Commons: [Commons: File:Casa da Cooperativa Agrícola em Aveiro.jpg](https://commons.wikimedia.org/wiki/File:Casa_da_Cooperativa_Agr%C3%ADcola_em_Aveiro.jpg) (single file) · [Commons: Buildings in Aveiro](https://commons.wikimedia.org/wiki/Category:Buildings_in_Aveiro) (category for the type in Aveiro, some pictures dated 1936) (pick photographs from before 1945)
 - **Vila Africana, Rua Vasco da Gama 135, Ílhavo**
   - Commons: [Commons: Vila Africana](https://commons.wikimedia.org/wiki/Category:Vila_Africana) (category) · [Commons: File:Vila Africana - Ílhavo - Aveiro.jpg](https://commons.wikimedia.org/wiki/File:Vila_Africana_-_%C3%8Dlhavo_-_Aveiro.jpg) (single file) (pick photographs from before 1945)
 - **Casa de Francisco Maria de Oliveira Simões, Largo da Igreja 4, Salreu, Estarreja**
@@ -251,7 +251,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 - **A Napolitana, Rua Maria Luísa Holstein, Lisbon**
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fábrica A Napolitana, Lisboa".
 - **Former Massarelos power station, Alameda de Basílio Teles 51, Porto**
-  - Commons: [Commons: Museu do Carro Elétrico (STCP)](https://commons.wikimedia.org/wiki/Category:Museu_do_Carro_El%C3%A9trico_(STCP)) (category) · [Commons: File:Former Massarelos Power Station building, now part of the Museu do Carro Eléctrico in Porto, Portugal. The historic power station supplied electricity for Porto's tramway system.jpg](https://commons.wikimedia.org/wiki/File:Former_Massarelos_Power_Station_building,_now_part_of_the_Museu_do_Carro_El%C3%A9ctrico_in_Porto,_Portugal._The_historic_power_station_supplied_electricity_for_Porto's_tramway_system.jpg) (single file) (pick photographs from before 1945)
+  - Commons: [Commons: Museu do Carro Elétrico (STCP)](https://commons.wikimedia.org/wiki/Category:Museu_do_Carro_El%C3%A9trico_(STCP)) (category, some pictures dated 1914) · [Commons: File:Former Massarelos Power Station building, now part of the Museu do Carro Eléctrico in Porto, Portugal. The historic power station supplied electricity for Porto's tramway system.jpg](https://commons.wikimedia.org/wiki/File:Former_Massarelos_Power_Station_building,_now_part_of_the_Museu_do_Carro_El%C3%A9ctrico_in_Porto,_Portugal._The_historic_power_station_supplied_electricity_for_Porto's_tramway_system.jpg) (single file) (pick photographs from before 1945)
 - **Former Jerónimo Pereira Campos works, Cais da Fonte Nova, Aveiro**
   - Commons: [Commons: File:Centro Cultural e de Congressos de Aveiro - Portugal (5679301195).jpg](https://commons.wikimedia.org/wiki/File:Centro_Cultural_e_de_Congressos_de_Aveiro_-_Portugal_(5679301195).jpg) (single file) (pick photographs from before 1945)
 
@@ -280,7 +280,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 ## SP-1 · Trullo town of Alberobello and the Itria valley (*trullo*, plural *trulli*)
 
 - **Trullo Sovrano, Piazza Sacramento, Alberobello**
-  - Commons: [Commons: Trullo Sovrano](https://commons.wikimedia.org/wiki/Category:Trullo_Sovrano) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Trullo Sovrano](https://commons.wikimedia.org/wiki/Category:Trullo_Sovrano) (category, some pictures dated 1930) (pick photographs from before 1945)
 - **Casa Pezzolla, Piazza XXVII Maggio, Alberobello**
   - Commons: [Commons: File:Alberobello - Museo Casa Pezzolla - 20170607023255.jpg](https://commons.wikimedia.org/wiki/File:Alberobello_-_Museo_Casa_Pezzolla_-_20170607023255.jpg) (single file) · [Commons: Trulli in Alberobello](https://commons.wikimedia.org/wiki/Category:Trulli_in_Alberobello) (category for the type in Alberobello) (pick photographs from before 1945)
 
@@ -291,7 +291,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 - **Gran Caffè Margherita, Viale Regina Margherita, Viareggio**
   - Commons: [Commons: File:Passeggiata di viareggio 07 gran caffè margherita.JPG](https://commons.wikimedia.org/wiki/File:Passeggiata_di_viareggio_07_gran_caff%C3%A8_margherita.JPG) (single file) · [Commons: File:Gran Caffè Ristorante Margherita, Viareggio - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Gran_Caff%C3%A8_Ristorante_Margherita,_Viareggio_-_panoramio.jpg) (single file) (pick photographs from before 1945)
 - **Real Pabellón de Baños, Paseo de la Concha, San Sebastián**
-  - Commons: [Commons: Caseta Real (Donostia-San Sebastián)](https://commons.wikimedia.org/wiki/Category:Caseta_Real_(Donostia-San_Sebasti%C3%A1n)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Caseta Real (Donostia-San Sebastián)](https://commons.wikimedia.org/wiki/Category:Caseta_Real_(Donostia-San_Sebasti%C3%A1n)) (category, some pictures dated 1915 to 1920) (pick photographs from before 1945)
 
 ## SP-3 · Alpine and Adda hydropower palace (*centrale idroelettrica*)
 
@@ -305,7 +305,7 @@ Two addresses came back with a language setting at the end (`?uselang=`); it was
 ## SP-4 Vizcaya transporter bridge
 
 - **Puente de Vizcaya, Portugalete**
-  - Commons: [Commons: Transporter bridge of Biscay](https://commons.wikimedia.org/wiki/Category:Transporter_bridge_of_Biscay) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Transporter bridge of Biscay](https://commons.wikimedia.org/wiki/Category:Transporter_bridge_of_Biscay) (category, some pictures dated 1888 to 1937) (pick photographs from before 1945)
 
 ## Notes from the check
 

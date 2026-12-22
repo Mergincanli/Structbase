@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Portugal | High | Rank 3 |
 
-Data: the `PT-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `PT-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A long, level street wall of four floors and a dormered attic, with one window repeated along the whole block above a row of arched shop doors.
@@ -84,11 +84,11 @@ Data: the `PT-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example 
   - Images: [Google Images: Pombaline building Rua da Conceição Lisbon](https://www.google.com/search?tbm=isch&q=Pombaline+building+Rua+da+Concei%C3%A7%C3%A3o+Lisbon)
 - **Rua do Ouro 60, Lisbon (Portugal)**. Posts at four, five and six palms (0.90, 1.13 and 1.35 m), so the window rhythm follows the timber (same).
   - Maps: [Google Maps: Rua do Ouro 60, Lisbon, Portugal](https://www.google.com/maps/search/?api=1&query=Rua+do+Ouro+60,+Lisbon,+Portugal)
-  - Commons: [Commons: Rua do Ouro (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_do_Ouro_(Lisbon)) (category for the whole street) (pick photographs from before 1945)
+  - Commons: [Commons: Rua do Ouro (Lisbon)](https://commons.wikimedia.org/wiki/Category:Rua_do_Ouro_(Lisbon)) (category for the whole street, some pictures dated 1900 to 1911) (pick photographs from before 1945)
   - Images: [Google Images: Pombaline building Rua do Ouro Lisbon](https://www.google.com/search?tbm=isch&q=Pombaline+building+Rua+do+Ouro+Lisbon)
 - **Rua de São Nicolau 110, Lisbon (Portugal)**. A cross-street house on a slightly tighter module of 0.83 m (same).
   - Maps: [Google Maps: Rua de São Nicolau 110, Lisbon, Portugal](https://www.google.com/maps/search/?api=1&query=Rua+de+S%C3%A3o+Nicolau+110,+Lisbon,+Portugal)
-  - Commons: [Commons: Baixa Pombalina](https://commons.wikimedia.org/wiki/Category:Baixa_Pombalina) (category for the whole quarter) (pick photographs from before 1945)
+  - Commons: [Commons: Baixa Pombalina](https://commons.wikimedia.org/wiki/Category:Baixa_Pombalina) (category for the whole quarter, some pictures dated 1907) (pick photographs from before 1945)
   - Images: [Google Images: Pombaline building Rua de São Nicolau Lisbon](https://www.google.com/search?tbm=isch&q=Pombaline+building+Rua+de+S%C3%A3o+Nicolau+Lisbon)
 - **Block on Praça Marquês de Pombal, Vila Real de Santo António (Portugal)**. The low version of the late 18th century: two floors and an attic, with shops below. Altered since, with a floor added on several sides ([Tesi RP](https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043835732/Tesi%20RP.pdf)).
   - Maps: [Google Maps: Praça Marquês de Pombal, Vila Real de Santo António, Portugal](https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Marqu%C3%AAs+de+Pombal,+Vila+Real+de+Santo+Ant%C3%B3nio,+Portugal)

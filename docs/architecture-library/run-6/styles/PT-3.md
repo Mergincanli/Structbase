@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Portugal | Medium | Rank 7 |
 
-Data: the `PT-3` row of [run6_styles.csv](../run6_styles.csv) and its 3 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `PT-3` row of [run6_styles.csv](../run6_styles.csv) and its 3 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A broad, even front of five storeys covered in patterned tile between pale stone frames, ending in a parapet, with a domed version for the street corner.
@@ -81,7 +81,7 @@ Data: the `PT-3` row of [run6_styles.csv](../run6_styles.csv) and its 3 example 
 
 - **Avenida Almirante Reis 2, Lisbon (Portugal)**. The domed corner block with peacock tile panels, by Adães Bermudes: built in 1905 by one page ([lifecooler](https://lifecooler.com/artigo/comer/edifcio-na-avenida-almirante-reis-2-2k/296311)) and from 1908 by another ([Pardal Monteiro](https://pardalmonteiro.com/en/portfolio_page/hotel1908-avenida-almirante-reis/)). It won the Prémio Valmor of 1908 and is listed. Now Hotel 1908, restored in 2016–17 with later additions removed.
   - Maps: [Google Maps: Avenida Almirante Reis 2, Lisbon, Portugal](https://www.google.com/maps/search/?api=1&query=Avenida+Almirante+Reis+2,+Lisbon,+Portugal)
-  - Commons: [Commons: Avenida Almirante Reis, 2-2K](https://commons.wikimedia.org/wiki/Category:Avenida_Almirante_Reis,_2-2K) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Avenida Almirante Reis, 2-2K](https://commons.wikimedia.org/wiki/Category:Avenida_Almirante_Reis,_2-2K) (category, some pictures dated 1908) (pick photographs from before 1945)
   - Images: [Google Images: Hotel 1908 Avenida Almirante Reis 2 Lisbon Art Nouveau](https://www.google.com/search?tbm=isch&q=Hotel+1908+Avenida+Almirante+Reis+2+Lisbon+Art+Nouveau)
 - **Viúva Lamego ceramic works, Largo do Intendente 25, Lisbon (Portugal)**. Built in 1865 with its whole front in picture tiles; listed in 1978 ([lifecooler: Viúva Lamego](https://lifecooler.com/artigo/comer/edifcio-da-fbrica-de-cermica-da-viva-lamego/296326)). On the same square as the block above.
   - Maps: [Google Maps: Largo do Intendente 25, Lisbon, Portugal](https://www.google.com/maps/search/?api=1&query=Largo+do+Intendente+25,+Lisbon,+Portugal)

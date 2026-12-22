@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Italy | Medium | Rank 9 |
 
-Data: the `IT-3` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons: the titles are real, but the pages were not opened and nobody has looked at the photographs yet.
+Data: the `IT-3` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A closed street wall whose whole ground floor is an open, roofed walk, with red-brick, salmon-washed or fully painted fronts standing on the arches.
@@ -84,19 +84,19 @@ Trento's frescoes survive in fragments, and several fronts were uncovered or res
 
 - **Casa Isolani, Strada Maggiore 19, Bologna (Emilia-Romagna, Italy)**. The tallest surviving timber portico; its restoration seems to have added nothing arbitrary ([Il portico bolognese](https://cris.unibo.it/retrieve/e1dcb338-ebab-7715-e053-1705fe0a6cc9/IlPorticoBolognese_completo.pdf)).
   - Maps: [Google Maps: Casa Isolani, Strada Maggiore 19, Bologna, Italy](https://www.google.com/maps/search/?api=1&query=Casa+Isolani,+Strada+Maggiore+19,+Bologna,+Italy)
-  - Commons: [Commons: Casa Isolani (Bologna)](https://commons.wikimedia.org/wiki/Category:Casa_Isolani_(Bologna)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Isolani (Bologna)](https://commons.wikimedia.org/wiki/Category:Casa_Isolani_(Bologna)) (category, some pictures dated 1887 to 1900) (pick photographs from before 1945)
   - Images: [Google Images: Casa Isolani Bologna timber portico](https://www.google.com/search?tbm=isch&q=Casa+Isolani+Bologna+timber+portico)
 - **House, Piazza dei Signori 11/12, Treviso (Veneto, Italy)**. Arcade and painted wall on one front: two older houses joined, repainted in the early 1900s ([Heritage report, Piazza dei Signori](https://sigecweb.beniculturali.it/images/fullsize/ICCD1068354/ICCD15347031_00143788_rel.pdf)). The report does not mention war damage.
   - Maps: [Google Maps: Piazza dei Signori 11, Treviso, Italy](https://www.google.com/maps/search/?api=1&query=Piazza+dei+Signori+11,+Treviso,+Italy)
-  - Commons: [Commons: Piazza dei Signori (Treviso)](https://commons.wikimedia.org/wiki/Category:Piazza_dei_Signori_(Treviso)) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Piazza dei Signori (Treviso)](https://commons.wikimedia.org/wiki/Category:Piazza_dei_Signori_(Treviso)) (category for the whole square, some pictures dated 1892) (pick photographs from before 1945)
   - Images: [Google Images: Piazza dei Signori Treviso painted house arcade](https://www.google.com/search?tbm=isch&q=Piazza+dei+Signori+Treviso+painted+house+arcade)
 - **House, Via Calmaggiore 25 and 27, Treviso (Veneto, Italy)**. A 15th-century arcade on stone columns with three upper floors, an attic and painted flowers and figures; protected since 1926, repaired in 1971 ([SIGEC: Via Calmaggiore](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15275274)). The card does not mention war damage.
   - Maps: [Google Maps: Via Calmaggiore 25, Treviso, Italy](https://www.google.com/maps/search/?api=1&query=Via+Calmaggiore+25,+Treviso,+Italy)
-  - Commons: [Commons: Treviso](https://commons.wikimedia.org/wiki/Category:Treviso) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Treviso](https://commons.wikimedia.org/wiki/Category:Treviso) (category for the whole town, some pictures dated 1860) (pick photographs from before 1945)
   - Images: [Google Images: Calmaggiore Treviso frescoed arcaded house](https://www.google.com/search?tbm=isch&q=Calmaggiore+Treviso+frescoed+arcaded+house)
 - **Palazzo Quetta Alberti-Colico, via Belenzani 32/36, Trento (Trentino, Italy)**. The painted variant without a sourced arcade: two houses joined in 1532, with painted flowers and friezes and a balcony with a triple window over the portal ([Visit Trento](https://www.visittrento.it/en/points-of-interest/palazzo-alberti-colico)).
   - Maps: [Google Maps: Palazzo Quetta Alberti-Colico, via Belenzani 32, Trento, Italy](https://www.google.com/maps/search/?api=1&query=Palazzo+Quetta+Alberti-Colico,+via+Belenzani+32,+Trento,+Italy)
-  - Commons: [Commons: Palazzo Quetta Alberti-Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_Alberti-Colico_(Trento)) (category) · [Commons: Palazzo Quetta - Alberti Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_-_Alberti_Colico_(Trento)) (category) (pick photographs from before 1945)
+  - Commons: [Commons: Palazzo Quetta - Alberti Colico (Trento)](https://commons.wikimedia.org/wiki/Category:Palazzo_Quetta_-_Alberti_Colico_(Trento)) (category) (pick photographs from before 1945)
   - Images: [Google Images: Palazzo Quetta Alberti Colico Trento frescoed facade](https://www.google.com/search?tbm=isch&q=Palazzo+Quetta+Alberti+Colico+Trento+frescoed+facade)
 
 ## 12. Nano Banana 3 prompt
