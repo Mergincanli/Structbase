@@ -5,7 +5,7 @@ Checked on 21 December 2026 (about 23:00 to 23:59 UTC) through the live Wikimedi
 Each example has one ready-made line. **Copy the text after "Commons: " exactly.** Lines marked "(reserve)" and "in general" are spares.
 
 Notes from the check:
-- Three categories were added on 22 December, about 00:20 UTC, in the same way: Gladstone Pottery Museum (two) and Finnieston Crane.
+- Three categories were added on 22 December, shortly after 00:15 UTC, in the same way: Gladstone Pottery Museum (two) and Finnieston Crane.
 - Commons files **Villa Rognli** in Trondheim ("Rognli, Villa Schüren") under the dragon style, and gives Karl Norum as its architect; the round-1 source calls it Swiss style. Say so in the entry.
 - **Vindlausloftet** and Stålekleivloftet are the same building, now at the Vest-Telemark Museum in Eidsborg ([Norwegian Wikipedia: Vindlausloftet](https://no.wikipedia.org/wiki/Vindlausloftet), read through its API): timber felled about 1167.
 - The Commons category "Pienocentras building" exists but is empty, and a search for the avenue brought up a category of deleted Lithuanian panorama-freedom cases. Inference: photographs of newer Kaunas fronts were probably removed for copyright reasons, so expect few free pictures of them.

@@ -1,6 +1,6 @@
 # Top-up: one more example each for SP-1 and SP-4
 
-Written 22 December 2026, about 00:25 UTC, after the chapters. Two searches and two page reads. Pages were read as a tool's summary, not word for word.
+Written 22 December 2026, shortly after 00:15 UTC, after the chapters. Two searches and two page reads. Pages were read as a tool's summary, not word for word.
 
 ## SP-1: Gladstone Pottery Museum, Longton
 
