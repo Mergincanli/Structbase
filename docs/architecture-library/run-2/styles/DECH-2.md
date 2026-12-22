@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: Germany, Austria and Switzerland | Germany and Switzerland | Medium | No |
 
-Data: the `DECH-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DECH-2` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A long, tall machine hall with a colossal order of arched windows and oculi under a plain-tile hipped roof, set in one line with granite-faced weir piers and steel gates across the Rhine, a hoist bridge with a covered walkway running above the gates.
@@ -90,6 +90,30 @@ Data: the `DECH-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 exampl
   - Maps: [Google Maps: Rheinkraftwerk Albbruck-Dogern](https://www.google.com/maps/search/?api=1&query=Rheinkraftwerk+Albbruck-Dogern)
   - Commons: [Commons: Albbruck-Dogern](https://commons.wikimedia.org/wiki/Category:Albbruck-Dogern) (category, 30 files, 3 subcategories; 1 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: [Google Images: Kraftwerk Albbruck-Dogern](https://www.google.com/search?tbm=isch&q=Kraftwerk+Albbruck-Dogern)
+- **Kraftwerk Augst/Wyhlen, Augst and Grenzach-Wyhlen (canton of Basel-Landschaft and Baden)**. The twin type: two machine halls built together in 1908–1912, one on each bank, with a ten-gate weir between them and a ship lock on the Swiss side, so the whole river is closed by one long roofed line ([Wikipedia (de): Staustufe Augst/Wyhlen](https://de.wikipedia.org/wiki/Staustufe_Augst/Wyhlen), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Centrale_%C3%A9lectrique_d%27Augst-Wyhlen)).
+  - Maps: [Google Maps: Kraftwerk Augst, Augst](https://www.google.com/maps/search/?api=1&query=Kraftwerk+Augst,+Augst)
+  - Commons: [Commons: Kraftwerk Augst/Wyhlen](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Augst/Wyhlen) (category, 27 files and 2 subcategories; 1 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kraftwerk Augst Wyhlen Maschinenhaus Rhein](https://www.google.com/search?tbm=isch&q=Kraftwerk+Augst+Wyhlen+Maschinenhaus+Rhein)
+- **Old Rheinfelden power station, Rheinfelden (Baden) (Baden)**. The oldest one, now gone: opened in 1898, a narrow hall 150 m long in rammed concrete faced with yellowish stone, standing along the river instead of across it; pulled down in 2011, so only photographs show its stained front ([Wikipedia (de): Altes Wasserkraftwerk Rheinfelden](https://de.wikipedia.org/wiki/Altes_Wasserkraftwerk_Rheinfelden)).
+  - Maps: [Google Maps: Altes Wasserkraftwerk Rheinfelden, Rheinfelden (Baden)](https://www.google.com/maps/search/?api=1&query=Altes+Wasserkraftwerk+Rheinfelden,+Rheinfelden+%28Baden%29)
+  - Commons: [Commons: Old hydroelectric power plant in Rheinfelden](https://commons.wikimedia.org/wiki/Category:Old_hydroelectric_power_plant_in_Rheinfelden) (category, 8 files and 5 subcategories; 1 dated before 1946, the latest 1901) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Altes Wasserkraftwerk Rheinfelden 1898](https://www.google.com/search?tbm=isch&q=Altes+Wasserkraftwerk+Rheinfelden+1898)
+- **Kembs power station, Kembs (Alsace, France)**. The French answer downstream: started in 1928 and opened in 1932 on the new side canal, a flat-roofed concrete hall with tall window strips; parts of the station and its dam were destroyed in the Second World War ([Wikipedia (fr): Centrale hydroélectrique de Kembs](https://fr.wikipedia.org/wiki/Centrale_hydro%C3%A9lectrique_de_Kembs), [Wikipedia (de)](https://de.wikipedia.org/wiki/Kraftwerk_Kembs)).
+  - Maps: [Google Maps: Centrale hydroélectrique EDF, Kembs](https://www.google.com/maps/search/?api=1&query=Centrale+hydro%C3%A9lectrique+EDF,+Kembs)
+  - Commons: [Commons: Usine hydroélectrique de Kembs](https://commons.wikimedia.org/wiki/Category:Usine_hydro%C3%A9lectrique_de_Kembs) (category, 25 files and 2 subcategories; 9 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: usine électrique de Kembs 1932](https://www.google.com/search?tbm=isch&q=usine+%C3%A9lectrique+de+Kembs+1932)
+- **Wasserkraftwerk Mühleberg, Mühleberg (canton of Bern)**. The same idea on the Aare: opened in 1920, machine hall and weir in one structure, a long tiled roof over a plain classical front by Walter Bösiger, who left the concrete bare here for the first time in Switzerland ([Wikipedia (de): Wasserkraftwerk Mühleberg](https://de.wikipedia.org/wiki/Wasserkraftwerk_M%C3%BChleberg)).
+  - Maps: [Google Maps: Wasserkraftwerk Mühleberg, Mühleberg](https://www.google.com/maps/search/?api=1&query=Wasserkraftwerk+M%C3%BChleberg,+M%C3%BChleberg)
+  - Commons: [Commons: Kraftwerk Mühleberg](https://commons.wikimedia.org/wiki/Category:Kraftwerk_M%C3%BChleberg) (category, 35 files and 7 subcategories; 4 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Wasserkraftwerk Mühleberg Wohlensee Maschinenhaus](https://www.google.com/search?tbm=isch&q=Wasserkraftwerk+M%C3%BChleberg+Wohlensee+Maschinenhaus)
+- **Kraftwerk Reckingen, Küssaberg (Baden and Aargau)**. The war-years one: built 1938–1941 with a three-gate weir and an open hoist bridge; in April 1945 a German demolition squad reached it and was talked out of blowing it up by an armed Swiss weir keeper ([Wikipedia (de): Kraftwerk Reckingen](https://de.wikipedia.org/wiki/Kraftwerk_Reckingen)).
+  - Maps: [Google Maps: Kraftwerk Reckingen, Küssaberg](https://www.google.com/maps/search/?api=1&query=Kraftwerk+Reckingen,+K%C3%BCssaberg)
+  - Commons: [Commons: Kraftwerk Reckingen](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Reckingen) (category, 41 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Rheinkraftwerk Reckingen Wehr](https://www.google.com/search?tbm=isch&q=Rheinkraftwerk+Reckingen+Wehr)
+- **Aarekraftwerk Klingnau, Klingnau (Aargau)**. The plain late version: built 1931–1935 on the Aare 400 m above the point where it joins the Rhine, a tall smooth hall with close-set upright windows and a long steel weir bridge, recorded from the air while under construction ([Wikipedia (de): Aarekraftwerk Klingnau](https://de.wikipedia.org/wiki/Aarekraftwerk_Klingnau)).
+  - Maps: [Google Maps: Aarekraftwerk Klingnau, Klingnau](https://www.google.com/maps/search/?api=1&query=Aarekraftwerk+Klingnau,+Klingnau)
+  - Commons: [Commons: Kraftwerk Klingnau](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Klingnau) (category, 21 files; 5 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Aarekraftwerk Klingnau 1935](https://www.google.com/search?tbm=isch&q=Aarekraftwerk+Klingnau+1935)
 
 ## 12. Nano Banana 3 prompt
 

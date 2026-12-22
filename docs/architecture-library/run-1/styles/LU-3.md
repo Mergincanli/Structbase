@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Luxembourg | Medium | Rank 10 |
 
-Data: the `LU-3` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `LU-3` row of [run1_styles.csv](../run1_styles.csv) and its 9 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Twin stone arches of about 85 m, each carrying a row of small open arches under a flat deck with baluster parapets, high over a deep valley, with an older, slightly curved viaduct of 24 arches nearby ([Pont Adolphe panels](https://travaux.public.lu/dam-assets/fr/publications/p/pont-adolphe-tous-les-panneaux/pont-adolphe-tous-les-panneaux.pdf); [Luxembourg City tourism: Viaduct](https://luxembourg-city.com/en/place/monument/viaduct)).
@@ -90,6 +90,30 @@ Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adol
   - Maps: [Google Maps: Pulvermühle viaduct, Luxembourg](https://www.google.com/maps/search/?api=1&query=Pulverm%C3%BChle+viaduct,+Luxembourg)
   - Commons: none found: no Commons category for this place turned up in a search for "Pulvermühle viaduct" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stone railway viaduct Pulvermühle Luxembourg](https://www.google.com/search?tbm=isch&q=stone+railway+viaduct+Pulverm%C3%BChle+Luxembourg)
+- **Clausen viaduct, Luxembourg City (Luxembourg)**. The older railway kind: a viaduct of 1862 by Waring Brothers, 208 m long and 44 m high, plain stone arches striding over the houses of the lower town ([Wikipedia (fr): Viaduc de Clausen](https://fr.wikipedia.org/wiki/Viaduc_de_Clausen)).
+  - Maps: [Google Maps: Viaduc de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Viaduc+de+Clausen,+Luxembourg)
+  - Commons: [Commons: Viaduc de Clausen](https://commons.wikimedia.org/wiki/Category:Viaduc_de_Clausen) (category, 51 files; 9 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Viaduc de Clausen Luxembourg 1900](https://www.google.com/search?tbm=isch&q=Viaduc+de+Clausen+Luxembourg+1900)
+- **Pfaffenthal viaduct, Luxembourg City (Luxembourg)**. The long, low run: the 1862 continuation of the Clausen viaduct towards the north, a row of equal round arches between gardens and back yards ([Wikipedia (fr): Viaduc de Pfaffenthal](https://fr.wikipedia.org/wiki/Viaduc_de_Pfaffenthal)).
+  - Maps: [Google Maps: Viaduc de Pfaffenthal, Luxembourg](https://www.google.com/maps/search/?api=1&query=Viaduc+de+Pfaffenthal,+Luxembourg)
+  - Commons: [Commons: Pafendaller Viaduc](https://commons.wikimedia.org/wiki/Category:Pafendaller_Viaduc) (category, 66 files; 1 dated before 1946, the latest 1899) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Viaduc Pfaffenthal Luxembourg](https://www.google.com/search?tbm=isch&q=Viaduc+Pfaffenthal+Luxembourg)
+- **Castle Bridge (Schlassbréck), Luxembourg City (Luxembourg)**. The fortress ancestor: a red sandstone bridge of 1735 between the town and the Bock rock, one tall arch with a row of small arches on top, widened in 1933 and rebuilt as a copy in 1993 ([Wikipedia (de): Schlossbrücke](https://de.wikipedia.org/wiki/Schlossbr%C3%BCcke_(Luxemburg))); use the photographs from before 1945.
+  - Maps: [Google Maps: Schlassbréck, Montée de Clausen, Luxembourg](https://www.google.com/maps/search/?api=1&query=Schlassbr%C3%A9ck,+Mont%C3%A9e+de+Clausen,+Luxembourg)
+  - Commons: [Commons: Pont du Château Luxembourg City](https://commons.wikimedia.org/wiki/Category:Pont_du_Ch%C3%A2teau_Luxembourg_City) (category, 48 files; 10 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Pont du Château Luxembourg Bock carte postale](https://www.google.com/search?tbm=isch&q=Pont+du+Ch%C3%A2teau+Luxembourg+Bock+carte+postale)
+- **Béinchen, Pfaffenthal, Luxembourg City (Luxembourg)**. The small back-street bridge: a fortified wall bridge from Vauban's works of 1684–1685, three little arches over the Alzette between gate towers and river houses, lowered after the fortress was razed in 1867 ([Wikipedia (de): Béinchen](https://de.wikipedia.org/wiki/B%C3%A9inchen)).
+  - Maps: [Google Maps: Béinchen, Rue Vauban, Pfaffenthal, Luxembourg](https://www.google.com/maps/search/?api=1&query=B%C3%A9inchen,+Rue+Vauban,+Pfaffenthal,+Luxembourg)
+  - Commons: [Commons: Béinchen](https://commons.wikimedia.org/wiki/Category:B%C3%A9inchen) (category, 21 files; 3 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Béinchen Pfaffenthal Luxembourg Vauban](https://www.google.com/search?tbm=isch&q=B%C3%A9inchen+Pfaffenthal+Luxembourg+Vauban)
+- **Old Sauer bridge, Echternach (Luxembourg)**. The broken look: a four-span stone bridge on the German border, blown up by the Wehrmacht in September 1944 and rebuilt by 1950 ([Wikipedia (de): Alte Sauerbrücke](https://de.wikipedia.org/wiki/Alte_Sauerbr%C3%BCcke)). The old photographs in the category show it whole.
+  - Maps: [Google Maps: Alte Sauerbrücke, Echternach](https://www.google.com/maps/search/?api=1&query=Alte+Sauerbr%C3%BCcke,+Echternach)
+  - Commons: [Commons: Old Echternach Bridge](https://commons.wikimedia.org/wiki/Category:Old_Echternach_Bridge) (category, 26 files; 4 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Echternach Sauerbrücke gesprengt 1944](https://www.google.com/search?tbm=isch&q=Echternach+Sauerbr%C3%BCcke+gesprengt+1944)
+- **Pont des Catalans, Toulouse (Haute-Garonne, France)**. The same engineer's next bridge: Paul Séjourné carried the Pont Adolphe idea of two parallel rings under one deck to a city river, five wide flat arches in brick and stone, finished in 1907 ([Wikipedia (fr): Pont des Catalans](https://fr.wikipedia.org/wiki/Pont_des_Catalans)).
+  - Maps: [Google Maps: Pont des Catalans, Toulouse](https://www.google.com/maps/search/?api=1&query=Pont+des+Catalans,+Toulouse)
+  - Commons: [Commons: Pont des Catalans](https://commons.wikimedia.org/wiki/Category:Pont_des_Catalans) (category, 20 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Pont des Catalans Toulouse Séjourné](https://www.google.com/search?tbm=isch&q=Pont+des+Catalans+Toulouse+S%C3%A9journ%C3%A9)
 
 ## 12. Nano Banana 3 prompt
 

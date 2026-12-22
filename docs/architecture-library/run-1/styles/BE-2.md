@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Belgium | Medium | No |
 
-Data: the `BE-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `BE-2` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A narrow brick house that turns a steep gable to the street and climbs it in stair steps to a carved top piece, over a stone plinth and a red-tiled roof of about 55°, rebuilt as whole streets of new brick in the 1920s Westhoek.
@@ -94,6 +94,34 @@ The *trapgevelhuis* is named for its *trapgevel* (stepped gable); its fronts car
   - Maps: [Google Maps: Drakenhoflaan 80, Deurne, Antwerpen](https://www.google.com/maps/search/?api=1&query=Drakenhoflaan+80,+Deurne,+Antwerpen)
   - Commons: [Commons: Drakenhoflaan (Deurne)](https://commons.wikimedia.org/wiki/Category:Drakenhoflaan_%28Deurne%29) (category, 7 files and 2 subcategories; none dated before 1946) (the street, not this house; pick photographs from before 1945)
   - Images: [Google Images: neo-Vlaamse renaissance Drakenhoflaan Deurne](https://www.google.com/search?tbm=isch&q=neo-Vlaamse+renaissance+Drakenhoflaan+Deurne)
+- **Grote Markt, Diksmuide (West Flanders)**. The rebuilt market square: almost every house dates from the years after the First World War, in yellow brick with stepped and pointed gables on the old plot lines, under Jozef Viérin's direction ([Wikipedia (nl): Grote Markt (Diksmuide)](https://nl.wikipedia.org/wiki/Grote_Markt_(Diksmuide))).
+  - Maps: [Google Maps: Grote Markt, Diksmuide](https://www.google.com/maps/search/?api=1&query=Grote+Markt,+Diksmuide)
+  - Commons: [Commons: Grote Markt (Diksmuide)](https://commons.wikimedia.org/wiki/Category:Grote_Markt_%28Diksmuide%29) (category, 11 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Grote Markt Diksmuide wederopbouw 1925](https://www.google.com/search?tbm=isch&q=Grote+Markt+Diksmuide+wederopbouw+1925)
+- **Beguinage, Diksmuide (West Flanders)**. The quiet courtyard variant: low whitewashed houses with red tile roofs and small dormers round a green, destroyed in 1914 and rebuilt in the old form between 1923 and 1933 ([Wikipedia (nl): Begijnhof Diksmuide](https://nl.wikipedia.org/wiki/Begijnhof_Diksmuide)).
+  - Maps: [Google Maps: Begijnhof, Diksmuide](https://www.google.com/maps/search/?api=1&query=Begijnhof,+Diksmuide)
+  - Commons: [Commons: Beguinage of Diksmuide](https://commons.wikimedia.org/wiki/Category:Beguinage_of_Diksmuide) (category, 25 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Begijnhof Diksmuide](https://www.google.com/search?tbm=isch&q=Begijnhof+Diksmuide)
+- **Grote Markt, Veurne (West Flanders)**. The Renaissance version in yellow brick: a square laid out about 1609 with a row of gabled houses rebuilt in 1920, and older ones such as De Valk of 1624 and the Hoge Wacht of 1636 ([Wikipedia (nl): Grote Markt (Veurne)](https://nl.wikipedia.org/wiki/Grote_Markt_(Veurne))).
+  - Maps: [Google Maps: Grote Markt, Veurne](https://www.google.com/maps/search/?api=1&query=Grote+Markt,+Veurne)
+  - Commons: [Commons: Grote Markt (Veurne)](https://commons.wikimedia.org/wiki/Category:Grote_Markt_%28Veurne%29) (category, 59 files and 6 subcategories; 4 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Grote Markt Veurne 1925](https://www.google.com/search?tbm=isch&q=Grote+Markt+Veurne+1925)
+- **De Duivels and Het Paradijs, Haverwerf 20–21, Mechelen (Antwerp)**. The timber ancestor beside its stone sister: De Duivels, about 1545–1550, is a rare Gothic wooden front with carved devils that steps out over the street ([Inventaris Onroerend Erfgoed 3388](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/3388)); Het Paradijs next door is a sandstone gable of about 1520–1525 with Adam and Eve reliefs ([Inventaris Onroerend Erfgoed 3389](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/3389)).
+  - Maps: [Google Maps: Haverwerf 20, Mechelen](https://www.google.com/maps/search/?api=1&query=Haverwerf+20,+Mechelen)
+  - Commons: [Commons: Haverwerf 20-21 (Mechelen)](https://commons.wikimedia.org/wiki/Category:Haverwerf_20-21_%28Mechelen%29) (category, 28 files and 3 subcategories; 4 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Haverwerf Mechelen Duivels Paradijs](https://www.google.com/search?tbm=isch&q=Haverwerf+Mechelen+Duivels+Paradijs)
+- **Graslei, Ghent (East Flanders)**. The quay row in a big city: the free boatmen's house of 1531, the little toll house of 1682 and the grain measurers' house of 1698 stand gable to gable on the Leie, all heavily restored for the 1913 World's Fair, the masons' house a reconstruction of 1912 ([Wikipedia (nl): Graslei](https://nl.wikipedia.org/wiki/Graslei)).
+  - Maps: [Google Maps: Graslei, Gent](https://www.google.com/maps/search/?api=1&query=Graslei,+Gent)
+  - Commons: [Commons: Graslei](https://commons.wikimedia.org/wiki/Category:Graslei) (category, 234 files and 16 subcategories; 5 dated before 1946, the latest 1934, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Graslei Gent 1930](https://www.google.com/search?tbm=isch&q=Graslei+Gent+1930)
+- **Kraanlei 79–81, Ghent (East Flanders)**. The shop-street corner: a baroque house of 1669 with a richly decorated gable top, next to a front carved with the works of mercy, on a riverside street of old shops ([Wikipedia (nl): Kraanlei](https://nl.wikipedia.org/wiki/Kraanlei)).
+  - Maps: [Google Maps: Kraanlei 81, Gent](https://www.google.com/maps/search/?api=1&query=Kraanlei+81,+Gent)
+  - Commons: [Commons: Kraanlei](https://commons.wikimedia.org/wiki/Category:Kraanlei) (category, 52 files and 16 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kraanlei Gent gevels](https://www.google.com/search?tbm=isch&q=Kraanlei+Gent+gevels)
+- **Town centre in ruins, Ypres (West Flanders)**. The ruined look: shelling in the First World War destroyed the Cloth Hall and most buildings on the Grote Markt, which were rebuilt from the 1920s in the old style ([Wikipedia (nl): Grote Markt (Ieper)](https://nl.wikipedia.org/wiki/Grote_Markt_(Ieper)), [Wikipedia: Ypres Cloth Hall](https://en.wikipedia.org/wiki/Ypres_Cloth_Hall)); the photographs of 1914–1921 show gable houses as shells and rubble.
+  - Maps: [Google Maps: Grote Markt, Ieper](https://www.google.com/maps/search/?api=1&query=Grote+Markt,+Ieper)
+  - Commons: [Commons: World War I destruction in Ypres](https://commons.wikimedia.org/wiki/Category:World_War_I_destruction_in_Ypres) (category, 110 files; 81 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Ypres ruins 1918 Grote Markt](https://www.google.com/search?tbm=isch&q=Ypres+ruins+1918+Grote+Markt)
 
 ## 12. Nano Banana 3 prompt
 

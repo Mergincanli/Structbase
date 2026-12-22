@@ -104,6 +104,30 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
   - Maps: {{MAPS: House of the Blackheads, Rīga}}
   - Commons: [Commons: House of Blackheads (Riga)](https://commons.wikimedia.org/wiki/Category:House_of_Blackheads_%28Riga%29) (category, 264 files; 6 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: {{IMAGES: Old Riga House of the Blackheads before 1941}}
+- **Dannenstern House, Mārstaļu iela 21, Riga (Latvia)**. The worn giant: a merchant's house of 1694–1696 with state rooms, living rooms and storage under one huge roof, three wings round two joined yards; limestone front with giant pilasters, grey and stained in its photographs ([Wikipedia (lv): Dannenšterna nams](https://lv.wikipedia.org/wiki/Dannen%C5%A1terna_nams), [Wikipedia (de)](https://de.wikipedia.org/wiki/Dannensternhaus)).
+  - Maps: {{MAPS: Dannenšterna nams, Mārstaļu iela 21, Rīga}}
+  - Commons: [Commons: Dannenstern House](https://commons.wikimedia.org/wiki/Category:Dannenstern_House) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Dannenšterna nams Mārstaļu iela Rīga}}
+- **Reutern House, Mārstaļu iela 2, Riga (Latvia)**. The rich front: a Baroque house of the 1680s, most likely by the city builder Rupert Bindenschu, with six pale Ionic pilasters on red plaster, a carved column portal and a low triangular gable ([Wikipedia (lv): Reiterna nams](https://lv.wikipedia.org/wiki/Reiterna_nams), [Wikipedia (de)](https://de.wikipedia.org/wiki/Von_Reuternsches_Haus)).
+  - Maps: {{MAPS: Reiterna nams, Mārstaļu iela 2, Rīga}}
+  - Commons: [Commons: Reutern House](https://commons.wikimedia.org/wiki/Category:Reutern_House) (category, 12 files; 1 dated before 1946, the latest 1860) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Reiterna nams Rīga fasāde}}
+- **Mentzendorff House, Grēcinieku iela 18, Riga (Latvia)**. The shop corner: a white house of 1695 with a steep tiled roof, dark stone corner trim and hatches up the gable; a chemist from 1723 to 1902, then a coffee and chocolate importer, with shop, flats and stores under one roof until 1939 ([Wikipedia (lv): Mencendorfa nams](https://lv.wikipedia.org/wiki/Mencendorfa_nams), [Wikipedia (de)](https://de.wikipedia.org/wiki/Mentzendorffhaus)).
+  - Maps: {{MAPS: Mencendorfa nams, Grēcinieku iela 18, Rīga}}
+  - Commons: [Commons: Mentzendorff House](https://commons.wikimedia.org/wiki/Category:Mentzendorff_House) (category, 15 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Mencendorfa nams Rīga}}
+- **Konventa sēta (Convent Yard), Kalēju iela 9/11, Riga (Latvia)**. The yard behind: a warren of courts and passages with warehouses of the 18th and 19th centuries, on the ground of the Sword Brothers' castle that the townsmen wrecked in 1297 ([Wikipedia (de): Konvent zum Heiligen Geist](https://de.wikipedia.org/wiki/Konvent_zum_Heiligen_Geist), [Wikipedia (lv)](https://lv.wikipedia.org/wiki/Konventa_s%C4%93ta)).
+  - Maps: {{MAPS: Konventa sēta, Kalēju iela 9, Rīga}}
+  - Commons: [Commons: Konventa sēta (Riga)](https://commons.wikimedia.org/wiki/Category:Konventa_s%C4%93ta_%28Riga%29) (category, 36 files; 1 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Konventa sēta Rīga pagalms}}
+- **Swedish Gate, Torņa iela 11, Riga (Latvia)**. The house on the city wall: a passage cut in 1698 through the ground floor of a dwelling to reach the Swedish barracks outside, rough stone and patched plaster under a tiled roof; the Riga architects' society rented and restored it from 1926 ([Wikipedia (lv): Zviedru vārti](https://lv.wikipedia.org/wiki/Zviedru_v%C4%81rti_Vecr%C4%ABg%C4%81), [Wikipedia](https://en.wikipedia.org/wiki/Swedish_Gate,_Riga)).
+  - Maps: {{MAPS: Zviedru vārti, Torņa iela 11, Rīga}}
+  - Commons: [Commons: Swedish Gate (Riga)](https://commons.wikimedia.org/wiki/Category:Swedish_Gate_%28Riga%29) (category, 40 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zviedru vārti Rīga}}
+- **Trokšņu iela, Riga (Latvia)**. The ordinary back lane: a cobbled alley less than 3 m wide that was the inner side of the town wall until houses filled it from the 16th century, plastered fronts close on both sides ([Wikipedia (lv): Trokšņu iela](https://lv.wikipedia.org/wiki/Trok%C5%A1%C5%86u_iela)).
+  - Maps: {{MAPS: Trokšņu iela, Rīga}}
+  - Commons: [Commons: Trokšņu iela](https://commons.wikimedia.org/wiki/Category:Trok%C5%A1%C5%86u_iela) (category, 75 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Trokšņu iela Vecrīga}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -482,6 +506,30 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
   - Maps: {{MAPS: Edinburgas prospekts, Jūrmala}}
   - Commons: [Commons: Edinburgas prospekts](https://commons.wikimedia.org/wiki/Category:Edinburgas_prospekts) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Jūrmala National Romantic villa Edinburgas prospekts}}
+- **Ķeniņš School, Tērbatas iela 15/17, Riga (Latvia)**. The school: built 1905–1906 by Konstantīns Pēkšēns and Eižens Laube, a row of steep gables in red brick, plaster of several textures and green ceramic tiles over a rugged base with travertine from the bank of the Daugava ([Riga Art Nouveau Centre: Tērbatas iela 15/17](https://jugendstils.riga.lv/eng/JugendstilsRiga/terbatas015/), [Wikipedia (lv): Ķeniņu skola](https://lv.wikipedia.org/wiki/%C4%B6eni%C5%86u_skola)).
+  - Maps: {{MAPS: Ata Ķeniņa skola, Tērbatas iela 15, Rīga}}
+  - Commons: [Commons: Tērbatas iela 15/17 (Riga)](https://commons.wikimedia.org/wiki/Category:T%C4%93rbatas_iela_15/17_%28Riga%29) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Tērbatas iela 15/17 Rīga Ķeniņa skola}}
+- **Krišjāņa Valdemāra iela 67, Riga (Latvia)**. The big ensemble: Laube's block of 1909, one of the largest of the style, with a commanding corner tower and folk patterns cut into its reliefs ([Riga Art Nouveau Centre: Krišjāņa Valdemāra iela 67](https://jugendstils.riga.lv/eng/JugendstilsRiga/valdemara67)).
+  - Maps: {{MAPS: Krišjāņa Valdemāra iela 67, Rīga}}
+  - Commons: [Commons: Krišjāņa Valdemāra iela 67 (Riga)](https://commons.wikimedia.org/wiki/Category:Kri%C5%A1j%C4%81%C5%86a_Valdem%C4%81ra_iela_67_%28Riga%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Krišjāņa Valdemāra iela 67 Rīga Laube}}
+- **Brīvības iela 62, Riga (Latvia)**. The boulevard front: Laube, 1908, deliberately lopsided, with oriels of different shapes and a tall steep gable; two pilasters at street level end in brick reliefs for architecture and sculpture ([Riga Art Nouveau Centre: Brīvības iela 62](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas62)).
+  - Maps: {{MAPS: Brīvības iela 62, Rīga}}
+  - Commons: [Commons: Brīvības iela, 62 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_62_%28Riga%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Brīvības iela 62 Rīga Laube}}
+- **Brīvības iela 37, Riga (Latvia)**. The dark grey one: Laube, 1909, nearly no ornament, all oriels, loggia, balconies and roof planes under a high gable; look for the three owls between the third and fourth floors ([Riga Art Nouveau Centre: Brīvības iela 37](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas37)).
+  - Maps: {{MAPS: Brīvības iela 37, Rīga}}
+  - Commons: [Commons: Brīvības iela, 37 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_37_%28Riga%29) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Brīvības iela 37 Rīga trīs pūces}}
+- **Ģertrūdes iela 23, Riga (Latvia)**. The shop-and-flats corner: Laube, 1909, plain grey walls and a tall square corner tower that recalls an old Latvian castle, with shop windows at street level ([Riga Art Nouveau Centre: Ģertrūdes iela 23](https://jugendstils.riga.lv/eng/JugendstilsRiga/gertrudes023)).
+  - Maps: {{MAPS: Ģertrūdes iela 23, Rīga}}
+  - Commons: [Commons: Ģertrūdes iela 23 (Riga)](https://commons.wikimedia.org/wiki/Category:%C4%A2ertr%C5%ABdes_iela_23_%28Riga%29) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Ģertrūdes iela 23 Rīga}}
+- **Aleksandra Čaka iela 26, Riga (Latvia)**. The ordinary house where it began: Pēkšēns and Laube, 1905, a pale wall with a curved gable over a dark rough base, folk patterns round the windows and the motto “My home is my castle” in Latvian on the wall ([Riga Art Nouveau Centre: Aleksandra Čaka iela 26](https://jugendstils.riga.lv/eng/JugendstilsRiga/caka026)).
+  - Maps: {{MAPS: Aleksandra Čaka iela 26, Rīga}}
+  - Commons: [Commons: Aleksandra Čaka iela 26 (Riga)](https://commons.wikimedia.org/wiki/Category:Aleksandra_%C4%8Caka_iela_26_%28Riga%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Aleksandra Čaka iela 26 Rīga Mans nams mana pils}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Netherlands | Medium | No |
 
-Data: the `NL-5` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NL-5` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Flat brick fronts with horseshoe and segmental arches whose fields are filled with hand-painted tiles, wrought-iron grilles and a tiled bay window, and at civic scale a block of "enormous brick walls" under a 40 m clock tower ([RM 505324: Van Eeghenstraat 68](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324); [Beurs van Berlage, Wikipedia](https://en.wikipedia.org/wiki/Beurs_van_Berlage)).
@@ -97,6 +97,30 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
   - Maps: [Google Maps: Hembrugstraat 342, Amsterdam](https://www.google.com/maps/search/?api=1&query=Hembrugstraat+342,+Amsterdam)
   - Commons: [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: rationalisme Hembrugstraat Amsterdam](https://www.google.com/search?tbm=isch&q=rationalisme+Hembrugstraat+Amsterdam)
+- **Burcht van Berlage, Henri Polaklaan 9, Amsterdam (Noord-Holland)**. The trade-union palace: Berlage's diamond workers' hall of 1899–1900, a flat red-brick front like a small castle with rows of narrow windows, white stone blocks and a stair tower ([Wikipedia (nl): Burcht van Berlage](https://nl.wikipedia.org/wiki/Burcht_van_Berlage)).
+  - Maps: [Google Maps: De Burcht, Henri Polaklaan 9, Amsterdam](https://www.google.com/maps/search/?api=1&query=De+Burcht,+Henri+Polaklaan+9,+Amsterdam)
+  - Commons: [Commons: Burcht van Berlage](https://commons.wikimedia.org/wiki/Category:Burcht_van_Berlage) (category, 155 files and 2 subcategories; 5 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Burcht van Berlage Henri Polaklaan Amsterdam](https://www.google.com/search?tbm=isch&q=Burcht+van+Berlage+Henri+Polaklaan+Amsterdam)
+- **American Hotel, Leidseplein 28, Amsterdam (Noord-Holland)**. The big-city corner: Willem Kromhout's hotel of 1900–1902, pale brick with a thin tower, arcaded café front and tiled bands, enlarged in the late 1920s ([Wikipedia: American Hotel](https://en.wikipedia.org/wiki/American_Hotel_(Amsterdam)), [Wikipedia (nl)](https://nl.wikipedia.org/wiki/American_Hotel_(Amsterdam))).
+  - Maps: [Google Maps: American Hotel, Leidseplein 28, Amsterdam](https://www.google.com/maps/search/?api=1&query=American+Hotel,+Leidseplein+28,+Amsterdam)
+  - Commons: [Commons: American Hotel, Amsterdam](https://commons.wikimedia.org/wiki/Category:American_Hotel,_Amsterdam) (category, 104 files and 2 subcategories; 27 dated before 1946, the latest 1942) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: American Hotel Leidseplein Amsterdam 1930](https://www.google.com/search?tbm=isch&q=American+Hotel+Leidseplein+Amsterdam+1930)
+- **Astoria, Keizersgracht 174–176, Amsterdam (Noord-Holland)**. The office corner: an insurance company's six-floor building of 1904–1905 by Baanders and Van Arkel, 37 m high, with a copper roof, a small tower and a mosaic of a guardian angel; it was extended in the same style in 1968–1969 ([Wikipedia (nl): Astoria](https://nl.wikipedia.org/wiki/Astoria_(Amsterdam))).
+  - Maps: [Google Maps: Astoria, Keizersgracht 174, Amsterdam](https://www.google.com/maps/search/?api=1&query=Astoria,+Keizersgracht+174,+Amsterdam)
+  - Commons: [Commons: Astoria (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Astoria_%28Amsterdam%29) (category, 32 files and 4 subcategories; 6 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Astoria Keizersgracht Amsterdam 1905](https://www.google.com/search?tbm=isch&q=Astoria+Keizersgracht+Amsterdam+1905)
+- **Haarlem station, Haarlem (Noord-Holland)**. The railway variant: Dirk Margadant's station of 1906–1908 on a raised track bed, the only Dutch station in Jugendstil, with brick arches and many tile pictures ([Wikipedia (nl): Station Haarlem](https://nl.wikipedia.org/wiki/Station_Haarlem)).
+  - Maps: [Google Maps: Station Haarlem, Stationsplein, Haarlem](https://www.google.com/maps/search/?api=1&query=Station+Haarlem,+Stationsplein,+Haarlem)
+  - Commons: [Commons: Station Haarlem](https://commons.wikimedia.org/wiki/Category:Station_Haarlem) (category, 240 files and 7 subcategories; 88 dated before 1946, the latest 1940, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Station Haarlem Margadant 1908](https://www.google.com/search?tbm=isch&q=Station+Haarlem+Margadant+1908)
+- **Centraal Apotheek, Voorstreek, Leeuwarden (Friesland)**. The shop on a corner, far from Amsterdam: a chemist's of 1904–1905 by G.B. Broekema in yellow glazed brick with a many-coloured tile picture of Hygieia, big arched shop windows and a little corner turret ([Wikipedia (nl): Centraal Apotheek](https://nl.wikipedia.org/wiki/Centraal_Apotheek_(Leeuwarden))).
+  - Maps: [Google Maps: Centraal Apotheek, Voorstreek 58, Leeuwarden](https://www.google.com/maps/search/?api=1&query=Centraal+Apotheek,+Voorstreek+58,+Leeuwarden)
+  - Commons: [Commons: Centraal Apotheek](https://commons.wikimedia.org/wiki/Category:Centraal_Apotheek) (category, 39 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Centraal Apotheek Leeuwarden Voorstreek](https://www.google.com/search?tbm=isch&q=Centraal+Apotheek+Leeuwarden+Voorstreek)
+- **Villa Heymans, Ubbo Emmiussingel, Groningen (Groningen)**. Berlage in the north, and a front with war marks: a professor's house with its own laboratory, brown brick below and red pressed brick above, with an asymmetrical spout gable; bullet marks from the fighting of 1945 remain in a side wall ([Wikipedia (nl): Villa Heymans](https://nl.wikipedia.org/wiki/Villa_Heymans)).
+  - Maps: [Google Maps: Villa Heymans, Ubbo Emmiussingel, Groningen](https://www.google.com/maps/search/?api=1&query=Villa+Heymans,+Ubbo+Emmiussingel,+Groningen)
+  - Commons: [Commons: Villa Heymans (Groningen)](https://commons.wikimedia.org/wiki/Category:Villa_Heymans_%28Groningen%29) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Villa Heymans Groningen Berlage](https://www.google.com/search?tbm=isch&q=Villa+Heymans+Groningen+Berlage)
 
 ## 12. Nano Banana 3 prompt
 

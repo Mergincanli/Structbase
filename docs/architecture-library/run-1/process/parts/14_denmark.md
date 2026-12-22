@@ -673,6 +673,34 @@ Martin Nyrop won the City Hall competition and Vilhelm Fischer supervised the wo
   - Maps: {{MAPS: Sygehuskvarteret, Varde}}
   - Commons: none found: no Commons category for this place turned up in a search for "Varde villa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: nationalromantisk villa Varde}}
+- **Palace Hotel, Rådhuspladsen, Copenhagen (Capital Region)**. The commercial answer to the City Hall: Anton Rosen's red-brick hotel of 1909–1910 on a sandstone base, with a thin copper-roofed tower 65 m high carrying mosaics of morning, day, evening and night ([Wikipedia: Palace Hotel](https://en.wikipedia.org/wiki/Palace_Hotel_(Copenhagen))).
+  - Maps: {{MAPS: Palace Hotel, Rådhuspladsen 57, København}}
+  - Commons: [Commons: Palace Hotel, Copenhagen](https://commons.wikimedia.org/wiki/Category:Palace_Hotel,_Copenhagen) (category, 68 files and 1 subcategory; 1 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palace Hotel Rådhuspladsen København 1910}}
+- **Aarhus Theatre, Bispetorv, Aarhus (Central Denmark)**. The second city's showpiece: Hack Kampmann's theatre of 1898–1900 in natural materials, brick and stone under a wide low gable with a picture frieze and a row of tall windows ([Wikipedia: Aarhus Theatre](https://en.wikipedia.org/wiki/Aarhus_Theatre), [Wikipedia (da)](https://da.wikipedia.org/wiki/Aarhus_Teater)).
+  - Maps: {{MAPS: Aarhus Teater, Bispetorv, Århus}}
+  - Commons: [Commons: Aarhus Teater](https://commons.wikimedia.org/wiki/Category:Aarhus_Teater) (category, 35 files and 2 subcategories; 1 dated before 1946, the latest 1907) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Aarhus Teater Hack Kampmann 1900}}
+- **Custom House (Toldboden), Hack Kampmanns Plads, Aarhus (Central Denmark)**. The harbour front: Kampmann's custom house of 1895–1897, dark red brick with a steep pyramid roof between two round turrets, modelled on the three towers of the town's arms ([Wikipedia (da): Toldboden](https://da.wikipedia.org/wiki/Toldboden_(Aarhus))).
+  - Maps: {{MAPS: Toldboden, Hack Kampmanns Plads, Århus}}
+  - Commons: [Commons: Toldboden, Aarhus](https://commons.wikimedia.org/wiki/Category:Toldboden,_Aarhus) (category, 32 files; 1 dated before 1946, the latest 1904) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Toldboden Aarhus Kampmann havn}}
+- **Freeport Station (Frihavnens Station), Copenhagen (Capital Region)**. The timber-framed variant: Heinrich Wenck's ferry station of 1895 in the Free Port, dark half-timber with yellow panels, a clock tower and a hipped roof, enlarged in 1900 ([Wikipedia (da): Frihavnens Station](https://da.wikipedia.org/wiki/Frihavnens_Station)). The old postcards show it with tracks and open ground around it.
+  - Maps: {{MAPS: Frihavnens Station, Amerika Plads, København}}
+  - Commons: [Commons: Frihavnens Station](https://commons.wikimedia.org/wiki/Category:Frihavnens_Station) (category, 18 files; 3 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Frihavnens Station København færgestation 1900}}
+- **Seamen's Home Bethel (Hotel Bethel), corner of Nyhavn and Holbergsgade, Copenhagen (Capital Region)**. The working-harbour corner: a sailors' hostel completed in 1905 by Jens Christian Kofoed, plain red brick with a pointed corner tower among the painted canal houses ([Wikipedia: Hotel Bethel](https://en.wikipedia.org/wiki/Hotel_Bethel)).
+  - Maps: {{MAPS: Hotel Bethel, Nyhavn, København}}
+  - Commons: [Commons: Hotel Bethel](https://commons.wikimedia.org/wiki/Category:Hotel_Bethel) (category, 15 files; 2 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Sømandshjemmet Bethel Nyhavn København}}
+- **Telephone House (Telefonhuset), Nørregade 21, Copenhagen (Capital Region)**. The company front with a working yard: the telephone company's headquarters of 1910, brick with a granite doorway and a carved oriel, while the exchange itself stood in the courtyard behind ([Wikipedia (da): Telefonhuset](https://da.wikipedia.org/wiki/Telefonhuset)).
+  - Maps: {{MAPS: Telefonhuset, Nørregade 21, København}}
+  - Commons: [Commons: Telefonhuset, Nørregade](https://commons.wikimedia.org/wiki/Category:Telefonhuset,_N%C3%B8rregade) (category, 15 files; 1 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Telefonhuset Nørregade København KTAS 1910}}
+- **Post and Telegraph Office, Algade, Aalborg (North Denmark)**. The provincial civic version: Kampmann's post office of 1908–1910, a red-brick block with stepped gables and big round windows that borrows from old Danish manor houses ([Wikipedia (da): Aalborg Post og Telegraf](https://da.wikipedia.org/wiki/Aalborg_Post_og_Telegraf)).
+  - Maps: {{MAPS: Aalborg Post og Telegraf, Algade, Aalborg}}
+  - Commons: [Commons: Aalborg Post og Telegraf](https://commons.wikimedia.org/wiki/Category:Aalborg_Post_og_Telegraf) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Aalborg posthus Algade Kampmann 1910}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -786,6 +814,30 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
   - Maps: {{MAPS: Faaborg Museum, Faaborg}}
   - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
   - Images: {{IMAGES: Nordic Classicism Faaborg Museum}}
+- **Axelborg, Vesterbrogade, Copenhagen (Capital Region)**. The city-centre office block: a bank headquarters of 1920 by Wittmaack and Hvalsøe, five storeys of brick with a rusticated arcade and a domed lantern over a central rotunda; the state radio broadcast from here from 1928 until the 1940s ([Wikipedia: Axelborg](https://en.wikipedia.org/wiki/Axelborg), [Wikipedia (da)](https://da.wikipedia.org/wiki/Axelborg)).
+  - Maps: {{MAPS: Axelborg, Vesterbrogade 4A, København}}
+  - Commons: [Commons: Axelborg](https://commons.wikimedia.org/wiki/Category:Axelborg) (category, 44 files and 3 subcategories; 2 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Axelborg Vesterbrogade København 1920}}
+- **Linoleumshuset, Åboulevard 84–86, Nørrebro, Copenhagen (Capital Region)**. The ordinary street wall at its best: Povl Baumann's municipal block of 1930–1931, five storeys of red and yellow brick laid in a carpet pattern over granite, with no other ornament at all ([Wikipedia: Linoleumshuset](https://en.wikipedia.org/wiki/Linoleumshuset), [Wikipedia (da)](https://da.wikipedia.org/wiki/Linoleumshuset)).
+  - Maps: {{MAPS: Linoleumshuset, Åboulevard 84, København}}
+  - Commons: [Commons: Linoleumshuset](https://commons.wikimedia.org/wiki/Category:Linoleumshuset) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Linoleumshuset Åboulevard Povl Baumann}}
+- **Aarhus Central Station, Banegårdspladsen, Aarhus (Central Denmark)**. The second city's square: K.T. Seest's station of 1927–1929 in yellow brick, long even wings on either side of a temple front with tall windows ([Wikipedia: Aarhus Central Station](https://en.wikipedia.org/wiki/Aarhus_Central_Station), [Wikipedia (da)](https://da.wikipedia.org/wiki/Aarhus_Hovedbaneg%C3%A5rd)).
+  - Maps: {{MAPS: Aarhus Hovedbanegård, Banegårdspladsen, Århus}}
+  - Commons: [Commons: Aarhus Hovedbanegård](https://commons.wikimedia.org/wiki/Category:Aarhus_Hovedbaneg%C3%A5rd) (category, 47 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Aarhus Hovedbanegård 1929 Seest}}
+- **Viborg Katedralskole, Gammel Skivevej 2, Viborg (Central Denmark)**. The country school as a palace: Hack Kampmann's building of 1922–1926, long pale rendered wings under a low red roof round a forecourt, with a colonnade towards the garden ([Wikipedia: Viborg Katedralskole](https://en.wikipedia.org/wiki/Viborg_Katedralskole), [Wikipedia (da)](https://da.wikipedia.org/wiki/Viborg_Katedralskole)).
+  - Maps: {{MAPS: Viborg Katedralskole, Gammel Skivevej 2, Viborg}}
+  - Commons: [Commons: Viborg Katedralskole](https://commons.wikimedia.org/wiki/Category:Viborg_Katedralskole) (category, 26 files and 1 subcategory; 1 dated before 1946, the latest 1892) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Viborg Katedralskole Kampmann 1926}}
+- **Frederiksberg Courthouse, Howitzvej, Frederiksberg, Copenhagen (Capital Region)**. The small civic building: Kampmann's two-storey courthouse of 1921 round a yard, red brick with limestone cornice and window frames, joined to the police station by a short colonnade ([Wikipedia: Frederiksberg Courthouse](https://en.wikipedia.org/wiki/Frederiksberg_Courthouse)). Leave out the recent glass extension.
+  - Maps: {{MAPS: Frederiksberg Domhus, Howitzvej, Frederiksberg}}
+  - Commons: [Commons: Frederiksberg Domhus](https://commons.wikimedia.org/wiki/Category:Frederiksberg_Domhus) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Frederiksberg Domhus Howitzvej Kampmann}}
+- **Freemasons' Hall, Blegdamsvej, Copenhagen (Capital Region)**. The heavy end of the style: Holger Rasmussen's lodge of 1923–1927, a bare grey block whose door sits between two columns 16 m tall ([Wikipedia: Freemasons' Hall](https://en.wikipedia.org/wiki/Freemasons%27_Hall,_Copenhagen)).
+  - Maps: {{MAPS: Frimurerlogen, Blegdamsvej, København}}
+  - Commons: [Commons: Frimurerlogen på Blegdamsvej](https://commons.wikimedia.org/wiki/Category:Frimurerlogen_p%C3%A5_Blegdamsvej) (category, 25 files; 6 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Frimurerlogen Blegdamsvej København 1927}}
 
 #### 12. Nano Banana 3 prompt
 

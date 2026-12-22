@@ -210,6 +210,30 @@ Luxembourg's Belle Époque boulevard architecture. The source calls it historici
   - Maps: {{MAPS: Hotel Molitor, Luxembourg}}
   - Commons: none found: no Commons category for this place turned up in a search for "Hotel Molitor Luxembourg" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Belle Époque Luxembourg Hotel Molitor}}
+- **Cercle Municipal (Cercle Cité), Place d'Armes, Luxembourg City (Luxembourg)**. The civic palace on the main square: neo-baroque, by Pierre and Paul Funck, opened in 1910, with a corner turret and a carved frieze of the town receiving its charter of 1244 ([Wikipedia: Cercle Municipal](https://en.wikipedia.org/wiki/Cercle_Municipal)).
+  - Maps: {{MAPS: Cercle Cité, Place d'Armes, Luxembourg}}
+  - Commons: [Commons: Cercle municipal](https://commons.wikimedia.org/wiki/Category:Cercle_municipal) (category, 51 files and 5 subcategories; 1 dated before 1946, the latest 1927) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Cercle Municipal Place d'Armes Luxembourg 1930}}
+- **Hôtel des Postes, Luxembourg City (Luxembourg)**. The state variant: Sosthène Weis's neo-Renaissance main post office of 1908–1910, a long block in pale stone with corner pavilions, high slate roofs and carved trade emblems ([Wikipedia (fr): Hôtel des Postes de Luxembourg](https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Postes_de_Luxembourg)).
+  - Maps: {{MAPS: Hôtel des Postes, Rue Aldringen, Luxembourg}}
+  - Commons: [Commons: Hôtel des Postes (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_des_Postes_%28Luxembourg_City%29) (category, 47 files; 1 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hôtel des Postes Luxembourg Sosthène Weis}}
+- **Place de Paris and Avenue de la Liberté, Luxembourg City (Luxembourg)**. The boulevard corner: the avenue of the Plateau Bourbon runs through a square named in 1907 and lined with turreted stone blocks, among them the Hôtel de Paris of 1909–1912 ([Wikipedia (fr): Place de Paris](https://fr.wikipedia.org/wiki/Place_de_Paris_(Luxembourg)), [Wikipedia (lb)](https://lb.wikipedia.org/wiki/Place_de_Paris_(Stad_L%C3%ABtzebuerg))).
+  - Maps: {{MAPS: Place de Paris, Luxembourg}}
+  - Commons: [Commons: Place de Paris (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Place_de_Paris_%28Luxembourg_City%29) (category, 25 files and 3 subcategories; 3 dated before 1946, the latest 1936) · [Commons: Avenue de la Liberté (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Avenue_de_la_Libert%C3%A9_%28Luxembourg_City%29) (category, 157 files and 3 subcategories; 5 dated before 1946, the latest 1936) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Place de Paris Luxembourg avenue de la Liberté carte postale}}
+- **Rue de l'Alzette, Esch-sur-Alzette (Luxembourg)**. The second city, and the shop-street variant: a 900 m high street of town houses and flats over shops, mostly from the first two decades of the 20th century, mixing Art Nouveau, Neo-Gothic and eclectic fronts paid for by the steel boom ([Wikipedia (fr): Rue de l'Alzette](https://fr.wikipedia.org/wiki/Rue_de_l%27Alzette), [Wikipedia (lb): Uelzechtstrooss](https://lb.wikipedia.org/wiki/Uelzechtstrooss)). Leave out the leaning steel masts of the 1990s.
+  - Maps: {{MAPS: Rue de l'Alzette, Esch-sur-Alzette}}
+  - Commons: [Commons: Rue de l'Alzette](https://commons.wikimedia.org/wiki/Category:Rue_de_l'Alzette) (category, 92 files and 11 subcategories; 3 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Rue de l'Alzette Esch-sur-Alzette carte postale 1930}}
+- **Hotel Alfa, Place de la Gare, Luxembourg City (Luxembourg)**. The late, Art Deco end of the style: a stone hotel of 1930 by Léon Bouvart facing the station, with arcaded ground floor, iron balconies and a tall mansard; Patton, Bradley and Eisenhower stayed here at the end of 1944 ([Wikipedia (lb): Hotel Alfa](https://lb.wikipedia.org/wiki/Hotel_Alfa)). The old postcard in the category is labelled about 1900, which cannot be right for a building of 1930.
+  - Maps: {{MAPS: Hotel Alfa, Place de la Gare, Luxembourg}}
+  - Commons: [Commons: Hotel Alfa](https://commons.wikimedia.org/wiki/Category:Hotel_Alfa) (category, 7 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Alfa Luxembourg gare 1930}}
+- **Villa Pauly, 57 Boulevard de la Pétrusse, Luxembourg City (Luxembourg)**. The rich private villa on the valley edge: a surgeon's house of 1923 by Mathias Martin with castle-like corner towers in rough stone; from August 1940 to September 1944 it was the Gestapo's headquarters in Luxembourg ([Wikipedia: Villa Pauly](https://en.wikipedia.org/wiki/Villa_Pauly)).
+  - Maps: {{MAPS: Villa Pauly, 57 Boulevard de la Pétrusse, Luxembourg}}
+  - Commons: [Commons: Villa Pauly](https://commons.wikimedia.org/wiki/Category:Villa_Pauly) (category, 41 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Villa Pauly Boulevard de la Pétrusse Luxembourg}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -313,6 +337,30 @@ Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adol
   - Maps: {{MAPS: Pulvermühle viaduct, Luxembourg}}
   - Commons: none found: no Commons category for this place turned up in a search for "Pulvermühle viaduct" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: stone railway viaduct Pulvermühle Luxembourg}}
+- **Clausen viaduct, Luxembourg City (Luxembourg)**. The older railway kind: a viaduct of 1862 by Waring Brothers, 208 m long and 44 m high, plain stone arches striding over the houses of the lower town ([Wikipedia (fr): Viaduc de Clausen](https://fr.wikipedia.org/wiki/Viaduc_de_Clausen)).
+  - Maps: {{MAPS: Viaduc de Clausen, Luxembourg}}
+  - Commons: [Commons: Viaduc de Clausen](https://commons.wikimedia.org/wiki/Category:Viaduc_de_Clausen) (category, 51 files; 9 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Viaduc de Clausen Luxembourg 1900}}
+- **Pfaffenthal viaduct, Luxembourg City (Luxembourg)**. The long, low run: the 1862 continuation of the Clausen viaduct towards the north, a row of equal round arches between gardens and back yards ([Wikipedia (fr): Viaduc de Pfaffenthal](https://fr.wikipedia.org/wiki/Viaduc_de_Pfaffenthal)).
+  - Maps: {{MAPS: Viaduc de Pfaffenthal, Luxembourg}}
+  - Commons: [Commons: Pafendaller Viaduc](https://commons.wikimedia.org/wiki/Category:Pafendaller_Viaduc) (category, 66 files; 1 dated before 1946, the latest 1899) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Viaduc Pfaffenthal Luxembourg}}
+- **Castle Bridge (Schlassbréck), Luxembourg City (Luxembourg)**. The fortress ancestor: a red sandstone bridge of 1735 between the town and the Bock rock, one tall arch with a row of small arches on top, widened in 1933 and rebuilt as a copy in 1993 ([Wikipedia (de): Schlossbrücke](https://de.wikipedia.org/wiki/Schlossbr%C3%BCcke_(Luxemburg))); use the photographs from before 1945.
+  - Maps: {{MAPS: Schlassbréck, Montée de Clausen, Luxembourg}}
+  - Commons: [Commons: Pont du Château Luxembourg City](https://commons.wikimedia.org/wiki/Category:Pont_du_Ch%C3%A2teau_Luxembourg_City) (category, 48 files; 10 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Pont du Château Luxembourg Bock carte postale}}
+- **Béinchen, Pfaffenthal, Luxembourg City (Luxembourg)**. The small back-street bridge: a fortified wall bridge from Vauban's works of 1684–1685, three little arches over the Alzette between gate towers and river houses, lowered after the fortress was razed in 1867 ([Wikipedia (de): Béinchen](https://de.wikipedia.org/wiki/B%C3%A9inchen)).
+  - Maps: {{MAPS: Béinchen, Rue Vauban, Pfaffenthal, Luxembourg}}
+  - Commons: [Commons: Béinchen](https://commons.wikimedia.org/wiki/Category:B%C3%A9inchen) (category, 21 files; 3 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Béinchen Pfaffenthal Luxembourg Vauban}}
+- **Old Sauer bridge, Echternach (Luxembourg)**. The broken look: a four-span stone bridge on the German border, blown up by the Wehrmacht in September 1944 and rebuilt by 1950 ([Wikipedia (de): Alte Sauerbrücke](https://de.wikipedia.org/wiki/Alte_Sauerbr%C3%BCcke)). The old photographs in the category show it whole.
+  - Maps: {{MAPS: Alte Sauerbrücke, Echternach}}
+  - Commons: [Commons: Old Echternach Bridge](https://commons.wikimedia.org/wiki/Category:Old_Echternach_Bridge) (category, 26 files; 4 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Echternach Sauerbrücke gesprengt 1944}}
+- **Pont des Catalans, Toulouse (Haute-Garonne, France)**. The same engineer's next bridge: Paul Séjourné carried the Pont Adolphe idea of two parallel rings under one deck to a city river, five wide flat arches in brick and stone, finished in 1907 ([Wikipedia (fr): Pont des Catalans](https://fr.wikipedia.org/wiki/Pont_des_Catalans)).
+  - Maps: {{MAPS: Pont des Catalans, Toulouse}}
+  - Commons: [Commons: Pont des Catalans](https://commons.wikimedia.org/wiki/Category:Pont_des_Catalans) (category, 20 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Pont des Catalans Toulouse Séjourné}}
 
 #### 12. Nano Banana 3 prompt
 

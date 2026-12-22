@@ -707,6 +707,30 @@ Vienna. The Gürtel line and the Vorortelinie were built in 1892–98, the Wient
   - Maps: {{MAPS: Bahnhof Wien Hernals}}
   - Commons: [Commons: Bahnhof Wien Hernals](https://commons.wikimedia.org/wiki/Category:Bahnhof_Wien_Hernals) (category, 178 files; 1 dated before 1946, the latest 1896; pick photographs from before 1945) · [Commons: File:Bahnhof Hernals Wien Museum Online Sammlung 208026.jpg](https://commons.wikimedia.org/wiki/File:Bahnhof_Hernals_Wien_Museum_Online_Sammlung_208026.jpg) (file, dated 1896 in its metadata)
   - Images: {{IMAGES: Otto Wagner Stadtbahn Bahnhof Hernals}}
+- **Karlsplatz pavilions, Karlsplatz, Vienna (4th district, Wieden)**. The show pair: two facing station halls opened in 1899, a green steel frame holding thin white marble slabs, with gilded flower ornament under a curved roof ([Wikipedia: Karlsplatz Stadtbahn Station](https://en.wikipedia.org/wiki/Karlsplatz_Stadtbahn_Station), [Wikipedia (de)](https://de.wikipedia.org/wiki/Stadtbahnstation_Karlsplatz)).
+  - Maps: {{MAPS: Otto Wagner Pavillon Karlsplatz, Wien}}
+  - Commons: [Commons: Stadtbahnpavillons Karlsplatz](https://commons.wikimedia.org/wiki/Category:Stadtbahnpavillons_Karlsplatz) (category, 159 files and 3 subcategories; 1 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Otto Wagner Pavillon Karlsplatz Wien}}
+- **Josefstädter Straße station, Lerchenfelder Gürtel, Vienna (8th district, Josefstadt)**. The boulevard type: an elevated station on the Gürtel viaduct, finished in December 1895, white plastered blocks either side of the bridge over the cross street, with old photographs of the first years ([Wikipedia (de): U-Bahn-Station Josefstädter Straße](https://de.wikipedia.org/wiki/U-Bahn-Station_Josefst%C3%A4dter_Stra%C3%9Fe)).
+  - Maps: {{MAPS: Josefstädter Straße U6 Station, Lerchenfelder Gürtel, Wien}}
+  - Commons: [Commons: Vienna Stadtbahn station Josefstädter Straße](https://commons.wikimedia.org/wiki/Category:Vienna_Stadtbahn_station_Josefst%C3%A4dter_Stra%C3%9Fe) (category, 9 files; 2 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadtbahn Josefstädter Straße Gürtel historisch}}
+- **Kettenbrückengasse station, Naschmarkt, Vienna (6th district, Mariahilf)**. The cutting type beside the market: a single-storey white pavilion over the sunken Wien valley line, finished in 1896 and opened in 1899, with the Naschmarkt and the flea market at its door ([Wikipedia (de): U-Bahn-Station Kettenbrückengasse](https://de.wikipedia.org/wiki/U-Bahn-Station_Kettenbr%C3%BCckengasse)).
+  - Maps: {{MAPS: Kettenbrückengasse U4 Station, Wien}}
+  - Commons: [Commons: Kettenbrückengasse metro station](https://commons.wikimedia.org/wiki/Category:Kettenbr%C3%BCckengasse_metro_station) (category, 51 files and 1 subcategory; 1 dated before 1946, the latest 1896) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kettenbrückengasse Stadtbahn Otto Wagner Pavillon}}
+- **Gersthof station, Gentzgasse, Vienna (18th district, Währing)**. The suburban line: two station houses of 1895 by the raised track, joined by a passenger tunnel, brick and plaster over an arched viaduct; it opened on 11 May 1898 and keeps most of Wagner's design ([Wikipedia (de): Haltestelle Wien Gersthof](https://de.wikipedia.org/wiki/Haltestelle_Wien_Gersthof)).
+  - Maps: {{MAPS: Bahnhof Wien Gersthof, Wien}}
+  - Commons: [Commons: Wien Gersthof train station](https://commons.wikimedia.org/wiki/Category:Wien_Gersthof_train_station) (category, 60 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Vorortelinie Gersthof Stadtbahn Otto Wagner}}
+- **Railway bridge over Döblinger Hauptstraße, Vienna (19th district, Döbling)**. The track itself: the longest arch bridge of the whole network, about 33 m, carries the line over a main street in the north of the city, the everyday engineering between the stations ([Wikipedia (de): Wiener Stadtbahn](https://de.wikipedia.org/wiki/Wiener_Stadtbahn)).
+  - Maps: {{MAPS: Stadtbahnbrücke Döblinger Hauptstraße, Wien}}
+  - Commons: [Commons: Brücken über die Döblinger Hauptstraße](https://commons.wikimedia.org/wiki/Category:Br%C3%BCcken_%C3%BCber_die_D%C3%B6blinger_Hauptstra%C3%9Fe) (category, 18 files; 1 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadtbahnbrücke Döblinger Hauptstraße Wien}}
+- **Breitensee station, Vienna (14th district, Penzing)**. The abandoned stop: opened in 1898, closed to passengers in 1932 and left to fall apart, so in the 1940s it was already a ruin in a stone-walled cutting; what stands now is an imitation of 1987 ([Wikipedia (de): Haltestelle Wien Breitensee](https://de.wikipedia.org/wiki/Haltestelle_Wien_Breitensee)).
+  - Maps: {{MAPS: Bahnhof Wien Breitensee, Wien}}
+  - Commons: [Commons: Bahnhof Wien Breitensee](https://commons.wikimedia.org/wiki/Category:Bahnhof_Wien_Breitensee) (category, 50 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Bahnhof Breitensee Vorortelinie historisch verfallen}}
 
 #### 12. Nano Banana 3 prompt
 

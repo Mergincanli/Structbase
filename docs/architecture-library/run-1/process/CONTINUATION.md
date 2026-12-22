@@ -25,3 +25,8 @@
 - The rows were added to field 11 in `parts/`, then the run was rebuilt with `tools/run1_build.py`; its "want 2 to 4" warnings for these styles are expected.
 - Row data, helper scripts and the photo check are in `research/depth-pass-1/` of the project files; the list is in `notes/depth_pass_1.md`.
 - The library's front page, `library.json` and `library-data.js` were not regenerated: another session owned them. Run `publish_library.py` to refresh their counts.
+
+## Depth pass 2 (22 December 2026)
+- 75 new examples in 12 styles (NL-5, NL-7, BE-2, BE-7, BE-8, LU-2, LU-3, FR-6, DK-6, DK-7, LUFR-1, FRDE-2); `run1_examples.csv` went from 257 to 332 rows. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-2/` of the project files; the list is in `notes/depth_pass_2.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

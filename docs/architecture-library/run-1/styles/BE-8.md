@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Belgium | Medium | No |
 
-Data: the `BE-8` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `BE-8` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A port warehouse of the Antwerp docks: either a long single-storey shed of parallel north-lit sawtooth naves behind a screen of banded red-brick gables, or a multi-storey store with stacked loading hatches under a hoist beam.
@@ -92,6 +92,30 @@ The Flemish inventory calls these buildings *magazijnen* (warehouses) and *loods
   - Maps: [Google Maps: Marnixstraat 30, Antwerpen](https://www.google.com/maps/search/?api=1&query=Marnixstraat+30,+Antwerpen)
   - Commons: none found: no Commons category for this place turned up in a search for "Marnixstraat (Antwerpen)" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: pakhuis Marnixstraat 30 Antwerpen](https://www.google.com/search?tbm=isch&q=pakhuis+Marnixstraat+30+Antwerpen)
+- **Felixpakhuis (Stapelhuis Sint-Felix), Godefriduskaai 30, Antwerp (Antwerp)**. The dockside block: a warehouse of 1858 by Felix Pauwels, burned in 1861 and rebuilt, eleven bays and five storeys of red brick with a glass-roofed loading street 77 m long through the middle; in use until 1975 ([Inventaris Onroerend Erfgoed 4956](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4956)).
+  - Maps: [Google Maps: FelixArchief, Godefriduskaai 30, Antwerpen](https://www.google.com/maps/search/?api=1&query=FelixArchief,+Godefriduskaai+30,+Antwerpen)
+  - Commons: [Commons: Felixpakhuis](https://commons.wikimedia.org/wiki/Category:Felixpakhuis) (category, 63 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Felixpakhuis Antwerpen binnenstraat](https://www.google.com/search?tbm=isch&q=Felixpakhuis+Antwerpen+binnenstraat)
+- **Koninklijk Stapelhuis, Entrepotkaai, Antwerp (Antwerp)**. The giant bonded store: rebuilt in 1902–1906 after a fire, five storeys of brick over a rendered base for more than 400 m, with concrete galleries and stair bays along the whole outer wall and rail tracks passing under the wings ([Inventaris Onroerend Erfgoed 4896](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4896)).
+  - Maps: [Google Maps: Entrepotkaai, Antwerpen](https://www.google.com/maps/search/?api=1&query=Entrepotkaai,+Antwerpen)
+  - Commons: [Commons: Koninklijke Stapelhuizen (Antwerp)](https://commons.wikimedia.org/wiki/Category:Koninklijke_Stapelhuizen_%28Antwerp%29) (category, 74 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Koninklijk Stapelhuis Antwerpen Entrepotkaai](https://www.google.com/search?tbm=isch&q=Koninklijk+Stapelhuis+Antwerpen+Entrepotkaai)
+- **Sheds 20–21, Ernest Van Dijckkaai, Antwerp (Antwerp)**. The open quay shed: iron canopies of 1885 on riveted beams, with cast-iron bumpers at the feet and Mercury staffs, ship's wheels and anchors on the gable tops ([Inventaris Onroerend Erfgoed 4501](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4501)); today they shelter parked cars, so take the clutter from older pictures.
+  - Maps: [Google Maps: Ernest Van Dijckkaai, Antwerpen](https://www.google.com/maps/search/?api=1&query=Ernest+Van+Dijckkaai,+Antwerpen)
+  - Commons: [Commons: Hangars on Scheldt quays, Antwerp](https://commons.wikimedia.org/wiki/Category:Hangars_on_Scheldt_quays,_Antwerp) (category, 41 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: afdaken Scheldekaaien Antwerpen 1900](https://www.google.com/search?tbm=isch&q=afdaken+Scheldekaaien+Antwerpen+1900)
+- **Pakhuis Michiels-Loos, Godefriduskaai 28, Antwerp (Antwerp)**. The shipping firm's front: a warehouse of 1863 by Lievin Van Opstal, five bays with three round-topped sections, high arched gates and wall anchors shaped as the letters M and L ([Inventaris Onroerend Erfgoed 4955](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4955)).
+  - Maps: [Google Maps: Godefriduskaai 28, Antwerpen](https://www.google.com/maps/search/?api=1&query=Godefriduskaai+28,+Antwerpen)
+  - Commons: [Commons: Pakhuis Michiels-Loos (Antwerp)](https://commons.wikimedia.org/wiki/Category:Pakhuis_Michiels-Loos_%28Antwerp%29) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Pakhuis Michiels-Loos Godefriduskaai](https://www.google.com/search?tbm=isch&q=Pakhuis+Michiels-Loos+Godefriduskaai)
+- **Magazijn Loodswezen, Tavernierkaai 5, Antwerp (Antwerp)**. The small port workshop: the pilot service's buoy store of 1899 under city engineer Gustave Royers, one storey of banded brick and white stone with round corner turrets and barred windows ([Inventaris Onroerend Erfgoed 212393](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/212393)).
+  - Maps: [Google Maps: Tavernierkaai 5, Antwerpen](https://www.google.com/maps/search/?api=1&query=Tavernierkaai+5,+Antwerpen)
+  - Commons: [Commons: Magazijn Loodswezen (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Magazijn_Loodswezen_%28Antwerpen%29) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Magazijn Loodswezen Tavernierkaai Antwerpen](https://www.google.com/search?tbm=isch&q=Magazijn+Loodswezen+Tavernierkaai+Antwerpen)
+- **Entrepôt Royal, Tour & Taxis, Brussels (Brussels-Capital Region)**. The Brussels counterpart: the bonded warehouse of the canal-side freight yard begun in 1900, a long banded brick block with a clock tower, where goods waited after customs ([Wikipedia: Tour & Taxis](https://en.wikipedia.org/wiki/Tour_%26_Taxis)).
+  - Maps: [Google Maps: Entrepôt Royal, Tour et Taxis, Bruxelles](https://www.google.com/maps/search/?api=1&query=Entrep%C3%B4t+Royal,+Tour+et+Taxis,+Bruxelles)
+  - Commons: [Commons: Exterior of Entrepôt Royal](https://commons.wikimedia.org/wiki/Category:Exterior_of_Entrep%C3%B4t_Royal) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Entrepôt Royal Tour et Taxis Bruxelles](https://www.google.com/search?tbm=isch&q=Entrep%C3%B4t+Royal+Tour+et+Taxis+Bruxelles)
 
 ## 12. Nano Banana 3 prompt
 

@@ -604,6 +604,30 @@ Czech Cubism, *český kubismus*: buildings of "sharp points, slicing planes, an
   - Maps: {{MAPS: Dům Diamant, Spálená, Praha}}
   - Commons: [Commons: Diamant House (Prague)](https://commons.wikimedia.org/wiki/Category:Diamant_House_%28Prague%29) (category, 39 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Czech Cubism Diamant house Spálená Prague}}
+- **Triple house, Rašínovo nábřeží 6–10, Prague (Bohemia)**. The embankment row: three houses by Josef Chochol from 1912–1913 joined into one long mirrored front, orange ends and a pale taller middle with a folded gable, facing the river under Vyšehrad ([Wikipedia (cs): Kubistický trojdům](https://cs.wikipedia.org/wiki/Kubistick%C3%BD_trojd%C5%AFm_na_Ra%C5%A1%C3%ADnov%C4%9B_n%C3%A1b%C5%99e%C5%BE%C3%AD)).
+  - Maps: {{MAPS: Kubistický trojdům, Rašínovo nábřeží 6, Praha}}
+  - Commons: [Commons: Trojdům na Rašínově nábřeží](https://commons.wikimedia.org/wiki/Category:Trojd%C5%AFm_na_Ra%C5%A1%C3%ADnov%C4%9B_n%C3%A1b%C5%99e%C5%BE%C3%AD) (category, 26 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kubistický trojdům Rašínovo nábřeží Chochol}}
+- **Adam Pharmacy, Václavské náměstí 8, Prague (Bohemia)**. The shop on the big square: a narrow five-floor front of 1911–1913 by Emil Králíček with stone giants over the pharmacy; its back side carries the only Cubist street lamp, a stack of cut pyramids in cast stone ([Wikipedia (cs): Adamova lékárna](https://cs.wikipedia.org/wiki/Adamova_l%C3%A9k%C3%A1rna), [Kubistická lampa](https://cs.wikipedia.org/wiki/Kubistick%C3%A1_lampa)).
+  - Maps: {{MAPS: Lékárna Adam, Václavské náměstí 8, Praha}}
+  - Commons: [Commons: Adamova lékárna](https://commons.wikimedia.org/wiki/Category:Adamova_l%C3%A9k%C3%A1rna) (category, 18 files; none dated before 1946) · [Commons: Cubist Lamp Post (Emil Králíček)](https://commons.wikimedia.org/wiki/Category:Cubist_Lamp_Post_%28Emil_Kr%C3%A1l%C3%AD%C4%8Dek%29) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Adamova lékárna Václavské náměstí Králíček}}
+- **Teachers' cooperative houses, Bílkova, Old Town, Prague (Bohemia)**. The ordinary block of flats: three joined houses of 1919–1921 by Otakar Novotný, a two-colour wall of faceted window bays that brings the style down to rented homes ([Mapamátky: Teachers' Houses](https://mapamatky.cz/en/seznam-mapamatek/teachers-cooperative-houses-in-the-old-town/), [interior notes](https://mapamatky.cz/en/explore-with-us-the-teachers-houses-designed-by-architect-otakar-novotny/)).
+  - Maps: {{MAPS: Učitelské domy, Bílkova, Praha}}
+  - Commons: [Commons: Učitelské domy](https://commons.wikimedia.org/wiki/Category:U%C4%8Ditelsk%C3%A9_domy) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Učitelské domy Bílkova Praha Novotný kubismus}}
+- **Fára House, Masarykovo náměstí 13, Pelhřimov (Vysočina)**. The small-town arcade: Pavel Janák's 1913–1914 rebuild of a Baroque inn on the market square, with a new folded gable, a cut-diamond balcony and a corner oriel over the old vaulted walk ([archiweb: Fára's house](https://archiweb.cz/en/b/faruv-dum--1)).
+  - Maps: {{MAPS: Fárův dům, Masarykovo náměstí, Pelhřimov}}
+  - Commons: [Commons: Fárův dům](https://commons.wikimedia.org/wiki/Category:F%C3%A1r%C5%AFv_d%C5%AFm) (category, 7 files; 2 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Fárův dům Pelhřimov Janák}}
+- **Spa pavilion, Lázně Bohdaneč (East Bohemia)**. The long public front: Gočár's spa house of 1912–1913, a white two-winged pavilion with zigzag glazing bars and a columned porch; the second mansard floor was added in 1926 ([Wikipedia (cs): Lázeňský dům v Bohdanči](https://cs.wikipedia.org/wiki/L%C3%A1ze%C5%88sk%C3%BD_d%C5%AFm_v_Bohdan%C4%8Di)).
+  - Maps: {{MAPS: Pavilon Gočár, Lázně Bohdaneč}}
+  - Commons: [Commons: Lázeňský dům v Bohdanči](https://commons.wikimedia.org/wiki/Category:L%C3%A1ze%C5%88sk%C3%BD_d%C5%AFm_v_Bohdan%C4%8Di) (category, 39 files; 1 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Lázeňský dům Bohdaneč Gočár}}
+- **Benies villa, Litol, Lysá nad Labem (Central Bohemia)**. The worn one: a sugar manufacturer's villa of 1912–1913 by Emil Králíček for the builder Matěj Blecha, grey plaster, lozenge windows and faceted porch posts, stained and patched in its photographs ([Wikipedia (cs): Beniesova vila](https://cs.wikipedia.org/wiki/Beniesova_vila)).
+  - Maps: {{MAPS: Beniesova vila, Litol, Lysá nad Labem}}
+  - Commons: [Commons: Beniesova vila](https://commons.wikimedia.org/wiki/Category:Beniesova_vila) (category, 22 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Beniesova vila Lysá nad Labem Litol}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -715,6 +739,30 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
   - Maps: {{MAPS: Krematorium Pardubice, Pardubice}}
   - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category, 25 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Rondocubism crematorium Pardubice}}
+- **Kamenická 35, Holešovice, Prague (Bohemia)**. The rented house: a six-storey terrace front of 1923–1924 by Otakar Novotný for the teachers' building cooperative, with long rounded window ledges and fat half-cylinders between the windows ([Czech Academy of Sciences: Tenement building no. 811](https://umeleckepamatky.udu.cas.cz/en/object/200-tenement-building-no-811)).
+  - Maps: {{MAPS: Kamenická 35, Praha}}
+  - Commons: [Commons: Kamenická 35 (Prague)](https://commons.wikimedia.org/wiki/Category:Kamenick%C3%A1_35_%28Prague%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kamenická 35 Praha Novotný rondokubismus}}
+- **Švehlova student hostel, Slavíkova, Žižkov, Prague (Bohemia)**. The big corner: a hostel of 1923–1925 by Jan Chládek, deep red walls ribbed with rolls and blocks, with a wartime memory: German police stormed it in the autumn of 1939 and dragged students out ([Wikipedia (cs): Švehlova kolej](https://cs.wikipedia.org/wiki/%C5%A0vehlova_kolej)).
+  - Maps: {{MAPS: Švehlova kolej, Slavíkova, Praha}}
+  - Commons: [Commons: Švehlova kolej](https://commons.wikimedia.org/wiki/Category:%C5%A0vehlova_kolej) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Švehlova kolej Žižkov rondokubismus}}
+- **Anglobanka, Masarykovo náměstí, Hradec Králové (East Bohemia)**. The square front: Gočár took over a half-built bank in 1923 and stretched one crown of repeated arches over it and the houses next door, so the whole north side reads as one building ([Wikipedia (cs): Anglobanka](https://cs.wikipedia.org/wiki/Anglobanka)).
+  - Maps: {{MAPS: Anglobanka, Masarykovo náměstí, Hradec Králové}}
+  - Commons: [Commons: Anglobanka (Hradec Králové)](https://commons.wikimedia.org/wiki/Category:Anglobanka_%28Hradec_Kr%C3%A1lov%C3%A9%29) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Anglobanka Hradec Králové Gočár}}
+- **UP furniture factory, Třebíč (Vysočina)**. The factory: Gočár's works for a large furniture maker, finished in 1922, long rows of workshop windows between flat bands and pilasters under a round company sign ([Wikipedia (cs): Továrna UP závodů](https://cs.wikipedia.org/wiki/Tov%C3%A1rna_UP_z%C3%A1vod%C5%AF_(T%C5%99eb%C3%AD%C4%8D))).
+  - Maps: {{MAPS: Továrna UP závodů, Třebíč}}
+  - Commons: [Commons: UP factory (Třebíč)](https://commons.wikimedia.org/wiki/Category:UP_factory_%28T%C5%99eb%C3%AD%C4%8D%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: továrna UP závody Třebíč Gočár}}
+- **Houses in Maroldova street, Kladno (Central Bohemia)**. The steel-town street: a row of about 1923 by Václav Košař and Jan Pilař in red and ochre, every door and window wrapped in half-circles, rolls and segment gables ([Wikipedia (cs): Rondokubismus](https://cs.wikipedia.org/wiki/Rondokubismus)).
+  - Maps: {{MAPS: Maroldova 1968, Kladno}}
+  - Commons: [Commons: Maroldova 1967, 1968, 1969 (Kladno)](https://commons.wikimedia.org/wiki/Category:Maroldova_1967,_1968,_1969_%28Kladno%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Maroldova Kladno rondokubismus}}
+- **Kbely water tower and beacon, Kbely, Prague (Bohemia)**. The airfield tower: a 43 m water tower with an aircraft beacon on top, 1927 by Otakar Novotný, a six-sided concrete frame that narrows upward and then swells into a round tank ([Wikipedia (cs): Majáková a vodárenská věž Kbely](https://cs.wikipedia.org/wiki/Maj%C3%A1kov%C3%A1_a_vod%C3%A1rensk%C3%A1_v%C4%9B%C5%BE_Kbely)).
+  - Maps: {{MAPS: Vodárenská věž Kbely, Praha}}
+  - Commons: [Commons: Airport tower in Kbely](https://commons.wikimedia.org/wiki/Category:Airport_tower_in_Kbely) (category, 6 files; 2 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: věž Kbely letiště Novotný 1927}}
 
 #### 12. Nano Banana 3 prompt
 

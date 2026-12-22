@@ -672,6 +672,34 @@ Nancy (Meurthe-et-Moselle), where the city's dated buildings run from 1900–190
   - Maps: {{MAPS: Porte Dauphine métro station, Paris}}
   - Commons: [Commons: Category:Édicules Guimard](https://commons.wikimedia.org/wiki/Category:%C3%89dicules_Guimard) (category, 20 files; 7 dated before 1946, the latest 1902)
   - Images: {{IMAGES: Guimard édicule Porte Dauphine}}
+- **Brasserie Excelsior, corner of rue Henri-Poincaré and rue Mazagran, Nancy (Lorraine)**. The station-square corner: a brewery's showpiece café ordered in 1910, a tall stone corner with ribbed bays and balconies over a glazed ground floor; it came through the wartime bombing ([Wikipedia (fr): Brasserie Excelsior](https://fr.wikipedia.org/wiki/Brasserie_Excelsior)).
+  - Maps: {{MAPS: Brasserie Excelsior, Rue Henri-Poincaré, Nancy}}
+  - Commons: [Commons: L'Excelsior](https://commons.wikimedia.org/wiki/Category:L'Excelsior) (category, 26 files; 1 dated before 1946, the latest 1911) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Brasserie Excelsior Nancy façade}}
+- **Graineterie Génin-Louis, 52 rue Saint-Jean, Nancy (Lorraine)**. The iron shop: a seed merchant's of 1900–1901 with its riveted steel frame left showing, a blue-green metal oriel climbing the street corner and living rooms above ([Wikipedia (fr): Immeuble Génin-Louis](https://fr.wikipedia.org/wiki/Immeuble_G%C3%A9nin-Louis)).
+  - Maps: {{MAPS: Immeuble Génin-Louis, 52 Rue Saint-Jean, Nancy}}
+  - Commons: [Commons: Immeuble Génin-Louis (Nancy)](https://commons.wikimedia.org/wiki/Category:Immeuble_G%C3%A9nin-Louis_%28Nancy%29) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Immeuble Génin-Louis Nancy bow-window métal}}
+- **Banque Renauld, 58 rue Saint-Jean and 9 rue Chanzy, Nancy (Lorraine)**. The money front: a bank of 1908–1910 by Émile André and Paul Charbonnier, pale stone with a round corner tower under a sharp slate cone and deep arched doorways ([Wikipedia (fr): Banque Charles Renauld](https://fr.wikipedia.org/wiki/Banque_Charles_Renauld)).
+  - Maps: {{MAPS: BNP Paribas, 9 Rue Chanzy, Nancy}}
+  - Commons: [Commons: Banque Charles Renauld](https://commons.wikimedia.org/wiki/Category:Banque_Charles_Renauld) (category, 27 files; 4 dated before 1946, the latest 1928) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Banque Renauld Nancy 1910}}
+- **Chambre de commerce, 40 rue Henri-Poincaré, Nancy (Lorraine)**. The civic palace: built 1906–1908 by Louis Marchal and Émile Toussaint, a symmetrical stone front with ironwork by Majorelle, best seen in the glazed porch over the door ([Wikipedia (fr): Chambre de commerce et d'industrie](https://fr.wikipedia.org/wiki/Chambre_de_commerce_et_d%27industrie_de_Meurthe-et-Moselle)).
+  - Maps: {{MAPS: Chambre de commerce et d'industrie, 40 Rue Henri-Poincaré, Nancy}}
+  - Commons: [Commons: Chambre de commerce et d'industrie de Meurthe-et-Moselle](https://commons.wikimedia.org/wiki/Category:Chambre_de_commerce_et_d'industrie_de_Meurthe-et-Moselle) (category, 45 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Chambre de commerce Nancy marquise Majorelle}}
+- **Castel Béranger, 14 rue Jean-de-La-Fontaine, Paris (Île-de-France)**. The rental block with a yard: Guimard's 36 flats of 1895–1898, mixing brick, millstone, glazed brick and cast iron, with a twisted copper-green gate and a courtyard as lively as the street front ([Wikipedia: Castel Béranger](https://en.wikipedia.org/wiki/Castel_B%C3%A9ranger), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Castel_B%C3%A9ranger)).
+  - Maps: {{MAPS: Castel Béranger, 14 Rue Jean de la Fontaine, Paris}}
+  - Commons: [Commons: Castel Béranger](https://commons.wikimedia.org/wiki/Category:Castel_B%C3%A9ranger) (category, 90 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Castel Béranger Paris Guimard cour}}
+- **Maison Coilliot, 14 rue de Fleurus, Lille (Nord, Hauts-de-France)**. The far-north offshoot: Guimard's shop-house of 1898–1900 for a ceramics dealer, green enamelled lava and brick with a second front set back at an angle inside a great timber arch ([Wikipedia: Maison Coilliot](https://en.wikipedia.org/wiki/Maison_Coilliot), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Maison_Coilliot)).
+  - Maps: {{MAPS: Maison Coilliot, 14 Rue de Fleurus, Lille}}
+  - Commons: [Commons: Maison Coilliot](https://commons.wikimedia.org/wiki/Category:Maison_Coilliot) (category, 24 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Maison Coilliot Lille Guimard}}
+- **Synagogue, 10 rue Pavée, Paris (Île-de-France)**. The narrow street front in wartime: Guimard's synagogue of 1913–1914, a pale curved wall of thin upright ribs squeezed into a Marais lane; collaborators planted a bomb there on the night of Yom Kippur 1941 ([Wikipedia: Agoudas Hakehilos Synagogue](https://en.wikipedia.org/wiki/Agoudas_Hakehilos_Synagogue), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Synagogue_de_la_rue_Pav%C3%A9e)).
+  - Maps: {{MAPS: Synagogue Agoudas Hakehilos, 10 Rue Pavée, Paris}}
+  - Commons: [Commons: Synagogue de la rue Pavée](https://commons.wikimedia.org/wiki/Category:Synagogue_de_la_rue_Pav%C3%A9e) (category, 27 files; 1 dated before 1946, the latest 1917) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Synagogue rue Pavée Paris Guimard 1914}}
 
 #### 12. Nano Banana 3 prompt
 

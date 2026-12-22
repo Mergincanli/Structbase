@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Slovenia | Medium | No |
 
-Data: the `SI-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `SI-2` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A pale-grey classical river city made by one architect between the wars: bridges fanned across the Ljubljanica with baluster runs, orbs, pyramids and lamp columns, terraced banks, a two-level market colonnade rising out of the water and a palazzo library of brick studded with stone ([Visit Ljubljana: Plečnik's architecture brochure](https://www.visitljubljana.com/assets/Dokumenti-PDF/Tiskovine-EN/2024-SLO-ANG-Brosura-Plecnikova-arhitektura.pdf); [Wikipedia: Triple Bridge](https://en.wikipedia.org/wiki/Triple_Bridge); [Wikipedia: Ljubljana Central Market](https://en.wikipedia.org/wiki/Ljubljana_Central_Market)).
@@ -101,6 +101,30 @@ Plečnik's interwar Ljubljana: Jože Plečnik's classicist bridges, embankments,
   - Maps: [Google Maps: Plečnikove Žale, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikove+%C5%BDale,+Ljubljana)
   - Commons: [Commons: Žale](https://commons.wikimedia.org/wiki/Category:%C5%BDale) (category, 20 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Plečnik Žale propylaeum Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnik+%C5%BDale+propylaeum+Ljubljana)
+- **Cobblers' Bridge (Čevljarski most), Ljubljana ()**. The street over the water: a broad cast-stone bridge of 1931–1932 made like a small square between two old-town quays, with Corinthian columns along the parapet and Ionic ones holding lamps ([Wikipedia: Cobblers' Bridge](https://en.wikipedia.org/wiki/Cobblers%27_Bridge), [Wikipedia (de)](https://de.wikipedia.org/wiki/Schusterbr%C3%BCcke_(Ljubljana))).
+  - Maps: [Google Maps: Čevljarski most, Ljubljana](https://www.google.com/maps/search/?api=1&query=%C4%8Cevljarski+most,+Ljubljana)
+  - Commons: [Commons: Cobblers' Bridge](https://commons.wikimedia.org/wiki/Category:Cobblers'_Bridge) (category, 42 files; 1 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Čevljarski most Ljubljana Plečnik](https://www.google.com/search?tbm=isch&q=%C4%8Cevljarski+most+Ljubljana+Ple%C4%8Dnik)
+- **Vegova ulica, Ljubljana ()**. The ordinary street remade: the walk past the university and the library, with street trees, busts of scholars on plinths and on a raised terrace, and red brick set against pale stone; World Heritage since 2021 ([Wikipedia (sl): Vegova ulica](https://sl.wikipedia.org/wiki/Vegova_ulica,_Ljubljana), [Wikipedia (de)](https://de.wikipedia.org/wiki/Vegagasse_(Ljubljana))).
+  - Maps: [Google Maps: Vegova ulica, Ljubljana](https://www.google.com/maps/search/?api=1&query=Vegova+ulica,+Ljubljana)
+  - Commons: [Commons: Vegova ulica](https://commons.wikimedia.org/wiki/Category:Vegova_ulica) (category, 46 files and 5 subcategories; 9 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Vegova ulica Ljubljana Plečnik](https://www.google.com/search?tbm=isch&q=Vegova+ulica+Ljubljana+Ple%C4%8Dnik)
+- **Peglezen (Flat-iron house), Poljanska cesta 1, Ljubljana ()**. The sharp corner: a flat-iron house of 1934–1935 ordered by the city building office, a ground floor and two upper floors that all differ, ending in a kind of winter garden behind Tuscan columns under a low hipped roof ([Wikipedia (sl): Peglezen](https://sl.wikipedia.org/wiki/Peglezen)).
+  - Maps: [Google Maps: Peglezen, Poljanska cesta 1, Ljubljana](https://www.google.com/maps/search/?api=1&query=Peglezen,+Poljanska+cesta+1,+Ljubljana)
+  - Commons: [Commons: Peglezen](https://commons.wikimedia.org/wiki/Category:Peglezen) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Peglezen Ljubljana Plečnik](https://www.google.com/search?tbm=isch&q=Peglezen+Ljubljana+Ple%C4%8Dnik)
+- **Bežigrad Stadium, Dunajska cesta, Ljubljana ()**. The neglected one: begun in 1925 for a Catholic gymnasts' league, with a pierced brick wall, a covered columned entrance of 1926 and a stand added for the church congress of 1935; closed since 2008 and falling apart ([Wikipedia: Bežigrad Stadium](https://en.wikipedia.org/wiki/Be%C5%BEigrad_Stadium), [Wikipedia (sl)](https://sl.wikipedia.org/wiki/Stadion_Be%C5%BEigrad)).
+  - Maps: [Google Maps: Plečnikov stadion, Bežigrad, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikov+stadion,+Be%C5%BEigrad,+Ljubljana)
+  - Commons: [Commons: Bežigrad Stadium](https://commons.wikimedia.org/wiki/Category:Be%C5%BEigrad_Stadium) (category, 6 files and 1 subcategory; 1 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Plečnikov stadion Bežigrad](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnikov+stadion+Be%C5%BEigrad)
+- **Plečnik House, Karunova ulica 4–6, Ljubljana ()**. The back-lane side: the architect's own low street cottages, yellow plaster and patched brick under tiled roofs, to which he added a round tower room in 1923–1925 and a winter garden after 1928 ([Wikipedia (sl): Plečnikova hiša](https://sl.wikipedia.org/wiki/Ple%C4%8Dnikova_hi%C5%A1a,_Ljubljana)).
+  - Maps: [Google Maps: Plečnikova hiša, Karunova ulica 4, Ljubljana](https://www.google.com/maps/search/?api=1&query=Ple%C4%8Dnikova+hi%C5%A1a,+Karunova+ulica+4,+Ljubljana)
+  - Commons: [Commons: Plečnik House](https://commons.wikimedia.org/wiki/Category:Ple%C4%8Dnik_House) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Plečnikova hiša Karunova Ljubljana](https://www.google.com/search?tbm=isch&q=Ple%C4%8Dnikova+hi%C5%A1a+Karunova+Ljubljana)
+- **Trnovo Bridge (Trnovski most), Ljubljana ()**. The bridge as church forecourt: built about 1928–1932 over the narrow Gradaščica, sides faced in Podpeč limestone, a small pyramid on each corner echoing the church spires, and two rows of birches on the deck ([Wikipedia: Trnovo Bridge](https://en.wikipedia.org/wiki/Trnovo_Bridge), [Wikipedia (sl)](https://sl.wikipedia.org/wiki/Trnovski_most)).
+  - Maps: [Google Maps: Trnovski most, Ljubljana](https://www.google.com/maps/search/?api=1&query=Trnovski+most,+Ljubljana)
+  - Commons: [Commons: Trnovo Bridge](https://commons.wikimedia.org/wiki/Category:Trnovo_Bridge) (category, 6 files; 1 dated before 1946, the latest 1895) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Trnovski most Ljubljana Plečnik](https://www.google.com/search?tbm=isch&q=Trnovski+most+Ljubljana+Ple%C4%8Dnik)
 
 ## 12. Nano Banana 3 prompt
 

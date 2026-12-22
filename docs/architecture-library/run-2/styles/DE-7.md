@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Germany | Medium | Rank 10 |
 
-Data: the `DE-7` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DE-7` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A continuous wall of five- to seven-storey red-brick Neo-Gothic warehouse blocks rising straight out of canals, stacks of loading hatches on both the water and the street front, winch hoods and gables along the roofline, small turrets and oriels, and riveted lattice-arch bridges between the islands.
@@ -98,6 +98,30 @@ Hamburg's free port, on a group of narrow islands in the Elbe 1.1 km long ([UNES
   - Maps: [Google Maps: Brooktorkai 11, Hamburg](https://www.google.com/maps/search/?api=1&query=Brooktorkai+11,+Hamburg)
   - Commons: [Commons: Block V (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Block_V_%28Speicherstadt%29) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Speicherstadt Block V Brooktorkai Hamburg](https://www.google.com/search?tbm=isch&q=Speicherstadt+Block+V+Brooktorkai+Hamburg)
+- **Boiler house, Am Sandtorkai 30, Hamburg (HafenCity)**. The power side: the engine and boiler house of 1886–1887 by Franz Andreas Meyer that powered the lights and winches, badly hit by wartime bombs; its lost brick chimneys only came back as steel lattice outlines in 1999–2000, so use the old photographs for those ([Wikipedia (de): Kesselhaus](https://de.wikipedia.org/wiki/Kesselhaus_(Speicherstadt))).
+  - Maps: [Google Maps: Kesselhaus Speicherstadt, Am Sandtorkai 30, Hamburg](https://www.google.com/maps/search/?api=1&query=Kesselhaus+Speicherstadt,+Am+Sandtorkai+30,+Hamburg)
+  - Commons: [Commons: Kesselhaus (Speicherstadt)](https://commons.wikimedia.org/wiki/Category:Kesselhaus_%28Speicherstadt%29) (category, 29 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kesselhaus Speicherstadt Hamburg](https://www.google.com/search?tbm=isch&q=Kesselhaus+Speicherstadt+Hamburg)
+- **Speicherstadt town hall, Bei St. Annen 1, Hamburg (HafenCity)**. The office palace: the warehouse company's seat of 1902–1904, Saxon brick with grey sandstone bands, a heavily decorated gable and copper-capped towers, bell tower on the corner ([Wikipedia: Speicherstadtrathaus](https://en.wikipedia.org/wiki/Speicherstadtrathaus), [Wikipedia (de)](https://de.wikipedia.org/wiki/Speicherstadtrathaus)).
+  - Maps: [Google Maps: Speicherstadtrathaus, Bei St. Annen 1, Hamburg](https://www.google.com/maps/search/?api=1&query=Speicherstadtrathaus,+Bei+St.+Annen+1,+Hamburg)
+  - Commons: [Commons: Speicherstadtrathaus](https://commons.wikimedia.org/wiki/Category:Speicherstadtrathaus) (category, 40 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Speicherstadtrathaus Bei St. Annen Hamburg](https://www.google.com/search?tbm=isch&q=Speicherstadtrathaus+Bei+St.+Annen+Hamburg)
+- **Wasserschloss, Dienerreihe 4, Hamburg (HafenCity)**. The end-on canal corner: a small four-storey brick house of 1905–1907 standing between two canals, home and workshop of the men who kept the warehouse winches running; the flat waterside annex behind it is post-war ([Wikipedia (de): Wasserschloss](https://de.wikipedia.org/wiki/Wasserschloss_(Hamburg))).
+  - Maps: [Google Maps: Wasserschloss, Dienerreihe 4, Hamburg](https://www.google.com/maps/search/?api=1&query=Wasserschloss,+Dienerreihe+4,+Hamburg)
+  - Commons: [Commons: Wasserschloss (Hamburg)](https://commons.wikimedia.org/wiki/Category:Wasserschloss_%28Hamburg%29) (category, 4 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Wasserschloss Speicherstadt Hamburg Fleet](https://www.google.com/search?tbm=isch&q=Wasserschloss+Speicherstadt+Hamburg+Fleet)
+- **Kaispeicher B, Koreastraße 1, Hamburg (HafenCity)**. The older quayside block: a grain silo and goods warehouse of 1878–1879 by Hanssen and Meerwein in the Hanover brick manner, heavier and plainer than the canal rows; tobacco, rum, wine, grain and tea were kept here ([Wikipedia (de): Kaispeicher B](https://de.wikipedia.org/wiki/Kaispeicher_B)).
+  - Maps: [Google Maps: Kaispeicher B, Koreastraße 1, Hamburg](https://www.google.com/maps/search/?api=1&query=Kaispeicher+B,+Koreastra%C3%9Fe+1,+Hamburg)
+  - Commons: [Commons: Kaispeicher B](https://commons.wikimedia.org/wiki/Category:Kaispeicher_B) (category, 51 files and 1 subcategory; 4 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kaispeicher B Hamburg Magdeburger Hafen](https://www.google.com/search?tbm=isch&q=Kaispeicher+B+Hamburg+Magdeburger+Hafen)
+- **Brooksbrücke and Neuer Wandrahm, Hamburg (HafenCity)**. The gate view: the bridge of 1888 that served as main entrance on opening day, with the warehouse gables behind it; its statues of Hammonia and Germania were lost near the end of the war and the present pair dates from 2001 ([Wikipedia (de): Brooksbrücke](https://de.wikipedia.org/wiki/Brooksbr%C3%BCcke)).
+  - Maps: [Google Maps: Brooksbrücke, Hamburg](https://www.google.com/maps/search/?api=1&query=Brooksbr%C3%BCcke,+Hamburg)
+  - Commons: [Commons: Brooksbrücke](https://commons.wikimedia.org/wiki/Category:Brooksbr%C3%BCcke) (category, 62 files and 2 subcategories; 10 dated before 1946, the latest 1920) · [Commons: Historic photographs of Speicherstadt](https://commons.wikimedia.org/wiki/Category:Historic_photographs_of_Speicherstadt) (category, 8 files and 3 subcategories; 5 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Brooksbrücke Hamburg Speicherstadt historisch](https://www.google.com/search?tbm=isch&q=Brooksbr%C3%BCcke+Hamburg+Speicherstadt+historisch)
+- **Speicher XI, Am Speicher XI, Bremen (Bremen)**. The second port: two cotton warehouses of 1908–1912, repaired after the war and joined into one front 403 m long, with stair towers above the eaves and tall rows of loading doors ([Wikipedia (de): Speicher XI](https://de.wikipedia.org/wiki/Speicher_XI)).
+  - Maps: [Google Maps: Speicher XI, Am Speicher XI, Bremen](https://www.google.com/maps/search/?api=1&query=Speicher+XI,+Am+Speicher+XI,+Bremen)
+  - Commons: [Commons: Speicher XI (Bremen)](https://commons.wikimedia.org/wiki/Category:Speicher_XI_%28Bremen%29) (category, 15 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Speicher XI Bremen Überseehafen Baumwollspeicher](https://www.google.com/search?tbm=isch&q=Speicher+XI+Bremen+%C3%9Cberseehafen+Baumwollspeicher)
 
 ## 12. Nano Banana 3 prompt
 

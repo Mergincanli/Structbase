@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Hungary | Medium | No |
 
-Data: the `HU-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `HU-3` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A public building in yellow brick and glazed ceramics under a tall roof of patterned glazed tiles in green and yellow, blue, or yellow, blue and brown, crowded with ceramic finials, beehives and roosters, ogee-framed dormers and, on the grandest, a lantern dome.
@@ -105,6 +105,30 @@ Data: the `HU-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example 
   - Maps: [Google Maps: Blue Church, Bratislava](https://www.google.com/maps/search/?api=1&query=Blue+Church,+Bratislava)
   - Commons: [Commons: Blue Church (Bratislava)](https://commons.wikimedia.org/wiki/Category:Blue_Church_%28Bratislava%29) (category, 226 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Lechner Blue Church Bratislava](https://www.google.com/search?tbm=isch&q=Lechner+Blue+Church+Bratislava)
+- **City Hall, Kossuth tér, Kecskemét (Hungary)**. The first town hall of the style: won in competition by Lechner and Gyula Pártos and built 1893–1897, pink brick and ceramic gables on the main square; restored under Lechner after the earthquake of 1911 ([Wikipedia: City Hall of Kecskemét](https://en.wikipedia.org/wiki/City_Hall_of_Kecskem%C3%A9t)).
+  - Maps: [Google Maps: Városháza, Kossuth tér, Kecskemét](https://www.google.com/maps/search/?api=1&query=V%C3%A1rosh%C3%A1za,+Kossuth+t%C3%A9r,+Kecskem%C3%A9t)
+  - Commons: [Commons: Kecskemét Town Hall](https://commons.wikimedia.org/wiki/Category:Kecskem%C3%A9t_Town_Hall) (category, 60 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kecskeméti városháza Lechner Zsolnay](https://www.google.com/search?tbm=isch&q=Kecskem%C3%A9ti+v%C3%A1rosh%C3%A1za+Lechner+Zsolnay)
+- **Cifrapalota, Rákóczi út and Szabadság tér, Kecskemét (Hungary)**. The flat block as folk art: Géza Márkus's corner house of 1902–1903, built as the town's rental palace, white walls under a wavy eaves line with coloured ceramic flowers thrown across them ([Wikipedia (hu): Cifrapalota](https://hu.wikipedia.org/wiki/Cifrapalota)).
+  - Maps: [Google Maps: Cifrapalota, Rákóczi út 1, Kecskemét](https://www.google.com/maps/search/?api=1&query=Cifrapalota,+R%C3%A1k%C3%B3czi+%C3%BAt+1,+Kecskem%C3%A9t)
+  - Commons: [Commons: Cifra Palace](https://commons.wikimedia.org/wiki/Category:Cifra_Palace) (category, 45 files and 2 subcategories; 2 dated before 1946, the latest 1904) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Cifrapalota Kecskemét Márkus Géza](https://www.google.com/search?tbm=isch&q=Cifrapalota+Kecskem%C3%A9t+M%C3%A1rkus+G%C3%A9za)
+- **Thonet House, Váci utca 11/A, Budapest (District V, Hungary)**. The shopping-street front: a furniture maker's store of 1888–1890 by Lechner and Pártos, three wide bays of grey-blue patterned Zsolnay tiles between brown terracotta strips, with wrought-iron balconies over the shop ([Wikipedia (hu): Thonet-ház](https://hu.wikipedia.org/wiki/Thonet-h%C3%A1z)).
+  - Maps: [Google Maps: Thonet-ház, Váci utca 11, Budapest](https://www.google.com/maps/search/?api=1&query=Thonet-h%C3%A1z,+V%C3%A1ci+utca+11,+Budapest)
+  - Commons: [Commons: Thonet House (Budapest)](https://commons.wikimedia.org/wiki/Category:Thonet_House_%28Budapest%29) (category, 19 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Thonet-ház Váci utca Budapest Lechner](https://www.google.com/search?tbm=isch&q=Thonet-h%C3%A1z+V%C3%A1ci+utca+Budapest+Lechner)
+- **Gyula Lechner's house, Bartók Béla út 40, Budapest (District XI, Hungary)**. The ordinary block of flats: Lechner's house for his brother, put up finished by 1899, when this avenue was still a muddy road by a marsh, pale walls with brick-framed windows under a curved centre gable ([funiQ: Gyula Lechner House](https://it.funiq.hu/3427-gyula-lechner-house)).
+  - Maps: [Google Maps: Lechner-ház, Bartók Béla út 40, Budapest](https://www.google.com/maps/search/?api=1&query=Lechner-h%C3%A1z,+Bart%C3%B3k+B%C3%A9la+%C3%BAt+40,+Budapest)
+  - Commons: [Commons: Bartók Béla út, 40 (Budapest)](https://commons.wikimedia.org/wiki/Category:Bart%C3%B3k_B%C3%A9la_%C3%BAt,_40_%28Budapest%29) (category, 32 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Bartók Béla út 40 Budapest Lechner bérház](https://www.google.com/search?tbm=isch&q=Bart%C3%B3k+B%C3%A9la+%C3%BAt+40+Budapest+Lechner+b%C3%A9rh%C3%A1z)
+- **Synagogue, Subotica (Vojvodina, Serbia)**. The domed one across the southern border: Komor and Jakab's synagogue finished in 1903, white walls banded in red brick, four small domes round a tall one that stands on steel posts and buried concrete piles ([Wikipedia: Subotica Synagogue](https://en.wikipedia.org/wiki/Subotica_Synagogue), [Wikipedia (hu)](https://hu.wikipedia.org/wiki/Jakab_%C3%A9s_Komor_t%C3%A9ri_zsinag%C3%B3ga)).
+  - Maps: [Google Maps: Synagogue, Subotica](https://www.google.com/maps/search/?api=1&query=Synagogue,+Subotica)
+  - Commons: [Commons: Subotica Synagogue](https://commons.wikimedia.org/wiki/Category:Subotica_Synagogue) (category, 124 files and 1 subcategory; 1 dated before 1946, the latest 1923) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Subotica synagogue Komor Jakab](https://www.google.com/search?tbm=isch&q=Subotica+synagogue+Komor+Jakab)
+- **Palace of Culture, Târgu Mureș (Transylvania, Romania)**. The eastern one: Komor and Jakab's palace of 1911–1913 on the main square, a long hall under a big roof patterned in blue, red and white tiles, with bronze reliefs and mosaics on the front ([Wikipedia: Palace of Culture](https://en.wikipedia.org/wiki/Palace_of_Culture_(T%C3%A2rgu_Mure%C8%99)), [Wikipedia (hu)](https://hu.wikipedia.org/wiki/Kult%C3%BArpalota_(Marosv%C3%A1s%C3%A1rhely))).
+  - Maps: [Google Maps: Palatul Culturii, Târgu Mureș](https://www.google.com/maps/search/?api=1&query=Palatul+Culturii,+T%C3%A2rgu+Mure%C8%99)
+  - Commons: [Commons: Culture Palace, Târgu Mureș](https://commons.wikimedia.org/wiki/Category:Culture_Palace,_T%C3%A2rgu_Mure%C8%99) (category, 68 files and 1 subcategory; 3 dated before 1946, the latest 1941) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kultúrpalota Marosvásárhely homlokzat](https://www.google.com/search?tbm=isch&q=Kult%C3%BArpalota+Marosv%C3%A1s%C3%A1rhely+homlokzat)
 
 ## 12. Nano Banana 3 prompt
 

@@ -330,6 +330,30 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
   - Maps: {{MAPS: Cité Waldheim, Hagondange}}
   - Commons: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
   - Images: {{IMAGES: cité ouvrière Hagondange}}
+- **Water tower and pump house, Dudelange (Luxembourg)**. The works skyline piece: a concrete and steel water tower of 1928, 54 m high with a round tank 12 m across, over a plain brick pump house ([Wikipedia (lb): Waassertuerm + Pomhouse](https://lb.wikipedia.org/wiki/Waassertuerm_%2B_Pomhouse)).
+  - Maps: {{MAPS: Waassertuerm Pomhouse, Rue du Centenaire, Dudelange}}
+  - Commons: [Commons: Waassertuerm + Pomhouse](https://commons.wikimedia.org/wiki/Category:Waassertuerm_%2B_Pomhouse) (category, 14 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Waassertuerm Dudelange Pomhouse}}
+- **Quartier Italien, Rue Gare-Usines and Rue des Minières, Dudelange (Luxembourg)**. The ordinary street: one row of immigrant workers' houses squeezed between two streets on different levels, so most have a front door below and another one floor up at the back ([Wikipedia (lb): Quartier Italien](https://lb.wikipedia.org/wiki/Quartier_Italien)).
+  - Maps: {{MAPS: Quartier Italien, Rue Gare-Usines, Dudelange}}
+  - Commons: [Commons: Italien (Dudelange)](https://commons.wikimedia.org/wiki/Category:Italien_%28Dudelange%29) (category, 13 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Quartier Italien Dudelange rue des Minières}}
+- **Rue Principale, Lasauvage, Differdange (Luxembourg)**. The company village: about 70 uniform workers' houses put up from 1880 by the Count de Saintignon along one valley road, with the company shop, church and manager's house ([Wikipedia: Lasauvage](https://en.wikipedia.org/wiki/Lasauvage)).
+  - Maps: {{MAPS: Rue Principale, Lasauvage}}
+  - Commons: [Commons: Rue Principale (Lasauvage)](https://commons.wikimedia.org/wiki/Category:Rue_Principale_%28Lasauvage%29) (category, 13 files and 5 subcategories; none dated before 1946) · [Commons: Lasauvage](https://commons.wikimedia.org/wiki/Category:Lasauvage) (category, 15 files and 15 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Lasauvage maisons ouvrières Saintignon}}
+- **Differdange steelworks, Differdange (Luxembourg)**. The full-size works in its prime: founded in 1896, ten blast furnaces and the mill that rolled the wide-flanged Grey beam ([Wikipedia (lb): Déifferdenger Schmelz](https://lb.wikipedia.org/wiki/D%C3%A9ifferdenger_Schmelz)); still a working mill, so take the halls and furnaces from the old photographs.
+  - Maps: {{MAPS: ArcelorMittal Differdange, Differdange}}
+  - Commons: [Commons: Differdange steelworks](https://commons.wikimedia.org/wiki/Category:Differdange_steelworks) (category, 44 files and 3 subcategories; 10 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Differdange hauts fourneaux 1910}}
+- **De Wendel works, Jœuf (Meurthe-et-Moselle, Grand Est)**. The wrecked look: a rail and steel works of 1880–1882 with its own estate of 200 houses at Génibois, wrecked in the First World War and then rebuilt the same ([Wikipedia (fr): Usine sidérurgique de Jœuf](https://fr.wikipedia.org/wiki/Usine_sid%C3%A9rurgique_de_J%C5%93uf)); most of the photographs show the smashed halls.
+  - Maps: {{MAPS: Jœuf}}
+  - Commons: [Commons: Usine sidérurgique de Jœuf](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_de_J%C5%93uf) (category, 20 files; 18 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Forges de Jœuf de Wendel 1919 ruines}}
+- **Knutange steelworks, Knutange (Moselle, Grand Est)**. The works as a machine landscape: built in 1897–1898 in a narrow valley, furnaces, ore bridges and conveyors pressed against the workers' streets; it is gone, and the old photographs are the record ([Wikipedia (fr): Usine sidérurgique de Knutange](https://fr.wikipedia.org/wiki/Usine_sid%C3%A9rurgique_de_Knutange)).
+  - Maps: {{MAPS: Knutange}}
+  - Commons: [Commons: Usine sidérurgique de Knutange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_de_Knutange) (category, 37 files; 31 dated before 1946, the latest 1922) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Usine sidérurgique Knutange hauts fourneaux}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -571,6 +595,30 @@ Not documented online beyond the front gardens and the avenue Foch's green strip
   - Maps: {{MAPS: 26 allée de la Robertsau, Strasbourg}}
   - Commons: [Commons: Immeuble au 26, allée de la Robertsau à Strasbourg](https://commons.wikimedia.org/wiki/Category:Immeuble_au_26,_all%C3%A9e_de_la_Robertsau_%C3%A0_Strasbourg) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Neustadt Strasbourg allée de la Robertsau}}
+- **Palais du Rhin, place de la République, Strasbourg (Bas-Rhin, Grand Est)**. The emperor's palace: Hermann Eggert's domed sandstone block of 1883–1888, the anchor of the Neustadt; it was the German headquarters in the Second World War and was hit by a bomb ([Wikipedia (fr): Palais du Rhin](https://fr.wikipedia.org/wiki/Palais_du_Rhin)).
+  - Maps: {{MAPS: Palais du Rhin, Place de la République, Strasbourg}}
+  - Commons: [Commons: Palais du Rhin](https://commons.wikimedia.org/wiki/Category:Palais_du_Rhin) (category, 221 files and 5 subcategories; 53 dated before 1946, the latest 1937, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kaiserpalast Strassburg 1900 Palais du Rhin}}
+- **Hôtel des Postes, avenue de la Marseillaise, Strasbourg (Bas-Rhin, Grand Est)**. The neo-Gothic post office with a scar: a full block of grey stone with steep gables and pointed windows; bombing wrecked its south front, which was rebuilt after the war in the plain manner of the 1950s ([Wikipedia (fr): Neustadt](https://fr.wikipedia.org/wiki/Neustadt_(Strasbourg))). Use the old sides only.
+  - Maps: {{MAPS: Hôtel des Postes, 5 Avenue de la Marseillaise, Strasbourg}}
+  - Commons: [Commons: La Poste, Strasbourg](https://commons.wikimedia.org/wiki/Category:La_Poste,_Strasbourg) (category, 64 files; 10 dated before 1946, the latest 1922) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hôtel des Postes Strasbourg Neustadt néogothique}}
+- **Lycée des Pontonniers, 1 rue des Pontonniers, Strasbourg (Bas-Rhin, Grand Est)**. The picturesque side: a girls' school of 1902 by Johann Karl Ott that copies German building of the 15th and 16th centuries, with a riverside timber-framed gable, oriels and a green onion-topped tower ([Wikipedia (fr): Lycée international des Pontonniers](https://fr.wikipedia.org/wiki/Lyc%C3%A9e_international_des_Pontonniers)).
+  - Maps: {{MAPS: Lycée international des Pontonniers, 1 Rue des Pontonniers, Strasbourg}}
+  - Commons: [Commons: Lycée international des Pontonniers](https://commons.wikimedia.org/wiki/Category:Lyc%C3%A9e_international_des_Pontonniers) (category, 138 files and 3 subcategories; 2 dated before 1946, the latest 1919) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Lycée des Pontonniers Strasbourg Höhere Mädchenschule}}
+- **Avenue des Vosges, Strasbourg (Bas-Rhin, Grand Est)**. The ordinary rich boulevard: the widest avenue in the city, opened in 1881, lined with stone and brick apartment houses with corner oriels and heavy balconies, most of them from 1890 to 1910 ([Wikipedia (fr): Avenue des Vosges](https://fr.wikipedia.org/wiki/Avenue_des_Vosges)).
+  - Maps: {{MAPS: Avenue des Vosges, Strasbourg}}
+  - Commons: [Commons: Avenue des Vosges (Strasbourg)](https://commons.wikimedia.org/wiki/Category:Avenue_des_Vosges_%28Strasbourg%29) (category, 12 files and 6 subcategories; 1 dated before 1946, the latest 1872) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Avenue des Vosges Strasbourg Vogesenstrasse 1910}}
+- **Colmar station, Colmar (Haut-Rhin, Grand Est)**. The smaller town: a station of 1907, 105 m long in brick and stone, with a scrolled gable over the hall and a 36 m clock tower ([Wikipedia (fr): Gare de Colmar](https://fr.wikipedia.org/wiki/Gare_de_Colmar)); the same design was used for Gdańsk's main station ([Wikipedia](https://en.wikipedia.org/wiki/Colmar_station_(Haut-Rhin))).
+  - Maps: {{MAPS: Gare de Colmar, Rue de la Gare, Colmar}}
+  - Commons: [Commons: Bâtiment voyageurs de la gare de Colmar](https://commons.wikimedia.org/wiki/Category:B%C3%A2timent_voyageurs_de_la_gare_de_Colmar) (category, 51 files and 4 subcategories; 4 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Gare de Colmar 1907 carte postale}}
+- **Station water tower, Metz (Moselle, Grand Est)**. The railway side: a round neo-Romanesque water tower of 1908 in the same pale stone as the station, with a bulging tank storey pierced by small windows under a low cone ([Wikipedia (fr): Château d'eau de la gare de Metz](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27eau_de_la_gare_de_Metz), [Quartier impérial](https://fr.wikipedia.org/wiki/Quartier_imp%C3%A9rial_de_Metz)).
+  - Maps: {{MAPS: Château d'eau de la gare, Metz}}
+  - Commons: [Commons: Château d'eau près de la gare (Metz)](https://commons.wikimedia.org/wiki/Category:Ch%C3%A2teau_d'eau_pr%C3%A8s_de_la_gare_%28Metz%29) (category, 17 files; 1 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Château d'eau gare de Metz 1908 Kröger}}
 
 #### 12. Nano Banana 3 prompt
 

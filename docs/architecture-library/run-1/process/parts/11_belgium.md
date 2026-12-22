@@ -220,6 +220,34 @@ The *trapgevelhuis* is named for its *trapgevel* (stepped gable); its fronts car
   - Maps: {{MAPS: Drakenhoflaan 80, Deurne, Antwerpen}}
   - Commons: [Commons: Drakenhoflaan (Deurne)](https://commons.wikimedia.org/wiki/Category:Drakenhoflaan_%28Deurne%29) (category, 7 files and 2 subcategories; none dated before 1946) (the street, not this house; pick photographs from before 1945)
   - Images: {{IMAGES: neo-Vlaamse renaissance Drakenhoflaan Deurne}}
+- **Grote Markt, Diksmuide (West Flanders)**. The rebuilt market square: almost every house dates from the years after the First World War, in yellow brick with stepped and pointed gables on the old plot lines, under Jozef Viérin's direction ([Wikipedia (nl): Grote Markt (Diksmuide)](https://nl.wikipedia.org/wiki/Grote_Markt_(Diksmuide))).
+  - Maps: {{MAPS: Grote Markt, Diksmuide}}
+  - Commons: [Commons: Grote Markt (Diksmuide)](https://commons.wikimedia.org/wiki/Category:Grote_Markt_%28Diksmuide%29) (category, 11 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Grote Markt Diksmuide wederopbouw 1925}}
+- **Beguinage, Diksmuide (West Flanders)**. The quiet courtyard variant: low whitewashed houses with red tile roofs and small dormers round a green, destroyed in 1914 and rebuilt in the old form between 1923 and 1933 ([Wikipedia (nl): Begijnhof Diksmuide](https://nl.wikipedia.org/wiki/Begijnhof_Diksmuide)).
+  - Maps: {{MAPS: Begijnhof, Diksmuide}}
+  - Commons: [Commons: Beguinage of Diksmuide](https://commons.wikimedia.org/wiki/Category:Beguinage_of_Diksmuide) (category, 25 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Begijnhof Diksmuide}}
+- **Grote Markt, Veurne (West Flanders)**. The Renaissance version in yellow brick: a square laid out about 1609 with a row of gabled houses rebuilt in 1920, and older ones such as De Valk of 1624 and the Hoge Wacht of 1636 ([Wikipedia (nl): Grote Markt (Veurne)](https://nl.wikipedia.org/wiki/Grote_Markt_(Veurne))).
+  - Maps: {{MAPS: Grote Markt, Veurne}}
+  - Commons: [Commons: Grote Markt (Veurne)](https://commons.wikimedia.org/wiki/Category:Grote_Markt_%28Veurne%29) (category, 59 files and 6 subcategories; 4 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Grote Markt Veurne 1925}}
+- **De Duivels and Het Paradijs, Haverwerf 20–21, Mechelen (Antwerp)**. The timber ancestor beside its stone sister: De Duivels, about 1545–1550, is a rare Gothic wooden front with carved devils that steps out over the street ([Inventaris Onroerend Erfgoed 3388](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/3388)); Het Paradijs next door is a sandstone gable of about 1520–1525 with Adam and Eve reliefs ([Inventaris Onroerend Erfgoed 3389](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/3389)).
+  - Maps: {{MAPS: Haverwerf 20, Mechelen}}
+  - Commons: [Commons: Haverwerf 20-21 (Mechelen)](https://commons.wikimedia.org/wiki/Category:Haverwerf_20-21_%28Mechelen%29) (category, 28 files and 3 subcategories; 4 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Haverwerf Mechelen Duivels Paradijs}}
+- **Graslei, Ghent (East Flanders)**. The quay row in a big city: the free boatmen's house of 1531, the little toll house of 1682 and the grain measurers' house of 1698 stand gable to gable on the Leie, all heavily restored for the 1913 World's Fair, the masons' house a reconstruction of 1912 ([Wikipedia (nl): Graslei](https://nl.wikipedia.org/wiki/Graslei)).
+  - Maps: {{MAPS: Graslei, Gent}}
+  - Commons: [Commons: Graslei](https://commons.wikimedia.org/wiki/Category:Graslei) (category, 234 files and 16 subcategories; 5 dated before 1946, the latest 1934, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Graslei Gent 1930}}
+- **Kraanlei 79–81, Ghent (East Flanders)**. The shop-street corner: a baroque house of 1669 with a richly decorated gable top, next to a front carved with the works of mercy, on a riverside street of old shops ([Wikipedia (nl): Kraanlei](https://nl.wikipedia.org/wiki/Kraanlei)).
+  - Maps: {{MAPS: Kraanlei 81, Gent}}
+  - Commons: [Commons: Kraanlei](https://commons.wikimedia.org/wiki/Category:Kraanlei) (category, 52 files and 16 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kraanlei Gent gevels}}
+- **Town centre in ruins, Ypres (West Flanders)**. The ruined look: shelling in the First World War destroyed the Cloth Hall and most buildings on the Grote Markt, which were rebuilt from the 1920s in the old style ([Wikipedia (nl): Grote Markt (Ieper)](https://nl.wikipedia.org/wiki/Grote_Markt_(Ieper)), [Wikipedia: Ypres Cloth Hall](https://en.wikipedia.org/wiki/Ypres_Cloth_Hall)); the photographs of 1914–1921 show gable houses as shells and rubble.
+  - Maps: {{MAPS: Grote Markt, Ieper}}
+  - Commons: [Commons: World War I destruction in Ypres](https://commons.wikimedia.org/wiki/Category:World_War_I_destruction_in_Ypres) (category, 110 files; 81 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Ypres ruins 1918 Grote Markt}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -808,6 +836,30 @@ The style is the interwar Art Deco apartment block: in French *immeuble à appar
   - Maps: {{MAPS: Palais de la Folle Chanson, Ixelles}}
   - Commons: [Commons: Palais de la Folle Chanson](https://commons.wikimedia.org/wiki/Category:Palais_de_la_Folle_Chanson) (category, 23 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: art deco Palais de la Folle Chanson Ixelles}}
+- **Boerentoren, Antwerp (Antwerp)**. The tower version: Art Deco stone-clad steps rising to 87.5 m, built 1929–1932 as one of Europe's first tall buildings; shell fire in September 1944 and a V-1 on 6 January 1945 damaged it ([Wikipedia: Boerentoren](https://en.wikipedia.org/wiki/Boerentoren)). It is now being rebuilt, so use older pictures.
+  - Maps: {{MAPS: Boerentoren, Schoenmarkt 35, Antwerpen}}
+  - Commons: [Commons: Boerentoren (Antwerp)](https://commons.wikimedia.org/wiki/Category:Boerentoren_%28Antwerp%29) (category, 123 files and 1 subcategory; 15 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Boerentoren Antwerpen 1932}}
+- **Résidence Palace, Rue de la Loi, Brussels (Brussels-Capital Region)**. The luxury block as a small town: Michel Polak's Art Deco complex, lived in from 1927, with its own theatre, pool, bank, post office and shops; the occupier emptied it in 1940–1941, and the Allies moved in from September 1944 ([Wikipedia (nl): Résidence Palace](https://nl.wikipedia.org/wiki/R%C3%A9sidence_Palace)). Leave out the glass cube of the EU building beside it.
+  - Maps: {{MAPS: Résidence Palace, Rue de la Loi, Bruxelles}}
+  - Commons: [Commons: Résidence Palace, Brussels](https://commons.wikimedia.org/wiki/Category:R%C3%A9sidence_Palace,_Brussels) (category, 43 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Résidence Palace Bruxelles 1927 Polak}}
+- **Palais du Congo, Avenue du Congo 2–4, Ixelles (Brussels-Capital Region)**. The sharp street corner: nine floors over an acute angle, ending in a half-round tower of five bays with fine Art Deco ornament, rendered in grey-pink, by Jean-Florian Collin, 1930 ([Wikipedia (fr): Palais du Congo](https://fr.wikipedia.org/wiki/Palais_du_Congo)).
+  - Maps: {{MAPS: Palais du Congo, Avenue du Congo 2, Ixelles}}
+  - Commons: [Commons: Palais du Congo](https://commons.wikimedia.org/wiki/Category:Palais_du_Congo) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palais du Congo Ixelles Collin 1930}}
+- **Van den Nestlei 17, Antwerp (Antwerp)**. The ordinary infill front: a narrow block of six floors under a false mansard, white stone over a bluestone plinth, with two unequal bays, by Edward Van Not, 1925 ([Inventaris Onroerend Erfgoed 300353](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/300353)); its neighbour at no. 19 is the same architect's, from 1927 ([Inventaris Onroerend Erfgoed 301121](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/301121)).
+  - Maps: {{MAPS: Van den Nestlei 17, Antwerpen}}
+  - Commons: [Commons: Appartementsgebouw "Cassiers"](https://commons.wikimedia.org/wiki/Category:Appartementsgebouw_%22Cassiers%22) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Van den Nestlei 17 Antwerpen art deco}}
+- **Vooruit apartment building, corner of Antwerpsesteenweg and Land van Waaslaan, Ghent (East Flanders)**. The shops below, flats above version, in a workers' district: Paul De Taeye's block of 1928 for the socialist co-operative held a chemist, a grocer and a clothes shop, with the big letters VOORUIT on the roof line and again over each shop window ([Wikipedia (nl): Appartementsgebouw Vooruit](https://nl.wikipedia.org/wiki/Appartementsgebouw_Vooruit)).
+  - Maps: {{MAPS: Appartementsgebouw Vooruit, Antwerpsesteenweg en Land van Waaslaan, Gent}}
+  - Commons: [Commons: Appartementsgebouw Vooruit](https://commons.wikimedia.org/wiki/Category:Appartementsgebouw_Vooruit) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Appartementsgebouw Vooruit Gent Dampoort De Taeye}}
+- **Hotel Le Plaza, Boulevard Adolphe Max 118–126, Brussels (Brussels-Capital Region)**. The boulevard front: a hotel by Michel Polak and Alfred Hoch, opened in 1930, a tall stone-faced block with a rounded corner; German commanders lived here in the occupation, and a hidden bomb destroyed its winter garden after the liberation ([Wikipedia: Hotel Le Plaza](https://en.wikipedia.org/wiki/Hotel_Le_Plaza,_Brussels), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/H%C3%B4tel_Le_Plaza_(Bruxelles))).
+  - Maps: {{MAPS: Hotel Le Plaza, Boulevard Adolphe Max 118, Bruxelles}}
+  - Commons: [Commons: Hotel Le Plaza, Brussels](https://commons.wikimedia.org/wiki/Category:Hotel_Le_Plaza,_Brussels) (category, 14 files and 1 subcategory; 4 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Plaza Bruxelles boulevard Adolphe Max 1930}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -914,6 +966,30 @@ The Flemish inventory calls these buildings *magazijnen* (warehouses) and *loods
   - Maps: {{MAPS: Marnixstraat 30, Antwerpen}}
   - Commons: none found: no Commons category for this place turned up in a search for "Marnixstraat (Antwerpen)" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: pakhuis Marnixstraat 30 Antwerpen}}
+- **Felixpakhuis (Stapelhuis Sint-Felix), Godefriduskaai 30, Antwerp (Antwerp)**. The dockside block: a warehouse of 1858 by Felix Pauwels, burned in 1861 and rebuilt, eleven bays and five storeys of red brick with a glass-roofed loading street 77 m long through the middle; in use until 1975 ([Inventaris Onroerend Erfgoed 4956](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4956)).
+  - Maps: {{MAPS: FelixArchief, Godefriduskaai 30, Antwerpen}}
+  - Commons: [Commons: Felixpakhuis](https://commons.wikimedia.org/wiki/Category:Felixpakhuis) (category, 63 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Felixpakhuis Antwerpen binnenstraat}}
+- **Koninklijk Stapelhuis, Entrepotkaai, Antwerp (Antwerp)**. The giant bonded store: rebuilt in 1902–1906 after a fire, five storeys of brick over a rendered base for more than 400 m, with concrete galleries and stair bays along the whole outer wall and rail tracks passing under the wings ([Inventaris Onroerend Erfgoed 4896](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4896)).
+  - Maps: {{MAPS: Entrepotkaai, Antwerpen}}
+  - Commons: [Commons: Koninklijke Stapelhuizen (Antwerp)](https://commons.wikimedia.org/wiki/Category:Koninklijke_Stapelhuizen_%28Antwerp%29) (category, 74 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Koninklijk Stapelhuis Antwerpen Entrepotkaai}}
+- **Sheds 20–21, Ernest Van Dijckkaai, Antwerp (Antwerp)**. The open quay shed: iron canopies of 1885 on riveted beams, with cast-iron bumpers at the feet and Mercury staffs, ship's wheels and anchors on the gable tops ([Inventaris Onroerend Erfgoed 4501](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4501)); today they shelter parked cars, so take the clutter from older pictures.
+  - Maps: {{MAPS: Ernest Van Dijckkaai, Antwerpen}}
+  - Commons: [Commons: Hangars on Scheldt quays, Antwerp](https://commons.wikimedia.org/wiki/Category:Hangars_on_Scheldt_quays,_Antwerp) (category, 41 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: afdaken Scheldekaaien Antwerpen 1900}}
+- **Pakhuis Michiels-Loos, Godefriduskaai 28, Antwerp (Antwerp)**. The shipping firm's front: a warehouse of 1863 by Lievin Van Opstal, five bays with three round-topped sections, high arched gates and wall anchors shaped as the letters M and L ([Inventaris Onroerend Erfgoed 4955](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/4955)).
+  - Maps: {{MAPS: Godefriduskaai 28, Antwerpen}}
+  - Commons: [Commons: Pakhuis Michiels-Loos (Antwerp)](https://commons.wikimedia.org/wiki/Category:Pakhuis_Michiels-Loos_%28Antwerp%29) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Pakhuis Michiels-Loos Godefriduskaai}}
+- **Magazijn Loodswezen, Tavernierkaai 5, Antwerp (Antwerp)**. The small port workshop: the pilot service's buoy store of 1899 under city engineer Gustave Royers, one storey of banded brick and white stone with round corner turrets and barred windows ([Inventaris Onroerend Erfgoed 212393](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/212393)).
+  - Maps: {{MAPS: Tavernierkaai 5, Antwerpen}}
+  - Commons: [Commons: Magazijn Loodswezen (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Magazijn_Loodswezen_%28Antwerpen%29) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Magazijn Loodswezen Tavernierkaai Antwerpen}}
+- **Entrepôt Royal, Tour & Taxis, Brussels (Brussels-Capital Region)**. The Brussels counterpart: the bonded warehouse of the canal-side freight yard begun in 1900, a long banded brick block with a clock tower, where goods waited after customs ([Wikipedia: Tour & Taxis](https://en.wikipedia.org/wiki/Tour_%26_Taxis)).
+  - Maps: {{MAPS: Entrepôt Royal, Tour et Taxis, Bruxelles}}
+  - Commons: [Commons: Exterior of Entrepôt Royal](https://commons.wikimedia.org/wiki/Category:Exterior_of_Entrep%C3%B4t_Royal) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Entrepôt Royal Tour et Taxis Bruxelles}}
 
 #### 12. Nano Banana 3 prompt
 

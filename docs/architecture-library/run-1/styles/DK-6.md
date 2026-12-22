@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Denmark | Medium | No |
 
-Data: the `DK-6` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DK-6` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Heavy red brick masses on grey granite bases, broken by one tall off-centre tower or a cluster of copper-clad spires, small gable dormers and storytelling carved ornament of plants, animals and gilded figures.
@@ -88,6 +88,34 @@ Martin Nyrop won the City Hall competition and Vilhelm Fischer supervised the wo
   - Maps: [Google Maps: Sygehuskvarteret, Varde](https://www.google.com/maps/search/?api=1&query=Sygehuskvarteret,+Varde)
   - Commons: none found: no Commons category for this place turned up in a search for "Varde villa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: nationalromantisk villa Varde](https://www.google.com/search?tbm=isch&q=nationalromantisk+villa+Varde)
+- **Palace Hotel, Rådhuspladsen, Copenhagen (Capital Region)**. The commercial answer to the City Hall: Anton Rosen's red-brick hotel of 1909–1910 on a sandstone base, with a thin copper-roofed tower 65 m high carrying mosaics of morning, day, evening and night ([Wikipedia: Palace Hotel](https://en.wikipedia.org/wiki/Palace_Hotel_(Copenhagen))).
+  - Maps: [Google Maps: Palace Hotel, Rådhuspladsen 57, København](https://www.google.com/maps/search/?api=1&query=Palace+Hotel,+R%C3%A5dhuspladsen+57,+K%C3%B8benhavn)
+  - Commons: [Commons: Palace Hotel, Copenhagen](https://commons.wikimedia.org/wiki/Category:Palace_Hotel,_Copenhagen) (category, 68 files and 1 subcategory; 1 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Palace Hotel Rådhuspladsen København 1910](https://www.google.com/search?tbm=isch&q=Palace+Hotel+R%C3%A5dhuspladsen+K%C3%B8benhavn+1910)
+- **Aarhus Theatre, Bispetorv, Aarhus (Central Denmark)**. The second city's showpiece: Hack Kampmann's theatre of 1898–1900 in natural materials, brick and stone under a wide low gable with a picture frieze and a row of tall windows ([Wikipedia: Aarhus Theatre](https://en.wikipedia.org/wiki/Aarhus_Theatre), [Wikipedia (da)](https://da.wikipedia.org/wiki/Aarhus_Teater)).
+  - Maps: [Google Maps: Aarhus Teater, Bispetorv, Århus](https://www.google.com/maps/search/?api=1&query=Aarhus+Teater,+Bispetorv,+%C3%85rhus)
+  - Commons: [Commons: Aarhus Teater](https://commons.wikimedia.org/wiki/Category:Aarhus_Teater) (category, 35 files and 2 subcategories; 1 dated before 1946, the latest 1907) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Aarhus Teater Hack Kampmann 1900](https://www.google.com/search?tbm=isch&q=Aarhus+Teater+Hack+Kampmann+1900)
+- **Custom House (Toldboden), Hack Kampmanns Plads, Aarhus (Central Denmark)**. The harbour front: Kampmann's custom house of 1895–1897, dark red brick with a steep pyramid roof between two round turrets, modelled on the three towers of the town's arms ([Wikipedia (da): Toldboden](https://da.wikipedia.org/wiki/Toldboden_(Aarhus))).
+  - Maps: [Google Maps: Toldboden, Hack Kampmanns Plads, Århus](https://www.google.com/maps/search/?api=1&query=Toldboden,+Hack+Kampmanns+Plads,+%C3%85rhus)
+  - Commons: [Commons: Toldboden, Aarhus](https://commons.wikimedia.org/wiki/Category:Toldboden,_Aarhus) (category, 32 files; 1 dated before 1946, the latest 1904) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Toldboden Aarhus Kampmann havn](https://www.google.com/search?tbm=isch&q=Toldboden+Aarhus+Kampmann+havn)
+- **Freeport Station (Frihavnens Station), Copenhagen (Capital Region)**. The timber-framed variant: Heinrich Wenck's ferry station of 1895 in the Free Port, dark half-timber with yellow panels, a clock tower and a hipped roof, enlarged in 1900 ([Wikipedia (da): Frihavnens Station](https://da.wikipedia.org/wiki/Frihavnens_Station)). The old postcards show it with tracks and open ground around it.
+  - Maps: [Google Maps: Frihavnens Station, Amerika Plads, København](https://www.google.com/maps/search/?api=1&query=Frihavnens+Station,+Amerika+Plads,+K%C3%B8benhavn)
+  - Commons: [Commons: Frihavnens Station](https://commons.wikimedia.org/wiki/Category:Frihavnens_Station) (category, 18 files; 3 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Frihavnens Station København færgestation 1900](https://www.google.com/search?tbm=isch&q=Frihavnens+Station+K%C3%B8benhavn+f%C3%A6rgestation+1900)
+- **Seamen's Home Bethel (Hotel Bethel), corner of Nyhavn and Holbergsgade, Copenhagen (Capital Region)**. The working-harbour corner: a sailors' hostel completed in 1905 by Jens Christian Kofoed, plain red brick with a pointed corner tower among the painted canal houses ([Wikipedia: Hotel Bethel](https://en.wikipedia.org/wiki/Hotel_Bethel)).
+  - Maps: [Google Maps: Hotel Bethel, Nyhavn, København](https://www.google.com/maps/search/?api=1&query=Hotel+Bethel,+Nyhavn,+K%C3%B8benhavn)
+  - Commons: [Commons: Hotel Bethel](https://commons.wikimedia.org/wiki/Category:Hotel_Bethel) (category, 15 files; 2 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Sømandshjemmet Bethel Nyhavn København](https://www.google.com/search?tbm=isch&q=S%C3%B8mandshjemmet+Bethel+Nyhavn+K%C3%B8benhavn)
+- **Telephone House (Telefonhuset), Nørregade 21, Copenhagen (Capital Region)**. The company front with a working yard: the telephone company's headquarters of 1910, brick with a granite doorway and a carved oriel, while the exchange itself stood in the courtyard behind ([Wikipedia (da): Telefonhuset](https://da.wikipedia.org/wiki/Telefonhuset)).
+  - Maps: [Google Maps: Telefonhuset, Nørregade 21, København](https://www.google.com/maps/search/?api=1&query=Telefonhuset,+N%C3%B8rregade+21,+K%C3%B8benhavn)
+  - Commons: [Commons: Telefonhuset, Nørregade](https://commons.wikimedia.org/wiki/Category:Telefonhuset,_N%C3%B8rregade) (category, 15 files; 1 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Telefonhuset Nørregade København KTAS 1910](https://www.google.com/search?tbm=isch&q=Telefonhuset+N%C3%B8rregade+K%C3%B8benhavn+KTAS+1910)
+- **Post and Telegraph Office, Algade, Aalborg (North Denmark)**. The provincial civic version: Kampmann's post office of 1908–1910, a red-brick block with stepped gables and big round windows that borrows from old Danish manor houses ([Wikipedia (da): Aalborg Post og Telegraf](https://da.wikipedia.org/wiki/Aalborg_Post_og_Telegraf)).
+  - Maps: [Google Maps: Aalborg Post og Telegraf, Algade, Aalborg](https://www.google.com/maps/search/?api=1&query=Aalborg+Post+og+Telegraf,+Algade,+Aalborg)
+  - Commons: [Commons: Aalborg Post og Telegraf](https://commons.wikimedia.org/wiki/Category:Aalborg_Post_og_Telegraf) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Aalborg posthus Algade Kampmann 1910](https://www.google.com/search?tbm=isch&q=Aalborg+posthus+Algade+Kampmann+1910)
 
 ## 12. Nano Banana 3 prompt
 

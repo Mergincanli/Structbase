@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Hungary | Medium | No |
 
-Data: the `HU-7` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `HU-7` row of [run3_styles.csv](../run3_styles.csv) and its 8 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A slender reinforced-concrete stem, 33 to 55 m tall, of free-standing posts round a central shaft, carrying a thin-walled cylindrical tank with a look-out on top: an open-framed vertical landmark, not a solid brick drum.
@@ -105,6 +105,22 @@ Early reinforced-concrete water tower of Szilárd Zielinski's engineering bureau
   - Maps: [Google Maps: Kőbánya, Budapest](https://www.google.com/maps/search/?api=1&query=K%C5%91b%C3%A1nya,+Budapest)
   - Commons: none found: no Commons category for this place turned up in a search for "Kőbánya víztorony" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: kőbányai víztorony 1903](https://www.google.com/search?tbm=isch&q=k%C5%91b%C3%A1nyai+v%C3%ADztorony+1903)
+- **Water tower, Fő tér, Siófok (Hungary)**. The town-square one: built in 1912 to a design by Jenő Gergely and Árpád Gut, just over 41 m of slim posts tied by rings, with a windowed tank room on top and the main square below; altered in 1935 and out of use from 1944 ([Wikipedia (hu): Víztorony, Siófok](https://hu.wikipedia.org/wiki/V%C3%ADztorony_(Si%C3%B3fok))).
+  - Maps: [Google Maps: Víztorony, Fő tér, Siófok](https://www.google.com/maps/search/?api=1&query=V%C3%ADztorony,+F%C5%91+t%C3%A9r,+Si%C3%B3fok)
+  - Commons: [Commons: Water tower of Siófok](https://commons.wikimedia.org/wiki/Category:Water_tower_of_Si%C3%B3fok) (category, 38 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Siófok víztorony 1912 régi képeslap](https://www.google.com/search?tbm=isch&q=Si%C3%B3fok+v%C3%ADztorony+1912+r%C3%A9gi+k%C3%A9peslap)
+- **Water tower, Eötvös tér, Szolnok (Hungary)**. The bombed one: an open concrete frame of 1909–1910 with an eight-sided tank, a fire watch post on its roof from 1924 to 1932, damaged in the carpet bombing of 1944 and renewed only in 1956 ([Wikipedia (hu): Eötvös téri víztorony](https://hu.wikipedia.org/wiki/E%C3%B6tv%C3%B6s_t%C3%A9ri_V%C3%ADztorony_(Szolnok))).
+  - Maps: [Google Maps: Víztorony, Eötvös tér, Szolnok](https://www.google.com/maps/search/?api=1&query=V%C3%ADztorony,+E%C3%B6tv%C3%B6s+t%C3%A9r,+Szolnok)
+  - Commons: [Commons: Water tower in Szolnok, Eötvös Square](https://commons.wikimedia.org/wiki/Category:Water_tower_in_Szolnok,_E%C3%B6tv%C3%B6s_Square) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Szolnok Eötvös téri víztorony](https://www.google.com/search?tbm=isch&q=Szolnok+E%C3%B6tv%C3%B6s+t%C3%A9ri+v%C3%ADztorony)
+- **Water tower, Árpád út, Újpest, Budapest (District IV, Hungary)**. The closed-stem version: concrete above a thick brick base, 1911–1912, by Győző Mihailich and Ödön Dümmerling, a streaked grey shaft with a wide drum on brackets; the Arrow Cross meant to blow it up in December 1944 and a partisan raid saved it ([Wikipedia: Újpest Water Tower](https://en.wikipedia.org/wiki/%C3%9Ajpest_Water_Tower), [Wikipedia (hu)](https://hu.wikipedia.org/wiki/%C3%9Ajpesti_v%C3%ADztorony)).
+  - Maps: [Google Maps: Újpesti víztorony, Budapest](https://www.google.com/maps/search/?api=1&query=%C3%9Ajpesti+v%C3%ADztorony,+Budapest)
+  - Commons: [Commons: Water tower (Újpest)](https://commons.wikimedia.org/wiki/Category:Water_tower_%28%C3%9Ajpest%29) (category, 35 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Újpesti víztorony Budapest](https://www.google.com/search?tbm=isch&q=%C3%9Ajpesti+v%C3%ADztorony+Budapest)
+- **Water tower, Trnava (Slovakia)**. The last of the line: designed in 1941 by Emil Belluš and built 1942–1946, six concrete posts tied by rings under a plain full cylinder, the 1940s look of the same idea with all ornament gone ([Wikipedia (sk): Vodojem Trnava](https://sk.wikipedia.org/wiki/Vodojem_Trnava)).
+  - Maps: [Google Maps: Vodárenská veža, Trnava](https://www.google.com/maps/search/?api=1&query=Vod%C3%A1rensk%C3%A1+ve%C5%BEa,+Trnava)
+  - Commons: [Commons: Vodojem Trnava](https://commons.wikimedia.org/wiki/Category:Vodojem_Trnava) (category, 9 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Vodojem Trnava Belluš](https://www.google.com/search?tbm=isch&q=Vodojem+Trnava+Bellu%C5%A1)
 
 ## 12. Nano Banana 3 prompt
 

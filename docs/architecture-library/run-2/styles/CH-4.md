@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Switzerland | Medium | No |
 
-Data: the `CH-4` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `CH-4` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A long rendered palace of five to seven storeys on a lake shore or a mountain terrace, its front broken into wings and blocks with tiers of balconies, crowned by towers, a stepped hipped roof or a giant curved gable, or simply cut off flat.
@@ -95,6 +95,30 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
   - Maps: [Google Maps: Grandhotel Giessbach, Brienz](https://www.google.com/maps/search/?api=1&query=Grandhotel+Giessbach,+Brienz)
   - Commons: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files; 12 dated before 1946, the latest 1925; pick photographs from before 1945)
   - Images: [Google Images: Grandhotel Giessbach historisch](https://www.google.com/search?tbm=isch&q=Grandhotel+Giessbach+historisch)
+- **Hotel Schweizerhof, Schweizerhofquai, Lucerne (canton of Lucerne)**. The early quay front: a lakeside hotel of 1845 by Melchior Berri, a sober classical block lengthened by two annexes in 1854–1856, so it reads as a whole street of windows on the promenade ([Wikipedia (de): Hotel Schweizerhof Luzern](https://de.wikipedia.org/wiki/Hotel_Schweizerhof_Luzern)).
+  - Maps: [Google Maps: Hotel Schweizerhof, Schweizerhofquai, Luzern](https://www.google.com/maps/search/?api=1&query=Hotel+Schweizerhof,+Schweizerhofquai,+Luzern)
+  - Commons: [Commons: Hotel Schweizerhof (Luzern)](https://commons.wikimedia.org/wiki/Category:Hotel_Schweizerhof_%28Luzern%29) (category, 29 files; 9 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hotel Schweizerhof Luzern Quai](https://www.google.com/search?tbm=isch&q=Hotel+Schweizerhof+Luzern+Quai)
+- **Caux Palace, Caux, Montreux (Vaud)**. The castle above the lake: Eugène Jost's hotel of 1902 on a terrace 400 m long, crowded with towers and turrets in coloured tiles; it shut when the war began and took in escaped airmen and refugees in 1944–1945 ([Wikipedia: Caux Palace Hotel](https://en.wikipedia.org/wiki/Caux_Palace_Hotel), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Caux-Palace)).
+  - Maps: [Google Maps: Caux Palace, Caux, Montreux](https://www.google.com/maps/search/?api=1&query=Caux+Palace,+Caux,+Montreux)
+  - Commons: [Commons: Palace de Caux](https://commons.wikimedia.org/wiki/Category:Palace_de_Caux) (category, 27 files; 6 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Caux Palace Montreux Eugène Jost](https://www.google.com/search?tbm=isch&q=Caux+Palace+Montreux+Eug%C3%A8ne+Jost)
+- **Victoria-Jungfrau, Höheweg, Interlaken (canton of Bern)**. The boulevard type: two hotels, the Victoria of 1865 and the Jungfrau of 1869, tied together by a domed middle building in 1899 into one long balconied front facing the open meadow and the mountains ([Wikipedia (de): Victoria-Jungfrau Grand Hotel & Spa](https://de.wikipedia.org/wiki/Victoria-Jungfrau_Grand_Hotel_%26_Spa)).
+  - Maps: [Google Maps: Victoria-Jungfrau Grand Hotel, Höheweg, Interlaken](https://www.google.com/maps/search/?api=1&query=Victoria-Jungfrau+Grand+Hotel,+H%C3%B6heweg,+Interlaken)
+  - Commons: [Commons: Hotel Victoria-Jungfrau](https://commons.wikimedia.org/wiki/Category:Hotel_Victoria-Jungfrau) (category, 54 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Victoria Jungfrau Interlaken Höheweg](https://www.google.com/search?tbm=isch&q=Victoria+Jungfrau+Interlaken+H%C3%B6heweg)
+- **Grand Hotel, Via Sempione 17, Muralto, Locarno (Ticino)**. The faded southern one: built in 1874–1876 between the station and the old town, host to the peace conference of 1925, closed at the end of 2005 and left empty, which makes its photographs the best guide to worn stucco ([Wikipedia (de): Grand Hôtel Locarno](https://de.wikipedia.org/wiki/Grand_H%C3%B4tel_Locarno), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Grand_H%C3%B4tel_de_Locarno)).
+  - Maps: [Google Maps: Grand Hotel Locarno, Muralto](https://www.google.com/maps/search/?api=1&query=Grand+Hotel+Locarno,+Muralto)
+  - Commons: [Commons: Grand Hotel (Muralto)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_%28Muralto%29) (category, 22 files; 9 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Grand Hotel Locarno Muralto facciata](https://www.google.com/search?tbm=isch&q=Grand+Hotel+Locarno+Muralto+facciata)
+- **Maloja Palace, Maloja (Graubünden)**. The giant used by soldiers: a Neo-Renaissance hotel of 1882–1884 with 300 rooms on five floors, shut by the crisis in 1934 and then used mostly by the Swiss army for its training courses ([Wikipedia: Maloja Palace](https://en.wikipedia.org/wiki/Maloja_Palace), [Wikipedia (de)](https://de.wikipedia.org/wiki/Maloja_Palace)).
+  - Maps: [Google Maps: Maloja Palace, Maloja](https://www.google.com/maps/search/?api=1&query=Maloja+Palace,+Maloja)
+  - Commons: [Commons: Maloja Palace](https://commons.wikimedia.org/wiki/Category:Maloja_Palace) (category, 36 files; 18 dated before 1946, the latest 1933) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Maloja Palace historisch](https://www.google.com/search?tbm=isch&q=Maloja+Palace+historisch)
+- **Hotel Belvédère, Furka Pass, Obergoms (Valais)**. The lonely pass hotel: a shuttered four-square block on a hairpin bend beside the Rhone glacier, begun as a lodge in 1882 and raised by two floors in 1903 ([Wikipedia: Belvédère Hotel, Furka Pass](https://en.wikipedia.org/wiki/Belv%C3%A9d%C3%A8re_Hotel,_Furka_Pass), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/H%C3%B4tel_Belv%C3%A9d%C3%A8re)).
+  - Maps: [Google Maps: Hotel Belvédère, Furkapass, Obergoms](https://www.google.com/maps/search/?api=1&query=Hotel+Belv%C3%A9d%C3%A8re,+Furkapass,+Obergoms)
+  - Commons: [Commons: Hotel Belvédère (Furkapass)](https://commons.wikimedia.org/wiki/Category:Hotel_Belv%C3%A9d%C3%A8re_%28Furkapass%29) (category, 24 files; 5 dated before 1946, the latest 1919) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hotel Belvédère Furkapass](https://www.google.com/search?tbm=isch&q=Hotel+Belv%C3%A9d%C3%A8re+Furkapass)
 
 ## 12. Nano Banana 3 prompt
 

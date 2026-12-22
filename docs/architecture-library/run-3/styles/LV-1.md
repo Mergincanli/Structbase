@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Latvia | Medium | No |
 
-Data: the `LV-1` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `LV-1` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Narrow gable-fronted houses side by side, each crowned differently (Gothic crow-steps, a Dutch Mannerist outline, a slim Baroque gable), next to plain brick-gabled warehouses with cargo doors under clay pantiles.
@@ -101,6 +101,30 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
   - Maps: [Google Maps: House of the Blackheads, Rīga](https://www.google.com/maps/search/?api=1&query=House+of+the+Blackheads,+R%C4%ABga)
   - Commons: [Commons: House of Blackheads (Riga)](https://commons.wikimedia.org/wiki/Category:House_of_Blackheads_%28Riga%29) (category, 264 files; 6 dated before 1946, the latest 1941) (pick photographs from before 1945)
   - Images: [Google Images: Old Riga House of the Blackheads before 1941](https://www.google.com/search?tbm=isch&q=Old+Riga+House+of+the+Blackheads+before+1941)
+- **Dannenstern House, Mārstaļu iela 21, Riga (Latvia)**. The worn giant: a merchant's house of 1694–1696 with state rooms, living rooms and storage under one huge roof, three wings round two joined yards; limestone front with giant pilasters, grey and stained in its photographs ([Wikipedia (lv): Dannenšterna nams](https://lv.wikipedia.org/wiki/Dannen%C5%A1terna_nams), [Wikipedia (de)](https://de.wikipedia.org/wiki/Dannensternhaus)).
+  - Maps: [Google Maps: Dannenšterna nams, Mārstaļu iela 21, Rīga](https://www.google.com/maps/search/?api=1&query=Dannen%C5%A1terna+nams,+M%C4%81rsta%C4%BCu+iela+21,+R%C4%ABga)
+  - Commons: [Commons: Dannenstern House](https://commons.wikimedia.org/wiki/Category:Dannenstern_House) (category, 30 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Dannenšterna nams Mārstaļu iela Rīga](https://www.google.com/search?tbm=isch&q=Dannen%C5%A1terna+nams+M%C4%81rsta%C4%BCu+iela+R%C4%ABga)
+- **Reutern House, Mārstaļu iela 2, Riga (Latvia)**. The rich front: a Baroque house of the 1680s, most likely by the city builder Rupert Bindenschu, with six pale Ionic pilasters on red plaster, a carved column portal and a low triangular gable ([Wikipedia (lv): Reiterna nams](https://lv.wikipedia.org/wiki/Reiterna_nams), [Wikipedia (de)](https://de.wikipedia.org/wiki/Von_Reuternsches_Haus)).
+  - Maps: [Google Maps: Reiterna nams, Mārstaļu iela 2, Rīga](https://www.google.com/maps/search/?api=1&query=Reiterna+nams,+M%C4%81rsta%C4%BCu+iela+2,+R%C4%ABga)
+  - Commons: [Commons: Reutern House](https://commons.wikimedia.org/wiki/Category:Reutern_House) (category, 12 files; 1 dated before 1946, the latest 1860) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Reiterna nams Rīga fasāde](https://www.google.com/search?tbm=isch&q=Reiterna+nams+R%C4%ABga+fas%C4%81de)
+- **Mentzendorff House, Grēcinieku iela 18, Riga (Latvia)**. The shop corner: a white house of 1695 with a steep tiled roof, dark stone corner trim and hatches up the gable; a chemist from 1723 to 1902, then a coffee and chocolate importer, with shop, flats and stores under one roof until 1939 ([Wikipedia (lv): Mencendorfa nams](https://lv.wikipedia.org/wiki/Mencendorfa_nams), [Wikipedia (de)](https://de.wikipedia.org/wiki/Mentzendorffhaus)).
+  - Maps: [Google Maps: Mencendorfa nams, Grēcinieku iela 18, Rīga](https://www.google.com/maps/search/?api=1&query=Mencendorfa+nams,+Gr%C4%93cinieku+iela+18,+R%C4%ABga)
+  - Commons: [Commons: Mentzendorff House](https://commons.wikimedia.org/wiki/Category:Mentzendorff_House) (category, 15 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Mencendorfa nams Rīga](https://www.google.com/search?tbm=isch&q=Mencendorfa+nams+R%C4%ABga)
+- **Konventa sēta (Convent Yard), Kalēju iela 9/11, Riga (Latvia)**. The yard behind: a warren of courts and passages with warehouses of the 18th and 19th centuries, on the ground of the Sword Brothers' castle that the townsmen wrecked in 1297 ([Wikipedia (de): Konvent zum Heiligen Geist](https://de.wikipedia.org/wiki/Konvent_zum_Heiligen_Geist), [Wikipedia (lv)](https://lv.wikipedia.org/wiki/Konventa_s%C4%93ta)).
+  - Maps: [Google Maps: Konventa sēta, Kalēju iela 9, Rīga](https://www.google.com/maps/search/?api=1&query=Konventa+s%C4%93ta,+Kal%C4%93ju+iela+9,+R%C4%ABga)
+  - Commons: [Commons: Konventa sēta (Riga)](https://commons.wikimedia.org/wiki/Category:Konventa_s%C4%93ta_%28Riga%29) (category, 36 files; 1 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Konventa sēta Rīga pagalms](https://www.google.com/search?tbm=isch&q=Konventa+s%C4%93ta+R%C4%ABga+pagalms)
+- **Swedish Gate, Torņa iela 11, Riga (Latvia)**. The house on the city wall: a passage cut in 1698 through the ground floor of a dwelling to reach the Swedish barracks outside, rough stone and patched plaster under a tiled roof; the Riga architects' society rented and restored it from 1926 ([Wikipedia (lv): Zviedru vārti](https://lv.wikipedia.org/wiki/Zviedru_v%C4%81rti_Vecr%C4%ABg%C4%81), [Wikipedia](https://en.wikipedia.org/wiki/Swedish_Gate,_Riga)).
+  - Maps: [Google Maps: Zviedru vārti, Torņa iela 11, Rīga](https://www.google.com/maps/search/?api=1&query=Zviedru+v%C4%81rti,+Tor%C5%86a+iela+11,+R%C4%ABga)
+  - Commons: [Commons: Swedish Gate (Riga)](https://commons.wikimedia.org/wiki/Category:Swedish_Gate_%28Riga%29) (category, 40 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Zviedru vārti Rīga](https://www.google.com/search?tbm=isch&q=Zviedru+v%C4%81rti+R%C4%ABga)
+- **Trokšņu iela, Riga (Latvia)**. The ordinary back lane: a cobbled alley less than 3 m wide that was the inner side of the town wall until houses filled it from the 16th century, plastered fronts close on both sides ([Wikipedia (lv): Trokšņu iela](https://lv.wikipedia.org/wiki/Trok%C5%A1%C5%86u_iela)).
+  - Maps: [Google Maps: Trokšņu iela, Rīga](https://www.google.com/maps/search/?api=1&query=Trok%C5%A1%C5%86u+iela,+R%C4%ABga)
+  - Commons: [Commons: Trokšņu iela](https://commons.wikimedia.org/wiki/Category:Trok%C5%A1%C5%86u_iela) (category, 75 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Trokšņu iela Vecrīga](https://www.google.com/search?tbm=isch&q=Trok%C5%A1%C5%86u+iela+Vecr%C4%ABga)
 
 ## 12. Nano Banana 3 prompt
 

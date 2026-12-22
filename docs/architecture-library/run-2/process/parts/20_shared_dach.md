@@ -464,6 +464,38 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
   - Maps: {{MAPS: Gasometer, Simmering, Wien}}
   - Commons: [Commons: Gasometer, Vienna](https://commons.wikimedia.org/wiki/Category:Gasometer,_Vienna) (category, 111 files, mostly the converted buildings; 4 dated before 1946, the latest 1909) (pick photographs from before 1945) · [Commons: File:Gasometer Simmering 1901.jpg](https://commons.wikimedia.org/wiki/File:Gasometer_Simmering_1901.jpg) (dated 1901)
   - Images: {{IMAGES: Gasometer Simmering Wien historisch}}
+- **Panometer, Richard-Lehmann-Straße, Leipzig (Saxony)**. The clearest survivor: a gasholder house of about 1910, a round brick wall nearly 57 m across and 30 m high under a dome with a lantern at 49 m, in use until 1977 ([Wikipedia (de): Panometer Leipzig](https://de.wikipedia.org/wiki/Panometer_Leipzig), [Wikipedia](https://en.wikipedia.org/wiki/Leipzig_Panometer)).
+  - Maps: {{MAPS: Panometer Leipzig, Richard-Lehmann-Straße, Leipzig}}
+  - Commons: [Commons: Panometer Leipzig](https://commons.wikimedia.org/wiki/Category:Panometer_Leipzig) (category, 31 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Panometer Leipzig Gasometer außen}}
+- **Arena am Panometer, Richard-Lehmann-Straße, Leipzig (Saxony)**. The open shell next door: one of four gasholders put up on the same yard between 1884 and 1910, 44.8 m across with a wall only 14.4 m high, now standing roofless as a ring ([Wikipedia (de): Arena am Panometer](https://de.wikipedia.org/wiki/Arena_am_Panometer)).
+  - Maps: {{MAPS: Arena am Panometer, Leipzig}}
+  - Commons: [Commons: Arena am Panometer](https://commons.wikimedia.org/wiki/Category:Arena_am_Panometer) (category, 12 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Arena am Panometer Leipzig Gasometer}}
+- **Gasometer Nord, Roscherstraße 10, Leipzig (Saxony)**. The empty one: a round brick house of about 1890 on the site of the town's first gasworks; gas making stopped here in 1929 and the building has stood open to weather and decay since ([Leipziger Industriekultur: Gasometer Nord](https://leipziger-industriekultur.de/roscherstrase-10-gasometer-nord/), which dates it about 1890; [Leipziger Zeitung](https://www.l-iz.de/bildung/zeitreise/2013/07/Stadtwerke-suchen-Nutzungsideen-fuer-Gasometer-Nord-49672) says 1902–1904).
+  - Maps: {{MAPS: Gasometer Nord, Roscherstraße 10, Leipzig}}
+  - Commons: [Commons: Gasometer Nord (Leipzig)](https://commons.wikimedia.org/wiki/Category:Gasometer_Nord_%28Leipzig%29) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gasometer Nord Leipzig Roscherstraße}}
+- **Gasometer I, Gasanstaltstraße, Reick, Dresden (Saxony)**. The palace-like type: a holder of 1879–1880 by Theodor Friedrich, pale plaster and stone with two rows of round-arched windows and a low domed roof ([Wikipedia: Dresden Panometer](https://en.wikipedia.org/wiki/Dresden_Panometer), [Wikipedia (cs)](https://cs.wikipedia.org/wiki/Panometer_(Dr%C3%A1%C5%BE%C4%8Fany))).
+  - Maps: {{MAPS: Panometer Dresden, Gasanstaltstraße, Dresden}}
+  - Commons: [Commons: Gasometer I](https://commons.wikimedia.org/wiki/Category:Gasometer_I) (category, 21 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gasometer Dresden-Reick Panometer außen}}
+- **Erlwein gasholder, Gasanstaltstraße, Reick, Dresden (Saxony)**. The giant beside it: city architect Hans Erlwein's third holder of 1907–1908, an early concrete drum 62 m across and 67 m high with stair towers up its sides ([Wikipedia (de): Hans Erlwein](https://de.wikipedia.org/wiki/Hans_Erlwein), [Wikipedia (cs): Panometer](https://cs.wikipedia.org/wiki/Panometer_(Dr%C3%A1%C5%BE%C4%8Fany))).
+  - Maps: {{MAPS: Erlwein-Gasometer, Gasanstaltstraße, Dresden}}
+  - Commons: [Commons: Erlwein-Gasometer](https://commons.wikimedia.org/wiki/Category:Erlwein-Gasometer) (category, 90 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Erlwein Gasometer Dresden Reick Beton}}
+- **Alter Gasometer, Zwickau (Saxony)**. The small-town size: a red-brick holder of 1874–1875 for only 3,000 m³, with paired round-arched windows and pilaster strips, short enough to stand among houses ([Wikipedia (de): Alter Gasometer](https://de.wikipedia.org/wiki/Alter_Gasometer)).
+  - Maps: {{MAPS: Alter Gasometer, Zwickau}}
+  - Commons: [Commons: Zwickau Gasometer](https://commons.wikimedia.org/wiki/Category:Zwickau_Gasometer) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Alter Gasometer Zwickau}}
+- **Gasholder on the Holzplatz, Halle (Saale) (Saxony-Anhalt)**. The river-island one: a dark brick ring of 1891 with blind arches, out of use since 1972 and long a bare shell before a planetarium was built inside it ([Baunetz Wissen: Planetarium in Halle](https://www.baunetzwissen.de/brandschutz/objekte/kultur-bildung/planetarium-in-halle-an-der-saale-8272128)).
+  - Maps: {{MAPS: Planetarium Halle, Holzplatz, Halle (Saale)}}
+  - Commons: [Commons: Gasometer Holzplatz (Halle)](https://commons.wikimedia.org/wiki/Category:Gasometer_Holzplatz_%28Halle%29) (category, 6 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gasometer Holzplatz Halle Saale alt}}
+- **Wola gasholders, ulica Prądzyńskiego, Warsaw (Mazovia, Poland)**. The war picture: two round brick holders of a gasworks built in 1886–1888 by the Dessau gas company; a holder here burned after the German air raid of 8 September 1939, and the pair stands ruined and overgrown today ([Wikipedia (pl): Gazownia na Woli](https://pl.wikipedia.org/wiki/Gazownia_na_Woli)).
+  - Maps: {{MAPS: Gazownia na Woli, Prądzyńskiego, Warszawa}}
+  - Commons: [Commons: Gasometers in Wola](https://commons.wikimedia.org/wiki/Category:Gasometers_in_Wola) (category, 51 files; 2 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: zbiorniki gazu Wola Warszawa Prądzyńskiego ruiny}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -687,6 +719,30 @@ Seven styles cross the borders between Germany, Austria and Switzerland, each li
   - Maps: {{MAPS: Rheinkraftwerk Albbruck-Dogern}}
   - Commons: [Commons: Albbruck-Dogern](https://commons.wikimedia.org/wiki/Category:Albbruck-Dogern) (category, 30 files, 3 subcategories; 1 dated before 1946, the latest 1932) (pick photographs from before 1945)
   - Images: {{IMAGES: Kraftwerk Albbruck-Dogern}}
+- **Kraftwerk Augst/Wyhlen, Augst and Grenzach-Wyhlen (canton of Basel-Landschaft and Baden)**. The twin type: two machine halls built together in 1908–1912, one on each bank, with a ten-gate weir between them and a ship lock on the Swiss side, so the whole river is closed by one long roofed line ([Wikipedia (de): Staustufe Augst/Wyhlen](https://de.wikipedia.org/wiki/Staustufe_Augst/Wyhlen), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Centrale_%C3%A9lectrique_d%27Augst-Wyhlen)).
+  - Maps: {{MAPS: Kraftwerk Augst, Augst}}
+  - Commons: [Commons: Kraftwerk Augst/Wyhlen](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Augst/Wyhlen) (category, 27 files and 2 subcategories; 1 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kraftwerk Augst Wyhlen Maschinenhaus Rhein}}
+- **Old Rheinfelden power station, Rheinfelden (Baden) (Baden)**. The oldest one, now gone: opened in 1898, a narrow hall 150 m long in rammed concrete faced with yellowish stone, standing along the river instead of across it; pulled down in 2011, so only photographs show its stained front ([Wikipedia (de): Altes Wasserkraftwerk Rheinfelden](https://de.wikipedia.org/wiki/Altes_Wasserkraftwerk_Rheinfelden)).
+  - Maps: {{MAPS: Altes Wasserkraftwerk Rheinfelden, Rheinfelden (Baden)}}
+  - Commons: [Commons: Old hydroelectric power plant in Rheinfelden](https://commons.wikimedia.org/wiki/Category:Old_hydroelectric_power_plant_in_Rheinfelden) (category, 8 files and 5 subcategories; 1 dated before 1946, the latest 1901) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Altes Wasserkraftwerk Rheinfelden 1898}}
+- **Kembs power station, Kembs (Alsace, France)**. The French answer downstream: started in 1928 and opened in 1932 on the new side canal, a flat-roofed concrete hall with tall window strips; parts of the station and its dam were destroyed in the Second World War ([Wikipedia (fr): Centrale hydroélectrique de Kembs](https://fr.wikipedia.org/wiki/Centrale_hydro%C3%A9lectrique_de_Kembs), [Wikipedia (de)](https://de.wikipedia.org/wiki/Kraftwerk_Kembs)).
+  - Maps: {{MAPS: Centrale hydroélectrique EDF, Kembs}}
+  - Commons: [Commons: Usine hydroélectrique de Kembs](https://commons.wikimedia.org/wiki/Category:Usine_hydro%C3%A9lectrique_de_Kembs) (category, 25 files and 2 subcategories; 9 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: usine électrique de Kembs 1932}}
+- **Wasserkraftwerk Mühleberg, Mühleberg (canton of Bern)**. The same idea on the Aare: opened in 1920, machine hall and weir in one structure, a long tiled roof over a plain classical front by Walter Bösiger, who left the concrete bare here for the first time in Switzerland ([Wikipedia (de): Wasserkraftwerk Mühleberg](https://de.wikipedia.org/wiki/Wasserkraftwerk_M%C3%BChleberg)).
+  - Maps: {{MAPS: Wasserkraftwerk Mühleberg, Mühleberg}}
+  - Commons: [Commons: Kraftwerk Mühleberg](https://commons.wikimedia.org/wiki/Category:Kraftwerk_M%C3%BChleberg) (category, 35 files and 7 subcategories; 4 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Wasserkraftwerk Mühleberg Wohlensee Maschinenhaus}}
+- **Kraftwerk Reckingen, Küssaberg (Baden and Aargau)**. The war-years one: built 1938–1941 with a three-gate weir and an open hoist bridge; in April 1945 a German demolition squad reached it and was talked out of blowing it up by an armed Swiss weir keeper ([Wikipedia (de): Kraftwerk Reckingen](https://de.wikipedia.org/wiki/Kraftwerk_Reckingen)).
+  - Maps: {{MAPS: Kraftwerk Reckingen, Küssaberg}}
+  - Commons: [Commons: Kraftwerk Reckingen](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Reckingen) (category, 41 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rheinkraftwerk Reckingen Wehr}}
+- **Aarekraftwerk Klingnau, Klingnau (Aargau)**. The plain late version: built 1931–1935 on the Aare 400 m above the point where it joins the Rhine, a tall smooth hall with close-set upright windows and a long steel weir bridge, recorded from the air while under construction ([Wikipedia (de): Aarekraftwerk Klingnau](https://de.wikipedia.org/wiki/Aarekraftwerk_Klingnau)).
+  - Maps: {{MAPS: Aarekraftwerk Klingnau, Klingnau}}
+  - Commons: [Commons: Kraftwerk Klingnau](https://commons.wikimedia.org/wiki/Category:Kraftwerk_Klingnau) (category, 21 files; 5 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Aarekraftwerk Klingnau 1935}}
 
 #### 12. Nano Banana 3 prompt
 

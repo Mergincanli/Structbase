@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Shared styles: France's northern and eastern borders | Luxembourg and France | Medium | No |
 
-Data: the `LUFR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `LUFR-1` row of [run1_styles.csv](../run1_styles.csv) and its 9 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Rolling-mill halls 280–320 m long, red brick panels in steel frames under skylit gable roofs, beside a green spherical water tank on a lattice tower, a concrete cooling tower and pipelines on lattice posts.
@@ -85,6 +85,30 @@ Not documented online; the ore seams are named red, yellow, grey, brown and blac
   - Maps: [Google Maps: Cité Waldheim, Hagondange](https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Waldheim,+Hagondange)
   - Commons: [Commons: Hagondange](https://commons.wikimedia.org/wiki/Category:Hagondange) (category, 1 file and 6 subcategories; none dated before 1946) (the town; no category for the Cité Waldheim turned up; pick photographs from before 1945)
   - Images: [Google Images: cité ouvrière Hagondange](https://www.google.com/search?tbm=isch&q=cit%C3%A9+ouvri%C3%A8re+Hagondange)
+- **Water tower and pump house, Dudelange (Luxembourg)**. The works skyline piece: a concrete and steel water tower of 1928, 54 m high with a round tank 12 m across, over a plain brick pump house ([Wikipedia (lb): Waassertuerm + Pomhouse](https://lb.wikipedia.org/wiki/Waassertuerm_%2B_Pomhouse)).
+  - Maps: [Google Maps: Waassertuerm Pomhouse, Rue du Centenaire, Dudelange](https://www.google.com/maps/search/?api=1&query=Waassertuerm+Pomhouse,+Rue+du+Centenaire,+Dudelange)
+  - Commons: [Commons: Waassertuerm + Pomhouse](https://commons.wikimedia.org/wiki/Category:Waassertuerm_%2B_Pomhouse) (category, 14 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Waassertuerm Dudelange Pomhouse](https://www.google.com/search?tbm=isch&q=Waassertuerm+Dudelange+Pomhouse)
+- **Quartier Italien, Rue Gare-Usines and Rue des Minières, Dudelange (Luxembourg)**. The ordinary street: one row of immigrant workers' houses squeezed between two streets on different levels, so most have a front door below and another one floor up at the back ([Wikipedia (lb): Quartier Italien](https://lb.wikipedia.org/wiki/Quartier_Italien)).
+  - Maps: [Google Maps: Quartier Italien, Rue Gare-Usines, Dudelange](https://www.google.com/maps/search/?api=1&query=Quartier+Italien,+Rue+Gare-Usines,+Dudelange)
+  - Commons: [Commons: Italien (Dudelange)](https://commons.wikimedia.org/wiki/Category:Italien_%28Dudelange%29) (category, 13 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Quartier Italien Dudelange rue des Minières](https://www.google.com/search?tbm=isch&q=Quartier+Italien+Dudelange+rue+des+Mini%C3%A8res)
+- **Rue Principale, Lasauvage, Differdange (Luxembourg)**. The company village: about 70 uniform workers' houses put up from 1880 by the Count de Saintignon along one valley road, with the company shop, church and manager's house ([Wikipedia: Lasauvage](https://en.wikipedia.org/wiki/Lasauvage)).
+  - Maps: [Google Maps: Rue Principale, Lasauvage](https://www.google.com/maps/search/?api=1&query=Rue+Principale,+Lasauvage)
+  - Commons: [Commons: Rue Principale (Lasauvage)](https://commons.wikimedia.org/wiki/Category:Rue_Principale_%28Lasauvage%29) (category, 13 files and 5 subcategories; none dated before 1946) · [Commons: Lasauvage](https://commons.wikimedia.org/wiki/Category:Lasauvage) (category, 15 files and 15 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Lasauvage maisons ouvrières Saintignon](https://www.google.com/search?tbm=isch&q=Lasauvage+maisons+ouvri%C3%A8res+Saintignon)
+- **Differdange steelworks, Differdange (Luxembourg)**. The full-size works in its prime: founded in 1896, ten blast furnaces and the mill that rolled the wide-flanged Grey beam ([Wikipedia (lb): Déifferdenger Schmelz](https://lb.wikipedia.org/wiki/D%C3%A9ifferdenger_Schmelz)); still a working mill, so take the halls and furnaces from the old photographs.
+  - Maps: [Google Maps: ArcelorMittal Differdange, Differdange](https://www.google.com/maps/search/?api=1&query=ArcelorMittal+Differdange,+Differdange)
+  - Commons: [Commons: Differdange steelworks](https://commons.wikimedia.org/wiki/Category:Differdange_steelworks) (category, 44 files and 3 subcategories; 10 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Differdange hauts fourneaux 1910](https://www.google.com/search?tbm=isch&q=Differdange+hauts+fourneaux+1910)
+- **De Wendel works, Jœuf (Meurthe-et-Moselle, Grand Est)**. The wrecked look: a rail and steel works of 1880–1882 with its own estate of 200 houses at Génibois, wrecked in the First World War and then rebuilt the same ([Wikipedia (fr): Usine sidérurgique de Jœuf](https://fr.wikipedia.org/wiki/Usine_sid%C3%A9rurgique_de_J%C5%93uf)); most of the photographs show the smashed halls.
+  - Maps: [Google Maps: Jœuf](https://www.google.com/maps/search/?api=1&query=J%C5%93uf)
+  - Commons: [Commons: Usine sidérurgique de Jœuf](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_de_J%C5%93uf) (category, 20 files; 18 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Forges de Jœuf de Wendel 1919 ruines](https://www.google.com/search?tbm=isch&q=Forges+de+J%C5%93uf+de+Wendel+1919+ruines)
+- **Knutange steelworks, Knutange (Moselle, Grand Est)**. The works as a machine landscape: built in 1897–1898 in a narrow valley, furnaces, ore bridges and conveyors pressed against the workers' streets; it is gone, and the old photographs are the record ([Wikipedia (fr): Usine sidérurgique de Knutange](https://fr.wikipedia.org/wiki/Usine_sid%C3%A9rurgique_de_Knutange)).
+  - Maps: [Google Maps: Knutange](https://www.google.com/maps/search/?api=1&query=Knutange)
+  - Commons: [Commons: Usine sidérurgique de Knutange](https://commons.wikimedia.org/wiki/Category:Usine_sid%C3%A9rurgique_de_Knutange) (category, 37 files; 31 dated before 1946, the latest 1922) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Usine sidérurgique Knutange hauts fourneaux](https://www.google.com/search?tbm=isch&q=Usine+sid%C3%A9rurgique+Knutange+hauts+fourneaux)
 
 ## 12. Nano Banana 3 prompt
 

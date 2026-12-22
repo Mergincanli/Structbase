@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Czechia | Medium | No |
 
-Data: the `CZ-6` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `CZ-6` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Flat-fronted bank and office palaces on the street line whose stone fronts swell with heavy arcs, cylindrical pilasters and circles in red and white, with battlemented towers on the Adria Palace.
@@ -94,6 +94,30 @@ Rondocubism, *rondokubismus*, briefly the national style of the new Czechoslovak
   - Maps: [Google Maps: Krematorium Pardubice, Pardubice](https://www.google.com/maps/search/?api=1&query=Krematorium+Pardubice,+Pardubice)
   - Commons: [Commons: Crematorium in Pardubice](https://commons.wikimedia.org/wiki/Category:Crematorium_in_Pardubice) (category, 25 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Rondocubism crematorium Pardubice](https://www.google.com/search?tbm=isch&q=Rondocubism+crematorium+Pardubice)
+- **Kamenická 35, Holešovice, Prague (Bohemia)**. The rented house: a six-storey terrace front of 1923–1924 by Otakar Novotný for the teachers' building cooperative, with long rounded window ledges and fat half-cylinders between the windows ([Czech Academy of Sciences: Tenement building no. 811](https://umeleckepamatky.udu.cas.cz/en/object/200-tenement-building-no-811)).
+  - Maps: [Google Maps: Kamenická 35, Praha](https://www.google.com/maps/search/?api=1&query=Kamenick%C3%A1+35,+Praha)
+  - Commons: [Commons: Kamenická 35 (Prague)](https://commons.wikimedia.org/wiki/Category:Kamenick%C3%A1_35_%28Prague%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kamenická 35 Praha Novotný rondokubismus](https://www.google.com/search?tbm=isch&q=Kamenick%C3%A1+35+Praha+Novotn%C3%BD+rondokubismus)
+- **Švehlova student hostel, Slavíkova, Žižkov, Prague (Bohemia)**. The big corner: a hostel of 1923–1925 by Jan Chládek, deep red walls ribbed with rolls and blocks, with a wartime memory: German police stormed it in the autumn of 1939 and dragged students out ([Wikipedia (cs): Švehlova kolej](https://cs.wikipedia.org/wiki/%C5%A0vehlova_kolej)).
+  - Maps: [Google Maps: Švehlova kolej, Slavíkova, Praha](https://www.google.com/maps/search/?api=1&query=%C5%A0vehlova+kolej,+Slav%C3%ADkova,+Praha)
+  - Commons: [Commons: Švehlova kolej](https://commons.wikimedia.org/wiki/Category:%C5%A0vehlova_kolej) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Švehlova kolej Žižkov rondokubismus](https://www.google.com/search?tbm=isch&q=%C5%A0vehlova+kolej+%C5%BDi%C5%BEkov+rondokubismus)
+- **Anglobanka, Masarykovo náměstí, Hradec Králové (East Bohemia)**. The square front: Gočár took over a half-built bank in 1923 and stretched one crown of repeated arches over it and the houses next door, so the whole north side reads as one building ([Wikipedia (cs): Anglobanka](https://cs.wikipedia.org/wiki/Anglobanka)).
+  - Maps: [Google Maps: Anglobanka, Masarykovo náměstí, Hradec Králové](https://www.google.com/maps/search/?api=1&query=Anglobanka,+Masarykovo+n%C3%A1m%C4%9Bst%C3%AD,+Hradec+Kr%C3%A1lov%C3%A9)
+  - Commons: [Commons: Anglobanka (Hradec Králové)](https://commons.wikimedia.org/wiki/Category:Anglobanka_%28Hradec_Kr%C3%A1lov%C3%A9%29) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Anglobanka Hradec Králové Gočár](https://www.google.com/search?tbm=isch&q=Anglobanka+Hradec+Kr%C3%A1lov%C3%A9+Go%C4%8D%C3%A1r)
+- **UP furniture factory, Třebíč (Vysočina)**. The factory: Gočár's works for a large furniture maker, finished in 1922, long rows of workshop windows between flat bands and pilasters under a round company sign ([Wikipedia (cs): Továrna UP závodů](https://cs.wikipedia.org/wiki/Tov%C3%A1rna_UP_z%C3%A1vod%C5%AF_(T%C5%99eb%C3%AD%C4%8D))).
+  - Maps: [Google Maps: Továrna UP závodů, Třebíč](https://www.google.com/maps/search/?api=1&query=Tov%C3%A1rna+UP+z%C3%A1vod%C5%AF,+T%C5%99eb%C3%AD%C4%8D)
+  - Commons: [Commons: UP factory (Třebíč)](https://commons.wikimedia.org/wiki/Category:UP_factory_%28T%C5%99eb%C3%AD%C4%8D%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: továrna UP závody Třebíč Gočár](https://www.google.com/search?tbm=isch&q=tov%C3%A1rna+UP+z%C3%A1vody+T%C5%99eb%C3%AD%C4%8D+Go%C4%8D%C3%A1r)
+- **Houses in Maroldova street, Kladno (Central Bohemia)**. The steel-town street: a row of about 1923 by Václav Košař and Jan Pilař in red and ochre, every door and window wrapped in half-circles, rolls and segment gables ([Wikipedia (cs): Rondokubismus](https://cs.wikipedia.org/wiki/Rondokubismus)).
+  - Maps: [Google Maps: Maroldova 1968, Kladno](https://www.google.com/maps/search/?api=1&query=Maroldova+1968,+Kladno)
+  - Commons: [Commons: Maroldova 1967, 1968, 1969 (Kladno)](https://commons.wikimedia.org/wiki/Category:Maroldova_1967,_1968,_1969_%28Kladno%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Maroldova Kladno rondokubismus](https://www.google.com/search?tbm=isch&q=Maroldova+Kladno+rondokubismus)
+- **Kbely water tower and beacon, Kbely, Prague (Bohemia)**. The airfield tower: a 43 m water tower with an aircraft beacon on top, 1927 by Otakar Novotný, a six-sided concrete frame that narrows upward and then swells into a round tank ([Wikipedia (cs): Majáková a vodárenská věž Kbely](https://cs.wikipedia.org/wiki/Maj%C3%A1kov%C3%A1_a_vod%C3%A1rensk%C3%A1_v%C4%9B%C5%BE_Kbely)).
+  - Maps: [Google Maps: Vodárenská věž Kbely, Praha](https://www.google.com/maps/search/?api=1&query=Vod%C3%A1rensk%C3%A1+v%C4%9B%C5%BE+Kbely,+Praha)
+  - Commons: [Commons: Airport tower in Kbely](https://commons.wikimedia.org/wiki/Category:Airport_tower_in_Kbely) (category, 6 files; 2 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: věž Kbely letiště Novotný 1927](https://www.google.com/search?tbm=isch&q=v%C4%9B%C5%BE+Kbely+leti%C5%A1t%C4%9B+Novotn%C3%BD+1927)
 
 ## 12. Nano Banana 3 prompt
 

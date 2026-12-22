@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Netherlands | Medium | No |
 
-Data: the `NL-7` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NL-7` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Low brick walls under a tall, steep roof of pantiles or thatch, with small multi-pane windows in a quiet rhythm, capped chimneys and gardens all round ([DBNL: Noord-Holland](https://dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0004.php); [RM 508388: Monnikendammerplantsoen 29–36](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508388)).
@@ -92,6 +92,30 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
   - Maps: [Google Maps: Monnikendammerplantsoen 29, Amsterdam](https://www.google.com/maps/search/?api=1&query=Monnikendammerplantsoen+29,+Amsterdam)
   - Commons: [Commons: Monnikendammerplantsoen](https://commons.wikimedia.org/wiki/Category:Monnikendammerplantsoen) (category, 3 files; none dated before 1946) (the square, not these houses; pick photographs from before 1945)
   - Images: [Google Images: tuindorp Monnikendammerplantsoen Amsterdam-Noord](https://www.google.com/search?tbm=isch&q=tuindorp+Monnikendammerplantsoen+Amsterdam-Noord)
+- **Van Abbemuseum, old wing, Bilderdijklaan 10, Eindhoven (Noord-Brabant)**. The museum variant: Kropholler's low, closed brick block of 1936 with one small tower over the door and no windows to the street, because the rooms are lit from above ([Wikipedia (nl): Van Abbemuseum](https://nl.wikipedia.org/wiki/Van_Abbemuseum)); leave out the 2003 extension behind it.
+  - Maps: [Google Maps: Van Abbemuseum, Bilderdijklaan 10, Eindhoven](https://www.google.com/maps/search/?api=1&query=Van+Abbemuseum,+Bilderdijklaan+10,+Eindhoven)
+  - Commons: [Commons: Van Abbemuseum (old wing)](https://commons.wikimedia.org/wiki/Category:Van_Abbemuseum_%28old_wing%29) (category, 48 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Van Abbemuseum Eindhoven 1936 Kropholler](https://www.google.com/search?tbm=isch&q=Van+Abbemuseum+Eindhoven+1936+Kropholler)
+- **Former town hall and Raadhuisplein, Waalwijk (Noord-Brabant)**. The whole civic square in one hand: Kropholler's town hall of 1929–1932 has an oversized stepped gable front and back, and nearly every building round the square is his too, from 1931–1936 ([Wikipedia (nl): Stadhuis van Waalwijk](https://nl.wikipedia.org/wiki/Stadhuis_van_Waalwijk)).
+  - Maps: [Google Maps: Raadhuisplein, Waalwijk](https://www.google.com/maps/search/?api=1&query=Raadhuisplein,+Waalwijk)
+  - Commons: [Commons: Gemeentehuis van Waalwijk](https://commons.wikimedia.org/wiki/Category:Gemeentehuis_van_Waalwijk) (category, 29 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Raadhuis Waalwijk Kropholler 1932](https://www.google.com/search?tbm=isch&q=Raadhuis+Waalwijk+Kropholler+1932)
+- **Town hall, Langestraat, Enschede (Overijssel)**. The big-town landmark: Friedhoff's brick town hall of 1930–1933, modelled on Stockholm's, two plain wings meeting under a tower of over 50 m; its east wing was damaged in the bombing of 1943 and 1944 ([Wikipedia (nl): Stadhuis van Enschede](https://nl.wikipedia.org/wiki/Stadhuis_van_Enschede)).
+  - Maps: [Google Maps: Stadhuis, Langestraat, Enschede](https://www.google.com/maps/search/?api=1&query=Stadhuis,+Langestraat,+Enschede)
+  - Commons: [Commons: Town hall (Enschede)](https://commons.wikimedia.org/wiki/Category:Town_hall_%28Enschede%29) (category, 46 files and 1 subcategory; 1 dated before 1946, the latest 1933) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Stadhuis Enschede Friedhoff 1933](https://www.google.com/search?tbm=isch&q=Stadhuis+Enschede+Friedhoff+1933)
+- **C.T. Storkplein, Tuindorp 't Lansink, Hengelo (Overijssel)**. The factory garden village: built from 1910 for the Stork engineering works by Karel Muller round a green with old oaks and a hotel, white-rendered and brick houses in short rows under steep tiled roofs ([Wikipedia (nl): Tuindorp 't Lansink](https://nl.wikipedia.org/wiki/Tuindorp_%27t_Lansink)).
+  - Maps: [Google Maps: C.T. Storkplein, Hengelo](https://www.google.com/maps/search/?api=1&query=C.T.+Storkplein,+Hengelo)
+  - Commons: [Commons: Tuindorp 't Lansink (Hengelo, Overijssel)](https://commons.wikimedia.org/wiki/Category:Tuindorp_'t_Lansink_%28Hengelo,_Overijssel%29) (category, 40 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Tuindorp 't Lansink Hengelo Storkplein](https://www.google.com/search?tbm=isch&q=Tuindorp+%27t+Lansink+Hengelo+Storkplein)
+- **Zonneplein and Meteorenweg, Tuindorp Oostzaan, Amsterdam (Noord-Holland)**. The plainest version, street after street: 1,324 small brick municipal houses of 1919–1924 with low eaves and hedged front gardens, shops and a community hall of 1932 on the square ([Wikipedia (nl): Tuindorp Oostzaan](https://nl.wikipedia.org/wiki/Tuindorp_Oostzaan), [Wikipedia](https://en.wikipedia.org/wiki/Tuindorp_Oostzaan)).
+  - Maps: [Google Maps: Zonneplein, Tuindorp Oostzaan, Amsterdam](https://www.google.com/maps/search/?api=1&query=Zonneplein,+Tuindorp+Oostzaan,+Amsterdam)
+  - Commons: [Commons: Tuindorp Oostzaan](https://commons.wikimedia.org/wiki/Category:Tuindorp_Oostzaan) (category, 66 files and 22 subcategories; 6 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Tuindorp Oostzaan Zonneplein 1930](https://www.google.com/search?tbm=isch&q=Tuindorp+Oostzaan+Zonneplein+1930)
+- **Former town hall, Medemblik (Noord-Holland)**. The small-town landmark: Kropholler's brick town hall of 1939, raised on steps at the end of the main street so that its stepped gable closes the view ([Wikipedia (nl): Stadhuis van Medemblik](https://nl.wikipedia.org/wiki/Stadhuis_van_Medemblik)).
+  - Maps: [Google Maps: Stadhuis, Medemblik](https://www.google.com/maps/search/?api=1&query=Stadhuis,+Medemblik)
+  - Commons: [Commons: Stadhuis (Medemblik)](https://commons.wikimedia.org/wiki/Category:Stadhuis_%28Medemblik%29) (category, 27 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Stadhuis Medemblik Kropholler](https://www.google.com/search?tbm=isch&q=Stadhuis+Medemblik+Kropholler)
 
 ## 12. Nano Banana 3 prompt
 

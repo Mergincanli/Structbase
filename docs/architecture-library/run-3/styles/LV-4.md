@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Latvia | Medium | No |
 
-Data: the `LV-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `LV-4` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A solid, "castle-shaped" apartment block in dark grey textured render and natural stone, its skyline broken by steep roof planes, high gables and a cone-shaped corner, with folk-ornament portals and tapered window heads.
@@ -95,6 +95,30 @@ Data: the `LV-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example 
   - Maps: [Google Maps: Edinburgas prospekts, Jūrmala](https://www.google.com/maps/search/?api=1&query=Edinburgas+prospekts,+J%C5%ABrmala)
   - Commons: [Commons: Edinburgas prospekts](https://commons.wikimedia.org/wiki/Category:Edinburgas_prospekts) (category, 16 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Jūrmala National Romantic villa Edinburgas prospekts](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+National+Romantic+villa+Edinburgas+prospekts)
+- **Ķeniņš School, Tērbatas iela 15/17, Riga (Latvia)**. The school: built 1905–1906 by Konstantīns Pēkšēns and Eižens Laube, a row of steep gables in red brick, plaster of several textures and green ceramic tiles over a rugged base with travertine from the bank of the Daugava ([Riga Art Nouveau Centre: Tērbatas iela 15/17](https://jugendstils.riga.lv/eng/JugendstilsRiga/terbatas015/), [Wikipedia (lv): Ķeniņu skola](https://lv.wikipedia.org/wiki/%C4%B6eni%C5%86u_skola)).
+  - Maps: [Google Maps: Ata Ķeniņa skola, Tērbatas iela 15, Rīga](https://www.google.com/maps/search/?api=1&query=Ata+%C4%B6eni%C5%86a+skola,+T%C4%93rbatas+iela+15,+R%C4%ABga)
+  - Commons: [Commons: Tērbatas iela 15/17 (Riga)](https://commons.wikimedia.org/wiki/Category:T%C4%93rbatas_iela_15/17_%28Riga%29) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Tērbatas iela 15/17 Rīga Ķeniņa skola](https://www.google.com/search?tbm=isch&q=T%C4%93rbatas+iela+15%2F17+R%C4%ABga+%C4%B6eni%C5%86a+skola)
+- **Krišjāņa Valdemāra iela 67, Riga (Latvia)**. The big ensemble: Laube's block of 1909, one of the largest of the style, with a commanding corner tower and folk patterns cut into its reliefs ([Riga Art Nouveau Centre: Krišjāņa Valdemāra iela 67](https://jugendstils.riga.lv/eng/JugendstilsRiga/valdemara67)).
+  - Maps: [Google Maps: Krišjāņa Valdemāra iela 67, Rīga](https://www.google.com/maps/search/?api=1&query=Kri%C5%A1j%C4%81%C5%86a+Valdem%C4%81ra+iela+67,+R%C4%ABga)
+  - Commons: [Commons: Krišjāņa Valdemāra iela 67 (Riga)](https://commons.wikimedia.org/wiki/Category:Kri%C5%A1j%C4%81%C5%86a_Valdem%C4%81ra_iela_67_%28Riga%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Krišjāņa Valdemāra iela 67 Rīga Laube](https://www.google.com/search?tbm=isch&q=Kri%C5%A1j%C4%81%C5%86a+Valdem%C4%81ra+iela+67+R%C4%ABga+Laube)
+- **Brīvības iela 62, Riga (Latvia)**. The boulevard front: Laube, 1908, deliberately lopsided, with oriels of different shapes and a tall steep gable; two pilasters at street level end in brick reliefs for architecture and sculpture ([Riga Art Nouveau Centre: Brīvības iela 62](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas62)).
+  - Maps: [Google Maps: Brīvības iela 62, Rīga](https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+62,+R%C4%ABga)
+  - Commons: [Commons: Brīvības iela, 62 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_62_%28Riga%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Brīvības iela 62 Rīga Laube](https://www.google.com/search?tbm=isch&q=Br%C4%ABv%C4%ABbas+iela+62+R%C4%ABga+Laube)
+- **Brīvības iela 37, Riga (Latvia)**. The dark grey one: Laube, 1909, nearly no ornament, all oriels, loggia, balconies and roof planes under a high gable; look for the three owls between the third and fourth floors ([Riga Art Nouveau Centre: Brīvības iela 37](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas37)).
+  - Maps: [Google Maps: Brīvības iela 37, Rīga](https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+37,+R%C4%ABga)
+  - Commons: [Commons: Brīvības iela, 37 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_37_%28Riga%29) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Brīvības iela 37 Rīga trīs pūces](https://www.google.com/search?tbm=isch&q=Br%C4%ABv%C4%ABbas+iela+37+R%C4%ABga+tr%C4%ABs+p%C5%ABces)
+- **Ģertrūdes iela 23, Riga (Latvia)**. The shop-and-flats corner: Laube, 1909, plain grey walls and a tall square corner tower that recalls an old Latvian castle, with shop windows at street level ([Riga Art Nouveau Centre: Ģertrūdes iela 23](https://jugendstils.riga.lv/eng/JugendstilsRiga/gertrudes023)).
+  - Maps: [Google Maps: Ģertrūdes iela 23, Rīga](https://www.google.com/maps/search/?api=1&query=%C4%A2ertr%C5%ABdes+iela+23,+R%C4%ABga)
+  - Commons: [Commons: Ģertrūdes iela 23 (Riga)](https://commons.wikimedia.org/wiki/Category:%C4%A2ertr%C5%ABdes_iela_23_%28Riga%29) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Ģertrūdes iela 23 Rīga](https://www.google.com/search?tbm=isch&q=%C4%A2ertr%C5%ABdes+iela+23+R%C4%ABga)
+- **Aleksandra Čaka iela 26, Riga (Latvia)**. The ordinary house where it began: Pēkšēns and Laube, 1905, a pale wall with a curved gable over a dark rough base, folk patterns round the windows and the motto “My home is my castle” in Latvian on the wall ([Riga Art Nouveau Centre: Aleksandra Čaka iela 26](https://jugendstils.riga.lv/eng/JugendstilsRiga/caka026)).
+  - Maps: [Google Maps: Aleksandra Čaka iela 26, Rīga](https://www.google.com/maps/search/?api=1&query=Aleksandra+%C4%8Caka+iela+26,+R%C4%ABga)
+  - Commons: [Commons: Aleksandra Čaka iela 26 (Riga)](https://commons.wikimedia.org/wiki/Category:Aleksandra_%C4%8Caka_iela_26_%28Riga%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Aleksandra Čaka iela 26 Rīga Mans nams mana pils](https://www.google.com/search?tbm=isch&q=Aleksandra+%C4%8Caka+iela+26+R%C4%ABga+Mans+nams+mana+pils)
 
 ## 12. Nano Banana 3 prompt
 

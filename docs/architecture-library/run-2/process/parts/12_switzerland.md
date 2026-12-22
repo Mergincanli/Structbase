@@ -421,6 +421,30 @@ Horace Edouard Davinet, "the most renowned hotel builder of that time" (Giessbac
   - Maps: {{MAPS: Grandhotel Giessbach, Brienz}}
   - Commons: [Commons: Grandhotel Giessbach](https://commons.wikimedia.org/wiki/Category:Grandhotel_Giessbach) (category, 49 files; 12 dated before 1946, the latest 1925; pick photographs from before 1945)
   - Images: {{IMAGES: Grandhotel Giessbach historisch}}
+- **Hotel Schweizerhof, Schweizerhofquai, Lucerne (canton of Lucerne)**. The early quay front: a lakeside hotel of 1845 by Melchior Berri, a sober classical block lengthened by two annexes in 1854–1856, so it reads as a whole street of windows on the promenade ([Wikipedia (de): Hotel Schweizerhof Luzern](https://de.wikipedia.org/wiki/Hotel_Schweizerhof_Luzern)).
+  - Maps: {{MAPS: Hotel Schweizerhof, Schweizerhofquai, Luzern}}
+  - Commons: [Commons: Hotel Schweizerhof (Luzern)](https://commons.wikimedia.org/wiki/Category:Hotel_Schweizerhof_%28Luzern%29) (category, 29 files; 9 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Schweizerhof Luzern Quai}}
+- **Caux Palace, Caux, Montreux (Vaud)**. The castle above the lake: Eugène Jost's hotel of 1902 on a terrace 400 m long, crowded with towers and turrets in coloured tiles; it shut when the war began and took in escaped airmen and refugees in 1944–1945 ([Wikipedia: Caux Palace Hotel](https://en.wikipedia.org/wiki/Caux_Palace_Hotel), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Caux-Palace)).
+  - Maps: {{MAPS: Caux Palace, Caux, Montreux}}
+  - Commons: [Commons: Palace de Caux](https://commons.wikimedia.org/wiki/Category:Palace_de_Caux) (category, 27 files; 6 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Caux Palace Montreux Eugène Jost}}
+- **Victoria-Jungfrau, Höheweg, Interlaken (canton of Bern)**. The boulevard type: two hotels, the Victoria of 1865 and the Jungfrau of 1869, tied together by a domed middle building in 1899 into one long balconied front facing the open meadow and the mountains ([Wikipedia (de): Victoria-Jungfrau Grand Hotel & Spa](https://de.wikipedia.org/wiki/Victoria-Jungfrau_Grand_Hotel_%26_Spa)).
+  - Maps: {{MAPS: Victoria-Jungfrau Grand Hotel, Höheweg, Interlaken}}
+  - Commons: [Commons: Hotel Victoria-Jungfrau](https://commons.wikimedia.org/wiki/Category:Hotel_Victoria-Jungfrau) (category, 54 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Victoria Jungfrau Interlaken Höheweg}}
+- **Grand Hotel, Via Sempione 17, Muralto, Locarno (Ticino)**. The faded southern one: built in 1874–1876 between the station and the old town, host to the peace conference of 1925, closed at the end of 2005 and left empty, which makes its photographs the best guide to worn stucco ([Wikipedia (de): Grand Hôtel Locarno](https://de.wikipedia.org/wiki/Grand_H%C3%B4tel_Locarno), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Grand_H%C3%B4tel_de_Locarno)).
+  - Maps: {{MAPS: Grand Hotel Locarno, Muralto}}
+  - Commons: [Commons: Grand Hotel (Muralto)](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_%28Muralto%29) (category, 22 files; 9 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Grand Hotel Locarno Muralto facciata}}
+- **Maloja Palace, Maloja (Graubünden)**. The giant used by soldiers: a Neo-Renaissance hotel of 1882–1884 with 300 rooms on five floors, shut by the crisis in 1934 and then used mostly by the Swiss army for its training courses ([Wikipedia: Maloja Palace](https://en.wikipedia.org/wiki/Maloja_Palace), [Wikipedia (de)](https://de.wikipedia.org/wiki/Maloja_Palace)).
+  - Maps: {{MAPS: Maloja Palace, Maloja}}
+  - Commons: [Commons: Maloja Palace](https://commons.wikimedia.org/wiki/Category:Maloja_Palace) (category, 36 files; 18 dated before 1946, the latest 1933) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Maloja Palace historisch}}
+- **Hotel Belvédère, Furka Pass, Obergoms (Valais)**. The lonely pass hotel: a shuttered four-square block on a hairpin bend beside the Rhone glacier, begun as a lodge in 1882 and raised by two floors in 1903 ([Wikipedia: Belvédère Hotel, Furka Pass](https://en.wikipedia.org/wiki/Belv%C3%A9d%C3%A8re_Hotel,_Furka_Pass), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/H%C3%B4tel_Belv%C3%A9d%C3%A8re)).
+  - Maps: {{MAPS: Hotel Belvédère, Furkapass, Obergoms}}
+  - Commons: [Commons: Hotel Belvédère (Furkapass)](https://commons.wikimedia.org/wiki/Category:Hotel_Belv%C3%A9d%C3%A8re_%28Furkapass%29) (category, 24 files; 5 dated before 1946, the latest 1919) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Belvédère Furkapass}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -526,6 +550,34 @@ Moïse Perret-Gentil (the plan for La Chaux-de-Fonds) and the engineer Charles-H
   - Maps: {{MAPS: Rue Alexis-Marie-Piaget 12, Le Locle}}
   - Commons: none found: no Commons category for this place turned up in a search for "Angelus Le Locle" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: fabrique Angelus Le Locle}}
+- **Ancien Manège, Rue du Manège 19, La Chaux-de-Fonds (canton of Neuchâtel)**. The hidden yard: a riding hall of 1855 turned into workers' flats in 1868–1869 round a glass-roofed court with stairs and galleries; once declared unfit to live in, it was saved in the 1980s ([Wikipedia (fr): Ancien Manège](https://fr.wikipedia.org/wiki/Ancien_Man%C3%A8ge_de_La_Chaux-de-Fonds), [Wikipedia (de)](https://de.wikipedia.org/wiki/L%E2%80%99Ancien_Man%C3%A8ge)).
+  - Maps: {{MAPS: Ancien Manège, Rue du Manège 19, La Chaux-de-Fonds}}
+  - Commons: [Commons: Ancien manège, La Chaux-de-Fonds](https://commons.wikimedia.org/wiki/Category:Ancien_man%C3%A8ge,_La_Chaux-de-Fonds) (category, 15 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Ancien Manège La Chaux-de-Fonds cour intérieure}}
+- **Rue Numa-Droz, La Chaux-de-Fonds (canton of Neuchâtel)**. The ordinary strip: one of the long straight streets of the grid, lined with flats and industry side by side, the pattern UNESCO describes as parallel rows where homes and workshops mix ([Wikipedia (de): La Chaux-de-Fonds](https://de.wikipedia.org/wiki/La_Chaux-de-Fonds), [UNESCO](https://whc.unesco.org/en/list/1302/)).
+  - Maps: {{MAPS: Rue Numa-Droz, La Chaux-de-Fonds}}
+  - Commons: [Commons: Rue Numa-Droz (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Numa-Droz_%28La_Chaux-de-Fonds%29) (category, 10 files and 4 subcategories; 1 dated before 1946, the latest 1881) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Rue Numa-Droz La Chaux-de-Fonds immeubles}}
+- **Avenue Léopold-Robert, La Chaux-de-Fonds (canton of Neuchâtel)**. The main street, called the Pod: a broad avenue with a tree-lined walk down the middle, the town's stage, with the big post office at no. 63 ([Wikipedia (de): La Chaux-de-Fonds](https://de.wikipedia.org/wiki/La_Chaux-de-Fonds)).
+  - Maps: {{MAPS: Avenue Léopold-Robert, La Chaux-de-Fonds}}
+  - Commons: [Commons: Avenue Léopold-Robert (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Avenue_L%C3%A9opold-Robert_%28La_Chaux-de-Fonds%29) (category, 22 files and 12 subcategories; none dated before 1946) · [Commons: Hôtel des Postes (Avenue Léopold-Robert 63, La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_des_Postes_%28Avenue_L%C3%A9opold-Robert_63,_La_Chaux-de-Fonds%29) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Avenue Léopold-Robert La Chaux-de-Fonds ancienne photo}}
+- **Old slaughterhouse, Rue du Commerce, La Chaux-de-Fonds (canton of Neuchâtel)**. The city's own industry: municipal slaughterhouses built in 1903–1906 at the corner of rue de Morgarten, a campus of brick and stone halls laid out like a small factory town ([Wikipedia (fr): Anciens abattoirs](https://fr.wikipedia.org/wiki/Anciens_abattoirs_de_La_Chaux-de-Fonds)).
+  - Maps: {{MAPS: Anciens abattoirs, Rue du Commerce, La Chaux-de-Fonds}}
+  - Commons: [Commons: Abattoirs, La Chaux-de-Fonds](https://commons.wikimedia.org/wiki/Category:Abattoirs,_La_Chaux-de-Fonds) (category, 11 files; 2 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Anciens abattoirs La Chaux-de-Fonds}}
+- **Old power station, Rue Numa-Droz 174, La Chaux-de-Fonds (canton of Neuchâtel)**. The power house: a storage and transformer station of 1906–1908 dressed up as proudly as a watch factory, with a public clock on its front ([Wikipedia (de): Altes Elektrizitätswerk](https://de.wikipedia.org/wiki/Altes_Elektrizit%C3%A4tswerk_La_Chaux-de-Fonds)).
+  - Maps: {{MAPS: Ancienne usine électrique, Rue Numa-Droz 174, La Chaux-de-Fonds}}
+  - Commons: [Commons: Usine électrique, La Chaux-de-Fonds](https://commons.wikimedia.org/wiki/Category:Usine_%C3%A9lectrique,_La_Chaux-de-Fonds) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Usine électrique Numa-Droz 174 La Chaux-de-Fonds}}
+- **Rue Fritz-Courvoisier, La Chaux-de-Fonds (canton of Neuchâtel)**. The shop street in old photographs: tall plain fronts with trade signs and small shop windows on the way out of the old centre, part of the grid laid out after the fire of 1794 ([Wikipedia (fr): La Chaux-de-Fonds](https://fr.wikipedia.org/wiki/La_Chaux-de-Fonds)).
+  - Maps: {{MAPS: Rue Fritz-Courvoisier, La Chaux-de-Fonds}}
+  - Commons: [Commons: Rue Fritz-Courvoisier (La Chaux-de-Fonds)](https://commons.wikimedia.org/wiki/Category:Rue_Fritz-Courvoisier_%28La_Chaux-de-Fonds%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Rue Fritz-Courvoisier La Chaux-de-Fonds photo ancienne}}
+- **Longines factory, Saint-Imier (canton of Bern)**. The valley-floor factory: the watch works that took its name from the meadow it was built on in the 1860s, using the river for power, long rows of close-set windows for the benches ([Wikipedia (de): Longines](https://de.wikipedia.org/wiki/Longines), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Longines)).
+  - Maps: {{MAPS: Longines, Saint-Imier}}
+  - Commons: [Commons: Fabrique de montres Longines](https://commons.wikimedia.org/wiki/Category:Fabrique_de_montres_Longines) (category, 15 files; 4 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: usine Longines Saint-Imier ancienne photo}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -630,6 +682,30 @@ Karl Moser (Badischer Bahnhof) ([de.wikipedia: Basel Badischer Bahnhof](https://
   - Maps: {{MAPS: Schulstrasse 26a, Neftenbach}}
   - Commons: none found: no Commons category for this place turned up in a search for "Schulhaus Drei Linden Neftenbach" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Schulhaus Drei Linden Neftenbach}}
+- **Rhaetian Railway offices, Bahnhofstrasse 25, Chur (Graubünden)**. The company seat: offices of 1907–1910 by Nicolaus Hartmann the younger, a broad symmetrical block with stone figures at the gate under a big hipped roof, shown on a postcard of 1931 much as it stands today ([Wikipedia (de): Verwaltungsgebäude der Rhätischen Bahn](https://de.wikipedia.org/wiki/Verwaltungsgeb%C3%A4ude_der_Rh%C3%A4tischen_Bahn_(Chur))).
+  - Maps: {{MAPS: Verwaltungsgebäude Rhätische Bahn, Bahnhofstrasse 25, Chur}}
+  - Commons: [Commons: Verwaltungsgebäude RhB](https://commons.wikimedia.org/wiki/Category:Verwaltungsgeb%C3%A4ude_RhB) (category, 16 files; 1 dated before 1946, the latest 1931) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Verwaltungsgebäude Rhätische Bahn Chur Hartmann}}
+- **Engadiner Museum, Via dal Bagn 39, St. Moritz (Graubünden)**. The mountain-house version: a museum of 1905–1906 by Hartmann built like an old Engadine house, white walls, deep arcaded loggias, a real old oriel from Celerina and a carved door from Zernez ([Wikipedia (de): Engadiner Museum](https://de.wikipedia.org/wiki/Engadiner_Museum)).
+  - Maps: {{MAPS: Engadiner Museum, Via dal Bagn 39, St. Moritz}}
+  - Commons: [Commons: Engadiner Museum, St. Moritz](https://commons.wikimedia.org/wiki/Category:Engadiner_Museum,_St._Moritz) (category, 32 files; 5 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Engadiner Museum St. Moritz Hartmann 1906}}
+- **Main post office, Bahnhofplatz, St. Gallen (canton of St. Gallen)**. The station-square giant: Pfleghard and Haefeli's post office of 1911–1915, a reinforced concrete frame inside grey stone walls, with a stout clock tower facing the station ([Wikipedia (de): Hauptpost (St. Gallen)](https://de.wikipedia.org/wiki/Hauptpost_(St._Gallen))).
+  - Maps: {{MAPS: Hauptpost, Bahnhofplatz, St. Gallen}}
+  - Commons: [Commons: Main post office building in St. Gallen](https://commons.wikimedia.org/wiki/Category:Main_post_office_building_in_St._Gallen) (category, 26 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hauptpost St. Gallen Bahnhofplatz}}
+- **Amtshäuser and Urania observatory, Uraniastrasse, Zürich (canton of Zurich)**. The big city set: Gustav Gull's offices for the town, begun in 1905 along a new street axis, with arcades, steep roofs and the 51 m tower of the public observatory at the lower end ([Wikipedia (de): Gustav Gull](https://de.wikipedia.org/wiki/Gustav_Gull), [Urania-Sternwarte](https://de.wikipedia.org/wiki/Urania-Sternwarte_Z%C3%BCrich)).
+  - Maps: {{MAPS: Urania Sternwarte, Uraniastrasse, Zürich}}
+  - Commons: [Commons: Amthaus I-IV inkl. Sternwarte Urania, städtebauliche Gesamtkonkonzeption](https://commons.wikimedia.org/wiki/Category:Amthaus_I-IV_inkl._Sternwarte_Urania,_st%C3%A4dtebauliche_Gesamtkonkonzeption) (category, 52 files and 4 subcategories; 2 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Amtshäuser Urania Zürich Gustav Gull}}
+- **Volkshaus, Zeughausgasse 9, Bern (canton of Bern)**. The town-street front: the workers' house of 1914 by Otto Ingold, a reinforced concrete frame behind a stern stone face with large carved figures, squeezed into an old-town lane ([Wikipedia (de): Volkshaus Bern](https://de.wikipedia.org/wiki/Volkshaus_Bern)).
+  - Maps: {{MAPS: Hotel Bern, Zeughausgasse 9, Bern}}
+  - Commons: [Commons: Volkshaus (Bern)](https://commons.wikimedia.org/wiki/Category:Volkshaus_%28Bern%29) (category, 6 files and 1 subcategory; 1 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Volkshaus Bern Zeughausgasse Ingold Fassade}}
+- **Town hall, Le Locle (canton of Neuchâtel)**. The far-west example: a French-speaking watch town chose the same style for its town hall of 1913–1918, a broad painted gable under a great timbered arch, rough stone walls and a thin spire on the roof ([Wikipedia (fr): Le Locle](https://fr.wikipedia.org/wiki/Le_Locle)).
+  - Maps: {{MAPS: Hôtel de Ville, Le Locle}}
+  - Commons: [Commons: Town hall (Le Locle)](https://commons.wikimedia.org/wiki/Category:Town_hall_%28Le_Locle%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hôtel de Ville Le Locle Heimatstil}}
 
 #### 12. Nano Banana 3 prompt
 

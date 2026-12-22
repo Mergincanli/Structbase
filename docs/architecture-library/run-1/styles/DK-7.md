@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | No |
 
-Data: the `DK-7` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DK-7` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Long, smooth blocks of red or yellow brick or grey render with one plain window repeated across dozens of even bays, a low tile roof over a deep cornice, quoins at the corners and one monumental gateway into a garden courtyard.
@@ -91,6 +91,30 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
   - Maps: [Google Maps: Faaborg Museum, Faaborg](https://www.google.com/maps/search/?api=1&query=Faaborg+Museum,+Faaborg)
   - Commons: [Commons: Category:Faaborg Museum](https://commons.wikimedia.org/wiki/Category:Faaborg_Museum) (category, 9 files, 2 subcategories; 2 dated before 1946, the latest 1910)
   - Images: [Google Images: Nordic Classicism Faaborg Museum](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Faaborg+Museum)
+- **Axelborg, Vesterbrogade, Copenhagen (Capital Region)**. The city-centre office block: a bank headquarters of 1920 by Wittmaack and Hvalsøe, five storeys of brick with a rusticated arcade and a domed lantern over a central rotunda; the state radio broadcast from here from 1928 until the 1940s ([Wikipedia: Axelborg](https://en.wikipedia.org/wiki/Axelborg), [Wikipedia (da)](https://da.wikipedia.org/wiki/Axelborg)).
+  - Maps: [Google Maps: Axelborg, Vesterbrogade 4A, København](https://www.google.com/maps/search/?api=1&query=Axelborg,+Vesterbrogade+4A,+K%C3%B8benhavn)
+  - Commons: [Commons: Axelborg](https://commons.wikimedia.org/wiki/Category:Axelborg) (category, 44 files and 3 subcategories; 2 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Axelborg Vesterbrogade København 1920](https://www.google.com/search?tbm=isch&q=Axelborg+Vesterbrogade+K%C3%B8benhavn+1920)
+- **Linoleumshuset, Åboulevard 84–86, Nørrebro, Copenhagen (Capital Region)**. The ordinary street wall at its best: Povl Baumann's municipal block of 1930–1931, five storeys of red and yellow brick laid in a carpet pattern over granite, with no other ornament at all ([Wikipedia: Linoleumshuset](https://en.wikipedia.org/wiki/Linoleumshuset), [Wikipedia (da)](https://da.wikipedia.org/wiki/Linoleumshuset)).
+  - Maps: [Google Maps: Linoleumshuset, Åboulevard 84, København](https://www.google.com/maps/search/?api=1&query=Linoleumshuset,+%C3%85boulevard+84,+K%C3%B8benhavn)
+  - Commons: [Commons: Linoleumshuset](https://commons.wikimedia.org/wiki/Category:Linoleumshuset) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Linoleumshuset Åboulevard Povl Baumann](https://www.google.com/search?tbm=isch&q=Linoleumshuset+%C3%85boulevard+Povl+Baumann)
+- **Aarhus Central Station, Banegårdspladsen, Aarhus (Central Denmark)**. The second city's square: K.T. Seest's station of 1927–1929 in yellow brick, long even wings on either side of a temple front with tall windows ([Wikipedia: Aarhus Central Station](https://en.wikipedia.org/wiki/Aarhus_Central_Station), [Wikipedia (da)](https://da.wikipedia.org/wiki/Aarhus_Hovedbaneg%C3%A5rd)).
+  - Maps: [Google Maps: Aarhus Hovedbanegård, Banegårdspladsen, Århus](https://www.google.com/maps/search/?api=1&query=Aarhus+Hovedbaneg%C3%A5rd,+Baneg%C3%A5rdspladsen,+%C3%85rhus)
+  - Commons: [Commons: Aarhus Hovedbanegård](https://commons.wikimedia.org/wiki/Category:Aarhus_Hovedbaneg%C3%A5rd) (category, 47 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Aarhus Hovedbanegård 1929 Seest](https://www.google.com/search?tbm=isch&q=Aarhus+Hovedbaneg%C3%A5rd+1929+Seest)
+- **Viborg Katedralskole, Gammel Skivevej 2, Viborg (Central Denmark)**. The country school as a palace: Hack Kampmann's building of 1922–1926, long pale rendered wings under a low red roof round a forecourt, with a colonnade towards the garden ([Wikipedia: Viborg Katedralskole](https://en.wikipedia.org/wiki/Viborg_Katedralskole), [Wikipedia (da)](https://da.wikipedia.org/wiki/Viborg_Katedralskole)).
+  - Maps: [Google Maps: Viborg Katedralskole, Gammel Skivevej 2, Viborg](https://www.google.com/maps/search/?api=1&query=Viborg+Katedralskole,+Gammel+Skivevej+2,+Viborg)
+  - Commons: [Commons: Viborg Katedralskole](https://commons.wikimedia.org/wiki/Category:Viborg_Katedralskole) (category, 26 files and 1 subcategory; 1 dated before 1946, the latest 1892) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Viborg Katedralskole Kampmann 1926](https://www.google.com/search?tbm=isch&q=Viborg+Katedralskole+Kampmann+1926)
+- **Frederiksberg Courthouse, Howitzvej, Frederiksberg, Copenhagen (Capital Region)**. The small civic building: Kampmann's two-storey courthouse of 1921 round a yard, red brick with limestone cornice and window frames, joined to the police station by a short colonnade ([Wikipedia: Frederiksberg Courthouse](https://en.wikipedia.org/wiki/Frederiksberg_Courthouse)). Leave out the recent glass extension.
+  - Maps: [Google Maps: Frederiksberg Domhus, Howitzvej, Frederiksberg](https://www.google.com/maps/search/?api=1&query=Frederiksberg+Domhus,+Howitzvej,+Frederiksberg)
+  - Commons: [Commons: Frederiksberg Domhus](https://commons.wikimedia.org/wiki/Category:Frederiksberg_Domhus) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Frederiksberg Domhus Howitzvej Kampmann](https://www.google.com/search?tbm=isch&q=Frederiksberg+Domhus+Howitzvej+Kampmann)
+- **Freemasons' Hall, Blegdamsvej, Copenhagen (Capital Region)**. The heavy end of the style: Holger Rasmussen's lodge of 1923–1927, a bare grey block whose door sits between two columns 16 m tall ([Wikipedia: Freemasons' Hall](https://en.wikipedia.org/wiki/Freemasons%27_Hall,_Copenhagen)).
+  - Maps: [Google Maps: Frimurerlogen, Blegdamsvej, København](https://www.google.com/maps/search/?api=1&query=Frimurerlogen,+Blegdamsvej,+K%C3%B8benhavn)
+  - Commons: [Commons: Frimurerlogen på Blegdamsvej](https://commons.wikimedia.org/wiki/Category:Frimurerlogen_p%C3%A5_Blegdamsvej) (category, 25 files; 6 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Frimurerlogen Blegdamsvej København 1927](https://www.google.com/search?tbm=isch&q=Frimurerlogen+Blegdamsvej+K%C3%B8benhavn+1927)
 
 ## 12. Nano Banana 3 prompt
 

@@ -593,6 +593,30 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
   - Maps: {{MAPS: Hembrugstraat 342, Amsterdam}}
   - Commons: [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: rationalisme Hembrugstraat Amsterdam}}
+- **Burcht van Berlage, Henri Polaklaan 9, Amsterdam (Noord-Holland)**. The trade-union palace: Berlage's diamond workers' hall of 1899–1900, a flat red-brick front like a small castle with rows of narrow windows, white stone blocks and a stair tower ([Wikipedia (nl): Burcht van Berlage](https://nl.wikipedia.org/wiki/Burcht_van_Berlage)).
+  - Maps: {{MAPS: De Burcht, Henri Polaklaan 9, Amsterdam}}
+  - Commons: [Commons: Burcht van Berlage](https://commons.wikimedia.org/wiki/Category:Burcht_van_Berlage) (category, 155 files and 2 subcategories; 5 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Burcht van Berlage Henri Polaklaan Amsterdam}}
+- **American Hotel, Leidseplein 28, Amsterdam (Noord-Holland)**. The big-city corner: Willem Kromhout's hotel of 1900–1902, pale brick with a thin tower, arcaded café front and tiled bands, enlarged in the late 1920s ([Wikipedia: American Hotel](https://en.wikipedia.org/wiki/American_Hotel_(Amsterdam)), [Wikipedia (nl)](https://nl.wikipedia.org/wiki/American_Hotel_(Amsterdam))).
+  - Maps: {{MAPS: American Hotel, Leidseplein 28, Amsterdam}}
+  - Commons: [Commons: American Hotel, Amsterdam](https://commons.wikimedia.org/wiki/Category:American_Hotel,_Amsterdam) (category, 104 files and 2 subcategories; 27 dated before 1946, the latest 1942) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: American Hotel Leidseplein Amsterdam 1930}}
+- **Astoria, Keizersgracht 174–176, Amsterdam (Noord-Holland)**. The office corner: an insurance company's six-floor building of 1904–1905 by Baanders and Van Arkel, 37 m high, with a copper roof, a small tower and a mosaic of a guardian angel; it was extended in the same style in 1968–1969 ([Wikipedia (nl): Astoria](https://nl.wikipedia.org/wiki/Astoria_(Amsterdam))).
+  - Maps: {{MAPS: Astoria, Keizersgracht 174, Amsterdam}}
+  - Commons: [Commons: Astoria (Amsterdam)](https://commons.wikimedia.org/wiki/Category:Astoria_%28Amsterdam%29) (category, 32 files and 4 subcategories; 6 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Astoria Keizersgracht Amsterdam 1905}}
+- **Haarlem station, Haarlem (Noord-Holland)**. The railway variant: Dirk Margadant's station of 1906–1908 on a raised track bed, the only Dutch station in Jugendstil, with brick arches and many tile pictures ([Wikipedia (nl): Station Haarlem](https://nl.wikipedia.org/wiki/Station_Haarlem)).
+  - Maps: {{MAPS: Station Haarlem, Stationsplein, Haarlem}}
+  - Commons: [Commons: Station Haarlem](https://commons.wikimedia.org/wiki/Category:Station_Haarlem) (category, 240 files and 7 subcategories; 88 dated before 1946, the latest 1940, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Station Haarlem Margadant 1908}}
+- **Centraal Apotheek, Voorstreek, Leeuwarden (Friesland)**. The shop on a corner, far from Amsterdam: a chemist's of 1904–1905 by G.B. Broekema in yellow glazed brick with a many-coloured tile picture of Hygieia, big arched shop windows and a little corner turret ([Wikipedia (nl): Centraal Apotheek](https://nl.wikipedia.org/wiki/Centraal_Apotheek_(Leeuwarden))).
+  - Maps: {{MAPS: Centraal Apotheek, Voorstreek 58, Leeuwarden}}
+  - Commons: [Commons: Centraal Apotheek](https://commons.wikimedia.org/wiki/Category:Centraal_Apotheek) (category, 39 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Centraal Apotheek Leeuwarden Voorstreek}}
+- **Villa Heymans, Ubbo Emmiussingel, Groningen (Groningen)**. Berlage in the north, and a front with war marks: a professor's house with its own laboratory, brown brick below and red pressed brick above, with an asymmetrical spout gable; bullet marks from the fighting of 1945 remain in a side wall ([Wikipedia (nl): Villa Heymans](https://nl.wikipedia.org/wiki/Villa_Heymans)).
+  - Maps: {{MAPS: Villa Heymans, Ubbo Emmiussingel, Groningen}}
+  - Commons: [Commons: Villa Heymans (Groningen)](https://commons.wikimedia.org/wiki/Category:Villa_Heymans_%28Groningen%29) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Villa Heymans Groningen Berlage}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -835,6 +859,30 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
   - Maps: {{MAPS: Monnikendammerplantsoen 29, Amsterdam}}
   - Commons: [Commons: Monnikendammerplantsoen](https://commons.wikimedia.org/wiki/Category:Monnikendammerplantsoen) (category, 3 files; none dated before 1946) (the square, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: tuindorp Monnikendammerplantsoen Amsterdam-Noord}}
+- **Van Abbemuseum, old wing, Bilderdijklaan 10, Eindhoven (Noord-Brabant)**. The museum variant: Kropholler's low, closed brick block of 1936 with one small tower over the door and no windows to the street, because the rooms are lit from above ([Wikipedia (nl): Van Abbemuseum](https://nl.wikipedia.org/wiki/Van_Abbemuseum)); leave out the 2003 extension behind it.
+  - Maps: {{MAPS: Van Abbemuseum, Bilderdijklaan 10, Eindhoven}}
+  - Commons: [Commons: Van Abbemuseum (old wing)](https://commons.wikimedia.org/wiki/Category:Van_Abbemuseum_%28old_wing%29) (category, 48 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Van Abbemuseum Eindhoven 1936 Kropholler}}
+- **Former town hall and Raadhuisplein, Waalwijk (Noord-Brabant)**. The whole civic square in one hand: Kropholler's town hall of 1929–1932 has an oversized stepped gable front and back, and nearly every building round the square is his too, from 1931–1936 ([Wikipedia (nl): Stadhuis van Waalwijk](https://nl.wikipedia.org/wiki/Stadhuis_van_Waalwijk)).
+  - Maps: {{MAPS: Raadhuisplein, Waalwijk}}
+  - Commons: [Commons: Gemeentehuis van Waalwijk](https://commons.wikimedia.org/wiki/Category:Gemeentehuis_van_Waalwijk) (category, 29 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Raadhuis Waalwijk Kropholler 1932}}
+- **Town hall, Langestraat, Enschede (Overijssel)**. The big-town landmark: Friedhoff's brick town hall of 1930–1933, modelled on Stockholm's, two plain wings meeting under a tower of over 50 m; its east wing was damaged in the bombing of 1943 and 1944 ([Wikipedia (nl): Stadhuis van Enschede](https://nl.wikipedia.org/wiki/Stadhuis_van_Enschede)).
+  - Maps: {{MAPS: Stadhuis, Langestraat, Enschede}}
+  - Commons: [Commons: Town hall (Enschede)](https://commons.wikimedia.org/wiki/Category:Town_hall_%28Enschede%29) (category, 46 files and 1 subcategory; 1 dated before 1946, the latest 1933) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadhuis Enschede Friedhoff 1933}}
+- **C.T. Storkplein, Tuindorp 't Lansink, Hengelo (Overijssel)**. The factory garden village: built from 1910 for the Stork engineering works by Karel Muller round a green with old oaks and a hotel, white-rendered and brick houses in short rows under steep tiled roofs ([Wikipedia (nl): Tuindorp 't Lansink](https://nl.wikipedia.org/wiki/Tuindorp_%27t_Lansink)).
+  - Maps: {{MAPS: C.T. Storkplein, Hengelo}}
+  - Commons: [Commons: Tuindorp 't Lansink (Hengelo, Overijssel)](https://commons.wikimedia.org/wiki/Category:Tuindorp_'t_Lansink_%28Hengelo,_Overijssel%29) (category, 40 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Tuindorp 't Lansink Hengelo Storkplein}}
+- **Zonneplein and Meteorenweg, Tuindorp Oostzaan, Amsterdam (Noord-Holland)**. The plainest version, street after street: 1,324 small brick municipal houses of 1919–1924 with low eaves and hedged front gardens, shops and a community hall of 1932 on the square ([Wikipedia (nl): Tuindorp Oostzaan](https://nl.wikipedia.org/wiki/Tuindorp_Oostzaan), [Wikipedia](https://en.wikipedia.org/wiki/Tuindorp_Oostzaan)).
+  - Maps: {{MAPS: Zonneplein, Tuindorp Oostzaan, Amsterdam}}
+  - Commons: [Commons: Tuindorp Oostzaan](https://commons.wikimedia.org/wiki/Category:Tuindorp_Oostzaan) (category, 66 files and 22 subcategories; 6 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Tuindorp Oostzaan Zonneplein 1930}}
+- **Former town hall, Medemblik (Noord-Holland)**. The small-town landmark: Kropholler's brick town hall of 1939, raised on steps at the end of the main street so that its stepped gable closes the view ([Wikipedia (nl): Stadhuis van Medemblik](https://nl.wikipedia.org/wiki/Stadhuis_van_Medemblik)).
+  - Maps: {{MAPS: Stadhuis, Medemblik}}
+  - Commons: [Commons: Stadhuis (Medemblik)](https://commons.wikimedia.org/wiki/Category:Stadhuis_%28Medemblik%29) (category, 27 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Stadhuis Medemblik Kropholler}}
 
 #### 12. Nano Banana 3 prompt
 

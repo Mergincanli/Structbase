@@ -60,3 +60,8 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - The rows were added to field 11 in `parts/`, then the run was rebuilt with `tools/run3_build.py`; its "want 2 to 4" warnings for these styles are expected.
 - Row data, helper scripts and the photo check are in `research/depth-pass-1/` of the project files; the list is in `notes/depth_pass_1.md`.
 - The library's front page, `library.json` and `library-data.js` were not regenerated: another session owned them. Run `publish_library.py` to refresh their counts.
+
+## Depth pass 2 (22 December 2026)
+- 52 new examples in 9 styles (PL-2, CZ-5, CZ-6, HU-3, HU-7, SI-2, HR-3, LV-1, LV-4); `run3_examples.csv` went from 233 to 285 rows. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-2/` of the project files; the list is in `notes/depth_pass_2.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

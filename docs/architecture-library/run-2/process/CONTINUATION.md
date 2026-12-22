@@ -49,3 +49,8 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 - The rows were added to field 11 in `parts/`, then the run was rebuilt with `tools/run2_build.py`; its "want 2 to 4" warnings for these styles are expected.
 - Row data, helper scripts and the photo check are in `research/depth-pass-1/` of the project files; the list is in `notes/depth_pass_1.md`.
 - The library's front page, `library.json` and `library-data.js` were not regenerated: another session owned them. Run `publish_library.py` to refresh their counts.
+
+## Depth pass 2 (22 December 2026)
+- 57 new examples in 9 styles (DE-6, DE-7, AT-6, CH-4, CH-5, CH-6, DEAT-4, DECH-2, ATCZ-3); `run2_examples.csv` went from 194 to 251 rows. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-2/` of the project files; the list is in `notes/depth_pass_2.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

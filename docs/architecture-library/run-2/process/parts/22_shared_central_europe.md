@@ -559,6 +559,30 @@ The UNESCO series of Great Spa Towns names the building types *Kurhaus*, *Kursaa
   - Maps: {{MAPS: Trinkhalle, Auböckplatz, Bad Ischl}}
   - Commons: [Commons: Trinkhalle (Bad Ischl)](https://commons.wikimedia.org/wiki/Category:Trinkhalle_%28Bad_Ischl%29) (29 files; 1 dated before 1946, the latest 1845) · [Commons: Heinrich Schönfeld Trinkhalle in Ischl.jpg](https://commons.wikimedia.org/wiki/File:Heinrich_Sch%C3%B6nfeld_Trinkhalle_in_Ischl.jpg) (dated 1845 in its metadata, so before the 1853 wings; not checked against the picture) (pick photographs from before 1945)
   - Images: {{IMAGES: Trinkhalle Bad Ischl historisch}}
+- **Stará Louka (Alte Wiese), Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. The ordinary street front of a spa: a riverside promenade of tall narrow hotels and lodging houses, each with its own balcony and gable, with cafés and luxury shops on the ground floor ([Panorama Streetline: Stará Louka](https://panoramastreetline.com/stara-louka-karlovy-vary-czech-republic-P5589)).
+  - Maps: {{MAPS: Stará Louka, Karlovy Vary}}
+  - Commons: [Commons: Stará Louka (Karlovy Vary)](https://commons.wikimedia.org/wiki/Category:Star%C3%A1_Louka_%28Karlovy_Vary%29) (category, 115 files and 25 subcategories; 32 dated before 1946, the latest 1941) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stará Louka Karlovy Vary Alte Wiese historisch}}
+- **Market Colonnade, Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. The timber arcade: a white carved hall in the Swiss style finished in 1883 by a Viennese carpenter, meant to stand ten years while money was short, and still there ([Wikipedia (cs): Tržní kolonáda](https://cs.wikipedia.org/wiki/Tr%C5%BEn%C3%AD_kolon%C3%A1da)).
+  - Maps: {{MAPS: Tržní kolonáda, Karlovy Vary}}
+  - Commons: [Commons: Tržní kolonáda](https://commons.wikimedia.org/wiki/Category:Tr%C5%BEn%C3%AD_kolon%C3%A1da) (category, 104 files and 3 subcategories; 26 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Tržní kolonáda Karlovy Vary Marktbrunnen}}
+- **Imperial Baths (Císařské lázně, Kaiserbad), Karlsbad (Karlovy Vary) (West Bohemia, Czechia)**. The bath palace: Fellner and Helmer's bath house of 1895, a French-looking pile of loggias, mansards and little domes on a river bend, built on the site of a brewery ([Wikipedia (cs): Císařské lázně](https://cs.wikipedia.org/wiki/C%C3%ADsa%C5%99sk%C3%A9_l%C3%A1zn%C4%9B_(Karlovy_Vary))).
+  - Maps: {{MAPS: Císařské lázně, Karlovy Vary}}
+  - Commons: [Commons: Císařské lázně (Karlovy Vary)](https://commons.wikimedia.org/wiki/Category:C%C3%ADsa%C5%99sk%C3%A9_l%C3%A1zn%C4%9B_%28Karlovy_Vary%29) (category, 91 files and 1 subcategory; 17 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Císařské lázně Karlovy Vary Kaiserbad}}
+- **Colonnade and gas bath, Franzensbad (Františkovy Lázně) (West Bohemia, Czechia)**. The small yellow-and-white town: low colonnades and bath halls with white columns on yellow walls, the look given to most spa buildings here by the architects Karel Wiedermann and his son Gustav ([Wikipedia (cs): Františkovy Lázně](https://cs.wikipedia.org/wiki/Franti%C5%A1kovy_L%C3%A1zn%C4%9B)).
+  - Maps: {{MAPS: Kolonáda, Františkovy Lázně}}
+  - Commons: [Commons: Colonnade and gas bath building (Františkovy Lázně)](https://commons.wikimedia.org/wiki/Category:Colonnade_and_gas_bath_building_%28Franti%C5%A1kovy_L%C3%A1zn%C4%9B%29) (category, 27 files and 1 subcategory; 1 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: kolonáda Františkovy Lázně plynové lázně}}
+- **Grand Hotel de l'Europe, Bad Gastein (Salzburg)**. The mountain giant: a ten-storey hotel of 1906–1909 designed by the Linz cathedral architect Matthäus Schlager, planned when the new railway arrived, a cream cliff of windows over the valley ([Wikipedia (de): Grand Hotel de l'Europe](https://de.wikipedia.org/wiki/Grand_Hotel_de_l%E2%80%99Europe_(Bad_Gastein))).
+  - Maps: {{MAPS: Grand Hotel de l'Europe, Bad Gastein}}
+  - Commons: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Grand Hotel de l'Europe Bad Gastein 1909}}
+- **Hotel Weimar (Kavkaz), Marienbad (Mariánské Lázně) (West Bohemia, Czechia)**. The decayed one: a palace of 1821 rebuilt as a grand hotel in 1904, the year King Edward VII stayed here; empty since 1994, with fallen plaster, bare brick and trees on the terraces ([Wikipedia (cs): Hotel Kavkaz](https://cs.wikipedia.org/wiki/Hotel_Kavkaz)).
+  - Maps: {{MAPS: Hotel Kavkaz, Mariánské Lázně}}
+  - Commons: [Commons: Kavkaz (Weimar) hotel](https://commons.wikimedia.org/wiki/Category:Kavkaz_%28Weimar%29_hotel) (category, 32 files; 2 dated before 1946, the latest 1907) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Kavkaz Weimar Mariánské Lázně chátrající}}
 
 #### 12. Nano Banana 3 prompt
 
