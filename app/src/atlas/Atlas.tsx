@@ -93,7 +93,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     const { k } = viewOf(r), [mx, my] = middle(clear(true));
     return { k, x: mx - x * k, y: my - y * k };
   };
-  /** After Escape: a quarter of the way back to the whole map, with the same place in the middle. */
+  /** After Escape or the drawer's cross: a quarter of the way back to the whole map, with the same place in the middle. */
   const pulledBack = ({ k: from, x, y }: View): View => {
     const k = from * Math.min(1, overview().k / from) ** 0.25;
     const [ax, ay] = middle(clear(true)), [bx, by] = middle(clear(false));
@@ -289,7 +289,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
       <ScaleBar k={k} />
       {narrow && !region && <RegionStrip index={index} on={on} />}
       {hover && canHover && <Preview hover={hover} index={index} width={stage.current?.clientWidth ?? 800} height={stage.current?.clientHeight ?? 600} />}
-      {region && <Drawer key={region.key} region={region} index={index} active={active} onActive={setActive} onClose={close} tall={tall} onTall={setTall} narrow={narrow} />}
+      {region && <Drawer key={region.key} region={region} index={index} active={active} onActive={setActive} onClose={() => { near.leave(region.key); close(); }} tall={tall} onTall={setTall} narrow={narrow} />}
     </main>
   );
 }
@@ -297,9 +297,10 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
 /** Dims the rest of Europe and outlines what is open. */
 function Focus({ region, map }: { region: Region; map: MapData }) {
   const isos = (region.iso ? [region.iso] : region.isos ?? []).filter((iso) => map.countries[iso]);
+  const [left, top, right, bottom] = map.drawn;
   return (
     <g>
-      <rect class="dim" x={-400} y={-400} width={map.width + 800} height={map.height + 800} />
+      <rect class="dim" x={left} y={top} width={right - left} height={bottom - top} />
       {isos.map((iso) => <use key={iso} href={`#c-${iso}`} class={`country open tint-${map.countries[iso].colour}`} />)}
       <path class="river" d={map.rivers} />
     </g>

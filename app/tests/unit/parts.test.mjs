@@ -5,7 +5,7 @@ import { parseCsv } from '../../scripts/lib/csv.mjs';
 import { kitClass } from '../../scripts/lib/kit.mjs';
 import { swatches } from '../../scripts/lib/palette.mjs';
 import { gazetteer, locate } from '../../scripts/lib/places.mjs';
-import { toHtml } from '../../scripts/lib/text.mjs';
+import { blocks, toHtml } from '../../scripts/lib/text.mjs';
 import { draw, floating, covered } from '../../scripts/lib/draw.mjs';
 import { describe as standIn } from '../../scripts/lib/draw-auto.mjs';
 import { drawMap, project } from '../../scripts/lib/map.mjs';
@@ -32,6 +32,13 @@ test('text becomes safe HTML', () => {
   assert.match(html, /<strong>Bold<\/strong> &lt;script&gt; &amp;/);
   assert.match(html, /href="https:\/\/example\.org\/a_\(b\)"/);
   assert.doesNotMatch(toHtml('[x](javascript:alert(1))'), /href="javascript/);
+});
+
+test('a table reads as a list, with nothing of its lines left', () => {
+  const list = blocks('- **Kit fit.** Good.\n\n| Element | Figure | Where |\n| --- | :--- | --- |\n| Door, *kapı* | 90 cm | Kars ([Study](https://example.org/a)) |\n| Wall | 80 cm | the same |\n\n| Element | Muradiye Han (1914) |\n|---|---|\n| Ceiling | 4.50 m |\nThe end.');
+  assert.deepEqual(list.map((b) => [b.lead, b.text]), [
+    ['Kit fit', 'Good.'], ['Door, kapı', '90 cm, Kars ([Study](https://example.org/a))'], ['Wall', '80 cm, the same'], ['', 'Muradiye Han (1914)'], ['Ceiling', '4.50 m'], ['', 'The end.'],
+  ]);
 });
 
 test('towns are found by name, in the right country', () => {
