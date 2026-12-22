@@ -14,6 +14,7 @@ export function withoutHidden(runs, { countries = HIDDEN, text = TEXT, warn = ()
     const codeOf = (row) => row.code ?? row.id ?? row.style_code ?? row.type_id;
     const examples = run.examples.filter((x) => !about(x.area ?? '') && !about(mapsQuery(x.google_maps_link)));
     const left = new Set(examples.map(codeOf)), had = new Set(run.examples.map(codeOf));
+    const lost = new Set(run.examples.filter((x) => !examples.includes(x)).map(codeOf));
     const gone = new Set(run.entries.filter((row) => countries.includes(row.country_or_group?.trim()) || (had.has(codeOf(row)) && !left.has(codeOf(row)))).map(codeOf));
     const entries = run.entries.filter((row) => !gone.has(codeOf(row))).map((row) => {
       const key = `${run.run}:${codeOf(row)}`;
@@ -21,8 +22,8 @@ export function withoutHidden(runs, { countries = HIDDEN, text = TEXT, warn = ()
       const others = pair.filter((name) => !countries.includes(name));
       const own = others.length < pair.length ? { country_or_group: others[0], shared_pair: '' } : {};
       const names = (row.example_names ?? '').split(' | ').filter((name) => !about(name)).join(' | ');
-      const real = (row.f11_real_examples ?? '').split(/\n(?=- )/).filter((item) => !about(item)).join('\n');
-      const kept = { ...(text[key] ? edited(row, text[key], (words) => warn(`${key}: "${words}" in config/hidden.json is no longer in the research`)) : row), ...own, ...(own.country_or_group ? { example_names: names, f11_real_examples: real } : {}) };
+      const real = (row.f11_real_examples ?? '').split(/\n(?=- )/).filter((item) => !about(item.split('**')[1] ?? '')).join('\n');
+      const kept = { ...(text[key] ? edited(row, text[key], (words) => warn(`${key}: "${words}" in config/hidden.json is no longer in the research`)) : row), ...own, ...(lost.has(codeOf(row)) ? { example_names: names, f11_real_examples: real } : {}) };
       if (own.country_or_group && Object.entries(kept).some(([field, cell]) => !/link/.test(field) && about(cell))) warn(`${key}: its text still speaks of a hidden country; add those words to config/hidden.json`);
       return kept;
     });

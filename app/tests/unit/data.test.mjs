@@ -99,7 +99,8 @@ describe('the built data', () => {
       for (const run of research) for (const row of run.entries) {
         const shown = index.entries.some((e) => e.run === run.run && e.code === (row.code ?? row.id));
         if (row.country_or_group === name) assert.ok(!shown, `${row.code} is still shown`);
-        if (row.shared_pair?.split(' and ').includes(name)) assert.ok(shown, `${row.code} belongs to the neighbour too`);
+        const pair = row.shared_pair?.split(' and ') ?? [];
+        if (pair.includes(name)) assert.equal(shown, pair.some((n) => !countries.includes(n)), `${row.code} stays only with a neighbour that is shown`);
       }
     }
     assert.doesNotMatch(site.log, /hidden\.json/, 'the texts in config/hidden.json fit the research');
