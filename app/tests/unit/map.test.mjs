@@ -32,9 +32,10 @@ describe('the real map', () => {
   let map, landmarks;
   before(() => { const site = build(); map = unfold(site.read('map.json')); landmarks = map.landmarks; });
 
-  test('draws every edge of a country: as a border if a neighbour has it too, else as a shore', () => {
+  test('draws an edge as a shore if one piece of land has it, and never if two have it', () => {
     const edges = new Map();
-    for (const c of Object.values(map.countries)) for (const s of steps(c.d)) edges.set(s, (edges.get(s) ?? 0) + 1);
+    const rings = Object.values(map.countries).flatMap((c) => c.d.split('M').slice(1).map((ring) => `M${ring}`));
+    for (const ring of rings) for (const s of new Set(steps(ring))) edges.set(s, (edges.get(s) ?? 0) + 1);
     const shores = new Set(drawn(map.shores)), foreign = new Set(steps(map.other));
     assert.ok(edges.size > 5000);
     assert.deepEqual([...edges].filter(([s, n]) => (n === 1) !== shores.has(s) && !foreign.has(s)).slice(0, 5), []);
