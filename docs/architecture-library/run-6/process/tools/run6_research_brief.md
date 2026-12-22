@@ -1,6 +1,6 @@
 # Run 6 research brief, round 1: building styles of Italy, Spain and Portugal
 
-You are one of ten researchers in round 1 of Run 6 of a reference library. Read this whole brief before your first search. Your own assignment (area, allowance, code prefix, file name, pairs, leads) is in your prompt.
+You are one of eleven researchers in round 1 of Run 6 of a reference library. Read this whole brief before your first search. Your own assignment (area, allowance, code prefix, file name, pairs, leads) is in your prompt.
 
 ## Who it is for
 
@@ -72,7 +72,7 @@ Write the file as you go, section by section, so the work survives if you run ou
 
 ## Tools and known limits
 
-- Keep to the search and fetch allowance in your prompt. All ten researchers share one budget (about 200 searches a turn; 400 fetches an hour, refilled one every 9 seconds), so going over starves the others. **Fetch one page at a time, never several at once.** If the fetch tool says its budget is exhausted, wait with `sleep 60` in the shell and try again, up to five times; then stop and write down what is missing. WebSearch in "standard" mode; "extended" at most twice.
+- Keep to the search and fetch allowance in your prompt. All eleven researchers share one budget (about 200 searches a turn; 400 fetches an hour, refilled one every 9 seconds), so going over starves the others. **Fetch one page at a time, never several at once.** If the fetch tool says its budget is exhausted, wait with `sleep 60` in the shell and try again, up to five times; then stop and write down what is missing. WebSearch in "standard" mode; "extended" at most twice.
 - Use only WebSearch and WebFetch for research, and the shell only for your notes file. No browser tool, no git command, no change to any file but your own notes file. Do not start further agents.
 - Cannot be opened by the fetch tool: commons.wikimedia.org, Wikipedia "File:" pages, web.archive.org. Italian, Spanish, Catalan and Portuguese Wikipedias may fail by direct URL: try once, then stop. en.wikipedia opens by exact article title.
 - Property listings and renovation guides often state ceiling heights; mark them "single-building evidence". Historic building rules are good for storey and wall heights (the *Ordenanzas* of Barcelona's Eixample and of Madrid, Cerdà's plan, Pombal's rules of 1756–58, the *Regolamento edilizio* of Milan, Turin and Rome, the *Regulamento Geral das Edificações* and Lisbon's *gaioleiro* literature).
