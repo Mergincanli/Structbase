@@ -1,8 +1,8 @@
 # Run 6 style list, final (after round 2, 22 December 2026)
 
-Fixed from the round-1 notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country, at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 5. Musti's own wishes for this run all have a slot: Liberty, Stripped Classicism and Rationalism, the Tuscan, Venetian and Alpine town, Modernisme, Regionalism and Neo-Mudéjar, the Pombaline block and azulejo houses, and the seaside *Kursaal*.
+Fixed from the round-1 notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country (Musti lifted this for Italy alone, see below), at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 5. Musti's own wishes for this run all have a slot: Liberty, Stripped Classicism and Rationalism, the Tuscan, Venetian and Alpine town, Modernisme, Regionalism and Neo-Mudéjar, the Pombaline block and azulejo houses, and the seaside *Kursaal*.
 
-**29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final.
+**First round, 29 entries: Italy 8, Spain 8, Portugal 7, shared 2, spotlights 4.** The codes, names and order below are final. **Later on 22 December 2026 Musti raised Italy to 32 styles**, with 24 new historical types from the Bronze Age to 1900, and 8 to 10 examples for each. IT-9 to IT-15 (ancient Italy) are the first seven, which makes 36 entries.
 
 ## Old codes and final codes
 
@@ -29,6 +29,18 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 | IT-6 | Stripped Classicism (*stile littorio*): Brescia, EUR and others | X | IX-2 | italy_modern_r2 |
 | IT-7 | Brick-and-travertine Rationalism: post offices, stations and new towns | X | IX-3 | italy_modern_r2 |
 | IT-8 | Lombard brick-and-terracotta cotton mill with sawtooth street front | I | IN-IT2 | italy_industry_r2 |
+
+### Italy, second round: ancient (7)
+
+| ID | Style | Cat. | Notes |
+|---|---|---|---|
+| IT-9 | Nuraghe stone tower of Sardinia | V | italy_depth_2 |
+| IT-10 | Etruscan gate, cemetery street and temple base | U | italy_depth_2 |
+| IT-11 | Greek temple of the south | U | italy_depth_2 |
+| IT-12 | Roman temple and forum | U | italy_depth_2 |
+| IT-13 | Roman arena and theatre | U | italy_depth_2 |
+| IT-14 | Roman baths, aqueducts and gates | U | italy_depth_2 |
+| IT-15 | Roman houses and apartment blocks | U | italy_depth_2 |
 
 ## Spain (8)
 

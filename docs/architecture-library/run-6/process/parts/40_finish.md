@@ -1,6 +1,6 @@
 ## Finish: from styles to kits
 
-This chapter turns Run 6's 29 entries into a build plan: which styles stand together in real towns and which pairings look wrong, the ten to build first for Musti's target scene, and for each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
+This chapter turns the 29 entries of Run 6's first round into a build plan: which styles stand together in real towns and which pairings look wrong, the ten to build first for Musti's target scene, and for each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
 
 ### 1. Styles that combine in one believable town
 
