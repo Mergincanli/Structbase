@@ -64,9 +64,9 @@ Edwin Clark of Clark, Stansfield and Clark designed it after the Anderton lift; 
 
 #### 11. Real examples
 
-- **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)).
+- **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)). It is a tall frame of riveted lattice steel, painted pale grey, that carries two water troughs between grey stone walls ([Commons: Canal du Centre - Ascenseur no 3](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_-_Ascenseur_no_3)).
   - Maps: {{MAPS: Ascenseur hydraulique n°3, Strépy-Bracquegnies}}
-  - Commons: [Commons: Category:Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own, 4 subcategories)
+  - Commons: [Commons: Canal du Centre - Ascenseur no 3](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_-_Ascenseur_no_3) (category, 60 files and 1 subcategory; 1 dated before 1946, the latest 1894) · [Commons: Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own and 4 subcategories; none dated before 1946; the whole canal, the new section included) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: ascenseur hydraulique canal du Centre Strépy-Bracquegnies}}
 
 #### 12. Nano Banana 3 prompt
@@ -95,7 +95,7 @@ Edwin Clark of Clark, Stansfield and Clark designed it after the Anderton lift; 
 
 #### 1. Name and local term
 
-French *tuiles plates émaillées* (glazed flat tiles), lead-glazed as *tuile plate plombifère* ([Inventaire Bourgogne-Franche-Comté: Château des Tourelles, IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827)). Style, not building type: a roof treatment that crowns hospitals, cathedrals, châteaux and town houses.
+French *tuiles plates émaillées* (glazed flat tiles), lead-glazed as *tuile plate plombifère* ([Inventaire Bourgogne-Franche-Comté: Château des Tourelles, IA21005827](https://pop.culture.gouv.fr/notice/merimee/IA21005827)). Style, not building type: a roof treatment that crowns hospitals, cathedrals, châteaux and town houses.
 
 #### 2. Regions and period
 
@@ -103,12 +103,12 @@ Glazed roofs passed from 13th-century cathedrals to 14th-century princely houses
 
 #### 3. Building types
 
-- **Prestige buildings.** Saint-Bénigne cathedral in Dijon, the Château de Santenay and the Synodal Palace at Sens ([Beaune tourism](https://beaune-tourism.com/explore/discover-the-hospices-de-beaune/visit-the-hotel-dieu-museum-hospices-de-beaune/the-art-of-glazed-tiles)); late-19th-century Jura bell towers ([Maisons Paysannes de France: la tuile plate](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%203%20La%20tuile%20plate.pdf)).
+- **Prestige buildings.** Saint-Bénigne cathedral in Dijon, the Château de Santenay and the Synodal Palace at Sens ([Beaune tourism](https://beaune-tourism.com/explore/discover-the-hospices-de-beaune/visit-the-hotel-dieu-museum-hospices-de-beaune/the-art-of-glazed-tiles)); late-19th-century Jura bell towers ([Maisons Paysannes de France: la tuile plate](https://web.archive.org/web/20260509193512/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%203%20La%20tuile%20plate.pdf)).
 
 #### 4. Silhouette and roof
 
-- **Steep.** Flat-tile roofs average 45°, from 40 to 60° ([MPF: tuile plate](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%203%20La%20tuile%20plate.pdf)); the Hôtel-Dieu's pitch is not documented.
-- **One slope or all.** Full patterns at Beaune; at Chevigny-en-Valière only the north slope of a hipped roof is glazed ([Inventaire IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827)).
+- **Steep.** Flat-tile roofs average 45°, from 40 to 60° ([MPF: tuile plate](https://web.archive.org/web/20260509193512/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%203%20La%20tuile%20plate.pdf)); the Hôtel-Dieu's pitch is not documented.
+- **One slope or all.** Full patterns at Beaune; at Chevigny-en-Valière only the north slope of a hipped roof is glazed ([Inventaire IA21005827](https://pop.culture.gouv.fr/notice/merimee/IA21005827)).
 
 #### 5. Facade
 
@@ -124,7 +124,7 @@ Glazed roofs passed from 13th-century cathedrals to 14th-century princely houses
 
 #### 7. Typical proportions
 
-- **Tiles.** 32.5 × 19 × 2 cm large, 27 × 15 × 1.5 cm small, a third of each exposed ([MPF](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%203%20La%20tuile%20plate.pdf)); 65–72 tiles and about 80 kg per m² ([SDAP Côte-d'Or](https://www.cote-dor.gouv.fr/contenu/telechargement/5856/71844/file/sdap_couverture.pdf)).
+- **Tiles.** 32.5 × 19 × 2 cm large, 27 × 15 × 1.5 cm small, a third of each exposed ([MPF](https://web.archive.org/web/20260509193512/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%203%20La%20tuile%20plate.pdf)); 65–72 tiles and about 80 kg per m² ([SDAP Côte-d'Or](https://www.cote-dor.gouv.fr/contenu/telechargement/5856/71844/file/sdap_couverture.pdf)).
 
 **Kit fit:** estimate: courses of 9–11 cm; at 45° a roof over two bays rises 400 cm, a plane big enough for the pattern to read.
 
@@ -138,15 +138,15 @@ Glazed roofs passed from 13th-century cathedrals to 14th-century princely houses
 
 #### 10. Architects and builders
 
-The tile works are named above; Louis Brossard remodelled the Château des Tourelles in about 1870–1905 ([Inventaire IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827)).
+The tile works are named above; Louis Brossard remodelled the Château des Tourelles in about 1870–1905 ([Inventaire IA21005827](https://pop.culture.gouv.fr/notice/merimee/IA21005827)).
 
 #### 11. Real examples
 
-- **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
+- **Hôtel-Dieu (Hospices de Beaune), Beaune (Côte-d'Or, Bourgogne-Franche-Comté)**. The patterned roof of red, brown, yellow and green tiles. Two-storey ranges with half-timbered galleries and dormered roofs stand round a stone courtyard ([Wikipedia: Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune)).
   - Maps: {{MAPS: Hôtel-Dieu, Hospices de Beaune, Beaune}}
   - Commons: [Commons: Category:Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel-Dieu_de_Beaune) (category, 19 files, 6 subcategories; 1 dated before 1946, the latest 1909; parent categories include Built in France in 1457) · [Commons: Historical images of Hôtel-Dieu de Beaune](https://commons.wikimedia.org/wiki/Category:Historical_images_of_H%C3%B4tel-Dieu_de_Beaune) (subcategory, 41 files, old views by its title)
   - Images: {{IMAGES: toits vernissés Hôtel-Dieu Beaune}}
-- **Château des Tourelles, 2 rue Mercey, Chevigny-en-Valière (Côte-d'Or, Bourgogne-Franche-Comté)**. A small château with one glazed slope; when its tiles were laid is not stated ([Inventaire IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827)).
+- **Château des Tourelles, 2 rue Mercey, Chevigny-en-Valière (Côte-d'Or, Bourgogne-Franche-Comté)**. A winegrower's farm, restored in 1766 and later a small château, under a hipped roof of flat tiles that are glazed on the north slope; when they were laid is not stated ([Inventaire IA21005827](https://pop.culture.gouv.fr/notice/merimee/IA21005827)).
   - Maps: {{MAPS: 2 rue Mercey, Chevigny-en-Valière}}
   - Commons: [Commons: Chevigny-en-Valière](https://commons.wikimedia.org/wiki/Category:Chevigny-en-Vali%C3%A8re) (category, 2 files and 2 subcategories; none dated before 1946) (the village, not the château; pick photographs from before 1945)
   - Images: {{IMAGES: Château des Tourelles Chevigny-en-Valière}}
@@ -160,8 +160,8 @@ The tile works are named above; Louis Brossard remodelled the Château des Toure
 - [Wikipedia (en): Hospices de Beaune](https://en.wikipedia.org/wiki/Hospices_de_Beaune): colours, patterns, dormers, gallery, well, 1902–07 replicas.
 - [Beaune tourism: the art of glazed tiles](https://beaune-tourism.com/explore/discover-the-hospices-de-beaune/visit-the-hotel-dieu-museum-hospices-de-beaune/the-art-of-glazed-tiles): history, tile works, named buildings.
 - [Préfecture de la Côte-d'Or: SDAP, couvertures](https://www.cote-dor.gouv.fr/contenu/telechargement/5856/71844/file/sdap_couverture.pdf): tile counts, weight, plain-tile colours, shingles.
-- [Maisons Paysannes de France: la tuile plate](https://maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N°%203%20La%20tuile%20plate.pdf): pitch, tile sizes, exposed course, Jura towers.
-- [Inventaire Bourgogne-Franche-Comté: IA21005827](https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IA21005827): terms, one glazed slope, Brossard.
+- [Maisons Paysannes de France: la tuile plate](https://web.archive.org/web/20260509193512/https://www.maisons-paysannes-loiret.org/attachments/article/39/Toitures%20N%C2%B0%203%20La%20tuile%20plate.pdf): pitch, tile sizes, exposed course, Jura towers.
+- [Inventaire Bourgogne-Franche-Comté: IA21005827](https://pop.culture.gouv.fr/notice/merimee/IA21005827): terms, one glazed slope, Brossard.
 
 #### 14. Confidence
 
@@ -222,11 +222,11 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 #### 11. Real examples
 
-- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991 ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
+- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991. It is a reinforced-concrete frame in Art Deco form ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)). It is pale cream, with a row of giant half-round columns between dark windows, a flat roof and a tall, square, ribbed tower ([Commons: Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne)). Measured size: 23.5 × 85 m on plan, roof top at about 25 m ([BD TOPO](https://www.data.gouv.fr/datasets/bd-topo-r), [LiDAR HD](https://www.ign.fr/institut/programme-lidar-hd-vers-une-nouvelle-cartographie-3d-du-territoire)).
   - Maps: {{MAPS: Hôtel de ville de Villeurbanne}}
   - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: {{IMAGES: Art Deco hôtel de ville Villeurbanne}}
-- **Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. The stepped blocks stand along the avenue in an alternating layout, "implantation alternée" ([Grand Lyon 2019](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2019/20190712_gratte-ciel-centre-ville.pdf)).
+- **Gratte-Ciel, avenue Henri-Barbusse, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. The stepped blocks stand along the avenue in an alternating layout, "implantation alternée" ([Grand Lyon 2019](https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2019/20190712_gratte-ciel-centre-ville.pdf)). The tower steps back in blocks towards the top like an American skyscraper, pale and smooth, with a full-height glazed stair in the middle ([Commons: Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29)).
   - Maps: {{MAPS: Avenue Henri-Barbusse, Villeurbanne}}
   - Commons: [Commons: Category:Gratte-ciel (Villeurbanne)](https://commons.wikimedia.org/wiki/Category:Gratte-ciel_%28Villeurbanne%29) (category, 44 files, 7 subcategories; 8 dated before 1946, the latest 1934)
   - Images: {{IMAGES: Gratte-Ciel Villeurbanne 1934}}
@@ -303,11 +303,11 @@ P.V. Jensen-Klint, completed by Kaare Klint ([Wikipedia](https://en.wikipedia.or
 
 #### 11. Real examples
 
-- **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)).
+- **Grundtvig's Church, På Bjerget 14B, Copenhagen NV (Capital Region of Denmark)**. The church and its 49 m west front ([DAC](https://dac.dk/en/magazine/places/grundtvigs-church-nordic-church-in-a-class-of-its-own-89); [lex.dk](https://lex.dk/Grundtvigskirken)). The lower half of the tower is plain yellow brick, the upper half one rippling surface, like the front of a church organ ([en.wikipedia: Grundtvig's Church](https://en.wikipedia.org/wiki/Grundtvig's_Church)); the west front steps down from the middle, and the side chapels have crow-stepped gables with tall blind niches ([lex.dk](https://lex.dk/Grundtvigskirken)).
   - Maps: {{MAPS: Grundtvigs Kirke, På Bjerget 14B, København}}
   - Commons: [Commons: Category:Grundtvigs Kirke](https://commons.wikimedia.org/wiki/Category:Grundtvigs_Kirke) (category, 60 files, 1 subcategory; 1 dated before 1946, the latest 1926)
   - Images: {{IMAGES: Grundtvigs Kirke Bispebjerg}}
-- **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
+- **På Bjerget round Bispebjerg Torv, Copenhagen NV (Capital Region of Denmark)**. The housing frames the square and the road to the west front. Yellow brick and red-tiled roofs run through the housing around the church, with green front gardens and sight lines towards the church ([Copenhagen municipal plan](https://kp24.kk.dk/sites/default/files/2024-06/4.6%20P%C3%A5%20Bjerget%20og%20Bispeparken.pdf)).
   - Maps: {{MAPS: Bispebjerg Torv, København}}
   - Commons: [Commons: Category:På Bjerget (Bispebjerg)](https://commons.wikimedia.org/wiki/Category:P%C3%A5_Bjerget_%28Bispebjerg%29) (category, 29 files, 1 subcategory; none dated before 1946; parent categories not checked)
   - Images: {{IMAGES: På Bjerget Bispebjerg trappegavl}}

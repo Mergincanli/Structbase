@@ -66,11 +66,11 @@ Max Berg (architect); Günther Trauer and Heinrich Müller-Breslau (structure); 
 
 #### 11. Real examples
 
-- **Centennial Hall, Wrocław (Lower Silesia)**. The hall, a World Heritage site ([UNESCO](https://whc.unesco.org/en/list/1165)).
+- **Centennial Hall, Wrocław (Lower Silesia)**. The hall, a World Heritage site. Four rounded arms open off one huge round space under a ribbed concrete dome with a lantern ([UNESCO](https://whc.unesco.org/en/list/1165)).
   - Maps: {{MAPS: Hala Stulecia, Wrocław}}
   - Commons: [Commons: Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Centennial_Hall_%28Wroc%C5%82aw%29) (category, 22 files; 2 dated before 1946, the latest 1918) · [Commons: Historical images of Centennial Hall (Wrocław)](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Centennial_Hall_%28Wroc%C5%82aw%29) (subcategory, 22 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Jahrhunderthalle Breslau 1913}}
-- **Four Domes Pavilion and pergola, Wrocław (Lower Silesia)**. Poelzig's work of 1912; no dimensions documented online ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1165.pdf)).
+- **Four Domes Pavilion and pergola, Wrocław (Lower Silesia)**. Poelzig's work of 1912 ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1165.pdf)). The pavilion is a single-storey building without a basement ([en.wikipedia: Four Domes Pavilion](https://en.wikipedia.org/wiki/Four_Domes_Pavilion)), and the concrete pergola curves round an artificial pond ([ICOMOS](https://whc.unesco.org/archive/advisory_body_evaluation/1165.pdf)). The pergola is 640 m long, with 750 pillars under a lattice grown with vines ([pl.wikipedia: Pergola we Wrocławiu](https://pl.wikipedia.org/wiki/Pergola_we_Wroc%C5%82awiu)).
   - Maps: {{MAPS: Four Domes Pavilion, Wrocław}}
   - Commons: [Commons: Four Domes Pavilion, Wrocław](https://commons.wikimedia.org/wiki/Category:Four_Domes_Pavilion,_Wroc%C5%82aw) (category, 105 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Vierkuppel-Pavillon Pergola Jahrhunderthalle Breslau}}
@@ -148,11 +148,11 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 
 #### 11. Real examples
 
-- **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)).
+- **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)). Masonry fronts and four tower-like pylons at the corners of the middle section complete a steel frame filled with glass ([cs.wikipedia: Průmyslový palác](https://cs.wikipedia.org/wiki/Pr%C5%AFmyslov%C3%BD_pal%C3%A1c)). Measured size: fits a rectangle of 75 × 145 m ([OpenStreetMap](https://www.openstreetmap.org/way/9113424)).
   - Maps: {{MAPS: Průmyslový palác, Výstaviště, Praha}}
   - Commons: [Commons: Průmyslový palác](https://commons.wikimedia.org/wiki/Category:Pr%C5%AFmyslov%C3%BD_pal%C3%A1c) (category, 84 files; 4 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: {{IMAGES: Průmyslový palác 1891 Praha}}
-- **Křižík's light fountain, Výstaviště, Prague (Bohemia)**. Of 1891, rebuilt in the 1920s ([en.wikipedia: Výstaviště Praha](https://en.wikipedia.org/wiki/V%C3%BDstavi%C5%A1t%C4%9B_Praha)).
+- **Křižík's light fountain, Výstaviště, Prague (Bohemia)**. Of 1891, rebuilt in the 1920s ([en.wikipedia: Výstaviště Praha](https://en.wikipedia.org/wiki/V%C3%BDstavi%C5%A1t%C4%9B_Praha)). Thick glass panes form the floors of its basins, with arc lamps and reflectors underneath ([cs.wikipedia: Křižíkova světelná fontána](https://cs.wikipedia.org/wiki/K%C5%99i%C5%BE%C3%ADkova_sv%C4%9Bteln%C3%A1_font%C3%A1na)).
   - Maps: {{MAPS: Křižík fountain, Výstaviště, Praha}}
   - Commons: [Commons: Křižíkova fontána](https://commons.wikimedia.org/wiki/Category:K%C5%99i%C5%BE%C3%ADkova_font%C3%A1na) (category, 27 files; 2 dated before 1946, the latest 1891) (pick photographs from before 1945)
   - Images: {{IMAGES: Křižík fountain Výstaviště Praha 1930s}}
@@ -186,7 +186,7 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 #### 2. Regions and period
 
 - **Riga, 1924–30.** Decided on 18 December 1922 ([centraltirgus.lv: history](https://centraltirgus.lv/en/about-the-market/history/)); built from June 1924 to autumn 1930 with a halt in 1926–28, and opened on 10 or 2 November 1930 by two accounts ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
-- **Neighbours.** The Spīķeri brick warehouses stand "just behind" ([LiveRiga: Spīķeri](https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)), a cousin of Run 2's DE-7.
+- **Neighbours.** The Spīķeri brick warehouses stand "just behind" ([LiveRiga: Spīķeri](https://web.archive.org/web/20260808101906/https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)), a cousin of Run 2's DE-7.
 
 #### 3. Building types
 
@@ -232,11 +232,11 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 
 #### 11. Real examples
 
-- **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998 ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
+- **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998. They reuse the frames of German Zeppelin hangars, dressed in Neoclassical and Art Deco fronts ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)). The halls have pale yellowish walls and tall arched ends, mostly glass, under grey rounded roofs, four in a row and one lying across ([Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga)).
   - Maps: {{MAPS: Rīgas Centrāltirgus, Rīga}}
   - Commons: [Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga) (category, 22 files; 1 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: {{IMAGES: Rīgas Centrāltirgus 1930s paviljoni}}
-- **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)).
+- **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)). The pavilions in this street are pale yellow-grey plaster with one huge arched window in the end wall, a stepped cornice and a ribbed grey roof ([Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela)).
   - Maps: {{MAPS: Centrāltirgus iela 3, Rīga}}
   - Commons: [Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela) (category, 25 files; none dated before 1946) (for the street, not the pavilion; pick photographs from before 1945)
   - Images: {{IMAGES: Centrāltirgus piena paviljons}}
@@ -253,7 +253,7 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 - [LV portāls: Vegetable pavilion roof, 2024](https://lvportals.lv/dienaskartiba/362673-pabeigta-rigas-centraltirgus-saknu-paviljona-jumta-seguma-nomaina-2024): sheet-metal re-covering (the roof conflict).
 - [LV portāls: milk pavilion roof, 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025): pavilion term, address, monument status, 2025 work.
 - [Atlas Obscura: Zeppelin hangars turned markets](https://atlasobscura.com/places/zeppelin-hangers-turned-markets): wartime shutdown.
-- [LiveRiga: the Spīķeri quarter](https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade): warehouses behind the market.
+- [LiveRiga: the Spīķeri quarter](https://web.archive.org/web/20260808101906/https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade): warehouses behind the market.
 - [neighborhood.lv: Riga's kiosks](https://neighborhood.lv/?p=35629): interwar kiosks.
 
 #### 14. Confidence
@@ -272,7 +272,7 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 #### 2. Regions and period
 
 - **Both sides of the border.** A Polish Lemko strip about 140 km long and the Slovak villages next to it ([Brykowski](https://lemko.org/lih/rbrykowski.html)); World Heritage churches in both countries ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [Góry bez granic: Bodružal](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)).
-- **Dates.** Powroźnik 1600, reshaped in 1813 ([digitalunesco.pl: Powroźnik](https://digitalunesco.pl/?p=39832)); Owczary 1653 ([Ochrona Zabytków 1967](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1967-tom-20-numer-3-78/ochrona_zabytkow-r1967-t20-n3_78-s59-66.pdf)); Bodružal 1658 ([en.wikipedia: Bodružal church](https://en.wikipedia.org/wiki/Church_of_Saint-Nicolas_of_Bodru%C5%BEal)); Kwiatoń 17th century, its tower 1743 ([en.wikipedia: Kwiatoń church](https://en.wikipedia.org/wiki/St._Paraskevi_Church,_Kwiato%C5%84)); Ladomirová 1742 ([en.wikipedia: Ladomirová church](https://en.wikipedia.org/wiki/Church_of_Saint_Michael_the_Archangel_of_Ladomirov%C3%A1)). A relayed reading of Brykowski puts the type's oldest churches in the late 18th century ([Brykowski](https://lemko.org/lih/rbrykowski.html)), which these dates contradict.
+- **Dates.** Powroźnik 1600, reshaped in 1813 ([digitalunesco.pl: Powroźnik](https://digitalunesco.pl/?p=39832)); Owczary 1653 ([Ochrona Zabytków 1967](https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1967-tom-20-numer-3-78/ochrona_zabytkow-r1967-t20-n3_78-s59-66.pdf)); Bodružal 1658 ([en.wikipedia: Bodružal church](https://en.wikipedia.org/wiki/Church_of_Saint-Nicolas_of_Bodru%C5%BEal)); Kwiatoń 17th century, its tower 1743 ([en.wikipedia: Kwiatoń church](https://en.wikipedia.org/wiki/St._Paraskevi_Church,_Kwiato%C5%84)); Ladomirová 1742 ([en.wikipedia: Ladomirová church](https://en.wikipedia.org/wiki/Church_of_Saint_Michael_the_Archangel_of_Ladomirov%C3%A1)). A summary of Brykowski puts the type's oldest churches in the late 18th century ([Brykowski](https://lemko.org/lih/rbrykowski.html)), which these dates contradict.
 - **In 1940.** Inference: still parish churches, since the Lemkos were resettled only up to 1947 ([Brykowski](https://lemko.org/lih/rbrykowski.html)) and Kwiatoń became Latin-rite after that ([en.wikipedia: Kwiatoń church](https://en.wikipedia.org/wiki/St._Paraskevi_Church,_Kwiato%C5%84)).
 
 #### 3. Building types
@@ -319,15 +319,15 @@ Village carpenters, unnamed in every source opened; Ryszard Brykowski defined th
 
 #### 11. Real examples
 
-- **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)).
+- **Church of St Paraskeva, Kwiatoń (Lesser Poland)**. World Heritage and measured ([UNESCO 1424](https://whc.unesco.org/en/list/1424); [digitalunesco.pl: Kwiatoń](https://digitalunesco.pl/?p=39834)). It is a log-built church in three parts lying west to east ([pl.wikipedia: Cerkiew św. Paraskiewy w Kwiatoniu (prawosławna)](https://pl.wikipedia.org/wiki/Cerkiew_%C5%9Bw._Paraskiewy_w_Kwiatoniu_%28prawos%C5%82awna%29)), with wooden shingles on roofs and walls ([UNESCO 1424](https://whc.unesco.org/en/list/1424)).
   - Maps: {{MAPS: St Paraskeva church, Kwiatoń}}
   - Commons: [Commons: Saint Paraskevi Orthodox church in Kwiatoń](https://commons.wikimedia.org/wiki/Category:Saint_Paraskevi_Orthodox_church_in_Kwiato%C5%84) (category, 4 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: cerkiew Kwiatoń}}
-- **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)).
+- **Church of St Nicholas, Bodružal (Šariš)**. The "prototype" of the type, with bell tower, cemetery and fence ([Góry bez granic](https://gorybezgranic.pttk.pl/en/514-gory-bez-granic-bodrual-unesco)). Its shingle roof has three small towers, each with an onion dome and a wrought-iron cross, and the gate in the wooden fence has an onion dome of its own ([en.wikipedia: Church of Saint-Nicolas of Bodružal](https://en.wikipedia.org/wiki/Church_of_Saint-Nicolas_of_Bodru%C5%BEal)).
   - Maps: {{MAPS: St Nicholas church, Bodružal}}
   - Commons: [Commons: Temple of St Nicholas, Bodružal](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Nicholas,_Bodru%C5%BEal) (category, 59 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: {{IMAGES: Bodružal drevený chrám}}
-- **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
+- **Church of St Michael the Archangel, Ladomirová (Šariš)**. With a plank bell tower and shingled palisade. Shingled domes with metal crosses sit over the separate parts of the church, and one tall tower dominates them ([Region Šariš](https://www.regionsaris.sk/en/nabozensky-turizmus/dreveny-chram-sv-michala-archanjela-unesco-ladomirova/)).
   - Maps: {{MAPS: St Michael the Archangel church, Ladomirová}}
   - Commons: [Commons: Temple of St Michael, Ladomirová](https://commons.wikimedia.org/wiki/Category:Temple_of_St_Michael,_Ladomirov%C3%A1) (category, 32 files; 2 dated before 1946, the latest 1929) (pick photographs from before 1945)
   - Images: {{IMAGES: Ladomirová drevený chrám}}
