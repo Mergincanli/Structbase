@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test';
-import { expect, index, regions, settled, test } from './helpers';
+import { alive, expect, index, regions, settled, test } from './helpers';
 
 test('a country opens by its shape, shows its styles and closes again', async ({ page }) => {
   await page.goto('');
@@ -36,7 +36,7 @@ test('Escape and the cross go back to the map and pull out only a little', async
   for (const [path, way] of [['region/netherlands/', 'cross'], ['region/r1-sp-1/', 'Escape'], ['entry/r1-nl-1/', 'Escape']]) {
     const region = path.startsWith('region');
     await page.goto(path);
-    if (region) await settled(page); else await expect(page.locator('h1')).toBeVisible();
+    if (region) await settled(page); else await alive(page);
     const close = region ? await atRest(page) : Infinity;
     if (way === 'cross') await page.locator('.drawer .close').click(); else await page.keyboard.press('Escape');
     await expect(page, path).toHaveURL(/\/Structbase\/$/);

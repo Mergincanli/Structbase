@@ -41,6 +41,11 @@ export { expect };
 /** Switches the AI prompts on, as the secret options do. */
 export const withPrompts = (page: Page) => page.addInitScript(() => localStorage.setItem('structbase:ai-prompts', 'true'));
 
+/** The page is alive: before that it is the pre-rendered one, which looks the same and does not hear any key. */
+export const alive = async (page: Page) => {
+  await page.locator('.secret').waitFor({ state: 'attached' });
+  await page.evaluate(() => new Promise((done) => { requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(done))); }));
+};
 export const settled = (page: Page) => expect(page.locator('.stage.ready')).toBeVisible();
 /** No page may be wider than its window. */
 export const fits = async (page: Page, path: string) => expect(await page.evaluate(() => document.documentElement.scrollWidth), path || 'atlas').toBeLessThanOrEqual(page.viewportSize()!.width);

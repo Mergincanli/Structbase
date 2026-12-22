@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test';
-import { expect, settled, test } from './helpers';
+import { alive, expect, settled, test } from './helpers';
 
 // The front page opens with a paper map that rolls out (src/opening/). The test computers have no graphics card, so these tests
 // lift the rule that the opening needs one, count what it draws instead of drawing it, and stop the clock that limits the loading.
@@ -65,10 +65,13 @@ test('it stays away without a graphics card', async ({ page }) => {
 });
 
 test('it stays away when its code does not arrive', async ({ page }) => {
+  let visits = 0;
+  page.on('framenavigated', () => { visits++; });
   await page.route(/assets\/play-/, (r) => r.abort());
   await page.goto('');
   await over(page);
   await settled(page);
+  expect(visits, 'the page does not load again for it').toBe(1);
 });
 
 test('it plays on the front page only, and never for visitors who asked for less movement or switched it off', async ({ page }) => {
@@ -85,6 +88,7 @@ test('it plays on the front page only, and never for visitors who asked for less
 
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto('catalog/');
+  await alive(page);
   await page.keyboard.press(']');
   await page.getByRole('dialog', { name: 'Secret options' }).getByText('Opening', { exact: true }).click();
   await page.goto('');
