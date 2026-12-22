@@ -125,6 +125,15 @@ Use real names with their accents.
 
 - **The map.** The app pins each example by the town at the end of its name, so end every example name and every MAPS placeholder with the plain town name (`Rusakov Club, Moscow`), and the MAPS placeholder with the country too (`{{MAPS: Rusakov Club, Moscow, Russia}}`). No brackets inside a MAPS placeholder, and no brackets inside the bold example name. Use the common English town name (Moscow, Saint Petersburg, Kyiv, Bucharest, Belgrade, Sofia) in the example name and the MAPS placeholder, and today's country in its plain English name: Russia, Ukraine, Romania, Bulgaria, Serbia (never "USSR").
 
+## Errors a fact check found in Run 6 (do not repeat them)
+
+- A caution in the notes ("one source", "not clear whether the cornice is included", "one house only", "Inference") was dropped, so an estimate read like a measurement.
+- A figure was tied to the wrong building or town, or to a page the notes do not credit with it. Copy the citation from the same line of the notes as the fact.
+- Clear room height was used as floor to floor height. Say which it is.
+- Two different walls, wings or towers were merged into one; "the tallest", "the first" or "most" was read into a sentence that does not say it.
+- Field 12 contradicted fields 4 to 7 (storey count, order of balconies, wall material), or mixed details of several towns in one named street. Keep field 12 to one real place, and to details your own fields source for that place or for the type as a whole.
+- "Kit fit" sums were wrong. Recompute each one.
+
 ## Before you finish
 
 Run `python3 /home/claude/run7/docs/architecture-library/run-7/process/tools/check_links.py <your chapter file>` and fix every line it reports. It must report "0 not in any opened log" and "0 Google links in the wrong form". A rejected URL was not opened: remove it, and either find the claim's real opened source in the notes or move the claim to "Not documented online". Do not change scripts or notes, run no git command, use no web tool, start no other agent. Then check that every entry has the `**Category:**` and `**At a glance:**` lines and all 14 field headings in order, the `**Palette:**`, `**Street furniture:**` and `**Kit fit:**` lines, and a field 12 that ends with the style sentence word for word.

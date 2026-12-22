@@ -1,4 +1,4 @@
-# Run 7 style list (fixed after round 1, 22 December 2026; "provisional" entries wait for round 2)
+# Run 7 style list (final, after round 2 and the gap pass, 22 December 2026)
 
 Fixed from the round-1 notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country, at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 6. Musti's own wishes for this run all have a slot: Constructivism (RU-1, RU-2, UA-1, RUUA-2), early monumental halls (RUUA-1, SP-1), imperial red-brick factories (RU-3) and water towers (RUUA-3), Bucharest's "Little Paris" (RO-2), its Art Deco (RO-1) and Neo-Brâncovenesc (RO-3), and the *chardak* towns (BG-1, BG-3, BG-4, BGRS-1).
 
@@ -15,7 +15,7 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | ID | Style | Cat. | From | R2 |
 |---|---|---|---|---|
 | RU-1 | Constructivist workers' club and palace of culture | X | RS-1 | soviet_civic_r2 |
-| RU-2 | Constructivist garage, works hall and power station | I | RS-4 | soviet_civic_r2 |
+| RU-2 | Constructivist garage, ring bakery and power station | I | RS-4 | soviet_civic_r2 |
 | RU-3 | Imperial red-brick mill town with corridor barracks | I | IE-1, IE-S1 | industry_r2 |
 | RU-4 | Saint Petersburg income-house street wall with courtyard wells, with Northern Modern and the neoclassical income palace as late variants | U | RI-1, RI-2, RI-6 | russia_imperial_r2 |
 | RU-5 | Russian Revival and Neo-Russian in patterned brick, stone and majolica | X | RI-4 | russia_imperial_r2 |
@@ -27,9 +27,9 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 
 | ID | Style | Cat. | From | R2 |
 |---|---|---|---|---|
-| UA-1 | Kharkiv Constructivism | X | UM-1 | soviet_housing_r2 |
+| UA-1 | Ukrainian Constructivism: Kharkiv, with Odesa and Kyiv | X | UM-1 | soviet_housing_r2 |
 | UA-2 | Ukrainian Architectural Modern (Poltava, Kharkiv, Lokhvytsia) | X | UM-2 | ukraine_r2 |
-| UA-3 | Kyiv yellow-brick income house, with the brick-Gothic corner and Kyiv Modern as variants | U | UH-1, UM-3 | ukraine_r2 |
+| UA-3 | Kyiv brick income house, yellow or painted red, with the brick-Gothic corner and Kyiv Modern as variants | U | UH-1, UM-3 | ukraine_r2 |
 | UA-4 | Odesa shell-limestone courtyard house | U | UH-2 | ukraine_r2 |
 | UA-5 | Hutsul Secession of Lviv | X | UH-3 | ukraine_west_r2 |
 | UA-6 | Whitewashed thatched house (*khata*, *mazanka*) | V | UH-5 | ukraine_west_r2 |
@@ -48,7 +48,7 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | RO-7 | Saligny's harbour silo-warehouse | I | IE-3 | industry_r2 |
 | RO-8 | Interwar brick-pier works of the Malaxa type | I | IE-4 | industry_r2 |
 
-## Bulgaria (6)
+## Bulgaria (5)
 
 | ID | Style | Cat. | From | R2 |
 |---|---|---|---|---|
@@ -57,7 +57,6 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | BG-3 | Balkan Mountain timber house with open gallery (*chardak*) | V | BG-3 | bulgaria_r2 |
 | BG-4 | Rhodope stone house | V | BG-4 | bulgaria_r2 |
 | BG-5 | Black Sea boarded house on a stone ground floor | V | BG-5 | bulgaria_r2 |
-| BG-6 | Tobacco warehouse street, Plovdiv (provisional: needs sizes and a second town) | I | BG-A2, IE-5 | industry_r2 |
 
 ## Serbia (3)
 
@@ -74,7 +73,7 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | RUUA-1 | Early monumental state building and civic palace, 1932–41 | X | RS-2, RS-5, UM-4 | soviet_civic_r2 |
 | RUUA-2 | Constructivist workers' estate with factory kitchen (*sotsgorod*, *sotsmisto*) | X | RS-3, UM-5 | soviet_housing_r2 |
 | RUUA-3 | Imperial brick water tower with a wide head | I | IE-2 | industry_r2 |
-| ROUA-1 | Maramureș timber village with needle-spired log church, on both banks of the Tisa (provisional: needs examples in Ukraine's Khust district) | V | ROT-3, UH-7 | ukraine_west_r2 |
+| ROUA-1 | Maramureș needle-spired log church, on both banks of the Tisa (the log houses and roofed gates around it are sourced for the Romanian side only) | V | ROT-3, UH-7 | ukraine_west_r2 |
 | PLUA-1 | Boyko and Halych three-domed timber church (against SP-4 of Run 3) | V | UH-6 | ukraine_west_r2 |
 | BGRS-1 | Jettied Balkan town house (*chardak*, *doksat*) | V | BGRS-1 in both files | bulgaria_r2 |
 
@@ -87,10 +86,21 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | SP-3 | Dnipro hydroelectric station, Zaporizhzhia | UM-6 | soviet_housing_r2 |
 | SP-4 | Many-domed and tented log church of the Russian north (Kizhi) | RT-S1 | russia_provincial_r2 |
 
+## What round 2 and the gap pass settled
+
+- **RU-1:** the club at Povarskaya 33, Moscow, has measured room heights (2.9 to 4.3 m), so the 350 cm storey can stay for ordinary rooms (`gap_soviet.md`).
+- **RU-2:** the garage at Novo-Ryazanskaya, Moscow (35 m clear span), is a full example (`gap_soviet.md`).
+- **RU-5:** Yaroslavl station in Moscow belongs here, not in RU-6 (`russia_imperial_r2.md`).
+- **UA-3:** use Zhylianska 96, Kyiv, the only measured house, in place of Liuteranska 15 (`gap_ukraine.md`). Kyiv only; no second town was proven.
+- **RO-8:** one works only (Malaxa, Bucharest); say so in the entry.
+- **SP-3:** describe the station as it stood from 1932 to 1941; today's powerhouse is an altered rebuild of 1944 to 1950. The dam's 13 m openings and 3.25 m piers are the best module of the run (`gap_soviet.md`).
+- **Rebuilt, never an example:** Balabanov House, Plovdiv (rebuilt 1976 to 1979); House with the Monkey, Veliko Tarnovo; Troitsky house, Nizhny Novgorod; Nevsky 68, Saint Petersburg; Rostov's House of Soviets.
+- **Whole run:** no source shows a sawtooth hall that stood in the 1930s, and no green copper mansard is dated to the 1930s. Say so; do not hint otherwise.
+
 ## Considered and not given a slot
 
 **Russia.** Moscow Empire mansion (RI-5; could be swapped in for RU-8); northern house-and-yard under one roof (RT-4; near NO-5 and SE-7; could be swapped in); Pskov merchant chambers (RT-5); Moscow–Volga canal river station (RS-5, folded into RUUA-1); House with Towers (RI-7); Upper Trading Rows, GUM (RI-8).
 **Ukraine.** Chernivtsi Metropolitans' Residence (UH-SP1); Hutsul cross-plan church and *grazhda* (UH-7); Uzhhorod's Malyi Galagov; Lviv's Rynok Square (near PL-1); Kamianets-Podilskyi; sugar works and headframes (searched, nothing usable).
-**Romania.** Secession palace block of Oradea and Timișoara (ROT-5; near HU-3 and AT-2; could be swapped in); Banat planned village (ROT-4, RORS-1); painted churches of Bukovina; Constanța Casino (ROS-7; near Run 6's SP-2); Palace of Culture in Iași (ROS-8); sub-Carpathian porch house (ROS-6); "Moorish" villa (ROS-9); interwar classicism (near PL-7, DE-6, IT-6).
-**Bulgaria.** Sofia's stone classicism of the 1930s (BG-6 in round 1; near PL-7 and DE-6); cooperative apartment house (BG-A1); Ruse and Varna (not researched).
+**Romania.** Secession palace block of Oradea and Timișoara (ROT-5; round 2 settled it, `saxon_r2.md`: too near HU-3 and AT-1); Banat planned village (ROT-4, RORS-1); painted churches of Bukovina; Constanța Casino (ROS-7; near Run 6's SP-2); Palace of Culture in Iași (ROS-8); sub-Carpathian porch house (ROS-6); "Moorish" villa (ROS-9); interwar classicism (near PL-7, DE-6, IT-6).
+**Bulgaria.** Tobacco warehouse street of Plovdiv (BG-6 until the gap pass, `industry_r2.md` and `gap_balkans.md`: dropped because no source describes a front, and no second town was found); Sofia's stone classicism of the 1930s (BG-6 in round 1; near PL-7 and DE-6); cooperative apartment house (BG-A1); Ruse and Varna (not researched).
 **Serbia.** Belgrade tile-faced Secession and Hotel Moskva (SR-4; near AT-2 and HU-3); Banat village (RORS-1); power station *Snaga i Svetlost* (IE-S2); Šumadija porch house (not researched); Vojvodina's Secession (covered by HU-3).
