@@ -119,3 +119,6 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 
 ## Pass 17, the war years (22 December 2026)
 - 46 texts have a sentence on 1939 to 1946, and 27 examples link chosen photographs of those years. No example was added or removed and no link was taken away. Details in `notes/depth_pass_17.md`; scripts in `research/depth-pass-17/` of the project files.
+
+## Pass 18, plain wording (22 December 2026)
+- 14 example texts reworded; no example, picture or source link was added or removed. Details in `notes/depth_pass_18.md`; scripts in `research/depth-pass-18/` of the project files.

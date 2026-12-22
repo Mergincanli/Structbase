@@ -75,7 +75,7 @@ Carl Petersen, Faaborg Museum's architect, is "the most famous architect of neoc
 
 ## 11. Real examples
 
-- **Hornbækhus, Borups Allé 10, Copenhagen (Capital Region)**. Kay Fisker's block of 1922–23 between Borups Allé, Åboulevard, Hornbækgade and Skotterupgade, listed in 1983 ([Wikipedia: Hornbækhus](https://en.wikipedia.org/wiki/Hornb%C3%A6khus)); Borups Allé 10 is one doorway, and the listing suggests original fabric (Inference). It is brown-red brick with grey blocks up the corners, five storeys of identical white windows and a red tiled roof, round one very large garden court ([Commons: Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus)).
+- **Hornbækhus, Borups Allé 10, Copenhagen (Capital Region)**. Kay Fisker's block of 1922–23 between Borups Allé, Åboulevard, Hornbækgade and Skotterupgade, listed in 1983 ([Wikipedia: Hornbækhus](https://en.wikipedia.org/wiki/Hornb%C3%A6khus)); Borups Allé 10 is one of its doorways, and the listing suggests that the building is original. It is brown-red brick with grey blocks up the corners, five storeys of identical white windows and a red tiled roof, round one very large garden court ([Commons: Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus)).
   - Maps: [Google Maps: Hornbækhus, Borups Allé 10, Copenhagen](https://www.google.com/maps/search/?api=1&query=Hornb%C3%A6khus,+Borups+All%C3%A9+10,+Copenhagen)
   - Commons: [Commons: Category:Hornbækhus](https://commons.wikimedia.org/wiki/Category:Hornb%C3%A6khus) (category, 8 files; none dated before 1946)
   - Images: [Google Images: Nordic Classicism Hornbækhus Copenhagen](https://www.google.com/search?tbm=isch&q=Nordic+Classicism+Hornb%C3%A6khus+Copenhagen)

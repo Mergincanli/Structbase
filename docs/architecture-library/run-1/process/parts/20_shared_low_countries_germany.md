@@ -209,7 +209,7 @@ Low German hall house: German *Niederdeutsches Hallenhaus*, built round a centra
 
 #### 11. Real examples
 
-- **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; its date is not given. Brick walls under a saddle roof with half-hipped ends, red Dutch tiles and wooden bargeboards; at the back, high wagon doors between two small stable doors, all under basket arches, with guard stones at the jambs ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
+- **Nijenhuizerlaan 3, Diepenheim (Overijssel, Netherlands)**. A hall-house farm on the Nijenhuis estate, Rijksmonument 513933; no date was found. Brick walls under a saddle roof with half-hipped ends, red Dutch tiles and wooden bargeboards; at the back, high wagon doors between two small stable doors, all under basket arches, with guard stones at the jambs ([RM 513933](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/513933)).
   - Maps: {{MAPS: Nijenhuizerlaan 3, Diepenheim}}
   - Commons: none found: no Commons category for this place turned up in a search for "Nijenhuizerlaan Diepenheim" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: hallehuis boerderij Nijenhuizerlaan Diepenheim}}

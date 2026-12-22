@@ -82,7 +82,7 @@ Spiš (Levoča, Kežmarok, Spišská Sobota, Podolínec, Spišská Belá) and Š
   - Maps: [Google Maps: Old Town Hall, Námestie Majstra Pavla, Levoča](https://www.google.com/maps/search/?api=1&query=Old+Town+Hall,+N%C3%A1mestie+Majstra+Pavla,+Levo%C4%8Da)
   - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category, 108 files; 2 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Spiš Renaissance attic town Levoča town hall](https://www.google.com/search?tbm=isch&q=Spi%C5%A1+Renaissance+attic+town+Levo%C4%8Da+town+hall)
-- **Thurzo House, Námestie Majstra Pavla 7, Levoča (Spiš)**. Two 15th-century houses joined into one, with sgraffito of 1904 showing the Thurzó arms above the windows and the Csáky arms below; the page does not describe its attic ([hunektar.sk](https://hunektar.sk/en/records/locsei-thurzo-haz)).
+- **Thurzo House, Námestie Majstra Pavla 7, Levoča (Spiš)**. Two 15th-century houses joined into one, with sgraffito of 1904 showing the Thurzó arms above the windows and the Csáky arms below ([hunektar.sk](https://hunektar.sk/en/records/locsei-thurzo-haz)).
   - Maps: [Google Maps: Námestie Majstra Pavla 7, Levoča](https://www.google.com/maps/search/?api=1&query=N%C3%A1mestie+Majstra+Pavla+7,+Levo%C4%8Da)
   - Commons: [Commons: Thurzo House (Levoča)](https://commons.wikimedia.org/wiki/Category:Thurzo_House_%28Levo%C4%8Da%29) (category, 36 files; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: [Google Images: Thurzov dom Levoča sgrafito](https://www.google.com/search?tbm=isch&q=Thurzov+dom+Levo%C4%8Da+sgrafito)

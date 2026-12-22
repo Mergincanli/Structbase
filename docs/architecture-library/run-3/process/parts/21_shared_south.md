@@ -550,7 +550,7 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
   - Maps: {{MAPS: Hotel Imperial, Opatija}}
   - Commons: [Commons: Hotel Imperial, Opatija](https://commons.wikimedia.org/wiki/Category:Hotel_Imperial,_Opatija) (category, 10 files; 4 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Hotel Kronprinzessin Stephanie Abbazia Regina Elena}}
-- **Harbour front (Mandrać), Volosko, Opatija (Primorje-Gorski Kotar County, Croatia)**. What stood there before the resort: a fishing village first recorded in 1543, with tight old lanes round a tiny stone harbour, which the source sets against the hotel landscape the railway company built next door from 1884 ([Wikipedia (de): Volosko](https://de.wikipedia.org/wiki/Volosko)).
+- **Harbour front (Mandrać), Volosko, Opatija (Primorje-Gorski Kotar County, Croatia)**. What stood there before the resort: a fishing village first recorded in 1543, with tight old lanes round a tiny stone harbour, quite unlike the hotel landscape that the railway company built next door from 1884 ([Wikipedia (de): Volosko](https://de.wikipedia.org/wiki/Volosko)).
   - Maps: {{MAPS: Mandrać, Volosko, Opatija}}
   - Commons: [Commons: Volosko harbour](https://commons.wikimedia.org/wiki/Category:Volosko_harbour) (category, 11 files; 3 dated before 1946, the latest 1898) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: Volosca Hafen 1910}}

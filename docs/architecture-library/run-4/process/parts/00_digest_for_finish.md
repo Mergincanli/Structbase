@@ -54,7 +54,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and bourg
 - Chapter table row: | NOR-3 | Pays d'Auge half-timbered farmstead country and bourg | Orbec, Lisieux, Pont-l'Évêque, Livarot, Vimoutiers | Bombing of 6–7 June 1944; retreat of late August 1944 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:115, 9:1893, 10:175, 11:329
+- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:115, 9:1875, 10:175, 11:329
 - Field 1 (full, links removed):
 
 - **Local terms.** *Pan de bois* is the timber frame; *colombage* comes from *colombes*, the full-height upright studs; *torchis* is earth-and-straw daub; *tuileau* is thin tile-brick infill; *essentage* is slate or timber cladding on a wall ([UDAP 14: timber-framing sheet]).
@@ -80,7 +80,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and countryside
 - Chapter table row: | NPC-1 | Flemish brick town and drained plain | Bergues, Cassel, Wormhout, Bourbourg, Hondschoote | 25 May to 4 June 1940 (round Dunkirk); September 1944 to 9 May 1945 (Dunkirk pocket) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1682, 10:169, 11:588
+- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:1683, 10:169, 11:588
 - Field 1 (full, links removed):
 
 - **Local names.** *Flandre maritime* (maritime Flanders): the *Blootland* ("bare land", the sandy coastal plain) and the *Houtland* ("wood country", inner Flanders) ([Atlas NPdC]). Its farm is the *hofstède*, the open-courtyard Flemish farm ([fr.wikipedia: Hofstède]).
@@ -103,7 +103,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NPC-2 | Boulonnais and Opal Coast stone-and-limewash village | Wissant, Audinghen, Sangatte, Marquise, the heights round Boulogne | May 1940 (Boulogne, Calais); 17 to 30 September 1944 (Boulogne, Cap Gris-Nez, Calais) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:137, 2:285, 3:122, 4:150, 5:165, 6:147, 7:357, 8:111, 9:1478, 10:177, 11:381
+- Words per field (citation URLs removed): 1:137, 2:285, 3:122, 4:150, 5:165, 6:147, 7:357, 8:111, 9:1477, 10:177, 11:381
 - Field 1 (full, links removed):
 
 - **Local names.** The *bocage boulonnais* (the hedged country of the Boulonnais) and the *site des Deux Caps* (the coast of Cap Gris-Nez and Cap Blanc-Nez) ([Atlas NPdC]; [Deux Caps building guide]).
@@ -128,7 +128,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ARD-1 | Central Ardenne plateau farm hamlet and crossroads village (Bastogne perimeter) | Bastogne, Noville, Foy, Bizory, Marvie, Champs, Recogne; Éislek variant: Hosingen, Marnach | Bastogne's ring villages, 18 December 1944 to January 1945; the Luxembourg ridge road from 16 December 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Medal of Honor: Allied Assault and Spearhead (2002), Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:267, 8:128, 9:1606, 10:173, 11:778
+- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:267, 8:128, 9:1611, 10:173, 11:778
 - Field 1 (full, links removed):
 
 - **Setting.** No local name for the type was found. Its farm is the *ferme à logis dominant* (a farm whose dwelling outweighs its byre and barn), on a plateau mostly above 500 m where villages shelter at valley heads or on valley slopes, near water ([Haute-Sûre park charter]).
@@ -151,7 +151,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | ARD-2 | East Cantons border farm village and plateau market town | St. Vith, Krinkelt-Rocherath, Büllingen, Bütgenbach, Elsenborn, Lanzerath, Burg-Reuland | Northern shoulder from 16 December 1944; St. Vith bombed 25–26 December 1944 and re-entered 23 January 1945 | Medium |
 - Reference works matched to this ID in the media table: Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:136, 9:1408, 10:172, 11:582
+- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:136, 9:1406, 10:172, 11:582
 - Field 1 (full, links removed):
 
 - **Setting.** The Belgian Eifel round St. Vith and the foreland of the *Hohes Venn* (High Fens), a long tableland "topped with lakes and marshes" whose highest point is 694 m (2,276 ft) ([Cole, ch. III]; [MacDonald, ch. II]). No single type name was found; the farmhouse forms carry German names (field 2).
@@ -200,7 +200,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NL-1 | Betuwe river-dike and levee village ("the Island") | Elst, Driel, Heteren, Randwijk, Opheusden, Zetten, Dodewaard | Late September 1944 to spring 1945; flooded from 2 December 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:92, 2:212, 3:156, 4:93, 5:163, 6:109, 7:296, 8:90, 9:1382, 10:183, 11:745
+- Words per field (citation URLs removed): 1:92, 2:212, 3:156, 4:93, 5:163, 6:109, 7:296, 8:90, 9:1367, 10:183, 11:745
 - Field 1 (full, links removed):
 
 - **Name.** The *Betuwe*, the river-clay land between the Neder Rijn (Lower Rhine) and the Waal, was "the Island" to the Allies ([en.wikipedia: Nijmegen salient]) and *Manneneiland*, "Men's Island", once only men officially remained ([Exciting History]).
@@ -222,7 +222,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NL-2 | Veluwe-edge villa village (Oosterbeek, Wolfheze, Renkum) | Oosterbeek, Wolfheze, Heelsum, Renkum, Heveadorp; the Arnhem bridge quarter as an annex | 17–25 September 1944; emptied and looted until April 1945 | Medium (annex Low) |
 - Reference works matched to this ID in the media table: Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:185, 2:262, 3:167, 4:102, 5:122, 6:120, 7:277, 8:92, 9:1420, 10:179, 11:507
+- Words per field (citation URLs removed): 1:185, 2:262, 3:167, 4:102, 5:122, 6:120, 7:277, 8:92, 9:1416, 10:179, 11:507
 - Field 1 (full, links removed):
 
 - **Name and place.** No Dutch name for the type was found. Oosterbeek, about 5 km west of Arnhem, has an old *Benedendorp* (Lower Village) on the Neder Rijn bank and a *Bovendorp* (Upper Village) on the higher ground behind ([en.wikipedia: Oosterbeek]).
@@ -320,7 +320,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and small town
 - Chapter table row: | ALS-3 | Alsace plain and Outre-Forêt half-timbered courtyard-farm village, with Haguenau | Hatten, Rittershoffen, Drusenheim, Jebsheim, Hunspach (intact); Haguenau; Wingen-sur-Moder as the forest-valley variant | January to March 1945 (Nordwind, the Moder front, the Colmar plain) | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1487, 10:177, 11:361
+- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:1488, 10:177, 11:361
 - Field 1 (full, links removed):
 
 - **Names and where.** The *maison cour* (courtyard house) farm ([PNR maison cour]) of the Lower Alsace plain round Haguenau, the Outre-Forêt north of its forest ([Wikipedia: Outre-Forêt]), the Rhine-side *ried* (reed country) ([Wikipedia: Bischwiller]) and the Colmar plain.
@@ -347,7 +347,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | RHL-1 | North Eifel ridge-top street village (Hürtgen type), with the Monschau hedge country as a variant | Vossenack, Schmidt, Kommerscheidt, Hürtgen, Großhau, Kesternich; Höfen and Kalterherberg for the hedge variant | September 1944 to February 1945; the villages mainly in November and December 1944 | Medium |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:112, 2:228, 3:138, 4:172, 5:123, 6:97, 7:208, 8:189, 9:1437, 10:170, 11:355
+- Words per field (citation URLs removed): 1:112, 2:228, 3:138, 4:172, 5:123, 6:97, 7:208, 8:189, 9:1434, 10:170, 11:355
 - Field 1 (full, links removed):
 
 - **Terms.** Vossenack is a *Straßendorf* (street village: houses strung along one road) ([KuLaDig: Vossenack church]); the farm is the *Winkelhof* (L-shaped farmstead), "typical of the North Eifel" ([Simmerath list]).
@@ -441,7 +441,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and village
 - Chapter table row: | BAV-1 | Franconian walled small town and barn-ringed village | Rothenburg ob der Tauber, Dinkelsbühl, Ochsenfurt, Leutershausen, Seinsheim | 28 March to 20 April 1945: air raids, shelling and burned barns along the Seventh Army's axis | Medium |
 - Reference works matched to this ID in the media table: Medal of Honor: Allied Assault and Spearhead (2002) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:114, 2:298, 3:147, 4:216, 5:79, 6:104, 7:353, 8:190, 9:1717, 10:178, 11:536
+- Words per field (citation URLs removed): 1:114, 2:298, 3:147, 4:216, 5:79, 6:104, 7:353, 8:190, 9:1716, 10:178, 11:536
 - Field 1 (full, links removed):
 
 - **Local terms.** *Fachwerk* is half-timber; a *Scheunenviertel* (barn quarter) is a group of barns on a town's edge ([Freilandmuseum: Stein]; [inFranken.de]).
@@ -510,7 +510,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Country house
 - Chapter table row: | BAV-CH | Bavarian country house: the Obersalzberg Landhaus compound and three wider variants | Obersalzberg; villas at Garmisch and Tegernsee; Schloss Hirschberg; Gut Kaltenbrunn; Schloss Wässerndorf | Obersalzberg bombed 25 April and burned 4 May 1945; Wässerndorf burned 5 April 1945 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), The Boy in the Striped Pyjamas (2008), Call of Duty, United Offensive, Call of Duty 2 (2003–2005)
-- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:1298, 10:176, 11:397
+- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:1293, 10:176, 11:397
 - Field 1 (full, links removed):
 
 - **Local terms.** A *Landhaus* (country house) is a detached rural-style house in a garden for a well-off family with servants ([Landhaus])); the *Heimatschutz* (homeland-protection) manner used local materials, wood in the Alps, and in simplified form was the regime's preferred style for housing ([Heimatschutzarchitektur]). A *Gutshof* is an estate farm.

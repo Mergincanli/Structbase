@@ -85,7 +85,7 @@ Spiš (Levoča, Kežmarok, Spišská Sobota, Podolínec, Spišská Belá) and Š
   - Maps: {{MAPS: Old Town Hall, Námestie Majstra Pavla, Levoča}}
   - Commons: [Commons: Levoča Town Hall](https://commons.wikimedia.org/wiki/Category:Levo%C4%8Da_Town_Hall) (category, 108 files; 2 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Spiš Renaissance attic town Levoča town hall}}
-- **Thurzo House, Námestie Majstra Pavla 7, Levoča (Spiš)**. Two 15th-century houses joined into one, with sgraffito of 1904 showing the Thurzó arms above the windows and the Csáky arms below; the page does not describe its attic ([hunektar.sk](https://hunektar.sk/en/records/locsei-thurzo-haz)).
+- **Thurzo House, Námestie Majstra Pavla 7, Levoča (Spiš)**. Two 15th-century houses joined into one, with sgraffito of 1904 showing the Thurzó arms above the windows and the Csáky arms below ([hunektar.sk](https://hunektar.sk/en/records/locsei-thurzo-haz)).
   - Maps: {{MAPS: Námestie Majstra Pavla 7, Levoča}}
   - Commons: [Commons: Thurzo House (Levoča)](https://commons.wikimedia.org/wiki/Category:Thurzo_House_%28Levo%C4%8Da%29) (category, 36 files; 1 dated before 1946, the latest 1911) (pick photographs from before 1945)
   - Images: {{IMAGES: Thurzov dom Levoča sgrafito}}
@@ -481,7 +481,7 @@ No architect is named. Count Karol Andrássy built the Vlachovo works in 1843 an
   - Maps: {{MAPS: Huta Karol, Dobšinská Píla, Vlachovo}}
   - Commons: [Commons: Karolova huta](https://commons.wikimedia.org/wiki/Category:Karolova_huta) (category, 7 files; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Huta Karol Vlachovo vysoká pec}}
-- **Blast furnace at Červeňany, Sirk (Gemer)**. A quarry-stone furnace of 1871–1903 ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)), "a perfect example of advanced metallurgical technology in Gemer in the 19th century" ([Region Gemer: Iron Road](https://www.regiongemer.sk/en/explore/iron-road/)). It first stood 13.47 m high, with a working volume of 40 m³ ([sk.wikipedia: Sirk](https://sk.wikipedia.org/wiki/Sirk)); the pages opened do not describe its shape.
+- **Blast furnace at Červeňany, Sirk (Gemer)**. A quarry-stone furnace of 1871–1903 ([Gemer brochure](https://www.regiongemer.sk/documents/12/Gemer_brozura_Zelezne_srdce_Uhorska_09_nahled.pdf)), "a perfect example of advanced metallurgical technology in Gemer in the 19th century" ([Region Gemer: Iron Road](https://www.regiongemer.sk/en/explore/iron-road/)). It first stood 13.47 m high, with a working volume of 40 m³ ([sk.wikipedia: Sirk](https://sk.wikipedia.org/wiki/Sirk)); no description of its shape was found.
   - Maps: {{MAPS: Vysoká pec Červeňany, Sirk}}
   - Commons: [Commons: Blast furnace in Sirk](https://commons.wikimedia.org/wiki/Category:Blast_furnace_in_Sirk) (category, 7 files; none dated before 1946) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: vysoká pec Červeňany Sirk}}
