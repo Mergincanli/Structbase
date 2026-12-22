@@ -2,6 +2,9 @@
   "about": "Card-length names for entries whose automatic short name is cut badly or runs long. Keys are run:code. The full name always shows on the style's own page.",
   "short": {
     "1:NL-5": "Nieuwe Kunst and Berlage",
+    "1:NL-11": "Utrecht wharf canal",
+    "1:NL-14": "North Holland pyramid farmhouse",
+    "1:NL-17": "Zeeland black-barn farm",
     "1:LU-2": "Belle Époque corporate palaces",
     "1:DK-4": "Skagen yellow house",
     "1:DK-5": "Copenhagen corner tenement",

@@ -6,6 +6,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Netherlands (8)
 
+(Widened to 20 on 22 December 2026, with NL-9 to NL-20; see `notes/nl_depth_1.md`. The codes NL-01 to NL-13 in the last column are those of the first survey and have nothing to do with the new entries.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | NL-1 | Golden Age canal house and its gable family (*grachtenpand*) | U | NL-01 |
