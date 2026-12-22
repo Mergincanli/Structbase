@@ -118,9 +118,10 @@ export function drawMap({ covered, pairs }) {
   // simplify in lon/lat: enough detail for a close look at Luxembourg, no more
   const weighted = presimplify({ ...world, objects: { countries: { type: 'GeometryCollection', geometries: all } } });
   for (const arc of weighted.arcs) for (const point of arc) if (point[0] < -25 || point[0] > 45 || point[1] < 34) point[2] /= 12; // the far edges are only ever seen from afar
+  for (const arc of weighted.arcs) for (const point of arc) point[2] *= Math.cos((point[1] * Math.PI) / 180); // degrees get narrower to the north, so Norway needs no finer line than Italy
   const topology = simplify(weighted, 0.00025);
   const geometries = topology.objects.countries.geometries;
-  const rough = simplify(weighted, 0.004); // for land the library does not cover
+  const rough = simplify(weighted, 0.012); // for land the library does not cover: every point is painted again after each zoom
   const path = geoPath(projection);
   const draw = (object, precision) => compact(path(object), precision);
 
@@ -145,7 +146,7 @@ export function drawMap({ covered, pairs }) {
     countries[iso] = { d: draw(shape), box: [x0, y0, x1, y1].map(Math.round), centre: path.centroid(largest).map(Math.round), area: Math.round(path.area(shape)), room: roomIn(largest.coordinates[0].map((c) => projection(c))) };
   }
   const inCovered = (g) => covered.includes(isoOf(g));
-  const other = draw(solid(merge(rough, rough.objects.countries.geometries.filter((g) => !inCovered(g))), 6), 5);
+  const other = draw(solid(merge(rough, rough.objects.countries.geometries.filter((g) => !inCovered(g))), 25), 5);
   const borders = draw(mesh(topology, topology.objects.countries, (a, b) => a !== b && (inCovered(a) || inCovered(b))));
   const faint = draw(mesh(rough, rough.objects.countries, (a, b) => a !== b && !inCovered(a) && !inCovered(b)), 5);
 
