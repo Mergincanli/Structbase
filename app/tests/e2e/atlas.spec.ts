@@ -1,3 +1,4 @@
+import type { Page } from '@playwright/test';
 import { expect, index, regions, settled, test } from './helpers';
 
 test('a country opens by its shape, shows its styles and closes again', async ({ page }) => {
@@ -18,6 +19,52 @@ test('a country opens by its shape, shows its styles and closes again', async ({
   await expect(page).toHaveURL(/\/Structbase\/$/);
   await page.goBack();
   await expect(drawer).toBeVisible();
+});
+
+const scale = (page: Page) => page.locator('.plate').evaluate((el) => new DOMMatrix(getComputedStyle(el).transform).a);
+/** The scale once the map has stopped moving. */
+async function atRest(page: Page) {
+  let last = 0;
+  await expect.poll(async () => { const now = await scale(page), still = now === last; last = now; return still; }, { intervals: [250] }).toBe(true);
+  return last;
+}
+
+test('Escape goes back to the map and pulls out only a little', async ({ page }) => {
+  await page.goto('');
+  await settled(page);
+  const whole = await atRest(page);
+  for (const path of ['region/netherlands/', 'region/r1-sp-1/', 'entry/r1-nl-1/']) {
+    const region = path.startsWith('region');
+    await page.goto(path);
+    if (region) await settled(page); else await expect(page.locator('h1')).toBeVisible();
+    const close = region ? await atRest(page) : Infinity;
+    await page.keyboard.press('Escape');
+    await expect(page, path).toHaveURL(/\/Structbase\/$/);
+    await settled(page);
+    await expect.poll(() => scale(page), path).toBeLessThan(close * 0.9);
+    expect(await atRest(page), path).toBeGreaterThan(whole * 1.2);
+  }
+  // the button still shows all of Europe
+  await page.getByRole('button', { name: 'Show all of Europe', exact: true }).click();
+  await expect.poll(() => scale(page)).toBeCloseTo(whole, 2);
+});
+
+test('Escape leaves the other pages too, after whatever is open on top', async ({ page }) => {
+  await page.goto('catalog/');
+  await page.getByRole('searchbox').fill('thatch');
+  await page.keyboard.press('Escape');
+  await expect(page).toHaveURL(/\/catalog\//);
+  await page.keyboard.press('Escape');
+  await expect(page).toHaveURL(/\/Structbase\/$/);
+  await page.locator('.top').getByRole('link', { name: 'About' }).click();
+  await expect(page).toHaveURL(/\/about\/$/);
+  await page.keyboard.press(']');
+  await expect(page.locator('dialog.secret')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('dialog.secret')).toBeHidden();
+  await expect(page).toHaveURL(/\/about\/$/);
+  await page.keyboard.press('Escape');
+  await expect(page).toHaveURL(/\/Structbase\/$/);
 });
 
 test('every country, border and spotlight can be clicked', async ({ page }) => {

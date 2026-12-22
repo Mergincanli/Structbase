@@ -1,13 +1,14 @@
 import type { ComponentType } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Atlas } from './atlas/Atlas';
+import { near } from './atlas/near';
 import { BASE, load, useLoaded, type Index } from './data';
-import { href, parse, useRoute } from './router';
+import { go, href, parse, useRoute } from './router';
 import { board, useToast } from './store';
 import { Failed, Waiting } from './ui/bits';
 import { Icon } from './ui/icons';
 import { LOGO, NAV } from './ui/paths';
-import { SecretOptions } from './ui/Secret';
+import { isTyping, SecretOptions } from './ui/Secret';
 
 type Page<P = object> = ComponentType<{ index: Index } & P>;
 
@@ -39,8 +40,19 @@ export async function prepare(): Promise<void> {
   await Promise.allSettled([load('index.json'), page?.fetch(), route.view === 'atlas' && load('map.json'), route.view === 'entry' && load(`entry/${route.id}.json`)]);
 }
 
+/** Escape leads back to the map from every page. An open dialog closes first, and a text field is left first. */
+function escape(e: KeyboardEvent) {
+  if (e.key !== 'Escape' || e.repeat || e.isComposing || e.defaultPrevented || document.querySelector('dialog[open]')) return;
+  if (isTyping(e)) { (e.target as HTMLElement).blur(); return; }
+  const route = parse(location.pathname);
+  if (route.view === 'atlas' && !route.region) return;
+  near.leave(route.view === 'entry' ? route.id : route.view === 'atlas' ? route.region! : null);
+  go(href.atlas());
+}
+
 export function App() {
   const route = useRoute();
+  useEffect(() => { addEventListener('keydown', escape); return () => removeEventListener('keydown', escape); }, []);
   const { data: index, error, retry } = useLoaded<Index>('index.json');
   const toast = useToast();
   return (
