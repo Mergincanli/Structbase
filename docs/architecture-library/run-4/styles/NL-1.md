@@ -70,7 +70,7 @@ Data: the `NL-1` row of [run4_village_types.csv](../run4_village_types.csv) and 
   - Images: [Google Images: Elst Gelderland 1944](https://www.google.com/search?tbm=isch&q=Elst+Gelderland+1944)
 - **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
   - Maps: [Google Maps: Driel, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Driel,+Gelderland,+Netherlands)
-  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
+  - 1940s photos: [Commons: File:Overzicht vanuit het zuidoosten na de brand - Driel - 20064222 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuidoosten_na_de_brand_-_Driel_-_20064222_-_RCE.jpg) (file; June 1915, the church burnt out) · [Commons: File:Toren - Driel - 20064221 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Toren_-_Driel_-_20064221_-_RCE.jpg) (file; June 1915, the church tower) · [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
   - Images: [Google Images: Driel 1944](https://www.google.com/search?tbm=isch&q=Driel+1944)
 - **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945 ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
   - Maps: [Google Maps: Opheusden, Gelderland, Netherlands](https://www.google.com/maps/search/?api=1&query=Opheusden,+Gelderland,+Netherlands)

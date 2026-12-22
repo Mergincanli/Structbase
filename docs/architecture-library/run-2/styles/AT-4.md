@@ -75,7 +75,7 @@ Upper and Lower Austria, above all the Linz, Wels, Steyr and Amstetten area; the
 
 - **Zehetnergut, Gemering, St. Florian (Upper Austria)**. Called the largest four-sided farm in Upper Austria; an image credit gives a rebuilding of 1867 ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)); war damage not checked.
   - Maps: [Google Maps: Zehetnergut, Gemering, St. Florian](https://www.google.com/maps/search/?api=1&query=Zehetnergut,+Gemering,+St.+Florian)
-  - Commons: none found: no Commons category for this place turned up in a search for "Zehetnergut" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Zehetnergut in Gemering, St. Florian, Upper Austria.jpg](https://commons.wikimedia.org/wiki/File:Zehetnergut_in_Gemering,_St._Florian,_Upper_Austria.jpg) (file; the farm in April 2021) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Vierkanthof Zehetnergut St. Florian](https://www.google.com/search?tbm=isch&q=Vierkanthof+Zehetnergut+St.+Florian)
 - **Maier in der Hilm, St. Valentin (Lower Austria)**. A large farm with 21 window axes and 2,750 m² of built area ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)); war damage not checked.
   - Maps: [Google Maps: Maier in der Hilm, St. Valentin](https://www.google.com/maps/search/?api=1&query=Maier+in+der+Hilm,+St.+Valentin)

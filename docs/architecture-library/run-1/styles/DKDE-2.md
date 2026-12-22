@@ -72,7 +72,7 @@ Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikip
 
 - **Stengade 66, Helsingør (Capital Region of Denmark)**. A Gothic town house with tall pointed-arch blind niches ([SLKS](https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/Bygningsbevaring/1.3%20Byhusenes%20arkitekturhistorie%201480-1930.pdf)).
   - Maps: [Google Maps: Stengade 66, Helsingør](https://www.google.com/maps/search/?api=1&query=Stengade+66,+Helsing%C3%B8r)
-  - Commons: none found: no Commons category for this place turned up in a search for "Stengade 66 Helsingør" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Butiker på Stensgade i Helsingör - TEK - TEKA0117043.tif](https://commons.wikimedia.org/wiki/File:Butiker_p%C3%A5_Stensgade_i_Helsing%C3%B6r_-_TEK_-_TEKA0117043.tif) (file; 1903, the shopfronts at No. 64 next door) (checked through the Commons API and by looking at the picture on 22 December 2026)
   - Images: [Google Images: gotisk kamtakket gavl Stengade Helsingør](https://www.google.com/search?tbm=isch&q=gotisk+kamtakket+gavl+Stengade+Helsing%C3%B8r)
 - **Sandager Kirke, Sandager near Assens (Funen, Region of Southern Denmark)**. The whitewashed village church, a little under 10 km north of Assens ([lex.dk: Sandager Kirke](https://lex.dk/Sandager_Kirke)).
   - Maps: [Google Maps: Sandager Kirke, Sandager](https://www.google.com/maps/search/?api=1&query=Sandager+Kirke,+Sandager)

@@ -84,7 +84,7 @@ The Brussels bourgeois row house is the *maison bourgeoise* or *maison de maîtr
 
 - **Avenue Jules de Trooz 12 and 14, Woluwe-Saint-Pierre, Brussels (Brussels-Capital Region)**. Mirrored twin houses of 1914 in white brick with blue-limestone trim, the one example with measured room heights ([bdt: Avenue Jules de Trooz 12](https://bdt.degruyter.com/?p=22477)).
   - Maps: [Google Maps: Avenue Jules de Trooz 12, Woluwe-Saint-Pierre](https://www.google.com/maps/search/?api=1&query=Avenue+Jules+de+Trooz+12,+Woluwe-Saint-Pierre)
-  - Commons: none found: no Commons category for this place turned up in a search for "Avenue Jules de Trooz" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Woluwe-Saint-Pierre avenue-Jules-de-Trooz 01.jpg](https://commons.wikimedia.org/wiki/File:Woluwe-Saint-Pierre_avenue-Jules-de-Trooz_01.jpg) (file; the avenue in August 2007) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: maison bourgeoise bel-étage Avenue Jules de Trooz Woluwe-Saint-Pierre](https://www.google.com/search?tbm=isch&q=maison+bourgeoise+bel-%C3%A9tage+Avenue+Jules+de+Trooz+Woluwe-Saint-Pierre)
 - **Rue Jenneval 15, Brussels (Brussels-Capital Region)**. By Josse Van Kriekinge, 1902, the heritage-class example of the type ([erfgoedklassen.brussels: Façade synthèse](https://www.erfgoedklassen.brussels/wp-content/uploads/2020/04/Fa%C3%A7ade-synth%C3%A8se.pdf)).
   - Maps: [Google Maps: Rue Jenneval 15, Bruxelles](https://www.google.com/maps/search/?api=1&query=Rue+Jenneval+15,+Bruxelles)

@@ -80,3 +80,8 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - 31 new examples in 5 styles (CZ-3, SK-3, HU-2, HR-1, SKHU-1); `run3_examples.csv` went from 390 to 421 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
 - Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-5/` of the project files; the list is in `notes/depth_pass_5.md`.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 7, period photographs (22 December 2026)
+- 23 of the 253 examples that linked only modern pictures now link period pictures (33 files), first in the photo line where they show the whole building or street. 11 examples that had no Commons picture at all now link one. No example was added or removed, and no other column changed.
+- The search results, the picks and the scripts are in `research/depth-pass-7/` of the project files; the list, with the examples that still have none, is in `notes/depth_pass_7.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

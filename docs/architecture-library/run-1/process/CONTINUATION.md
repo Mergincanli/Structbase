@@ -45,3 +45,8 @@
 - 35 new examples in 5 styles (NLDE-1, NLDE-2, LUDE-1, FRDE-3, DKDE-1); `run1_examples.csv` went from 488 to 523 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
 - Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-5/` of the project files; the list is in `notes/depth_pass_5.md`.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 7, period photographs (22 December 2026)
+- 35 of the 247 examples that linked only modern pictures now link period pictures (48 files), first in the photo line where they show the whole building or street. 10 examples that had no Commons picture at all now link one. No example was added or removed, and no other column changed.
+- The search results, the picks and the scripts are in `research/depth-pass-7/` of the project files; the list, with the examples that still have none, is in `notes/depth_pass_7.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

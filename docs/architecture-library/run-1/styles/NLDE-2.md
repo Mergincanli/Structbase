@@ -133,5 +133,6 @@ What the research could not find for this entry, and where to look instead:
 
 - **Gulf-house sizes and Frisian examples (NLDE-2).** Eaves height, roof pitch, Gulf width and barn-door size; whether Dutch sources call the type *kop-hals-romp*, and Frisian examples with addresses; which part of the Menkemaborg at Uithuizen is said to date from 1525. Look in Tjaden's *Gulfhäuser* and Bergmann's building analysis in the Ostfriesische Landschaft library, and in the Stichting Historisch Boerderij-Onderzoek.
 - **German-side street furniture (NLDE-1, NLDE-2).** Paving, lamps and signs in the German hall-house and Gulf-house areas. Look in period photographs and at the museum villages named in field 11.
+- **Commons (all six).** Three examples still have no Commons picture: Nijenhuizerlaan 3 in Diepenheim (NLDE-1), and Gulfhof Rieken and Haus Paradies (NLDE-2); search Commons under the names in field 11. For Neckelshaus only its street and village are linked.
 
 More gaps that apply here: [Not documented online › the Low Countries and Germany](../12_not-documented-online.md#the-low-countries-and-germany).

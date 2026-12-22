@@ -94,7 +94,7 @@ The gabled merchant house and warehouse of Old Riga, Hanseatic to Baroque. *Vecr
   - Images: {{IMAGES: Old Riga gabled house Three Brothers Mazā Pils iela}}
 - **Warehouse, Peitavas iela 10, Riga (Latvia)**. The measured warehouse (fields 4, 5 and 7); its date is uncertain (the survey says "1750", probably a typo), a 1960s floor layer is noted and no war damage is recorded ([Peitavas iela 10 surveys](https://izsoles.ta.gov.lv/attachments/003cf96f-3b99-48f9-9ada-972dffdb435a/000ce94c-acd4-4db1-a772-935993cc3e33/KVS%2069_Peitavas10_R%C4%ABga_lit.001_002.pdf)).
   - Maps: {{MAPS: Peitavas iela 10, Rīga}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Peitavas iela Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: Peitavas iela](https://commons.wikimedia.org/wiki/Category:Peitavas_iela) (category, 19 files and 2 subcategories; none dated before 1946; the street, not this warehouse) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Old Riga warehouse Peitavas iela}}
 - **Houses and warehouses, Vecpilsētas iela 8a, 10, 11, 13/15 and 17 and Alksnāja iela 10, Riga (Latvia)**. State monument No. 6575, of the 16th to 20th centuries, standing ([valoda.ailab.lv: Vecpilsētas iela 10](https://valoda.ailab.lv/kultura/riga/content/vecpil10.htm); [Latvijas Vēstnesis](https://www.vestnesis.lv/ta/id/345528)); one warehouse was converted in 2001 ([ermakvagus.com](https://ermakvagus.com/Europe/Latvia/riga/old_warehouses_riga.html)), so check which fronts are original.
   - Maps: {{MAPS: Vecpilsētas iela 10, Rīga}}
@@ -246,7 +246,7 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
   - Images: {{IMAGES: Jūrmala wooden villa Pilsoņu iela}}
 - **Boarding house, Rēzeknes pulka iela 20 k-1, Bulduri, Jūrmala (Latvia)**. "A 1926 wooden boarding house with towers and an asymmetrical composition", the interwar form of the resort villa (same source).
   - Maps: {{MAPS: Rēzeknes pulka iela 20, Jūrmala}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Bulduri wooden architecture" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Rēzeknes pulka iela 5, Jūrmala.jpg](https://commons.wikimedia.org/wiki/File:R%C4%93zeknes_pulka_iela_5,_J%C5%ABrmala.jpg) (file; a neighbour, No. 5, in September 2023) · [Commons: Rēzeknes pulka iela](https://commons.wikimedia.org/wiki/Category:R%C4%93zeknes_pulka_iela) (category, 5 files and 1 subcategory; none dated before 1946; the street, not this house) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Jūrmala wooden boarding house Bulduri}}
 - **Balasta dambis, Ķīpsala, Riga (Latvia)**. The river embankment: a cobbled causeway of 1764–1784 where sailing ships dumped their ballast stones, with the one- and two-storey wooden houses of a former fishing village behind it. A few have been moved here since the 1990s ([Wikipedia (lv): Balasta dambis](https://lv.wikipedia.org/wiki/Balasta_dambis), [Kultūras kanons: wooden buildings of Riga](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)).
   - Maps: {{MAPS: Balasta dambis, Riga}}
@@ -373,19 +373,19 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 - **Alberta iela 4, Riga (Latvia)**. Eisenstein, 1904: the eclectic front at its most legible (fields 4 to 6); standing, renovated in 2007 ([Riga Art Nouveau Centre: Alberta iela 4](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta04)).
   - Maps: {{MAPS: Alberta iela 4, Rīga}}
-  - Commons: [Commons: Alberta iela 4 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_4_%28Riga%29) (category, 93 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Alberta iela pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_pirms_1914.jpg) (file; about 1913, coloured postcard of the street) · [Commons: Alberta iela 4 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_4_%28Riga%29) (category, 93 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga Art Nouveau Alberta iela 4}}
 - **Alberta iela 2, Riga (Latvia)**. Eisenstein, 1906: the crowded version of the eclectic front (fields 4 to 6); standing, its façade restored after 2020 ([RNP: Alberta iela 2 façade](https://rnp.lv/en/facade-renovation-and-restoration-works-for-the-apartment-building-at-alberta-iela-2-riga/)).
   - Maps: {{MAPS: Alberta iela 2, Rīga}}
-  - Commons: [Commons: Alberta iela 2 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_2_%28Riga%29) (category, 11 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Alberta iela 2 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_2_%28Riga%29) (category, 11 files; none dated before 1946) · [Commons: File:Alberta iela Rīgā pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_R%C4%ABg%C4%81_pirms_1914.jpg) (file; before 1914, the street) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga Art Nouveau Alberta iela 2}}
 - **Alberta iela 1, Riga (Latvia)**. Scheel and Scheffel, 1901: the measured house, five storeys over a semi-basement with 3.40 m ceilings; standing, being redeveloped as flats ([Cityreal: Alberta 1](https://www.cityreal.lv/en/new-projects/projekts/alberta-1/?no_cache=1)).
   - Maps: {{MAPS: Alberta iela 1, Rīga}}
-  - Commons: [Commons: Alberta iela 1 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_1_%28Riga%29) (category, 14 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Alberta iela Rīgā pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_R%C4%ABg%C4%81_pirms_1914.jpg) (file; before 1914, the street) · [Commons: Alberta iela 1 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_1_%28Riga%29) (category, 14 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga Art Nouveau Alberta iela 1}}
 - **Stabu iela 19, Riga (Latvia)**. Alksnis, 1908: a perpendicular front, restored after its 1987 fire without its ethnographic friezes (field 8) ([Riga Art Nouveau Centre: Stabu iela 19](https://jugendstils.riga.lv/eng/JugendstilsRiga/stabu19)), so use photographs from before 1987 for the full front.
   - Maps: {{MAPS: Stabu iela 19, Rīga}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Stabu iela 19 Riga" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: Stabu iela (Riga)](https://commons.wikimedia.org/wiki/Category:Stabu_iela_%28Riga%29) (category, 86 files and 4 subcategories; none dated before 1946; the street, not this house) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Riga perpendicular Art Nouveau Stabu iela 19}}
 - **Elizabetes iela 10b, Riga (Latvia)**. The eclectic front at its most theatrical: Mikhail Eisenstein's apartment house of 1903, where female masks two storeys high rise over the centre ([Riga Art Nouveau Centre: Elizabetes iela 10b](https://jugendstils.riga.lv/eng/JugendstilsRiga/elizabetes10b)); drawn after a published design from Leipzig.
   - Maps: {{MAPS: Elizabetes iela 10b, Riga}}
@@ -516,15 +516,15 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
 
 - **Alberta iela 11, Riga (Latvia)**. Laube, 1908, an apartment house the Centre calls "one of the masterpieces of National Romanticism", with the materials, colour, portal and sun bays of fields 5 and 6; standing ([Riga Art Nouveau Centre: Alberta iela 11](https://jugendstils.riga.lv/eng/JugendstilsRiga/alberta11/)).
   - Maps: {{MAPS: Alberta iela 11, Rīga}}
-  - Commons: [Commons: Alberta iela 11 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_11_%28Riga%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Alberta iela Rīgā pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_R%C4%ABg%C4%81_pirms_1914.jpg) (file; before 1914, the street) · [Commons: Alberta iela 11 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_11_%28Riga%29) (category, 6 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga National Romanticism Alberta iela 11}}
 - **Brīvības iela 47, at the corner of Lāčplēša iela, Riga (Latvia)**. Laube, 1909, the best silhouette example (field 4); standing, restored in 2001 ([Riga Art Nouveau Centre: Brīvības iela 47](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas047)).
   - Maps: {{MAPS: Brīvības iela 47, Rīga}}
-  - Commons: [Commons: Brīvības iela, 47 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_47_%28Riga%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Alexanderstrasse Riga.jpg](https://commons.wikimedia.org/wiki/File:Alexanderstrasse_Riga.jpg) (file; postcard of 1912, the street, then Alexanderstrasse) · [Commons: Brīvības iela, 47 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_47_%28Riga%29) (category, 10 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga National Romanticism Brīvības iela 47}}
 - **Alberta iela 12, Riga (Latvia)**. Pēkšēns with Laube; the Riga Art Nouveau Museum since April 2009, so its interior can be visited ([Wikipedia: Albert Street, Riga](https://en.wikipedia.org/wiki/Albert_Street,_Riga)). The page calls it Art Nouveau, not National Romantic: check the trend before using it.
   - Maps: {{MAPS: Alberta iela 12, Rīga}}
-  - Commons: [Commons: Alberta iela 12 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_12_%28Riga%29) (category, 40 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Alberta iela 12 (Riga)](https://commons.wikimedia.org/wiki/Category:Alberta_iela_12_%28Riga%29) (category, 40 files; none dated before 1946) · [Commons: File:Alberta iela pirms 1914.jpg](https://commons.wikimedia.org/wiki/File:Alberta_iela_pirms_1914.jpg) (file; about 1913, coloured postcard of the street) (pick photographs from before 1945)
   - Images: {{IMAGES: Riga Art Nouveau Museum Alberta iela 12}}
 - **Edinburgas prospekts and Dzintaru prospekts, Majori and Dzintari, Jūrmala (Latvia)**. National Romantic family villas in timber; the page gives no single address ([Visit Jūrmala: Majori route](https://visitjurmala.lv/en/see-and-do/routes-and-excursions/wooden-architecture-guide/the-majori-route)).
   - Maps: {{MAPS: Edinburgas prospekts, Jūrmala}}
@@ -540,11 +540,11 @@ Riga Art Nouveau in its "eclectic or decorative" trend and its "perpendicular or
   - Images: {{IMAGES: Krišjāņa Valdemāra iela 67 Rīga Laube}}
 - **Brīvības iela 62, Riga (Latvia)**. The boulevard front: Laube, 1908, deliberately lopsided, with oriels of different shapes and a tall steep gable; two pilasters at street level end in brick reliefs for architecture and sculpture ([Riga Art Nouveau Centre: Brīvības iela 62](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas62)).
   - Maps: {{MAPS: Brīvības iela 62, Rīga}}
-  - Commons: [Commons: Brīvības iela, 62 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_62_%28Riga%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: Brīvības iela, 62 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_62_%28Riga%29) (category, 10 files; none dated before 1946) · [Commons: File:Alexanderstrasse Riga.jpg](https://commons.wikimedia.org/wiki/File:Alexanderstrasse_Riga.jpg) (file; postcard of 1912, the street, then Alexanderstrasse) (checked through the Commons API and against sample photos on 22 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Brīvības iela 62 Rīga Laube}}
 - **Brīvības iela 37, Riga (Latvia)**. The dark grey one: Laube, 1909, nearly no ornament, all oriels, loggia, balconies and roof planes under a high gable; look for the three owls between the third and fourth floors ([Riga Art Nouveau Centre: Brīvības iela 37](https://jugendstils.riga.lv/eng/JugendstilsRiga/brivibas37)).
   - Maps: {{MAPS: Brīvības iela 37, Rīga}}
-  - Commons: [Commons: Brīvības iela, 37 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_37_%28Riga%29) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: Brīvības iela, 37 (Riga)](https://commons.wikimedia.org/wiki/Category:Br%C4%ABv%C4%ABbas_iela,_37_%28Riga%29) (category, 8 files; none dated before 1946) · [Commons: File:Alexanderstrasse Riga.jpg](https://commons.wikimedia.org/wiki/File:Alexanderstrasse_Riga.jpg) (file; postcard of 1912, the street, then Alexanderstrasse) (checked through the Commons API and against sample photos on 22 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Brīvības iela 37 Rīga trīs pūces}}
 - **Ģertrūdes iela 23, Riga (Latvia)**. The shop-and-flats corner: Laube, 1909, plain grey walls and a tall square corner tower that recalls an old Latvian castle, with shop windows at street level ([Riga Art Nouveau Centre: Ģertrūdes iela 23](https://jugendstils.riga.lv/eng/JugendstilsRiga/gertrudes023)).
   - Maps: {{MAPS: Ģertrūdes iela 23, Rīga}}

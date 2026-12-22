@@ -122,7 +122,7 @@ These are the things the research looked for and could not find on any page it c
 - **Rendered farmhouse open questions (LUDE-1).** Whether tiled roofs survive in southern Luxembourg (cantons Esch and Remich), a round-1 lead without a source; whether render covered every wall or only the front, since two readings of the Saarland text differ and a Kehlen house has an unrendered rear; and war damage in the Saarland, the Trier area and the Luxembourg Gutland.
 - **Weathering (all six).** Moss, lichen, soot and render staining are not documented for any of these styles beyond the blue-stone note (NLBE-1) and the whitewash cycles (BELU-1). Check dated period photographs.
 - **German-side street furniture (NLDE-1, NLDE-2).** Paving, lamps and signs in the German hall-house and Gulf-house areas. Look in period photographs and at the museum villages named in field 11.
-- **Commons (all six).** Most examples have no verified Commons link, and no category was tried for Neckelshaus, Haus Gorges or Otzenhausen; search Commons under the names in field 11.
+- **Commons (all six).** Three examples still have no Commons picture: Nijenhuizerlaan 3 in Diepenheim (NLDE-1), and Gulfhof Rieken and Haus Paradies (NLDE-2); search Commons under the names in field 11. For Neckelshaus only its street and village are linked.
 
 ## France's northern and eastern borders
 

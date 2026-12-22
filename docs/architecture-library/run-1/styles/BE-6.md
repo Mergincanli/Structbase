@@ -81,7 +81,7 @@ The Belgian-coast villa is called *Anglo-Normandische stijl* (Anglo-Norman style
 
 - **Villa Ma Normandie, Koninklijke Baan 9, De Haan (West Flanders)**. Probably of the 1920s: the Anglo-Norman dune house with angled bays, a terrace gateway and a garage in the dune ([Inventaris 85822: Villa Ma Normandie](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85822)).
   - Maps: [Google Maps: Koninklijke Baan 9, De Haan](https://www.google.com/maps/search/?api=1&query=Koninklijke+Baan+9,+De+Haan)
-  - Commons: none found: no Commons category for this place turned up in a search for "Villa Ma Normandie De Haan" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: Koninklijke Baan (De Haan)](https://commons.wikimedia.org/wiki/Category:Koninklijke_Baan_%28De_Haan%29) (category, 7 files and 1 subcategory; none dated before 1946; the road, not this villa) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Anglo-Normandische villa Ma Normandie De Haan](https://www.google.com/search?tbm=isch&q=Anglo-Normandische+villa+Ma+Normandie+De+Haan)
 - **Villa La Bonne Auberge, Maria-Hendrikalaan 10, De Haan (West Flanders)**. Inside the protected Concessie, with an overhanging bent saddle roof on modillions ([Inventaris: De Haan Concessie](https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/13376)).
   - Maps: [Google Maps: Maria-Hendrikalaan 10, De Haan](https://www.google.com/maps/search/?api=1&query=Maria-Hendrikalaan+10,+De+Haan)

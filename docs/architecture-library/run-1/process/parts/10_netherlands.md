@@ -93,7 +93,7 @@ Holland's canal towns, best kept on Amsterdam's Herengracht, Keizersgracht, Prin
   - Images: {{IMAGES: canal house neck gable Cromhouthuizen Amsterdam}}
 - **Herengracht 168, Amsterdam (Noord-Holland)**. Vingboons' first neck gable; with Nieuwe Herengracht 99 (raised cornice), Oudezijds Voorburgwal 14 (stepped) and Zandhoek 10 (a spout gable on a house) it gives four crowns for one body ([Grachtenhuis](https://grachten.museum/en/?p=5673)).
   - Maps: {{MAPS: Herengracht 168, Amsterdam}}
-  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; none dated before 1946; not specific to this house)
+  - Commons: [Commons: Canalside houses in the Netherlands](https://commons.wikimedia.org/wiki/Category:Canalside_houses_in_the_Netherlands) (style category, 6 files and 4 subcategories; none dated before 1946; not specific to this house) · [Commons: File:Herengracht met op de achtergrond de Leliegracht. Uitgave J.H. Schaefer, Amsterdam, Afb PBKD00288000002.jpg](https://commons.wikimedia.org/wiki/File:Herengracht_met_op_de_achtergrond_de_Leliegracht._Uitgave_J.H._Schaefer,_Amsterdam,_Afb_PBKD00288000002.jpg) (file; about 1900, the canal by the Leliegracht)
   - Images: {{IMAGES: grachtenpand Herengracht 168 Amsterdam}}
 - **Leidsegracht 1, Amsterdam (Noord-Holland)**. A four-bay, double-width front of five levels, a 17th-century body under an 18th-century cornice with three balusters; Rijksmonument 3316, dated 1625–50 in one place of its brochure and 1675 in another ([Broersma](https://www.broersma.nl/app/uploads/sure/media/AM106389/AM106389-2136906-Leidsegracht-1-Amsterdam-278110384.pdf)).
   - Maps: {{MAPS: Leidsegracht 1, Amsterdam}}
@@ -380,7 +380,7 @@ The Zaanstreek north-west of Amsterdam: Zaandam, Zaandijk, Koog aan de Zaan, Kro
   - Images: {{IMAGES: Zaanse houtbouw Lagedijk Zaandijk}}
 - **Zaanse Schans, Zaandam (Noord-Holland)**. Period houses and mills moved here in 1961–74, with only two mills on their own sites: right for single buildings, wrong as a 1930s street ([Zaanse Schans, Wikipedia](https://en.wikipedia.org/wiki/Zaanse_Schans)).
   - Maps: {{MAPS: Zaanse Schans, Zaandam}}
-  - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files; none dated before 1946)
+  - Commons: [Commons: File:En omgeving, reproductie van foto uit 1900 - Zaandijk - 20219386 - RCE.jpg](https://commons.wikimedia.org/wiki/File:En_omgeving,_reproductie_van_foto_uit_1900_-_Zaandijk_-_20219386_-_RCE.jpg) (file; 1900, the merchant's house De Mol, now Kalverringdijk 19) · [Commons: File:Gevel, reproductie van foto uit 1900 - Zaandijk - 20219387 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Gevel,_reproductie_van_foto_uit_1900_-_Zaandijk_-_20219387_-_RCE.jpg) (file; 1900, the front of the same house with its whalebone gate) · [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files; none dated before 1946)
   - Images: {{IMAGES: Zaanse houtbouw Zaanse Schans}}
 - **Czaar Peterhuisje, Krimp, Zaandam (Noord-Holland)**. The poorest and oldest kind: a worker's cottage of 1632 knocked together from old ship's timber, where Tsar Peter lodged for eight days in August 1697. It was propped up in 1890 and stands inside a stone hall of 1895 ([Wikipedia (nl): Czaar Peterhuisje](https://nl.wikipedia.org/wiki/Czaar_Peterhuisje)).
   - Maps: {{MAPS: Czaar Peterhuisje, Krimp, Zaandam}}
@@ -635,7 +635,7 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
   - Images: {{IMAGES: Berlage rationalism Beurs van Berlage Amsterdam}}
 - **Van Eeghenstraat 68, Amsterdam (Noord-Holland)**. The left half of a double villa by J. Herman, 1900–01, which the register calls transitional architecture with Art Nouveau influence ([RM 505324](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/505324)).
   - Maps: {{MAPS: Van Eeghenstraat 68, Amsterdam}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Van Eeghenstraat 68" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:J. Vlieger, Eeghenstraat 58-56 en verder, Amsterdam, fotokaart, ca. 1890, Afb OSIM00001005653.jpg](https://commons.wikimedia.org/wiki/File:J._Vlieger,_Eeghenstraat_58-56_en_verder,_Amsterdam,_fotokaart,_ca._1890,_Afb_OSIM00001005653.jpg) (file; the street at Nos. 58 to 56, before 1900) (checked through the Commons API and by looking at the picture on 22 December 2026)
   - Images: {{IMAGES: Nieuwe Kunst Van Eeghenstraat Amsterdam}}
 - **Onnastraat 14, Steenwijk (Overijssel)**. A small house in "eenvoudige art nouveau stijl" (simple Art Nouveau), first stone laid 14 September 1907 ([RM 508619](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/508619)).
   - Maps: {{MAPS: Onnastraat 14, Steenwijk}}
@@ -643,7 +643,7 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
   - Images: {{IMAGES: jugendstil Onnastraat Steenwijk}}
 - **Hembrugstraat 342–346, Amsterdam (Noord-Holland)**. A rationalist Patrimonium housing block of 1918–19; architect not named ([RM 526734](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/526734)).
   - Maps: {{MAPS: Hembrugstraat 342, Amsterdam}}
-  - Commons: [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
+  - Commons: [Commons: File:Cornelis Willem Jacob Schorteldoek (1887-1944), Afb ANWE00361000045.jpg](https://commons.wikimedia.org/wiki/File:Cornelis_Willem_Jacob_Schorteldoek_%281887-1944%29,_Afb_ANWE00361000045.jpg) (file; the Hembrugstraat side of the block, about 1940) · [Commons: File:Michel de Klerk (1884-1923), Afb B00000001511.jpg](https://commons.wikimedia.org/wiki/File:Michel_de_Klerk_%281884-1923%29,_Afb_B00000001511.jpg) (file; the corner of Zaanstraat and Hembrugstraat, 1931) · [Commons: Hembrugstraat, Amsterdam](https://commons.wikimedia.org/wiki/Category:Hembrugstraat,_Amsterdam) (category, 37 files and 2 subcategories; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: rationalisme Hembrugstraat Amsterdam}}
 - **Burcht van Berlage, Henri Polaklaan 9, Amsterdam (Noord-Holland)**. The trade-union palace: Berlage's diamond workers' hall of 1899–1900, a flat red-brick front like a small castle with rows of narrow windows, white stone blocks and a stair tower ([Wikipedia (nl): Burcht van Berlage](https://nl.wikipedia.org/wiki/Burcht_van_Berlage)).
   - Maps: {{MAPS: De Burcht, Henri Polaklaan 9, Amsterdam}}
@@ -663,7 +663,7 @@ The whole country. Dated examples run from the Beurs (field 11) and Amsterdam's 
   - Images: {{IMAGES: Station Haarlem Margadant 1908}}
 - **Centraal Apotheek, Voorstreek, Leeuwarden (Friesland)**. The shop on a corner, far from Amsterdam: a chemist's of 1904–1905 by G.B. Broekema in yellow glazed brick with a many-coloured tile picture of Hygieia, big arched shop windows and a little corner turret ([Wikipedia (nl): Centraal Apotheek](https://nl.wikipedia.org/wiki/Centraal_Apotheek_(Leeuwarden))).
   - Maps: {{MAPS: Centraal Apotheek, Voorstreek 58, Leeuwarden}}
-  - Commons: [Commons: Centraal Apotheek](https://commons.wikimedia.org/wiki/Category:Centraal_Apotheek) (category, 39 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: File:Oostkant Voorstreek bij Meelbrug in Leeuwarden, 02-05-1919, archiefnr 119.jpg](https://commons.wikimedia.org/wiki/File:Oostkant_Voorstreek_bij_Meelbrug_in_Leeuwarden,_02-05-1919,_archiefnr_119.jpg) (file; the Voorstreek in 1919, the pharmacy on the corner at the back) · [Commons: Centraal Apotheek](https://commons.wikimedia.org/wiki/Category:Centraal_Apotheek) (category, 39 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Centraal Apotheek Leeuwarden Voorstreek}}
 - **Villa Heymans, Ubbo Emmiussingel, Groningen (Groningen)**. Berlage in the north, and a front with war marks: a professor's house with its own laboratory, brown brick below and red pressed brick above, with an asymmetrical spout gable; bullet marks from the fighting of 1945 remain in a side wall ([Wikipedia (nl): Villa Heymans](https://nl.wikipedia.org/wiki/Villa_Heymans)).
   - Maps: {{MAPS: Villa Heymans, Ubbo Emmiussingel, Groningen}}
@@ -913,7 +913,7 @@ The garden village of Vreewijk, Rotterdam, began with a company founded in 1913 
   - Images: {{IMAGES: tuindorp Monnikendammerplantsoen Amsterdam-Noord}}
 - **Van Abbemuseum, old wing, Bilderdijklaan 10, Eindhoven (Noord-Brabant)**. The museum variant: Kropholler's low, closed brick block of 1936 with one small tower over the door and no windows to the street, because the rooms are lit from above ([Wikipedia (nl): Van Abbemuseum](https://nl.wikipedia.org/wiki/Van_Abbemuseum)); leave out the 2003 extension behind it.
   - Maps: {{MAPS: Van Abbemuseum, Bilderdijklaan 10, Eindhoven}}
-  - Commons: [Commons: Van Abbemuseum (old wing)](https://commons.wikimedia.org/wiki/Category:Van_Abbemuseum_%28old_wing%29) (category, 48 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: File:Bij het Van Abbe-museum in Eindhoven, Bestanddeelnr 900-4113.jpg](https://commons.wikimedia.org/wiki/File:Bij_het_Van_Abbe-museum_in_Eindhoven,_Bestanddeelnr_900-4113.jpg) (file; 19 March 1945, a crowd in front of the museum) · [Commons: Van Abbemuseum (old wing)](https://commons.wikimedia.org/wiki/Category:Van_Abbemuseum_%28old_wing%29) (category, 48 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Van Abbemuseum Eindhoven 1936 Kropholler}}
 - **Former town hall and Raadhuisplein, Waalwijk (Noord-Brabant)**. The whole civic square in one hand: Kropholler's town hall of 1929–1932 has an oversized stepped gable front and back, and nearly every building round the square is his too, from 1931–1936 ([Wikipedia (nl): Stadhuis van Waalwijk](https://nl.wikipedia.org/wiki/Stadhuis_van_Waalwijk)).
   - Maps: {{MAPS: Raadhuisplein, Waalwijk}}
@@ -1038,7 +1038,7 @@ The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095
 
 - **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer (Friesland)**. Wouda's complete station of 1916–20, listed with its original engines ([RM 25772](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)); pre-war fabric, with later boilers and roof tiles.
   - Maps: {{MAPS: Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer}}
-  - Commons: [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories; none dated before 1946)
+  - Commons: [Commons: File:Woudagemaal Lemmer UNESCO Werelderfgoed, 31-05-1920, archiefnr 2086.jpg](https://commons.wikimedia.org/wiki/File:Woudagemaal_Lemmer_UNESCO_Werelderfgoed,_31-05-1920,_archiefnr_2086.jpg) (file; 1920) · [Commons: File:Bouwfoto ir. D.F. Woudagemaal te Tacozijl (1918), 04-12-1918, archiefnr 45.jpg](https://commons.wikimedia.org/wiki/File:Bouwfoto_ir._D.F._Woudagemaal_te_Tacozijl_%281918%29,_04-12-1918,_archiefnr_45.jpg) (file; under construction, December 1918) · [Commons: Ir. D.F. Wouda-gemaal](https://commons.wikimedia.org/wiki/Category:Ir._D.F._Wouda-gemaal) (category, 105 files and 3 subcategories; none dated before 1946)
   - Images: {{IMAGES: stoomgemaal Woudagemaal Lemmer}}
 - **Former steam pumping station, Van Ewijcksvaart 3a, Anna Paulowna (Noord-Holland)**. The small plastered polder station of 1873; it survives, with later changes (field 8) ([RM 512095](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/512095)).
   - Maps: {{MAPS: Van Ewijcksvaart 3a, Anna Paulowna}}
@@ -1046,7 +1046,7 @@ The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095
   - Images: {{IMAGES: stoomgemaal Anna Paulowna Van Ewijcksvaart}}
 - **Nijkerkergemaal, Zeedijk 6, Nijkerk (Gelderland)**. The Arkemheen polder's paddle-wheel station of 1882–83, a national monument since 1977; later changes are not stated ([RM 31026](https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/31026)).
   - Maps: {{MAPS: Nijkerkergemaal, Zeedijk 6, Nijkerk}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Nijkerkergemaal" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Exterieur OVERZICHT - Nijkerk - 20339664 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_-_Nijkerk_-_20339664_-_RCE.jpg) (file; April 1999, the whole station with its chimney) · [Commons: File:Overzicht stoomgemaal - Nijkerk - 20313724 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Overzicht_stoomgemaal_-_Nijkerk_-_20313724_-_RCE.jpg) (file; 1995, seen along the water) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: stoomgemaal Nijkerkergemaal Arkemheen}}
 - **Gemaal De Cruquius, Cruquius (Noord-Holland)**. The showpiece: a round engine house of 1849 in neo-Gothic brick with battlements, one of three that drained the Haarlemmermeer. It went out of use in 1933 and became a museum ([Wikipedia (nl): Gemaal De Cruquius](https://nl.wikipedia.org/wiki/Gemaal_De_Cruquius), [national register 19918](https://monumentenregister.cultureelerfgoed.nl/monumenten/19918)).
   - Maps: {{MAPS: Museum De Cruquius, Cruquius}}

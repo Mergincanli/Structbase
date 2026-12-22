@@ -81,7 +81,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
 
 - **Maison Curtius (Grand Curtius), Quai de Maestricht 13, Liège (Liège, Wallonia)**. Built in 1597–1605 for Jean de Corte, it is the type specimen; its tower was rebuilt in 1904, and the museum speaks of "calcareous stone and bricks" while the inventory mentions only limestone ([Walloon inventory: Maison Curtius](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/62063-INV-0688-02); [Grand Curtius](https://www.grandcurtius.be/en/node/220)).
   - Maps: {{MAPS: Grand Curtius, Quai de Maestricht 13, Liège}}
-  - Commons: [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, no files of its own and 8 subcategories; not specific to this building)
+  - Commons: [Commons: File:Liége. Quai de Maestricht et Maison Curtius (02), GP044661.jpg](https://commons.wikimedia.org/wiki/File:Li%C3%A9ge._Quai_de_Maestricht_et_Maison_Curtius_%2802%29,_GP044661.jpg) (file; postcard of about 1940) · [Commons: Mosan Renaissance](https://commons.wikimedia.org/wiki/Category:Mosan_Renaissance) (style category, no files of its own and 8 subcategories; not specific to this building)
   - Images: {{IMAGES: Mosan Renaissance Maison Curtius Liège}}
 - **Refugie van Hocht, Boschstraat 69–71, Maastricht (Limburg, Netherlands)**. A marl building dated 1646 by an arms stone, with square stair towers at front and back, the front one under a pyramid roof ([DBNL: Limburg, Maastricht](https://dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0090.php)).
   - Maps: {{MAPS: Boschstraat 69, Maastricht}}
@@ -105,7 +105,7 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
   - Images: {{IMAGES: hôtel de ville Visé 1914 ruines reconstruction}}
 - **Maison Batta, avenue de Batta, Huy (Liège, Wallonia, Belgium)**. The riverside refuge of an abbey, built in stages between about 1575 and 1643 with a scrolled gable and stair towers. A bomb in 1940 broke open about six metres of the street front ([Wikipedia (fr): Maison Batta](https://fr.wikipedia.org/wiki/Maison_Batta)).
   - Maps: {{MAPS: Maison Batta, Huy}}
-  - Commons: [Commons: Maison Batta (Huy)](https://commons.wikimedia.org/wiki/Category:Maison_Batta_%28Huy%29) (category, 29 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: File:Huy. Maison de Batta (XVIe s), GP036107.jpg](https://commons.wikimedia.org/wiki/File:Huy._Maison_de_Batta_%28XVIe_s%29,_GP036107.jpg) (file; postcard of 1933) · [Commons: Maison Batta (Huy)](https://commons.wikimedia.org/wiki/Category:Maison_Batta_%28Huy%29) (category, 29 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Maison Batta Huy Meuse 1940}}
 - **Halle al'Chair (butchers' hall), Rue du Pont, Namur (Namur, Wallonia, Belgium)**. The market hall: a long block of 1588–90 on the river, banded brick and stone under a hipped slate roof with two rows of dormers, the arms of the king over the gate. Restored in 1948–49 ([Wikipedia (fr): Halle al'Chair](https://fr.wikipedia.org/wiki/Halle_al%27Chair)).
   - Maps: {{MAPS: Halle al'Chair, Rue du Pont 21, Namur}}
@@ -215,7 +215,7 @@ Low German hall house: German *Niederdeutsches Hallenhaus*, built round a centra
   - Images: {{IMAGES: hallehuis boerderij Nijenhuizerlaan Diepenheim}}
 - **Butenwall 11, Vreden (North Rhine-Westphalia, Germany)**. A listed monument since 17 October 1986 and now a farmhouse museum, with a two-post frame and collar beams ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
   - Maps: {{MAPS: Butenwall 11, Vreden}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Butenwall Vreden" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Denkmalensemble im Bauernhausmuseum in Vreden 03.jpg](https://commons.wikimedia.org/wiki/File:Denkmalensemble_im_Bauernhausmuseum_in_Vreden_03.jpg) (file; buildings of the farmhouse museum in Vreden, March 2020, not this house alone) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Hallenhaus Bauernhausmuseum Vreden}}
 - **Kötnerhaus, Museumsdorf Hösseringen (Lower Saxony, Germany)**. A hall house dated 1596, in a museum village ([Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)).
   - Maps: {{MAPS: Museumsdorf Hösseringen, Hösseringen}}
@@ -459,11 +459,11 @@ Lancashire-type cotton mill. Dutch terms are *stoomspinnerij* (steam spinning mi
 
 - **De Museumfabriek (former Jannink mill), Enschede (Overijssel, Netherlands)**. Rijksmonument 15299, a mill of 1900 with a water tower added in 1908, now a museum; the source gives no street address ([Wikipedia: De Museumfabriek](https://en.wikipedia.org/wiki/De_Museumfabriek)).
   - Maps: {{MAPS: De Museumfabriek, Enschede}}
-  - Commons: [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Fabriekscomplex Jannink, Bestanddeelnr 900-5264.jpg](https://commons.wikimedia.org/wiki/File:Fabriekscomplex_Jannink,_Bestanddeelnr_900-5264.jpg) (file; 1945, the works after the bombing) · [Commons: Fabriekscomplex Jannink](https://commons.wikimedia.org/wiki/Category:Fabriekscomplex_Jannink) (category, 19 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Twente cotton mill Jannink Enschede}}
 - **Rigtersbleek, Enschede (Overijssel, Netherlands)**. The Goolkate (1924–29) and Memphis (1929) mills ([Rigtersbleek description](https://cultureelerfgoedenschede.nl/wordpressnew/wp-content/uploads/2023/07/REDENGEVENDE-OMSCHRIJVING-RIGTERSBLEEK.pdf)); later changes are not described.
   - Maps: {{MAPS: Rigtersbleek, Enschede}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Rigtersbleek" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Noord- en oostgevel gebouw 2 - Enschede - 20398012 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Noord-_en_oostgevel_gebouw_2_-_Enschede_-_20398012_-_RCE.jpg) (file; building 2 of the Rigtersbleek mill, July 2004) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Twente cotton mill Rigtersbleek Memphis Enschede}}
 - **TextilWerk spinning mill, Bocholt (North Rhine-Westphalia, Germany)**. The Herding spinning mill of 1907 on the river Aa, now the LWL textile museum; whether the museum's weaving hall is original is not stated ([LWL TextilWerk: spinning mill](https://textilwerk.lwl.org/en/exhibitions/spinning-mill/); [Wikipedia: Bocholt textile museum](https://en.wikipedia.org/wiki/Bocholt_textile_museum)).
   - Maps: {{MAPS: LWL-Museum TextilWerk Spinnerei, Bocholt}}
@@ -721,7 +721,7 @@ Trier–Saar–Luxembourg rendered farmhouse. The Saarland source calls it the *
 
 - **Neckelshaus, 16 Kierchewee, Septfontaines (Luxembourg)**. Second half of the 18th century, with a lintel dated 1784, an annex of 1770–1840 and a barn (*Ries*) of 1856; on the supplementary inventory since 23 March 2011 ([INPA: Patrimoine et efficience énergétique](https://inpa.public.lu/dam-assets/fr/publications/patrimoine-efficience-nerg-tique.pdf)).
   - Maps: {{MAPS: Neckelshaus, 16 Kierchewee, Septfontaines}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Neckelshaus Septfontaines" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Septfontaines, Kierchewee 20.jpg](https://commons.wikimedia.org/wiki/File:Septfontaines,_Kierchewee_20.jpg) (file; a neighbour, No. 20, in April 2013) · [Commons: Septfontaines (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Septfontaines_%28Luxembourg%29) (category, 29 files and 7 subcategories; 1 dated before 1946, the latest 1936; the village) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945 where there are any)
   - Images: {{IMAGES: Neckelshaus Septfontaines}}
 - **Haus Gorges, Hauptstraße 9, Berglicht (Hunsrück, Bernkastel-Wittlich, Germany)**. A listed classicist *Quereinhaus* of 1843, with two-leaf windows in an orderly grid and wooden barn and stable doors ([KuLaDig: Haus Gorges, Berglicht](https://www.kuladig.de/Objektansicht/Drucken/KLD-345334)).
   - Maps: {{MAPS: Hauptstraße 9, Berglicht}}
@@ -794,4 +794,4 @@ Trier–Saar–Luxembourg rendered farmhouse. The Saarland source calls it the *
 - **Rendered farmhouse open questions (LUDE-1).** Whether tiled roofs survive in southern Luxembourg (cantons Esch and Remich), a round-1 lead without a source; whether render covered every wall or only the front, since two readings of the Saarland text differ and a Kehlen house has an unrendered rear; and war damage in the Saarland, the Trier area and the Luxembourg Gutland.
 - **Weathering (all six).** Moss, lichen, soot and render staining are not documented for any of these styles beyond the blue-stone note (NLBE-1) and the whitewash cycles (BELU-1). Check dated period photographs.
 - **German-side street furniture (NLDE-1, NLDE-2).** Paving, lamps and signs in the German hall-house and Gulf-house areas. Look in period photographs and at the museum villages named in field 11.
-- **Commons (all six).** Most examples have no verified Commons link, and no category was tried for Neckelshaus, Haus Gorges or Otzenhausen; search Commons under the names in field 11.
+- **Commons (all six).** Three examples still have no Commons picture: Nijenhuizerlaan 3 in Diepenheim (NLDE-1), and Gulfhof Rieken and Haus Paradies (NLDE-2); search Commons under the names in field 11. For Neckelshaus only its street and village are linked.

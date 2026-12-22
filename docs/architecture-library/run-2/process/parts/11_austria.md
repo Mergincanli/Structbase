@@ -260,7 +260,7 @@ Vienna, about 1897 to 1914: the Secession building of 1898 ([Secession: The buil
   - Images: {{IMAGES: Nussdorfer Wehr Otto Wagner Löwen}}
 - **Kirche am Steinhof, Baumgartner Höhe 1, Vienna (14th district)**. The landmark: Otto Wagner's domed hospital church of 1904–1907, faced in white marble slabs with gilded detail ([Wikipedia (de): Kirche am Steinhof](https://de.wikipedia.org/wiki/Kirche_am_Steinhof)).
   - Maps: {{MAPS: Kirche am Steinhof, Baumgartner Höhe 1, Vienna}}
-  - Commons: [Commons: Exterior of Kirche am Steinhof](https://commons.wikimedia.org/wiki/Category:Exterior_of_Kirche_am_Steinhof) (category, 21 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 21 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: Exterior of Kirche am Steinhof](https://commons.wikimedia.org/wiki/Category:Exterior_of_Kirche_am_Steinhof) (category, 21 files and 5 subcategories; none dated before 1946) · [Commons: File:ETH-BIB-Kirche am Steinhof, Wien-Weitere-LBS MH02-44-0013.tif](https://commons.wikimedia.org/wiki/File:ETH-BIB-Kirche_am_Steinhof,_Wien-Weitere-LBS_MH02-44-0013.tif) (file; 11 July 1935, the church and the hospital pavilions from the air) (checked through the Commons API and against sample photos on 21 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Kirche am Steinhof Otto Wagner 1907}}
 - **Museum of Eastern Bohemia, Eliščino nábřeží 465, Hradec Králové (Bohemia, Czechia)**. The brick relative by a Wagner pupil: Jan Kotěra's museum of 1909–1913, bare brick set against pale plaster bands, two seated ceramic figures at the door ([Wikipedia (cs): Historická budova Muzea východních Čech](https://cs.wikipedia.org/wiki/Historick%C3%A1_budova_Muzea_v%C3%BDchodn%C3%ADch_%C4%8Cech)).
   - Maps: {{MAPS: Muzeum východních Čech, Eliščino nábřeží 465, Hradec Králové}}
@@ -488,7 +488,7 @@ Upper and Lower Austria, above all the Linz, Wels, Steyr and Amstetten area; the
 
 - **Zehetnergut, Gemering, St. Florian (Upper Austria)**. Called the largest four-sided farm in Upper Austria; an image credit gives a rebuilding of 1867 ([Austria-Forum: Vierkanthof](https://austria-forum.org/af/AustriaWiki/Vierkanthof)); war damage not checked.
   - Maps: {{MAPS: Zehetnergut, Gemering, St. Florian}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Zehetnergut" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Zehetnergut in Gemering, St. Florian, Upper Austria.jpg](https://commons.wikimedia.org/wiki/File:Zehetnergut_in_Gemering,_St._Florian,_Upper_Austria.jpg) (file; the farm in April 2021) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Vierkanthof Zehetnergut St. Florian}}
 - **Maier in der Hilm, St. Valentin (Lower Austria)**. A large farm with 21 window axes and 2,750 m² of built area ([Huber 2021](https://repositum.tuwien.at/bitstream/20.500.12708/17863/1/Huber%20Johanna%20-%202021%20-%20Umnutzung%20und%20Sanierung%20von%20Vierkanthoefen.pdf)); war damage not checked.
   - Maps: {{MAPS: Maier in der Hilm, St. Valentin}}
@@ -624,7 +624,7 @@ Semmering, southern Lower Austria by the Styrian border, on the eastern slopes o
   - Images: {{IMAGES: Semmeringstil Hotel Panhans Semmering}}
 - **Villa Alpenheim, Semmering (Lower Austria)**. A villa of 1900–01 modelled on the Bernese Oberland farmhouse, with steep quarter-hipped roofs and a balcony right round the upper floor ([NÖ Landeskunde: Semmering](https://noe.gv.at/noe/LandeskundlicheForschung/11-semmering.pdf)); war damage not checked.
   - Maps: {{MAPS: Villa Alpenheim, Semmering}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Villa Alpenheim Semmering" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: Villas in Semmering](https://commons.wikimedia.org/wiki/Category:Villas_in_Semmering) (category, 26 files and 1 subcategory; none dated before 1946; the resort's villas, not this one) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Semmeringstil Villa Alpenheim Semmering}}
 - **Grand Hotel de l'Europe, Kaiser-Franz-Josef-Straße 14, Bad Gastein (Salzburg)**. A late-historicist hotel of ten floors, 1906–09, renovated in 1982 (the same page also says reopened in 1980) ([Gastein: Grand Hotel de l'Europe](https://www.gastein.com/en/service/gastein-from-a-z/detail/infrastruktur/grand-hotel-de-leurope-bad-gastein/)).
   - Maps: {{MAPS: Kaiser-Franz-Josef-Straße 14, Bad Gastein}}

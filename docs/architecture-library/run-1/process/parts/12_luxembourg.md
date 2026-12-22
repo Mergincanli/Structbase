@@ -92,7 +92,7 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
   - Images: {{IMAGES: Luxembourg old quarters rue Munster Grund}}
 - **Bock casemates and Castle Bridge, Montée de Clausen, Luxembourg City (Luxembourg)**. The rock casemates and the Castle Bridge of 1735, both stops on the walk ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
   - Maps: {{MAPS: Casemates du Bock, Montée de Clausen, Luxembourg}}
-  - Commons: [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
+  - Commons: [Commons: File:06540-Luxemburg-1905-Rochers du Bock et pour du Stierchen-Brück & Sohn Kunstverlag.jpg](https://commons.wikimedia.org/wiki/File:06540-Luxemburg-1905-Rochers_du_Bock_et_pour_du_Stierchen-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (file; postcard of 1905, the Bock rock with its openings) · [Commons: Bock Casemates](https://commons.wikimedia.org/wiki/Category:Bock_Casemates) (category, 105 files and 1 subcategory; none dated before 1946) (the casemates only; pick photographs from before 1945)
   - Images: {{IMAGES: Luxembourg fortress Bock casemates Castle Bridge}}
 - **Grand Ducal Palace, Luxembourg City (Luxembourg)**. The palace in the upper town was restored in 1991–96, so its fronts are a post-war restoration, and the page opened describes no façade ([Wikipedia: Grand Ducal Palace](https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg)).
   - Maps: {{MAPS: Grand Ducal Palace, Luxembourg}}
@@ -100,7 +100,7 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
   - Images: {{IMAGES: Luxembourg old quarters Grand Ducal Palace}}
 - **Montée du Grund, Luxembourg City (Luxembourg)**. The ordinary street: a steep cobbled climb from the lower town of Grund, lined with narrow plastered houses with stone window frames that step up the rock. Until 1871 a fortress gate closed its lower end ([Wikipedia (lb): Montée du Grund](https://lb.wikipedia.org/wiki/Mont%C3%A9e_du_Grund)).
   - Maps: {{MAPS: Montée du Grund, Luxembourg}}
-  - Commons: [Commons: Montée du Grund](https://commons.wikimedia.org/wiki/Category:Mont%C3%A9e_du_Grund) (category, 31 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: File:Van-de-Vekene-Haus-1870.png](https://commons.wikimedia.org/wiki/File:Van-de-Vekene-Haus-1870.png) (file; 1870, the Van de Vekene house on the lane) · [Commons: Montée du Grund](https://commons.wikimedia.org/wiki/Category:Mont%C3%A9e_du_Grund) (category, 31 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Montée du Grund Luxembourg carte postale}}
 - **Marché-aux-Poissons, Luxembourg City (Luxembourg)**. The old market corner: the historic centre of the fortified town, where two Roman roads met, with tall plastered houses, slate roofs, turrets and shop fronts around a small irregular square ([Wikipedia (fr): Marché-aux-Poissons](https://fr.wikipedia.org/wiki/March%C3%A9-aux-Poissons), [Wikipedia (lb)](https://lb.wikipedia.org/wiki/F%C3%ABschmaart_(Stad_L%C3%ABtzebuerg))).
   - Maps: {{MAPS: Marché-aux-Poissons, Luxembourg}}
@@ -359,7 +359,7 @@ Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adol
   - Images: {{IMAGES: stone viaduct Passerelle Luxembourg}}
 - **Pulvermühle viaduct, Alzette valley, Luxembourg City (Luxembourg)**. The railway form of the type; since 2009–15 a concrete-and-steel twin stands beside it on the north-east side and must be left out ([AFGC: Pulvermühle](https://afgc.asso.fr/app/uploads/2014/06/05-Viaduc-Pulvermhule-Luxembourg.pdf)).
   - Maps: {{MAPS: Pulvermühle viaduct, Luxembourg}}
-  - Commons: none found: no Commons category for this place turned up in a search for "Pulvermühle viaduct" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:06543-Luxemburg-1905-Le Grund - Pont de Biessen-Brück & Sohn Kunstverlag.jpg](https://commons.wikimedia.org/wiki/File:06543-Luxemburg-1905-Le_Grund_-_Pont_de_Biessen-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg) (file; postcard of 1905, the viaduct behind the Grund) · [Commons: Biisserbréck](https://commons.wikimedia.org/wiki/Category:Biisserbr%C3%A9ck) (category, 40 files; 2 dated before 1946, the latest 1930; Commons' name for this viaduct) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945 where there are any)
   - Images: {{IMAGES: stone railway viaduct Pulvermühle Luxembourg}}
 - **Clausen viaduct, Luxembourg City (Luxembourg)**. The older railway kind: a viaduct of 1862 by Waring Brothers, 208 m long and 44 m high, plain stone arches striding over the houses of the lower town ([Wikipedia (fr): Viaduc de Clausen](https://fr.wikipedia.org/wiki/Viaduc_de_Clausen)).
   - Maps: {{MAPS: Viaduc de Clausen, Luxembourg}}
@@ -383,7 +383,7 @@ Masonry arch bridges and viaducts over Luxembourg's deep valleys. The *Pont Adol
   - Images: {{IMAGES: Echternach Sauerbrücke gesprengt 1944}}
 - **Pont des Catalans, Toulouse (Haute-Garonne, France)**. The same engineer's next bridge: Paul Séjourné carried the Pont Adolphe idea of two parallel rings under one deck to a city river, five wide flat arches in brick and stone, finished in 1907 ([Wikipedia (fr): Pont des Catalans](https://fr.wikipedia.org/wiki/Pont_des_Catalans)).
   - Maps: {{MAPS: Pont des Catalans, Toulouse}}
-  - Commons: [Commons: Pont des Catalans](https://commons.wikimedia.org/wiki/Category:Pont_des_Catalans) (category, 20 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Commons: [Commons: Pont des Catalans](https://commons.wikimedia.org/wiki/Category:Pont_des_Catalans) (category, 20 files and 4 subcategories; none dated before 1946) · [Commons: File:El pont penjant de Sant-Pierre i el pont dels Catalans sobre la Garona amb una barca al riu (AFCEC DOMENECH X 0234).jpeg](https://commons.wikimedia.org/wiki/File:El_pont_penjant_de_Sant-Pierre_i_el_pont_dels_Catalans_sobre_la_Garona_amb_una_barca_al_riu_%28AFCEC_DOMENECH_X_0234%29.jpeg) (file; 1920s or 1930s, seen beyond the old Saint-Pierre suspension bridge) (checked through the Commons API and against sample photos on 22 December 2026; the category itself has only modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Pont des Catalans Toulouse Séjourné}}
 
 #### 12. Nano Banana 3 prompt

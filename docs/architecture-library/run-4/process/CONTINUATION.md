@@ -86,3 +86,8 @@ Four research runs in one thread. Full prompts are in the thread's first message
 - 138 new examples in all 22 entries; `run4_examples.csv` went from 82 to 220 rows. The numbers and names in the new texts were compared with the cited pages. Existing examples keep their text.
 - Row data, helper scripts and the photo check are in `research/depth-pass-6/` of the project files; the list is in `notes/depth_pass_6.md`.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Pass 7, period photographs (22 December 2026)
+- 5 of the 37 examples that linked only modern pictures now link period pictures (8 files), first in the photo line where they show the whole building or street. 0 examples that had no Commons picture at all now link one. No example was added or removed, and no other column changed.
+- The search results, the picks and the scripts are in `research/depth-pass-7/` of the project files; the list, with the examples that still have none, is in `notes/depth_pass_7.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

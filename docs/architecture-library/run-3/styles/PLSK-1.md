@@ -88,7 +88,7 @@ Village carpenters built them; one is named, Koisa, who built a Chochołów cott
   - Images: [Google Images: chałupa góralska Chochołów Bafia](https://www.google.com/search?tbm=isch&q=cha%C5%82upa+g%C3%B3ralska+Chocho%C5%82%C3%B3w+Bafia)
 - **Ždiar, Horný koniec and Bachledova dolina (Spiš, Slovakia)**. Reserve areas of single-storey houses in closed yards facing south ([Ždiar research](https://www.pamiatky.sk/fileadmin/documents/ZASADY-PR/Zdiar/0101-Zdiar-u-hi-vyskum.pdf)); the Múzeum Ždiarsky dom shows the painted skin ([slovakia.travel: Ždiar](https://slovakia.travel/en/zdiar)). Which houses predate 1940 is not documented.
   - Maps: [Google Maps: Múzeum Ždiarsky dom, Ždiar](https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum+%C5%BDdiarsky+dom,+%C5%BDdiar)
-  - Commons: [Commons: Ždiar](https://commons.wikimedia.org/wiki/Category:%C5%BDdiar) (category, 5 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: Ždiar](https://commons.wikimedia.org/wiki/Category:%C5%BDdiar) (category, 5 files; none dated before 1946) · [Commons: File:Hungary (1909) (14783935565).jpg](https://commons.wikimedia.org/wiki/File:Hungary_%281909%29_%2814783935565%29.jpg) (file; plate in a book of 1909, a painting of a thatched log house in Ždiar) (pick photographs from before 1945)
   - Images: [Google Images: ždiarsky dom Ždiar](https://www.google.com/search?tbm=isch&q=%C5%BEdiarsky+dom+%C5%BDdiar)
 - **Osturňa (Spiš, Slovakia)**. 157 structures in monument reserves, the farmsteads strung along about 9 km of brook ([slovakia.travel: Osturňa](https://slovakia.travel/en/osturna)).
   - Maps: [Google Maps: Osturňa](https://www.google.com/maps/search/?api=1&query=Ostur%C5%88a)

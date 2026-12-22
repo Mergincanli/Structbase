@@ -77,7 +77,7 @@ Low German hall house: German *Niederdeutsches Hallenhaus*, built round a centra
   - Images: [Google Images: hallehuis boerderij Nijenhuizerlaan Diepenheim](https://www.google.com/search?tbm=isch&q=hallehuis+boerderij+Nijenhuizerlaan+Diepenheim)
 - **Butenwall 11, Vreden (North Rhine-Westphalia, Germany)**. A listed monument since 17 October 1986 and now a farmhouse museum, with a two-post frame and collar beams ([Kreis Borken: Butenwall 11](https://maps.kreis-borken.de/geodatenatlas/Bildung_Kultur/denkmalliste/vreden/05554068_A_029_2.pdf)).
   - Maps: [Google Maps: Butenwall 11, Vreden](https://www.google.com/maps/search/?api=1&query=Butenwall+11,+Vreden)
-  - Commons: none found: no Commons category for this place turned up in a search for "Butenwall Vreden" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
+  - Commons: [Commons: File:Denkmalensemble im Bauernhausmuseum in Vreden 03.jpg](https://commons.wikimedia.org/wiki/File:Denkmalensemble_im_Bauernhausmuseum_in_Vreden_03.jpg) (file; buildings of the farmhouse museum in Vreden, March 2020, not this house alone) (checked through the Commons API and by looking at the pictures on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Hallenhaus Bauernhausmuseum Vreden](https://www.google.com/search?tbm=isch&q=Hallenhaus+Bauernhausmuseum+Vreden)
 - **Kötnerhaus, Museumsdorf Hösseringen (Lower Saxony, Germany)**. A hall house dated 1596, in a museum village ([Wikipedia: Low German house](https://en.wikipedia.org/wiki/Low_German_house)).
   - Maps: [Google Maps: Museumsdorf Hösseringen, Hösseringen](https://www.google.com/maps/search/?api=1&query=Museumsdorf+H%C3%B6sseringen,+H%C3%B6sseringen)
@@ -137,5 +137,6 @@ What the research could not find for this entry, and where to look instead:
 - **Hall-house sizes (NLDE-1).** Width and height of the great door, eaves height, roof pitch and overall farm dimensions. Look in the Stichting Historisch Boerderij-Onderzoek, the Nederlands Openluchtmuseum at Arnhem and the farmhouse museum at Vreden, or measure.
 - **Hall-house dates (NLDE-1).** Anderen's frame (1385 or 1386, field 8); a farm at Best (North Brabant) said to date from 1262, and the Armenhoef, perhaps the same building, which no register page confirmed.
 - **German-side street furniture (NLDE-1, NLDE-2).** Paving, lamps and signs in the German hall-house and Gulf-house areas. Look in period photographs and at the museum villages named in field 11.
+- **Commons (all six).** Three examples still have no Commons picture: Nijenhuizerlaan 3 in Diepenheim (NLDE-1), and Gulfhof Rieken and Haus Paradies (NLDE-2); search Commons under the names in field 11. For Neckelshaus only its street and village are linked.
 
 More gaps that apply here: [Not documented online › the Low Countries and Germany](../12_not-documented-online.md#the-low-countries-and-germany).

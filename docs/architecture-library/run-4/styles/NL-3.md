@@ -77,7 +77,7 @@ Data: the `NL-3` row of [run4_village_types.csv](../run4_village_types.csv) and 
   - Images: [Google Images: Sint-Oedenrode 1944](https://www.google.com/search?tbm=isch&q=Sint-Oedenrode+1944)
 - **Son (Noord-Brabant)**. The landing village with the blown canal bridge; the town hall and old church tower survive ([nl.wikipedia: Son](https://nl.wikipedia.org/wiki/Son_(Nederland))).
   - Maps: [Google Maps: Son, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Son,+Noord-Brabant,+Netherlands)
-  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946)
+  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946) · [Commons: File:Standerdmolen tussen de schoven - Son - 20385019 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Standerdmolen_tussen_de_schoven_-_Son_-_20385019_-_RCE.jpg) (file; 28 July 1938, the post mill among the sheaves)
   - Images: [Google Images: Son 1944](https://www.google.com/search?tbm=isch&q=Son+1944)
 - **Overloon (Noord-Brabant)**. Destroyed in October 1944 and rebuilt, so what stands today is post-war ([DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php)).
   - Maps: [Google Maps: Overloon, Noord-Brabant, Netherlands](https://www.google.com/maps/search/?api=1&query=Overloon,+Noord-Brabant,+Netherlands)

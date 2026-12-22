@@ -200,7 +200,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NL-1 | Betuwe river-dike and levee village ("the Island") | Elst, Driel, Heteren, Randwijk, Opheusden, Zetten, Dodewaard | Late September 1944 to spring 1945; flooded from 2 December 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:92, 2:212, 3:156, 4:93, 5:163, 6:109, 7:296, 8:86, 9:935, 10:183, 11:681
+- Words per field (citation URLs removed): 1:92, 2:212, 3:156, 4:93, 5:163, 6:109, 7:296, 8:86, 9:972, 10:183, 11:681
 - Field 1 (full, links removed):
 
 - **Name.** The *Betuwe*, the river-clay land between the Neder Rijn (Lower Rhine) and the Waal, was "the Island" to the Allies ([en.wikipedia: Nijmegen salient]) and *Manneneiland*, "Men's Island", once only men officially remained ([Exciting History]).
@@ -246,7 +246,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NL-3 | Brabant sand village on Hell's Highway and the Peel edge | Son, Sint-Oedenrode, Veghel, Schijndel, Eerde, Overloon, Venray | 17 September to 18 October 1944; Venray an empty front-line town all winter | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:167, 2:271, 3:219, 4:126, 5:151, 6:129, 7:298, 8:90, 9:934, 10:186, 11:715
+- Words per field (citation URLs removed): 1:167, 2:271, 3:219, 4:126, 5:151, 6:129, 7:298, 8:90, 9:956, 10:186, 11:715
 - Field 1 (full, links removed):
 
 - **Name and region.** No local name was found. This is the brick village of the Brabant sandy soils along "Hell's Highway", a corridor road 24 km (15 miles) long and pressed from east and west ([Siegfried Line Campaign, ch. VIII]), and of the Peel edge further east ([en.wikipedia: Overloon]).
@@ -272,7 +272,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ALS-1 | Lorraine street-village with usoirs | Prévocourt, Gravelotte, Distroff; Dabo as the forest-valley variant | September to November 1944 (Lorraine campaign, Saverne Gap) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:159, 5:93, 6:134, 7:161, 8:155, 9:1137, 10:166, 11:392
+- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:159, 5:93, 6:134, 7:161, 8:155, 9:1162, 10:166, 11:392
 - Field 1 (full, links removed):
 
 - **Names.** A *village-rue* (street-village), fronted by the *usoir*, the open public strip between façades and roadway ([Wikipedia: Usoir]).
@@ -347,7 +347,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | RHL-1 | North Eifel ridge-top street village (Hürtgen type), with the Monschau hedge country as a variant | Vossenack, Schmidt, Kommerscheidt, Hürtgen, Großhau, Kesternich; Höfen and Kalterherberg for the hedge variant | September 1944 to February 1945; the villages mainly in November and December 1944 | Medium |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:112, 2:225, 3:138, 4:171, 5:123, 6:97, 7:208, 8:186, 9:1175, 10:170, 11:320
+- Words per field (citation URLs removed): 1:112, 2:225, 3:138, 4:171, 5:123, 6:97, 7:208, 8:186, 9:1189, 10:170, 11:320
 - Field 1 (full, links removed):
 
 - **Terms.** Vossenack is a *Straßendorf* (street village: houses strung along one road) ([KuLaDig: Vossenack church]); the farm is the *Winkelhof* (L-shaped farmstead), "typical of the North Eifel" ([Simmerath list]).
@@ -464,7 +464,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | BAV-2 | Upper Bavarian Alpine-foothill farm village and resort, with the Berchtesgaden pair-farm variant | Lenggries, Bad Tölz, Garmisch-Partenkirchen, Mittenwald, Berchtesgaden | 29 April to 4 May 1945: mostly handed over intact; fighting at Bad Tölz | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001)
-- Words per field (citation URLs removed): 1:129, 2:354, 3:166, 4:223, 5:106, 6:160, 7:322, 8:219, 9:1207, 10:178, 11:400
+- Words per field (citation URLs removed): 1:129, 2:354, 3:166, 4:223, 5:106, 6:160, 7:322, 8:219, 9:1232, 10:178, 11:400
 - Field 1 (full, links removed):
 
 - **Local terms.** The *Einfirsthof* (single-ridge farm) puts house, byre and barn under one ridge; the monument list describes a *Flachsatteldachbau* (low-pitched saddle-roof house) with a *Blockbau* (log-built) upper storey and a wrap-round *Laube* (balcony) ([Lenggries monument list]).

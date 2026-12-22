@@ -72,7 +72,7 @@ Operation Market Garden opened on 17 September 1944 with airborne landings at So
   - Images: {{IMAGES: Elst Gelderland 1944}}
 - **Driel (Gelderland)**. A Rhine-dike village liberated by the Polish parachute brigade on 21 September 1944 ([nl.wikipedia: Driel](https://nl.wikipedia.org/wiki/Driel)).
   - Maps: {{MAPS: Driel, Gelderland, Netherlands}}
-  - 1940s photos: [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
+  - 1940s photos: [Commons: File:Overzicht vanuit het zuidoosten na de brand - Driel - 20064222 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuidoosten_na_de_brand_-_Driel_-_20064222_-_RCE.jpg) (file; June 1915, the church burnt out) · [Commons: File:Toren - Driel - 20064221 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Toren_-_Driel_-_20064221_-_RCE.jpg) (file; June 1915, the church tower) · [Commons: Category:Driel](https://commons.wikimedia.org/wiki/Category:Driel) (52 files, 8 subcategories; none dated before 1946)
   - Images: {{IMAGES: Driel 1944}}
 - **Opheusden (Gelderland)**. Emptied in autumn 1944 and on the dividing line until May 1945 ([nl.wikipedia: Opheusden](https://nl.wikipedia.org/wiki/Opheusden)).
   - Maps: {{MAPS: Opheusden, Gelderland, Netherlands}}
@@ -364,7 +364,7 @@ Season: late September 1944, the week of the battle.
   - Images: {{IMAGES: Sint-Oedenrode 1944}}
 - **Son (Noord-Brabant)**. The landing village with the blown canal bridge; the town hall and old church tower survive ([nl.wikipedia: Son](https://nl.wikipedia.org/wiki/Son_(Nederland))).
   - Maps: {{MAPS: Son, Noord-Brabant, Netherlands}}
-  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946)
+  - 1940s photos: [Commons: Category:Son en Breugel](https://commons.wikimedia.org/wiki/Category:Son_en_Breugel) (29 files, 11 subcategories; none dated before 1946) · [Commons: File:Standerdmolen tussen de schoven - Son - 20385019 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Standerdmolen_tussen_de_schoven_-_Son_-_20385019_-_RCE.jpg) (file; 28 July 1938, the post mill among the sheaves)
   - Images: {{IMAGES: Son 1944}}
 - **Overloon (Noord-Brabant)**. Destroyed in October 1944 and rebuilt, so what stands today is post-war ([DBNL: Monumenten in Nederland, Noord-Brabant](https://dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0182.php)).
   - Maps: {{MAPS: Overloon, Noord-Brabant, Netherlands}}

@@ -69,7 +69,7 @@ The girders are of a type named after Rieppel ([de.wikipedia](https://de.wikiped
 
 - **Werther Brücke station, Barmen, Wuppertal (North Rhine-Westphalia)**. The only surviving pre-war station with clearly visible Jugendstil, restored to its original colours in 1984, dismantled at the end of 2012 and rebuilt identical in form, opened 19 August 2013 ([de.wikipedia: Werther Brücke](https://de.wikipedia.org/wiki/Schwebebahnstation_Werther_Br%C3%BCcke)); round 1 had it rebuilt after 1996.
   - Maps: {{MAPS: Schwebebahnstation Werther Brücke, Wuppertal}}
-  - Commons: [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Wuppertaler Schwebebahn c1913 LOC 03961u.jpg](https://commons.wikimedia.org/wiki/File:Wuppertaler_Schwebebahn_c1913_LOC_03961u.jpg) (file; about 1913, the station and the hanging railway) · [Commons: Old Schwebebahn station Werther Brücke](https://commons.wikimedia.org/wiki/Category:Old_Schwebebahn_station_Werther_Br%C3%BCcke) (subcategory, 56 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Schwebebahn Werther Brücke Jugendstil}}
 - **River section, Oberbarmen to Sonnborner Straße, Wuppertal (North Rhine-Westphalia)**. About 12 m above the Wupper ([en.wikipedia](https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn)); its steel has since been renewed ([de.wikipedia](https://de.wikipedia.org/wiki/Wuppertaler_Schwebebahn)).
   - Maps: {{MAPS: Wuppertaler Schwebebahn, Oberbarmen, Wuppertal}}
