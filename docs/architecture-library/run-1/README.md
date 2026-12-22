@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 69 styles and 845 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 77 styles and 1098 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -82,6 +82,14 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [DK-6](styles/DK-6.md) | National Romanticism and Skønvirke (*nationalromantik*, *skønvirke*) | Expressive 1870–1939 | Denmark | Medium |  |
 | [DK-7](styles/DK-7.md) | Nordic Classicism (*nyklassicisme*) | Urban or civic | Denmark | Medium |  |
 | [DK-8](styles/DK-8.md) | Carlsberg-type brewery, Copenhagen industrial historicism (*bryggeri*) | Industrial or infrastructure 1870–1939 | Denmark | Medium |  |
+| [DK-9](styles/DK-9.md) | Bornholm smokehouse and rock-harbour village (*røgeri*, *fiskerleje*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-10](styles/DK-10.md) | Whitewashed village church with stepped gables (*landsbykirke*, *kamtakker*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-11](styles/DK-11.md) | Danish naval town (*Nyboder*) | Urban or civic | Denmark | Medium |  |
+| [DK-12](styles/DK-12.md) | Thatched four-winged farm and pond village (*firlænget gård*, *gadekær*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-13](styles/DK-13.md) | North Schleswig gable house with bay window, and Møgeltønder's Slotsgade (*gavlhus*, *karnap*) | Urban or civic | Denmark | Medium |  |
+| [DK-14](styles/DK-14.md) | Danish windmill and watermill (*hollandsk mølle*, *stubmølle*, *vandmølle*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-15](styles/DK-15.md) | Christiansfeld, the Moravian town in yellow brick (*Brødremenigheden*) | Urban or civic | Denmark | Medium |  |
+| [DK-16](styles/DK-16.md) | North Sea lighthouse, sea mark and rescue station (*fyr*, *båke*, *redningsstation*) | Industrial or infrastructure 1870–1939 | Denmark | Medium |  |
 | [NLBE-1](styles/NLBE-1.md) | Mosan (Maasland) Renaissance (Dutch *Maaslandse renaissance*, French *Renaissance mosane*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
 | [NLDE-1](styles/NLDE-1.md) | Low German hall house (Dutch *hallehuis*, German *Niederdeutsches Hallenhaus*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
 | [NLDE-2](styles/NLDE-2.md) | Gulf house (German *Gulfhaus*; in Groningen the *Oldambtster boerderij*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |

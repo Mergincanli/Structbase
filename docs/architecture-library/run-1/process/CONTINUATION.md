@@ -102,3 +102,9 @@
 - Method: seven surveys (`notes/nl_survey_*.md`), one writer per style, a second reader for every text, all first photographs on contact sheets, every photo year compared with Commons. Tools, briefs and entry texts are in `research/netherlands-1/` of the project files; the list and the open points are in `notes/nl_depth_1.md`.
 - Next candidates if the chapter grows: Dudok's brick cubism, the mill town, the fortress town, the water tower; their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Denmark, widened (22 December 2026)
+- DK-9 to DK-16 are new, with 20 or 21 examples each; DK-1 to DK-8 have 20 or 21 each (87 more). `run1_styles.csv` went from 69 to 77 rows and `run1_examples.csv` from 845 to 1098. Build with `run1_build.py --expect 77`.
+- Method: two surveys (`notes/dk_survey_jutland.md`, `notes/dk_survey_islands.md`), one writer per style, a check of every number against the cited page, all first photographs on contact sheets. Tools, briefs and entry texts are in `research/dk-se-1/` of the project files; the list, the open points and the pages opened are in `notes/dk_depth_1.md`.
+- Next candidates if the chapter grows: the manor on its moat, the Fanø skipper's house, Dragør, the railway station; their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

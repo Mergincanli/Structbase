@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | United Kingdom | Medium | No |
 
-Data: the `UK-9` row of [run5_styles.csv](../run5_styles.csv) and its 21 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
+Data: the `UK-9` row of [run5_styles.csv](../run5_styles.csv) and its 21 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) and of Sweden's own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Regional or vernacular
 **At a glance:** A small street in two skins, red brick below and red clay tiles or white boards above, under big steep tile roofs, with white-capped hop kilns and a boarded windmill behind.

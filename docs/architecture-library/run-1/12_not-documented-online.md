@@ -103,22 +103,59 @@ These are the things the research looked for and could not find on any page it c
 - **Roof pitches** for Christian IV gables, Skagen houses, DK-6 and DK-7 buildings, Carlsberg's production halls, Bedre Byggeskik houses and Kartoffelrækkerne. Measure on site or from drawings.
 - **Christian IV storey, gable and tower heights and Rosenborg's materials (DK-1).** Ask Kongernes Samling or read Slots- og Kulturstyrelsen's building documentation.
 - **Copenhagen City Hall's brick colour, stone and roof metal (DK-6).** Ask the City Hall's guided tours or the city's building records.
-- **Copper domes on Copenhagen corner blocks (DK-5).** Check Søtorvet and Magasin du Nord on site or in the city's building records.
+- **Copper domes on Copenhagen corner blocks (DK-5).** Only Odense has a sourced one. Check Søtorvet and Magasin du Nord on site or in the city's building records.
 - **Copper patina, moss and lichen** on Danish copper spires, tile and thatch roofs, and weathering of DK-7 render and brick. Use photographs or look on site.
 - **Period street furniture beyond the telephone kiosks:** gas lamps, paving, post boxes, enamel street signs, tram poles and rails. Try Københavns Museum, Danmarks Tekniske Museum and the Post & Tele Museum; Run 4's common chapter has no Danish material.
-- **Damage in 1940–45:** house types hit in the Soviet bombing of Rønne and Nexø, the 1945 Shellhus raid and the 1943–45 *schalburgtage* bombings in Copenhagen, and Carlsberg in the war. Try the Bornholm archive's PDF and Bornholms Museum's exhibition page (both seen, not opened) and the Carlsberg Archives. The 1807 British bombardment's effect on named buildings is also unrecorded here.
-- **The FBB register** of listed and preservation-worthy buildings was not reached; its records would give bays, storeys and materials per example. Open it in a browser.
+- **Damage in 1940–45:** the 1945 Shellhus raid and the 1943–45 *schalburgtage* bombings in Copenhagen, and Carlsberg in the war. Try the Carlsberg Archives and the Museum of Danish Resistance. The bombing of Rønne and Nexø is in DK-9. The 1807 British bombardment's effect on named buildings is also unrecorded here.
+- **The FBB register** of listed and preservation-worthy buildings never answered from the machines used. Trap Danmark prints the official listing texts of many of the same houses, and those were read.
 - **Danish brick format in centimetres**, to convert wall thicknesses given in *sten*. Measure a period brick on site.
 - **Traditional paint names and recipes** (ochre, English red, *dodenkop*, lime with iron vitriol) and a museum-grade Skagen-yellow recipe. The book *Huse i farver*, named in the Royal Academy report's literature list, and Skagens By- og Egnsmuseum.
-- **Skagen house dimensions and West Jutland limewashed-brick examples (DK-4).** Try Skagens By- og Egnsmuseum and the Frederikshavn preservation plans for Vesterby and Østerby.
+- **Skagen house dimensions (DK-4).** Try Skagens By- og Egnsmuseum and the Frederikshavn preservation plans for Vesterby and Østerby.
 - **The meaning of *opskalkning* (DK-2)**, eaves kick or lime finish. Check a Danish building dictionary.
 - **Hoist beams (*hejsebjælke*) in Nyhavn dormer gables (DK-3)**, and the true date of Valkendorfsgade 36 (1739 or 1838). Look on site and in the Stadsarkiv.
 - **Hornbækhus' storey count and a measured Politigården court (DK-7).** Measure on site or ask Københavns Politi.
 - **Carlsberg's heights and colours (DK-8):** the Elephant Tower, Dipylon and Brewhouse heights, storey heights, glaze colours, and Tuborg's pre-1940 buildings. Read Danish Wikipedia in a browser, the Carlsberg Archives and the other Lokalplan 432 appendices.
-- **Exterior whitewash of Danish village churches and the roofs of the Bornholm round churches.** Try Nationalmuseet's *Danmarks Kirker*.
 - **Dairy and Tange measurements (considered candidates):** a measured dairy's size, roof pitch, chimney height and brick colour (the "De smaa andelsmejerier" PDF and the Hjedding dairy museum page were seen, not opened), and the Tange powerhouse's façades and materials (ask the Gudenaacentralen operator).
-- **German-side examples for the Tønder gable house and Prussian-era brick.** Try German Wikipedia and the Schleswig-Holstein monument list (Flensburg, Husum, Friedrichstadt).
-- **Nyboder**, Christian IV's naval terraces in Copenhagen, was not researched.
+- **German-side examples for Prussian-era brick (considered candidate).** Try German Wikipedia and the Schleswig-Holstein monument list (Flensburg, Husum, Friedrichstadt).
+- **DK-9, measured drawings of a smokehouse (chimney height, wall thickness, slope of the pyramid).** Ask Bornholms Museum in Rønne, or measure Peter Nielsens Røgeri in Hasle, which is open as a museum.
+- **DK-9, building dates of the smokehouses in Svaneke, Snogebæk and Helligpeder.** Look in the building files of Bornholms Ø-arkiv in Rønne.
+- **DK-9, storey heights and timber bay widths of the houses.** Look in the building files of Bornholms Ø-arkiv, or measure Erichsens Gård in Rønne, which is a museum.
+- **DK-9, street lamps, pumps and shop signs in the villages in the 1930s.** Look for dated photographs on arkiv.dk and at Bornholms Museum.
+- **DK-10, tower heights and roof pitches in figures.** The survey texts give wall heights but not these; order the measured drawings of single churches from the National Museum of Denmark or the Danish National Art Library, or measure on site.
+- **DK-10, size of a single gable step.** No page gives width and rise; count brick courses on a sharp photograph of Elmelunde or Dåstrup.
+- **DK-10, village churches damaged between 1939 and 1945.** None was found; ask the diocesan archives (*stiftsarkiver*) in the Danish National Archives.
+- **DK-10, exact limewash colours before 1945.** The survey says white, pink or coloured without a shade; ask the National Museum of Denmark's limewash advisers.
+- **DK-10, dimensions of several regional churches.** No survey volume was found online for Sandager, Horne, Rise, Todbjerg, Vennebjerg or Lyngby; try the National Museum of Denmark's archive or the parish offices.
+- **DK-11, measured storey height, bay width and depth of the Nyboder rows.** Look in the measured drawings of the Danish National Art Library (Danmarks Kunstbibliotek), or measure a house at Nyboders Mindestuer in Sankt Pauls Gade.
+- **DK-11, damage to buildings at Holmen on 29 August 1943.** Look in the photographs of Forsvarsgalleriet and the National Museum (Nationalmuseet), and in the 1943 film of Holmen.
+- **DK-11, the rope walk (*reberbane*) of the navy.** Nothing with a description was found; ask the Royal Danish Naval Museum collection, now at the Danish War Museum (Krigsmuseet).
+- **DK-11, street lamps, pumps and paving in Nyboder in the late 1930s.** Look in the Copenhagen City Archives' photograph site (kbhbilleder.dk).
+- **DK-11, facade details of Middelgrundsfortet and Flakfortet.** Look in Forsvarsgalleriet and with the present owners of the two islands.
+- **DK-11, height of Store Tårn and Lille Tårn.** Ask Christiansø Museum in Lille Tårn or Realdania, which paid for part of the restoration of Store Tårn.
+- **DK-12, measured wall and storey heights of farms.** Try the Academy students' survey of Reersø Museum (1938) and the National Museum's farm surveys.
+- **DK-12, thatched farms on Langeland and Lolland.** Register texts exist, but no usable photograph of a standing farm was found; try the local archives on arkiv.dk.
+- **DK-12, war damage to thatched farms.** A local history of the air raid on north Als and Sundeved of 18 and 19 August 1942 would not open; try the archives of Sønderborg.
+- **DK-13, measured heights, roof pitch and bay sizes.** Look in "Bevaringsværdige huse i Tønder" (Fredningsstyrelsen and Tønder Kommune, 1980), which has drawings of the gable houses, or measure Storegade 14 on the street.
+- **DK-13, the front of Storegade 14 before the bay of 1954.** Ask Museum Sønderjylland in Tønder or the Royal Library's picture collection for a street view of the 1930s.
+- **DK-13, street lamps, paving and shop signs of the 1930s.** Look in the local archives of Tønder, Aabenraa and Haderslev for photographs.
+- **DK-13, wartime damage to houses in these towns.** Nothing was found in the pages opened; ask the local archives, above all in Haderslev for 9 April 1940.
+- **DK-13, single houses in Augustenborg and Sønderborg.** The town pages name them, but no page with a full description and a good photograph was found; try the listing register at the Danish heritage agency.
+- **DK-14, width of the towers, roof pitches and size of the waterwheels.** Not on any page opened. Look in Anne Marie Lebech-Sørensen's four volumes *Vindmøller og vandmøller i Danmark* and in measured drawings at the National Museum, or measure at Højer and Vibæk.
+- **DK-14, building year of the roof mill at Tversted.** Lex gives only the restoration of 1994. A state leaflet on Tversted Plantage exists but did not open; ask the Danish Nature Agency or the local archive in Hirtshals.
+- **DK-14, a farm that still has its iron wind engine on the barn.** Only a description from Thy was found, no building with a photograph. Ask Danmarks Vindkrafthistoriske Samling, which has published a book on the farm mills (*Gårdmøllerne*).
+- **DK-14, mills between 1940 and 1945.** No page tells whether lack of fuel brought sails back into use, or whether any mill was damaged. Try local archives and Dansk Mølle Forum.
+- **DK-14, how many mills were at work in 1939.** Not found; try the trade counts of Statistics Denmark.
+- **DK-15, measured storey heights, wall thickness and roof pitch of the old houses.** Ask Kolding Municipality's building archive and the restoration architects Jørgen Toft-Jessen for survey drawings; the drawings printed in *Maaleren* in 1922 are the oldest lead.
+- **DK-15, the street surface in the late 1930s.** The nomination says only that the old surface was removed or covered with asphalt "many years ago", and the two paintings (1909 to 1948) disagree; look for dated street photographs at the local history archive in Christiansfeld.
+- **DK-15, how the buildings were used in 1940 to 1945, and any damage.** Local history archive in Christiansfeld and Museum Kolding.
+- **DK-15, original colours of doors, windows and shutters.** The restoration reports for the listed houses at the Danish Heritage Agency.
+- **DK-15, the later houses of 1870 to 1939 one by one.** *Kommuneatlas Christiansfeld* (1992), not found online.
+- **DK-16, storey heights and room plans of keepers' houses.** Drawings of the lighthouse service (*Fyrvæsenet*) in the Danish National Archives (*Rigsarkivet*); measured drawings in the Royal Library.
+- **DK-16, tower diameters and wall thickness, except at Fornæs.** The same drawings; the foundations that run Bovbjerg and Hirtshals.
+- **DK-16, eaves height and gate size of the boathouses.** Type drawings of the North Jutland rescue service (*Det Nørrejydske Redningsvæsen*), Rigsarkivet; the museum at Nymindegab.
+- **DK-16, colours of lanterns, slats and gates in the 1930s, and any wartime camouflage or blackout.** Local archives in Thisted, Lemvig and Ringkøbing; the lighthouse lists (*Fyrliste*) of the 1930s.
+- **DK-16, capstans and winch houses on the beaches before 1945.** Photographs in the Fisheries and Maritime Museum, Esbjerg.
+- **DK-16, bathing hotels of the 1930s on this coast.** Postcards in the Royal Library and Lokalhistorisk Arkiv, Jammerbugt.
 
 ## the Low Countries and Germany
 
