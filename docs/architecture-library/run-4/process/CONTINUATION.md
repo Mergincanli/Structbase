@@ -131,3 +131,6 @@ Four research runs in one thread. Full prompts are in the thread's first message
 
 ## Pass 19, sizes measured from the air (22 December 2026)
 - 38 example texts and 20 village types carry measured sizes; no example, picture or source link was removed. Details in `notes/depth_pass_19.md`; scripts and raw counts in `research/depth-pass-19/` of the project files.
+
+## Pass 20, the first photograph (22 December 2026)
+- 61 examples now show the building itself in their first photograph. No link was removed. Details in `notes/depth_pass_20.md`; scripts in `research/depth-pass-20/` of the project files.

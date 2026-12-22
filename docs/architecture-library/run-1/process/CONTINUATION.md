@@ -90,3 +90,6 @@
 
 ## Pass 19, sizes measured from the air (22 December 2026)
 - 172 example texts and 41 styles carry measured sizes; no example, picture or source link was removed. Details in `notes/depth_pass_19.md`; scripts and raw counts in `research/depth-pass-19/` of the project files.
+
+## Pass 20, the first photograph (22 December 2026)
+- 143 examples now show the building itself in their first photograph. No link was removed. Details in `notes/depth_pass_20.md`; scripts in `research/depth-pass-20/` of the project files.
