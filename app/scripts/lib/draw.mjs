@@ -30,8 +30,39 @@ export function build(spec, seed = spec) {
   t.spot = (x, y, r, k) => { t.foot.push([x - 0.6, y - 0.6, x + 0.6, y + 0.6, false]); t.spots.push([x, y, r, k]); };
   const objects = parse(spec);
   if (objects.some((o) => o.name === 'row' || Number(o.options.s) > 2)) t.soil = 'town';
-  for (const { name, options } of objects) if (GROUND.has(name)) t.lay.push({ name, options }); else OBJECTS[name](t, options);
+  objects.forEach(({ name, options }, part) => {
+    if (GROUND.has(name)) { t.lay.push({ name, options }); return; }
+    const f = scene.faces.length, s = scene.stands.length;
+    OBJECTS[name](t, options);
+    for (const g of [...scene.faces.slice(f), ...scene.stands.slice(s)]) g.part = part;
+    if (options.hung) for (const g of scene.stands.slice(s)) g.hung = true;
+  });
   return t;
+}
+
+/**
+ * Finds the objects of a description that hang in the air. Everything must stand on the ground, on
+ * something else, or between two things that hold it, unless it says `hung`.
+ */
+export function floating(spec, seed = spec) {
+  const { faces, stands } = build(spec, seed).scene, out = [];
+  const tops = faces.filter((f) => !f.loose && !f.sheet && f.n[2] > 0.05).map((f) => ({ part: f.part, p: f.p, n: f.n }));
+  for (const s of stands) if (/^(lattice|net|gallery)$/.test(s.name)) tops.push({ part: s.part, n: [0, 0, 1], p: [[s.x0, s.y0, s.top], [s.x1, s.y0, s.top], [s.x1, s.y1, s.top], [s.x0, s.y1, s.top]] });
+  const over = (f, x, y) => { let c = false; for (let i = 0, j = f.p.length - 1; i < f.p.length; j = i++) { const [a, b] = f.p[i], [d, e] = f.p[j]; if ((b > y) !== (e > y) && x < ((d - a) * (y - b)) / (e - b) + a) c = !c; } return c; };
+  const height = (f, x, y) => f.p[0][2] - (f.n[0] * (x - f.p[0][0]) + f.n[1] * (y - f.p[0][1])) / f.n[2];
+  for (const a of stands) {
+    if (a.z <= 0.35 || a.hung || /roof$|^oriel$|^upper floors$/.test(a.name)) continue; // these last are part of a house
+    const others = tops.filter((f) => f.part !== a.part), held = []; let gap = 0;
+    for (const u of [0.08, 0.5, 0.92]) for (const v of [0.08, 0.5, 0.92]) {
+      const x = a.x0 + (a.x1 - a.x0) * u, y = a.y0 + (a.y1 - a.y0) * v, under = Math.max(0, ...others.filter((f) => over(f, x, y)).map((f) => height(f, x, y)));
+      held.push(under >= a.z - 0.35); if (!held.at(-1)) gap = Math.max(gap, a.z - under);
+    }
+    const beside = (x, y) => stands.some((b) => b.part !== a.part && b.x0 < x && b.x1 > x && b.y0 < y && b.y1 > y && b.z < a.z + 0.5 && b.top > a.z + 0.5), mx = (a.x0 + a.x1) / 2, my = (a.y0 + a.y1) / 2;
+    const bridge = (beside(a.x0 - 0.3, my) && beside(a.x1 + 0.3, my)) || (beside(mx, a.y0 - 0.3) && beside(mx, a.y1 + 0.3));
+    const ends = (i, j) => i.some((k) => held[k]) && j.some((k) => held[k]); // a beam on two supports
+    if (!held[4] && !ends([0, 1, 2], [6, 7, 8]) && !ends([0, 3, 6], [2, 5, 8]) && !bridge) out.push({ name: a.name, z: a.z, gap });
+  }
+  return out;
 }
 
 /** @returns an SVG document for one description. The same text and seed always give the same drawing. */
