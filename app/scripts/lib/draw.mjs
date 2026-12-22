@@ -65,6 +65,22 @@ export function floating(spec, seed = spec) {
   return out;
 }
 
+/** Finds what is painted over something that stands in front of it, by looking through the paint at sampled points. */
+export function covered(spec, seed = spec) {
+  const list = build(spec, seed).scene.sorted(), out = new Map();
+  const inside = (p, [x, y]) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) { const [a, b] = p[i], [d, e] = p[j]; if ((b > y) !== (e > y) && x < ((d - a) * (y - b)) / (e - b) + a) c = !c; } return c; };
+  const flat = list.flatMap((f, i) => (f.loose ? [] : [{ f, i, seen: f.p.map(project), lean: f.n[0] + f.n[1] + f.n[2] }]));
+  list.forEach((a, i) => {
+    const points = a.loose ? [0.1, 0.35, 0.6, 0.85].map((u) => a.stem[0].map((v, x) => v + (a.stem[1][x] - v) * u)) : [[0, 1, 2].map((x) => a.p.reduce((n, q) => n + q[x], 0) / a.p.length)];
+    for (const q of points) for (const { f, i: at, seen, lean } of flat) {
+      if (at === i || f.id === a.id || !inside(seen, project(q))) continue;
+      const ahead = (f.k - f.n[0] * q[0] - f.n[1] * q[1] - f.n[2] * q[2]) / lean; // how far the face lies in front of the point
+      if ((ahead < -0.12 && at > i) || (ahead > 0.12 && at < i)) out.set(`${a.part}/${f.part}`, { parts: [a.part, f.part], by: Math.abs(ahead) });
+    }
+  });
+  return [...out.values()];
+}
+
 /** @returns an SVG document for one description. The same text and seed always give the same drawing. */
 export function draw(spec, seed = spec) {
   const t = build(spec, seed), rand = seeded(`${seed}~`), p = patch(t, rand);

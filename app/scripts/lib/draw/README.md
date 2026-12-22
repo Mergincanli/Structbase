@@ -17,6 +17,9 @@ for an object, a colour, a window or a roof stops the build with its name.
 
 - **Nothing hovers.** A part with `z` must rest on something. `npm test` checks it; `hung` marks the few things that
   really hang, such as a gondola.
+- **What stands in front is painted in front.** Solids are cut and sorted in space; trees, lamps and finials are sorted by the
+  upright from their foot to their top. `npm test` looks through the paint of every drawing for a mistake. Use `tip=none` on a
+  roof that carries a lantern.
 - **Keep it simple.** About 40 windows at most: use fewer, larger bays (`b`, `bs`) than the real building has.
 - **Show walls.** Eaves hide as many metres of wall as they stick out, so low houses need `eaves=.6` and `sh=3.3`.
 - **One idea.** Draw the thing that gives the style away. Leave the rest out.

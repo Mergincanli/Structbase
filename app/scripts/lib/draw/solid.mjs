@@ -188,8 +188,12 @@ export class Scene {
     return this;
   }
 
-  /** Lines or shapes without a body, such as railings and trees. They are sorted by one point and never cut. */
-  loose(at, on, p = null) { this.faces.push({ p: p ?? [at, at, at], n: [0.7071, 0.7071, 0], k: 0, at, on, id: ++this.count, loose: true }); return this; }
+  /** Lines or shapes without a body, such as railings and trees. They are sorted by the upright from `at` to their top, and never cut. */
+  loose(at, on, p = null) {
+    const stem = [at, [at[0], at[1], Math.max(at[2], ...(p ?? []).map((q) => q[2]))]];
+    this.faces.push({ p: p ?? [at, at, at], n: [0.7071, 0.7071, 0], k: 0, at, stem, on, id: ++this.count, loose: true });
+    return this;
+  }
 
   /** Notes that something rests on `z` over a patch of ground, so a test can ask what holds it up. */
   stand(name, x0, y0, x1, y1, z, top) { this.stands.push({ name, x0, y0, x1, y1, z, top }); return this; }
@@ -238,8 +242,8 @@ function order(faces) {
     tried.add(id);
     let front = 0, back = 0, cuts = 0, on = 0;
     for (const f of faces) {
-      const [lo, hi] = f.loose ? reach([f.at], n, k) : reach(f.p, n, k);
-      if (lo >= -TINY && hi <= TINY) on++; else if (lo >= -TINY) front++; else if (hi <= TINY) back++; else { cuts++; front++; back++; }
+      const [lo, hi] = reach(f.loose ? f.stem : f.p, n, k);
+      if (lo >= -TINY && hi <= TINY) on++; else if (lo >= -TINY) front++; else if (hi <= TINY) back++; else { cuts += f.loose ? 60 : 1; front++; back++; } // a tree cannot be cut, so a plane through its crown is the last resort
     }
     if (!own && (cuts || !front || !back)) return; // a box never cuts, or its pieces would call for new boxes without end
     if (own && !on) return;
@@ -251,22 +255,23 @@ function order(faces) {
     const spans = new Map();
     for (const f of faces) {
       const s = spans.get(f.id) ?? spans.set(f.id, [Infinity, -Infinity, Infinity, -Infinity, Infinity, -Infinity]).get(f.id);
-      for (const q of f.loose ? [f.at] : f.p) for (let a = 0; a < 3; a++) { s[a * 2] = Math.min(s[a * 2], q[a]); s[a * 2 + 1] = Math.max(s[a * 2 + 1], q[a]); }
+      for (const q of f.loose ? f.stem : f.p) for (let a = 0; a < 3; a++) { s[a * 2] = Math.min(s[a * 2], q[a]); s[a * 2 + 1] = Math.max(s[a * 2 + 1], q[a]); }
     }
     if (spans.size > 1) for (const s of [...spans.values()].slice(0, 40)) for (let a = 0; a < 6; a++) weigh([0, 1, 2].map((i) => +(i === a >> 1)), s[a], false);
   }
   if (!best) { // only loose things are left: nearest last
     return [...faces].sort((a, b) => dot(a.at ?? a.p[0], VIEW) - dot(b.at ?? b.p[0], VIEW));
   }
-  const { n, k } = best, front = [], back = [], on = [];
+  const { n, k } = best, near = dot(n, VIEW) > 0, front = [], back = [], on = [];
   for (const f of faces) {
-    const [lo, hi] = f.loose ? reach([f.at], n, k) : reach(f.p, n, k);
+    const [lo, hi] = reach(f.loose ? f.stem : f.p, n, k);
     if (lo >= -TINY && hi <= TINY) (f.loose ? front : on).push(f);
     else if (lo >= -TINY) front.push(f);
     else if (hi <= TINY) back.push(f);
+    else if (f.loose) (near ? front : back).push(f);
     else { const a = cutFace(f, n, k, 1), b = cutFace(f, n, k, -1); if (a) front.push(a); if (b) back.push(b); }
   }
   if (!on.length && (!front.length || !back.length)) return faces;
-  const [first, last] = dot(n, VIEW) > 0 ? [back, front] : [front, back];
+  const [first, last] = near ? [back, front] : [front, back];
   return [...order(first), ...on, ...order(last)];
 }
