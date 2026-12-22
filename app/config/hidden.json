@@ -1,7 +1,10 @@
 {
-  "about": "Countries the research covers and the site leaves out. The research files keep them: take a name off this list and the country is back. A style shared with a neighbour stays as the neighbour's own, with the neighbour's buildings only; its text below loses what is about the hidden country.",
-  "countries": ["Bulgaria"],
+  "about": "Countries the research covers and the site leaves out. The research files keep them: take a name off this list and the country is back. A style shared with a neighbour stays as the neighbour's own, with the neighbour's buildings only, unless the neighbour is hidden too. The texts below lose what is about a hidden country; some wait here for a country that may come back.",
+  "countries": ["Bulgaria", "Serbia"],
   "text": {
+    "3:HU-7": {
+      "swap": [["Beočin \\(\\*Belcsény\\*, Serbia, about 1905\\) and the MÁV", "The MÁV"]]
+    },
     "7:SR-1": {
       "drop": ["- **Against BG-2.**"],
       "swap": [[" For the bands borrow the 21–28 cm of BG-2 \\(estimate\\)\\.", ""]]
