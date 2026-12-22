@@ -14,7 +14,7 @@ export const ISO = {
   Poland: 'PL', Czechia: 'CZ', Slovakia: 'SK', Hungary: 'HU', Slovenia: 'SI', Croatia: 'HR', Latvia: 'LV', Italy: 'IT', Spain: 'ES', Monaco: 'MC',
   // not covered yet; listed so a later run lights up without a code change
   Estonia: 'EE', Lithuania: 'LT', Norway: 'NO', Sweden: 'SE', Finland: 'FI', 'United Kingdom': 'GB', Ireland: 'IE', Portugal: 'PT', Romania: 'RO', Bulgaria: 'BG',
-  Serbia: 'RS', 'Bosnia and Herzegovina': 'BA', Montenegro: 'ME', Albania: 'AL', Greece: 'GR', 'North Macedonia': 'MK', Ukraine: 'UA', Belarus: 'BY', Moldova: 'MD', Liechtenstein: 'LI',
+  Serbia: 'RS', 'Bosnia and Herzegovina': 'BA', Montenegro: 'ME', Albania: 'AL', Greece: 'GR', 'North Macedonia': 'MK', Ukraine: 'UA', Belarus: 'BY', Moldova: 'MD', Liechtenstein: 'LI', Russia: 'RU',
 };
 export const COUNTRY = Object.fromEntries(Object.entries(ISO).map(([name, iso]) => [iso, name]));
 

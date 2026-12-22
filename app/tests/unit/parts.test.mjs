@@ -7,6 +7,8 @@ import { swatches } from '../../scripts/lib/palette.mjs';
 import { gazetteer, locate } from '../../scripts/lib/places.mjs';
 import { toHtml } from '../../scripts/lib/text.mjs';
 import { draw } from '../../scripts/lib/draw.mjs';
+import { drawMap, project } from '../../scripts/lib/map.mjs';
+import { hashOf, oddAddress } from '../../scripts/photos.mjs';
 import { photoUrl } from '../../src/commons.ts';
 import { choose } from '../../src/photo-choice.ts';
 import { passes, readQuery, writeQuery } from '../../src/catalog/filters.ts';
@@ -47,17 +49,21 @@ test('kit notes fall into a class', () => {
   assert.equal(kitClass('Main floor 3.81 to 4.15 m ceiling: taller, add a 450 cm piece'), 'tall');
 });
 
-test('photo addresses use the widths Wikimedia serves, and never ask for more than there is', () => {
-  const commons = 'https://upload.wikimedia.org/wikipedia/commons';
+test('photo addresses use the widths and hosts Wikimedia serves, and never ask for more than there is', () => {
+  const previews = 'https://thumb.wikimedia.org/wikipedia/commons/thumb';
+  const originals = 'https://upload.wikimedia.org/wikipedia/commons';
   const listed = { f: 'Old mill.jpg', h: 'ab', w: 3000, x: 2000 };
-  assert.equal(photoUrl(listed, 330), `${commons}/thumb/a/ab/Old_mill.jpg/330px-Old_mill.jpg`);
-  assert.equal(photoUrl(listed, 400), `${commons}/thumb/a/ab/Old_mill.jpg/500px-Old_mill.jpg`);
-  assert.equal(photoUrl({ ...listed, w: 1000 }, 1280), `${commons}/a/ab/Old_mill.jpg`);
-  const live = { ...listed, h: '', t: `${commons}/thumb/a/ab/Old_mill.jpg/330px-Old_mill.jpg` };
-  assert.equal(photoUrl(live, 1280), `${commons}/thumb/a/ab/Old_mill.jpg/1280px-Old_mill.jpg`);
-  assert.equal(photoUrl({ ...live, w: 1000 }, 1280), `${commons}/a/ab/Old_mill.jpg`);
-  const tiff = { ...live, w: 1000, t: `${commons}/thumb/a/ab/Plan.tif/lossy-page1-330px-Plan.tif.jpg` };
-  assert.equal(photoUrl(tiff, 1280), `${commons}/thumb/a/ab/Plan.tif/lossy-page1-960px-Plan.tif.jpg`);
+  assert.equal(photoUrl(listed, 330), `${previews}/a/ab/Old_mill.jpg/330px-Old_mill.jpg`);
+  assert.equal(photoUrl(listed, 400), `${previews}/a/ab/Old_mill.jpg/500px-Old_mill.jpg`);
+  assert.equal(photoUrl({ ...listed, w: 1000 }, 1280), `${originals}/a/ab/Old_mill.jpg`);
+  const live = { ...listed, h: '', t: `${previews}/a/ab/Old_mill.jpg/330px-Old_mill.jpg` };
+  assert.equal(photoUrl(live, 1280), `${previews}/a/ab/Old_mill.jpg/1280px-Old_mill.jpg`);
+  assert.equal(photoUrl({ ...live, w: 1000 }, 1280), `${originals}/a/ab/Old_mill.jpg`);
+  const tiff = { ...live, w: 1000, t: `${previews}/a/ab/Plan.tif/lossy-page1-330px-Plan.tif.jpg` };
+  assert.equal(photoUrl(tiff, 1280), `${previews}/a/ab/Plan.tif/lossy-page1-960px-Plan.tif.jpg`);
+  const tiny = { ...live, w: 300, t: `${originals}/a/ab/Sign.png` };
+  assert.equal(photoUrl(tiny, 500), `${originals}/a/ab/Sign.png`);
+  assert.equal(oddAddress('Old mill.jpg', `${previews}/${hashOf('Old mill.jpg')[0]}/${hashOf('Old mill.jpg')}/Old_mill.jpg/330px-Old_mill.jpg?x=1`), undefined);
 });
 
 test('whole buildings come before maps, plaques and emblems', () => {
@@ -65,6 +71,19 @@ test('whole buildings come before maps, plaques and emblems', () => {
   const views = ['Ansichtkaart Delft 1910', "Bird's-eye view of Delft", 'Innenstadt', "Waag, 's-Gravenhage"].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
   assert.deepEqual(choose([...files, ...views], 'Category:Waag', 14), views);
   assert.equal(choose(files.slice(0, 2), 'Category:Waag', 14).length, 2, 'a poor picture is better than none');
+  const shunned = ['München, Hitler', 'Malmedy Massacre', 'American Dead Carentan 1944'].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
+  assert.equal(choose(shunned, 'Category:1944', 14).length, 0, 'but some pictures never show');
+});
+
+test('countries keep their near islands and lose the far ones, and Crimea is Ukrainian', () => {
+  const { countries, drawn } = drawMap({ covered: ['NO', 'ES', 'FR', 'UA', 'RU'], pairs: [] });
+  const [, north] = project([25.8, 71.2]), [, south] = project([-5.6, 36]), [corsica] = project([9.5, 42]), [, yalta] = project([34.1, 44.5]);
+  assert.ok(Math.abs(countries.NO.box[1] - north) < 12, 'Norway ends at the North Cape, without Svalbard');
+  assert.ok(countries.ES.box[3] - south < 70, 'Spain ends at Tarifa and Melilla, without the Canary Islands');
+  assert.ok(countries.RU.box[0] < project([21, 54.7])[0], 'Russia keeps Kaliningrad');
+  assert.ok(countries.FR.box[2] >= corsica - 5, 'France keeps Corsica');
+  assert.ok(countries.UA.box[3] >= yalta - 5, 'Ukraine reaches the south coast of Crimea');
+  assert.ok(countries.NO.box[1] > drawn[1] + 300 && countries.ES.box[3] < drawn[3] - 300, 'there is land and sea to spare on every side');
 });
 
 test('a drawing is repeatable and closed', () => {
@@ -99,10 +118,11 @@ describe('search and filters', () => {
   });
   test('filters agree with the data', () => {
     const count = (text) => index.entries.filter((e, i) => passes(e, i, readQuery(text).on, index)).length;
-    assert.equal(count(''), 167);
-    assert.equal(count('?run=4'), 22);
-    assert.equal(count('?cat=village'), 22);
-    assert.equal(count('?pick=1'), 35);
-    assert.equal(count('?run=1,2') + count('?run=3,4'), 167);
+    const all = index.entries;
+    assert.equal(count(''), all.length);
+    assert.equal(count('?run=4'), index.runs.find((r) => r.run === 4).entries);
+    assert.equal(count('?cat=village'), all.filter((e) => e.cat === 'village').length);
+    assert.equal(count('?pick=1'), all.filter((e) => e.rank).length);
+    assert.equal(count('?run=1,2') + count(`?run=${index.runs.map((r) => r.run).filter((n) => n > 2)}`), all.length);
   });
 });

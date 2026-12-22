@@ -13,19 +13,24 @@ export class Camera {
   maxK = 14;
   private frame = 0;
   private settle = 0;
-  private bounds: Box;
 
-  constructor(private stage: HTMLElement, private onChange: (v: View, moving: boolean) => void, bounds: Box) { this.bounds = bounds; }
+  /**
+   * @param bounds the middle of the stage stays over this box
+   * @param drawn the stage never shows more than this box, as long as it fits inside
+   */
+  constructor(private stage: HTMLElement, private onChange: (v: View, moving: boolean) => void, private bounds: Box, private drawn: Box) {}
 
   get size() { return { w: this.stage.clientWidth, h: this.stage.clientHeight }; }
 
   private apply(v: View, moving: boolean) {
     const { w, h } = this.size;
     const k = Math.min(this.maxK, Math.max(this.minK, v.k));
-    // keep the middle of the stage over the plate
-    const [x0, y0, x1, y1] = this.bounds;
-    const x = Math.min(w / 2 - x0 * k, Math.max(w / 2 - x1 * k, v.x));
-    const y = Math.min(h / 2 - y0 * k, Math.max(h / 2 - y1 * k, v.y));
+    const [x0, y0, x1, y1] = this.bounds, [left, top, right, bottom] = this.drawn;
+    const keep = (at: number, size: number, b0: number, b1: number, d0: number, d1: number) => {
+      const middle = Math.min(size / 2 - b0 * k, Math.max(size / 2 - b1 * k, at));
+      return size > (d1 - d0) * k ? (size - (d0 + d1) * k) / 2 : Math.min(-d0 * k, Math.max(size - d1 * k, middle));
+    };
+    const x = keep(v.x, w, x0, x1, left, right), y = keep(v.y, h, y0, y1, top, bottom);
     this.view = { k, x, y };
     this.onChange(this.view, moving);
     if (moving) {
@@ -172,10 +177,11 @@ export class Camera {
   }
 }
 
-export interface Mark { x: number; y: number; w: number; h: number; fixed?: boolean }
+/** `weight` says how firmly a mark holds its place against the others; 1 when left out. */
+export interface Mark { x: number; y: number; w: number; h: number; weight?: number }
 
 /** Nudges marks apart so none covers another. Positions are in screen pixels; returns the offsets. */
-export function spread(marks: Mark[], pull = 0.06, rounds = 90): [number, number][] {
+export function spread(marks: Mark[], pull = 0.06, rounds = 260): [number, number][] {
   const at = marks.map((m, i) => ({ x: m.x + Math.cos(i * 2.4) * 0.5, y: m.y + Math.sin(i * 2.4) * 0.5 }));
   for (let r = 0; r < rounds; r++) {
     let still = true;
@@ -185,14 +191,14 @@ export function spread(marks: Mark[], pull = 0.06, rounds = 90): [number, number
       const ox = (a.w + b.w) / 2 - Math.abs(dx), oy = (a.h + b.h) / 2 - Math.abs(dy);
       if (ox <= 0 || oy <= 0) continue;
       still = false;
-      const share = a.fixed || b.fixed ? 1 : 0.5;
+      const share = (b.weight ?? 1) / ((a.weight ?? 1) + (b.weight ?? 1));
       // push along the axis that needs the shorter move
-      const [px, py] = ox < oy ? [(dx < 0 ? -1 : 1) * ox * share, 0] : [0, (dy < 0 ? -1 : 1) * oy * share];
-      if (!a.fixed) { at[i].x -= px; at[i].y -= py; }
-      if (!b.fixed) { at[j].x += px; at[j].y += py; }
+      const [px, py] = ox < oy ? [(dx < 0 ? -1 : 1) * ox, 0] : [0, (dy < 0 ? -1 : 1) * oy];
+      at[i].x -= px * share; at[i].y -= py * share;
+      at[j].x += px * (1 - share); at[j].y += py * (1 - share);
     }
     if (still) break;
-    if (r < rounds - 25) marks.forEach((m, i) => { if (!m.fixed) { at[i].x += (m.x - at[i].x) * pull; at[i].y += (m.y - at[i].y) * pull; } });
+    if (r < rounds * 0.6) marks.forEach((m, i) => { at[i].x += (m.x - at[i].x) * pull; at[i].y += (m.y - at[i].y) * pull; });
   }
   return marks.map((m, i) => [Math.round(at[i].x - m.x), Math.round(at[i].y - m.y)]);
 }

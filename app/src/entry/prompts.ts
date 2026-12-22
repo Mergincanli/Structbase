@@ -1,4 +1,4 @@
-import type { Detail } from '../data';
+import type { Prompts } from '../data';
 
 const REPO = 'https://raw.githubusercontent.com/Mergincanli/Shamble-Frontlines-Unreal/main';
 
@@ -7,12 +7,12 @@ export const PREAMBLE = `Use the $environment-tech-artist skill for this job. Re
 - ${REPO}/.agents/skills/environment-tech-artist/SKILL.md
 - ${REPO}/docs/ART_DIRECTION.md`;
 
-export type PromptKey = keyof Detail['prompts'];
+export type PromptKey = keyof Prompts;
 export const PROMPTS: { key: PromptKey; name: string; use: string }[] = [
   { key: 'nano', name: 'Nano Banana 3', use: 'One concept image' },
   { key: 'concept', name: 'Concept sheet', use: 'A labelled kit sheet' },
   { key: 'astra', name: 'Astra kit', use: 'Blender kit for Unreal' },
 ];
 
-export const promptText = (d: Detail, key: PromptKey, withPreamble: boolean) =>
-  key === 'astra' && withPreamble ? `${PREAMBLE}\n\n${d.prompts.astra}` : d.prompts[key];
+export const promptText = (prompts: Prompts, key: PromptKey, withPreamble: boolean) =>
+  key === 'astra' && withPreamble ? `${PREAMBLE}\n\n${prompts.astra}` : prompts[key];

@@ -1,4 +1,4 @@
-import { expect, fakeCommons, test } from './helpers';
+import { expect, fakeCommons, test, withPrompts } from './helpers';
 
 const clipboard = (page: import('@playwright/test').Page) => page.evaluate(() => navigator.clipboard.readText());
 
@@ -32,6 +32,7 @@ test('every real building has Maps and Images links', async ({ page }) => {
 });
 
 test('the prompt bar copies each prompt, with or without the art direction', async ({ page }) => {
+  await withPrompts(page);
   await page.goto('entry/r1-be-5/');
   const bar = page.locator('.prompt-inner');
   await bar.locator('[data-prompt=nano]').click();
@@ -49,6 +50,7 @@ test('the prompt bar copies each prompt, with or without the art direction', asy
 });
 
 test('an entry without the extra prompts says so', async ({ page }) => {
+  await withPrompts(page);
   await page.goto('entry/r1-nl-1/');
   await expect(page.locator('.prompt-inner [data-prompt]')).toHaveCount(1);
   await expect(page.locator('.prompt-note')).toBeVisible();

@@ -7,6 +7,7 @@ import { board, useToast } from './store';
 import { Failed, Waiting } from './ui/bits';
 import { Icon } from './ui/icons';
 import { LOGO, NAV } from './ui/paths';
+import { SecretOptions } from './ui/Secret';
 
 type Page<P = object> = ComponentType<{ index: Index } & P>;
 
@@ -54,6 +55,7 @@ export function App() {
         : route.view === 'board' ? <Board index={index} />
         : route.view === 'about' ? <About index={index} />
         : <Missing />}
+      <SecretOptions />
       <Toast text={toast} />
     </div>
   );

@@ -1,7 +1,7 @@
 // Draws the atlas plate at build time: Natural Earth shapes (public domain), projected once and
 // written as short SVG paths, so the browser needs no map library and no map service.
 import { createRequire } from 'node:module';
-import { geoConicConformal, geoPath, geoGraticule } from 'd3-geo';
+import { geoConicConformal, geoContains, geoGraticule, geoPath } from 'd3-geo';
 import { feature, merge, mesh } from 'topojson-client';
 import { presimplify, simplify } from 'topojson-simplify';
 import { ISO, COUNTRY } from './places.mjs';
@@ -9,7 +9,9 @@ import { ISO, COUNTRY } from './places.mjs';
 const require = createRequire(import.meta.url);
 export const WIDTH = 1600;
 export const HEIGHT = 1300;
-const BLEED = 260; // land drawn past the plate's edge, so panning never meets a hard edge
+/** What is drawn: far past the plate on every side, so that no window size meets the edge of the land. */
+export const DRAWN = [-1000, -900, 3000, 2200];
+const ISLANDS = 130; // about 300 km: parts further out than this from their country stay out, such as the Azores and Svalbard
 
 const projection = geoConicConformal().parallels([42, 58]).rotate([-11, 0]).center([0, 50.4]).scale(2750).translate([WIDTH / 2, HEIGHT / 2]).precision(0.2);
 export const project = ([lon, lat]) => projection([lon, lat]).map((v) => Math.round(v * 10) / 10);
@@ -18,7 +20,7 @@ export const project = ([lon, lat]) => projection([lon, lat]).map((v) => Math.ro
 const NUMERIC = {
   528: 'NL', 56: 'BE', 442: 'LU', 250: 'FR', 208: 'DK', 276: 'DE', 40: 'AT', 756: 'CH', 616: 'PL', 203: 'CZ', 703: 'SK', 348: 'HU', 705: 'SI', 191: 'HR', 428: 'LV',
   380: 'IT', 724: 'ES', 492: 'MC', 233: 'EE', 440: 'LT', 578: 'NO', 752: 'SE', 246: 'FI', 826: 'GB', 372: 'IE', 620: 'PT', 642: 'RO', 100: 'BG', 688: 'RS', 70: 'BA', 499: 'ME',
-  8: 'AL', 300: 'GR', 807: 'MK', 804: 'UA', 112: 'BY', 498: 'MD', 438: 'LI',
+  8: 'AL', 300: 'GR', 807: 'MK', 804: 'UA', 112: 'BY', 498: 'MD', 438: 'LI', 643: 'RU',
 };
 
 /** Rewrites d3's absolute path as relative moves with one decimal: about half the size. */
@@ -59,6 +61,26 @@ function hull(points) {
   return [...half(p), ...half([...p].reverse())];
 }
 
+/** Points of a rough grid that lie well inside an outline: where a small drawing can stand. */
+function roomIn(ring, step = 14, margin = 16) {
+  const xs = ring.map((p) => p[0]), ys = ring.map((p) => p[1]), out = [];
+  const inside = (x, y) => ring.reduce((odd, [ax, ay], i) => { const [bx, by] = ring[(i || ring.length) - 1]; return (ay > y) !== (by > y) && x < ((bx - ax) * (y - ay)) / (by - ay) + ax ? !odd : odd; }, false);
+  for (let y = Math.min(...ys); y < Math.max(...ys); y += step) for (let x = Math.min(...xs); x < Math.max(...xs); x += step) {
+    if ([[0, 0], [margin, 0], [-margin, 0], [0, margin], [0, -margin]].every(([dx, dy]) => inside(x + dx, y + dy))) out.push([Math.round(x), Math.round(y)]);
+  }
+  return out;
+}
+
+/** The atlas data draws Crimea as part of Russia; by international law it is Ukraine's. */
+function giveBackCrimea(geometries, isoOf, isCrimea) {
+  const russia = geometries.find((g) => isoOf(g) === 'RU'), ukraine = geometries.find((g) => isoOf(g) === 'UA');
+  const at = russia?.type === 'MultiPolygon' ? russia.arcs.findIndex(isCrimea) : -1;
+  if (at < 0 || !ukraine) return;
+  const crimea = russia.arcs[at];
+  russia.arcs = russia.arcs.toSpliced(at, 1);
+  Object.assign(ukraine, { arcs: [...(ukraine.type === 'Polygon' ? [ukraine.arcs] : ukraine.arcs), crimea], type: 'MultiPolygon' });
+}
+
 /** A soft outline round a group of places, like a zone pencilled on a staff map. */
 export function zoneShape(points, radius = 13) {
   const ring = [];
@@ -79,20 +101,23 @@ export function zoneShape(points, radius = 13) {
  * @param {{covered: string[], pairs: {key: string, isos: string[], clip?: number[]}[]}} options
  */
 export function drawMap({ covered, pairs }) {
-  projection.clipExtent([[-BLEED, -BLEED], [WIDTH + BLEED, HEIGHT + BLEED]]);
+  const [left, top, right, bottom] = DRAWN;
+  projection.clipExtent([[left, top], [right, bottom]]);
   const world = require('world-atlas/countries-10m.json');
-  const near = (g) => { // keep only what falls on the plate; France's overseas parts stay out
+  const near = (g) => { // keep only what is drawn; France's overseas parts stay out
     const [[a, b], [c, d]] = geoPath(projection).bounds(feature(world, g));
-    return Number.isFinite(a) && c > -BLEED && a < WIDTH + BLEED && d > -BLEED && b < HEIGHT + BLEED;
+    return Number.isFinite(a) && c > left && a < right && d > top && b < bottom;
   };
   const all = world.objects.countries.geometries.map((g) => {
     if (g.type !== 'MultiPolygon') return g;
     return { ...g, arcs: g.arcs.filter((arcs) => near({ type: 'Polygon', arcs })) };
   }).filter((g) => (g.type === 'Polygon' ? near(g) : g.type === 'MultiPolygon' && g.arcs.length));
   const isoOf = (g) => NUMERIC[Number(g.id)] ?? null;
+  giveBackCrimea(all, isoOf, (arcs) => geoContains(feature(world, { type: 'Polygon', arcs }), [34.3, 45.2]));
 
   // simplify in lon/lat: enough detail for a close look at Luxembourg, no more
   const weighted = presimplify({ ...world, objects: { countries: { type: 'GeometryCollection', geometries: all } } });
+  for (const arc of weighted.arcs) for (const point of arc) if (point[0] < -25 || point[0] > 45 || point[1] < 34) point[2] /= 12; // the far edges are only ever seen from afar
   const topology = simplify(weighted, 0.00025);
   const geometries = topology.objects.countries.geometries;
   const rough = simplify(weighted, 0.004); // for land the library does not cover
@@ -111,10 +136,13 @@ export function drawMap({ covered, pairs }) {
   for (const iso of covered) {
     const g = byIso.get(iso);
     if (!g) throw new Error(`No map shape for ${COUNTRY[iso] ?? iso}`);
-    const shape = solid(feature(topology, g).geometry);
+    const whole = solid(feature(topology, g).geometry);
+    const parts = whole.coordinates.map((rings) => { const part = { type: 'Polygon', coordinates: rings }; return { part, box: path.bounds(part).flat(), size: path.area(part) }; }).sort((a, b) => b.size - a.size);
+    const [{ part: largest, box: main }] = parts;
+    const close = parts.filter(({ box }) => box[0] < main[2] + ISLANDS && box[2] > main[0] - ISLANDS && box[1] < main[3] + ISLANDS && box[3] > main[1] - ISLANDS);
+    const shape = { type: 'MultiPolygon', coordinates: close.map(({ part }) => part.coordinates) };
     const [[x0, y0], [x1, y1]] = path.bounds(shape);
-    const largest = shape.coordinates.map((rings) => ({ type: 'Polygon', coordinates: rings })).sort((a, b) => path.area(b) - path.area(a))[0];
-    countries[iso] = { d: draw(shape), box: [x0, y0, x1, y1].map(Math.round), centre: path.centroid(largest).map(Math.round), area: Math.round(path.area(shape)) };
+    countries[iso] = { d: draw(shape), box: [x0, y0, x1, y1].map(Math.round), centre: path.centroid(largest).map(Math.round), area: Math.round(path.area(shape)), room: roomIn(largest.coordinates[0].map((c) => projection(c))) };
   }
   const inCovered = (g) => covered.includes(isoOf(g));
   const other = draw(solid(merge(rough, rough.objects.countries.geometries.filter((g) => !inCovered(g))), 6), 5);
@@ -142,9 +170,9 @@ export function drawMap({ covered, pairs }) {
   const water = require('sane-topojson/dist/europe_50m.json');
   const rivers = draw(clipLines(feature(water, water.objects.rivers)), 5);
   const lakes = draw(feature(water, water.objects.lakes), 5);
-  const graticule = draw(geoGraticule().step([5, 5]).extent([[-40, 30], [70, 74]])(), 2);
+  const graticule = draw(geoGraticule().step([5, 5]).extent([[-60, 25], [90, 80]])(), 2);
 
-  return { width: WIDTH, height: HEIGHT, other, borders, faint, rivers, lakes, graticule, countries, ribbons };
+  return { width: WIDTH, height: HEIGHT, drawn: DRAWN, other, borders, faint, rivers, lakes, graticule, countries, ribbons };
 }
 
 const clipLines = (collection) => ({ type: 'GeometryCollection', geometries: collection.features.map((f) => f.geometry) });

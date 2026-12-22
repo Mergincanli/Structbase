@@ -1,17 +1,18 @@
 import { useRef, useState } from 'preact/hooks';
-import type { Detail } from '../data';
+import { useLoaded, type Prompts } from '../data';
 import { copy, preamble, toast } from '../store';
+import { Failed } from '../ui/bits';
 import { Icon } from '../ui/icons';
 import { PREAMBLE, PROMPTS, promptText, type PromptKey } from './prompts';
 
 /** Copies a prompt and shows it on the button itself for a moment. */
-export function CopyPrompt({ detail, which, small }: { detail: Detail; which: PromptKey; small?: boolean }) {
+export function CopyPrompt({ prompts, which, small }: { prompts: Prompts; which: PromptKey; small?: boolean }) {
   const [done, setDone] = useState(false);
   const withPreamble = preamble.use();
   const timer = useRef(0);
   const { name, use } = PROMPTS.find((p) => p.key === which)!;
   const press = async () => {
-    const ok = await copy(promptText(detail, which, withPreamble));
+    const ok = await copy(promptText(prompts, which, withPreamble));
     toast(ok ? `${name} prompt copied${which === 'astra' && withPreamble ? ', with the art direction on top' : ''}` : 'The browser blocked copying. Open “Read” and copy by hand.');
     if (!ok) return;
     setDone(true);
@@ -36,17 +37,20 @@ export function PreambleSwitch() {
   );
 }
 
-export function PromptBar({ detail }: { detail: Detail }) {
-  const ready = PROMPTS.filter((p) => detail.prompts[p.key]);
+export function PromptBar({ id }: { id: string }) {
+  const { data: prompts, error, retry } = useLoaded<Prompts>(`prompts/${id}.json`);
   const [shown, setShown] = useState<PromptKey>('nano');
   const withPreamble = preamble.use();
   const reader = useRef<HTMLDialogElement>(null);
+  if (error) return <Failed what="The prompts" retry={retry} />;
+  if (!prompts) return null;
+  const ready = PROMPTS.filter((p) => prompts[p.key]);
   return (
     <section class="prompt-bar" aria-label="Prompts to copy">
       <div class="prompt-inner">
         <h2>Copy a prompt</h2>
-        <div class="prompt-buttons">{ready.map((p) => <CopyPrompt key={p.key} detail={detail} which={p.key} />)}</div>
-        {detail.prompts.astra ? <PreambleSwitch /> : <p class="prompt-note">Concept-sheet and Astra prompts come with the build-first picks.</p>}
+        <div class="prompt-buttons">{ready.map((p) => <CopyPrompt key={p.key} prompts={prompts} which={p.key} />)}</div>
+        {prompts.astra ? <PreambleSwitch /> : <p class="prompt-note">Concept-sheet and Astra prompts come with the build-first picks.</p>}
         <button type="button" class="button plain small" onClick={() => reader.current?.showModal()}><Icon name="text" />Read</button>
       </div>
       <dialog ref={reader} class="reader" autofocus aria-label="Prompt text" onClick={(e) => { if (e.target === e.currentTarget) reader.current?.close(); }}>
@@ -59,9 +63,9 @@ export function PromptBar({ detail }: { detail: Detail }) {
           </div>
           <div class="reader-text" tabindex={0}>
             {shown === 'astra' && withPreamble && <p class="reader-preamble">{PREAMBLE}</p>}
-            <p>{detail.prompts[shown]}</p>
+            <p>{prompts[shown]}</p>
           </div>
-          <div class="reader-foot"><CopyPrompt detail={detail} which={shown} small />{shown === 'astra' && <PreambleSwitch />}</div>
+          <div class="reader-foot"><CopyPrompt prompts={prompts} which={shown} small />{shown === 'astra' && <PreambleSwitch />}</div>
         </div>
       </dialog>
     </section>

@@ -1,13 +1,13 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import '../styles/board.css';
-import { loadEntry, type Card, type Detail, type Index } from '../data';
+import { loadEntry, loadPrompts, type Card, type Detail, type Index, type Prompts } from '../data';
 import { go, href } from '../router';
-import { board, boardTitle, copy, preamble, toast, togglePin } from '../store';
-import { CopyPrompt, PreambleSwitch } from '../entry/Prompts';
+import { aiPrompts, board, boardTitle, copy, preamble, toast, togglePin } from '../store';
 import { PROMPTS } from '../entry/prompts';
 import { Drawing, Picture, Swatches, useTitle } from '../ui/bits';
 import { CategoryIcon, Icon, KitIcon, StarIcon, type IconName } from '../ui/icons';
+import { usePromptParts } from '../ui/promptParts';
 import { builtText, download, fileName, furnitureOf, placeText, points, toJson, toMarkdown, type Pinned } from './export';
 
 /** A board someone sent as a link: ?pick=r1-nl-1,r4-nor-1&title=River%20town */
@@ -32,12 +32,17 @@ export function Board({ index }: { index: Index }) {
   const name = shared ? shared.title : title;
   useTitle(name || 'Moodboard');
   const [details, setDetails] = useState<Record<string, Detail>>({});
+  const [prompts, setPrompts] = useState<Record<string, Prompts>>({});
   const ids = cards.map((c) => c.id).join(' ');
+  const ai = aiPrompts.use();
   useEffect(() => {
     let live = true;
-    for (const c of cards) loadEntry(c.id).then((d) => live && setDetails((now) => ({ ...now, [c.id]: d })), () => {});
+    for (const { id } of cards) {
+      loadEntry(id).then((d) => live && setDetails((now) => ({ ...now, [id]: d })), () => {});
+      if (ai) loadPrompts(id).then((p) => live && setPrompts((now) => ({ ...now, [id]: p })), () => {});
+    }
     return () => { live = false; };
-  }, [ids]);
+  }, [ids, ai]);
 
   const leave = () => { go(href.board(), { replace: true, quiet: true }); setShared(null); };
   if (!cards.length) return <Empty index={index} />;
@@ -57,8 +62,8 @@ export function Board({ index }: { index: Index }) {
         </div>
       )}
       <LineUp cards={cards} />
-      <Actions cards={cards} details={details} index={index} name={name} own={!shared} />
-      <Compare cards={cards} details={details} index={index} own={!shared} />
+      <Actions cards={cards} details={details} prompts={ai ? prompts : null} index={index} name={name} own={!shared} />
+      <Compare cards={cards} details={details} prompts={ai ? prompts : null} index={index} own={!shared} />
     </main>
   );
 }
@@ -75,13 +80,13 @@ function LineUp({ cards }: { cards: Card[] }) {
   );
 }
 
-function Actions({ cards, details, index, name, own }: { cards: Card[]; details: Record<string, Detail>; index: Index; name: string; own: boolean }) {
-  const [prompts, setPrompts] = useState(true);
+function Actions({ cards, details, prompts, index, name, own }: { cards: Card[]; details: Record<string, Detail>; prompts: Record<string, Prompts> | null; index: Index; name: string; own: boolean }) {
+  const [wanted, setWanted] = useState(true);
   const [sure, setSure] = useState(false);
   const top = preamble.use();
-  const list = cards.flatMap((card): Pinned[] => (details[card.id] ? [{ card, detail: details[card.id] }] : []));
+  const list = cards.flatMap((card): Pinned[] => (details[card.id] && (!prompts || prompts[card.id]) ? [{ card, detail: details[card.id], prompts: prompts?.[card.id] }] : []));
   const ready = list.length === cards.length;
-  const options = { title: name, prompts, preamble: top };
+  const options = { title: name, prompts: !!prompts && wanted, preamble: top, research: !!prompts };
   const link = `${location.origin}${href.board()}?pick=${cards.map((c) => c.id).join(',')}${name ? `&title=${encodeURIComponent(name)}` : ''}`;
   const act = async (text: string, said: string) => toast((await copy(text)) ? said : 'The browser blocked copying');
   const Act = ({ icon, children, run, wait }: { icon: IconName; children: ComponentChildren; run: () => void; wait?: boolean }) => (
@@ -92,7 +97,7 @@ function Actions({ cards, details, index, name, own }: { cards: Card[]; details:
       <Act icon="copy" wait={!ready} run={() => void act(toMarkdown(list, index, options), 'Moodboard copied as Markdown')}>Copy Markdown</Act>
       <Act icon="download" wait={!ready} run={() => download(fileName(name, 'md'), toMarkdown(list, index, options), 'text/markdown')}>Markdown file</Act>
       <Act icon="download" wait={!ready} run={() => download(fileName(name, 'json'), toJson(list, index, options), 'application/json')}>JSON file</Act>
-      <label class="tick"><input type="checkbox" checked={prompts} onChange={(e) => setPrompts(e.currentTarget.checked)} />with prompts</label>
+      {prompts && <label class="tick"><input type="checkbox" checked={wanted} onChange={(e) => setWanted(e.currentTarget.checked)} />with prompts</label>}
       <Act icon="link" run={() => void act(link, 'Link to this board copied')}>Copy link</Act>
       {own && (sure
         ? <span class="sure-row">Take all {cards.length} off? <button type="button" class="button small" onClick={() => { board.set([]); boardTitle.set(''); setSure(false); }}>Clear</button><button type="button" class="button plain small" onClick={() => setSure(false)}>Keep</button></span>
@@ -105,7 +110,8 @@ const Few = ({ list, max = 3 }: { list: { lead?: string; text: string }[]; max?:
   <ul>{list.slice(0, max).map((p) => <li key={p.text}>{p.lead && <b>{p.lead}. </b>}{p.text}</li>)}</ul>
 );
 
-function Compare({ cards, details, index, own }: { cards: Card[]; details: Record<string, Detail>; index: Index; own: boolean }) {
+function Compare({ cards, details, prompts, index, own }: { cards: Card[]; details: Record<string, Detail>; prompts: Record<string, Prompts> | null; index: Index; own: boolean }) {
+  const parts = usePromptParts();
   const move = (id: string, by: number) => {
     const list = [...board.get()];
     const at = list.indexOf(id);
@@ -120,11 +126,11 @@ function Compare({ cards, details, index, own }: { cards: Card[]; details: Recor
     ['Street furniture', (_, d) => <Few list={furnitureOf(d).map((text) => ({ text }))} />],
     ['350 cm kit', (c, d) => <><p class="with-icon"><KitIcon kit={c.kit} size={22} /><b>{index.kit[c.kit]}</b></p><p>{d.kit.line}</p></>],
     ['Damaged look', (_, d) => <Few list={points(d, 'ruin')} max={2} />],
-    ['Prompts', (_, d) => <div class="cell-prompts">{PROMPTS.filter((p) => d.prompts[p.key]).map((p) => <CopyPrompt key={p.key} detail={d} which={p.key} small />)}</div>],
   ];
+  if (prompts && parts) rows.push(['Prompts', (c) => { const own = prompts[c.id]; return own && <div class="cell-prompts">{PROMPTS.filter((p) => own[p.key]).map((p) => <parts.CopyPrompt key={p.key} prompts={own} which={p.key} small />)}</div>; }]);
   return (
     <section class="compare-wrap" aria-label="Compare side by side">
-      <div class="compare-head"><h2>Side by side</h2>{cards.some((c) => details[c.id]?.prompts.astra) && <PreambleSwitch />}</div>
+      <div class="compare-head"><h2>Side by side</h2>{prompts && cards.some((c) => prompts[c.id]?.astra) && parts && <parts.PreambleSwitch />}</div>
       <div class="compare" tabindex={0} style={{ '--rows': rows.length + 1 }}>
         {cards.map((c, i) => (
           <article key={c.id} class="column">

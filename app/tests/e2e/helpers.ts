@@ -1,17 +1,24 @@
+import { readFileSync } from 'node:fs';
 import { test as base, expect, type Page } from '@playwright/test';
+
+/** The index of the build under test. Expected numbers come from it, so new research needs no change in the tests. */
+export const index = JSON.parse(readFileSync(new URL('../../dist/data/index.json', import.meta.url), 'utf8')) as {
+  entries: { id: string; run: number; kit: string; conf: string; cat: string; rank?: number }[]; regions: { key: string; kind: string }[];
+};
+export const regions = (kind: string) => index.regions.filter((r) => r.kind === kind).length;
 
 const PHOTO = (hue: number) => `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480"><rect width="640" height="480" fill="hsl(${hue} 25% 60%)"/></svg>`;
 
 /** Stands in for Wikimedia Commons: every category holds three pictures, and every picture loads. */
 export async function fakeCommons(page: Page, { images = true, api = true } = {}) {
-  await page.route(/upload\.wikimedia\.org/, (r) => (images ? r.fulfill({ contentType: 'image/svg+xml', body: PHOTO(r.request().url().length % 360) }) : r.fulfill({ status: 429 })));
+  await page.route(/(upload|thumb)\.wikimedia\.org/, (r) => (images ? r.fulfill({ contentType: 'image/svg+xml', body: PHOTO(r.request().url().length % 360) }) : r.fulfill({ status: 429 })));
   await page.route(/commons\.wikimedia\.org\/w\/api\.php/, (r) => {
     if (!api) return r.fulfill({ status: 503 });
     const p = new URL(r.request().url()).searchParams;
     const name = (p.get('gcmtitle') ?? p.get('titles') ?? '').replace(/^\w+:/, '');
     return r.fulfill({ json: { query: { pages: ['1932', '2014', '2009'].map((year, i) => ({
       title: `File:${name} ${i}.jpg`,
-      imageinfo: [{ width: 1600, height: 1200, mime: 'image/jpeg', thumburl: `https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/${encodeURIComponent(name)}_${i}.jpg/330px-x.jpg`, extmetadata: { DateTimeOriginal: { value: year }, Artist: { value: 'A. Photographer' }, LicenseShortName: { value: 'CC BY-SA 4.0' } } }],
+      imageinfo: [{ width: 1600, height: 1200, mime: 'image/jpeg', thumburl: `https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/${encodeURIComponent(name)}_${i}.jpg/330px-x.jpg`, extmetadata: { DateTimeOriginal: { value: year }, Artist: { value: 'A. Photographer' }, LicenseShortName: { value: 'CC BY-SA 4.0' } } }],
     })) } } });
   });
 }
@@ -28,6 +35,9 @@ export const test = base.extend<{ quiet: string[] }>({
   }, { auto: true }],
 });
 export { expect };
+
+/** Switches the AI prompts on, as the secret options do. */
+export const withPrompts = (page: Page) => page.addInitScript(() => localStorage.setItem('structbase:ai-prompts', 'true'));
 
 export const settled = (page: Page) => expect(page.locator('.stage.ready')).toBeVisible();
 /** No page may be wider than its window. */

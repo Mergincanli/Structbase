@@ -1,0 +1,23 @@
+# Run 5: how to carry on
+
+State on 22 December 2026: research, chapters, CSVs and style files are finished on branch `feat/run-5-uk-nordics-baltics`. Read `run5_plan.md` for the log and `run5_style_list.md` for the list.
+
+**To change an entry:** edit the chapter in `parts/`, then from `tools/` run
+
+1. `python3 run5_build.py --parts ../parts --build /tmp/run5_build --expect 56`
+2. `python3 check_links.py /tmp/run5_build/run5_report.md` (0 links outside the opened logs)
+3. `python3 run5_publish.py` (writes only inside `run-5/`)
+
+Never edit the chapters, `styles/` or CSVs at the top of `run-5/` by hand: they are generated.
+
+**Left for whoever owns the shared files** (Run 5 was not allowed to touch them):
+
+- Add Run 5 to `RUNS` in `docs/architecture-library/process/publish_library.py` (copy `RUN` from `tools/run5_publish.py`) and run it, so that `library.json`, the library README and the root README name the run. Its `COUNTRIES` list also needs the seven new countries.
+- `app/config/names.json`: short card names for UK-6, NO-2, SE-4, UKIE-2 and NOSE-2.
+- `app/config/regions.json`: names for the borders GB-IE, NO-SE, SE-FI and EE-LV.
+- `app/config/drawings.json`: a drawing line for each of the 56 entries; until then the app draws them from keywords.
+- The Photo index workflow has to run once on `main` before Run 5's cards show photographs.
+
+**Gaps worth another round:** measured storey heights almost everywhere; Narva's Baroque house (EE-6) and the Curonian homestead (LT-4), both Low confidence; seven examples without a Commons category (listed in `parts/00_method.md`).
+
+**Next run:** Run 6 (Italy, Spain, Portugal) starts only when Musti says so, on its own branch, in `run-6/`.
