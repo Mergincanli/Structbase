@@ -90,4 +90,19 @@ test('when Commons fails, drawings and links take over and nothing looks broken'
   await expect(page.locator('.place .drawing').first()).toBeVisible({ timeout: 25_000 });
   await expect(page.locator('.no-photos')).toBeVisible({ timeout: 25_000 });
   expect(await page.locator('img').evaluateAll((all) => all.filter((i) => (i as HTMLImageElement).complete && !(i as HTMLImageElement).naturalWidth && getComputedStyle(i).opacity !== '0').length)).toBe(0);
+  // and once Wikimedia answers again, one press brings the photos back
+  await page.unrouteAll();
+  await fakeCommons(page);
+  await page.getByRole('button', { name: 'Try the photos again' }).click();
+  await expect(page.locator('.strip .photo.shown').first()).toBeVisible();
+});
+
+test('a visitor who gets no photos hears so within seconds, and Wikimedia is not asked for them all', async ({ page }) => {
+  await page.unrouteAll();
+  await fakeCommons(page, { images: false, api: false });
+  const asked = new Set<string>();
+  page.on('request', (r) => { if (/(upload|thumb)\.wikimedia\.org/.test(r.url())) asked.add(r.url()); });
+  await page.goto('entry/r1-nl-1/');
+  await expect(page.locator('.no-photos')).toBeVisible({ timeout: 10_000 });
+  expect(asked.size).toBeLessThan(40);
 });
