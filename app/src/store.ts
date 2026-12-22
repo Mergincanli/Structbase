@@ -41,6 +41,8 @@ export const fullText = persisted<boolean>('structbase:full-text', false, isBool
 export const preamble = persisted<boolean>('structbase:astra-preamble', true, isBoolean);
 /** Everything about AI prompts is hidden until the secret options switch it on. */
 export const aiPrompts = persisted<boolean>('structbase:ai-prompts', false, isBoolean);
+/** The paper map that rolls out on the front page. The script in index.html reads it too. */
+export const opening = persisted<boolean>('structbase:opening', true, isBoolean);
 export const layers = persisted<string[]>('structbase:layers', ['countries', 'pairs', 'spots'], isStrings);
 
 export const isPinned = (id: string) => board.get().includes(id);

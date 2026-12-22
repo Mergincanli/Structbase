@@ -23,13 +23,15 @@ export async function fakeCommons(page: Page, { images = true, api = true } = {}
   });
 }
 
-/** Fails a test that leaves an error in the console or throws on the page. */
-export const test = base.extend<{ quiet: string[] }>({
-  quiet: [async ({ page }, use) => {
+/** Fails a test that leaves an error in the console or throws on the page. The paper map that rolls out on the front page stays away, unless a test uses `opening`. */
+export const test = base.extend<{ quiet: string[]; opening: boolean }>({
+  opening: [false, { option: true }],
+  quiet: [async ({ page, opening }, use) => {
     const errors: string[] = [];
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errors.push(m.text()); });
     await fakeCommons(page);
+    if (!opening) await page.addInitScript(() => localStorage.setItem('structbase:opening', 'false'));
     await use(errors);
     expect(errors).toEqual([]);
   }, { auto: true }],

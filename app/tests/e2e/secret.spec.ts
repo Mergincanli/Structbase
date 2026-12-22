@@ -37,7 +37,7 @@ test('the ] key opens the secret options, which bring the prompts back everywher
   const menu = page.getByRole('dialog', { name: 'Secret options' });
   await expect(menu.getByRole('switch', { name: 'AI prompts' })).not.toBeChecked();
   await page.keyboard.press('Space'); // the switch has the focus
-  await expect(menu.getByRole('switch')).toBeChecked();
+  await expect(menu.getByRole('switch', { name: 'AI prompts' })).toBeChecked();
   await page.keyboard.press(']');
   await expect(menu).toBeHidden();
   await expect(page.locator('.prompt-bar')).toBeInViewport();

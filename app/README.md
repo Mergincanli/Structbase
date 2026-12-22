@@ -54,9 +54,18 @@ npm run e2e        # clicks through the build on a desktop and a phone (after np
 - `scripts/photos.mjs` keeps `data/photos.json`: which Commons pictures belong to which link, with year, author and licence. A page missing from it is looked up live in the visitor's browser. Refresh it with the **Photo index** workflow.
 - `src/` is Preact and plain CSS. The map is one SVG with no map library.
 
+## The opening
+
+The front page starts with a paper map that rolls out over a wooden floor and becomes the page (`src/opening/`, plain WebGL 2, 13 KB, loaded on its own).
+
+- It plays when the front page itself is opened or refreshed, and lasts 3.2 seconds. Any click, key, scroll or touch ends it at once.
+- It stays away on every other address, after the back button, for visitors who asked their computer for less movement, without a graphics card, and when the page needs more than 4 seconds to load. A slow graphics card first gets a softer picture; if that is not enough, the page shows early.
+- The page is ready underneath from the start. `paper.ts` prints it on the sheet as it is at that moment, so a new country or drawing needs no work here. A change to the header or the frame of the map does: look at the last frame and the page after it.
+- `roll.ts` holds the movement and the shadows, `shaders.ts` the paper, the floor and the light, `scene.ts` the drawing, `play.ts` when it starts and stops. The script in `index.html` covers the page until it starts.
+
 ## Secret options
 
-Press `]` on any page. The menu holds one switch, **AI prompts**, off by default and remembered per browser. While it is off, a visitor meets nothing about them:
+Press `]` on any page. The menu holds two switches, remembered per browser. **Opening** turns the paper map on the front page off. **AI prompts** is off by default. While it is off, a visitor meets nothing about them:
 
 - no prompt bar on the sheets, no prompt buttons on the moodboard, no prompts in its exports
 - no links to the research files on GitHub, because those files hold the prompts
