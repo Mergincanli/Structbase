@@ -29,7 +29,7 @@ export interface Index {
 export type Town = [name: string, x: number, y: number, iso: string, approx?: 1];
 export type Box = [number, number, number, number];
 export interface MapData {
-  width: number; height: number; other: string; borders: string; faint: string; rivers: string; lakes: string; graticule: string;
+  width: number; height: number; drawn: Box; other: string; borders: string; faint: string; rivers: string; lakes: string; graticule: string;
   countries: Record<string, { d: string; box: Box; centre: [number, number]; area: number; label: [number, number]; colour: string }>;
   ribbons: Record<string, { d: string; box: Box; middle: [number, number] }>;
   zones: Record<string, { d: string; box: Box }>;

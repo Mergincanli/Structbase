@@ -125,6 +125,13 @@ describe('the built data', () => {
     for (const f of ['index.json', 'map.json', 'search.json', 'entry/r2-de-1.json', 'draw/r3-pl-1.svg']) assert.equal(readFileSync(join(again.out, f), 'utf8'), readFileSync(join(site.out, f), 'utf8'), f);
   });
 
+  test('opens each card with the photo picked for it, and keeps the shunned ones out', () => {
+    const { leads, never } = JSON.parse(readFileSync(new URL('../../config/photos.json', import.meta.url), 'utf8'));
+    for (const e of site.index.entries) if (leads[`${e.run}:${e.code}`]) assert.equal(e.ph.f, leads[`${e.run}:${e.code}`]);
+    const shown = new Set(site.index.entries.flatMap((e) => site.read(`entry/${e.id}.json`).examples.flatMap((x) => x.p.flatMap((p) => (p.f ?? []).map((q) => q.f)))));
+    assert.deepEqual(never.filter((f) => shown.has(f)), []);
+  });
+
   test('starts light', () => {
     assert.ok(readFileSync(join(site.out, 'index.json')).length < 30_000 + 800 * entries);
     assert.ok(existsSync(join(site.out, 'search.json')));

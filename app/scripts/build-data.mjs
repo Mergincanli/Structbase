@@ -31,7 +31,7 @@ const REPO = 'https://github.com/Mergincanli/Structbase/blob/main/docs/architect
 const config = (name) => JSON.parse(readFileSync(join(APP, 'config', name), 'utf8'));
 const names = config('names.json').short;
 const regionsConfig = config('regions.json');
-const { photos: leads } = config('leads.json');
+const { leads, never } = config('photos.json');
 const drawings = config('drawings.json');
 const unsaid = config('unsaid.json');
 const photoFile = join(APP, 'data', 'photos.json');
@@ -259,7 +259,7 @@ function detail(r) {
       t: r.pins[i].index, ...(r.pins[i].approx ? { ap: 1 } : {}),
       p: pages.map((url) => {
         const title = commonsTitle(url);
-        const found = choose(photos[title] ?? [], title ?? '', 99);
+        const found = choose((photos[title] ?? []).filter((p) => !never.includes(p.f)), title ?? '', 99);
         return { u: url, ...(title ? { t: title, ...(found.length ? { f: found.map(thumb) } : {}) } : {}) };
       }),
       ...(note ? { c: html(note) } : {}),
@@ -318,7 +318,7 @@ const cards = rows.map((r) => {
   // the card shows the photo picked by eye, or else the best of its buildings' first pictures
   const found = d.examples.flatMap((x) => x.p.map((p) => p.f ?? []));
   const picked = leads[r.key] && found.flat().find((p) => p.f === leads[r.key]);
-  if (leads[r.key] && !picked) warn(`${r.key}: the photo named in config/leads.json is not among its pictures, so another one leads`);
+  if (leads[r.key] && !picked) warn(`${r.key}: the photo named in config/photos.json is not among its pictures, so another one leads`);
   const best = picked || found.flatMap((list) => list.slice(0, 2)).map((p) => ({ p, s: cardScore(p) })).sort((a, b) => b.s - a.s)[0]?.p;
   if (best) photoCount++;
   const category = r.village ? 'village' : CATEGORIES.find((c) => c.match?.test(r.row.category))?.key;
@@ -342,6 +342,12 @@ const cards = rows.map((r) => {
 });
 
 const map = drawMap({ covered, pairs });
+for (const iso of covered) { // a country that runs off the plate, such as Russia, is shown as far as its places go
+  const c = map.countries[iso], at = townList.filter((t) => t[3] === iso);
+  if (c.box[2] <= map.width) continue;
+  c.box[2] = Math.max(map.width, ...at.map((t) => Math.ceil(t[1]) + 60));
+  c.centre = [1, 2].map((axis) => Math.round(at.reduce((sum, t) => sum + t[axis], 0) / at.length));
+}
 const label = (iso) => { const at = regionsConfig.countries[iso]?.label; return at ? project(at) : map.countries[iso].centre; };
 const COLOURS = ['brick', 'mustard', 'verdigris', 'slate', 'sand', 'rose'];
 covered.forEach((iso, i) => Object.assign(map.countries[iso], { label: label(iso), colour: regionsConfig.countries[iso]?.colour ?? COLOURS[i % COLOURS.length] }));

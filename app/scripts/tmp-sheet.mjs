@@ -16,8 +16,7 @@ if (process.argv[2] === 'list') {
 } else {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1530, height: 800 } });
-  const per = Math.ceil(index.entries.length / shards);
-  const rows = index.entries.slice(shard * per, (shard + 1) * per).map((e) => `<div>${candidates(e).map((p, i) => `<figure><img data-src="${photoUrl(p, 330).replace(/"/g, '&quot;')}"><b>${i ? i : e.id}</b></figure>`).join('')}</div>`);
+  const rows = Array.from({ length: Math.ceil(index.entries.length / 9) }, (_, r) => `<div>${index.entries.slice(r * 9, r * 9 + 9).map((e) => `<figure><img data-src="${photoUrl(e.ph, 330).replace(/"/g, '&quot;')}"><b>${e.id}</b></figure>`).join('')}</div>`);
   await page.setContent(`<style>body{margin:0;font:700 13px sans-serif}div{display:flex;height:119px}figure{position:relative;margin:1px;width:168px;height:117px;background:#ccc}img{width:100%;height:100%;object-fit:cover}b{position:absolute;left:0;top:0;background:#fff;padding:1px 3px}</style>${rows.join('')}`);
   await page.evaluate(async () => {
     const queue = [...document.images].map((img) => ({ img, left: 5 }));

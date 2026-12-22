@@ -70,6 +70,8 @@ test('whole buildings come before maps, plaques and emblems', () => {
   const views = ['Ansichtkaart Delft 1910', "Bird's-eye view of Delft", 'Innenstadt', "Waag, 's-Gravenhage"].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
   assert.deepEqual(choose([...files, ...views], 'Category:Waag', 14), views);
   assert.equal(choose(files.slice(0, 2), 'Category:Waag', 14).length, 2, 'a poor picture is better than none');
+  const shunned = ['München, Hitler', 'Malmedy Massacre', 'American Dead Carentan 1944'].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
+  assert.equal(choose(shunned, 'Category:1944', 14).length, 0, 'but some pictures never show');
 });
 
 test('a drawing is repeatable and closed', () => {

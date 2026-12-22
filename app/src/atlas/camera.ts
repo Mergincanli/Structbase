@@ -13,19 +13,24 @@ export class Camera {
   maxK = 14;
   private frame = 0;
   private settle = 0;
-  private bounds: Box;
 
-  constructor(private stage: HTMLElement, private onChange: (v: View, moving: boolean) => void, bounds: Box) { this.bounds = bounds; }
+  /**
+   * @param bounds the middle of the stage stays over this box
+   * @param drawn the stage never shows more than this box, as long as it fits inside
+   */
+  constructor(private stage: HTMLElement, private onChange: (v: View, moving: boolean) => void, private bounds: Box, private drawn: Box) {}
 
   get size() { return { w: this.stage.clientWidth, h: this.stage.clientHeight }; }
 
   private apply(v: View, moving: boolean) {
     const { w, h } = this.size;
     const k = Math.min(this.maxK, Math.max(this.minK, v.k));
-    // keep the middle of the stage over the plate
-    const [x0, y0, x1, y1] = this.bounds;
-    const x = Math.min(w / 2 - x0 * k, Math.max(w / 2 - x1 * k, v.x));
-    const y = Math.min(h / 2 - y0 * k, Math.max(h / 2 - y1 * k, v.y));
+    const [x0, y0, x1, y1] = this.bounds, [left, top, right, bottom] = this.drawn;
+    const keep = (at: number, size: number, b0: number, b1: number, d0: number, d1: number) => {
+      const middle = Math.min(size / 2 - b0 * k, Math.max(size / 2 - b1 * k, at));
+      return size > (d1 - d0) * k ? (size - (d0 + d1) * k) / 2 : Math.min(-d0 * k, Math.max(size - d1 * k, middle));
+    };
+    const x = keep(v.x, w, x0, x1, left, right), y = keep(v.y, h, y0, y1, top, bottom);
     this.view = { k, x, y };
     this.onChange(this.view, moving);
     if (moving) {
