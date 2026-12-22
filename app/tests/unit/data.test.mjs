@@ -109,6 +109,12 @@ describe('the built data', () => {
     }
   });
 
+  test('names the owner nowhere; config/unsaid.json rewords the remarks written to them', () => {
+    for (const name of ['index.json', 'map.json', 'search.json', ...site.index.entries.flatMap((e) => [`entry/${e.id}.json`, `prompts/${e.id}.json`])]) {
+      assert.doesNotMatch(readFileSync(join(site.out, name), 'utf8'), /\bmusti\b/i, name);
+    }
+  });
+
   test('gives villages their own sections', () => {
     const d = site.read('entry/r4-nor-1.json');
     const keys = d.sections.map((s) => s.key);
