@@ -97,6 +97,30 @@ Upper Carniolan (*Gorenjska*) Alpine farmstead with the roofed double hayrack. *
   - Maps: {{MAPS: Liznjekova domačija, Kranjska Gora}}
   - Commons: none found: no Commons category for this place turned up in a search for "Liznjek Homestead" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Liznjekova domačija Kranjska Gora}}
+- **Old houses in the core of Podkoren, Kranjska Gora (Upper Carniola)**. The village street below the Wurzen Pass: the centre still has many houses that are Gothic or late Gothic at the core. Photographs and Ladislav Benesch's paintings show whitewashed fronts with a round-arched stone door and timber galleries ([Wikipedia (sl): Podkoren](https://sl.wikipedia.org/wiki/Podkoren)).
+  - Maps: {{MAPS: Podkoren, Kranjska Gora}}
+  - Commons: [Commons: Houses in Podkoren](https://commons.wikimedia.org/wiki/Category:Houses_in_Podkoren) (category, 15 files and 1 subcategory; 6 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Podkoren hiše Benesch 1900}}
+- **Pocar Farm (Pocarjeva domačija), Zgornja Radovna 25 (near Mojstrana) (Upper Carniola)**. The working yard complete: the present house is dated 1775 on a beam in its main room, family papers were found in the back chamber, and people lived here until 1988. It is now a museum, with its barn and even its timber privy still standing ([Wikipedia (sl): Pocarjeva domačija](https://sl.wikipedia.org/wiki/Pocarjeva_doma%C4%8Dija)).
+  - Maps: {{MAPS: Pocarjeva domačija, Zgornja Radovna 25}}
+  - Commons: [Commons: Pocar Farm](https://commons.wikimedia.org/wiki/Category:Pocar_Farm) (category, 5 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Pocarjeva domačija Zgornja Radovna}}
+- **Prešeren House (Ribčeva domačija), Vrba 2 (near Breznica) (Upper Carniola)**. The best-known farmhouse of the region: the birthplace of the poet France Prešeren in the village of Vrba, bought with a public collection led by the writer Fran Saleški Finžgar and opened as a museum in 1939, so it stood restored during the war ([Wikipedia (sl): Prešernova rojstna hiša](https://sl.wikipedia.org/wiki/Pre%C5%A1ernova_rojstna_hi%C5%A1a)).
+  - Maps: {{MAPS: Prešernova rojstna hiša, Vrba 2, Žirovnica}}
+  - Commons: [Commons: Prešeren House](https://commons.wikimedia.org/wiki/Category:Pre%C5%A1eren_House) (category, 12 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Prešernova rojstna hiša Vrba 1939}}
+- **Blast furnace (Plavž) and ironmasters' houses, Železniki (Upper Carniola)**. The iron valley next door: a tall stone furnace stack, one of two that the town had, kept as a technical monument. Ironworking died out in the early 20th century, but the ironmasters' houses still form the old centre ([Wikipedia (sl): Železniki](https://sl.wikipedia.org/wiki/%C5%BDelezniki)).
+  - Maps: {{MAPS: Plavž, Železniki}}
+  - Commons: [Commons: Blast furnace in Železniki](https://commons.wikimedia.org/wiki/Category:Blast_furnace_in_%C5%BDelezniki) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Železniki plavž razglednica 1935}}
+- **Smiths' houses with carved portals, Kropa (near Radovljica) (Upper Carniola)**. The nail-makers' village in its gorge: the Klinar house of the 17th century, now the Blacksmith Museum, stands with other tall houses by the stream, and forged lamps and brackets hang along the lanes. Commons has the stone portals house by house ([Wikipedia (sl): Kropa](https://sl.wikipedia.org/wiki/Kropa)).
+  - Maps: {{MAPS: Kovaški muzej, Kropa 10}}
+  - Commons: [Commons: Architecture of Kropa](https://commons.wikimedia.org/wiki/Category:Architecture_of_Kropa) (category, 7 files and 1 subcategory; none dated before 1946) · [Commons: Blacksmith Museum in Kropa (Slovenia)](https://commons.wikimedia.org/wiki/Category:Blacksmith_Museum_in_Kropa_%28Slovenia%29) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kropa kovaška hiša Klinar 1930}}
+- **Simončič double hayrack (Simončičev toplar), Bistrica, Šentrupert (Lower Carniola)**. The hayrack at its most ornate, from outside the Alps: a double *toplar* of 1936 with three pairs of bays and a decorated gable, protected as a monument of national importance. It shows that they were still being built just before the war ([Wikipedia (sl): Simončičev kozolec](https://sl.wikipedia.org/wiki/Simon%C4%8Di%C4%8Dev_kozolec)).
+  - Maps: {{MAPS: Simončičev kozolec, Bistrica, Šentrupert na Dolenjskem}}
+  - Commons: [Commons: File:Bistrica, Šentrupert - Simončič's Hayrack - gallery.jpg](https://commons.wikimedia.org/wiki/File:Bistrica,_%C5%A0entrupert_-_Simon%C4%8Di%C4%8D's_Hayrack_-_gallery.jpg) (file; caption: gallery in the Simončič hayrack, inside view between the bays; photo 13 July 2012) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Simončičev toplar Bistrica Šentrupert}}
 
 #### 12. Nano Banana 3 prompt
 

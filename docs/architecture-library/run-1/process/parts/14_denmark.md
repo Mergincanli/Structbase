@@ -237,6 +237,34 @@ Anonymous town carpenters and masons; no builder's name was found online. Houses
   - Maps: {{MAPS: Storegade 11, Aabenraa}}
   - Commons: none found: no Commons category for this place turned up in a search for "Storegade 11 Aabenraa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: bindingsværk Storegade Aabenraa}}
+- **Old Town Hall, Ebeltoft (Central Jutland)**. The small civic front: Denmark's tiny framed town hall of 1789 by Anders Kruuse, with a lantern tower on a tiled roof. A restoration of 1906–09 gave it an older look and the date 1576 ([Wikipedia (da): Ebeltoft Gamle Rådhus](https://da.wikipedia.org/wiki/Det_Gamle_R%C3%A5dhus_(Ebeltoft))).
+  - Maps: {{MAPS: Ebeltoft Gamle Rådhus, Juulsbakke, Ebeltoft}}
+  - Commons: [Commons: Ebeltoft Gamle Rådhus (1789)](https://commons.wikimedia.org/wiki/Category:Ebeltoft_Gamle_R%C3%A5dhus_%281789%29) (category, 17 files; 3 dated before 1946, the latest 1919) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Ebeltoft gamle rådhus 1930}}
+- **Anne Hvides Gård, Fruestræde, Svendborg (Southern Denmark)**. The Funen town house with exposed yellow panels and black timber: two storeys of framing from 1560, the oldest secular house in the town and long a museum ([Wikipedia (da): Anne Hvides Gård](https://da.wikipedia.org/wiki/Anne_Hvides_G%C3%A5rd)).
+  - Maps: {{MAPS: Anne Hvides Gård, Fruestræde 3, Svendborg}}
+  - Commons: [Commons: Anne Hvides Gård](https://commons.wikimedia.org/wiki/Category:Anne_Hvides_G%C3%A5rd) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Anne Hvides Gård Svendborg bindingsværk}}
+- **Mads Lerches Gård, Slotsgade, Nyborg (Southern Denmark)**. The merchant's yard, red panels and long window bands to the street and a gallery in the courtyard: a mayor's house of 1601, with two wings and a gallery added in the 1630s, that came through the town fire of 1797 ([Wikipedia (da): Mads Lerches Gård](https://da.wikipedia.org/wiki/Mads_Lerches_G%C3%A5rd)).
+  - Maps: {{MAPS: Mads Lerches Gård, Slotsgade 11, Nyborg}}
+  - Commons: [Commons: Mads Lerches Gård](https://commons.wikimedia.org/wiki/Category:Mads_Lerches_G%C3%A5rd) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Mads Lerches Gård Nyborg borgmestergården}}
+- **Møntergården, Overgade, Odense (Southern Denmark)**. The city version, carved and jettied: a house of 1646 with two storeys and carved rosettes on Overgade. By 1930, when the city bought it, the ground floor was shops and the framing hid under thick plaster ([Wikipedia (da): Møntergården](https://da.wikipedia.org/wiki/M%C3%B8nterg%C3%A5rden)).
+  - Maps: {{MAPS: Møntergården, Overgade 48, Odense}}
+  - Commons: [Commons: Møntergården](https://commons.wikimedia.org/wiki/Category:M%C3%B8nterg%C3%A5rden) (category, 22 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Møntergården Odense Overgade bindingsværk 1930}}
+- **Kirkestræde, Køge (Zealand)**. The low street front: yellow and red framed rows up to the brick church tower, among them no. 20, dated 1527 and one of the oldest dated framed houses in Denmark ([Wikipedia (da): Køge](https://da.wikipedia.org/wiki/K%C3%B8ge), [Wikipedia (en)](https://en.wikipedia.org/wiki/K%C3%B8ge)).
+  - Maps: {{MAPS: Kirkestræde 20, Køge}}
+  - Commons: [Commons: Kirkestræde (Køge)](https://commons.wikimedia.org/wiki/Category:Kirkestr%C3%A6de_%28K%C3%B8ge%29) (category, 8 files and 1 subcategory; 2 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kirkestræde Køge bindingsværk 1527}}
+- **Fiskergade, Ribe (Southern Denmark)**. The worn lane by the river: a street laid out in the 15th century, its houses built again after the fire of 1580, with framed and whitewashed fronts under pantiles close to the cobbles ([Wikipedia (da): Fiskergade](https://da.wikipedia.org/wiki/Fiskergade_(Ribe))).
+  - Maps: {{MAPS: Fiskergade, Ribe}}
+  - Commons: [Commons: Fiskergade (Ribe)](https://commons.wikimedia.org/wiki/Category:Fiskergade_%28Ribe%29) (category, 48 files and 15 subcategories; 3 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Fiskergade Ribe 1917}}
+- **Den Gamle By (open-air town museum), Viborgvej 2, Aarhus (Central Jutland)**. The whole street rebuilt: the first open-air museum of town houses, opened in 1914 round a merchant's house saved from demolition on a street corner in Aarhus, now with some ten shops among framed houses moved from across Denmark ([Wikipedia (da): Den Gamle By](https://da.wikipedia.org/wiki/Den_Gamle_By)).
+  - Maps: {{MAPS: Den Gamle By, Viborgvej 2, Århus}}
+  - Commons: [Commons: Den Gamle By](https://commons.wikimedia.org/wiki/Category:Den_Gamle_By) (category, 59 files and 28 subcategories; 1 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Den Gamle By Aarhus 1930 bindingsværk gade}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -485,6 +513,34 @@ Ulrik Plesner is Skagen's architect: the station (Banegården), the former Skage
   - Maps: {{MAPS: Skagen Kirke, Skagen}}
   - Commons: [Commons: Skagen Kirke](https://commons.wikimedia.org/wiki/Category:Skagen_Kirke) (category, 18 files and 1 subcategory; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Skagen yellow Skagen Kirke}}
+- **Brøndums Hotel, Anchersvej 3, Skagen (North Jutland)**. The inn of the painters: a four-winged farm and shop that grew by several rebuildings into a hotel, run by Degn Brøndum from about 1880. Its panelled dining room moved to the museum across the road in 1946 ([Wikipedia (da): Brøndums Hotel](https://da.wikipedia.org/wiki/Br%C3%B8ndums_Hotel)).
+  - Maps: {{MAPS: Brøndums Hotel, Anchersvej 3, Skagen}}
+  - Commons: [Commons: Brøndums Hotel](https://commons.wikimedia.org/wiki/Category:Br%C3%B8ndums_Hotel) (category, 16 files and 2 subcategories; 1 dated before 1946, the latest 1891) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Brøndums Hotel Skagen 1930}}
+- **Fish warehouses (Fiskepakhusene), Skagen harbour (North Jutland)**. The harbour side, red boards instead of yellow brick: four fish warehouses by Thorvald Bindesbøll, opened in May 1908 beside the new harbour, a row of repeated gables with white trim ([Wikipedia (en): Port of Skagen](https://en.wikipedia.org/wiki/Port_of_Skagen)).
+  - Maps: {{MAPS: Fiskehuskajen, Skagen Havn, Skagen}}
+  - Commons: [Commons: Fiskepakhusene](https://commons.wikimedia.org/wiki/Category:Fiskepakhusene) (category, 5 files; 1 dated before 1946, the latest 1907) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Bindesbøll fiskepakhuse Skagen Havn 1910}}
+- **Klitgaarden, Damstedvej, Skagen (North Jutland)**. The style at villa scale: Ulrik Plesner's summer house of 1914 for King Christian X, three two-storey wings of brick limewashed yellow, a half-hipped red tile roof and white chimneys, alone on the heath ([Wikipedia (da): Klitgaarden](https://da.wikipedia.org/wiki/Klitgaarden)).
+  - Maps: {{MAPS: Klitgaarden, Damstedvej, Skagen}}
+  - Commons: [Commons: Klitgården](https://commons.wikimedia.org/wiki/Category:Klitg%C3%A5rden) (category, 6 files; 2 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Klitgaarden Skagen Christian X 1914}}
+- **The Sand-Covered Church (Den tilsandede kirke), Skagen (North Jutland)**. The ruin in the dunes: a whitewashed stepped-gable tower, all that is left above ground of a church given up to drifting sand in 1795. The nave was pulled down and the tower kept as a sea mark ([Wikipedia (da): Den tilsandede kirke](https://da.wikipedia.org/wiki/Den_tilsandede_kirke)).
+  - Maps: {{MAPS: Den Tilsandede Kirke, Skagen}}
+  - Commons: [Commons: Den tilsandede kirke (Skagen)](https://commons.wikimedia.org/wiki/Category:Den_tilsandede_kirke_%28Skagen%29) (category, 51 files; 6 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Den tilsandede kirke Skagen 1920}}
+- **Skippers' houses, Sønderho, Fanø (near Nordby) (Southern Denmark)**. The Wadden Sea relative: about 300 thatched skippers' houses, most lying east to west with small gardens and a net of narrow paths between them, in red or whitewashed brick ([Wikipedia (da): Fanø](https://da.wikipedia.org/wiki/Fan%C3%B8), [Wikipedia (en): Sønderho](https://en.wikipedia.org/wiki/S%C3%B8nderho)).
+  - Maps: {{MAPS: Sønderho, Fanø}}
+  - Commons: [Commons: Buildings in Sønderho](https://commons.wikimedia.org/wiki/Category:Buildings_in_S%C3%B8nderho) (category, 19 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Sønderho Fanø skipperhuse 1920}}
+- **Abelines Gaard, Sønder Klitvej 87, Hvide Sande (Central Jutland)**. The dune farm: a listed four-winged farm of a beach bailiff, built in 1854–71 in the typical West Jutland manner, thatched, with whitewashed walls round a cobbled yard and name boards of wrecked ships ([Wikipedia (da): Abelines Gaard](https://da.wikipedia.org/wiki/Abelines_Gaard)).
+  - Maps: {{MAPS: Abelines Gaard, Sønder Klitvej 87, Hvide Sande}}
+  - Commons: [Commons: Abelines Gaard](https://commons.wikimedia.org/wiki/Category:Abelines_Gaard) (category, 17 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Abelines Gaard Haurvig klitgård}}
+- **Hotel Ringkøbing, Torvet, Ringkøbing (Central Jutland)**. The market-square corner of a second town: a building of about 1600 that held the largest merchant's yard in the district and has been an inn and hotel since 1833, on the square with the church ([Wikipedia (da): Hotel Ringkøbing](https://da.wikipedia.org/wiki/Hotel_Ringk%C3%B8bing), [Ringkøbing](https://da.wikipedia.org/wiki/Ringk%C3%B8bing)).
+  - Maps: {{MAPS: Hotel Ringkøbing, Torvet 18, Ringkøbing}}
+  - Commons: [Commons: Hotel Ringkjøbing](https://commons.wikimedia.org/wiki/Category:Hotel_Ringkj%C3%B8bing) (category, 3 files; none dated before 1946) · [Commons: Torvet (Ringkøbing)](https://commons.wikimedia.org/wiki/Category:Torvet_%28Ringk%C3%B8bing%29) (category, 10 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hotel Ringkøbing Torvet 1930}}
 
 #### 12. Nano Banana 3 prompt
 

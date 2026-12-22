@@ -606,6 +606,30 @@ Semmering, southern Lower Austria by the Styrian border, on the eastern slopes o
   - Maps: {{MAPS: Kaiser-Franz-Josef-Straße 14, Bad Gastein}}
   - Commons: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Grand Hotel de l'Europe Bad Gastein historisch}}
+- **Kurhaus Semmering (sanatorium), Wolfsbergkogel, Semmering (Lower Austria)**. The late, hard-edged version: a reinforced-concrete sanatorium by Franz von Krauß and Josef Tölk, asked for in 1907, that mixes chalet motifs, castle outline and Jugendstil ornament. It was a military hospital in the war and then Soviet quarters, and came through almost unharmed ([Wikipedia (de): Kurhaus Semmering](https://de.wikipedia.org/wiki/Kurhaus_Semmering)).
+  - Maps: {{MAPS: Kurhaus Semmering, Semmering}}
+  - Commons: [Commons: Hotel-Sanatorium-Kurhaus Semmering](https://commons.wikimedia.org/wiki/Category:Hotel-Sanatorium-Kurhaus_Semmering) (category, 31 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kurhaus Semmering Krauß Tölk 1910}}
+- **Villas along the Hochstraße, Semmering (Lower Austria)**. The ordinary road of the resort: summer villas scattered along the ridge road, much of the type shaped by the architect Franz von Neumann the younger, for Viennese nobles, artists and the new rich ([Wikipedia (de): Semmering](https://de.wikipedia.org/wiki/Semmering_(Nieder%C3%B6sterreich))).
+  - Maps: {{MAPS: Hochstraße, 2680 Semmering}}
+  - Commons: [Commons: Villas in Semmering](https://commons.wikimedia.org/wiki/Category:Villas_in_Semmering) (category, 26 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Semmering Hochstraße Villen Neumann 1910}}
+- **Thalhof, Reichenau an der Rax (Lower Austria)**. The old spa hotel down the valley: a farm estate first named in 1652, turned into an inn in the early 19th century and enlarged into a grand hotel by 1890, where Vienna's society spent its summers ([Wikipedia (de): Thalhof](https://de.wikipedia.org/wiki/Thalhof_(Reichenau_an_der_Rax))).
+  - Maps: {{MAPS: Thalhof, Reichenau an der Rax}}
+  - Commons: [Commons: Kurhaus Thalhof, Reichenau an der Rax](https://commons.wikimedia.org/wiki/Category:Kurhaus_Thalhof,_Reichenau_an_der_Rax) (category, 11 files; 2 dated before 1946, the latest 1884) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Thalhof Reichenau an der Rax Hotel 1900}}
+- **Grand Hotel Toblach, by Toblach railway station (South Tyrol, Italy)**. The railway company's own hotel: built in 1877–78 beside the new Puster valley line by Wilhelm von Flattich, whose design joins the brick of railway buildings to the carved timber of the Swiss style. Restored in 1999 ([Wikipedia (de): Grand Hotel Toblach](https://de.wikipedia.org/wiki/Grand_Hotel_Toblach)).
+  - Maps: {{MAPS: Grand Hotel Toblach, Dobbiaco}}
+  - Commons: [Commons: Grand Hotel Toblach](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_Toblach) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Grand Hotel Toblach Flattich 1900}}
+- **Werzer bathhouse (Badehaus Werzer), Pörtschach am Wörthersee (Carinthia)**. The lake version: a timber bathhouse of 1895 by Josef Victor Fuchs standing in the water, with two pools that kept men and women apart. It is the last of its kind on the Wörthersee and was restored in 2013 ([Wikipedia (de): Badehaus Werzer](https://de.wikipedia.org/wiki/Badehaus_Werzer)).
+  - Maps: {{MAPS: Badehaus Werzer, Pörtschach am Wörthersee}}
+  - Commons: [Commons: Werzer-Bad, Pörtschach am Wörthersee](https://commons.wikimedia.org/wiki/Category:Werzer-Bad,_P%C3%B6rtschach_am_W%C3%B6rthersee) (category, 75 files; 1 dated before 1946, the latest 1890) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Werzer Bad Pörtschach historisch 1900}}
+- **Grand Hotel Karersee, below the Karerpass, Welschnofen (Nova Levante) (South Tyrol, Italy)**. The giant in the woods: opened in 1896, gutted by a fire that broke out in the roof in August 1910 and open again by June 1912 with over 350 rooms. Austrian generals used it in the First World War; it is now holiday flats ([Wikipedia (de): Karerpass](https://de.wikipedia.org/wiki/Karerpass)).
+  - Maps: {{MAPS: Grand Hotel Karersee, Welschnofen}}
+  - Commons: [Commons: Hotel Karersee](https://commons.wikimedia.org/wiki/Category:Hotel_Karersee) (category, 8 files; 5 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Grand Hotel Karersee 1912 Brand 1910}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -402,6 +402,30 @@ Slovene *kraška hiša* ([ZVKDS: Karst house handbook](https://zvkds.si/wp-conte
   - Maps: {{MAPS: Kažun park, Vodnjan}}
   - Commons: none found: no Commons category for this place turned up in a search for "Kažun" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Istrian kažun dry-stone hut Vodnjan}}
+- **Lanes of the upper town, Grožnjan (Istria, Croatia)**. The hill town in local stone: houses packed inside walls that Venice raised in the 1360s and strengthened around 1445 against the Turks, with one main gate still whole. Plague in 1630 left it nearly empty, and settlers from Veneto and Friuli filled it again ([Wikipedia (it): Grisignana](https://it.wikipedia.org/wiki/Grisignana)).
+  - Maps: {{MAPS: Grožnjan, Istria}}
+  - Commons: [Commons: Streets in Grožnjan](https://commons.wikimedia.org/wiki/Category:Streets_in_Gro%C5%BEnjan) (category, 31 files and 2 subcategories; none dated before 1946) · [Commons: Houses in Grožnjan](https://commons.wikimedia.org/wiki/Category:Houses_in_Gro%C5%BEnjan) (category, 24 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Grisignana Istria via 1930}}
+- **Old town with loggia and palaces, Labin (Istria, Croatia)**. The coloured, well-to-do version: a loggia of 1601–03, a town gate of 1687 and the mansions of the Scampicchio (1570), Francovich and Lazzarini-Battiala (1717) families above a coal-mining district. Photographs show red and ochre plaster fronts with green shutters ([Wikipedia (de): Labin](https://de.wikipedia.org/wiki/Labin)).
+  - Maps: {{MAPS: Stari grad Labin, Istria}}
+  - Commons: [Commons: Streets in Labin](https://commons.wikimedia.org/wiki/Category:Streets_in_Labin) (category, 6 files; none dated before 1946) · [Commons: Labin](https://commons.wikimedia.org/wiki/Category:Labin) (category, 57 files and 14 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Albona Istria loggia 1930}}
+- **Half-empty hill village, Plomin (near Kršan) (Istria, Croatia)**. The abandoned look: narrow lanes with stone door frames and ruined walls above a silted bay. Most people, mainly Italians, left after the Second World War, and roofless houses still stand between the lived-in ones ([Wikipedia (en): Plomin](https://en.wikipedia.org/wiki/Plomin); [Wikipedia (it): Fianona](https://it.wikipedia.org/wiki/Fianona)).
+  - Maps: {{MAPS: Plomin, Istria}}
+  - Commons: [Commons: Plomin](https://commons.wikimedia.org/wiki/Category:Plomin) (category, 100 files and 5 subcategories; 1 dated before 1946, the latest 1882) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Fianona Istria borgo 1935}}
+- **Walled village and town gate, Vipavski Križ (Slovene Littoral, Slovenia)**. A Slovene hill town above the vineyards: houses clustered inside a defence wall round a castle of the late 15th century, built against Ottoman raids, and made a town in 1532. The painter Veno Pilon's old views of the wall and gate are on Commons ([Wikipedia (en): Vipavski Križ](https://en.wikipedia.org/wiki/Vipavski_Kri%C5%BE)).
+  - Maps: {{MAPS: Vipavski Križ, Ajdovščina}}
+  - Commons: [Commons: Vipavski Križ Town Gate](https://commons.wikimedia.org/wiki/Category:Vipavski_Kri%C5%BE_Town_Gate) (category, 4 files; 2 dated before 1946, the latest 1920) · [Commons: Vipavski Križ](https://commons.wikimedia.org/wiki/Category:Vipavski_Kri%C5%BE) (category, 59 files and 6 subcategories; 5 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Vipavski Križ Veno Pilon obzidje}}
+- **Karst farmstead (now the youth hostel), Pliskovica (near Komen) (Slovene Littoral, Karst, Slovenia)**. The farmyard plan at full scale: a listed Karst homestead with a dwelling, a barn that held the cattle below and hay above, and a large walled yard, the *borjač*. It was restored with the heritage office's help ([Wikipedia (sl): Pliskovica](https://sl.wikipedia.org/wiki/Pliskovica)).
+  - Maps: {{MAPS: Mladinski hostel Pliskovica}}
+  - Commons: [Commons: File:Mladinski hostel Pliskovica.jpg](https://commons.wikimedia.org/wiki/File:Mladinski_hostel_Pliskovica.jpg) (file; caption: the youth hostel; photo 9 May 2008) · [Commons: File:Pliskovica Slovenia 2.jpg](https://commons.wikimedia.org/wiki/File:Pliskovica_Slovenia_2.jpg) (file; village street; photo 14 October 2023) · [Commons: File:Pliskovica (BildID 15547473).jpg](https://commons.wikimedia.org/wiki/File:Pliskovica_%28BildID_15547473%29.jpg) (file, public domain; Austro-Hungarian war press office, 1914-1918, view of the village) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Pliskovica kraška domačija borjač}}
+- **Houses with dated portals and Salamon Palace, Gračišće (Istria, Croatia)**. The late-medieval layer: many houses here were built in the 15th century, as the dates cut into their door frames show, and the Salamon Palace is the only Gothic residence in this part of Istria. One wall tower and the main gate remain ([Wikipedia (en): Gračišće](https://en.wikipedia.org/wiki/Gra%C4%8Di%C5%A1%C4%87e)).
+  - Maps: {{MAPS: Gračišće, Istria}}
+  - Commons: [Commons: Gračišće](https://commons.wikimedia.org/wiki/Category:Gra%C4%8Di%C5%A1%C4%87e) (category, 59 files and 3 subcategories; 1 dated before 1946, the latest 1679) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Gallignana Istria palazzo Salamon}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -522,6 +546,30 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
   - Maps: {{MAPS: Hotel Palace, Portorož}}
   - Commons: [Commons: Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (category, 36 files; 2 dated before 1946, the latest 1930) · [Commons: Postcards of Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (subcategory, 52 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Portorož Palace Hotel historic}}
+- **Hotel Imperial, Maršala Tita, Opatija (Primorje-Gorski Kotar County, Croatia)**. The second big hotel, opened in 1885 and named after Crown Princess Stephanie, with central heating from the start. Its name tracked each regime: Regina Elena under Italy, Moskva from 1945 to 1948, then Central. Photographs show a hall with tall arched windows on the main street ([Wikipedia (hr): Hotel Imperial](https://hr.wikipedia.org/wiki/Hotel_Imperial_u_Opatiji)).
+  - Maps: {{MAPS: Hotel Imperial, Opatija}}
+  - Commons: [Commons: Hotel Imperial, Opatija](https://commons.wikimedia.org/wiki/Category:Hotel_Imperial,_Opatija) (category, 10 files; 4 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Kronprinzessin Stephanie Abbazia Regina Elena}}
+- **Harbour front (Mandrać), Volosko, Opatija (Primorje-Gorski Kotar County, Croatia)**. What stood there before the resort: a fishing village first recorded in 1543, with tight old lanes round a tiny stone harbour, which the source sets against the hotel landscape the railway company built next door from 1884 ([Wikipedia (de): Volosko](https://de.wikipedia.org/wiki/Volosko)).
+  - Maps: {{MAPS: Mandrać, Volosko, Opatija}}
+  - Commons: [Commons: Volosko harbour](https://commons.wikimedia.org/wiki/Category:Volosko_harbour) (category, 11 files; 3 dated before 1946, the latest 1898) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Volosca Hafen 1910}}
+- **Hotel Riviera, Splitska, Pula (Istria, Croatia)**. The naval port's grand hotel: designed by Carl Seidl of Vienna, begun in 1908 and opened in 1909, a massive neo-Baroque block with rich Secession ornament and big balconies on the front. It was long the largest and most luxurious in the city ([Wikipedia (hr): Grand Hotel Riviera](https://hr.wikipedia.org/wiki/Grand_Hotel_Riviera_u_Puli)).
+  - Maps: {{MAPS: Hotel Riviera, Splitska 1, Pula}}
+  - Commons: [Commons: Hotel Riviera](https://commons.wikimedia.org/wiki/Category:Hotel_Riviera) (category, 9 files; 2 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hotel Riviera Pola 1909 Seidl}}
+- **Hotel Neptun, Veli Brijun harbour, Brijuni (near Fažana) (Istria, Croatia)**. The bombed island resort: once an international meeting place with golf and polo, taken over by the Italian state and then by the Germans in 1943. Air raids in 1945 destroyed the bathing station and badly damaged the Neptun hotels and nearly every building on the harbour ([Wikipedia (de): Brijuni](https://de.wikipedia.org/wiki/Brijuni)).
+  - Maps: {{MAPS: Hotel Neptun, Brijuni}}
+  - Commons: [Commons: Hotel Neptun (Brijuni)](https://commons.wikimedia.org/wiki/Category:Hotel_Neptun_%28Brijuni%29) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Brioni Hotel Neptun 1930}}
+- **Grand Hotel Imperial, Marijana Blažića 2, Dubrovnik (Dubrovnik-Neretva County, Croatia)**. The southern outpost: the city's first modern luxury hotel, built in 1895–97 near the Pile Gate, with electric light, bathrooms and a lift from the start. Edward VIII and Wallis Simpson were photographed here in 1936. Shelling burned out its roof in December 1991, and it was rebuilt to the old design in 2005 ([Wikipedia (de): Grand Hotel Imperial Dubrovnik](https://de.wikipedia.org/wiki/Grand_Hotel_Imperial_Dubrovnik)).
+  - Maps: {{MAPS: Hilton Imperial, Marijana Blažića 2, Dubrovnik}}
+  - Commons: [Commons: Imperial Hotel, Dubrovnik](https://commons.wikimedia.org/wiki/Category:Imperial_Hotel,_Dubrovnik) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hotel Imperial Ragusa Dubrovnik 1900}}
+- **Opatija-Matulji railway station, Matulji (Primorje-Gorski Kotar County, Croatia)**. Where guests arrived: the resort's station on the branch line of 1873, five kilometres uphill, from which carriages and then, from 1908 to 1933, a narrow-gauge electric tram ran down to the hotels. Photographs show a stone and red-plaster station house ([Wikipedia (de): Opatija](https://de.wikipedia.org/wiki/Opatija)).
+  - Maps: {{MAPS: Željeznički kolodvor Opatija-Matulji}}
+  - Commons: [Commons: Opatija-Matulji train station](https://commons.wikimedia.org/wiki/Category:Opatija-Matulji_train_station) (category, 7 files; 1 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Mattuglie Abbazia Bahnhof 1910}}
 
 #### 12. Nano Banana 3 prompt
 

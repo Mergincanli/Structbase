@@ -787,6 +787,30 @@ The Belgian-coast villa is called *Anglo-Normandische stijl* (Anglo-Norman style
   - Maps: {{MAPS: Zoutelaan 126, Knokke-Heist}}
   - Commons: [Commons: Zoutelaan (Knokke-Heist)](https://commons.wikimedia.org/wiki/Category:Zoutelaan_%28Knokke-Heist%29) (category, 5 files and 1 subcategory; none dated before 1946) (the street, not this villa; pick photographs from before 1945)
   - Images: {{IMAGES: Normandische stijl villa Het Zoute Knokke}}
+- **Grand Hôtel Belle Vue, Koninklijk Plein 5, De Haan (West Flanders)**. The style at hotel size: an imposing corner building of about 1910 by the Bruges architect Oscar Dumon in the Anglo-Norman manner of the resort, with corner towers under spires and mock half-timbering in the overhanging gables. It opened in 1912 ([Flemish heritage inventory 85837](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/85837)).
+  - Maps: {{MAPS: Grand Hotel Belle Vue, Koninklijk Plein 5, De Haan}}
+  - Commons: [Commons: Grand Hôtel Belle Vue (De Haan)](https://commons.wikimedia.org/wiki/Category:Grand_H%C3%B4tel_Belle_Vue_%28De_Haan%29) (category, 9 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Grand Hotel Belle Vue De Haan Coq-sur-Mer carte postale}}
+- **De Haan tram station, Nieuwe Rijksweg 1, De Haan (West Flanders)**. The public building: G. Dhaeyer's coastal tram stop of 1902 in yellow brick under a half-hipped roof, with awnings and a name board in two languages. It was nearly demolished in 1977 and restored in 2002 ([Flemish heritage inventory 54484](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/54484)).
+  - Maps: {{MAPS: Tramstation De Haan aan Zee, Nieuwe Rijksweg, De Haan}}
+  - Commons: [Commons: De Haan tram station](https://commons.wikimedia.org/wiki/Category:De_Haan_tram_station) (category, 47 files; 1 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: tramstation De Haan aan Zee Coq-sur-Mer 1930}}
+- **Villas Beau Site and Le Maquis, Stationsstraat 23 and Peter Benoitlaan 2, De Haan (West Flanders)**. The double villa on a street corner: two houses of the first quarter of the 20th century, built by and for the local architect Neirynck, with a wooden bay, balconies and jutting gables of mock half-timber. The brick was bare at first ([Flemish heritage inventory 54507](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/54507)).
+  - Maps: {{MAPS: Stationsstraat 23, De Haan}}
+  - Commons: [Commons: Villa Beau Site en Le Maquis (De Haan)](https://commons.wikimedia.org/wiki/Category:Villa_Beau_Site_en_Le_Maquis_%28De_Haan%29) (category, 9 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: villa Beau Site Le Maquis De Haan}}
+- **Villa Le Belvédère, La Charitéstraat 12, Koksijde (West Flanders)**. The rebuilt dune villa: Gaston Lejeune's house of 1923–24 in yellow brick on a dune top, put up where a timber chalet had been destroyed in the First World War ([Flemish heritage inventory 201189](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/201189)).
+  - Maps: {{MAPS: La Charitéstraat 12, Koksijde}}
+  - Commons: [Commons: Le Belvédère (Gaston Lejeune)](https://commons.wikimedia.org/wiki/Category:Le_Belv%C3%A9d%C3%A8re_%28Gaston_Lejeune%29) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: villa Le Belvédère Koksijde Gaston Lejeune}}
+- **Quartier Sénégalais, Bauwenslaan and Familiestraat, Koksijde (West Flanders)**. The west-coast group: a protected cluster of small villas in the cottage style, such as the semi-detached pair that Gaston Lejeune designed in 1913, of white-painted brick on a tarred base, with small-paned windows and low garden fences ([Flemish heritage inventory 16471](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/16471), [16472](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/16472)).
+  - Maps: {{MAPS: Bauwenslaan 2, Koksijde}}
+  - Commons: [Commons: Quartier sénégalais](https://commons.wikimedia.org/wiki/Category:Quartier_s%C3%A9n%C3%A9galais) (category, 6 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Quartier Sénégalais Koksijde Coxyde carte postale}}
+- **Villas Les Dauphins and Les Nymphes, Poolspad, Knokke-Heist (West Flanders)**. The late cottage pair: twin villas designed in 1927 by Léon Stynen and built in 1928, with a matching pair, Nautilus and Arcadië, on the same path ([Flemish heritage inventory 58932](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/58932), [58931](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/58931)).
+  - Maps: {{MAPS: Poolspad, Knokke-Heist}}
+  - Commons: [Commons: Villa Les Dauphins-Les Nymphes](https://commons.wikimedia.org/wiki/Category:Villa_Les_Dauphins-Les_Nymphes) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: villa Les Dauphins Les Nymphes Knokke Zoute Stynen}}
 
 #### 12. Nano Banana 3 prompt
 

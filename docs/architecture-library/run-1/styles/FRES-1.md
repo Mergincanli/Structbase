@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | France and Spain | Medium | No |
 
-Data: the `FRES-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `FRES-1` row of [run1_styles.csv](../run1_styles.csv) and its 9 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A broad gable front under a low two-pitched tile roof with deep front eaves: white lime-washed stone below, a red or green painted timber-framed upper floor, and a deep recessed porch.
@@ -83,6 +83,30 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
   - Maps: [Google Maps: Igartubeiti, Gipuzkoa](https://www.google.com/maps/search/?api=1&query=Igartubeiti,+Gipuzkoa)
   - Commons: [Commons: Igartubeiti baserria](https://commons.wikimedia.org/wiki/Category:Igartubeiti_baserria) (category, 34 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: caserío Igartubeiti](https://www.google.com/search?tbm=isch&q=caser%C3%ADo+Igartubeiti)
+- **Main street, Ainhoa (near Espelette) (Pyrénées-Atlantiques, Nouvelle-Aquitaine, France)**. The model village street: one straight row of 17th-century Labourd houses, white with red timber and shutters and stone corners, laid out as a new town with the church and pelota wall in the middle ([Wikipedia (fr): Ainhoa](https://fr.wikipedia.org/wiki/Ainhoa)).
+  - Maps: [Google Maps: Rue Principale, Ainhoa](https://www.google.com/maps/search/?api=1&query=Rue+Principale,+Ainhoa)
+  - Commons: [Commons: Ainhoa](https://commons.wikimedia.org/wiki/Category:Ainhoa) (category, 62 files and 6 subcategories; 7 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Ainhoa rue principale maisons labourdines 1920](https://www.google.com/search?tbm=isch&q=Ainhoa+rue+principale+maisons+labourdines+1920)
+- **Place des Arceaux, La Bastide-Clairence (near Hasparren) (Pyrénées-Atlantiques, Nouvelle-Aquitaine, France)**. The arcaded market square: half-timbered red and green houses on stone arches, still full of craft shops, in a small planned town ([Wikipedia (fr): La Bastide-Clairence](https://fr.wikipedia.org/wiki/La_Bastide-Clairence)).
+  - Maps: [Google Maps: Place des Arceaux, La Bastide-Clairence](https://www.google.com/maps/search/?api=1&query=Place+des+Arceaux,+La+Bastide-Clairence)
+  - Commons: [Commons: Place des Arceaux, La Bastide-Clairence](https://commons.wikimedia.org/wiki/Category:Place_des_Arceaux,_La_Bastide-Clairence) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: place des Arceaux La Bastide-Clairence](https://www.google.com/search?tbm=isch&q=place+des+Arceaux+La+Bastide-Clairence)
+- **Quay of Ciboure, facing Saint-Jean-de-Luz (Pyrénées-Atlantiques, Nouvelle-Aquitaine, France)**. The harbour front: a line of Basque town houses along the quay on the Nivelle, laid out in the mid-18th century. Many old postcards show it with moored fishing boats ([Wikipedia (fr): Ciboure](https://fr.wikipedia.org/wiki/Ciboure)).
+  - Maps: [Google Maps: Quai Maurice Ravel, Ciboure](https://www.google.com/maps/search/?api=1&query=Quai+Maurice+Ravel,+Ciboure)
+  - Commons: [Commons: Postcards of Ciboure](https://commons.wikimedia.org/wiki/Category:Postcards_of_Ciboure) (category, 32 files; 29 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: quai de Ciboure carte postale Saint-Jean-de-Luz](https://www.google.com/search?tbm=isch&q=quai+de+Ciboure+carte+postale+Saint-Jean-de-Luz)
+- **Harbour and stepped lanes, Elantxobe (Biscay, Spain)**. The steep fishing port: narrow lanes cascade down the side of Cape Ogoño, so that the tall plastered houses with their timber balconies form a stair of roofs to the water's edge ([Wikipedia (es): Elanchove](https://es.wikipedia.org/wiki/Elanchove)).
+  - Maps: [Google Maps: Elantxobe, Bizkaia](https://www.google.com/maps/search/?api=1&query=Elantxobe,+Bizkaia)
+  - Commons: [Commons: Views of Elantxobe](https://commons.wikimedia.org/wiki/Category:Views_of_Elantxobe) (category, 17 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Elanchove puerto casas 1930](https://www.google.com/search?tbm=isch&q=Elanchove+puerto+casas+1930)
+- **Calle Mayor and old town, Hondarribia (Gipuzkoa, Spain)**. The walled hill town: cobbled streets on a rectangular plan, lined with houses with forged iron balconies, inside walls and bastions that largely still stand. The Marín photographs show the streets between the wars ([Wikipedia (es): Fuenterrabía](https://es.wikipedia.org/wiki/Fuenterrab%C3%ADa)).
+  - Maps: [Google Maps: Kale Nagusia, Hondarribia](https://www.google.com/maps/search/?api=1&query=Kale+Nagusia,+Hondarribia)
+  - Commons: [Commons: Photographs of Hondarribia from the Marín Collection](https://commons.wikimedia.org/wiki/Category:Photographs_of_Hondarribia_from_the_Mar%C3%ADn_Collection) (category, 30 files; 18 dated before 1946, the latest 1940) · [Commons: Buildings in Hondarribia](https://commons.wikimedia.org/wiki/Category:Buildings_in_Hondarribia) (category, 19 files and 12 subcategories; 1 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Fuenterrabía calle Mayor 1930 Marín](https://www.google.com/search?tbm=isch&q=Fuenterrab%C3%ADa+calle+Mayor+1930+Mar%C3%ADn)
+- **Town centre, Gernika, after 26 April 1937 (Biscay, Spain)**. The destroyed Basque town: tiled roofs, wooden galleries and timber frames burned so well under incendiary bombs that about 85 per cent of the buildings were lost. A reference for ruins only, since what stands now was built afterwards ([Wikipedia (es): Bombardeo de Guernica](https://es.wikipedia.org/wiki/Bombardeo_de_Guernica)).
+  - Maps: [Google Maps: Gernika-Lumo, Bizkaia](https://www.google.com/maps/search/?api=1&query=Gernika-Lumo,+Bizkaia)
+  - Commons: [Commons: Bombing of Guernica](https://commons.wikimedia.org/wiki/Category:Bombing_of_Guernica) (category, 7 files and 5 subcategories; 5 dated before 1946, the latest 1937) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Guernica 1937 ruinas calle](https://www.google.com/search?tbm=isch&q=Guernica+1937+ruinas+calle)
 
 ## 12. Nano Banana 3 prompt
 

@@ -1,4 +1,4 @@
-// The research has 167 entries and 1140 real examples. Every one must reach the site and the map.
+// The research has 167 entries and 1327 real examples. Every one must reach the site and the map.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -14,7 +14,7 @@ let site; let researchBefore;
 before(() => { researchBefore = print(); site = build(); });
 
 test('the CSVs hold the published counts', () => {
-  assert.deepEqual(runs.map((r) => [r.run, r.schema, r.entries.length, r.examples.length]), [[1, 'styles', 57, 411], [2, 'styles', 42, 309], [3, 'styles', 46, 338], [4, 'villages', 22, 82]]);
+  assert.deepEqual(runs.map((r) => [r.run, r.schema, r.entries.length, r.examples.length]), [[1, 'styles', 57, 488], [2, 'styles', 42, 367], [3, 'styles', 46, 390], [4, 'villages', 22, 82]]);
 });
 
 test('the build leaves the research files alone', () => assert.equal(print(), researchBefore));
@@ -23,7 +23,7 @@ describe('the built data', () => {
   test('keeps every entry and every example', () => {
     assert.equal(site.index.entries.length, 167);
     const details = site.index.entries.map((e) => site.read(`entry/${e.id}.json`));
-    assert.equal(details.reduce((n, d) => n + d.examples.length, 0), 1140);
+    assert.equal(details.reduce((n, d) => n + d.examples.length, 0), 1327);
     for (const run of runs) for (const row of run.entries) assert.ok(site.index.entries.some((e) => e.run === run.run && e.code === (row.code ?? row.id)), `run ${run.run} ${row.code ?? row.id}`);
   });
 

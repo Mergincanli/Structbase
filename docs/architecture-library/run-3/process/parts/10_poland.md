@@ -399,6 +399,30 @@ All from seven measured houses ([Politechnika Gdańska](https://pub.pg.edu.pl/en
   - Maps: {{MAPS: Przemysław 4, Przemysław}}
   - Commons: none found: no Commons category for this place turned up in a search for "Przemysław dom podcieniowy" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: Żuławy arcaded house Przemysław}}
+- **Lwi Dwór (Lion's Court), Lipce, Gdańsk (Gdańsk, Pomeranian Voivodeship)**. The oldest one left in the delta: tree rings date it to 1572, a century and a half before any other listed house of the type. It is the early form with the porch in the gable end. Photographs show close-set black framing, white panels and a red tile roof ([Wikipedia (pl): Dom podcieniowy](https://pl.wikipedia.org/wiki/Dom_podcieniowy)).
+  - Maps: {{MAPS: Lwi Dwór, Lipce, Gdańsk}}
+  - Commons: [Commons: Lwi Dwór](https://commons.wikimedia.org/wiki/Category:Lwi_Dw%C3%B3r) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Lwi Dwór Gdańsk Lipce dom podcieniowy}}
+- **Village headman's house, Miłocin 15 (Pomeranian Voivodeship, Żuławy)**. The house of authority: built in 1731 of brick and framing and once the seat of the village heads, with eight posts carrying an upper room whose ornamental frame is filled with small "Dutch" bricks. It was repaired in 1981–82 and 2010–11 ([Wikipedia (pl): Miłocin](https://pl.wikipedia.org/wiki/Mi%C5%82ocin_(wojew%C3%B3dztwo_pomorskie))).
+  - Maps: {{MAPS: Dom podcieniowy, Miłocin 15, Cedry Wielkie}}
+  - Commons: [Commons: Mennonite house in Miłocin](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Mi%C5%82ocin) (category, 15 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: dom podcieniowy Miłocin 1731}}
+- **Arcaded house no. 6, Żuławki (Pomeranian Voivodeship, Żuławy)**. One of the best-kept examples, in a village that once stretched for almost 5 km along the river: an 18th-century house rebuilt in 1825 by the carpenter Peter Epp, whose name is cut into the lintel ([Wikipedia (pl): Żuławki](https://pl.wikipedia.org/wiki/%C5%BBu%C5%82awki_(wojew%C3%B3dztwo_pomorskie))).
+  - Maps: {{MAPS: Dom podcieniowy, Żuławki 6, Stegna}}
+  - Commons: [Commons: Mennonite house in Żuławki 6](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_%C5%BBu%C5%82awki_6) (category, 21 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: dom podcieniowy Żuławki 6}}
+- **Arcaded town house, ulica Gdańska, Nowy Staw (Pomeranian Voivodeship, Żuławy)**. The type in a small town: a timber house of 1820 with a framed upper storey that rests on six posts over the pavement side, and a classical front door. The market square nearby still has plain framed houses standing eaves to the street ([Wikipedia (pl): Nowy Staw](https://pl.wikipedia.org/wiki/Nowy_Staw)).
+  - Maps: {{MAPS: Dom podcieniowy, Gdańska, Nowy Staw}}
+  - Commons: [Commons: Arcaded House in Nowy Staw](https://commons.wikimedia.org/wiki/Category:Arcaded_House_in_Nowy_Staw) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Nowy Staw dom podcieniowy Gdańska 1820}}
+- **Arcaded house no. 17, Koszwały (near Cedry Wielkie) (Pomeranian Voivodeship, Żuławy)**. Three gables in a row: a listed house of 1792 whose roof is hidden behind three gable fronts, with old horse chestnuts standing on both sides of the porch ([Wikipedia (pl): Koszwały](https://pl.wikipedia.org/wiki/Koszwa%C5%82y)).
+  - Maps: {{MAPS: Dom podcieniowy, Koszwały 17}}
+  - Commons: [Commons: Mennonite house in Koszwały](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Koszwa%C5%82y) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: dom podcieniowy Koszwały 1792}}
+- **Arcaded house of Georg Pöck, Stalewo (near Gronowo Elbląskie) (Warmian-Masurian Voivodeship, Żuławy)**. The eastern edge of the delta: a house built in 1751 for Georg Pöck, which the source ranks among the most interesting of the type. Its porch front is one of those singled out for decorative framing ([Wikipedia (pl): Stalewo](https://pl.wikipedia.org/wiki/Stalewo); [Wikipedia (pl): Dom podcieniowy](https://pl.wikipedia.org/wiki/Dom_podcieniowy)).
+  - Maps: {{MAPS: Dom podcieniowy, Stalewo, Markusy}}
+  - Commons: [Commons: Mennonite house in Stalewo](https://commons.wikimedia.org/wiki/Category:Mennonite_house_in_Stalewo) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: dom podcieniowy Stalewo 1751}}
 
 #### 12. Nano Banana 3 prompt
 

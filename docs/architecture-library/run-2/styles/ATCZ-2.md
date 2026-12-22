@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Germany and Austria with Czechia and Hungary | Austria and Czechia | Medium | No |
 
-Data: the `ATCZ-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `ATCZ-2` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A row of tiny chimneyless whitewashed press houses set just below the level of a sunken loess lane outside the village, each with a plank door and a grape hatch, its cellar tube running back into the bank under vent pipes.
@@ -96,6 +96,30 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
   - Maps: [Google Maps: Plže, Petrov](https://www.google.com/maps/search/?api=1&query=Pl%C5%BEe,+Petrov)
   - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; none dated before 1946; a parent category is Kellergasse in the Czech Republic) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Plže vinné sklepy Petrov](https://www.google.com/search?tbm=isch&q=Pl%C5%BEe+vinn%C3%A9+sklepy+Petrov)
+- **Öhlbergkellergasse, Pillersdorf (Weinviertel, Lower Austria)**. The least changed lane: two rows of white cellars with green doors along a sunken road. Some cellars are over 600 years old, and the press houses in front were added from the 18th century on ([Wikipedia (de): Öhlbergkellergasse](https://de.wikipedia.org/wiki/%C3%96hlbergkellergasse)).
+  - Maps: [Google Maps: Öhlbergkellergasse, Pillersdorf, Schrattenthal](https://www.google.com/maps/search/?api=1&query=%C3%96hlbergkellergasse,+Pillersdorf,+Schrattenthal)
+  - Commons: [Commons: Kellergasse Oehlberg, Pillersdorf](https://commons.wikimedia.org/wiki/Category:Kellergasse_Oehlberg,_Pillersdorf) (category, 231 files; none dated before 1946, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Pillersdorf Öhlberg Kellergasse Presshäuser](https://www.google.com/search?tbm=isch&q=Pillersdorf+%C3%96hlberg+Kellergasse+Pressh%C3%A4user)
+- **Galgenberg cellar hill, Wildendürnbach (near Laa an der Thaya) (Weinviertel, Lower Austria)**. The lane that rings a hill: 184 press houses and cellars wrap round the former gallows hill outside the village, in rows one above the other ([Wikipedia (de): Galgenberg](https://de.wikipedia.org/wiki/Galgenberg_(Wildend%C3%BCrnbach))).
+  - Maps: [Google Maps: Galgenberg, Wildendürnbach](https://www.google.com/maps/search/?api=1&query=Galgenberg,+Wildend%C3%BCrnbach)
+  - Commons: [Commons: Galgenberg (Wildendürnbach)](https://commons.wikimedia.org/wiki/Category:Galgenberg_%28Wildend%C3%BCrnbach%29) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Galgenberg Wildendürnbach Kellergasse](https://www.google.com/search?tbm=isch&q=Galgenberg+Wildend%C3%BCrnbach+Kellergasse)
+- **Kellergasse Radyweg, Poysdorf (Weinviertel, Lower Austria)**. The town's longest lane: about 90 small cellars, the oldest from before 1800, dug into the sides of a hollow road that carts, cattle and rain had worn deep into the loess, with trees closing over it like a roof ([Weinviertel tourist board: Radyweg](https://www.weinviertel.at/en/excursions/kellergasse-poysdorf-radyweg)).
+  - Maps: [Google Maps: Kellergasse Radyweg, Poysdorf](https://www.google.com/maps/search/?api=1&query=Kellergasse+Radyweg,+Poysdorf)
+  - Commons: [Commons: Kellergasse Radyweg, Poysdorf](https://commons.wikimedia.org/wiki/Category:Kellergasse_Radyweg,_Poysdorf) (category, 53 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Poysdorf Radyweg Kellergasse Hohlweg](https://www.google.com/search?tbm=isch&q=Poysdorf+Radyweg+Kellergasse+Hohlweg)
+- **Kellergasse Neuer Weg, Falkenstein (Weinviertel, Lower Austria)**. The lane under the castle: Falkenstein's lanes hold 65 press houses, mostly of the 19th century, below a ruined castle on its rock. All of them have been restored, so add wear for the 1940s ([ADAC Maps: Kellergasse Falkenstein](https://maps.adac.de/poi/kellergasse-falkenstein)).
+  - Maps: [Google Maps: Kellergasse, Falkenstein, Niederösterreich](https://www.google.com/maps/search/?api=1&query=Kellergasse,+Falkenstein,+Nieder%C3%B6sterreich)
+  - Commons: [Commons: Kellergasse Neuer Weg - Falkenstein](https://commons.wikimedia.org/wiki/Category:Kellergasse_Neuer_Weg_-_Falkenstein) (category, 41 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Falkenstein Weinviertel Kellergasse 1930](https://www.google.com/search?tbm=isch&q=Falkenstein+Weinviertel+Kellergasse+1930)
+- **Kellergasse, Purbach am Neusiedler See (Burgenland)**. The lakeside kind: more than 50 vaulted cellars built about 1850 above ground on both sides of a cobbled street, level with the road for carts, because the groundwater was too high to dig under the farms ([Showcaves: Kellergasse Purbach](https://showcaves.com/english/at/subterranea/Purbach.html)).
+  - Maps: [Google Maps: Kellergasse, Purbach am Neusiedler See](https://www.google.com/maps/search/?api=1&query=Kellergasse,+Purbach+am+Neusiedler+See)
+  - Commons: [Commons: Kellergasse Purbach am Neusiedler See](https://commons.wikimedia.org/wiki/Category:Kellergasse_Purbach_am_Neusiedler_See) (category, 59 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Purbach Kellergasse 1930 Keller](https://www.google.com/search?tbm=isch&q=Purbach+Kellergasse+1930+Keller)
+- **Vlčnovské búdy (wine huts), Kojiny, Vlčnov (Moravian Slovakia, Czechia)**. The free-standing Moravian hut: 35 white houses with a blue base band outside the village, the oldest of rammed earth and the newer of brick, each with a press room in front and a wine store behind ([Wikipedia (cs): Vlčnovské búdy](https://cs.wikipedia.org/wiki/Vl%C4%8Dnovsk%C3%A9_b%C3%BAdy)).
+  - Maps: [Google Maps: Vlčnovské búdy, Vlčnov](https://www.google.com/maps/search/?api=1&query=Vl%C4%8Dnovsk%C3%A9+b%C3%BAdy,+Vl%C4%8Dnov)
+  - Commons: [Commons: Vlčnovské búdy](https://commons.wikimedia.org/wiki/Category:Vl%C4%8Dnovsk%C3%A9_b%C3%BAdy) (category, 100 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Vlčnovské búdy 1930 vinné búdy](https://www.google.com/search?tbm=isch&q=Vl%C4%8Dnovsk%C3%A9+b%C3%BAdy+1930+vinn%C3%A9+b%C3%BAdy)
 
 ## 12. Nano Banana 3 prompt
 

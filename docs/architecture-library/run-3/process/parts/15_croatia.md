@@ -203,6 +203,26 @@ Early hydroelectric station (*hidroelektrana*) of 1895–1912. The Ozalj station
   - Maps: {{MAPS: Hidroelektrana Miljacka, Knin}}
   - Commons: none found: no Commons category for this place turned up in a search for "Miljacka Hydroelectric Power Plant" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: {{IMAGES: hidroelektrana Miljacka Krka}}
+- **Jaruga 1 (Krka power station), Skradinski buk, Lozovac (Šibenik-Knin County, Dalmatia)**. Where it began: the station of 1895 that sent alternating current to Šibenik for street lamps, flour mills, a pasta factory, the theatre and hotels, one of the first complete multiphase systems. A picture of 1903 shows it beside its successor; today the old wheel stands in the open ([Wikipedia (hr): Hidroelektrana Jaruga](https://hr.wikipedia.org/wiki/Hidroelektrana_Jaruga)).
+  - Maps: {{MAPS: Hidroelektrana Jaruga 1, Skradinski buk}}
+  - Commons: [Commons: Old Jaruga Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Old_Jaruga_Hydroelectric_Power_Plant) (category, 25 files; 9 dated before 1946, the latest 1903) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Jaruga hidroelektrana Krka 1895 1903}}
+- **Zeleni Vir power station (Munjara), Skrad (Primorje-Gorski Kotar County)**. The gorge version: a small gabled powerhouse on the Curak stream, planned from 1915 and first run on 28 December 1921 with one generator, when a lamp was lit in the hotel at Skrad. Room was left for a second machine, which came only in 1961 ([Wikipedia (hr): Mala hidroelektrana Zeleni vir](https://hr.wikipedia.org/wiki/Mala_hidroelektrana_Zeleni_vir)).
+  - Maps: {{MAPS: Hidroelektrana Zeleni vir, Skrad}}
+  - Commons: [Commons: Zeleni vir Power Plant](https://commons.wikimedia.org/wiki/Category:Zeleni_vir_Power_Plant) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Munjara Zeleni vir Skrad 1921}}
+- **Roški slap power station and its canal, Krka river (near Skradin) (Šibenik-Knin County, Dalmatia)**. The waterside setting: a run-of-river station built in 1910 on the right bank of a travertine barrier 650 m long that also carries old watermills and fulling mills. The photograph shows its water channel ([Wikipedia (hr): Roški slap](https://hr.wikipedia.org/wiki/Ro%C5%A1ki_slap)).
+  - Maps: {{MAPS: Hidroelektrana Roški slap, Krka}}
+  - Commons: [Commons: File:Galerie d'amenée, centrale hydroélectrique de Roški Slap, comitat de Šibenik-Knin, Croatie.jpg](https://commons.wikimedia.org/wiki/File:Galerie_d'amen%C3%A9e,_centrale_hydro%C3%A9lectrique_de_Ro%C5%A1ki_Slap,_comitat_de_%C5%A0ibenik-Knin,_Croatie.jpg) (file; caption: supply channel of the Roški slap power station; photo 19 November 2017) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Roški slap hidroelektrana mlinice 1910}}
+- **Fala power station, Drava river, Selnica ob Dravi, Slovenia (Styria, Slovenia)**. The big-river relative across the border: a concrete barrage with tall gate piers, built in 1913–18 with five horizontal Francis turbines and extended in 1925 and 1932. It is the oldest on the Drava, and its first power hall is now a museum. Postcards show it in the 1930s ([Wikipedia (de): Kraftwerk Fala](https://de.wikipedia.org/wiki/Kraftwerk_Fala)).
+  - Maps: {{MAPS: Hidroelektrarna Fala, Selnica ob Dravi}}
+  - Commons: [Commons: Fala Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Fala_Hydroelectric_Power_Plant) (category, 34 files; 11 dated before 1946, the latest 1936) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hidroelektrarna Fala razglednica 1930}}
+- **Plave power station and Ajba barrage, Soča river, Slovenia (near Deskle) (Slovene Littoral, Slovenia)**. The late, military-looking end of the type: built in 1936–40, when Italy held the Littoral, with a Kaplan turbine made in 1939 by the Escher-Wyss works at Schio. With its twin at Doblar it was then the most modern in the Slovene lands. Photographs show the Ajba barrage's heavy concrete gate piers ([Wikipedia (sl): Hidroelektrarna Plave](https://sl.wikipedia.org/wiki/Hidroelektrarna_Plave)).
+  - Maps: {{MAPS: Hidroelektrarna Plave, Kanal ob Soči}}
+  - Commons: [Commons: Plave Hydroelectric Power Plant](https://commons.wikimedia.org/wiki/Category:Plave_Hydroelectric_Power_Plant) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hidroelektrarna Plave Ajba 1940 centrale Plava Isonzo}}
 
 #### 12. Nano Banana 3 prompt
 

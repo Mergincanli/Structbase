@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Denmark | Medium | No |
 
-Data: the `DK-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DK-2` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Low, dense rows of one- and one-and-a-half-storey houses whose painted timber grid sits almost flush with limewashed panels in white, ochre or red, under steep red pantile roofs with white-limed edges and gable dormers.
@@ -91,6 +91,34 @@ Anonymous town carpenters and masons; no builder's name was found online. Houses
   - Maps: [Google Maps: Storegade 11, Aabenraa](https://www.google.com/maps/search/?api=1&query=Storegade+11,+Aabenraa)
   - Commons: none found: no Commons category for this place turned up in a search for "Storegade 11 Aabenraa" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: bindingsværk Storegade Aabenraa](https://www.google.com/search?tbm=isch&q=bindingsv%C3%A6rk+Storegade+Aabenraa)
+- **Old Town Hall, Ebeltoft (Central Jutland)**. The small civic front: Denmark's tiny framed town hall of 1789 by Anders Kruuse, with a lantern tower on a tiled roof. A restoration of 1906–09 gave it an older look and the date 1576 ([Wikipedia (da): Ebeltoft Gamle Rådhus](https://da.wikipedia.org/wiki/Det_Gamle_R%C3%A5dhus_(Ebeltoft))).
+  - Maps: [Google Maps: Ebeltoft Gamle Rådhus, Juulsbakke, Ebeltoft](https://www.google.com/maps/search/?api=1&query=Ebeltoft+Gamle+R%C3%A5dhus,+Juulsbakke,+Ebeltoft)
+  - Commons: [Commons: Ebeltoft Gamle Rådhus (1789)](https://commons.wikimedia.org/wiki/Category:Ebeltoft_Gamle_R%C3%A5dhus_%281789%29) (category, 17 files; 3 dated before 1946, the latest 1919) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Ebeltoft gamle rådhus 1930](https://www.google.com/search?tbm=isch&q=Ebeltoft+gamle+r%C3%A5dhus+1930)
+- **Anne Hvides Gård, Fruestræde, Svendborg (Southern Denmark)**. The Funen town house with exposed yellow panels and black timber: two storeys of framing from 1560, the oldest secular house in the town and long a museum ([Wikipedia (da): Anne Hvides Gård](https://da.wikipedia.org/wiki/Anne_Hvides_G%C3%A5rd)).
+  - Maps: [Google Maps: Anne Hvides Gård, Fruestræde 3, Svendborg](https://www.google.com/maps/search/?api=1&query=Anne+Hvides+G%C3%A5rd,+Fruestr%C3%A6de+3,+Svendborg)
+  - Commons: [Commons: Anne Hvides Gård](https://commons.wikimedia.org/wiki/Category:Anne_Hvides_G%C3%A5rd) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Anne Hvides Gård Svendborg bindingsværk](https://www.google.com/search?tbm=isch&q=Anne+Hvides+G%C3%A5rd+Svendborg+bindingsv%C3%A6rk)
+- **Mads Lerches Gård, Slotsgade, Nyborg (Southern Denmark)**. The merchant's yard, red panels and long window bands to the street and a gallery in the courtyard: a mayor's house of 1601, with two wings and a gallery added in the 1630s, that came through the town fire of 1797 ([Wikipedia (da): Mads Lerches Gård](https://da.wikipedia.org/wiki/Mads_Lerches_G%C3%A5rd)).
+  - Maps: [Google Maps: Mads Lerches Gård, Slotsgade 11, Nyborg](https://www.google.com/maps/search/?api=1&query=Mads+Lerches+G%C3%A5rd,+Slotsgade+11,+Nyborg)
+  - Commons: [Commons: Mads Lerches Gård](https://commons.wikimedia.org/wiki/Category:Mads_Lerches_G%C3%A5rd) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Mads Lerches Gård Nyborg borgmestergården](https://www.google.com/search?tbm=isch&q=Mads+Lerches+G%C3%A5rd+Nyborg+borgmesterg%C3%A5rden)
+- **Møntergården, Overgade, Odense (Southern Denmark)**. The city version, carved and jettied: a house of 1646 with two storeys and carved rosettes on Overgade. By 1930, when the city bought it, the ground floor was shops and the framing hid under thick plaster ([Wikipedia (da): Møntergården](https://da.wikipedia.org/wiki/M%C3%B8nterg%C3%A5rden)).
+  - Maps: [Google Maps: Møntergården, Overgade 48, Odense](https://www.google.com/maps/search/?api=1&query=M%C3%B8nterg%C3%A5rden,+Overgade+48,+Odense)
+  - Commons: [Commons: Møntergården](https://commons.wikimedia.org/wiki/Category:M%C3%B8nterg%C3%A5rden) (category, 22 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Møntergården Odense Overgade bindingsværk 1930](https://www.google.com/search?tbm=isch&q=M%C3%B8nterg%C3%A5rden+Odense+Overgade+bindingsv%C3%A6rk+1930)
+- **Kirkestræde, Køge (Zealand)**. The low street front: yellow and red framed rows up to the brick church tower, among them no. 20, dated 1527 and one of the oldest dated framed houses in Denmark ([Wikipedia (da): Køge](https://da.wikipedia.org/wiki/K%C3%B8ge), [Wikipedia (en)](https://en.wikipedia.org/wiki/K%C3%B8ge)).
+  - Maps: [Google Maps: Kirkestræde 20, Køge](https://www.google.com/maps/search/?api=1&query=Kirkestr%C3%A6de+20,+K%C3%B8ge)
+  - Commons: [Commons: Kirkestræde (Køge)](https://commons.wikimedia.org/wiki/Category:Kirkestr%C3%A6de_%28K%C3%B8ge%29) (category, 8 files and 1 subcategory; 2 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kirkestræde Køge bindingsværk 1527](https://www.google.com/search?tbm=isch&q=Kirkestr%C3%A6de+K%C3%B8ge+bindingsv%C3%A6rk+1527)
+- **Fiskergade, Ribe (Southern Denmark)**. The worn lane by the river: a street laid out in the 15th century, its houses built again after the fire of 1580, with framed and whitewashed fronts under pantiles close to the cobbles ([Wikipedia (da): Fiskergade](https://da.wikipedia.org/wiki/Fiskergade_(Ribe))).
+  - Maps: [Google Maps: Fiskergade, Ribe](https://www.google.com/maps/search/?api=1&query=Fiskergade,+Ribe)
+  - Commons: [Commons: Fiskergade (Ribe)](https://commons.wikimedia.org/wiki/Category:Fiskergade_%28Ribe%29) (category, 48 files and 15 subcategories; 3 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Fiskergade Ribe 1917](https://www.google.com/search?tbm=isch&q=Fiskergade+Ribe+1917)
+- **Den Gamle By (open-air town museum), Viborgvej 2, Aarhus (Central Jutland)**. The whole street rebuilt: the first open-air museum of town houses, opened in 1914 round a merchant's house saved from demolition on a street corner in Aarhus, now with some ten shops among framed houses moved from across Denmark ([Wikipedia (da): Den Gamle By](https://da.wikipedia.org/wiki/Den_Gamle_By)).
+  - Maps: [Google Maps: Den Gamle By, Viborgvej 2, Århus](https://www.google.com/maps/search/?api=1&query=Den+Gamle+By,+Viborgvej+2,+%C3%85rhus)
+  - Commons: [Commons: Den Gamle By](https://commons.wikimedia.org/wiki/Category:Den_Gamle_By) (category, 59 files and 28 subcategories; 1 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Den Gamle By Aarhus 1930 bindingsværk gade](https://www.google.com/search?tbm=isch&q=Den+Gamle+By+Aarhus+1930+bindingsv%C3%A6rk+gade)
 
 ## 12. Nano Banana 3 prompt
 

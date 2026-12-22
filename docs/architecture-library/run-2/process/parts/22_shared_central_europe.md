@@ -102,6 +102,30 @@ Village carpenters built them; no builder's name was found online. One client is
   - Maps: {{MAPS: Aleja Żytawska 32, Bogatynia}}
   - Commons: [Commons: Umgebinde in Bogatynia](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Bogatynia) (category, 30 files and 23 subcategories; none dated before 1946) (the town's Umgebinde houses; no category for number 32 turned up; pick photographs from before 1945)
   - Images: {{IMAGES: dom przysłupowy Bogatynia}}
+- **Reiterhaus, Zittauer Straße 37, Neusalza-Spremberg (Upper Lusatia, Saxony)**. One of the oldest houses of the kind: a smallholder's home of about 1660 under thatch, with a wooden rider on the gable of its later west wing. Several families sheltered in it from 1944 to 1954 ([Wikipedia (de): Reiterhaus](https://de.wikipedia.org/wiki/Reiterhaus)).
+  - Maps: {{MAPS: Reiterhaus, Zittauer Straße 37, Neusalza-Spremberg}}
+  - Commons: [Commons: Reiterhaus](https://commons.wikimedia.org/wiki/Category:Reiterhaus) (category, 81 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Reiterhaus Neusalza-Spremberg 1930 Umgebindehaus}}
+- **Dorfstraße, Waltersdorf (Großschönau) (Upper Lusatia, Saxony)**. The densest village: more than 300 such houses along 3.3 km of valley, with carved sandstone door frames, slate or timber-framed upper floors, and some with the all-log upper storey usual in Bohemia ([Wikipedia (de): Waltersdorf](https://de.wikipedia.org/wiki/Waltersdorf_(Gro%C3%9Fsch%C3%B6nau))).
+  - Maps: {{MAPS: Dorfstraße, Waltersdorf, Großschönau}}
+  - Commons: [Commons: Umgebinde in Waltersdorf (Großschönau)](https://commons.wikimedia.org/wiki/Category:Umgebinde_in_Waltersdorf_%28Gro%C3%9Fsch%C3%B6nau%29) (category, 85 files and 119 subcategories; 1 dated before 1946, the latest 1931) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Waltersdorf Lausche Umgebindehäuser 1930}}
+- **Niederkretscham (court inn), Hauptstraße 28, Waltersdorf (Großschönau) (Upper Lusatia, Saxony)**. The village court and inn: a seat of justice that also brewed spirits and took guests from 1836, enlarged with a dance hall and stage in 1914, so it is large and busy by 1940 ([Wikipedia (de): Waltersdorf](https://de.wikipedia.org/wiki/Waltersdorf_(Gro%C3%9Fsch%C3%B6nau))).
+  - Maps: {{MAPS: Niederkretscham, Hauptstraße 28, Waltersdorf, Großschönau}}
+  - Commons: [Commons: Hauptstraße 28, Waltersdorf (Großschönau)](https://commons.wikimedia.org/wiki/Category:Hauptstra%C3%9Fe_28,_Waltersdorf_%28Gro%C3%9Fsch%C3%B6nau%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Niederkretscham Waltersdorf 1930}}
+- **Vísecká rychta (magistrate's farm), Víska 3, Kravaře v Čechách (near Česká Lípa) (Česká Lípa district, Bohemia, Czechia)**. The giant on the Bohemian side: the village magistrate Václav Kern built it in 1797, 33 m long and all in log, with five chambers upstairs and a loft of three levels for drying hops ([Wikipedia (cs): Vísecká rychta](https://cs.wikipedia.org/wiki/V%C3%ADseck%C3%A1_rychta)).
+  - Maps: {{MAPS: Vísecká rychta, Víska 3, Kravaře}}
+  - Commons: [Commons: Vísecká rychta](https://commons.wikimedia.org/wiki/Category:V%C3%ADseck%C3%A1_rychta) (category, 24 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Vísecká rychta Kravaře roubená stavba}}
+- **Arcaded houses, Plac Wolności 28 and 29, Sulików (once Schönberg) (Lower Silesia, Poland)**. The town form: two timber-framed Baroque houses on wooden arcades at the market square, left from a ring of such houses that once went round all four sides ([Wikipedia (de): Sulików](https://de.wikipedia.org/wiki/Sulik%C3%B3w)).
+  - Maps: {{MAPS: Plac Wolności 28, Sulików}}
+  - Commons: [Commons: Wolności Square in Sulików, Lower Silesian Voivodeship](https://commons.wikimedia.org/wiki/Category:Wolno%C5%9Bci_Square_in_Sulik%C3%B3w,_Lower_Silesian_Voivodeship) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Schönberg Oberlausitz Laubenhäuser Markt 1930}}
+- **Dom Kołodzieja (wheelwright's house), Aleje Lipowe, Zgorzelec (Lower Silesia, Poland)**. The craftsman's house: built in 1822 at Wigancice and home of a wheelwright's family from 1851 to 1947. The village made way for an open-cast mine, so in 2005 the house was moved here in 520 pieces: use the building, not the site ([Wikipedia (de): Stellmacherhaus](https://de.wikipedia.org/wiki/Stellmacherhaus_(Zgorzelec))).
+  - Maps: {{MAPS: Dom Kołodzieja, Zgorzelec}}
+  - Commons: [Commons: Wheelwright Croft in Zgorzelec](https://commons.wikimedia.org/wiki/Category:Wheelwright_Croft_in_Zgorzelec) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Dom Kołodzieja Zgorzelec Umgebindehaus}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -465,6 +489,30 @@ The winegrowers built them themselves at Plže ([kudyznudy](https://www.kudyznud
   - Maps: {{MAPS: Plže, Petrov}}
   - Commons: [Commons: Plže](https://commons.wikimedia.org/wiki/Category:Pl%C5%BEe) (43 files; none dated before 1946; a parent category is Kellergasse in the Czech Republic) · [Commons: Cultural monuments in Petrov (Hodonín District)](https://commons.wikimedia.org/wiki/Category:Cultural_monuments_in_Petrov_%28Hodon%C3%ADn_District%29) (21 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Plže vinné sklepy Petrov}}
+- **Öhlbergkellergasse, Pillersdorf (Weinviertel, Lower Austria)**. The least changed lane: two rows of white cellars with green doors along a sunken road. Some cellars are over 600 years old, and the press houses in front were added from the 18th century on ([Wikipedia (de): Öhlbergkellergasse](https://de.wikipedia.org/wiki/%C3%96hlbergkellergasse)).
+  - Maps: {{MAPS: Öhlbergkellergasse, Pillersdorf, Schrattenthal}}
+  - Commons: [Commons: Kellergasse Oehlberg, Pillersdorf](https://commons.wikimedia.org/wiki/Category:Kellergasse_Oehlberg,_Pillersdorf) (category, 231 files; none dated before 1946, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Pillersdorf Öhlberg Kellergasse Presshäuser}}
+- **Galgenberg cellar hill, Wildendürnbach (near Laa an der Thaya) (Weinviertel, Lower Austria)**. The lane that rings a hill: 184 press houses and cellars wrap round the former gallows hill outside the village, in rows one above the other ([Wikipedia (de): Galgenberg](https://de.wikipedia.org/wiki/Galgenberg_(Wildend%C3%BCrnbach))).
+  - Maps: {{MAPS: Galgenberg, Wildendürnbach}}
+  - Commons: [Commons: Galgenberg (Wildendürnbach)](https://commons.wikimedia.org/wiki/Category:Galgenberg_%28Wildend%C3%BCrnbach%29) (category, 18 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Galgenberg Wildendürnbach Kellergasse}}
+- **Kellergasse Radyweg, Poysdorf (Weinviertel, Lower Austria)**. The town's longest lane: about 90 small cellars, the oldest from before 1800, dug into the sides of a hollow road that carts, cattle and rain had worn deep into the loess, with trees closing over it like a roof ([Weinviertel tourist board: Radyweg](https://www.weinviertel.at/en/excursions/kellergasse-poysdorf-radyweg)).
+  - Maps: {{MAPS: Kellergasse Radyweg, Poysdorf}}
+  - Commons: [Commons: Kellergasse Radyweg, Poysdorf](https://commons.wikimedia.org/wiki/Category:Kellergasse_Radyweg,_Poysdorf) (category, 53 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Poysdorf Radyweg Kellergasse Hohlweg}}
+- **Kellergasse Neuer Weg, Falkenstein (Weinviertel, Lower Austria)**. The lane under the castle: Falkenstein's lanes hold 65 press houses, mostly of the 19th century, below a ruined castle on its rock. All of them have been restored, so add wear for the 1940s ([ADAC Maps: Kellergasse Falkenstein](https://maps.adac.de/poi/kellergasse-falkenstein)).
+  - Maps: {{MAPS: Kellergasse, Falkenstein, Niederösterreich}}
+  - Commons: [Commons: Kellergasse Neuer Weg - Falkenstein](https://commons.wikimedia.org/wiki/Category:Kellergasse_Neuer_Weg_-_Falkenstein) (category, 41 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Falkenstein Weinviertel Kellergasse 1930}}
+- **Kellergasse, Purbach am Neusiedler See (Burgenland)**. The lakeside kind: more than 50 vaulted cellars built about 1850 above ground on both sides of a cobbled street, level with the road for carts, because the groundwater was too high to dig under the farms ([Showcaves: Kellergasse Purbach](https://showcaves.com/english/at/subterranea/Purbach.html)).
+  - Maps: {{MAPS: Kellergasse, Purbach am Neusiedler See}}
+  - Commons: [Commons: Kellergasse Purbach am Neusiedler See](https://commons.wikimedia.org/wiki/Category:Kellergasse_Purbach_am_Neusiedler_See) (category, 59 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Purbach Kellergasse 1930 Keller}}
+- **Vlčnovské búdy (wine huts), Kojiny, Vlčnov (Moravian Slovakia, Czechia)**. The free-standing Moravian hut: 35 white houses with a blue base band outside the village, the oldest of rammed earth and the newer of brick, each with a press room in front and a wine store behind ([Wikipedia (cs): Vlčnovské búdy](https://cs.wikipedia.org/wiki/Vl%C4%8Dnovsk%C3%A9_b%C3%BAdy)).
+  - Maps: {{MAPS: Vlčnovské búdy, Vlčnov}}
+  - Commons: [Commons: Vlčnovské búdy](https://commons.wikimedia.org/wiki/Category:Vl%C4%8Dnovsk%C3%A9_b%C3%BAdy) (category, 100 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Vlčnovské búdy 1930 vinné búdy}}
 
 #### 12. Nano Banana 3 prompt
 

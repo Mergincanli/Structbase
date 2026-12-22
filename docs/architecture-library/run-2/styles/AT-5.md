@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Austria | Medium | No |
 
-Data: the `AT-5` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `AT-5` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Steep-roofed timber villas with fretwork balconies and verandas, modelled on Swiss and Tyrolean farmhouses, below long palace hotels of brick or concrete with towers, copper onion turrets and timber balconies, on the slopes above the Semmering railway ([NÖ Landeskunde: Semmering](https://noe.gv.at/noe/LandeskundlicheForschung/11-semmering.pdf); [Wikipedia (de): Südbahnhotel](https://de.wikipedia.org/wiki/S%C3%BCdbahnhotel)).
@@ -91,6 +91,30 @@ Semmering, southern Lower Austria by the Styrian border, on the eastern slopes o
   - Maps: [Google Maps: Kaiser-Franz-Josef-Straße 14, Bad Gastein](https://www.google.com/maps/search/?api=1&query=Kaiser-Franz-Josef-Stra%C3%9Fe+14,+Bad+Gastein)
   - Commons: [Commons: Grand Hotel de l'Europe, Bad Gastein](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_de_l'Europe,_Bad_Gastein) (category, 41 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Grand Hotel de l'Europe Bad Gastein historisch](https://www.google.com/search?tbm=isch&q=Grand+Hotel+de+l%27Europe+Bad+Gastein+historisch)
+- **Kurhaus Semmering (sanatorium), Wolfsbergkogel, Semmering (Lower Austria)**. The late, hard-edged version: a reinforced-concrete sanatorium by Franz von Krauß and Josef Tölk, asked for in 1907, that mixes chalet motifs, castle outline and Jugendstil ornament. It was a military hospital in the war and then Soviet quarters, and came through almost unharmed ([Wikipedia (de): Kurhaus Semmering](https://de.wikipedia.org/wiki/Kurhaus_Semmering)).
+  - Maps: [Google Maps: Kurhaus Semmering, Semmering](https://www.google.com/maps/search/?api=1&query=Kurhaus+Semmering,+Semmering)
+  - Commons: [Commons: Hotel-Sanatorium-Kurhaus Semmering](https://commons.wikimedia.org/wiki/Category:Hotel-Sanatorium-Kurhaus_Semmering) (category, 31 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kurhaus Semmering Krauß Tölk 1910](https://www.google.com/search?tbm=isch&q=Kurhaus+Semmering+Krau%C3%9F+T%C3%B6lk+1910)
+- **Villas along the Hochstraße, Semmering (Lower Austria)**. The ordinary road of the resort: summer villas scattered along the ridge road, much of the type shaped by the architect Franz von Neumann the younger, for Viennese nobles, artists and the new rich ([Wikipedia (de): Semmering](https://de.wikipedia.org/wiki/Semmering_(Nieder%C3%B6sterreich))).
+  - Maps: [Google Maps: Hochstraße, 2680 Semmering](https://www.google.com/maps/search/?api=1&query=Hochstra%C3%9Fe,+2680+Semmering)
+  - Commons: [Commons: Villas in Semmering](https://commons.wikimedia.org/wiki/Category:Villas_in_Semmering) (category, 26 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Semmering Hochstraße Villen Neumann 1910](https://www.google.com/search?tbm=isch&q=Semmering+Hochstra%C3%9Fe+Villen+Neumann+1910)
+- **Thalhof, Reichenau an der Rax (Lower Austria)**. The old spa hotel down the valley: a farm estate first named in 1652, turned into an inn in the early 19th century and enlarged into a grand hotel by 1890, where Vienna's society spent its summers ([Wikipedia (de): Thalhof](https://de.wikipedia.org/wiki/Thalhof_(Reichenau_an_der_Rax))).
+  - Maps: [Google Maps: Thalhof, Reichenau an der Rax](https://www.google.com/maps/search/?api=1&query=Thalhof,+Reichenau+an+der+Rax)
+  - Commons: [Commons: Kurhaus Thalhof, Reichenau an der Rax](https://commons.wikimedia.org/wiki/Category:Kurhaus_Thalhof,_Reichenau_an_der_Rax) (category, 11 files; 2 dated before 1946, the latest 1884) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Thalhof Reichenau an der Rax Hotel 1900](https://www.google.com/search?tbm=isch&q=Thalhof+Reichenau+an+der+Rax+Hotel+1900)
+- **Grand Hotel Toblach, by Toblach railway station (South Tyrol, Italy)**. The railway company's own hotel: built in 1877–78 beside the new Puster valley line by Wilhelm von Flattich, whose design joins the brick of railway buildings to the carved timber of the Swiss style. Restored in 1999 ([Wikipedia (de): Grand Hotel Toblach](https://de.wikipedia.org/wiki/Grand_Hotel_Toblach)).
+  - Maps: [Google Maps: Grand Hotel Toblach, Dobbiaco](https://www.google.com/maps/search/?api=1&query=Grand+Hotel+Toblach,+Dobbiaco)
+  - Commons: [Commons: Grand Hotel Toblach](https://commons.wikimedia.org/wiki/Category:Grand_Hotel_Toblach) (category, 12 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Grand Hotel Toblach Flattich 1900](https://www.google.com/search?tbm=isch&q=Grand+Hotel+Toblach+Flattich+1900)
+- **Werzer bathhouse (Badehaus Werzer), Pörtschach am Wörthersee (Carinthia)**. The lake version: a timber bathhouse of 1895 by Josef Victor Fuchs standing in the water, with two pools that kept men and women apart. It is the last of its kind on the Wörthersee and was restored in 2013 ([Wikipedia (de): Badehaus Werzer](https://de.wikipedia.org/wiki/Badehaus_Werzer)).
+  - Maps: [Google Maps: Badehaus Werzer, Pörtschach am Wörthersee](https://www.google.com/maps/search/?api=1&query=Badehaus+Werzer,+P%C3%B6rtschach+am+W%C3%B6rthersee)
+  - Commons: [Commons: Werzer-Bad, Pörtschach am Wörthersee](https://commons.wikimedia.org/wiki/Category:Werzer-Bad,_P%C3%B6rtschach_am_W%C3%B6rthersee) (category, 75 files; 1 dated before 1946, the latest 1890) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Werzer Bad Pörtschach historisch 1900](https://www.google.com/search?tbm=isch&q=Werzer+Bad+P%C3%B6rtschach+historisch+1900)
+- **Grand Hotel Karersee, below the Karerpass, Welschnofen (Nova Levante) (South Tyrol, Italy)**. The giant in the woods: opened in 1896, gutted by a fire that broke out in the roof in August 1910 and open again by June 1912 with over 350 rooms. Austrian generals used it in the First World War; it is now holiday flats ([Wikipedia (de): Karerpass](https://de.wikipedia.org/wiki/Karerpass)).
+  - Maps: [Google Maps: Grand Hotel Karersee, Welschnofen](https://www.google.com/maps/search/?api=1&query=Grand+Hotel+Karersee,+Welschnofen)
+  - Commons: [Commons: Hotel Karersee](https://commons.wikimedia.org/wiki/Category:Hotel_Karersee) (category, 8 files; 5 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Grand Hotel Karersee 1912 Brand 1910](https://www.google.com/search?tbm=isch&q=Grand+Hotel+Karersee+1912+Brand+1910)
 
 ## 12. Nano Banana 3 prompt
 

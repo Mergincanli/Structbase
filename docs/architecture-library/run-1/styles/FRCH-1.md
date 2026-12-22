@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | France and Switzerland | Medium | No |
 
-Data: the `FRCH-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `FRCH-1` row of [run1_styles.csv](../run1_styles.csv) and its 9 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A wide, low, deep-eaved roof of grey shingles or slate, half-hipped in Vaud, over grey log storeys on a rubble-stone base, with fretwork balconies on the gable front.
@@ -86,6 +86,30 @@ The Spring brothers' Geneva firm built over 600 buildings in the canton in 1903�
   - Maps: [Google Maps: Maison Henry Jacques Le Même, Megève](https://www.google.com/maps/search/?api=1&query=Maison+Henry+Jacques+Le+M%C3%AAme,+Meg%C3%A8ve)
   - Commons: [Commons: Henry-Jacques Le Même](https://commons.wikimedia.org/wiki/Category:Henry-Jacques_Le_M%C3%AAme) (category, 1 file and 2 subcategories; none dated before 1946) (the architect's category; the house's own category is empty; pick photographs from before 1945)
   - Images: [Google Images: chalet Henry Jacques Le Même Megève](https://www.google.com/search?tbm=isch&q=chalet+Henry+Jacques+Le+M%C3%AAme+Meg%C3%A8ve)
+- **Dorfstrasse, Saanen (Saanenland, canton of Bern, Switzerland)**. The village street: broad wooden houses of the 15th to 18th centuries, often wrongly called chalets, their beams cut with ornament and long inscriptions, many of them Bible verses ([Wikipedia (fr): Saanen](https://fr.wikipedia.org/wiki/Saanen)).
+  - Maps: [Google Maps: Dorfstrasse, Saanen](https://www.google.com/maps/search/?api=1&query=Dorfstrasse,+Saanen)
+  - Commons: [Commons: Buildings in Saanen](https://commons.wikimedia.org/wiki/Category:Buildings_in_Saanen) (category, 14 files and 8 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Saanen Dorfstrasse Holzhäuser 1930](https://www.google.com/search?tbm=isch&q=Saanen+Dorfstrasse+Holzh%C3%A4user+1930)
+- **Tellenhaus, Hengert 1, Ernen (near Fiesch) (Goms, Valais, Switzerland)**. The house as village hall: log storeys of 1576 on a whitewashed stone ground floor, whose wall carries a painting of the William Tell story from 1578. It stands on the main square and is now the commune's office ([Wikipedia (fr): Ernen](https://fr.wikipedia.org/wiki/Ernen)).
+  - Maps: [Google Maps: Tellenhaus, Ernen](https://www.google.com/maps/search/?api=1&query=Tellenhaus,+Ernen)
+  - Commons: [Commons: Tellenhaus (Hengert 1, Ernen)](https://commons.wikimedia.org/wiki/Category:Tellenhaus_%28Hengert_1,_Ernen%29) (category, 12 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Tellenhaus Ernen Wandmalerei Wilhelm Tell](https://www.google.com/search?tbm=isch&q=Tellenhaus+Ernen+Wandmalerei+Wilhelm+Tell)
+- **Village core, Grimentz (near Sierre) (Val d'Anniviers, Valais, Switzerland)**. The weathered look: houses and grain stores (*raccards*) on stone or timber legs, burnt nearly black by the sun along one narrow street. Old glass plates show the logs unpainted, patched and without today's geraniums ([Wikipedia (de): Grimentz](https://de.wikipedia.org/wiki/Grimentz), [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Grimentz)).
+  - Maps: [Google Maps: Grimentz, Anniviers](https://www.google.com/maps/search/?api=1&query=Grimentz,+Anniviers)
+  - Commons: [Commons: Historical images of Grimentz](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Grimentz) (category, 7 files and 1 subcategory; 6 dated before 1946, the latest 1902) · [Commons: Grimentz](https://commons.wikimedia.org/wiki/Category:Grimentz) (category, 99 files and 7 subcategories; 5 dated before 1946, the latest 1943) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Grimentz raccards 1920](https://www.google.com/search?tbm=isch&q=Grimentz+raccards+1920)
+- **Evolène and the hamlet of La Tour, Val d'Hérens (Valais, Switzerland)**. The tall variant: narrow timber houses of several storeys on stone bases, so high for wood that the hamlet of La Tour ("the tower") takes its name from its dwelling house ([Wikipedia (fr): Evolène](https://fr.wikipedia.org/wiki/Evol%C3%A8ne)).
+  - Maps: [Google Maps: Evolène, Valais](https://www.google.com/maps/search/?api=1&query=Evol%C3%A8ne,+Valais)
+  - Commons: [Commons: Historical images of Evolène](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Evol%C3%A8ne) (category, 1 file and 1 subcategory; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Evolène maisons en bois hautes 1920](https://www.google.com/search?tbm=isch&q=Evol%C3%A8ne+maisons+en+bois+hautes+1920)
+- **Les Haudères, Val d'Hérens (Valais, Switzerland)**. The loose hamlet at the head of a valley: dark timber houses with small gardens, set at angles to each other below the peaks, round a church of 1934 ([Wikipedia (de): Les Haudères](https://de.wikipedia.org/wiki/Les_Haud%C3%A8res)).
+  - Maps: [Google Maps: Les Haudères, Evolène](https://www.google.com/maps/search/?api=1&query=Les+Haud%C3%A8res,+Evol%C3%A8ne)
+  - Commons: [Commons: Les Haudères](https://commons.wikimedia.org/wiki/Category:Les_Haud%C3%A8res) (category, 25 files and 2 subcategories; 12 dated before 1946, the latest 1942) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Les Haudères Leo Wehrli Dorf 1930](https://www.google.com/search?tbm=isch&q=Les+Haud%C3%A8res+Leo+Wehrli+Dorf+1930)
+- **Village core, Reckingen (near Fiesch) (Goms, Valais, Switzerland)**. The farm side: old log houses among barns, stables and stores, with four late-medieval "heathen houses" of the type typical of the upper Goms. Avalanches have hit the village more than once, the last time in 1970 ([Wikipedia (de): Reckingen](https://de.wikipedia.org/wiki/Reckingen_VS)).
+  - Maps: [Google Maps: Reckingen, Goms](https://www.google.com/maps/search/?api=1&query=Reckingen,+Goms)
+  - Commons: [Commons: Reckingen VS](https://commons.wikimedia.org/wiki/Category:Reckingen_VS) (category, 70 files and 8 subcategories; 3 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Reckingen Goms Heidenhaus Holzhäuser](https://www.google.com/search?tbm=isch&q=Reckingen+Goms+Heidenhaus+Holzh%C3%A4user)
 
 ## 12. Nano Banana 3 prompt
 

@@ -231,6 +231,30 @@ The burgher houses are anonymous. Dionýz Stanetti designed both Holy Trinity co
   - Maps: {{MAPS: Štefánikovo námestie, Kremnica}}
   - Commons: [Commons: Štefánik square in Kremnica](https://commons.wikimedia.org/wiki/Category:%C5%A0tef%C3%A1nik_square_in_Kremnica) (category, 68 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Kremnica Štefánikovo námestie burgher houses}}
+- **Klopačka (miners' knocking tower), Banská Štiavnica (Banská Bystrica Region)**. The clock of the shifts: a tower-like block of 1681 with a shingled roof and a small lantern with sound holes, from which a wooden board was struck to tell miners when to go down. It also knocked for feasts, meetings and funerals ([Wikipedia (sk): Klopačka (Banská Štiavnica)](https://sk.wikipedia.org/wiki/Klopa%C4%8Dka_(Bansk%C3%A1_%C5%A0tiavnica))).
+  - Maps: {{MAPS: Klopačka, Banská Štiavnica}}
+  - Commons: [Commons: Klopačka (Banská Štiavnica)](https://commons.wikimedia.org/wiki/Category:Klopa%C4%8Dka_%28Bansk%C3%A1_%C5%A0tiavnica%29) (category, 8 files; 1 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Klopačka Banská Štiavnica 1930}}
+- **Kammerhof, Kammerhofská ulica, Banská Štiavnica (Banská Bystrica Region)**. The office that ran the mines: several houses joined in the 16th century for the mining chamber and its count, who ran the region's mines, smelters and mints. Two Renaissance bastions stand at the back and a loggia opens on the yard ([Wikipedia (de): Banská Štiavnica](https://de.wikipedia.org/wiki/Bansk%C3%A1_%C5%A0tiavnica); [Wikipedia (sk): academy buildings](https://sk.wikipedia.org/wiki/Ban%C3%ADcka_a_lesn%C3%ADcka_akad%C3%A9mia_(s%C3%BAbor_budov))).
+  - Maps: {{MAPS: Kammerhof, Kammerhofská, Banská Štiavnica}}
+  - Commons: [Commons: Kammerhof (Banská Štiavnica)](https://commons.wikimedia.org/wiki/Category:Kammerhof_%28Bansk%C3%A1_%C5%A0tiavnica%29) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kammerhof Banská Štiavnica 1940}}
+- **Belházy House (Belházyovský dom), Sládkovičova 1, Banská Štiavnica (Banská Bystrica Region)**. The courtyard side of the type: a mine owner joined two houses of around 1400 with a corner oriel, one of them linked straight to a mine adit of the 13th century, and a later town judge added the arcaded gallery round the yard ([Wikipedia (sk): academy buildings](https://sk.wikipedia.org/wiki/Ban%C3%ADcka_a_lesn%C3%ADcka_akad%C3%A9mia_(s%C3%BAbor_budov))).
+  - Maps: {{MAPS: Belházyovský dom, Sládkovičova 1, Banská Štiavnica}}
+  - Commons: [Commons: Belházyovský dom (Banská Štiavnica)](https://commons.wikimedia.org/wiki/Category:Belh%C3%A1zyovsk%C3%BD_dom_%28Bansk%C3%A1_%C5%A0tiavnica%29) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Belházyovský dom Banská Štiavnica nádvorie}}
+- **Synagogue, Novozámocká 5, Banská Štiavnica (Banská Bystrica Region)**. A tall house of prayer squeezed into the slope: the synagogue of 1893 with an entrance hall and main hall, probably on the walls of an older Gothic and Renaissance building. The town's Jewish community paid for the work ([Wikipedia (sk): Synagóga v Banskej Štiavnici](https://sk.wikipedia.org/wiki/Synag%C3%B3ga_v_Banskej_%C5%A0tiavnici)).
+  - Maps: {{MAPS: Synagóga, Novozámocká 5, Banská Štiavnica}}
+  - Commons: [Commons: Synagogue, Banská Štiavnica](https://commons.wikimedia.org/wiki/Category:Synagogue,_Bansk%C3%A1_%C5%A0tiavnica) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Synagóga Banská Štiavnica 1893}}
+- **Námestie SNP (main square), Banská Bystrica (Banská Bystrica Region)**. The copper town's square, where the owners of the mines had their houses: the oldest date from the 15th century, others such as the Ebner House from around 1500, under a clock tower of 1552 that leans 40 cm out of true ([Wikipedia (sk): Námestie SNP](https://sk.wikipedia.org/wiki/N%C3%A1mestie_SNP_(Bansk%C3%A1_Bystrica)); [Wikipedia (sk): Špania Dolina](https://sk.wikipedia.org/wiki/%C5%A0pania_Dolina); [Wikipedia (de): Banská Bystrica](https://de.wikipedia.org/wiki/Bansk%C3%A1_Bystrica)).
+  - Maps: {{MAPS: Námestie SNP, Banská Bystrica}}
+  - Commons: [Commons: Námestie SNP (Banská Bystrica)](https://commons.wikimedia.org/wiki/Category:N%C3%A1mestie_SNP_%28Bansk%C3%A1_Bystrica%29) (category, 184 files and 10 subcategories; 3 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Banská Bystrica námestie 1940}}
+- **Sandrik silverware factory, Dolné Hámre, Hodruša-Hámre (near Žarnovica) (Banská Bystrica Region)**. What silver mining turned into: a factory in the next valley that from the end of the 19th century worked local silver into cutlery, coffee sets and church plate, and won a silver medal at the Paris fair of 1900. Photographs show the halls empty and stripped ([Wikipedia (sk): Hodruša-Hámre](https://sk.wikipedia.org/wiki/Hodru%C5%A1a-H%C3%A1mre)).
+  - Maps: {{MAPS: Sandrik, Dolné Hámre, Hodruša-Hámre}}
+  - Commons: [Commons: Sandrik factory (Hodruša-Hámre)](https://commons.wikimedia.org/wiki/Category:Sandrik_factory_%28Hodru%C5%A1a-H%C3%A1mre%29) (category, 101 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Sandrik Dolné Hámre továreň 1930}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -441,6 +465,26 @@ No architect is named. Count Karol Andrássy built the Vlachovo works in 1843 an
   - Maps: {{MAPS: Likier, Hnúšťa}}
   - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category, 2 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: {{IMAGES: Likier Hnúšťa vysoké pece}}
+- **Františkova huta (ironworks ruin) near Podbiel, Studená dolina, Nižná (Žilina Region, Orava)**. A classical works front standing alone in a meadow: begun in 1836 under a British builder named Newbuild, with a three-bay centre, blast furnace, hammer and water channels. Digs found no trace of a roof, so the main hall was probably never finished ([Wikipedia (sk): Františkova huta](https://sk.wikipedia.org/wiki/Franti%C5%A1kova_huta)).
+  - Maps: {{MAPS: Františkova huta, Podbiel}}
+  - Commons: [Commons: Františkova huta](https://commons.wikimedia.org/wiki/Category:Franti%C5%A1kova_huta) (category, 17 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Františkova huta Podbiel ruina}}
+- **Andrássy ironworks, Drnava (near Krásnohorské Podhradie) (Košice Region, Gemer)**. The weathered look with a period photograph: a works with a 12.64 m furnace of 1821 and a foundry that cast parts for the Chain Bridge in Budapest. A Fortepan picture of 1935 on Commons shows it already in ruins, and a long arched block still stands ([Wikipedia (sk): Drnava](https://sk.wikipedia.org/wiki/Drnava)).
+  - Maps: {{MAPS: Železiarne, Drnava}}
+  - Commons: [Commons: Ironworks in Drnava](https://commons.wikimedia.org/wiki/Category:Ironworks_in_Drnava) (category, 5 files; 1 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Drnava železiareň Andrássy 1935}}
+- **Old foundry on the mill race, Krompachy (Košice Region, Spiš)**. The big-town version: Krompachy's ironworks and rolling mill of 1841 grew until it had 3,500 workers and was the largest in the Kingdom of Hungary. It closed in 1923. Photographs show the old foundry's shell standing over a walled water channel ([Wikipedia (de): Krompachy](https://de.wikipedia.org/wiki/Krompachy)).
+  - Maps: {{MAPS: Stará Maša, Krompachy}}
+  - Commons: [Commons: Old foundry in Krompachy](https://commons.wikimedia.org/wiki/Category:Old_foundry_in_Krompachy) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Krompachy železiarne 1910}}
+- **Tri Vody blast furnace, Osrblie (near Podbrezová) (Banská Bystrica Region, Horehronie)**. The bare furnace without its house: a tapered stone stump of 1795 at a forest crossroads, one of a chain of furnaces, hammers and rolling mills that together made up the Hronec works ([Wikipedia (sk): Osrblie](https://sk.wikipedia.org/wiki/Osrblie); [Wikipedia (de): Hronec](https://de.wikipedia.org/wiki/Hronec)).
+  - Maps: {{MAPS: Vysoká pec Tri Vody, Osrblie}}
+  - Commons: [Commons: Blast furnace in Osrblie](https://commons.wikimedia.org/wiki/Category:Blast_furnace_in_Osrblie) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: vysoká pec Tri Vody Osrblie}}
+- **Tischler hammer mill (Hámor), Medzev (Košice Region, Abov)**. The small end of the trade: a water-driven hammer of the later 19th century with one hammer and two hearths, half stone and half timber, in the middle of a town where forge hammers are recorded from 1366. It has belonged to the technical museum in Košice since 1967 ([Wikipedia (sk): Hámor v Medzeve](https://sk.wikipedia.org/wiki/H%C3%A1mor_v_Medzeve)).
+  - Maps: {{MAPS: Hámor, Medzev}}
+  - Commons: [Commons: Hámor v Medzeve](https://commons.wikimedia.org/wiki/Category:H%C3%A1mor_v_Medzeve) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Medzev hámor Tischler}}
 
 #### 12. Nano Banana 3 prompt
 

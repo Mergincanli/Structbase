@@ -88,6 +88,30 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
   - Maps: {{MAPS: Via Briona, Domodossola}}
   - Commons: [Commons: Domodossola](https://commons.wikimedia.org/wiki/Category:Domodossola) (category, 42 files, mixed subjects; none dated before 1946) · [Commons: Historical images of Domodossola](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Domodossola) (subcategory, 24 files, old views by its title) · [Commons: History of Domodossola](https://commons.wikimedia.org/wiki/Category:History_of_Domodossola) (subcategory, 5 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: tetti in piode Via Briona Domodossola}}
+- **Foroglio, Val Bavona (Vallemaggia, Ticino, Switzerland)**. The purest group: a summer hamlet of stone houses under stone roofs at the foot of a 108 m waterfall. The valley had no road until 1950 and still chooses to have no mains electricity, so the 1940s picture is intact ([Wikipedia (de): Val Bavona](https://de.wikipedia.org/wiki/Val_Bavona)).
+  - Maps: {{MAPS: Foroglio, Val Bavona, Cevio}}
+  - Commons: [Commons: Foroglio](https://commons.wikimedia.org/wiki/Category:Foroglio) (category, 56 files and 3 subcategories; 1 dated before 1946, the latest 1931) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Foroglio Val Bavona rustici 1930}}
+- **Corippo, Valle Verzasca (near Lavertezzo) (Valle Verzasca, Ticino, Switzerland)**. The hillside village: rough slab roofs that step down the slope like a stair, which the villagers did simply to follow the ground ([V. Bianconi, Scuola ticinese 42](https://www4.ti.ch/fileadmin/DECS/DS/Rivista_scuola_ticinese/ST_n.42/ST_42_Bianconi_divagazioni_architettura_rustica.pdf)). The village is on the federal list of places of national importance ([Wikipedia (de): Corippo](https://de.wikipedia.org/wiki/Corippo)).
+  - Maps: {{MAPS: Corippo, Verzasca}}
+  - Commons: [Commons: Corippo](https://commons.wikimedia.org/wiki/Category:Corippo) (category, 28 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Corippo Verzasca tetti in piode 1930}}
+- **Casa Stanga and the village core, Giornico, Valle Leventina (near Faido) (Leventina, Ticino, Switzerland)**. The inn among the stone houses: a 16th-century guest house on the Gotthard road whose front was painted about 1589 with the arms of famous guests and restored in the 1930s, in a core built mostly of stone ([Wikipedia (de): Giornico](https://de.wikipedia.org/wiki/Giornico); [Wikipedia (de): Museo di Leventina](https://de.wikipedia.org/wiki/Museo_di_Leventina)).
+  - Maps: {{MAPS: Casa Stanga, Museo di Leventina, Giornico}}
+  - Commons: [Commons: Museo di Leventina](https://commons.wikimedia.org/wiki/Category:Museo_di_Leventina) (category, 26 files and 1 subcategory; none dated before 1946) · [Commons: Historical images of Giornico](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Giornico) (category, 25 files; 18 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Giornico Casa Stanga affreschi 1930}}
+- **Village lanes, Craveggia, Val Vigezzo (Ossola, Piedmont, Italy)**. The Italian side with money: roofs of split stone bristling with tall stone chimneys, which rich returned emigrants built to outdo each other, over worked stone sills and long wrought-iron balconies ([Wikipedia (it): Craveggia](https://it.wikipedia.org/wiki/Craveggia)).
+  - Maps: {{MAPS: Craveggia, Verbano-Cusio-Ossola}}
+  - Commons: [Commons: Buildings in Craveggia](https://commons.wikimedia.org/wiki/Category:Buildings_in_Craveggia) (category, 4 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Craveggia Val Vigezzo camini tetti in piode}}
+- **Lakefront and stepped lanes, Gandria, Lake Lugano (Sottoceneri, Ticino, Switzerland)**. The style brought down to the lake: plastered stone houses with slab roofs packed on a slope too steep for cars, joined by vaulted passages and flights of steps ([Wikipedia (it): Gandria](https://it.wikipedia.org/wiki/Gandria)).
+  - Maps: {{MAPS: Gandria, Lugano}}
+  - Commons: [Commons: Gandria](https://commons.wikimedia.org/wiki/Category:Gandria) (category, 142 files and 10 subcategories; 13 dated before 1946, the latest 1937) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Gandria Luganersee 1930}}
+- **Stallazzo (stable building) and barns, village of Soglio (near Promontogno) (Graubünden, Switzerland)**. The working side of a palace village: a two-and-a-half-storey stable of 1696 with a rusticated gate, iron balconies and marble masks holding rings to tie horses to, among plain stone barns ([Wikipedia (de): Soglio](https://de.wikipedia.org/wiki/Soglio_GR)).
+  - Maps: {{MAPS: Soglio, Bregaglia}}
+  - Commons: [Commons: Buildings in Soglio, Switzerland](https://commons.wikimedia.org/wiki/Category:Buildings_in_Soglio,_Switzerland) (category, 5 files and 5 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Soglio Bergell Ställe Steindächer 1930}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -183,6 +207,34 @@ Giuseppe Pioda and Domenico Fontana (fields 4 and 6) ([it.wikipedia: Piazza Gran
   - Maps: {{MAPS: Piazza Mercato, Domodossola}}
   - Commons: [Commons: Teatro Galletti (Domodossola)](https://commons.wikimedia.org/wiki/Category:Teatro_Galletti_%28Domodossola%29) (category, 4 files; none dated before 1946)
   - Images: {{IMAGES: portici Piazza Mercato Domodossola}}
+- **Broletto (old town hall) and civic tower, Piazza del Duomo, Como (Lombardy, Italy)**. The model arcade: a town hall of 1215 in bands of white, grey and red marble over open arches, beside a rough stone tower. The cathedral cut off its south end in 1477. A tablet records repairs in 1927 ([Wikipedia (it): Broletto di Como](https://it.wikipedia.org/wiki/Broletto_di_Como)).
+  - Maps: {{MAPS: Broletto, Piazza del Duomo, Como}}
+  - Commons: [Commons: Broletto (Como)](https://commons.wikimedia.org/wiki/Category:Broletto_%28Como%29) (category, 172 files and 1 subcategory; 2 dated before 1946, the latest 1888) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Broletto Como 1930 portico torre}}
+- **Piazza della Vittoria, Lodi (Lombardy, Italy)**. The complete shopping square: about 74 m each way with arcades on all four sides on 66 columns. Every house has a shop behind the arcade, a cellar store below and a court behind; the ground is river pebbles laid in the Lombard way ([Wikipedia (it): Piazza della Vittoria](https://it.wikipedia.org/wiki/Piazza_della_Vittoria_(Lodi))).
+  - Maps: {{MAPS: Piazza della Vittoria, Lodi}}
+  - Commons: [Commons: Piazza della Vittoria (Lodi)](https://commons.wikimedia.org/wiki/Category:Piazza_della_Vittoria_%28Lodi%29) (category, 28 files and 5 subcategories; 1 dated before 1946, the latest 1896) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Lodi Piazza Maggiore portici 1930}}
+- **Piazza Ducale, Vigevano (Lombardy, Italy)**. The regular ideal: 134 by 48 m, three sides with one uniform arcade and painted fronts from the 1490s. The painting that people saw in 1940 was a Renaissance-style repaint of 1905–10, with new lamps and chimneys ([Wikipedia (it): Piazza Ducale](https://it.wikipedia.org/wiki/Piazza_Ducale_(Vigevano))).
+  - Maps: {{MAPS: Piazza Ducale, Vigevano}}
+  - Commons: [Commons: Piazza Ducale (Vigevano)](https://commons.wikimedia.org/wiki/Category:Piazza_Ducale_%28Vigevano%29) (category, 167 files and 2 subcategories; 3 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Vigevano Piazza Ducale 1930}}
+- **Palazzotto (Broletto) and Piazza Motta, Orta San Giulio (Lake Orta, Piedmont, Italy)**. The small lake version: a council house of 1582 raised on arches, open to the square below, where the Wednesday market is still held; hotels and cafés line the square down to the water ([Wikipedia (it): Palazzotto di Orta San Giulio](https://it.wikipedia.org/wiki/Palazzotto_di_Orta_San_Giulio)).
+  - Maps: {{MAPS: Piazza Motta, Orta San Giulio}}
+  - Commons: [Commons: Broletto (Orta San Giulio)](https://commons.wikimedia.org/wiki/Category:Broletto_%28Orta_San_Giulio%29) (category, 73 files; 1 dated before 1946, the latest 1930) · [Commons: Piazza Motta (Orta San Giulio)](https://commons.wikimedia.org/wiki/Category:Piazza_Motta_%28Orta_San_Giulio%29) (category, 43 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Orta San Giulio Piazza Motta 1930}}
+- **Harbour front (Lungolago), Cannobio (Lake Maggiore, Piedmont, Italy)**. The lake front that keeps its arcades: an unbroken line of 16th- and 17th-century houses with porticoes facing the small harbour, which the town's page calls unlike any other place on the shore ([Wikipedia (it): Cannobio](https://it.wikipedia.org/wiki/Cannobio)).
+  - Maps: {{MAPS: Piazza Vittorio Emanuele III, Cannobio}}
+  - Commons: [Commons: Lungolago (Cannobio)](https://commons.wikimedia.org/wiki/Category:Lungolago_%28Cannobio%29) (category, 7 files and 2 subcategories; none dated before 1946) · [Commons: Piazza Vittorio Emanuele III (Cannobio)](https://commons.wikimedia.org/wiki/Category:Piazza_Vittorio_Emanuele_III_%28Cannobio%29) (category, 3 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Cannobio lungolago portici 1930}}
+- **Palazzo Pretorio, Vogogna (Ossola, Piedmont, Italy)**. The mountain town hall: a small house of justice of 1348 on pointed arches and columns, whose open ground floor served as market and meeting place, under a steep roof and a painted Visconti coat of arms ([Wikipedia (it): Vogogna](https://it.wikipedia.org/wiki/Vogogna)).
+  - Maps: {{MAPS: Palazzo Pretorio, Vogogna}}
+  - Commons: [Commons: Buildings in Vogogna](https://commons.wikimedia.org/wiki/Category:Buildings_in_Vogogna) (category, 4 files and 3 subcategories; none dated before 1946) · [Commons: Historical images of Vogogna](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Vogogna) (category, 6 files and 2 subcategories; 6 dated before 1946, the latest 1937) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Vogogna Palazzo Pretorio 1930}}
+- **Broletto courtyard (Arengo), Via Fratelli Rosselli 20, Novara (Piedmont, Italy)**. The arcaded court: four public buildings of different ages closed round one yard, with round arches on one side and pointed ones on another. The arcades had been walled up and were opened again in the 20th-century restoration ([Wikipedia (it): Broletto](https://it.wikipedia.org/wiki/Broletto_(Novara))).
+  - Maps: {{MAPS: Broletto, Via Fratelli Rosselli 20, Novara}}
+  - Commons: [Commons: Broletto (Novara)](https://commons.wikimedia.org/wiki/Category:Broletto_%28Novara%29) (category, 16 files and 3 subcategories; 1 dated before 1946, the latest 1890) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Novara Broletto cortile 1930 restauro}}
 
 #### 12. Nano Banana 3 prompt
 

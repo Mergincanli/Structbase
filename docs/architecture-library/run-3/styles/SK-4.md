@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Slovakia | Medium | No |
 
-Data: the `SK-4` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `SK-4` row of [run3_styles.csv](../run3_styles.csv) and its 9 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A tall masonry block, vaulted stone below, brick above and half-timbered at the top, joined by a short timber footbridge to a squat stone furnace with an open breast: an ironworks cold since 1903–07 and decaying by the 1940s.
@@ -89,6 +89,26 @@ No architect is named. Count Karol Andrássy built the Vlachovo works in 1843 an
   - Maps: [Google Maps: Likier, Hnúšťa](https://www.google.com/maps/search/?api=1&query=Likier,+Hn%C3%BA%C5%A1%C5%A5a)
   - Commons: [Commons: Hnúšťa-Likier](https://commons.wikimedia.org/wiki/Category:Hn%C3%BA%C5%A1%C5%A5a-Likier) (category, 2 files; 1 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: [Google Images: Likier Hnúšťa vysoké pece](https://www.google.com/search?tbm=isch&q=Likier+Hn%C3%BA%C5%A1%C5%A5a+vysok%C3%A9+pece)
+- **Františkova huta (ironworks ruin) near Podbiel, Studená dolina, Nižná (Žilina Region, Orava)**. A classical works front standing alone in a meadow: begun in 1836 under a British builder named Newbuild, with a three-bay centre, blast furnace, hammer and water channels. Digs found no trace of a roof, so the main hall was probably never finished ([Wikipedia (sk): Františkova huta](https://sk.wikipedia.org/wiki/Franti%C5%A1kova_huta)).
+  - Maps: [Google Maps: Františkova huta, Podbiel](https://www.google.com/maps/search/?api=1&query=Franti%C5%A1kova+huta,+Podbiel)
+  - Commons: [Commons: Františkova huta](https://commons.wikimedia.org/wiki/Category:Franti%C5%A1kova_huta) (category, 17 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Františkova huta Podbiel ruina](https://www.google.com/search?tbm=isch&q=Franti%C5%A1kova+huta+Podbiel+ruina)
+- **Andrássy ironworks, Drnava (near Krásnohorské Podhradie) (Košice Region, Gemer)**. The weathered look with a period photograph: a works with a 12.64 m furnace of 1821 and a foundry that cast parts for the Chain Bridge in Budapest. A Fortepan picture of 1935 on Commons shows it already in ruins, and a long arched block still stands ([Wikipedia (sk): Drnava](https://sk.wikipedia.org/wiki/Drnava)).
+  - Maps: [Google Maps: Železiarne, Drnava](https://www.google.com/maps/search/?api=1&query=%C5%BDeleziarne,+Drnava)
+  - Commons: [Commons: Ironworks in Drnava](https://commons.wikimedia.org/wiki/Category:Ironworks_in_Drnava) (category, 5 files; 1 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Drnava železiareň Andrássy 1935](https://www.google.com/search?tbm=isch&q=Drnava+%C5%BEeleziare%C5%88+Andr%C3%A1ssy+1935)
+- **Old foundry on the mill race, Krompachy (Košice Region, Spiš)**. The big-town version: Krompachy's ironworks and rolling mill of 1841 grew until it had 3,500 workers and was the largest in the Kingdom of Hungary. It closed in 1923. Photographs show the old foundry's shell standing over a walled water channel ([Wikipedia (de): Krompachy](https://de.wikipedia.org/wiki/Krompachy)).
+  - Maps: [Google Maps: Stará Maša, Krompachy](https://www.google.com/maps/search/?api=1&query=Star%C3%A1+Ma%C5%A1a,+Krompachy)
+  - Commons: [Commons: Old foundry in Krompachy](https://commons.wikimedia.org/wiki/Category:Old_foundry_in_Krompachy) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Krompachy železiarne 1910](https://www.google.com/search?tbm=isch&q=Krompachy+%C5%BEeleziarne+1910)
+- **Tri Vody blast furnace, Osrblie (near Podbrezová) (Banská Bystrica Region, Horehronie)**. The bare furnace without its house: a tapered stone stump of 1795 at a forest crossroads, one of a chain of furnaces, hammers and rolling mills that together made up the Hronec works ([Wikipedia (sk): Osrblie](https://sk.wikipedia.org/wiki/Osrblie); [Wikipedia (de): Hronec](https://de.wikipedia.org/wiki/Hronec)).
+  - Maps: [Google Maps: Vysoká pec Tri Vody, Osrblie](https://www.google.com/maps/search/?api=1&query=Vysok%C3%A1+pec+Tri+Vody,+Osrblie)
+  - Commons: [Commons: Blast furnace in Osrblie](https://commons.wikimedia.org/wiki/Category:Blast_furnace_in_Osrblie) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: vysoká pec Tri Vody Osrblie](https://www.google.com/search?tbm=isch&q=vysok%C3%A1+pec+Tri+Vody+Osrblie)
+- **Tischler hammer mill (Hámor), Medzev (Košice Region, Abov)**. The small end of the trade: a water-driven hammer of the later 19th century with one hammer and two hearths, half stone and half timber, in the middle of a town where forge hammers are recorded from 1366. It has belonged to the technical museum in Košice since 1967 ([Wikipedia (sk): Hámor v Medzeve](https://sk.wikipedia.org/wiki/H%C3%A1mor_v_Medzeve)).
+  - Maps: [Google Maps: Hámor, Medzev](https://www.google.com/maps/search/?api=1&query=H%C3%A1mor,+Medzev)
+  - Commons: [Commons: Hámor v Medzeve](https://commons.wikimedia.org/wiki/Category:H%C3%A1mor_v_Medzeve) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Medzev hámor Tischler](https://www.google.com/search?tbm=isch&q=Medzev+h%C3%A1mor+Tischler)
 
 ## 12. Nano Banana 3 prompt
 

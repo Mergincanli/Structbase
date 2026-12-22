@@ -366,6 +366,34 @@ Bouches-du-Rhône, Vaucluse and the Var, on the evidence of their heritage fiche
   - Maps: {{MAPS: Soleilhas, Alpes-de-Haute-Provence}}
   - Commons: [Commons: Soleilhas](https://commons.wikimedia.org/wiki/Category:Soleilhas) (category, 5 files and 2 subcategories; none dated before 1946) (the village; pick photographs from before 1945)
   - Images: {{IMAGES: maison de village Soleilhas}}
+- **Rue du Panier, Marseille (Bouches-du-Rhône, Provence)**. The city version: the steep main street of Marseille's oldest quarter, narrow, with tall plastered houses and shutters. The neighbouring quarter of Saint-Jean, below it, was blown up by the Germans in February 1943, so its lower edge was rubble ([Wikipedia (fr): Rue du Panier](https://fr.wikipedia.org/wiki/Rue_du_Panier), [Le Panier](https://fr.wikipedia.org/wiki/Le_Panier_(Marseille))).
+  - Maps: {{MAPS: Rue du Panier, Marseille}}
+  - Commons: [Commons: Le Panier](https://commons.wikimedia.org/wiki/Category:Le_Panier) (category, 63 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: rue du Panier Marseille 1940}}
+- **Porte Soubeyran, Manosque (Alpes-de-Haute-Provence, Provence)**. The town gate that ends the main street: a pointed arch between round turrets, with a clock turret and iron bell cage on top and houses built up against it; listed in 1933 ([Mérimée PA00080428](https://www.pop.culture.gouv.fr/notice/merimee/PA00080428), [Wikipedia (fr): Porte de Soubeyran](https://fr.wikipedia.org/wiki/Porte_de_Soubeyran_(Manosque))).
+  - Maps: {{MAPS: Porte Soubeyran, Manosque}}
+  - Commons: [Commons: Porte de Soubeyran (Manosque)](https://commons.wikimedia.org/wiki/Category:Porte_de_Soubeyran_%28Manosque%29) (category, 25 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Porte Soubeyran Manosque carte postale}}
+- **Place aux Aires, Grasse (Alpes-Maritimes, Provence)**. The market square: tall ochre and cream fronts with shutters over ground-floor shops, plane trees and a tiered fountain put up in 1821 ([Wikipedia (fr): Grasse](https://fr.wikipedia.org/wiki/Grasse)).
+  - Maps: {{MAPS: Place aux Aires, Grasse}}
+  - Commons: [Commons: Place aux Aires, Grasse](https://commons.wikimedia.org/wiki/Category:Place_aux_Aires,_Grasse) (category, 9 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: place aux Aires Grasse marché 1930}}
+- **Place de la Mairie and clock tower, Cotignac (Var, Provence)**. The small-town square under a cliff of tufa 80 m high: plain plastered houses round a clock tower with an iron bell cage, a sundial and a bell of 1496 ([Wikipedia (fr): Cotignac](https://fr.wikipedia.org/wiki/Cotignac)).
+  - Maps: {{MAPS: Place de la Mairie, Cotignac}}
+  - Commons: [Commons: Beffroi de Cotignac](https://commons.wikimedia.org/wiki/Category:Beffroi_de_Cotignac) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Cotignac place de la Mairie beffroi}}
+- **Rampart houses, Tourrettes-sur-Loup (Alpes-Maritimes, Provence)**. The back of the village: the outer houses stand on the edge of the ravines and form the town wall themselves, bare stone with small openings, seen from below ([Wikipedia (fr): Tourrettes-sur-Loup](https://fr.wikipedia.org/wiki/Tourrettes-sur-Loup)).
+  - Maps: {{MAPS: Tourrettes-sur-Loup}}
+  - Commons: [Commons: Vues générales -Tourrettes-sur-Loup](https://commons.wikimedia.org/wiki/Category:Vues_g%C3%A9n%C3%A9rales_-Tourrettes-sur-Loup) (category, 18 files; none dated before 1946) · [Commons: Historical images of Tourrettes-sur-Loup](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Tourrettes-sur-Loup) (category, 4 files; 4 dated before 1946, the latest 1903) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Tourrettes-sur-Loup maisons remparts 1900}}
+- **Entrevaux (near Puget-Théniers) (Alpes-de-Haute-Provence, Provence)**. The fortified river town: narrow houses rising straight from the bank of the Var behind the bridge and Royal Gate of 1658, under a citadel on a rock ridge ([Wikipedia (fr): Entrevaux](https://fr.wikipedia.org/wiki/Entrevaux)).
+  - Maps: {{MAPS: Porte Royale, Entrevaux}}
+  - Commons: [Commons: Entrevaux](https://commons.wikimedia.org/wiki/Category:Entrevaux) (category, 29 files and 6 subcategories; 6 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Entrevaux pont porte royale 1920}}
+- **Old town under the citadel, Sisteron (Alpes-de-Haute-Provence, Provence)**. The bombed town: Allied aircraft going for the bridges on 15 August 1944 hit the town and its citadel, whose chapel became a ruin. The old streets that remain are deep, bare and stepped, with passages under the houses ([Wikipedia (fr): Sisteron](https://fr.wikipedia.org/wiki/Sisteron)).
+  - Maps: {{MAPS: Rue Saunerie, Sisteron}}
+  - Commons: [Commons: Streets in Sisteron](https://commons.wikimedia.org/wiki/Category:Streets_in_Sisteron) (category, 32 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Sisteron bombardement 15 août 1944 ruines}}
 
 #### 12. Nano Banana 3 prompt
 

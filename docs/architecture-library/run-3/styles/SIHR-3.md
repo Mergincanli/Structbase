@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Expressive 1870–1939 | Shared styles: Hungary, Croatia and Slovenia | Slovenia and Croatia | Medium | No |
 
-Data: the `SIHR-3` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `SIHR-3` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Detached villas of render, brick and stone with loggias, towers and Venetian Gothic or Secession ornament in terraced sea gardens, and long palace hotels facing a seaside promenade.
@@ -103,6 +103,30 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
   - Maps: [Google Maps: Hotel Palace, Portorož](https://www.google.com/maps/search/?api=1&query=Hotel+Palace,+Portoro%C5%BE)
   - Commons: [Commons: Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (category, 36 files; 2 dated before 1946, the latest 1930) · [Commons: Postcards of Kempinski Palace Hotel (Portorož)](https://commons.wikimedia.org/wiki/Category:Postcards_of_Kempinski_Palace_Hotel_%28Portoro%C5%BE%29) (subcategory, 52 files, old views by its title) (pick photographs from before 1945)
   - Images: [Google Images: Portorož Palace Hotel historic](https://www.google.com/search?tbm=isch&q=Portoro%C5%BE+Palace+Hotel+historic)
+- **Hotel Imperial, Maršala Tita, Opatija (Primorje-Gorski Kotar County, Croatia)**. The second big hotel, opened in 1885 and named after Crown Princess Stephanie, with central heating from the start. Its name tracked each regime: Regina Elena under Italy, Moskva from 1945 to 1948, then Central. Photographs show a hall with tall arched windows on the main street ([Wikipedia (hr): Hotel Imperial](https://hr.wikipedia.org/wiki/Hotel_Imperial_u_Opatiji)).
+  - Maps: [Google Maps: Hotel Imperial, Opatija](https://www.google.com/maps/search/?api=1&query=Hotel+Imperial,+Opatija)
+  - Commons: [Commons: Hotel Imperial, Opatija](https://commons.wikimedia.org/wiki/Category:Hotel_Imperial,_Opatija) (category, 10 files; 4 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hotel Kronprinzessin Stephanie Abbazia Regina Elena](https://www.google.com/search?tbm=isch&q=Hotel+Kronprinzessin+Stephanie+Abbazia+Regina+Elena)
+- **Harbour front (Mandrać), Volosko, Opatija (Primorje-Gorski Kotar County, Croatia)**. What stood there before the resort: a fishing village first recorded in 1543, with tight old lanes round a tiny stone harbour, which the source sets against the hotel landscape the railway company built next door from 1884 ([Wikipedia (de): Volosko](https://de.wikipedia.org/wiki/Volosko)).
+  - Maps: [Google Maps: Mandrać, Volosko, Opatija](https://www.google.com/maps/search/?api=1&query=Mandra%C4%87,+Volosko,+Opatija)
+  - Commons: [Commons: Volosko harbour](https://commons.wikimedia.org/wiki/Category:Volosko_harbour) (category, 11 files; 3 dated before 1946, the latest 1898) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Volosca Hafen 1910](https://www.google.com/search?tbm=isch&q=Volosca+Hafen+1910)
+- **Hotel Riviera, Splitska, Pula (Istria, Croatia)**. The naval port's grand hotel: designed by Carl Seidl of Vienna, begun in 1908 and opened in 1909, a massive neo-Baroque block with rich Secession ornament and big balconies on the front. It was long the largest and most luxurious in the city ([Wikipedia (hr): Grand Hotel Riviera](https://hr.wikipedia.org/wiki/Grand_Hotel_Riviera_u_Puli)).
+  - Maps: [Google Maps: Hotel Riviera, Splitska 1, Pula](https://www.google.com/maps/search/?api=1&query=Hotel+Riviera,+Splitska+1,+Pula)
+  - Commons: [Commons: Hotel Riviera](https://commons.wikimedia.org/wiki/Category:Hotel_Riviera) (category, 9 files; 2 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hotel Riviera Pola 1909 Seidl](https://www.google.com/search?tbm=isch&q=Hotel+Riviera+Pola+1909+Seidl)
+- **Hotel Neptun, Veli Brijun harbour, Brijuni (near Fažana) (Istria, Croatia)**. The bombed island resort: once an international meeting place with golf and polo, taken over by the Italian state and then by the Germans in 1943. Air raids in 1945 destroyed the bathing station and badly damaged the Neptun hotels and nearly every building on the harbour ([Wikipedia (de): Brijuni](https://de.wikipedia.org/wiki/Brijuni)).
+  - Maps: [Google Maps: Hotel Neptun, Brijuni](https://www.google.com/maps/search/?api=1&query=Hotel+Neptun,+Brijuni)
+  - Commons: [Commons: Hotel Neptun (Brijuni)](https://commons.wikimedia.org/wiki/Category:Hotel_Neptun_%28Brijuni%29) (category, 2 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Brioni Hotel Neptun 1930](https://www.google.com/search?tbm=isch&q=Brioni+Hotel+Neptun+1930)
+- **Grand Hotel Imperial, Marijana Blažića 2, Dubrovnik (Dubrovnik-Neretva County, Croatia)**. The southern outpost: the city's first modern luxury hotel, built in 1895–97 near the Pile Gate, with electric light, bathrooms and a lift from the start. Edward VIII and Wallis Simpson were photographed here in 1936. Shelling burned out its roof in December 1991, and it was rebuilt to the old design in 2005 ([Wikipedia (de): Grand Hotel Imperial Dubrovnik](https://de.wikipedia.org/wiki/Grand_Hotel_Imperial_Dubrovnik)).
+  - Maps: [Google Maps: Hilton Imperial, Marijana Blažića 2, Dubrovnik](https://www.google.com/maps/search/?api=1&query=Hilton+Imperial,+Marijana+Bla%C5%BEi%C4%87a+2,+Dubrovnik)
+  - Commons: [Commons: Imperial Hotel, Dubrovnik](https://commons.wikimedia.org/wiki/Category:Imperial_Hotel,_Dubrovnik) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Hotel Imperial Ragusa Dubrovnik 1900](https://www.google.com/search?tbm=isch&q=Hotel+Imperial+Ragusa+Dubrovnik+1900)
+- **Opatija-Matulji railway station, Matulji (Primorje-Gorski Kotar County, Croatia)**. Where guests arrived: the resort's station on the branch line of 1873, five kilometres uphill, from which carriages and then, from 1908 to 1933, a narrow-gauge electric tram ran down to the hotels. Photographs show a stone and red-plaster station house ([Wikipedia (de): Opatija](https://de.wikipedia.org/wiki/Opatija)).
+  - Maps: [Google Maps: Željeznički kolodvor Opatija-Matulji](https://www.google.com/maps/search/?api=1&query=%C5%BDeljezni%C4%8Dki+kolodvor+Opatija-Matulji)
+  - Commons: [Commons: Opatija-Matulji train station](https://commons.wikimedia.org/wiki/Category:Opatija-Matulji_train_station) (category, 7 files; 1 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Mattuglie Abbazia Bahnhof 1910](https://www.google.com/search?tbm=isch&q=Mattuglie+Abbazia+Bahnhof+1910)
 
 ## 12. Nano Banana 3 prompt
 

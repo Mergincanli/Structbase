@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Denmark and Germany | Medium | No |
 
-Data: the `DKDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DKDE-2` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Steep roofs behind brick stepped gables cut with tall pointed blind niches, from Danish and Hanseatic town houses and gates to whitewashed village churches with stepped-gable towers.
@@ -86,6 +86,30 @@ Henry the Lion laid the foundation stone of Lübeck Cathedral in 1173 ([en.wikip
   - Maps: [Google Maps: Sassenpoort, Sassenstraat 51, Zwolle](https://www.google.com/maps/search/?api=1&query=Sassenpoort,+Sassenstraat+51,+Zwolle)
   - Commons: [Commons: Category:Sassenpoort](https://commons.wikimedia.org/wiki/Category:Sassenpoort) (category, 116 files; 9 dated before 1946, the latest 1945; parent categories include City gates in Zwolle)
   - Images: [Google Images: Sassenpoort Zwolle](https://www.google.com/search?tbm=isch&q=Sassenpoort+Zwolle)
+- **Kompagnihuset (guild house), Kompagnistræde, Næstved (Zealand, Denmark)**. The guild and store house: a stepped brick gable of 1493 to the lane, with cellar doors along the side, the only medieval guild house left in the Nordic countries. Records call it half-ruined in 1622 ([Wikipedia (da): Kompagnihuset](https://da.wikipedia.org/wiki/Kompagnihuset)).
+  - Maps: [Google Maps: Kompagnihuset, Kompagnistræde, Næstved](https://www.google.com/maps/search/?api=1&query=Kompagnihuset,+Kompagnistr%C3%A6de,+N%C3%A6stved)
+  - Commons: [Commons: Kompagnihuset](https://commons.wikimedia.org/wiki/Category:Kompagnihuset) (category, 24 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kompagnihuset Næstved kamtakket gavl](https://www.google.com/search?tbm=isch&q=Kompagnihuset+N%C3%A6stved+kamtakket+gavl)
+- **Salzspeicher (salt warehouses), Obertrave, Lübeck (Schleswig-Holstein, Germany)**. The warehouse row by the river: six brick stores built between 1579 and 1745, each with its own stepped or curved gable, for salt from Lüneburg bound for Scandinavia ([Wikipedia (de): Salzspeicher](https://de.wikipedia.org/wiki/Salzspeicher)).
+  - Maps: [Google Maps: Salzspeicher, An der Obertrave, Lübeck](https://www.google.com/maps/search/?api=1&query=Salzspeicher,+An+der+Obertrave,+L%C3%BCbeck)
+  - Commons: [Commons: Salzspeicher in Lübeck](https://commons.wikimedia.org/wiki/Category:Salzspeicher_in_L%C3%BCbeck) (category, 121 files; 11 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Salzspeicher Lübeck 1930](https://www.google.com/search?tbm=isch&q=Salzspeicher+L%C3%BCbeck+1930)
+- **Town hall, Alter Markt, Stralsund (Mecklenburg-Vorpommern, Germany)**. The great screen wall: a town hall begun about 1300, whose market front rises far above the roof in gables and spires pierced by open rounds, over an arcade. It was plastered by 1750 and later stripped and refaced in 19th-century brick ([Wikipedia (de): Stralsunder Rathaus](https://de.wikipedia.org/wiki/Stralsunder_Rathaus)).
+  - Maps: [Google Maps: Rathaus Stralsund, Alter Markt, Stralsund](https://www.google.com/maps/search/?api=1&query=Rathaus+Stralsund,+Alter+Markt,+Stralsund)
+  - Commons: [Commons: Rathaus, Stralsund](https://commons.wikimedia.org/wiki/Category:Rathaus,_Stralsund) (category, 253 files and 2 subcategories; 3 dated before 1946, the latest 1931, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rathaus Stralsund Alter Markt Schaufassade 1930](https://www.google.com/search?tbm=isch&q=Rathaus+Stralsund+Alter+Markt+Schaufassade+1930)
+- **Am Sande, Lüneburg (Lower Saxony, Germany)**. The market street of gables: a space about 225 m long, lined with medieval merchants' houses under stepped Gothic and scrolled Baroque gables, falling gently to the church tower at its end ([Wikipedia (de): Am Sande](https://de.wikipedia.org/wiki/Am_Sande)).
+  - Maps: [Google Maps: Am Sande, Lüneburg](https://www.google.com/maps/search/?api=1&query=Am+Sande,+L%C3%BCneburg)
+  - Commons: [Commons: Am Sande (Lüneburg)](https://commons.wikimedia.org/wiki/Category:Am_Sande_%28L%C3%BCneburg%29) (category, 247 files and 10 subcategories; 10 dated before 1946, the latest 1924, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Am Sande Lüneburg 1930](https://www.google.com/search?tbm=isch&q=Am+Sande+L%C3%BCneburg+1930)
+- **Alter Schwede, Am Markt, Wismar (Mecklenburg-Vorpommern, Germany)**. The merchant's house on the square: a brick front of about 1380 with a stepped gable of glazed pilasters. Trade and living filled the ground floor and goods the floors above; an inn since 1878 ([Wikipedia (de): Alter Schwede](https://de.wikipedia.org/wiki/Alter_Schwede_(Wismar))).
+  - Maps: [Google Maps: Alter Schwede, Am Markt, Wismar](https://www.google.com/maps/search/?api=1&query=Alter+Schwede,+Am+Markt,+Wismar)
+  - Commons: [Commons: Alter Schwede (Wismar)](https://commons.wikimedia.org/wiki/Category:Alter_Schwede_%28Wismar%29) (category, 40 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Alter Schwede Wismar 1935](https://www.google.com/search?tbm=isch&q=Alter+Schwede+Wismar+1935)
+- **Archidiakonat, St.-Marien-Kirchhof 3, Wismar (Mecklenburg-Vorpommern, Germany)**. The bombed churchyard: a stepped-gable brick house begun soon after 1400, badly damaged in 1945 beside a ruined church and a school that was lost. It was rebuilt in 1962–63 with a simpler south gable, so use the north one ([Wikipedia (de): Archidiakonat Wismar](https://de.wikipedia.org/wiki/Archidiakonat_Wismar)).
+  - Maps: [Google Maps: Archidiakonat, St.-Marien-Kirchhof 3, Wismar](https://www.google.com/maps/search/?api=1&query=Archidiakonat,+St.-Marien-Kirchhof+3,+Wismar)
+  - Commons: [Commons: Archidiakonat Wismar](https://commons.wikimedia.org/wiki/Category:Archidiakonat_Wismar) (category, 24 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Archidiakonat Wismar 1945 Marienkirche Ruine](https://www.google.com/search?tbm=isch&q=Archidiakonat+Wismar+1945+Marienkirche+Ruine)
 
 ## 12. Nano Banana 3 prompt
 

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Netherlands | Medium | No |
 
-Data: the `NL-3` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NL-3` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** A low, one- or two-storey wooden house of lapped green planks on a brick footing, its gable crowned by a white carved bell, neck or show gable with a twisted finial board at the peak ([P+: Zaanse gevels](https://www.p-plus.nl/resources/articlefiles/Zaansegevels.pdf); [Hollandroute: Zaanse architectuur](https://www.hollandroute.nl/?p=1504)).
@@ -87,6 +87,30 @@ The Zaanstreek north-west of Amsterdam: Zaandam, Zaandijk, Koog aan de Zaan, Kro
   - Maps: [Google Maps: Zaanse Schans, Zaandam](https://www.google.com/maps/search/?api=1&query=Zaanse+Schans,+Zaandam)
   - Commons: [Commons: Zaanse Schans](https://commons.wikimedia.org/wiki/Category:Zaanse_Schans) (category, 261 files; none dated before 1946)
   - Images: [Google Images: Zaanse houtbouw Zaanse Schans](https://www.google.com/search?tbm=isch&q=Zaanse+houtbouw+Zaanse+Schans)
+- **Czaar Peterhuisje, Krimp, Zaandam (Noord-Holland)**. The poorest and oldest kind: a worker's cottage of 1632 knocked together from old ship's timber, where Tsar Peter lodged for eight days in August 1697. It was propped up in 1890 and stands inside a stone hall of 1895 ([Wikipedia (nl): Czaar Peterhuisje](https://nl.wikipedia.org/wiki/Czaar_Peterhuisje)).
+  - Maps: [Google Maps: Czaar Peterhuisje, Krimp, Zaandam](https://www.google.com/maps/search/?api=1&query=Czaar+Peterhuisje,+Krimp,+Zaandam)
+  - Commons: [Commons: Tsaar Peterhuisje](https://commons.wikimedia.org/wiki/Category:Tsaar_Peterhuisje) (category, 86 files and 3 subcategories; 4 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Czaar Peterhuisje Zaandam interieur 1930](https://www.google.com/search?tbm=isch&q=Czaar+Peterhuisje+Zaandam+interieur+1930)
+- **Weefhuis (weaving house), Lagedijk 39, Zaandijk (Noord-Holland)**. The working building behind the merchant rows: a timber warehouse later made into a dwelling, with a hipped roof and a board that reads "anno 1650" ([national register 40099](https://monumentenregister.cultureelerfgoed.nl/monumenten/40099)).
+  - Maps: [Google Maps: Het Weefhuis, Lagedijk 39, Zaandijk](https://www.google.com/maps/search/?api=1&query=Het+Weefhuis,+Lagedijk+39,+Zaandijk)
+  - Commons: [Commons: Lagedijk 39, Zaandijk](https://commons.wikimedia.org/wiki/Category:Lagedijk_39,_Zaandijk) (category, 18 files and 1 subcategory; 1 dated before 1946, the latest 1868) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Weefhuis Lagedijk 39 Zaandijk](https://www.google.com/search?tbm=isch&q=Weefhuis+Lagedijk+39+Zaandijk)
+- **Doopsgezinde Vermaning (Mennonite church), Westzijde 80, Zaandam (Noord-Holland)**. The large hall in the same carpentry: a timber church of 1687, put behind a brick front building in 1862, so that the street shows brick and the sides show boards ([national register 40071](https://monumentenregister.cultureelerfgoed.nl/monumenten/40071)).
+  - Maps: [Google Maps: Doopsgezinde Vermaning, Westzijde 80, Zaandam](https://www.google.com/maps/search/?api=1&query=Doopsgezinde+Vermaning,+Westzijde+80,+Zaandam)
+  - Commons: [Commons: Doopsgezinde Vermaning, Zaandam](https://commons.wikimedia.org/wiki/Category:Doopsgezinde_Vermaning,_Zaandam) (category, 9 files; 1 dated before 1946, the latest 1916) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Vermaning Westzijde 80 Zaandam houten kerk](https://www.google.com/search?tbm=isch&q=Vermaning+Westzijde+80+Zaandam+houten+kerk)
+- **Former Reformed orphanage, Westzijde 204–210, Zaandam (Noord-Holland)**. The town version: a brick front on the main street with a long timber wing running back behind it, which ends in an 18th-century gable ([national register 40074](https://monumentenregister.cultureelerfgoed.nl/monumenten/40074)).
+  - Maps: [Google Maps: Weeshuis, Westzijde 204, Zaandam](https://www.google.com/maps/search/?api=1&query=Weeshuis,+Westzijde+204,+Zaandam)
+  - Commons: [Commons: Weeshuis Nederlands Hervormde Gemeente (Zaandam)](https://commons.wikimedia.org/wiki/Category:Weeshuis_Nederlands_Hervormde_Gemeente_%28Zaandam%29) (category, 16 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Weeshuis Westzijde Zaandam](https://www.google.com/search?tbm=isch&q=Weeshuis+Westzijde+Zaandam)
+- **Fishermen's houses, Kerkbuurt and Havenbuurt, Marken (Noord-Holland)**. The island relative: dark timber houses packed on raised mounds and on posts, because the Zuiderzee flooded the land. Marken stayed an island until 1957, so prewar photographs show the whole village in use ([Wikipedia (nl): Marken](https://nl.wikipedia.org/wiki/Marken_(Waterland)), [Wikipedia (en)](https://en.wikipedia.org/wiki/Marken)).
+  - Maps: [Google Maps: Kerkbuurt, Marken](https://www.google.com/maps/search/?api=1&query=Kerkbuurt,+Marken)
+  - Commons: [Commons: Fishermen's houses in Marken](https://commons.wikimedia.org/wiki/Category:Fishermen's_houses_in_Marken) (category, 86 files; 86 dated before 1946, the latest 1943) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Marken Kerkbuurt houten huizen 1930](https://www.google.com/search?tbm=isch&q=Marken+Kerkbuurt+houten+huizen+1930)
+- **Havenrak, Broek in Waterland (Noord-Holland)**. The wealthy variant, painted grey instead of green: timber merchants' houses round the water in "Broekergrijs", with a ceremonial front door, in a protected village ([Wikipedia (nl): Broek in Waterland](https://nl.wikipedia.org/wiki/Broek_in_Waterland)).
+  - Maps: [Google Maps: Havenrak, Broek in Waterland](https://www.google.com/maps/search/?api=1&query=Havenrak,+Broek+in+Waterland)
+  - Commons: [Commons: Broek in Waterland](https://commons.wikimedia.org/wiki/Category:Broek_in_Waterland) (category, 90 files and 8 subcategories; 15 dated before 1946, the latest 1922) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Havenrak Broek in Waterland houten huizen](https://www.google.com/search?tbm=isch&q=Havenrak+Broek+in+Waterland+houten+huizen)
 
 ## 12. Nano Banana 3 prompt
 

@@ -236,6 +236,34 @@ Carpenters and builders: Uli Widmer (the "Chrummibach" house, Heidbühl, 1686) (
   - Maps: {{MAPS: Freilichtmuseum Ballenberg, Hofstetten bei Brienz}}
   - Commons: [Commons: Ballenberg 311 - House of Rapperswil](https://commons.wikimedia.org/wiki/Category:Ballenberg_311_-_House_of_Rapperswil) (category, 5 files, the museum setting; none dated before 1946; pick photographs from before 1945)
   - Images: {{IMAGES: Ballenberg 311 Bauernhaus Rapperswil}}
+- **Gasthof Bären, Trubstrasse 1, Trubschachen (Emmental, canton of Bern)**. The village inn at full size: built about 1800 around a core of 1698, eleven window bays wide under a huge half-hipped roof, with a curved gable arch that is painted to look like timber framing ([Wikipedia (de): Kulturgüter in Trubschachen](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Trubschachen)).
+  - Maps: {{MAPS: Gasthof Bären, Trubstrasse 1, Trubschachen}}
+  - Commons: [Commons: Gasthof Bären, Trubschachen](https://commons.wikimedia.org/wiki/Category:Gasthof_B%C3%A4ren,_Trubschachen) (category, 9 files; 2 dated before 1946, the latest 1937) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Gasthof Bären Trubschachen Ründi}}
+- **Himmelhaus, Dorfstrasse 37, Trubschachen (Emmental, canton of Bern)**. The painted gable arch: a big post-built house of about 1700 whose arch was decorated in 1738 with Baroque false architecture and ornament, above windows of 24 small panes each ([Wikipedia (de): Kulturgüter in Trubschachen](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Trubschachen)).
+  - Maps: {{MAPS: Himmelhaus, Dorfstrasse 37, Trubschachen}}
+  - Commons: [Commons: Himmelhaus, Trubschachen](https://commons.wikimedia.org/wiki/Category:Himmelhaus,_Trubschachen) (category, 3 files; 1 dated before 1946, the latest 1937) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Himmelhaus Trubschachen Ründi Malerei}}
+- **Krämerhaus (Haus Beck), Dorfstrasse 45, Signau (Emmental, canton of Bern)**. The trader's house on the village street: home and business under one roof in 1788, with a bold round gable arch, an uneven window front and three side galleries above a stone ground floor with arched windows ([Wikipedia (de): Kulturgüter in Signau](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Signau)).
+  - Maps: {{MAPS: Krämerhaus, Dorfstrasse 45, Signau}}
+  - Commons: [Commons: Krämerhaus Signau](https://commons.wikimedia.org/wiki/Category:Kr%C3%A4merhaus_Signau) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Krämerhaus Signau Dorfstrasse}}
+- **Moserhaus (former dye works), Dorfstrasse 58, Signau (Emmental, canton of Bern)**. The workshop version: a dyer's house of about 1760 on a stone base, with a living floor, a chamber floor and an open roof storey above, all richly carved by the carpenter ([Wikipedia (de): Kulturgüter in Signau](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Signau)).
+  - Maps: {{MAPS: Moserhaus, Dorfstrasse 58, Signau}}
+  - Commons: [Commons: Moserhaus Signau](https://commons.wikimedia.org/wiki/Category:Moserhaus_Signau) (category, 9 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Moserhaus Signau ehemalige Färberei}}
+- **Parsonage (Pfarrhaus), Rainbergliweg 2, Lützelflüh (Emmental, canton of Bern)**. The official house in stone: a rendered parsonage of 1655–57 under a gently curved quarter-hipped roof, its front later made symmetrical and given a gable arch. The writer Jeremias Gotthelf lived and worked here ([Wikipedia (de): Kulturgüter in Lützelflüh](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_L%C3%BCtzelfl%C3%BCh); [Wikipedia (de): Lützelflüh](https://de.wikipedia.org/wiki/L%C3%BCtzelfl%C3%BCh)).
+  - Maps: {{MAPS: Gotthelf Zentrum, Rainbergliweg 2, Lützelflüh}}
+  - Commons: [Commons: Pfarrhaus Lützelflüh](https://commons.wikimedia.org/wiki/Category:Pfarrhaus_L%C3%BCtzelfl%C3%BCh) (category, 7 files and 3 subcategories; 1 dated before 1946, the latest 1827) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Pfarrhaus Lützelflüh Gotthelf}}
+- **Mill and mill farm (Mühle und Mühlehof), Bernstrasse 106 and 123, Oberönz (Oberaargau, canton of Bern)**. The farm across the road from its mill: a half-timbered farmhouse of 1790 with two gable arches, one painted with William Tell's apple shot, facing a rendered classical mill of 1805 under a mansard roof ([Wikipedia (de): Kulturgüter in Herzogenbuchsee](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Herzogenbuchsee)).
+  - Maps: {{MAPS: Mühle Oberönz, Bernstrasse, Herzogenbuchsee}}
+  - Commons: [Commons: Mühle und Mühlehof Oberönz](https://commons.wikimedia.org/wiki/Category:M%C3%BChle_und_M%C3%BChlehof_Ober%C3%B6nz) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Mühlehof Oberönz Ründe Tell}}
+- **Tierlihaus, Jurastrasse 3, Aarwangen (Oberaargau, canton of Bern)**. The painted dower house of the lowland: a half-timbered *Stock* of 1767, five bays wide, whose show front carries an oriental city, monkeys and other wild animals in full colour, down to the shutters. A barn is built on behind ([Wikipedia (de): Kulturgüter in Aarwangen](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Aarwangen)).
+  - Maps: {{MAPS: Tierlihaus, Jurastrasse 3, Aarwangen}}
+  - Commons: [Commons: Tierlihaus, Aarwangen](https://commons.wikimedia.org/wiki/Category:Tierlihaus,_Aarwangen) (category, 3 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Tierlihaus Aarwangen Malerei Fachwerk}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -337,6 +365,34 @@ Konrad Langenegger, Haus zum Neuen Ochsen, Gais, after 1796 (attribution uncerta
   - Maps: {{MAPS: Freilichtmuseum Ballenberg, Hofstetten bei Brienz}}
   - Commons: [Commons: Ballenberg 911 – Farmhouse from Brülisau](https://commons.wikimedia.org/wiki/Category:Ballenberg_911_%E2%80%93_Farmhouse_from_Br%C3%BClisau) (category, 3 files, the museum setting; none dated before 1946; pick photographs from before 1945) · [Commons: Tätschdachhaus](https://commons.wikimedia.org/wiki/Category:T%C3%A4tschdachhaus) (type category, 1 file, 4 subcategories; none dated before 1946)
   - Images: {{IMAGES: Appenzellerhaus Bauernhaus Brülisau}}
+- **Landsgemeindeplatz, Trogen (Appenzell Ausserrhoden)**. The open-air parliament square: stone "palaces" put up between 1747 and 1809 by three generations of textile merchants stand beside timber houses and the last church built by Hans Ulrich Grubenmann ([Wikipedia (de): Trogen](https://de.wikipedia.org/wiki/Trogen_AR)).
+  - Maps: {{MAPS: Landsgemeindeplatz, Trogen}}
+  - Commons: [Commons: Landsgemeindeplatz Trogen](https://commons.wikimedia.org/wiki/Category:Landsgemeindeplatz_Trogen) (category, 23 files and 1 subcategory; 6 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Landsgemeindeplatz Trogen 1930}}
+- **Hauptgasse and Landsgemeindeplatz, Appenzell (Appenzell Innerrhoden)**. The Catholic neighbour's main street: painted, close-windowed gable houses with shops at street level, in a village that burned in 1560, 1679 and 1701, so most fronts are later than the last fire ([Wikipedia (de): Appenzell](https://de.wikipedia.org/wiki/Appenzell_(Bezirk))).
+  - Maps: {{MAPS: Hauptgasse, Appenzell}}
+  - Commons: [Commons: Landsgemeindeplatz Appenzell](https://commons.wikimedia.org/wiki/Category:Landsgemeindeplatz_Appenzell) (category, 11 files and 2 subcategories; none dated before 1946) · [Commons: Haus Buherre Hanisefs](https://commons.wikimedia.org/wiki/Category:Haus_Buherre_Hanisefs) (category, 6 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Appenzell Hauptgasse 1930 bemalte Häuser}}
+- **Walsersches Doppelhaus, Platz 1 and 2, Herisau (Appenzell Ausserrhoden)**. The merchant's double house: built in 1779 for the merchant and art patron Johannes Walser, with small cross gables showing War on one half and Peace on the other in stucco, and a pair of Rococo doorways ([Wikipedia (de): Kulturgüter in Herisau](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Herisau)).
+  - Maps: {{MAPS: Walsersches Doppelhaus, Platz, Herisau}}
+  - Commons: [Commons: Walsersches Doppelhaus, Herisau](https://commons.wikimedia.org/wiki/Category:Walsersches_Doppelhaus,_Herisau) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Walsersches Doppelhaus Herisau}}
+- **Schwarzes Haus (calico printing works), Cilanderstrasse 5, Herisau (Appenzell Ausserrhoden)**. The factory in Appenzell carpentry: a mill turned cotton-printing works on the Glattbach, rebuilt in its present form in 1778 and listed as a rare case of early factory building in timber ([Wikipedia (de): Kulturgüter in Herisau](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Herisau)).
+  - Maps: {{MAPS: Schwarzes Haus, Cilanderstrasse 5, Herisau}}
+  - Commons: [Commons: Schwarzes Haus (Herisau)](https://commons.wikimedia.org/wiki/Category:Schwarzes_Haus_%28Herisau%29) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Schwarzes Haus Herisau Zeugdruckerei}}
+- **Village street, Schwellbrunn (Appenzell Ausserrhoden)**. The ordinary street village: rows of gabled houses along the old road from St. Gallen to the Toggenburg, which took its present shape by about 1820 on money from the textile trade ([Wikipedia (de): Schwellbrunn](https://de.wikipedia.org/wiki/Schwellbrunn)).
+  - Maps: {{MAPS: Dorf, Schwellbrunn}}
+  - Commons: [Commons: Schwellbrunn](https://commons.wikimedia.org/wiki/Category:Schwellbrunn) (category, 42 files and 13 subcategories; 5 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Schwellbrunn Dorf Häuserzeile}}
+- **Alte Krone (museum), Kronenstrasse, Wolfhalden (near Heiden) (Appenzell Ausserrhoden)**. The weaver's house and inn in one: a 17th-century building in the hills above Lake Constance, now a museum of living and working conditions from 1650 to 1950, with the silk looms that once filled such houses ([Wikipedia (de): Wolfhalden](https://de.wikipedia.org/wiki/Wolfhalden)).
+  - Maps: {{MAPS: Museum Wolfhalden, Kronenstrasse, Wolfhalden}}
+  - Commons: [Commons: Wolfhalden museum](https://commons.wikimedia.org/wiki/Category:Wolfhalden_museum) (category, 8 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Museum Wolfhalden alte Krone}}
+- **Weberhöckli (weaver's cottage), Unterdorfstrasse 60, Urnäsch (Appenzell Ausserrhoden)**. The smallest form: a gabled log cottage with only one full floor and an attic above the weaving cellar, its front boarded in 19th-century panelling burnt brown by the sun ([Wikipedia (de): Kulturgüter in Urnäsch](https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Urn%C3%A4sch)).
+  - Maps: {{MAPS: Unterdorfstrasse 60, Urnäsch}}
+  - Commons: [Commons: Weberhöckli (Urnäsch)](https://commons.wikimedia.org/wiki/Category:Weberh%C3%B6ckli_%28Urn%C3%A4sch%29) (category, 1 file; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Weberhöckli Urnäsch Webkeller}}
 
 #### 12. Nano Banana 3 prompt
 

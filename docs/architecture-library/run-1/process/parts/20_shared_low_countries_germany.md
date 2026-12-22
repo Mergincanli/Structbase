@@ -91,6 +91,34 @@ Mosan Renaissance: Dutch *Maaslandse renaissance*, French *Renaissance mosane*, 
   - Maps: {{MAPS: Markt 46, Maaseik}}
   - Commons: [Commons: Markt (Maaseik)](https://commons.wikimedia.org/wiki/Category:Markt_%28Maaseik%29) (category, 49 files and 4 subcategories; 8 dated before 1946, the latest 1944) (the square, not this house; pick photographs from before 1945)
   - Images: {{IMAGES: Maaslandse renaissance Markt Maaseik}}
+- **Maison Havart, quai de la Goffe 41, Liège (Liège, Wallonia, Belgium)**. The timber side of the style: a draper's corner house, dated 1594 but more probably of 1666–68, each floor jutting further over the quay, hung with slate from top to bottom. A postcard shows the market in front of it ([Wikipedia (fr): Maison Havart](https://fr.wikipedia.org/wiki/Maison_Havart)).
+  - Maps: {{MAPS: Quai de la Goffe 41, Liège}}
+  - Commons: [Commons: Maison Havart](https://commons.wikimedia.org/wiki/Category:Maison_Havart) (category, 22 files; 1 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Maison Havart Liège quai de la Goffe carte postale}}
+- **Couvent des Mineurs (Musée de la Vie wallonne), Cour des Mineurs, Liège (Liège, Wallonia, Belgium)**. The courtyard: friary wings rebuilt in 1655–1668 round a cloister, brick with stone cross-windows over a round-arched arcade, at the end of a cobbled lane ([Wikipedia (nl): Minderbroedersklooster](https://nl.wikipedia.org/wiki/Minderbroedersklooster_(Luik)), [Wikipedia (fr): Cour des Mineurs](https://fr.wikipedia.org/wiki/Cour_des_Mineurs)).
+  - Maps: {{MAPS: Musée de la Vie wallonne, Cour des Mineurs, Liège}}
+  - Commons: [Commons: Couvent des Mineurs de Liège](https://commons.wikimedia.org/wiki/Category:Couvent_des_Mineurs_de_Li%C3%A8ge) (category, 35 files and 4 subcategories; 2 dated before 1946, the latest 1890) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: couvent des Mineurs Liège cour cloître}}
+- **Hôtel de ville, Visé (Liège, Wallonia, Belgium)**. The town hall of 1611–12 with an open arcade of three round arches, a stone and brick front and a bulbous slate tower. German troops destroyed it with the town in 1914 and it was rebuilt in the old form ([Wikipedia (fr): Hôtel de ville de Visé](https://fr.wikipedia.org/wiki/H%C3%B4tel_de_ville_de_Vis%C3%A9)).
+  - Maps: {{MAPS: Hôtel de ville, Rue des Récollets, Visé}}
+  - Commons: [Commons: Hôtel de ville de Visé](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_de_ville_de_Vis%C3%A9) (category, 26 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: hôtel de ville Visé 1914 ruines reconstruction}}
+- **Maison Batta, avenue de Batta, Huy (Liège, Wallonia, Belgium)**. The riverside refuge of an abbey, built in stages between about 1575 and 1643 with a scrolled gable and stair towers. A bomb in 1940 broke open about six metres of the street front ([Wikipedia (fr): Maison Batta](https://fr.wikipedia.org/wiki/Maison_Batta)).
+  - Maps: {{MAPS: Maison Batta, Huy}}
+  - Commons: [Commons: Maison Batta (Huy)](https://commons.wikimedia.org/wiki/Category:Maison_Batta_%28Huy%29) (category, 29 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Maison Batta Huy Meuse 1940}}
+- **Halle al'Chair (butchers' hall), Rue du Pont, Namur (Namur, Wallonia, Belgium)**. The market hall: a long block of 1588–90 on the river, banded brick and stone under a hipped slate roof with two rows of dormers, the arms of the king over the gate. Restored in 1948–49 ([Wikipedia (fr): Halle al'Chair](https://fr.wikipedia.org/wiki/Halle_al%27Chair)).
+  - Maps: {{MAPS: Halle al'Chair, Rue du Pont 21, Namur}}
+  - Commons: [Commons: Halle al'Chair](https://commons.wikimedia.org/wiki/Category:Halle_al'Chair) (category, 31 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Halle al'Chair Namur Sambre 1930}}
+- **Het Sweert, Grote Markt 3, centre of Hasselt (near Kuringen) (Limburg, Belgium)**. The richly framed corner: a former inn that got its present look in 1659, close-set timber and brick with two jettied storeys over a stone ground floor, a chemist's shop since 1713. The shop floor was changed in 1923 ([Wikipedia (nl): Het Sweert](https://nl.wikipedia.org/wiki/Het_Sweert)).
+  - Maps: {{MAPS: Het Sweert, Grote Markt 3, Hasselt}}
+  - Commons: [Commons: Het Sweert](https://commons.wikimedia.org/wiki/Category:Het_Sweert) (category, 28 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Het Sweert Hasselt Grote Markt apotheek 1930}}
+- **Stadhuis, Markt, Venlo (Limburg, Netherlands)**. The northern outlier: a town hall rebuilt in 1597–1601 by Willem van Bommel, with two corner towers of unequal height, now fine brick with bands of stone after Johannes Kayser's restoration of 1881–87. It came through the Second World War almost unharmed ([Wikipedia (nl): Stadhuis van Venlo](https://nl.wikipedia.org/wiki/Stadhuis_van_Venlo)).
+  - Maps: {{MAPS: Stadhuis, Markt 1, Venlo}}
+  - Commons: [Commons: Stadhuis, Venlo](https://commons.wikimedia.org/wiki/Category:Stadhuis,_Venlo) (category, 27 files and 4 subcategories; 1 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadhuis Venlo Markt 1945}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -519,6 +547,30 @@ Ardennes schist-and-slate house. *Maison ardennaise* and *Eislécker Haus* are t
   - Maps: {{MAPS: Houffalize, Belgium}}
   - Commons: [Commons: Photograph of Damage Done in Houffalize, Belgium](https://commons.wikimedia.org/wiki/File:Photograph_of_Damage_Done_in_Houffalize,_Belgium_-_NARA_-_12010159.jpg) (file; NARA caption: shelling damage in Houffalize, retaken by the 2nd Armored Division; dated 18 January 1945)
   - Images: {{IMAGES: Houffalize January 1945 damage}}
+- **Village street, Gros-Fays (Bièvre, Namur province, Wallonia, Belgium)**. The plain hill village: traditional schist houses, a fortified farm of the 16th century, a former brewery and a mill, high above the Semois and away from the main roads ([village brochure](https://beauxvillages.be/wp-content/uploads/2025/03/Gros-Fays.pdf)).
+  - Maps: {{MAPS: Gros-Fays, Bièvre}}
+  - Commons: [Commons: Gros-Fays](https://commons.wikimedia.org/wiki/Category:Gros-Fays) (category, 3 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gros-Fays village ardennais maisons en schiste}}
+- **Slate works, Haut-Martelange (near Martelange) (Rambrouch, Éislek, Luxembourg)**. The source of the roofs: sheds of raw schist for sawing and splitting slate, with workers' houses and a railway halt of 1890 in a valley of waste heaps. The firm painted its buildings white and green; it closed in 1986 ([Wikipedia (lb): Uewermaartel](https://lb.wikipedia.org/wiki/Uewermaartel)).
+  - Maps: {{MAPS: Musée de l'Ardoise, Haut-Martelange}}
+  - Commons: [Commons: Musée de l'ardoise (Haut-Martelange)](https://commons.wikimedia.org/wiki/Category:Mus%C3%A9e_de_l'ardoise_%28Haut-Martelange%29) (category, 29 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: ardoisières de Haut-Martelange 1938 atelier}}
+- **Rural village, Fourneau Saint-Michel, Saint-Hubert (Luxembourg province, Wallonia, Belgium)**. The type collection: farms, a forge and a school from villages such as Redu, Corbion, Bohan and Mohet, put up again in the woods beside an ironworks of 1771. Good for single houses, not for a street ([Wikipedia (fr): Fourneau Saint-Michel](https://fr.wikipedia.org/wiki/Fourneau_Saint-Michel)).
+  - Maps: {{MAPS: Domaine du Fourneau Saint-Michel, Saint-Hubert}}
+  - Commons: [Commons: Musée de la Vie Rurale en Wallonie](https://commons.wikimedia.org/wiki/Category:Mus%C3%A9e_de_la_Vie_Rurale_en_Wallonie) (category, 71 files and 8 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Fourneau Saint-Michel ferme ardennaise schiste}}
+- **Rue de l'Église and castle hill, La Roche-en-Ardenne (Luxembourg province, Wallonia, Belgium)**. The ruined river town: American bombing on 26 and 27 December 1944 killed 114 people here during the Ardennes offensive. One photograph shows the street in front of the church as heaps of stone ([Wikipedia (fr): La Roche-en-Ardenne](https://fr.wikipedia.org/wiki/La_Roche-en-Ardenne)).
+  - Maps: {{MAPS: Rue de l'Église, La Roche-en-Ardenne}}
+  - Commons: [Commons: History of La Roche-en-Ardenne](https://commons.wikimedia.org/wiki/Category:History_of_La_Roche-en-Ardenne) (category, 3 files and 4 subcategories; none dated before 1946) · [Commons: Views of La Roche-en-Ardenne](https://commons.wikimedia.org/wiki/Category:Views_of_La_Roche-en-Ardenne) (category, 43 files and 1 subcategory; 1 dated before 1946, the latest 1834) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: La Roche-en-Ardenne décembre 1944 ruines}}
+- **Castle and lower town, Clervaux (Éislek, Luxembourg)**. The Luxembourg town: slate roofs packed in a bend of the valley below a white castle. German troops wrecked the castle in December 1944, and it was not fully restored until 1994, so show it burnt out ([Wikipedia (de): Clerf](https://de.wikipedia.org/wiki/Clerf)).
+  - Maps: {{MAPS: Château de Clervaux, Clervaux}}
+  - Commons: [Commons: Views of Clervaux](https://commons.wikimedia.org/wiki/Category:Views_of_Clervaux) (category, 86 files; 9 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Clervaux château 1944 1945 ruine}}
+- **Village centre, Lavacherie (Sainte-Ode, Luxembourg province, Wallonia, Belgium)**. The ordinary village in old postcards: a wide unpaved street of stone houses round a church, with a sawmill and a tramway along the Ourthe ([Wikipedia (fr): Lavacherie](https://fr.wikipedia.org/wiki/Lavacherie)).
+  - Maps: {{MAPS: Lavacherie, Sainte-Ode}}
+  - Commons: [Commons: Postcards of Lavacherie](https://commons.wikimedia.org/wiki/Category:Postcards_of_Lavacherie) (category, 32 files; 1 dated before 1946, the latest 1904) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Lavacherie rue du Centre carte postale}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Netherlands | Medium | No |
 
-Data: the `NL-8` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NL-8` row of [run1_styles.csv](../run1_styles.csv) and its 9 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A long, austere brick engine hall under a tiled pitched roof, with a boiler house, an open coal store and one tall free-standing chimney, among dikes, quays, basins and storm doors ([ICOMOS evaluation 867: Woudagemaal](https://whc.unesco.org/document/154479); [RM 25772: Woudagemaal](https://monumentenregister.cultureelerfgoed.nl/monumenten/25772)).
@@ -96,6 +96,30 @@ The documented stations stand at Anna Paulowna, Noord-Holland (1873) ([RM 512095
   - Maps: [Google Maps: Nijkerkergemaal, Zeedijk 6, Nijkerk](https://www.google.com/maps/search/?api=1&query=Nijkerkergemaal,+Zeedijk+6,+Nijkerk)
   - Commons: none found: no Commons category for this place turned up in a search for "Nijkerkergemaal" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: stoomgemaal Nijkerkergemaal Arkemheen](https://www.google.com/search?tbm=isch&q=stoomgemaal+Nijkerkergemaal+Arkemheen)
+- **Gemaal De Cruquius, Cruquius (Noord-Holland)**. The showpiece: a round engine house of 1849 in neo-Gothic brick with battlements, one of three that drained the Haarlemmermeer. It went out of use in 1933 and became a museum ([Wikipedia (nl): Gemaal De Cruquius](https://nl.wikipedia.org/wiki/Gemaal_De_Cruquius), [national register 19918](https://monumentenregister.cultureelerfgoed.nl/monumenten/19918)).
+  - Maps: [Google Maps: Museum De Cruquius, Cruquius](https://www.google.com/maps/search/?api=1&query=Museum+De+Cruquius,+Cruquius)
+  - Commons: [Commons: Gemaal Cruquius](https://commons.wikimedia.org/wiki/Category:Gemaal_Cruquius) (category, 82 files and 1 subcategory; 5 dated before 1946, the latest 1927) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Gemaal De Cruquius 1930](https://www.google.com/search?tbm=isch&q=Gemaal+De+Cruquius+1930)
+- **Stoomgemaal Halfweg (steam pumping station), Haarlemmermeerstraat 4 (near Zwanenburg) (Noord-Holland)**. The paddle-wheel station: a plain brick hall of 1852 between its wheels, altered in 1888 and 1923, and said to be the oldest and largest of its kind that still runs ([Wikipedia (nl): Stoomgemaal Halfweg](https://nl.wikipedia.org/wiki/Stoomgemaal_Halfweg), [national register 19916](https://monumentenregister.cultureelerfgoed.nl/monumenten/19916)).
+  - Maps: [Google Maps: Stoomgemaal Halfweg, Haarlemmermeerstraat 4](https://www.google.com/maps/search/?api=1&query=Stoomgemaal+Halfweg,+Haarlemmermeerstraat+4)
+  - Commons: [Commons: Gemaal Halfweg](https://commons.wikimedia.org/wiki/Category:Gemaal_Halfweg) (category, 62 files and 1 subcategory; 12 dated before 1946, the latest 1907) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Stoomgemaal Halfweg schepraderen](https://www.google.com/search?tbm=isch&q=Stoomgemaal+Halfweg+schepraderen)
+- **Stoomgemaal Winschoten, Winschoten (Groningen)**. The northern, screw-driven type: a polder station with a steam engine of 1895 and a boiler of 1935, described as the only steam screw pumping station in the world ([Wikipedia (nl): Stoomgemaal Winschoten](https://nl.wikipedia.org/wiki/Stoomgemaal_Winschoten)).
+  - Maps: [Google Maps: Stoomgemaal Winschoten](https://www.google.com/maps/search/?api=1&query=Stoomgemaal+Winschoten)
+  - Commons: [Commons: Stoomgemaal Winschoten](https://commons.wikimedia.org/wiki/Category:Stoomgemaal_Winschoten) (category, 25 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Stoomgemaal Winschoten Oostereinde](https://www.google.com/search?tbm=isch&q=Stoomgemaal+Winschoten+Oostereinde)
+- **Stoomgemaal Mastenbroek, Kamperzeedijk 7, Genemuiden (Overijssel)**. The early station on the sea dike: built in 1855–56 by Beyerinck and Van Diggelen, with hipped roofs over engine and boiler rooms and a chimney on a high base ([national register 16083](https://monumentenregister.cultureelerfgoed.nl/monumenten/16083), [Wikipedia (nl): Stoomgemaal Mastenbroek](https://nl.wikipedia.org/wiki/Stoomgemaal_Mastenbroek)).
+  - Maps: [Google Maps: Stoomgemaal Mastenbroek, Kamperzeedijk 7, Genemuiden](https://www.google.com/maps/search/?api=1&query=Stoomgemaal+Mastenbroek,+Kamperzeedijk+7,+Genemuiden)
+  - Commons: [Commons: Stoomgemaal Mastenbroek](https://commons.wikimedia.org/wiki/Category:Stoomgemaal_Mastenbroek) (category, 22 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Stoomgemaal Mastenbroek Kamperzeedijk](https://www.google.com/search?tbm=isch&q=Stoomgemaal+Mastenbroek+Kamperzeedijk)
+- **Stoomgemaal Vier Noorder Koggen, Oosterdijk 4, Medemblik (Noord-Holland)**. The two-period station: a hall of 1869 and an addition of 1907 with a battlemented middle bay and patterned coloured brick, now the national steam engine museum ([national register 28371](https://monumentenregister.cultureelerfgoed.nl/monumenten/28371), [Wikipedia (nl): Nederlands Stoommachinemuseum](https://nl.wikipedia.org/wiki/Nederlands_Stoommachinemuseum)).
+  - Maps: [Google Maps: Nederlands Stoommachinemuseum, Oosterdijk 4, Medemblik](https://www.google.com/maps/search/?api=1&query=Nederlands+Stoommachinemuseum,+Oosterdijk+4,+Medemblik)
+  - Commons: [Commons: Vier Noorder Koggen](https://commons.wikimedia.org/wiki/Category:Vier_Noorder_Koggen) (category, 57 files and 1 subcategory; 1 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Vier Noorder Koggen Medemblik stoomgemaal](https://www.google.com/search?tbm=isch&q=Vier+Noorder+Koggen+Medemblik+stoomgemaal)
+- **Stoomgemaal De Tuut, Appeltern (near Druten) (Gelderland)**. The last generation, with its yard: an engine house of 1917–18 in fair-faced brick under grey tiles, a boiler house, a coal shed and engineers' houses. The chimney has been cut down to a stub ([national register 337994](https://monumentenregister.cultureelerfgoed.nl/monumenten/337994), [coal shed](https://monumentenregister.cultureelerfgoed.nl/monumenten/338154)).
+  - Maps: [Google Maps: Stoomgemaal De Tuut, Appeltern](https://www.google.com/maps/search/?api=1&query=Stoomgemaal+De+Tuut,+Appeltern)
+  - Commons: [Commons: Stoomgemaal De Tuut](https://commons.wikimedia.org/wiki/Category:Stoomgemaal_De_Tuut) (category, 44 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: De Tuut Appeltern stoomgemaal](https://www.google.com/search?tbm=isch&q=De+Tuut+Appeltern+stoomgemaal)
 
 ## 12. Nano Banana 3 prompt
 

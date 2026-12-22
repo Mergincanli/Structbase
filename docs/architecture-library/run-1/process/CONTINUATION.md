@@ -35,3 +35,8 @@
 - 79 new examples in 12 styles (NL-2, BE-1, BE-3, LU-1, FR-1, FR-2, FR-5, DK-1, DK-3, DK-8, BEFR-1, FRMC-1); `run1_examples.csv` went from 332 to 411 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
 - Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-3/` of the project files; the list is in `notes/depth_pass_3.md`.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Depth pass 4 (22 December 2026)
+- 77 new examples in 12 styles (NL-3, NL-8, BE-6, FR-3, DK-2, DK-4, NLBE-1, BELU-1, FRCH-1, FRIT-1, FRES-1, DKDE-2); `run1_examples.csv` went from 411 to 488 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-4/` of the project files; the list is in `notes/depth_pass_4.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.
