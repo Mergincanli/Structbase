@@ -77,7 +77,7 @@ Ulrik Plesner is Skagen's architect: the station (Banegården), the former Skage
 
 ## 11. Real examples
 
-- **Michael and Anna Ancher's House, Markvej 2, Skagen (North Jutland)**. Bought in 1884; the family lived in the long, low wing facing the road, and Plesner added a studio in 1913–14 ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)). The studio wing belongs to the red period, so check which wing is limewashed.
+- **Michael and Anna Ancher's House, Markvej 2, Skagen (North Jutland)**. Bought in 1884; the family lived in the long, low wing facing the road, and Plesner added a studio in 1913–14 ([Guidekursus Skagen: Byvandring](https://sites.google.com/site/guidekursus/home/Byvandring)). The studio wing belongs to the red period, so check which wing is limewashed. Today both wings are dark red with white window frames, white chimneys and orange tiled roofs edged in white ([Commons: Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House)).
   - Maps: [Google Maps: Anchers Hus, Markvej 2, Skagen](https://www.google.com/maps/search/?api=1&query=Anchers+Hus,+Markvej+2,+Skagen)
   - Commons: [Commons: Category:Michael and Anna Ancher's House](https://commons.wikimedia.org/wiki/Category:Michael_and_Anna_Ancher's_House) (category, 18 files; 1 dated before 1946, the latest 1915; parent categories include Houses in Skagen and Listed buildings in Frederikshavn Kommune)
   - Images: [Google Images: Skagen yellow house Anchers Hus Skagen](https://www.google.com/search?tbm=isch&q=Skagen+yellow+house+Anchers+Hus+Skagen)

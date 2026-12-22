@@ -64,7 +64,7 @@ Edwin Clark of Clark, Stansfield and Clark designed it after the Anderton lift; 
 
 #### 11. Real examples
 
-- **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)).
+- **Lift no. 3, Strépy-Bracquegnies, La Louvière (Hainaut, Wallonia)**. Shares its towered machine house with lift 2 ([ICOMOS 856 FR](https://whc.unesco.org/document/154454); [techno-science: Ascenseurs du Canal du Centre](https://www.techno-science.net/fr/definitions/ascenseurs-a-bateaux-du-canal-du-centre)). It is a tall frame of riveted lattice steel, painted pale grey, that carries two water troughs between grey stone walls ([Commons: Canal du Centre - Ascenseur no 3](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_-_Ascenseur_no_3)).
   - Maps: {{MAPS: Ascenseur hydraulique n°3, Strépy-Bracquegnies}}
   - Commons: [Commons: Canal du Centre - Ascenseur no 3](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_-_Ascenseur_no_3) (category, 60 files and 1 subcategory; 1 dated before 1946, the latest 1894) · [Commons: Canal du Centre (Belgium)](https://commons.wikimedia.org/wiki/Category:Canal_du_Centre_%28Belgium%29) (category, no files of its own and 4 subcategories; none dated before 1946; the whole canal, the new section included) (checked through the Commons API and by looking at the pictures on 22 December 2026; pick photographs from before 1945)
   - Images: {{IMAGES: ascenseur hydraulique canal du Centre Strépy-Bracquegnies}}
@@ -222,7 +222,7 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 #### 11. Real examples
 
-- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991. It is a reinforced-concrete frame in Art Deco form ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)).
+- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991. It is a reinforced-concrete frame in Art Deco form ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)). It is pale cream, with a row of giant half-round columns between dark windows, a flat roof and a tall, square, ribbed tower ([Commons: Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne)).
   - Maps: {{MAPS: Hôtel de ville de Villeurbanne}}
   - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: {{IMAGES: Art Deco hôtel de ville Villeurbanne}}

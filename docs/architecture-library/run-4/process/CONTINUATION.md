@@ -116,3 +116,6 @@ Four research runs in one thread. Full prompts are in the thread's first message
 
 ## Pass 14, what the photographs show (22 December 2026)
 - 40 example texts gained a sentence on materials, colours, roof and shape, written from the linked photographs; 8 photo lines changed. No example was added or removed. Details in `notes/depth_pass_14.md`; scripts in `research/depth-pass-14/` of the project files.
+
+## Pass 15, more of what the photographs show (22 December 2026)
+- 38 example texts gained one to three sentences on materials, colours, roof and shape, written from the linked photographs; 11 photo lines changed. No example was added or removed. Details in `notes/depth_pass_15.md`; scripts in `research/depth-pass-15/` of the project files.

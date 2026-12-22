@@ -84,7 +84,7 @@ For this country-house entry, this field covers the features in the grounds.
 
 ## 9. Real examples
 
-- **Obersalzberg, Berchtesgaden (Bavaria)**. Bombed on 25 April 1945, the Berghof burned on 4 May and its shell was blown up in 1952 ([Berghof, Wikipedia](https://en.wikipedia.org/wiki/Berghof_(house))); a private site reproduces US air photographs of March and mid-May 1945, read by their captions only ([Third Reich in Ruins, private site](https://www.thirdreichruins.com/obersalzberg.htm)).
+- **Obersalzberg, Berchtesgaden (Bavaria)**. Bombed on 25 April 1945, the Berghof burned on 4 May and its shell was blown up in 1952 ([Berghof, Wikipedia](https://en.wikipedia.org/wiki/Berghof_(house))); a private site reproduces US air photographs of March and mid-May 1945, read by their captions only ([Third Reich in Ruins, private site](https://www.thirdreichruins.com/obersalzberg.htm)). A photograph of the 1930s shows a gatehouse of brown boards on rough stone, under a low shingled roof weighed down with stones, and above it the gable of the white house with its wide eaves ([Commons: Berghof](https://commons.wikimedia.org/wiki/Category:Berghof)).
   - Maps: [Google Maps: Obersalzberg, Berchtesgaden, Germany](https://www.google.com/maps/search/?api=1&query=Obersalzberg,+Berchtesgaden,+Germany)
   - 1940s photos: [Commons: Category:Bombing of Obersalzberg](https://commons.wikimedia.org/wiki/Category:Bombing_of_Obersalzberg) (3 files; 2 dated before 1946, the latest 1945) · [Commons: Category:Berghof](https://commons.wikimedia.org/wiki/Category:Berghof) (61 files and 3 subcategories; 45 dated before 1946, the latest 1945)
   - Images: [Google Images: Obersalzberg 1945](https://www.google.com/search?tbm=isch&q=Obersalzberg+1945)

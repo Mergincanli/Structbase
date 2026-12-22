@@ -75,3 +75,6 @@
 
 ## Pass 14, what the photographs show (22 December 2026)
 - 70 example texts gained a sentence on materials, colours, roof and shape, written from the linked photographs; 3 photo lines changed. No example was added or removed. Details in `notes/depth_pass_14.md`; scripts in `research/depth-pass-14/` of the project files.
+
+## Pass 15, more of what the photographs show (22 December 2026)
+- 73 example texts gained one to three sentences on materials, colours, roof and shape, written from the linked photographs; 4 photo lines changed. No example was added or removed. Details in `notes/depth_pass_15.md`; scripts in `research/depth-pass-15/` of the project files.

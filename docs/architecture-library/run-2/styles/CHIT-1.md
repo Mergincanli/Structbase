@@ -75,7 +75,7 @@ Anonymous builders, with roof slabs from local quarries in the Verzasca ([Verzas
   - Maps: [Google Maps: Linescio, Ticino](https://www.google.com/maps/search/?api=1&query=Linescio,+Ticino)
   - Commons: [Commons: Linescio](https://commons.wikimedia.org/wiki/Category:Linescio) (category, 10 files; 2 dated before 1946, the latest 1931) (pick photographs from before 1945)
   - Images: [Google Images: tetto in piode Linescio](https://www.google.com/search?tbm=isch&q=tetto+in+piode+Linescio)
-- **Sonogno, Valle Verzasca (Ticino)**. On Ticino's 2017 list of villages with subsidised slab roofs ([Ticino directive](https://m4.ti.ch/fileadmin/DT/temi/puc_paesaggi_edifici_impianti_protetti/tetti_piode/Direttiva_contributi_tetti_materiale_tradizionale.pdf)).
+- **Sonogno, Valle Verzasca (Ticino)**. On Ticino's 2017 list of villages with subsidised slab roofs ([Ticino directive](https://m4.ti.ch/fileadmin/DT/temi/puc_paesaggi_edifici_impianti_protetti/tetti_piode/Direttiva_contributi_tetti_materiale_tradizionale.pdf)). The houses are rough grey stone, many without plaster, with grey slab roofs, wooden galleries and outside steps, round a stone-paved yard with an old oven ([Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno)).
   - Maps: [Google Maps: Sonogno, Ticino](https://www.google.com/maps/search/?api=1&query=Sonogno,+Ticino)
   - Commons: [Commons: Sonogno](https://commons.wikimedia.org/wiki/Category:Sonogno) (category, 147 files; 5 dated before 1946, the latest 1934) (pick photographs from before 1945)
   - Images: [Google Images: tetti in piode Sonogno](https://www.google.com/search?tbm=isch&q=tetti+in+piode+Sonogno)
