@@ -28,7 +28,7 @@ export function Drawer({ region, index, active, onActive, onClose, tall, onTall,
         <p class="drawer-kind">{kindName(region, index)}</p>
         <h2 id="drawer-title" ref={heading} tabIndex={-1}>{region.name}</h2>
         <p class="drawer-count">{region.kind === 'spot' ? index.entries[region.own[0]].glance : summary(region)}</p>
-        <button type="button" class="tool close" aria-label="Close and show all of Europe" onClick={onClose}><Icon name="close" /></button>
+        <button type="button" class="tool close" aria-label="Close" onClick={onClose}><Icon name="close" /></button>
       </header>
       <div class="drawer-body">
         {groups.filter((g) => g.list.length).map((g) => (
