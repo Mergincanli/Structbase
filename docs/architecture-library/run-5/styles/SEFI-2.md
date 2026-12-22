@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Norway, Sweden, Finland, Estonia and Latvia | Sweden and Finland | Medium | No |
 
-Data: the `SEFI-2` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `SEFI-2` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Regional or vernacular
 **At a glance:** One works street with uniform low workers' houses, a mansard-roofed manor behind an iron fence, a clock tower and a long, low forge: yellow plaster in Sweden's Uppland, red ochre and red brick in Finland.

@@ -2,7 +2,7 @@
 
 Fixed from the research notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country, at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 4.
 
-**56 entries: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
+**64 entries since 22 December 2026, when UK-9 to UK-16 were added. The first 56: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
 
 ## Old codes and final codes
 
@@ -26,7 +26,7 @@ Round-1 codes are in the "From" column: EW = england_wales.md, SU = scotland_uls
 
 Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive 1870–1939; **I** Industrial or infrastructure 1870–1939.
 
-## United Kingdom (8)
+## United Kingdom (8, and 8 added on 22 December)
 
 | ID | Style | Cat. | From | R2 | Gap |
 |---|---|---|---|---|---|
@@ -38,6 +38,14 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | UK-6 | High Victorian and Edwardian terracotta and gin-palace high street | X | EW-4 | uk_south_r2 | |
 | UK-7 | Interwar Moderne in brick, faience and tile: Holden stations, Odeons and by-pass factories | X | EW-5, IW-3 | uk_south_r2, west_industry_r2 | |
 | UK-8 | Lancashire cotton-spinning mill with domed corner tower | I | IW-1 | west_industry_r2 | |
+| UK-9 | Kent and Sussex Weald village with oast houses and smock mills | V | regional survey | uk_depth_1 | |
+| UK-10 | Norfolk flint coast and Broads: flint cottages, Dutch gables, round church towers and drainage mills | V | regional survey | uk_depth_1 | |
+| UK-11 | Cornish fishing harbour: granite and slate-hung cottages over fish cellars | V | regional survey | uk_depth_1 | |
+| UK-12 | Pennine gritstone mill town: weavers' cottages, stacked terraces and Italianate mills | V | regional survey | uk_depth_1 | |
+| UK-13 | South Wales coalfield town: miners' institutes, chapels and stepped terraces | I | regional survey | uk_depth_1 | |
+| UK-14 | Scottish malt whisky distillery with pagoda-roofed kilns | I | regional survey | uk_depth_1 | |
+| UK-15 | High Victorian Gothic town hall, station hotel and civic palace | U | regional survey | uk_depth_1 | |
+| UK-16 | Seaside pier, winter garden and tower | X | regional survey | uk_depth_1 | |
 
 ## Ireland (4; the Georgian terrace and the thatched house are in the shared list)
 
