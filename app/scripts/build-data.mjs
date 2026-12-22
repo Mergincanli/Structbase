@@ -13,6 +13,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { APP, commonsTitle, readManifest, readRuns } from './lib/library.mjs';
+import { withoutHidden } from './lib/hidden.mjs';
 import { splitCell } from './lib/csv.mjs';
 import { blocks, brief, fold, plain, toHtml } from './lib/text.mjs';
 import { COUNTRY, gazetteer, ISO, locate, mapsQuery } from './lib/places.mjs';
@@ -51,17 +52,18 @@ const CATEGORIES = [
 
 // ---------------------------------------------------------------- read
 
-/** Remarks about the AI prompts stay out of the pages: visitors do not see the prompts. The CSVs keep them. */
-function withoutPromptTalk(row) {
+/** Remarks about the AI prompts, and those written to the owner by name, stay out of the pages. The CSVs keep them. config/unsaid.json holds words to cut, or [words, better words]. */
+function withoutAsides(row) {
   return Object.fromEntries(Object.entries(row).map(([key, cell]) => {
     if (/prompt/.test(key) || !cell) return [key, cell];
-    const text = unsaid.reduce((t, words) => t.replaceAll(words, ''), cell.replaceAll('\r\n', '\n'));
+    const text = unsaid.reduce((t, words) => t.replaceAll(...(Array.isArray(words) ? words : [words, ''])), cell.replaceAll('\r\n', '\n'));
+    if (/\bMusti\b/.test(text)) warn(`${row.code ?? row.id ?? row.style_code ?? row.type_id}, ${key}: visitors will read the owner's name; add those words to config/unsaid.json`);
     if (/\bprompts?\b/i.test(text)) warn(`${row.code ?? row.id ?? row.style_code ?? row.type_id}, ${key}: visitors will read about a prompt; add those words to config/unsaid.json`);
     return [key, text];
   }));
 }
 
-const runs = readRuns().map((run) => ({ ...run, entries: run.entries.map(withoutPromptTalk), examples: run.examples.map(withoutPromptTalk) }));
+const runs = withoutHidden(readRuns(), { warn }).map((run) => ({ ...run, entries: run.entries.map(withoutAsides), examples: run.examples.map(withoutAsides) }));
 const manifest = readManifest();
 const byName = gazetteer();
 const rows = [];
@@ -362,10 +364,11 @@ for (const iso of covered) {
   const { room, box, area } = map.countries[iso];
   delete map.countries[iso].room;
   if (regionsConfig.countries[iso]) continue;
-  // a newly covered country shows its first styles as landmarks: near their own places, clear of its name, the spotlights and each other
+  // a newly covered country shows its `faces`, or else its first styles, as landmarks: near their own places, clear of its name, the spotlights and each other
   const pin = (i) => townList[rows[i].pins[0].index].slice(1, 3);
   const taken = [label(iso), ...regions.filter((g) => g.kind === 'spot').map((g) => pin(g.own[0]))], free = room.filter(([x]) => x < box[2]);
-  for (const i of regions.find((g) => g.iso === iso).own.slice(0, area > 20_000 ? 3 : area > 8_000 ? 2 : 1)) {
+  const chosen = regionsConfig.faces?.[iso]?.map((key) => rows.findIndex((r) => r.key === key)).filter((i) => i >= 0);
+  for (const i of (chosen ?? regions.find((g) => g.iso === iso).own).slice(0, area > 20_000 ? 3 : area > 8_000 ? 2 : 1)) {
     const [px, py] = pin(i);
     const cost = ([x, y]) => Math.hypot(x - px, y - py) + 6 * Math.max(0, 62 - Math.min(...taken.map(([a, b]) => Math.hypot((x - a) * 0.7, (y - b) * 1.3))));
     const at = free.reduce((best, p) => (cost(p) < cost(best) ? p : best), free[0] ?? pin(i));

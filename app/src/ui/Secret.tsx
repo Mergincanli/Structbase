@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'preact/hooks';
 import { aiPrompts } from '../store';
 import { Icon } from './icons';
 
-const isTyping = (e: KeyboardEvent) => e.target instanceof Element && !!e.target.closest('input:not([type=checkbox]), textarea, select, [contenteditable]');
+export const isTyping = (e: KeyboardEvent) => e.target instanceof Element && !!e.target.closest('input:not([type=checkbox]), textarea, select, [contenteditable]');
 
 /** The secret options: the ] key opens and closes them, and nothing on the page mentions it. */
 export function SecretOptions() {

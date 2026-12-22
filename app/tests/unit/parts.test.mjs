@@ -6,7 +6,8 @@ import { kitClass } from '../../scripts/lib/kit.mjs';
 import { swatches } from '../../scripts/lib/palette.mjs';
 import { gazetteer, locate } from '../../scripts/lib/places.mjs';
 import { toHtml } from '../../scripts/lib/text.mjs';
-import { draw } from '../../scripts/lib/draw.mjs';
+import { draw, floating, covered } from '../../scripts/lib/draw.mjs';
+import { describe as standIn } from '../../scripts/lib/draw-auto.mjs';
 import { drawMap, project } from '../../scripts/lib/map.mjs';
 import { hashOf, oddAddress } from '../../scripts/photos.mjs';
 import { photoUrl } from '../../src/commons.ts';
@@ -90,6 +91,33 @@ test('a drawing is repeatable and closed', () => {
   const a = draw('row n=3 s=4 roof=neck wall=brick top=tile', 'x');
   assert.equal(a, draw('row n=3 s=4 roof=neck wall=brick top=tile', 'x'));
   assert.match(a, /<\/svg>$/);
+});
+
+test('nothing in a drawing hovers', () => {
+  const lines = JSON.parse(readFileSync(new URL('../../config/drawings.json', import.meta.url), 'utf8'));
+  assert.deepEqual(Object.entries(lines).flatMap(([key, line]) => floating(line, key).map((f) => `${key}: a ${f.name} hangs ${f.gap.toFixed(1)} m above what is under it`)), []);
+  assert.equal(floating('house w=10 d=8 s=2 roof=flat; tower x=10 y=2 z=3 w=4 h=12').length, 1, 'a tower one storey up is caught');
+  assert.equal(floating('house w=10 d=8 s=2 roof=flat; tower x=3 y=2 z=6 w=4 h=6').length, 0, 'a tower on a roof is fine');
+});
+
+test('what stands in front is painted in front', () => {
+  const lines = JSON.parse(readFileSync(new URL('../../config/drawings.json', import.meta.url), 'utf8'));
+  assert.deepEqual(Object.entries(lines).flatMap(([key, line]) => covered(line, key).map((c) => `${key}: objects ${c.parts.join(' and ')} are painted in the wrong order`)), []);
+});
+
+test('a word the drawing tool does not know is an error, not a silent gap', () => {
+  assert.throws(() => draw('castle w=9'), /Unknown object "castle"/);
+  assert.throws(() => draw('house roof=hat'), /Unknown roof "hat"/);
+  assert.throws(() => draw('house wall=plaid'), /Unknown colour "plaid"/);
+  assert.throws(() => draw('house win=porthole'), /Unknown window "porthole"/);
+});
+
+test('an entry without a line still gets a whole building', () => {
+  for (const look of ['Brick houses with a stepped gable and a church tower with an onion dome on a canal quay', 'A thatched, whitewashed house', 'A flat-topped concrete block with a tower', '']) for (const category of ['Urban residential', 'Rural vernacular', 'Industrial']) {
+    const line = standIn({ category, at_a_glance: look, f04_silhouette_roof: '', f05_facade: '', palette: '' });
+    assert.deepEqual(floating(line), [], line);
+    assert.doesNotMatch(draw(line), /NaN|undefined/, line);
+  }
 });
 
 describe('search and filters', () => {

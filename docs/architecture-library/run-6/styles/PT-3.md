@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Portugal | Medium | Rank 7 |
 
-Data: the `PT-3` row of [run6_styles.csv](../run6_styles.csv) and its 3 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
+Data: the `PT-3` row of [run6_styles.csv](../run6_styles.csv) and its 3 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Urban or civic
 **At a glance:** A broad, even front of five storeys covered in patterned tile between pale stone frames, ending in a parapet, with a domed version for the street corner.

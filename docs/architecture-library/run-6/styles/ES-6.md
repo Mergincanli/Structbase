@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | Medium | Rank 4 |
 
-Data: the `ES-6` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
+Data: the `ES-6` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Low, symmetrical red-brick buildings whose only ornament is the brick itself, laid in stepped cornices, diamonds, herringbone and Moorish arches, with one slim tower on the grand ones.

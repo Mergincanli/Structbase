@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | High | Rank 2 |
 
-Data: the `ES-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
+Data: the `ES-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A six-storey, flat-roofed street wall whose corners are cut off at 45°, with coloured and scratched stucco, a glazed bay on the main floor and a pointed turret or a wavy crest where the block turns.

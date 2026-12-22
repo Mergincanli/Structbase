@@ -5,10 +5,13 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { before, describe, test } from 'node:test';
+import { withoutHidden } from '../../scripts/lib/hidden.mjs';
 import { LIBRARY, readManifest, readRuns } from '../../scripts/lib/library.mjs';
+import { ISO } from '../../scripts/lib/places.mjs';
 import { build } from './helpers.mjs';
 
-const runs = readRuns();
+const research = readRuns();
+const runs = withoutHidden(research); // without the countries in config/hidden.json
 const print = () => createHash('md5').update(readdirSync(LIBRARY, { recursive: true }).filter((f) => /^run-\d.*\.(csv|md)$/.test(f)).sort().map((f) => readFileSync(join(LIBRARY, f)).toString('base64')).join()).digest('hex');
 const entries = runs.reduce((n, r) => n + r.entries.length, 0);
 const examples = runs.reduce((n, r) => n + r.examples.length, 0);
@@ -23,7 +26,7 @@ function countByHand({ folder, files }) {
 }
 
 test('no row gets lost on the way in', () => {
-  for (const run of runs) assert.deepEqual([run.entries.length, run.examples.length], countByHand(run), run.folder);
+  for (const run of research) assert.deepEqual([run.entries.length, run.examples.length], countByHand(run), run.folder);
   assert.ok(entries >= 167 && examples >= 577, 'the first four runs alone hold 167 entries and 577 examples');
 });
 
@@ -83,9 +86,32 @@ describe('the built data', () => {
     for (const p of picks) assert.ok(Object.values(site.read(`prompts/${p.id}.json`)).every((t) => t.length > 100), p.id);
   });
 
+  test('leaves out the hidden countries, and keeps what a neighbour shares with them', () => {
+    const { countries } = JSON.parse(readFileSync(new URL('../../config/hidden.json', import.meta.url), 'utf8'));
+    for (const name of countries) {
+      const { index, map } = site;
+      const iso = ISO[name];
+      assert.ok(!index.covered.includes(iso) && !(iso in index.countries), `${name} is still on the map or in the filters`);
+      assert.ok(!index.regions.some((r) => r.isos?.includes(iso) || r.iso === iso), `${name} still has a region or a border`);
+      assert.ok(!map.towns.some((t) => t[3] === iso), `${name} still has pins`);
+      for (const run of research) for (const row of run.entries) {
+        const shown = index.entries.some((e) => e.run === run.run && e.code === (row.code ?? row.id));
+        if (row.country_or_group === name) assert.ok(!shown, `${row.code} is still shown`);
+        if (row.shared_pair?.split(' and ').includes(name)) assert.ok(shown, `${row.code} belongs to the neighbour too`);
+      }
+    }
+    assert.doesNotMatch(site.log, /hidden\.json/, 'the texts in config/hidden.json fit the research');
+  });
+
   test('says nothing about AI prompts outside their own files', () => {
     for (const name of ['index.json', 'map.json', 'search.json', ...site.index.entries.map((e) => `entry/${e.id}.json`)]) {
       assert.doesNotMatch(readFileSync(join(site.out, name), 'utf8'), /\bprompts?\b|nano banana|concept[- ]sheet/i, name);
+    }
+  });
+
+  test('names the owner nowhere; config/unsaid.json rewords the remarks written to them', () => {
+    for (const name of ['index.json', 'map.json', 'search.json', ...site.index.entries.flatMap((e) => [`entry/${e.id}.json`, `prompts/${e.id}.json`])]) {
+      assert.doesNotMatch(readFileSync(join(site.out, name), 'utf8'), /\bmusti\b/i, name);
     }
   });
 

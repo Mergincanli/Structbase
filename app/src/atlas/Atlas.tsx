@@ -4,9 +4,10 @@ import { go, href } from '../router';
 import { layers } from '../store';
 import { Failed, useMedia, useTitle, Waiting } from '../ui/bits';
 import { Icon, StarIcon } from '../ui/icons';
-import { Camera, spread, type Mark, type View } from './camera';
+import { Camera, spread, type Mark, type Padding, type View } from './camera';
 import { Drawer } from './Drawer';
 import { Legend, type LayerKey } from './Legend';
+import { near } from './near';
 import { Plate } from './Plate';
 import { Preview, type Hover } from './Preview';
 import { ScaleBar } from './ScaleBar';
@@ -57,10 +58,18 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
 
   // ------------------------------------------------------------ camera
 
+  /** What the legend covers when nothing is open, and what the drawer covers when a region is. */
+  const clear = (open: boolean): Padding => {
+    const { w, h } = camera.current!.size;
+    if (open) return narrow ? { top: 74, right: 34, bottom: h * 0.58 + 26, left: 34 } : { top: 80, right: 470 + 60, bottom: 70, left: 70 };
+    return narrow ? { top: 60, right: 14, bottom: 60, left: 14 } : { top: 34, right: 40, bottom: 34, left: w > 1100 ? 300 : 40 };
+  };
+  const middle = (pad: Padding) => { const { w, h } = camera.current!.size; return [(pad.left + w - pad.right) / 2, (pad.top + h - pad.bottom) / 2]; };
+
   const overview = () => {
     const cam = camera.current!;
     const { w, h } = cam.size;
-    const fit = cam.fit(home, narrow ? { top: 60, right: 14, bottom: 60, left: 14 } : { top: 34, right: 40, bottom: 34, left: w > 1100 ? 300 : 40 });
+    const fit = cam.fit(home, clear(false));
     if (!narrow) return fit;
     // a phone shows the middle of the map larger; the rest is a swipe away
     const k = Math.max(fit.k, Math.min(0.62, (h - 40) / (home[3] - home[1])));
@@ -74,10 +83,21 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     if (r.kind === 'pair') points.push(map.ribbons[r.key].middle);
     return around(points, r.kind === 'spot' ? 45 : 22);
   };
-  const viewOf = (r: Region) => {
-    const { h } = camera.current!.size;
-    const pad = narrow ? { top: 74, right: 34, bottom: h * 0.58 + 26, left: 34 } : { top: 80, right: 470 + 60, bottom: 70, left: 70 };
-    return camera.current!.fit(boxOf(r), pad, 9);
+  const viewOf = (r: Region) => camera.current!.fit(boxOf(r), clear(true), 9);
+  /** An entry's town in the middle, as close as its region is shown. */
+  const viewOfEntry = (id: string): View | undefined => {
+    const card = index.entries.find((e) => e.id === id);
+    const r = card && byKey.get(card.home);
+    if (!r) return;
+    const [x, y] = point(card.pins.find((p) => map.towns[p][3] === r.iso) ?? card.pins[0]);
+    const { k } = viewOf(r), [mx, my] = middle(clear(true));
+    return { k, x: mx - x * k, y: my - y * k };
+  };
+  /** After Escape: a quarter of the way back to the whole map, with the same place in the middle. */
+  const pulledBack = ({ k: from, x, y }: View): View => {
+    const k = from * Math.min(1, overview().k / from) ** 0.25;
+    const [ax, ay] = middle(clear(true)), [bx, by] = middle(clear(false));
+    return { k, x: bx - ((ax - x) / from) * k, y: by - ((ay - y) / from) * k };
   };
 
   useLayoutEffect(() => {
@@ -94,10 +114,17 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     }, [home[0] - ROAM, home[1] - ROAM, home[2] + ROAM, home[3] + ROAM], map.drawn);
     camera.current = cam;
     cam.minK = Math.min(overview().k * 0.75, 0.5);
-    cam.jump(region ? viewOf(region) : overview());
+    const left = near.take(), beside = !region && left ? viewOfEntry(left) : undefined;
+    cam.jump(region ? viewOf(region) : beside ?? overview());
     setReady(true);
     const quiet = cam.listen();
-    const resize = new ResizeObserver(() => { const { w, h } = cam.size; if (w && h) cam.pan(0, 0); });
+    let first = true;
+    const resize = new ResizeObserver(() => {
+      const { w, h } = cam.size;
+      if (!first && w && h) cam.pan(0, 0);
+      else if (first && beside) cam.fly(pulledBack(beside), 700);
+      first = false; // it also reports the size it starts with
+    });
     resize.observe(stage.current!);
     return () => { quiet(); resize.disconnect(); cam.destroy(); };
   }, [map]);
@@ -109,18 +136,11 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     before.current = region?.key;
     setHover(null); setActive(null);
     if (region) camera.current!.fly(viewOf(region), opened ? 900 : 1000);
-    else camera.current!.fly(overview(), 800);
+    else camera.current!.fly(near.take() ? pulledBack(camera.current!.view) : overview(), 800);
   }, [region?.key]);
 
   const open = (key: string) => { setHover(null); go(href.region(key)); };
   const close = () => go(href.atlas());
-
-  useEffect(() => {
-    if (!region) return;
-    const f = (e: KeyboardEvent) => { if (e.key === 'Escape') close(); };
-    addEventListener('keydown', f);
-    return () => removeEventListener('keydown', f);
-  }, [region?.key]);
 
   // ------------------------------------------------------------ marks
 

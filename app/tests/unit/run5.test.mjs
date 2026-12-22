@@ -4,6 +4,7 @@ import { cpSync, mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { withoutHidden } from '../../scripts/lib/hidden.mjs';
 import { LIBRARY, readRuns } from '../../scripts/lib/library.mjs';
 import { build } from './helpers.mjs';
 
@@ -28,7 +29,8 @@ test('a new run folder adds a country, a border and its styles without a code ch
   writeFileSync(join(root, `run-${next}`, `run${next}_examples.csv`), csv([example('GR-1', 'Mansion, Kastoria', 'Kastoria, Greece'), example('GR-1', 'Tower house, Siatista', 'Siatista, Greece'), example('ALGR-1', 'Metsovo', 'Metsovo, Greece'), example('ALGR-1', 'Gjirokastër', 'Gjirokastër, Albania')]));
 
   const { index, map, read, log } = build(root);
-  const count = (kind) => runs.reduce((n, r) => n + r[kind].length, 0);
+  const shown = withoutHidden(runs);
+  const count = (kind) => shown.reduce((n, r) => n + r[kind].length, 0);
   assert.ok(log.startsWith(`${count('entries') + 2} entries and ${count('examples') + 4} real examples from ${runs.length + 1} runs; 0 dropped, 0 off the map`), log);
   // Greece, because no run covers it and none is planned to
   const greece = index.regions.find((r) => r.key === 'greece');

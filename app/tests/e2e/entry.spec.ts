@@ -89,7 +89,8 @@ test('when Commons fails, drawings and links take over and nothing looks broken'
   await page.goto('entry/r1-nl-1/?tab=places');
   await expect(page.locator('.place .drawing').first()).toBeVisible({ timeout: 25_000 });
   await expect(page.locator('.no-photos')).toBeVisible({ timeout: 25_000 });
-  expect(await page.locator('img').evaluateAll((all) => all.filter((i) => (i as HTMLImageElement).complete && !(i as HTMLImageElement).naturalWidth && getComputedStyle(i).opacity !== '0').length)).toBe(0);
+  // polled, because a picture that has just failed takes a moment to give way
+  await expect.poll(() => page.locator('img').evaluateAll((all) => all.filter((i) => (i as HTMLImageElement).complete && !(i as HTMLImageElement).naturalWidth && getComputedStyle(i).opacity !== '0').length)).toBe(0);
   // and once Wikimedia answers again, one press brings the photos back
   await page.unrouteAll();
   await fakeCommons(page);

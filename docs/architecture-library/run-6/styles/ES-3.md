@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Spain | Medium | No |
 
-Data: the `ES-3` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet.
+Data: the `ES-3` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Urban or civic
 **At a glance:** A whole street front of small white-framed panes, hung in front of the stone wall from the first floor to the attic, so that a harbour row looks like one long glass screen.
