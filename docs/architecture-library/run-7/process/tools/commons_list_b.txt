@@ -1,0 +1,39 @@
+UA-1 | Derzhprom, Svobody Square, Kharkiv
+UA-1 | Railway Workers' Palace of Culture, Velyka Panasivska Street 83A, Kharkiv
+UA-1 | Institute of Municipal Engineers, block 1, Didrikhsona Street 4, Odesa
+UA-1 | First House of the Soviet Doctor, corner of Striletska and Velyka Zhytomyrska Streets, Kyiv
+UA-2 | Poltava Governorate Zemstvo, Konstytutsii Street 2, Poltava
+UA-2 | Kharkiv Art School, Mystetstv Street 8, Kharkiv
+UA-2 | Khrennikov House, corner of Dmytra Yavornytskoho Avenue and Korolenka Street, Dnipro
+UA-2 | Zemstvo school, Kharsiky
+UA-3 | Zhylianska Street 96, Kyiv
+UA-3 | Oleksiia Honchara Street 60, Kyiv
+UA-3 | Richard's Castle, Andriivskyi uzviz 15, Kyiv
+UA-3 | Hoholivska Street 23, Kyiv
+UA-4 | Shvarts income house, Dvorianska Street 8 and Sadova Street 9, Odesa
+UA-4 | Burnazo income house, Hoholia Street 4, Odesa
+UA-4 | Courtyard at Bohdana Khmelnytskoho Street 23, Moldavanka, Odesa
+UA-4 | Falz-Fein house, Hoholia Street 5, Odesa
+UA-5 | Dnister insurance building, Ruska Street 20, Lviv
+UA-5 | Narodnyi Dim dormitory, Lysenka Street 14–14a, Lviv
+UA-5 | Deacons' dormitory of St George's Cathedral, Ozarkevycha Street 2, Lviv
+UA-5 | Pottery school, Kolomyia
+UA-6 | Old hut of the Shevchenko museum, Shevchenkove
+UA-6 | House from Velyka Pavlivka, Pyrohiv open-air museum, Kyiv
+UA-6 | Farmstead from Leliukhivka, Pyrohiv open-air museum, Kyiv
+UA-7 | St Catherine's Church, Prospekt Myru 6a, Chernihiv
+UA-7 | Bell tower of the Trinity Monastery, Lva Tolstoho Street 92, Chernihiv
+UA-7 | Cathedral of the Nativity of the Virgin with its bell tower, Kozelets
+UA-7 | Ascension Cathedral and monastery bell tower, Pereiaslav
+RUUA-3 | Old Tower, vulytsia Arkhitektora Nilsena 36, Mariupol
+RUUA-3 | Water tower, European Square, Vinnytsia
+RUUA-3 | Water tower, corner of Krasnoarmeyskaya and Gulyayeva streets, Zaraysk
+RUUA-3 | Water tower near the Golden Gate, Vladimir
+ROUA-1 | Church of St Nicholas, Danylovo
+ROUA-1 | Church of St Michael, Krainykovo
+ROUA-1 | Wooden church of Budești Josani, Budești
+ROUA-1 | Church of the Archangels, Șurdești
+PLUA-1 | Church of St Michael the Archangel, Smolnik
+PLUA-1 | Church of the Synaxis of the Archangel Michael, Uzhok
+PLUA-1 | Church of St George, Drohobych
+PLUA-1 | Church of St Paraskeva, Radruż

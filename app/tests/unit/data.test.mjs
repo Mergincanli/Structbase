@@ -39,6 +39,7 @@ describe('the built data', () => {
 
   test('puts every entry on the map, and every example at a town', () => {
     const { index, map } = site;
+    const [left, top, right, bottom] = map.drawn;
     const reachable = new Set(index.regions.flatMap((r) => r.own));
     index.entries.forEach((e, i) => {
       assert.ok(reachable.has(i), `${e.id} is in no region`);
@@ -46,8 +47,8 @@ describe('the built data', () => {
       assert.ok(index.regions.some((r) => r.key === e.home), `${e.id} has no home`);
       for (const x of site.read(`entry/${e.id}.json`).examples) {
         const [name, px, py] = map.towns[x.t];
-        // the land is drawn 260 px past the plate's edge, and the far north of Sweden and Finland lies in that strip
-        assert.ok(px > 0 && px < map.width && py > -260 && py < map.height, `${e.id}: ${name} is off the map`);
+        // the land is drawn far past the plate's edge; the far north and the east of Russia and Ukraine lie in that strip
+        assert.ok(px > left && px < right && py > top && py < bottom, `${e.id}: ${name} is off the map`);
       }
     });
   });

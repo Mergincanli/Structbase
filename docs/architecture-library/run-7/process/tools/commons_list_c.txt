@@ -1,0 +1,38 @@
+RO-1 | Telephone Palace, Calea Victoriei 37, Bucharest
+RO-1 | ARO block with the Patria cinema, Bulevardul Magheru 12–14, Bucharest
+RO-1 | Corner block, Strada Răscoala 1907 nr. 18, Constanța
+RO-1 | ARO Palace hotel, Brașov
+RO-2 | Filipescu-Cesianu House, corner of Calea Victoriei and Strada Sevastopol, Bucharest
+RO-2 | Cantacuzino Palace, Calea Victoriei, Bucharest
+RO-2 | Strada C.A. Rosetti 5, Brăila
+RO-2 | Casa Manu, Calea Victoriei 192, Bucharest
+RO-3 | Central Girls' School, Strada Icoanei 3–5, Bucharest
+RO-3 | Nicolae Minovici House, Strada Doctor Nicolae Minovici 1, Bucharest
+RO-3 | Former Communal Palace, Piața Ovidiu 12, Constanța
+RO-3 | Palace of Navigation, Strada Portului 34, Galați
+RO-4 | Cula Greceanu, Măldărești
+RO-4 | Cula Duca, Măldărești
+RO-4 | Cula Crăsnaru, Groșerea
+RO-4 | Cula Cornoiu, Curtișoara, Bumbești-Jiu
+RO-5 | Former inn, Strada Ocnei 3, Sibiu
+RO-5 | House at Strada Castelului 42, Brașov
+RO-5 | Sugălete arcaded row, Piața Centrală 13, Bistrița
+RO-5 | Stag House, Sighișoara
+RO-6 | Fortified church and main street, Viscri
+RO-6 | Fortified church, Prejmer
+RO-6 | Citadel and village, Câlnic
+RO-6 | Farmstead at Strada Principală 107, Alma Vii
+RO-7 | Saligny silos, berths 17 and 18, Constanța
+RO-7 | Silo of the Brăila docks, Brăila
+RO-7 | Silo of the Galați docks, Portul Docuri, Galați
+RO-8 | Pipe factory, Malaxa works, bulevardul Basarabia, Bucharest
+RO-8 | Laminor hall, bulevardul Basarabia, Bucharest
+RO-8 | Works gate, by Titan railway station, Bucharest
+RUUA-1 | Northern River Terminal, Leningradskoye shosse 51, Moscow
+RUUA-1 | House of Soviets, Moskovsky prospekt 212, Saint Petersburg
+RUUA-1 | Government Building, Hrushevskoho Street 12/2, Kyiv
+RUUA-1 | Yellow Busygin quarter, prospekt Kirova 4, Nizhny Novgorod
+RUUA-2 | Traktornaya Street estate, Traktornaya ulitsa 3–10, Saint Petersburg
+RUUA-2 | Ship House, prospekt Lenina 49, Ivanovo
+RUUA-2 | New Kharkiv, Myru Street 20, Kharkiv
+RUUA-2 | Khavsko-Shabolovsky estate, Serpukhovsky Val 22, building 2, Moscow

@@ -1,0 +1,36 @@
+BG-1 | Kuyumdzhioglu House, 2 Dr Chomakov Street, Plovdiv
+BG-1 | Hindliyan House, 4 Artin Gidikov Street, Plovdiv
+BG-1 | Todor Kableshkov House, Koprivshtitsa
+BG-1 | Oslekov House, Koprivshtitsa
+BG-2 | Central Mineral Baths, Sofia
+BG-2 | Central Market Hall, 25 Maria Luisa Boulevard, Sofia
+BG-2 | Palace of the Holy Synod, 4 Oborishte Street, Sofia
+BG-2 | Saint George the Conqueror Chapel Mausoleum, Vazrazhdane Square, Pleven
+BG-3 | Daskalov House, Tryavna
+BG-3 | Kozichkovi Houses, Galata quarter, Kotel
+BG-3 | Doncho Popa House, Bozhentsi
+BG-3 | Sava Filaretov House, Zheravna
+BG-4 | Vladishka House, Shiroka Laka
+BG-4 | Parashinkov House, Zlatograd
+BG-4 | Cheshite Houses, Raykovo quarter, Smolyan
+BG-4 | Old School, Kovachevitsa
+BG-5 | Ethnographic Museum House, Nessebar
+BG-5 | Kurdilis House, Sozopol
+BG-5 | Kurtidi House, Sozopol
+BG-5 | Old Pomorie Houses, Pomorie
+SR-1 | Old Telephone Exchange, Kosovska 47, Belgrade
+SR-1 | Old District Office, Peti kongres 1, Vranje
+SR-1 | Bishop's Palace, Zmaj Jovina 27, Novi Sad
+SR-1 | Grammar School, corner of Crkveni trg and Mutapova Street, Čačak
+SR-2 | Palace Albanija, Knez Mihailova 2–4, Belgrade
+SR-2 | Banovina Palace, Bulevar Mihajla Pupina 16, Novi Sad
+SR-2 | University Building, Univerzitetski trg, Niš
+SR-2 | Ministry of Finance, Nemanjina 11, Belgrade
+SR-3 | Old Village Museum, Sirogojno
+SR-3 | Tucović House, Gostilj
+SR-3 | Feast Huts and Log Church, Donja Jablanica
+SR-3 | Soldatović Homestead, Bastav
+BGRS-1 | Old House of the Hristić family, Nikole Pašića 49, Pirot
+BGRS-1 | Kordopulov House, Melnik
+BGRS-1 | Residence of Princess Ljubica, Kneza Sime Markovića and Kralja Petra, Belgrade
+BGRS-1 | Sarafka House, Veliko Tarnovo
