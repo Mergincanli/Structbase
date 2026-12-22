@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { drawingUrl, spriteUrl, type MapData } from '../data';
-import { memo } from './memo';
+import { memo } from '../ui/memo';
 import { CELL, COLUMNS, enough, GAP, SIZES, spot } from './sprite';
 
 const WIDE = 86; // pixels, at the size that atlas.css gives a building

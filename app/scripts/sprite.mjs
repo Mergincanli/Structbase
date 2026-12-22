@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Prints the small buildings that stand on the map on one picture, in two sizes. The map shows them about 30 pixels wide, so
-// one picture of 110 KB does the work of 60 drawings of 10 KB each. src/atlas/Landmarks.tsx takes over with the drawings when
+// one picture of 140 KB does the work of 70 drawings of 10 KB each. src/atlas/Landmarks.tsx takes over with the drawings when
 // somebody zooms in. Runs after build-data.mjs.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';

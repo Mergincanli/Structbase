@@ -1,0 +1,61 @@
+// The map file holds every stretch of line once (scripts/lib/arcs.mjs) and the browser puts the shapes together again
+// (src/atlas/shapes.ts). Nothing may change on the way, and no line may be drawn that was not there.
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { before, describe, test } from 'node:test';
+import { lines, share } from '../../scripts/lib/arcs.mjs';
+import { unfold } from '../../src/atlas/shapes.ts';
+import { CELL, COLUMNS, GAP, spot, TALL } from '../../src/atlas/sprite.ts';
+import { build } from './helpers.mjs';
+
+/** Every step of a path as "from to", the same whichever way it is drawn. */
+const steps = (d) => lines(d).flatMap((line) => line.slice(1).map((p, i) => [String(line[i]), String(p)].sort().join(' '))).filter((s) => new Set(s.split(' ')).size > 1).sort();
+const drawn = (paths) => paths.flatMap(steps).sort();
+
+test('shapes come out of the map file as they went in', () => {
+  // two countries side by side: they share x = 10 from y = 0 to y = 10; an island lies in the sea; a foreign coast touches nothing
+  const west = 'M0 0l10 0 0 5 0 5-10 0z', east = 'M10 0l10 0 0 10-10 0 0-5zM30 30l2.5 0 0 2z', border = 'M10 0l0 5 0 5', foreign = 'M50 0l5 0 0 5z';
+  const sent = JSON.parse(JSON.stringify(share({ countries: { A: { d: west, box: [0, 0, 10, 10] }, B: { d: east } }, borders: border, ribbons: { 'a-b': { d: border, middle: [10, 5] } }, other: foreign, rivers: 'M1 1l1 1', graticule: 'M0 0l0 60', faint: 'M0 20l3 0 0 4' })));
+  assert.equal(sent.countries.A.d, undefined, 'the file holds no outline twice');
+  const map = unfold(sent);
+  assert.deepEqual(steps(map.countries.A.d), steps(west));
+  assert.deepEqual(steps(map.countries.B.d), steps(east));
+  assert.deepEqual(map.countries.A.box, [0, 0, 10, 10]);
+  assert.deepEqual(steps(map.ribbons['a-b'].d), steps(border));
+  assert.deepEqual(drawn(map.borders), steps(border));
+  assert.deepEqual(drawn(map.shores), [...steps(west), ...steps(east), ...steps(foreign)].filter((s) => !steps(border).includes(s)).sort(), 'the coast is every edge but the shared one');
+  assert.deepEqual(drawn(map.rivers), steps('M1 1l1 1'));
+  assert.deepEqual(map.faint.map(([d, from]) => [steps(d), from]), [[steps('M0 20l3 0 0 4'), 0]]);
+});
+
+describe('the real map', () => {
+  let map, landmarks;
+  before(() => { const site = build(); map = unfold(site.read('map.json')); landmarks = map.landmarks; });
+
+  test('draws every edge of a country: as a border if a neighbour has it too, else as a shore', () => {
+    const edges = new Map();
+    for (const c of Object.values(map.countries)) for (const s of steps(c.d)) edges.set(s, (edges.get(s) ?? 0) + 1);
+    const shores = new Set(drawn(map.shores)), foreign = new Set(steps(map.other));
+    assert.ok(edges.size > 5000);
+    assert.deepEqual([...edges].filter(([s, n]) => (n === 1) !== shores.has(s) && !foreign.has(s)).slice(0, 5), []);
+  });
+
+  test('keeps its lines in short pieces, or a slow computer pays for whole coasts', () => {
+    const longest = Math.max(...[...map.shores, ...map.borders, ...map.rivers].map((d) => d.length));
+    assert.ok(longest < 20_000, `one path of ${longest} characters`);
+  });
+
+  test('has a place for every small building on their one picture', () => {
+    assert.ok(landmarks.length > 0);
+    for (const [id, , , , tall] of landmarks) assert.ok(tall > 0 && tall <= TALL, `${id} is ${tall} times as tall as wide: raise TALL in src/atlas/sprite.ts`);
+    const places = landmarks.map((_, i) => spot(i));
+    assert.equal(new Set(places.map(({ x, y }) => `${x} ${y}`)).size, landmarks.length);
+    assert.ok(places.every(({ x }) => x + CELL + GAP <= COLUMNS * (CELL + 2 * GAP)));
+  });
+});
+
+test('the page asks for the size of that picture that the map will use', () => {
+  const code = readFileSync(new URL('../../src/atlas/sprite.ts', import.meta.url), 'utf8');
+  const [, asked] = /ENOUGH = '(.+)';/.exec(code), [, used] = /enough = \(\) => (.+);/.exec(code);
+  assert.equal(asked, used);
+});

@@ -1,4 +1,4 @@
-import { memo } from './memo';
+import { memo } from '../ui/memo';
 import type { MapData } from '../data';
 
 const lines = (list: string[]) => list.map((d) => <path d={d} />);
