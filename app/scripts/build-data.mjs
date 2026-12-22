@@ -358,9 +358,19 @@ map.landmarks = regionsConfig.landmarks.map((l) => {
   return [r.id, ...project(l.at), l.size];
 });
 for (const iso of covered) {
+  const { room, box, area } = map.countries[iso];
+  delete map.countries[iso].room;
   if (regionsConfig.countries[iso]) continue;
-  const first = rows[regions.find((g) => g.iso === iso).own[0]];
-  map.landmarks.push([first.id, ...label(iso), 0.85]); // a newly covered country gets its first style as a landmark
+  // a newly covered country shows its first styles as landmarks: near their own places, clear of its name, the spotlights and each other
+  const pin = (i) => townList[rows[i].pins[0].index].slice(1, 3);
+  const taken = [label(iso), ...regions.filter((g) => g.kind === 'spot').map((g) => pin(g.own[0]))], free = room.filter(([x]) => x < box[2]);
+  for (const i of regions.find((g) => g.iso === iso).own.slice(0, area > 20_000 ? 3 : area > 8_000 ? 2 : 1)) {
+    const [px, py] = pin(i);
+    const cost = ([x, y]) => Math.hypot(x - px, y - py) + 6 * Math.max(0, 62 - Math.min(...taken.map(([a, b]) => Math.hypot((x - a) * 0.7, (y - b) * 1.3))));
+    const at = free.reduce((best, p) => (cost(p) < cost(best) ? p : best), free[0] ?? pin(i));
+    map.landmarks.push([rows[i].id, ...at, 0.85]);
+    taken.push(at);
+  }
 }
 map.towns = townList;
 write('map.json', map);

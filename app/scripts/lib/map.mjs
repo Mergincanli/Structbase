@@ -11,7 +11,7 @@ export const WIDTH = 1600;
 export const HEIGHT = 1300;
 /** What is drawn: far past the plate on every side, so that no window size meets the edge of the land. */
 export const DRAWN = [-1000, -900, 3000, 2200];
-const ISLANDS = 150; // about 350 km: islands further out than this from their country stay out, such as the Azores and Svalbard
+const ISLANDS = 130; // about 300 km: parts further out than this from their country stay out, such as the Azores and Svalbard
 
 const projection = geoConicConformal().parallels([42, 58]).rotate([-11, 0]).center([0, 50.4]).scale(2750).translate([WIDTH / 2, HEIGHT / 2]).precision(0.2);
 export const project = ([lon, lat]) => projection([lon, lat]).map((v) => Math.round(v * 10) / 10);
@@ -59,6 +59,16 @@ function hull(points) {
     return h.slice(0, -1);
   };
   return [...half(p), ...half([...p].reverse())];
+}
+
+/** Points of a rough grid that lie well inside an outline: where a small drawing can stand. */
+function roomIn(ring, step = 14, margin = 16) {
+  const xs = ring.map((p) => p[0]), ys = ring.map((p) => p[1]), out = [];
+  const inside = (x, y) => ring.reduce((odd, [ax, ay], i) => { const [bx, by] = ring[(i || ring.length) - 1]; return (ay > y) !== (by > y) && x < ((bx - ax) * (y - ay)) / (by - ay) + ax ? !odd : odd; }, false);
+  for (let y = Math.min(...ys); y < Math.max(...ys); y += step) for (let x = Math.min(...xs); x < Math.max(...xs); x += step) {
+    if ([[0, 0], [margin, 0], [-margin, 0], [0, margin], [0, -margin]].every(([dx, dy]) => inside(x + dx, y + dy))) out.push([Math.round(x), Math.round(y)]);
+  }
+  return out;
 }
 
 /** The atlas data draws Crimea as part of Russia; by international law it is Ukraine's. */
@@ -132,7 +142,7 @@ export function drawMap({ covered, pairs }) {
     const close = parts.filter(({ box }) => box[0] < main[2] + ISLANDS && box[2] > main[0] - ISLANDS && box[1] < main[3] + ISLANDS && box[3] > main[1] - ISLANDS);
     const shape = { type: 'MultiPolygon', coordinates: close.map(({ part }) => part.coordinates) };
     const [[x0, y0], [x1, y1]] = path.bounds(shape);
-    countries[iso] = { d: draw(shape), box: [x0, y0, x1, y1].map(Math.round), centre: path.centroid(largest).map(Math.round), area: Math.round(path.area(shape)) };
+    countries[iso] = { d: draw(shape), box: [x0, y0, x1, y1].map(Math.round), centre: path.centroid(largest).map(Math.round), area: Math.round(path.area(shape)), room: roomIn(largest.coordinates[0].map((c) => projection(c))) };
   }
   const inCovered = (g) => covered.includes(isoOf(g));
   const other = draw(solid(merge(rough, rough.objects.countries.geometries.filter((g) => !inCovered(g))), 6), 5);

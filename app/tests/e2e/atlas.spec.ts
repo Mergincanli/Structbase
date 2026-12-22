@@ -34,6 +34,12 @@ test('every country, border and spotlight can be clicked', async ({ page }) => {
     return x > 0 && y > 0 && x < innerWidth && y < innerHeight && document.elementFromPoint(x, y)?.closest('a') !== m;
   }).map((m) => m.getAttribute('aria-label')));
   expect(covered).toEqual([]);
+  // and no name or badge lies over another
+  const clashes = await page.locator('.marks a.mark').evaluateAll((marks) => {
+    const at = marks.map((m) => ({ name: m.getAttribute('aria-label'), box: (m.querySelector('b') ?? m).getBoundingClientRect() }));
+    return at.flatMap((a, i) => at.slice(i + 1).filter((b) => Math.min(a.box.right, b.box.right) - Math.max(a.box.left, b.box.left) > 4 && Math.min(a.box.bottom, b.box.bottom) - Math.max(a.box.top, b.box.top) > 4).map((b) => `${a.name} / ${b.name}`));
+  });
+  expect(clashes).toEqual([]);
 });
 
 test('a border style, a spotlight and a front zone each open their own drawer', async ({ page }) => {

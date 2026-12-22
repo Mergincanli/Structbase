@@ -7,6 +7,7 @@ import { swatches } from '../../scripts/lib/palette.mjs';
 import { gazetteer, locate } from '../../scripts/lib/places.mjs';
 import { toHtml } from '../../scripts/lib/text.mjs';
 import { draw } from '../../scripts/lib/draw.mjs';
+import { drawMap, project } from '../../scripts/lib/map.mjs';
 import { hashOf, oddAddress } from '../../scripts/photos.mjs';
 import { photoUrl } from '../../src/commons.ts';
 import { choose } from '../../src/photo-choice.ts';
@@ -72,6 +73,17 @@ test('whole buildings come before maps, plaques and emblems', () => {
   assert.equal(choose(files.slice(0, 2), 'Category:Waag', 14).length, 2, 'a poor picture is better than none');
   const shunned = ['München, Hitler', 'Malmedy Massacre', 'American Dead Carentan 1944'].map((f) => ({ f: `${f}.jpg`, w: 2000, x: 1400 }));
   assert.equal(choose(shunned, 'Category:1944', 14).length, 0, 'but some pictures never show');
+});
+
+test('countries keep their near islands and lose the far ones, and Crimea is Ukrainian', () => {
+  const { countries, drawn } = drawMap({ covered: ['NO', 'ES', 'FR', 'UA', 'RU'], pairs: [] });
+  const [, north] = project([25.8, 71.2]), [, south] = project([-5.6, 36]), [corsica] = project([9.5, 42]), [, yalta] = project([34.1, 44.5]);
+  assert.ok(Math.abs(countries.NO.box[1] - north) < 12, 'Norway ends at the North Cape, without Svalbard');
+  assert.ok(countries.ES.box[3] - south < 70, 'Spain ends at Tarifa and Melilla, without the Canary Islands');
+  assert.ok(countries.RU.box[0] < project([21, 54.7])[0], 'Russia keeps Kaliningrad');
+  assert.ok(countries.FR.box[2] >= corsica - 5, 'France keeps Corsica');
+  assert.ok(countries.UA.box[3] >= yalta - 5, 'Ukraine reaches the south coast of Crimea');
+  assert.ok(countries.NO.box[1] > drawn[1] + 300 && countries.ES.box[3] < drawn[3] - 300, 'there is land and sea to spare on every side');
 });
 
 test('a drawing is repeatable and closed', () => {

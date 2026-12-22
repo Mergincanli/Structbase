@@ -23,6 +23,7 @@ The build stops if a row would be dropped or could not go on the map. It prints 
 | `names.json` | Short names for cards, where the research name is long |
 | `places.json` | Towns the gazetteer does not know, or knows twice |
 | `regions.json` | Country colours and label positions, names of border regions, front zones, the buildings on the overview |
+| `photos.json` | The photo each card opens with, picked by eye, and pictures that never show |
 | `unsaid.json` | Remarks about the AI prompts that the pages leave out |
 | `drawings.json` | One line per entry that describes its inked building, such as `row n=3 s=4 roof=neck wall=brick top=tile` |
 
