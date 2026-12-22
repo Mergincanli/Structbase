@@ -11,7 +11,7 @@ import re, sys, glob, os, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIB = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
 # Run 5's own notes, then the notes of Runs 1 to 4 (a page opened there may be cited again)
-NOTES = [os.path.join(LIB, f'run-{n}', 'research-notes') for n in (5, 1, 2, 3, 4)]
+NOTES = [os.path.join(LIB, f'run-{n}', 'research-notes') for n in (6, 5, 1, 2, 3, 4)]
 URL_RE = re.compile(r'https?://[^\s<>"\]]+')
 
 def clean(u):
