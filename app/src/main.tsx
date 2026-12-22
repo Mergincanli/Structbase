@@ -2,6 +2,7 @@ import { render } from 'preact';
 import './styles/base.css';
 import './styles/cards.css';
 import './styles/atlas.css';
+import './styles/opening.css';
 import { App, Entry, prepare } from './App';
 import { load } from './data';
 import { interceptLinks, parse } from './router';
@@ -25,7 +26,9 @@ document.addEventListener('pointerover', (e) => {
   if (route?.view === 'entry') rest = window.setTimeout(() => void Promise.allSettled([load(`entry/${route.id}.json`), Entry.fetch()]), 70);
 });
 const root = document.getElementById('app')!;
-void prepare().then(() => {
+const rendered = prepare().then(() => {
   root.textContent = ''; // the pre-rendered page has done its work
   render(<App />, root);
 });
+const page = document.documentElement.classList;
+if (page.contains('opening')) import('./opening/play').then((o) => o.play(rendered)).catch(() => page.remove('opening', 'held'));

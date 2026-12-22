@@ -8,6 +8,12 @@
     <meta name="theme-color" content="#f1e6cc" />
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <script>
+      // The front page opens with a paper map that rolls out. This covers the page until it starts (src/opening/play.ts).
+      try {
+        if (location.pathname === '%BASE_URL%' && !matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('structbase:opening') !== 'false' && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') document.documentElement.classList.add('opening');
+      } catch { /* no storage: then without */ }
+    </script>
     <!--head-->
   </head>
   <body>
