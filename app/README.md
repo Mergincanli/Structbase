@@ -65,7 +65,7 @@ Commons categories also hold pots, plaques, portraits, maps and rooms. `data/loo
 | `i` | a room, a stair, a church nave | no |
 | `n` | no building, or one too small, dark or hidden to learn from | no |
 
-A capital letter was given by eye, by Claude on contact sheets; a small one by an image model that learned from the capitals (`config/look-model.json`). The capitals cover every picture that a sheet showed on 22 December 2026. The **Photo index** workflow looks at new pictures by itself, so a new run needs nothing extra. To overrule a letter, change it in `data/looks.json` to the right capital; nothing overwrites it.
+A capital letter was given by eye, by Claude on contact sheets; a small one by an image model that learned from the capitals (`config/look-model.json`). The capitals cover nearly every picture that a sheet showed on 22 December 2026. The **Photo index** workflow looks at new pictures by itself, so a new run needs nothing extra. To overrule a letter, change it in `data/looks.json` to the right capital; nothing overwrites it.
 
 ## Secret options
 
