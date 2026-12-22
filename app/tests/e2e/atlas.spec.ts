@@ -29,16 +29,16 @@ async function atRest(page: Page) {
   return last;
 }
 
-test('Escape goes back to the map and pulls out only a little', async ({ page }) => {
+test('Escape and the cross go back to the map and pull out only a little', async ({ page }) => {
   await page.goto('');
   await settled(page);
   const whole = await atRest(page);
-  for (const path of ['region/netherlands/', 'region/r1-sp-1/', 'entry/r1-nl-1/']) {
+  for (const [path, way] of [['region/netherlands/', 'cross'], ['region/r1-sp-1/', 'Escape'], ['entry/r1-nl-1/', 'Escape']]) {
     const region = path.startsWith('region');
     await page.goto(path);
     if (region) await settled(page); else await expect(page.locator('h1')).toBeVisible();
     const close = region ? await atRest(page) : Infinity;
-    await page.keyboard.press('Escape');
+    if (way === 'cross') await page.locator('.drawer .close').click(); else await page.keyboard.press('Escape');
     await expect(page, path).toHaveURL(/\/Structbase\/$/);
     await settled(page);
     await expect.poll(() => scale(page), path).toBeLessThan(close * 0.9);
@@ -96,10 +96,13 @@ test('a border style, a spotlight and a front zone each open their own drawer', 
   await page.locator('.pair-badge[data-region=fr-de]').click();
   await expect(page.locator('.drawer h2')).toHaveText('Alsace-Lorraine and the Upper Rhine');
   await expect(page.locator('.drawer .card')).toHaveCount(3);
+  const whole = page.getByRole('button', { name: 'Show all of Europe' });
   await page.locator('.drawer .close').click();
+  await whole.click();
   await page.locator('.spot-star').first().click();
   await expect(page.locator('.drawer .card')).toHaveCount(1);
-  await page.locator('.drawer .close').click();
+  await whole.click(); // with something open, this closes it too
+  await expect(page.locator('.drawer')).toHaveCount(0);
   await page.getByRole('switch', { name: /WW2 villages/ }).click();
   await expect(page.locator('.zone-label')).toHaveCount(7);
   await page.locator('.zone-label[data-region=ww2-normandy]').click();
