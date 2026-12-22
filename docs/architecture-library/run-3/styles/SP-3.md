@@ -18,7 +18,7 @@ Data: the `SP-3` row of [run3_styles.csv](../run3_styles.csv) and its 2 example 
 ## 2. Regions and period
 
 - **Riga, 1924–30.** Decided on 18 December 1922 ([centraltirgus.lv: history](https://centraltirgus.lv/en/about-the-market/history/)); built from June 1924 to autumn 1930 with a halt in 1926–28, and opened on 10 or 2 November 1930 by two accounts ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
-- **Neighbours.** The Spīķeri brick warehouses stand "just behind" ([LiveRiga: Spīķeri](https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)), a cousin of Run 2's DE-7.
+- **Neighbours.** The Spīķeri brick warehouses stand "just behind" ([LiveRiga: Spīķeri](https://web.archive.org/web/20260808101906/https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade)), a cousin of Run 2's DE-7.
 
 ## 3. Building types
 
@@ -64,11 +64,11 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 
 ## 11. Real examples
 
-- **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998 ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)).
+- **Riga Central Market, Riga (Latvia)**. The five pavilions, original 1924–30 fabric, in the Riga World Heritage site since 1998. They reuse the frames of German Zeppelin hangars, dressed in Neoclassical and Art Deco fronts ([en.wikipedia](https://en.wikipedia.org/wiki/Riga_Central_Market)). The halls have pale yellowish walls and tall arched ends, mostly glass, under grey rounded roofs, four in a row and one lying across ([Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga)).
   - Maps: [Google Maps: Rīgas Centrāltirgus, Rīga](https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Centr%C4%81ltirgus,+R%C4%ABga)
   - Commons: [Commons: Central Market hall in Riga](https://commons.wikimedia.org/wiki/Category:Central_Market_hall_in_Riga) (category, 22 files; 1 dated before 1946, the latest 1915) (pick photographs from before 1945)
   - Images: [Google Images: Rīgas Centrāltirgus 1930s paviljoni](https://www.google.com/search?tbm=isch&q=R%C4%ABgas+Centr%C4%81ltirgus+1930s+paviljoni)
-- **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)).
+- **Former milk pavilion, Centrāltirgus iela 3, Riga (Latvia)**. Its roof structure was strengthened in 2025 ([LV portāls 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025)). The pavilions in this street are pale yellow-grey plaster with one huge arched window in the end wall, a stepped cornice and a ribbed grey roof ([Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela)).
   - Maps: [Google Maps: Centrāltirgus iela 3, Rīga](https://www.google.com/maps/search/?api=1&query=Centr%C4%81ltirgus+iela+3,+R%C4%ABga)
   - Commons: [Commons: Centrāltirgus iela](https://commons.wikimedia.org/wiki/Category:Centr%C4%81ltirgus_iela) (category, 25 files; none dated before 1946) (for the street, not the pavilion; pick photographs from before 1945)
   - Images: [Google Images: Centrāltirgus piena paviljons](https://www.google.com/search?tbm=isch&q=Centr%C4%81ltirgus+piena+paviljons)
@@ -85,7 +85,7 @@ Architects Pāvils Dreijmanis and P. Pavlovs, engineers V. Isajevs and G. Tolsto
 - [LV portāls: Vegetable pavilion roof, 2024](https://lvportals.lv/dienaskartiba/362673-pabeigta-rigas-centraltirgus-saknu-paviljona-jumta-seguma-nomaina-2024): sheet-metal re-covering (the roof conflict).
 - [LV portāls: milk pavilion roof, 2025](https://lvportals.lv/dienaskartiba/384305-noslegusies-rigas-centraltirgus-bijusa-piena-paviljona-jumta-konstrukciju-stiprinasanas-darbi-2025): pavilion term, address, monument status, 2025 work.
 - [Atlas Obscura: Zeppelin hangars turned markets](https://atlasobscura.com/places/zeppelin-hangers-turned-markets): wartime shutdown.
-- [LiveRiga: the Spīķeri quarter](https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade): warehouses behind the market.
+- [LiveRiga: the Spīķeri quarter](https://web.archive.org/web/20260808101906/https://www.liveriga.com/en/visit/what-to-see/creative-neighbourhoods/the-culture-laden-spikeri-quarter-and-promenade): warehouses behind the market.
 - [neighborhood.lv: Riga's kiosks](https://neighborhood.lv/?p=35629): interwar kiosks.
 
 ## 14. Confidence

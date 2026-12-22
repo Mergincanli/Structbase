@@ -8,7 +8,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village and market bourg
 - Chapter table row: | NOR-1 | Cotentin hedgerow-and-marsh stone village and market bourg | Sainte-Mère-Église, Saint-Côme-du-Mont, Carentan, Périers, La Haye-du-Puits, Villers-Bocage | June and July 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Medal of Honor: Allied Assault and Spearhead (2002), Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:208, 2:311, 3:144, 4:171, 5:239, 6:148, 7:271, 8:239, 9:270, 10:170, 11:720
+- Words per field (citation URLs removed): 1:208, 2:311, 3:144, 4:171, 5:239, 6:148, 7:271, 8:305, 9:1748, 10:170, 11:800
 - Field 1 (full, links removed):
 
 - **Local terms.** *Bocage* is country of small fields closed by hedges, often on earth banks ([fr.wikipedia: Bocage]). Its settlements are the *bourg* (market village), the *hameau* (hamlet) and the *bordage* (a hamlet strung along the marsh edge) ([Regional park booklet: Sainte-Mère-Église]).
@@ -22,16 +22,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Field pattern; Do not size 1944 fields from modern maps; Hedges; Orchards and cattle; Marsh, summer 1944; Winter and spring
 - Field 6. Weather, atmosphere and palette: lead-ins: June and July 1944; August; Mood; Summer palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Sainte-Mère-Église; Bourgs; Flood and gate; German hedgerow positions; Allied gaps; Country-wide
-- Field 8. Proportions: lead-ins: Fields, two answers; Banks; Buildings; Kit
-- Field 8, last paragraph: - **Kit.** No storey, eaves or bay figure was found for Normandy; the common chapter's estimate of 2.35–2.60 m floor to floor for pre-1880 farmhouses puts real storeys about 1 m under the kit's 350 cm, and the 1 m earth wall is over twice the kit's 40 cm.
-- Examples: Sainte-Mère-Église (Manche); Saint-Côme-du-Mont (Manche); Carentan (Manche); Villers-Bocage (Calvados) (4 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Fields, two answers; Banks; Buildings; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** Two-storey houses in Sainte-Marie-du-Mont have gutters at 5.8 m (measured), 290 cm a storey with the base (5.8 ÷ 2), so use a 290 cm storey, lower than 350 cm, in the bourg; the common chapter's estimate of 2.35–2.60 m floor to floor for pre-1880 farmhouses is lower still. A house front of 7.7 m is 1.9 bays (7.7 ÷ 4), and the 1 m earth wall is over twice the kit's 40 cm.
+- Examples: Sainte-Mère-Église (Manche); Saint-Côme-du-Mont (Manche); Carentan (Manche); Villers-Bocage (Calvados); Gothic arcades, Place de la République, Carentan (Manche); Place de l'Église, Sainte-Marie-du-Mont, near Carentan (Manche); Montebourg (Manche); Hôtel de Beaumont, Rue Barbey-d'Aurevilly, Valognes (Manche); Castle and bourg, Saint-Sauveur-le-Vicomte (Manche); La Haye-du-Puits (Manche) (10 of 10 with a verified photo page)
 - Confidence: Medium. Materials, house and farm forms, hedgerow and field figures, landscape, weather and bourg damage are well sourced from official atlases and US Army histories; the built-up street (surface, width, kerbs), signposts, poles and lamps rest only on country-wide facts, and no storey height was found.
 
 ### NOR-2: Caen-plain limestone village with closed farms
 - Kind: Village
 - Chapter table row: | NOR-2 | Caen-plain limestone village with closed farms | Authie, Buron, Cheux, Tilly-sur-Seulles, Trévières, Colleville-sur-Mer, Trun, Chambois, Saint-Lambert-sur-Dive | June to August 1944 | Medium |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:204, 2:336, 3:179, 4:176, 5:224, 6:128, 7:306, 8:213, 9:282, 10:179, 11:568
+- Words per field (citation URLs removed): 1:204, 2:336, 3:179, 4:176, 5:224, 6:128, 7:306, 8:284, 9:1668, 10:179, 11:628
 - Field 1 (full, links removed):
 
 - **Local terms.** The plain is *campagne* (open-field country), its farms *fermes closes* (closed farms) or *fermes fortifiées* (fortified farms) ([Calvados landscape atlas, unit 10]); in the Bessin the farm is a *ferme-manoir* (manor-farm) ([fr.wikipedia: Ferme-manoir de Douville]).
@@ -45,16 +45,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Caen plain (a); Bessin (b); Argentan–Trun plain (c); Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: June; August; Climate; Summer palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Caen plain; Church towers; Guns and wrecks; A captured village; The pocket; Country-wide
-- Field 8. Proportions: lead-ins: Roads; Fields and hedges behind Omaha; Buildings; Kit
-- Field 8, last paragraph: - **Kit.** No storey, gateway or wall size was found; the common chapter's 2.35–2.60 m floor to floor for pre-1880 houses is about 1 m under the kit's 350 cm storey, and the Chambois keep is about seven kit storeys high.
-- Examples: Buron (Calvados); Tilly-sur-Seulles (Calvados); Trévières (Calvados); Saint-Lambert-sur-Dive (Orne) (4 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Roads; Fields and hedges behind Omaha; Buildings; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** The Café Gondrée has two storeys under eaves at about 6 m, 300 cm each (6 ÷ 2); no gateway or wall size was found; the common chapter's 2.35–2.60 m floor to floor for pre-1880 houses is about 1 m under the kit's 350 cm storey, and the Chambois keep is about seven kit storeys high.
+- Examples: Buron (Calvados); Tilly-sur-Seulles (Calvados); Trévières (Calvados); Saint-Lambert-sur-Dive (Orne); Café Gondrée, Avenue du Commandant-Kieffer, Bénouville (Calvados); Abbaye d'Ardenne, Saint-Germain-la-Blanche-Herbe (Calvados); Château de Creully and its village, Creully (Calvados); Church and village street, Bernières-sur-Mer (Calvados); Keep and main square, Chambois, near Trun (Orne); Market hall, Saint-Pierre-sur-Dives (Calvados) (10 of 10 with a verified photo page)
 - Confidence: Medium. Stone, farm and manor-farm forms, landscape and village-by-village damage are well sourced for all three sub-variants; the plain villages were not checked against an atlas commune list, the built-up street and its furniture rest on scattered mentions, and the pocket villages' materials come from the atlas unit as a whole.
 
 ### NOR-3: Pays d'Auge half-timbered farmstead country and bourg
 - Kind: Village and bourg
 - Chapter table row: | NOR-3 | Pays d'Auge half-timbered farmstead country and bourg | Orbec, Lisieux, Pont-l'Évêque, Livarot, Vimoutiers | Bombing of 6–7 June 1944; retreat of late August 1944 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:115, 9:248, 10:175, 11:305
+- Words per field (citation URLs removed): 1:178, 2:347, 3:92, 4:123, 5:182, 6:105, 7:233, 8:239, 9:1985, 10:175, 11:329
 - Field 1 (full, links removed):
 
 - **Local terms.** *Pan de bois* is the timber frame; *colombage* comes from *colombes*, the full-height upright studs; *torchis* is earth-and-straw daub; *tuileau* is thin tile-brick infill; *essentage* is slate or timber cladding on a wall ([UDAP 14: timber-framing sheet]).
@@ -69,9 +69,9 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Relief; Settlement; Pasture and orchards; Hedges and woods; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: Climate; August 1944; Summer palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Lisieux; Vimoutiers; Pont-l'Évêque and Livarot; Intact bourgs; What a broken wall shows; Country-wide
-- Field 8. Proportions: lead-ins: Plinth; Brick and trim; Landscape; Not found; Kit
-- Field 8, last paragraph: - **Kit.** No storey height was found; a timber-framed wall is about 15 cm thick ([Proreno: Longères]), far thinner than the kit's 40 cm, while the plinth alone can reach a third of a 350 cm kit storey.
-- Examples: Orbec (Calvados); Lisieux (Calvados); Pont-l'Évêque (Calvados); Vimoutiers (Orne) (2 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Plinth; Brick and trim; Landscape; Not found; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** Two-storey houses in Beuvron have gutters at 6.0 m, 300 cm a storey (6.0 ÷ 2), and three-storey ones in Orbec at 9.4 m, 313 cm (9.4 ÷ 3), so use a 300 cm storey, lower than 350 cm; fronts of 7.1 and 7.5 m are 1.8 to 1.9 bays (7.1 ÷ 4; 7.5 ÷ 4); a timber-framed wall is about 15 cm thick ([Proreno: Longères]), far thinner than the kit's 40 cm, while the plinth alone can reach a third of a 350 cm kit storey.
+- Examples: Orbec (Calvados); Lisieux (Calvados); Pont-l'Évêque (Calvados); Vimoutiers (Orne); Village square, Beuvron-en-Auge, near Cambremer (Calvados); Manoir de Coupesarte, Coupesarte, near Livarot (Calvados); Château de Crèvecœur and its farm, Crèvecœur-en-Auge, near Cambremer (Calvados); Château de Saint-Germain-de-Livet, Saint-Germain-de-Livet, near Lisieux (Calvados); Auberge du Coq-Hardi, Blangy-le-Château, near Pont-l'Évêque (Calvados); Usine Leroy, Rue Duchesne-Fournet, Livarot (Calvados) (10 of 10 with a verified photo page)
 - Confidence: Medium. Materials, colours, bourg fabric (Orbec) and landscape are well sourced from heritage and landscape documents; the farmyard layout, street surfaces, timber sizes and storey heights are missing, and no 1944 archive page was found for a village of this type, only for Lisieux and Pont-l'Évêque.
 
 ## Picardy and Nord-Pas-de-Calais  (file: 04_picardy_npdc.md)
@@ -80,7 +80,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and countryside
 - Chapter table row: | NPC-1 | Flemish brick town and drained plain | Bergues, Cassel, Wormhout, Bourbourg, Hondschoote | 25 May to 4 June 1940 (round Dunkirk); September 1944 to 9 May 1945 (Dunkirk pocket) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:140, 9:223, 10:169, 11:524
+- Words per field (citation URLs removed): 1:140, 2:251, 3:155, 4:143, 5:149, 6:119, 7:261, 8:242, 9:1698, 10:169, 11:588
 - Field 1 (full, links removed):
 
 - **Local names.** *Flandre maritime* (maritime Flanders): the *Blootland* ("bare land", the sandy coastal plain) and the *Houtland* ("wood country", inner Flanders) ([Atlas NPdC]). Its farm is the *hofstède*, the open-courtyard Flemish farm ([fr.wikipedia: Hofstède]).
@@ -94,16 +94,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Polder; Farms in green cases; The fighting months
 - Field 6. Weather, atmosphere and palette: lead-ins: Late May 1940; 1944–45
 - Field 7. Wartime state, 1944–45: lead-ins: 1940 damage; Occupation, 1941–44; Bergues, 16 September 1944; The pocket
-- Field 8. Proportions: lead-ins: Brick; Farm; Roads; Landmarks; Against the kit
-- Field 8, last paragraph: - **Against the kit.** No storey, eaves, plot or street-front width was found, so the 350 cm storey and 400 cm bay cannot be checked; a 3 to 5 m sett road is three-quarters of a kit bay to one and a quarter bays wide.
-- Examples: Bergues (Nord); Cassel (Nord); Hondschoote (Nord) (2 of 3 with a verified photo page)
+- Field 8. Proportions: lead-ins: Brick; Farm; Roads; Landmarks; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** One-storey houses in Esquelbecq have gutters at 4.5 m (measured), one 350 cm storey and a loft wall of 100 cm (4.5 − 3.5), two-storey ones at 5.8 m, 290 cm each (5.8 ÷ 2), lower than 350 cm; on the hill of Cassel gutters stand at 8.2 m. Fronts of 7.4 and 8.3 m are about two bays (7.4 ÷ 4; 8.3 ÷ 4); a 3 to 5 m sett road is three-quarters of a kit bay to one and a quarter bays wide.
+- Examples: Bergues (Nord); Cassel (Nord); Hondschoote (Nord); Place Alphonse-Bergerot, Esquelbecq (Nord); Town hall and belfry, Grand'Place, Bailleul (Nord); Steenmeulen windmill, Terdeghem, near Steenvoorde (Nord); Village street and La Plaine au Bois, Wormhout (Nord); Fish market and old prison, Bourbourg (Nord); Church of Saint-Éloi and town centre, Hazebrouck (Nord); Harbour town, Dunkirk (Nord) (10 of 10 with a verified photo page)
 - Confidence: Medium. War events, the farm layout and the sett roads are well sourced; town houses, village streets, street furniture and every dimension below the roof are thin.
 
 ### NPC-2: Boulonnais and Opal Coast stone-and-limewash village
 - Kind: Village
 - Chapter table row: | NPC-2 | Boulonnais and Opal Coast stone-and-limewash village | Wissant, Audinghen, Sangatte, Marquise, the heights round Boulogne | May 1940 (Boulogne, Calais); 17 to 30 September 1944 (Boulogne, Cap Gris-Nez, Calais) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:137, 2:285, 3:122, 4:150, 5:165, 6:145, 7:357, 8:111, 9:284, 10:177, 11:345
+- Words per field (citation URLs removed): 1:137, 2:285, 3:122, 4:150, 5:165, 6:147, 7:357, 8:209, 9:1497, 10:177, 11:381
 - Field 1 (full, links removed):
 
 - **Local names.** The *bocage boulonnais* (the hedged country of the Boulonnais) and the *site des Deux Caps* (the coast of Cap Gris-Nez and Cap Blanc-Nez) ([Atlas NPdC]; [Deux Caps building guide]).
@@ -117,9 +117,9 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Relief and bocage; Coast; Camouflage wood; Not found
 - Field 6. Weather, atmosphere and palette: lead-ins: May 1940; September 1944; Climate
 - Field 7. Wartime state, 1944–45: lead-ins: 1940; Occupation, 1941–44; Batteries; Boulogne, 17–22 September 1944; Gris-Nez and Calais; Inside the bunkers; Not found
-- Field 8. Proportions: lead-ins: Houses; Relief; Coast; Against the kit
-- Field 8, last paragraph: - **Against the kit.** No storey, eaves, house-length or lane width was found, so the 350 cm storey and 400 cm bay cannot be checked against this type.
-- Examples: Wissant (Pas-de-Calais); Audinghen and Cap Gris-Nez (Pas-de-Calais); Mont Lambert, Boulogne (Pas-de-Calais); Sangatte (Pas-de-Calais) (3 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Houses; Relief; Coast; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** One-storey houses have gutters at 3.3 m in Audresselles and 4.0 m in Wissant (measured), about one 350 cm storey; two-storey ones at 5.5 and 4.8 m, 275 and 240 cm each (5.5 ÷ 2; 4.8 ÷ 2), so use a 250 cm storey for those, lower than 350 cm. Fronts of 7.9 and 8.0 m are two bays. No lane width was found.
+- Examples: Wissant (Pas-de-Calais); Audinghen and Cap Gris-Nez (Pas-de-Calais); Mont Lambert, Boulogne (Pas-de-Calais); Sangatte (Pas-de-Calais); Fishermen's streets, Audresselles, near Ambleteuse (Pas-de-Calais); Fort Mahon and the fishing quarter, Ambleteuse (Pas-de-Calais); Upturned-boat houses, Équihen-Plage (Pas-de-Calais); Ferme du Val, Wierre-Effroy, near Marquise (Pas-de-Calais); Old walled town, Boulogne-sur-Mer (Pas-de-Calais); Old town, Calais (Pas-de-Calais) (10 of 10 with a verified photo page)
 - Confidence: Medium. The occupation works, the building stone and the September 1944 battles are well sourced; streets, street furniture, village life under occupation and every house dimension below the roof are thin.
 
 ## The Belgian and Luxembourg Ardennes  (file: 05_ardennes.md)
@@ -128,12 +128,12 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ARD-1 | Central Ardenne plateau farm hamlet and crossroads village (Bastogne perimeter) | Bastogne, Noville, Foy, Bizory, Marvie, Champs, Recogne; Éislek variant: Hosingen, Marnach | Bastogne's ring villages, 18 December 1944 to January 1945; the Luxembourg ridge road from 16 December 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Medal of Honor: Allied Assault and Spearhead (2002), Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:249, 8:128, 9:299, 10:173, 11:703
+- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:267, 8:274, 9:1611, 10:173, 11:778
 - Field 1 (full, links removed):
 
 - **Setting.** No local name for the type was found. Its farm is the *ferme à logis dominant* (a farm whose dwelling outweighs its byre and barn), on a plateau mostly above 500 m where villages shelter at valley heads or on valley slopes, near water ([Haute-Sûre park charter]).
 - **Places and fighting.** Bastogne, its market town, was liberated on 10 September 1944 ([fr.wikipedia: Bastogne]). The ring of villages round it was fought over from the attack on Noville on 18 December ([en.wikipedia: Noville]) to the January 1945 battles for Marvie, Wardin, Mageret, Longvilly and Longchamps ([MacDonald, ch. II]); Foy, Recogne and Rachamps are hamlets of Noville ([fr.wikipedia: Noville])).
-- **Éislek variant.** The ridge farm villages of the *Éislek* (the Oesling, northern Luxembourg), on plateaus of 400–500 m cut by deep valleys ([de.wikipedia: Ösling]), such as Hosingen and Marnach on "Skyline Drive", the American name for the ridge road along the Our, attacked on 16 December 1944 ([en.wikipedia: Battle of Hosingen]; [de.wikipedia: Marnach]). Its valley castle towns belong to ARD-3.
+- **Éislek variant.** The ridge farm villages of the *Éislek* (the Oesling, northern Luxembourg), on plateaus of 400–500 m cut by deep valleys ([de.wikipedia: Ösling]), such as Hosingen and Marnach on "Skyline Drive", the American name for the ridge road along the Our, attacked on 16 December 1944 ([Warfare History Network: Hosingen]; [de.wikipedia: Marnach]). Its valley castle towns belong to ARD-3.
 - **On screen.** Band of Brothers, Medal of Honor: Allied Assault and Spearhead, the early Call of Duty games, Company of Heroes 2: Ardennes Assault and Hell Let Loose all set scenes or maps in this type's places (see the media check).
 
 - Field 2. Buildings: lead-ins: White, not grey; The Bastogne form; Survivors; Not confirmed; Post-war, do not copy; Éislek variant
@@ -142,16 +142,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Grass, hedges, orchards; Woods; Seasons; Éislek variant
 - Field 6. Weather, atmosphere and palette: lead-ins: Climate; Opening week, two accounts; Settled sequence; Thaw palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Villages; Bastogne; Field works; Éislek variant; Country-wide
-- Field 8. Proportions: lead-ins: Roof pitch; Recorded; Kit
-- Field 8, last paragraph: - **Kit.** No Belgian or Luxembourg house was measured, so no storey height or bay width is sourced; the common chapter's own unsourced reading puts pre-1880 farmhouse storeys at about 2.35–2.60 m floor to floor, about 1 m under the 350 cm kit storey.
-- Examples: Bastogne (Luxembourg province, Belgium); Noville (Luxembourg province, Belgium); Foy (Luxembourg province, Belgium); Hosingen (Éislek, Luxembourg) (3 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Roof pitch; Recorded; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** Measured eaves of 5.5 to 6.1 m in three Éislek villages fit two storeys of 275 to 305 cm (5.5 ÷ 2; 6.1 ÷ 2), so use a 300 cm storey, lower than 350 cm; the common chapter's own unsourced reading puts pre-1880 farmhouse storeys lower still, at about 2.35–2.60 m floor to floor. Fronts of 11.0 to 11.7 m are about 2.8 bays (11.0 ÷ 4; 11.7 ÷ 4), which suits the three-bay front. No Belgian house could be measured: no open height model for Wallonia was used.
+- Examples: Bastogne (Luxembourg province, Belgium); Noville (Luxembourg province, Belgium); Foy (Luxembourg province, Belgium); Hosingen (Éislek, Luxembourg); Main street, Marnach, near Clervaux (Éislek, Luxembourg); Village centre, Munshausen, near Clervaux (Éislek, Luxembourg); Porte de Trèves, Bastogne (Luxembourg province, Belgium); Church of Saint-Pierre, Bastogne (Luxembourg province, Belgium); Chenogne (Luxembourg province, Belgium); Ardenne farms at Fourneau Saint-Michel, Saint-Hubert (Luxembourg province, Belgium) (10 of 10 with a verified photo page)
 - Confidence: Medium. Building form, finish and weather are solid: an official landscape charter, a municipal colour guide, the monuments inventory and the US official histories agree. Streets, most street furniture and village-by-village damage counts are thin, and the Éislek variant rests on two heritage dossiers and a local-history text.
 
 ### ARD-2: East Cantons border farm village and plateau market town
 - Kind: Village and small town
 - Chapter table row: | ARD-2 | East Cantons border farm village and plateau market town | St. Vith, Krinkelt-Rocherath, Büllingen, Bütgenbach, Elsenborn, Lanzerath, Burg-Reuland | Northern shoulder from 16 December 1944; St. Vith bombed 25–26 December 1944 and re-entered 23 January 1945 | Medium |
 - Reference works matched to this ID in the media table: Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:136, 9:294, 10:172, 11:530
+- Words per field (citation URLs removed): 1:220, 2:364, 3:152, 4:144, 5:208, 6:238, 7:307, 8:211, 9:1406, 10:172, 11:582
 - Field 1 (full, links removed):
 
 - **Setting.** The Belgian Eifel round St. Vith and the foreland of the *Hohes Venn* (High Fens), a long tableland "topped with lakes and marshes" whose highest point is 694 m (2,276 ft) ([Cole, ch. III]; [MacDonald, ch. II]). No single type name was found; the farmhouse forms carry German names (field 2).
@@ -165,16 +165,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Pasture behind hedges and wire; House hedges; Spruce; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: High Fens climate; This sector in December; Settled sequence; Thaw palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: St. Vith; How much was lost; Villages; Field works; Country-wide
-- Field 8. Proportions: lead-ins: Houses; House hedges, German side; Kit
-- Field 8, last paragraph: - **Kit.** No storey height, eaves height, bay width or street width was found for this type; the 350 cm storey and 400 cm bay cannot be checked against it. Look in the Niessen thesis from p. 85 and the Reuter thesis on regional building materials.
-- Examples: St. Vith (Liège province, Belgium); Krinkelt-Rocherath (Liège province, Belgium); Bütgenbach (Liège province, Belgium); Burg-Reuland (Liège province, Belgium) (3 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Houses; House hedges, German side; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** No storey height or street width was found for this type. Measured eaves of 4.6 m at Kalterherberg fit one 350 cm storey and a knee wall of about 110 cm (4.6 − 3.5), and fronts of 9.3 m are 2.3 bays (9.3 ÷ 4). Look in the Niessen thesis from p. 85 and the Reuter thesis on regional building materials.
+- Examples: St. Vith (Liège province, Belgium); Krinkelt-Rocherath (Liège province, Belgium); Bütgenbach (Liège province, Belgium); Burg-Reuland (Liège province, Belgium); Village centre, Honsfeld, near Heppenbach (Liège province, Belgium); Border crossroads, Losheimergraben, near Manderfeld (Liège province, Belgium); Village street, Wirtzfeld, near Rocherath (Liège province, Belgium); Railway station, Sourbrodt (Liège province, Belgium); Elsenborn camp, Elsenborn (Liège province, Belgium); Büchelturm, St. Vith (Liège province, Belgium) (10 of 10 with a verified photo page)
 - Confidence: Medium. Farmhouse forms, village plans, hedges and the destruction of St. Vith and Krinkelt-Rocherath are well sourced; wall finish and colour are documented only for the southern villages, and no building, hedge or street dimension was found on the Belgian side.
 
 ### ARD-3: Gorge-and-bridge small town of the Ourthe, Amblève and Salm valleys
 - Kind: Small town
 - Chapter table row: | ARD-3 | Gorge-and-bridge small town of the Ourthe, Amblève and Salm valleys | Houffalize, La Roche-en-Ardenne, Hotton, Stavelot, Stoumont, La Gleize, Malmedy; Luxembourg variant: Clervaux, Wiltz, Vianden | Peiper's column, 18–19 December 1944; bombing of the towns, 23 December 1944 to 6 January 1945; Houffalize link-up, 16 January 1945 | Medium |
 - Reference works matched to this ID in the media table: Company of Heroes 2: Ardennes Assault (2014)
-- Words per field (citation URLs removed): 1:225, 2:401, 3:215, 4:166, 5:121, 6:220, 7:451, 8:136, 9:271, 10:179, 11:664
+- Words per field (citation URLs removed): 1:225, 2:401, 3:215, 4:166, 5:121, 6:220, 7:451, 8:263, 9:1455, 10:179, 11:732
 - Field 1 (full, links removed):
 
 - **Setting.** No local type name was found. The Ourthe, in a narrow defile between Ortheuville and La Roche, was "the most severe military obstacle east of the Meuse", and the Amblève and Salm had to be crossed by anyone moving west from St. Vith, Malmedy or Spa ([Cole, ch. III]); La Roche lies "at the bottom of a gorge with access only through deep defiles" ([Cole, ch. XXV, second copy]).
@@ -189,9 +189,9 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Gorges; Round Malmedy; Not found; Luxembourg variant
 - Field 6. Weather, atmosphere and palette: lead-ins: Valley climate; Opening week, two accounts; Clear skies brought the bombers; Thaw palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Malmedy; La Roche; Houffalize; Amblève; Luxembourg variant; How bombed towns look
-- Field 8. Proportions: lead-ins: Recorded; Town size; Kit
-- Field 8, last paragraph: - **Kit.** No storey height, bay width or street width was found. A one-bay, two-level Stavelot house is the type's narrowest unit; whether it matches one 400 cm bay cannot be checked from the sources.
-- Examples: Houffalize (Luxembourg province, Belgium); Stavelot (Liège province, Belgium); Malmedy (Liège province, Belgium); Wiltz (Éislek, Luxembourg) (4 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Recorded; Town size; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** No street width was found. Measured eaves of 7.6 to 8.0 m in two Luxembourg towns fit two 350 cm storeys and a strip of 60 to 100 cm (7.6 − 7.0; 8.0 − 7.0), or three storeys of about 260 cm (7.8 ÷ 3); fronts of 8.4 and 8.9 m are 2.1 to 2.2 bays (8.4 ÷ 4; 8.9 ÷ 4). A one-bay, two-level Stavelot house is the type's narrowest unit; whether it matches one 400 cm bay cannot be checked from the sources.
+- Examples: Houffalize (Luxembourg province, Belgium); Stavelot (Liège province, Belgium); Malmedy (Liège province, Belgium); Wiltz (Éislek, Luxembourg); Lower town and castle, La Roche-en-Ardenne (Luxembourg province, Belgium); Village and its bridges, Trois-Ponts (Liège province, Belgium); Village square, La Gleize (Liège province, Belgium); Castle and lower town, Vianden (Éislek, Luxembourg); Castle of Clervaux on its spur, Clervaux (Éislek, Luxembourg); Pouhon Pierre-le-Grand, Spa (Liège province, Belgium) (10 of 10 with a verified photo page)
 - Confidence: Medium. The wartime state is well documented by several independent pages, with the casualty and damage conflicts noted; Stavelot's surviving fabric gives a sound building model, but street detail, Trois-Ponts and the house forms of La Roche and Houffalize are missing, and the Luxembourg towns are documented for damage, not for buildings.
 
 ## The southern Netherlands and the Arnhem area  (file: 06_netherlands.md)
@@ -200,7 +200,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | NL-1 | Betuwe river-dike and levee village ("the Island") | Elst, Driel, Heteren, Randwijk, Opheusden, Zetten, Dodewaard | Late September 1944 to spring 1945; flooded from 2 December 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:92, 2:212, 3:156, 4:93, 5:163, 6:109, 7:296, 8:86, 9:200, 10:183, 11:681
+- Words per field (citation URLs removed): 1:92, 2:212, 3:156, 4:93, 5:163, 6:109, 7:296, 8:202, 9:1442, 10:183, 11:745
 - Field 1 (full, links removed):
 
 - **Name.** The *Betuwe*, the river-clay land between the Neder Rijn (Lower Rhine) and the Waal, was "the Island" to the Allies ([en.wikipedia: Nijmegen salient]) and *Manneneiland*, "Men's Island", once only men officially remained ([Exciting History]).
@@ -213,16 +213,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Levee and basin; Orchards; Autumn; Flooded winter
 - Field 6. Weather, atmosphere and palette: lead-ins: Record; Palettes
 - Field 7. Wartime state, 1944–45: lead-ins: Elst; Opheusden; Elsewhere; Flood and evacuation; Additions
-- Field 8. Proportions: lead-ins: Measured; Kit
-- Field 8, last paragraph: - **Kit.** No storey, eaves or street-width figure exists for the Betuwe, so the 350 cm storey and 400 cm bay cannot be checked; measured Brabant farm bays run 3.15–5.25 m ([DBNL: Jaarboek Monumentenzorg 1996]).
-- Examples: Elst (Gelderland); Driel (Gelderland); Opheusden (Gelderland); Randwijk (Gelderland) (4 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Measured; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** Measured town houses in Huissen have eaves at 5.8 m, one 350 cm storey and a loft wall of 230 cm, or two storeys of 290 cm (5.8 ÷ 2), lower than 350 cm, and fronts of 7.8 m, two bays; the thatched farm has eaves of only about 2.5 m under 8.5 m of roof (11 − 2.5). No street width was found; measured Brabant farm bays run 3.15–5.25 m ([DBNL: Jaarboek Monumentenzorg 1996]).
+- Examples: Elst (Gelderland); Driel (Gelderland); Opheusden (Gelderland); Randwijk (Gelderland); Hemmen castle, Hemmen, near Zetten (Gelderland); Farm De Steeg, Onze Lieve Vrouwestraat 85, Heteren (Gelderland); Randwijk brickworks, Renkumse Veerweg 3, Heteren (Gelderland); Langestraat, Huissen (Gelderland); Doornenburg castle, Doornenburg (Gelderland); River front, Ochten (Gelderland) (10 of 10 with a verified photo page)
 - Confidence: Medium. Village plans, the T-farm, the landscape, the fighting and the flooded winter each rest on two or more independent sources, mostly municipal surveys, heritage literature and Dutch Wikipedia. Street surfaces, house colours, street furniture and all building dimensions are thin or missing.
 
 ### NL-2: Veluwe-edge villa village (Oosterbeek, Wolfheze, Renkum)
 - Kind: Village
 - Chapter table row: | NL-2 | Veluwe-edge villa village (Oosterbeek, Wolfheze, Renkum) | Oosterbeek, Wolfheze, Heelsum, Renkum, Heveadorp; the Arnhem bridge quarter as an annex | 17–25 September 1944; emptied and looted until April 1945 | Medium (annex Low) |
 - Reference works matched to this ID in the media table: Day of Defeat and Day of Defeat: Source (2003, 2005), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:185, 2:262, 3:167, 4:102, 5:122, 6:120, 7:277, 8:92, 9:225, 10:179, 11:467
+- Words per field (citation URLs removed): 1:185, 2:262, 3:167, 4:102, 5:122, 6:120, 7:277, 8:213, 9:1500, 10:179, 11:507
 - Field 1 (full, links removed):
 
 - **Name and place.** No Dutch name for the type was found. Oosterbeek, about 5 km west of Arnhem, has an old *Benedendorp* (Lower Village) on the Neder Rijn bank and a *Bovendorp* (Upper Village) on the higher ground behind ([en.wikipedia: Oosterbeek]).
@@ -237,16 +237,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Woods and heath; Slope to the river; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: Battle week; Palettes
 - Field 7. Wartime state, 1944–45: lead-ins: Oosterbeek; Neighbours; Emptied and looted; Arnhem bridge quarter annex; Country-wide
-- Field 8. Proportions: lead-ins: Measured; Kit
-- Field 8, last paragraph: - **Kit.** No building, storey or street dimension was found; the common chapter's guess that the 350 cm storey may suit villas of about 1880–1914 is unsourced, so neither the storey nor the 400 cm bay can be checked here.
-- Examples: Oosterbeek (Gelderland); Renkum (Gelderland); Heveadorp (Gelderland); Arnhem bridge quarter (Gelderland) (3 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Measured; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** No street dimension was found. Measured villas and houses in Wolfheze have eaves at 3.9 m, one 350 cm storey on a 40 cm base (3.9 − 3.5), under a 5.2 m roof (9.1 − 3.9), and fronts of 9.1 m, 2.3 bays (9.1 ÷ 4); Hotel Hartenstein's eaves stand exactly three kit storeys up (10.5 ÷ 3.5), Hotel De Wereld's two on a 50 cm base (7.5 − 7.0). So 350 cm fits here, as the common chapter guesses for villas of about 1880–1914.
+- Examples: Oosterbeek (Gelderland); Renkum (Gelderland); Heveadorp (Gelderland); Arnhem bridge quarter (Gelderland); Hotel Hartenstein, Utrechtseweg 232, Oosterbeek (Gelderland); Oude Kerk, Benedendorpsweg, Oosterbeek (Gelderland); Doorwerth castle, Doorwerth (Gelderland); Hotel De Wereld, 5 Mei Plein, Wageningen (Gelderland); Cunera church and town centre, Rhenen (Utrecht); Railway station, Wolfheze (Gelderland) (10 of 10 with a verified photo page)
 - Confidence: Medium. Buildings rest on the state heritage survey and the battle, tram and evacuation on the official history and Dutch Wikipedia; streets, street furniture, tree species, colours and damage counts are missing. The Arnhem bridge quarter annex is Low and should not be built from these notes alone.
 
 ### NL-3: Brabant sand village on Hell's Highway and the Peel edge
 - Kind: Village
 - Chapter table row: | NL-3 | Brabant sand village on Hell's Highway and the Peel edge | Son, Sint-Oedenrode, Veghel, Schijndel, Eerde, Overloon, Venray | 17 September to 18 October 1944; Venray an empty front-line town all winter | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Company of Heroes and Opposing Fronts (2006–2007)
-- Words per field (citation URLs removed): 1:167, 2:271, 3:219, 4:126, 5:151, 6:129, 7:298, 8:90, 9:198, 10:186, 11:715
+- Words per field (citation URLs removed): 1:167, 2:271, 3:219, 4:126, 5:151, 6:129, 7:298, 8:206, 9:1528, 10:186, 11:763
 - Field 1 (full, links removed):
 
 - **Name and region.** No local name was found. This is the brick village of the Brabant sandy soils along "Hell's Highway", a corridor road 24 km (15 miles) long and pressed from east and west ([Siegfried Line Campaign, ch. VIII]), and of the Peel edge further east ([en.wikipedia: Overloon]).
@@ -261,9 +261,9 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Flat corridor; Poplars; Peel edge; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: Corridor; Peel edge; Palettes
 - Field 7. Wartime state, 1944–45: lead-ins: Son; Veghel; Along the road; Overloon; Venray; Additions
-- Field 8. Proportions: lead-ins: Measured; Kit
-- Field 8, last paragraph: - **Kit.** The 400 cm kit bay falls inside the Brabant bay range; no storey, eaves or street-width figure was found, so the 350 cm storey cannot be checked.
-- Examples: Sint-Oedenrode (Noord-Brabant); Son (Noord-Brabant); Overloon (Noord-Brabant); Venray (Limburg) (4 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Measured; Measured from the air; Kit
+- Field 8, last paragraph: - **Kit.** The 400 cm kit bay falls inside the Brabant bay range; measured eaves of 5.8 and 6.2 m in Veghel and Boxtel are two storeys of about 300 cm (5.8 ÷ 2; 6.2 ÷ 2), or one 350 cm storey and a high loft wall, so add a 300 cm storey, lower than 350 cm, for the main streets. No street width was found.
+- Examples: Sint-Oedenrode (Noord-Brabant); Son (Noord-Brabant); Overloon (Noord-Brabant); Venray (Limburg); Old town hall and market square, Oirschot (Noord-Brabant); Sint-Antoniusmolen, Zandvliet 11, Eerde (Noord-Brabant); Henkenshage castle, Laan van Henkenshage 1, Sint-Oedenrode (Noord-Brabant); Peat works and staff houses, Griendtsveen, near Liessel (Limburg); Hoofdstraat, Veghel (Noord-Brabant); Rechterstraat, Boxtel (Noord-Brabant) (10 of 10 with a verified photo page)
 - Confidence: Medium. The long-gable farm, the corridor's terrain, weather and fighting, the tram closures and the fate of Overloon and Venray rest on two or more independent sources; village streets, house and shop fronts, colours and the damage at Son, Best and Nuenen are thin or missing.
 
 ## Alsace-Lorraine  (file: 07_alsace_lorraine.md)
@@ -272,7 +272,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ALS-1 | Lorraine street-village with usoirs | Prévocourt, Gravelotte, Distroff; Dabo as the forest-valley variant | September to November 1944 (Lorraine campaign, Saverne Gap) | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:159, 5:93, 6:134, 7:161, 8:155, 9:171, 10:166, 11:392
+- Words per field (citation URLs removed): 1:133, 2:264, 3:104, 4:168, 5:93, 6:134, 7:161, 8:269, 9:1599, 10:166, 11:421
 - Field 1 (full, links removed):
 
 - **Names.** A *village-rue* (street-village), fronted by the *usoir*, the open public strip between façades and roadway ([Wikipedia: Usoir]).
@@ -288,16 +288,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Behind the houses; Open country; Forest valley; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: Wet from the start; November, two figures; September palette; November palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Gravelotte; Maizières-lès-Metz; North of Metz; Older layers; Forest valley; Not found; Country-wide
-- Field 8. Proportions: lead-ins: Bay; Plot; Usoir; Roof, two figures; Height; Not found; Against the kit
-- Field 8, last paragraph: - **Against the kit.** At about 2.5 m a storey the 350 cm kit storey is about 1 m too tall, while a 4–5 m bay is about one 400 cm kit bay.
-- Examples: Prévocourt (Moselle); Distroff (Moselle); Dabo (Moselle) (1 of 3 with a verified photo page)
+- Field 8. Proportions: lead-ins: Bay; Plot; Usoir; Roof, two figures; Height; Not found; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** At about 2.5 m a storey the 350 cm kit storey is about 1 m too tall for a farm like the one at Hambach; small-town houses are taller, with gutters at 9.4 m over three storeys in Dieuze, 313 cm each (9.4 ÷ 3), so add a 250 cm and a 310 cm storey, while a 4–5 m bay is about one 400 cm kit bay.
+- Examples: Prévocourt (Moselle); Distroff (Moselle); Dabo (Moselle); Grande Rue, Deneuvre, near Baccarat (Meurthe-et-Moselle); Hôtel de la Monnaie, Vic-sur-Seille (Moselle); Place d'Armes, Phalsbourg (Moselle); Synagogue, Delme, near Château-Salins (Moselle); Rue du Prel and the salt works, Dieuze (Moselle); Porte de France and barracks, Marsal, near Vic-sur-Seille (Moselle); Rue des Tanneurs, Sierck-les-Bains (Moselle) (10 of 10 with a verified photo page)
 - Confidence: Medium. House form, roof, usoir and plot sizes are solid, with several heritage sources agreeing; the 1940s street surface, lamps and poles, church and town hall, eaves heights and damage figures for named villages are thin.
 
 ### ALS-2: Alsace wine village of the Vosges foothills
 - Kind: Village
 - Chapter table row: | ALS-2 | Alsace wine village of the Vosges foothills | Riquewihr (intact), Kaysersberg, Ammerschwihr, Bennwihr, Mittelwihr, Sigolsheim | December 1944 to February 1945 (Colmar Pocket) | Medium |
 - Reference works matched to this ID in the media table: Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:187, 5:74, 6:122, 7:221, 8:103, 9:191, 10:179, 11:278
+- Words per field (citation URLs removed): 1:114, 2:285, 3:94, 4:189, 5:74, 6:122, 7:221, 8:226, 9:1791, 10:179, 11:306
 - Field 1 (full, links removed):
 
 - **Names.** A *village viticole* (wine village) of the Vosges foothills, on the Alsace wine road in the Haut-Rhin ([Wikipedia: Mittelwihr]).
@@ -311,16 +311,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Vines to the walls; Passable to tanks; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: Siberian winter; Thaw; Not found; Winter palette; Thaw palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Bennwihr; Mittelwihr and Sigolsheim; Ammerschwihr; Damaged, not destroyed; Annexation flags; Afterwards; Country-wide
-- Field 8. Proportions: lead-ins: Town; Roof; Walls; Not found; Against the kit
-- Field 8, last paragraph: - **Against the kit.** No Alsatian storey height was found, so the 350 cm storey cannot be checked; the 50 cm stone wall is 10 cm thicker than the kit's 40 cm.
-- Examples: Riquewihr (Haut-Rhin); Ammerschwihr (Haut-Rhin); Bennwihr (Haut-Rhin) (3 of 3 with a verified photo page)
+- Field 8. Proportions: lead-ins: Town; Roof; Walls; Not found; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** Measured gutters stand at 9.3 to 9.7 m in three wine towns, and three-storey houses reach 9.9 m in Ribeauvillé and 10.2 m in Kaysersberg, 330 and 340 cm a storey (9.9 ÷ 3; 10.2 ÷ 3), so the 350 cm storey fits the town houses; fronts of 8.1 to 8.7 m are 2.0 to 2.2 bays (8.1 ÷ 4; 8.7 ÷ 4); the 50 cm stone wall is 10 cm thicker than the kit's 40 cm.
+- Examples: Riquewihr (Haut-Rhin); Ammerschwihr (Haut-Rhin); Bennwihr (Haut-Rhin); Rue du Général-de-Gaulle, Kaysersberg (Haut-Rhin); Church of Saints-Pierre-et-Paul, Sigolsheim (Haut-Rhin); Town hall and walls, Kientzheim, near Kaysersberg (Haut-Rhin); Porte de France, Turckheim (Haut-Rhin); Town hall, Niedermorschwihr, near Turckheim (Haut-Rhin); Maison des ménétriers and Grand-Rue, Ribeauvillé (Haut-Rhin); Halle aux blés, Rouffach (Haut-Rhin) (10 of 10 with a verified photo page)
 - Confidence: Medium. The walled-town elements, the dated house fabric and the destruction record are solid; streets, paving, lamps, colours actually in use in the 1940s, vine training and the December weather are thin.
 
 ### ALS-3: Alsace plain and Outre-Forêt half-timbered courtyard-farm village, with Haguenau
 - Kind: Village and small town
 - Chapter table row: | ALS-3 | Alsace plain and Outre-Forêt half-timbered courtyard-farm village, with Haguenau | Hatten, Rittershoffen, Drusenheim, Jebsheim, Hunspach (intact); Haguenau; Wingen-sur-Moder as the forest-valley variant | January to March 1945 (Nordwind, the Moder front, the Colmar plain) | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Day of Defeat and Day of Defeat: Source (2003, 2005) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:133, 9:225, 10:177, 11:341
+- Words per field (citation URLs removed): 1:233, 2:266, 3:137, 4:169, 5:97, 6:139, 7:270, 8:233, 9:1535, 10:177, 11:361
 - Field 1 (full, links removed):
 
 - **Names and where.** The *maison cour* (courtyard house) farm ([PNR maison cour]) of the Lower Alsace plain round Haguenau, the Outre-Forêt north of its forest ([Wikipedia: Outre-Forêt]), the Rhine-side *ried* (reed country) ([Wikipedia: Bischwiller]) and the Colmar plain.
@@ -336,9 +336,9 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Flat and open; Crops; Hops; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: January 1945; February and March; Winter palette; March palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Haguenau; Damage, two end dates; Hatten, two figures; Other villages; Annexation flags; Country-wide
-- Field 8. Proportions: lead-ins: The Moder in Haguenau; Roofs; Fences, two figures; Village size; Not found; Against the kit
-- Field 8, last paragraph: - **Against the kit.** No storey height was found; the swollen Moder is three to four 400 cm kit bays wide.
-- Examples: Haguenau (Bas-Rhin); Hatten (Bas-Rhin); Rittershoffen (Bas-Rhin); Hunspach (Bas-Rhin) (3 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: The Moder in Haguenau; Roofs; Fences, two figures; Village size; Not found; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** Measured gutters of 6.3 and 6.7 m are about two storeys of 315 to 335 cm, stone base included (6.3 ÷ 2; 6.7 ÷ 2), so use a 300 cm storey, lower than 350 cm, on a base strip, and a gable of 7.6 m is 1.9 bays (7.6 ÷ 4); the swollen Moder is three to four 400 cm kit bays wide.
+- Examples: Haguenau (Bas-Rhin); Hatten (Bas-Rhin); Rittershoffen (Bas-Rhin); Hunspach (Bas-Rhin); Rue des Églises, Seebach, near Wissembourg (Bas-Rhin); Town hall, Hoffen, near Betschdorf (Bas-Rhin); Maison rurale de l'Outre-Forêt, Kutzenhausen, near Soultz-sous-Forêts (Bas-Rhin); Wingerter-Ruhlmann pottery, Betschdorf (Bas-Rhin); Rue Nationale and the Lauter quarter, Wissembourg (Bas-Rhin); Village centre, Drusenheim (Bas-Rhin) (10 of 10 with a verified photo page)
 - Confidence: Medium. Haguenau's building layers and the sequence and scale of the fighting are solid, and the farm form is well described; the damage totals rest on one source each, Hatten's two figures conflict, and street surfaces, lamps, colours in use in the 1940s and any measured farm dimension are missing.
 
 ## The Rhineland  (file: 08_rhineland.md)
@@ -347,7 +347,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | RHL-1 | North Eifel ridge-top street village (Hürtgen type), with the Monschau hedge country as a variant | Vossenack, Schmidt, Kommerscheidt, Hürtgen, Großhau, Kesternich; Höfen and Kalterherberg for the hedge variant | September 1944 to February 1945; the villages mainly in November and December 1944 | Medium |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:112, 2:225, 3:138, 4:171, 5:123, 6:97, 7:208, 8:186, 9:220, 10:170, 11:320
+- Words per field (citation URLs removed): 1:112, 2:228, 3:138, 4:172, 5:123, 6:97, 7:208, 8:314, 9:1434, 10:170, 11:355
 - Field 1 (full, links removed):
 
 - **Terms.** Vossenack is a *Straßendorf* (street village: houses strung along one road) ([KuLaDig: Vossenack church]); the farm is the *Winkelhof* (L-shaped farmstead), "typical of the North Eifel" ([Simmerath list]).
@@ -361,16 +361,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Ridge and gorge; Forest; Hedge country; Winter
 - Field 6. Weather, atmosphere and palette: lead-ins: November 1944; December 1944; Palette; Autumn palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Destruction; Forest; Westwall; Post-war; Country-wide
-- Field 8. Proportions: lead-ins: Houses; Hedges, ruling; Westwall; Against the kit
-- Field 8, last paragraph: - **Against the kit.** No Eifel storey or bay was measured; the common chapter's inference from Franconian rooms 2.10 to 2.30 m high ([Hessenpark]) makes the 350 cm kit storey about 1 m too tall, unconfirmed for the Eifel.
-- Examples: Vossenack (North Rhine-Westphalia); Eicherscheid (North Rhine-Westphalia); Höfen (North Rhine-Westphalia) (2 of 3 with a verified photo page)
+- Field 8. Proportions: lead-ins: Houses; Hedges, ruling; Westwall; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** Measured eaves of 4.5 and 4.6 m are one 350 cm storey and a knee wall of about 100 cm (4.5 − 3.5), or two low storeys of 230 cm (4.6 ÷ 2), and fronts of 8.9 and 9.3 m are 2.2 to 2.3 bays (8.9 ÷ 4; 9.3 ÷ 4). The common chapter's inference from Franconian rooms 2.10 to 2.30 m high ([Hessenpark]) makes the 350 cm kit storey about 1 m too tall, unconfirmed for the Eifel.
+- Examples: Vossenack (North Rhine-Westphalia); Eicherscheid (North Rhine-Westphalia); Höfen (North Rhine-Westphalia); Village street, Hürtgen, near Nideggen (North Rhine-Westphalia); Kremer-Hof and Junkerhaus, Simonskall, near Simmerath (North Rhine-Westphalia); Rotes Haus and Rur front, Monschau (North Rhine-Westphalia); Village street, Kalterherberg (North Rhine-Westphalia); Old village core, Kesternich (North Rhine-Westphalia); Corner of Hövel and Steinbüchelstraße, Rurberg (North Rhine-Westphalia); Eifel farm group, Freilichtmuseum Kommern (North Rhine-Westphalia) (10 of 10 with a verified photo page)
 - Confidence: Medium. Terrain, forest, weather, destruction and the Westwall are solid, and the house form rests on official monument lists; street surfaces, 1944 roof coverings of the named villages and all measured house dimensions are thin.
 
 ### RHL-2: Brick farming village and small town of the Roer plain and Lower Rhine
 - Kind: Village and small town
 - Chapter table row: | RHL-2 | Brick farming village and small town of the Roer plain and Lower Rhine | Gereonsweiler, Ederen, Puffendorf, Setterich, Linnich, Jülich, Düren; Kleve, Goch, Kalkar | October 1944 to March 1945 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:133, 2:233, 3:153, 4:152, 5:93, 6:120, 7:290, 8:140, 9:260, 10:170, 11:325
+- Words per field (citation URLs removed): 1:133, 2:233, 3:153, 4:152, 5:93, 6:120, 7:290, 8:254, 9:1571, 10:170, 11:361
 - Field 1 (full, links removed):
 
 - **Terms.** The *Jülicher Börde* (the fertile loess plain round Jülich) is a land of *Straßendörfer* (street villages) and single farms ([KuLaDig: Jülicher Börde]); the big farm is the *Vierkanthof* (four-sided courtyard farm).
@@ -384,16 +384,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Roer plain; Lower Rhine; Other seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: November 1944; February 1945; Palette; Autumn palette:; Winter palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Düren; Towns, per cent destroyed; Cellars and rubble; Village strongpoints; After the fighting; Country-wide
-- Field 8. Proportions: lead-ins: Farm houses; Hall house and town house; Anti-tank ditch; Against the kit
-- Field 8, last paragraph: - **Against the kit.** The 2.5 m hall-house bay is well under the 400 cm kit bay, and a 7 to 9 m town house is about two kit bays wide; no storey height was measured for this type.
-- Examples: Gereonsweiler and Linnich (North Rhine-Westphalia); Jülich (North Rhine-Westphalia); Goch (North Rhine-Westphalia); Kalkar (North Rhine-Westphalia) (3 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Farm houses; Hall house and town house; Anti-tank ditch; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** The 2.5 m hall-house bay is well under the 400 cm kit bay, and a 7 to 9 m town house is about two kit bays wide. Measured eaves of 7.1 m in Kalkar fit two storeys of about 355 cm (7.1 ÷ 2), so the 350 cm storey fits; fronts there are 7.7 m, inside the 7 to 9 m given above.
+- Examples: Gereonsweiler and Linnich (North Rhine-Westphalia); Jülich (North Rhine-Westphalia); Goch (North Rhine-Westphalia); Kalkar (North Rhine-Westphalia); Altes Rathaus, Erkelenz (North Rhine-Westphalia); Main street and Klever Tor, Xanten (North Rhine-Westphalia); Teutonic Knights' commandery, Siersdorf (North Rhine-Westphalia); Griether Markt, Grieth (North Rhine-Westphalia); Town centre, Geilenkirchen (North Rhine-Westphalia); Village centre, Weeze (North Rhine-Westphalia) (10 of 10 with a verified photo page)
 - Confidence: Medium. The street farm, yard paving and town destruction are solid (dozens of consistent monument-list rows; percentages from German Wikipedia town articles that should be checked against city archives); street surfaces, the dung heap, roof coverings and all heights are not documented.
 
 ### RHL-3: Middle Rhine and Ahr river town (Remagen, Erpel, Ahrweiler)
 - Kind: Small town
 - Chapter table row: | RHL-3 | Middle Rhine and Ahr river town (Remagen, Erpel, Ahrweiler) | Remagen, Erpel, Linz, Unkel, Ahrweiler | Air attacks from October 1944; ground fighting 7–24 March 1945 | Medium (low for damage) |
 - Reference works matched to this ID in the media table: Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:136, 2:241, 3:123, 4:157, 5:119, 6:110, 7:333, 8:149, 9:220, 10:173, 11:420
+- Words per field (citation URLs removed): 1:136, 2:241, 3:123, 4:157, 5:119, 6:110, 7:333, 8:307, 9:1775, 10:173, 11:464
 - Field 1 (full, links removed):
 
 - **Region.** The *Unteres Mittelrheintal* (lower Middle Rhine valley), a strip 1 to 3 km wide taking in Remagen, Sinzig, Erpel, Linz and Unkel; in its northern part the towns stand directly on the river ([KuLaDig: Unteres Mittelrheintal]); Ahrweiler is the walled town of the Ahr ([Ahrweiler]).
@@ -407,16 +407,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Gorge; Vineyards; Other cover; River; Seasons
 - Field 6. Weather, atmosphere and palette: lead-ins: January 1945; March 1945; Palette; Winter palette:; Early-spring palette:
 - Field 7. Wartime state, 1944–45: lead-ins: No town-wide figure; Bombs; 7 March 1945; Shelling and the V-2; Other towns; Barriers and bedsheets; Country-wide
-- Field 8. Proportions: lead-ins: Houses; Details; Bridge and tunnel; Against the kit
-- Field 8, last paragraph: - **Against the kit.** No storey height or bay width was measured here; the common chapter's estimate puts houses built before about 1880 roughly 1 m per storey under the 350 cm kit storey.
-- Examples: Remagen (Rhineland-Palatinate); Erpel (Rhineland-Palatinate); Linz am Rhein (Rhineland-Palatinate); Ahrweiler (Rhineland-Palatinate) (4 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Houses; Details; Bridge and tunnel; Measured from the air; Against the kit
+- Field 8, last paragraph: - **Against the kit.** Measured eaves of 6.8 m in Unkel and 7.1 m in Rhens fit two storeys of 340 to 355 cm (6.8 ÷ 2; 7.1 ÷ 2), and 9.6 m in Bacharach three of 320 cm (9.6 ÷ 3), so the 350 cm storey fits; fronts of 7.6 to 8.1 m are about two bays (7.6 ÷ 4; 8.1 ÷ 4). The common chapter's lower estimate for houses from before about 1880, 2.35 to 2.60 m, does not show in these averages.
+- Examples: Remagen (Rhineland-Palatinate); Erpel (Rhineland-Palatinate); Linz am Rhein (Rhineland-Palatinate); Ahrweiler (Rhineland-Palatinate); Alter Krahnen, Andernach (Rhineland-Palatinate); Altes Haus, Oberstraße, Bacharach (Rhineland-Palatinate); Railway station, Rolandseck (Rhineland-Palatinate); Old town and Rhine promenade, Unkel (Rhineland-Palatinate); Market place and Rhine gate, Rhens (Rhineland-Palatinate); Rheinallee, Boppard (Rhineland-Palatinate) (10 of 10 with a verified photo page)
 - Confidence: Medium. Building fabric and town layout are solid (five official monument lists that agree with each other), as are the bridge events of March 1945; street paving and widths are not documented and no town-wide damage figure exists, so draw damage light and local, around the bridge and the Apollinarisberg.
 
 ### RHL-CH: Rhineland moated country house (Rimburg, Merode, Moyland)
 - Kind: Country house
 - Chapter table row: | RHL-CH | Rhineland moated country house (Rimburg, Merode, Moyland) | Rimburg, Merode, Moyland, Trips, Leerodt | October 1944 to February 1945 | Medium |
 - Reference works matched to this ID in the media table: none
-- Words per field (citation URLs removed): 1:155, 2:282, 3:169, 4:136, 5:119, 6:104, 7:274, 8:106, 9:249, 10:169, 11:390
+- Words per field (citation URLs removed): 1:155, 2:282, 3:169, 4:136, 5:119, 6:104, 7:274, 8:106, 9:1179, 10:169, 11:434
 - Field 1 (full, links removed):
 
 - **Terms.** The *Wasserburg* or *Wasserschloss* (moated castle or house): a *Hauptburg* (main house) on its own island beside a *Vorburg* (outer court, usually the farm court), ringed by the *Gräfte* (moat) ([KuLaDig: Schloss Rimburg]; [Schloss Trips]).
@@ -432,7 +432,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 7. Wartime state, 1944–45: lead-ins: Rimburg; Merode; Moyland; Others; Pattern; Country-wide
 - Field 8. Proportions: lead-ins: Moyland; Trips; Haus Gronau; Not found; Against the kit
 - Field 8, last paragraph: - **Against the kit.** No storey height or bay width was measured for these houses, so the sources do not allow a kit comparison.
-- Examples: Schloss Rimburg (North Rhine-Westphalia); Schloss Merode (North Rhine-Westphalia); Schloss Moyland (North Rhine-Westphalia); Schloss Trips (North Rhine-Westphalia) (1 of 4 with a verified photo page)
+- Examples: Schloss Rimburg (North Rhine-Westphalia); Schloss Merode (North Rhine-Westphalia); Schloss Moyland (North Rhine-Westphalia); Schloss Trips (North Rhine-Westphalia); Schloss Leerodt, Geilenkirchen (North Rhine-Westphalia); Haus Hertefeld, Weeze (North Rhine-Westphalia); Schloss Kellenberg, Barmen, near Jülich (North Rhine-Westphalia); Schloss Hambach, Niederzier (North Rhine-Westphalia); Schloss Wissen, Weeze (North Rhine-Westphalia); Schloss Paffendorf, Bergheim, near Bedburg (North Rhine-Westphalia) (10 of 10 with a verified photo page)
 - Confidence: Medium. Layout, materials, storeys and the 1944–45 fate of Moyland, Trips, Rimburg and Merode are well recorded; drives, gates, moat widths, gardens and the detail of the autumn 1944 damage at Rimburg and Merode are not documented.
 
 ## Bavaria  (file: 09_bavaria.md)
@@ -441,7 +441,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Small town and village
 - Chapter table row: | BAV-1 | Franconian walled small town and barn-ringed village | Rothenburg ob der Tauber, Dinkelsbühl, Ochsenfurt, Leutershausen, Seinsheim | 28 March to 20 April 1945: air raids, shelling and burned barns along the Seventh Army's axis | Medium |
 - Reference works matched to this ID in the media table: Medal of Honor: Allied Assault and Spearhead (2002) (fan claim or by name only)
-- Words per field (citation URLs removed): 1:114, 2:298, 3:147, 4:216, 5:79, 6:104, 7:353, 8:190, 9:302, 10:178, 11:500
+- Words per field (citation URLs removed): 1:114, 2:298, 3:147, 4:216, 5:79, 6:104, 7:353, 8:348, 9:1716, 10:178, 11:536
 - Field 1 (full, links removed):
 
 - **Local terms.** *Fachwerk* is half-timber; a *Scheunenviertel* (barn quarter) is a group of barns on a town's edge ([Freilandmuseum: Stein]; [inFranken.de]).
@@ -455,16 +455,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Mid-April 1945; Around the farm; Valleys; Not found
 - Field 6. Weather, atmosphere and palette: lead-ins: Spring, then cold rain; Mid-April palette:; Late-April palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Cities; Rothenburg, 31 March 1945; Burned towns; Burned barns; Gate barriers; White flags; The notes' reading
-- Field 8. Proportions: lead-ins: Plots and squares; Farms; Room heights and roofs; Kit comparison
-- Field 8, last paragraph: - **Kit comparison.** On the common chapter's reading these heights give about 2.35 to 2.60 m floor to floor, so the 350 cm kit storey is about 1 m too tall for a village house, while a 10 to 15 m town plot holds two and a half to nearly four 400 cm bays.
-- Examples: Rothenburg ob der Tauber (Bavaria); Dinkelsbühl (Bavaria); Ochsenfurt (Bavaria); Leutershausen (Bavaria) (3 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Plots and squares; Farms; Room heights and roofs; Measured from the air; Kit comparison
+- Field 8, last paragraph: - **Kit comparison.** On the common chapter's reading these heights give about 2.35 to 2.60 m floor to floor, so the 350 cm kit storey is about 1 m too tall for a village house. Towns vary: two-storey houses in little Prichsenstadt have eaves at 6.2 m, 310 cm each (6.2 ÷ 2), and three-storey houses round Nördlingen's market reach 10.1 m, 337 cm each (10.1 ÷ 3), so use a 300 cm storey in small towns and 350 cm in larger ones, while a 10 to 15 m town plot holds two and a half to nearly four 400 cm bays.
+- Examples: Rothenburg ob der Tauber (Bavaria); Dinkelsbühl (Bavaria); Ochsenfurt (Bavaria); Leutershausen (Bavaria); Luitpoldstraße and Karlsplatz, Prichsenstadt (Bavaria); Rödelseer Tor, Iphofen (Bavaria); Town hall and Maintor, Marktbreit (Bavaria); Market place and town hall, Nördlingen (Bavaria); Lange Straße, Crailsheim (Baden-Württemberg); Town wall and market place, Merkendorf (Bavaria) (10 of 10 with a verified photo page)
 - Confidence: Medium. Town plans, house forms, street furniture and the 1945 damage record are solid, resting on official monument lists, detailed raid articles and local histories. Street surfaces outside a few walled towns, roof colour, landscape and weather are thin.
 
 ### BAV-2: Upper Bavarian Alpine-foothill farm village and resort, with the Berchtesgaden pair-farm variant
 - Kind: Village
 - Chapter table row: | BAV-2 | Upper Bavarian Alpine-foothill farm village and resort, with the Berchtesgaden pair-farm variant | Lenggries, Bad Tölz, Garmisch-Partenkirchen, Mittenwald, Berchtesgaden | 29 April to 4 May 1945: mostly handed over intact; fighting at Bad Tölz | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001)
-- Words per field (citation URLs removed): 1:129, 2:354, 3:166, 4:223, 5:106, 6:160, 7:322, 8:219, 9:267, 10:178, 11:400
+- Words per field (citation URLs removed): 1:129, 2:354, 3:166, 4:223, 5:106, 6:160, 7:322, 8:328, 9:1416, 10:178, 11:428
 - Field 1 (full, links removed):
 
 - **Local terms.** The *Einfirsthof* (single-ridge farm) puts house, byre and barn under one ridge; the monument list describes a *Flachsatteldachbau* (low-pitched saddle-roof house) with a *Blockbau* (log-built) upper storey and a wrap-round *Laube* (balcony) ([Lenggries monument list]).
@@ -478,16 +478,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: Forest; Meadows and pasture; Early May 1945; Not found
 - Field 6. Weather, atmosphere and palette: lead-ins: Late April; Late snow, 1–3 May; Prompt setting; Late-April palette:; Late-snow palette:
 - Field 7. Wartime state, 1944–45: lead-ins: Handed over intact; Fighting at Bad Tölz; Mass surrender; Barriers and flags; Vehicles and people; The notes' reading
-- Field 8. Proportions: lead-ins: Big single-ridge farm; Logs; Market street; Kit comparison
-- Field 8, last paragraph: - **Kit comparison.** With floors added, 2.70 to 3.20 m rooms come close to the 350 cm kit storey, but the 60 cm wall is thicker than the kit's 40 cm, and six or seven windows on a 15 m gable sit about 2.1 to 2.5 m apart, under two per 400 cm bay (reading of the figures).
-- Examples: Lenggries (Bavaria); Bad Tölz (Bavaria); Garmisch-Partenkirchen (Bavaria); Berchtesgaden (Bavaria) (1 of 4 with a verified photo page)
+- Field 8. Proportions: lead-ins: Big single-ridge farm; Logs; Market street; Measured from the air; Kit comparison
+- Field 8, last paragraph: - **Kit comparison.** With floors added, 2.70 to 3.20 m rooms come close to the 350 cm kit storey; ordinary houses in Wallgau are lower, with eaves at 6.1 m, about 305 cm a storey for two (6.1 ÷ 2), and 10.0 m or 2.5 bays wide (10.0 ÷ 4), under a roof of 24 degrees, as in the thesis. But the 60 cm wall is thicker than the kit's 40 cm, and six or seven windows on a 15 m gable sit about 2.1 to 2.5 m apart, under two per 400 cm bay (reading of the figures).
+- Examples: Lenggries (Bavaria); Bad Tölz (Bavaria); Garmisch-Partenkirchen (Bavaria); Berchtesgaden (Bavaria); Obermarkt, Murnau am Staffelsee (Bavaria); Main railway station, Berchtesgaden (Bavaria); Farms of the Jachenau valley, near Kochel (Bavaria); Mills and farmyards, Freilichtmuseum Glentleiten (Bavaria); Gasthof zur Post and Hotel Post, Dorfplatz, Wallgau (Bavaria); Town hall, Schliersee (Bavaria) (10 of 10 with a verified photo page)
 - Confidence: Medium. Buildings and the early-May snow are solid, from monument-office texts and two independent accounts of snow at Bad Tölz. Street paving, older farmhouse dimensions and 1945 photographs are missing; the large-farm figures rest on one thesis read through a summarising tool.
 
 ### BAV-3: Old Bavarian–Swabian river-terrace market town (Landsberg am Lech)
 - Kind: Small town
 - Chapter table row: | BAV-3 | Old Bavarian–Swabian river-terrace market town (Landsberg am Lech) | Landsberg am Lech; Burghausen for the Inn–Salzach variant | 27–28 April 1945: bridges blown, a few hours of tank and machine-gun fire | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001)
-- Words per field (citation URLs removed): 1:139, 2:340, 3:155, 4:192, 5:72, 6:123, 7:475, 8:113, 9:155, 10:180, 11:281
+- Words per field (citation URLs removed): 1:139, 2:340, 3:155, 4:192, 5:72, 6:123, 7:475, 8:256, 9:1435, 10:180, 11:305
 - Field 1 (full, links removed):
 
 - **Local terms.** The monument list sorts houses into the *Giebelbau* (gable-front house) and *Traufseitbau* (eaves-front house), with *Stufengiebel* (stepped gables), *Schweifgiebel* (curved gables) and *Ohrwaschlgauben* (small "ear" dormers) ([Landsberg monument list]).
@@ -501,16 +501,16 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 5. Landscape and vegetation by season: lead-ins: River; Country north of Munich; Not found
 - Field 6. Weather, atmosphere and palette: lead-ins: Late April 1945; Prompt setting; Rain-and-fog palette (27–28 April):; Clear-spring palette (29 April):
 - Field 7. Wartime state, 1944–45: lead-ins: Bridges and fighting; Spared; Signs; Prisoners in the streets; Kaufering camps; Roads around
-- Field 8. Proportions: lead-ins: Houses; Landmarks; Kit comparison
-- Field 8, last paragraph: - **Kit comparison.** No metric storey height, front width or street width was found for Landsberg, so the 350 cm storey and 400 cm bay cannot be checked; the only Bavarian figure is the 1881 rule of 2.40 m clear in new living rooms ([de.wikisource]).
-- Examples: Landsberg am Lech (Bavaria); Burghausen (Bavaria) (1 of 2 with a verified photo page)
+- Field 8. Proportions: lead-ins: Houses; Landmarks; Measured from the air; Kit comparison
+- Field 8, last paragraph: - **Kit comparison.** No metric storey height, front width or street width was found for Landsberg. In two towns of the same kind, measured eaves are 7.4 m (Mindelheim) and 8.1 m (Neuötting). Mindelheim houses mapped with two storeys reach 6.2 m, 310 cm each (6.2 ÷ 2), those with three 8.8 m, 293 cm (8.8 ÷ 3), so add a 300 cm storey and keep 350 cm for the tall market fronts; fronts of 8.1 and 8.5 m are two bays (8.1 ÷ 4; 8.5 ÷ 4). The only Bavarian rule is the 1881 rule of 2.40 m clear in new living rooms ([de.wikisource]).
+- Examples: Landsberg am Lech (Bavaria); Burghausen (Bavaria); Brucktor, Wasserburg am Inn (Bavaria); Ludwigstraße, Neuötting (Bavaria); Stadtplatz, Tittmoning (Bavaria); Reichsstraße and Pflegstraße, Donauwörth (Bavaria); Maximilianstraße, Mindelheim (Bavaria); Ballenhaus, Schongau (Bavaria); Old town and Salzach bridge, Laufen (Bavaria); Town hall square, Friedberg, near Augsburg (Bavaria) (10 of 10 with a verified photo page)
 - Confidence: Medium. Landsberg's buildings and its 27–28 April 1945 history are solid, resting on the official monument list and a city-archive publication. Street paving, render colours and measured sizes are missing, and the Inn–Salzach variant rests on a single town page.
 
 ### BAV-CH: Bavarian country house: the Obersalzberg Landhaus compound and three wider variants
 - Kind: Country house
 - Chapter table row: | BAV-CH | Bavarian country house: the Obersalzberg Landhaus compound and three wider variants | Obersalzberg; villas at Garmisch and Tegernsee; Schloss Hirschberg; Gut Kaltenbrunn; Schloss Wässerndorf | Obersalzberg bombed 25 April and burned 4 May 1945; Wässerndorf burned 5 April 1945 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), The Boy in the Striped Pyjamas (2008), Call of Duty, United Offensive, Call of Duty 2 (2003–2005)
-- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:274, 10:176, 11:377
+- Words per field (citation URLs removed): 1:288, 2:512, 3:203, 4:137, 5:84, 6:149, 7:441, 8:161, 9:1293, 10:176, 11:397
 - Field 1 (full, links removed):
 
 - **Local terms.** A *Landhaus* (country house) is a detached rural-style house in a garden for a well-off family with servants ([Landhaus])); the *Heimatschutz* (homeland-protection) manner used local materials, wood in the Alps, and in simplified form was the regime's preferred style for housing ([Heimatschutzarchitektur]). A *Gutshof* is an estate farm.
@@ -527,6 +527,6 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Field 7. Wartime state, 1944–45: lead-ins: Raid of 25 April 1945; Damage; Burning and occupation; Other houses; Burned estate; The notes' reading
 - Field 8. Proportions: lead-ins: Variant i; Variant ii; Variant iii; Obersalzberg; Kit comparison
 - Field 8, last paragraph: - **Kit comparison.** No storey height, bay width or wall thickness was found for any of these houses, so the kit's 350 cm storey and 400 cm bay can be set only against the storey and bay counts above.
-- Examples: Obersalzberg, Berchtesgaden (Bavaria); Garmisch-Partenkirchen villa streets (Bavaria); Schloss Hirschberg am Haarsee (Bavaria); Schloss Wässerndorf (Bavaria) (1 of 4 with a verified photo page)
+- Examples: Obersalzberg, Berchtesgaden (Bavaria); Garmisch-Partenkirchen villa streets (Bavaria); Schloss Hirschberg am Haarsee (Bavaria); Schloss Wässerndorf (Bavaria); Kehlsteinhaus, Berchtesgaden (Bavaria); Hotel zum Türken, Obersalzberg (Bavaria); Schloss Elmau, Krün (Bavaria); Schloss Kranzbach, Krün (Bavaria); Münter-Haus, Kottmüllerallee, Murnau (Bavaria); Schloss Neubeuern, Neubeuern (Bavaria) (10 of 10 with a verified photo page)
 - Confidence: Medium. The Obersalzberg's 1945 history rests on the documentation centre and two detailed Wikipedia articles, and the three variants on official monument lists and German Wikipedia articles; the compound's layout, fence and camouflage come from one private site. Materials, gardens, drives and measured sizes are missing for every variant.
 

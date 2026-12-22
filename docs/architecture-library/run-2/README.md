@@ -2,7 +2,7 @@
 
 # Run 2: Germany, Austria and Switzerland
 
-Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 42 styles and 144 example places.
+Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 42 styles and 385 example places.
 
 The report's own title is "Reference library Run 2: building styles of Germany, Austria and Switzerland".
 

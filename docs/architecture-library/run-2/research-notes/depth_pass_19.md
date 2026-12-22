@@ -1,0 +1,304 @@
+# Run 2: pass 19, sizes measured from the air, 22 December 2026
+
+Most entries had no storey height, eaves height or front width, so these were measured in open government height data (the Dutch 3DBAG; France's BD TOPO building map with heights from LiDAR HD; the Flemish height model; Luxembourg's Lidar 2024; the Austrian, Swiss and Czech surface models; the LoD2 building models of Bavaria, North Rhine-Westphalia, Lower Saxony, Mecklenburg-Vorpommern, Baden-Württemberg, Saxony, Rhineland-Palatinate and Berlin; outlines from OpenStreetMap where a model has none). In this run 149 example texts end with a sentence "Measured size" or "Measured height", and the proportions of 33 styles have a line "Measured from the air", usually a count of 40 to 300 ordinary houses in one or two real streets or towns, with the kit line worked out again from it. Figures are of the buildings as they stand today; sizes of single buildings are rounded to half a metre. The heights are good to about 0.5 to 1 m, so a storey worked out from them is an average, base included, and not a survey.
+
+## How it was done
+
+- **Single buildings.** An example was measured only when the outline at its address was certain: the address or name matched the register, and the outline agreed with the sizes already in the text. Width and depth are those of the smallest rectangle round the outline; "fits a rectangle of" marks outlines that fill less than 80 per cent of it. Eaves are left out where the model could not separate them from the roof.
+- **Streets and towns.** All houses of the right size inside a circle of 100 to 700 m were counted. Where a register gives building years (Netherlands, France, Switzerland, Vienna), only houses of the style's period, or at least from before 1946, are in the count; for Belgium, Luxembourg, Germany and the other Austrian towns the count takes in everything standing today, later houses included, and says so.
+- **Storeys.** Where storey counts are recorded (France, Switzerland, part of OpenStreetMap), eaves were divided by the storeys of those same houses. Elsewhere the count comes from the entry's own description, and the text says "over four storeys" or "fit two storeys".
+- **Check of the spots.** The street names round each measured point were listed and compared with the street or town meant. Eight points were off and were measured again at the right place; one (Turckheim) was dropped.
+
+## Limits
+
+- **Accuracy.** LoD2 models about 1 m in height; the Austrian model about 0.5 m, worse at building edges; the Czech model about 0.4 m on buildings, and it blurs eaves, so only roof tops are given for Czechia.
+- **Today's state.** Buildings raised, cut down or rebuilt since 1945 show their present size. Where a measured size contradicted a documented one (for example the Villa Majorelle and the Hotel Panhans), the documented size stays and the measured plan was left out.
+- **French storey counts.** They come from the tax register and count attics unevenly, so hill villages (Roussillon, Cotignac) carry no storey figure.
+- **Not measured.** Denmark, Poland, Hungary, Slovakia, Slovenia, Croatia, Latvia, Liechtenstein, Wallonia, Brussels interiors, Italy and Spain: no open height model was used there. Ceiling heights, window sizes and wall thickness cannot be seen from the air.
+
+## Styles: old and new
+
+- **DE-1**
+  - Storey cell before: Not documented; keep 350 cm until measured
+  - Storey cell now: 310 to 373 cm in ordinary Nuremberg houses (measured): 350 cm fits; about 410 cm at the Fembohaus (eaves about 16.5 m)
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 135 houses within 130 m of the Weißgerbergasse, Nuremberg: 9.5 m (7.4 to 11.6) wide, 14.1 m deep, eaves 12.3 m (11.2 to 13.0) up, roof top 18.6 m, roof pitch 47°; 128 houses round the Marktplatz of Lauf: 9.0 m (7.1 to 10.9) wide, 14.8 m deep, eaves 6.5 m (5.6 to 7.3) up, roof top 12.6 m, roof pitch 52°. The Fembohaus has its eaves at about 16.5 m and its roof top at 27 m; the Dürer house is 10 × 14 m, eaves about 10 m, roof top 20 m. (own count from [LoD2 Bavaria])
+- **DE-2**
+  - Storey cell before: Modern proxy only (400, 350, 325 cm): add a 400 cm ground floor
+  - Storey cell now: Modern proxy 400, 350 and 325 cm; three-storey houses in Celle and Goslar average 357 cm (measured): 350 cm fits, add a 400 cm ground floor
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 119 houses in the old town of Goslar: 8.6 m (6.8 to 10.3) wide, 14.2 m deep, eaves 9.6 m (7.9 to 11.6) up, roof top 14.7 m, roof pitch 44°; 109 houses in the old town of Celle: 8.2 m (6.1 to 9.4) wide, 13.3 m deep, eaves 8.2 m (7.2 to 9.5) up, roof top 13.0 m, roof pitch 44°. Einbeck's Eickesches Haus is 12.5 × 13 m, eaves about 11 m, roof top 17.5 m; the Hoppenerhaus in Celle 12.5 × 14 m, gable top about 17 m. (own count from [LoD2 Lower Saxony])
+- **DE-3**
+  - Storey cell before: Not documented; four 350 cm storeys under a two-level mansard (estimate)
+  - Storey cell now: Taller: 390 to 397 cm in Dresden, 427 cm in Bautzen (measured, base included): add a 400 cm storey, three or four under a two-level mansard
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 106 buildings within 150 m of Dresden's Königstraße: 10.4 m (7.5 to 12.2) wide, 14.9 m deep, eaves 12.6 m (11.6 to 15.3) up, roof top 17.8 m, roof pitch 40°; 117 houses in the old town of Bautzen: 9.7 m (7.8 to 12.6) wide, 14.8 m deep, eaves 12.9 m (11.4 to 15.1) up, roof top 18.1 m, roof pitch 38°. (own count from [LoD2 Saxony])
+- **DE-4**
+  - Storey cell before: Taller: about 420 cm (estimate); graded 450, 400 and 350 cm front pieces, 250 cm bay
+  - Storey cell now: Taller: about 380 to 410 cm (eaves measured at 19.9 and 21.6 m, five storeys on a plinth); graded 450, 400 and 350 cm front pieces, 250 cm bay
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 101 building parts round the Kollwitzplatz: eaves 21.6 m (19.3 to 22.3) up, roof top 24.6 m; 110 building parts round the Chamissoplatz: eaves 19.9 m (18.9 to 20.8) up, roof top 23.0 m. In Munich, Ainmillerstraße 22 is 18 × 19.5 m, eaves about 18 m, roof top 23 m. The Berlin model splits front houses and wings, so no widths are given. (own count from [LoD2 Berlin], [LoD2 Bavaria])
+- **DE-6**
+  - Storey cell before: Lower in houses: about 270–285 cm floor to floor (estimate), add a 280 cm piece; civic storeys not documented
+  - Storey cell now: Lower in houses: about 270–285 cm floor to floor (estimate), add a 280 cm piece; house eaves measured at 6.8 m; civic storeys not documented
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 71 houses on the Kochenhof slope, Stuttgart: 9.2 m (7.5 to 10.2) wide, 11.6 m deep, eaves 6.8 m (6.4 to 7.2) up, roof top 10.1 m, roof pitch 35°. Civic blocks: the Haus der Kunst has eaves at about 14.5 m, the Oldenburg ministry at 16 m under a roof top of 25.5 m. (own count from [LoD2 Baden-Württemberg], [LoD2 Bavaria], [LoD2 Lower Saxony])
+- **DE-8**
+  - Storey cell before: Taller: 200 cm panel rows give a 400 cm hall storey (estimate)
+  - Storey cell now: Taller: 200 cm panel rows give a 400 cm hall storey (estimate); towers 22 to 33.5 m high (measured)
+  - **Measured from the air.** Prosper II is 18.5 × 19 m and 29.5 m high; Zeche Hannover 16 × 16 m and 33.5 m; the tower of Zeche Carl about 23.5 m high; the small one of Brockhauser Tiefbau 9.5 × 9.5 m and about 22 m. (measured in [LoD2 North Rhine-Westphalia])
+- **AT-1**
+  - Storey cell before: Clear heights 3.20 to 5.00 m: taller; estimate 450 cm and 400 cm pieces, 350 cm only for the mezzanine
+  - Storey cell now: Clear heights 3.20 to 5.00 m: taller; estimate 450 cm and 400 cm pieces, 350 cm only for the mezzanine; eaves measured at 23.0 m
+  - **Measured from the air.** Middle values, with the middle half in brackets. 37 houses within 170 m of the Schwindgasse, Vienna: 19.2 m (17.5 to 23.9) wide, 27.6 m deep, eaves 23.0 m (20.9 to 24.9) up, roof top 29.1 m; 15 houses at the lower Gumpendorfer Straße: 23.2 m (15.9 to 24.9) wide, 30.2 m deep, eaves 24.3 m (20.4 to 26.1) up, roof top 29.0 m. The Palais Ephrussi is 31 × 37 m, eaves about 25.5 m, roof top 32 m; a house at Rathausplatz 7–9 has eaves at about 30 m. (own count from [Austrian surface model], [OpenStreetMap])
+- **AT-2**
+  - Storey cell before: Not measured online; reuse AT-1's taller pieces
+  - Storey cell now: About 410 cm at the Majolikahaus (eaves about 24.5 m, six storeys, measured): taller; reuse AT-1's pieces
+  - **Measured from the air.** The Majolikahaus has its eaves at about 24.5 m and its roof top at 28.5 m; the Engel-Apotheke is 8 × 15 m, eaves about 26 m; the Zacherlhaus has eaves at about 26.5 m, the Rüdigerhof at 25.5 m; the Secession is 30.5 × 36.5 m, walls about 9 m, dome top 19 m; the Steinhof church has its dome top at about 38.5 m. (measured in [Austrian surface model], [OpenStreetMap])
+- **AT-3**
+  - Storey cell before: Not documented online; use 350 cm until measured (an assumption)
+  - Storey cell now: About 333 cm at the Metzleinstaler Hof; walls of 15.2 m at the Karl-Marx-Hof are four 350 cm storeys on a base (measured): fits
+  - **Measured from the air.** The Karl-Marx-Hof fits a rectangle of 105 × 1,050 m; its walls stand mostly 13.1 to 16.6 m high (middle value 15.2 m) and its towers reach 24.3 m. The Rabenhof has walls of about 17 m, the Metzleinstaler Hof about 20 m over six storeys; the Amalienbad is 63 × 65 m, walls about 17 m. (measured in [Austrian surface model], [OpenStreetMap])
+- **AT-4**
+  - Storey cell before: Not documented online; assume 350 cm (eaves about 700 cm), with 300 cm window axes on the dwelling
+  - Storey cell now: About 300 cm (eaves about 6 m over two storeys, measured): lower than 350 cm, with 300 cm window axes on the dwelling
+  - **Measured from the air.** The two-storey farm from St. Ulrich, now at Stübing, is 18.5 × 32.5 m, eaves about 6 m, roof top 10.5 m; one range of the Linz farms at the Kreuzweg has eaves at about 6 m too, the Hörschingergut at 8.5 m under a roof top of 11.5 m. (measured in [Austrian surface model], [OpenStreetMap])
+- **AT-5**
+  - Storey cell before: Not documented online; use 350 cm until measured
+  - Storey cell now: Not documented; roof tops of the big hotels at about 30 to 33 m (measured): use 350 cm until a storey is measured
+  - **Measured from the air.** Roof tops stand at about 30 m (Hotel Panhans), 33 m (Südbahnhotel) and 25.5 m (Kurhaus Semmering); the Werzer bathhouse at Pörtschach has eaves at about 4.5 m and its roof top at 8 m. (measured in [Austrian surface model])
+- **AT-6**
+  - Storey cell before: Bridge headroom at least 5.1 m: a two-storey 700 cm pier piece; arch span not documented
+  - Storey cell now: Bridge headroom at least 5.1 m: a two-storey 700 cm pier piece; pavilions about 5 m, raised stations 11.5 to 14.5 m to the eaves (measured)
+  - **Measured from the air.** A Karlsplatz pavilion is 10 × 15 m, eaves about 5 m, top 8.5 m; Kettenbrückengasse 15.5 × 26 m, eaves about 5.5 m; Alser Straße on the Gürtel 26.5 × 76 m, eaves about 14.5 m; Hernals and Gersthof on the Vorortelinie have eaves at about 12 and 11.5 m, Breitensee at 7.5 m. (measured in [Austrian surface model], [OpenStreetMap])
+- **CH-1**
+  - Storey cell before: Not measured: keep 350 cm, with a 525 to 700 cm arcade storey (estimate)
+  - Storey cell now: Eaves measured at 15.1 m in Bern: a 525 cm arcade storey and three of about 330 cm (estimate): 350 cm fits above the arcade
+  - **Measured from the air.** Middle values, with the middle half in brackets. 98 houses within 130 m of the Kramgasse, Bern: 8.8 m (6.5 to 11.2) wide, 20.9 m deep, eaves 15.1 m (13.3 to 16.1) up, roof top 19.9 m; 104 houses in the old town of Thun: 7.7 m (5.6 to 11.3) wide, 22.4 m deep, eaves 9.9 m (7.5 to 12.4) up, roof top 16.5 m. The Kornhaus in Bern is 24.5 × 59 m, eaves about 18 m, roof top 26.5 m. (own count from [swissSURFACE3D], [OpenStreetMap])
+- **CH-2**
+  - Storey cell before: About 250 cm (estimate from a 2.18 m room): about 1 m lower
+  - Storey cell now: About 250 cm (estimate from a 2.18 m room): about 1 m lower; farm eaves at about 3.5 m under a 12.5 m roof top (measured)
+  - **Measured from the air.** Middle values, with the middle half in brackets. 11 houses in the centre of Trubschachen: 14.5 m (10.9 to 21.3) wide, 17.4 m deep, eaves 6.8 m (4.3 to 9.6) up, roof top 12.8 m. The farmhouse Ober-Brandösch at Trub is 26.5 × 33 m, eaves about 3.5 m, roof top 12.5 m; the Bären at Trubschachen 22 × 26 m, eaves about 4.5 m; village houses such as the Himmelhaus have eaves at about 6 m. (own count from [swissSURFACE3D], [OpenStreetMap])
+- **CH-3**
+  - Storey cell before: Not measured: use CH-2's 250 cm (estimate)
+  - Storey cell now: 235 to 295 cm (eaves 7.1 and 8.9 m over three storeys, measured): lower than 350 cm, use a 250 cm and a 300 cm storey
+  - **Measured from the air.** Middle values, with the middle half in brackets. 43 houses round the Dorfplatz of Gais: 11.0 m (8.6 to 13.5) wide, 13.5 m deep, eaves 8.4 m (6.7 to 10.0) up, roof top 12.0 m; 45 houses in Schwellbrunn: 9.3 m (7.7 to 12.3) wide, 13.5 m deep, eaves 6.9 m (5.9 to 7.9) up, roof top 9.8 m. A weaver's cottage, the Weberhöckli, is 7.5 × 9 m, eaves about 4 m, roof top only 5 m. (own count from [swissSURFACE3D], [OpenStreetMap])
+- **CH-4**
+  - Storey cell before: 3.9 to 5.4 m (estimate from a 27 m front): add a 450 cm storey
+  - Storey cell now: 340 cm at Giessbach (eaves about 17 m, five storeys, measured): 350 cm fits guest storeys; add a 450 cm public ground floor (estimate)
+  - **Measured from the air.** The National in Lucerne is 21.5 × 142 m today, eaves about 23 m, roof top 27.5 m; Giessbach has eaves at about 17 m and its roof top at 22.5 m; the Grand Hotel at Muralto is 27 × 72 m, eaves about 23 m; the Maloja Palace has eaves at about 20.5 m; roof tops stand at about 37 m (Suvretta House) and 36.5 m (Montreux Palace). (measured in [swissSURFACE3D], [OpenStreetMap])
+- **CH-5**
+  - Storey cell before: 3.50 m for four storeys under a 14 m cornice (modern rule); 4.67 m for three
+  - Storey cell now: 325 to 343 cm over four storeys (measured), 3.50 m under a 14 m cornice (modern rule): fits; 4.67 m for three
+  - **Measured from the air.** Middle values, with the middle half in brackets. 84 houses round the Rue du Progrès, La Chaux-de-Fonds: 12.1 m (9.5 to 13.7) wide, 15.1 m deep, eaves 12.8 m (11.7 to 15.0) up, roof top 16.9 m; 91 houses round the Rue Numa-Droz: 13.1 m (11.6 to 13.9) wide, 17.2 m deep, eaves 13.8 m (12.1 to 15.1) up, roof top 19.4 m. The Angelus factory at Le Locle is about 14 × 41 m, eaves about 16.5 m. (own count from [swissSURFACE3D], [OpenStreetMap])
+- **CH-6**
+  - Storey cell before: Not documented: keep 350 cm
+  - Storey cell now: Not documented; Villa Fallet has eaves at about 7 m (measured), two 350 cm storeys: keep 350 cm
+  - **Measured from the air.** Villa Fallet is 13.5 × 13.5 m, eaves about 7 m, roof top 12.5 m; the Engadiner Museum 16.5 × 20 m, eaves about 11 m; the Rhaetian Railway offices at Chur 22.5 × 54 m, eaves about 17 m; the Volkshaus in Bern has eaves at about 20 m, the town hall of Le Locle at 16 m. (measured in [swissSURFACE3D], [OpenStreetMap])
+- **CH-7**
+  - Storey cell before: No storeys: the 65 m Landwasser viaduct is about 18½ kit storeys
+  - Storey cell now: No storeys in a viaduct: 65 m is about 18½ kit storeys; the Ospizio Bernina station is two 350 cm storeys (eaves about 7 m, measured)
+  - **Measured from the air.** The station at Ospizio Bernina is 10.5 × 26 m, eaves about 7 m, roof top 10.5 m; the locomotive shed at Erstfeld 56 × 70 m, roof top about 17 m. (measured in [swissSURFACE3D], [OpenStreetMap])
+- **DEAT-1**
+  - Storey cell before: Not documented; keep 350 cm, add a 300 cm bay and a screen-wall storey
+  - Storey cell now: About 3.15 m a storey in Rosenheim and Wasserburg, 3.8 m in Innsbruck, over four storeys (measured): 350 cm fits; add a 300 cm bay and a screen-wall storey
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 47 houses in Wasserburg am Inn: 10.4 m (8.0 to 12.2) wide, 20.4 m deep, eaves 11.7 m (10.3 to 13.3) up, roof top 14.2 m; 36 houses in Rosenheim: 12.0 m (10.3 to 16.0) wide, 19.5 m deep, eaves 12.1 m (10.7 to 13.8) up, roof top 14.8 m; 152 houses in Hall in Tirol: 10.9 m (9.0 to 14.9) wide, 17.2 m deep, eaves 12.2 m (9.3 to 13.4) up, roof top 15.2 m; 85 houses round the Herzog-Friedrich-Straße, Innsbruck: 12.3 m (9.6 to 14.8) wide, 22.5 m deep, eaves 15.7 m (13.4 to 17.1) up, roof top 19.5 m; 76 houses in Schärding: 12.0 m (9.0 to 14.6) wide, 18.1 m deep, eaves 10.1 m (6.6 to 11.8) up, roof top 14.0 m. (own count from [LoD2 Bavaria], [Austrian surface model], [OpenStreetMap])
+- **DEAT-2**
+  - Storey cell before: Not documented for naves; a 47 m tower is about 13 kit storeys, built as tall plain stages
+  - Storey cell now: No storeys: nave eaves at about 9 to 16.5 m, towers 34.5 to 59 m (measured), built as tall plain stages
+  - **Measured from the air.** Nave eaves stand at about 9 m (Ramsau), 12.5 m (Oberammergau), 13.5 m (Mittenwald), 15.5 m (Tegernsee) and 16.5 m (Wieskirche), roof tops at 16.5 to 31.5 m; towers reach 34.5 m (Ramsau), 43 m (Wieskirche), 44 m (Mittenwald), 47 m (Oberammergau) and 59 m (Garmisch); the Ramsau church fits a rectangle of 12 × 36 m. (measured in [LoD2 Bavaria])
+- **DEAT-3**
+  - Storey cell before: Fits: a 7.00 m eaves wall (modern rule) is two 350 cm storeys
+  - Storey cell now: Fits: eaves measured at 6.3 to 7.0 m, two storeys of 315 to 350 cm
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 120 houses in Mittenwald: 8.5 m (6.6 to 10.8) wide, 18.9 m deep, eaves 6.3 m (5.4 to 7.4) up, roof top 8.5 m, roof pitch 21°; 99 houses in Partenkirchen: 9.1 m (5.6 to 12.3) wide, 15.8 m deep, eaves 7.0 m (6.0 to 8.1) up, roof top 9.6 m, roof pitch 24°; 48 houses in Holzgau: 14.4 m (12.1 to 18.0) wide, 17.8 m deep, eaves 6.5 m (5.5 to 7.9) up, roof top 9.4 m. The Pilatushaus at Oberammergau is 15.5 × 23 m, eaves about 7 m, roof top 9.5 m. (own count from [LoD2 Bavaria], [Austrian surface model], [OpenStreetMap])
+- **DEAT-4**
+  - Storey cell before: No floors: Berlin's 21 m drum is six kit storeys, Vienna's 70 to 75 m about 20 to 21½
+  - Storey cell now: No floors: Berlin's and Dresden's 21 to 21.5 m drums are six kit storeys, Vienna's 70 to 75 m about 20 to 21½
+  - **Measured from the air.** Dresden-Reick's holder is 53 m across, its walls about 21.5 m, its dome top 34 m; Zwickau's 21.5 m across, walls about 15 m, top 18 m. (measured in [LoD2 Saxony])
+- **DECH-1**
+  - Storey cell before: Not documented; keep 350 cm (four or five storeys make a 14 to 17.5 m front)
+  - Storey cell now: 335 cm over four storeys in Schaffhausen; 14 m at the Haus zum Ritter is four 350 cm storeys (measured): fits
+  - **Measured from the air.** Middle values, with the middle half in brackets. 133 houses round the Fronwagplatz, Schaffhausen: 9.3 m (6.8 to 14.1) wide, 19.8 m deep, eaves 13.5 m (10.9 to 14.9) up, roof top 19.4 m. The Haus zum Ritter is 14 × 16 m, eaves about 14 m, roof top 18 m; the Rathaus at Stein am Rhein 18 × 19 m, eaves about 14 m; the Cavazzen at Lindau 18.5 × 31 m, eaves about 14.5 m. (own count from [swissSURFACE3D], [OpenStreetMap], [LoD2 Bavaria])
+- **DECH-2**
+  - Storey cell before: No floors: hall heights not documented; 27 m turbine bays (6¾ kit bays), 12 m gates (about 3½ storeys)
+  - Storey cell now: No floors: hall walls 9 to 20.5 m high (measured); 27 m turbine bays (6¾ kit bays), 12 m gates (about 3½ storeys)
+  - **Measured from the air.** Powerhouse walls stand about 9 m high at Wyhlen, 15 m at Mühleberg, 17.5 m at Eglisau, 18.5 m at Klingnau and 20.5 m at Reckingen, roof tops at 17.5 to 29.5 m; Eglisau is 25.5 × 109 m, Wyhlen 15.5 × 131 m, Mühleberg 16 × 149 m, Kembs 19 × 166 m. (measured in [swissSURFACE3D], [OpenStreetMap], [LoD2 Baden-Württemberg], [BD TOPO])
+- **ATCH-1**
+  - Storey cell before: Not documented; keep 350 cm in a slope module, one storey uphill and three downhill
+  - Storey cell now: Eaves 7.2 m in Guarda (measured): two 350 cm storeys fit, or three of about 240 cm, in a slope module, one storey uphill and three downhill
+  - **Measured from the air.** Middle values, with the middle half in brackets. 62 houses in Guarda: 12.4 m (10.5 to 14.1) wide, 19.1 m deep, eaves 7.2 m (6.6 to 8.0) up, roof top 10.3 m. The Rechelerhaus at Ladis is 14.5 × 17 m, eaves about 9.5 m, roof top 12 m; the Chesa Planta at Zuoz 12.5 × 30 m, eaves about 13.5 m, roof top 18.5 m. Heights are above the middle level of the sloping ground. (own count from [swissSURFACE3D], [Austrian surface model], [OpenStreetMap])
+- **CHIT-1**
+  - Storey cell before: Not documented online; tiny openings point to low rooms
+  - Storey cell now: About 260 cm in Corippo (eaves 5.2 m over two storeys, measured): 90 cm lower than 350 cm
+  - **Measured from the air.** Middle values, with the middle half in brackets. 38 houses in Corippo: 6.8 m (6.2 to 7.4) wide, 9.5 m deep, eaves 5.2 m (4.3 to 5.7) up, roof top 7.2 m. The Casa Stanga at Giornico is 9.5 × 17 m, eaves about 9 m, roof top 11 m. (own count from [swissSURFACE3D], [OpenStreetMap])
+- **ATHU-1**
+  - Storey cell before: Single storey; height not documented, far lower
+  - Storey cell now: Single storey: eaves about 4 m on two farms, 5.7 m in Mörbisch over a 2 m plinth (measured): one 350 cm storey fits
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 280 houses round the Hauptstraße of Mörbisch: 6.8 m (5.9 to 8.0) wide, 13.9 m deep, eaves 5.7 m (5.1 to 6.7) up, roof top 7.2 m. The Tschardakenhof at Lutzmannsburg is 8.5 × 60 m, eaves about 4 m, roof top 7 m; Pinkagasse 22 at Oberwart has eaves at about 4 m, roof top 8 m. (own count from [Austrian surface model], [OpenStreetMap])
+- **DEPL-2**
+  - Storey cell before: About 350 cm (modern statute: 7.0 m eaves for two storeys)
+  - Storey cell now: About 350 cm (modern statute: 7.0 m eaves for two storeys); Kurhaus Binz eaves about 16.5 m (measured)
+  - **Measured from the air.** The Kurhaus at Binz has eaves at about 16.5 m, roof top 22.5 m and towers of 28 m; Villa Baltic at Kühlungsborn eaves at about 13 m and its roof top at 19.5 m. (measured in [LoD2 Mecklenburg-Vorpommern])
+- **DECZ-1**
+  - Storey cell before: Log room under 2.00 m clear; ground storey about 260 cm (estimate): far lower
+  - Storey cell now: Log room under 2.00 m clear; about 250 to 260 cm a storey (eaves measured at 5.0 m over two): far lower
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 162 buildings in Waltersdorf, sheds left out: 8.5 m (6.8 to 10.1) wide, 13.4 m deep, eaves 5.0 m (3.7 to 6.2) up, roof top 9.5 m, roof pitch 44°. The Schunkelhaus at Obercunnersdorf is only 6 × 7 m, eaves about 6 m, roof top 10.5 m; the Niederkretscham at Waltersdorf 16.5 × 44 m, eaves about 9 m, roof top 18.5 m. (own count from [LoD2 Saxony])
+- **DECZ-2**
+  - Storey cell before: Not documented online
+  - Storey cell now: Two storeys under eaves at about 7.5 m at one Neualbenreuth house (measured): fits 350 cm on a base; log rooms lower
+  - **Measured from the air.** Marktplatz 8 at Neualbenreuth is 9.5 × 21 m, eaves about 7.5 m, roof top 11.5 m; farmhouses on the Czech side, at Nový Drahov and Salajna, are 9 to 10.5 m wide and 21.5 to 23.5 m long, roof tops about 8.5 to 11 m. (measured in [LoD2 Bavaria], [Czech surface model], [OpenStreetMap])
+- **ATCZ-2**
+  - Storey cell before: Single storey set just below ground; height not documented, far lower
+  - Storey cell now: Single storey set just below ground, roof top only 5 to 6 m up (measured): far lower
+  - **Measured from the air.** A press house at Heiligenbrunn is 5.5 × 10 m, roof top about 5 m; a wine hut at Vlčnov 4.5 × 10.5 m, roof top about 6 m. (measured in [Austrian surface model], [Czech surface model], [OpenStreetMap])
+- **ATCZ-3**
+  - Storey cell before: Not documented online
+  - Storey cell now: Colonnades 8 to 12.5 m to the roof top (measured); storeys not documented
+  - **Measured from the air.** The Main Colonnade at Marienbad fits a rectangle of 25 × 136 m, roof top about 12.5 m; the Mill Colonnade at Karlsbad has its roof top at about 11 m, the Market Colonnade is 13 × 59 m and about 8 m high; the Imperial Baths are 54 × 77 m, roof top about 27 m; the Hotel Weimar at Marienbad 26 × 46 m, roof top about 30 m; the Trinkhalle at Bad Ischl has eaves at about 6 m. (measured in [Czech surface model], [Austrian surface model], [OpenStreetMap])
+
+## Examples: sentences added
+
+- **Fembohaus, Burgstraße 15, Nuremberg** (DE-1): Measured size: fits a rectangle of 13 × 36.5 m, eaves at about 16.5 m, roof top at 27 m ([LoD2 Bavaria]).
+- **Albrecht-Dürer-Haus, Albrecht-Dürer-Straße 39, Nuremberg** (DE-1): Measured size: 10 × 14 m on plan, eaves at about 10 m, roof top at 20 m ([LoD2 Bavaria]).
+- **Pilatushaus, Obere Schmiedgasse 64/66, Nuremberg** (DE-1): Measured size: 11 × 12 m on plan, eaves at about 13.5 m, roof top at 23.5 m ([LoD2 Bavaria]).
+- **Nassauer Haus, Karolinenstraße 2, Nuremberg** (DE-1): Measured size: 10 × 10.5 m on plan, eaves at about 20 m, roof top at 29.5 m ([OpenStreetMap], [LoD2 Bavaria]).
+- **Mauthalle, Königstraße, Nuremberg** (DE-1): Measured size of the building as rebuilt: 20 × 85 m on plan, eaves at about 12 m, roof top at 29 m ([LoD2 Bavaria]).
+- **Eickesches Haus, Marktstraße, Einbeck** (DE-2): Measured size: 12.5 × 13 m on plan, eaves at about 11 m, roof top at 17.5 m ([OpenStreetMap], [LoD2 Lower Saxony]).
+- **Brusttuch, Hoher Weg, Goslar** (DE-2): Measured heights: eaves at about 11 m, roof top at 22.5 m ([LoD2 Lower Saxony]).
+- **Junkernschänke, Barfüßerstraße 5, Göttingen** (DE-2): Measured size: 11 × 25 m on plan, eaves at about 10 m, roof top at 17.5 m ([LoD2 Lower Saxony]).
+- **Hoppenerhaus, Poststraße 8, Celle** (DE-2): Measured size: 12.5 × 14 m on plan, eaves at about 7.5 m, roof top at 17 m ([LoD2 Lower Saxony]).
+- **Gasthaus Zum Riesen, Hauptstraße 97, Miltenberg** (DE-2): Measured size: fits a rectangle of 17 × 18 m, eaves at about 10.5 m, roof top at 20 m ([LoD2 Bavaria]).
+- **Ainmillerstraße 22, Munich** (DE-4): Measured size: 18 × 19.5 m on plan, eaves at about 18 m, roof top at 23 m ([OpenStreetMap], [LoD2 Bavaria]).
+- **Anzeiger-Hochhaus, Goseriede, Hanover** (DE-5): Measured size: 23.5 × 34 m on plan ([LoD2 Lower Saxony]).
+- **Kirche am Hohenzollernplatz, Berlin** (DE-5): Measured size: 20 × 39 m on plan, eaves at about 20.5 m, roof top at 30.5 m ([LoD2 Berlin]).
+- **Haus der Kunst, Munich** (DE-6): Measured heights: eaves at about 14.5 m, roof top at 16.5 m ([LoD2 Bavaria]).
+- **University library (Bonatzbau), Wilhelmstraße 32, Tübingen** (DE-6): Measured heights: eaves at about 13.5 m, roof top at 21 m ([LoD2 Baden-Württemberg]).
+- **Powder factory power station, Neckartal, Rottweil** (DE-6): Measured height: roof top at about 28 m ([LoD2 Baden-Württemberg]).
+- **State ministry, Theodor-Tantzen-Platz, Oldenburg** (DE-6): Measured size of the main block: 19.5 × 91 m on plan, eaves at about 16 m, roof top at 25.5 m ([LoD2 Lower Saxony]).
+- **Malakowturm Prosper II, Knappenstraße 34, Bottrop** (DE-8): Measured size: 18.5 × 19 m on plan, eaves at about 28.5 m, roof top at 29.5 m ([LoD2 North Rhine-Westphalia]).
+- **Zeche Hannover, Günnigfelder Straße 251, Bochum** (DE-8): Measured size of the Malakow tower: 16 × 16 m on plan, eaves at about 31 m, roof top at 33.5 m ([LoD2 North Rhine-Westphalia]).
+- **Zeche Carl, Wilhelm-Nieswandt-Allee, Essen** (DE-8): Measured height of the Malakow tower: roof top at about 23.5 m ([LoD2 North Rhine-Westphalia]).
+- **Zeche Brockhauser Tiefbau, Sundern, Bochum** (DE-8): Measured size: 9.5 × 9.5 m on plan, roof top at about 22 m ([LoD2 North Rhine-Westphalia]).
+- **Palais Ephrussi, Dr.-Karl-Lueger-Ring 14 (as the page gives it), Vienna** (AT-1): Measured size: 31 × 37 m on plan, eaves at about 25.5 m, roof top at 32 m ([OpenStreetMap], [Austrian surface model]).
+- **Rathausplatz 7–9, Vienna** (AT-1): Measured size of one of the two houses: 26 × 27 m on plan, eaves at about 30 m, roof top at 35.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Palais Equitable, Stock-im-Eisen-Platz 3, Vienna** (AT-1): Measured size: 33.5 × 42 m on plan, eaves at about 27.5 m, roof top at 39.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Majolikahaus and Medaillonhaus, Linke Wienzeile 40 and 38, Vienna** (AT-2): Measured size of the Majolikahaus: fits a rectangle of 20.5 × 30.5 m, eaves at about 24.5 m, roof top at 28.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Secession building, Friedrichstraße, Vienna** (AT-2): Measured size: 30.5 × 36.5 m on plan, eaves at about 9 m, roof top at 19 m ([OpenStreetMap], [Austrian surface model]).
+- **Apotheke zum weißen Engel, Bognergasse 9, Vienna** (AT-2): Measured size: 8 × 15 m on plan, eaves at about 26 m, roof top at 28 m ([OpenStreetMap], [Austrian surface model]).
+- **Zacherlhaus, Brandstätte 6, Vienna** (AT-2): Measured size: fits a rectangle of 21.5 × 46 m, eaves at about 26.5 m, roof top at 33 m ([OpenStreetMap], [Austrian surface model]).
+- **Rüdigerhof, Hamburgerstraße 20, Vienna** (AT-2): Measured size: fits a rectangle of 19.5 × 28.5 m, eaves at about 25.5 m, roof top at 30 m ([OpenStreetMap], [Austrian surface model]).
+- **Nussdorf weir and its offices, Vienna** (AT-2): Measured size of the office building: 21 × 32.5 m on plan, eaves at about 14 m, roof top at 18.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Kirche am Steinhof, Baumgartner Höhe 1, Vienna** (AT-2): Measured size: fits a rectangle of 33 × 48 m, eaves at about 14 m, roof top at 38.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Karl-Marx-Hof (the Heiligenstädter Hof from 1935), Heiligenstädter Straße 82–92, Vienna** (AT-3): Measured size: fits a rectangle of 105 × 1,050 m, walls mostly 13 to 16.5 m high, towers up to about 24.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Rabenhof, Rabengasse and Baumgasse, Vienna** (AT-3): Measured size: fits a rectangle of 199 × 320 m, eaves at about 17 m, roof top at 26 m ([OpenStreetMap], [Austrian surface model]).
+- **Metzleinstaler Hof, Margaretengürtel 90–98, Vienna** (AT-3): Measured size: fits a rectangle of 82 × 117 m, eaves at about 20 m, roof top at 29.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Amalienbad, Reumannplatz 23, Vienna** (AT-3): Measured size: 63 × 65 m on plan, eaves at about 17 m, roof top at 36.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Vierkanthof from St. Ulrich bei Steyr (Schwarzmaier-Hof), Österreichisches Freilichtmuseum, Stübing** (AT-4): Measured size: 18.5 × 32.5 m on plan, eaves at about 6 m, roof top at 10.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Hörschingergut, Freistädter Straße 8, Linz-Urfahr** (AT-4): Measured size: fits a rectangle of 16.5 × 38.5 m, eaves at about 8.5 m, roof top at 11.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Harbachsiedlung, Leonfeldner Straße 66–130, Linz-Urfahr** (AT-4): Measured size of No. 66: 12 × 23 m on plan, eaves at about 10.5 m, roof top at 14 m ([OpenStreetMap], [Austrian surface model]).
+- **Leisenhof and Holzingergütl, Kreuzweg 2 and 6, Linz-Urfahr** (AT-4): Measured size of No. 6: fits a rectangle of 15.5 × 23.5 m, eaves at about 6 m, roof top at 8.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Südbahnhotel, Semmering** (AT-5): Measured height: roof top at about 33 m ([Austrian surface model]).
+- **Hotel Panhans, Semmering** (AT-5): Measured height: roof top at about 30 m ([Austrian surface model]).
+- **Kurhaus Semmering (sanatorium), Wolfsbergkogel, Semmering** (AT-5): Measured size: fits a rectangle of 34 × 105 m, roof top at about 25.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Werzer bathhouse (Badehaus Werzer), Pörtschach am Wörthersee** (AT-5): Measured heights: eaves at about 4.5 m, roof top at 8 m ([Austrian surface model]).
+- **Alser Straße station, Gürtel, Vienna** (AT-6): Measured size: 26.5 × 76 m on plan, eaves at about 14.5 m, roof top at 17 m ([OpenStreetMap], [Austrian surface model]).
+- **Hofpavillon, Hietzing, Vienna** (AT-6): Measured size: 15.5 × 16 m on plan, roof top at about 19 m ([OpenStreetMap], [Austrian surface model]).
+- **Hernals station, Vorortelinie, Vienna** (AT-6): Measured size: 34.5 × 37.5 m on plan, eaves at about 12 m, roof top at 14.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Karlsplatz pavilions, Karlsplatz, Vienna** (AT-6): Measured size of one pavilion: 10 × 15 m on plan, eaves at about 5 m, roof top at 8.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Kettenbrückengasse station, Naschmarkt, Vienna** (AT-6): Measured size: fits a rectangle of 15.5 × 26 m, eaves at about 5.5 m, roof top at 9.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Gersthof station, Gentzgasse, Vienna** (AT-6): Measured size: 36.5 × 38 m on plan, eaves at about 11.5 m, roof top at 15 m ([OpenStreetMap], [Austrian surface model]).
+- **Breitensee station, Vienna** (AT-6): Measured heights: eaves at about 7.5 m, roof top at 11 m ([Austrian surface model]).
+- **Spitalgasse 36 and 38, Bern** (CH-1): Measured size of No. 36: 12.5 × 41 m on plan, eaves at about 16.5 m, roof top at 21.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Kornhaus, Kornhausplatz 18, Bern** (CH-1): Measured size: 24.5 × 59 m on plan, eaves at about 18 m, roof top at 26.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Hofgruppe Brandösch, Trub** (CH-2): Measured size of the farmhouse Ober-Brandösch: 26.5 × 33 m on plan, eaves at about 3.5 m, roof top at 12.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Gasthof Bären, Trubstrasse 1, Trubschachen** (CH-2): Measured size: 22 × 26 m on plan, eaves at about 4.5 m, roof top at 13 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Himmelhaus, Dorfstrasse 37, Trubschachen** (CH-2): Measured size: 13.5 × 17 m on plan, eaves at about 6 m, roof top at 11 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Krämerhaus (Haus Beck), Dorfstrasse 45, Signau** (CH-2): Measured size: 11 × 12 m on plan, eaves at about 8 m, roof top at 12.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Moserhaus (former dye works), Dorfstrasse 58, Signau** (CH-2): Measured size: 12 × 15.5 m on plan, eaves at about 7 m, roof top at 13 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Parsonage (Pfarrhaus), Rainbergliweg 2, Lützelflüh** (CH-2): Measured size: fits a rectangle of 17 × 26.5 m, eaves at about 8 m, roof top at 15 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Mill and mill farm (Mühle und Mühlehof), Bernstrasse 106 and 123, Oberönz** (CH-2): Measured size of No. 123: 15 × 21.5 m on plan, eaves at about 9 m, roof top at 15.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Tierlihaus, Jurastrasse 3, Aarwangen** (CH-2): Measured size: 13.5 × 19 m on plan, eaves at about 9 m, roof top at 12.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Dorfplatz, Gais** (CH-3): Measured size of the Haus zum Neuen Ochsen: fits a rectangle of 19.5 × 21 m, eaves at about 11.5 m, roof top at 20.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Hauptgasse and Landsgemeindeplatz, Appenzell** (CH-3): Measured size of the Haus Buherre Hanisefs, Hauptgasse 4: 11.5 × 22 m on plan, eaves at about 9.5 m, roof top at 15.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Walsersches Doppelhaus, Platz 1 and 2, Herisau** (CH-3): Measured size of No. 2: 13 × 15 m on plan, eaves at about 12.5 m, roof top at 17 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Schwarzes Haus (calico printing works), Cilanderstrasse 5, Herisau** (CH-3): Measured size: 14.5 × 32 m on plan, eaves at about 11 m, roof top at 17 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Weberhöckli (weaver's cottage), Unterdorfstrasse 60, Urnäsch** (CH-3): Measured size: 7.5 × 9 m on plan, eaves at about 4 m, roof top at 5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Grand Hotel National, Lucerne** (CH-4): Measured size: 21.5 × 142 m on plan, eaves at about 23 m, roof top at 27.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Suvretta House, St. Moritz** (CH-4): Measured height: roof top at about 37 m ([swissSURFACE3D]).
+- **Le Montreux Palace, Grand-Rue 100, Montreux** (CH-4): Measured height: roof top at about 36.5 m ([swissSURFACE3D]).
+- **Grandhotel Giessbach, Brienz** (CH-4): Measured heights: eaves at about 17 m, roof top at 22.5 m ([swissSURFACE3D]).
+- **Hotel Schweizerhof, Schweizerhofquai, Lucerne** (CH-4): Measured size: 21 × 53 m on plan, roof top at about 28.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Grand Hotel, Via Sempione 17, Muralto, Locarno** (CH-4): Measured size: 27 × 72 m on plan, eaves at about 23 m, roof top at 27.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Maloja Palace, Maloja** (CH-4): Measured heights: eaves at about 20.5 m, roof top at 26.5 m ([swissSURFACE3D]).
+- **Hotel Belvédère, Furka Pass, Obergoms** (CH-4): Measured size: 10.5 × 50 m on plan, eaves at about 14.5 m, roof top at 17.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Angelus factory, Rue Alexis-Marie-Piaget 12–14, Le Locle** (CH-5): Measured size: fits a rectangle of 14 × 41 m, eaves at about 16.5 m, roof top at 20 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Ancien Manège, Rue du Manège 19, La Chaux-de-Fonds** (CH-5): Measured size: 21 × 56 m on plan, eaves at about 9 m, roof top at 16.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Avenue Léopold-Robert, La Chaux-de-Fonds** (CH-5): Measured size of the main post office: 33.5 × 82 m on plan, eaves at about 16.5 m, roof top at 30 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Old slaughterhouse, Rue du Commerce, La Chaux-de-Fonds** (CH-5): Measured size: 65 × 83 m on plan, eaves at about 6.5 m, roof top at 13 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Old power station, Rue Numa-Droz 174, La Chaux-de-Fonds** (CH-5): Measured size: fits a rectangle of 45 × 77 m, eaves at about 15.5 m, roof top at 23.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Villa Fallet, La Chaux-de-Fonds** (CH-6): Measured size: 13.5 × 13.5 m on plan, eaves at about 7 m, roof top at 12.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Crematorium, La Chaux-de-Fonds** (CH-6): Measured size: 11.5 × 15.5 m on plan, eaves at about 10.5 m, roof top at 17 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Rhaetian Railway offices, Bahnhofstrasse 25, Chur** (CH-6): Measured size: 22.5 × 54 m on plan, eaves at about 17 m, roof top at 27 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Engadiner Museum, Via dal Bagn 39, St. Moritz** (CH-6): Measured size: 16.5 × 20 m on plan, eaves at about 11 m, roof top at 16 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Volkshaus, Zeughausgasse 9, Bern** (CH-6): Measured size: 34.5 × 47 m on plan, eaves at about 20 m, roof top at 28.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Town hall, Le Locle** (CH-6): Measured size: 25 × 37 m on plan, eaves at about 16 m, roof top at 26 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Ospizio Bernina station, Poschiavo** (CH-7): Measured size: 10.5 × 26 m on plan, eaves at about 7 m, roof top at 10.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Locomotive shed, Erstfeld** (CH-7): Measured size: 56 × 70 m on plan, roof top at about 17 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Rathaus, Marienplatz 2, Wasserburg am Inn** (DEAT-1): Measured size: 28.5 × 44 m on plan, eaves at about 14 m, roof top at 26.5 m ([LoD2 Bavaria]).
+- **Kernhaus, Marienplatz 7, Wasserburg am Inn** (DEAT-1): Measured size: fits a rectangle of 17.5 × 51 m, eaves at about 14.5 m, roof top at 17 m ([LoD2 Bavaria]).
+- **Max-Josefs-Platz and Mittertor, Rosenheim** (DEAT-1): Measured size of the Mittertor: fits a rectangle of 11 × 40 m, eaves at about 11.5 m, roof top at 17.5 m, tower at 20 m ([LoD2 Bavaria]).
+- **Wieskirche, Steingaden** (DEAT-2): Measured size: fits a rectangle of 28 × 59 m, eaves at about 16.5 m, roof top at 31.5 m, tower at 43 m ([LoD2 Bavaria]).
+- **St. Peter und Paul, Matthias-Klotz-Straße 2, Mittenwald** (DEAT-2): Measured size: fits a rectangle of 26.5 × 41 m, eaves at about 13.5 m, roof top at 24.5 m, tower at 44 m ([LoD2 Bavaria]).
+- **Basilika Wilten, Innsbruck** (DEAT-2): Measured size: fits a rectangle of 27.5 × 60 m ([OpenStreetMap]).
+- **Pfarrkirche St. Nikolaus, Tannheim** (DEAT-2): Measured size: 23 × 59 m on plan ([OpenStreetMap]).
+- **St. Martin, Garmisch-Partenkirchen** (DEAT-2): Measured size: fits a rectangle of 25 × 52 m, tower top at about 59 m ([LoD2 Bavaria]).
+- **St. Peter und Paul, Oberammergau** (DEAT-2): Measured size: fits a rectangle of 24 × 57 m, eaves at about 12.5 m, roof top at 25.5 m, tower at 47 m ([LoD2 Bavaria]).
+- **Kloster Tegernsee and its brewery, Tegernsee** (DEAT-2): Measured size of the church: fits a rectangle of 30.5 × 74 m, eaves at about 15.5 m, roof top at 25.5 m, tower at 46 m ([LoD2 Bavaria]).
+- **St. Sebastian, Ramsau bei Berchtesgaden** (DEAT-2): Measured size: fits a rectangle of 12 × 36 m, eaves at about 9 m, roof top at 16.5 m, tower at 34.5 m ([LoD2 Bavaria]).
+- **Dom zu St. Jakob, Domplatz, Innsbruck** (DEAT-2): Measured size: fits a rectangle of 35.5 × 67 m ([OpenStreetMap]).
+- **Pilatushaus, Ludwig-Thoma-Straße 10, Oberammergau** (DEAT-3): Measured size: 15.5 × 23 m on plan, eaves at about 7 m, roof top at 9.5 m ([LoD2 Bavaria]).
+- **Hornsteinerhaus and Seitzhaus, Mittenwald** (DEAT-3): Measured size of No. 6/8: 12.5 × 13 m on plan, eaves at about 6 m, roof top at 8 m ([LoD2 Bavaria]).
+- **Grünes Haus, Untermarkt 25, Reutte** (DEAT-3): Measured size: 16 × 19 m on plan, eaves at about 10.5 m, roof top at 12.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Hänsel-und-Gretel-Heim (children's home), Ettaler Straße 41, Oberammergau** (DEAT-3): Measured heights: eaves at about 6 m, roof top at 10.5 m ([LoD2 Bavaria]).
+- **Hirschenhaus, Marktplatz 3, Berchtesgaden** (DEAT-3): Measured size: 17.5 × 20.5 m on plan, eaves at about 12.5 m, roof top at 15 m ([LoD2 Bavaria]).
+- **Dengeles-Haus, Holzgau No. 49** (DEAT-3): Measured size: 17 × 24.5 m on plan, eaves at about 7 m, roof top at 10 m ([OpenStreetMap], [Austrian surface model]).
+- **Platzhaus (Richterhaus), Wenns** (DEAT-3): Measured size: fits a rectangle of 24.5 × 29.5 m, eaves at about 8.5 m, roof top at 11.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Gasometer I, Gasanstaltstraße, Reick, Dresden** (DEAT-4): Measured size: 53 m across, eaves at about 21.5 m, roof top at 34 m ([LoD2 Saxony]).
+- **Alter Gasometer, Zwickau** (DEAT-4): Measured size: 21.5 m across, eaves at about 15 m, roof top at 18 m ([LoD2 Saxony]).
+- **Haus zum Ritter, Vordergasse 65, Schaffhausen** (DECH-1): Measured size: 14 × 16 m on plan, eaves at about 14 m, roof top at 18 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Rathaus and Rathausplatz, Stein am Rhein** (DECH-1): Measured size: 18 × 19 m on plan, eaves at about 14 m, roof top at 23 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Altes Rathaus and Maximilianstraße, Lindau** (DECH-1): Measured size: 16 × 26 m on plan, eaves at about 12.5 m, roof top at 24 m ([OpenStreetMap], [LoD2 Bavaria]).
+- **Haus zum Cavazzen, Marktplatz, Lindau** (DECH-1): Measured size: 18.5 × 31 m on plan, eaves at about 14.5 m, roof top at 24.5 m ([LoD2 Bavaria]).
+- **Kornhaus, Hafenplatz, Rorschach** (DECH-1): Measured size: 26.5 × 60 m on plan, eaves at about 16 m, roof top at 23 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Kraftwerk Eglisau, Werkstrasse 4, Glattfelden-Rheinsfelden** (DECH-2): Measured size of the powerhouse: fits a rectangle of 25.5 × 109 m, eaves at about 17.5 m, roof top at 25 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Kraftwerk Ryburg-Schwörstadt, Schwörstadt** (DECH-2): Measured size: 22.5 × 120 m on plan, roof top at about 28.5 m ([LoD2 Baden-Württemberg]).
+- **Kraftwerk Augst/Wyhlen, Augst and Grenzach-Wyhlen** (DECH-2): Measured size of the Wyhlen powerhouse: 15.5 × 131 m on plan, eaves at about 9 m, roof top at 19 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Kembs power station, Kembs** (DECH-2): Measured size: 19 × 166 m on plan, roof top at about 28 m ([BD TOPO], [LiDAR HD]).
+- **Wasserkraftwerk Mühleberg, Mühleberg** (DECH-2): Measured size: 16 × 149 m on plan, eaves at about 15 m, roof top at 17.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Kraftwerk Reckingen, Küssaberg** (DECH-2): Measured heights: eaves at about 20.5 m, roof top at 29.5 m ([LoD2 Baden-Württemberg]).
+- **Aarekraftwerk Klingnau, Klingnau** (DECH-2): Measured size: 19.5 × 84 m on plan, eaves at about 18.5 m, roof top at 20.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Rechelerhaus, Dorfstraße 7, Ladis** (ATCH-1): Measured size: 14.5 × 17 m on plan, eaves at about 9.5 m, roof top at 12 m ([OpenStreetMap], [Austrian surface model]).
+- **Chesa Planta (lower house), Plaz, Zuoz, Upper Engadine** (ATCH-1): Measured size: 12.5 × 30 m on plan, eaves at about 13.5 m, roof top at 18.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Engadiner Museum, Via dal Bagn 39, St. Moritz** (ATCH-1): Measured size: 16.5 × 20 m on plan, eaves at about 11 m, roof top at 16 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Casa Stanga and the village core, Giornico, Valle Leventina (near Faido)** (CHIT-1): Measured size of the Casa Stanga: 9.5 × 17 m on plan, eaves at about 9 m, roof top at 11 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Postfuhramt, Oranienburger Straße, Berlin-Mitte** (DEPL-1): Measured heights: eaves at about 18 m, roof top at 22 m ([LoD2 Berlin]).
+- **Hauptbahnhof, Tribseer Damm, Stralsund** (DEPL-1): Measured heights: eaves at about 9.5 m, roof top at 17.5 m ([LoD2 Mecklenburg-Vorpommern]).
+- **Kurhaus, Strandpromenade, Binz** (DEPL-2): Measured heights: eaves at about 16.5 m, roof top at 22.5 m, tower at 28 m ([LoD2 Mecklenburg-Vorpommern]).
+- **Villa Baltic, Ostseeallee 44, Kühlungsborn** (DEPL-2): Measured size: fits a rectangle of 23.5 × 34 m, eaves at about 13 m, roof top at 19.5 m ([LoD2 Mecklenburg-Vorpommern]).
+- **Schunkelhaus, Obercunnersdorf** (DECZ-1): Measured size: 6 × 7 m on plan, eaves at about 6 m, roof top at 10.5 m ([LoD2 Saxony]).
+- **Hauptstraße 88, Cunewalde** (DECZ-1): Measured heights: eaves at about 6.5 m, roof top at 9.5 m ([LoD2 Saxony]).
+- **Niederkretscham (court inn), Hauptstraße 28, Waltersdorf (Großschönau)** (DECZ-1): Measured size: 16.5 × 44 m on plan, eaves at about 9 m, roof top at 18.5 m ([LoD2 Saxony]).
+- **Vísecká rychta (magistrate's farm), Víska 3, Kravaře v Čechách (near Česká Lípa)** (DECZ-1): Measured size: 11.5 × 32.5 m on plan, roof top at about 11.5 m ([OpenStreetMap], [Czech surface model]).
+- **Marktplatz 8, Neualbenreuth (Bad Neualbenreuth)** (DECZ-2): Measured size: 9.5 × 21 m on plan, eaves at about 7.5 m, roof top at 11.5 m ([LoD2 Bavaria]).
+- **Village green, Nos. 1 and 13, Nový Drahov (once Rohr, near Františkovy Lázně)** (DECZ-2): Measured size of No. 1: 10 × 22.5 m on plan, roof top at about 10 m ([OpenStreetMap], [Czech surface model]).
+- **Watermill (Gahmühle), No. 9, Salajna (near Dolní Žandov)** (DECZ-2): Measured size: 9 × 21.5 m on plan, roof top at about 9.5 m ([OpenStreetMap], [Czech surface model]).
+- **Farmstead No. 12, Salajna (near Dolní Žandov)** (DECZ-2): Measured size: 9.5 × 22.5 m on plan, roof top at about 8.5 m ([OpenStreetMap], [Czech surface model]).
+- **Farmstead No. 16, Salajna (near Dolní Žandov)** (DECZ-2): Measured size: 10.5 × 23.5 m on plan, roof top at about 11 m ([OpenStreetMap], [Czech surface model]).
+- **Schönbrunn Palace and the Gloriette, Vienna** (ATCZ-1): Measured size of the palace: fits a rectangle of 59 × 180 m, eaves at about 20 m, roof top at 29.5 m ([OpenStreetMap], [Austrian surface model]).
+- **Slavkov Castle (Austerlitz), Slavkov u Brna** (ATCZ-1): Measured height: roof top at about 27.5 m ([Czech surface model]).
+- **Kellerviertel, Heiligenbrunn** (ATCZ-2): Measured size of one of the press houses: 5.5 × 10 m on plan, roof top at about 5 m ([OpenStreetMap], [Austrian surface model]).
+- **Vlčnovské búdy (wine huts), Kojiny, Vlčnov** (ATCZ-2): Measured size of one of the huts: 4.5 × 10.5 m on plan, roof top at about 6 m ([OpenStreetMap], [Czech surface model]).
+- **Mill Colonnade, Karlsbad (Karlovy Vary)** (ATCZ-3): Measured height: roof top at about 11 m ([Czech surface model]).
+- **Main Colonnade, Marienbad (Mariánské Lázně)** (ATCZ-3): Measured size: fits a rectangle of 25 × 136 m, roof top at about 12.5 m ([OpenStreetMap], [Czech surface model]).
+- **Trinkhalle, Bad Ischl** (ATCZ-3): Measured heights: eaves at about 6 m, roof top at 10 m ([Austrian surface model]).
+- **Market Colonnade, Karlsbad (Karlovy Vary)** (ATCZ-3): Measured size: fits a rectangle of 13 × 59 m, roof top at about 8 m ([OpenStreetMap], [Czech surface model]).
+- **Imperial Baths (Císařské lázně, Kaiserbad), Karlsbad (Karlovy Vary)** (ATCZ-3): Measured size: fits a rectangle of 54 × 77 m, roof top at about 27 m ([OpenStreetMap], [Czech surface model]).
+- **Colonnade and gas bath, Franzensbad (Františkovy Lázně)** (ATCZ-3): Measured size: fits a rectangle of 17 × 26 m, roof top at about 13 m ([OpenStreetMap], [Czech surface model]).
+- **Hotel Weimar (Kavkaz), Marienbad (Mariánské Lázně)** (ATCZ-3): Measured size: fits a rectangle of 26 × 46 m, roof top at about 30 m ([OpenStreetMap], [Czech surface model]).
+- **Pinkagasse 22, Oberwart** (ATHU-1): Measured heights: eaves at about 4 m, roof top at 8 m ([Austrian surface model]).
+- **Tschardakenhof, Hauptstraße 28, Lutzmannsburg** (ATHU-1): Measured size: 8.5 × 60 m on plan, eaves at about 4 m, roof top at 7 m ([OpenStreetMap], [Austrian surface model]).

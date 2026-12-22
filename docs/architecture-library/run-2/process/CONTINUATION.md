@@ -43,3 +43,74 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 - Every Commons category and file on the photo lines was read again through the Commons API from a cloud helper signed in to Commons (16:00 to 16:22 UTC), and Commons was searched for every example with no link. Counts were refreshed, each category's note now gives how many files carry a year before 1946 in their date field and the latest such year, and subcategories whose titles mark old views were added. 7 of the 14 examples that had no Commons link now link a category (7 say "none found"); 137 of 144 examples link Commons. The build now keeps the next pair's bold heading out of the last `f14_confidence` cell (5 cells changed).
 - New notes file: `notes/commons_verified_2.md` (with its LINK LOG); new bullet in `parts/00_method.md`. Link check: 0 URLs outside the opened logs. Nobody has looked at the photographs.
 - Tools, choices and the line-by-line review: `research/commons-gaps/` (README there; published under `process/commons-gaps/`). The Claude Doc (https://claude.ai/artifact/PrsurkegkJp5YKbaxkxta4) was re-imported from the new .docx.
+
+## Depth pass 1 (21 December 2026)
+- 50 new examples in 8 styles (DE-4, DE-5, DE-8, AT-1, AT-2, AT-3, DEAT-1, DEPL-1); `run2_examples.csv` went from 144 to 194 rows. Existing examples keep their text.
+- The rows were added to field 11 in `parts/`, then the run was rebuilt with `tools/run2_build.py`; its "want 2 to 4" warnings for these styles are expected.
+- Row data, helper scripts and the photo check are in `research/depth-pass-1/` of the project files; the list is in `notes/depth_pass_1.md`.
+- The library's front page, `library.json` and `library-data.js` were not regenerated: another session owned them. Run `publish_library.py` to refresh their counts.
+
+## Depth pass 2 (22 December 2026)
+- 57 new examples in 9 styles (DE-6, DE-7, AT-6, CH-4, CH-5, CH-6, DEAT-4, DECH-2, ATCZ-3); `run2_examples.csv` went from 194 to 251 rows. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-2/` of the project files; the list is in `notes/depth_pass_2.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Depth pass 3 (22 December 2026)
+- 58 new examples in 9 styles (DE-1, DE-2, DE-3, CH-1, CH-7, DEAT-2, DECH-1, DEPL-2, ATCZ-1); `run2_examples.csv` went from 251 to 309 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-3/` of the project files; the list is in `notes/depth_pass_3.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Depth pass 4 (22 December 2026)
+- 58 new examples in 9 styles (AT-5, CH-2, CH-3, DEAT-3, ATCH-1, CHIT-1, CHIT-2, DECZ-1, ATCZ-2); `run2_examples.csv` went from 309 to 367 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-4/` of the project files; the list is in `notes/depth_pass_4.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Depth pass 5 (22 December 2026)
+- 18 new examples in 3 styles (AT-4, DECZ-2, ATHU-1); `run2_examples.csv` went from 367 to 385 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-5/` of the project files; the list is in `notes/depth_pass_5.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 7, period photographs (22 December 2026)
+- 19 of the 171 examples that linked only modern pictures now link period pictures (26 files), first in the photo line where they show the whole building or street. 4 examples that had no Commons picture at all now link one. No example was added or removed, and no other column changed.
+- The search results, the picks and the scripts are in `research/depth-pass-7/` of the project files; the list, with the examples that still have none, is in `notes/depth_pass_7.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 8, source check (22 December 2026)
+- 465 cited pages requested again: 20 links repaired (16 of them to Internet Archive copies), 4 pages marked as removed, 14 passages corrected. No example was added or removed.
+- 44 pages could not be read from the cloud machine and are listed in `notes/depth_pass_8.md`, with every correction. The scripts are in `research/depth-pass-8/` of the project files.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Pass 9, numbers in the style texts (22 December 2026)
+- 723 statements with a number compared with their cited pages, 11 passages corrected or settled, 27 working notes taken out. No example was added or removed. Details in `notes/depth_pass_9.md`; scripts in `research/depth-pass-9/` of the project files.
+- Numbers read from old scans deserve a look at the page image: the text layer misread one Dutch window pane (21½ for 27½ inches).
+
+## Pass 10, map pins and exact pictures (22 December 2026)
+- 375 pins compared with the coordinates on Commons; 11 examples now link the building itself, 28 have a new period picture. No example was added or removed. Details in `notes/depth_pass_10.md`; scripts in `research/depth-pass-10/` of the project files.
+- When a building has no Commons category under its own name, look through the files and subcategories of its street and town: about sixty exact pictures were hidden there.
+
+## Pass 11, what the buildings look like (22 December 2026)
+- 45 of 66 short example texts now describe the building; 21 stay short because their pages say no more. No example was added or removed, and no link to a map or a picture changed. Details in `notes/depth_pass_11.md`; scripts in `research/depth-pass-11/` of the project files.
+
+## Pass 12, open remarks (22 December 2026)
+- 15 of 21 example texts with an open remark now give the answer; 6 keep it. No example was added or removed and no picture link changed. Details in `notes/depth_pass_12.md`; scripts in `research/depth-pass-12/` of the project files.
+
+## Pass 13, building records (22 December 2026)
+- 438 linked Commons categories compared with the texts; 3 texts and 6 photo lines changed. No example was added or removed. Details in `notes/depth_pass_13.md`; scripts in `research/depth-pass-13/` of the project files.
+
+## Pass 14, what the photographs show (22 December 2026)
+- 55 example texts gained a sentence on materials, colours, roof and shape, written from the linked photographs; 3 photo lines changed. No example was added or removed. Details in `notes/depth_pass_14.md`; scripts in `research/depth-pass-14/` of the project files.
+
+## Pass 15, more of what the photographs show (22 December 2026)
+- 73 example texts gained one to three sentences on materials, colours, roof and shape, written from the linked photographs; 1 photo line changed. No example was added or removed. Details in `notes/depth_pass_15.md`; scripts in `research/depth-pass-15/` of the project files.
+
+## Pass 16, real colour photographs of 1910 to 1929 (22 December 2026)
+- 6 examples now link colour photographs from the Musée Albert-Kahn collection on Commons, and 5 texts say what they show. No example was added or removed and no link was taken away. Details in `notes/depth_pass_16.md`; scripts in `research/depth-pass-16/` of the project files.
+
+## Pass 17, the war years (22 December 2026)
+- 51 texts have a sentence on 1939 to 1946, and 18 examples link chosen photographs of those years. No example was added or removed and no link was taken away. Details in `notes/depth_pass_17.md`; scripts in `research/depth-pass-17/` of the project files.
+
+## Pass 18, plain wording (22 December 2026)
+- 12 example texts reworded; no example, picture or source link was added or removed. Details in `notes/depth_pass_18.md`; scripts in `research/depth-pass-18/` of the project files.
+
+## Pass 19, sizes measured from the air (22 December 2026)
+- 149 example texts and 33 styles carry measured sizes; no example, picture or source link was removed. Details in `notes/depth_pass_19.md`; scripts and raw counts in `research/depth-pass-19/` of the project files.

@@ -2,7 +2,7 @@
 
 # Run 4: WW2 Western Front villages, 1944–45
 
-Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria. Delivered on 16 December 2026: 22 village types and 82 example places.
+Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria. Delivered on 16 December 2026: 22 village types and 220 example places.
 
 The report's own title is "WW2 Western Front villages 1944–45: reference library (Run 4)".
 

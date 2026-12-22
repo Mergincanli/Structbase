@@ -23,7 +23,7 @@ test('a sheet shows photos, the look, the kit fit and the research', async ({ pa
 
 test('every real building has Maps and Images links', async ({ page }) => {
   await page.goto('entry/r1-be-5/?tab=places');
-  await expect(page.locator('.place')).toHaveCount(4);
+  await expect(page.locator('.place')).toHaveCount(10);
   for (const building of await page.locator('.place').all()) {
     await expect(building.getByRole('link', { name: 'Google Maps' })).toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=/);
     await expect(building.getByRole('link', { name: 'Google Images' })).toHaveAttribute('href', /^https:\/\/www\.google\.com\/search\?tbm=isch/);
