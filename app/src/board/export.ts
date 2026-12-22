@@ -1,9 +1,10 @@
-import type { Card, Detail, Index } from '../data';
+import type { Card, Detail, Index, Prompts } from '../data';
 import { href } from '../router';
 import { PROMPTS, promptText } from '../entry/prompts';
 
-export interface Pinned { card: Card; detail: Detail }
-export interface ExportOptions { title: string; prompts: boolean; preamble: boolean }
+export interface Pinned { card: Card; detail: Detail; prompts?: Prompts }
+/** `research` adds links to the research files, which hold the prompts too. */
+export interface ExportOptions { title: string; prompts: boolean; preamble: boolean; research: boolean }
 
 export const points = (d: Detail, ...keys: string[]) =>
   d.sections.filter((s) => keys.includes(s.key)).flatMap((s) => s.list).map((c) => (c.l ? { lead: c.l, text: c.b } : { text: c.b }));
@@ -18,8 +19,8 @@ export function toJson(list: Pinned[], index: Index, o: ExportOptions): string {
   return JSON.stringify({
     title: o.title || 'Structbase moodboard',
     exported: new Date().toISOString().slice(0, 10),
-    styles: list.map(({ card, detail }) => ({
-      code: card.code, run: card.run, name: card.n, localTerm: card.term, page: link(card.id), research: detail.file,
+    styles: list.map(({ card, detail, prompts }) => ({
+      code: card.code, run: card.run, name: card.n, localTerm: card.term, page: link(card.id), research: o.research ? detail.file : undefined,
       countries: card.iso.map((i) => index.countries[i]), type: index.categories.find((c) => c.key === card.cat)?.name,
       built: builtText(card, index), confidence: card.conf, buildFirst: card.rank,
       glance: card.glance,
@@ -32,14 +33,14 @@ export function toJson(list: Pinned[], index: Index, o: ExportOptions): string {
       weathering: points(detail, 'weathering', 'landscape'),
       kitFit: { class: index.kit[card.kit], note: detail.kit.line },
       buildings: detail.examples.map((e) => ({ name: e.n, area: e.a, maps: e.m, images: e.g, commons: e.p.map((p) => p.u) })),
-      prompts: o.prompts ? Object.fromEntries(PROMPTS.filter((p) => detail.prompts[p.key]).map((p) => [p.name, promptText(detail, p.key, o.preamble)])) : undefined,
+      prompts: o.prompts && prompts ? Object.fromEntries(PROMPTS.filter((p) => prompts[p.key]).map((p) => [p.name, promptText(prompts, p.key, o.preamble)])) : undefined,
     })),
   }, null, 2);
 }
 
 export function toMarkdown(list: Pinned[], index: Index, o: ExportOptions): string {
   const out = [`# ${o.title || 'Structbase moodboard'}`, '', `${list.length} ${list.length === 1 ? 'style' : 'styles'} from Structbase, exported ${new Date().toISOString().slice(0, 10)}. Colours are approximate tones read from the research.`];
-  list.forEach(({ card, detail }, i) => {
+  list.forEach(({ card, detail, prompts }, i) => {
     const say = (name: string, items: { lead?: string; text: string }[]) => {
       if (items.length) out.push('', `**${name}**`, '', ...items.map((p) => `- ${p.lead ? `${p.lead}: ` : ''}${p.text}`));
     };
@@ -49,7 +50,7 @@ export function toMarkdown(list: Pinned[], index: Index, o: ExportOptions): stri
       `- Type: ${index.categories.find((c) => c.key === card.cat)?.name}${card.rank ? `, build-first number ${card.rank} of run ${card.run}` : ''}`,
       `- Evidence: ${card.conf.toLowerCase()} confidence`,
       `- 350 cm kit: ${index.kit[card.kit]}. ${detail.kit.line}`,
-      `- [Full research](${detail.file})`);
+      ...(o.research ? [`- [Full research](${detail.file})`] : []));
     say('Silhouette', points(detail, 'silhouette', 'buildings'));
     say('Façade', points(detail, 'facade'));
     say('Signature details', points(detail, 'details'));
@@ -58,7 +59,7 @@ export function toMarkdown(list: Pinned[], index: Index, o: ExportOptions): stri
     say('Street furniture', furnitureOf(detail).map((text) => ({ text })));
     say('Damaged look', points(detail, 'ruin'));
     out.push('', '**Real buildings**', '', ...detail.examples.map((e) => `- ${e.n}, ${e.a}: [Maps](${e.m}), [Images](${e.g})${e.p.map((p) => `, [Commons](${p.u})`).join('')}`));
-    if (o.prompts) for (const p of PROMPTS) if (detail.prompts[p.key]) out.push('', `**${p.name} prompt**`, '', '```text', promptText(detail, p.key, o.preamble), '```');
+    if (o.prompts && prompts) for (const p of PROMPTS) if (prompts[p.key]) out.push('', `**${p.name} prompt**`, '', '```text', promptText(prompts, p.key, o.preamble), '```');
   });
   return `${out.join('\n')}\n`;
 }

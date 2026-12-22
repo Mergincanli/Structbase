@@ -130,6 +130,9 @@
   "Tabariškiai": { "near": "Marijampolė", "iso": "LT" },
   "Preila": { "near": "Neringa", "iso": "LT" },
   "Juodkrantė": { "near": "Pervalka", "iso": "LT" },
+  "Lido di Venezia": { "near": "Lido", "iso": "IT", "by": [ 45.41, 12.37 ], "exact": true },
+  "San Sebastián": { "near": "Donostia / San Sebastián", "iso": "ES", "exact": true },
+  "Seville": { "near": "Sevilla", "iso": "ES", "exact": true },
   "Heringsdorf": { "near": "Świnoujście", "iso": "PL", "as": "DE" }
  }
 }

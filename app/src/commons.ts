@@ -7,18 +7,21 @@ import { choose } from './photo-choice.ts';
 /** Wikimedia only serves these widths freely; other sizes are rate-limited. */
 const WIDTHS = [330, 500, 960, 1280, 1920];
 
+/** Previews and originals live on hosts of their own; the wrong host answers with the Commons front page. */
+const PREVIEWS = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/';
+const ORIGINALS = 'https://upload.wikimedia.org/wikipedia/commons/';
+
 export function photoUrl(p: Photo, wanted: number): string {
   const width = WIDTHS.find((w) => w >= wanted) ?? 1920;
   if (p.t) {
     const at = (w: number) => p.t!.replace(/\/(lossy-page1-|page1-)?\d+px-/, (_, page = '') => `/${page}${w}px-`);
     if (p.w > width || !p.t.includes('/thumb/')) return at(width);
     // no wider than the size wanted: the original, or for a TIFF, which browsers cannot show, the widest preview
-    return /\.tiff?\//i.test(p.t) ? at(WIDTHS.findLast((w) => w < p.w) ?? WIDTHS[0]) : p.t.replace('/thumb/', '/').replace(/\/[^/]*$/, '');
+    return /\.tiff?\//i.test(p.t) ? at(WIDTHS.findLast((w) => w < p.w) ?? WIDTHS[0]) : ORIGINALS + p.t.split('/thumb/')[1].replace(/\/[^/]*$/, '');
   }
   const name = encodeURIComponent(p.f.replace(/ /g, '_'));
-  const folder = `https://upload.wikimedia.org/wikipedia/commons/`;
   // Commons does not enlarge: ask for the original when it is no wider than the size wanted
-  return p.w <= width ? `${folder}${p.h[0]}/${p.h}/${name}` : `${folder}thumb/${p.h[0]}/${p.h}/${name}/${width}px-${name}`;
+  return p.w <= width ? `${ORIGINALS}${p.h[0]}/${p.h}/${name}` : `${PREVIEWS}${p.h[0]}/${p.h}/${name}/${width}px-${name}`;
 }
 
 export const photoPage = (p: Photo) => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p.f.replace(/ /g, '_'))}`;

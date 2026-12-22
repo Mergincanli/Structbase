@@ -1,0 +1,32 @@
+ES-1 | Casa de les Punxes, Avinguda Diagonal 416–420, Barcelona
+ES-1 | Carrer de Viladomat 122, Barcelona
+ES-1 | Casa Navàs, Plaça del Mercadal 5–7, Reus
+ES-1 | Edificio Chapa, Gran Vía Marqués del Turia 69, Valencia
+ES-2 | Vapor Aymerich, Amat i Jover, Rambla d'Ègara 270, Terrassa
+ES-2 | Fàbrica Casaramona, Avinguda de Francesc Ferrer i Guàrdia 6–8, Barcelona
+ES-2 | La Fàbrica, Colònia Güell, Avinguda de Ferran Alsina, Santa Coloma de Cervelló
+ES-2 | Celler Cooperatiu, Avinguda Via Catalunya 28, Gandesa
+ES-3 | Rego de Auga 25–27, A Coruña
+ES-3 | Casa Rey, Puerta Real 1, A Coruña
+ES-3 | Capitanía General, Ferrol
+ES-3 | Paseo de Salamanca 7, San Sebastián
+ES-4 | Plaza Mayor 7, Aranda de Duero
+ES-4 | Plaza Mayor, Tordesillas
+ES-4 | Plaza Mayor, La Alberca
+ES-4 | Plaza Mayor, Chinchón
+ES-5 | Casa Pinillos, Plaza de Mina 6, Cádiz
+ES-5 | Casa Palacio de los Mora, Calle Ancha 28–30, Cádiz
+ES-5 | Casa Vizarrón, Plaza del Polvorista 10, El Puerto de Santa María
+ES-5 | Calle Barrionuevo 10, Córdoba
+ES-6 | Toledo railway station, Paseo de la Rosa 1, Toledo
+ES-6 | Escuelas Aguirre, Calle de Alcalá, Madrid
+ES-6 | Plaza de Armas station, Seville
+ES-6 | Calle Avelino Montero Ríos 19–27, Madrid
+ES-7 | Plaza de España, Parque de María Luisa, Seville
+ES-7 | Avenida de la Constitución 24–26, Seville
+ES-7 | El Gallo Azul, Calle Larga 2, Jerez de la Frontera
+ES-7 | Casas de Félix Sáenz, Paseo de Reding 37–39, Málaga
+ES-8 | Edificio Metrópolis, Calle de Alcalá 39, Madrid
+ES-8 | Edificio Capitol, Gran Vía 41, Madrid
+ES-8 | Edificio Gil, Plaza del Ayuntamiento 8, Valencia
+ES-8 | Alameda de Urquijo 58–64, Bilbao

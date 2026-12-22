@@ -77,8 +77,14 @@ export const hashOf = (name) => createHash('md5').update(name.replace(/ /g, '_')
 export const thumbUrl = (name, width) => {
   const n = encodeURIComponent(name.replace(/ /g, '_'));
   const h = hashOf(name);
-  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h}/${n}/${width}px-${n}`;
+  return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h}/${n}/${width}px-${n}`;
 };
+
+/** The preview address the API gives, when it is not the one the name leads to: TIFFs, very long names, tiny files. */
+export function oddAddress(name, url) {
+  const path = (u) => { try { return decodeURIComponent(u.replace(/\?.*$/, '').replace(/^https:\/\/[^/]+/, '')); } catch { return u; } };
+  return url && path(url) !== path(thumbUrl(name, 330)) ? url.replace(/\?.*$/, '') : undefined;
+}
 
 /** The year a picture was made, read from its date field. Upload and scan dates of old prints are not told apart. */
 export function yearOf(raw) {
@@ -98,8 +104,8 @@ function toPhoto(page) {
   if (by) photo.a = by;
   if (meta.LicenseShortName?.value) photo.l = text(meta.LicenseShortName.value);
   if (/featured|quality|valued/.test(meta.Assessments?.value ?? '')) photo.q = 1;
-  const norm = (u) => { try { return decodeURIComponent(u.replace(/\?.*$/, '')); } catch { return u; } };
-  if (ii.thumburl && norm(ii.thumburl) !== norm(thumbUrl(name, 330))) photo.t = ii.thumburl.replace(/\?.*$/, '');
+  const odd = oddAddress(name, ii.thumburl);
+  if (odd) photo.t = odd;
   return photo;
 }
 
