@@ -111,3 +111,6 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 
 ## Pass 18, plain wording (22 December 2026)
 - 12 example texts reworded; no example, picture or source link was added or removed. Details in `notes/depth_pass_18.md`; scripts in `research/depth-pass-18/` of the project files.
+
+## Pass 19, sizes measured from the air (22 December 2026)
+- 149 example texts and 33 styles carry measured sizes; no example, picture or source link was removed. Details in `notes/depth_pass_19.md`; scripts and raw counts in `research/depth-pass-19/` of the project files.

@@ -87,3 +87,6 @@
 
 ## Pass 18, plain wording (22 December 2026)
 - 27 example texts reworded; no example, picture or source link was added or removed. Details in `notes/depth_pass_18.md`; scripts in `research/depth-pass-18/` of the project files.
+
+## Pass 19, sizes measured from the air (22 December 2026)
+- 172 example texts and 41 styles carry measured sizes; no example, picture or source link was removed. Details in `notes/depth_pass_19.md`; scripts and raw counts in `research/depth-pass-19/` of the project files.

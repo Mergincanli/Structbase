@@ -52,8 +52,9 @@ The caserío belongs to the Spanish Basque Country, Navarre and the French Basqu
 - **Porch.** The *lorio* is 2–5 m deep ([CAUE 64: Labourd](https://www.caue64.fr/wp-content/uploads/2016/03/20-habitat-traditionnel-labourd-livret.pdf)); the portal can take up a third of the front and need pillars ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
 - **Floors.** Most have three, the top one a large produce attic ([en.wikipedia: Baserri](https://en.wikipedia.org/wiki/Baserri)).
 - **Size.** Up to about 15 m high, plans up to about 1,000 m² ([es.wikipedia: Caserío](https://es.wikipedia.org/wiki/Caser%C3%ADo_(arquitectura))).
+- **Measured from the air.** Middle values, with the middle half in brackets. 54 houses in Ainhoa: 9.6 m (7.3 to 12.9) wide, 19.7 m deep, gutter 8.9 m (7.5 to 9.5) up. (own count from [BD TOPO](https://www.data.gouv.fr/datasets/bd-topo-r))
 
-**Kit fit:** storey heights, window and door sizes and pitch are not documented, so keep 350 cm. Estimate: a three-bay front is three 400 cm bays (12 m), with the middle bay recessed one bay (400 cm) as the *lorio*; two kit storeys plus a big attic.
+**Kit fit:** measured Ainhoa houses are 9.6 m wide and 19.7 m deep, so a three-bay front has bays of about 3.2 m (9.6 ÷ 3), and gutters stand at 8.9 m: two 350 cm storeys and an attic wall of about 190 cm (8.9 − 7.0). Window and door sizes and pitch are not documented. Estimate: draw the front as three bays, with the middle bay recessed about one 400 cm bay as the *lorio*; two kit storeys plus a big attic.
 
 ## 8. Damaged and ruined look
 
@@ -71,7 +72,7 @@ Joseph-Albert Tournaire (1862–1958, Grand Prix de Rome 1898) designed Villa Ar
 
 ## 11. Real examples
 
-- **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)). White walls with dark red timbers and shutters, under one broad low gable of the Basque farmhouse kind, on a stone ground floor, face long formal gardens with clipped cones and a pool ([Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga)).
+- **Villa Arnaga, route de Bayonne, Cambo-les-Bains (Pyrénées-Atlantiques, Nouvelle-Aquitaine)**. The show villa of neo-Basque, 1903–06, Rostand's house; listed (*classé*) on 3 February 1995 ([CAUE 64: Arnaga](https://www.caue64.fr/wp-content/uploads/2017/01/2-fiche-arnaga.pdf)). White walls with dark red timbers and shutters, under one broad low gable of the Basque farmhouse kind, on a stone ground floor, face long formal gardens with clipped cones and a pool ([Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga)). Measured size: fits a rectangle of 26.5 × 36.5 m, roof top at about 17 m ([BD TOPO](https://www.data.gouv.fr/datasets/bd-topo-r), [LiDAR HD](https://www.ign.fr/institut/programme-lidar-hd-vers-une-nouvelle-cartographie-3d-du-territoire)).
   - Maps: [Google Maps: Villa Arnaga, Cambo-les-Bains](https://www.google.com/maps/search/?api=1&query=Villa+Arnaga,+Cambo-les-Bains)
   - Commons: [Commons: Villa Arnaga](https://commons.wikimedia.org/wiki/Category:Villa_Arnaga) (category, 103 files; 7 dated before 1946, the latest 1922) (pick photographs from before 1945)
   - Images: [Google Images: néo-basque Villa Arnaga Cambo-les-Bains](https://www.google.com/search?tbm=isch&q=n%C3%A9o-basque+Villa+Arnaga+Cambo-les-Bains)

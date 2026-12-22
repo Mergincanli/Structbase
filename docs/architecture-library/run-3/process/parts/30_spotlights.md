@@ -148,7 +148,7 @@ Bedřich Münzberger (architect), František Prášil (steel) and the First Czec
 
 #### 11. Real examples
 
-- **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)). Masonry fronts and four tower-like pylons at the corners of the middle section complete a steel frame filled with glass ([cs.wikipedia: Průmyslový palác](https://cs.wikipedia.org/wiki/Pr%C5%AFmyslov%C3%BD_pal%C3%A1c)).
+- **Industrial Palace, Výstaviště, Prague (Bohemia)**. The hall and right wing are 1891 fabric, the left wing a copy ([prague.eu](https://prague.eu/en/objevujte/industrial-palace/)); the crown was restored in the 2020s ([CNN Prima News](https://cnn.iprima.cz/prumyslovy-palac-se-vraci-po-18-letech-znovu-zari-jako-dominanta-vystaviste-522762)). Masonry fronts and four tower-like pylons at the corners of the middle section complete a steel frame filled with glass ([cs.wikipedia: Průmyslový palác](https://cs.wikipedia.org/wiki/Pr%C5%AFmyslov%C3%BD_pal%C3%A1c)). Measured size: fits a rectangle of 75 × 145 m ([OpenStreetMap](https://www.openstreetmap.org/way/9113424)).
   - Maps: {{MAPS: Průmyslový palác, Výstaviště, Praha}}
   - Commons: [Commons: Průmyslový palác](https://commons.wikimedia.org/wiki/Category:Pr%C5%AFmyslov%C3%BD_pal%C3%A1c) (category, 84 files; 4 dated before 1946, the latest 1912) (pick photographs from before 1945)
   - Images: {{IMAGES: Průmyslový palác 1891 Praha}}

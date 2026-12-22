@@ -53,8 +53,9 @@ The landscape of the *minette*, an oolitic iron ore mined from hillside gallerie
 
 - **Works.** Mill halls about 280 m long (hall 4 about 320 m) and 30 m wide, in 20 bays of 14 m; cooling tower over 20 m high and 25 m across ([INPA COPAC](https://inpa.public.lu/dam-assets/fr/cosimo/juillet2022/avis-copac-metzeschmelz-avec-plan.pdf)).
 - **Miners' house.** Rubble walls 50 cm thick; four rooms in 65 m² ([Proreno: Lorraine](https://media.proreno.fr/storage/media/shares/pdf/00537/3-fiche-lorraine-web.pdf)).
+- **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 102 houses in the Italian quarter of Dudelange: 8.7 m (7.0 to 10.3) wide, 11.7 m deep, eaves 7.8 m (6.0 to 9.5) up, roof top 10.4 m. (own count from [Lidar 2024](https://data.public.lu/en/datasets/lidar-2024-releve-3d-du-territoire-luxembourgeois/), [OpenStreetMap](https://www.openstreetmap.org/))
 
-**Kit fit:** A 14 m frame bay is 3.5 kit bays (14 ÷ 4), so clad it in 350 or 700 cm panels, and add a tall industrial wall module (eaves heights were not found). The house is about 32 m² a floor (estimate: 65 ÷ 2), one to two bays wide, and its 50 cm wall needs a deeper-reveal variant of the 40 cm kit wall.
+**Kit fit:** A 14 m frame bay is 3.5 kit bays (14 ÷ 4), so clad it in 350 or 700 cm panels, and add a tall industrial wall module (eaves heights were not found). The house is about 32 m² a floor (estimate: 65 ÷ 2), one to two bays wide, and its 50 cm wall needs a deeper-reveal variant of the 40 cm kit wall. Measured houses in the Italian quarter of Dudelange are 8.7 m wide, 2.2 bays (8.7 ÷ 4), with eaves at 7.8 m: two 350 cm storeys on a base of about 80 cm (7.8 − 7.0).
 
 ## 8. Damaged and ruined look
 

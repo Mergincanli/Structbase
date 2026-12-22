@@ -68,7 +68,8 @@ Data: the `ARD-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 - **Houses.** The *Ardenner Haus* has one storey, or one and a half to two in 19th-century versions; the best *Langhaus* farms have two storeys and three bays, the dwelling at most two rooms deep ([Niessen thesis](https://matheo.uliege.be/bitstream/2268.2/5514/4/Anna%20NIESSEN_Baukultur%20pour%20l%27Eifel%20belge_TFE.pdf)).
 - **House hedges, German side.** 6 to 10 m high and 0.7 to 1 m thick in one source ([de.wikipedia: Monschauer Heckenland](https://de.wikipedia.org/wiki/Monschauer_Heckenland)); 4 to 6 m high, 0.7 to 1 m deep and 10 to 30 m long in another ([Naturpark Nordeifel: Monschau hedge leaflet](https://www.naturpark-eifel.de/cache/dl-Faltblatt-Monschauer-Heckenlandschaft-fa9c8ce17f82ffdde647a4ae2db33f8c.pdf)). No height was found for a Belgian hedge.
-- **Kit.** No storey height, eaves height, bay width or street width was found for this type; the 350 cm storey and 400 cm bay cannot be checked against it. Look in the Niessen thesis from p. 85 and the Reuter thesis on regional building materials.
+- **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 151 houses in Kalterherberg on the German side: 9.3 m (7.8 to 10.9) wide, 12.8 m deep, eaves 4.6 m (3.7 to 5.8) up, roof top 8.6 m, roof pitch 37°. (own count from [LoD2 North Rhine-Westphalia](https://www.bezreg-koeln.nrw.de/geobasis-nrw/produkte-und-dienste/3d-gebaeudemodelle))
+- **Kit.** No storey height or street width was found for this type. Measured eaves of 4.6 m at Kalterherberg fit one 350 cm storey and a knee wall of about 110 cm (4.6 − 3.5), and fronts of 9.3 m are 2.3 bays (9.3 ÷ 4). Look in the Niessen thesis from p. 85 and the Reuter thesis on regional building materials.
 
 ## 9. Real examples
 
