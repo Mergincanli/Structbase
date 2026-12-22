@@ -13,29 +13,33 @@ const csv = (rows) => `${[Object.keys(rows[0]).map(cell), ...rows.map((r) => Obj
 test('a new run folder adds a country, a border and its styles without a code change', () => {
   const root = join(mkdtempSync(join(tmpdir(), 'structbase-run5-')), 'architecture-library');
   cpSync(LIBRARY, root, { recursive: true, filter: (f) => !/\.(md|html|js|docx)$/.test(f) });
-  const like = readRuns().find((r) => r.run === 1);
+  const runs = readRuns();
+  const like = runs.find((r) => r.run === 1);
+  const next = Math.max(...runs.map((r) => r.run)) + 1;
   const blank = Object.fromEntries(Object.keys(like.entries[0]).map((k) => [k, '']));
   const style = (code, name, country, pair) => ({
     ...blank, code, style_name: name, category: 'Regional or vernacular', country_or_group: country, shared_pair: pair, confidence: 'Medium',
-    at_a_glance: 'A white house round a patio.', f02_regions_period: 'Andalusia, 1750 to 1920.', f04_silhouette_roof: '- **Roof:** low clay-tile pitch.', palette: 'lime-white walls; red clay tiles', real_storey_vs_350cm: 'not measured',
-    f12_nano_banana_prompt: 'A white street in Andalusia.',
+    at_a_glance: 'A stone house with a jettied top floor.', f02_regions_period: 'Western Macedonia, 1750 to 1920.', f04_silhouette_roof: '- **Roof:** low stone-slab pitch.', palette: 'grey stone walls; white plaster', real_storey_vs_350cm: 'not measured',
+    f12_nano_banana_prompt: 'A steep street in Kastoria.',
   });
-  const example = (code, name, town) => ({ ...Object.fromEntries(Object.keys(like.examples[0]).map((k) => [k, ''])), style_code: code, example: name, area: 'Andalusia', why_this_example: 'A patio house.', google_maps_link: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(town)}` });
-  mkdirSync(join(root, 'run-9'));
-  writeFileSync(join(root, 'run-9', 'run9_styles.csv'), csv([style('ES-1', 'Andalusian patio house (casa patio)', 'Spain', ''), style('ESPT-1', 'Tagus granite village', 'Spain and Portugal', 'Spain–Portugal')]));
-  writeFileSync(join(root, 'run-9', 'run9_examples.csv'), csv([example('ES-1', 'Casa de Pilatos, Seville', 'Casa de Pilatos, Seville, Spain'), example('ES-1', 'Patio house, Córdoba', 'Córdoba, Spain'), example('ESPT-1', 'Valencia de Alcántara', 'Valencia de Alcántara, Spain'), example('ESPT-1', 'Marvão', 'Marvão, Portugal')]));
+  const example = (code, name, town) => ({ ...Object.fromEntries(Object.keys(like.examples[0]).map((k) => [k, ''])), style_code: code, example: name, area: 'Western Macedonia', why_this_example: 'A jettied house.', google_maps_link: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(town)}` });
+  mkdirSync(join(root, `run-${next}`));
+  writeFileSync(join(root, `run-${next}`, `run${next}_styles.csv`), csv([style('GR-1', 'Kastoria mansion (archontiko)', 'Greece', ''), style('ALGR-1', 'Pindus stone village', 'Albania and Greece', 'Albania–Greece')]));
+  writeFileSync(join(root, `run-${next}`, `run${next}_examples.csv`), csv([example('GR-1', 'Mansion, Kastoria', 'Kastoria, Greece'), example('GR-1', 'Tower house, Siatista', 'Siatista, Greece'), example('ALGR-1', 'Metsovo', 'Metsovo, Greece'), example('ALGR-1', 'Gjirokastër', 'Gjirokastër, Albania')]));
 
   const { index, map, read, log } = build(root);
-  assert.match(log, /225 entries and 795 real examples from 6 runs; 0 dropped, 0 off the map/);
-  const spain = index.regions.find((r) => r.key === 'spain');
-  assert.equal(spain.kind, 'country');
-  assert.equal(index.entries[spain.own[0]].id, 'r9-es-1');
-  assert.ok(index.covered.includes('ES') && !index.covered.includes('PT')); // Portugal only has a shared style so far
-  assert.ok(map.countries.ES.d && map.countries.ES.colour && map.countries.ES.label);
-  assert.ok(index.regions.some((r) => r.kind === 'pair' && r.isos.includes('ES') && r.isos.includes('PT')));
-  assert.ok(index.runs.some((r) => r.run === 9 && r.entries === 2));
-  assert.equal(read('entry/r9-es-1.json').examples.length, 2);
-  assert.equal(map.towns[read('entry/r9-es-1.json').examples[0].t][3], 'ES');
+  const count = (kind) => runs.reduce((n, r) => n + r[kind].length, 0);
+  assert.ok(log.startsWith(`${count('entries') + 2} entries and ${count('examples') + 4} real examples from ${runs.length + 1} runs; 0 dropped, 0 off the map`), log);
+  // Greece, because no run covers it and none is planned to
+  const greece = index.regions.find((r) => r.key === 'greece');
+  assert.equal(greece.kind, 'country');
+  assert.equal(index.entries[greece.own[0]].id, `r${next}-gr-1`);
+  assert.ok(index.covered.includes('GR') && !index.covered.includes('AL')); // Albania only has a shared style so far
+  assert.ok(map.countries.GR.d && map.countries.GR.colour && map.countries.GR.label);
+  assert.ok(index.regions.some((r) => r.kind === 'pair' && r.isos.includes('GR') && r.isos.includes('AL')));
+  assert.ok(index.runs.some((r) => r.run === next && r.entries === 2));
+  assert.equal(read(`entry/r${next}-gr-1.json`).examples.length, 2);
+  assert.equal(map.towns[read(`entry/r${next}-gr-1.json`).examples[0].t][3], 'GR');
 });
 
 test('a row that cannot be placed stops the build', () => {

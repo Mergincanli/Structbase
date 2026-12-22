@@ -1,4 +1,4 @@
-import { expect, fits, settled, test } from './helpers';
+import { expect, fits, settled, test, withPrompts } from './helpers';
 
 test('no page is wider than the screen', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('structbase:moodboard', '["r1-nl-1","r2-ch-7","r4-nor-1"]'));
@@ -43,6 +43,7 @@ test('filters open as their own page and apply at once', async ({ page }) => {
 });
 
 test('a sheet puts the prompts within reach', async ({ page }) => {
+  await withPrompts(page);
   await page.goto('entry/r1-be-5/');
   await expect(page.locator('.prompt-inner [data-prompt]')).toHaveCount(3);
   const [bar, tabs] = [await page.locator('.prompt-bar').boundingBox(), await page.locator('.tabs').boundingBox()];

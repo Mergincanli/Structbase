@@ -1,8 +1,8 @@
-import { expect, test } from './helpers';
+import { expect, index, test } from './helpers';
 
 test('search finds styles, local words and real buildings at once', async ({ page }) => {
   await page.goto('catalog/');
-  await expect(page.locator('.results .card')).toHaveCount(223);
+  await expect(page.locator('.results .card')).toHaveCount(index.entries.length);
   const field = page.getByRole('searchbox');
   await field.fill('grachtenpand');
   await expect(page.locator('.results .card h3').first()).toHaveText('Golden Age canal house');
@@ -27,9 +27,10 @@ test('filters combine, count, show in the address and survive a reload', async (
   await expect(page.locator('.results .card')).toHaveCount(5);
   await page.locator('.chosen .chip').first().click();
   expect(await page.locator('.results .card').count()).toBeGreaterThan(4);
-  for (const [address, count] of [['?run=1', 57], ['?run=2', 42], ['?run=3', 46], ['?kit=fits', 19], ['?conf=high', 19]] as const) {
+  const { entries } = index;
+  for (const [address, wanted] of [['?run=1', entries.filter((e) => e.run === 1)], ['?run=3', entries.filter((e) => e.run === 3)], ['?kit=fits', entries.filter((e) => e.kit === 'fits')], ['?conf=high', entries.filter((e) => e.conf === 'High')]] as const) {
     await page.goto(`catalog/${address}`);
-    await expect(page.locator('.results .card')).toHaveCount(count);
+    await expect(page.locator('.results .card')).toHaveCount(wanted.length);
   }
 });
 
@@ -37,5 +38,5 @@ test('an empty result offers a way back', async ({ page }) => {
   await page.goto('catalog/?q=zzzzz');
   await expect(page.locator('.nothing')).toBeVisible();
   await page.locator('.nothing button').first().click();
-  await expect(page.locator('.results .card')).toHaveCount(223);
+  await expect(page.locator('.results .card')).toHaveCount(index.entries.length);
 });

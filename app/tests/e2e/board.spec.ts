@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises';
-import { expect, test } from './helpers';
+import { expect, test, withPrompts } from './helpers';
 
 test('stars fill the moodboard, which survives a reload and exports', async ({ page }) => {
+  await withPrompts(page);
   await page.goto('catalog/?pick=1&run=1');
   for (const i of [0, 1, 2]) await page.locator('.results .card .pin-button').nth(i).click();
   await expect(page.locator('.top .count')).toHaveText('3');

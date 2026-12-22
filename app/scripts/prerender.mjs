@@ -66,7 +66,7 @@ let pages = 0;
 const page = (path, o) => { write(path, o); pages++; };
 const total = `${index.entries.length} European building styles and village types`;
 
-page('', { view: 'atlas', description: `${total} on one illustrated map, with real buildings to look at and prompts for game art.`, body: waiting('the map', 'main class="atlas empty"') + links(index.entries), fetches: ['map.json'] });
+page('', { view: 'atlas', description: `${total} on one illustrated map, with real buildings to look at.`, body: waiting('the map', 'main class="atlas empty"') + links(index.entries), fetches: ['map.json'] });
 for (const r of index.regions) {
   const list = [...r.own, ...(r.shared ?? []), ...(r.spots ?? []), ...(r.villages ?? [])].map((i) => index.entries[i]);
   page(`region/${r.key}/`, { view: 'atlas', title: r.title ?? r.name, description: `${r.title ?? r.name} on the atlas: ${list.slice(0, 4).map((e) => e.n).join(', ')}${list.length > 4 ? ` and ${list.length - 4} more` : ''}.`, body: waiting('the map', 'main class="atlas empty"') + links(list), fetches: ['map.json'] });
@@ -83,7 +83,7 @@ for (const e of index.entries) {
     view: 'entry', title: e.n, source: 'src/entry/Entry.tsx', fetches: [`entry/${e.id}.json`],
     description: `${e.glance} ${e.iso.map((c) => index.countries[c]).join(', ')}.`,
     body: `<main class="page entry"><nav class="crumbs">${home ? `<a href="${BASE}region/${home.key}/"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="${PATHS.atlas}"/></svg>${esc(home.name)}</a>` : ''}</nav><header class="hero"><div class="hero-text seed"><h1>${esc(e.n)}</h1>${term ? `<p class="hero-term">${esc(term)}</p>` : ''}<p class="hero-glance">${esc(e.glance)}</p></div><div class="hero-drawing sheet"><img class="drawing" src="${data(`draw/${e.id}.svg`)}" alt=""><span class="swatches" aria-hidden="true">${e.sw.map((c) => `<i style="background:${c}"></i>`).join('')}</span></div></header>`
-      + `<noscript><h2>Real places</h2><ul>${d.examples.map((x) => `<li><a href="${esc(x.m)}">${esc(x.n)}</a>, ${esc(x.a)}</li>`).join('')}</ul><p><a href="${esc(d.file)}">Read the research on GitHub</a></p></noscript></main>`,
+      + `<noscript><h2>Real places</h2><ul>${d.examples.map((x) => `<li><a href="${esc(x.m)}">${esc(x.n)}</a>, ${esc(x.a)}</li>`).join('')}</ul></noscript></main>`,
   });
 }
 write('', { status: 404, view: 'missing', title: 'Not on the map', description: 'There is no page at this address.', body: waiting('the page') });

@@ -1,11 +1,8 @@
 import { readFileSync, readdirSync } from 'node:fs';
-import { expect, test } from './helpers';
-
-const index = JSON.parse(readFileSync(new URL('../../dist/data/index.json', import.meta.url), 'utf8'));
+import { expect, index, test } from './helpers';
 
 test('every address answers 200 with its own title, and an unknown one 404', async ({ request }) => {
-  const paths = ['', 'catalog/', 'moodboard/', 'about/', ...index.regions.map((r: { key: string }) => `region/${r.key}/`), ...index.entries.map((e: { id: string }) => `entry/${e.id}/`)];
-  expect(paths).toHaveLength(4 + 74 + 223);
+  const paths = ['', 'catalog/', 'moodboard/', 'about/', ...index.regions.map((r) => `region/${r.key}/`), ...index.entries.map((e) => `entry/${e.id}/`)];
   const titles = new Set<string>();
   for (const p of paths) {
     const r = await request.get(p);
@@ -49,7 +46,7 @@ test('the first visit stays light', async ({ page }) => {
   const code = sum(/\.(js|css)$/), data = sum(/\.json$/), all = sum(/./);
   console.log(`first visit: code ${(code / 1024).toFixed(0)} KB, data ${(data / 1024).toFixed(0)} KB, drawings ${(sum(/\.svg$/) / 1024).toFixed(0)} KB, fonts ${(sum(/woff2$/) / 1024).toFixed(0)} KB, everything ${(all / 1024).toFixed(0)} KB in ${Object.keys(sizes).length} files`);
   expect(code).toBeLessThan(45_000);
-  expect(data).toBeLessThan(150_000);
+  expect(data).toBeLessThan(80_000 + 300 * index.entries.length);
   expect(Object.keys(sizes).some((k) => /search\.json|library-data/.test(k))).toBe(false);
 });
 

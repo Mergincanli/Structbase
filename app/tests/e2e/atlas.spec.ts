@@ -1,4 +1,4 @@
-import { expect, settled, test } from './helpers';
+import { expect, index, regions, settled, test } from './helpers';
 
 test('a country opens by its shape, shows its styles and closes again', async ({ page }) => {
   await page.goto('');
@@ -20,12 +20,12 @@ test('a country opens by its shape, shows its styles and closes again', async ({
   await expect(drawer).toBeVisible();
 });
 
-test('all 22 countries, 29 borders and 16 spotlights can be clicked', async ({ page }) => {
+test('every country, border and spotlight can be clicked', async ({ page }) => {
   await page.goto('');
   await settled(page);
-  await expect(page.locator('.country-label')).toHaveCount(22);
-  await expect(page.locator('.pair-badge')).toHaveCount(29);
-  await expect(page.locator('.spot-star')).toHaveCount(16);
+  await expect(page.locator('.country-label')).toHaveCount(regions('country'));
+  await expect(page.locator('.pair-badge')).toHaveCount(regions('pair'));
+  await expect(page.locator('.spot-star')).toHaveCount(regions('spot'));
   await page.waitForTimeout(400);
   // every mark must be the thing under the pointer at its own centre
   const covered = await page.locator('.marks a.mark').evaluateAll((marks) => marks.filter((m) => {
@@ -34,6 +34,12 @@ test('all 22 countries, 29 borders and 16 spotlights can be clicked', async ({ p
     return x > 0 && y > 0 && x < innerWidth && y < innerHeight && document.elementFromPoint(x, y)?.closest('a') !== m;
   }).map((m) => m.getAttribute('aria-label')));
   expect(covered).toEqual([]);
+  // and no name or badge lies over another
+  const clashes = await page.locator('.marks a.mark').evaluateAll((marks) => {
+    const at = marks.map((m) => ({ name: m.getAttribute('aria-label'), box: (m.querySelector('b') ?? m).getBoundingClientRect() }));
+    return at.flatMap((a, i) => at.slice(i + 1).filter((b) => Math.min(a.box.right, b.box.right) - Math.max(a.box.left, b.box.left) > 4 && Math.min(a.box.bottom, b.box.bottom) - Math.max(a.box.top, b.box.top) > 4).map((b) => `${a.name} / ${b.name}`));
+  });
+  expect(clashes).toEqual([]);
 });
 
 test('a border style, a spotlight and a front zone each open their own drawer', async ({ page }) => {
@@ -75,12 +81,12 @@ test('layers switch on and off and are remembered', async ({ page }) => {
   await page.goto('');
   await settled(page);
   await page.getByRole('switch', { name: /Build-first picks/ }).click();
-  await expect(page.locator('.pick-medal')).toHaveCount(45);
+  await expect(page.locator('.pick-medal')).toHaveCount(index.entries.filter((e) => e.rank).length);
   await page.getByRole('switch', { name: /Cross-border/ }).click();
   await expect(page.locator('.pair-badge')).toHaveCount(0);
   await page.reload();
   await settled(page);
-  await expect(page.locator('.pick-medal')).toHaveCount(45);
+  await expect(page.locator('.pick-medal')).toHaveCount(index.entries.filter((e) => e.rank).length);
   await expect(page.locator('.pair-badge')).toHaveCount(0);
 });
 
