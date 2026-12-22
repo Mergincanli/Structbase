@@ -297,9 +297,10 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
 /** Dims the rest of Europe and outlines what is open. */
 function Focus({ region, map }: { region: Region; map: MapData }) {
   const isos = (region.iso ? [region.iso] : region.isos ?? []).filter((iso) => map.countries[iso]);
+  const [left, top, right, bottom] = map.drawn;
   return (
     <g>
-      <rect class="dim" x={-400} y={-400} width={map.width + 800} height={map.height + 800} />
+      <rect class="dim" x={left} y={top} width={right - left} height={bottom - top} />
       {isos.map((iso) => <use key={iso} href={`#c-${iso}`} class={`country open tint-${map.countries[iso].colour}`} />)}
       <path class="river" d={map.rivers} />
     </g>
