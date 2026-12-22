@@ -5,8 +5,8 @@ Why this way: the container and the page reader cannot open Wikimedia Commons, a
 For each example on your list:
 
 1. One search: `mode` "standard", `allowed_domains` ["commons.wikimedia.org"], query = the building's name in the local language, street, town, and the words "category Wikimedia Commons". One second search only if the first gave nothing usable and the building is well known. Stay inside your allowance; examples in one town can share a search.
-2. Choose, in this order: (a) the building's own category; (b) a category for its street, square, estate or complex; (c) a category for its building type or style in that town (for example "Art Nouveau architecture in Milan"); (d) if there is no category at all, a single `File:` page whose title plainly names this building. Check the town in the title: many names repeat (there are several "Plaza Mayor" and "Casa Galimberti"). If in doubt, leave it out.
-3. Copy the URL and the title exactly from the result. Do not "correct" them, and do not try to open the page.
+2. Choose, in this order: (a) the building's own category; (b) a category for its street, square, estate or complex; (c) a category for its building type or style in that town (for example "Art Nouveau architecture in Milan"); (d) if there is no category at all, a single `File:` page whose title plainly names this building. Commons names eastern buildings in several ways: in English ("Rusakov Workers' Club"), transliterated ("Dom Kushnareva"), by address ("Kamennoostrovsky Prospekt 1-3"), or with the monument number of the Ukrainian and Romanian lists; a second search may use the local script. Check the town in the title: many names repeat (there are several "Plaza Mayor" and "Casa Galimberti"). If in doubt, leave it out.
+3. Copy the URL and the title exactly from the result. Do not "correct" them, and do not try to open the page. One exception: if the address ends in a language setting such as `?uselang=de`, leave that part out.
 4. If nothing fits, write the honest line below. That is a good answer.
 
 ## Output format (a script reads it, so keep it exact)
