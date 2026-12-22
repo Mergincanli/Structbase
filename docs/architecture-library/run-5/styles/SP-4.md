@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Local spotlights | High | No |
 
-Data: the `SP-4` row of [run5_styles.csv](../run5_styles.csv) and its 3 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `SP-4` row of [run5_styles.csv](../run5_styles.csv) and its 3 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** A hammerhead crane 49 m high standing over a dock, beside vast brick engine shops with glazed ridge roofs and a pilastered front.

@@ -9,7 +9,7 @@ These are the things the research looked for and could not find on any page it c
 - **UK-1, storey height, house frontage and roof pitch.** Only London's legal minimum room height was found. The Leeds figures exist but were missing from the online text: open Harrison's article in *Industrial Archaeology Review* 39(2), 2017, in a browser, or ask a city archive for the plans deposited under the building by-laws. Stefan Muthesius, *The English Terraced House*, is the book to try (named from general knowledge, not opened).
 - **UK-1, legal wall thicknesses.** The London Building Act of 1894 has a schedule of them; a scan is on archive.org, too long to read in this run.
 - **UK-1, paint colours and ageing.** No opened page gives period door or window colours, or describes soot and staining. Try a local museum or a dated colour painting of the street.
-- **UK-1, Welsh terraces and the date of Luxor Avenue.** Wales was not researched; the Leeds date may be in the *Industrial Archaeology Review* article.
+- **UK-1, Welsh terraces and the date of Luxor Avenue.** Only one Welsh street is in, Penhevad Street in Cardiff; the Leeds date may be in the *Industrial Archaeology Review* article.
 - **UK-2, gable width, eaves height and wall thickness.** The council guides call gables narrow and walls thick without figures. Ask the National Trust for drawings of Arlington Row, or measure it on the street.
 - **UK-2, damage in 1939–45.** Nothing was found for the four towns. Ask Gloucestershire Archives.
 - **UK-3, storey height and roof pitch of a border town house.** A recording of the Owen Owen store in Shrewsbury says measured drawings were made at 1:20 ([Archaeology Data Service: Owen Owen store, Shrewsbury](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-1959-1/dissemination/pdf/reports/0161.pdf)): ask Shropshire Archives.
@@ -20,19 +20,59 @@ These are the things the research looked for and could not find on any page it c
 - **UK-4, how many tenements Clydebank lost.** The National Records of Scotland name two files to order, HH50/162/147 and HH50/162/149 ([National Records of Scotland: the Clydebank Blitz](https://nrscotland.gov.uk/learning-and-events/the-clydebank-blitz-13-15-march-1941)).
 - **UK-4, soot and paint in the 1930s, and Bell o' the Brae today.** Not found. Try dated photographs at Glasgow City Archives, and look at the street.
 - **UK-4, the Glasgow School of Art after its fires.** The fires of 2014 and 2018 are known, but no opened page describes the building since. Use photographs from before 2014.
-- **Street furniture for all four.** Pillar boxes, tram poles, police boxes and enamel signs of the 1930s were not on any opened page. Open Historic England's *Street Furniture* selection guide in a browser; its file would not load here.
+- **Street furniture for UK-1 to UK-4.** Pillar boxes, tram poles, police boxes and enamel signs of the 1930s were not on any opened page. Open Historic England's *Street Furniture* selection guide in a browser; its file would not load here.
 - **UK-5, storey heights, turret diameters and roof pitch:** ask for the Dean of Guild drawings at Dundee City Archives (234 Hilltown) and Edinburgh City Archives (Burgess Street, Leith, warrant of 11 December 1895).
 - **UK-5, frontages, wall thickness and windows of the Fife burgh houses:** measure them on the street in Crail and Culross, or ask the National Trust for Scotland for its records of restored houses.
-- **UK-5, a Baronial example in Belfast, and any war damage to the style:** try the Northern Ireland Buildings Database and the city archives.
+- **UK-5, any war damage to the style:** try the Northern Ireland Buildings Database and the city archives of Glasgow, Clydebank and Belfast.
 - **UK-6, storey heights and bay widths:** look for the contract drawings of the Refuge Assurance Building or the Victoria Law Courts in the RIBA collections.
-- **UK-6, pub lanterns, gilded glass signs and tiled pub fronts:** no page described them. Look closely at the Philharmonic in Liverpool, or ask a local pub-history society.
+- **UK-6, pub lanterns and gilded glass signs:** only the lamps and wrought-iron signs of the Black Friar in London are described. Look closely at the Philharmonic in Liverpool, or ask a local pub-history society.
 - **UK-7, size of the Arnos Grove drum and the Sudbury Town box:** London Transport Museum drawings, or measure them on site.
 - **UK-7, frontage, bay width and storey height of Hoover, and the height of the Gillette tower:** RIBA collections (Wallis, Gilbert and Partners; Banister Fletcher).
 - **UK-7, Hoover's camouflage pattern:** try the Imperial War Museums' photographs.
 - **UK-8, column grid, window size, wall thickness, and tower and chimney heights:** Historic England's book *Textile Mills of Lancashire: The Legacy*, and the Mills Archive library.
-- **UK-8, a second storey height:** measure a stair tower at Pear New Mill or Leigh Mill, because the only figure comes from a letting advert.
-- **UK-6 to UK-8, bomb damage to these buildings:** no opened page reports any. Try the Imperial War Museums.
-- **All four entries, 1930s street furniture:** pillar boxes, tram poles and wires, police boxes, enamel signs and paint colours were not on any opened page. Try Historic England's *Street Furniture* guide in a normal browser.
+- **UK-8, bomb damage to a mill:** no opened page reports any. Try the Imperial War Museums.
+- **UK-5 to UK-8, 1930s street furniture:** pillar boxes, tram poles and wires, police boxes, enamel signs and paint colours were not on any opened page. Try Historic England's *Street Furniture* guide in a normal browser.
+- **UK-9, storey, eaves and plot sizes of ordinary street houses.** Only a general room height was found. Ask the Weald and Downland Living Museum at Singleton for measured drawings, or measure a row in Goudhurst or Tenterden.
+- **UK-9, pitch of old roofs and of kiln roofs.** Measure it on side-view photographs of Great Dixter and Sissinghurst.
+- **UK-9, exact paint and clay colours.** The High Weald team has published a colour study for the area; its colour chart was not read for this entry.
+- **UK-9, a granary on staddle stones (mushroom-shaped stone feet) in the Weald.** None was found with both a description and a photograph. Try the Weald and Downland Living Museum or Kent Life at Maidstone.
+- **UK-9, bomb damage to named village houses, 1940 to 1944.** Try the Kent History and Library Centre in Maidstone, The Keep in Brighton, and Tenterden museum.
+- **UK-9, the hop-pickers' huts at Capel.** No page dates or measures them. Ask Kent County Council's Historic Environment Record.
+- **UK-10, storey heights and plot widths of flint cottages.** Only estimates from brick courses on photographs were possible. Measure on Blakeney High Street, or ask the Norfolk Record Office for sale plans and building surveys.
+- **UK-10, roof pitch.** No page that opened gives degrees. Try the North Norfolk Design Guide website (its section pages did not load) or measure a square-on gable.
+- **UK-10, thickness and collapse of flint walls.** The guides of the Society for the Protection of Ancient Buildings and the Building Conservation Directory could not be read from here. Try them in a normal browser.
+- **UK-10, period photographs of Norwich's bombed flint churches.** None was found on Commons. The National Buildings Record picture of St Benedict's of May 1942 is on Google Arts & Culture; George Plunkett's photographs also cover these streets.
+- **UK-10, street lamps and shop signs of the 1930s.** No source describes them. Try the postcards at the Norfolk Heritage Centre in Norwich.
+- **UK-10, a large photograph of a thatched Broads boathouse.** Register texts describe several, but no good picture was found. Try the Museum of the Broads at Stalham.
+- **UK-11, storey heights and widths of cottages and cellars.** Look for measured surveys in the Cornwall Historic Environment Record and in N. J. G. Pounds, "Cornish Fish Cellars", *Antiquity* 1944 (only the extract is free), or measure Teetotal Street in St Ives and Lansallos Street in Polperro.
+- **UK-11, war damage to harbour houses.** No opened page describes a bombed cottage or cellar in a Cornish harbour. Look in the Kresen Kernow archive in Redruth for civil-defence records of St Ives, Newlyn and Looe.
+- **UK-11, street lamps, signs and shopfronts of the 1930s.** Look at dated photographs in the Penlee House, Polperro and St Ives museum collections.
+- **UK-12, storey heights and plot widths of cottages and stacked houses.** Lucy Caffyn, *Workers' Housing in West Yorkshire 1750–1920*; or measure on the street in Hebden Bridge and at the Colne Valley Museum in Golcar.
+- **UK-12, roof pitch of stone-slate roofs in degrees.** A local roofing slater, or the conservation officers of Kirklees and Calderdale councils.
+- **UK-12, building date and builder of the stacked row below Primrose Terrace.** Pennine Horizons Digital Archive and the Hebden Bridge Local History Society.
+- **UK-12, street lamps and shop signs of the 1930s.** Period street photographs in the Pennine Horizons Digital Archive and the Calderdale and Kirklees image collections.
+- **UK-12, photographs of the bomb damage at Hanson Lane, Halifax, and Wellington Mills, Oakes.** West Yorkshire Archive Service in Halifax and Huddersfield.
+- **UK-13, plans with house widths and storey heights.** Malcolm Fisk, *Housing in the Rhondda 1800–1940* (1996), and Jeremy Lowe, *Welsh Industrial Workers' Housing 1774–1875* (1994), both named in Cadw's housing booklet.
+- **UK-13, measured drawings and old photographs of halls, chapels and pits.** Coflein, the site of the Royal Commission on the Ancient and Historical Monuments of Wales; it refused this machine.
+- **UK-13, the front and inside of an Italian café before 1940.** St Fagans National Museum of History and Rhondda Cynon Taf Libraries' photograph collection.
+- **UK-13, photographs of Cwmparc after the raid of April 1941.** Rhondda Cynon Taf Libraries.
+- **UK-13, soot and colour of Pennant stone in the 1930s.** British Geological Survey and the Welsh Stone Forum.
+- **UK-13, street surfaces, kerbs and lamp types between the wars.** Glamorgan Archives and Gwent Archives, council surveyors' files.
+- **UK-14, storey heights and bay widths.** No page gives them. Doig's plans are kept in Elgin (Moray Council Local Heritage Centre); or measure the 12-bay malt barn at Dallas Dhu.
+- **UK-14, size of the louvred cap and pitch of the kiln roof after 1889.** Only described in words. The same plans, or a measured survey in the national record (Canmore), should show them.
+- **UK-14, colour of doors and shutters before 1945.** Red is recorded at Bladnoch in 1887; other colours, and the white walls at Forres, come from recent sources. Ask the Moray Local Heritage Centre or a company archive.
+- **UK-14, photographs of the 1930s and of the bomb damage at Banff.** None found on Commons. Canmore, trove.scot and the Falkirk archive refused this machine; try them in a browser.
+- **UK-14, eaves height of single-storey cask stores.** Only the height of the cask stack is documented. Measure one at Dallas Dhu.
+- **UK-15, storey heights and bay widths.** Only estimates from one photograph and from overall lengths were possible. The Bodleian Library holds working plans of the St Pancras hotel of 1867 at 1:120 with pencilled dimensions (shelfmark MS. Maps Eng. a. 3 (1), [Bodleian Map Room blog](https://blogs.bodleian.ox.ac.uk/maps/2020/03/03/found-in-a-box/)); also try the RIBA collections and plates in The Builder.
+- **UK-15, roof pitch.** No record gives a figure. Measure a gable end at the Royal Courts of Justice or read it from the same drawings.
+- **UK-15, soot colour town by town.** Black stone is sourced for Manchester and Rochdale only. Ask the Bradford, Northampton and Dundee local-studies libraries for photographs of the 1930s and for the dates of cleaning.
+- **UK-15, a photograph of Bristol's museum before or just after the fire of November 1940.** None was found on Commons. Try Bristol Archives or Bristol Museum.
+- **UK-15, street surface.** Setts can be seen in old photographs, but no page describes the paving of these squares. Try council conservation-area appraisals.
+- **UK-16, storey heights and bay widths of the pavilions:** no opened page gives them. Ask for the pier drawings at The Keep (East Sussex) or measure the Winter Gardens at Great Yarmouth, bay by bay.
+- **UK-16, paint colours of piers in the 1930s and 1940s:** the wartime photographs opened are black and white, and the colour prints of about 1900 prove nothing for the 1930s. Ask the National Piers Society, or look for paint analysis in conservation plans for Clevedon and Great Yarmouth.
+- **UK-16, amusement arcades, booths and helter-skelters of the 1930s in detail:** only general pages were found. Try the National Fairground and Circus Archive in Sheffield.
+- **UK-16, a pier or winter garden in Northern Ireland:** none was found, so Portrush's old station stands in. Try the Historic Environment Record of Northern Ireland and Bangor's North Down Museum.
+- **UK-16, close photographs of a cut pier:** two aerial records and a Luftwaffe view are described online, but no free close view was found. Try the Imperial War Museums and Historic England's aerial collection.
 
 ## Ireland
 

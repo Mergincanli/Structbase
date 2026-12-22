@@ -2,7 +2,7 @@
 
 # Run 5: United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania
 
-Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 56 styles and 214 example places.
+Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 64 styles and 510 example places.
 
 The report's own title is "Reference library Run 5: building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania".
 
@@ -44,6 +44,14 @@ The report's own title is "Reference library Run 5: building styles of the Unite
 | [UK-6](styles/UK-6.md) | High Victorian and Edwardian terracotta and gin-palace high street (*terracotta*, *free style*, *gin palace*) | Expressive 1870–1939 | United Kingdom | Medium |  |
 | [UK-7](styles/UK-7.md) | Interwar Moderne in brick, faience and tile: Holden stations, Odeons and by-pass factories (*Moderne*, *Sudbury box*, *jazz modern*) | Expressive 1870–1939 | United Kingdom | High | 8 |
 | [UK-8](styles/UK-8.md) | Lancashire cotton-spinning mill with domed corner tower (*spinning mill*, *double mill*) | Industrial or infrastructure 1870–1939 | United Kingdom | Medium | 1 |
+| [UK-9](styles/UK-9.md) | Kent and Sussex Weald village with oast houses and smock mills (*oast house*, *tile-hanging*, *weatherboarding*, *smock mill*) | Regional or vernacular | United Kingdom | Medium |  |
+| [UK-10](styles/UK-10.md) | Norfolk flint coast and Broads: flint cottages, Dutch gables, round church towers and drainage mills (*flint cobble*, *Dutch gable*, *drainage mill*) | Regional or vernacular | United Kingdom | Medium |  |
+| [UK-11](styles/UK-11.md) | Cornish fishing harbour: granite and slate-hung cottages over fish cellars (*fish cellar*, *palace*, *slate-hanging*) | Regional or vernacular | United Kingdom | Medium |  |
+| [UK-12](styles/UK-12.md) | Pennine gritstone mill town: weavers' cottages, stacked terraces and Italianate mills (*weavers' cottage*, *top-and-bottom house*, *laithe-house*) | Regional or vernacular | United Kingdom | Medium |  |
+| [UK-13](styles/UK-13.md) | South Wales coalfield town: miners' institutes, chapels and stepped terraces (*miners' institute*, *capel*, *winding house*) | Industrial or infrastructure 1870–1939 | United Kingdom | Medium |  |
+| [UK-14](styles/UK-14.md) | Scottish malt whisky distillery with pagoda-roofed kilns (*pagoda*, *Doig ventilator*, *dunnage warehouse*) | Industrial or infrastructure 1870–1939 | United Kingdom | Medium |  |
+| [UK-15](styles/UK-15.md) | High Victorian Gothic town hall, station hotel and civic palace (*High Victorian Gothic*, *Venetian Gothic*, *structural polychromy*) | Urban or civic | United Kingdom | Medium |  |
+| [UK-16](styles/UK-16.md) | Seaside pier, winter garden and tower (*pleasure pier*, *winter garden*, *kursaal*) | Expressive 1870–1939 | United Kingdom | Medium |  |
 | [IE-1](styles/IE-1.md) | Painted market-town street with timber shopfronts and raised stucco lettering (*shopfront street*, *stucco front*) | Regional or vernacular | Ireland | Medium |  |
 | [IE-2](styles/IE-2.md) | Rebuilt O'Connell Street civic classicism, 1916–1936 (*stripped Classical*) | Expressive 1870–1939 | Ireland | Medium |  |
 | [IE-3](styles/IE-3.md) | Cork harbour-town house: bow-fronted, slate-hung, stepped up the hill (*bow front*, *slate hanging*) | Regional or vernacular | Ireland | Medium |  |

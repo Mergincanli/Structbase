@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Norway | Medium | No |
 
-Data: the `NO-3` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `NO-3` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A whole town centre of one date: plain plaster and rough-stone fronts of four or five levels on sloping streets, sharpened by towers that seem to grow out of the wall, bays, arches and carved Viking-like ornament.

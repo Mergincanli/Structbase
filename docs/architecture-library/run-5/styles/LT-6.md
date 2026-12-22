@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Lithuania | Medium | No |
 
-Data: the `LT-6` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `LT-6` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Urban or civic
 **At a glance:** A plain plastered street house of two or three storeys with an arched gate passage; go through it and you stand in a closed, stone-paved yard with open timber galleries leading to the flats.

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Estonia | High | Rank 6 |
 
-Data: the `EE-2` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `EE-2` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) are the exception: they were looked at on 22 December 2026.
 
 **Category:** Regional or vernacular
 **At a glance:** Long, low, symmetrical two-storey boarded houses stand on grey limestone plinths under low metal roofs with open eaves, usually with a forged canopy over a door in the middle.
