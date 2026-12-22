@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Belgium | High | No |
 
-Data: the `BE-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `BE-1` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A long pale-stone hall of three arcaded, statue-lined storeys under a very steep slate roof with rows of dormers and octagonal corner turrets, beside a belfry crowned by a spire and a gilded figure.
@@ -94,6 +94,30 @@ Brabantine civic Gothic, *Brabantse gotiek* in Dutch and *gothique brabançon* i
   - Maps: [Google Maps: Belfort van Gent, Gent](https://www.google.com/maps/search/?api=1&query=Belfort+van+Gent,+Gent)
   - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories; 2 dated before 1946, the latest 1890) · [Commons: Historical images of the Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Ghent) (subcategory, 8 files, old views by its title)
   - Images: [Google Images: Brabantine Gothic belfry Gent](https://www.google.com/search?tbm=isch&q=Brabantine+Gothic+belfry+Gent)
+- **Town hall, Markt, Oudenaarde (East Flanders)**. The late masterpiece: Hendrik van Pede's town hall of 1526–1537, with a vaulted arcade at street level, rows of pointed windows between canopied niches, an openwork parapet and a crowned tower ([Wikipedia: Oudenaarde Town Hall](https://en.wikipedia.org/wiki/Oudenaarde_Town_Hall)).
+  - Maps: [Google Maps: Stadhuis, Markt, Oudenaarde](https://www.google.com/maps/search/?api=1&query=Stadhuis,+Markt,+Oudenaarde)
+  - Commons: [Commons: Town hall of Oudenaarde](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Oudenaarde) (category, 217 files and 3 subcategories; 2 dated before 1946, the latest 1923, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Stadhuis Oudenaarde Brabantse gotiek](https://www.google.com/search?tbm=isch&q=Stadhuis+Oudenaarde+Brabantse+gotiek)
+- **Cloth Hall, Grote Markt, Ypres (West Flanders)**. The damaged 1930s look: a 13th-century trade hall about 125 m long with a 70 m belfry, left in ruins by shellfire in the First World War. The rebuilding of 1933–1967 was still going on in the 1940s ([Wikipedia: Ypres Cloth Hall](https://en.wikipedia.org/wiki/Ypres_Cloth_Hall), [Wikipedia (nl)](https://nl.wikipedia.org/wiki/Lakenhalle_van_Ieper)).
+  - Maps: [Google Maps: Lakenhalle, Grote Markt, Ieper](https://www.google.com/maps/search/?api=1&query=Lakenhalle,+Grote+Markt,+Ieper)
+  - Commons: [Commons: Cloth Hall (Ypres)](https://commons.wikimedia.org/wiki/Category:Cloth_Hall_%28Ypres%29) (category, 141 files and 3 subcategories; 8 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Lakenhalle Ieper ruins 1935 wederopbouw](https://www.google.com/search?tbm=isch&q=Lakenhalle+Ieper+ruins+1935+wederopbouw)
+- **Groot Vleeshuis, Groentenmarkt, Ghent (East Flanders)**. The market-hall variant: a covered meat hall of the early 15th century along the Leie, a long steep roof with a row of stepped stone dormers, and small stalls for offal built against its flank from 1543. Restored for the world fair of 1913 ([Wikipedia (nl): Groot Vleeshuis](https://nl.wikipedia.org/wiki/Groot_Vleeshuis)).
+  - Maps: [Google Maps: Groot Vleeshuis, Groentenmarkt, Gent](https://www.google.com/maps/search/?api=1&query=Groot+Vleeshuis,+Groentenmarkt,+Gent)
+  - Commons: [Commons: Groot Vleeshuis](https://commons.wikimedia.org/wiki/Category:Groot_Vleeshuis) (category, 82 files and 4 subcategories; 1 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Groot Vleeshuis Gent Groentenmarkt penshuisjes](https://www.google.com/search?tbm=isch&q=Groot+Vleeshuis+Gent+Groentenmarkt+penshuisjes)
+- **Vleeshuis (Butchers' Hall), Antwerp (Antwerp)**. The brick variant, for back streets and slopes: the butchers' guildhall of 1501–1504, red brick striped with white sandstone in so-called bacon layers, with corner turrets and high stepped gables above narrow lanes ([Wikipedia: Vleeshuis](https://en.wikipedia.org/wiki/Vleeshuis)).
+  - Maps: [Google Maps: Museum Vleeshuis, Vleeshouwersstraat 38, Antwerp](https://www.google.com/maps/search/?api=1&query=Museum+Vleeshuis,+Vleeshouwersstraat+38,+Antwerp)
+  - Commons: [Commons: Vleeshuis (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Vleeshuis_%28Antwerpen%29) (category, 92 files and 4 subcategories; 3 dated before 1946, the latest 1855) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Vleeshuis Antwerpen speklagen](https://www.google.com/search?tbm=isch&q=Vleeshuis+Antwerpen+speklagen)
+- **Hôtel de ville, Grand-Place, Mons (Hainaut, Wallonia)**. The Walloon second city: a two-storey Brabantine front of ten bays along the square, begun in 1459 to plans by Matthijs de Layens and never finished as designed, with a small Renaissance bell turret of 1717–1718 ([Wikipedia (fr): Hôtel de ville de Mons](https://fr.wikipedia.org/wiki/H%C3%B4tel_de_ville_de_Mons), [Wikipedia (nl)](https://nl.wikipedia.org/wiki/Stadhuis_van_Bergen)).
+  - Maps: [Google Maps: Hôtel de ville, Grand-Place 22, Mons](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+de+ville,+Grand-Place+22,+Mons)
+  - Commons: [Commons: Town hall of Mons](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Mons) (category, 64 files and 4 subcategories; 2 dated before 1946, the latest 1928) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hôtel de ville Mons Grand-Place carte postale](https://www.google.com/search?tbm=isch&q=H%C3%B4tel+de+ville+Mons+Grand-Place+carte+postale)
+- **Provinciaal Hof and post office, Markt, Bruges (West Flanders)**. The revival that a 1930s street would know: a neo-Gothic government palace by Louis Delacenserie and René Buyck, begun in 1887, with the post office opened in 1891 and the last parts finished in 1920 ([Wikipedia: Provinciaal Hof](https://en.wikipedia.org/wiki/Provinciaal_Hof)).
+  - Maps: [Google Maps: Provinciaal Hof, Markt, Bruges](https://www.google.com/maps/search/?api=1&query=Provinciaal+Hof,+Markt,+Bruges)
+  - Commons: [Commons: Exterior of the Provinciaal Hof (Brugge)](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Provinciaal_Hof_%28Brugge%29) (category, 103 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Provinciaal Hof Brugge Markt postkantoor](https://www.google.com/search?tbm=isch&q=Provinciaal+Hof+Brugge+Markt+postkantoor)
 
 ## 12. Nano Banana 3 prompt
 

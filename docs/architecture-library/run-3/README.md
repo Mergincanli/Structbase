@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 46 styles and 285 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 46 styles and 338 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 

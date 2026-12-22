@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Luxembourg | Medium | No |
 
-Data: the `LU-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `LU-1` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Plain rendered houses under steep four-sided slate roofs, on the old ramparts and down in the valley quarters, among sandstone cliffs cut with casemates, round towers and gates ([UNESCO Wenzel walk](https://unesco.public.lu/dam-assets/resources/publications/prome/sentierpied-eng-unesco.pdf)).
@@ -96,6 +96,30 @@ The fortress-town old quarters of Luxembourg City. The local names are place nam
   - Maps: [Google Maps: Grand Ducal Palace, Luxembourg](https://www.google.com/maps/search/?api=1&query=Grand+Ducal+Palace,+Luxembourg)
   - Commons: [Commons: Grand Ducal Palace (Luxembourg)](https://commons.wikimedia.org/wiki/Category:Grand_Ducal_Palace_%28Luxembourg%29) (category, 212 files and 3 subcategories; 6 dated before 1946, the latest 1924)
   - Images: [Google Images: Luxembourg old quarters Grand Ducal Palace](https://www.google.com/search?tbm=isch&q=Luxembourg+old+quarters+Grand+Ducal+Palace)
+- **Montée du Grund, Luxembourg City (Luxembourg)**. The ordinary street: a steep cobbled climb from the lower town of Grund, lined with narrow plastered houses with stone window frames that step up the rock. Until 1871 a fortress gate closed its lower end ([Wikipedia (lb): Montée du Grund](https://lb.wikipedia.org/wiki/Mont%C3%A9e_du_Grund)).
+  - Maps: [Google Maps: Montée du Grund, Luxembourg](https://www.google.com/maps/search/?api=1&query=Mont%C3%A9e+du+Grund,+Luxembourg)
+  - Commons: [Commons: Montée du Grund](https://commons.wikimedia.org/wiki/Category:Mont%C3%A9e_du_Grund) (category, 31 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Montée du Grund Luxembourg carte postale](https://www.google.com/search?tbm=isch&q=Mont%C3%A9e+du+Grund+Luxembourg+carte+postale)
+- **Marché-aux-Poissons, Luxembourg City (Luxembourg)**. The old market corner: the historic centre of the fortified town, where two Roman roads met, with tall plastered houses, slate roofs, turrets and shop fronts around a small irregular square ([Wikipedia (fr): Marché-aux-Poissons](https://fr.wikipedia.org/wiki/March%C3%A9-aux-Poissons), [Wikipedia (lb)](https://lb.wikipedia.org/wiki/F%C3%ABschmaart_(Stad_L%C3%ABtzebuerg))).
+  - Maps: [Google Maps: Marché-aux-Poissons, Luxembourg](https://www.google.com/maps/search/?api=1&query=March%C3%A9-aux-Poissons,+Luxembourg)
+  - Commons: [Commons: Marché aux Poissons (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:March%C3%A9_aux_Poissons_%28Luxembourg_City%29) (category, 18 files and 3 subcategories; 3 dated before 1946, the latest 1929) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Marché-aux-Poissons Luxembourg Fëschmaart 1930](https://www.google.com/search?tbm=isch&q=March%C3%A9-aux-Poissons+Luxembourg+F%C3%ABschmaart+1930)
+- **Rue de la Loge, Luxembourg City (Luxembourg)**. The shop alley: a kinked lane between the fish market and the Rue de l'Eau, called the grocers' lane until 1854 after their guildhouse. Number 2, 'Ënnert de Stäiler', is one of the oldest houses in the city, with a stone oriel over an arch ([Wikipedia (lb): Rue de la Loge](https://lb.wikipedia.org/wiki/Rue_de_la_Loge_(Stad_L%C3%ABtzebuerg))).
+  - Maps: [Google Maps: Rue de la Loge, Luxembourg](https://www.google.com/maps/search/?api=1&query=Rue+de+la+Loge,+Luxembourg)
+  - Commons: [Commons: Rue de la Loge (Luxembourg City)](https://commons.wikimedia.org/wiki/Category:Rue_de_la_Loge_%28Luxembourg_City%29) (category, 19 files and 1 subcategory; 1 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rue de la Loge Luxembourg Ënnert de Stäiler](https://www.google.com/search?tbm=isch&q=Rue+de+la+Loge+Luxembourg+%C3%8Bnnert+de+St%C3%A4iler)
+- **Porte d'Eich and the Béinchen wall, Pfaffenthal, Luxembourg City (Luxembourg)**. The military side: a square stone gate tower with a tent roof, built in 1684–1685 to Vauban's plans and joined across the Alzette to its twin by a wall that is also a bridge ([Wikipedia (de): Eichertor](https://de.wikipedia.org/wiki/Eichertor), [Wikipedia (lb): Eecher Paart](https://lb.wikipedia.org/wiki/Eecher_Paart)).
+  - Maps: [Google Maps: Porte d'Eich, Pfaffenthal, Luxembourg](https://www.google.com/maps/search/?api=1&query=Porte+d%27Eich,+Pfaffenthal,+Luxembourg)
+  - Commons: [Commons: Porte d'Eich](https://commons.wikimedia.org/wiki/Category:Porte_d'Eich) (category, 24 files; 2 dated before 1946, the latest 1868) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Porte d'Eich Pfaffenthal Luxembourg Vauban](https://www.google.com/search?tbm=isch&q=Porte+d%27Eich+Pfaffenthal+Luxembourg+Vauban)
+- **Neumünster Abbey, Grund, Luxembourg City (Luxembourg)**. The grim courtyard: a plain monastery block rebuilt from 1688, later barracks, hospital and, from 1869 to 1985, a prison, where the occupiers held Luxembourg resisters in the Second World War ([Wikipedia: Neumünster Abbey](https://en.wikipedia.org/wiki/Neum%C3%BCnster_Abbey)). Leave out the glass court roof of today.
+  - Maps: [Google Maps: Neimënster, 28 Rue Münster, Luxembourg](https://www.google.com/maps/search/?api=1&query=Neim%C3%ABnster,+28+Rue+M%C3%BCnster,+Luxembourg)
+  - Commons: [Commons: Centre culturel de rencontre abbaye de Neumünster](https://commons.wikimedia.org/wiki/Category:Centre_culturel_de_rencontre_abbaye_de_Neum%C3%BCnster) (category, 190 files and 8 subcategories; 1 dated before 1946, the latest 1904) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Abbaye de Neumünster Grund prison Luxembourg 1940](https://www.google.com/search?tbm=isch&q=Abbaye+de+Neum%C3%BCnster+Grund+prison+Luxembourg+1940)
+- **Dënzelt, Place du Marché, Echternach (Luxembourg)**. The second town, with an arcade: the old court house, late Gothic and early Renaissance, dressed up with turrets and statues in 1895–1896 by Charles Arendt. It was partly destroyed in the Second World War and rebuilt ([Wikipedia (de): Denzelt](https://de.wikipedia.org/wiki/Denzelt_(Echternach)), [Wikipedia (lb)](https://lb.wikipedia.org/wiki/D%C3%ABnzelt)).
+  - Maps: [Google Maps: Dënzelt, Place du Marché, Echternach](https://www.google.com/maps/search/?api=1&query=D%C3%ABnzelt,+Place+du+March%C3%A9,+Echternach)
+  - Commons: [Commons: Dënzelt (Echternach)](https://commons.wikimedia.org/wiki/Category:D%C3%ABnzelt_%28Echternach%29) (category, 40 files; 4 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Dënzelt Echternach 1945 Marktplatz](https://www.google.com/search?tbm=isch&q=D%C3%ABnzelt+Echternach+1945+Marktplatz)
 
 ## 12. Nano Banana 3 prompt
 

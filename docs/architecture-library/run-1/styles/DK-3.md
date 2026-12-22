@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | No |
 
-Data: the `DK-3` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DK-3` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** A narrow, brightly limewashed two- or three-storey town front of four to eight window axes, crowned by one big gabled dormer rising straight out of the façade plane under a red tile or later mansard roof.
@@ -92,6 +92,30 @@ Johan Cornelius Krieger drew the generic post-1728 house designs, inspired by Ch
   - Maps: [Google Maps: Nyhavn 18, Copenhagen](https://www.google.com/maps/search/?api=1&query=Nyhavn+18,+Copenhagen)
   - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files; 2 dated before 1946, the latest 1909) · [Commons: History of Nyhavn](https://commons.wikimedia.org/wiki/Category:History_of_Nyhavn) (subcategory, 40 files, old views by its title)
   - Images: [Google Images: Nyhavn merchant houses Copenhagen](https://www.google.com/search?tbm=isch&q=Nyhavn+merchant+houses+Copenhagen)
+- **Magstræde 17-19, Copenhagen (Capital Region)**. The ordinary old street: a narrow cobbled lane only partly hit by the fire of 1728 and untouched by that of 1795. The twin houses at 17–19, from about 1640, are among the oldest burgher houses in the city ([Wikipedia (da): Magstræde](https://da.wikipedia.org/wiki/Magstr%C3%A6de), [Wikipedia (en)](https://en.wikipedia.org/wiki/Magstr%C3%A6de)).
+  - Maps: [Google Maps: Magstræde 17, Copenhagen](https://www.google.com/maps/search/?api=1&query=Magstr%C3%A6de+17,+Copenhagen)
+  - Commons: [Commons: Magstræde](https://commons.wikimedia.org/wiki/Category:Magstr%C3%A6de) (category, 31 files and 7 subcategories; 3 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Magstræde København 1930](https://www.google.com/search?tbm=isch&q=Magstr%C3%A6de+K%C3%B8benhavn+1930)
+- **Nybrogade, Slotsholmskanalen, Copenhagen (Capital Region)**. The canal front: a 200 m quay whose houses mostly date from just after the 1728 fire. These are the 'fire houses', flats stacked in storeys with a gabled dormer to the street; number 4 carries a sandstone sign of 1730 with a pear tree ([Wikipedia (da): Nybrogade](https://da.wikipedia.org/wiki/Nybrogade)).
+  - Maps: [Google Maps: Nybrogade 4, Copenhagen](https://www.google.com/maps/search/?api=1&query=Nybrogade+4,+Copenhagen)
+  - Commons: [Commons: Nybrogade](https://commons.wikimedia.org/wiki/Category:Nybrogade) (category, 49 files and 18 subcategories; 9 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Nybrogade København ildebrandshuse gavlkvist](https://www.google.com/search?tbm=isch&q=Nybrogade+K%C3%B8benhavn+ildebrandshuse+gavlkvist)
+- **Gammel Strand, Copenhagen (Capital Region)**. The fish-market quay: a row of coloured plaster fronts rebuilt after the fire of 1795 and often raised by a storey since. A granite fishwife was set up here in 1940 ([Wikipedia: Gammel Strand](https://en.wikipedia.org/wiki/Gammel_Strand), [Wikipedia (da)](https://da.wikipedia.org/wiki/Gammel_Strand)).
+  - Maps: [Google Maps: Gammel Strand, Copenhagen](https://www.google.com/maps/search/?api=1&query=Gammel+Strand,+Copenhagen)
+  - Commons: [Commons: Gammel Strand](https://commons.wikimedia.org/wiki/Category:Gammel_Strand) (category, 27 files and 13 subcategories; 2 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Gammel Strand København fiskerkoner 1940](https://www.google.com/search?tbm=isch&q=Gammel+Strand+K%C3%B8benhavn+fiskerkoner+1940)
+- **Kompagnistræde, Copenhagen (Capital Region)**. The shop street: most houses were put up just after the fire of 1795 by craftsmen and small traders such as a coppersmith and a tea dealer, with basement and ground-floor shops. Number 21, a brewer's house of the 1730s, is where the fire stopped ([Wikipedia (da): Kompagnistræde](https://da.wikipedia.org/wiki/Kompagnistr%C3%A6de)).
+  - Maps: [Google Maps: Kompagnistræde, Copenhagen](https://www.google.com/maps/search/?api=1&query=Kompagnistr%C3%A6de,+Copenhagen)
+  - Commons: [Commons: Kompagnistræde (Copenhagen)](https://commons.wikimedia.org/wiki/Category:Kompagnistr%C3%A6de_%28Copenhagen%29) (category, 14 files and 22 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kompagnistræde København butikker 1930](https://www.google.com/search?tbm=isch&q=Kompagnistr%C3%A6de+K%C3%B8benhavn+butikker+1930)
+- **Strandgade, Christianshavn, Copenhagen (Capital Region)**. The merchants' harbour side: a street planned in 1617, where the king gave plots away on condition that good trading houses were built, with goods landed from ships at the back. Numbers 28–32, of the 1620s, are among the oldest in the quarter ([Wikipedia (da): Strandgade](https://da.wikipedia.org/wiki/Strandgade), [Wikipedia (en)](https://en.wikipedia.org/wiki/Strandgade)).
+  - Maps: [Google Maps: Strandgade 28, Copenhagen](https://www.google.com/maps/search/?api=1&query=Strandgade+28,+Copenhagen)
+  - Commons: [Commons: Strandgade (Christianshavn)](https://commons.wikimedia.org/wiki/Category:Strandgade_%28Christianshavn%29) (category, 42 files and 25 subcategories; 5 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Strandgade Christianshavn 1935](https://www.google.com/search?tbm=isch&q=Strandgade+Christianshavn+1935)
+- **Slotsgade, Aabenraa (Southern Denmark)**. The small-town cousin: a curving cobbled street of low plastered houses under red tile, many of them gable-on, in a seafaring town that grew rich from the 1750s to 1864. Slotsgade is one of its well-kept old quarters ([Wikipedia (da): Aabenraa](https://da.wikipedia.org/wiki/Aabenraa)).
+  - Maps: [Google Maps: Slotsgade, Aabenraa](https://www.google.com/maps/search/?api=1&query=Slotsgade,+Aabenraa)
+  - Commons: [Commons: Slotsgade (Aabenraa)](https://commons.wikimedia.org/wiki/Category:Slotsgade_%28Aabenraa%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Slotsgade Aabenraa Apenrade 1930](https://www.google.com/search?tbm=isch&q=Slotsgade+Aabenraa+Apenrade+1930)
 
 ## 12. Nano Banana 3 prompt
 

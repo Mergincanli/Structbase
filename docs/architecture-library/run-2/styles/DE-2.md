@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Germany | Medium | No |
 
-Data: the `DE-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DE-2` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Tall, top-heavy timber-framed fronts in which every storey juts out over the one below on carved brackets, under steep roofs; the Lower Saxon house reads as stacked carved bands, the Franconian–Hessian one as big diagonal brace figures over a stone ground floor.
@@ -97,6 +97,30 @@ Lower Saxony and the Harz towns now in Saxony-Anhalt, with Brunswick, Hildesheim
   - Maps: [Google Maps: Haus Wertheim, Fahrtor, Frankfurt am Main](https://www.google.com/maps/search/?api=1&query=Haus+Wertheim,+Fahrtor,+Frankfurt+am+Main)
   - Commons: [Commons: Haus Wertheym](https://commons.wikimedia.org/wiki/Category:Haus_Wertheym) (category, 37 files; 1 dated before 1946, the latest 1944; parent categories include 1600s architecture in Frankfurt am Main) (pick photographs from before 1945)
   - Images: [Google Images: Frankfurter Fachwerk Haus Wertheim Frankfurt](https://www.google.com/search?tbm=isch&q=Frankfurter+Fachwerk+Haus+Wertheim+Frankfurt)
+- **Tiedexer Straße, Einbeck (Lower Saxony)**. The brewers' street: an unbroken row of three-storey houses rebuilt after a fire, with carved dates from 1541 to 1550 over tall gateways through which the brewing pan was carried in, and narrow roof vents for drying malt and hops ([Wikipedia (de): Tiedexer Straße](https://de.wikipedia.org/wiki/Tiedexer_Stra%C3%9Fe)).
+  - Maps: [Google Maps: Tiedexer Straße, Einbeck](https://www.google.com/maps/search/?api=1&query=Tiedexer+Stra%C3%9Fe,+Einbeck)
+  - Commons: [Commons: Tiedexer Straße (Einbeck)](https://commons.wikimedia.org/wiki/Category:Tiedexer_Stra%C3%9Fe_%28Einbeck%29) (category, 158 files; 1 dated before 1946, the latest 1909) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Tiedexer Straße Einbeck Fachwerk Reihe](https://www.google.com/search?tbm=isch&q=Tiedexer+Stra%C3%9Fe+Einbeck+Fachwerk+Reihe)
+- **Junkernschänke, Barfüßerstraße 5, Göttingen (Lower Saxony)**. The carved corner: a late Gothic house of 1446 remodelled in 1547–1549 with a hipped corner roof and an oriel covered in coloured carving, an inn since 1883. An air raid damaged its rear part in 1945 ([Wikipedia (de): Junkernschänke](https://de.wikipedia.org/wiki/Junkernsch%C3%A4nke)).
+  - Maps: [Google Maps: Junkernschänke, Barfüßerstraße 5, Göttingen](https://www.google.com/maps/search/?api=1&query=Junkernsch%C3%A4nke,+Barf%C3%BC%C3%9Ferstra%C3%9Fe+5,+G%C3%B6ttingen)
+  - Commons: [Commons: Junkernschänke](https://commons.wikimedia.org/wiki/Category:Junkernsch%C3%A4nke) (category, 110 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Junkernschänke Göttingen Erker Schnitzerei](https://www.google.com/search?tbm=isch&q=Junkernsch%C3%A4nke+G%C3%B6ttingen+Erker+Schnitzerei)
+- **Hoppenerhaus, Poststraße 8, Celle (Lower Saxony)**. The shop house: built in 1532 for the duke's revenue officer, a street front that steps out six times up to the gable tip, painted figures on every beam and shop windows below. Fire took its old roof in October 1932 ([Wikipedia (de): Hoppenerhaus](https://de.wikipedia.org/wiki/Hoppenerhaus)).
+  - Maps: [Google Maps: Hoppenerhaus, Poststraße 8, Celle](https://www.google.com/maps/search/?api=1&query=Hoppenerhaus,+Poststra%C3%9Fe+8,+Celle)
+  - Commons: [Commons: Poststraße 8 (Celle)](https://commons.wikimedia.org/wiki/Category:Poststra%C3%9Fe_8_%28Celle%29) (category, 27 files; 1 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hoppenerhaus Celle Poststraße 8](https://www.google.com/search?tbm=isch&q=Hoppenerhaus+Celle+Poststra%C3%9Fe+8)
+- **Knochenhaueramtshaus, Marktplatz, Hildesheim (Lower Saxony)**. The famous loss: the butchers' guildhouse of 1529, the best known timber house in the town, wholly destroyed in the air raid of 22 March 1945. What stands today is a faithful copy of 1986–1989, so the shape is still right ([Wikipedia (de): Knochenhaueramtshaus](https://de.wikipedia.org/wiki/Knochenhaueramtshaus_(Hildesheim))).
+  - Maps: [Google Maps: Knochenhaueramtshaus, Markt 7, Hildesheim](https://www.google.com/maps/search/?api=1&query=Knochenhaueramtshaus,+Markt+7,+Hildesheim)
+  - Commons: [Commons: Knochenhaueramtshaus (Hildesheim)](https://commons.wikimedia.org/wiki/Category:Knochenhaueramtshaus_%28Hildesheim%29) (category, 118 files and 1 subcategory; 11 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Knochenhaueramtshaus Hildesheim vor 1945](https://www.google.com/search?tbm=isch&q=Knochenhaueramtshaus+Hildesheim+vor+1945)
+- **Alte Waage, Braunschweig (Lower Saxony)**. The storehouse type: a free-standing weigh house and store of 1534 whose upper floors jut about a metre over the ground floor. Restored in 1937–1939 and destroyed by bombs in October 1944; the exact copy was finished in 1994 ([Wikipedia (de): Alte Waage](https://de.wikipedia.org/wiki/Alte_Waage_(Braunschweig))).
+  - Maps: [Google Maps: Alte Waage, Braunschweig](https://www.google.com/maps/search/?api=1&query=Alte+Waage,+Braunschweig)
+  - Commons: [Commons: Alte Waage (Braunschweig)](https://commons.wikimedia.org/wiki/Category:Alte_Waage_%28Braunschweig%29) (category, 37 files and 1 subcategory; 6 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Alte Waage Braunschweig vor 1944](https://www.google.com/search?tbm=isch&q=Alte+Waage+Braunschweig+vor+1944)
+- **Gasthaus Zum Riesen, Hauptstraße 97, Miltenberg (Bavaria)**. The Franconian variant: an inn known since the Middle Ages, its present timber frame raised in 1590 by the carpenter Jakob Stoer, with a high gable, bay window and curved braces above a red sandstone base ([Wikipedia (de): Zum Riesen](https://de.wikipedia.org/wiki/Zum_Riesen_(Miltenberg)), [Wikipedia (en)](https://en.wikipedia.org/wiki/Zum_Riesen)).
+  - Maps: [Google Maps: Zum Riesen, Hauptstraße 97, Miltenberg](https://www.google.com/maps/search/?api=1&query=Zum+Riesen,+Hauptstra%C3%9Fe+97,+Miltenberg)
+  - Commons: [Commons: Hotel/Gasthaus Riesen](https://commons.wikimedia.org/wiki/Category:Hotel/Gasthaus_Riesen) (category, 44 files; 5 dated before 1946, the latest 1941) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Gasthaus Zum Riesen Miltenberg](https://www.google.com/search?tbm=isch&q=Gasthaus+Zum+Riesen+Miltenberg)
 
 ## 12. Nano Banana 3 prompt
 

@@ -236,6 +236,30 @@ Prague Baroque (*pražské baroko*, the plain Czech name used in the notes, not 
   - Maps: {{MAPS: Dům U Tří pštrosů, Praha}}
   - Commons: [Commons: U tří pštrosů](https://commons.wikimedia.org/wiki/Category:U_t%C5%99%C3%AD_p%C5%A1tros%C5%AF) (category, 15 files; none dated before 1946) (pick photographs from before 1945)
   - Images: {{IMAGES: Prague Baroque house sign U Tří pštrosů}}
+- **Karlova, Old Town, Prague (Bohemia)**. The crooked shopping street: a stretch of the Royal Way that twists between small squares and the bridge, lined with narrow houses named after their signs. The first café in Prague opened at the Golden Snake here in 1714 ([Wikipedia (cs): Karlova](https://cs.wikipedia.org/wiki/Karlova_(Praha))).
+  - Maps: {{MAPS: Karlova, Prague}}
+  - Commons: [Commons: Karlova (Prague)](https://commons.wikimedia.org/wiki/Category:Karlova_%28Prague%29) (category, 131 files and 36 subcategories; 3 dated before 1946, the latest 1939) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Karlova ulice Praha 1935}}
+- **Kinský Palace, Staroměstské náměstí 12, Prague (Bohemia)**. The Rococo front on the big square: built in 1755–1765 under Anselmo Lurago to older plans by Kilian Ignaz Dientzenhofer, pink and white with sculpture along the attic. Kafka went to the German school inside, and his father had a shop in the building ([Wikipedia (cs): Palác Kinských](https://cs.wikipedia.org/wiki/Pal%C3%A1c_Kinsk%C3%BDch), [Wikipedia (en)](https://en.wikipedia.org/wiki/Kinsk%C3%BD_Palace_(Prague))).
+  - Maps: {{MAPS: Palác Kinských, Staroměstské náměstí 12, Prague}}
+  - Commons: [Commons: Kinský Palace (Prague)](https://commons.wikimedia.org/wiki/Category:Kinsk%C3%BD_Palace_%28Prague%29) (category, 162 files and 3 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Palác Kinských Praha 1935}}
+- **Czernin Palace, Loretánské náměstí 5, Prague (Bohemia)**. The giant: the largest Baroque palace in Prague, begun in the 1660s to Francesco Caratti's design and restored by Pavel Janák in 1928–1934 for the foreign ministry. From 1939 to 1945 the Reich Protector's office sat behind its long row of giant columns ([Wikipedia (cs): Černínský palác](https://cs.wikipedia.org/wiki/%C4%8Cern%C3%ADnsk%C3%BD_pal%C3%A1c), [Wikipedia (en)](https://en.wikipedia.org/wiki/Czernin_Palace)).
+  - Maps: {{MAPS: Černínský palác, Loretánské náměstí 5, Prague}}
+  - Commons: [Commons: Czernin Palace](https://commons.wikimedia.org/wiki/Category:Czernin_Palace) (category, 111 files and 2 subcategories; 2 dated before 1946, the latest 1941) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Černínský palác Praha 1940}}
+- **St Nicholas Church, Staroměstské náměstí, Prague (Bohemia)**. The uprising church: Kilian Ignaz Dientzenhofer's white twin-towered church of 1732–1737 on the Old Town Square. During the uprising of May 1945 partisans used it as a hidden site for Radio Prague while the Waffen-SS attacked the main radio building ([Wikipedia (en): St. Nicholas Church](https://en.wikipedia.org/wiki/St._Nicholas_Church_(Star%C3%A9_M%C4%9Bsto)), [Wikipedia (cs)](https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_(Star%C3%A9_M%C4%9Bsto))).
+  - Maps: {{MAPS: Kostel svatého Mikuláše, Staroměstské náměstí, Prague}}
+  - Commons: [Commons: Church of Saint Nicholas in Old Town, Prague](https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Nicholas_in_Old_Town,_Prague) (category, 156 files and 3 subcategories; 9 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: kostel sv. Mikuláše Staroměstské náměstí 1945}}
+- **Clementinum courtyards, Prague (Bohemia)**. The back side of Baroque Prague: a Jesuit college grown into a block of tall wings around five courtyards, with two churches, two chapels, an observatory tower and sundials on the yard walls. Long, plain and closed to the street ([Wikipedia (cs): Klementinum](https://cs.wikipedia.org/wiki/Klementinum), [Wikipedia (en)](https://en.wikipedia.org/wiki/Clementinum)).
+  - Maps: {{MAPS: Klementinum, Prague}}
+  - Commons: [Commons: Clementinum Prague](https://commons.wikimedia.org/wiki/Category:Clementinum_Prague) (category, 216 files and 24 subcategories; 5 dated before 1946, the latest 1919, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Klementinum nádvoří 1930}}
+- **Hospital, Kuks (near Jaroměř) (East Bohemia)**. The country set piece: Count Sporck's home for war veterans, built from 1707 to Giovanni Battista Alliprandi's design on a terrace above the Elbe, lined with Matthias Braun's statues of Virtues and Vices. The Brothers of Mercy ran it from 1744 to 1938 ([Wikipedia (cs): Kuks](https://cs.wikipedia.org/wiki/Kuks_(hospit%C3%A1l))).
+  - Maps: {{MAPS: Hospitál Kuks, Kuks}}
+  - Commons: [Commons: Hospital Kuks](https://commons.wikimedia.org/wiki/Category:Hospital_Kuks) (category, 144 files and 10 subcategories; 6 dated before 1946, the latest 1940) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hospital Kuks 1935}}
 
 #### 12. Nano Banana 3 prompt
 

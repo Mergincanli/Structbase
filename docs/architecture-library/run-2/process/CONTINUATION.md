@@ -54,3 +54,8 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 - 57 new examples in 9 styles (DE-6, DE-7, AT-6, CH-4, CH-5, CH-6, DEAT-4, DECH-2, ATCZ-3); `run2_examples.csv` went from 194 to 251 rows. Existing examples keep their text.
 - Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-2/` of the project files; the list is in `notes/depth_pass_2.md`.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Depth pass 3 (22 December 2026)
+- 58 new examples in 9 styles (DE-1, DE-2, DE-3, CH-1, CH-7, DEAT-2, DECH-1, DEPL-2, ATCZ-1); `run2_examples.csv` went from 251 to 309 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-3/` of the project files; the list is in `notes/depth_pass_3.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: Germany, Austria and Switzerland | Germany and Austria | Medium | No |
 
-Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Rendered Baroque churches, white with one accent colour, under tall square towers that step into an octagon and end in a bellied onion cap or a stacked *welsche Haube* with a lantern, over every village and small town.
@@ -101,6 +101,30 @@ Data: the `DEAT-2` row of [run2_styles.csv](../run2_styles.csv) and its 4 exampl
   - Maps: [Google Maps: Pfarrkirche St. Nikolaus, Tannheim, Tirol](https://www.google.com/maps/search/?api=1&query=Pfarrkirche+St.+Nikolaus,+Tannheim,+Tirol)
   - Commons: [Commons: Pfarrkirche St. Nikolaus Tannheim (Tirol)](https://commons.wikimedia.org/wiki/Category:Pfarrkirche_St._Nikolaus_Tannheim_%28Tirol%29) (category, 14 files; none dated before 1946)
   - Images: [Google Images: Pfarrkirche Tannheim Tirol Zwiebelturm](https://www.google.com/search?tbm=isch&q=Pfarrkirche+Tannheim+Tirol+Zwiebelturm)
+- **St. Martin, Garmisch-Partenkirchen (Upper Bavaria)**. The one-tower type: Joseph Schmuzer planned two towers in 1730–1734, but the prince-bishop of Freising allowed only one, and it carries the onion cap. The stone came from the demolished Werdenfels castle ([Wikipedia (de): St. Martin](https://de.wikipedia.org/wiki/St._Martin_(Garmisch-Partenkirchen))).
+  - Maps: [Google Maps: St. Martin, Garmisch-Partenkirchen](https://www.google.com/maps/search/?api=1&query=St.+Martin,+Garmisch-Partenkirchen)
+  - Commons: [Commons: St. Martin (Garmisch-Partenkirchen)](https://commons.wikimedia.org/wiki/Category:St._Martin_%28Garmisch-Partenkirchen%29) (category, 81 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: St. Martin Garmisch Kirche 1935](https://www.google.com/search?tbm=isch&q=St.+Martin+Garmisch+Kirche+1935)
+- **St. Peter und Paul, Oberammergau (Upper Bavaria)**. The village church in its walled graveyard: Schmuzer's hall of 1735–1749, with a slim west tower that turns polygonal at the top and ends in an onion cap. Good for a square among painted farmhouses ([Wikipedia (de): St. Peter und Paul](https://de.wikipedia.org/wiki/St._Peter_und_Paul_(Oberammergau))).
+  - Maps: [Google Maps: St. Peter und Paul, Oberammergau](https://www.google.com/maps/search/?api=1&query=St.+Peter+und+Paul,+Oberammergau)
+  - Commons: [Commons: St. Peter und Paul (Oberammergau)](https://commons.wikimedia.org/wiki/Category:St._Peter_und_Paul_%28Oberammergau%29) (category, 33 files and 3 subcategories; 6 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: St. Peter und Paul Oberammergau 1930](https://www.google.com/search?tbm=isch&q=St.+Peter+und+Paul+Oberammergau+1930)
+- **Kloster Tegernsee and its brewery, Tegernsee (Upper Bavaria)**. The abbey put to work: monastery wings rebuilt in Baroque from the 1680s, turned into a royal country seat by Leo von Klenze in 1823–1824, with a brewery and its tavern in the old ranges beside the twin-towered church ([Wikipedia (de): Kloster Tegernsee](https://de.wikipedia.org/wiki/Kloster_Tegernsee), [Wikipedia (en)](https://en.wikipedia.org/wiki/Tegernsee_Abbey)).
+  - Maps: [Google Maps: Kloster Tegernsee, Schloßplatz, Tegernsee](https://www.google.com/maps/search/?api=1&query=Kloster+Tegernsee,+Schlo%C3%9Fplatz,+Tegernsee)
+  - Commons: [Commons: Kloster Tegernsee](https://commons.wikimedia.org/wiki/Category:Kloster_Tegernsee) (category, 58 files and 8 subcategories; 17 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kloster Tegernsee Bräustüberl 1930](https://www.google.com/search?tbm=isch&q=Kloster+Tegernsee+Br%C3%A4ust%C3%BCberl+1930)
+- **St. Bartholomä on the Königssee, Schönau am Königssee (Upper Bavaria)**. The lake chapel: rebuilt in 1697–1698 as a cluster of red domes on a plan modelled on Salzburg cathedral, with two onion-capped towers, standing on a flat shore under the Watzmann cliffs ([Wikipedia (de): St. Bartholomä](https://de.wikipedia.org/wiki/St._Bartholom%C3%A4_(K%C3%B6nigssee)), [Wikipedia (en)](https://en.wikipedia.org/wiki/St._Bartholomew%27s_Church,_Berchtesgaden)).
+  - Maps: [Google Maps: St. Bartholomä, Schönau am Königssee](https://www.google.com/maps/search/?api=1&query=St.+Bartholom%C3%A4,+Sch%C3%B6nau+am+K%C3%B6nigssee)
+  - Commons: [Commons: St. Bartholomä (Schönau am Königssee)](https://commons.wikimedia.org/wiki/Category:St._Bartholom%C3%A4_%28Sch%C3%B6nau_am_K%C3%B6nigssee%29) (category, 128 files and 10 subcategories; 12 dated before 1946, the latest 1927) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: St. Bartholomä Königssee 1935](https://www.google.com/search?tbm=isch&q=St.+Bartholom%C3%A4+K%C3%B6nigssee+1935)
+- **St. Sebastian, Ramsau bei Berchtesgaden (Upper Bavaria)**. The mountain village version: a church of 1512 given a Baroque coat in 1697–1699 and a new onion tower in 1700, all roofed with wooden shingles, above a stream and a footbridge ([Wikipedia (de): St. Sebastian](https://de.wikipedia.org/wiki/St._Sebastian_(Ramsau))).
+  - Maps: [Google Maps: St. Sebastian, Ramsau bei Berchtesgaden](https://www.google.com/maps/search/?api=1&query=St.+Sebastian,+Ramsau+bei+Berchtesgaden)
+  - Commons: [Commons: St. Sebastian (Ramsau)](https://commons.wikimedia.org/wiki/Category:St._Sebastian_%28Ramsau%29) (category, 86 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: St. Sebastian Ramsau Berchtesgaden 1930](https://www.google.com/search?tbm=isch&q=St.+Sebastian+Ramsau+Berchtesgaden+1930)
+- **Dom zu St. Jakob, Domplatz, Innsbruck (Tyrol)**. The city church and its ruin: a twin-tower front with a recessed centre, built in 1717–1724 by Johann Jakob Herkomer and Johann Georg Fischer. An air raid of 16 December 1944 brought down the vault and wrecked frescoes and altars ([Wikipedia (de): Innsbrucker Dom](https://de.wikipedia.org/wiki/Innsbrucker_Dom), [Wikipedia (en)](https://en.wikipedia.org/wiki/Innsbruck_Cathedral)).
+  - Maps: [Google Maps: Dom zu St. Jakob, Domplatz, Innsbruck](https://www.google.com/maps/search/?api=1&query=Dom+zu+St.+Jakob,+Domplatz,+Innsbruck)
+  - Commons: [Commons: Dom zu St Jakob - Exterior](https://commons.wikimedia.org/wiki/Category:Dom_zu_St_Jakob_-_Exterior) (category, 99 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Dom St. Jakob Innsbruck 1944 Bombenschaden](https://www.google.com/search?tbm=isch&q=Dom+St.+Jakob+Innsbruck+1944+Bombenschaden)
 
 ## 12. Nano Banana 3 prompt
 

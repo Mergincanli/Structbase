@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | France | Medium | No |
 
-Data: the `FR-1` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `FR-1` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Red brick framed by white stone quoins and window surrounds under very steep blue-slate roofs with dormers, over an arcaded ground floor on its founding square.
@@ -90,6 +90,34 @@ The style runs from 1610 to 1661, with Paris and Amiens among its places, and it
   - Maps: [Google Maps: 100 rue de Lille, Tourcoing](https://www.google.com/maps/search/?api=1&query=100+rue+de+Lille,+Tourcoing)
   - Commons: none found: no Commons category for this place turned up in a search for "100 rue de Lille Tourcoing" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: brique et pierre 100 rue de Lille Tourcoing](https://www.google.com/search?tbm=isch&q=brique+et+pierre+100+rue+de+Lille+Tourcoing)
+- **Place Ducale, Charleville-Mézières (Grand Est)**. The second city, with shops under arcades: 27 matching pavilions of brick and ochre stone with violet slate roofs, begun in 1606 by Clément II Métezeau. Heavily damaged in the Second World War, when several roofs were torn open and then patched with flat sheet metal ([Wikipedia (fr): Place Ducale](https://fr.wikipedia.org/wiki/Place_Ducale)).
+  - Maps: [Google Maps: Place Ducale, Charleville-Mézières](https://www.google.com/maps/search/?api=1&query=Place+Ducale,+Charleville-M%C3%A9zi%C3%A8res)
+  - Commons: [Commons: Place Ducale (Charleville-Mézières)](https://commons.wikimedia.org/wiki/Category:Place_Ducale_%28Charleville-M%C3%A9zi%C3%A8res%29) (category, 116 files and 48 subcategories; 7 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Place Ducale Charleville 1940 toitures](https://www.google.com/search?tbm=isch&q=Place+Ducale+Charleville+1940+toitures)
+- **Pavilions on the Pont Neuf, Place Dauphine, Paris (Île-de-France)**. The corner pair: of the 32 uniform houses of brick, stone chains and slate built here under Henri IV, only the two corner pavilions facing the bridge survive intact; one side of the square was pulled down in 1874 ([Wikipedia (fr): Place Dauphine](https://fr.wikipedia.org/wiki/Place_Dauphine)).
+  - Maps: [Google Maps: Place Dauphine, Paris](https://www.google.com/maps/search/?api=1&query=Place+Dauphine,+Paris)
+  - Commons: [Commons: Place Dauphine (Paris)](https://commons.wikimedia.org/wiki/Category:Place_Dauphine_%28Paris%29) (category, 72 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Place Dauphine Paris pavillons Pont Neuf brique pierre](https://www.google.com/search?tbm=isch&q=Place+Dauphine+Paris+pavillons+Pont+Neuf+brique+pierre)
+- **Hôtel Scipion, 13 Rue Scipion, Paris (Île-de-France)**. The working courtyard: a banker's house begun in 1565, said to be the first in Paris in brick and stone, with a gallery on six stone arches and terracotta medallions. It served as the city hospitals' bakery until 1974 ([Wikipedia (fr): Hôtel Scipion](https://fr.wikipedia.org/wiki/H%C3%B4tel_Scipion)).
+  - Maps: [Google Maps: Hôtel Scipion, 13 Rue Scipion, Paris](https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Scipion,+13+Rue+Scipion,+Paris)
+  - Commons: [Commons: Hôtel Scipion](https://commons.wikimedia.org/wiki/Category:H%C3%B4tel_Scipion) (category, 13 files and 1 subcategory; 8 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hôtel Scipion boulangerie des hôpitaux Paris cour](https://www.google.com/search?tbm=isch&q=H%C3%B4tel+Scipion+boulangerie+des+h%C3%B4pitaux+Paris+cour)
+- **Hôpital Saint-Louis, Paris (Île-de-France)**. The institutional variant: Henri IV's plague hospital, founded in 1607, a closed square court 120 m a side of brick and limestone ranges with steep roofs, set apart behind gatehouses ([Wikipedia (fr): Hôpital Saint-Louis](https://fr.wikipedia.org/wiki/H%C3%B4pital_Saint-Louis)). Leave out the modern hospital blocks around it.
+  - Maps: [Google Maps: Hôpital Saint-Louis, Paris](https://www.google.com/maps/search/?api=1&query=H%C3%B4pital+Saint-Louis,+Paris)
+  - Commons: [Commons: Hôpital Saint-Louis](https://commons.wikimedia.org/wiki/Category:H%C3%B4pital_Saint-Louis) (category, 91 files and 9 subcategories; 16 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hôpital Saint-Louis Paris cour carrée brique](https://www.google.com/search?tbm=isch&q=H%C3%B4pital+Saint-Louis+Paris+cour+carr%C3%A9e+brique)
+- **Cour de Marbre, Château de Versailles, Versailles (Île-de-France)**. The royal version: the court of Louis XIII's first château of 1623, red brick panels between stone piers, busts on brackets and gilt dormers, later wrapped by the stone palace ([Wikipedia (fr): Cour de Marbre](https://fr.wikipedia.org/wiki/Cour_de_Marbre)).
+  - Maps: [Google Maps: Cour de Marbre, Château de Versailles, Versailles](https://www.google.com/maps/search/?api=1&query=Cour+de+Marbre,+Ch%C3%A2teau+de+Versailles,+Versailles)
+  - Commons: [Commons: Cour de Marbre du Château de Versailles](https://commons.wikimedia.org/wiki/Category:Cour_de_Marbre_du_Ch%C3%A2teau_de_Versailles) (category, 213 files and 1 subcategory; 39 dated before 1946, the latest 1928, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Cour de Marbre Versailles brique et pierre](https://www.google.com/search?tbm=isch&q=Cour+de+Marbre+Versailles+brique+et+pierre)
+- **Château de Beaumesnil, Mesnil-en-Ouche, near Bernay (Normandy)**. The country-house variant: a Normandy château of 1633–1640 by the Rouen mason Jean Gaillard, brick panels in lavish stone dressings under blue slate, standing in water ([Wikipedia (fr): Château de Beaumesnil](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Beaumesnil)).
+  - Maps: [Google Maps: Château de Beaumesnil, Mesnil-en-Ouche](https://www.google.com/maps/search/?api=1&query=Ch%C3%A2teau+de+Beaumesnil,+Mesnil-en-Ouche)
+  - Commons: [Commons: Château de Beaumesnil](https://commons.wikimedia.org/wiki/Category:Ch%C3%A2teau_de_Beaumesnil) (category, 102 files and 2 subcategories; 1 dated before 1946, the latest 1820) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Château de Beaumesnil Eure brique pierre](https://www.google.com/search?tbm=isch&q=Ch%C3%A2teau+de+Beaumesnil+Eure+brique+pierre)
+- **Rue Fortuny, Paris (Île-de-France)**. The 19th-century revival street: a 220 m side street opened in 1876 near the Parc Monceau and filled with artists' town houses, among them the neo-Renaissance number 42 of 1879 for a stained-glass maker, brick and stone mixed with plain stone flats ([Wikipedia (fr): Rue Fortuny](https://fr.wikipedia.org/wiki/Rue_Fortuny)).
+  - Maps: [Google Maps: Rue Fortuny, Paris](https://www.google.com/maps/search/?api=1&query=Rue+Fortuny,+Paris)
+  - Commons: [Commons: Rue Fortuny (Paris)](https://commons.wikimedia.org/wiki/Category:Rue_Fortuny_%28Paris%29) (category, 28 files and 5 subcategories; 1 dated before 1946, the latest 1882) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rue Fortuny Paris hôtels particuliers brique et pierre](https://www.google.com/search?tbm=isch&q=Rue+Fortuny+Paris+h%C3%B4tels+particuliers+brique+et+pierre)
 
 ## 12. Nano Banana 3 prompt
 

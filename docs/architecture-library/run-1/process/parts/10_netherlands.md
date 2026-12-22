@@ -245,6 +245,34 @@ The whole country, with regional flavours: many small steps and stone cross wind
   - Maps: {{MAPS: Amsterdam Centraal, Amsterdam}}
   - Commons: [Commons: Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:Amsterdam_Central_station) (category, 195 files and 20 subcategories; 47 dated before 1946, the latest 1940) · [Commons: History of Amsterdam Central station](https://commons.wikimedia.org/wiki/Category:History_of_Amsterdam_Central_station) (subcategory, 1 file, old views by its title)
   - Images: {{IMAGES: Neo-Renaissance Amsterdam Centraal station}}
+- **Huis Bartolotti, Herengracht 170-172, Amsterdam (Noord-Holland)**. The rich canal front: a house of about 1617 attributed to Hendrick de Keyser, red brick with stone bands, blocks, masks and vases under one stepped gable, its outer bays kinked to follow the bend of the canal ([Wikipedia (nl): Huis Bartolotti](https://nl.wikipedia.org/wiki/Huis_Bartolotti)).
+  - Maps: {{MAPS: Huis Bartolotti, Herengracht 170, Amsterdam}}
+  - Commons: [Commons: Huis Bartolotti](https://commons.wikimedia.org/wiki/Category:Huis_Bartolotti) (category, 101 files; 42 dated before 1946, the latest 1943) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Huis Bartolotti Herengracht 170 Amsterdam gevel}}
+- **Waag (weigh house), Alkmaar (Noord-Holland)**. The market-trade variant: a chapel turned weigh house in the 1580s, given a richly ornamented gable, which the front of 1884 copies closely, and a clock tower of 1597–1603. The cheese market still fills the square ([Wikipedia (nl): Waag](https://nl.wikipedia.org/wiki/Waag_(Alkmaar)), [Wikipedia (en)](https://en.wikipedia.org/wiki/Waag_(Alkmaar))).
+  - Maps: {{MAPS: Waag, Waagplein, Alkmaar}}
+  - Commons: [Commons: Waag (Alkmaar)](https://commons.wikimedia.org/wiki/Category:Waag_%28Alkmaar%29) (category, 445 files and 3 subcategories; 23 dated before 1946, the latest 1944, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Waag Alkmaar kaasmarkt 1930}}
+- **Stadhuis, Franeker (Friesland)**. The small-town civic front: a town hall of 1591–1594 in brick with stone bands, tall scrolled gables and a slim lantern tower, on a corner by the canal ([Wikipedia (nl): Stadhuis van Franeker](https://nl.wikipedia.org/wiki/Stadhuis_van_Franeker), [Wikipedia (en)](https://en.wikipedia.org/wiki/Franeker_City_Hall)).
+  - Maps: {{MAPS: Stadhuis Franeker, Raadhuisplein, Franeker}}
+  - Commons: [Commons: Raadhuis Franeker](https://commons.wikimedia.org/wiki/Category:Raadhuis_Franeker) (category, 124 files and 1 subcategory; 15 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadhuis Franeker renaissance}}
+- **Goudkantoor, Grote Markt, Groningen (Groningen)**. The survivor among ruins: a small tax office of 1635 with gables of red brick and yellow stone. In April 1945 the houses on the north side of the Grote Markt were mostly destroyed, while this one came through unhurt. Its third gable was added only in 1964 ([Wikipedia (nl): Goudkantoor](https://nl.wikipedia.org/wiki/Goudkantoor)).
+  - Maps: {{MAPS: Goudkantoor, Waagplein, Groningen}}
+  - Commons: [Commons: Goudkantoor (Groningen)](https://commons.wikimedia.org/wiki/Category:Goudkantoor_%28Groningen%29) (category, 72 files; 16 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Goudkantoor Groningen 1945 Grote Markt}}
+- **Stadsschouwburg, Leidseplein, Amsterdam (Noord-Holland)**. The revival on a city square: a theatre of 1892–1894 by Jan Springer with J. B. Springer and A. L. van Gendt, red brick with pale stone, corner turrets, tall gables and an arcaded entrance front ([Wikipedia (nl): Stadsschouwburg Amsterdam](https://nl.wikipedia.org/wiki/Stadsschouwburg_Amsterdam)).
+  - Maps: {{MAPS: Stadsschouwburg, Leidseplein, Amsterdam}}
+  - Commons: [Commons: Stadsschouwburg Amsterdam](https://commons.wikimedia.org/wiki/Category:Stadsschouwburg_Amsterdam) (category, 473 files and 7 subcategories; 3 dated before 1946, the latest 1935, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadsschouwburg Amsterdam Leidseplein 1935}}
+- **Academiegebouw, Broerstraat, Groningen (Groningen)**. The late, northern end of the revival: the university's main building of 1909, put up after a fire in 1906, with a clock tower, a central gable and five sandstone figures on the front ([Wikipedia (nl): Academiegebouw](https://nl.wikipedia.org/wiki/Academiegebouw_(Groningen))).
+  - Maps: {{MAPS: Academiegebouw, Broerstraat, Groningen}}
+  - Commons: [Commons: Academiegebouw (Groningen)](https://commons.wikimedia.org/wiki/Category:Academiegebouw_%28Groningen%29) (category, 144 files and 3 subcategories; 32 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Academiegebouw Groningen Broerstraat neorenaissance}}
+- **Duivelshuis, Koningstraat, Arnhem (Gelderland)**. The eastern, stone-faced variant: a 16th-century town palace named after the satyrs on its front, restored in 1898. Much of the inner city around it was destroyed in September 1944, but the house was almost wholly spared ([Wikipedia (nl): Duivelshuis](https://nl.wikipedia.org/wiki/Duivelshuis_(Arnhem))).
+  - Maps: {{MAPS: Duivelshuis, Koningstraat, Arnhem}}
+  - Commons: [Commons: Duivelshuis (Arnhem)](https://commons.wikimedia.org/wiki/Category:Duivelshuis_%28Arnhem%29) (category, 124 files; 5 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Duivelshuis Arnhem 1944}}
 
 #### 12. Nano Banana 3 prompt
 

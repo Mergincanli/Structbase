@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Germany | Medium | No |
 
-Data: the `DE-3` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DE-3` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Four-storey sandstone-and-plaster burgher houses under tall tiled mansards with shed dormers, pedimented windows and oriels, grouped round palaces, galleried pavilions with copper roofs and the bell-shaped stone dome of the Frauenkirche, the stone darkened by a black patina.
@@ -100,6 +100,30 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
   - Maps: [Google Maps: Rampische Straße 29, Dresden](https://www.google.com/maps/search/?api=1&query=Rampische+Stra%C3%9Fe+29,+Dresden)
   - Commons: [Commons: Rampische Straße, Dresden](https://commons.wikimedia.org/wiki/Category:Rampische_Stra%C3%9Fe,_Dresden) (category, 87 files; 6 dated before 1946, the latest 1935; the house has no category of its own) (pick photographs from before 1945)
   - Images: [Google Images: Dresdner Barock Rampische Straße Neumarkt Dresden](https://www.google.com/search?tbm=isch&q=Dresdner+Barock+Rampische+Stra%C3%9Fe+Neumarkt+Dresden)
+- **Coselpalais, An der Frauenkirche 12, Dresden (Saxony)**. The late corner palace: built in the 1760s on the site of a house shelled by the Prussians in 1760, with two low side wings and a fenced forecourt beside the Frauenkirche. Destroyed in 1945 and rebuilt in stages until 2000 ([Wikipedia (de): Coselpalais](https://de.wikipedia.org/wiki/Coselpalais)).
+  - Maps: [Google Maps: Coselpalais, An der Frauenkirche 12, Dresden](https://www.google.com/maps/search/?api=1&query=Coselpalais,+An+der+Frauenkirche+12,+Dresden)
+  - Commons: [Commons: Coselpalais](https://commons.wikimedia.org/wiki/Category:Coselpalais) (category, 179 files and 2 subcategories; 14 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Coselpalais Dresden vor 1945](https://www.google.com/search?tbm=isch&q=Coselpalais+Dresden+vor+1945)
+- **Kurländer Palais, Tzschirnerplatz, Dresden (Saxony)**. The long-standing ruin: Johann Christoph Knöffel's palace of 1728–1729, called the city's first Rococo building. The raids of 1945 left only its outer walls, and it stayed a shell until 2006–2008 ([Wikipedia (de): Kurländer Palais](https://de.wikipedia.org/wiki/Kurl%C3%A4nder_Palais)).
+  - Maps: [Google Maps: Kurländer Palais, Tzschirnerplatz, Dresden](https://www.google.com/maps/search/?api=1&query=Kurl%C3%A4nder+Palais,+Tzschirnerplatz,+Dresden)
+  - Commons: [Commons: Kurländer Palais](https://commons.wikimedia.org/wiki/Category:Kurl%C3%A4nder_Palais) (category, 70 files and 5 subcategories; 16 dated before 1946, the latest 1927) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kurländer Palais Dresden Ruine](https://www.google.com/search?tbm=isch&q=Kurl%C3%A4nder+Palais+Dresden+Ruine)
+- **Japanisches Palais, Palaisplatz, Dresden (Saxony)**. The big public block: a four-winged palace of 1727–1733 by Matthäus Daniel Pöppelmann for the royal porcelain, with corner pavilions and curved copper roofs echoing East Asia, standing between the square and the Elbe meadows ([Wikipedia (de): Japanisches Palais](https://de.wikipedia.org/wiki/Japanisches_Palais)).
+  - Maps: [Google Maps: Japanisches Palais, Palaisplatz 11, Dresden](https://www.google.com/maps/search/?api=1&query=Japanisches+Palais,+Palaisplatz+11,+Dresden)
+  - Commons: [Commons: Japanisches Palais](https://commons.wikimedia.org/wiki/Category:Japanisches_Palais) (category, 215 files and 9 subcategories; 45 dated before 1946, the latest 1945, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Japanisches Palais Dresden 1935](https://www.google.com/search?tbm=isch&q=Japanisches+Palais+Dresden+1935)
+- **Kügelgenhaus, Hauptstraße 13, Dresden (Saxony)**. The burgher street front: a town house of 1697–1699 on the tree-lined avenue of the Neustadt, first three storeys and later raised, known as 'Gottessegen' from the inscription on it. The painter Kügelgen lived here from 1808 ([Wikipedia (de): Kügelgenhaus](https://de.wikipedia.org/wiki/K%C3%BCgelgenhaus_%E2%80%93_Museum_der_Dresdner_Romantik)).
+  - Maps: [Google Maps: Kügelgenhaus, Hauptstraße 13, Dresden](https://www.google.com/maps/search/?api=1&query=K%C3%BCgelgenhaus,+Hauptstra%C3%9Fe+13,+Dresden)
+  - Commons: [Commons: Kügelgenhaus](https://commons.wikimedia.org/wiki/Category:K%C3%BCgelgenhaus) (category, 69 files and 1 subcategory; 10 dated before 1946, the latest 1850) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kügelgenhaus Dresden Hauptstraße alte Ansicht](https://www.google.com/search?tbm=isch&q=K%C3%BCgelgenhaus+Dresden+Hauptstra%C3%9Fe+alte+Ansicht)
+- **Romanushaus, Katharinenstraße 23, Leipzig (Saxony)**. The second city: a mayor's corner palace of 1701–1704 by Johann Gregor Fuchs, a chief work of the Leipzig baroque shaped by Dresden, with a carved corner bay and portal. Its roof pavilion was missing from 1874 until the 1990s ([Wikipedia (de): Romanushaus](https://de.wikipedia.org/wiki/Romanushaus)).
+  - Maps: [Google Maps: Romanushaus, Katharinenstraße 23, Leipzig](https://www.google.com/maps/search/?api=1&query=Romanushaus,+Katharinenstra%C3%9Fe+23,+Leipzig)
+  - Commons: [Commons: Romanushaus (Leipzig)](https://commons.wikimedia.org/wiki/Category:Romanushaus_%28Leipzig%29) (category, 80 files and 1 subcategory; 5 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Romanushaus Leipzig Katharinenstraße Brühl 1930](https://www.google.com/search?tbm=isch&q=Romanushaus+Leipzig+Katharinenstra%C3%9Fe+Br%C3%BChl+1930)
+- **Reichenstraße, Bautzen (Saxony)**. The provincial shop street: Baroque town houses with rich plaster decoration over later shop fronts, one of the old-town streets that survive as a whole row, closed by the leaning Reichenturm. The April 1945 fighting did great damage in the town ([Wikipedia (de): Bautzen](https://de.wikipedia.org/wiki/Bautzen), [Wikipedia (de): Reichenturm](https://de.wikipedia.org/wiki/Reichenturm)).
+  - Maps: [Google Maps: Reichenstraße, Bautzen](https://www.google.com/maps/search/?api=1&query=Reichenstra%C3%9Fe,+Bautzen)
+  - Commons: [Commons: Reichenstraße (Bautzen)](https://commons.wikimedia.org/wiki/Category:Reichenstra%C3%9Fe_%28Bautzen%29) (category, 86 files and 4 subcategories; 7 dated before 1946, the latest 1915) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Reichenstraße Bautzen Reichenturm 1930](https://www.google.com/search?tbm=isch&q=Reichenstra%C3%9Fe+Bautzen+Reichenturm+1930)
 
 ## 12. Nano Banana 3 prompt
 

@@ -65,3 +65,8 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - 52 new examples in 9 styles (PL-2, CZ-5, CZ-6, HU-3, HU-7, SI-2, HR-3, LV-1, LV-4); `run3_examples.csv` went from 233 to 285 rows. Existing examples keep their text.
 - Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-2/` of the project files; the list is in `notes/depth_pass_2.md`.
 - The library's front page, `library.json` and `library-data.js` were again not regenerated.
+
+## Depth pass 3 (22 December 2026)
+- 53 new examples in 9 styles (PL-1, PL-4, PL-5, CZ-2, SK-1, HU-4, LV-2, CZSK-1, SIHR-1); `run3_examples.csv` went from 285 to 338 rows. Every number and name in the new texts was checked against the cited pages. Existing examples keep their text.
+- Same method as pass 1. Row data, helper scripts and the photo check are in `research/depth-pass-3/` of the project files; the list is in `notes/depth_pass_3.md`.
+- The library's front page, `library.json` and `library-data.js` were again not regenerated.

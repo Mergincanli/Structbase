@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Denmark | Medium | No |
 
-Data: the `DK-1` row of [run1_styles.csv](../run1_styles.csv) and its 4 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DK-1` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Long dark-red brick ranges striped with pale sandstone, crowned by rows of curved Dutch gables and gable dormers and by copper-clad towers and spires, with Børsen's twisted dragon-tail spire as the signature.
@@ -97,6 +97,30 @@ Christian IV may have designed Rosenborg himself (attribution uncertain) ([lex.d
   - Maps: [Google Maps: Stavangergade 4, Copenhagen](https://www.google.com/maps/search/?api=1&query=Stavangergade+4,+Copenhagen)
   - Commons: [Commons: Stavangergade](https://commons.wikimedia.org/wiki/Category:Stavangergade) (category, 6 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: [Google Images: Rosenborgstil Stavangergade Copenhagen](https://www.google.com/search?tbm=isch&q=Rosenborgstil+Stavangergade+Copenhagen)
+- **Frederiksborg Slot, Hillerød (Capital Region)**. The largest model: Christian IV's lake palace, built from about 1600 to the 1620s in red brick and sandstone with copper spires. Fire gutted it in 1859, and Ferdinand Meldahl rebuilt it from 1860 ([Wikipedia (da): Frederiksborg Slot](https://da.wikipedia.org/wiki/Frederiksborg_Slot), [Wikipedia (sv)](https://sv.wikipedia.org/wiki/Frederiksborgs_slott)).
+  - Maps: [Google Maps: Frederiksborg Slot, Hillerød](https://www.google.com/maps/search/?api=1&query=Frederiksborg+Slot,+Hiller%C3%B8d)
+  - Commons: [Commons: Frederiksborg slot](https://commons.wikimedia.org/wiki/Category:Frederiksborg_slot) (category, 340 files and 12 subcategories; 4 dated before 1946, the latest 1860, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Frederiksborg Slot Hillerød 1930](https://www.google.com/search?tbm=isch&q=Frederiksborg+Slot+Hiller%C3%B8d+1930)
+- **Matthias Hansens Gård, Amagertorv 6, Copenhagen (Capital Region)**. The merchant's shop house: built in 1616 for a councillor, the best kept burgher Renaissance house in the capital, with twin scrolled gables. Its ground floor held Denmark's first automat café from 1899 and a porcelain showroom from 1922 ([Wikipedia (da): Matthias Hansens Gård](https://da.wikipedia.org/wiki/Matthias_Hansens_G%C3%A5rd)).
+  - Maps: [Google Maps: Matthias Hansens Gård, Amagertorv 6, Copenhagen](https://www.google.com/maps/search/?api=1&query=Matthias+Hansens+G%C3%A5rd,+Amagertorv+6,+Copenhagen)
+  - Commons: [Commons: Matthias Hansens Gård](https://commons.wikimedia.org/wiki/Category:Matthias_Hansens_G%C3%A5rd) (category, 46 files and 1 subcategory; 16 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Matthias Hansens Gård Amagertorv 6 Den Kongelige Porcelænsfabrik](https://www.google.com/search?tbm=isch&q=Matthias+Hansens+G%C3%A5rd+Amagertorv+6+Den+Kongelige+Porcel%C3%A6nsfabrik)
+- **Christian 4.s Bryghus, Frederiksholms Kanal, Copenhagen (Capital Region)**. The industrial side: a harbour bastion of about 1608 turned royal brewery in 1618, a massive, almost windowless red-brick block under one huge tiled roof, burnt out in 1767 and later a store ([Wikipedia (da): Christian 4.s Bryghus](https://da.wikipedia.org/wiki/Christian_4.s_Bryghus), [Wikipedia (sv)](https://sv.wikipedia.org/wiki/Kongens_Bryghus)).
+  - Maps: [Google Maps: Christian 4.s Bryghus, Frederiksholms Kanal, Copenhagen](https://www.google.com/maps/search/?api=1&query=Christian+4.s+Bryghus,+Frederiksholms+Kanal,+Copenhagen)
+  - Commons: [Commons: Christian 4.'s Bryghus](https://commons.wikimedia.org/wiki/Category:Christian_4.'s_Bryghus) (category, 40 files and 1 subcategory; 1 dated before 1946, the latest 1817) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Christian 4.s Bryghus Slotsholmen](https://www.google.com/search?tbm=isch&q=Christian+4.s+Bryghus+Slotsholmen)
+- **Rundetårn and Trinitatis Kirke, Købmagergade, Copenhagen (Capital Region)**. The street landmark: the king's round observatory tower on a busy shopping street, 41.55 m high in all, with a viewing platform at 34.8 m, plain walls of alternating yellow and red brick with small arched windows ([Wikipedia (da): Rundetårn](https://da.wikipedia.org/wiki/Rundet%C3%A5rn), [Wikipedia (en)](https://en.wikipedia.org/wiki/Rundetaarn)).
+  - Maps: [Google Maps: Rundetårn, Købmagergade 52A, Copenhagen](https://www.google.com/maps/search/?api=1&query=Rundet%C3%A5rn,+K%C3%B8bmagergade+52A,+Copenhagen)
+  - Commons: [Commons: Rundetårn](https://commons.wikimedia.org/wiki/Category:Rundet%C3%A5rn) (category, 84 files and 6 subcategories; 2 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rundetårn Købmagergade 1935](https://www.google.com/search?tbm=isch&q=Rundet%C3%A5rn+K%C3%B8bmagergade+1935)
+- **Helsingør Station, Helsingør (Capital Region)**. The railway revival: the harbour terminus opened on 24 October 1891 on 1,600 piles, a red-brick palace front with stone bands, scrolled gables and corner towers, facing the ferries to Sweden ([Wikipedia (da): Helsingør Station](https://da.wikipedia.org/wiki/Helsing%C3%B8r_Station)).
+  - Maps: [Google Maps: Helsingør Station, Helsingør](https://www.google.com/maps/search/?api=1&query=Helsing%C3%B8r+Station,+Helsing%C3%B8r)
+  - Commons: [Commons: Helsingør Station](https://commons.wikimedia.org/wiki/Category:Helsing%C3%B8r_Station) (category, 57 files and 3 subcategories; 6 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Helsingør Station 1930 færge](https://www.google.com/search?tbm=isch&q=Helsing%C3%B8r+Station+1930+f%C3%A6rge)
+- **Heliga Trefaldighets kyrka, Kristianstad (Scania, Sweden)**. The king's own new town, now in Sweden: Christian IV founded Kristianstad in 1614 and built this brick church in 1617–1628, with stone-trimmed gables over tall windows. The present tower dates from 1866 ([Wikipedia (da): Trefoldighedskirken](https://da.wikipedia.org/wiki/Trefoldighedskirken_(Kristianstad)), [Wikipedia (sv)](https://sv.wikipedia.org/wiki/Heliga_Trefaldighets_kyrka,_Kristianstad)).
+  - Maps: [Google Maps: Heliga Trefaldighets kyrka, Kristianstad](https://www.google.com/maps/search/?api=1&query=Heliga+Trefaldighets+kyrka,+Kristianstad)
+  - Commons: [Commons: Heliga Trefaldighets kyrka, Kristianstad](https://commons.wikimedia.org/wiki/Category:Heliga_Trefaldighets_kyrka,_Kristianstad) (category, 186 files and 1 subcategory; 84 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Heliga Trefaldighets kyrka Kristianstad Kristian IV](https://www.google.com/search?tbm=isch&q=Heliga+Trefaldighets+kyrka+Kristianstad+Kristian+IV)
 
 ## 12. Nano Banana 3 prompt
 

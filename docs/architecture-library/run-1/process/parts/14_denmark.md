@@ -104,6 +104,30 @@ Christian IV may have designed Rosenborg himself (attribution uncertain) ([lex.d
   - Maps: {{MAPS: Stavangergade 4, Copenhagen}}
   - Commons: [Commons: Stavangergade](https://commons.wikimedia.org/wiki/Category:Stavangergade) (category, 6 files; none dated before 1946) (the street, not these houses; pick photographs from before 1945)
   - Images: {{IMAGES: Rosenborgstil Stavangergade Copenhagen}}
+- **Frederiksborg Slot, Hillerød (Capital Region)**. The largest model: Christian IV's lake palace, built from about 1600 to the 1620s in red brick and sandstone with copper spires. Fire gutted it in 1859, and Ferdinand Meldahl rebuilt it from 1860 ([Wikipedia (da): Frederiksborg Slot](https://da.wikipedia.org/wiki/Frederiksborg_Slot), [Wikipedia (sv)](https://sv.wikipedia.org/wiki/Frederiksborgs_slott)).
+  - Maps: {{MAPS: Frederiksborg Slot, Hillerød}}
+  - Commons: [Commons: Frederiksborg slot](https://commons.wikimedia.org/wiki/Category:Frederiksborg_slot) (category, 340 files and 12 subcategories; 4 dated before 1946, the latest 1860, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Frederiksborg Slot Hillerød 1930}}
+- **Matthias Hansens Gård, Amagertorv 6, Copenhagen (Capital Region)**. The merchant's shop house: built in 1616 for a councillor, the best kept burgher Renaissance house in the capital, with twin scrolled gables. Its ground floor held Denmark's first automat café from 1899 and a porcelain showroom from 1922 ([Wikipedia (da): Matthias Hansens Gård](https://da.wikipedia.org/wiki/Matthias_Hansens_G%C3%A5rd)).
+  - Maps: {{MAPS: Matthias Hansens Gård, Amagertorv 6, Copenhagen}}
+  - Commons: [Commons: Matthias Hansens Gård](https://commons.wikimedia.org/wiki/Category:Matthias_Hansens_G%C3%A5rd) (category, 46 files and 1 subcategory; 16 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Matthias Hansens Gård Amagertorv 6 Den Kongelige Porcelænsfabrik}}
+- **Christian 4.s Bryghus, Frederiksholms Kanal, Copenhagen (Capital Region)**. The industrial side: a harbour bastion of about 1608 turned royal brewery in 1618, a massive, almost windowless red-brick block under one huge tiled roof, burnt out in 1767 and later a store ([Wikipedia (da): Christian 4.s Bryghus](https://da.wikipedia.org/wiki/Christian_4.s_Bryghus), [Wikipedia (sv)](https://sv.wikipedia.org/wiki/Kongens_Bryghus)).
+  - Maps: {{MAPS: Christian 4.s Bryghus, Frederiksholms Kanal, Copenhagen}}
+  - Commons: [Commons: Christian 4.'s Bryghus](https://commons.wikimedia.org/wiki/Category:Christian_4.'s_Bryghus) (category, 40 files and 1 subcategory; 1 dated before 1946, the latest 1817) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Christian 4.s Bryghus Slotsholmen}}
+- **Rundetårn and Trinitatis Kirke, Købmagergade, Copenhagen (Capital Region)**. The street landmark: the king's round observatory tower on a busy shopping street, 41.55 m high in all, with a viewing platform at 34.8 m, plain walls of alternating yellow and red brick with small arched windows ([Wikipedia (da): Rundetårn](https://da.wikipedia.org/wiki/Rundet%C3%A5rn), [Wikipedia (en)](https://en.wikipedia.org/wiki/Rundetaarn)).
+  - Maps: {{MAPS: Rundetårn, Købmagergade 52A, Copenhagen}}
+  - Commons: [Commons: Rundetårn](https://commons.wikimedia.org/wiki/Category:Rundet%C3%A5rn) (category, 84 files and 6 subcategories; 2 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Rundetårn Købmagergade 1935}}
+- **Helsingør Station, Helsingør (Capital Region)**. The railway revival: the harbour terminus opened on 24 October 1891 on 1,600 piles, a red-brick palace front with stone bands, scrolled gables and corner towers, facing the ferries to Sweden ([Wikipedia (da): Helsingør Station](https://da.wikipedia.org/wiki/Helsing%C3%B8r_Station)).
+  - Maps: {{MAPS: Helsingør Station, Helsingør}}
+  - Commons: [Commons: Helsingør Station](https://commons.wikimedia.org/wiki/Category:Helsing%C3%B8r_Station) (category, 57 files and 3 subcategories; 6 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Helsingør Station 1930 færge}}
+- **Heliga Trefaldighets kyrka, Kristianstad (Scania, Sweden)**. The king's own new town, now in Sweden: Christian IV founded Kristianstad in 1614 and built this brick church in 1617–1628, with stone-trimmed gables over tall windows. The present tower dates from 1866 ([Wikipedia (da): Trefoldighedskirken](https://da.wikipedia.org/wiki/Trefoldighedskirken_(Kristianstad)), [Wikipedia (sv)](https://sv.wikipedia.org/wiki/Heliga_Trefaldighets_kyrka,_Kristianstad)).
+  - Maps: {{MAPS: Heliga Trefaldighets kyrka, Kristianstad}}
+  - Commons: [Commons: Heliga Trefaldighets kyrka, Kristianstad](https://commons.wikimedia.org/wiki/Category:Heliga_Trefaldighets_kyrka,_Kristianstad) (category, 186 files and 1 subcategory; 84 dated before 1946, the latest 1944) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Heliga Trefaldighets kyrka Kristianstad Kristian IV}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -329,6 +353,30 @@ Johan Cornelius Krieger drew the generic post-1728 house designs, inspired by Ch
   - Maps: {{MAPS: Nyhavn 18, Copenhagen}}
   - Commons: [Commons: Category:Nyhavn](https://commons.wikimedia.org/wiki/Category:Nyhavn) (category, 474 files; 2 dated before 1946, the latest 1909) · [Commons: History of Nyhavn](https://commons.wikimedia.org/wiki/Category:History_of_Nyhavn) (subcategory, 40 files, old views by its title)
   - Images: {{IMAGES: Nyhavn merchant houses Copenhagen}}
+- **Magstræde 17-19, Copenhagen (Capital Region)**. The ordinary old street: a narrow cobbled lane only partly hit by the fire of 1728 and untouched by that of 1795. The twin houses at 17–19, from about 1640, are among the oldest burgher houses in the city ([Wikipedia (da): Magstræde](https://da.wikipedia.org/wiki/Magstr%C3%A6de), [Wikipedia (en)](https://en.wikipedia.org/wiki/Magstr%C3%A6de)).
+  - Maps: {{MAPS: Magstræde 17, Copenhagen}}
+  - Commons: [Commons: Magstræde](https://commons.wikimedia.org/wiki/Category:Magstr%C3%A6de) (category, 31 files and 7 subcategories; 3 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Magstræde København 1930}}
+- **Nybrogade, Slotsholmskanalen, Copenhagen (Capital Region)**. The canal front: a 200 m quay whose houses mostly date from just after the 1728 fire. These are the 'fire houses', flats stacked in storeys with a gabled dormer to the street; number 4 carries a sandstone sign of 1730 with a pear tree ([Wikipedia (da): Nybrogade](https://da.wikipedia.org/wiki/Nybrogade)).
+  - Maps: {{MAPS: Nybrogade 4, Copenhagen}}
+  - Commons: [Commons: Nybrogade](https://commons.wikimedia.org/wiki/Category:Nybrogade) (category, 49 files and 18 subcategories; 9 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Nybrogade København ildebrandshuse gavlkvist}}
+- **Gammel Strand, Copenhagen (Capital Region)**. The fish-market quay: a row of coloured plaster fronts rebuilt after the fire of 1795 and often raised by a storey since. A granite fishwife was set up here in 1940 ([Wikipedia: Gammel Strand](https://en.wikipedia.org/wiki/Gammel_Strand), [Wikipedia (da)](https://da.wikipedia.org/wiki/Gammel_Strand)).
+  - Maps: {{MAPS: Gammel Strand, Copenhagen}}
+  - Commons: [Commons: Gammel Strand](https://commons.wikimedia.org/wiki/Category:Gammel_Strand) (category, 27 files and 13 subcategories; 2 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Gammel Strand København fiskerkoner 1940}}
+- **Kompagnistræde, Copenhagen (Capital Region)**. The shop street: most houses were put up just after the fire of 1795 by craftsmen and small traders such as a coppersmith and a tea dealer, with basement and ground-floor shops. Number 21, a brewer's house of the 1730s, is where the fire stopped ([Wikipedia (da): Kompagnistræde](https://da.wikipedia.org/wiki/Kompagnistr%C3%A6de)).
+  - Maps: {{MAPS: Kompagnistræde, Copenhagen}}
+  - Commons: [Commons: Kompagnistræde (Copenhagen)](https://commons.wikimedia.org/wiki/Category:Kompagnistr%C3%A6de_%28Copenhagen%29) (category, 14 files and 22 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kompagnistræde København butikker 1930}}
+- **Strandgade, Christianshavn, Copenhagen (Capital Region)**. The merchants' harbour side: a street planned in 1617, where the king gave plots away on condition that good trading houses were built, with goods landed from ships at the back. Numbers 28–32, of the 1620s, are among the oldest in the quarter ([Wikipedia (da): Strandgade](https://da.wikipedia.org/wiki/Strandgade), [Wikipedia (en)](https://en.wikipedia.org/wiki/Strandgade)).
+  - Maps: {{MAPS: Strandgade 28, Copenhagen}}
+  - Commons: [Commons: Strandgade (Christianshavn)](https://commons.wikimedia.org/wiki/Category:Strandgade_%28Christianshavn%29) (category, 42 files and 25 subcategories; 5 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Strandgade Christianshavn 1935}}
+- **Slotsgade, Aabenraa (Southern Denmark)**. The small-town cousin: a curving cobbled street of low plastered houses under red tile, many of them gable-on, in a seafaring town that grew rich from the 1750s to 1864. Slotsgade is one of its well-kept old quarters ([Wikipedia (da): Aabenraa](https://da.wikipedia.org/wiki/Aabenraa)).
+  - Maps: {{MAPS: Slotsgade, Aabenraa}}
+  - Commons: [Commons: Slotsgade (Aabenraa)](https://commons.wikimedia.org/wiki/Category:Slotsgade_%28Aabenraa%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Slotsgade Aabenraa Apenrade 1930}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -947,6 +995,30 @@ Vilhelm Dahlerup designed the Dipylon, the Elephant Gate, the main brewery and m
   - Maps: {{MAPS: Carlsberg snoede skorsten, Copenhagen}}
   - Commons: [Commons: Den Snoede Skorsten](https://commons.wikimedia.org/wiki/Category:Den_Snoede_Skorsten) (category, 8 files; 1 dated before 1946, the latest 1900) (pick photographs from before 1945)
   - Images: {{IMAGES: Carlsberg twisted chimney Copenhagen}}
+- **Tvedes Bryggeri, Vesterbrogade 140, Copenhagen (Capital Region)**. The brewery behind a street front: founded by Hans Jørgen Tvede in 1852 and in the 1880s the largest small-beer brewery in the Nordic countries. Its front houses of 1862 and 1884, brick with bands and arched windows, hide the yard ([Wikipedia (da): Tvedes Bryggeri](https://da.wikipedia.org/wiki/Tvedes_Bryggeri)).
+  - Maps: {{MAPS: Tvedes Bryggeri, Vesterbrogade 140, Copenhagen}}
+  - Commons: [Commons: Tvedes Bryggeri](https://commons.wikimedia.org/wiki/Category:Tvedes_Bryggeri) (category, 11 files; 5 dated before 1946, the latest 1920) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Tvedes Bryggeri Vesterbrogade 140}}
+- **Thor Bryggeri, Thorsgade, Randers (Central Denmark)**. The second city: a brewery started in 1851, with a listed main building of 1920 by Jens Peter Jensen Wærum in red brick, its street side carved with the brewery's name and the thunder god swinging his hammer from his chariot ([Wikipedia (da): Thor](https://da.wikipedia.org/wiki/Thor_(bryggeri))).
+  - Maps: {{MAPS: Thor Bryggeri, Thorsgade, Randers}}
+  - Commons: [Commons: Thor Brewery](https://commons.wikimedia.org/wiki/Category:Thor_Brewery) (category, 4 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Thor bryggeri Randers Thorsgade hovedbygning}}
+- **Maltfabrikken (S. B. Lundbergs Maltfabrik), Adelgade, Ebeltoft (Central Denmark)**. The small-town malthouse: a stepped-gabled works likened to a medieval castle, rebuilt after a fire in 1861, with a tall malt kiln and yard behind a street house of 1854 ([Wikipedia (da): S.B. Lundbergs Maltfabrik](https://da.wikipedia.org/wiki/S.B._Lundbergs_Maltfabrik)). Leave out the glass additions of the arts centre.
+  - Maps: {{MAPS: Maltfabrikken, Ebeltoft}}
+  - Commons: [Commons: S.B. Lundberg's Maltfabrik](https://commons.wikimedia.org/wiki/Category:S.B._Lundberg's_Maltfabrik) (category, 8 files; 3 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Lundbergs Maltfabrik Ebeltoft gammel}}
+- **Carlsberg Laboratorium, Valby, Copenhagen (Capital Region)**. The scientific front of the brewery: the research house of the laboratory J. C. Jacobsen founded in 1875, a long symmetrical block of red brick with arched upper windows and stone trim, his statue in the forecourt ([Wikipedia (da): Carlsberg Laboratorium](https://da.wikipedia.org/wiki/Carlsberg_Laboratorium)).
+  - Maps: {{MAPS: Carlsberg Laboratorium, Gamle Carlsberg Vej, Copenhagen}}
+  - Commons: [Commons: Carlsberg Laboratory](https://commons.wikimedia.org/wiki/Category:Carlsberg_Laboratory) (category, 6 files and 2 subcategories; 1 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Carlsberg Laboratorium Valby gammel bygning}}
+- **Østre Gasværk gasholder, Østerbro, Copenhagen (Capital Region)**. The same industrial historicism at a gasworks: a huge round brick gasholder house by Martin Nyrop, added in the enlargement of 1883–1885, with round windows, buttress strips and a domed roof. It is the only building of the works still standing ([Wikipedia (da): Østre Gasværk](https://da.wikipedia.org/wiki/%C3%98stre_Gasv%C3%A6rk)).
+  - Maps: {{MAPS: Østre Gasværk Teater, Nyborggade 17, Copenhagen}}
+  - Commons: [Commons: Østre Gasværk](https://commons.wikimedia.org/wiki/Category:%C3%98stre_Gasv%C3%A6rk) (category, 12 files; 2 dated before 1946, the latest 1900) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Østre Gasværk gasbeholder Nyrop København}}
+- **Wiibroes Bryggeri, Helsingør (Capital Region)**. The provincial brewhouse: built in 1861 for a brewery founded in 1840, a tall dark-brick block with a stepped gable and arched openings, in use until 1984 ([Wikipedia (da): Wiibroe](https://da.wikipedia.org/wiki/Wiibroe)).
+  - Maps: {{MAPS: Wiibroes Bryggeri, Helsingør}}
+  - Commons: [Commons: Wiibroes Bryggeri](https://commons.wikimedia.org/wiki/Category:Wiibroes_Bryggeri) (category, 6 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Wiibroes Bryggeri Helsingør bygning}}
 
 #### 12. Nano Banana 3 prompt
 

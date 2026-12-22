@@ -329,6 +329,30 @@ German *Schönbrunner Gelb*, also *Habsburgergelb* or *Kaisergelb*; the name *Ma
   - Maps: {{MAPS: Deželni dvorec, Ljubljana}}
   - Commons: [Commons: University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:University_of_Ljubljana_Administration_Building) (category, 10 files and 4 subcategories; none dated before 1946) · [Commons: Historical images of the University of Ljubljana Administration Building](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_University_of_Ljubljana_Administration_Building) (subcategory, 18 files, old views by its title) (the Provincial Mansion under its present use; pick photographs from before 1945)
   - Images: {{IMAGES: Deželni dvorec Ljubljana}}
+- **Stift Melk (Lower Austria)**. The Danube showpiece: Jakob Prandtauer's abbey of 1702–1746 on a cliff, its long axis 320 m, its south wing over 240 m, in yellow and white with a twin-towered church between two pavilions ([Wikipedia (de): Stift Melk](https://de.wikipedia.org/wiki/Stift_Melk)).
+  - Maps: {{MAPS: Stift Melk, Melk}}
+  - Commons: [Commons: Melk Abbey](https://commons.wikimedia.org/wiki/Category:Melk_Abbey) (category, 80 files and 8 subcategories; 2 dated before 1946, the latest 1924) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stift Melk 1935 Donau}}
+- **Burg and Theresian Military Academy, Wiener Neustadt (Lower Austria)**. The barracks that burnt: a medieval castle refitted by Nikolaus Pacassi for Maria Theresa's officer school, open since 1752. Bombs, fire and looting left it almost completely destroyed in 1945; the old form was rebuilt in 1946–1959 ([Wikipedia (de): Burg Wiener Neustadt](https://de.wikipedia.org/wiki/Burg_Wiener_Neustadt)).
+  - Maps: {{MAPS: Burg, Theresianische Militärakademie, Wiener Neustadt}}
+  - Commons: [Commons: Burg Wiener Neustadt](https://commons.wikimedia.org/wiki/Category:Burg_Wiener_Neustadt) (category, 46 files and 6 subcategories; 1 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Burg Wiener Neustadt 1945 Militärakademie Ruine}}
+- **Governor's Palace (Místodržitelský palác), Moravské náměstí, Brno (Moravia, Czechia)**. The provincial office: a monastery rebuilt under the Brno master Moritz Grimm up to 1750 and taken over by state and provincial offices after the monks left in 1783. The president of the province sat here after 1918 and German officials during the occupation ([Wikipedia (cs): Místodržitelský palác](https://cs.wikipedia.org/wiki/M%C3%ADstodr%C5%BEitelsk%C3%BD_pal%C3%A1c_(Brno))).
+  - Maps: {{MAPS: Místodržitelský palác, Moravské náměstí, Brno}}
+  - Commons: [Commons: Místodržitelský palác (Brno)](https://commons.wikimedia.org/wiki/Category:M%C3%ADstodr%C5%BEitelsk%C3%BD_pal%C3%A1c_%28Brno%29) (category, 66 files and 2 subcategories; 1 dated before 1946, the latest 1854) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Místodržitelský palác Brno 1935}}
+- **Invalidovna, Karlín, Prague (Bohemia, Czechia)**. The endless barrack front: a home for war invalids built by Kilian Ignaz Dientzenhofer from 1731 on the model of the Invalides in Paris, later military archives and museum stores. Long peeling walls and rows of plain windows ([Wikipedia (cs): Invalidovna](https://cs.wikipedia.org/wiki/Invalidovna_(Praha))).
+  - Maps: {{MAPS: Invalidovna, Karlín, Prague}}
+  - Commons: [Commons: Invalidovna (Prague)](https://commons.wikimedia.org/wiki/Category:Invalidovna_%28Prague%29) (category, 87 files and 6 subcategories; 3 dated before 1946, the latest 1845) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Invalidovna Karlín Praha 1935}}
+- **Masaryk station (Masarykovo nádraží), Havlíčkova and Hybernská, Prague (Bohemia, Czechia)**. The state railway version: Prague's first steam terminus, built in 1844–1845 to designs by Anton Jüngling, the oldest station building in the city. It was called Praha Hybernské nádraží from 1940 to 1945, and retreating SS troops shot 50 captured insurgents in and around it on 8 May 1945 ([Wikipedia (cs): Praha Masarykovo nádraží](https://cs.wikipedia.org/wiki/Praha_Masarykovo_n%C3%A1dra%C5%BE%C3%AD), [Wikipedia (de)](https://de.wikipedia.org/wiki/Praha_Masarykovo_n%C3%A1dra%C5%BE%C3%AD)).
+  - Maps: {{MAPS: Masarykovo nádraží, Havlíčkova, Prague}}
+  - Commons: [Commons: Praha Masarykovo nádraží](https://commons.wikimedia.org/wiki/Category:Praha_Masarykovo_n%C3%A1dra%C5%BE%C3%AD) (category, 382 files and 16 subcategories; none dated before 1946, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Masarykovo nádraží Praha 1935}}
+- **Slavkov Castle (Austerlitz), Slavkov u Brna (Moravia, Czechia)**. The country seat: one of the largest Baroque houses in Moravia, begun by Domenico Martinelli for the Kaunitz family and finished by Ignazio Valmaggini, with yellow walls, white trim and a deep court. The armistice of 1805 was signed in its great hall ([Wikipedia (cs): Zámek Slavkov](https://cs.wikipedia.org/wiki/Slavkov_u_Brna_(z%C3%A1mek))).
+  - Maps: {{MAPS: Zámek Slavkov, Slavkov u Brna}}
+  - Commons: [Commons: Slavkov Castle](https://commons.wikimedia.org/wiki/Category:Slavkov_Castle) (category, 117 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Zámek Slavkov Austerlitz 1935}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -250,6 +250,30 @@ The Venetian stone town of the Istrian coast, with the Dalmatian towns and Dubro
   - Maps: {{MAPS: Stradun, Dubrovnik}}
   - Commons: [Commons: Stradun](https://commons.wikimedia.org/wiki/Category:Stradun) (category, 166 files; 1 dated before 1946, the latest 1901) (pick photographs from before 1945)
   - Images: {{IMAGES: Venetian Adriatic stone town Dubrovnik Stradun}}
+- **Praetorian Palace, Titov trg 3, Koper (Istria, Slovenia)**. The battlemented town palace: Venetian Gothic of the mid-15th century with an outside stair, coats of arms set all over the front and swallow-tail battlements of 1664. Italian plans to restore it between the wars came to nothing, so show it neglected ([Wikipedia (en): Praetorian Palace](https://en.wikipedia.org/wiki/Praetorian_Palace), [Wikipedia (it)](https://it.wikipedia.org/wiki/Palazzo_Pretorio_(Capodistria))).
+  - Maps: {{MAPS: Pretorska palača, Titov trg 3, Koper}}
+  - Commons: [Commons: Praetorian Palace](https://commons.wikimedia.org/wiki/Category:Praetorian_Palace) (category, 94 files and 1 subcategory; 3 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palazzo Pretorio Capodistria 1935}}
+- **Narodni trg (Pjaca), Split (Dalmatia, Croatia)**. The square outside the Roman palace: the old town hall with its Gothic arches, the 16th-century Karepić palace, a tower with a 15th-century clock and the city's oldest bookshop, open since 1861. The paving is of 1749 ([Wikipedia (hr): Narodni trg](https://hr.wikipedia.org/wiki/Narodni_trg_u_Splitu)).
+  - Maps: {{MAPS: Narodni trg, Split}}
+  - Commons: [Commons: Narodni trg, Split](https://commons.wikimedia.org/wiki/Category:Narodni_trg,_Split) (category, 58 files and 10 subcategories; 1 dated before 1946, the latest 1901) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Narodni trg Split Pjaca 1935}}
+- **Old town lanes, Korčula (Dalmatia, Croatia)**. The stepped lanes: a walled town whose streets branch off in a herringbone pattern to let air in and keep strong winds out, nearly all of them stairs between tall stone houses. Only the street along the south-eastern wall is level ([Wikipedia (en): Korčula](https://en.wikipedia.org/wiki/Kor%C4%8Dula_(town))).
+  - Maps: {{MAPS: Stari grad, Korčula}}
+  - Commons: [Commons: Streets in Korčula Old Town](https://commons.wikimedia.org/wiki/Category:Streets_in_Kor%C4%8Dula_Old_Town) (category, 44 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Korčula ulica 1935}}
+- **Arsenal and theatre, Trg svetog Stjepana, Hvar (Dalmatia, Croatia)**. The galley shed: a great stone hall with one wide arch on the quay, begun around 1300 to repair the town's war galley, burnt in the Ottoman raid of 1571 and rebuilt with a small public theatre upstairs in 1612 ([Wikipedia (en): Hvar Arsenal](https://en.wikipedia.org/wiki/Hvar_Arsenal), [Wikipedia (hr)](https://hr.wikipedia.org/wiki/Arsenal_(Hvar))).
+  - Maps: {{MAPS: Arsenal, Trg svetog Stjepana, Hvar}}
+  - Commons: [Commons: Arsenal, Hvar](https://commons.wikimedia.org/wiki/Category:Arsenal,_Hvar) (category, 11 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hvar Arsenal 1930}}
+- **Land Gate (Kopnena vrata) and the bombed old town, Zadar (Dalmatia, Croatia)**. The ruined capital: Michele Sanmicheli's gate of 1537, with four columns, one wide arch for carts and two small ones for walkers, led into a town where Allied raids from November 1943 to October 1944 destroyed 80 percent of the buildings ([Wikipedia (it): Porta di Terraferma](https://it.wikipedia.org/wiki/Porta_di_Terraferma), [Wikipedia (en): Bombing of Zadar](https://en.wikipedia.org/wiki/Bombing_of_Zadar_in_World_War_II)).
+  - Maps: {{MAPS: Kopnena vrata, Zadar}}
+  - Commons: [Commons: Kopnena Vrata/Porta terraferma (Zadar)](https://commons.wikimedia.org/wiki/Category:Kopnena_Vrata/Porta_terraferma_%28Zadar%29) (category, 70 files; 4 dated before 1946, the latest 1909) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Zara 1944 bombardamento Porta Terraferma}}
+- **Decumanus, Poreč (Istria, Croatia)**. The Roman street turned shopping lane: a straight, polished paving between Venetian-style houses on the grid of a Roman camp, with shops in the ground floors. Allied planes bombed the town 34 times in 1944 and damaged three quarters of it ([Wikipedia (en): Poreč](https://en.wikipedia.org/wiki/Pore%C4%8D)).
+  - Maps: {{MAPS: Decumanus, Poreč}}
+  - Commons: [Commons: Ulica Decumanus (Poreč)](https://commons.wikimedia.org/wiki/Category:Ulica_Decumanus_%28Pore%C4%8D%29) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Parenzo Decumano 1935}}
 
 #### 12. Nano Banana 3 prompt
 

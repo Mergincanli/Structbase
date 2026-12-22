@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Latvia | Medium | No |
 
-Data: the `LV-2` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `LV-2` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Low timber houses of one or two storeys with classical trim, shutters and attic windows along Riga's suburban streets, log manors under tall mansard roofs, and two-storey resort villas in Jūrmala bristling with towers, verandas and gables.
@@ -100,6 +100,30 @@ Riga's wooden architecture, its "collection of wooden buildings" ([Kultūras kan
   - Maps: [Google Maps: Rēzeknes pulka iela 20, Jūrmala](https://www.google.com/maps/search/?api=1&query=R%C4%93zeknes+pulka+iela+20,+J%C5%ABrmala)
   - Commons: none found: no Commons category for this place turned up in a search for "Bulduri wooden architecture" on 20 December 2026. Look up yourself: browse the town's category on Wikimedia Commons.
   - Images: [Google Images: Jūrmala wooden boarding house Bulduri](https://www.google.com/search?tbm=isch&q=J%C5%ABrmala+wooden+boarding+house+Bulduri)
+- **Balasta dambis, Ķīpsala, Riga (Latvia)**. The river embankment: a cobbled causeway of 1764–1784 where sailing ships dumped their ballast stones, with the one- and two-storey wooden houses of a former fishing village behind it. A few have been moved here since the 1990s ([Wikipedia (lv): Balasta dambis](https://lv.wikipedia.org/wiki/Balasta_dambis), [Kultūras kanons: wooden buildings of Riga](https://kulturaskanons.lv/en/archive/koka-eku-kolekcija-riga/)).
+  - Maps: [Google Maps: Balasta dambis, Riga](https://www.google.com/maps/search/?api=1&query=Balasta+dambis,+Riga)
+  - Commons: [Commons: Balasta dambis](https://commons.wikimedia.org/wiki/Category:Balasta_dambis) (category, 46 files and 4 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Ķīpsala Balasta dambis 1930](https://www.google.com/search?tbm=isch&q=%C4%B6%C4%ABpsala+Balasta+dambis+1930)
+- **Mazā Nometņu iela, Āgenskalns, Riga (Latvia)**. The unrestored street: a tram street of rented houses and small villas on the left bank, first listed in 1861. Photos show bare grey boards, patched windows and cobbles, nearer to 1940s Riga than the repainted Kalnciema iela ([Wikipedia (lv): Mazā Nometņu iela](https://lv.wikipedia.org/wiki/Maz%C4%81_Nomet%C5%86u_iela_(R%C4%ABga))).
+  - Maps: [Google Maps: Mazā Nometņu iela, Riga](https://www.google.com/maps/search/?api=1&query=Maz%C4%81+Nomet%C5%86u+iela,+Riga)
+  - Commons: [Commons: Mazā Nometņu iela (Riga)](https://commons.wikimedia.org/wiki/Category:Maz%C4%81_Nomet%C5%86u_iela_%28Riga%29) (category, 119 files and 3 subcategories; 1 dated before 1946, the latest 1887) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Mazā Nometņu iela Rīga koka mājas](https://www.google.com/search?tbm=isch&q=Maz%C4%81+Nomet%C5%86u+iela+R%C4%ABga+koka+m%C4%81jas)
+- **Emīlija Rācene's bathing house, Pilsoņu iela 1, Majori, Jūrmala (Latvia)**. The beach palace in wood: a long blue-grey bath house standing on the sand itself, with a glazed round corner tower, opened in 1916 with mud and seawater baths for a well-off public ([In Your Pocket: bathing centre of E. Rācene](https://inyourpocket.com/jurmala/former-bathing-centre-of-e-racene_96825v)).
+  - Maps: [Google Maps: Pilsoņu iela 1, Majori, Jūrmala](https://www.google.com/maps/search/?api=1&query=Pilso%C5%86u+iela+1,+Majori,+J%C5%ABrmala)
+  - Commons: [Commons: Former Emīlija Rācene beach house](https://commons.wikimedia.org/wiki/Category:Former_Em%C4%ABlija_R%C4%81cene_beach_house) (category, 14 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Rācenes peldiestāde Majori 1930](https://www.google.com/search?tbm=isch&q=R%C4%81cenes+peldiest%C4%81de+Majori+1930)
+- **Jomas iela, Majori, Jūrmala (Latvia)**. The resort's shopping street: the first shop, market and pharmacy in Majori opened here at the end of the 19th century, and a café and dance hall stood on a corner in the 1930s. Verandaed wooden houses with shops below, under tall pines ([Wikipedia (lv): Jomas iela](https://lv.wikipedia.org/wiki/Jomas_iela_(J%C5%ABrmala))).
+  - Maps: [Google Maps: Jomas iela, Majori, Jūrmala](https://www.google.com/maps/search/?api=1&query=Jomas+iela,+Majori,+J%C5%ABrmala)
+  - Commons: [Commons: Jomas iela (Jūrmala)](https://commons.wikimedia.org/wiki/Category:Jomas_iela_%28J%C5%ABrmala%29) (category, 130 files and 14 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Jomas iela Majori 1935](https://www.google.com/search?tbm=isch&q=Jomas+iela+Majori+1935)
+- **Aspazija's house, Zigfrīda Meierovica prospekts 18/20, Dubulti, Jūrmala (Latvia)**. The small summer house: two storeys of green boards with white carved trim, glazed verandas and narrow wooden stairs, home of the poet Aspazija (1865–1943). The museum inside keeps it furnished as in the 1930s ([Latvia Travel: Aspazija's House](https://latvia.travel/en/sight/aspazijas-house)).
+  - Maps: [Google Maps: Aspazijas māja, Zigfrīda Meierovica prospekts 18, Dubulti, Jūrmala](https://www.google.com/maps/search/?api=1&query=Aspazijas+m%C4%81ja,+Zigfr%C4%ABda+Meierovica+prospekts+18,+Dubulti,+J%C5%ABrmala)
+  - Commons: [Commons: Aspazija House (Dubulti)](https://commons.wikimedia.org/wiki/Category:Aspazija_House_%28Dubulti%29) (category, 5 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Aspazijas māja Dubulti 1935](https://www.google.com/search?tbm=isch&q=Aspazijas+m%C4%81ja+Dubulti+1935)
+- **Madame Hoyer's inn, Kungu iela 24, Liepāja (Latvia)**. The port-city elder: one of Liepāja's oldest timber houses, an inn from 1677 where Tsar Peter stayed in 1697. Low walls, small shuttered windows and a huge tiled roof with a timber-framed gable; its present size first shows on a map of 1797 ([Atrast Latviju: Mrs Hoyer's hotel](https://www.atrastalatvija.lv/en/objekts/mrs-hoyers-hotel-in-liepaja/), [Liepāja Travel: wooden architecture](https://liepaja.travel/en/see-and-do/wooden-architecture)).
+  - Maps: [Google Maps: Kungu iela 24, Liepāja](https://www.google.com/maps/search/?api=1&query=Kungu+iela+24,+Liep%C4%81ja)
+  - Commons: [Commons: Kungu iela, 24 (Liepāja)](https://commons.wikimedia.org/wiki/Category:Kungu_iela,_24_%28Liep%C4%81ja%29) (category, 10 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Kungu iela 24 Liepāja 1930](https://www.google.com/search?tbm=isch&q=Kungu+iela+24+Liep%C4%81ja+1930)
 
 ## 12. Nano Banana 3 prompt
 

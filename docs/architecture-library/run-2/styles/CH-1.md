@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Switzerland | Medium | No |
 
-Data: the `CH-1` row of [run2_styles.csv](../run2_styles.csv) and its 3 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `CH-1` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** An unbroken wall of grey-green sandstone fronts, three or four storeys under red tiled roofs with a deep eaves "brim", built out over a continuous street arcade with an arch at every party wall.
@@ -89,6 +89,34 @@ Hans Gieng carved most fountain figures in the 1540s, and Niklaus Hebler and Lud
   - Maps: [Google Maps: Spitalgasse 36, Bern](https://www.google.com/maps/search/?api=1&query=Spitalgasse+36,+Bern)
   - Commons: [Commons: Häuser Spitalgasse 36 38, Bern](https://commons.wikimedia.org/wiki/Category:H%C3%A4user_Spitalgasse_36_38,_Bern) (category, 5 files; none dated before 1946; pick photographs from before 1945)
   - Images: [Google Images: Bern Spitalgasse Barock Sandsteinfassade](https://www.google.com/search?tbm=isch&q=Bern+Spitalgasse+Barock+Sandsteinfassade)
+- **Marktgasse, Bern (canton of Bern)**. The shopping street: arcades run on both sides from the Käfigturm to the Zytglogge, with two painted fountains in the roadway. A plan to asphalt it in 1937 was dropped and it was paved with fresh setts in 1938–1939, so show clean cobbles and tram rails ([Wikipedia (de): Marktgasse](https://de.wikipedia.org/wiki/Marktgasse_(Bern))).
+  - Maps: [Google Maps: Marktgasse, Bern](https://www.google.com/maps/search/?api=1&query=Marktgasse,+Bern)
+  - Commons: [Commons: Marktgasse (Bern)](https://commons.wikimedia.org/wiki/Category:Marktgasse_%28Bern%29) (category, 135 files and 58 subcategories; 25 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Marktgasse Bern 1939 Lauben Tram](https://www.google.com/search?tbm=isch&q=Marktgasse+Bern+1939+Lauben+Tram)
+- **Junkerngasse, Bern (canton of Bern)**. The patrician street, counted as the best-kept part of the old town: the wealthy families built their town houses on its river side, above the Aare slope, and one arcade lies sunk below the street. The Swiss ghost film Das Gespensterhaus, set at number 54, was shot in 1942 ([Wikipedia (de): Junkerngasse](https://de.wikipedia.org/wiki/Junkerngasse)).
+  - Maps: [Google Maps: Junkerngasse, Bern](https://www.google.com/maps/search/?api=1&query=Junkerngasse,+Bern)
+  - Commons: [Commons: Junkerngasse (Bern)](https://commons.wikimedia.org/wiki/Category:Junkerngasse_%28Bern%29) (category, 127 files and 9 subcategories; 7 dated before 1946, the latest 1945) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Junkerngasse Bern 1942 Gespensterhaus](https://www.google.com/search?tbm=isch&q=Junkerngasse+Bern+1942+Gespensterhaus)
+- **Kornhaus, Kornhausplatz 18, Bern (canton of Bern)**. The storehouse version: a sandstone granary of 1711–1715 by the Dünz brothers on a tall open arcade, once full of the wine and grain that paid the city's officials. A trade museum above and a post office below from 1895 ([Wikipedia (de): Kornhaus](https://de.wikipedia.org/wiki/Kornhaus_(Bern))).
+  - Maps: [Google Maps: Kornhaus, Kornhausplatz 18, Bern](https://www.google.com/maps/search/?api=1&query=Kornhaus,+Kornhausplatz+18,+Bern)
+  - Commons: [Commons: Kornhaus (Bern)](https://commons.wikimedia.org/wiki/Category:Kornhaus_%28Bern%29) (category, 27 files and 2 subcategories; 7 dated before 1946, the latest 1909) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Kornhaus Bern Kornhausplatz 1930](https://www.google.com/search?tbm=isch&q=Kornhaus+Bern+Kornhausplatz+1930)
+- **Erlacherhof, Junkerngasse 47, Bern (canton of Bern)**. The courtyard palace: a late Baroque town mansion of 1745–1752, probably by Albrecht Stürler, set behind a forecourt instead of an arcade. A French general's headquarters in 1798 and the first seat of the Federal Council from 1848 to 1857 ([Wikipedia (de): Erlacherhof](https://de.wikipedia.org/wiki/Erlacherhof), [Wikipedia (en)](https://en.wikipedia.org/wiki/Erlacherhof)).
+  - Maps: [Google Maps: Erlacherhof, Junkerngasse 47, Bern](https://www.google.com/maps/search/?api=1&query=Erlacherhof,+Junkerngasse+47,+Bern)
+  - Commons: [Commons: Erlacherhof](https://commons.wikimedia.org/wiki/Category:Erlacherhof) (category, 16 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Erlacherhof Bern Junkerngasse 47 Hof](https://www.google.com/search?tbm=isch&q=Erlacherhof+Bern+Junkerngasse+47+Hof)
+- **Matte quarter on the Aare, Bern (canton of Bern)**. The working lower town: a riverside quarter of fishermen, carters, tanners and water-powered workshops, with the city's first power station of 1891. Damp plaster, low doors and mill channels give the rough side of a neat city ([Wikipedia (de): Matte](https://de.wikipedia.org/wiki/Matte_(Bern))).
+  - Maps: [Google Maps: Mattequartier, Bern](https://www.google.com/maps/search/?api=1&query=Mattequartier,+Bern)
+  - Commons: [Commons: Matte (Bern)](https://commons.wikimedia.org/wiki/Category:Matte_%28Bern%29) (category, 100 files and 26 subcategories; 7 dated before 1946, the latest 1905) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Mattequartier Bern 1930](https://www.google.com/search?tbm=isch&q=Mattequartier+Bern+1930)
+- **Obere Hauptgasse, Thun (canton of Bern)**. The two-level street: raised pavements, the 'Hochtrottoirs', run along both sides above the street, so shops and strollers fill two levels at once. The street was laid out by the dukes of Zähringen under their castle, before 1200 ([Interlaken Tourism: Altstadt Thun](https://www.interlaken.swiss/erlebnisse/poi/altstadt-thun), [Wikipedia (de): Thun](https://de.wikipedia.org/wiki/Thun)).
+  - Maps: [Google Maps: Obere Hauptgasse, Thun](https://www.google.com/maps/search/?api=1&query=Obere+Hauptgasse,+Thun)
+  - Commons: [Commons: Obere Hauptgasse (Thun)](https://commons.wikimedia.org/wiki/Category:Obere_Hauptgasse_%28Thun%29) (category, 52 files and 61 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Obere Hauptgasse Thun Hochtrottoir 1935](https://www.google.com/search?tbm=isch&q=Obere+Hauptgasse+Thun+Hochtrottoir+1935)
+- **Hauptgasse, Murten (canton of Fribourg)**. The small-town version: one broad main street with the arcades that mark the place, rebuilt in stone after the fire of 1416 inside town walls that survived it. Lower, plainer and more colourful than Bern ([Wikipedia (de): Murten](https://de.wikipedia.org/wiki/Murten), [Wikipedia (en)](https://en.wikipedia.org/wiki/Murten)).
+  - Maps: [Google Maps: Hauptgasse, Murten/Morat](https://www.google.com/maps/search/?api=1&query=Hauptgasse,+Murten%2FMorat)
+  - Commons: [Commons: Hauptgasse (Murten)](https://commons.wikimedia.org/wiki/Category:Hauptgasse_%28Murten%29) (category, 21 files and 3 subcategories; 1 dated before 1946, the latest 1932) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Hauptgasse Murten Lauben 1935](https://www.google.com/search?tbm=isch&q=Hauptgasse+Murten+Lauben+1935)
 
 ## 12. Nano Banana 3 prompt
 

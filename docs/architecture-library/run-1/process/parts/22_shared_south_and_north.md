@@ -400,6 +400,34 @@ The winter resort was Nice's main activity from 1760 to 1939, and its listed hot
   - Maps: {{MAPS: Hôtel de Paris, Place du Casino, Monaco}}
   - Commons: [Commons: Category:Hotel de Paris, Monaco](https://commons.wikimedia.org/wiki/Category:Hotel_de_Paris,_Monaco) (category, 109 files; 4 dated before 1946, the latest 1921) · [Commons: File:Hotel de Paris (Monte-Carlo).jpg](https://commons.wikimedia.org/wiki/File:Hotel_de_Paris_%28Monte-Carlo%29.jpg) (file; caption "Hotel de Paris, Monte-Carlo", photo 2008)
   - Images: {{IMAGES: Belle Époque Hôtel de Paris Monte-Carlo}}
+- **Palais Régina, Boulevard de Cimiez, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The queen's hotel: built for Victoria's winter stays from 1895 to designs by Sébastien-Marcel Biasini, 400 rooms under a crown-shaped iron belvedere. It failed in 1934 and was cut into 98 flats from 1937; Matisse lived here from 1938 to 1943 ([Wikipedia (fr): Excelsior Régina Palace](https://fr.wikipedia.org/wiki/Excelsior_R%C3%A9gina_Palace)).
+  - Maps: {{MAPS: Le Régina, Boulevard de Cimiez, Nice}}
+  - Commons: [Commons: Palais Regina (Nice)](https://commons.wikimedia.org/wiki/Category:Palais_Regina_%28Nice%29) (category, 32 files; 4 dated before 1946, the latest 1914) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Palais Régina Cimiez Nice Matisse 1938}}
+- **Hôtel Carlton, 58 La Croisette, Cannes (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The seafront palace: white stucco and stone by Charles Dalmas and Marcellin Mayère, opened in 1911 and doubled in 1912–1913, with domed corner towers over the promenade ([Wikipedia (fr): Carlton Cannes](https://fr.wikipedia.org/wiki/InterContinental_Carlton_Cannes), [Wikipedia (en)](https://en.wikipedia.org/wiki/Carlton_Cannes_Hotel)).
+  - Maps: {{MAPS: Hôtel Carlton, 58 Boulevard de la Croisette, Cannes}}
+  - Commons: [Commons: InterContinental Carlton Cannes](https://commons.wikimedia.org/wiki/Category:InterContinental_Carlton_Cannes) (category, 98 files; 4 dated before 1946, the latest 1939) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hôtel Carlton Cannes Croisette 1930}}
+- **Casino de Monte-Carlo, Place du Casino, Monaco (Monaco)**. The model for the coast: the gaming house Charles Garnier recast in 1878–1879, with twin turrets, a clock between them, copper-green roofs and an iron-and-glass canopy at the door ([Wikipedia (fr): Casino de Monte-Carlo](https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo)).
+  - Maps: {{MAPS: Casino de Monte-Carlo, Place du Casino, Monte-Carlo}}
+  - Commons: [Commons: Casino de Monte Carlo](https://commons.wikimedia.org/wiki/Category:Casino_de_Monte_Carlo) (category, 160 files and 8 subcategories; 1 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Casino de Monte-Carlo 1935}}
+- **Casinò Municipale, Corso degli Inglesi, Sanremo (Liguria, Italy)**. The Italian side: Eugène Ferret's white Liberty casino, opened as a Kursaal on 14 January 1905, with two loggia-topped towers and big arched windows. The war closed it from June 1940 ([Wikipedia (it): Casinò di Sanremo](https://it.wikipedia.org/wiki/Casin%C3%B2_di_Sanremo)).
+  - Maps: {{MAPS: Casinò di Sanremo, Corso degli Inglesi, Sanremo}}
+  - Commons: [Commons: Casino (Sanremo)](https://commons.wikimedia.org/wiki/Category:Casino_%28Sanremo%29) (category, 22 files and 1 subcategory; 2 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Casinò di Sanremo 1935 cartolina}}
+- **Hotel Angst, Via Romana, Bordighera (Liguria, Italy)**. The derelict grand hotel: a Swiss hotelier's palace of 1887, a military hospital in the First World War, shut for good in 1936 and left empty for some eighty years. Stained walls and wild palms suit a 1940s Riviera out of season ([Wikipedia (it): Hotel Angst](https://it.wikipedia.org/wiki/Hotel_Angst)).
+  - Maps: {{MAPS: Hotel Angst, Via Romana, Bordighera}}
+  - Commons: [Commons: Hotel Angst](https://commons.wikimedia.org/wiki/Category:Hotel_Angst) (category, 7 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Hotel Angst Bordighera abbandonato}}
+- **Gare du Sud, Avenue Malausséna, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The railway side: Prosper Bobin's narrow-gauge terminus of 1892, a raised central pavilion with coloured tiles and painted motifs, and behind it an iron train hall 23 m wide that came from the Paris exhibition of 1889 ([Wikipedia (fr): Gare du Sud](https://fr.wikipedia.org/wiki/Gare_du_Sud)).
+  - Maps: {{MAPS: Gare du Sud, Avenue Malausséna, Nice}}
+  - Commons: [Commons: Nice Gare du Sud](https://commons.wikimedia.org/wiki/Category:Nice_Gare_du_Sud) (category, 40 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gare du Sud Nice Chemins de fer de Provence 1930}}
+- **Hôtel Alhambra, 46-48 Boulevard de Cimiez, Nice (Alpes-Maritimes, Provence-Alpes-Côte d'Azur)**. The exotic variant: Jules Sioly's hotel of 1900, an ordinary French front dressed up with horseshoe arches and two minarets to please winter guests. It became flats in 1947 ([Wikipedia (fr): Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Nice))).
+  - Maps: {{MAPS: Alhambra, 46 Boulevard de Cimiez, Nice}}
+  - Commons: [Commons: Ancien hôtel Alhambra de Nice](https://commons.wikimedia.org/wiki/Category:Ancien_h%C3%B4tel_Alhambra_de_Nice) (category, 9 files; 2 dated before 1946, the latest 1910) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hôtel Alhambra Nice Cimiez minarets}}
 
 #### 12. Nano Banana 3 prompt
 

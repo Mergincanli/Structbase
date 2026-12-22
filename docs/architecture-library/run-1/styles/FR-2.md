@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | France | High | No |
 
-Data: the `FR-2` row of [run1_styles.csv](../run1_styles.csv) and its 3 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `FR-2` row of [run1_styles.csv](../run1_styles.csv) and its 10 example places in [run1_examples.csv](../run1_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Regional or vernacular
 **At a glance:** Fronts of vertical oak studs and braces with plaster or tile infill, upper floors jettied out over carved corbels, under steep flat-tile or slate roofs that mostly run parallel to the street.
@@ -90,6 +90,34 @@ Upper Normandy (Rouen) and Lower Normandy, above all the Pays d'Auge; framing is
   - Maps: [Google Maps: Manoir Desmares, 5 rue Aristide-Briand, Lisieux](https://www.google.com/maps/search/?api=1&query=Manoir+Desmares,+5+rue+Aristide-Briand,+Lisieux)
   - Commons: [Commons: Category:Manoir Desmares (Lisieux)](https://commons.wikimedia.org/wiki/Category:Manoir_Desmares_%28Lisieux%29) (category, 6 files; none dated before 1946; style not checked)
   - Images: [Google Images: maison à pans de bois Manoir Desmares Lisieux](https://www.google.com/search?tbm=isch&q=maison+%C3%A0+pans+de+bois+Manoir+Desmares+Lisieux)
+- **Rue Damiette, Rouen (Normandy)**. The ordinary lane, about 130 m long: tall, narrow timber-framed houses over dark wooden shop fronts, closed by the tower of Saint-Ouen. Many of its houses are listed, and antique dealers fill the ground floors ([Wikipedia (fr): Rue Damiette](https://fr.wikipedia.org/wiki/Rue_Damiette)).
+  - Maps: [Google Maps: Rue Damiette, Rouen](https://www.google.com/maps/search/?api=1&query=Rue+Damiette,+Rouen)
+  - Commons: [Commons: Rue Damiette (Rouen)](https://commons.wikimedia.org/wiki/Category:Rue_Damiette_%28Rouen%29) (category, 42 files and 4 subcategories; 1 dated before 1946, the latest 1825) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rue Damiette Rouen carte postale ancienne](https://www.google.com/search?tbm=isch&q=Rue+Damiette+Rouen+carte+postale+ancienne)
+- **Rue de Martainville, Rouen (Normandy)**. The leaning row: painted timber fronts of four and five storeys facing the flank of the church of Saint-Maclou, with shops below and slate-hung sides, many of them listed ([Wikipedia (fr): Rue de Martainville](https://fr.wikipedia.org/wiki/Rue_de_Martainville)).
+  - Maps: [Google Maps: Rue de Martainville, Rouen](https://www.google.com/maps/search/?api=1&query=Rue+de+Martainville,+Rouen)
+  - Commons: [Commons: Rue de Martainville (Rouen)](https://commons.wikimedia.org/wiki/Category:Rue_de_Martainville_%28Rouen%29) (category, 51 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Rue Martainville Rouen maisons à colombages](https://www.google.com/search?tbm=isch&q=Rue+Martainville+Rouen+maisons+%C3%A0+colombages)
+- **Rue Eau-de-Robec, Rouen (Normandy)**. The dyers' street and the weathered look: cloth masters' houses once stood over a stream stained by dye and crossed by plank bridges. The stream was buried in 1938–1941, and Allied bombs wrecked part of the street in 1942, 1943 and 1944 ([Wikipedia (fr): Rue Eau-de-Robec](https://fr.wikipedia.org/wiki/Rue_Eau-de-Robec)).
+  - Maps: [Google Maps: Rue Eau-de-Robec, Rouen](https://www.google.com/maps/search/?api=1&query=Rue+Eau-de-Robec,+Rouen)
+  - Commons: [Commons: Rue Eau-de-Robec (Rouen)](https://commons.wikimedia.org/wiki/Category:Rue_Eau-de-Robec_%28Rouen%29) (category, 37 files and 5 subcategories; 1 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Rue Eau-de-Robec Rouen 1930 Robec](https://www.google.com/search?tbm=isch&q=Rue+Eau-de-Robec+Rouen+1930+Robec)
+- **Aître Saint-Maclou, 184 Rue de Martainville, Rouen (Normandy)**. The courtyard: a plague cemetery ringed by timber galleries whose beams are carved with skulls and bones. The last, southern wing of 1651 was built as a school for poor boys ([Wikipedia (fr): Aître Saint-Maclou](https://fr.wikipedia.org/wiki/A%C3%AEtre_Saint-Maclou_(Rouen))).
+  - Maps: [Google Maps: Aître Saint-Maclou, Rouen](https://www.google.com/maps/search/?api=1&query=A%C3%AEtre+Saint-Maclou,+Rouen)
+  - Commons: [Commons: Aître Saint-Maclou](https://commons.wikimedia.org/wiki/Category:A%C3%AEtre_Saint-Maclou) (category, 162 files; 6 dated before 1946, the latest 1926) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Aître Saint-Maclou Rouen cour pans de bois](https://www.google.com/search?tbm=isch&q=A%C3%AEtre+Saint-Maclou+Rouen+cour+pans+de+bois)
+- **Maison des Quatrans, 25 Rue de Geôle, Caen (Normandy)**. The war survivor: a long timber front of about 1460 on a stone house. In the battle of 1944 the blast took its roofs and badly damaged the south gable and stair turret; the medieval windows were restored afterwards ([Wikipedia (fr): Maison des Quatrans](https://fr.wikipedia.org/wiki/Maison_des_Quatrans)).
+  - Maps: [Google Maps: Maison des Quatrans, Rue de Geôle, Caen](https://www.google.com/maps/search/?api=1&query=Maison+des+Quatrans,+Rue+de+Ge%C3%B4le,+Caen)
+  - Commons: [Commons: Maison des Quatrans](https://commons.wikimedia.org/wiki/Category:Maison_des_Quatrans) (category, 34 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Maison des Quatrans Caen 1944](https://www.google.com/search?tbm=isch&q=Maison+des+Quatrans+Caen+1944)
+- **Église Sainte-Catherine and its belfry, Honfleur (Normandy)**. The shipwrights' version: a church built almost wholly of wood in the second half of the 15th century, like a market hall with an upturned hull for a roof, and a separate belfry set apart in case of fire ([Wikipedia (fr): Église Sainte-Catherine](https://fr.wikipedia.org/wiki/%C3%89glise_Sainte-Catherine_de_Honfleur)).
+  - Maps: [Google Maps: Église Sainte-Catherine, Honfleur](https://www.google.com/maps/search/?api=1&query=%C3%89glise+Sainte-Catherine,+Honfleur)
+  - Commons: [Commons: Église Sainte-Catherine d'Honfleur](https://commons.wikimedia.org/wiki/Category:%C3%89glise_Sainte-Catherine_d'Honfleur) (category, 113 files and 4 subcategories; 8 dated before 1946, the latest 1925) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Église Sainte-Catherine Honfleur clocher bois](https://www.google.com/search?tbm=isch&q=%C3%89glise+Sainte-Catherine+Honfleur+clocher+bois)
+- **Halles, Place de la République, Dives-sur-Mer (Normandy)**. The market hall: a 14th-century timber hall under one huge steep roof that comes down almost to the ground, open inside with aisles either side of a central nave of oak posts ([Wikipedia (fr): Halles de Dives-sur-Mer](https://fr.wikipedia.org/wiki/Halles_de_Dives-sur-Mer)).
+  - Maps: [Google Maps: Halles de Dives-sur-Mer, Place de la République, Dives-sur-Mer](https://www.google.com/maps/search/?api=1&query=Halles+de+Dives-sur-Mer,+Place+de+la+R%C3%A9publique,+Dives-sur-Mer)
+  - Commons: [Commons: Halles de Dives-sur-Mer](https://commons.wikimedia.org/wiki/Category:Halles_de_Dives-sur-Mer) (category, 36 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Halles de Dives-sur-Mer carte postale](https://www.google.com/search?tbm=isch&q=Halles+de+Dives-sur-Mer+carte+postale)
 
 ## 12. Nano Banana 3 prompt
 

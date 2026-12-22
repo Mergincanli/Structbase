@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Germany | Medium | No |
 
-Data: the `DE-1` row of [run2_styles.csv](../run2_styles.csv) and its 4 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `DE-1` row of [run2_styles.csv](../run2_styles.csv) and its 10 example places in [run2_examples.csv](../run2_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Urban or civic
 **At a glance:** Plain, eaves-fronted sandstone houses of about four storeys under long tiled roofs of even ridge height, broken by dormers, hoist hatches, the odd scrolled show gable and small box oriels (*Chörlein*) hung from an upper floor.
@@ -95,6 +95,30 @@ The walled old town of Nuremberg, Sebald and Lorenz sides, in Middle Franconia (
   - Maps: [Google Maps: Nassauer Haus, Karolinenstraße 2, Nürnberg](https://www.google.com/maps/search/?api=1&query=Nassauer+Haus,+Karolinenstra%C3%9Fe+2,+N%C3%BCrnberg)
   - Commons: [Commons: History of Nassauer Haus](https://commons.wikimedia.org/wiki/Category:History_of_Nassauer_Haus) (category, 36 files; 29 dated before 1946, the latest 1925) · [Commons: Nassauer Haus](https://commons.wikimedia.org/wiki/Category:Nassauer_Haus) (category, 58 files; none dated before 1946) (pick photographs from before 1945)
   - Images: [Google Images: Nassauer Haus Nürnberg Chörlein](https://www.google.com/search?tbm=isch&q=Nassauer+Haus+N%C3%BCrnberg+Ch%C3%B6rlein)
+- **Pellerhaus, Egidienplatz 23, Nuremberg (Bavaria)**. The lost masterpiece: Jakob Wolff the Elder's merchant palace of 1602–1605, with a tall ornamented gable and a galleried court. The air raids left only parts of the ground floor and courtyard; use pre-war photos, not the plain block of 1955–1957 ([Wikipedia (de): Pellerhaus](https://de.wikipedia.org/wiki/Pellerhaus)).
+  - Maps: [Google Maps: Pellerhaus, Egidienplatz 23, Nuremberg](https://www.google.com/maps/search/?api=1&query=Pellerhaus,+Egidienplatz+23,+Nuremberg)
+  - Commons: [Commons: Pellerhaus](https://commons.wikimedia.org/wiki/Category:Pellerhaus) (category, 86 files and 3 subcategories; 38 dated before 1946, the latest 1928) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Pellerhaus Nürnberg vor 1945 Egidienplatz](https://www.google.com/search?tbm=isch&q=Pellerhaus+N%C3%BCrnberg+vor+1945+Egidienplatz)
+- **Toplerhaus, Paniersplatz (destroyed 1945), Nuremberg (Bavaria)**. The tower-like corner: a four-storey house of about 1590–1597 in sandstone blocks, wedged between two streets, with a pinnacled gable and two carved oriels. It burnt out and collapsed in January 1945 ([Wikipedia (de): Toplerhaus](https://de.wikipedia.org/wiki/Toplerhaus_(N%C3%BCrnberg))).
+  - Maps: [Google Maps: Paniersplatz, Nuremberg](https://www.google.com/maps/search/?api=1&query=Paniersplatz,+Nuremberg)
+  - Commons: [Commons: Toplerhaus (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Toplerhaus_%28N%C3%BCrnberg%29) (category, 32 files; 27 dated before 1946, the latest 1912) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Toplerhaus Nürnberg Paniersplatz historisch](https://www.google.com/search?tbm=isch&q=Toplerhaus+N%C3%BCrnberg+Paniersplatz+historisch)
+- **Weißgerbergasse, Nuremberg (Bavaria)**. The craftsmen's street: a curved lane of tanners' houses, narrower than the merchants' and mostly half-timbered, with small signs of the trades. It is one of the few old street ensembles in the city that mostly survived ([Wikipedia (de): Weißgerbergasse](https://de.wikipedia.org/wiki/Wei%C3%9Fgerbergasse_(N%C3%BCrnberg))).
+  - Maps: [Google Maps: Weißgerbergasse, Nuremberg](https://www.google.com/maps/search/?api=1&query=Wei%C3%9Fgerbergasse,+Nuremberg)
+  - Commons: [Commons: Weißgerbergasse (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Wei%C3%9Fgerbergasse_%28N%C3%BCrnberg%29) (category, 39 files and 21 subcategories; 1 dated before 1946, the latest 1906) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Weißgerbergasse Nürnberg 1935](https://www.google.com/search?tbm=isch&q=Wei%C3%9Fgerbergasse+N%C3%BCrnberg+1935)
+- **Mauthalle, Königstraße, Nuremberg (Bavaria)**. The granary turned shop: Hans Beheim the Elder's great corn store of 1498–1502, sandstone walls under a vast roof with hoist doors in the gable, a shopping house from 1898. Burnt out in March 1943 and again in January 1945, rebuilt more simply ([Wikipedia (de): Mauthalle](https://de.wikipedia.org/wiki/Mauthalle_(N%C3%BCrnberg))).
+  - Maps: [Google Maps: Mauthalle, Königstraße, Nuremberg](https://www.google.com/maps/search/?api=1&query=Mauthalle,+K%C3%B6nigstra%C3%9Fe,+Nuremberg)
+  - Commons: [Commons: Mauthalle (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Mauthalle_%28N%C3%BCrnberg%29) (category, 65 files and 2 subcategories; 1 dated before 1946, the latest 1847) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Mauthalle Nürnberg 1930 Notdach 1943](https://www.google.com/search?tbm=isch&q=Mauthalle+N%C3%BCrnberg+1930+Notdach+1943)
+- **Heilig-Geist-Spital over the Pegnitz, Nuremberg (Bavaria)**. The river front: hospital wings of 1511–1527 carried on two arches over the Pegnitz, with an oriel that gained two storeys and a pointed turret in 1938–1939. In 1945 little more than the arches and outer walls stood ([Wikipedia (de): Heilig-Geist-Spital](https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg))).
+  - Maps: [Google Maps: Heilig-Geist-Spital, Spitalgasse, Nuremberg](https://www.google.com/maps/search/?api=1&query=Heilig-Geist-Spital,+Spitalgasse,+Nuremberg)
+  - Commons: [Commons: Heilig-Geist-Spital (Nürnberg)](https://commons.wikimedia.org/wiki/Category:Heilig-Geist-Spital_%28N%C3%BCrnberg%29) (category, 60 files and 7 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Heilig-Geist-Spital Nürnberg Pegnitz 1939](https://www.google.com/search?tbm=isch&q=Heilig-Geist-Spital+N%C3%BCrnberg+Pegnitz+1939)
+- **Marktplatz, Lauf an der Pegnitz (Bavaria)**. The small-town version: a long market street between two well-kept town gates, with the old town hall in the middle and steep sandstone and half-timbered gables over rock-cut cellars ([Wikipedia (de): Lauf an der Pegnitz](https://de.wikipedia.org/wiki/Lauf_an_der_Pegnitz)).
+  - Maps: [Google Maps: Marktplatz, Lauf an der Pegnitz](https://www.google.com/maps/search/?api=1&query=Marktplatz,+Lauf+an+der+Pegnitz)
+  - Commons: [Commons: Marktplatz (Lauf an der Pegnitz)](https://commons.wikimedia.org/wiki/Category:Marktplatz_%28Lauf_an_der_Pegnitz%29) (category, 29 files and 35 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Marktplatz Lauf an der Pegnitz alte Ansicht](https://www.google.com/search?tbm=isch&q=Marktplatz+Lauf+an+der+Pegnitz+alte+Ansicht)
 
 ## 12. Nano Banana 3 prompt
 

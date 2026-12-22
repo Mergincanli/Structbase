@@ -114,6 +114,30 @@ As it stood in 1940: Zamość escaped the war's destruction ([UNESCO: Old City o
   - Maps: {{MAPS: Sukiennice, Rynek Główny, Kraków}}
   - Commons: [Commons: Sukiennice](https://commons.wikimedia.org/wiki/Category:Sukiennice) (category, 50 files; 2 dated before 1946, the latest 1910) · [Commons: Historical images of Sukiennice in Kraków](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Sukiennice_in_Krak%C3%B3w) (subcategory, 53 files, old views by its title) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish attic parapet Sukiennice Kraków}}
+- **Town Hall, Stary Rynek 1, Poznań (Greater Poland)**. The grandest parapet: Giovanni Battista di Quadro's rebuilding of 1550–1560 with a three-storey loggia. In 1910–1913 its Renaissance painting was replaced with black rustication, so a 1940s scene needs the dark front; the fighting of 1945 wrecked it and today's light one dates from 1945–1954 ([Wikipedia (en): Poznań Town Hall](https://en.wikipedia.org/wiki/Pozna%C5%84_Town_Hall), [Wikipedia (pl)](https://pl.wikipedia.org/wiki/Ratusz_w_Poznaniu)).
+  - Maps: {{MAPS: Ratusz, Stary Rynek 1, Poznań}}
+  - Commons: [Commons: City hall in Poznań](https://commons.wikimedia.org/wiki/Category:City_hall_in_Pozna%C5%84) (category, 43 files and 5 subcategories; 4 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Ratusz Poznań 1939 czarne boniowanie}}
+- **Town Hall, Rynek 1, Tarnów (Lesser Poland)**. The brick crown: a high parapet of bare brick with 28 niches that once held portraits of the town's lords, 14 carved grotesque heads and a sunken roof hidden behind it, on plastered walls. A museum since 1931 ([Wikipedia (pl): Ratusz w Tarnowie](https://pl.wikipedia.org/wiki/Ratusz_w_Tarnowie)).
+  - Maps: {{MAPS: Ratusz, Rynek 1, Tarnów}}
+  - Commons: [Commons: Town Hall in Tarnów](https://commons.wikimedia.org/wiki/Category:Town_Hall_in_Tarn%C3%B3w) (category, 121 files and 1 subcategory; 8 dated before 1946, the latest 1937) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Ratusz Tarnów 1935}}
+- **Orsetti House, Rynek 4, Jarosław (Subcarpathia, Poland)**. The arcaded merchant's house, in bad shape: three arches on buttressed pillars, small windows and a tall lacy parapet. Its arcade had been closed up into shops, and in 1936 the local paper warned that the west wall was leaning and the parapet cracking. Town museum since 1945 ([Wikipedia (pl): Kamienica Orsettich](https://pl.wikipedia.org/wiki/Kamienica_Orsettich_w_Jaros%C5%82awiu), [Wikipedia (pl): Muzeum](https://pl.wikipedia.org/wiki/Muzeum_w_Jaros%C5%82awiu_Kamienica_Orsettich)).
+  - Maps: {{MAPS: Kamienica Orsettich, Rynek 4, Jarosław}}
+  - Commons: [Commons: Orsetti House in Jarosław](https://commons.wikimedia.org/wiki/Category:Orsetti_House_in_Jaros%C5%82aw) (category, 55 files and 1 subcategory; 16 dated before 1946, the latest 1875) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Kamienica Orsettich Jarosław 1930}}
+- **Konopnica House, Rynek 12, Lublin (Lublin region)**. The richest front in a city row: the only one on the old market covered in Mannerist reliefs, dating from after the town fire of 1575. The third floor and the parapet were put back only in 1938–1939, so they are brand new in a wartime scene ([Wikipedia (pl): Kamienica Konopniców](https://pl.wikipedia.org/wiki/Kamienica_Konopnic%C3%B3w_w_Lublinie)).
+  - Maps: {{MAPS: Kamienica Konopniców, Rynek 12, Lublin}}
+  - Commons: [Commons: Konopnica tenement house in Lublin](https://commons.wikimedia.org/wiki/Category:Konopnica_tenement_house_in_Lublin) (category, 43 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Kamienica Konopniców Lublin Rynek 12 1939}}
+- **Granaries, ul. Puławska, Kazimierz Dolny (Lublin region)**. The working version: tall Vistula grain stores of local white limestone, rebuilt after the fires of 1561 and 1585, with the same scrolled gables as the merchants' houses. One is dated 1636 and another still stands as a ruin ([Wikipedia (pl): Kazimierz Dolny](https://pl.wikipedia.org/wiki/Kazimierz_Dolny)).
+  - Maps: {{MAPS: Spichlerz, Puławska, Kazimierz Dolny}}
+  - Commons: [Commons: Granaries in Kazimierz Dolny](https://commons.wikimedia.org/wiki/Category:Granaries_in_Kazimierz_Dolny) (category, 5 files and 5 subcategories; 1 dated before 1946, the latest 1933) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: spichlerze Kazimierz Dolny 1935 ruiny}}
+- **Synagogue, ul. Zamenhofa 9, Zamość (Lublin region)**. The violated one: a late Renaissance synagogue of 1610–1620, wrecked by the Germans and turned into a store and carpenters' workshop. Its parapet had gone in the 18th century and came back only in 1967–1972, so show a plain roofline in the 1940s ([Wikipedia (pl): Synagoga w Zamościu](https://pl.wikipedia.org/wiki/Synagoga_w_Zamo%C5%9Bciu), [Wikipedia (en)](https://en.wikipedia.org/wiki/Zamo%C5%9B%C4%87_Synagogue)).
+  - Maps: {{MAPS: Synagoga, Zamenhofa 9, Zamość}}
+  - Commons: [Commons: Synagogue in Zamość](https://commons.wikimedia.org/wiki/Category:Synagogue_in_Zamo%C5%9B%C4%87) (category, 41 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Synagoga Zamość 1940}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -486,6 +510,30 @@ As it stood in 1940: "tens of thousands existed before WWII"; a decree of 1944 n
   - Maps: {{MAPS: Chopin's birthplace manor, Żelazowa Wola}}
   - Commons: [Commons: Manor house in Żelazowa Wola](https://commons.wikimedia.org/wiki/Category:Manor_house_in_%C5%BBelazowa_Wola) (category, 86 files; 1 dated before 1946, the latest 1939) (pick photographs from before 1945)
   - Images: {{IMAGES: Polish manor house Żelazowa Wola}}
+- **Koszuty manor, Koszuty (Greater Poland)**. The timber-framed variant: a one-storey house of about 1760 with small corner annexes, a larch frame filled with clay on oak sills, and a broken mansard roof with rooms in it. A museum of the Środa region today ([Wikipedia (pl): Dwór w Koszutach](https://pl.wikipedia.org/wiki/Dw%C3%B3r_w_Koszutach)).
+  - Maps: {{MAPS: Dwór w Koszutach, Koszuty, Środa Wielkopolska}}
+  - Commons: [Commons: Manor in Koszuty](https://commons.wikimedia.org/wiki/Category:Manor_in_Koszuty) (category, 21 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Dwór Koszuty 1935}}
+- **Dołęga manor, Dołęga (Lesser Poland)**. The conspirators' house: a whitewashed timber manor of the mid-19th century on a horseshoe plan, tied to the 1863 rising and to the secret wartime air pick-ups Most II and Most III. The earlier house had burnt in the peasant revolt of 1846 ([Wikipedia (pl): Dwór w Dołędze](https://pl.wikipedia.org/wiki/Dw%C3%B3r_w_Do%C5%82%C4%99dze)).
+  - Maps: {{MAPS: Dwór w Dołędze, Dołęga, Szczurowa}}
+  - Commons: [Commons: Manor house in Dołęga, Lesser Poland Voivodeship](https://commons.wikimedia.org/wiki/Category:Manor_house_in_Do%C5%82%C4%99ga,_Lesser_Poland_Voivodeship) (category, 26 files; 1 dated before 1946, the latest 1851) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Dwór w Dołędze Most III 1944}}
+- **Stryszów manor, Stryszów (Lesser Poland)**. The two-storey survivor: a late 16th-century fortified house turned into a country seat in 1741, as a carved ceiling beam records, with stone buttresses and a timber gallery under a wide shingle roof. State ownership after the war left it badly run down by 1958 ([Wikipedia (pl): Dwór w Stryszowie](https://pl.wikipedia.org/wiki/Dw%C3%B3r_w_Stryszowie)).
+  - Maps: {{MAPS: Dwór w Stryszowie, Stryszów}}
+  - Commons: [Commons: Manor in Stryszów](https://commons.wikimedia.org/wiki/Category:Manor_in_Strysz%C3%B3w) (category, 35 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Dwór Stryszów stare zdjęcia}}
+- **Officers' Żoliborz (ul. Śmiała, ul. Forteczna), Warsaw (Masovia)**. The suburb version: an officers' housing estate begun in 1922 in the manor style, with hipped tile roofs, Baroque parapets and little columned porches along garden streets. A secret resistance radio worked in a cellar in ulica Forteczna from 1940 to 1944 ([Wikipedia (pl): Żoliborz Oficerski](https://pl.wikipedia.org/wiki/%C5%BBoliborz_Oficerski)).
+  - Maps: {{MAPS: ulica Śmiała, Żoliborz, Warsaw}}
+  - Commons: [Commons: Śmiała Street in Warsaw](https://commons.wikimedia.org/wiki/Category:%C5%9Amia%C5%82a_Street_in_Warsaw) (category, 15 files and 9 subcategories; 1 dated before 1946, the latest 1939) · [Commons: Żoliborz Oficerski](https://commons.wikimedia.org/wiki/Category:%C5%BBoliborz_Oficerski) (category, 5 files and 2 subcategories; 1 dated before 1946, the latest 1939) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Żoliborz Oficerski Śmiała 1935}}
+- **Railway station, Grodzisk Mazowiecki (Masovia)**. The station as manor house: a two-storey building of 1922–1924 with a tall columned portico and a tiled hip roof, designed in Bronisław Brochwicz-Rogoyski's railway office with Romuald Miller. It replaced one destroyed in the First World War ([Wikipedia (pl): Grodzisk Mazowiecki station](https://pl.wikipedia.org/wiki/Grodzisk_Mazowiecki_(stacja_kolejowa)), [Wikipedia (pl): Styl dworkowy](https://pl.wikipedia.org/wiki/Styl_dworkowy)).
+  - Maps: {{MAPS: Dworzec kolejowy, Grodzisk Mazowiecki}}
+  - Commons: [Commons: Grodzisk Mazowiecki train station](https://commons.wikimedia.org/wiki/Category:Grodzisk_Mazowiecki_train_station) (category, 29 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Dworzec Grodzisk Mazowiecki 1930}}
+- **Paderewski's manor, Kąśna Dolna (near Ciężkowice) (Lesser Poland)**. The masonry classic: a long, low white house of 1833 with an open porch on four columns under a parapet. The pianist Ignacy Jan Paderewski bought it in 1897; the state took it in 1945 ([Wikipedia (pl): Dworek Paderewskiego](https://pl.wikipedia.org/wiki/Dworek_Ignacego_Jana_Paderewskiego)).
+  - Maps: {{MAPS: Dworek Paderewskiego, Kąśna Dolna}}
+  - Commons: [Commons: Ignacy Jan Paderewski's manor (Kąśna Dolna)](https://commons.wikimedia.org/wiki/Category:Ignacy_Jan_Paderewski's_manor_%28K%C4%85%C5%9Bna_Dolna%29) (category, 28 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Dworek Paderewskiego Kąśna Dolna}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -604,6 +652,30 @@ As it stood in 1940: the named villas came through the occupation intact (field 
   - Maps: {{MAPS: Willa Oksza, Zamoyskiego, Zakopane}}
   - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category, 43 files; 12 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: {{IMAGES: Zakopane style Willa Oksza}}
+- **Tatra Museum, ul. Krupówki 10, Zakopane (Podhale)**. The style in stone: one of its few masonry buildings, by Stanisław Witkiewicz and Franciszek Mączyński, begun in 1913 and finished in 1924 on the town's main shopping street. Steep shingled gables sit on grey walls ([Wikipedia (pl): Muzeum Tatrzańskie](https://pl.wikipedia.org/wiki/Muzeum_Tatrza%C5%84skie)).
+  - Maps: {{MAPS: Muzeum Tatrzańskie, Krupówki 10, Zakopane}}
+  - Commons: [Commons: Tatra Museum in Zakopane (building)](https://commons.wikimedia.org/wiki/Category:Tatra_Museum_in_Zakopane_%28building%29) (category, 21 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Muzeum Tatrzańskie Zakopane Krupówki 1930}}
+- **Ulica Kościeliska, Zakopane (Podhale)**. The street it came from: the oldest road in Zakopane, still lined with highlanders' log houses, their gables to the road and shingles down to the window heads. The Koliba villa stands on it too ([Wikipedia (pl): Ulica Kościeliska](https://pl.wikipedia.org/wiki/Ulica_Ko%C5%9Bcieliska_w_Zakopanem)).
+  - Maps: {{MAPS: Ulica Kościeliska, Zakopane}}
+  - Commons: [Commons: Kościeliska Street in Zakopane](https://commons.wikimedia.org/wiki/Category:Ko%C5%9Bcieliska_Street_in_Zakopane) (category, 27 files and 12 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Ulica Kościeliska Zakopane 1930}}
+- **Morskie Oko mountain hut, Zakopane (Podhale)**. The mountain refuge: a big timber house built in 1908 by the Tatra Society at 1410 m, after Tadeusz Prauss's design, on the moraine above the lake. The older hut beside it began in 1891 as a coach shed ([Wikipedia (pl): Schronisko nad Morskim Okiem](https://pl.wikipedia.org/wiki/Schronisko_PTTK_nad_Morskim_Okiem), [Wikipedia (pl): Styl zakopiański](https://pl.wikipedia.org/wiki/Styl_zakopia%C5%84ski)).
+  - Maps: {{MAPS: Schronisko PTTK Morskie Oko, Zakopane}}
+  - Commons: [Commons: Schronisko PTTK przy Morskim Oku](https://commons.wikimedia.org/wiki/Category:Schronisko_PTTK_przy_Morskim_Oku) (category, 37 files; 4 dated before 1946, the latest 1899) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Schronisko Morskie Oko 1930}}
+- **Żeromski's hut (Chata), ul. Żeromskiego 8, Nałęczów (Lublin region)**. The style far from the mountains: a one-room log house of 1905 on a high stone base, with a porch and a shingled roof, designed by Jan Koszczyc-Witkiewicz for the writer Stefan Żeromski. A museum since 17 June 1928 ([Wikipedia (pl): Muzeum Stefana Żeromskiego](https://pl.wikipedia.org/wiki/Muzeum_Stefana_%C5%BBeromskiego_w_Na%C5%82%C4%99czowie)).
+  - Maps: {{MAPS: Muzeum Stefana Żeromskiego, Nałęczów}}
+  - Commons: [Commons: Stefan Żeromski Museum in Nałęczów](https://commons.wikimedia.org/wiki/Category:Stefan_%C5%BBeromski_Museum_in_Na%C5%82%C4%99cz%C3%B3w) (category, 26 files; 2 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Chata Żeromskiego Nałęczów 1930}}
+- **Railway station of 1900, Saldutiškis (near Utena) (Lithuania)**. The lost railway version: a two-storey timber station put up in 1899–1900 by a crew from Zakopane on a narrow-gauge line in Russian-ruled Lithuania. It burnt down in 1928, so use the old photos ([Wikipedia (lt): Saldutiškis](https://lt.wikipedia.org/wiki/Salduti%C5%A1kis), [Wikipedia (en)](https://en.wikipedia.org/wiki/Salduti%C5%A1kis)).
+  - Maps: {{MAPS: Saldutiškio geležinkelio stotis, Saldutiškis}}
+  - Commons: [Commons: Historical images of Saldutiškis train station](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Salduti%C5%A1kis_train_station) (category, 8 files; 7 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Syłgudyszki dworzec styl zakopiański}}
+- **Zakopane-style houses, Hlybokaye (Głębokie) (Vitebsk region, Belarus)**. The eastern borderland row: half a dozen plain timber houses built or rebuilt in the style in the 1920s in what was then a Polish district town. Low, long and weathered, with a peaked dormer over the door, they show the style as cheap housing ([Wikipedia (pl): Głębokie](https://pl.wikipedia.org/wiki/G%C5%82%C4%99bokie_(Bia%C5%82oru%C5%9B))).
+  - Maps: {{MAPS: Hlybokaye, Belarus}}
+  - Commons: [Commons: Zakopane style architecture in Hlybokaje](https://commons.wikimedia.org/wiki/Category:Zakopane_style_architecture_in_Hlybokaje) (category, 21 files; 3 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Głębokie styl zakopiański domy urzędnicze}}
 
 #### 12. Nano Banana 3 prompt
 

@@ -102,6 +102,30 @@ Brabantine civic Gothic, *Brabantse gotiek* in Dutch and *gothique brabançon* i
   - Maps: {{MAPS: Belfort van Gent, Gent}}
   - Commons: [Commons: Category:Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Belfry_of_Ghent) (category, 276 files, 8 subcategories; 2 dated before 1946, the latest 1890) · [Commons: Historical images of the Belfry of Ghent](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Belfry_of_Ghent) (subcategory, 8 files, old views by its title)
   - Images: {{IMAGES: Brabantine Gothic belfry Gent}}
+- **Town hall, Markt, Oudenaarde (East Flanders)**. The late masterpiece: Hendrik van Pede's town hall of 1526–1537, with a vaulted arcade at street level, rows of pointed windows between canopied niches, an openwork parapet and a crowned tower ([Wikipedia: Oudenaarde Town Hall](https://en.wikipedia.org/wiki/Oudenaarde_Town_Hall)).
+  - Maps: {{MAPS: Stadhuis, Markt, Oudenaarde}}
+  - Commons: [Commons: Town hall of Oudenaarde](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Oudenaarde) (category, 217 files and 3 subcategories; 2 dated before 1946, the latest 1923, among the first 200 read) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Stadhuis Oudenaarde Brabantse gotiek}}
+- **Cloth Hall, Grote Markt, Ypres (West Flanders)**. The damaged 1930s look: a 13th-century trade hall about 125 m long with a 70 m belfry, left in ruins by shellfire in the First World War. The rebuilding of 1933–1967 was still going on in the 1940s ([Wikipedia: Ypres Cloth Hall](https://en.wikipedia.org/wiki/Ypres_Cloth_Hall), [Wikipedia (nl)](https://nl.wikipedia.org/wiki/Lakenhalle_van_Ieper)).
+  - Maps: {{MAPS: Lakenhalle, Grote Markt, Ieper}}
+  - Commons: [Commons: Cloth Hall (Ypres)](https://commons.wikimedia.org/wiki/Category:Cloth_Hall_%28Ypres%29) (category, 141 files and 3 subcategories; 8 dated before 1946, the latest 1921) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Lakenhalle Ieper ruins 1935 wederopbouw}}
+- **Groot Vleeshuis, Groentenmarkt, Ghent (East Flanders)**. The market-hall variant: a covered meat hall of the early 15th century along the Leie, a long steep roof with a row of stepped stone dormers, and small stalls for offal built against its flank from 1543. Restored for the world fair of 1913 ([Wikipedia (nl): Groot Vleeshuis](https://nl.wikipedia.org/wiki/Groot_Vleeshuis)).
+  - Maps: {{MAPS: Groot Vleeshuis, Groentenmarkt, Gent}}
+  - Commons: [Commons: Groot Vleeshuis](https://commons.wikimedia.org/wiki/Category:Groot_Vleeshuis) (category, 82 files and 4 subcategories; 1 dated before 1946, the latest 1934) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Groot Vleeshuis Gent Groentenmarkt penshuisjes}}
+- **Vleeshuis (Butchers' Hall), Antwerp (Antwerp)**. The brick variant, for back streets and slopes: the butchers' guildhall of 1501–1504, red brick striped with white sandstone in so-called bacon layers, with corner turrets and high stepped gables above narrow lanes ([Wikipedia: Vleeshuis](https://en.wikipedia.org/wiki/Vleeshuis)).
+  - Maps: {{MAPS: Museum Vleeshuis, Vleeshouwersstraat 38, Antwerp}}
+  - Commons: [Commons: Vleeshuis (Antwerpen)](https://commons.wikimedia.org/wiki/Category:Vleeshuis_%28Antwerpen%29) (category, 92 files and 4 subcategories; 3 dated before 1946, the latest 1855) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Vleeshuis Antwerpen speklagen}}
+- **Hôtel de ville, Grand-Place, Mons (Hainaut, Wallonia)**. The Walloon second city: a two-storey Brabantine front of ten bays along the square, begun in 1459 to plans by Matthijs de Layens and never finished as designed, with a small Renaissance bell turret of 1717–1718 ([Wikipedia (fr): Hôtel de ville de Mons](https://fr.wikipedia.org/wiki/H%C3%B4tel_de_ville_de_Mons), [Wikipedia (nl)](https://nl.wikipedia.org/wiki/Stadhuis_van_Bergen)).
+  - Maps: {{MAPS: Hôtel de ville, Grand-Place 22, Mons}}
+  - Commons: [Commons: Town hall of Mons](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Mons) (category, 64 files and 4 subcategories; 2 dated before 1946, the latest 1928) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Hôtel de ville Mons Grand-Place carte postale}}
+- **Provinciaal Hof and post office, Markt, Bruges (West Flanders)**. The revival that a 1930s street would know: a neo-Gothic government palace by Louis Delacenserie and René Buyck, begun in 1887, with the post office opened in 1891 and the last parts finished in 1920 ([Wikipedia: Provinciaal Hof](https://en.wikipedia.org/wiki/Provinciaal_Hof)).
+  - Maps: {{MAPS: Provinciaal Hof, Markt, Bruges}}
+  - Commons: [Commons: Exterior of the Provinciaal Hof (Brugge)](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Provinciaal_Hof_%28Brugge%29) (category, 103 files and 2 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Provinciaal Hof Brugge Markt postkantoor}}
 
 #### 12. Nano Banana 3 prompt
 
@@ -359,6 +383,34 @@ The Brussels Baroque guildhouse is the *maison de corporation* (French) or *gild
   - Maps: {{MAPS: Maison des Ducs de Brabant, Grand-Place, Bruxelles}}
   - Commons: [Commons: Category:Houses on the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Houses_on_the_Grand-Place/Grote_Markt) (category, 24 subcategories, one per house or group) · [Commons: Category:Historical images of the Grand-Place/Grote Markt](https://commons.wikimedia.org/wiki/Category:Historical_images_of_the_Grand-Place/Grote_Markt) (category, 112 files of old views; 57 dated before 1946, the latest 1945)
   - Images: {{IMAGES: Grand-Place Maison des Ducs de Brabant Bruxelles}}
+- **Le Roy d'Espagne (bakers' guildhouse), Grand-Place 1, Brussels (Brussels-Capital Region)**. The corner house: seven stone bays on the Rue au Beurre corner, first built in 1697 and attributed to Jan Cosijn. Adolphe Samyn rebuilt it in 1901–1902 and gave back its lost dome and sculpture ([Wikipedia (fr): Maison du Roi d'Espagne](https://fr.wikipedia.org/wiki/Maison_du_Roi_d%27Espagne)).
+  - Maps: {{MAPS: Le Roy d'Espagne, Grand-Place 1, Brussels}}
+  - Commons: [Commons: The King of Spain](https://commons.wikimedia.org/wiki/Category:The_King_of_Spain) (category, 58 files and 1 subcategory; 1 dated before 1946, the latest 1870) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Maison du Roi d'Espagne Grand-Place Bruxelles}}
+- **L'Arbre d'Or (Brewers' House), Grand-Place 10, Brussels (Brussels-Capital Region)**. The colossal-order variant: Guillaume de Bruyn's brewers' house of 1698, giant fluted columns with gilt bands under a heavy entablature, and since 1752 a rider statue of Charles of Lorraine on the gable. It now holds a brewery museum ([Wikipedia (fr): Maison de l'Arbre d'Or](https://fr.wikipedia.org/wiki/Maison_de_l%27Arbre_d%27Or)).
+  - Maps: {{MAPS: Maison des Brasseurs, Grand-Place 10, Brussels}}
+  - Commons: [Commons: L'Arbre d'Or, Brussels](https://commons.wikimedia.org/wiki/Category:L'Arbre_d'Or,_Brussels) (category, 40 files and 1 subcategory; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Maison des Brasseurs Arbre d'Or Grand-Place 10}}
+- **La Brouette (grease-sellers' guildhouse), Grand-Place 2-3, Brussels (Brussels-Capital Region)**. The narrow gabled type: a stone front of 1644–1645 rebuilt in 1696–1697 after the French bombardment, with stacked columns, wide mullioned windows and a small scrolled gable restored in 1912 ([Wikipedia (fr): Maison de la Brouette](https://fr.wikipedia.org/wiki/Maison_de_la_Brouette), [Wikipedia (nl): Den Cruywagen](https://nl.wikipedia.org/wiki/Den_Cruywagen)).
+  - Maps: {{MAPS: La Brouette, Grand-Place 2-3, Brussels}}
+  - Commons: [Commons: The Wheelbarrow](https://commons.wikimedia.org/wiki/Category:The_Wheelbarrow) (category, 29 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: La Brouette Grand-Place Bruxelles façade}}
+- **Maison de la Louve (archers' guildhouse), Grand-Place 5, Brussels (Brussels-Capital Region)**. The burnt and rebuilt one: destroyed by fire in 1690 and again by the bombardment of 1695, up again in 1691 and 1696, with a gilt phoenix rising over the pediment and a relief of the she-wolf ([Wikipedia (fr): Maison de la Louve](https://fr.wikipedia.org/wiki/Maison_de_la_Louve)).
+  - Maps: {{MAPS: Maison de la Louve, Grand-Place 5, Brussels}}
+  - Commons: [Commons: The She-Wolf](https://commons.wikimedia.org/wiki/Category:The_She-Wolf) (category, 50 files and 2 subcategories; 1 dated before 1946, the latest 1695) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: Maison de la Louve Grand-Place phénix}}
+- **La Chaloupe d'Or (tailors' guildhouse), Grand-Place 24-25, Brussels (Brussels-Capital Region)**. Two plots behind one front: Guillaume de Bruyn's tailors' house of 1697, four giant pilasters under a pediment, carved by Pierre Van Dievoet and topped by the tailors' patron saint ([Wikipedia (fr): Maison de la Chaloupe d'Or](https://fr.wikipedia.org/wiki/Maison_de_la_Chaloupe_d%27Or)).
+  - Maps: {{MAPS: La Chaloupe d'Or, Grand-Place 24, Brussels}}
+  - Commons: [Commons: The Golden Boat](https://commons.wikimedia.org/wiki/Category:The_Golden_Boat) (category, 52 files; 1 dated before 1946, the latest 1913) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: La Chaloupe d'Or Grand-Place Maison des Tailleurs}}
+- **La Bellone, Rue de Flandre 46, Brussels (Brussels-Capital Region)**. The hidden courtyard house: a small palace front of 1697–1708 behind a street house, attributed to Jan Cosijn, with Ionic pilasters, a war-goddess relief over the door and trophies in the panels. The glass roof over the court dates from 1995; leave it out ([Wikipedia (fr): La Bellone](https://fr.wikipedia.org/wiki/La_Bellone), [Wikipedia (nl): Bellonahuis](https://nl.wikipedia.org/wiki/Bellonahuis)).
+  - Maps: {{MAPS: La Bellone, Rue de Flandre 46, Brussels}}
+  - Commons: [Commons: Maison de la Bellone](https://commons.wikimedia.org/wiki/Category:Maison_de_la_Bellone) (category, 20 files; 2 dated before 1946, the latest 1935) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: {{IMAGES: La Bellone Bruxelles rue de Flandre façade}}
+- **Gildehuis van de Onvrije Schippers (Den Ancker), Korenlei 7, Ghent (East Flanders)**. The Ghent cousin: the quayside guildhouse of the 'unfree' boatmen, at number 7 after their rules changed in 1663. A pale plastered front with pilasters and a tall scrolled gable, between old brewery and inn houses ([Gent Geprent: Korenlei](https://www.gent-geprent.com/straten-van-gent/straten-a-m/straten-k-1/korenlei), [Wikipedia (nl): Korenlei](https://nl.wikipedia.org/wiki/Korenlei)).
+  - Maps: {{MAPS: Gildehuis van de Onvrije Schippers, Korenlei 7, Gent}}
+  - Commons: [Commons: Gildenhuis der Onvrije Schippers (Gent)](https://commons.wikimedia.org/wiki/Category:Gildenhuis_der_Onvrije_Schippers_%28Gent%29) (category, 19 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: {{IMAGES: Gildehuis Onvrije Schippers Korenlei 7 Gent}}
 
 #### 12. Nano Banana 3 prompt
 

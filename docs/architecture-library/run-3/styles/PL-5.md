@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Poland | Medium | No |
 
-Data: the `PL-5` row of [run3_styles.csv](../run3_styles.csv) and its 4 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
+Data: the `PL-5` row of [run3_styles.csv](../run3_styles.csv) and its 10 example places in [run3_examples.csv](../run3_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 20 December 2026: file counts, parent categories, redirects and the date fields of up to 500 files each; nobody has looked at the photographs yet.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A log villa on a high stone plinth under steep, deep-eaved shingled roofs, its attic rooms under their own small roofs, with big verandas and carved highland woodwork: timber National Romanticism from the Tatra foothills.
@@ -103,6 +103,30 @@ As it stood in 1940: the named villas came through the occupation intact (field 
   - Maps: [Google Maps: Willa Oksza, Zamoyskiego, Zakopane](https://www.google.com/maps/search/?api=1&query=Willa+Oksza,+Zamoyskiego,+Zakopane)
   - Commons: [Commons: Villa Oksza in Zakopane](https://commons.wikimedia.org/wiki/Category:Villa_Oksza_in_Zakopane) (category, 43 files; 12 dated before 1946, the latest 1938) (pick photographs from before 1945)
   - Images: [Google Images: Zakopane style Willa Oksza](https://www.google.com/search?tbm=isch&q=Zakopane+style+Willa+Oksza)
+- **Tatra Museum, ul. Krupówki 10, Zakopane (Podhale)**. The style in stone: one of its few masonry buildings, by Stanisław Witkiewicz and Franciszek Mączyński, begun in 1913 and finished in 1924 on the town's main shopping street. Steep shingled gables sit on grey walls ([Wikipedia (pl): Muzeum Tatrzańskie](https://pl.wikipedia.org/wiki/Muzeum_Tatrza%C5%84skie)).
+  - Maps: [Google Maps: Muzeum Tatrzańskie, Krupówki 10, Zakopane](https://www.google.com/maps/search/?api=1&query=Muzeum+Tatrza%C5%84skie,+Krup%C3%B3wki+10,+Zakopane)
+  - Commons: [Commons: Tatra Museum in Zakopane (building)](https://commons.wikimedia.org/wiki/Category:Tatra_Museum_in_Zakopane_%28building%29) (category, 21 files; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Muzeum Tatrzańskie Zakopane Krupówki 1930](https://www.google.com/search?tbm=isch&q=Muzeum+Tatrza%C5%84skie+Zakopane+Krup%C3%B3wki+1930)
+- **Ulica Kościeliska, Zakopane (Podhale)**. The street it came from: the oldest road in Zakopane, still lined with highlanders' log houses, their gables to the road and shingles down to the window heads. The Koliba villa stands on it too ([Wikipedia (pl): Ulica Kościeliska](https://pl.wikipedia.org/wiki/Ulica_Ko%C5%9Bcieliska_w_Zakopanem)).
+  - Maps: [Google Maps: Ulica Kościeliska, Zakopane](https://www.google.com/maps/search/?api=1&query=Ulica+Ko%C5%9Bcieliska,+Zakopane)
+  - Commons: [Commons: Kościeliska Street in Zakopane](https://commons.wikimedia.org/wiki/Category:Ko%C5%9Bcieliska_Street_in_Zakopane) (category, 27 files and 12 subcategories; none dated before 1946) (checked through the Commons API and against sample photos on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
+  - Images: [Google Images: Ulica Kościeliska Zakopane 1930](https://www.google.com/search?tbm=isch&q=Ulica+Ko%C5%9Bcieliska+Zakopane+1930)
+- **Morskie Oko mountain hut, Zakopane (Podhale)**. The mountain refuge: a big timber house built in 1908 by the Tatra Society at 1410 m, after Tadeusz Prauss's design, on the moraine above the lake. The older hut beside it began in 1891 as a coach shed ([Wikipedia (pl): Schronisko nad Morskim Okiem](https://pl.wikipedia.org/wiki/Schronisko_PTTK_nad_Morskim_Okiem), [Wikipedia (pl): Styl zakopiański](https://pl.wikipedia.org/wiki/Styl_zakopia%C5%84ski)).
+  - Maps: [Google Maps: Schronisko PTTK Morskie Oko, Zakopane](https://www.google.com/maps/search/?api=1&query=Schronisko+PTTK+Morskie+Oko,+Zakopane)
+  - Commons: [Commons: Schronisko PTTK przy Morskim Oku](https://commons.wikimedia.org/wiki/Category:Schronisko_PTTK_przy_Morskim_Oku) (category, 37 files; 4 dated before 1946, the latest 1899) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Schronisko Morskie Oko 1930](https://www.google.com/search?tbm=isch&q=Schronisko+Morskie+Oko+1930)
+- **Żeromski's hut (Chata), ul. Żeromskiego 8, Nałęczów (Lublin region)**. The style far from the mountains: a one-room log house of 1905 on a high stone base, with a porch and a shingled roof, designed by Jan Koszczyc-Witkiewicz for the writer Stefan Żeromski. A museum since 17 June 1928 ([Wikipedia (pl): Muzeum Stefana Żeromskiego](https://pl.wikipedia.org/wiki/Muzeum_Stefana_%C5%BBeromskiego_w_Na%C5%82%C4%99czowie)).
+  - Maps: [Google Maps: Muzeum Stefana Żeromskiego, Nałęczów](https://www.google.com/maps/search/?api=1&query=Muzeum+Stefana+%C5%BBeromskiego,+Na%C5%82%C4%99cz%C3%B3w)
+  - Commons: [Commons: Stefan Żeromski Museum in Nałęczów](https://commons.wikimedia.org/wiki/Category:Stefan_%C5%BBeromski_Museum_in_Na%C5%82%C4%99cz%C3%B3w) (category, 26 files; 2 dated before 1946, the latest 1918) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Chata Żeromskiego Nałęczów 1930](https://www.google.com/search?tbm=isch&q=Chata+%C5%BBeromskiego+Na%C5%82%C4%99cz%C3%B3w+1930)
+- **Railway station of 1900, Saldutiškis (near Utena) (Lithuania)**. The lost railway version: a two-storey timber station put up in 1899–1900 by a crew from Zakopane on a narrow-gauge line in Russian-ruled Lithuania. It burnt down in 1928, so use the old photos ([Wikipedia (lt): Saldutiškis](https://lt.wikipedia.org/wiki/Salduti%C5%A1kis), [Wikipedia (en)](https://en.wikipedia.org/wiki/Salduti%C5%A1kis)).
+  - Maps: [Google Maps: Saldutiškio geležinkelio stotis, Saldutiškis](https://www.google.com/maps/search/?api=1&query=Salduti%C5%A1kio+gele%C5%BEinkelio+stotis,+Salduti%C5%A1kis)
+  - Commons: [Commons: Historical images of Saldutiškis train station](https://commons.wikimedia.org/wiki/Category:Historical_images_of_Salduti%C5%A1kis_train_station) (category, 8 files; 7 dated before 1946, the latest 1938) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Syłgudyszki dworzec styl zakopiański](https://www.google.com/search?tbm=isch&q=Sy%C5%82gudyszki+dworzec+styl+zakopia%C5%84ski)
+- **Zakopane-style houses, Hlybokaye (Głębokie) (Vitebsk region, Belarus)**. The eastern borderland row: half a dozen plain timber houses built or rebuilt in the style in the 1920s in what was then a Polish district town. Low, long and weathered, with a peaked dormer over the door, they show the style as cheap housing ([Wikipedia (pl): Głębokie](https://pl.wikipedia.org/wiki/G%C5%82%C4%99bokie_(Bia%C5%82oru%C5%9B))).
+  - Maps: [Google Maps: Hlybokaye, Belarus](https://www.google.com/maps/search/?api=1&query=Hlybokaye,+Belarus)
+  - Commons: [Commons: Zakopane style architecture in Hlybokaje](https://commons.wikimedia.org/wiki/Category:Zakopane_style_architecture_in_Hlybokaje) (category, 21 files; 3 dated before 1946, the latest 1930) (checked through the Commons API and against sample photos on 22 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Głębokie styl zakopiański domy urzędnicze](https://www.google.com/search?tbm=isch&q=G%C5%82%C4%99bokie+styl+zakopia%C5%84ski+domy+urz%C4%99dnicze)
 
 ## 12. Nano Banana 3 prompt
 
