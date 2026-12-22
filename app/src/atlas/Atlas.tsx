@@ -17,6 +17,10 @@ const around = (points: [number, number][], pad: number): Box => [
   Math.max(...points.map((p) => p[0])) + pad, Math.max(...points.map((p) => p[1])) + pad,
 ];
 
+const ROAM = 400; // how far the middle of the map may leave the covered countries
+/** Country names shrink a little as the whole map gets smaller, so that more countries still fit. */
+const sizeAt = (k: number) => Math.round(Math.min(1, Math.max(0.72, 0.24 + k)) * 100) / 100;
+
 export function Atlas({ index, region: regionKey }: { index: Index; region?: string }) {
   const { data: map, error, retry } = useLoaded<MapData>('map.json');
   const region = index.regions.find((r) => r.key === regionKey);
@@ -85,8 +89,9 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
       m.style.setProperty('--k', String(v.k));
       m.style.setProperty('--x', `${v.x}px`);
       m.style.setProperty('--y', `${v.y}px`);
+      m.style.setProperty('--size', String(sizeAt(v.k)));
       if (!moving) { p.style.setProperty('--z', String(v.k ** 0.72)); setSettled(v); }
-    }, home);
+    }, [home[0] - ROAM, home[1] - ROAM, home[2] + ROAM, home[3] + ROAM], map.drawn);
     camera.current = cam;
     cam.minK = Math.min(overview().k * 0.75, 0.5);
     cam.jump(region ? viewOf(region) : overview());
@@ -125,18 +130,18 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   const pairs = index.regions.filter((r) => r.kind === 'pair');
   const picks = useMemo(() => index.entries.filter((e) => e.rank), [index]);
   const labelled = Object.entries(map.countries);
-  const size = narrow ? 0.72 : 1;
+  const size = narrow ? 0.72 : sizeAt(k);
 
   /** Everything that floats over the overview, spread so that nothing hides anything else. */
   const floating = useMemo(() => {
-    interface Item { key: string; at: [number, number]; w: number; h: number; fixed?: boolean }
+    interface Item { key: string; at: [number, number]; w: number; h: number; weight?: number }
     const items: Item[] = [];
-    if (on.includes('countries')) for (const [iso, c] of labelled) items.push({ key: `c:${iso}`, at: c.label, w: iso === 'LU' ? 26 : 8.4 * index.countries[iso].length * size + 14, h: iso === 'LU' ? 18 : 38 * size, fixed: true });
+    if (on.includes('countries')) for (const [iso, c] of labelled) items.push({ key: `c:${iso}`, at: c.label, w: iso === 'LU' ? 26 : 8.4 * index.countries[iso].length * size + 14, h: iso === 'LU' ? 18 : 38 * size, weight: 8 });
     if (on.includes('pairs')) for (const r of pairs) items.push({ key: r.key, at: map.ribbons[r.key].middle, w: 25, h: 25 });
     if (on.includes('spots')) for (const r of spots) items.push({ key: r.key, at: point(index.entries[r.own[0]].pins[0]), w: 25, h: 25 });
     if (on.includes('picks')) for (const e of picks) items.push({ key: `p:${e.id}`, at: point(e.pins[0]), w: 29, h: 29 });
     if (on.includes('zones')) for (const r of zones) { const b = map.zones[r.key].box; items.push({ key: r.key, at: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], w: 7.4 * r.name.length + 22, h: 24 }); }
-    const moves = spread(items.map((i): Mark => ({ x: i.at[0] * k, y: i.at[1] * k, w: i.w, h: i.h, fixed: i.fixed })));
+    const moves = spread(items.map((i): Mark => ({ x: i.at[0] * k, y: i.at[1] * k, w: i.w, h: i.h, weight: i.weight })));
     return new Map(items.map((i, n) => [i.key, { at: i.at, by: moves[n] }]));
   }, [k, on.join(), map, size]);
 

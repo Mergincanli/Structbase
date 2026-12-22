@@ -63,11 +63,11 @@ export function Places({ detail, shots }: { detail: Detail; shots: Shot[] }) {
       <h2 class="visually-hidden">Real places</h2>
       <ol class="place-list">
         {detail.examples.map((e, i) => {
-          const photo = shots.find((s) => s.example === i && !failed.includes(s.photo.f))?.photo;
+          const photo = shots.filter((s) => s.example === i).slice(0, 2).find((s) => !failed.includes(s.photo.f))?.photo; // two tries, then the drawing
           return (
             <li key={e.n} id={`b${i + 1}`} class={lit === i ? 'place lit' : 'place'} onPointerEnter={() => setLit(i)} onPointerLeave={() => setLit(null)}>
               <div class={photo ? 'picture has-photo' : 'picture'}>
-                {photo ? <CommonsPhoto photo={photo} alt={photoTitle(photo)} width={330} onFail={() => setFailed((f) => [...f, photo.f])} /> : <Drawing id={detail.id} />}
+                {photo ? <CommonsPhoto key={photo.f} photo={photo} alt={photoTitle(photo)} width={330} onFail={() => setFailed((f) => [...f, photo.f])} /> : <Drawing id={detail.id} />}
                 {photo?.y && photo.y < 1946 ? <span class="year">{photo.y}</span> : null}
               </div>
               <div class="place-text">

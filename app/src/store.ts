@@ -39,6 +39,8 @@ export const board = persisted<string[]>('structbase:moodboard', [], isStrings);
 export const boardTitle = persisted<string>('structbase:moodboard-title', '', isString);
 export const fullText = persisted<boolean>('structbase:full-text', false, isBoolean);
 export const preamble = persisted<boolean>('structbase:astra-preamble', true, isBoolean);
+/** Everything about AI prompts is hidden until the secret options switch it on. */
+export const aiPrompts = persisted<boolean>('structbase:ai-prompts', false, isBoolean);
 export const layers = persisted<string[]>('structbase:layers', ['countries', 'pairs', 'spots'], isStrings);
 
 export const isPinned = (id: string) => board.get().includes(id);
