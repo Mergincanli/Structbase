@@ -14,7 +14,8 @@
     "preview": "node scripts/serve.mjs",
     "test": "node --test \"tests/unit/*.test.mjs\"",
     "e2e": "playwright test",
-    "photos": "node scripts/photos.mjs"
+    "photos": "node scripts/photos.mjs",
+    "still": "node scripts/still.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",

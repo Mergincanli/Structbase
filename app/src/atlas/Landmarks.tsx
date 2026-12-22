@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { drawingUrl, spriteUrl, type MapData } from '../data';
 import { memo } from './memo';
-import { CELL, COLUMNS, GAP, SIZES, spot } from './sprite';
+import { CELL, COLUMNS, enough, GAP, SIZES, spot } from './sprite';
 
 const WIDE = 86; // pixels, at the size that atlas.css gives a building
 const unit = WIDE / CELL;
@@ -13,12 +13,11 @@ const unit = WIDE / CELL;
  * @param view the part of the map on show: left, top, right, bottom
  */
 export const Landmarks = memo(function Landmarks({ map, grow, view }: { map: MapData; grow: number; view: string }) {
-  const [small] = useState(() => WIDE * grow * 1.05 * devicePixelRatio < SIZES[0] * 0.95);
-  const size = small ? SIZES[0] : SIZES[1];
+  const [size] = useState(() => (enough() ? SIZES[0] : SIZES[1]));
   const [drawn, setDrawn] = useState<ReadonlySet<string>>(new Set());
   const close = WIDE * grow * devicePixelRatio > size * 0.9;
   useEffect(() => {
-    if (!close) return;
+    if (!close || !view) return;
     let on = true;
     const [left, top, right, bottom] = view.split(' ').map(Number);
     for (const [id, x, y, s] of map.landmarks) {

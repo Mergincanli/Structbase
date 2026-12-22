@@ -2,7 +2,7 @@ import type { Page } from '@playwright/test';
 import { alive, expect, settled, test } from './helpers';
 
 // The front page opens with a paper map that rolls out (src/opening/). The test computers have no graphics card, so these tests
-// lift the rule that the opening needs one, count what it draws instead of drawing it, and stop the clock that limits the loading.
+// lift the rule that the opening needs one, and count what it draws instead of drawing it.
 test.use({ opening: true, viewport: { width: 900, height: 600 } });
 
 declare global { interface Window { drawn: number } }
@@ -13,7 +13,7 @@ const withGraphics = (page: Page) => page.addInitScript(() => {
   } as typeof HTMLCanvasElement.prototype.getContext;
   window.drawn = 0;
   WebGL2RenderingContext.prototype.drawElements = () => { window.drawn++; };
-  performance.now = () => 0;
+  WebGL2RenderingContext.prototype.drawArrays = () => {};
 });
 const drawn = (page: Page) => page.evaluate(() => window.drawn);
 const covered = (page: Page) => page.evaluate(() => document.documentElement.classList.contains('opening'));
@@ -54,7 +54,23 @@ for (const [name, act] of [
   });
 }
 
-test('it stays away without a graphics card', async ({ page }) => {
+test('the closed roll shows first, and waits for a page that takes long to load', async ({ page }) => {
+  await withGraphics(page);
+  let send = () => {};
+  const held = new Promise<void>((done) => { send = done; });
+  await page.route(/data\/map\.json/, async (r) => { await held; await r.continue(); });
+  await page.goto('', { waitUntil: 'commit' });
+  await expect.poll(() => page.evaluate(() => document.documentElement.className)).toMatch(/opening.*roll/);
+  expect(await page.evaluate(() => getComputedStyle(document.body, '::after').backgroundImage)).toMatch(/roll-wide-.+\.avif/);
+  await page.waitForTimeout(4500); // it used to give up after 4 seconds
+  expect(await covered(page)).toBe(true);
+  await expect(page.locator('.opening-scene.on')).toHaveCount(0);
+  send();
+  await expect(page.locator('.opening-scene.on')).toBeVisible({ timeout: 20_000 });
+  await over(page);
+});
+
+test('without a graphics card the still makes way for the page', async ({ page }) => {
   await page.addInitScript(() => {
     const get = HTMLCanvasElement.prototype.getContext as (this: HTMLCanvasElement, type: string, options?: object) => RenderingContext | null;
     HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, type: string, options?: object) { return type === 'webgl2' ? null : get.call(this, type, options); } as typeof HTMLCanvasElement.prototype.getContext;

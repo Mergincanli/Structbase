@@ -5,12 +5,14 @@ import { measure, smallBuildings } from './paper';
 import { HANDOVER } from './roll';
 import { Scene } from './scene';
 
-const PATIENCE = 4000; // milliseconds after the visit began: a page that is not ready by then shows without the opening
+const LIMIT = 8000; // milliseconds after the visit began: by then the page shows, whatever is still missing
+const GRACE = 3000; // and a page that is ready does not wait longer than this for the opening
 const wait = (ms: number) => new Promise<void>((done) => { setTimeout(done, ms); });
 
 export async function play(rendered: Promise<unknown>) {
   const root = document.documentElement, box = document.createElement('div'), canvas = document.createElement('canvas'), listening = new AbortController();
-  if (performance.now() > PATIENCE) { root.classList.remove('opening'); return; }
+  const uncover = () => root.classList.remove('opening', 'roll', 'held', 'lifting');
+  if (performance.now() > LIMIT) { uncover(); return; }
   root.classList.add('held'); // from here on the cover stays until this function takes it away
   let began = 0;
   if (document.hidden) { // opened in a background tab: it plays when somebody looks
@@ -24,19 +26,25 @@ export async function play(rendered: Promise<unknown>) {
     for (const type of ['pointerdown', 'keydown', 'wheel']) addEventListener(type, () => done(), how);
     addEventListener('resize', () => { if (innerWidth !== w || innerHeight !== h) done(); }, how); // the paper no longer fits
   });
-  let scene: Scene | null = null;
+  const page = rendered.then(pageReady), late = Promise.race([wait(began + LIMIT - performance.now()), page.then(() => wait(GRACE))]);
+  let scene: Scene | null = null, played = false;
+  const readyToRoll = async (on: Scene) => { // the paper is made while the page is still on its way
+    const made = on.prepare();
+    const [there] = await Promise.all([page.then(async (ok) => { if (ok) await on.lay(measure(box), made); return ok; }), made]);
+    return there;
+  };
   try {
     scene = Scene.on(canvas);
-    const ready = scene && rendered.then(pageReady).then(async (there) => { if (there) await scene!.lay(measure(box)); return there; });
-    if (await Promise.race([ready, skipped, wait(began + PATIENCE - performance.now())])) await run(scene!, box, skipped);
+    played = !!await Promise.race([scene ? readyToRoll(scene) : page.then(() => false), skipped, late]); // without a graphics card the still picture is the opening
+    if (played) await run(scene!, box, skipped);
   } catch (e) { console.warn(e); }
   listening.abort();
 
   spreadArrivals();
-  root.classList.remove('opening', 'held'); root.classList.add('arriving');
-  box.classList.add('gone');
+  if (played) uncover(); else root.classList.add('lifting');
+  root.classList.add('arriving'); box.classList.add('gone');
   await wait(300);
-  scene?.end(); box.remove();
+  uncover(); scene?.end(); box.remove();
   await wait(1200);
   root.classList.remove('arriving');
 }
@@ -50,16 +58,16 @@ async function pageReady() {
 
 function run(scene: Scene, box: HTMLElement, skipped: Promise<void>) {
   return new Promise<void>((done) => {
-    let time = 0, last = 0, late = 0, over = false;
+    let time = 0, last = 0, late = 0, frames = 0, over = false;
     void skipped.then(() => { over = true; done(); });
     const step = (now: number) => {
       if (over) return;
       const took = last && now - last;
       last = now;
-      time += took > 400 ? 50 : took; // after a look at another tab it goes on where it was
-      late = Math.max(0, late + (took > 250 ? 3 : took > 40 ? 1 : -1));
-      if (late > 5) { // a slow graphics card first gets a softer picture; if that is not enough, the page shows at once
-        if (scene.sharpness < 0.6) { done(); return; }
+      time += Math.min(took, 60); // after a hitch, or a look at another tab, it goes on where it was
+      if (++frames > 4) late = Math.max(0, late + (took > 100 ? 2 : took > 40 ? 1 : -1)); // the first few are often slow
+      if (late > 7) { // a slow graphics card first gets a softer picture; if that is not enough, the page shows at once
+        if (scene.sharpness < 0.45) { done(); return; }
         late = 0; scene.sharpness *= 0.75; scene.resize();
       }
       if (time / 1000 >= HANDOVER) { done(); return; }

@@ -30,7 +30,7 @@ async function pictureOf(svgs: SVGSVGElement[], w: number, h: number, viewBox: s
   const text = svgs.map((s) => new XMLSerializer().serializeToString(s)).join('');
   const image = new Image();
   image.src = URL.createObjectURL(new Blob([`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${viewBox}" style="${style}"><style>${rules.map((r) => r.cssText).join('').replace(/[<&]/g, '')}</style>${text}</svg>`], { type: 'image/svg+xml' }));
-  await image.decode();
+  await new Promise((done, failed) => { image.onload = done; image.onerror = failed; }); // not decode(): that would draw it once for nothing
   URL.revokeObjectURL(image.src);
   return image;
 }
@@ -91,16 +91,17 @@ export async function frontOfSheet({ W, H, m, SW, SH }: Sheet, res: number) {
   return c;
 }
 
-/** The outside of the roll: plain paper of uneven tone, with the name along the tube. */
-export function backOfRoll({ SW, SH }: Sheet, res: number) {
+/** The outside of the roll: plain paper of uneven tone, with the name along the tube. Everything is measured from the middle, in parts
+ *  of the height, so that it matches the still picture that shows while the page loads (scripts/still.mjs) in a window of any width. */
+export function backOfRoll({ SW, SH, narrow }: Sheet, res: number) {
   const [c, g] = canvasOf(SW, SH, res), chance = dice(7);
   g.fillStyle = '#efdbb5'; g.fillRect(0, 0, SW, SH);
-  for (let i = 0; i < 70; i++) {
-    const x = chance() * SW, y = chance() * SH, r = (0.05 + chance() * 0.16) * SH, soft = g.createRadialGradient(x, y, 0, x, y, r), tone = chance() < 0.5 ? '255,244,214' : '182,140,86';
+  for (let i = 0; i < 110; i++) {
+    const x = SW / 2 + (chance() - 0.5) * SH * 2.6, y = chance() * SH, r = (0.05 + chance() * 0.16) * SH, soft = g.createRadialGradient(x, y, 0, x, y, r), tone = chance() < 0.5 ? '255,244,214' : '182,140,86';
     soft.addColorStop(0, `rgba(${tone},.15)`); soft.addColorStop(1, `rgba(${tone},0)`);
     g.fillStyle = soft; g.fillRect(x - r, y - r, 2 * r, 2 * r);
   }
-  const R = SH * ROLL.outer, middle = R * (2.45 - LIP), px = Math.min(R * 1.12, SW * 0.082);
+  const R = SH * ROLL.outer, middle = R * (2.45 - LIP), px = Math.min(narrow ? SH * 0.041 : R * 1.12, SW * 0.1);
   g.save(); g.translate(SW / 2, middle); g.scale(1, -1); // read from outside, the sheet's back is upside down
   g.fillStyle = colour('--ink'); g.textAlign = 'center'; g.textBaseline = 'alphabetic';
   g.font = `800 ${px}px "Sofia Sans Extra Condensed"`; g.letterSpacing = `${px * 0.16}px`;
@@ -112,12 +113,15 @@ export function backOfRoll({ SW, SH }: Sheet, res: number) {
 /** Numbers that look random but are the same every time. */
 const dice = (seed: number) => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
-/** The fibres in the paper, drawn one by one. Red: raised fibres. Green: dark ones. Blue: specks. The edges fit together. */
-export function fibres(px: number) {
+/** The fibres in the paper, drawn one by one. Red: raised fibres. Green: dark ones. Blue: specks. The edges fit together.
+ *  It lets the page work in between: this takes a slow computer a while. */
+export async function fibres(px: number) {
   const [c, g] = canvasOf(TILE, TILE, px / TILE), chance = dice(11);
   g.fillStyle = '#000'; g.fillRect(0, 0, TILE, TILE); g.globalCompositeOperation = 'lighter'; g.lineCap = 'round';
   const around = (x: number, y: number, far: number, paint: () => void) => { for (const dx of [-TILE, 0, TILE]) for (const dy of [-TILE, 0, TILE]) if (x + dx > -far && x + dx < TILE + far && y + dy > -far && y + dy < TILE + far) { g.save(); g.translate(x + dx, y + dy); paint(); g.restore(); } };
+  let since = performance.now();
   for (let i = 0; i < 9000; i++) {
+    if (i % 100 === 0 && performance.now() - since > 8) { await new Promise((next) => { setTimeout(next); }); since = performance.now(); }
     const dark = i % 9 === 0, l = dark ? 3 + chance() * 9 : 4 + chance() * chance() * 26, a = chance() * 6.283, bend = (chance() - 0.5) * 1.5, sway = (chance() - 0.5) * 1.5, v = Math.round(60 + chance() * 150);
     const x1 = Math.cos(a) * l * 0.4, y1 = Math.sin(a) * l * 0.4, x2 = x1 + Math.cos(a + bend) * l * 0.35, y2 = y1 + Math.sin(a + bend) * l * 0.35, x3 = x2 + Math.cos(a + bend + sway) * l * 0.35, y3 = y2 + Math.sin(a + bend + sway) * l * 0.35;
     g.strokeStyle = dark ? `rgb(0,${v},0)` : `rgb(${v},0,0)`; g.lineWidth = dark ? 0.4 + chance() * 0.3 : 0.4 + chance() * 0.5;

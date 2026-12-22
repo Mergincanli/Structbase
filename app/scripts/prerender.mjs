@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path';
 import { APP } from './lib/library.mjs';
 import { BASE, dataVersion } from './lib/site.mjs';
 import { escapeHtml as esc } from './lib/text.mjs';
+import { ENOUGH, SIZES } from '../src/atlas/sprite.ts';
 import { LOGO, NAV, PATHS } from '../src/ui/paths.ts';
 
 const DIST = join(APP, 'dist');
@@ -39,10 +40,32 @@ const header = (view) => `<header class="top"><a class="wordmark" href="${BASE}"
 const waiting = (what, tag = 'main class="page"') => `<${tag}><div class="waiting"><span class="hatch"></span>Loading ${what}</div></${tag.split(' ')[0]}>`;
 const links = (list) => `<noscript><ul>${list.map((e) => `<li><a href="${BASE}entry/${e.id}/">${esc(e.n)}</a></li>`).join('')}</ul></noscript>`;
 
-function write(path, { title, description, view, body, source, fetches = [], status }) {
+/** The front page asks for the opening's still, its code and the picture of the small buildings before anything else asks for them. */
+const ahead = () => {
+  const named = (part) => {
+    const found = Object.entries(manifest).find(([key, f]) => (f.src ?? key).includes(part));
+    if (!found) throw new Error(`${part} is not in the build`);
+    return BASE + found[1].file;
+  };
+  const small = (size) => data(`landmarks-${size}.webp`);
+  return `<script>
+      {
+        const root = document.documentElement, ask = (o) => document.head.append(Object.assign(document.createElement('link'), o));
+        if (root.classList.contains('opening')) {
+          const still = Object.assign(new Image(), { fetchPriority: 'high', src: innerWidth <= 760 ? '${named('roll-tall')}' : '${named('roll-wide')}' });
+          window.still = still.decode().then(() => root.classList.add('roll'), () => {});
+          ask({ rel: 'modulepreload', href: '${named('opening/play')}', crossOrigin: '' });
+        }
+        ask({ rel: 'preload', as: 'image', href: ${ENOUGH} ? '${small(SIZES[0])}' : '${small(SIZES[1])}' });
+      }
+    </script>`;
+};
+
+function write(path, { title, description, view, body, source, fetches = [], status, first = '' }) {
   const { js, css } = files(source);
   const full = title ? `${title} · Structbase` : 'Structbase: an atlas of European buildings';
   const head = [
+    ...(first ? [first] : []),
     ...FONTS.map((f) => `<link rel="preload" as="font" type="font/woff2" href="${BASE}${f}" crossorigin>`),
     ...js.map((f) => `<link rel="modulepreload" crossorigin href="${BASE}${f}">`),
     ...['index.json', ...fetches].map((f) => `<link rel="preload" as="fetch" href="${data(f)}" crossorigin>`),
@@ -66,7 +89,7 @@ let pages = 0;
 const page = (path, o) => { write(path, o); pages++; };
 const total = `${index.entries.length} European building styles and village types`;
 
-page('', { view: 'atlas', description: `${total} on one illustrated map, with real buildings to look at.`, body: waiting('the map', 'main class="atlas empty"') + links(index.entries), fetches: ['map.json'] });
+page('', { view: 'atlas', description: `${total} on one illustrated map, with real buildings to look at.`, body: waiting('the map', 'main class="atlas empty"') + links(index.entries), fetches: ['map.json'], first: ahead() });
 for (const r of index.regions) {
   const list = [...r.own, ...(r.shared ?? []), ...(r.spots ?? []), ...(r.villages ?? [])].map((i) => index.entries[i]);
   page(`region/${r.key}/`, { view: 'atlas', title: r.title ?? r.name, description: `${r.title ?? r.name} on the atlas: ${list.slice(0, 4).map((e) => e.n).join(', ')}${list.length > 4 ? ` and ${list.length - 4} more` : ''}.`, body: waiting('the map', 'main class="atlas empty"') + links(list), fetches: ['map.json'] });

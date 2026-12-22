@@ -259,7 +259,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
                 );
               })}
             </svg>
-            {seenEurope.current && <Landmarks map={map} grow={k * (narrow ? 0.95 : 0.82)} view={inView} />}
+            {ready && seenEurope.current && <Landmarks map={map} grow={k * (narrow ? 0.95 : 0.82)} view={inView} />}
           </div>
         </div>
 
