@@ -1,0 +1,40 @@
+IT-1 | Palazzo Strozzi, Florence
+IT-1 | Palazzo Tolomei, Piazza Tolomei 1, Siena
+IT-1 | Torre dei Cugnanesi, via San Giovanni, San Gimignano
+IT-1 | Casa Torre Toscano, via Matteotti, Volterra
+IT-2 | Ca' d'Oro, Grand Canal, Venice
+IT-2 | Palazzo Granaio, Corso del Popolo 1299–1306, Chioggia
+IT-2 | House, Calle San Mauro 81, Burano
+IT-2 | Villa Romanelli, via Enrico Dandolo 20, Lido di Venezia
+IT-3 | Casa Isolani, Strada Maggiore 19, Bologna
+IT-3 | House, Piazza dei Signori 11/12, Treviso
+IT-3 | House, Via Calmaggiore 25 and 27, Treviso
+IT-3 | Palazzo Quetta Alberti-Colico, via Belenzani 32/36, Trento
+IT-4 | Palazzo Nicolaci di Villadorata, via Corrado Nicolaci, Noto
+IT-4 | Palazzo Cosentini, Salita Commendatore 12, Ragusa
+IT-4 | Palazzo Beneventano, via Beneventano 17, Scicli
+IT-4 | Palazzo Puglisi Cosentino, via Collegio Pennisi 59, Acireale
+IT-5 | Casa Galimberti, via Malpighi 3, Milan
+IT-5 | Palazzo Castiglioni, corso Venezia 47–49, Milan
+IT-5 | Casa Fenoglio-Lafleur, via Principi d'Acaja 11, Turin
+IT-5 | Palazzo Utveggio, via XX Settembre, Palermo
+IT-6 | Torrione INA, Piazza della Vittoria 11, Brescia
+IT-6 | Palazzo della Civiltà Italiana, EUR, Rome
+IT-6 | Palazzo delle Poste, Piazza Matteotti, Naples
+IT-6 | Palazzo di Giustizia, Corso di Porta Vittoria, Milan
+IT-7 | Santa Maria Novella station, Piazza della Stazione, Florence
+IT-7 | Palazzo delle Poste, Piazza Fratelli Rosselli, Grosseto
+IT-7 | Town hall and civic tower, Piazza del Comune, Sabaudia
+IT-7 | Town hall and Torre Civica, Piazza del Popolo, Latina
+IT-8 | Cotonificio Crespi, Crespi d'Adda, Capriate San Gervasio
+IT-8 | Cotonificio Bustese, now Museo del Tessile, Via Volta 6/8, Busto Arsizio
+IT-8 | Linificio e Canapificio Nazionale, Via A. Ponti, Fara Gera d'Adda
+IT-8 | Molini Marzoli Massari, Viale Luigi Cadorna 12, Busto Arsizio
+SP-1 | Trullo Sovrano, Piazza Sacramento, Alberobello
+SP-1 | Casa Pezzolla, Piazza XXVII Maggio, Alberobello
+SP-2 | Bathing establishment, Viale Regina Elena, Mondello, Palermo
+SP-2 | Gran Caffè Margherita, Viale Regina Margherita, Viareggio
+SP-2 | Real Pabellón de Baños, Paseo de la Concha, San Sebastián
+SP-3 | Centrale Taccani, Via Barnabò Visconti 12, Trezzo sull'Adda
+SP-3 | Centrale di Cadarese, Premia
+SP-3 | Centrale Giuseppe Ponzio, Grosotto

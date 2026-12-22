@@ -1,0 +1,62 @@
+[Architecture library](../README.md) › Run 6
+
+# Run 6: Italy, Spain and Portugal
+
+Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 29 styles and 108 example places.
+
+The report's own title is "Reference library Run 6: building styles of Italy, Spain and Portugal".
+
+## What is in this folder
+
+- **Chapters**, one Markdown file each, numbered in report order (listed below).
+- **[run6_styles.csv](run6_styles.csv)**: one row per style, one column per field, with the Google Maps, Wikimedia Commons, Google Images and source links in columns of their own and the build-first prompts in the last columns.
+- **[run6_examples.csv](run6_examples.csv)**: one row per real example place, with its links.
+- **[styles/](styles/)**: one file per style, named by its code. Each holds the whole entry, its build-first prompts if it has them, and the gaps the research could not fill for it.
+- **[full-report/](full-report/)**: the whole report as one Markdown file and as a Word file.
+- **[research-notes/](research-notes/)**: the researchers' raw notes, each ending with its log of the pages actually opened.
+- **[process/](process/)**: the plan, briefs, prompts, build scripts, chapter drafts and continuation notes that produced this run.
+
+## Chapters
+
+1. [How to read this library](01_how-to-read-this-library.md)
+2. [Italy](02_italy.md)
+3. [Spain](03_spain.md)
+4. [Portugal](04_portugal.md)
+5. [Shared styles: Spain and Portugal](05_shared-spain-portugal.md)
+6. [Local spotlights](06_local-spotlights.md)
+7. [Finish: from styles to kits](07_finish.md)
+8. [Not documented online: things to research on the street yourself](08_not-documented-online.md)
+
+## Entries
+
+| Code | Name | Category | Country or group | Confidence | Build first |
+| --- | --- | --- | --- | --- | --- |
+| [IT-1](styles/IT-1.md) | Tuscan palazzo street and tower-house town (*palazzo*, *casa-torre*) | Urban or civic | Italy | Medium |  |
+| [IT-2](styles/IT-2.md) | Venetian canal palazzo and lagoon-city house (*palazzo*, *casa veneziana*) | Urban or civic | Italy | Medium |  |
+| [IT-3](styles/IT-3.md) | Arcaded and painted town of the north-east (*portici*, *case affrescate*) | Urban or civic | Italy | Medium | 9 |
+| [IT-4](styles/IT-4.md) | Late Baroque golden-stone town of south-east Sicily (*tardobarocco del Val di Noto*) | Regional or vernacular | Italy | Medium |  |
+| [IT-5](styles/IT-5.md) | Italian Liberty (*stile Liberty*, *stile floreale*) | Expressive 1870–1939 | Italy | Medium | 5 |
+| [IT-6](styles/IT-6.md) | Stripped Classicism (*stile littorio*) | Expressive 1870–1939 | Italy | Medium | 8 |
+| [IT-7](styles/IT-7.md) | Brick-and-travertine Rationalism (*razionalismo*, *città di fondazione*) | Expressive 1870–1939 | Italy | Medium |  |
+| [IT-8](styles/IT-8.md) | Lombard brick-and-terracotta cotton mill with sawtooth street front (*cotonificio*) | Industrial or infrastructure 1870–1939 | Italy | Medium |  |
+| [ES-1](styles/ES-1.md) | Catalan Modernisme apartment house on the chamfered Eixample block (*casa modernista*) | Expressive 1870–1939 | Spain | High | 2 |
+| [ES-2](styles/ES-2.md) | Catalan brick-vault industry: the vaulted sawtooth mill and the "wine cathedral" (*vapor*, *celler cooperatiu*) | Industrial or infrastructure 1870–1939 | Spain | High | 1 |
+| [ES-3](styles/ES-3.md) | Atlantic glazed-gallery front (*galería*, *mirador*) | Urban or civic | Spain | Medium |  |
+| [ES-4](styles/ES-4.md) | Castilian arcaded plaza house (*casa con soportales*) | Regional or vernacular | Spain | Medium |  |
+| [ES-5](styles/ES-5.md) | Cádiz merchant house with lookout tower, with the Seville and Córdoba patio house as a variant (*casa de cargador*, *torre-mirador*) | Urban or civic | Spain | High |  |
+| [ES-6](styles/ES-6.md) | Neo-Mudéjar patterned brick (*neomudéjar*) | Expressive 1870–1939 | Spain | Medium | 4 |
+| [ES-7](styles/ES-7.md) | Andalusian Regionalism in carved brick and tile (*regionalismo sevillano*, *regionalismo andaluz*) | Expressive 1870–1939 | Spain | Medium |  |
+| [ES-8](styles/ES-8.md) | Gran Vía block: corner dome or tower to streamlined corner, 1910–1936 (*eclecticismo*, *racionalismo*) | Expressive 1870–1939 | Spain | Medium | 6 |
+| [PT-1](styles/PT-1.md) | Pombaline block (*edifício pombalino*) | Urban or civic | Portugal | High | 3 |
+| [PT-2](styles/PT-2.md) | Porto narrow tiled house (*casa burguesa do Porto*) | Urban or civic | Portugal | Medium |  |
+| [PT-3](styles/PT-3.md) | Lisbon azulejo-fronted apartment house (*prédio de rendimento*, *gaioleiro*) | Urban or civic | Portugal | Medium | 7 |
+| [PT-4](styles/PT-4.md) | Algarve flat-roof town (*casa de açoteia*) | Regional or vernacular | Portugal | Medium |  |
+| [PT-5](styles/PT-5.md) | Aveiro Arte Nova house (*Arte Nova*, *Estilo Aveiro*) | Expressive 1870–1939 | Portugal | Medium |  |
+| [PT-6](styles/PT-6.md) | Portuguese Streamline and Art Deco, with the Matosinhos canneries (*modernismo*, *Art Déco*) | Expressive 1870–1939 | Portugal | Medium |  |
+| [PT-7](styles/PT-7.md) | Portuguese brick-and-iron works and power stations (*central termoeléctrica*, *fábrica*) | Industrial or infrastructure 1870–1939 | Portugal | Low |  |
+| [ESPT-1](styles/ESPT-1.md) | White limewashed hill and border town (Spanish *pueblo blanco*, *casa encalada*; Portuguese *casa alentejana*) | Regional or vernacular | Shared styles: Spain and Portugal | Medium | 10 |
+| [ESPT-2](styles/ESPT-2.md) | Sherry bodega and port wine lodge (Spanish *bodega catedral*; no Portuguese term found, "port wine lodge" in English) | Industrial or infrastructure 1870–1939 | Shared styles: Spain and Portugal | Medium |  |
+| [SP-1](styles/SP-1.md) | Trullo town of Alberobello and the Itria valley (*trullo*, plural *trulli*) | Regional or vernacular | Local spotlights | High |  |
+| [SP-2](styles/SP-2.md) | Seaside bathing palace (Italian *stabilimento balneare*, Spanish *Pabellón de Baños* and *Kursaal*) | Expressive 1870–1939 | Local spotlights | Medium |  |
+| [SP-3](styles/SP-3.md) | Alpine and Adda hydropower palace (*centrale idroelettrica*) | Industrial or infrastructure 1870–1939 | Local spotlights | Medium |  |
+| [SP-4](styles/SP-4.md) | Vizcaya transporter bridge (Spanish *Puente Colgante*, *Puente de Vizcaya*) | Industrial or infrastructure 1870–1939 | Local spotlights | High |  |
