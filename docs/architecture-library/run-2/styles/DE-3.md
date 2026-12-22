@@ -58,9 +58,10 @@ Built 1696–1763 under Augustus the Strong and Frederick Augustus II, from Ital
 - **Burgher house.** About 680 m² over six levels, so about 113 m² a level (estimate: 680 ÷ 6) ([GHND catalogue](https://archiv.neumarkt-dresden.de/rampische29/downloads/RampischeStrasse29_Bauteilekatalog.pdf)).
 - **Königstraße.** About 340 m long and 30 m wide ([Wikipedia: Königstraße (Dresden)](https://de.wikipedia.org/wiki/K%C3%B6nigstra%C3%9Fe_(Dresden))).
 - **Landmarks.** Frauenkirche and Zwinger in fields 3 and 4; Semper's later picture gallery closing the Zwinger court (1847–1855, historicist) is 127.35 m long and 23.77 m high ([Wikipedia: Zwinger (Dresden)](https://de.wikipedia.org/wiki/Zwinger_(Dresden))).
-- **Not documented online.** Storey and eaves heights, window-axis widths and the mansard pitch.
+- **Not documented online.** Storey heights, window-axis widths and the mansard pitch.
+- **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 106 buildings within 150 m of Dresden's Königstraße: 10.4 m (7.5 to 12.2) wide, 14.9 m deep, eaves 12.6 m (11.6 to 15.3) up, roof top 17.8 m, roof pitch 40°; 117 houses in the old town of Bautzen: 9.7 m (7.8 to 12.6) wide, 14.8 m deep, eaves 12.9 m (11.4 to 15.1) up, roof top 18.1 m, roof pitch 38°. (own count from [LoD2 Saxony](https://www.geodaten.sachsen.de/downloadbereich-digitale-3d-stadtmodelle-4875.html))
 
-**Kit fit:** no storey height is sourced; build four 350 cm storeys under a two-level mansard piece, with a two-bay projecting centre (estimates from Rampische Straße 29). The Zwinger is about 51 by 29 kit bays (estimate: 204 ÷ 4 and 116 ÷ 4), so make it a set piece, and the 30 m Königstraße seven and a half bays wide.
+**Kit fit:** houses mapped with three storeys have eaves at 11.9 m in Dresden and 12.8 m in Bautzen (measured), 397 and 427 cm each (11.9 ÷ 3; 12.8 ÷ 3), and four-storey ones in Dresden at 15.6 m, 390 cm (15.6 ÷ 4), base included, so add a 400 cm storey and put three or four of them under a two-level mansard piece; fronts of 9.7 and 10.4 m are 2.4 to 2.6 bays (9.7 ÷ 4; 10.4 ÷ 4). Build it with a two-bay projecting centre (estimates from Rampische Straße 29). The Zwinger is about 51 by 29 kit bays (estimate: 204 ÷ 4 and 116 ÷ 4), so make it a set piece, and the 30 m Königstraße seven and a half bays wide.
 
 ## 8. Damaged and ruined look
 

@@ -222,7 +222,7 @@ Môrice Leroux (1896–1963), self-taught, won the 1928 Palais du Travail compet
 
 #### 11. Real examples
 
-- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991. It is a reinforced-concrete frame in Art Deco form ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)). It is pale cream, with a row of giant half-round columns between dark windows, a flat roof and a tall, square, ribbed tower ([Commons: Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne)).
+- **Hôtel de ville, Villeurbanne (Rhône, Auvergne-Rhône-Alpes)**. Opened on 17 June 1934, listed (*inscrit*) in 1991. It is a reinforced-concrete frame in Art Deco form ([Wikipedia: Hôtel de Ville](https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Villeurbanne)). It is pale cream, with a row of giant half-round columns between dark windows, a flat roof and a tall, square, ribbed tower ([Commons: Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne)). Measured size: 23.5 × 85 m on plan, roof top at about 25 m ([BD TOPO](https://www.data.gouv.fr/datasets/bd-topo-r), [LiDAR HD](https://www.ign.fr/institut/programme-lidar-hd-vers-une-nouvelle-cartographie-3d-du-territoire)).
   - Maps: {{MAPS: Hôtel de ville de Villeurbanne}}
   - Commons: [Commons: Category:Town hall of Villeurbanne](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Villeurbanne) (category, 27 files, 1 subcategory; 2 dated before 1946, the latest 1930)
   - Images: {{IMAGES: Art Deco hôtel de ville Villeurbanne}}

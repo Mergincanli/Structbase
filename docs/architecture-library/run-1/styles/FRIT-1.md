@@ -52,9 +52,10 @@ The Italian side has the fullest painted scheme: Camogli, Portofino, Santa Margh
 
 - **Sills.** Slate sills project 30 mm; openings are taller than wide ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
 - **Shopfronts.** Applied timber shopfronts project at most 10 cm, blind boxes 15 cm; a traditional *store* about 1.20 m wide (blind or shop bay unclear: check) ([Menton PSMV](https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/ANNEXES%20DU%20PLU/11%20-%20PSMV/02_R%C3%A8glement%20du%20PSMV/05_01_R%C3%A8glement%20du%20PSMV%20%28pi%C3%A8ce%20n%C2%B02%29.pdf)).
-- **Not measured.** Storey heights, window widths and frontages: not documented online.
+- **Not measured.** Ceiling heights and window widths: not documented online.
+- **Measured from the air.** Middle values, with the middle half in brackets. 196 houses in Vieux-Nice: 8.9 m (6.6 to 12.4) wide, 14.8 m deep, gutter 19.6 m (18.3 to 21.1) up; 105 houses in the old town of Menton: 6.4 m (5.1 to 8.5) wide, 12.8 m deep, gutter 14.9 m (11.9 to 17.0) up; 100 houses in Sospel: 9.1 m (6.5 to 12.0) wide, 14.2 m deep, gutter 9.1 m (7.6 to 11.3) up. (own count from [BD TOPO](https://www.data.gouv.fr/datasets/bd-topo-r))
 
-**Kit fit:** keep 350 cm storeys and 40 cm walls until measured. Estimate: a 30 % pitch rises 30 cm per metre, so about 120 cm over one 400 cm bay. The painted architecture is flat, so one plain rendered wall with decal sets (frames, base band, rustication, false windows) covers the style.
+**Kit fit:** measured gutters give 320 cm a storey in Nice, 365 cm on the slope of Menton and 274 cm in Sospel, so the 350 cm storey fits the coast and hill towns need a 275 cm variant; fronts are 6.4 m in Menton and 8.9 m in Nice, 1.6 and 2.2 bays (6.4 ÷ 4; 8.9 ÷ 4). Keep 40 cm walls until measured. Estimate: a 30 % pitch rises 30 cm per metre, so about 120 cm over one 400 cm bay. The painted architecture is flat, so one plain rendered wall with decal sets (frames, base band, rustication, false windows) covers the style.
 
 ## 8. Damaged and ruined look
 

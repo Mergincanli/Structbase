@@ -1,0 +1,359 @@
+# Run 1: pass 19, sizes measured from the air, 22 December 2026
+
+Most entries had no storey height, eaves height or front width, so these were measured in open government height data (the Dutch 3DBAG; France's BD TOPO building map with heights from LiDAR HD; the Flemish height model; Luxembourg's Lidar 2024; the Austrian, Swiss and Czech surface models; the LoD2 building models of Bavaria, North Rhine-Westphalia, Lower Saxony, Mecklenburg-Vorpommern, Baden-Württemberg, Saxony, Rhineland-Palatinate and Berlin; outlines from OpenStreetMap where a model has none). In this run 172 example texts end with a sentence "Measured size" or "Measured height", and the proportions of 41 styles have a line "Measured from the air", usually a count of 40 to 300 ordinary houses in one or two real streets or towns, with the kit line worked out again from it. Figures are of the buildings as they stand today; sizes of single buildings are rounded to half a metre. The heights are good to about 0.5 to 1 m, so a storey worked out from them is an average, base included, and not a survey.
+
+## How it was done
+
+- **Single buildings.** An example was measured only when the outline at its address was certain: the address or name matched the register, and the outline agreed with the sizes already in the text. Width and depth are those of the smallest rectangle round the outline; "fits a rectangle of" marks outlines that fill less than 80 per cent of it. Eaves are left out where the model could not separate them from the roof.
+- **Streets and towns.** All houses of the right size inside a circle of 100 to 700 m were counted. Where a register gives building years (Netherlands, France, Switzerland, Vienna), only houses of the style's period, or at least from before 1946, are in the count; for Belgium, Luxembourg, Germany and the other Austrian towns the count takes in everything standing today, later houses included, and says so.
+- **Storeys.** Where storey counts are recorded (France, Switzerland, part of OpenStreetMap), eaves were divided by the storeys of those same houses. Elsewhere the count comes from the entry's own description, and the text says "over four storeys" or "fit two storeys".
+- **Check of the spots.** The street names round each measured point were listed and compared with the street or town meant. Eight points were off and were measured again at the right place; one (Turckheim) was dropped.
+
+## Limits
+
+- **Accuracy.** LoD2 models about 1 m in height; the Austrian model about 0.5 m, worse at building edges; the Czech model about 0.4 m on buildings, and it blurs eaves, so only roof tops are given for Czechia.
+- **Today's state.** Buildings raised, cut down or rebuilt since 1945 show their present size. Where a measured size contradicted a documented one (for example the Villa Majorelle and the Hotel Panhans), the documented size stays and the measured plan was left out.
+- **French storey counts.** They come from the tax register and count attics unevenly, so hill villages (Roussillon, Cotignac) carry no storey figure.
+- **Not measured.** Denmark, Poland, Hungary, Slovakia, Slovenia, Croatia, Latvia, Liechtenstein, Wallonia, Brussels interiors, Italy and Spain: no open height model was used there. Ceiling heights, window sizes and wall thickness cannot be seen from the air.
+
+## Styles: old and new
+
+- **NL-1**
+  - Storey cell before: Main floor 3.81 to 4.15 m ceiling: taller, add a 450 cm piece; basement 2.3 m; upper floors not measured
+  - Storey cell now: Main floor 3.81 to 4.15 m ceiling: taller, add a 450 cm piece; basement 2.3 m; upper floors about 310 cm (estimate from eaves measured at 11.8 m)
+  - **Measured from the air.** Middle values, with the middle half in brackets. 123 houses of 1600 to 1800 within 120 m of Herengracht 366–370: 5.6 m (4.8 to 7.9) wide, 18.0 m deep, eaves 11.8 m (10.4 to 13.0) up, roof top 16.3 m; 86 houses of 1500 to 1800 round the Kuiperspoort in Middelburg: 6.7 m (5.6 to 8.8) wide, 19.5 m deep, eaves 8.9 m (7.4 to 9.8) up, roof top 13.6 m. (own count from [3DBAG])
+- **NL-2**
+  - Storey cell before: Not measured online
+  - Storey cell now: House eaves about 13 m at Huis Bartolotti (measured); civic storeys not measured
+  - **Measured from the air.** Leiden's town hall has its roof top at about 29 m and its tower at 50 m; the weigh house at Alkmaar is 18.5 × 32 m, eaves about 8.5 m, tower 42 m; Huis Bartolotti in Amsterdam has its eaves at about 13 m and its roof top at 20 m. (measured in [3DBAG])
+- **NL-3**
+  - Storey cell before: Not measured online; one or two storeys and a loft
+  - Storey cell now: One 350 cm storey on a 70 cm base fits: eaves 4.2 m, ridge 8.6 m in Zaandijk (measured)
+  - **Measured from the air.** Middle values, with the middle half in brackets. 21 houses of 1600 to 1880 within 180 m of Lagedijk 39 in Zaandijk: 10.0 m (6.7 to 11.9) wide, 19.8 m deep, eaves 4.2 m (3.9 to 5.4) up, roof top 8.6 m. Side extensions count in these widths: the weaving house at Lagedijk 39 alone is 6.5 m wide, No. 208 of the Westzijde orphanage 7 m. (own count from [3DBAG])
+- **NL-4**
+  - Storey cell before: Not measured online; no basement
+  - Storey cell now: About 325 cm (eaves measured at 13.0 m, four storeys): 350 cm fits, slightly tall; no basement
+  - **Measured from the air.** Middle values, with the middle half in brackets. 203 houses of 1870 to 1905 within 130 m of the Eerste Jacob van Campenstraat: 6.4 m (6.0 to 7.1) wide, 14.5 m deep, eaves 13.0 m (12.0 to 13.9) up, roof top 16.2 m; 75 houses of 1870 to 1910 round the Kinkerstraat: 5.1 m (4.3 to 5.7) wide, 14.3 m deep, eaves 13.2 m (12.3 to 13.8) up, roof top 16.1 m. (own count from [3DBAG])
+- **NL-5**
+  - Storey cell before: Not measured online
+  - Storey cell now: 350 cm in a two-storey house at Steenwijk (eaves about 7 m, measured): fits
+  - **Measured from the air.** The Beurs is 54 × 143 m, its walls about 18.5 m high and its roof top 29 m; Van Eeghenstraat 68 is 8 × 20 m with eaves at about 17 m; Onnastraat 14 in Steenwijk is 5.5 m wide with eaves at about 7 m; Villa Heymans in Groningen is 14.5 × 16.5 m with eaves at about 7.5 m. (measured in [3DBAG])
+- **NL-6**
+  - Storey cell before: Not measured online; four or five storeys
+  - Storey cell now: About 320 to 330 cm over four storeys (eaves measured at 12.8 and 13.1 m): 350 cm fits, slightly tall
+  - **Measured from the air.** Middle values, with the middle half in brackets. 159 buildings of 1912 to 1932 in the Spaarndammerbuurt: 8.9 m (7.8 to 9.7) wide, 12.3 m deep, eaves 12.8 m (12.1 to 13.2) up, roof top 17.4 m; 317 houses of 1922 to 1932 round the Mercatorplein: 6.0 m (6.0 to 6.1) wide, 11.1 m deep, eaves 13.1 m (12.6 to 14.0) up, roof top 15.3 m. (own count from [3DBAG])
+- **NL-7**
+  - Storey cell before: Not measured online; one or two storeys and an attic
+  - Storey cell now: 350 cm fits: one storey and a knee wall in garden villages, eaves 3.6 to 5.0 m; two storeys in villas, eaves about 7.5 m (measured)
+  - **Measured from the air.** Middle values, with the middle half in brackets. 309 houses of 1914 to 1935 in Vreewijk, Rotterdam: 5.1 m (4.8 to 5.6) wide, 9.3 m deep, eaves 4.4 m (3.3 to 5.5) up, roof top 9.1 m; 642 houses of 1919 to 1935 round the Zonneplein, Amsterdam-Noord: 5.2 m (5.2 to 5.3) wide, 8.8 m deep, eaves 5.0 m (4.9 to 5.6) up, roof top 7.6 m; 255 houses of 1911 to 1932 in Tuindorp 't Lansink, Hengelo: 7.1 m (5.8 to 7.7) wide, 10.8 m deep, eaves 3.6 m (2.9 to 4.2) up, roof top 8.0 m. Villas: De Boogerd is 11 × 20.5 m, and it and the Arnhem house have eaves at about 7.5 m. (own count from [3DBAG])
+- **NL-8**
+  - Storey cell before: Hall 16.40 m to the ridge: needs a 700 to 1,050 cm hall wall
+  - Storey cell now: Hall 16.40 m to the ridge, eaves about 10.5 m (measured): a 1,050 cm hall wall; small stations 350 to 800 cm
+  - **Measured from the air.** The Woudagemaal has eaves at about 10.5 m and its roof top at 15 m above the ground outside, a little under the 16.40 m of the heritage file; the smaller stations have eaves at about 3.5 m (Nijkerk), 5.5 m (Halfweg), 6.5 m (Winschoten and Mastenbroek) and 8 m (Vier Noorder Koggen); Mastenbroek is 17 × 18 m, Nijkerk 10.5 × 17 m. (measured in [3DBAG])
+- **BE-1**
+  - Storey cell before: Not documented; build as hero pieces off the grid
+  - Storey cell now: Hero pieces off the grid: hall eaves at about 7.5 to 21.5 m (measured)
+  - **Measured from the air.** Oudenaarde's town hall is 15 × 24 m, eaves about 21.5 m, roof top 37 m; Antwerp's Vleeshuis 21 × 47 m, eaves about 19 m, roof top 30.5 m; Ghent's Groot Vleeshuis 13 × 72 m, eaves about 7.5 m, roof top 16 m. (measured in [Flemish height model], [OpenStreetMap])
+- **BE-2**
+  - Storey cell before: Not measured; today's Bruges rule is 3.00 m, shops 4.00 m
+  - Storey cell now: Eaves 8.0 to 9.7 m (measured): 350 cm fits above a 400 cm shop floor, or three storeys of about 325 cm; today's Bruges rule is 3.00 m, shops 4.00 m
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 171 houses round the Kraanlei in Ghent: 7.6 m (6.1 to 9.6) wide, 14.5 m deep, eaves 9.7 m (8.1 to 12.4) up, roof top 13.3 m; 140 houses round the market of Veurne: 9.2 m (7.5 to 12.6) wide, 17.4 m deep, eaves 8.4 m (6.8 to 9.6) up, roof top 11.6 m; 131 houses in Diksmuide, rebuilt after 1918: 8.2 m (6.5 to 11.6) wide, 19.4 m deep, eaves 8.0 m (4.6 to 9.6) up, roof top 12.1 m. (own count from [Flemish height model], [OpenStreetMap])
+- **BE-3**
+  - Storey cell before: Not documented; three storeys plus a mezzanine
+  - Storey cell now: Taller: walls 17 to 23.5 m high (measured), about 5 to 6.7 kit storeys, for three storeys plus a mezzanine at Le Cygne
+  - **Measured from the air.** Fronts on the square: Le Cornet about 6.7 m, La Brouette 7.4 m, La Louve 7.9 m and Le Cygne 10.4 m wide. Walls rise about 17 m (Le Roy d'Espagne) to 23.5 m (Le Cygne) before the roof, whose top stands at 22 to 28 m. (measured in [OpenStreetMap], [Flemish height model])
+- **BE-4**
+  - Storey cell before: Taller: ceilings 3.8 m and often 4–5 m; estimate a 420 cm main floor, 305–405 cm above
+  - Storey cell now: Taller: ceilings 3.8 m and often 4–5 m; estimate a 420 cm main floor, 305–405 cm above; eaves measured at 13.1 m
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 257 houses within 150 m of the Rue Faider, Ixelles: 6.5 m (6.0 to 7.4) wide, 16.6 m deep, eaves 13.1 m (9.6 to 14.9) up, roof top 18.2 m; 225 houses round the Rue du Bailli: 6.2 m (5.8 to 7.2) wide, 16.3 m deep, eaves 13.0 m (8.8 to 14.8) up, roof top 17.9 m; 216 houses round the Cogels-Osylei in Antwerp: 6.5 m (6.0 to 9.2) wide, 18.2 m deep, eaves 9.7 m (6.6 to 12.0) up, roof top 15.1 m. (own count from [Flemish height model], [OpenStreetMap])
+- **BE-5**
+  - Storey cell before: Not documented; reuse BE-4's estimated 420 cm main floor
+  - Storey cell now: About 390 cm a storey at Hôtel Tassel (eaves about 15.5 m, four storeys, measured): taller; reuse BE-4's 420 cm main floor
+  - **Measured from the air.** Hôtel Tassel is 8 × 21.5 m, eaves about 15.5 m; Saint-Cyr 4.5 × 18 m, eaves about 17.5 m; the Hankar house 7.5 × 24 m, eaves about 14.5 m; Hôtel Hannon 9.5 × 18 m, eaves about 13.5 m; the Old England store 15.5 × 31 m, eaves about 23 m. (measured in [Flemish height model], [OpenStreetMap])
+- **BE-6**
+  - Storey cell before: Not documented; two to three levels, detached, use 400 cm panels only
+  - Storey cell now: One 350 cm storey and a knee wall fit the one villa pair measured (eaves about 5 m, roof top 10 m); use 400 cm panels only
+  - **Measured from the air.** Villas Les Dauphins and Les Nymphes together are 9 × 16 m, eaves about 5 m, roof top 10 m. (measured in [Flemish height model], [OpenStreetMap])
+- **BE-7**
+  - Storey cell before: Not documented; storey counts only, keep 350 cm as an unverified estimate
+  - Storey cell now: About 340 to 360 cm at the Cambre tower (about 61 m, measured): fits 350 cm
+  - **Measured from the air.** The Cambre tower is 19.5 × 29.5 m and about 61 m high; the Palais de la Folle Chanson 19.5 × 29 m, eaves about 27 m; the Palais du Congo has its eaves at about 30 m; the Vooruit building in Ghent is 16.5 × 19 m, eaves about 15.5 m. (measured in [Flemish height model], [OpenStreetMap])
+- **BE-8**
+  - Storey cell before: Not documented; may exceed 350 cm (estimate), measure on site
+  - Storey cell now: About 440 cm at the Felixpakhuis (eaves about 22 m, five storeys, measured): taller
+  - **Measured from the air.** The Felixpakhuis is 58 × 78 m, eaves about 22 m, roof top 28 m. (measured in [Flemish height model], [OpenStreetMap])
+- **LU-1**
+  - Storey cell before: Not measured online
+  - Storey cell now: About 3.5 m over four storeys and 3.9 m over three in the Grund (eaves 13.8 and 11.7 m, measured): 350 cm fits
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 87 houses in the Grund: 8.2 m (6.0 to 12.6) wide, 14.4 m deep, eaves 10.7 m (8.3 to 12.3) up, roof top 14.3 m; 21 rue Munster is 8.5 m wide, eaves about 10.5 m. (own count from [Lidar 2024], [OpenStreetMap])
+- **LU-2**
+  - Storey cell before: Not measured online; the savings bank has two storeys on a high plinth
+  - Storey cell now: About 390 to 460 cm on the Avenue de la Liberté (eaves measured at 17.9 m): taller, add a 400 to 450 cm storey
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 170 houses within 170 m of the Avenue de la Liberté: 10.9 m (9.0 to 13.6) wide, 18.4 m deep, eaves 17.9 m (15.4 to 19.8) up, roof top 22.1 m; 276 houses round the Rue de l'Alzette in Esch: 8.3 m (6.8 to 11.2) wide, 14.0 m deep, eaves 11.9 m (9.8 to 14.8) up, roof top 16.3 m. The savings bank has its eaves at about 19 m and its roof top at 26.5 m. (own count from [Lidar 2024], [OpenStreetMap])
+- **FR-1**
+  - Storey cell before: Not documented; bay about 3.9 m (estimate)
+  - Storey cell now: 450 cm at 4 rue Murillo (eaves about 18 m, four levels, measured): taller; bay about 3.7 to 3.9 m
+  - **Measured from the air.** Middle values, with the middle half in brackets. 15 pavilions on the Place des Vosges are 14.8 m wide (13.7 to 16.4 m); 4 rue Murillo has its eaves at about 18 m and its roof top at 21.5 m; 100 rue de Lille in Tourcoing is 19 × 21.5 m with eaves at about 15.5 m; the Hôtel Scipion has its eaves at about 13 m. (own count from [BD TOPO])
+- **FR-2**
+  - Storey cell before: 3.24 m, fits 350 cm (or a 325 cm variant); bay 3.3 m
+  - Storey cell now: 3.24 m documented, 300 to 308 cm measured in Rouen: fits a 325 cm variant, or 350 cm; bay 3.3 m
+  - **Measured from the air.** Middle values, with the middle half in brackets. 103 houses round the Rue Eau-de-Robec, Rouen: 7.0 m (5.5 to 8.8) wide, 13.6 m deep, gutter 12.0 m (10.6 to 13.3) up; 63 houses round the Rue Damiette: 6.7 m (5.7 to 9.4) wide, 14.2 m deep, gutter 13.1 m (11.6 to 14.7) up. (own count from [BD TOPO])
+- **FR-3**
+  - Storey cell before: Not documented; three or four levels on one-window fronts
+  - Storey cell now: 330 cm a storey in Marseille's Panier (measured): fits 350 cm; one-window fronts about 5.5 m wide
+  - **Measured from the air.** Middle values, with the middle half in brackets. 179 houses in the Panier, Marseille: 5.5 m (4.9 to 6.9) wide, 10.8 m deep, gutter 14.7 m (12.6 to 17.0) up; 87 houses in Roussillon: 7.3 m (5.6 to 9.7) wide, 11.5 m deep; 240 houses in Cotignac: 7.0 m (5.5 to 9.0) wide, 11.4 m deep. The hill villages stand on slopes, so their heights are left out. (own count from [BD TOPO])
+- **FR-4**
+  - Storey cell before: Upper floors about 3.0–3.3 m, fit 350 cm; add a 390 cm noble storey and a 700 cm shop-and-entresol piece (estimates)
+  - Storey cell now: Upper floors about 3.0–3.3 m, fit 350 cm; measured averages 307 cm in Paris, 354 cm in Marseille, 375 cm in Lyon; add a 390 cm noble storey and a 700 cm shop-and-entresol piece (estimates)
+  - **Measured from the air.** Middle values, with the middle half in brackets. 120 houses within 250 m of the Opéra, Paris: 13.3 m (10.9 to 16.1) wide, 20.4 m deep, gutter 20.6 m (18.9 to 22.6) up; 190 houses round the Rue de la République, Lyon: 11.6 m (8.4 to 15.0) wide, 20.3 m deep, gutter 25.6 m (23.8 to 26.5) up; 49 houses on the Rue de la République, Marseille: 13.7 m (8.8 to 15.9) wide, 17.8 m deep, gutter 25.1 m (24.3 to 26.7) up. (own count from [BD TOPO])
+- **FR-5**
+  - Storey cell before: Not documented; use 350 cm plus a basement plinth; 40 cm walls match the kit
+  - Storey cell now: 330 to 333 cm a storey at Enghien and Bures (measured): fits 350 cm, plus a basement plinth; 40 cm walls match the kit
+  - **Measured from the air.** Middle values, with the middle half in brackets. 344 houses of 1890 to 1930 in the centre of Enghien-les-Bains: 8.2 m (6.7 to 10.0) wide, 11.6 m deep, gutter 9.5 m (8.0 to 10.9) up; 110 houses of 1890 to 1930 at Bures-sur-Yvette: 8.1 m (6.6 to 9.9) wide, 11.6 m deep, gutter 7.0 m (5.7 to 8.4) up. (own count from [BD TOPO])
+- **FR-6**
+  - Storey cell before: Not documented; Guimard shelter pillars 308–314 cm, just under one storey
+  - Storey cell now: 303 cm a storey on the Rue Saint-Jean, Nancy (measured): lower than 350 cm; Guimard shelter pillars 308–314 cm, just under one storey
+  - **Measured from the air.** Middle values, with the middle half in brackets. 18 buildings on the Rue Saint-Jean, Nancy: 9.4 m (6.0 to 14.8) wide, 17.1 m deep, gutter 15.3 m (13.6 to 17.4) up. Villa Majorelle has its eaves at about 11.5 m and its roof top at 15 m; the Castel Béranger in Paris its eaves at about 21.5 m. (own count from [BD TOPO])
+- **FR-7**
+  - Storey cell before: Not documented; shop plus 2–3 storeys and a roof cap
+  - Storey cell now: 328 to 358 cm a storey in Reims, Arras and Saint-Quentin (measured): fits; shop plus 2–3 storeys and a roof cap
+  - **Measured from the air.** Middle values, with the middle half in brackets. 138 houses of 1919 to 1932 round the Rue Cérès, Reims: 10.6 m (8.8 to 12.9) wide, 15.9 m deep, gutter 12.3 m (10.5 to 14.5) up; 170 houses of 1919 to 1932 in Arras: 7.4 m (5.7 to 9.6) wide, 15.6 m deep, gutter 11.8 m (9.9 to 13.2) up; 152 houses of 1919 to 1932 in Saint-Quentin: 7.8 m (6.0 to 11.0) wide, 18.5 m deep, gutter 10.9 m (9.1 to 13.2) up. (own count from [BD TOPO])
+- **FR-8**
+  - Storey cell before: About 4.2 m a level (estimate): add a 420 cm mill storey and an 800 cm hall wall
+  - Storey cell now: About 4.2 m a level (estimate; eaves measured at 24 m): add a 420 cm mill storey and an 800 to 950 cm hall wall
+  - **Measured from the air.** Motte-Bossut fits a rectangle of 24.5 × 138 m, eaves about 24 m, roof top 29.5 m; Lepoutre is 37 × 157 m, eaves about 21 m; the Condition Publique has eaves at about 9.5 m and its roof top at 14 m. (measured in [BD TOPO])
+- **NLBE-1**
+  - Storey cell before: Not measured online
+  - Storey cell now: About 320 cm (eaves measured at 9.6 m in Maastricht, three storeys assumed): 350 cm fits, slightly tall
+  - **Measured from the air.** Middle values, with the middle half in brackets. 38 houses of 1550 to 1800 within 150 m of the Boschstraat, Maastricht: 6.8 m (5.2 to 9.8) wide, 14.7 m deep, eaves 9.6 m (7.3 to 10.8) up, roof top 15.2 m. (own count from [3DBAG])
+- **NLDE-1**
+  - Storey cell before: Not measured; the 2.5 m frame bay needs its own module
+  - Storey cell now: One low storey: eaves 2.3 m in Staphorst (measured); the 2.5 m frame bay needs its own module
+  - **Measured from the air.** Middle values, with the middle half in brackets. 43 farmhouses of 1700 to 1935 in Staphorst: 12.7 m (11.4 to 14.3) wide, 24.4 m deep, eaves 2.3 m (2.0 to 2.5) up, roof top 7.7 m; 77 buildings in Satemin in the Wendland, small ones and later ones included: 8.9 m (5.9 to 11.3) wide, 16.1 m deep, eaves 4.2 m (3.5 to 4.7) up, roof top 8.6 m, roof pitch 44°. (own count from [3DBAG], [LoD2 Lower Saxony])
+- **NLDE-2**
+  - Storey cell before: One-storey front house over a cellar; barn up to 12 m high, about 3.4 storeys
+  - Storey cell now: One-storey front house over a cellar; barn eaves 2.5 m, roof top 10.5 m (measured)
+  - **Measured from the air.** Middle values, with the middle half in brackets. 9 farms of 1700 to 1935 along the Hoofdweg at Bellingwolde: 22.0 m (21.0 to 22.6) wide, 50.9 m deep, eaves 2.5 m (2.3 to 3.2) up, roof top 10.5 m. Eight single farms on both sides of the border are 21.5 to 32 m wide and 44 to 69 m long, eaves about 1.5 to 3 m, roof top 10.5 to 13 m. (own count from [3DBAG], [OpenStreetMap], [LoD2 Lower Saxony])
+- **LUDE-1**
+  - Storey cell before: Not measured; two storeys at Otzenhausen
+  - Storey cell now: About 275 to 300 cm (eaves 5.5 to 6.0 m over two storeys, measured): lower than 350 cm, add a 300 cm storey
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 136 houses in Berglicht: 8.6 m (7.0 to 10.0) wide, 11.1 m deep, eaves 6.0 m (5.2 to 6.9) up, roof top 10.1 m, roof pitch 37°. Five single houses from Septfontaines to Kleinbundenbach have eaves at about 5.5 to 6 m and roof tops at 9.5 to 11 m; the Neckelshaus is 11.5 × 13.5 m. (own count from [LoD2 Rhineland-Palatinate], [Lidar 2024], [OpenStreetMap])
+- **BEFR-1**
+  - Storey cell before: About 360 cm a level (estimate from a crowd-sourced 18 m over five levels): fits; narrow bay about 350 cm
+  - Storey cell now: About 360 cm a storey in Lille, 332 cm in Arras (measured): fits; narrow bay about 350 cm
+  - **Measured from the air.** Middle values, with the middle half in brackets. 41 houses round the Rue de la Monnaie, Lille: 6.7 m (5.4 to 8.0) wide, 14.0 m deep, gutter 12.5 m (11.0 to 13.5) up; 50 houses round the Rue de la Grande-Chaussée: 5.6 m (4.5 to 7.6) wide, 16.5 m deep, gutter 14.5 m (12.4 to 15.5) up; 70 houses round the Grand'Place of Arras: 6.4 m (5.3 to 8.9) wide, 16.8 m deep, gutter 11.9 m (9.6 to 13.2) up. One house of the Rang du Beauregard, 15 place du Théâtre, is only 4 m wide, its gutter at about 16 m. (own count from [BD TOPO])
+- **BEFR-2**
+  - Storey cell before: Not documented; Lens houses had one storey, later raised; the 45 m headframe is about 13 kit storeys (estimate)
+  - Storey cell now: 310 to 320 cm in the Lens cités rebuilt after 1918 (measured): slightly lower than 350 cm; the 45 m headframe is about 13 kit storeys (estimate)
+  - **Measured from the air.** Middle values, with the middle half in brackets. 243 houses of 1919 to 1932 in the cités of north-west Lens: 5.8 m (5.5 to 7.9) wide, 9.5 m deep, gutter 6.2 m (5.4 to 7.5) up; 320 houses of 1919 to 1932 in the cités round the Louvre-Lens: 8.4 m (7.5 to 8.6) wide, 9.3 m deep, gutter 6.4 m (5.6 to 7.1) up. A dwelling of the Cité des Électriciens at Bruay is 5 × 10 m, eaves about 5 m, roof top 7 m. (own count from [BD TOPO])
+- **LUFR-1**
+  - Storey cell before: Not documented: hall eaves and house storeys not found; use a tall industrial wall module (inference)
+  - Storey cell now: Houses: eaves 7.8 m in Dudelange (measured), two 350 cm storeys on a base; hall eaves not found, use a tall industrial wall module
+  - **Measured from the air.** Middle values of the houses standing today, later ones included, with the middle half in brackets. 102 houses in the Italian quarter of Dudelange: 8.7 m (7.0 to 10.3) wide, 11.7 m deep, eaves 7.8 m (6.0 to 9.5) up, roof top 10.4 m. (own count from [Lidar 2024], [OpenStreetMap])
+- **FRDE-1**
+  - Storey cell before: Not measured; 1807 ceilings of 6½–7 old feet point well below 350 cm: low-storey variant
+  - Storey cell now: 325 cm in Colmar, 283 cm in Strasbourg (measured): lower than 350 cm, add a 300 cm storey; 1807 village ceilings of 6½–7 old feet are lower still
+  - **Measured from the air.** Middle values, with the middle half in brackets. 98 houses round the Rue des Tanneurs, Colmar: 7.7 m (6.1 to 9.7) wide, 13.9 m deep, gutter 12.3 m (10.4 to 13.6) up; 69 houses round the Place Benjamin-Zix, Strasbourg: 8.1 m (6.2 to 11.3) wide, 18.4 m deep, gutter 12.8 m (11.7 to 14.3) up; 178 houses in Eguisheim: 7.0 m (6.0 to 8.4) wide, 10.1 m deep, gutter 7.7 m (6.5 to 8.7) up. (own count from [BD TOPO])
+- **FRDE-2**
+  - Storey cell before: Not documented; borrow FR-4's storey heights (inference)
+  - Storey cell now: 328 cm in Strasbourg, 352 cm in Metz (measured): fits 350 cm
+  - **Measured from the air.** Middle values, with the middle half in brackets. 239 houses of 1880 to 1914 round the Avenue des Vosges, Strasbourg: 14.3 m (12.2 to 16.6) wide, 20.8 m deep, gutter 18.4 m (17.6 to 19.5) up; 57 houses of 1900 to 1914 round the Avenue Foch, Metz: 14.6 m (12.5 to 17.7) wide, 20.6 m deep, gutter 18.4 m (14.5 to 21.0) up. (own count from [BD TOPO])
+- **FRCH-1**
+  - Storey cell before: Not documented; log walls of 10 × 10 to 10 × 20 cm timbers
+  - Storey cell now: Eaves at about 6 to 8 m (measured): two 350 cm storeys fit, or three of about 250 cm; log walls of 10 × 10 to 10 × 20 cm timbers
+  - **Measured from the air.** The Maison de la Place at Rossinière is 17 × 20.5 m, eaves about 7.5 m, roof top 11 m; the Tellenhaus at Ernen 15.5 × 17 m, eaves about 8 m, roof top 11 m; No. 54 of the Dorfstrasse at Saanen 15.5 m wide, eaves about 6 m, roof top 9.5 m. (measured in [swissSURFACE3D], [OpenStreetMap])
+- **FRIT-1**
+  - Storey cell before: Not documented
+  - Storey cell now: 320 cm in Nice, 365 cm in Menton (measured): fits; 274 cm in Sospel: add a 275 cm storey for hill towns
+  - **Measured from the air.** Middle values, with the middle half in brackets. 196 houses in Vieux-Nice: 8.9 m (6.6 to 12.4) wide, 14.8 m deep, gutter 19.6 m (18.3 to 21.1) up; 105 houses in the old town of Menton: 6.4 m (5.1 to 8.5) wide, 12.8 m deep, gutter 14.9 m (11.9 to 17.0) up; 100 houses in Sospel: 9.1 m (6.5 to 12.0) wide, 14.2 m deep, gutter 9.1 m (7.6 to 11.3) up. (own count from [BD TOPO])
+- **FRES-1**
+  - Storey cell before: Not documented; three floors (two kit storeys plus a large attic, estimate)
+  - Storey cell now: Gutters at 8.9 m in Ainhoa (measured): two 350 cm storeys fit, with a 190 cm attic wall
+  - **Measured from the air.** Middle values, with the middle half in brackets. 54 houses in Ainhoa: 9.6 m (7.3 to 12.9) wide, 19.7 m deep, gutter 8.9 m (7.5 to 9.5) up. (own count from [BD TOPO])
+- **FRMC-1**
+  - Storey cell before: About 400 cm a level (Negresco estimate): needs a taller storey
+  - Storey cell now: About 400 cm a level (Negresco, 32 m documented, 32.5 m measured): needs a taller storey
+  - **Measured from the air.** The Negresco has its main eaves at about 23.5 m and its roof top at 32.5 m; the former Winter Palace at Menton eaves about 28 m, roof top 36 m; roof tops elsewhere: Régina about 40 m, Carlton 34 m, Alhambra 26.5 m. (measured in [BD TOPO])
+- **DKDE-2**
+  - Storey cell before: Not documented
+  - Storey cell now: Eaves about 9 m at Wismar's Archidiakonat, gable top about 18 m at the Alter Schwede (measured); storeys not documented
+  - **Measured from the air.** Wismar's Archidiakonat is 9.5 × 14 m, eaves about 9 m, roof top 16 m; its Alter Schwede has its gable top at about 18 m; Stralsund's town hall is 31 × 78 m, eaves about 14.5 m. (measured in [LoD2 Mecklenburg-Vorpommern])
+- **FRDE-3**
+  - Storey cell before: About 250 cm (5 m for two floors at Hambach): about 1 m lower, low-storey variant
+  - Storey cell now: About 250 cm (5 m for two floors at Hambach): about 1 m lower, low-storey variant; two-storey houses in small towns have gutters at 7.5 to 7.8 m (measured)
+  - **Measured from the air.** The Maison des Arcades at Hattonchâtel is 4.5 × 8.5 m, eaves about 7.5 m, roof top 8.5 m. (measured in [BD TOPO])
+
+## Examples: sentences added
+
+- **Cromhout houses (Cromhouthuizen), Herengracht 364–370, Amsterdam** (NL-1): Measured size of No. 364: 13 × 31.5 m on plan, eaves at about 13.5 m, roof top at 21 m ([3DBAG record]).
+- **Herengracht 168, Amsterdam** (NL-1): Measured size: 11.5 × 34.5 m on plan, eaves at about 13.5 m, roof top at 20 m ([3DBAG record]).
+- **Leidsegracht 1, Amsterdam** (NL-1): Measured size: 9 × 12 m on plan, eaves at about 10 m, roof top at 15 m ([3DBAG record]).
+- **Huis aan de Drie Grachten, Oudezijds Voorburgwal 249, Amsterdam** (NL-1): Measured size: fits a rectangle of 13 × 14 m, eaves at about 8.5 m, roof top at 16 m ([3DBAG record]).
+- **Huis Bartolotti, Herengracht 170–172, Amsterdam** (NL-1): Measured heights: eaves at about 13 m, roof top at 20 m, highest point at 23 m ([3DBAG record]).
+- **De Onbeschaamde, Wijnstraat 123, Dordrecht** (NL-1): Measured heights: eaves at about 11 m, roof top at 19 m ([3DBAG record]).
+- **Stadhuis (town hall), Breestraat 92, Leiden** (NL-2): Measured heights: roof top at about 29 m, tower at 50 m ([3DBAG record]).
+- **Huis Bartolotti, Herengracht 170-172, Amsterdam** (NL-2): Measured heights: eaves at about 13 m, roof top at 20 m, highest point at 23 m ([3DBAG record]).
+- **Waag (weigh house), Alkmaar** (NL-2): Measured size: fits a rectangle of 18.5 × 32 m, eaves at about 8.5 m, roof top at 19 m, tower at 42 m ([3DBAG record]).
+- **Stadsschouwburg, Leidseplein, Amsterdam** (NL-2): Measured size: fits a rectangle of 55 × 87 m, eaves at about 26.5 m, roof top at 32.5 m ([3DBAG record]).
+- **Noorderhoofdstraat 74, Krommenie** (NL-3): Measured heights: eaves at about 4.5 m, roof top at 10 m ([3DBAG record]).
+- **Hoogstraat 12, Koog aan de Zaan** (NL-3): Measured heights: eaves at about 6 m, roof top at 10.5 m ([3DBAG record]).
+- **Lagedijk 94, Zaandijk** (NL-3): Measured heights: eaves at about 4 m, roof top at 9.5 m ([3DBAG record]).
+- **Czaar Peterhuisje, Krimp, Zaandam** (NL-3): Measured size of the outer brick house: 10 × 15.5 m on plan, eaves at about 5 m, roof top at 8.5 m ([3DBAG record]).
+- **Weefhuis (weaving house), Lagedijk 39, Zaandijk** (NL-3): Measured size: 6.5 × 13 m on plan, eaves at about 4.5 m, roof top at 8.5 m ([3DBAG record]).
+- **Doopsgezinde Vermaning (Mennonite church), Westzijde 80, Zaandam** (NL-3): Measured heights: eaves at about 8.5 m, roof top at 17 m ([3DBAG record]).
+- **Former Reformed orphanage, Westzijde 204–210, Zaandam** (NL-3): Measured size of No. 208: 7 × 10.5 m on plan, eaves at about 5 m, roof top at 9 m ([3DBAG record]).
+- **Eerste Jacob van Campenstraat 36–38 and Frans Halsstraat 25–27, Amsterdam** (NL-4): Measured size of Eerste Jacob van Campenstraat 36: 7 × 13 m on plan, eaves at about 14.5 m, roof top at 17 m ([3DBAG record]).
+- **Tweede Jan van der Heijdenstraat 42–56a, Amsterdam** (NL-4): Measured size of No. 44: 9.5 × 14.5 m on plan, eaves at about 16 m, roof top at 17 m ([3DBAG record]).
+- **Sarphatipark 1–97, Amsterdam** (NL-4): Measured size of No. 1: 6 × 10.5 m on plan, eaves at about 13 m, roof top at 16 m ([3DBAG record]).
+- **Former Heineken brewery, Stadhouderskade 78, Amsterdam** (NL-4): Measured heights: eaves at about 24.5 m, roof top at 29 m ([3DBAG record]).
+- **Beurs van Berlage, Damrak 277, Amsterdam** (NL-5): Measured size: 54 × 143 m on plan, eaves at about 18.5 m, roof top at 29 m, tower at 40 m ([3DBAG record]).
+- **Van Eeghenstraat 68, Amsterdam** (NL-5): Measured size: 8 × 20 m on plan, eaves at about 17 m, roof top at 18 m ([3DBAG record]).
+- **Onnastraat 14, Steenwijk** (NL-5): Measured size: fits a rectangle of 5.5 × 17 m, eaves at about 7 m, roof top at 9.5 m ([3DBAG record]).
+- **Hembrugstraat 342–346, Amsterdam** (NL-5): Measured heights of No. 342: eaves at about 8.5 m, roof top at 12.5 m ([3DBAG record]).
+- **Burcht van Berlage, Henri Polaklaan 9, Amsterdam** (NL-5): Measured size: 23 × 24.5 m on plan, eaves at about 17 m, roof top at 27 m ([3DBAG record]).
+- **American Hotel, Leidseplein 28, Amsterdam** (NL-5): Measured size: 44 × 47 m on plan, eaves at about 19.5 m, roof top at 29 m, tower at 39.5 m ([3DBAG record]).
+- **Astoria, Keizersgracht 174–176, Amsterdam** (NL-5): Measured size: 25 × 26 m on plan ([3DBAG record]).
+- **Villa Heymans, Ubbo Emmiussingel, Groningen** (NL-5): Measured size: 14.5 × 16.5 m on plan, eaves at about 7.5 m, roof top at 14.5 m ([3DBAG record]).
+- **Scheepvaarthuis, Prins Hendrikkade, Amsterdam** (NL-6): Measured heights: eaves at about 20 m, roof top at 30 m ([3DBAG record]).
+- **De Bijenkorf, Grote Marktstraat 55, The Hague** (NL-6): Measured heights: roof top at about 26.5 m, highest point at 34.5 m ([3DBAG record]).
+- **Main post office, Neude, Utrecht** (NL-6): Measured size: 34.5 × 62 m on plan, eaves at about 22 m, roof top at 33.5 m ([3DBAG record]).
+- **De Boogerd, 's Gravenweg 69, Rotterdam** (NL-7): Measured size: 11 × 20.5 m on plan, eaves at about 7.5 m, roof top at 14.5 m ([3DBAG record]).
+- **Van Lawick van Pabststraat 33, Arnhem** (NL-7): Measured heights: eaves at about 7.5 m, roof top at 11.5 m ([3DBAG record]).
+- **Monnikendammerplantsoen 29–36, Amsterdam** (NL-7): Measured size of No. 29: 4.5 × 9 m on plan, eaves at about 3 m, roof top at 7.5 m ([3DBAG record]).
+- **Town hall, Langestraat, Enschede** (NL-7): Measured heights: eaves at about 12 m, roof top at 20.5 m ([3DBAG record]).
+- **Ir. D.F. Woudagemaal, Gemaalweg 1, Lemmer** (NL-8): Measured heights: eaves at about 10.5 m, roof top at 15 m ([3DBAG record]).
+- **Nijkerkergemaal, Zeedijk 6, Nijkerk** (NL-8): Measured size: 10.5 × 17 m on plan, eaves at about 3.5 m, roof top at 7.5 m ([3DBAG record]).
+- **Gemaal De Cruquius, Cruquius** (NL-8): Measured heights: roof top at about 11 m, highest point at 25.5 m ([3DBAG record]).
+- **Stoomgemaal Halfweg (steam pumping station), Haarlemmermeerstraat 4 (near Zwanenburg)** (NL-8): Measured heights: eaves at about 5.5 m, roof top at 10 m ([3DBAG record]).
+- **Stoomgemaal Winschoten, Winschoten** (NL-8): Measured heights: eaves at about 6.5 m, roof top at 8.5 m ([3DBAG record]).
+- **Stoomgemaal Mastenbroek, Kamperzeedijk 7, Genemuiden** (NL-8): Measured size: 17 × 18 m on plan, eaves at about 6.5 m, roof top at 9 m ([3DBAG record]).
+- **Stoomgemaal Vier Noorder Koggen, Oosterdijk 4, Medemblik** (NL-8): Measured heights: eaves at about 8 m, roof top at 12.5 m ([3DBAG record]).
+- **Belfort and Lakenhalle, Ghent** (BE-1): Measured size: 12 × 15.5 m on plan ([OpenStreetMap]).
+- **Town hall, Markt, Oudenaarde** (BE-1): Measured size: 15 × 24 m on plan, eaves at about 21.5 m, roof top at 37 m ([OpenStreetMap], [Flemish height model]).
+- **Groot Vleeshuis, Groentenmarkt, Ghent** (BE-1): Measured size: 13 × 72 m on plan, eaves at about 7.5 m, roof top at 16 m ([OpenStreetMap], [Flemish height model]).
+- **Vleeshuis (Butchers' Hall), Antwerp** (BE-1): Measured size: 21 × 47 m on plan, eaves at about 19 m, roof top at 30.5 m ([OpenStreetMap], [Flemish height model]).
+- **Drakenhoflaan 80, Deurne, Antwerp** (BE-2): Measured size: 6 × 16 m on plan, eaves at about 10 m, roof top at 11.5 m ([OpenStreetMap], [Flemish height model]).
+- **Kraanlei 79–81, Ghent** (BE-2): Measured size of No. 79: 9 × 11.5 m on plan, eaves at about 9.5 m, roof top at 13 m ([OpenStreetMap], [Flemish height model]).
+- **Le Cornet, Grand-Place 6, Brussels** (BE-3): Measured size: 7 × 26.5 m on plan, eaves at about 22 m, roof top at 25.5 m ([OpenStreetMap], [Flemish height model]).
+- **Le Cygne, Grand-Place 9, Brussels** (BE-3): Measured size: 14 × 16.5 m on plan, eaves at about 23.5 m, roof top at 28 m ([OpenStreetMap], [Flemish height model]).
+- **House of the Dukes of Brabant, Grand-Place 13–19, Brussels** (BE-3): Measured heights: eaves at about 21.5 m, roof top at 25 m ([Flemish height model]).
+- **Le Roy d'Espagne (bakers' guildhouse), Grand-Place 1, Brussels** (BE-3): Measured size: fits a rectangle of 13 × 15 m, eaves at about 17 m, roof top at 25 m ([OpenStreetMap], [Flemish height model]).
+- **L'Arbre d'Or (Brewers' House), Grand-Place 10, Brussels** (BE-3): Measured size: 11 × 14.5 m on plan, eaves at about 21 m, roof top at 23.5 m ([OpenStreetMap], [Flemish height model]).
+- **La Brouette (grease-sellers' guildhouse), Grand-Place 2-3, Brussels** (BE-3): Measured size: fits a rectangle of 7.5 × 20 m, eaves at about 19 m, roof top at 22 m ([OpenStreetMap], [Flemish height model]).
+- **Maison de la Louve (archers' guildhouse), Grand-Place 5, Brussels** (BE-3): Measured size: 8 × 26.5 m on plan, eaves at about 21 m, roof top at 25 m ([OpenStreetMap], [Flemish height model]).
+- **La Chaloupe d'Or (tailors' guildhouse), Grand-Place 24-25, Brussels** (BE-3): Measured size: 9 × 15.5 m on plan, eaves at about 20 m, roof top at 24 m ([OpenStreetMap], [Flemish height model]).
+- **La Bellone, Rue de Flandre 46, Brussels** (BE-3): Measured heights: eaves at about 12 m, roof top at 14.5 m ([Flemish height model]).
+- **Maison Autrique, Chaussée de Haecht 266, Schaerbeek** (BE-4): Measured size: 7 × 18 m on plan, eaves at about 11 m, roof top at 18.5 m ([OpenStreetMap], [Flemish height model]).
+- **Hôtel Tassel, Rue Paul-Émile Janson 6, Brussels** (BE-5): Measured size: 8 × 21.5 m on plan, eaves at about 15.5 m, roof top at 17 m ([OpenStreetMap], [Flemish height model]).
+- **Saint-Cyr House, Square Ambiorix 11, Brussels** (BE-5): Measured size: 4.5 × 18 m on plan, eaves at about 17.5 m, roof top at 18.5 m ([OpenStreetMap], [Flemish height model]).
+- **Hankar House, Rue Defacqz 71, Saint-Gilles** (BE-5): Measured size: 7.5 × 24 m on plan, eaves at about 14.5 m, roof top at 18.5 m ([OpenStreetMap], [Flemish height model]).
+- **Cauchie House, Rue des Francs 5, Etterbeek** (BE-5): Measured size: 6 × 28 m on plan, roof top at about 15 m ([OpenStreetMap], [Flemish height model]).
+- **Old England store, Rue Montagne de la Cour 2, Brussels** (BE-5): Measured size: 15.5 × 31 m on plan, eaves at about 23 m, roof top at 31 m ([OpenStreetMap], [Flemish height model]).
+- **Hôtel Hannon, Avenue de la Jonction 1, Saint-Gilles** (BE-5): Measured size: 9.5 × 18 m on plan, eaves at about 13.5 m, roof top at 15.5 m ([OpenStreetMap], [Flemish height model]).
+- **De Vijf Werelddelen, Schildersstraat, Antwerp** (BE-5): Measured size: 7 × 22.5 m on plan, roof top at about 18.5 m ([OpenStreetMap], [Flemish height model]).
+- **Villas Les Dauphins and Les Nymphes, Poolspad, Knokke-Heist** (BE-6): Measured size: 9 × 16 m on plan, eaves at about 5 m, roof top at 10 m ([OpenStreetMap], [Flemish height model]).
+- **Résidence de la Cambre, Boulevard Général Jacques 20, Ixelles** (BE-7): Measured size: 19.5 × 29.5 m on plan, roof top at about 61 m ([OpenStreetMap], [Flemish height model]).
+- **Palais de la Folle Chanson, Rond-point de l'Étoile, Ixelles** (BE-7): Measured size: 19.5 × 29 m on plan, eaves at about 27 m, roof top at 33 m ([OpenStreetMap], [Flemish height model]).
+- **Palais du Congo, Avenue du Congo 2–4, Ixelles** (BE-7): Measured heights: eaves at about 30 m, roof top at 34 m ([Flemish height model]).
+- **Vooruit apartment building, corner of Antwerpsesteenweg and Land van Waaslaan, Ghent** (BE-7): Measured size: 16.5 × 19 m on plan, eaves at about 15.5 m, roof top at 17.5 m ([OpenStreetMap], [Flemish height model]).
+- **Hotel Le Plaza, Boulevard Adolphe Max 118–126, Brussels** (BE-7): Measured heights: eaves at about 24.5 m, roof top at 38.5 m ([Flemish height model]).
+- **Felixpakhuis (Stapelhuis Sint-Felix), Godefriduskaai 30, Antwerp** (BE-8): Measured size: 58 × 78 m on plan, eaves at about 22 m, roof top at 28 m ([OpenStreetMap], [Flemish height model]).
+- **21 rue Munster, Grund, Luxembourg City** (LU-1): Measured size: fits a rectangle of 8.5 × 17 m, eaves at about 10.5 m, roof top at 12 m ([OpenStreetMap], [Lidar 2024]).
+- **Grand Ducal Palace, Luxembourg City** (LU-1): Measured heights: eaves at about 18 m, roof top at 26.5 m ([Lidar 2024]).
+- **Porte d'Eich and the Béinchen wall, Pfaffenthal, Luxembourg City** (LU-1): Measured size: 11.5 × 11.5 m on plan, eaves at about 17 m, roof top at 24.5 m ([OpenStreetMap], [Lidar 2024]).
+- **Dënzelt, Place du Marché, Echternach** (LU-1): Measured size: fits a rectangle of 13 × 17 m, eaves at about 14 m, roof top at 19 m ([OpenStreetMap], [Lidar 2024]).
+- **Spuerkeess building, Place de Metz, Luxembourg City** (LU-2): Measured heights: eaves at about 19 m, roof top at 26.5 m ([Lidar 2024]).
+- **Cercle Municipal (Cercle Cité), Place d'Armes, Luxembourg City** (LU-2): Measured size: 35.5 × 46 m on plan, eaves at about 22 m, roof top at 31 m ([OpenStreetMap], [Lidar 2024]).
+- **Villa Pauly, 57 Boulevard de la Pétrusse, Luxembourg City** (LU-2): Measured size: fits a rectangle of 22.5 × 23 m, eaves at about 18.5 m, roof top at 24.5 m ([OpenStreetMap], [Lidar 2024]).
+- **4–6 rue Murillo, Paris** (FR-1): Measured size of No. 4: fits a rectangle of 17 × 25.5 m, eaves at about 18 m, roof top at 21.5 m ([BD TOPO], [LiDAR HD]).
+- **Maison des associations, 100 rue de Lille, Tourcoing** (FR-1): Measured size: 19 × 21.5 m on plan, eaves at about 15.5 m, roof top at 18 m ([BD TOPO], [LiDAR HD]).
+- **Hôtel Scipion, 13 Rue Scipion, Paris** (FR-1): Measured heights: eaves at about 13 m, roof top at 18 m ([BD TOPO], [LiDAR HD]).
+- **Château de Beaumesnil, Mesnil-en-Ouche, near Bernay** (FR-1): Measured size: 14 × 56 m on plan, roof top at about 29.5 m ([BD TOPO], [LiDAR HD]).
+- **Maison des Quatre Fils Aymon, 185 rue Eau-de-Robec, Rouen** (FR-2): Measured size: 15 × 16.5 m on plan, eaves at about 13.5 m, roof top at 17.5 m ([BD TOPO], [LiDAR HD]).
+- **Manoir Desmares, 5 and 7 rue Aristide-Briand, Lisieux** (FR-2): Measured size of No. 7: 6.5 × 9.5 m on plan, eaves at about 6.5 m, roof top at 9 m ([BD TOPO], [LiDAR HD]).
+- **Maison des Quatrans, 25 Rue de Geôle, Caen** (FR-2): Measured size: fits a rectangle of 14.5 × 17 m, eaves at about 13 m, roof top at 17.5 m ([BD TOPO], [LiDAR HD]).
+- **Église Sainte-Catherine and its belfry, Honfleur** (FR-2): Measured size: 23.5 × 48 m on plan, roof top at about 15 m ([BD TOPO], [LiDAR HD]).
+- **Halles, Place de la République, Dives-sur-Mer** (FR-2): Measured size: 13 × 50 m on plan, roof top at about 11 m ([BD TOPO], [LiDAR HD]).
+- **Porte Soubeyran, Manosque** (FR-3): Measured size: 6 × 7.5 m on plan, roof top at about 23.5 m ([BD TOPO], [LiDAR HD]).
+- **Immeuble Félix Potin, 140bis rue de Rennes, Paris** (FR-4): Measured size: 24 × 55 m on plan, roof top at about 30 m ([BD TOPO], [LiDAR HD]).
+- **Hôtel Lutetia, 45 boulevard Raspail, Paris** (FR-4): Measured height: roof top at about 37 m ([BD TOPO], [LiDAR HD]).
+- **Hôtel Jassedé, 41 Rue Chardon-Lagache, Paris** (FR-5): Measured size: fits a rectangle of 9 × 13 m, roof top at about 12 m ([BD TOPO], [LiDAR HD]).
+- **Castel d'Orgeval, 2 Avenue de la Mare-Tambour, Villemoisson-sur-Orge** (FR-5): Measured size: 11 × 17.5 m on plan, roof top at about 18 m ([BD TOPO], [LiDAR HD]).
+- **Le Chalet Blanc, 2 Rue du Lycée, Sceaux** (FR-5): Measured size: fits a rectangle of 12.5 × 17 m, roof top at about 11.5 m ([BD TOPO], [LiDAR HD]).
+- **Église Saint-Louis, Rue Fays, Vincennes** (FR-5): Measured size: fits a rectangle of 28 × 43 m, roof top at about 27 m ([BD TOPO], [LiDAR HD]).
+- **Castel Val, 4 Rue des Meulières, Auvers-sur-Oise** (FR-5): Measured size: fits a rectangle of 13.5 × 15 m, eaves at about 6.5 m, roof top at 10.5 m ([BD TOPO], [LiDAR HD]).
+- **Villa Majorelle, 1 rue Louis-Majorelle, Nancy** (FR-6): Measured heights: eaves at about 11.5 m, roof top at 15 m ([BD TOPO], [LiDAR HD]).
+- **Maison Huot, 92 quai Claude-le-Lorrain, Nancy** (FR-6): Measured size: 8 × 16.5 m on plan, roof top at about 13.5 m ([BD TOPO], [LiDAR HD]).
+- **Graineterie Génin-Louis, 52 rue Saint-Jean, Nancy** (FR-6): Measured size: 5.5 × 14 m on plan, eaves at about 16.5 m, roof top at 18.5 m ([BD TOPO], [LiDAR HD]).
+- **Banque Renauld, 58 rue Saint-Jean and 9 rue Chanzy, Nancy** (FR-6): Measured size: fits a rectangle of 27 × 34.5 m, roof top at about 26 m ([BD TOPO], [LiDAR HD]).
+- **Chambre de commerce, 40 rue Henri-Poincaré, Nancy** (FR-6): Measured heights: eaves at about 13.5 m, roof top at 23 m ([BD TOPO], [LiDAR HD]).
+- **Castel Béranger, 14 rue Jean-de-La-Fontaine, Paris** (FR-6): Measured size: fits a rectangle of 26 × 34 m, eaves at about 21.5 m, roof top at 27 m ([BD TOPO], [LiDAR HD]).
+- **Synagogue, 10 rue Pavée, Paris** (FR-6): Measured heights: eaves at about 16.5 m, roof top at 20 m ([BD TOPO], [LiDAR HD]).
+- **Ancien magasin "A la Maison Bleue", 22–28 place du Théâtre, Arras** (FR-7): Measured size of No. 22: fits a rectangle of 12.5 × 24 m, eaves at about 13.5 m, roof top at 15.5 m ([BD TOPO], [LiDAR HD]).
+- **Carnegie Library, Place Carnegie, Reims** (FR-7): Measured size: fits a rectangle of 39 × 42 m, eaves at about 11.5 m, roof top at 15 m ([BD TOPO], [LiDAR HD]).
+- **Halles du Boulingrin, Rue de Mars, Reims** (FR-7): Measured size: 49 × 112 m on plan, eaves at about 7.5 m, roof top at 20 m ([BD TOPO], [LiDAR HD]).
+- **Former Nouvelles Galeries, Rue de la Sellerie, Saint-Quentin** (FR-7): Measured heights: eaves at about 17 m, roof top at 25 m ([BD TOPO], [LiDAR HD]).
+- **Railway station, Saint-Quentin** (FR-7): Measured size: 18 × 132 m on plan, eaves at about 11.5 m, roof top at 13.5 m ([BD TOPO], [LiDAR HD]).
+- **Town hall, Grand'Place, Béthune** (FR-7): Measured size: 15 × 34 m on plan, eaves at about 19.5 m, roof top at 34.5 m ([BD TOPO], [LiDAR HD]).
+- **Grands Bureaux of the Lens mining company, Rue Jean Souvraz, Lens** (FR-7): Measured height: roof top at about 25.5 m ([BD TOPO], [LiDAR HD]).
+- **Ancienne filature Motte-Bossut, 78 boulevard du Général-Leclerc, Roubaix** (FR-8): Measured size: fits a rectangle of 24.5 × 138 m, eaves at about 24 m, roof top at 29.5 m ([BD TOPO], [LiDAR HD]).
+- **Ancien tissage Louis Lepoutre, 156 chaussée Pierre-Curie, Tourcoing** (FR-8): Measured size: 37 × 157 m on plan, eaves at about 21 m, roof top at 24.5 m ([BD TOPO], [LiDAR HD]).
+- **Condition publique, Place Faidherbe, Roubaix** (FR-8): Measured size: fits a rectangle of 94 × 119 m, eaves at about 9.5 m, roof top at 14 m ([BD TOPO], [LiDAR HD]).
+- **Refugie van Hocht, Boschstraat 69–71, Maastricht** (NLBE-1): Measured heights: eaves at about 16.5 m, roof top at 21 m ([3DBAG record]).
+- **Hôtel de ville, Visé** (NLBE-1): Measured size: 14.5 × 21 m on plan, eaves at about 13 m, roof top at 26.5 m ([OpenStreetMap], [Flemish height model]).
+- **Het Sweert, Grote Markt 3, centre of Hasselt (near Kuringen)** (NLBE-1): Measured size: 12 × 12.5 m on plan, eaves at about 13 m, roof top at 17 m ([OpenStreetMap], [Flemish height model]).
+- **Stadhuis, Markt, Venlo** (NLBE-1): Measured size: 20 × 24.5 m on plan, eaves at about 14.5 m, roof top at 21 m, tower at 32 m ([3DBAG record]).
+- **Nijenhuizerlaan 3, Diepenheim** (NLDE-1): Measured size: 10 × 14.5 m on plan, eaves at about 2 m, roof top at 7.5 m ([3DBAG record]).
+- **Butenwall 11, Vreden** (NLDE-1): Measured size: 11 × 14.5 m on plan, eaves at about 2 m, roof top at 9 m ([LoD2 North Rhine-Westphalia]).
+- **Gemeenteweg 67, Staphorst** (NLDE-1): Measured size: 13.5 × 34.5 m on plan, eaves at about 2.5 m, roof top at 8 m ([3DBAG record]).
+- **Wehlburg, open-air museum, Cloppenburg** (NLDE-1): Measured size: 14.5 × 36.5 m on plan, eaves at about 4 m, roof top at 13.5 m ([LoD2 Lower Saxony]).
+- **Old toll house, Dorpsstraat 10, Orvelte (near Westerbork)** (NLDE-1): Measured size: 9 × 15.5 m on plan, eaves at about 1.5 m, roof top at 6 m ([3DBAG record]).
+- **Pfarrwitwenhaus (pastor's widow's house), Groß Zicker, Rügen (near Ostseebad Göhren)** (NLDE-1): Measured size: 11.5 × 16 m on plan, eaves at about 2.5 m, roof top at 9 m ([LoD2 Mecklenburg-Vorpommern]).
+- **Beneden Westerdiep 89, Veendam** (NLDE-2): Measured size: 21.5 × 44 m on plan, eaves at about 3 m, roof top at 11 m ([3DBAG record]).
+- **Hoofdweg 66, Bellingwolde** (NLDE-2): Measured size: 23 × 61 m on plan, eaves at about 2 m, roof top at 11 m ([3DBAG record]).
+- **Hoofdweg 119, Bellingwolde** (NLDE-2): Measured size: 22.5 × 52 m on plan, eaves at about 2 m, roof top at 10.5 m ([3DBAG record]).
+- **Boerderij Hermans Dijkstra, Reinste Abdenaweg 1, Midwolda** (NLDE-2): Measured size: 24 × 65 m on plan, eaves at about 2.5 m, roof top at 11.5 m ([3DBAG record]).
+- **Hereweg 216, Meeden** (NLDE-2): Measured size: 24 × 69 m on plan, eaves at about 2 m, roof top at 13 m ([3DBAG record]).
+- **Uiterburen 45, Zuidbroek** (NLDE-2): Measured size: fits a rectangle of 32 × 53 m, eaves at about 2 m, roof top at 11 m ([3DBAG record]).
+- **Gulfhof, Steinhausstraße 72, Bunderhee (near Weener)** (NLDE-2): Measured size: 23.5 × 61 m on plan, eaves at about 3 m, roof top at 11 m ([OpenStreetMap], [LoD2 Lower Saxony]).
+- **Polder farm, Bunderneuland 5, Bunderneuland (near Weener)** (NLDE-2): Measured size: 22.5 × 55 m on plan, eaves at about 1.5 m, roof top at 10.5 m ([OpenStreetMap], [LoD2 Lower Saxony]).
+- **Jannink mill, Haaksbergerstraat 149, Enschede** (NLDE-3): Measured size: fits a rectangle of 75 × 86 m, eaves at about 19 m, roof top at 30 m ([3DBAG record]).
+- **Laurenz weaving mill offices (Beltman-Bau), Laurenzstraße 55, Ochtrup** (NLDE-3): Measured size: 15 × 72 m on plan, eaves at about 18.5 m, roof top at 21.5 m ([LoD2 North Rhine-Westphalia]).
+- **Povelturm, Nordhorn** (NLDE-3): Measured size: 8.5 × 8.5 m on plan, roof top at about 27 m ([LoD2 Lower Saxony]).
+- **Neckelshaus, 16 Kierchewee, Septfontaines** (LUDE-1): Measured size: 11.5 × 13.5 m on plan, eaves at about 6 m, roof top at 9.5 m ([OpenStreetMap], [Lidar 2024]).
+- **Haus Gorges, Hauptstraße 9, Berglicht** (LUDE-1): Measured size: 11.5 × 21.5 m on plan, eaves at about 5.5 m, roof top at 11 m ([OpenStreetMap], [LoD2 Rhineland-Palatinate]).
+- **Baueremusée (farm museum), Krautemer Strooss 38, Peppange (near Bettembourg)** (LUDE-1): Measured size: 16 × 46 m on plan, eaves at about 5.5 m, roof top at 10 m ([OpenStreetMap], [Lidar 2024]).
+- **Hauptstraße 77, Greimerath (near Zerf)** (LUDE-1): Measured size: 10.5 × 12.5 m on plan, eaves at about 5.5 m, roof top at 10 m ([OpenStreetMap], [LoD2 Rhineland-Palatinate]).
+- **Friedhofstraße 1, Kleinbundenbach (near Zweibrücken)** (LUDE-1): Measured heights: eaves at about 5.5 m, roof top at 11 m ([LoD2 Rhineland-Palatinate]).
+- **Rang du Beauregard, 13, 13bis and 15–35 place du Théâtre, Lille** (BEFR-1): Measured size of No. 15: 4 × 9.5 m on plan, eaves at about 16 m, roof top at 20 m ([BD TOPO], [LiDAR HD]).
+- **Vieille Bourse, Grand'Place, Lille** (BEFR-1): Measured height: roof top at about 18 m ([BD TOPO], [LiDAR HD]).
+- **Maison de Gilles de la Boë, Place Louise-de-Bettignies, Lille** (BEFR-1): Measured size: 9 × 10.5 m on plan, eaves at about 9.5 m, roof top at 12 m ([BD TOPO], [LiDAR HD]).
+- **Cité des Électriciens, Bruay-la-Buissière** (BEFR-2): Measured size of one dwelling: 5 × 10 m on plan, eaves at about 5 m, roof top at 7 m ([BD TOPO], [LiDAR HD]).
+- **Salle des fêtes d'Arenberg, Wallers** (BEFR-2): Measured size: fits a rectangle of 26.5 × 46 m, roof top at about 14 m ([BD TOPO], [LiDAR HD]).
+- **Maison Pfister, 11 rue des Marchands, Colmar** (FRDE-1): Measured size: 9.5 × 14 m on plan, eaves at about 13.5 m, roof top at 18.5 m ([BD TOPO], [LiDAR HD]).
+- **Maison Kammerzell, 16 place de la Cathédrale, Strasbourg** (FRDE-1): Measured size: 9.5 × 12 m on plan, eaves at about 18 m, roof top at 21.5 m ([BD TOPO], [LiDAR HD]).
+- **Oberdorfstraße 16–22 and Engelgasse, Gengenbach** (FRDE-1): Measured size of No. 16: 7 × 13 m on plan, eaves at about 5 m, roof top at 10 m ([LoD2 Baden-Württemberg]).
+- **Maison Katz, Grand'Rue 80, Saverne** (FRDE-1): Measured size: 11 × 22.5 m on plan, roof top at about 13.5 m ([BD TOPO], [LiDAR HD]).
+- **40 Rue du Bain-aux-Plantes, Strasbourg** (FRDE-1): Measured size: 9 × 23 m on plan, eaves at about 11 m, roof top at 15.5 m ([BD TOPO], [LiDAR HD]).
+- **Villas at 14–24 avenue Foch, Metz** (FRDE-2): Measured size of No. 24: fits a rectangle of 16 × 22.5 m, eaves at about 13 m, roof top at 16 m ([BD TOPO], [LiDAR HD]).
+- **10–12 avenue Foch, Metz** (FRDE-2): Measured size of No. 10: 19.5 × 27.5 m on plan, roof top at about 26 m ([BD TOPO], [LiDAR HD]).
+- **26 allée de la Robertsau, Strasbourg** (FRDE-2): Measured size: fits a rectangle of 18.5 × 29.5 m, eaves at about 20.5 m, roof top at 25.5 m ([BD TOPO], [LiDAR HD]).
+- **Palais du Rhin, place de la République, Strasbourg** (FRDE-2): Measured size: fits a rectangle of 51 × 74 m, eaves at about 18 m, roof top at 33 m ([BD TOPO], [LiDAR HD]).
+- **Station water tower, Metz** (FRDE-2): Measured size: 15 m across, roof top at about 33.5 m ([BD TOPO], [LiDAR HD]).
+- **Maison des Arcades, Place du Grand-Puits, Hattonchâtel (near Vigneulles-lès-Hattonchâtel)** (FRDE-3): Measured size: fits a rectangle of 4.5 × 8.5 m, eaves at about 7.5 m, roof top at 8.5 m ([BD TOPO], [LiDAR HD]).
+- **Porte de Sierck, Rodemack (near Cattenom)** (FRDE-3): Measured size: 6.5 × 7 m on plan, eaves at about 9 m, roof top at 13 m ([BD TOPO], [LiDAR HD]).
+- **Grand Chalet, Rossinière** (FRCH-1): Measured size: 19 × 26.5 m on plan, roof top at about 19 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Maison de la Place, Rossinière** (FRCH-1): Measured size: 17 × 20.5 m on plan, eaves at about 7.5 m, roof top at 11 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Dorfstrasse, Saanen** (FRCH-1): Measured size of No. 54: fits a rectangle of 15.5 × 27 m, eaves at about 6 m, roof top at 9.5 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Tellenhaus, Hengert 1, Ernen (near Fiesch)** (FRCH-1): Measured size: 15.5 × 17 m on plan, eaves at about 8 m, roof top at 11 m ([OpenStreetMap], [swissSURFACE3D]).
+- **Villa Arnaga, route de Bayonne, Cambo-les-Bains** (FRES-1): Measured size: fits a rectangle of 26.5 × 36.5 m, roof top at about 17 m ([BD TOPO], [LiDAR HD]).
+- **Hôtel Negresco, 37 promenade des Anglais, Nice** (FRMC-1): Measured size: 69 × 82 m on plan, eaves at about 23.5 m, roof top at 32.5 m ([BD TOPO], [LiDAR HD]).
+- **Former Winter Palace, 20B avenue Riviera, Menton** (FRMC-1): Measured size: fits a rectangle of 29 × 90 m, eaves at about 28 m, roof top at 36 m ([BD TOPO], [LiDAR HD]).
+- **Palais Régina, Boulevard de Cimiez, Nice** (FRMC-1): Measured height: roof top at about 40 m ([BD TOPO], [LiDAR HD]).
+- **Hôtel Carlton, 58 La Croisette, Cannes** (FRMC-1): Measured height: roof top at about 34 m ([BD TOPO], [LiDAR HD]).
+- **Gare du Sud, Avenue Malausséna, Nice** (FRMC-1): Measured size: 19 × 43 m on plan, eaves at about 12 m, roof top at 21.5 m ([BD TOPO], [LiDAR HD]).
+- **Hôtel Alhambra, 46-48 Boulevard de Cimiez, Nice** (FRMC-1): Measured height: roof top at about 26.5 m ([BD TOPO], [LiDAR HD]).
+- **Town hall, Alter Markt, Stralsund** (DKDE-2): Measured size: 31 × 78 m on plan, eaves at about 14.5 m, roof top at 21.5 m ([LoD2 Mecklenburg-Vorpommern]).
+- **Alter Schwede, Am Markt, Wismar** (DKDE-2): Measured height: roof top at about 18 m ([LoD2 Mecklenburg-Vorpommern]).
+- **Archidiakonat, St.-Marien-Kirchhof 3, Wismar** (DKDE-2): Measured size: 9.5 × 14 m on plan, eaves at about 9 m, roof top at 16 m ([LoD2 Mecklenburg-Vorpommern]).
+- **Hôtel de ville, Villeurbanne** (SP-3): Measured size: 23.5 × 85 m on plan, roof top at about 25 m ([BD TOPO], [LiDAR HD]).
