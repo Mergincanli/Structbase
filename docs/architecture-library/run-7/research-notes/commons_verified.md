@@ -717,3 +717,4 @@ Titles returned by a search of Commons on 22 December 2026.
 - https://commons.wikimedia.org/wiki/File:Metro_MSK_Line4_Arbatskaya_Pavilion.jpg
 - https://commons.wikimedia.org/wiki/File:Ni%C5%A1_University_Building,_Ni%C5%A1,_Serbia.jpg
 - https://commons.wikimedia.org/wiki/File:PiyalaChurch_008_6335.jpg
+- https://kiev-foto.info/en/monuments/plaques/3422-memorial-plaque-to-pavlo-alyoshin (outside Commons, read to identify the First House of the Soviet Doctor)

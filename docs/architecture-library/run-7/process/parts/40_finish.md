@@ -1,6 +1,6 @@
 ## Finish: from styles to kits
 
-This chapter turns Run 7's 41 entries into a build plan: which styles stand together in real towns and which pairings look wrong, two sample towns (Musti's target scene and a Soviet industrial town of about 1939), the ten styles to build first, and for each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
+This chapter turns Run 7's 41 entries into a build plan: which styles stand together in real towns and which pairings look wrong, two sample towns (the target scene and a Soviet industrial town of about 1939), the ten styles to build first, and for each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
 
 ### 1. Styles that combine in one believable town
 

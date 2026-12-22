@@ -108,7 +108,7 @@ Ukraine has seven styles of its own. Two are city houses: the tall brick income 
   - Maps: {{MAPS: Didrikhsona Street 4, Odesa, Ukraine}}
   - Commons: [Commons: Architecture Academy in Odesa, main building](https://commons.wikimedia.org/wiki/Category:Architecture_Academy_in_Odesa,_main_building) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism Didrikhsona Street 4 Odesa}}
-- **First House of the Soviet Doctor, corner of Striletska and Velyka Zhytomyrska Streets, Kyiv (Ukraine)**. The four-storey town version, 1928–30: light plaster against dark red brick, bay windows, loggias and a roof terrace with seats ([Streamline or Constructivism: Kyiv in the late 1920s](https://cyberleninka.ru/article/n/streamline-or-constructivism-architecture-of-kyiv-in-the-late1920-s)).
+- **First House of the Soviet Doctor, corner of Striletska and Velyka Zhytomyrska Streets, Kyiv (Ukraine)**. The four-storey town version, 1928–30: light plaster against dark red brick, bay windows, loggias and a roof terrace with seats ([Streamline or Constructivism: Kyiv in the late 1920s](https://cyberleninka.ru/article/n/streamline-or-constructivism-architecture-of-kyiv-in-the-late1920-s)). A plaque to its architect puts the house at Velyka Zhytomyrska 17 ([Kiev-foto: plaque to Pavlo Aloshyn](https://kiev-foto.info/en/monuments/plaques/3422-memorial-plaque-to-pavlo-alyoshin)).
   - Maps: {{MAPS: Velyka Zhytomyrska Street and Striletska Street, Kyiv, Ukraine}}
   - Commons: [Commons: 17 Velyka Zhytomyrska Street, Kyiv](https://commons.wikimedia.org/wiki/Category:17_Velyka_Zhytomyrska_Street,_Kyiv) (category) (pick photographs from before 1945)
   - Images: {{IMAGES: Constructivism First House of the Soviet Doctor Kyiv}}
