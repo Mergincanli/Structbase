@@ -163,7 +163,9 @@ As it stood in 1940: Zamość escaped the war's destruction ([UNESCO: Old City o
 
 What the research could not find for this entry, and where to look instead:
 
+- **Storey and ceiling heights and window-axis spacing for PL-1 to PL-8.** No opened page gave one, except the Vistula delta arcade posts and the Prudential's storey count. Look at the "Karta biała" and "Karta zielona" record cards behind each zabytek.pl entry, the *Katalog Zabytków Sztuki w Polsce* volumes (plans and sections), or measure on the street.
 - **PL-1 parapets and arcades:** parapet heights, arch spans and depths, the 1937–38 colours of Zamość, whether Zamość town hall's attic stood in 1940, and the wartime state of the Przybyła houses, Chełmno town hall and the Cloth Hall. Look at the Muzeum Zamojskie, dated photographs of 1937–44 in the Narodowe Archiwum Cyfrowe, and the full Historical Atlas of Polish Towns volume for Zamość; measure on site.
+- **The Polish Wikipedia** could not be opened by the research tools of the first rounds, so PL-1 to PL-8 were written without it. Since 23 December 2026 it opens; PL-9 to PL-24 use it, and a check of the first eight against it would fill several gaps at once.
 - **The Spiš attic (SK-1): its height, its exact outline, and whether it hides a valley roof, the deciding test against PL-1.** Look in the full text of Zapadenko 2020, Kornél Divald's inventory of the art monuments of Szepes County, the Spiš Museum in Levoča, or measure on site.
 
 More gaps that apply here: [Not documented online › Poland](../13_not-documented-online.md#poland).
