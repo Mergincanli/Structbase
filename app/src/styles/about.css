@@ -19,6 +19,10 @@
 .notes dl { display: grid; grid-template-columns: 170px minmax(0, 68ch); gap: 0 24px; margin: 0; }
 .notes dt { font-weight: 700; padding: 10px 0; }
 .notes dd { margin: 0; padding: 10px 0; }
+@media (pointer: coarse) {
+  .ways a { padding: 10px 0; margin: -10px 0 -6px; }
+  .about td a { display: inline-block; padding: 10px 14px 10px 0; margin: -10px 0; }
+}
 @media (max-width: 760px) {
   .about { gap: 40px; }
   .about-head { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 0; }

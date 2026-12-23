@@ -19,6 +19,10 @@ const around = (points: [number, number][], pad: number): Box => [
   Math.max(...points.map((p) => p[0])) + pad, Math.max(...points.map((p) => p[1])) + pad,
 ];
 
+/** A country's styles lie in a sheet along the foot of a phone or an upright tablet, and beside the map elsewhere. styles/atlas.css splits at the same sizes. */
+const SHEET = '(max-width: 760px), (max-width: 1000px) and (orientation: portrait)';
+/** Here the open key would lie over the United Kingdom or the zoom buttons, so it folds up. */
+const SHORT = '(max-width: 1100px) and (orientation: landscape), (max-height: 620px)';
 const ROAM = 400; // how far the middle of the map may leave the covered countries
 /** Country names shrink a little as the whole map gets smaller, so that more countries still fit. */
 const sizeAt = (k: number) => Math.round(Math.min(1, Math.max(0.72, 0.24 + k)) * 100) / 100;
@@ -45,7 +49,8 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   const [hover, setHover] = useState<Hover | null>(null);
   const [active, setActive] = useState<string | null>(null);
   const [tall, setTall] = useState(false);
-  const narrow = useMedia('(max-width: 760px)');
+  const narrow = useMedia(SHEET), short = useMedia(SHORT);
+  const [shapes, setShapes] = useState(0); // counts the changes of the window's shape that the map was placed anew for
   const canHover = useMedia('(hover: hover)');
   const pointer = useRef<[number, number]>([0, 0]);
   const preview = useRef<HTMLDivElement>(null);
@@ -67,8 +72,9 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   /** What the legend covers when nothing is open, and what the drawer covers when a region is. */
   const clear = (open: boolean): Padding => {
     const { w, h } = camera.current!.size;
-    if (open) return narrow ? { top: 74, right: 34, bottom: h * 0.58 + 26, left: 34 } : { top: 80, right: 470 + 60, bottom: 70, left: 70 };
-    return narrow ? { top: 60, right: 14, bottom: 60, left: 14 } : { top: 34, right: 40, bottom: 34, left: w > 1100 ? 300 : 40 };
+    const edge = h < 620 ? 14 : 34;
+    if (open) return narrow ? { top: 46, right: 34, bottom: h * 0.56 + (w > 760 ? 34 : 92), left: 34 } : { top: 80, right: (w > 1100 ? 470 : 430) + 60, bottom: 70, left: 70 };
+    return narrow ? { top: 60, right: 14, bottom: 60, left: 14 } : { top: edge, right: 40, bottom: edge, left: w > 1100 && !short ? 300 : 40 };
   };
   const middle = (pad: Padding) => { const { w, h } = camera.current!.size; return [(pad.left + w - pad.right) / 2, (pad.top + h - pad.bottom) / 2]; };
 
@@ -76,6 +82,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     const cam = camera.current!;
     const { w, h } = cam.size;
     const fit = cam.fit(home, clear(false));
+    if (h < 480) return { k: 0.4, x: w / 2 - 760 * 0.4, y: h / 2 - 740 * 0.4 }; // a phone on its side: all of Europe would be a heap of names
     if (!narrow) return fit;
     // a phone shows the middle of the map larger; the rest is a swipe away
     const k = Math.max(fit.k, Math.min(0.62, (h - 40) / (home[3] - home[1])));
@@ -136,12 +143,17 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     cam.minK = Math.min(overview().k * 0.75, 0.5);
     const left = near.take(), beside = !region && left ? viewOfEntry(left) : undefined;
     cam.jump(region ? viewOf(region) : beside ?? overview());
+    cam.moved = !!beside;
     setReady(true);
     const quiet = cam.listen();
-    let first = true;
+    let first = true, lying = cam.size.w > cam.size.h;
     const resize = new ResizeObserver(() => {
       const { w, h } = cam.size;
-      if (!first && w && h) cam.pan(0, 0);
+      if (!first && w && h) {
+        if (cam.moved && lying === w > h) cam.pan(0, 0); // somebody chose this view; only turning a tablet undoes that
+        else setShapes((n) => n + 1);
+        lying = w > h;
+      }
       else if (first && beside) cam.fly(pulledBack(beside), 700);
       first = false; // it also reports the size it starts with
     });
@@ -155,9 +167,23 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     const opened = !before.current;
     before.current = region?.key;
     setHover(null); setActive(null);
-    if (region) camera.current!.fly(viewOf(region), opened ? 900 : 1000);
-    else camera.current!.fly(near.take() ? pulledBack(camera.current!.view) : overview(), 800);
+    const cam = camera.current!, back = !region && near.take();
+    cam.moved = !!back;
+    if (region) cam.fly(viewOf(region), opened ? 900 : 1000);
+    else cam.fly(back ? pulledBack(cam.view) : overview(), 800);
   }, [region?.key]);
+
+  const laidOut = useRef(false);
+  useEffect(() => { // what covers the map now lies elsewhere
+    const cam = camera.current!;
+    if (laidOut.current) {
+      cam.moved = false;
+      cam.minK = 0.2; // the old limit may be too close for the new shape
+      cam.minK = Math.min(overview().k * 0.75, 0.5);
+      cam.jump(region ? viewOf(region) : overview());
+    }
+    laidOut.current = true;
+  }, [narrow, short, shapes]);
 
   const open = (key: string) => { setHover(null); go(href.region(key)); };
   const close = () => go(href.atlas());
@@ -192,10 +218,11 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   /** The open region's own buildings, standing at their towns. */
   const buildings = useMemo(() => {
     if (!region) return [];
-    const target = camera.current ? viewOf(region).k : k;
+    if (!camera.current) return []; // it knows the scale they will be seen at
+    const target = viewOf(region).k;
     const group = (list: number[] | undefined, big: boolean) => (list ?? []).map((i) => ({ card: index.entries[i], big }));
     const all = [...group(region.own, true), ...group(region.spots, true), ...group(region.shared, false), ...(on.includes('zones') ? group(region.villages, false) : [])];
-    const scale = narrow ? 0.62 : 1;
+    const scale = narrow ? Math.max(0.62, camera.current.size.w / 1000) : 1;
     const few = all.length < 7; // room for larger drawings, with their names on show
     const items = all.map(({ card, big }) => {
       const town = card.pins.find((p) => !region.iso || map.towns[p][3] === region.iso) ?? card.pins[0];
@@ -204,7 +231,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     });
     const moves = spread(items.map((i) => ({ x: i.at[0] * target, y: i.at[1] * target - i.px * 0.4, w: i.px * 0.94, h: i.px * 0.84 + (few ? 30 : 0) })), 0.05, 160);
     return items.map((i, n) => ({ ...i, by: moves[n] }));
-  }, [region?.key, map, narrow, on.includes('zones')]);
+  }, [region?.key, map, ready, narrow, shapes, on.includes('zones')]);
 
   const activeCard = active ? index.entries.find((e) => e.id === active) : undefined;
   const lit = hover?.region ?? null;
@@ -303,11 +330,11 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
       </div>
 
       <div class="neatline" aria-hidden="true" />
-      <Legend index={index} on={on} closed={!!region || narrow} narrow={narrow} />
+      <Legend index={index} on={on} closed={!!region || narrow || short} narrow={narrow} />
       <div class="map-tools" data-panel>
         <button type="button" class="tool" aria-label="Zoom in" onClick={() => camera.current!.zoomBy(1.6)}><Icon name="plus" /></button>
         <button type="button" class="tool" aria-label="Zoom out" onClick={() => camera.current!.zoomBy(1 / 1.6)}><Icon name="minus" /></button>
-        <button type="button" class="tool" aria-label="Show all of Europe" onClick={() => (region ? close() : camera.current!.fly(overview()))}><Icon name="whole" /></button>
+        <button type="button" class="tool" aria-label="Show all of Europe" onClick={() => { if (region) { close(); return; } camera.current!.moved = false; camera.current!.fly(overview()); }}><Icon name="whole" /></button>
       </div>
       <ScaleBar k={k} />
       {narrow && !region && <RegionStrip index={index} on={on} />}

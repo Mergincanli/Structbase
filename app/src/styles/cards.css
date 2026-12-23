@@ -50,3 +50,4 @@
   .cards.two .card-glance { display: none; }
   .cards.two .card-text { padding: 9px 10px; }
 }
+@media (pointer: coarse) { .card > .pin-button { width: 44px; height: 44px; } }

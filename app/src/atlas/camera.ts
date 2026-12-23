@@ -11,6 +11,8 @@ export class Camera {
   view: View = { k: 1, x: 0, y: 0 };
   minK = 0.2;
   maxK = 14;
+  /** Whether somebody moved the map since the page last placed it. */
+  moved = false;
   private frame = 0;
   private settle = 0;
 
@@ -42,7 +44,7 @@ export class Camera {
   stop() { cancelAnimationFrame(this.frame); }
   destroy() { this.stop(); clearTimeout(this.settle); }
 
-  set(v: View) { this.stop(); this.apply(v, true); }
+  set(v: View) { this.stop(); this.moved = true; this.apply(v, true); }
   jump(v: View) { this.stop(); clearTimeout(this.settle); this.apply(v, false); }
   pan(dx: number, dy: number) { this.set({ ...this.view, x: this.view.x + dx, y: this.view.y + dy }); }
 
@@ -53,7 +55,7 @@ export class Camera {
     const f = k / this.view.k;
     return { k, x: px - (px - this.view.x) * f, y: py - (py - this.view.y) * f };
   }
-  zoomBy(factor: number) { const { w, h } = this.size; this.fly(this.zoomed(factor, w / 2, h / 2), 260); }
+  zoomBy(factor: number) { const { w, h } = this.size; this.moved = true; this.fly(this.zoomed(factor, w / 2, h / 2), 260); }
 
   /** The view that shows a box of the map inside the stage, clear of whatever covers its edges. */
   fit([x0, y0, x1, y1]: Box, pad: Padding, most = this.maxK): View {
@@ -136,6 +138,7 @@ export class Camera {
     const onDouble = (e: MouseEvent) => {
       if ((e.target as Element).closest('[data-panel],a,button')) return;
       const r = el.getBoundingClientRect();
+      this.moved = true;
       this.fly(this.zoomed(1.9, e.clientX - r.left, e.clientY - r.top), 300);
     };
     const onKey = (e: KeyboardEvent) => {
