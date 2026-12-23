@@ -2,7 +2,7 @@
 
 # Run 2: Germany, Austria and Switzerland
 
-Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 42 styles and 385 example places.
+Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 50 styles and 625 example places.
 
 The report's own title is "Reference library Run 2: building styles of Germany, Austria and Switzerland".
 
@@ -41,6 +41,14 @@ The report's own title is "Reference library Run 2: building styles of Germany, 
 | [DE-6](styles/DE-6.md) | Interwar traditionalism and monumental stone civic building: the Stuttgart School and Heimatschutz (*Stuttgarter Schule*, *Heimatschutzarchitektur*) | Expressive 1870–1939 | Germany | Medium |  |
 | [DE-7](styles/DE-7.md) | Hamburg Speicherstadt canal warehouse (*Speicherstadt*, *Speicher*) | Industrial or infrastructure 1870–1939 | Germany | Medium | 10 |
 | [DE-8](styles/DE-8.md) | Ruhr colliery: Malakow towers and steel-frame shaft halls (*Zeche*, *Malakowturm*, *Fördergerüst*) | Industrial or infrastructure 1870–1939 | Germany | Medium | 2 |
+| [DE-9](styles/DE-9.md) | Black Forest farmhouse with mill and storehouse (*Schwarzwaldhaus*, *Schwarzwaldhof*) | Regional or vernacular | Germany | Medium |  |
+| [DE-10](styles/DE-10.md) | Altmühl Jura house with stone-slab roof (*Jurahaus*, *Legschieferdach*) | Regional or vernacular | Germany | Medium |  |
+| [DE-11](styles/DE-11.md) | Bergisch slate-clad house with green shutters (*Bergisches Haus*, *Bergischer Dreiklang*) | Regional or vernacular | Germany | Medium |  |
+| [DE-12](styles/DE-12.md) | Spreewald log village on the water (*Spreewaldhaus*, *Blockbohlenhaus*) | Regional or vernacular | Germany | Medium |  |
+| [DE-13](styles/DE-13.md) | Weser Renaissance castle, town hall and burgher house (*Weserrenaissance*) | Regional or vernacular | Germany | Medium |  |
+| [DE-14](styles/DE-14.md) | Ore Mountains silver mine with Huthaus and hammer mill (*Huthaus*, *Treibehaus*, *Hammerwerk*) | Industrial or infrastructure 1870–1939 | Germany | Medium |  |
+| [DE-15](styles/DE-15.md) | Franconian hop house with drying loft (*Hopfenbauernhaus*, *Hopfenscheune*, *Hopfenstadel*) | Regional or vernacular | Germany | Medium |  |
+| [DE-16](styles/DE-16.md) | Black lava town of the Laacher See (*Basaltlava- und Tuffsteinbau*) | Regional or vernacular | Germany | Medium |  |
 | [AT-1](styles/AT-1.md) | Viennese Ringstraße and Gründerzeit apartment house (*Ringstraßenstil*, *Zinshaus*) | Urban or civic | Austria | High | 1 |
 | [AT-2](styles/AT-2.md) | Vienna Secession and the Otto Wagner school (*Wiener Secession*, *Wagnerschule*) | Expressive 1870–1939 | Austria | Medium | 9 |
 | [AT-3](styles/AT-3.md) | Red Vienna municipal housing court (*Gemeindebau*, *Superblock*) | Expressive 1870–1939 | Austria | Medium | 7 |

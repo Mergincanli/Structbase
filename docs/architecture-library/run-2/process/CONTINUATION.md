@@ -120,3 +120,9 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 
 ## Pass 21, measured sizes in the Astra prompts (22 December 2026)
 - 7 kit prompts changed: DE-4, DE-8, AT-1, AT-2, AT-3, CH-5, DEAT-4. Old and new text in `notes/depth_pass_21.md`; scripts in `research/depth-pass-21/` of the project files.
+
+## Germany, widened (23 December 2026)
+- DE-9 to DE-16 are new, with 20 examples each; DE-1 to DE-8 have 20 each (80 more). `run2_styles.csv` went from 42 to 50 rows and `run2_examples.csv` from 385 to 625. Build with `run2_build.py --expect 50`.
+- Method: four surveys (`notes/de_survey_north.md`, `_west`, `_south`, `_east`), one writer per style, a check of every number against the cited page, all first photographs on contact sheets. Tools, briefs and entry texts are in `research/de-1/` of the project files; the list, the open points and the pages opened are in `notes/de_depth_1.md`.
+- Next candidates if the chapter grows: the Upper Harz mining town, Berlin's brick power stations and substations, the Altes Land farm with its show gate, Freudenberg and the Siegerland; their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

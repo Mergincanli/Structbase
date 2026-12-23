@@ -6,6 +6,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Germany (8)
 
+(Widened to 16 on 23 December 2026, with DE-9 to DE-16; see `notes/de_depth_1.md`. The Black Forest farmhouse and the Weser Renaissance, listed further down as candidates without a slot, are now DE-9 and DE-13.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | DE-1 | Nuremberg sandstone burgher house with *Chörlein* oriels (*Nürnberger Bürgerhaus*) | U | DS-1 |
