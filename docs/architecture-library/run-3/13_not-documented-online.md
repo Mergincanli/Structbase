@@ -157,7 +157,7 @@ These are the things the research looked for and could not find on any page it c
 
 ## Latvia
 
-- **Old Riga's gabled houses (LV-1):** gable widths, storey counts, roof pitch, render colours, hoist beams, shutters and wall anchors; only one warehouse is measured. Look at the Latvian Museum of Architecture (in the Three Brothers, Mazā Pils iela 19), the heritage register's monument records (mantojums.lv would not open with the research tools), the 1930s album *Rīga* by Balodis and Šnore, or measure on Mazā Pils iela and Vecpilsētas iela.
+- **Old Riga's gabled houses (LV-1):** gable widths, storey counts, roof pitch and render colours; only one warehouse is measured. Look at the Latvian Museum of Architecture (in the Three Brothers, Mazā Pils iela 19), the heritage register's monument records (mantojums.lv would not open with the research tools), the 1930s album *Rīga* by Balodis and Šnore, or measure on Mazā Pils iela and Vecpilsētas iela.
 - **Old Riga in 1941–44 (LV-1):** what the propped ruins round Town Hall Square looked like, and the damage of October 1944 (the last part of Mintaurs's article was not read). Look at the rest of that article and at captioned photographs in the Latvian War Museum and the Museum of the Occupation of Latvia.
 - **Wooden houses (LV-2):** log or frame, board-cladding profiles, roof pitches and coverings, colours, log sizes and storey heights. Look at the Koka Rīga renovation centre, Latvia Nostra's façade-painting guidelines, Jura Zviedrāns's study "Koka ēkas un koka konstrukcijas Vecrīgā", or measure a Kalnciema iela house.
 - **The 1939 ban on new wooden buildings (LV-2):** the rule itself and the article "Rīgā nevarēs celt koka ēkas". Look in Riga City Council decisions of 1939 and on periodika.lv (not tried).
@@ -169,10 +169,76 @@ These are the things the research looked for and could not find on any page it c
 - **Riga's building codes of 1881 and 1904 (LV-2, LV-3):** the texts. Look on periodika.lv, in the references of the TU Delft thesis, and in Krastiņš's books.
 - **War damage to the Art Nouveau quarter and the wooden suburbs in 1941 and 1944 (LV-2 to LV-4):** none described. Look at the Latvian War Museum's photograph captions.
 - **Street furniture, 1930s:** lamps, advertising pillars, post boxes, street-name and house-number plates (their language and colours), shop signs, paving (setts, wood blocks or asphalt), and the shapes and colours of kiosks. Look at the photo collections of the Museum of the History of Riga and Navigation, zudusilatvija.lv captions (not tried) and periodika.lv.
-- **Latvian terms:** *koka apbūve*, *nacionālais romantisms* and *spīķeris* were not confirmed on any opened page. Check with the Riga Art Nouveau Centre or a Latvian architectural glossary.
-- **Considered candidates:** the Palace of Justice's column count and height, storeys, roof and colours (*Latvijas Architektūra* no. 10/11, 1939, on periodika.lv; the Supreme Court's virtual tour; measure on Brīvības bulvāris); the farmstead's granary and barn construction (measure at the Ethnographic Open-Air Museum); Ķegums's look and any war damage (the energy museum at Ķegums); Karosta's naval buildings (the Liepāja museum); the Spīķeri's number, storeys and gables (measure on site).
-- **Other towns:** Liepāja, Ventspils, Daugavpils, Jelgava and Cēsis were not researched as settings.
+- **Latvian terms:** *spīķeris* was not confirmed on any opened page. Check with the Riga Art Nouveau Centre or a Latvian architectural glossary.
+- **Considered candidates:** the Palace of Justice's column count and height, storeys, roof and colours (*Latvijas Architektūra* no. 10/11, 1939, on periodika.lv; the Supreme Court's virtual tour; measure on Brīvības bulvāris); Ķegums's look and any war damage (the energy museum at Ķegums); the fronts of Karosta's officers' houses (the Liepāja museum); the Spīķeri's number, storeys and gables (measure on site).
+- **Other towns:** Jelgava was not researched as a setting.
 - **Commons:** a search through the Commons API on 20 December 2026 found a category for most Latvian examples, some only for the street, as their lines say; the Peitavas iela warehouse, the Bulduri boarding house and Stabu iela 19 have none. File counts, redirects and photo dates were read the same day.
+- **LV-5, storey heights and wall thickness of log and timber-framed houses.** Measured drawings of the Kuldīga restoration centre and the archive of the National Heritage Board in Riga; Gunārs Jansons, "Kurzemes pilsētu senās koka ēkas" (Riga 1982).
+- **LV-5, Piltene and Jaunpils.** No page describing a single town house was found; ask the Ventspils and Tukums museums.
+- **LV-5, street views of the sister towns in the 1930s.** The collection "Zudusī Latvija" of the National Library and the museums of Aizpute, Talsi and Tukums.
+- **LV-5, gates and fences beside the houses.** Few survive; the photograph collection of the Kuldīga museum shows Baznīcas iela 14 at the start of the 20th century.
+- **LV-6, wall, eaves and tower heights.** Only the bell tower of Puša, the tower of Augškalne and three overall heights were found. Try the measured drawings in Artūrs Krūmiņš, *Latgales koka baznīcas Romas katoļu draudzēs 18. gadsimtā*, in the Latvian National Library, and the files of the National Heritage Board in Riga.
+- **LV-6, the seven types of Krūmiņš.** Only their number was found; the same book describes them.
+- **LV-6, paint colours of the 1930s.** Only the undated layers at Malta are named. Try the papers of the Malta restoration begun in 2022 and the heritage files of Lielindrica and Bērzgale.
+- **LV-6, photographs from before 1946.** Commons holds one of Lielindrica from 1930. Try zudusilatvija.lv, which has the lost church of Ludza, the Latvian National Library and the Ludza museum.
+- **LV-6, names of the carpenters.** Only Kozlovskis is named. Try the parish visitation records in the Latvian State Historical Archives.
+- **LV-6, building date of the Eleonorvile chapel.** Try the building register of the Latvian Ethnographic Open-Air Museum.
+- **LV-7, storey heights beyond Ventspils and Tukums.** Look in the building surveys of the National Heritage Board (*Nacionālā kultūras mantojuma pārvalde*) in Riga and in Armin Tuulse's castle book of 1942, whose online copy did not open.
+- **LV-7, tower roofs and battlements before the 17th century.** Only modern reconstruction drawings were found; look at the views drawn on the Meyerberg journey of 1661 and at the Swedish plans of the 17th century.
+- **LV-7, plaster colours in the 1930s.** Old photographs are black and white; look for paint surveys of Jaunpils, Ēdole and Dundaga.
+- **LV-7, photographs of Bauska, Cēsis and Sigulda dated between 1930 and 1939.** Look in the collection "Zudusī Latvija" of the National Library of Latvia.
+- **LV-7, who the 14 people shot at Rauna in July 1941 were.** Two versions are given on one page; look in the archive of the Cēsis museum.
+- **LV-8, measured sizes of houses and net huts.** The survey of 2010 left its chapter on building sizes empty; look for the drawings of 1943 in the National History Museum of Latvia and for the books of Saulvedis Cimermanis.
+- **LV-8, dated photographs of the villages from 1930 to 1944.** Look at the German survey of 1943, which photographed all Livonian villages, and at the Estonian National Museum in Tartu.
+- **LV-8, wall colours before 1940.** Only black and white pictures were found; look for paint surveys of the farms at Pape Ķoņi and Košrags.
+- **LV-8, a school and a lighthouse keeper's house of the coast with a free photograph.** Neither was found with both facts and picture; look at the museums of Kolka and Ventspils.
+- **LV-8, building dates of single houses in Ostgals.** The town's own page refuses this machine; look in the Ventspils Museum.
+- **LV-8, the whole front of the community house at Mazirbe.** No free photograph found; look in the Museum of Finnish Architecture, Helsinki.
+- **LV-9, measured plans and room heights.** Arno Teivens, *Latvijas lauku krogi un ceļi* (Riga, 1995), in the National Library of Latvia; not online.
+- **LV-9, inns in photographs of the 1930s.** The Monuments Board collection of the National History Museum of Latvia and the picture site zudusilatvija.lv, which could not be reached from this machine.
+- **LV-9, ordinary inns of Latgale.** The museums at Rēzekne and Malta; only the post stations are described online.
+- **LV-10, measured heights and storey heights.** No drawing with levels was found online. Look in the plan collection of the Latvian Railway History Museum in Riga and in the railway administration's files at the Latvian State Historical Archives.
+- **LV-10, original plaster and roof colours.** All colours here come from recent photographs. Look for the restoration file of Airīte (façade restored in 2026) and the monument files of Dobele, Gulbene and Meitene at the National Heritage Board.
+- **LV-10, station clocks, lamps and name boards of the 1920s and 1930s.** Only today's clock gable at Bēne was seen. Look in the photograph collections of the Railway History Museum and at zudusilatvija.lv.
+- **LV-10, the standard design of the baggage store and the staff houses built after 1922.** LSM reports a standard design, but no drawing was found. Look for Toms Altbergs's book "Dzelzceļi Latvijā" and the Airīte station society.
+- **LV-10, how Sigulda station of 1925 was destroyed in 1944.** Opened sources say only that it was lost. Look in the local museum at Turaida and in Sigulda library.
+- **LV-11, storey heights, window sizes and roof pitch.** Only outlines could be measured; look for Schmaeling's facade drawings in the Riga city building archive and at larger prints of the project drawings in the monograph.
+- **LV-11, the city slaughterhouse, and almshouses in red and white.** No opened source gives the look of the slaughterhouse or ties it to this office, and the home for incurables at Telts iela 1 is only called plain brick style; look in the book *Riga und seine Bauten* of 1903 and in the paper of 1898 on the slaughterhouse held by Tartu University.
+- **LV-11, the same hand outside Riga.** Nothing was found for Ķemeri or Jūrmala, and Liepāja's city hospital of 1886 is by Paul Max Bertschy; look in the monument files for Jūrmala.
+- **LV-11, the makers of the red brick and the roof tiles.** Only the yellow brick of the First City Hospital is named; look in the city's yearly building reports in the Latvian State Historical Archive.
+- **LV-11, photographs of the 1930s and war damage of 1941 and 1944.** Look in the collection "Zudusī Latvija" of the National Library of Latvia and in the Museum of the History of Riga and Navigation.
+- **LV-11, good photographs of Raņķa dambis 1, Krimuldas iela 2, Augusta Deglava iela 3 and Jēkabpils iela 19A.** No whole view was found on Commons; look in the monument board's survey files.
+- **LV-12, plans and standard designs.** No drawing was found online. Look in Alexander Bertash's book on Orthodox church building in the Baltics from the 1840s to 1917, in Anita Bistere's articles in *Materiāli Latvijas mākslas vēsturei*, and in the Riga consistory papers of the Latvian State Historical Archives.
+- **LV-12, colour of caps and sheet roofs before 1940.** Only Baltinava's paint and galvanised sheet are recorded, without a colour. Look at parish repair accounts of the 1920s and 1930s and at hand-coloured postcards.
+- **LV-12, wall thickness and tower heights.** Only Krape's tower has a figure. Look in the monument files of the National Heritage Board in Riga.
+- **LV-12, stone churches before 1864.** The first churches for converts found here were timber, and no boulder example of the 1840s or 1850s was confirmed. Look in Bertash's book and in the diocesan gazette *Rizhskie eparkhialnye vedomosti*.
+- **LV-12, the parish school at Tirgotāju iela 14, Alūksne.** It is on the monument list, but no photograph was found. Look at Alūksne Museum or on the street itself.
+- **LV-13, storey heights, window sizes and roof angles.** Riga building archive (Rīgas Būvvaldes arhīvs) and Latvian State Historical Archive, fund 2761, hold the approved drawings.
+- **LV-13, first colours of walls, framing and fences.** Restoration files of Ščecinas iela 5 and Hamburgas iela 25 at the heritage board; Jānis Krastiņš, *Mežaparks*, Rīga 1997, not online.
+- **LV-13, a school or a boat house of the period inside the district.** None found; look in the 1936 to 1939 plans of Saules dārzs and in newspapers on periodika.lv.
+- **LV-13, the restaurant and tram terminus of 1904 at Ezermalas iela.** Only small postcards in the heritage study; look in the postcard collection of the National Library of Latvia.
+- **LV-13, usable photographs of Vēlmes iela 10, Lībekas iela 3 and the shop at Kokneses prospekts 1.** None on Commons.
+- **LV-14, first roof covering and paint colours of the terraces.** Photographs of the 1920s and 1930s in the collection "Zudusī Latvija" of the National Library and at the Līgatne tourist centre.
+- **LV-14, storey heights, flat plans and wall build-up (boards over logs or not).** Drawings of the mill in the Latvian State Historical Archive and the archive of the National Heritage Board in Riga; a University of Latvia thesis on the village (dspace.lu.lv) could not be opened from here.
+- **LV-14, building year and designer of each terrace.** Same archives; ask about the papers of Jānis Meņģelis.
+- **LV-14, start of today's ferry.** Wikipedia and the audio guide say after the Second World War, a leaflet of the municipality says 1941 with breaks; ask the Līgatne tourist centre. No record was made for it.
+- **LV-14, year of the hospital.** The audio guide names the architect but gives no year.
+- **LV-14, wash houses and pharmacy.** No free photograph was found; the wash houses stand at Brīvības iela 2 and Gaujas iela 22A.
+- **LV-14, Staicele houses one by one, and the director's house.** Staicele museum and the monument file 8779.
+- **LV-14, which mill built Pāles iela 8 in Riga.** Riga city building archive.
+- **LV-15, years and owners of ordinary houses.** None was found for Bruģu iela 17 and Stacijas iela 67 in Daugavpils or for the houses in Ludza and Līvāni; the town building files are in the Latvian State Historical Archives.
+- **LV-15, storey heights and wall thickness.** Survey drawings in the archive of the National Heritage Board in Riga, for example for Saules iela 1/3 and Rīgas iela 8 in Daugavpils.
+- **LV-15, who laid the bricks.** No page names a mason; whether Old Believer or Jewish bricklayers built these houses can only be answered from the guild and building files of the Vitebsk province in the Latvian State Historical Archives.
+- **LV-15, railway works building.** The locomotive works of Daugavpils and the goods station office of 1873 to 1874 (no. 4726 of the national list) have no usable photograph on Commons; ask the Latvian Railway History Museum.
+- **LV-15, small towns.** No free photograph of a brick house was found for Krāslava, Varakļāni, Kārsava, Ilūkste, Dagda or Grīva; brick prayer houses stand at Skolas iela 6 in Krāslava and Skolas iela 3 in Varakļāni ([Jews in Latvia museum: towns and places](https://ebrejumuzejs.lv/en/history/towns-and-places/)). The local museums hold street views.
+- **LV-15, a brewery and diamond-patterned brick bands.** Neither was found in the sources opened; look in the photograph collection "Zudusī Latvija" of the National Library.
+- **LV-16, paint colours of the 1930s.** All colours come from recent photographs, and Lipuški and Endžeļi changed theirs within about ten years. Try the paint studies in the heritage files of Tiskādi and Rēzekne at the National Heritage Board in Riga.
+- **LV-16, wall, ridge and belfry heights.** No measured drawing was found. Try the same files, and the project for Ismeri approved in 1911, in the Latvian State Historical Archives.
+- **LV-16, photographs from before 1946.** Commons has one of Rēzekne from 1917. Try zudusilatvija.lv, the Latvian National Library, the museum of the Rēzekne cemetery community, and the 1926 and 1927 pictures of Endžeļi and Korolevščina.
+- **LV-16, building date of Blizneva and of its brick bell tower.** Try is.mantojums.lv, latvianchurches.eu and the Ludza museum.
+- **LV-16, full study of the type.** Only the abstract of Guna Ševkina's paper on prayer houses in the towns of eastern Latvia could be read. The full text is sold by CEEOL and printed in *Mākslas Vēsture un Teorija*.
+- **LV-16, prayer houses burned in 1941 and 1944.** Only single cases in Daugavpils were found. Try the parish files of the 1940s in the Latvian State Historical Archives.
+- **LV-16, first look of the pre-1905 halls.** For Uļjanova, Moskvina and Tiskādi no source says which parts were added after 1905.
 
 ## Poland, Czechia, Slovakia and Hungary
 
