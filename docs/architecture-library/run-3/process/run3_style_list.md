@@ -8,7 +8,7 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Poland (8)
 
-(Widened to 24 on 23 December 2026, with PL-9 to PL-24; see `notes/pl_depth_1.md`. The Łódź–Żyrardów textile company town and the wooden Gothic churches of Lesser Poland, listed further down as candidates without a slot, are now PL-18 and PL-10.)
+(Widened to 24 on 23 December 2026, with PL-9 to PL-24; see `notes/pl_depth_1.md`. Widened again to 29 the same evening, with PL-25 to PL-29; see `notes/pl_depth_2.md`. The Łódź–Żyrardów textile company town and the wooden Gothic churches of Lesser Poland, listed further down as candidates without a slot, are now PL-18 and PL-10.)
 
 | ID | Style | Cat. | From |
 |---|---|---|---|

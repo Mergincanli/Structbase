@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 76 styles and 1041 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 81 styles and 1221 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 
@@ -60,6 +60,11 @@ The report's own title is "Reference library Run 3: building styles of Poland, C
 | [PL-22](styles/PL-22.md) | Timber-framed church of Silesia and Pomerania (*kościół szachulcowy*) | Regional or vernacular | Poland | High |  |
 | [PL-23](styles/PL-23.md) | Sudeten mountain lodge (*buda*, *Baude*, *schronisko*) | Expressive 1870–1939 | Poland | High |  |
 | [PL-24](styles/PL-24.md) | Upper Silesian water tower (*wieża ciśnień*) | Industrial or infrastructure 1870–1939 | Poland | High |  |
+| [PL-25](styles/PL-25.md) | Domed masonry Greek Catholic church (*cerkiew murowana*) | Regional or vernacular | Poland | Medium |  |
+| [PL-26](styles/PL-26.md) | Silesian Renaissance manor with sgraffito (*dwór renesansowy*) | Regional or vernacular | Poland | Medium |  |
+| [PL-27](styles/PL-27.md) | Białystok bare-brick town (*białostocka szkoła muratorska*) | Urban or civic | Poland | Medium |  |
+| [PL-28](styles/PL-28.md) | Lublin Renaissance church (*renesans lubelski*) | Regional or vernacular | Poland | Medium |  |
+| [PL-29](styles/PL-29.md) | Dutch-law hop farm of the Nowy Tomyśl plain (*zagroda olęderska*) | Regional or vernacular | Poland | Medium |  |
 | [CZ-1](styles/CZ-1.md) | Bohemian–Moravian Renaissance sgraffito town house (*renesanční měšťanský dům se sgrafity*) | Urban or civic | Czechia | Medium |  |
 | [CZ-2](styles/CZ-2.md) | Prague Baroque (*pražské baroko*, *domovní znamení*) | Urban or civic | Czechia | Medium |  |
 | [CZ-3](styles/CZ-3.md) | South Bohemian folk Baroque farmstead (*jihočeské selské baroko*) | Regional or vernacular | Czechia | Medium |  |

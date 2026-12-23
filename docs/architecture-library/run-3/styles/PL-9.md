@@ -198,7 +198,7 @@ No architects are known; the makers were carpenters. At Goraj two put their name
 
 What the research could not find for this entry, and where to look instead:
 
-- **The Polish Wikipedia** could not be opened by the research tools of the first rounds, so PL-1 to PL-8 were written without it. Since 23 December 2026 it opens; PL-9 to PL-24 use it, and a check of the first eight against it would fill several gaps at once.
+- **The Polish Wikipedia** could not be opened by the research tools of the first rounds, so the first texts of PL-1 to PL-8 were written without it. Since 23 December 2026 it opens: PL-9 to PL-29 and the ten newest buildings of each of the first eight use it. The older fields of PL-1 to PL-8 were corrected from it only where a new building showed a difference.
 - **PL-9 arcaded small-town houses.** Eaves and ridge heights, and which posts, shingles and gable boards are older than the repairs after 1950. Look: the record cards of the Małopolska conservator, Kraków; measure at Lanckorona and Lipnica Murowana.
 
 More gaps that apply here: [Not documented online › Poland](../13_not-documented-online.md#poland).
