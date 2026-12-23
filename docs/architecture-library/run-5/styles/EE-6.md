@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Estonia | Low | No |
 
-Data: the `EE-6` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) and of Sweden's own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.
+Data: the `EE-6` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16) and of Lithuania's (LT-1 to LT-16) are the exception: they were looked at on 22 and 23 December 2026.
 
 **Category:** Urban or civic
 **At a glance:** A two-storey masonry town house under a high roof, set apart by its projections: small bay-turrets on the corners, a large bay standing on the ground, or a triangular front gable with carved figures; none is known to have survived the war and the clearances after it.

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Finland | Medium | No |
 
-Data: the `FI-5` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) and of Sweden's own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.
+Data: the `FI-5` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16) and of Lithuania's (LT-1 to LT-16) are the exception: they were looked at on 22 and 23 December 2026.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Two-storey timber terraces in red and yellow ochre, striped by narrow vertical battens and trimmed with cut-out classical boards, joined by tall plank fences and arched gateways into apple gardens.

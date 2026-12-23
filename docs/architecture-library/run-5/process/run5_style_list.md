@@ -2,7 +2,7 @@
 
 Fixed from the research notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country, at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 4.
 
-**73 entries since 22 December 2026, when UK-9 to UK-16 and SE-8 to SE-16 were added. The first 56: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
+**83 entries since 23 December 2026, when LT-7 to LT-16 followed UK-9 to UK-16 and SE-8 to SE-16 of the day before. The first 56: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
 
 ## Old codes and final codes
 
@@ -110,7 +110,7 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | EE-5 | Limestone factory and warehouse with brick lintels: Tallinn's Rotermann, Narva's Kreenholm | I | IN-3 | nordic_industry_r2 (EE-6 there) | gap_finland_industry (EE-6 there) |
 | EE-6 | Narva's Swedish-era Baroque town house, as before March 1944 | U | EE-7 | estonia_r2 (EE-7 there) | |
 
-## Lithuania (6)
+## Lithuania (6, and 10 added on 23 December)
 
 | ID | Style | Cat. | From | R2 | Gap |
 |---|---|---|---|---|---|
@@ -120,6 +120,16 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | LT-4 | Curonian Spit fisherman's homestead | V | LT-4 | lithuania_r2 | gap_baltics |
 | LT-5 | Klaipėda half-timbered warehouse and house (*fachverkas*) | U | LT-5 | lithuania_r2 | |
 | LT-6 | Vilnius Old Town courtyard house | U | LT-6 | lithuania_r2 (fallback) | gap_baltics |
+| LT-7 | Wooden parish church with free-standing bell tower | V | regional survey | lt_depth_1 | |
+| LT-8 | Karaim street house of Trakai | V | regional survey | lt_depth_1 | |
+| LT-9 | Small-town synagogue in timber and brick | U | regional survey | lt_depth_1 | |
+| LT-10 | Kaunas Fortress | I | regional survey | lt_depth_1 | |
+| LT-11 | Windmill and watermill of the northern plain and the river valleys | V | regional survey | lt_depth_1 | |
+| LT-12 | Boulder-stone manor yard and granary with chip-set joints | V | regional survey | lt_depth_1 | |
+| LT-13 | Wayside chapel, calvary station and shrine of Žemaitija | V | regional survey | lt_depth_1 | |
+| LT-14 | Lithuanian railway station yard | I | regional survey | lt_depth_1 | |
+| LT-15 | Flood village of the Nemunas delta | V | regional survey | lt_depth_1 | |
+| LT-16 | Great brick neo-Gothic parish church | U | regional survey | lt_depth_1 | |
 
 ## Shared styles (9)
 

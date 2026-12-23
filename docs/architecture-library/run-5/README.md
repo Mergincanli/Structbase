@@ -2,7 +2,7 @@
 
 # Run 5: United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania
 
-Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 73 styles and 818 example places.
+Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 83 styles and 1114 example places.
 
 The report's own title is "Reference library Run 5: building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania".
 
@@ -93,9 +93,19 @@ The report's own title is "Reference library Run 5: building styles of the Unite
 | [LT-1](styles/LT-1.md) | Interwar Kaunas: national Art Deco and streamlined corner blocks (*tarpukario Kauno modernizmas*) | Expressive 1870–1939 | Lithuania | Medium | 9 |
 | [LT-2](styles/LT-2.md) | Vilnius Baroque, with a pointer to the Latgale churches (*Vilniaus baroko mokykla*) | Urban or civic | Lithuania | Medium |  |
 | [LT-3](styles/LT-3.md) | Log farmhouse and village (*troba*, *gryčia*, *pirkia*) | Regional or vernacular | Lithuania | High |  |
-| [LT-4](styles/LT-4.md) | Curonian Spit fisherman's homestead (*kuršių žvejo sodyba*) | Regional or vernacular | Lithuania | Low |  |
+| [LT-4](styles/LT-4.md) | Curonian Spit fisherman's homestead (*kuršių žvejo sodyba*) | Regional or vernacular | Lithuania | Medium |  |
 | [LT-5](styles/LT-5.md) | Klaipėda half-timbered warehouse and house (*fachverkas*) | Urban or civic | Lithuania | Medium |  |
 | [LT-6](styles/LT-6.md) | Vilnius Old Town courtyard house (*senamiesčio namas su uždaru kiemu*) | Urban or civic | Lithuania | Medium |  |
+| [LT-7](styles/LT-7.md) | Wooden parish church with free-standing bell tower (*medinė bažnyčia*, *varpinė*) | Regional or vernacular | Lithuania | Medium |  |
+| [LT-8](styles/LT-8.md) | Karaim street house of Trakai (*karaimų namas*) | Regional or vernacular | Lithuania | Medium |  |
+| [LT-9](styles/LT-9.md) | Small-town synagogue in timber and brick (*sinagoga*, Yiddish *shul*) | Urban or civic | Lithuania | Medium |  |
+| [LT-10](styles/LT-10.md) | Kaunas Fortress (*Kauno tvirtovė*) | Industrial or infrastructure 1870–1939 | Lithuania | Medium |  |
+| [LT-11](styles/LT-11.md) | Windmill and watermill of the northern plain and the river valleys (*vėjo malūnas*, *vandens malūnas*) | Regional or vernacular | Lithuania | Medium |  |
+| [LT-12](styles/LT-12.md) | Boulder-stone manor yard and granary with chip-set joints (*dvaro svirnas*, *akmens mūras*) | Regional or vernacular | Lithuania | Medium |  |
+| [LT-13](styles/LT-13.md) | Wayside chapel, calvary station and shrine of Žemaitija (*koplyčia*, *koplytėlė*, *koplytstulpis*) | Regional or vernacular | Lithuania | Medium |  |
+| [LT-14](styles/LT-14.md) | Lithuanian railway station yard (*geležinkelio stotis*) | Industrial or infrastructure 1870–1939 | Lithuania | Medium |  |
+| [LT-15](styles/LT-15.md) | Flood village of the Nemunas delta (*Nemuno deltos žvejų kaimas*) | Regional or vernacular | Lithuania | Medium |  |
+| [LT-16](styles/LT-16.md) | Great brick neo-Gothic parish church (*neogotikinė plytų bažnyčia*) | Urban or civic | Lithuania | Medium |  |
 | [UKIE-1](styles/UKIE-1.md) | Georgian town-house terrace (British *Georgian and Regency terrace*, Irish *terraced house over basement*) | Urban or civic | Shared styles: the United Kingdom and Ireland | High | 3 |
 | [UKIE-2](styles/UKIE-2.md) | Thatched limewashed house of the Atlantic coast (Irish *vernacular house* or thatched cottage, Hebridean *blackhouse*) | Regional or vernacular | Shared styles: the United Kingdom and Ireland | Medium |  |
 | [UKIE-3](styles/UKIE-3.md) | Cornish engine house (Cornish and Irish *engine house*) | Industrial or infrastructure 1870–1939 | Shared styles: the United Kingdom and Ireland | High |  |
