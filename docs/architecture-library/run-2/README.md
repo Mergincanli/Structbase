@@ -2,7 +2,7 @@
 
 # Run 2: Germany, Austria and Switzerland
 
-Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 69 styles and 1136 example places.
+Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 84 styles and 1436 example places.
 
 The report's own title is "Reference library Run 2: building styles of Germany, Austria and Switzerland".
 
@@ -81,6 +81,21 @@ The report's own title is "Reference library Run 2: building styles of Germany, 
 | [CH-14](styles/CH-14.md) | Glarus cotton-print village with drying tower (*Glarner Fabrikdorf*, *Hänggiturm*) | Industrial or infrastructure 1870–1939 | Switzerland | High |  |
 | [CH-15](styles/CH-15.md) | Wartime bunker disguised as a chalet, barn or villa (*Tarnbunker*, *falsches Chalet*, *fausse maison*) | Industrial or infrastructure 1870–1939 | Switzerland | Medium |  |
 | [CH-16](styles/CH-16.md) | High-head Alpine power station (*Kraftwerkzentrale*, *centrale idroelettrica*) | Industrial or infrastructure 1870–1939 | Switzerland | High |  |
+| [CH-17](styles/CH-17.md) | Covered timber bridge (*gedeckte Holzbrücke*, *pont couvert*) | Regional or vernacular | Switzerland | High |  |
+| [CH-18](styles/CH-18.md) | Town gate and clock tower (*Stadttor*, *Zeitturm*, *porte de ville*) | Urban or civic | Switzerland | High |  |
+| [CH-19](styles/CH-19.md) | Bernese storehouse (*Speicher*) | Regional or vernacular | Switzerland | High |  |
+| [CH-20](styles/CH-20.md) | Alpine club hut (*SAC-Hütte*, *cabane*, *capanna*) | Regional or vernacular | Switzerland | High |  |
+| [CH-21](styles/CH-21.md) | Bath-house and boat-house on piles (*Badeanstalt, Kastenbad, Bootshaus*) | Expressive 1870–1939 | Switzerland | High |  |
+| [CH-22](styles/CH-22.md) | Transformer tower (*Trafoturm*, *Turmtrafo*, *tour de transformation*) | Industrial or infrastructure 1870–1939 | Switzerland | Medium |  |
+| [CH-23](styles/CH-23.md) | Vaud Jura alp dairy (*chalet d'alpage du Jura vaudois*) | Regional or vernacular | Switzerland | High |  |
+| [CH-24](styles/CH-24.md) | Neuchâtel yellow-stone town (*ville en pierre jaune d'Hauterive*) | Urban or civic | Switzerland | High |  |
+| [CH-25](styles/CH-25.md) | Valais and Chablais church with stone spire (*clocher à flèche de pierre*, *Steinhelm*) | Regional or vernacular | Switzerland | High |  |
+| [CH-26](styles/CH-26.md) | Alpine stone church with slab roof and slim tower (*chiesa romanica con campanile*) | Regional or vernacular | Switzerland | High |  |
+| [CH-27](styles/CH-27.md) | Painted palace of the returned emigrant and the bailiff (*palazzo, casa signorile*) | Regional or vernacular | Switzerland | High |  |
+| [CH-28](styles/CH-28.md) | Graubünden manor of the Three Leagues (*Schlössli, Herrenhaus, casti*) | Regional or vernacular | Switzerland | Medium |  |
+| [CH-29](styles/CH-29.md) | Eastern Swiss red-framed house (*Riegelhaus*) | Regional or vernacular | Switzerland | High |  |
+| [CH-30](styles/CH-30.md) | Zurich grey-stone business house (*Geschäftshaus*) | Expressive 1870–1939 | Switzerland | High |  |
+| [CH-31](styles/CH-31.md) | Fretwork chalet style (*Schweizer Holzstil, Laubsägelistil, style chalet*) | Expressive 1870–1939 | Switzerland | High |  |
 | [DEAT-1](styles/DEAT-1.md) | Inn-Salzach and Tyrolean town house (Bavarian and Austrian *Inn-Salzach-Stil* or *Grabendachhaus*, Tyrolean *Laubenhaus*) | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Medium |  |
 | [DEAT-2](styles/DEAT-2.md) | Bavarian–Salzburg–Tyrolean Baroque with onion domes (*süddeutscher Barock*; Bavarian and Austrian *Zwiebelturm* and *welsche Haube*) | Urban or civic | Shared styles: Germany, Austria and Switzerland | Medium |  |
 | [DEAT-3](styles/DEAT-3.md) | Alpine painted façade (Bavarian and Tyrolean *Lüftlmalerei*) | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Medium |  |

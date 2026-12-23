@@ -132,3 +132,10 @@ Plan and briefs 17:11–17:35; round 1 with six researchers 17:35–18:05; list 
 - Method: six surveys (`notes/at_survey_*.md`, `notes/ch_survey_*.md`), one writer per style, then a second reader for every entry, all first photographs on contact sheets. Tools, briefs, entry texts and the scripts that put them in the chapters are in `research/at-ch-si-1/` of the project files; the list, the open points and the pages opened are in `notes/at_ch_depth_1.md`.
 - Next candidates if the chapters grow: the Viennese suburb house with gallery court, the brick-lattice barn (with Slovenia), the wartime housing courts of Linz; the St. Gallen embroidery palaces, the Savoyard castle, the Dornach colony. Their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Switzerland, widened again (23 December 2026)
+- CH-17 to CH-31 are new, with 20 examples each. `run2_styles.csv` went from 69 to 84 rows and `run2_examples.csv` from 1136 to 1436. Build with `run2_build.py --expect 84`.
+- Method: eight surveys (`notes/ch2_survey_*.md`), one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/lu-ch-fr-1/` of the project files; the list, the open points and the pages opened are in `notes/ch_depth_2.md`.
+- The eastern red-framed house and the relatives of the St. Gallen embroidery palaces, reserves until now, became CH-29 and part of CH-30.
+- Next candidates if the chapter grows: the Bernese Oberland church with timber bell chamber, the Capuchin friary, the Savoyard castle, the Basel mansion, the weavers' row of the Zurich Oberland; their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

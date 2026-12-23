@@ -111,6 +111,21 @@ These are the things the research looked for and could not find on any page it c
 - **CH-14 Glarus: a photograph of cloth drying on a tower, and dates for the Rothaus and Villa Bergen.** Look in the Glarus business archive in Schwanden.
 - **CH-15 disguised bunkers: any photograph from before 1946, floor plans, and the first colours.** Look in the federal archives' army files and with the fortress societies.
 - **CH-16 power stations: architects of Obermatt, Löntsch, Vernayaz, Kandergrund, Broc, Sils, Unteraa, Fully and Campocologno.** Look in the companies' archives.
+- **CH-17 covered bridges: the roof covering before fibre cement and metal, and a picture of the bombed bridge at Diessenhofen.** Look in the building files of the cantons and in the town archive of Diessenhofen.
+- **CH-18 gates and clock towers: storey heights inside, and the Aargau inventory's texts on Baden, Aarau, Brugg and Mellingen.** The canton's site refused this machine.
+- **CH-19 storehouses: any photograph from before 1946.** Look in the canton of Bern's farmhouse archive.
+- **CH-20 club huts: plans of the huts of 1880 to 1920, and which Konkordia hut the 1908 picture shows.** Look in the central library of the Swiss Alpine Club in Zurich.
+- **CH-21 bath-houses: colours before 1945, building files of the boat-houses, and the lost baths of Basel and Neuchâtel.** Look in the city archives of Zurich, Basel and Neuchâtel.
+- **CH-22 transformer towers: building years and first colours, and the big towers of Lucerne and Schwyz.** Look in the archives of the cantonal power companies.
+- **CH-23 alp dairies: photographs of single chalets from before 1946, and the use of the pastures by the army.** Look in Glauser, *Les maisons rurales du canton de Vaud*, volume 1.
+- **CH-24 Neuchâtel: building years of the houses on Rue du Pommier, Rue des Moulins and Faubourg de l'Hôpital.** Look in the canton's inventory, whose pages did not open.
+- **CH-25 stone spires: years of the towers of Evolène, Cergnat and Vex.** Look in the federal short texts on monuments, which did not open.
+- **CH-26 stone churches: which naves were re-roofed or raised, church by church.** Look in the inventory of the canton of Ticino.
+- **CH-27 painted palaces: the emigrants' houses at Someo and their names on the flood pictures of 1924.** Look in the Valle Maggia museum at Cevio.
+- **CH-28 Graubünden manors: first wall colours, and a manor in ruins.** Look in Poeschel, *Das Bürgerhaus im Kanton Graubünden*.
+- **CH-29 red-framed houses: when each village started to paint its timbers red.** Look in the farmhouse volumes for Zurich, Thurgau and Schaffhausen.
+- **CH-30 Zurich business houses: architects of the Hansahof, Uraniastrasse 16 and the Kaspar-Escher-Haus.** Look in the city's building history archive.
+- **CH-31 fretwork chalets: photographs from before 1946 and the first paint.** Look in the canton of Bern's monument office and the Oberland museums.
 
 ## Germany, Austria and Switzerland
 
