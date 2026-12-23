@@ -202,20 +202,68 @@ These are the things the research looked for and could not find on any page it c
 ## Lithuania
 
 - **Kaunas interiors and windows (LT-1).** Room heights, bay widths, window sizes and wall thickness. Look in the drawings annexed to the UNESCO nomination dossier, the building pages of autc.lt, Vladas Švipas's book *Miesto gyvenamieji namai* (1933), and flat listings for 1930s houses, which often give ceiling heights.
-- **Kaunas colours and cornices (LT-1).** Render paint colours, and any proof of a named "Kaunas eave" cornice. Look in the printed Kaunas Architectural Guide (Lapas) and compare the fronts on the street.
+- **Kaunas cornices (LT-1).** Any proof of a named "Kaunas eave" cornice. Look in the printed Kaunas Architectural Guide (Lapas) and compare the fronts on the street.
 - **Kaunas heights house by house (LT-1).** Which house sets the 15.7 m eaves limit of block 159A(56), and its date. Ask for the heritage register file of Naujamiestis, code 22149.
 - **Free pictures of Pienocentras (LT-1).** The Commons category for the building exists but is empty. Look in Kaunas's city museums and archives, or photograph it.
-- **Vilnius Baroque sizes and colours (LT-2).** Height and width of the paired towers, cap shapes, church front widths, facade colours (St Catherine's is often said to be pink and white, but no opened page confirms it) and the date of the Basilian Gate. Look in the heritage register (kvr.kpd.lt) and Vladas Drėma's books on Vilnius.
+- **Vilnius Baroque sizes and colours (LT-2).** The width of a paired tower in metres, the size of the Basilian Gate, roof coverings, and the paint of single churches in the 1930s. Look in the heritage register (kvr.kpd.lt) and Vladas Drėma's books on Vilnius.
 - **Aglona and the other Latvian churches (LT-2).** Dates, towers, colours and present state. Look in the Latvian heritage portal mantojums.lv.
 - **Museum farmhouses (LT-3).** Home villages and sizes of the moved houses at Telšiai and Rumšiškės. Ask the two museums.
 - **Farmhouses still on their own sites (LT-3).** Whether the house at Tabariškiai stands, and any measured house at Zervynos. Ask the Rumšiškės museum, or measure on the street.
-- **Curonian Spit house sizes (LT-4).** Length, width, wall height, roof pitch and windows. Look in the national park's building regulations, the register entries for Preilos g. 51 and 53 (nos. 1275 and 1277) and the book *Kaimo statyba: Mažoji Lietuva*. For layouts, plans of Nida and Juodkrantė from 1942 survive ([Neringa: Preila planning report](https://neringa.lt/data/public/uploads/2024/03/aiskinamasis.pdf)).
-- **Curonian extras (LT-4).** Carved grave markers (*krikštai*) and boat weathervanes were not on any opened page. Look in the museums at Nida.
-- **Klaipėda frames (LT-5).** Post spacing, storey height, roof pitch, hoists and timber colour, and why half-timbered warehouses were still built in 1913. Look in the register files for Aukštoji g. 3 and Daržų g. 10, or measure on the street.
-- **Vilnius courtyards (LT-6).** Plaster colours, vaults, window spacing, and gallery and yard sizes. Ask for the heritage register file of a single house, such as Bernardinų g. 11, or measure the yard.
+- **Curonian Spit heights (LT-4).** Wall height, roof pitch, windows, and the size of smokehouses and net sheds. Look in the national park's building regulations, the register entries for Preilos g. 51 and 53 (nos. 1275 and 1277) and the book *Kaimo statyba: Mažoji Lietuva*. For layouts, plans of Nida and Juodkrantė from 1942 survive ([Neringa: Preila planning report](https://neringa.lt/data/public/uploads/2024/03/aiskinamasis.pdf)).
+- **Klaipėda frames (LT-5).** Post spacing, storey height, roof pitch and old timber colour, a free photograph of a warehouse from before 1945, and why half-timbered warehouses were still built in 1913. Look in the register files for Aukštoji g. 3 and Daržų g. 10, or measure on the street.
+- **Vilnius courtyards (LT-6).** Plaster colours of the 1930s, vaults, window spacing, and gallery and yard sizes. Ask for the heritage register file of a single house, such as Bernardinų g. 11, or measure the yard.
 - **Brick town houses of 1880–1914.** Addresses and descriptions. Open finonamai.lt in a normal browser; the research tools could not read it.
 - **Street furniture of the 1930s (all towns).** Lamps, kiosks, advertising pillars, post and telephone boxes, street name plates and bus equipment. Look for studies of Kaunas's interwar public spaces and in the photograph collections of the Kaunas and Vilnius museums.
 - **Borders and signs.** The dates given for Vilnius (Polish Wilno between the wars) and Klaipėda (German Memel) come from the project brief. Any standard history will confirm them; dated street photographs show the language on the signs.
+- **LT-7, wall and eaves heights.** No opened page gives them. The thesis prints sections without figures in the text; try the drawings at Kaunas University of Technology and A. Jankevičienė's catalogue *Lietuvos medinės bažnyčios, koplyčios ir varpinės* (2007).
+- **LT-7, paint colours of the 1930s.** Only Seda's green walls of 1816 and the undated brown of Labanoras are named. Try restoration files at the Cultural Heritage Centre in Vilnius.
+- **LT-7, photographs of these churchyards from before 1946.** The Commons categories opened hold very few; try the museum portal limis.lt, epaveldas.lt and the Šiauliai Aušros Museum.
+- **LT-7, heights of the bell towers in Aukštaitija, Dzūkija and Suvalkija.** Only towers in Žemaitija have published sizes in the pages opened; try the register's own files at the Department of Cultural Heritage.
+- **LT-8, measured plans and room layout of a Karaim house.** Ask the Trakai History Museum, the directorate of the Trakai historical national park (Karaimų g. 5) or the Department of Cultural Heritage for the register files of nos. 25, 37, 39 and 53; or measure on the street.
+- **LT-8, street photographs of the houses from between the wars.** Look for Polish postcards of Troki and photographs of the 1930s in the National Digital Archives in Warsaw, the Wróblewski Library in Vilnius and the Karaim community's own collection.
+- **LT-8, colours, lamps, signs and paving before 1945.** Only a watercolour of 1904 and one photograph of the kenesa gate of 1932 were found.
+- **LT-8, where the custom of three windows comes from.** Guides tell the story without a source; ask the Lithuanian Karaim community.
+- **LT-8, war damage in the street between 1939 and 1945.** Nothing was found; the Trakai History Museum should know.
+- **LT-8, dates of nos. 16, 35, 44, 45 and 46.** They have no row in the heritage register that could be found; the town's archive may hold inventory files.
+- **LT-9, storey heights and window sizes.** No page gives them. The measured drawings are in the printed catalogue "Synagogues in Lithuania" (Vilnius Academy of Arts Press, two volumes) and at the Center for Jewish Art in Jerusalem.
+- **LT-9, sizes of the brick synagogues.** Only Anykščiai has published heights; for Alytus, Joniškis, Kalvarija and Čekiškė ask the Department of Cultural Heritage in Vilnius for the restoration files.
+- **LT-9, original paint colours.** The colours seen today are mostly from restorations; the restoration reports for Pakruojis and Žiežmariai should name what was found under them.
+- **LT-9, builders of the great timber halls.** No names were found; the books of Maria and Kazimierz Piechotka on wooden synagogues are the place to look.
+- **LT-9, photographs of Lazdijai and Tirkšliai.** Both belong to the style but have no free picture on Commons; try the Center for Jewish Art and the regional museums of Lazdijai and Mažeikiai.
+- **LT-9, lamps and signs in the synagogue yards.** Nothing was found; old photographs in the Vilna Gaon Museum in Vilnius may show them.
+- **LT-10, casemate width, vault height and brick wall thickness.** No page found in Lithuanian, Russian, Polish or English gives them. Look in the fortress atlas by Vladimir Orlov and Jonas Lukšė (Arx Baltica, 2007), or ask the museum in the VII Fort.
+- **LT-10, width and depth of the ditches.** Not found. The plans of 1912 cited by Nijolė Steponaitytė should have them, and they can be measured at the VI and VII Forts.
+- **LT-10, free photographs of the Šančiai and Kareivinių gatvė barracks.** None was found on Commons for the three-storey blocks on A. Juozapavičiaus prospektas; try the register's own pictures or street views.
+- **LT-10, bakery and mill.** The mill of the food depot in Aleksotas stands, but no good free picture shows it, and no bakery with an address was found. Ask the Kaunas Regional State Archives.
+- **LT-10, colours and doors in the 1930s.** Nothing written was found on paint or on the iron doors; the VII Fort museum found original fittings during its works.
+- **LT-10, how overgrown the banks were in the 1930s.** Air photographs of the Lithuanian and German air forces would show it.
+- **LT-10, who drew the smithy, the water tower and the barracks blocks.** The register names no designer for them.
+- **LT-11, ground plans and heights of the six listed watermills.** No opened page gives them. Look in the heritage department's files (*dosjė*) for register nos. 23294, 2399, 16729, 16623, 17027 and 23179.
+- **LT-11, original colour of the timber mills.** No page says whether shingles were tarred, oiled or left bare. Ask the "Aušra" museum in Šiauliai, which runs the Žaliūkiai mill.
+- **LT-11, mills at work between 1939 and 1945.** Only single cases were found, no count. Try the Lithuanian Central State Archives and E. J. Morkūnas and A. Andrejevas, *Technikos paminklai Lietuvoje. Vėjo malūnai* (1982).
+- **LT-11, builder of Kalpokai and the year it lost its sails.** The inventory page has drawings and photographs but no history. Ask the local museums of Pakruojis district.
+- **LT-11, the Lithuanian encyclopedia on mills.** Its site (vle.lt) refused every page, so it is not used here. Read its article *malūnas* by hand.
+- **LT-12, wall thickness, storey heights and door sizes of the farm buildings.** Heritage files at the Department of Cultural Heritage in Vilnius, or the restoration drawings of Pakruojis manor from 2011 to 2012; otherwise measure Subačius or Verpena on the spot.
+- **LT-12, what covered the roofs in the 1930s.** Estate inventories in the Lithuanian State Historical Archives and photographs in the Šiauliai "Aušra" Museum.
+- **LT-12, the names of the masons who set the chip mosaics.** Building accounts of Pakruojis and Noriūnai manors, and the parish papers of Salamiestis and Tiltagaliai.
+- **LT-12, photographs of a working boulder yard before 1945.** Šiauliai "Aušra" Museum and Kupiškis Ethnographic Museum.
+- **LT-13, paint of chapels and shrines before 1940.** Parish inventories, restorers' reports on old paint layers, and the interwar photographs by Ignas Končius, Stasys Vaitkus and Balys Buračas in the museums of Vilnius, Šiauliai and Kaunas, for light and dark tones only.
+- **LT-13, measured drawings of the Žemaičių Kalvarija stations.** The chapter by I. Krutulytė in Žemaičių praeitis 2 (1993) and the full text of Anna Sylwia Czyż (2005), of which only the abstracts could be read.
+- **LT-13, building dates of the Tirkšliai pillar, the Tūbinės chapel and most post and tree shrines.** The files of the heritage register and Algė Jankevičienė's article on masonry tower shrines in Liaudies kultūra 2003, no. 5.
+- **LT-14, plan drawings, storey heights and door sizes of the tsarist standard stations.** The Lithuanian Railway Museum in Vilnius; Žeimantas, *Sankt Peterburgo–Varšuvos geležinkelis 1858–1915* (2003); the thesis of Dabašinskienė at Vytautas Magnus University.
+- **LT-14, paint colours of boards, trim and towers before 1940.** Files of single buildings in the heritage register (kvr.kpd.lt); Liutikas, *Siaurasis geležinkelis Lietuvoje* (2024).
+- **LT-14, original plans of goods sheds and ramps.** The album of railway ramps of 1939, *Album ramp kolejowych*, used by Vrubliauskas 2010.
+- **LT-14, the date of the brick hall at Lentvaris (1862 or 1871).** Lithuanian State Historical Archives, files of the Saint Petersburg to Warsaw railway.
+- **LT-14, original drawings of the interwar stations by Frykas.** Lithuanian Central State Archives, files of the Railway Board.
+- **LT-15, a measured plan of a delta house.** Ask the Nemunas Delta Regional Park at Rusnė or the Šilutė Hugo Scheu Museum for survey drawings.
+- **LT-15, house colours before 1945.** Look for colour slides and paintings of Minge and Ruß in the Bildarchiv Ostpreußen and the Herder Institute in Marburg.
+- **LT-15, villages in the winter of 1944 to 1945.** Eyewitness reports in the *Memeler Dampfboot* and in the Lithuanian Special Archives could show what stood empty.
+- **LT-16, brick size and bond.** No page gives them. Ask the Department of Cultural Heritage in Vilnius for the files of Anykščiai, Švėkšna or Žeimiai, or measure on site.
+- **LT-16, wall thickness, buttress spacing and roof pitch.** Not found. The design drawings should be in the Lithuanian State Historical Archives in Vilnius and the Kaunas Regional State Archives.
+- **LT-16, tower heights at Žeimiai, Tverečius, Lavoriškės and Skirsnemunė.** No figure was found; the parishes or the register files may have them.
+- **LT-16, colour of the spires before 1940.** The old photographs are black and white and show pale metal; nothing written was found on paint.
+- **LT-16, brick parsonages.** Dates and sizes are missing for the one at Tverečius; try the Ignalina regional museum and the archive of the Vilnius archdiocese.
+- **LT-16, street address of the Kupiškis church and of several village churches.** The heritage register copy has no row for Kupiškis, Tverečius, Žiežmariai, Igliauka or Gadūnavas; the parish pages may help.
 
 ## the United Kingdom and Ireland, shared styles
 

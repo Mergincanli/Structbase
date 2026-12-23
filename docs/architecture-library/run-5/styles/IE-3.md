@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Ireland | Medium | No |
 
-Data: the `IE-3` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) and of Sweden's own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.
+Data: the `IE-3` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16) and of Lithuania's (LT-1 to LT-16) are the exception: they were looked at on 22 and 23 December 2026.
 
 **Category:** Regional or vernacular
 **At a glance:** Narrow three- and four-storey houses on steep harbour streets, whose fronts bulge outward in a curve, wear a skin of hung slates, or turn their gables to the road and step down the hill one by one.

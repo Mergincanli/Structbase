@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Norway, Sweden, Finland, Estonia and Latvia | Sweden and Finland | Medium | No |
 
-Data: the `SEFI-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16) and of Sweden's own styles (SE-1 to SE-16) are the exception: they were looked at on 22 December 2026.
+Data: the `SEFI-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16) and of Lithuania's (LT-1 to LT-16) are the exception: they were looked at on 22 and 23 December 2026.
 
 **Category:** Regional or vernacular
 **At a glance:** Long, low streets of boarded log houses standing edge to edge, one storey in Finland and one or two in Sweden, pale painted fronts to the street, red-ochre yards behind, and a plank gate between each house and the next.
