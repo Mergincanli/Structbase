@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Urban or civic | Shared styles: the United Kingdom and Ireland | United Kingdom and Ireland | High | Rank 3 |
 
-Data: the `UKIE-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16), of Lithuania's (LT-1 to LT-16) and of Norway's (NO-1 to NO-16) are the exception: they were looked at on 22 and 23 December 2026.
+Data: the `UKIE-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-24), of Lithuania's (LT-1 to LT-16) and of Norway's (NO-1 to NO-16) are the exception: they were looked at on 22 and 23 December 2026.
 
 **Category:** Urban or civic
 **At a glance:** A flat-topped street wall of narrow houses, usually brick and four storeys over a railed basement, with hidden roofs, ranks of chimney pots, sashes that shrink upwards and one ornate fanlit door each.

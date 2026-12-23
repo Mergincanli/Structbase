@@ -216,6 +216,47 @@ These are the things the research looked for and could not find on any page it c
 - **SE-16, model drawings for officers' houses.** Krigsarkivet, Stockholm; one for a colonel's house is reproduced in Fataburen 1932.
 - **SE-16, a parsonage with the full roof and a surviving example in Skåne.** None was found in the register; try diocesan archives and the regional museum in Kristianstad.
 - **SE-16, wall colours in the 1930s.** Dated colour postcards and repair files of the county museums.
+- **SE-17, heights of the towers.** Only Hackås has a published figure (about 22 m without the spire). Look in the measured drawings kept by Jamtli in Östersund and in Manne Hofrén's *Nordsvenska studier och essayer* (1962).
+- **SE-17, colours of Oviken and Hällesjö in the late 1930s.** The photographs of the time are black and white. Jamtli's report 2022:4 on Oviken exists but did not open; ask Jamtli.
+- **SE-17, builder of the tower at Stugun.** Pål Pehrsson is only assumed. Look in the parish accounts at the regional archive in Östersund.
+- **SE-17, more examples inside the two provinces.** The register gave only eleven towers from before 1945 here beyond those already used in SE-9, so nine of the 20 are from other provinces. Local lists at Jamtli may name more.
+- **SE-17, what happened to towers and bells between 1939 and 1945.** Nothing was found; try the parish archives.
+- **SE-18, plan size, wall height and tower width of Vittskövle, Torup, Svaneholm and Skarhult.** Survey drawings by Torsten Leon Nilsson and others in the Antiquarian-Topographical Archive (ATA), Stockholm; Erik Lundberg's study of Torup from 1933.
+- **SE-18, window sizes and spacing.** The same survey drawings, and the building files of the Skåne county board for the listed castles.
+- **SE-18, plaster colours in the late 1930s at Tosterup, Bjärsjöholm, Bollerup and Krapperup.** Dated colour postcards and the photograph collection of Regionmuseet Skåne, Kristianstad.
+- **SE-18, width and depth of most moats.** Economic maps of the 1910s and property maps at Lantmäteriet; the heritage register gives sizes for only a few.
+- **SE-18, lamps, benches and paving in castle courts.** Photographs of the 1920s and 1930s in the collections of ArkDes and the National Heritage Board on Wikimedia Commons.
+- **SE-19, measured heights of walls and ridges.** Only Garde and Alskog were read off drawings; look at the survey drawings of the other churches in *Sveriges Kyrkor* and in the archive of the Swedish National Heritage Board (ATA).
+- **SE-19, state of each roof and wall in the late 1930s.** The dated photographs of the Heritage Board on Wikimedia Commons (file names with "KMB") cover most churches from about 1900 to 1945.
+- **SE-19, a medieval parsonage that still stands with its roof.** Only gates and ruins were found beside the churches used here; ask the county board or Gotlands Museum.
+- **SE-19, the original top of a *kastal*.** The roof at Gammelgarn is a reconstruction of 2006; look for the report on that work and for the survey drawings of 1920.
+- **SE-19, lamps, signs and noticeboards at the churchyard.** No source describes them; look at postcards of the 1930s in the collections of Gotlands Museum.
+- **SE-20, storey heights and log thickness.** Olle Homman's and Sigurd Erixon's measured drawings in the archive of the Nordic Museum, Stockholm, and Dalarnas museum's building surveys.
+- **SE-20, turf roofs on farm buildings.** The county board's timber house guide names them, but only a charcoal burner's hut at Kvarna was seen with one; ask Dalarnas museum's picture archive in Falun.
+- **SE-20, photographs of the granary groups in Almo, of the outside of Danielsgården in Bingsjö and of Södra Flenarna.** The county board's own fact sheets show them; free pictures were not found.
+- **SE-20, village lanes in the late 1930s, with lamps, signs and shops.** Dalarnas museum's picture archive and the Nordic Museum's village surveys.
+- **SE-21, storey heights and exact sizes.** The drawing collection of Järnvägsmuseet in Gävle holds the model drawings; ask for sections of the Gnesta, Byske and Vännäs models.
+- **SE-21, paint colours of boarded stations before 1945.** Järnvägsmuseet's picture archive and Gunilla Linde's book Stationshus 1855–1895 (Malung 1989), named by the building register and not read here.
+- **SE-21, lettering and colour of name boards, posters and platform lamps in the 1930s.** Järnvägsmuseet's photographs on DigitaltMuseum.
+- **SE-21, sizes of goods sheds, water towers and engine sheds.** The 1906 chapter shows plans of a few; the 1938 station survey by Kungliga Järnvägsstyrelsen, named by the building register, was not found online.
+- **SE-21, free photographs of a Byske model station and of the track guard's cottage at Håstad.** None found on Commons; try the county museums in Umeå and Lund.
+- **SE-22, measured size of an ordinary boathouse or cookhouse.** Survey drawings by Olle Homman, 1955, and Bo Hellman's survey of Sandviken and Ulvön, 1939–1940, both in the archive of Nordiska museet, Stockholm; Länsmuseet Västernorrland (Murberget), Härnösand.
+- **SE-22, which harbours were red and which still grey in the late 1930s.** Bertil Berthelson's photographs of 1938 in the National Heritage Board collection on Wikimedia Commons (Kulturmiljöbild); dated colour postcards at Länsmuseet Västernorrland.
+- **SE-22, look and size of the salting houses.** The photograph of Fridolf Nordqvist's salting house at Ulvö Museum, Ulvöhamn; the sour-herring museum Fiskevistet at Skeppsmalen.
+- **SE-22, boathouses with a jettied loft in Norrbotten.** Norrbottens museum, Luleå, for Småskär, Hindersön and Rödkallen; no sharp free photograph was found.
+- **SE-22, exterior photographs of the old Ulvö chapel and of Prästgrundet.** Länsmuseet Gävleborg and Örnsköldsviks museum.
+- **SE-22, lamps, paving and shop signs before 1945.** Local photograph collections of Ulvö Museum and the harbour associations.
+- **SE-23, the architect of the Varberg bath house of 1903.** Ask Hallands kulturhistoriska museum at Varberg or the town archive for the building permit.
+- **SE-23, the designer of the Nynäs bath pavilion.** No page names one; ask Nynäshamn municipality or its local history society.
+- **SE-23, measured plans, storey heights and pile spacing of a bath house in the sea.** The 1995 protection file for Ribersborg (county board of Skåne) and the 2012 file for Saltsjöbaden (county board of Stockholm) should hold drawings.
+- **SE-23, paint colours of the 1930s.** Old photographs are black and white; ask the county museums of Halland and Bohuslän for paint studies.
+- **SE-23, the size of the Ronneby spa hotel.** Blekinge museum keeps photographs; the town's building inventory could not be opened.
+- **SE-23, the building year of Fribergers badhus at Sätra brunn.** Ask Västmanlands läns museum or the spa's own museum.
+- **SE-24, storey heights of the two central post offices, Rosenbad and Tulestationen.** Building permit drawings in Stockholm City Archive and Malmö City Archive, and Boberg's own drawings at ArkDes, Stockholm.
+- **SE-24, first plaster colours of single houses.** Only Blå tornet's ochre yellow and Thielska galleriet's white are described as original; paint studies by the county boards would settle the rest.
+- **SE-24, roof pitches.** Section drawings at ArkDes or the city archives.
+- **SE-24, photographs of Boberg's workshops and head office for Munktells in Eskilstuna.** The county board's Eskilstuna report describes them; free pictures were not found. Ask Eskilstuna stadsmuseum.
+- **SE-24, war damage.** None was found; Sweden was neutral, so ruined views here are inference.
 
 ## Finland
 
