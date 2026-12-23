@@ -122,3 +122,9 @@
 - Next candidates if the chapter grows: the southern brick Gothic fortress-church, the black lava-stone town, Toulouse, the bell-domed church of the Franche-Comté, the Canal du Midi; their building lists are in the survey notes.
 - The search service of the heritage data platform (`api.pop.culture.gouv.fr`) asks robots to stay away and was not used; several regional inventory sites refuse automated readers and were left alone.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Luxembourg, widened (23 December 2026)
+- LU-4 to LU-21 are new, with 20 examples each (LU-14 has 16); LU-1 to LU-3 grew to 20 each (31 more). `run1_styles.csv` went from 109 to 127 rows and `run1_examples.csv` from 1738 to 2125. Build with `run1_build.py --expect 127`.
+- Method: nine surveys (`notes/lu_survey_*.md`), one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/lu-ch-fr-1/` of the project files; the list, the open points and the pages opened are in `notes/lu_depth_1.md`.
+- Next candidates if the chapter grows: the Mondorf spa town, the village presbytery, the interwar house with bay window, the parish church of the state architects; their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
