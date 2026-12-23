@@ -70,7 +70,7 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 | HR-2 | Early hydroelectric station: Ozalj's *Munjara*, Jaruga, Miljacka | I | IS-HR-1 |
 | HR-3 | Rijeka historicist port warehouse (round 2 added warehouse 17 and the Metropolis complex) | I | IS-HR-2 |
 
-## Latvia (4; mainly Riga, not padded)
+## Latvia (4 in the first version, 16 since 23 December 2026)
 
 | ID | Style | Cat. | From |
 |---|---|---|---|
@@ -79,7 +79,9 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 | LV-3 | Riga eclectic-decorative and perpendicular Art Nouveau apartment house (*jūgendstils*) | X | RL-1 |
 | LV-4 | Latvian National Romantic Art Nouveau (*nacionālais romantisms*) | X | RL-2 |
 
-Round 2 verdict: no LV-5. The 1930s national-traditionalist civic style (the Palace of Justice, the Ministry of Finance) reads as PL-7's kit in another stone, so it goes in Latvia's considered list with a pointer to PL-7.
+LV-5 to LV-16 were added on 23 December 2026; see `notes/lv_depth_1.md`.
+
+Round 2 verdict of 20 December: no further style. The 1930s national-traditionalist civic style (the Palace of Justice, the Ministry of Finance) reads as PL-7's kit in another stone, so it goes in Latvia's considered list with a pointer to PL-7.
 
 ## Shared styles, listed once (8)
 

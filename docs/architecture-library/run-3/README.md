@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 81 styles and 1221 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 93 styles and 1501 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 
@@ -105,6 +105,18 @@ The report's own title is "Reference library Run 3: building styles of Poland, C
 | [LV-2](styles/LV-2.md) | Riga and Jūrmala wooden architecture (*koka apbūve*) | Regional or vernacular | Latvia | Medium |  |
 | [LV-3](styles/LV-3.md) | Riga eclectic-decorative and perpendicular Art Nouveau apartment house (*jūgendstils*) | Expressive 1870–1939 | Latvia | Medium | 4 |
 | [LV-4](styles/LV-4.md) | Latvian National Romantic Art Nouveau (*nacionālais romantisms*) | Expressive 1870–1939 | Latvia | Medium |  |
+| [LV-5](styles/LV-5.md) | Courland duchy town (*Kuldīgas vecpilsēta*) | Urban or civic | Latvia | Medium |  |
+| [LV-6](styles/LV-6.md) | Timber Catholic church of Latgale (*Latgales koka baznīca*) | Regional or vernacular | Latvia | Medium |  |
+| [LV-7](styles/LV-7.md) | Castle of the Livonian Order and the Livonian bishops (*ordeņa pils*, *bīskapa pils*) | Urban or civic | Latvia | Medium |  |
+| [LV-8](styles/LV-8.md) | Fishing village of the Kurzeme coast (*zvejniekciems*, *zvejnieku sēta*) | Regional or vernacular | Latvia | Medium |  |
+| [LV-9](styles/LV-9.md) | Roadside inn and horse-post station (*krogs*, *zirgu pasta stacija*) | Regional or vernacular | Latvia | Medium |  |
+| [LV-10](styles/LV-10.md) | Latvian railway station of the first republic (*dzelzceļa stacija*) | Industrial or infrastructure 1870–1939 | Latvia | Medium |  |
+| [LV-11](styles/LV-11.md) | Red-and-white municipal brick of Riga (*sarkani baltā stilistika*, *sarkanās skolas*) | Urban or civic | Latvia | Medium |  |
+| [LV-12](styles/LV-12.md) | Boulder-and-brick Orthodox country church (*pareizticīgo baznīca*) | Regional or vernacular | Latvia | Medium |  |
+| [LV-13](styles/LV-13.md) | Mežaparks forest garden city of Riga (*dzimtenes stils*) | Expressive 1870–1939 | Latvia | Medium |  |
+| [LV-14](styles/LV-14.md) | Vidzeme paper-mill village (*papīrfabrikas ciemats*) | Industrial or infrastructure 1870–1939 | Latvia | Medium |  |
+| [LV-15](styles/LV-15.md) | Latgale brick Baroque (*Latgales neobaroks*) | Urban or civic | Latvia | Medium |  |
+| [LV-16](styles/LV-16.md) | Old Believer prayer house of Latgale (*vecticībnieku lūgšanu nams*) | Regional or vernacular | Latvia | Medium |  |
 | [PLSK-1](styles/PLSK-1.md) | Goral highland log house (Polish *chałupa góralska*, Slovak *goralský dom*, *ždiarsky dom*) | Regional or vernacular | Shared styles: Poland, Czechia, Slovakia and Hungary | Medium |  |
 | [CZSK-1](styles/CZSK-1.md) | Dušan Jurkovič's folk-inspired Secession (Czech *lidová secese*, German *Volksjugendstil*; no Slovak term found) | Expressive 1870–1939 | Shared styles: Poland, Czechia, Slovakia and Hungary | Medium |  |
 | [CZSK-2](styles/CZSK-2.md) | Baťa company town (Czech *Baťovy závody*, Slovak *Baťovany*; Polish *Stara Kolonia* at Chełmek) | Industrial or infrastructure 1870–1939 | Shared styles: Poland, Czechia, Slovakia and Hungary | High | 1 |

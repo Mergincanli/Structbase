@@ -150,3 +150,9 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - Method: one writer per new style and four for the older ones, numbers compared with the cited pages by script, all first photographs looked at, no second reader. Tools, briefs and texts are in `research/pl-2/` of the project files; the list, the weak points and the pages opened are in `notes/pl_depth_2.md`.
 - Next candidates if the chapter grows: the timber Uniate church of the Bug, the timber spa villa of the Carpathians, the crag castles of the Jura and the brick town gates of Pomerania; see "Considered" and the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Latvia, widened to 16 styles (23 December 2026)
+- LV-5 to LV-16 are new, with 20 examples each; LV-1 to LV-4 went from 10 to 20 each. Run 3 has 93 rows in `run3_styles.csv` and 1501 in `run3_examples.csv` after it. Build with `run3_build.py --expect 93`.
+- Method: three surveys, one writer per new style, two for the older ones, numbers compared with the cited pages by script, all first photographs looked at, and a second reader for every text. Tools, briefs and texts are in `research/lv-1/` of the project files; the list, the weak points and the pages opened are in `notes/lv_depth_1.md`, the surveys in `notes/lv_survey_*.md`.
+- Next candidates if the chapter grows: the red-brick Liepāja of Paul Max Bertschy, the Lutheran country church of Courland, Daugavpils Fortress and the naval port Karosta; see "Considered" and the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
