@@ -19,7 +19,7 @@ In Lille this is the *style lillois* ("Lille style") ([VPAH](https://vpah-hauts-
 
 - **Lille, 1650–1720.** From the Vieille Bourse (1652) to the Grand'Garde (after 1717), with motifs that "come from Antwerp and Brussels" ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
 - **French drift.** The 1670 extension took a Paris-style *style français* ([Vieux-Lille](https://fr.wikipedia.org/wiki/Vieux-Lille)); a 1774 ordinance imposed aligned, symmetrical fronts ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
-- **Belgian side.** Tournai's 17th-century houses hide behind 19th-century render ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01)); no Belgian Baroque row was confirmed.
+- **Belgian side.** Tournai has its own version, described as BE-19: whole rows of brick and blue-grey limestone from the last third of the 17th century on the quai Notre-Dame and in the rue de Marvis ([Walloon inventory 57081-INV-0774-02](https://inventairepatrimoine.wallonie.be/fr/inventaire-regional-du-patrimoine/fiche/57081-INV-0774-02); [Walloon inventory 57081-INV-0744-02](https://inventairepatrimoine.wallonie.be/fr/inventaire-regional-du-patrimoine/fiche/57081-INV-0744-02)). Only some fronts were covered with white-painted render in the 19th century ([Walloon inventory 57081-INV-1846-02](https://inventairepatrimoine.wallonie.be/fr/inventaire-regional-du-patrimoine/fiche/57081-INV-1846-02)).
 
 ## 3. Building types
 
@@ -136,7 +136,7 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 ## 14. Confidence
 
-**Confidence: Medium.** Ornament, dates, builders and the Lille examples rest on a heritage brochure and the Mérimée register; roof form, colours and storey heights are crowd-sourced or missing, and the Belgian half is only a Tournai lead.
+**Confidence: Medium.** Ornament, dates, builders and the Lille examples rest on a heritage brochure and the Mérimée register; roof form, colours and storey heights are crowd-sourced or missing, and the Belgian half has its own entry (BE-19).
 
 ## Not documented online
 
@@ -144,6 +144,6 @@ What the research could not find for this entry, and where to look instead:
 
 - **Lille roofs, storeys and colours (BEFR-1).** Roof form, pitch and covering; storey heights (the Rang du Beauregard's 18 m is a crowd-sourced figure); row length and plot widths; the colours of brick, stone and sandstone, and whether the dressings are Lezennes stone. Look in: the full Mérimée files, consultable only at the Médiathèque du patrimoine et de la photographie, Charenton-le-Pont; the Lille thesis on pepite-depot.univ-lille.fr (it failed to open); or measure on the place du Théâtre.
 - **Lille house families (BEFR-1).** What the *style lillois à arcures* looks like, and the form of the "little-known type" of Lille house at 12–14 rue Saint-François (1658, Mérimée PA00125630). Look in: the Mérimée file at Charenton-le-Pont; or see the houses on site.
-- **The Belgian side of BEFR-1.** No unrendered Baroque brick-and-stone row was confirmed. Check in Tournai whether 17th-century fronts survive under the 19th-century render, whether the town's French period (1667–1709 in the research notes, unverified) brought Lille's style, and what the inventory's *baies tournaisiennes* are. Look in: Tournai's façade guide (it failed to open); the Walloon heritage inventory; or walk the quai Notre-Dame and the rue des Jésuites.
+- **The Belgian side of BEFR-1.** Settled on 23 December 2026: Tournai has whole rows of unrendered brick and limestone houses of the last third of the 17th century, now entry BE-19. Still open: which of the quay houses were hit in May 1940.
 
 More gaps that apply here: [Not documented online › France's northern and eastern borders](../12_not-documented-online.md#frances-northern-and-eastern-borders).

@@ -21,6 +21,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Belgium (8)
 
+(Widened to 24 on 23 December 2026, with BE-9 to BE-24; see `notes/be_depth_1.md`. The codes in the last column are those of the first survey and have nothing to do with the new entries.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | BE-1 | Brabantine and Flemish civic Gothic: town halls, cloth halls, belfries (also covers the Dutch Brabant churches and the French belfries as pointers) | U | BL BE-01 |
