@@ -44,6 +44,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## France (8; weighted to the north and east)
 
+(Widened to 24 on 23 December 2026, with FR-9 to FR-24; see `notes/fr_depth_1.md`. The codes in the last column are those of the first survey and have nothing to do with the new entries.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | FR-1 | Brick and stone (*brique et pierre*, Louis XIII and its 19th-century revival) | U | FN-02 |
