@@ -115,3 +115,10 @@
 - Next candidates if the chapter grows: the drying kiln (*ast*), the Scheldt Gothic crossing-tower church, the flint church of the County of Loon, the welfare colony of Merksplas and Wortel; their building lists are in the survey notes.
 - BEFR-1 now points to BE-19: Tournai does have whole rows of brick and limestone houses of the late 17th century.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## France, widened (23 December 2026)
+- FR-9 to FR-24 are new, with 20 examples each; FR-1 to FR-8 are unchanged. `run1_styles.csv` went from 93 to 109 rows and `run1_examples.csv` from 1418 to 1738. Build with `run1_build.py --expect 109`.
+- Method: ten surveys (`notes/fr_survey_*.md`), one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/be-fr-pl-1/` of the project files; the list, the open points and the pages opened are in `notes/fr_depth_1.md`.
+- Next candidates if the chapter grows: the southern brick Gothic fortress-church, the black lava-stone town, Toulouse, the bell-domed church of the Franche-Comté, the Canal du Midi; their building lists are in the survey notes.
+- The search service of the heritage data platform (`api.pop.culture.gouv.fr`) asks robots to stay away and was not used; several regional inventory sites refuse automated readers and were left alone.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
