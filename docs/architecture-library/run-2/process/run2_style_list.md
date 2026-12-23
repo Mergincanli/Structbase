@@ -34,7 +34,7 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Switzerland (7; not padded)
 
-(Widened to 16 on 23 December 2026, with CH-8 to CH-16; see `notes/at_ch_depth_1.md`. The Jura farmhouse, listed further down as a candidate without a slot, is now CH-10.)
+(Widened to 16 on 23 December 2026, with CH-8 to CH-16; see `notes/at_ch_depth_1.md`. Widened again to 31 on the same day, with CH-17 to CH-31; see `notes/ch_depth_2.md`. The Jura farmhouse, listed further down as a candidate without a slot, is now CH-10.)
 
 | ID | Style | Cat. | From |
 |---|---|---|---|

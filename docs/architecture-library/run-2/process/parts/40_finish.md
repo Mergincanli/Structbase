@@ -1,6 +1,6 @@
 ## Finish: from styles to kits
 
-This chapter turns the 42 entries of the first version into a build plan; the styles added later (DE-9 to DE-16, AT-7 to AT-16 and CH-8 to CH-16) are not ranked here. It first shows which styles the sources place together in real towns and which combinations would look wrong, then ranks the ten styles to build first for Musti's target scene, and ends with a Nano Banana 3 concept-sheet prompt and a paste-ready Astra kit prompt for each of the ten.
+This chapter turns the 42 entries of the first version into a build plan; the styles added later (DE-9 to DE-16, AT-7 to AT-16 and CH-8 to CH-31) are not ranked here. It first shows which styles the sources place together in real towns and which combinations would look wrong, then ranks the ten styles to build first for Musti's target scene, and ends with a Nano Banana 3 concept-sheet prompt and a paste-ready Astra kit prompt for each of the ten.
 
 ### 1. Styles that combine in one believable town
 
