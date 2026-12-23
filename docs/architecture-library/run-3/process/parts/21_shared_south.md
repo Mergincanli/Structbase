@@ -594,7 +594,7 @@ Opatija's buildings are "reminiscent of the Austrian Riviera"; in 1889 Abbazia b
 
 ### Considered and not given a slot: southern pairs
 
-**Vineyard cottage with the *klopotec* (Slovenia and Croatia).** Not researched. The researchers' lead describes a lone hillside cottage over a wine cellar, marked by a wind-rattle on a pole, the *klopotec*, in Slovenian Styria and Croatian Zagorje (Slovene *zidanica*, Croatian *klet*). It is a building type rather than a style, and a lone cottage, unlike the cellar lanes of Run 2's ATCZ-2; Run 2 named it as an Austria–Slovenia cousin without researching it either.
+**Vineyard cottage with the *klopotec* (Slovenia and Croatia).** The small wine cottage on a hillside, with a wind-rattle on a pole (*klopotec*) beside it, now has an entry on the Slovenian side: SI-8. The Croatian *klet* of Zagorje was not researched. It is a lone cottage, unlike the cellar lanes of Run 2's ATCZ-2.
 
 **Hungary and Slovenia.** No shared style. The Prekmurje and Goričko houses are Run 2's ATHU-1 Pannonian long house: the Hungarian ethnographic lexicon ties the western house of Zala, Vas and the Őrség to "the Slovene and Austrian *Rauchstube* house region" ([Magyar Néprajzi Lexikon: nyugati háztípus](https://mek.oszk.hu/02100/02115/html/4-140.html)), and the Pannonian Dominkova hiša at Gorišnica in Slovenia is clay-coated timber, limewashed over a grey base, under rye thatch ([Houses in Slovenia](https://www2.arnes.si/~jjakon/HGH/houses/Houses%20in%20Slovenia_2.pdf)), so both belong in ATHU-1's range. Plečnik's church at Bogojina in Prekmurje is one building, a pointer in Slovenia's SI-2. The Mura ship mills and Prekmurje's Hungarian railway lines were leads only, not opened.
 

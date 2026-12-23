@@ -131,3 +131,9 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 
 ## Pass 21, measured sizes in the Astra prompts (22 December 2026)
 - 1 kit prompt changed: CZ-4. Old and new text in `notes/depth_pass_21.md`; scripts in `research/depth-pass-21/` of the project files.
+
+## Slovenia, widened (23 December 2026)
+- SI-3 to SI-16 are new, with 20 examples each; SI-1 and SI-2 have 20 each (20 more). `run3_styles.csv` went from 46 to 60 rows, and `run3_examples.csv` gained 300 rows. Build with `run3_build.py --expect 60`.
+- Method: three surveys (`notes/si_survey_*.md`), one writer per style, then a second reader for every entry, all first photographs on contact sheets. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/at-ch-si-1/` of the project files; the list, the open points and the pages opened are in `notes/si_depth_1.md`.
+- Next candidates if the chapter grows: the Ljubljana Baroque town house, the painted stone granary and hill farm, the Lower Styrian market-town house. Their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
