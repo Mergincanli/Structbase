@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Regional or vernacular | Shared styles: Norway, Sweden, Finland, Estonia and Latvia | Estonia and Latvia | Medium | No |
 
-Data: the `EELV-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16) and of Lithuania's (LT-1 to LT-16) are the exception: they were looked at on 22 and 23 December 2026.
+Data: the `EELV-1` row of [run5_styles.csv](../run5_styles.csv) and its 4 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16), of Lithuania's (LT-1 to LT-16) and of Norway's (NO-1 to NO-16) are the exception: they were looked at on 22 and 23 December 2026.
 
 **Category:** Regional or vernacular
 **At a glance:** A long, low country house of one main storey, in boarded logs or plastered stone, under one huge half-hipped, hipped or mansard roof, set in a park with an avenue, and in the richer version marked by a two-storey pedimented centre.

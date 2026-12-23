@@ -4,7 +4,7 @@ State on 22 December 2026: research, chapters, CSVs and style files are finished
 
 **To change an entry:** edit the chapter in `parts/`, then from `tools/` run
 
-1. `python3 run5_build.py --parts ../parts --build /tmp/run5_build --expect 83`
+1. `python3 run5_build.py --parts ../parts --build /tmp/run5_build --expect 94`
 2. `python3 check_links.py /tmp/run5_build/run5_report.md` (0 links outside the opened logs)
 3. `python3 run5_publish.py` (writes only inside `run-5/`)
 
@@ -15,6 +15,8 @@ Never edit the chapters, `styles/` or CSVs at the top of `run-5/` by hand: they 
 **Sweden was widened on 22 December 2026** to 16 styles with 20 or 21 buildings each (308 more). What was added, what was not found and every page that was opened: `research-notes/se_depth_1.md`; the two regional surveys with the candidates that were not used: `research-notes/se_survey_south.md` and `se_survey_north.md`. Tools and texts: `research/dk-se-1/` of the project files.
 
 **Lithuania was widened on 23 December 2026** to 16 styles with 20 buildings each (296 more). What was added, what was not found and every page that was opened: `research-notes/lt_depth_1.md`; the four surveys with the candidates that were not used: `research-notes/lt_survey_*.md`. Tools and texts: `research/lt-1/` of the project files.
+
+**Norway was widened on 23 December 2026** to 16 styles with 20 buildings each (300 more). What was added, what was not found and every page that was opened: `research-notes/no_depth_1.md`; the four surveys with the candidates that were not used: `research-notes/no_survey_*.md`. Tools and texts: `research/no-1/` of the project files.
 
 **Left for whoever owns the shared files** (Run 5 was not allowed to touch them):
 

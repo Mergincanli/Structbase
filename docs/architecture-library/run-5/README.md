@@ -2,7 +2,7 @@
 
 # Run 5: United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania
 
-Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 83 styles and 1114 example places.
+Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 94 styles and 1414 example places.
 
 The report's own title is "Reference library Run 5: building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania".
 
@@ -61,6 +61,17 @@ The report's own title is "Reference library Run 5: building styles of the Unite
 | [NO-3](styles/NO-3.md) | Ålesund's Jugendstil town, rebuilt after the 1904 fire (*jugendstilbyen*) | Expressive 1870–1939 | Norway | Medium |  |
 | [NO-4](styles/NO-4.md) | Dragon style (*dragestil*) | Expressive 1870–1939 | Norway | Medium |  |
 | [NO-5](styles/NO-5.md) | Log farmstead with loft and stabbur, with the Røros mining-town street as a variant (*tun*, *loft*, *stabbur*; *bergstad*) | Regional or vernacular | Norway | Medium |  |
+| [NO-6](styles/NO-6.md) | Stave church (*stavkirke*) | Regional or vernacular | Norway | Medium |  |
+| [NO-7](styles/NO-7.md) | Fishing station of Lofoten and the outer coast (*fiskevær*) | Regional or vernacular | Norway | Medium |  |
+| [NO-8](styles/NO-8.md) | Trøndelag long farmhouse and square yard (*trønderlån*, *firkanttun*) | Regional or vernacular | Norway | Medium |  |
+| [NO-9](styles/NO-9.md) | Norwegian octagonal, Y-shaped and cross-shaped timber church (*åttekantkirke, y-kirke, korskirke*) | Regional or vernacular | Norway | Medium |  |
+| [NO-10](styles/NO-10.md) | Norwegian lighthouse station (*fyrstasjon*) | Industrial or infrastructure 1870–1939 | Norway | Medium |  |
+| [NO-11](styles/NO-11.md) | Fjord cluster farm and boathouses of western Norway (*klyngetun*, *naust*) | Regional or vernacular | Norway | Medium |  |
+| [NO-12](styles/NO-12.md) | Arctic coal camp of Svalbard (*gruveby*) | Industrial or infrastructure 1870–1939 | Norway | Medium |  |
+| [NO-13](styles/NO-13.md) | Varanger house and stockfish shed (*varangerhus*, *tørrfisksjå*) | Regional or vernacular | Norway | Medium |  |
+| [NO-14](styles/NO-14.md) | Medieval stone church (*middelalderkirke i stein*) | Regional or vernacular | Norway | Medium |  |
+| [NO-15](styles/NO-15.md) | Norwegian mountain-line railway station (*høyfjellsstasjon*) | Industrial or infrastructure 1870–1939 | Norway | Medium |  |
+| [NO-16](styles/NO-16.md) | Norwegian timber mansion (*trepalé, lystgård*) | Regional or vernacular | Norway | Medium |  |
 | [SE-1](styles/SE-1.md) | Gothenburg governor's house (*landshövdingehus*) | Urban or civic | Sweden | Medium |  |
 | [SE-2](styles/SE-2.md) | Bohuslän fishing village: red sheds, pale houses, bare rock (*fiskeläge*) | Regional or vernacular | Sweden | Medium |  |
 | [SE-3](styles/SE-3.md) | Stockholm Old Town merchant house (*Gamla stan*) | Urban or civic | Sweden | Medium |  |
