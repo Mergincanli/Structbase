@@ -8,6 +8,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Poland (8)
 
+(Widened to 24 on 23 December 2026, with PL-9 to PL-24; see `notes/pl_depth_1.md`. The Łódź–Żyrardów textile company town and the wooden Gothic churches of Lesser Poland, listed further down as candidates without a slot, are now PL-18 and PL-10.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | PL-1 | Renaissance and Mannerist attic town house with market-square arcades (*attyka polska*, *podcienia*): Kazimierz Dolny, Zamość, Kraków, Chełmno. Round 2 verdict: two archetypes, not one PL–SK style (the Polish parapet against the Spiš gable attic); they may share one crown kit piece with a Polish and a Spiš skin. Points to SK-1 | U | PO-1 |

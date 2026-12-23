@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 60 styles and 721 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 76 styles and 1041 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 
@@ -44,6 +44,22 @@ The report's own title is "Reference library Run 3: building styles of Poland, C
 | [PL-6](styles/PL-6.md) | Kraków's Young Poland Secession and Talowski's clinker-brick houses (*Młoda Polska*, *secesja krakowska*) | Expressive 1870–1939 | Poland | Medium | 6 |
 | [PL-7](styles/PL-7.md) | Warsaw's interwar reduced classicism and Art Deco, as before 1944 (*klasycyzm redukcyjny*) | Expressive 1870–1939 | Poland | Medium | 9 |
 | [PL-8](styles/PL-8.md) | Upper Silesian closed-quarter miners' estate: Nikiszowiec, with Giszowiec as its cottage variant (*familok*, *osiedle robotnicze*) | Industrial or infrastructure 1870–1939 | Poland | Medium | 5 |
+| [PL-9](styles/PL-9.md) | Wooden arcaded small-town house (*dom podcieniowy*) | Regional or vernacular | Poland | High |  |
+| [PL-10](styles/PL-10.md) | Wooden church with skirt arcades (*kościół z sobotami*, *Schrotholzkirche*) | Regional or vernacular | Poland | High |  |
+| [PL-11](styles/PL-11.md) | West Galician war cemetery (*zachodniogalicyjski cmentarz wojenny*) | Expressive 1870–1939 | Poland | High |  |
+| [PL-12](styles/PL-12.md) | Masonry synagogue of the old Polish towns (*synagoga*, *bożnica*) | Urban or civic | Poland | High |  |
+| [PL-13](styles/PL-13.md) | Painted log street village of eastern Podlasie (*szeregówka*) | Regional or vernacular | Poland | High |  |
+| [PL-14](styles/PL-14.md) | Painted timber Orthodox church of Podlasie (*cerkiew*) | Regional or vernacular | Poland | High |  |
+| [PL-15](styles/PL-15.md) | Kurpie forest house (*chata kurpiowska*) | Regional or vernacular | Poland | Medium |  |
+| [PL-16](styles/PL-16.md) | Otwock line timber villa (*świdermajer*) | Expressive 1870–1939 | Poland | High |  |
+| [PL-17](styles/PL-17.md) | Congress Kingdom town hall and toll house (*ratusz*, *rogatka*, *poczta*, *zajazd*) | Urban or civic | Poland | High |  |
+| [PL-18](styles/PL-18.md) | Łódź cotton city: fortress mill, workers' house and owner's palace (*fabryka*, *famuła*, *pałac fabrykanta*) | Industrial or infrastructure 1870–1939 | Poland | High |  |
+| [PL-19](styles/PL-19.md) | Brick estate farm with distillery and granary (*folwark*) | Industrial or infrastructure 1870–1939 | Poland | High |  |
+| [PL-20](styles/PL-20.md) | Checkered Land village (*Kraina w Kratę*) | Regional or vernacular | Poland | High |  |
+| [PL-21](styles/PL-21.md) | Teutonic and bishop's castle of brick on boulders (*zamek krzyżacki*, *zamek biskupi*) | Urban or civic | Poland | High |  |
+| [PL-22](styles/PL-22.md) | Timber-framed church of Silesia and Pomerania (*kościół szachulcowy*) | Regional or vernacular | Poland | High |  |
+| [PL-23](styles/PL-23.md) | Sudeten mountain lodge (*buda*, *Baude*, *schronisko*) | Expressive 1870–1939 | Poland | High |  |
+| [PL-24](styles/PL-24.md) | Upper Silesian water tower (*wieża ciśnień*) | Industrial or infrastructure 1870–1939 | Poland | High |  |
 | [CZ-1](styles/CZ-1.md) | Bohemian–Moravian Renaissance sgraffito town house (*renesanční měšťanský dům se sgrafity*) | Urban or civic | Czechia | Medium |  |
 | [CZ-2](styles/CZ-2.md) | Prague Baroque (*pražské baroko*, *domovní znamení*) | Urban or civic | Czechia | Medium |  |
 | [CZ-3](styles/CZ-3.md) | South Bohemian folk Baroque farmstead (*jihočeské selské baroko*) | Regional or vernacular | Czechia | Medium |  |
