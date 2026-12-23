@@ -2,7 +2,7 @@
 
 # Shared styles: France's northern and eastern borders
 
-Six styles straddle France's borders with Belgium, Luxembourg and Germany. Two are urban or civic: the Lille–Flanders Baroque row house of brick and carved stone, at home in Lille, with its Belgian side in Tournai still unconfirmed (BEFR-1), and the Wilhelmine architecture that German architects built in Strasbourg and Metz while Alsace and Moselle were German, 1871 to 1918 (FRDE-2). Two are regional or vernacular: the half-timbered house on both banks of the Upper Rhine, in Alsace and Baden (FRDE-1), and the Lorraine street-village house behind its open verge, the *usoir*, which reaches into the Saarland and the Belgian Gaume (FRDE-3). Two are industrial landscapes of 1870 to 1939 that run across the frontier: the coal country of the Nord–Pas-de-Calais, Hainaut and Liège, with its headframes, spoil heaps and miners' terraces (BEFR-2), and the minette iron and steel basin from Esch-sur-Alzette to Longwy, Uckange and Hagondange (LUFR-1). None is an expressive style of 1870 to 1939; the Jugendstil fronts of the Strasbourg Neustadt come closest. Belfries are covered with Belgian civic Gothic (BE-1).
+Six styles straddle France's borders with Belgium, Luxembourg and Germany. Two are urban or civic: the Lille–Flanders Baroque row house of brick and carved stone, at home in Lille, with its Belgian sister in Tournai (BE-19) described in the Belgian chapter (BEFR-1), and the Wilhelmine architecture that German architects built in Strasbourg and Metz while Alsace and Moselle were German, 1871 to 1918 (FRDE-2). Two are regional or vernacular: the half-timbered house on both banks of the Upper Rhine, in Alsace and Baden (FRDE-1), and the Lorraine street-village house behind its open verge, the *usoir*, which reaches into the Saarland and the Belgian Gaume (FRDE-3). Two are industrial landscapes of 1870 to 1939 that run across the frontier: the coal country of the Nord–Pas-de-Calais, Hainaut and Liège, with its headframes, spoil heaps and miners' terraces (BEFR-2), and the minette iron and steel basin from Esch-sur-Alzette to Longwy, Uckange and Hagondange (LUFR-1). None is an expressive style of 1870 to 1939; the Jugendstil fronts of the Strasbourg Neustadt come closest. Belfries are covered with Belgian civic Gothic (BE-1).
 
 | Code | Style | Category | Silhouette in one line | Real storey vs 350 cm | Confidence |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@ In Lille this is the *style lillois* ("Lille style") ([VPAH](https://vpah-hauts-
 
 - **Lille, 1650–1720.** From the Vieille Bourse (1652) to the Grand'Garde (after 1717), with motifs that "come from Antwerp and Brussels" ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
 - **French drift.** The 1670 extension took a Paris-style *style français* ([Vieux-Lille](https://fr.wikipedia.org/wiki/Vieux-Lille)); a 1774 ordinance imposed aligned, symmetrical fronts ([VPAH](https://vpah-hauts-de-france.fr/wp-content/uploads/2019/04/lvc-grandplace.pdf)).
-- **Belgian side.** Tournai's 17th-century houses hide behind 19th-century render ([Tournai inventory 0666](https://lampspw.wallonie.be/dgo4/site_ipic/index.php/pdf/fiche/57081-INV-0666-01)); no Belgian Baroque row was confirmed.
+- **Belgian side.** Tournai has its own version, described as BE-19: whole rows of brick and blue-grey limestone from the last third of the 17th century on the quai Notre-Dame and in the rue de Marvis ([Walloon inventory 57081-INV-0774-02](https://inventairepatrimoine.wallonie.be/fr/inventaire-regional-du-patrimoine/fiche/57081-INV-0774-02); [Walloon inventory 57081-INV-0744-02](https://inventairepatrimoine.wallonie.be/fr/inventaire-regional-du-patrimoine/fiche/57081-INV-0744-02)). Only some fronts were covered with white-painted render in the 19th century ([Walloon inventory 57081-INV-1846-02](https://inventairepatrimoine.wallonie.be/fr/inventaire-regional-du-patrimoine/fiche/57081-INV-1846-02)).
 
 ### 3. Building types
 
@@ -145,7 +145,7 @@ Not documented online for this style; dated photographs from before the 1989–1
 
 ### 14. Confidence
 
-**Confidence: Medium.** Ornament, dates, builders and the Lille examples rest on a heritage brochure and the Mérimée register; roof form, colours and storey heights are crowd-sourced or missing, and the Belgian half is only a Tournai lead.
+**Confidence: Medium.** Ornament, dates, builders and the Lille examples rest on a heritage brochure and the Mérimée register; roof form, colours and storey heights are crowd-sourced or missing, and the Belgian half has its own entry (BE-19).
 
 ## BEFR-2 · Franco-Belgian coal basin: headframes, spoil heaps and miners' terraces (French *bassin minier*, *charbonnages*)
 

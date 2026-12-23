@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 77 styles and 1098 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 93 styles and 1418 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -63,6 +63,22 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [BE-6](styles/BE-6.md) | Belgian-coast Anglo-Norman villa (*Anglo-Normandische stijl*, *cottagestijl*) | Regional or vernacular | Belgium | Medium |  |
 | [BE-7](styles/BE-7.md) | Interwar Art Deco apartment block (*immeuble à appartements*, *appartementsgebouw*) | Expressive 1870–1939 | Belgium | Medium |  |
 | [BE-8](styles/BE-8.md) | Antwerp dock warehouse and sawtooth shed (*magazijn*, *loods*, *zaagdak*) | Industrial or infrastructure 1870–1939 | Belgium | Medium |  |
+| [BE-9](styles/BE-9.md) | Flemish polder farm with great barn (*polderhoeve*, *bergschuur*) | Regional or vernacular | Belgium | High |  |
+| [BE-10](styles/BE-10.md) | Coastal brick hall church (*kustgotiek*) | Regional or vernacular | Belgium | High |  |
+| [BE-11](styles/BE-11.md) | Ghent Rococo town mansion (*hotel*, *herenhuis in Lodewijk XV-stijl*) | Urban or civic | Belgium | High |  |
+| [BE-12](styles/BE-12.md) | Béguinage (*begijnhof*, *béguinage*) | Urban or civic | Belgium | High |  |
+| [BE-13](styles/BE-13.md) | Zurenborg fantasy ensemble (*groepsbebouwing*, *burgerhuizen*) | Expressive 1870–1939 | Belgium | High |  |
+| [BE-14](styles/BE-14.md) | Fortress-belt fort, Antwerp to the Meuse (*fort*, *fortengordel*, *fort Brialmont*) | Industrial or infrastructure 1870–1939 | Belgium | High |  |
+| [BE-15](styles/BE-15.md) | Demer Gothic ironstone (*Demergotiek*) | Regional or vernacular | Belgium | High |  |
+| [BE-16](styles/BE-16.md) | Limburg coalfield garden city (*mijncité*, *tuinwijk*) | Industrial or infrastructure 1870–1939 | Belgium | High |  |
+| [BE-17](styles/BE-17.md) | Haspengouw timber-framed farm (*vakwerkhoeve*, *winning*) | Regional or vernacular | Belgium | High |  |
+| [BE-18](styles/BE-18.md) | Limewashed square farm (*ferme en carré*, *ferme en quadrilatère*, *gesloten hoeve*) | Regional or vernacular | Belgium | High |  |
+| [BE-19](styles/BE-19.md) | Tournai Louis XIV row house (*style Louis XIV tournaisien*) | Urban or civic | Belgium | High |  |
+| [BE-20](styles/BE-20.md) | Condroz and Meuse castle-farm (*château-ferme*, *donjon*) | Regional or vernacular | Belgium | High |  |
+| [BE-21](styles/BE-21.md) | Mosan Romanesque village church (*église romane mosane*) | Regional or vernacular | Belgium | High |  |
+| [BE-22](styles/BE-22.md) | Pays de Herve farm and window-wall house (*maison hervienne*, *ferme herbagère*) | Regional or vernacular | Belgium | High |  |
+| [BE-23](styles/BE-23.md) | Cloth merchant's house of Eupen and Verviers (*Tuchmacherhaus*, *maison de maître*) | Urban or civic | Belgium | High |  |
+| [BE-24](styles/BE-24.md) | Standard-plan village station (*gare de plan type*, *standaardstation*) | Industrial or infrastructure 1870–1939 | Belgium | High |  |
 | [LU-1](styles/LU-1.md) | Fortress-town old quarters (Ville Haute, Grund, Pfaffenthal, Clausen) | Urban or civic | Luxembourg | Medium |  |
 | [LU-2](styles/LU-2.md) | Belle Époque boulevards and corporate palaces (Plateau Bourbon, ARBED) | Urban or civic | Luxembourg | Medium |  |
 | [LU-3](styles/LU-3.md) | Stone arch bridges and viaducts, Pont Adolphe type (*Pont Adolphe*, *Passerelle*) | Industrial or infrastructure 1870–1939 | Luxembourg | Medium | 10 |

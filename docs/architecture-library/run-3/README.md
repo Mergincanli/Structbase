@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 46 styles and 421 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 60 styles and 721 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 
@@ -63,6 +63,20 @@ The report's own title is "Reference library Run 3: building styles of Poland, C
 | [HU-7](styles/HU-7.md) | Zielinski reinforced-concrete water tower (*vasbeton víztorony*) | Industrial or infrastructure 1870–1939 | Hungary | Medium |  |
 | [SI-1](styles/SI-1.md) | Upper Carniolan Alpine farmstead with the roofed double hayrack (*toplar*, *kozolec*) | Regional or vernacular | Slovenia | Medium |  |
 | [SI-2](styles/SI-2.md) | Plečnik's interwar Ljubljana (*Plečnikova Ljubljana*) | Expressive 1870–1939 | Slovenia | Medium |  |
+| [SI-3](styles/SI-3.md) | Kropa ironmasters' house (*fužinarska hiša*) | Regional or vernacular | Slovenia | Medium |  |
+| [SI-4](styles/SI-4.md) | Bovec and Trenta house (*bovška hiša*, *trentarska hiša*) | Regional or vernacular | Slovenia | Medium |  |
+| [SI-5](styles/SI-5.md) | Venetian-Slovene gallery house (*beneškoslovenska hiša*, *gank*) | Regional or vernacular | Slovenia | Medium |  |
+| [SI-6](styles/SI-6.md) | Idrija mercury town (*rudarska hiša*) | Regional or vernacular | Slovenia | High |  |
+| [SI-7](styles/SI-7.md) | Upper Carniolan painted burgher house (*meščanska hiša*) | Urban or civic | Slovenia | Medium |  |
+| [SI-8](styles/SI-8.md) | Slovenian vineyard cottage (*zidanica*, *hram*, *vinska klet*) | Regional or vernacular | Slovenia | High |  |
+| [SI-9](styles/SI-9.md) | Pohorje and Carinthian log farm (*dimnica*, *cimpr*) | Regional or vernacular | Slovenia | Medium |  |
+| [SI-10](styles/SI-10.md) | Clay-plastered thatched log house of the north-east (*cimprana hiša*, *cimprača*) | Regional or vernacular | Slovenia | Medium |  |
+| [SI-11](styles/SI-11.md) | Raised-cellar house of Lower and White Carniola (*vrhkletna hiša*) | Regional or vernacular | Slovenia | Medium |  |
+| [SI-12](styles/SI-12.md) | Zasavje miners' and ironworkers' colony (*rudarska kolonija*) | Industrial or infrastructure 1870–1939 | Slovenia | High |  |
+| [SI-13](styles/SI-13.md) | Slovenian corner-tower castle (*renesančni grad*, *dvorec*) | Regional or vernacular | Slovenia | High |  |
+| [SI-14](styles/SI-14.md) | Slovenian fortified hill church (*protiturški tabor*) | Regional or vernacular | Slovenia | High |  |
+| [SI-15](styles/SI-15.md) | Slovenian painted hill church with open porch (*podružnična cerkev z lopo*) | Regional or vernacular | Slovenia | High |  |
+| [SI-16](styles/SI-16.md) | Rupnik Line and Alpine Wall bunkers and mountain forts (*Rupnikova linija*, *Alpski zid*) | Industrial or infrastructure 1870–1939 | Slovenia | Medium |  |
 | [HR-1](styles/HR-1.md) | Posavina oak-plank house, with the Zagorje *hiža* (*posavska kuća*) | Regional or vernacular | Croatia | Medium |  |
 | [HR-2](styles/HR-2.md) | Early hydroelectric station: Ozalj's *Munjara*, Jaruga, Miljacka (*hidroelektrana*; *munjara*) | Industrial or infrastructure 1870–1939 | Croatia | Low |  |
 | [HR-3](styles/HR-3.md) | Fiume (Rijeka) historicist port warehouse (*lučko skladište*, plural *lučka skladišta*) | Industrial or infrastructure 1870–1939 | Croatia | Medium | 10 |
