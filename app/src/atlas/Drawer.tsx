@@ -35,11 +35,11 @@ export function Drawer({ region, index, active, onActive, onClose, tall, onTall,
           <section key={g.title}>
             {g.title && <h3 class="group-title">{g.title} <small>{g.list.length}</small></h3>}
             <div class={g.list.length === 1 ? 'cards one' : 'cards two'}>
-              {g.list.map((i) => {
+              {g.list.map((i, n) => {
                 const card = index.entries[i];
                 return (
                   <div key={card.id} class={active === card.id ? 'spot lit' : 'spot'} onPointerEnter={() => onActive(card.id)} onPointerLeave={() => onActive(null)} onFocusIn={() => onActive(card.id)} onFocusOut={() => onActive(null)}>
-                    <EntryCard card={card} index={index} />
+                    <EntryCard card={card} index={index} first={n < 6} />
                   </div>
                 );
               })}

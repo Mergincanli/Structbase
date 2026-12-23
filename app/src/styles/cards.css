@@ -14,7 +14,7 @@
 .card h3 { font-size: 1.42rem; }
 .card-place { color: var(--ink-2); font-size: 0.98rem; line-height: 1.25; }
 .card-glance { margin-top: 5px; font-size: 0.98rem; line-height: 1.35; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
-.card-foot { display: flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 10px; }
+.card-foot { display: flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 10px; min-height: 28px; }
 .swatches { display: flex; margin-left: auto; border: 1.3px solid var(--ink); }
 .swatches:empty { display: none; }
 .swatches i { width: 15px; height: 15px; }
@@ -28,7 +28,7 @@
 .medal { position: absolute; left: 8px; bottom: 100%; margin-bottom: -50px; }
 .card .medal { top: 8px; left: 8px; bottom: auto; margin: 0; }
 .medal, .pick-medal, .key-picks { display: grid; place-items: center; width: 32px; height: 32px; background: var(--brick); color: #fff; font: 800 1.15rem/1 var(--head); clip-path: polygon(50% 0, 61% 9%, 75% 7%, 80% 20%, 93% 25%, 91% 39%, 100% 50%, 91% 61%, 93% 75%, 80% 80%, 75% 93%, 61% 91%, 50% 100%, 39% 91%, 25% 93%, 20% 80%, 7% 75%, 9% 61%, 0 50%, 9% 39%, 7% 25%, 20% 20%, 25% 7%, 39% 9%); }
-.card:has(.medal) .year { left: 46px; top: 11px; }
+.ranked .year { left: 46px; top: 11px; }
 .cards { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(238px, 1fr)); }
 .cards.two { grid-template-columns: 1fr 1fr; gap: 14px; }
 .cards.one { grid-template-columns: 1fr; }
@@ -50,3 +50,4 @@
   .cards.two .card-glance { display: none; }
   .cards.two .card-text { padding: 9px 10px; }
 }
+@media (pointer: coarse) { .card > .pin-button { width: 44px; height: 44px; } }

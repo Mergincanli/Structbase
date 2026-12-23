@@ -1,25 +1,20 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Detail, Example, Photo } from '../data';
 import { photoPage, photoTitle, photoUrl, usePhotos } from '../commons';
-import { score } from '../photo-choice.ts';
+import { deal, MOST } from '../photo-choice.ts';
 import { CommonsPhoto } from '../ui/bits';
 import { Icon } from '../ui/icons';
 
 export interface Shot { photo: Photo; example: number }
-const MOST = 24; // a strip longer than this is no longer a glance
 const REFUSED = 8; // this many failures before the first photo shows means Wikimedia is refusing or out of reach
 
-/** Photos of an entry, dealt round its buildings so the first few show different places, the best of each round first. */
+/** Photos of an entry, dealt round its buildings. The build leaves out those that `good` below never gets to. */
 export function useShots(detail: Detail | undefined): { shots: Shot[]; searching: boolean } {
   const pages = detail?.examples.flatMap((e) => e.p) ?? [];
   const { photos, searching } = usePhotos(pages);
   const shots = useMemo(() => {
     const piles = (detail?.examples ?? []).map((e, example) => photos.filter(({ page }) => e.p.includes(page)).map(({ photo }): Shot => ({ photo, example })));
-    const dealt: Shot[] = [];
-    for (let i = 0; piles.some((p) => i < p.length); i++) {
-      dealt.push(...piles.flatMap((p) => p[i] ?? []).sort((a, b) => score(b.photo) - score(a.photo)));
-    }
-    return dealt;
+    return deal(piles, (s) => s.photo);
   }, [detail, photos]);
   return { shots, searching: searching && !!detail };
 }

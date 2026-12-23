@@ -60,3 +60,14 @@ export function choose<P extends Candidate>(photos: P[], title: string, keep: nu
   const rest = ranked.filter((r) => !old.includes(r)).slice(0, keep - old.length);
   return [...old, ...rest].sort((a, b) => b.s - a.s || a.i - b.i).map(({ p }) => p);
 }
+
+export const MOST = 24; // a strip longer than this is no longer a glance
+
+/** Deals the pictures round the buildings they belong to, so the first few show different places, the best of each round first. */
+export function deal<S>(piles: S[][], photo: (one: S) => Candidate): S[] {
+  const dealt: S[] = [];
+  for (let i = 0; piles.some((p) => i < p.length); i++) {
+    dealt.push(...piles.flatMap((p) => p[i] ?? []).sort((a, b) => score(photo(b)) - score(photo(a))));
+  }
+  return dealt;
+}

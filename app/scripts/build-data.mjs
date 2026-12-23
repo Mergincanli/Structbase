@@ -26,7 +26,7 @@ import { describe as autoDrawing } from './lib/draw-auto.mjs';
 import { share } from './lib/arcs.mjs';
 import { drawMap, project, zoneShape } from './lib/map.mjs';
 import { oddAddress } from './photos.mjs';
-import { cardScore, choose } from '../src/photo-choice.ts';
+import { cardScore, choose, MOST } from '../src/photo-choice.ts';
 
 const OUT = process.env.STRUCTBASE_OUT || join(APP, 'public', 'data');
 const REPO = 'https://github.com/Mergincanli/Structbase/blob/main/docs/architecture-library';
@@ -314,10 +314,23 @@ rmSync(OUT, { recursive: true, force: true });
 for (const dir of ['', 'entry', 'prompts', 'draw']) mkdirSync(join(OUT, dir), { recursive: true });
 const write = (name, data) => { const text = typeof data === 'string' ? data : JSON.stringify(data); writeFileSync(join(OUT, name), text); return text; };
 
+/**
+ * Leaves out the pictures a page never gets to, or it would load up to 280 to show 24. The page deals them round the
+ * buildings (`deal` in src/photo-choice.ts), tries no more than twice MOST, and gives each building its first two.
+ */
+function onlyShown(examples) {
+  const seen = new Set();
+  const piles = examples.map((x) => x.p.flatMap((page) => (page.f ?? []).filter(({ f }) => !seen.has(f) && seen.add(f)))); // a picture on two pages shows once, at the first
+  let rounds = 2;
+  while (piles.reduce((n, pile) => n + Math.min(rounds, pile.length), 0) < 2 * MOST && piles.some((pile) => pile.length > rounds)) rounds++;
+  const kept = new Set(piles.flatMap((pile) => pile.slice(0, rounds)));
+  return examples.map((x) => ({ ...x, p: x.p.map((page) => (page.f ? { ...page, f: page.f.filter((p) => kept.has(p)) } : page)) }));
+}
+
 let photoCount = 0;
 const cards = rows.map((r) => {
   const d = detail(r);
-  write(`entry/${r.id}.json`, d);
+  write(`entry/${r.id}.json`, { ...d, examples: onlyShown(d.examples) });
   write(`prompts/${r.id}.json`, { // apart, so that nobody loads them unasked
     nano: (r.village ? r.row.f10_nano_banana_prompt : r.row.f12_nano_banana_prompt).trim(),
     concept: r.row.concept_sheet_prompt.trim(), astra: r.row.astra_kit_prompt.trim(),
@@ -395,7 +408,7 @@ write('map.json', share(map));
 
 const runInfo = runs.map((run) => {
   const m = manifest.runs.find((x) => x.run === run.run) ?? {};
-  return { run: run.run, title: m.title ?? `Run ${run.run}`, date: m.date ?? '', schema: run.schema, entries: run.entries.length, examples: run.examples.length };
+  return { run: run.run, title: m.title ?? `Run ${run.run}`, date: m.date ?? '', entries: run.entries.length, examples: run.examples.length };
 });
 const index = {
   runs: runInfo,

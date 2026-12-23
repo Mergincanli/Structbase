@@ -1,7 +1,7 @@
 // Roofs: the surfaces of each kind, what covers them, and everything that stands on them.
-import { face, extrude, frustum, lathe, inset, box } from './solid.mjs';
+import { face, lathe, box } from './solid.mjs';
 import { paint, shade, light, lit } from './pen.mjs';
-import { wall, windows, rect, texture, gableFraming } from './walls.mjs';
+import { wall, windows } from './walls.mjs';
 
 const key = (q) => q.map((v) => Math.round(v * 500)).join();
 
@@ -242,4 +242,4 @@ export function smoke(scene, x, y, z, rand, k = 1) {
   scene.loose([x, y, z], [...lumps(at, [[0.1, 0.35, 0.22], [0.45, 0.85, 0.36], [1, 1.4, 0.5], [1.75, 1.85, 0.62], [2.55, 2.35, 0.46]], '#f4ecda', rand, { ink: 0.2, c: '#8b7b6b' })], [at(-0.5, 0), at(3.2, 0), at(3, 2.9)]);
 }
 
-export { up, extrude, frustum, inset, box, rect, texture, gableFraming };
+export { up };

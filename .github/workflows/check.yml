@@ -1,6 +1,6 @@
 name: Check the app
 
-# Counts every row, builds the site and clicks through it in a browser, on a desktop and a phone.
+# Counts every row, builds the site and clicks through it in a browser, on a desktop, a phone and a tablet.
 on:
   pull_request:
     paths:

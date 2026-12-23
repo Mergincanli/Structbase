@@ -42,7 +42,7 @@ npm run dev        # http://localhost:5173/Structbase/
 npm test           # counts every row, tries a run-5 folder, checks search and links
 npm run build      # CSV to JSON, type check, bundle, one HTML page per address
 npm run preview    # serves dist/ the way GitHub Pages does
-npm run e2e        # clicks through the build on a desktop and a phone (after npm run build)
+npm run e2e        # clicks through the build on a desktop, a phone and a tablet held both ways (after npm run build)
 ```
 
 ## How it fits together
@@ -62,10 +62,18 @@ Drawing the map was once nine tenths of all the work, so a slow computer stutter
 
 - **Short lines.** A browser draws in tiles, and for every tile it works through each line that touches it from end to end. The map file holds every stretch of line once, shared by the countries on both sides (`scripts/lib/arcs.mjs`). `src/atlas/shapes.ts` cuts the coasts, borders and rivers into short pieces, so a tile only meets the pieces around it.
 - **Three layers.** The printed map, a clear film with the highlights and small buildings, and the names (`styles/atlas.css`). Pointing at a country redraws the film only. The film itself must never move or grow, or its lines turn soft: what lies on it does.
-- **Load what is looked at.** The front page loads the small buildings as one picture of 140 KB. A building's own drawing (10 KB) loads when somebody zooms in on it or opens its country, a style's text and photos when it is opened, the search list at the first search, and the front page's buildings not at all for a visitor who comes for one country.
+- **Load what is looked at.** The front page loads the small buildings as one picture of 140 KB. A building's own drawing (10 KB) loads when somebody zooms in on it or opens its country, a style's text and photos when it is opened, the search list at the first search, and the front page's buildings not at all for a visitor who comes for one country. A card far below the window holds only its words, for the browser's own search and for screen readers; its drawing, photo and buttons come when somebody scrolls near (`useNear` in `src/ui/bits.tsx`).
+- **Send what can be shown.** A page shows at most 24 photos and the first two of each building. `src/photo-choice.ts` makes that choice for the page and for the build, so `entry/<id>.json` carries those photos, as many spares for pictures that fail to load, and no others.
 - **Redraw what changed.** Moving the pointer or the map does not run the components again; `memo` keeps the map, the buildings and the cards as they are while their input is the same.
 
 The test `the first visit stays light` prints what a first visit weighs.
+
+## How it fits every screen
+
+- A country's styles lie in a sheet along the foot of a phone or an upright tablet, and in a drawer beside the map everywhere else. `SHEET` in `src/atlas/Atlas.tsx` and the media query in `styles/atlas.css` split at the same sizes: change both together. `SHORT` says where the map key starts folded up, because it would cover a country.
+- The map fits itself to what is free of the key, the drawer or the sheet, and does so again when a tablet is turned or a window changes shape. A view that somebody chose stays until the tablet is turned.
+- On a touch screen everything to tap is at least 44 pixels high (`@media (pointer: coarse)` in each style file). A mouse keeps the smaller sizes.
+- `tests/e2e/tablet.spec.ts` checks all of this at 820 x 1180 and 1180 x 820.
 
 ## Only photos that show a building
 

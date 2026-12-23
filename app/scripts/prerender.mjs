@@ -16,7 +16,8 @@ const template = readFileSync(join(DIST, 'index.html'), 'utf8');
 const manifest = JSON.parse(readFileSync(join(DIST, 'manifest.json'), 'utf8'));
 const index = JSON.parse(readFileSync(join(DIST, 'data', 'index.json'), 'utf8'));
 const detail = (id) => JSON.parse(readFileSync(join(DIST, 'data', 'entry', `${id}.json`), 'utf8'));
-const data = (name) => `${BASE}data/${name}?v=${dataVersion()}`;
+const version = dataVersion();
+const data = (name) => `${BASE}data/${name}?v=${version}`;
 const byKey = new Map(index.regions.map((r) => [r.key, r]));
 
 const font = (part) => Object.values(manifest).find((f) => f.src?.includes(part))?.file;

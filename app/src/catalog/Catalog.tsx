@@ -108,7 +108,7 @@ export function Catalog({ index }: { index: Index }) {
             </div>
           )}
           {results.length > 0
-            ? <div class="cards">{results.map(({ e }, n) => <EntryCard key={e.id} card={e} index={index} eager={n < 4} />)}</div>
+            ? <div class="cards">{results.map(({ e }, n) => <EntryCard key={e.id} card={e} index={index} first={n < 12} eager={n < 4} />)}</div>
             : <Nothing query={query} index={index} words={!!words} chosen={chosen} toggle={toggle} clear={() => change({ q: '', sort: query.sort, on: none() })} allowed={allowed} />}
         </section>
       </div>

@@ -20,7 +20,7 @@ export interface Region {
   iso?: string; isos?: string[]; own: number[]; shared?: number[]; spots?: number[]; villages?: number[];
 }
 
-export interface Run { run: number; title: string; date: string; schema: string; entries: number; examples: number }
+export interface Run { run: number; title: string; date: string; entries: number; examples: number }
 
 export interface Index {
   runs: Run[]; categories: { key: Category; name: string }[]; eras: string[]; kit: Record<KitClass, string>;

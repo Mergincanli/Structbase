@@ -45,7 +45,6 @@ export const aiPrompts = persisted<boolean>('structbase:ai-prompts', false, isBo
 export const opening = persisted<boolean>('structbase:opening', true, isBoolean);
 export const layers = persisted<string[]>('structbase:layers', ['countries', 'pairs', 'spots'], isStrings);
 
-export const isPinned = (id: string) => board.get().includes(id);
 export function togglePin(id: string): boolean {
   const now = board.get();
   const pinned = now.includes(id);
