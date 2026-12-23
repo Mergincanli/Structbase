@@ -852,7 +852,7 @@ Village builders and farmers; no names were found online. The 18th-century build
 
 ## Considered and not given a slot: eastern pairs
 
-**Ore Mountains slate-clad mining-town house (Germany and Czechia).** Not researched: no page on it was opened, so no sourced description is given here. It was kept as an alternate. Two styles in this chapter reach towards it: the Umgebinde house has outliers in the Ore Mountains ([Wikipedia (de): Umgebindehaus](https://de.wikipedia.org/wiki/Umgebindehaus)) and slate-hung gables (DECZ-1), and Egerland framing turns to St Andrew's crosses towards the mountains ([Panáčková 2012](https://otik.uk.zcu.cz/bitstream/11025/9461/1/Bakalarska%20prace%20-%20Monika%20Panackova%20%202012.pdf)).
+**Ore Mountains slate-clad mining-town house (Germany and Czechia).** Not researched: no page on it was opened, so no sourced description is given here. It was kept as an alternate. Two styles in this chapter reach towards it: the Umgebinde house has outliers in the Ore Mountains ([Wikipedia (de): Umgebindehaus](https://de.wikipedia.org/wiki/Umgebindehaus)) and slate-hung gables (DECZ-1), and Egerland framing turns to St Andrew's crosses towards the mountains ([Panáčková 2012](https://otik.uk.zcu.cz/bitstream/11025/9461/1/Bakalarska%20prace%20-%20Monika%20Panackova%20%202012.pdf)). The silver mines, mine houses and hammer mills of the Saxon side are DE-14.
 
 **Rust and Sopron wine-town burgher house (Austria and Hungary).** UNESCO's page on the Fertő/Neusiedlersee landscape names Rust ([UNESCO 772](https://whc.unesco.org/en/list/772)), but no opened source describes a town house type of Rust or Sopron, so it was not given a slot; the lake's village houses are ATHU-1's lake variant (the Mörbisch Heimathaus, Fertőszéplak).
 
