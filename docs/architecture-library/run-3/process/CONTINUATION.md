@@ -141,6 +141,12 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 ## Poland, widened (23 December 2026)
 - PL-9 to PL-24 are new, with 20 examples each; PL-1 to PL-8 are unchanged. `run3_styles.csv` went from 60 to 76 rows and `run3_examples.csv` from 721 to 1041. Build with `run3_build.py --expect 76`.
 - Method: ten surveys (`notes/pl_survey_*.md`), one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/be-fr-pl-1/` of the project files; the list, the open points and the pages opened are in `notes/pl_depth_1.md`.
-- Next candidates if the chapter grows: the domed Greek Catholic church of the San country, the Silesian Renaissance manor, the Białystok bare-brick town, the Lublin Renaissance church, the hop farm of Nowy Tomyśl; their building lists are in the survey notes.
+- The five candidates named here at first (the domed Greek Catholic church, the Silesian Renaissance manor, the Białystok bare-brick town, the Lublin Renaissance church and the hop farm of Nowy Tomyśl) were added later the same day; see the next section.
 - zabytek.pl answered with an error during the whole work: the record links were built from the open files of the institute and should be tried once when the site is back.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Poland, twenty buildings everywhere (23 December 2026, evening)
+- PL-25 to PL-29 are new, with 20 examples each; PL-1 to PL-8 went from 10 to 20 each. Run 3 has 81 rows in `run3_styles.csv` and 1221 in `run3_examples.csv` after it. Build with `run3_build.py --expect 81`.
+- Method: one writer per new style and four for the older ones, numbers compared with the cited pages by script, all first photographs looked at, no second reader. Tools, briefs and texts are in `research/pl-2/` of the project files; the list, the weak points and the pages opened are in `notes/pl_depth_2.md`.
+- Next candidates if the chapter grows: the timber Uniate church of the Bug, the timber spa villa of the Carpathians, the crag castles of the Jura and the brick town gates of Pomerania; see "Considered" and the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
