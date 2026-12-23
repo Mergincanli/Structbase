@@ -8,7 +8,7 @@ test('a country opens by its shape, shows its styles and closes again', async ({
   // a spot in the country's north-east that no badge covers
   await page.mouse.move(box.x + box.width * 0.62, box.y + box.height * 0.3);
   await expect(page.locator('.preview')).toContainText('Germany');
-  await expect(page.locator('.preview')).toContainText(/8 styles/);
+  await expect(page.locator('.preview')).toContainText(/16 styles/);
   await page.mouse.click(box.x + box.width * 0.62, box.y + box.height * 0.3);
   await expect(page).toHaveURL(/\/region\/germany\/$/);
   const drawer = page.locator('.drawer');
