@@ -28,7 +28,7 @@ RUN = dict(
     commons_note='Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: '
                  'file counts, parent categories and the date fields of up to 500 files each; nobody has looked at '
                  'the photographs yet. The photographs of the United Kingdom\'s own styles (UK-1 to UK-16), of '
-                 'Sweden\'s own styles (SE-1 to SE-16), of Lithuania\'s (LT-1 to LT-16) and of Norway\'s (NO-1 to NO-16) are the exception: they were looked at on 22 and 23 December 2026.',
+                 'Sweden\'s own styles (SE-1 to SE-24), of Lithuania\'s (LT-1 to LT-16) and of Norway\'s (NO-1 to NO-16) are the exception: they were looked at on 22 and 23 December 2026.',
     commons_note_none='A search through the Commons API on 21 December 2026 found no Wikimedia Commons category '
                       'for this entry; each example says what to search for.',
     photo_caveat='Live from Wikimedia Commons. Run 5 checked these categories through the Commons API (file '

@@ -2,7 +2,7 @@
 
 Fixed from the research notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country, at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 4.
 
-**94 entries since 23 December 2026, when LT-7 to LT-16 and NO-6 to NO-16 followed UK-9 to UK-16 and SE-8 to SE-16 of the day before. The first 56: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
+**102 entries since 23 December 2026, when LT-7 to LT-16, NO-6 to NO-16 and SE-17 to SE-24 followed UK-9 to UK-16 and SE-8 to SE-16 of the day before. The first 56: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
 
 ## Old codes and final codes
 
@@ -77,7 +77,7 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | NO-15 | Norwegian mountain-line railway station | I | regional survey | no_depth_1 | |
 | NO-16 | Norwegian timber mansion | V | regional survey | no_depth_1 | |
 
-## Sweden (7, and 9 added on 22 December)
+## Sweden (7, 9 added on 22 December and 8 on 23 December)
 
 | ID | Style | Cat. | From | R2 | Gap |
 |---|---|---|---|---|---|
@@ -97,6 +97,14 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | SE-14 | Vasa castle and fortified stone house | U | regional survey | se_depth_1 | |
 | SE-15 | Norrköping yellow mill town on the rapids | I | regional survey | se_depth_1 | |
 | SE-16 | Manor with stepped roof and free-standing wings | V | regional survey | se_depth_1 | |
+| SE-17 | Baroque bell tower of Jämtland and Härjedalen | V | regional survey | se_depth_2 | |
+| SE-18 | Moated brick castle of Skåne | V | regional survey | se_depth_2 | |
+| SE-19 | Medieval country church of Gotland | V | regional survey | se_depth_2 | |
+| SE-20 | Log village and summer farm of Dalarna | V | regional survey | se_depth_2 | |
+| SE-21 | Station of the Swedish State Railways | I | regional survey | se_depth_2 | |
+| SE-22 | Fishing harbour of the Norrland coast | V | regional survey | se_depth_2 | |
+| SE-23 | Bathing resort with cold-water bath house | X | regional survey | se_depth_2 | |
+| SE-24 | Swedish Art Nouveau and Ferdinand Boberg | X | regional survey | se_depth_2 | |
 
 ## Finland (7)
 
@@ -172,7 +180,7 @@ No Estonia–Lithuania entry: nothing found is common to the two, which do not t
 - **United Kingdom:** garden-suburb cottage group (EW-7); Edwardian Baroque in Portland stone, with Belfast City Hall (EW-8, SU-6); Kent and Sussex tile-hung house with oast (EW-9); Cornish granite fishing town (EW-10); Aberdeen granite city (SU-7); Blackpool Tower and Battersea Power Station (spotlight candidates); Yorkshire Italianate mill, dock warehouses, pumping stations, collieries, slate quarries (not researched); London gasholders (IW-8; DEAT-4 is the brick-encased cousin).
 - **Ireland:** Victorian Dublin red brick (IR-6: UK-1 and UK-6 types); stone merchant's house, Rothe House (IR-7); Celtic Revival (IR-8); castellated Dublin brewery (IW-6).
 - **Norway:** National Romantic stone civic building (NO-8 in the round-1 notes); Akerselva mills (IN-5); Rjukan and Notodden company towns (IN-6); interwar Oslo's hand-struck brick civic building (norway_shared_r2 NO-8 and gap_norway_sweden: only Oslo City Hall, unfinished until 1950, and the Vigeland Museum were found; could be swapped in as a spotlight); Dalen Hotel (inside NO-4).
-- **Sweden:** Norrköping mills (IN-7; now SE-15); Hjorthagen gasworks (DEAT-4); Scania's half-timbering (DK-2); Engelbrekt Church (inside SE-4); Stockholm's stone-town house (now shared, NOSE-2).
+- **Sweden:** Norrköping mills (IN-7; now SE-15); Hjorthagen gasworks (DEAT-4; an example in SE-24); Scania's half-timbering (DK-2); Engelbrekt Church (inside SE-4); Stockholm's stone-town house (now shared, NOSE-2).
 - **Finland:** Hanko spa villa (inside NOSE-1's neighbours, DEPL-2); interwar brick block; Töölö functionalism (borderline white-box); 1920s stone classicism (DK-7); Karelian great house.
 - **Estonia:** Estonian Jugend (estonia.md EE-5, estonia_r2 and gap_baltics: no sourced difference from Riga's LV-3 or Helsinki's FI-1 and FI-3); Tartu Neoclassicism; Haapsalu's lace-wood resort and railway station (spotlight candidate); Pärnu's beach buildings; Peipsi street villages.
 - **Lithuania:** wooden suburb and villa (LV-2); House of Perkūnas and Christ's Resurrection Church (spotlight candidates); Klaipėda's Prussian brick (DEPL-1); bare-brick town house of Kaunas and Vilnius, 1880–1914 (lithuania_r2 LT-6: no page described it well enough); red-brick industry.

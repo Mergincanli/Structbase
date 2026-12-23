@@ -2,7 +2,7 @@
 
 # Run 5: United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania
 
-Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 94 styles and 1414 example places.
+Building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania, the styles they share with each other and with Latvia, and four local spotlights. Delivered on 22 December 2026: 102 styles and 1574 example places.
 
 The report's own title is "Reference library Run 5: building styles of the United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania".
 
@@ -88,6 +88,14 @@ The report's own title is "Reference library Run 5: building styles of the Unite
 | [SE-14](styles/SE-14.md) | Vasa castle and fortified stone house (*vasaborg*, *fast hus*) | Urban or civic | Sweden | Medium |  |
 | [SE-15](styles/SE-15.md) | Norrköping yellow mill town on the rapids (*industrilandskapet*) | Industrial or infrastructure 1870–1939 | Sweden | Medium |  |
 | [SE-16](styles/SE-16.md) | Manor with stepped roof and free-standing wings (*karolinsk herrgård*, *säteritak*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-17](styles/SE-17.md) | Baroque bell tower of Jämtland and Härjedalen (*klockstapel*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-18](styles/SE-18.md) | Moated brick castle of Skåne (*skånsk borg*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-19](styles/SE-19.md) | Medieval country church of Gotland (*gotländsk landskyrka*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-20](styles/SE-20.md) | Log village and summer farm of Dalarna (*klungby*, *härbre*, *fäbod*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-21](styles/SE-21.md) | Station of the Swedish State Railways (*stationshus*) | Industrial or infrastructure 1870–1939 | Sweden | Medium |  |
+| [SE-22](styles/SE-22.md) | Fishing harbour of the Norrland coast (*fiskehamn*, *gävlebohamn*) | Regional or vernacular | Sweden | Medium |  |
+| [SE-23](styles/SE-23.md) | Bathing resort with cold-water bath house (*badort* with *kallbadhus*) | Expressive 1870–1939 | Sweden | Medium |  |
+| [SE-24](styles/SE-24.md) | Swedish Art Nouveau and Ferdinand Boberg (*jugendstil*) | Expressive 1870–1939 | Sweden | Medium |  |
 | [FI-1](styles/FI-1.md) | Granite and soapstone National Romanticism | Expressive 1870–1939 | Finland | Medium |  |
 | [FI-2](styles/FI-2.md) | Saarinen civic tower and station | Expressive 1870–1939 | Finland | Medium | 7 |
 | [FI-3](styles/FI-3.md) | Helsinki Jugend corner-tower apartment block (*jugend*) | Expressive 1870–1939 | Finland | Medium | 2 |

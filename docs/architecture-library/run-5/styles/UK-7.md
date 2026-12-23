@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | United Kingdom | High | Rank 8 |
 
-Data: the `UK-7` row of [run5_styles.csv](../run5_styles.csv) and its 20 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-16), of Lithuania's (LT-1 to LT-16) and of Norway's (NO-1 to NO-16) are the exception: they were looked at on 22 and 23 December 2026.
+Data: the `UK-7` row of [run5_styles.csv](../run5_styles.csv) and its 20 example places in [run5_examples.csv](../run5_examples.csv). Its Wikimedia Commons categories were checked through the Commons API on 21 and 22 December 2026: file counts, parent categories and the date fields of up to 500 files each; nobody has looked at the photographs yet. The photographs of the United Kingdom's own styles (UK-1 to UK-16), of Sweden's own styles (SE-1 to SE-24), of Lithuania's (LT-1 to LT-16) and of Norway's (NO-1 to NO-16) are the exception: they were looked at on 22 and 23 December 2026.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Big plain drums, boxes and rounded corners in brick or glossy tile, capped by thin flat slabs and often marked by one tall fin or tower.
