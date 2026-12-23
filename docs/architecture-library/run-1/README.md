@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 127 styles and 2125 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 135 styles and 2285 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -140,6 +140,14 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [DK-14](styles/DK-14.md) | Danish windmill and watermill (*hollandsk mølle*, *stubmølle*, *vandmølle*) | Regional or vernacular | Denmark | Medium |  |
 | [DK-15](styles/DK-15.md) | Christiansfeld, the Moravian town in yellow brick (*Brødremenigheden*) | Urban or civic | Denmark | Medium |  |
 | [DK-16](styles/DK-16.md) | North Sea lighthouse, sea mark and rescue station (*fyr*, *båke*, *redningsstation*) | Industrial or infrastructure 1870–1939 | Denmark | Medium |  |
+| [DK-17](styles/DK-17.md) | Manor on its moat (*herregård*, *herreborg*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-18](styles/DK-18.md) | Fanø skipper's house (*skipperhus*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-19](styles/DK-19.md) | Skippers' town of the inner Danish seas (*skipperby*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-20](styles/DK-20.md) | Round church and fortress church (*rundkirke*, *forsvarskirke*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-21](styles/DK-21.md) | Danish railway station (*banegård*) | Industrial or infrastructure 1870–1939 | Denmark | Medium |  |
+| [DK-22](styles/DK-22.md) | Granite-ashlar village church of Jutland (*kvaderstenskirke*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-23](styles/DK-23.md) | Faroese turf-roofed village and timber church (*bygd*, *trækirkja*) | Regional or vernacular | Denmark | Medium |  |
+| [DK-24](styles/DK-24.md) | North Schleswig civic brick, Jugend and home-region style (*hjemstavnsstil*, German *Heimatschutz*) | Expressive 1870–1939 | Denmark | Medium |  |
 | [NLBE-1](styles/NLBE-1.md) | Mosan (Maasland) Renaissance (Dutch *Maaslandse renaissance*, French *Renaissance mosane*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
 | [NLDE-1](styles/NLDE-1.md) | Low German hall house (Dutch *hallehuis*, German *Niederdeutsches Hallenhaus*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
 | [NLDE-2](styles/NLDE-2.md) | Gulf house (German *Gulfhaus*; in Groningen the *Oldambtster boerderij*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
