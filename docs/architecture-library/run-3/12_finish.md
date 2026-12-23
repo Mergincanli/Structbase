@@ -2,7 +2,7 @@
 
 # Finish: from styles to kits
 
-This chapter turns Run 3's 46 entries into a build plan. It shows which styles the sources place together in real towns and which pairings look wrong, ranks the ten styles to build first for Musti's target scene, and gives each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
+This chapter turns the first 46 entries of Run 3 into a build plan; the fourteen Slovenian styles added later (SI-3 to SI-16) are not ranked here. It shows which styles the sources place together in real towns and which pairings look wrong, ranks the ten styles to build first for Musti's target scene, and gives each of the ten a Nano Banana 3 concept sheet and a paste-ready Astra kit prompt.
 
 ## 1. Styles that combine in one believable town
 

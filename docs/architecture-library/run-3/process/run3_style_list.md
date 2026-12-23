@@ -53,6 +53,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Slovenia (2; its coast and Karst are in the shared SI–HR entries; not padded)
 
+(Widened to 16 on 23 December 2026, with SI-3 to SI-16; see `notes/si_depth_1.md`. The Idrija miner's house and the Zasavje coal valley, listed further down as candidates without a slot, are now SI-6 and SI-12, and the vineyard cottage with the *klopotec* is SI-8.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | SI-1 | Upper Carniolan Alpine farmstead with the roofed double hayrack (*toplar*, *kozolec*) | V | SC-SI-2 |

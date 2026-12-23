@@ -2,7 +2,7 @@
 
 # Run 2: Germany, Austria and Switzerland
 
-Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 50 styles and 625 example places.
+Building styles of Germany, Austria and Switzerland, the styles they share with each other and with Italy, Poland, Czechia and Hungary, and four local spotlights. Delivered on 18 December 2026: 69 styles and 1136 example places.
 
 The report's own title is "Reference library Run 2: building styles of Germany, Austria and Switzerland".
 
@@ -55,6 +55,16 @@ The report's own title is "Reference library Run 2: building styles of Germany, 
 | [AT-4](styles/AT-4.md) | Four-sided courtyard farm of Upper and Lower Austria (*Vierkanthof*, *Vierkanter*) | Regional or vernacular | Austria | Medium |  |
 | [AT-5](styles/AT-5.md) | Semmering-style Alpine resort villa and hotel (*Semmeringstil*, *Palasthotel*) | Regional or vernacular | Austria | Medium |  |
 | [AT-6](styles/AT-6.md) | Vienna Stadtbahn: Otto Wagner's stations, viaducts and cuttings (*Wiener Stadtbahn*, *Stadtbahnbögen*) | Industrial or infrastructure 1870–1939 | Austria | Medium |  |
+| [AT-7](styles/AT-7.md) | Hallstatt and inner Salzkammergut salt-town house (*Salzfertigerhaus*) | Regional or vernacular | Austria | Medium |  |
+| [AT-8](styles/AT-8.md) | Wachau wine-town house (*Lesehof*, *Hauerhof*) | Regional or vernacular | Austria | High |  |
+| [AT-9](styles/AT-9.md) | Eisenwurzen scythe works and ironmaster's house (*Sensenschmiede*, *Hammerherrenhaus*) | Regional or vernacular | Austria | High |  |
+| [AT-10](styles/AT-10.md) | Mühlviertel bare-stone farm (*Steinbloßhof*, *Dreiseithof*) | Regional or vernacular | Austria | High |  |
+| [AT-11](styles/AT-11.md) | Bregenzerwald shingled farmhouse (*Bregenzerwälderhaus*) | Regional or vernacular | Austria | High |  |
+| [AT-12](styles/AT-12.md) | Tyrolean gentry seat (*Ansitz*) | Regional or vernacular | Austria | Medium |  |
+| [AT-13](styles/AT-13.md) | Tyrolean mountain modern (*Tiroler Moderne*) | Expressive 1870–1939 | Austria | High |  |
+| [AT-14](styles/AT-14.md) | Lungau farm with painted stone granary (*Lungauer Gruppenhof* with *Troadkasten*) | Regional or vernacular | Austria | High |  |
+| [AT-15](styles/AT-15.md) | Wörthersee lake villa and boathouse (*Wörthersee-Architektur*) | Expressive 1870–1939 | Austria | High |  |
+| [AT-16](styles/AT-16.md) | Styrian and Carinthian charcoal ironworks (*Radwerk*, *Floßofen*) | Industrial or infrastructure 1870–1939 | Austria | Medium |  |
 | [CH-1](styles/CH-1.md) | Bernese sandstone arcade town house (*Lauben*) | Urban or civic | Switzerland | Medium |  |
 | [CH-2](styles/CH-2.md) | Bernese Mittelland farmhouse with the curved gable arch (*Berner Bauernhaus*, *Ründi*) | Regional or vernacular | Switzerland | Medium |  |
 | [CH-3](styles/CH-3.md) | Appenzell house (*Appenzellerhaus*) | Regional or vernacular | Switzerland | Medium |  |
@@ -62,6 +72,15 @@ The report's own title is "Reference library Run 2: building styles of Germany, 
 | [CH-5](styles/CH-5.md) | Jura watchmaking-town house (*urbanisme horloger*) | Urban or civic | Switzerland | Medium | 8 |
 | [CH-6](styles/CH-6.md) | Swiss homeland style, with the fir-tree style of La Chaux-de-Fonds (*Heimatstil*, *Style Sapin*) | Expressive 1870–1939 | Switzerland | Medium |  |
 | [CH-7](styles/CH-7.md) | Alpine railway: Rhaetian Railway and Gotthard viaducts, galleries and stations (*Viadukt*, *Kehrtunnel*, *Galerie*) | Industrial or infrastructure 1870–1939 | Switzerland | Medium |  |
+| [CH-8](styles/CH-8.md) | Simmental carved and painted log house (*Simmentaler Bauernhaus*) | Regional or vernacular | Switzerland | High |  |
+| [CH-9](styles/CH-9.md) | Fribourg Gothic sandstone town house (*maison gothique fribourgeoise*) | Urban or civic | Switzerland | High |  |
+| [CH-10](styles/CH-10.md) | Jura farmhouse (*ferme jurassienne*) | Regional or vernacular | Switzerland | High |  |
+| [CH-11](styles/CH-11.md) | Valais tower-high larch house (*maison en madriers*, *Gommerhaus*) | Regional or vernacular | Switzerland | High |  |
+| [CH-12](styles/CH-12.md) | Lake Biel and Neuchâtel winegrowers' house (*Rebhaus, maison vigneronne*) | Regional or vernacular | Switzerland | High |  |
+| [CH-13](styles/CH-13.md) | Central Swiss log house with pent roofs (*Tätschhaus*, *Steilgiebelhaus*, *Schwyzer Haus*) | Regional or vernacular | Switzerland | High |  |
+| [CH-14](styles/CH-14.md) | Glarus cotton-print village with drying tower (*Glarner Fabrikdorf*, *Hänggiturm*) | Industrial or infrastructure 1870–1939 | Switzerland | High |  |
+| [CH-15](styles/CH-15.md) | Wartime bunker disguised as a chalet, barn or villa (*Tarnbunker*, *falsches Chalet*, *fausse maison*) | Industrial or infrastructure 1870–1939 | Switzerland | Medium |  |
+| [CH-16](styles/CH-16.md) | High-head Alpine power station (*Kraftwerkzentrale*, *centrale idroelettrica*) | Industrial or infrastructure 1870–1939 | Switzerland | High |  |
 | [DEAT-1](styles/DEAT-1.md) | Inn-Salzach and Tyrolean town house (Bavarian and Austrian *Inn-Salzach-Stil* or *Grabendachhaus*, Tyrolean *Laubenhaus*) | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Medium |  |
 | [DEAT-2](styles/DEAT-2.md) | Bavarian–Salzburg–Tyrolean Baroque with onion domes (*süddeutscher Barock*; Bavarian and Austrian *Zwiebelturm* and *welsche Haube*) | Urban or civic | Shared styles: Germany, Austria and Switzerland | Medium |  |
 | [DEAT-3](styles/DEAT-3.md) | Alpine painted façade (Bavarian and Tyrolean *Lüftlmalerei*) | Regional or vernacular | Shared styles: Germany, Austria and Switzerland | Medium |  |
