@@ -1,7 +1,7 @@
 // Whole buildings, put together from walls and roofs.
-import { face, extrude, frustum, inset, box, lathe } from './solid.mjs';
+import { face, extrude, frustum, inset, box } from './solid.mjs';
 import { paint, shade, light, lit, mix } from './pen.mjs';
-import { wall, facade, windows, rect, opening, texture, gableFraming, GLASS } from './walls.mjs';
+import { wall, facade, windows, rect, opening, gableFraming, GLASS } from './walls.mjs';
 import { shell, ridged, hipped, dress, turnedRoof, TURNED, finial, dormer, chimney, smoke, up, cover } from './roofs.mjs';
 
 const num = (v, d) => (v === undefined || v === true ? d : Number(v));
@@ -33,7 +33,7 @@ const CREST = {
 
 const TOPS = Object.keys(TURNED), PLAIN = new Set(['eaves', 'shed', 'gable', 'barrel', 'saw', 'hip', 'spire', 'pyramid', 'mansard', 'none']);
 
-export function normal(raw) {
+function normal(raw) {
   const o = { roof: 'eaves', wall: 'stucco', top: 'tile', ...raw };
   if (o.roof === 'bell' && raw.sides) o.roof = 'bellcap';
   if (o.roof === 'low') { o.roof = 'eaves'; o.rh ??= num(o.d, 8) * 0.16; }
@@ -56,8 +56,6 @@ export function normal(raw) {
   o.rh = num(o.rh, { flat: 0.55, attic: 2.2, battlement: 1.5, merlon: 1.6, wave: 1.6, mansard: 3.4, saw: 2.6, shed: o.d * 0.3, hip: small * 0.36, pyramid: small * 0.62, spire: small * 2, barrel: o.w * 0.3 }[o.roof] ?? (GABLE[o.roof] ? o.w * 0.62 : TOPS.includes(o.roof) ? small * (o.roof === 'dome' ? 0.62 : 1.15) : half * (thick ? 1.05 : 0.95)));
   return o;
 }
-
-const box4 = (o, z, h) => [[o.x, o.y], [o.x + o.w, o.y], [o.x + o.w, o.y + o.d], [o.x, o.y + o.d]].map((q) => [...q, z, h]);
 
 /** The plan of a building, going round from the front left: with a cut corner when `corner` is set. */
 function plan(o) {
@@ -433,4 +431,4 @@ function awning(t, o, x0, x1, y, z) {
   t.scene.solid(f.all, { outline: 0.65, crease: 0.4, meets: false });
 }
 
-export { ngon, walled, capSlab, box4, lathe, texture };
+export { ngon, walled, capSlab };

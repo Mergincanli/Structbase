@@ -1,5 +1,5 @@
 // What is painted on a wall: storeys, windows, doors, shopfronts, timber framing, stone and brick.
-import { paint, shade, light, lit, mix } from './pen.mjs';
+import { paint, shade, light, lit } from './pen.mjs';
 
 /** A wall seen straight on, from its left foot `a` to its right foot `b`: u runs right, v runs up, out comes forward. */
 export function wall(a, b, z, face, rand) {
@@ -322,4 +322,4 @@ export function gableFraming(wl, o, H, edge) {
   timbers(wl, beams, tone(o.timber));
 }
 
-export { texture, mix, GLASS };
+export { texture, GLASS };

@@ -4,7 +4,7 @@ import { createRequire } from 'node:module';
 import { geoConicConformal, geoContains, geoGraticule, geoPath } from 'd3-geo';
 import { feature, merge, mesh } from 'topojson-client';
 import { presimplify, simplify } from 'topojson-simplify';
-import { ISO, COUNTRY } from './places.mjs';
+import { COUNTRY } from './places.mjs';
 
 const require = createRequire(import.meta.url);
 export const WIDTH = 1600;
@@ -64,9 +64,19 @@ function hull(points) {
 /** Points of a rough grid that lie well inside an outline: where a small drawing can stand. */
 function roomIn(ring, step = 14, margin = 16) {
   const xs = ring.map((p) => p[0]), ys = ring.map((p) => p[1]), out = [];
-  const inside = (x, y) => ring.reduce((odd, [ax, ay], i) => { const [bx, by] = ring[(i || ring.length) - 1]; return (ay > y) !== (by > y) && x < ((bx - ax) * (y - ay)) / (by - ay) + ax ? !odd : odd; }, false);
-  for (let y = Math.min(...ys); y < Math.max(...ys); y += step) for (let x = Math.min(...xs); x < Math.max(...xs); x += step) {
-    if ([[0, 0], [margin, 0], [-margin, 0], [0, margin], [0, -margin]].every(([dx, dy]) => inside(x + dx, y + dy))) out.push([Math.round(x), Math.round(y)]);
+  const [left, right, top, bottom] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  /** Where a level line crosses the outline. A point on it lies inside when an odd number of crossings are to its right. */
+  const crossings = (y) => {
+    const at = [];
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) if ((ys[i] > y) !== (ys[j] > y)) at.push(((xs[j] - xs[i]) * (y - ys[i])) / (ys[j] - ys[i]) + xs[i]);
+    return at;
+  };
+  const inside = (at, x) => { let odd = false; for (const c of at) if (x < c) odd = !odd; return odd; };
+  for (let y = top; y < bottom; y += step) {
+    const [here, above, below] = [y, y - margin, y + margin].map(crossings);
+    for (let x = left; x < right; x += step) {
+      if (inside(here, x) && inside(here, x + margin) && inside(here, x - margin) && inside(below, x) && inside(above, x)) out.push([Math.round(x), Math.round(y)]);
+    }
   }
   return out;
 }
@@ -190,4 +200,3 @@ function middleOf(line) {
 }
 const length = (pts) => pts.reduce((s, p, i) => (i ? s + Math.hypot(p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]) : 0), 0);
 
-export { ISO };

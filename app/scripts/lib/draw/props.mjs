@@ -1,9 +1,9 @@
 // Everything around the houses: trees, walls, water, bridges, steelwork, and the ground itself.
 import { face, extrude, box, lathe, project, frustum } from './solid.mjs';
 import { paint, shade, light, lit } from './pen.mjs';
-import { wall, facade, rect, opening, surface } from './walls.mjs';
-import { shell, up, cover, turnedRoof, finial, smoke, lumps, TURNED } from './roofs.mjs';
-import { house, prism, normal, walled, balcony, capSlab, ngon } from './houses.mjs';
+import { wall, rect, opening, surface } from './walls.mjs';
+import { up, turnedRoof, finial, smoke, lumps } from './roofs.mjs';
+import { house, prism, balcony, capSlab, ngon } from './houses.mjs';
 
 const num = (v, d) => (v === undefined || v === true ? d : Number(v));
 const E = [0.7071, -0.7071];
@@ -387,4 +387,3 @@ export function ground(paper, t, p) {
   for (const [x, y, r, k] of t.spots) paper.add(paper.soft(Array.from({ length: 8 }, (_, i) => { const a = (i * Math.PI) / 4; return project([x + 0.5 * r * k + r * 0.8 * Math.cos(a) * 0.9, y - 0.5 * r * k + r * 0.8 * Math.sin(a) * 0.9, 0]); })), '#5b4038', 0, undefined, 0.22);
 }
 
-export { facade, normal, walled, shell, up, cover, TURNED };

@@ -4,7 +4,7 @@ import { drawingUrl, type Card, type Index, type Photo } from '../data';
 import { photoTitle, photoUrl } from '../commons';
 import { href } from '../router';
 import { board, togglePin, toast } from '../store';
-import { CategoryIcon, Icon, KitIcon, StarIcon } from './icons';
+import { CategoryIcon, KitIcon, StarIcon } from './icons';
 import { memo } from './memo';
 
 /** A Commons photo that never shows a broken frame: it retries once, then gives way to the drawing. */
@@ -78,27 +78,54 @@ export const Swatches = ({ colours }: { colours: string[] }) => (
 
 export const Medal = ({ rank }: { rank: number }) => <span class="medal" title={`Build first, number ${rank} of its run`}>{rank}</span>;
 
-/** A style's card. The catalog holds hundreds: only those that change are drawn again. */
-export const EntryCard = memo(function EntryCard({ card, index, eager, note }: { card: Card; index: Index; eager?: boolean; note?: ComponentChildren }) {
+const coming = new Map<Element, () => void>();
+const watcher = new IntersectionObserver((seen) => {
+  for (const { target, isIntersecting } of seen) if (isIntersecting) coming.get(target)?.();
+}, { rootMargin: '900px', scrollMargin: '900px' });
+
+/** False until the element comes within a screen of being seen, then true for good. */
+function useNear(now: boolean) {
+  const [near, set] = useState(now);
+  const ref = useRef<HTMLElement>(null);
+  if (now && !near) set(true);
+  useEffect(() => {
+    const el = ref.current;
+    if (near || !el) return;
+    coming.set(el, () => set(true));
+    watcher.observe(el);
+    return () => { coming.delete(el); watcher.unobserve(el); };
+  }, [near]);
+  return { ref, near };
+}
+
+/**
+ * A style's card. The catalog holds hundreds, so only those that change are drawn again, and one far down the page is
+ * its words alone, at full size, until it comes near: pictures, icons and buttons are what takes a browser long.
+ * `first` is for the cards on the first screen, and `eager` for those whose pictures should not wait either.
+ */
+export const EntryCard = memo(function EntryCard({ card, index, first = false, eager, note }: { card: Card; index: Index; first?: boolean; eager?: boolean; note?: ComponentChildren }) {
+  const { ref, near } = useNear(first);
   const place = card.iso.map((c) => index.countries[c]).join(', ');
   return (
-    <article class="card">
+    <article class={card.rank ? 'card ranked' : 'card'} ref={ref}>
       <a class="card-link" href={href.entry(card.id)}>
-        <Picture card={card} eager={eager} />
+        {near ? <Picture card={card} eager={eager} /> : <div class="picture" />}
         <div class="card-text">
           <h3>{card.n}</h3>
           <p class="card-place">{place}</p>
           <p class="card-glance">{card.glance}</p>
           <div class="card-foot">
-            <span class="tip" data-tip={index.categories.find((c) => c.key === card.cat)?.name}><CategoryIcon cat={card.cat} /></span>
-            <span class="tip" data-tip={index.kit[card.kit]}><KitIcon kit={card.kit} /></span>
-            <Swatches colours={card.sw} />
+            {near && <>
+              <span class="tip" data-tip={index.categories.find((c) => c.key === card.cat)?.name}><CategoryIcon cat={card.cat} /></span>
+              <span class="tip" data-tip={index.kit[card.kit]}><KitIcon kit={card.kit} /></span>
+              <Swatches colours={card.sw} />
+            </>}
           </div>
           {note}
         </div>
-        {card.rank ? <Medal rank={card.rank} /> : null}
+        {near && card.rank ? <Medal rank={card.rank} /> : null}
       </a>
-      <PinButton id={card.id} name={card.n} />
+      {near && <PinButton id={card.id} name={card.n} />}
     </article>
   );
 });
@@ -129,5 +156,3 @@ export function useMedia(query: string): boolean {
   }, [query]);
   return on;
 }
-
-export { Icon };

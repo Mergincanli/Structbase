@@ -8,6 +8,7 @@ import { before, describe, test } from 'node:test';
 import { withoutHidden } from '../../scripts/lib/hidden.mjs';
 import { LIBRARY, readManifest, readRuns } from '../../scripts/lib/library.mjs';
 import { ISO } from '../../scripts/lib/places.mjs';
+import { choose, deal, MOST } from '../../src/photo-choice.ts';
 import { yearsText } from '../../src/years.ts';
 import { build } from './helpers.mjs';
 
@@ -182,6 +183,25 @@ describe('the built data', () => {
         for (const p of page.f ?? []) assert.equal(looks[p.f]?.toLowerCase(), p.s, `${e.id}: ${p.f}`);
         assert.equal(!!page.f, page.t in index, `${page.u}: without a list of its own, the browser asks Commons for every picture`);
       }
+    }
+  });
+
+  test('sends a page every photo it can show, and no others', () => {
+    const looks = JSON.parse(readFileSync(new URL('../../data/looks.json', import.meta.url), 'utf8'));
+    const index = JSON.parse(readFileSync(new URL('../../data/photos.json', import.meta.url), 'utf8'));
+    const { never } = JSON.parse(readFileSync(new URL('../../config/photos.json', import.meta.url), 'utf8'));
+    const look = (p) => looks[p.f]?.toLowerCase();
+    const all = (page) => choose((index[page.t] ?? []).filter((p) => !never.includes(p.f) && !/[in]/.test(look(p) ?? '')).map((p) => (look(p) ? { ...p, s: look(p) } : p)), page.t ?? '', 99).map(({ q, ...p }) => p); // the page does not hear of Commons' own marks
+    const dealt = (examples, photosOf) => {
+      const seen = new Set();
+      return deal(examples.map((x, i) => x.p.flatMap(photosOf).filter((p) => !seen.has(p.f) && seen.add(p.f)).map((p) => ({ p, i }))), (s) => s.p).map(({ p, i }) => `${i} ${p.f}`);
+    };
+    for (const e of site.index.entries) {
+      const { examples } = site.read(`entry/${e.id}.json`), sent = dealt(examples, (page) => page.f ?? []), had = dealt(examples, all);
+      assert.deepEqual(sent.slice(0, 2 * MOST), had.slice(0, 2 * MOST), `${e.id}: the strip`);
+      const firstTwo = (list) => examples.map((_, i) => list.filter((s) => s.startsWith(`${i} `)).slice(0, 2));
+      assert.deepEqual(firstTwo(sent), firstTwo(had), `${e.id}: the real places`);
+      assert.ok(sent.length < Math.max(2 * MOST, examples.length) + examples.length + 1, `${e.id} sends ${sent.length} photos`);
     }
   });
 
