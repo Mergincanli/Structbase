@@ -108,3 +108,10 @@
 - Method: two surveys (`notes/dk_survey_jutland.md`, `notes/dk_survey_islands.md`), one writer per style, a check of every number against the cited page, all first photographs on contact sheets. Tools, briefs and entry texts are in `research/dk-se-1/` of the project files; the list, the open points and the pages opened are in `notes/dk_depth_1.md`.
 - Next candidates if the chapter grows: the manor on its moat, the Fanø skipper's house, Dragør, the railway station; their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Belgium, widened (23 December 2026)
+- BE-9 to BE-24 are new, with 20 examples each; BE-1 to BE-8 are unchanged. `run1_styles.csv` went from 77 to 93 rows and `run1_examples.csv` from 1098 to 1418. Build with `run1_build.py --expect 93`.
+- Method: eight surveys (`notes/be_survey_*.md`), one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/be-fr-pl-1/` of the project files; the list, the open points and the pages opened are in `notes/be_depth_1.md`.
+- Next candidates if the chapter grows: the drying kiln (*ast*), the Scheldt Gothic crossing-tower church, the flint church of the County of Loon, the welfare colony of Merksplas and Wortel; their building lists are in the survey notes.
+- BEFR-1 now points to BE-19: Tournai does have whole rows of brick and limestone houses of the late 17th century.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
