@@ -2,7 +2,7 @@
 
 # Run 6: Italy, Spain and Portugal
 
-Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 59 styles and 544 example places.
+Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 68 styles and 837 example places.
 
 The report's own title is "Reference library Run 6: building styles of Italy, Spain and Portugal".
 
@@ -83,7 +83,16 @@ The report's own title is "Reference library Run 6: building styles of Italy, Sp
 | [PT-4](styles/PT-4.md) | Algarve flat-roof town (*casa de açoteia*) | Regional or vernacular | Portugal | Medium |  |
 | [PT-5](styles/PT-5.md) | Aveiro Arte Nova house (*Arte Nova*, *Estilo Aveiro*) | Expressive 1870–1939 | Portugal | Medium |  |
 | [PT-6](styles/PT-6.md) | Portuguese Streamline and Art Deco, with the Matosinhos canneries (*modernismo*, *Art Déco*) | Expressive 1870–1939 | Portugal | Medium |  |
-| [PT-7](styles/PT-7.md) | Portuguese brick-and-iron works and power stations (*central termoeléctrica*, *fábrica*) | Industrial or infrastructure 1870–1939 | Portugal | Low |  |
+| [PT-7](styles/PT-7.md) | Portuguese brick-and-iron works and power stations (*central termoeléctrica*, *fábrica*) | Industrial or infrastructure 1870–1939 | Portugal | Medium |  |
+| [PT-8](styles/PT-8.md) | Amarante river-balcony house (*casa com varandas sobre o Tâmega*) | Regional or vernacular | Portugal | Medium |  |
+| [PT-9](styles/PT-9.md) | Tile-fronted parish church (*igreja de fachada azulejada*) | Regional or vernacular | Portugal | Medium |  |
+| [PT-10](styles/PT-10.md) | Granite granary and threshing-yard farm of the Minho and Basto (*espigueiro*, *canastro*, *eira*, *casa de lavoura*) | Regional or vernacular | Portugal | Medium |  |
+| [PT-11](styles/PT-11.md) | Granite Baroque of the north (*barroco nortenho*) | Urban or civic | Portugal | High |  |
+| [PT-12](styles/PT-12.md) | Blue-tile railway station (*estação de azulejos*) | Industrial or infrastructure 1870–1939 | Portugal | High |  |
+| [PT-13](styles/PT-13.md) | Boulder and granite village of the Beira (*casa beirã de granito*) | Regional or vernacular | Portugal | High |  |
+| [PT-14](styles/PT-14.md) | Slate mountain village (*aldeia de xisto e lousa*) | Regional or vernacular | Portugal | Medium |  |
+| [PT-15](styles/PT-15.md) | Portuguese-house villa, inn and post office (*Casa Portuguesa*) | Expressive 1870–1939 | Portugal | Medium |  |
+| [PT-16](styles/PT-16.md) | Painted Holy Spirit shrine (*império do Divino Espírito Santo*) | Regional or vernacular | Portugal | High |  |
 | [ESPT-1](styles/ESPT-1.md) | White limewashed hill and border town (Spanish *pueblo blanco*, *casa encalada*; Portuguese *casa alentejana*) | Regional or vernacular | Shared styles: Spain and Portugal | Medium | 10 |
 | [ESPT-2](styles/ESPT-2.md) | Sherry bodega and port wine lodge (Spanish *bodega catedral*; no Portuguese term found, "port wine lodge" in English) | Industrial or infrastructure 1870–1939 | Shared styles: Spain and Portugal | Medium |  |
 | [SP-1](styles/SP-1.md) | Trullo town of Alberobello and the Itria valley (*trullo*, plural *trulli*) | Regional or vernacular | Local spotlights | High |  |

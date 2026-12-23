@@ -15,3 +15,8 @@ Never edit the chapters, `styles/` or CSVs at the top of `run-6/` by hand: they 
 **Left for whoever owns the shared files** (Run 6 was not allowed to touch them): add Run 6 to `RUNS` and its three countries to `COUNTRIES` in `docs/architecture-library/process/publish_library.py` (copy `RUN` from `tools/run6_publish.py`) and run it, so that `library.json`, the library README and the root README name the run; short card names, border name ES-PT and a drawing line per entry in `app/config/`.
 
 **Gaps worth another round:** window sizes and roof pitches almost everywhere; the halls of the Portuguese works (PT-7, Low confidence); storey heights of the arcaded houses above the arcade (IT-3), of Seville's Regionalist houses (ES-7) and of Lisbon's Streamline buildings (PT-6).
+
+## Portugal, widened (23 December 2026)
+- PT-8 to PT-16 are new, with 20 examples each; PT-1 to PT-7 have 20 each (113 more). Build with `run6_build.py --expect 68`; `run6_examples.csv` gained 293 rows.
+- Method: nine surveys (`research-notes/pt_survey_*.md`), one writer per style, then a second reader for every entry, all first photographs on contact sheets. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/pt-hu-hr-cz-1/` of the project files; the list, the open points and the pages opened are in `research-notes/pt_depth_1.md`.
+- Next candidates if the chapter grows: the buttress church of the Alentejo, the black-stone front of São Miguel, the Romanesque church of the Tâmega. Their building lists are in the survey notes.

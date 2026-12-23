@@ -100,6 +100,8 @@ Round-1 prefixes: NW italy_northwest, NE italy_northeast, CE italy_centre, SO it
 
 ## Portugal (up to 7)
 
+(Widened to 16 on 23 December 2026, with PT-8 to PT-16; see `research-notes/pt_depth_1.md`. The schist mountain house, the *Casa Portuguesa* and the granite granary, listed further down as candidates without a slot, are now PT-14, PT-15 and PT-10.)
+
 | ID | Style | Cat. | From | R2 |
 |---|---|---|---|---|
 | PT-1 | Pombaline block | U | PT-1 | portugal_r2 |

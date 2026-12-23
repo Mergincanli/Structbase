@@ -40,17 +40,27 @@ These are the things the research looked for and could not find on any page it c
 
 ## Portugal
 
-- **Register sheets.** No SIPA record (the national heritage inventory) could be opened for any example. Search by building name on monumentos.gov.pt in a normal browser.
+- **Register sheets.** The website of the state building inventory (SIPA, monumentos.gov.pt) did not answer from the machine used here. Its records were read in the copies that the public web archive arquivo.pt keeps, and the links lead there; a good part of the records is not archived.
 - **Roof pitch and dormer size, PT-1 to PT-3.** Look in the *Cartulário Pombalino* at the Arquivo Municipal de Lisboa and in Jorge Mascarenhas's drawings of construction systems.
 - **PT-1, window spacing on a real front and Lisbon's old render colours.** The spacing here is arithmetic. Figures 6a and 6b of Penn, Wild and Mascarenhas 1996 would settle it; ask the town council of Vila Real de Santo António for the facade drawings behind its rules of 2008. The shares of Eugénio dos Santos and Carlos Mardel in the design were also not confirmed on an opened page.
 - **PT-2, window sizes and skylight diameter.** Joaquim Teixeira's thesis on the Porto house, in the Repositório Aberto of the Universidade do Porto.
-- **PT-3, measured window sizes, the glazed rear galleries and an example outside Lisbon.** Figure 4b in Simões et al. 2019; the Arquivo Municipal de Lisboa; the Prémio Valmor lists.
-- **PT-4, wall thickness, doors, windows and look-out sizes.** Chapters 6.1 to 6.3 of *Olhão Cubista*, with three measured houses; Ana Santos, *Tavira, Patrimónios do Mar* (Évora, 2015). No house with a number was found in Fuseta, Faro or Tavira: measure one on the street.
+- **PT-3, measured window sizes.** Figure 4b in Simões et al. 2019; the Arquivo Municipal de Lisboa; the Prémio Valmor lists.
+- **PT-4, wall thickness, doors, windows and look-out sizes.** Chapters 6.1 to 6.3 of *Olhão Cubista*, with three measured houses; Ana Santos, *Tavira, Patrimónios do Mar* (Évora, 2015).
 - **PT-5, window and door sizes and the original colour of the ironwork.** The Arte Nova museum in Aveiro and the Universidade de Aveiro's drawings for the repair of Casa Major Pessoa.
 - **PT-6, storey heights, front widths, tower heights and the canneries' colours and addresses.** The municipal archives of Lisbon, Porto and Matosinhos. The Coliseu's neon needs a dated photograph.
-- **PT-7, the wall material at Massarelos and the outside sizes of Central Tejo.** A photograph settles the first. For the second, see Raquel Eleutério's dissertation of 2018, from p. 63. Tomar, Abelheira and the Santo Amaro tram depot were not reached.
+- **PT-7, chimney and hall heights, and the building years of Harmonia, the Massarelos kilns and the sugar mill at Porto da Cruz.** See Raquel Eleutério's dissertation of 2018 on Central Tejo, from p. 63, and a thesis on Portugal's brick chimneys, which sat behind a robot check.
 - **Street furniture.** Lamp heights and colours, tram poles and wall fixings, telephone boxes, advertising pillars, sett sizes and Porto's tram colours. Try the Carris Museum and the Fundação Portuguesa das Comunicações in Lisbon and the Tram Museum in Porto.
 - **War damage.** None was found for Portugal in the pages read, so every ruined look in this chapter comes from decay, fire or demolition.
+- **PT-8 Amarante: heights, building years of the plain houses, and their colours before 1945.** Look in the municipal archive of Amarante and in the Alvão photograph collection of the Centro Português de Fotografia in Porto.
+- **PT-9 tile-fronted church: the year of the tile at São Pedro do Sul, Ponte de Lima, Caloura and Senhor do Além.** Look in the parish archives and the Az Infinitum tile index of the National Tile Museum.
+- **PT-10 granary farm: photographs from before 1946, house heights, and dates cut into the stones.** Look in the archive of the Museu Nacional de Etnologia, whose researchers wrote the granary book of 1963.
+- **PT-11 granite Baroque: storey heights and the colours of the 1930s.** Look in the drawings of the state monument service, now in the SIPA archive at Sacavém.
+- **PT-12 blue-tile station: storey heights and the year of the tile band at Régua.** Look in the railway museum at Entroncamento.
+- **PT-13 boulder village: what the contest of 1938 changed on ordinary houses, and photographs from before 1946.** Look in the municipal archive of Idanha-a-Nova.
+- **PT-14 slate village: the age of Piódão's blue doors, and heights in the central hills.** Look in the national house survey *Arquitectura Popular em Portugal*, zone 3.
+- **PT-15 Portuguese house: heights, and pictures of the inns when new.** Look in the archive of the Ministry of Public Works.
+- **PT-16 Azorean shrine: heights, early colours, and what the earthquake of 1980 did to each shrine.** Look in the regional library at Angra do Heroísmo.
+- **Older buildings without a photograph.** 14 buildings of the first version could not be matched with a free picture: their photo line leads to the street or the town, or says what to search for.
 
 ## Spain and Portugal
 
