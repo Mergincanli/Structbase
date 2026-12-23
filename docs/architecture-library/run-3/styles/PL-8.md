@@ -201,6 +201,8 @@ Sources: see PL-8, fields 3, 4, 5, 6, 7, 8 and 11.
 
 What the research could not find for this entry, and where to look instead:
 
+- **Storey and ceiling heights and window-axis spacing for PL-1 to PL-8.** No opened page gave one, except the Vistula delta arcade posts and the Prudential's storey count. Look at the "Karta biała" and "Karta zielona" record cards behind each zabytek.pl entry, the *Katalog Zabytków Sztuki w Polsce* volumes (plans and sections), or measure on the street.
 - **PL-8 Nikiszowiec:** the block roofs (form, pitch, covering), storey height, window sizes, axis spacing, brick format, Giszowiec's cottage sizes, and the headframes of the Pułaski, Poniatowski and Wilson shafts. Look at the Nikiszowiec branch of the Museum of Katowice History, the Wilson Shaft Gallery, the Zabrze mining museum and the Monument of History file behind the zabytek.pl record; measure one block on site.
+- **The Polish Wikipedia** could not be opened by the research tools of the first rounds, so PL-1 to PL-8 were written without it. Since 23 December 2026 it opens; PL-9 to PL-24 use it, and a check of the first eight against it would fill several gaps at once.
 
 More gaps that apply here: [Not documented online › Poland](../13_not-documented-online.md#poland).

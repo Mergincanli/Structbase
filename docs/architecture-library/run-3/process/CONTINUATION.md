@@ -137,3 +137,10 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - Method: three surveys (`notes/si_survey_*.md`), one writer per style, then a second reader for every entry, all first photographs on contact sheets. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/at-ch-si-1/` of the project files; the list, the open points and the pages opened are in `notes/si_depth_1.md`.
 - Next candidates if the chapter grows: the Ljubljana Baroque town house, the painted stone granary and hill farm, the Lower Styrian market-town house. Their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Poland, widened (23 December 2026)
+- PL-9 to PL-24 are new, with 20 examples each; PL-1 to PL-8 are unchanged. `run3_styles.csv` went from 60 to 76 rows and `run3_examples.csv` from 721 to 1041. Build with `run3_build.py --expect 76`.
+- Method: ten surveys (`notes/pl_survey_*.md`), one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/be-fr-pl-1/` of the project files; the list, the open points and the pages opened are in `notes/pl_depth_1.md`.
+- Next candidates if the chapter grows: the domed Greek Catholic church of the San country, the Silesian Renaissance manor, the Białystok bare-brick town, the Lublin Renaissance church, the hop farm of Nowy Tomyśl; their building lists are in the survey notes.
+- zabytek.pl answered with an error during the whole work: the record links were built from the open files of the institute and should be tried once when the site is back.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

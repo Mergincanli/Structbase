@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 93 styles and 1418 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 109 styles and 1738 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -90,6 +90,22 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [FR-6](styles/FR-6.md) | École de Nancy Art Nouveau, with Guimard's Paris (*École de Nancy*; *Art nouveau*) | Expressive 1870–1939 | France | High |  |
 | [FR-7](styles/FR-7.md) | Interwar Art Deco reconstruction: Reims, Saint-Quentin, Arras (*Art déco de la Reconstruction*) | Expressive 1870–1939 | France | Medium | 6 |
 | [FR-8](styles/FR-8.md) | Roubaix "industrial castle" textile mill (*château d'industrie*, *filature*) | Industrial or infrastructure 1870–1939 | France | Medium | 2 |
+| [FR-9](styles/FR-9.md) | Breton granite hamlet (*penty*, *maison à avancée*, *pierres debout*) | Regional or vernacular | France | Medium |  |
+| [FR-10](styles/FR-10.md) | Breton parish close (*enclos paroissial*) | Regional or vernacular | France | High |  |
+| [FR-11](styles/FR-11.md) | Thiérache fortified brick church (*église fortifiée*) | Regional or vernacular | France | High |  |
+| [FR-12](styles/FR-12.md) | Mers-les-Bains seaside row villa (*villa balnéaire*) | Expressive 1870–1939 | France | High |  |
+| [FR-13](styles/FR-13.md) | Loire tufa and slate town with stair-tower houses and manors (*maison de tuffeau*, *logis*, *manoir*) | Regional or vernacular | France | High |  |
+| [FR-14](styles/FR-14.md) | Loire cave houses and cave farms (*habitat troglodytique*) | Regional or vernacular | France | Medium |  |
+| [FR-15](styles/FR-15.md) | Haute-Saône fountain-house and town hall over the wash-house (*fontaine-lavoir*, *mairie-lavoir*) | Urban or civic | France | High |  |
+| [FR-16](styles/FR-16.md) | Maginot Line works (*ouvrage*, *casemate*, *abri*) | Industrial or infrastructure 1870–1939 | France | High |  |
+| [FR-17](styles/FR-17.md) | Bresse farm with Saracen chimney (*ferme bressane à cheminée sarrasine*) | Regional or vernacular | France | High |  |
+| [FR-18](styles/FR-18.md) | Queyras log-and-stone house (*fuste*, *caset*) | Regional or vernacular | France | High |  |
+| [FR-19](styles/FR-19.md) | Lyon courtyard house and silk weavers' tenement (*maison à cour et galeries*, *traboule*, *immeuble canut*) | Urban or civic | France | High |  |
+| [FR-20](styles/FR-20.md) | Auvergne spa town (*ville d'eaux*, *station thermale*) | Expressive 1870–1939 | France | High |  |
+| [FR-21](styles/FR-21.md) | High-plateau farm under one great roof (*chaumière*, *toit de lauzes*, *buron*, *jasserie*) | Regional or vernacular | France | Medium |  |
+| [FR-22](styles/FR-22.md) | Périgord golden stone under stone slabs (*toits de lauzes*) | Regional or vernacular | France | High |  |
+| [FR-23](styles/FR-23.md) | South-western market hall and covered square (*bastide*, *halle*, *couverts*, *cornières*) | Urban or civic | France | High |  |
+| [FR-24](styles/FR-24.md) | Cap Corse and Castagniccia schist village (*casa-torra*, *teghje*, *palazzi di l'Americani*) | Regional or vernacular | France | High |  |
 | [DK-1](styles/DK-1.md) | Christian IV Renaissance (*Rosenborgstil*) | Urban or civic | Denmark | Medium |  |
 | [DK-2](styles/DK-2.md) | Half-timbered market town (*bindingsværk*) | Regional or vernacular | Denmark | Medium |  |
 | [DK-3](styles/DK-3.md) | Plastered merchant house with wall dormer (*gavlkvist*, *ildebrandshus*) | Urban or civic | Denmark | Medium |  |

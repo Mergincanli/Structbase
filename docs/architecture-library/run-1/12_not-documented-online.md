@@ -104,6 +104,22 @@ These are the things the research looked for and could not find on any page it c
 - **FR-8 Motte-Bossut.** Floor-to-floor heights, window sizes, column grid, bay width and brick colour; whether the book's "pont-levis" was a real drawbridge; when the canal branch was filled in. Look: the Archives nationales du monde du travail reading room, Roubaix; the Inventaire Hauts-de-France dossiers on Roubaix mills; the Roubaix municipal archives.
 - **FR-8 wars and listing.** The 1914–18 occupation of the Roubaix and Tourcoing mills (requisitions, machine removals, damage); the Condition Publique's listing year (1988 or 1998). Look: the Archives départementales du Nord; the DRAC Hauts-de-France.
 - **Considered types.** Paris HBM group addresses, architects and storey heights (Paris Habitat archives; the Pavillon de l'Arsenal); market-hall bay spacing, column height and roof profile (measure the Limoges hall); the Menier works' polychrome decoration (the digitised Inventaire dossier linked from IA77000030); the Kembs façade materials (EDF's Kembs leaflet; on site).
+- **FR-9 Breton hamlets.** Eaves and ridge heights of most of the low houses, and the paint colours of doors and shutters before 1945. Look: measure on site; the photographs of the Musée départemental breton, Quimper.
+- **FR-10 parish closes.** Clear widths of the gate arches, and war damage at any close besides Plougastel. Look: the Archives départementales du Finistère; measure on site.
+- **FR-11 Thiérache churches.** Damage to the churches in 1914–18 and 1940–45, church by church, and the heights that the laser survey does not cover yet. Look: the Archives départementales de l'Aisne, Laon.
+- **FR-12 Mers-les-Bains.** What stood damaged on the sea front by 1945, and the paint colours of the bow-windows in the 1930s. Look: the municipal archives of Mers-les-Bains and Le Tréport.
+- **FR-13 Loire tufa towns.** The war years of the country manors, and what happened to the Maison de la Reine de Sicile in Saumur in 1944. Look: the municipal archives of Saumur.
+- **FR-14 cave houses.** Room heights and widths, the street addresses of the houses photographed in 1922, and any cave house damaged in the war. Look: the Musée Albert-Kahn for the photographs; measure at Rochemenier and Trôo.
+- **FR-15 wash-houses.** Photographs from before 1946 of any of the twenty, and war damage beyond Angirey. Look: postcards at the Archives départementales de la Haute-Saône, Vesoul.
+- **FR-16 Maginot Line.** The exact camouflage colours of 1940 and the names of the engineers of single works. Look: the Service historique de la Défense, Vincennes; the museum societies of Hackenberg, Schoenenbourg and Fermont.
+- **FR-17 Bresse farms.** Photographs from before 1946, and war damage to a named farm. Look: the Musée départemental de la Bresse, Saint-Cyr-sur-Menthon.
+- **FR-18 Queyras houses.** Thickness of the logs, and the carpenters' names. Look: the regional nature park of the Queyras; measure at Saint-Véran.
+- **FR-19 Lyon.** Building dates of many courtyard houses, and damage to named houses in 1944. Look: the Archives municipales de Lyon.
+- **FR-20 Auvergne spas.** The colours of the ironwork in the 1930s, and records for the hotels taken over from 1940 to 1944. Look: the municipal archives of Vichy and La Bourboule.
+- **FR-21 great-roof farms.** Building dates of nine of the twenty, what covered the slab roofs before, and pictures of the burnt farms of 1944. Look: the Archives départementales du Cantal and de la Haute-Loire.
+- **FR-22 Périgord.** Which of the houses burnt in 1944 had slab roofs, and dates for the ordinary village houses. Look: the Archives départementales de la Dordogne, Périgueux.
+- **FR-23 market squares.** Damage of 1939 to 1945 on these squares, and photographs of the halls from before 1946. Look: the departmental archives of Gers, Lot-et-Garonne and Tarn-et-Garonne.
+- **FR-24 Corsican villages.** Building dates of the houses of the Castagniccia, and storey heights measured inside. Look: the Musée de la Corse, Corte; the Archives of Haute-Corse, Bastia.
 
 ## Denmark
 
