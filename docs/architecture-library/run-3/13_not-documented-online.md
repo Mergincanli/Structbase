@@ -86,12 +86,23 @@ These are the things the research looked for and could not find on any page it c
 - **SI-1, war years.** What happened to Gorenjska farmsteads and hayracks in 1941–45 was not looked up. Look in the Gorenjska Museum and in local histories.
 - **SI-2, Plečnik in figures.** The NUK's storeys, heights and front length; the market colonnade's column count and spacing; the number and form of the Triple Bridge lamps; the size of the Žale gate and chapels; the dates of the embankments and terraces. Look in the UNESCO nomination dossier (World Heritage list no. 1643, documents page), the ZRC SAZU monograph on the NUK and MGML's Plečnik House, or measure on site.
 - **SI-2, colours and dates.** No paint colour is named for any work, and the completion dates of Žale (1940 or 1942) and the market (1942 or 1944) conflict. Look in MGML's Plečnik House and the Ljubljana City Archive.
-- **SI-2, Bogojina.** The date, look and attribution of the church at Bogojina in Prekmurje were not researched; its Commons category is [Commons: Church of the Ascension of Christ (Bogojina)](https://commons.wikimedia.org/wiki/Category:Church_of_the_Ascension_of_Christ_%28Bogojina%29) (5 files).
-- **Street furniture.** Ljubljana's 1930s trams (lines, colours, poles), post boxes, street-name plates, advertising columns and kiosks other than Plečnik's, and the form and number of his lamps. Look in the later parts of RTV SLO's street-lighting series, the Ljubljana City Archive, the Slovenian Railway Museum and dated photographs (captions only).
-- **Register numbers.** The Slovenian heritage register (eVRD) did not open for any example: browse it by hand.
-- **Considered candidates.** The Cooperative Bank's completion date, painter and named colours; the Nebotičnik's façade colours; the Idrija house's roof pitch and storey count. Look on visitljubljana.com and archiweb.cz (seen in results, not opened) and at the Idrija Municipal Museum.
-- **Zasavje and Fala.** The look of the mine buildings of Trbovlje, Hrastnik and Zagorje and of the Fala power hall. Look in the Zasavje museum in Trbovlje (*Zasavski muzej Trbovlje*), on dlib.si, at Dravske elektrarne Maribor and in the eVRD.
-- **Not researched at all.** Ljubljana's Baroque Old Town, Ptuj and Maribor; the Rogaška Slatina spa (check it against Run 2's ATCZ-3, the Habsburg spa town).
+- **SI-2, street furniture.** Ljubljana's 1930s trams (lines, colours, poles), post boxes, street-name plates, advertising columns and kiosks other than Plečnik's, and the form and number of his lamps. Look in the later parts of RTV SLO's street-lighting series, the Ljubljana City Archive, the Slovenian Railway Museum and dated photographs (captions only).
+- **Register numbers.** The register's own website (eVRD) did not open; the entries were read in the open data file of the same register. The older examples of SI-1 and SI-2 have no numbers: browse it by hand.
+- **Considered candidates.** The Nebotičnik's façade colours. Look on visitljubljana.com and archiweb.cz (seen in results, not opened). The spa of Rogaška Slatina was only surveyed; check it against Run 2's ATCZ-3, the Habsburg spa town.
+- **SI-3 Kropa: eaves heights, old roof coverings, and the war years in the village.** Look in the Iron Forging Museum in Kropa and the museum of Železniki.
+- **SI-4 Bovec and Trenta: building years of single houses, wall heights and builders.** Look in the Trenta museum and the house surveys of the Slovenian Ethnographic Museum.
+- **SI-5 Venetian-Slovene house: what still stands of the houses photographed from 1951 to 1953, and a house at Logje.** Look in the Tolmin museum and the museum of Breginj.
+- **SI-6 Idrija: a close photograph of the tenements (*prhavzi*), and the addresses behind three old views.** Look in the Idrija municipal museum.
+- **SI-7 painted burgher house: war damage, and the colours of the 1930s.** Look in the regional archives of Kranj and Škofja Loka.
+- **SI-8 vineyard cottage: heights, and a free photograph of a cellar at Lendava or Gadova peč.** Look in the museums of Novo mesto and Ptuj.
+- **SI-9 Pohorje log farm: photographs from before 1946, and dates for the farms known from the 1963 pictures.** Look in the Carinthian regional museum and the Slovenian Ethnographic Museum.
+- **SI-10 clay house: houses lost in 1945, eaves heights, building years, and several house numbers.** Look in the museums of Murska Sobota and Ptuj.
+- **SI-11 raised-cellar house: exact plots of the houses photographed from 1956 to 1965, and early colours.** Look in the White Carniola museum in Metlika.
+- **SI-12 Zasavje colonies: war damage to the dwellings, and colours before 1945.** Look in the Zasavje museum in Trbovlje.
+- **SI-13 corner-tower castle: storey heights, and colours before 1945.** Look in Ivan Stopar's series on Slovenian castles.
+- **SI-14 fortified hill church: photographs of the walls from before 1946, and their heights.** Look in the monument office's photo archive in Ljubljana.
+- **SI-15 painted hill church: heights, and who burned Golica church on Miklavška gora.** Look in the diocesan archive in Ljubljana.
+- **SI-16 border bunkers: a clear photograph of a new bunker from the 1930s, and heights.** Look in the park of military history in Pivka and with the Rupnik Line societies.
 
 ## Croatia
 
