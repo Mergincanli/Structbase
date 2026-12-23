@@ -21,6 +21,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Austria (6; fewer truly distinct styles once the shared ones are listed under their pairs, not padded)
 
+(Widened to 16 on 23 December 2026, with AT-7 to AT-16; see `notes/at_ch_depth_1.md`. The Wachau wine-town house, listed further down as a candidate without a slot, is now AT-8.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | AT-1 | Viennese Ringstraße and Gründerzeit apartment house (*Ringstraßenstil*, *Zinshaus*), with Brno and Bratislava as pointers | U | AT-01 + EP S-ATCZ-4 |
@@ -31,6 +33,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 | AT-6 | Vienna Stadtbahn: Otto Wagner's stations, viaducts and cuttings | I | IN-AT-1 |
 
 ## Switzerland (7; not padded)
+
+(Widened to 16 on 23 December 2026, with CH-8 to CH-16; see `notes/at_ch_depth_1.md`. The Jura farmhouse, listed further down as a candidate without a slot, is now CH-10.)
 
 | ID | Style | Cat. | From |
 |---|---|---|---|
