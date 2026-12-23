@@ -36,6 +36,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Luxembourg (3; fewer truly distinct styles, not padded)
 
+(Widened to 21 on 23 December 2026, with LU-4 to LU-21; see `notes/lu_depth_1.md`.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | LU-1 | Fortress-town old quarters (Ville Haute, Grund, Pfaffenthal, Clausen) | U | BL LU-01 |

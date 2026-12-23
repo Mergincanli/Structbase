@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 109 styles and 1738 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 127 styles and 2125 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -82,6 +82,24 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [LU-1](styles/LU-1.md) | Fortress-town old quarters (Ville Haute, Grund, Pfaffenthal, Clausen) | Urban or civic | Luxembourg | Medium |  |
 | [LU-2](styles/LU-2.md) | Belle Époque boulevards and corporate palaces (Plateau Bourbon, ARBED) | Urban or civic | Luxembourg | Medium |  |
 | [LU-3](styles/LU-3.md) | Stone arch bridges and viaducts, Pont Adolphe type (*Pont Adolphe*, *Passerelle*) | Industrial or infrastructure 1870–1939 | Luxembourg | Medium | 10 |
+| [LU-4](styles/LU-4.md) | White village church with slate needle spire (*Duerfkierch*) | Regional or vernacular | Luxembourg | High |  |
+| [LU-5](styles/LU-5.md) | Luxembourg hill castle, mostly a roofless ruin (*Buerg*) | Regional or vernacular | Luxembourg | High |  |
+| [LU-6](styles/LU-6.md) | Luxembourg round-tower château and plain manor house (*Schlass*, *Härenhaus*) | Regional or vernacular | Luxembourg | High |  |
+| [LU-7](styles/LU-7.md) | Great yard farm of the Gutland (*Haff*) | Regional or vernacular | Luxembourg | High |  |
+| [LU-8](styles/LU-8.md) | Baroque farmhouse with clipped gable (*Bauerenhaus*) | Regional or vernacular | Luxembourg | High |  |
+| [LU-9](styles/LU-9.md) | Oesling high-barn farm (*Héichscheier*) | Regional or vernacular | Luxembourg | Medium |  |
+| [LU-10](styles/LU-10.md) | Old winegrower's house of the Luxembourg Moselle (*Wënzerhaus*) | Regional or vernacular | Luxembourg | Medium |  |
+| [LU-11](styles/LU-11.md) | Wine-boom house and cooperative cellar of the Moselle (*Wënzerhaus*, *Wënzergenossenschaftskellerei*) | Regional or vernacular | Luxembourg | High |  |
+| [LU-12](styles/LU-12.md) | Cloth-makers' town under the castle rock (*Fiels*) | Urban or civic | Luxembourg | High |  |
+| [LU-13](styles/LU-13.md) | Tower houses and abbey court of Echternach (*Buurchmauer*, *Prälatenhof*) | Urban or civic | Luxembourg | Medium |  |
+| [LU-14](styles/LU-14.md) | Slate-quarry village of Haut-Martelange (*Leekollen*) | Industrial or infrastructure 1870–1939 | Luxembourg | Medium |  |
+| [LU-15](styles/LU-15.md) | Wayside cross and wayside chapel (*Weekräiz*, *Bildstack*, *Weekapell*) | Regional or vernacular | Luxembourg | High |  |
+| [LU-16](styles/LU-16.md) | Village water house and wash-house (*Waasserhaischen*, *Wäschbuer*) | Regional or vernacular | Luxembourg | Medium |  |
+| [LU-17](styles/LU-17.md) | Patterned brick row house of Luxembourg City (*maison urbaine mitoyenne*, *Reihenwohnhaus*) | Urban or civic | Luxembourg | Medium |  |
+| [LU-18](styles/LU-18.md) | Boom-town decorated front of the steel towns (*Schmuckfassade*) | Expressive 1870–1939 | Luxembourg | High |  |
+| [LU-19](styles/LU-19.md) | Luxembourg villa with corner tower (*Villa*, *Schlässchen*) | Expressive 1870–1939 | Luxembourg | High |  |
+| [LU-20](styles/LU-20.md) | Hillside iron-mine yard of the Minette (*Minière*, *Minettsgrouf*) | Industrial or infrastructure 1870–1939 | Luxembourg | High |  |
+| [LU-21](styles/LU-21.md) | Stone country station with crossed gables (*Gare*) | Industrial or infrastructure 1870–1939 | Luxembourg | High |  |
 | [FR-1](styles/FR-1.md) | Brick and stone (*brique et pierre*) | Urban or civic | France | Medium |  |
 | [FR-2](styles/FR-2.md) | Norman timber-frame town house (*maison à pans de bois*) | Regional or vernacular | France | High |  |
 | [FR-3](styles/FR-3.md) | Provençal town and village house (*maison de village*; *génoise*, *tuile canal*) | Regional or vernacular | France | Medium |  |
