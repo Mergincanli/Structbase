@@ -2,7 +2,7 @@
 
 Fixed from the research notes in `../research-notes/`, under `docs/architecture-library/process/runs-1-3-rules.md`: at most 8 archetypes per country, at most 4 shared styles per pair, at most 4 local spotlights, strong slots for 1870–1939, never padded, nothing repeated from Runs 1 to 4.
 
-**83 entries since 23 December 2026, when LT-7 to LT-16 followed UK-9 to UK-16 and SE-8 to SE-16 of the day before. The first 56: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
+**94 entries since 23 December 2026, when LT-7 to LT-16 and NO-6 to NO-16 followed UK-9 to UK-16 and SE-8 to SE-16 of the day before. The first 56: UK 8, Ireland 4, Norway 5, Sweden 7, Finland 7, Estonia 6, Lithuania 6, shared 9, spotlights 4.** The codes, names and order below are final.
 
 ## Old codes and final codes
 
@@ -56,7 +56,7 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | IE-3 | Cork harbour-town house: bow-fronted, slate-hung, stepped up the hill (Cork, Kinsale, Cobh) | V | IR-5 | ireland_r2 | gap_uk_ireland |
 | IE-4 | Irish stone distillery and maltings | I | IW-5 | west_industry_r2 | gap_uk_ireland |
 
-## Norway (5; the Swiss style, the stone-town apartment block and the hydropower palace are in the shared list)
+## Norway (5, and 11 added on 23 December; the Swiss style, the stone-town apartment block and the hydropower palace are in the shared list)
 
 | ID | Style | Cat. | From | R2 | Gap |
 |---|---|---|---|---|---|
@@ -65,6 +65,17 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 | NO-3 | Ålesund's Jugendstil town, rebuilt after the 1904 fire | X | NO-3 | norway_r2 | gap_norway_sweden |
 | NO-4 | Dragon style (*dragestil*) | X | NO-5 | norway_shared_r2 (NO-5 there) | gap_norway_sweden (NO-5 there) |
 | NO-5 | Log farmstead with *loft* and *stabbur*, with the Røros mining-town street as a variant | V | NO-6, NO-7 | norway_shared_r2 (NO-6, NO-7 there) | gap_norway_sweden (Røros) |
+| NO-6 | Stave church | V | regional survey | no_depth_1 | |
+| NO-7 | Fishing station of Lofoten and the outer coast | V | regional survey | no_depth_1 | |
+| NO-8 | Trøndelag long farmhouse and square yard | V | regional survey | no_depth_1 | |
+| NO-9 | Norwegian octagonal, Y-shaped and cross-shaped timber church | V | regional survey | no_depth_1 | |
+| NO-10 | Norwegian lighthouse station | I | regional survey | no_depth_1 | |
+| NO-11 | Fjord cluster farm and boathouses of western Norway | V | regional survey | no_depth_1 | |
+| NO-12 | Arctic coal camp of Svalbard | I | regional survey | no_depth_1 | |
+| NO-13 | Varanger house and stockfish shed | V | regional survey | no_depth_1 | |
+| NO-14 | Medieval stone church | V | regional survey | no_depth_1 | |
+| NO-15 | Norwegian mountain-line railway station | I | regional survey | no_depth_1 | |
+| NO-16 | Norwegian timber mansion | V | regional survey | no_depth_1 | |
 
 ## Sweden (7, and 9 added on 22 December)
 

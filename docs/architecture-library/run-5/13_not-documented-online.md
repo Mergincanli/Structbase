@@ -93,21 +93,73 @@ These are the things the research looked for and could not find on any page it c
 
 ## Norway
 
-- **Bryggen's widths, heights and roof pitch (NO-1).** Ask Stiftelsen Bryggen in Bergen for building surveys, try the Bryggen Papers of the University of Bergen, or measure the gables from the quay.
+- **Bryggen's storey heights, ridge heights and roof pitch (NO-1).** Ask Stiftelsen Bryggen in Bergen for building surveys, try the Bryggen Papers of the University of Bergen, or measure the gables from the quay.
 - **Hatch and window sizes and 1930s colours of the wharves (NO-1).** Ask the city heritage officers (*Byantikvaren*) in Trondheim and Bergen; Trondheim's paper "Farger i Trondheim" and its 1976 register of Kjøpmannsgata may open in a browser.
 - **When the rest of Bryggen was pulled down (NO-1).** One report seems to put the big demolitions around 1800 ([Riksantikvaren: CVI report on Bryggen](https://riksantikvaren.no/content/uploads/2024/12/Application-of-the-CVI-to-Bryggen_final.pdf)) (doubtful figure, check). Stiftelsen Bryggen can settle it.
-- **Storey heights, eaves heights, house widths and window sizes of the white towns (NO-2).** Try measured drawings at KUBEN in Arendal and at Norsk Folkemuseum in Oslo, or measure on Store Elvegate in Mandal.
+- **Storey heights, eaves heights and window sizes of the white towns (NO-2).** Try measured drawings at KUBEN in Arendal and at Norsk Folkemuseum in Oslo, or measure on Store Elvegate in Mandal.
 - **Shed colours in the Norwegian outports before 1940 (NO-2).** Try Agder's full outport report of 2020 and KUBEN in Arendal.
-- **Roof covering, pitch, bays and the height rule in Ålesund's centre (NO-3).** Ask Jugendstilsenteret; Hagbarth Schytte-Berg's drawings are on DigitaltMuseum, for example Apotekergata 6 ([DigitaltMuseum: Devold's house, drawing](https://digitaltmuseum.no/011073022582/grosserer-p-devold-nygbygning-plantegning)), without a scale on the page. The page "Jugendhus i Ålesund" on lokalhistoriewiki.no may open in a browser.
-- **Colours of Dalen Hotel and Frognerseteren, and every dragon-style measurement (NO-4).** Photographs settle the colours. For drawings, try Riksantikvaren's files and the other parts of Lorentz Dietrichson's book on Norwegian timber building (Berlin, 1893).
-- **Whether Adelsteen Normann's villa still stands, and the date of Villa Balderslund (NO-4).** Ask the local-history site Kringom in Balestrand.
-- **Plan, height, gallery depth and roof pitch of a *loft* (NO-5).** Try measured drawings at Norsk Folkemuseum and Setesdalsmuseet, and plates J, L and M in Dietrichson's book.
-- **Any house size at Røros (NO-5).** Ask Rørosmuseet, or measure along Bergmannsgata and Kjerkgata.
-- **A well-described farm in Gudbrandsdal (NO-5).** Visit or write to Maihaugen in Lillehammer.
+- **Roof pitch, bays and the height rule in Ålesund's centre (NO-3).** Ask Jugendstilsenteret; Hagbarth Schytte-Berg's drawings are on DigitaltMuseum, for example Apotekergata 6 ([DigitaltMuseum: Devold's house, drawing](https://digitaltmuseum.no/011073022582/grosserer-p-devold-nygbygning-plantegning)), without a scale on the page. The page "Jugendhus i Ålesund" on lokalhistoriewiki.no may open in a browser.
+- **Colours of Dalen Hotel and Frognerseteren, and heights in the dragon style (NO-4).** Photographs settle the colours. For drawings, try Riksantikvaren's files and the other parts of Lorentz Dietrichson's book on Norwegian timber building (Berlin, 1893).
+- **Whether Adelsteen Normann's villa still stands (NO-4).** Ask the local-history site Kringom in Balestrand. Villa Balderslund is dated 1907 ([Wikipedia (no): Dragestil](https://no.wikipedia.org/wiki/Dragestil)).
+- **Height, gallery depth and roof pitch of a *loft* (NO-5).** Try measured drawings at Norsk Folkemuseum and Setesdalsmuseet, and plates J, L and M in Dietrichson's book.
+- **Heights of the houses at Røros (NO-5).** Ask Rørosmuseet, or measure along Bergmannsgata and Kjerkgata.
 - **Whether fishermen's cabins (*rorbu*) were red before 1940.** They stand with one end on poles over the water, mostly from Lofoten northwards ([Wikipedia: Rorbu](https://en.wikipedia.org/wiki/Rorbu)), but no opened page gives their old colour. Ask Lofotmuseet and Norsk Fiskeværsmuseum.
-- **How Kristiansund and Molde looked before April 1940.** No page was opened. Try Kristiansund's heritage-area register and lokalhistoriewiki.no.
+- **How Molde looked before April 1940.** No page was opened. Kristiansund is answered: there the bombing of 1940 destroyed about 800 of the 1,300 buildings wholly or partly ([Wikipedia (no): Kristiansund](https://no.wikipedia.org/wiki/Kristiansund)), but the inlet Vågen with its wharves was spared ([Wikipedia (no): Vågen (Kristiansund)](https://no.wikipedia.org/wiki/V%C3%A5gen_(Kristiansund))).
 - **More brick civic buildings of the 1920s and 1930s in Bergen and Trondheim.** The heritage officers' lists would show whether interwar Oslo has company.
 - **Street furniture.** Advertising pillars, post boxes, street name plates, tram poles and lamp colours were not found. Try the photograph collections of Oslo Museum and the city archives; the size of the red telephone kiosk should be with Telenor Kulturarv.
+- **NO-6, roof pitches and heights.** Measured sections exist for most churches in Riksantikvaren's drawing archive, partly on Commons (files named an1007...); only Reinli's and Haltdalen's were measured here.
+- **NO-6, colours in the 1930s.** Which churches were tarred, stained or painted in 1938 is known for a few only; look in the annual reports of Fortidsminneforeningen and Riksantikvaren's photograph archive.
+- **NO-6, Heddal during its long restoration.** No photograph of the outside between 1930 and 1945 was found; try Notodden's local history archive and the National Library of Norway.
+- **NO-6, shingle length and pattern.** Thickness is documented, but not length and lap on a named church; look in Riksantikvaren's stave church programme reports.
+- **NO-6, belfry and gate sizes.** No measured heights were found; Norges kirker has drawings for Hallingdal, Numedal and Valdres.
+- **NO-7, storey and eaves heights of quay houses and owners' houses, and of cabins in Lofoten itself.** Ask Lofotmuseet in Kabelvåg and Norsk Fiskeværsmuseum at Å for measured drawings; the model plans of 1929 and 1939 should give room heights.
+- **NO-7, a dated paint study showing which cabins and quay houses were red, ochre or bare before 1940.** Ask Nordland county's conservation office and Museum Nord; compare hand-coloured postcards in the National Library.
+- **NO-7, the look and colour of the five state-built cabins of 1929 in Kabelvåg.** The newspaper Nidaros of 27 April 1929 described them; four still stand in Smedvika, but no photograph was found.
+- **NO-8, storey height, window width and roof pitch of an ordinary long house.** Measured drawings at NTNU University Library and in the archive of Riksantikvaren; the book *Trønderlåna: hus, identitet og kultur* (Embla, 2017).
+- **NO-8, paint colours on named farms in the 1930s.** Conservation reports of the county of Trøndelag, and colour analyses in Riksantikvaren's archive.
+- **NO-8, usual size of a square yard.** Outlines of a dozen farms on historical maps or OpenStreetMap; the register gives only Mo, 70 by 70 m.
+- **NO-8, pictures of the Kuhaugen camp disguised as a farm.** Strinda historielag and the Falstad Centre.
+- **NO-9, wall, roof and turret heights beyond Hadsel and Klæbu.** Survey drawings of the 1930s for Dolstad and other churches in the archive of the Directorate for Cultural Heritage (Riksantikvaren), partly on Wikimedia Commons.
+- **NO-9, measured plans of the Y-shaped churches.** Wilhelm Swensen, *Y-kirker. En særnorsk kirketype*, 1965, in the National Library of Norway.
+- **NO-9, a church of this group with an old detached belfry.** None was found; at Holmestrand it is only a tradition. Bell towers are treated in Norges Kirker, volume by county.
+- **NO-9, ochre or yellow walls before 1945.** Only Holmestrand's colour of the 1700s was found. Look in the paint reports of Riksantikvaren.
+- **NO-9, exact paint of each church in the late 1930s.** Parish records and dated colour notes; black-and-white photographs do not settle it.
+- **NO-10, storey heights, wall thickness and room plans of keepers' houses.** Drawings of the lighthouse directorate (*Fyrdirektoratet*) in the National Archives (*Riksarkivet*), series S-1602; the books *Norges fyr* by Bjørkhaug and Poulsson.
+- **NO-10, colours of each station in the late 1930s, and which had a red stripe.** The official lighthouse list (*Norsk fyrliste*) of the 1930s; the Norwegian coastal museums (*Kystverkmusea*).
+- **NO-10, form and size of the landing cranes and hoists.** The same archive drawings; Lindesnes lighthouse museum.
+- **NO-10, tower diameters and size of the iron rings.** Foundry drawings of Bærums Verk and the Horten navy yard.
+- **NO-10, which Finnmark stations kept standing walls after 1944.** Museums for coastal heritage and reconstruction in Finnmark, Gamvik.
+- **NO-11, storey height, eaves height and roof pitch of an ordinary dwelling, barn and boathouse.** Measured drawings in the archive of Riksantikvaren and at Osterøy museum and Voss folkemuseum; Arne Berg, *Norske gardstun* (1968); Helge Schjelderup's survey drawings at Jærmuseet.
+- **NO-11, age and construction of the boathouse rows at Selje and Norheimsund.** The SEFRAK building register and the heritage plans of Stad and Kvam.
+- **NO-11, Havrå and Otternes in photographs of the 1930s.** The museum at Havrå, and the picture collection of the University of Bergen.
+- **NO-11, names of the houses in the Otternes row and of the barn in the Mølster photograph.** The county's appendices to the 2025 decision; Voss folkemuseum.
+- **NO-11, a named stone boathouse of Rogaland with a sharp daylight photograph.** Jærmuseet and Ryfylkemuseet.
+- **NO-12, height and spacing of the cableway trestles.** SINTEF's condition survey of the Longyearbyen trestles; drawings of Store Norske in the state archive (*Statsarkivet*) in Tromsø.
+- **NO-12, storey heights and room plans of the 64-man and 76-man barracks.** Kings Bay and Store Norske company archives; Svalbard Museum.
+- **NO-12, look of Grumant, Colesbukta and Barentsburg in the 1930s.** Reports of the mining inspector (*Bergmesteren*); photographs of the Norwegian Polar Institute (*Norsk Polarinstitutt*); Arktikugol's archive in Moscow.
+- **NO-12, colours of single houses in Longyearbyen before 1943.** Company accounts for paint; Svalbard Museum; hand-coloured slides in the National Library (*Nasjonalbiblioteket*).
+- **NO-12, Pyramiden before 1945.** The register records little more than a machine house and dug-in huts ([Norwegian heritage register, no. 171522](https://kulturminnesok.no/ra/lokalitet/171522)); Swedish survey reports of 1910 and later.
+- **NO-13, storey heights and roof angles of Varanger houses.** Tromsø Museum measured chosen houses on the north side of the fjord in 1973 and 1974; ask Norges arktiske universitetsmuseum for the drawings, and see Bratrein's article *Varangerhuset* of 1980.
+- **NO-13, sheds with open slat walls.** The register describes closed boards with hatches at Vardø; gaps between boards were not documented for eastern Finnmark. Ask Varanger museum in Vardø.
+- **NO-13, usable photographs of Bietilægården, Kumpulagården, Reisænengården, Lasse-Petter-huset, Eliseussengården itself and Kjeldsenbruket at Ekkerøy.** None was found on Commons; try DigitaltMuseum, Varanger museum and Finnmark county library.
+- **NO-13, colours before 1940.** No paint study was found; ask the conservation office of Finnmark county and compare hand-coloured postcards in the National Library.
+- **NO-13, Kven and Sámi names for the rooms and parts of the house.** Look in Ingeborg Hage's chapter on Kven building in *Arkitektur i Nord-Norge* (2008) and ask Ruija kvenmuseum in Vadsø.
+- **NO-13, the place of the well-known picture of loaded racks from about 1900.** One archive files it under Kiberg and another museum's title says Ytre Vadsø, so it was left out.
+- **NO-14, white or bare in 1938.** Which churches were limewashed, cement-rendered or stripped in the late 1930s is known for a few only; look in the yearbooks of Fortidsminneforeningen and Riksantikvaren's photograph archive.
+- **NO-14, heights and pitches in the west, Trøndelag and the north.** Only Balke and Slidre were measured; Riksantikvaren's drawing archive has sections of many more, partly on Commons (files named an1007...).
+- **NO-14, needle turret sizes and colours.** Only Balke's blunt turret was measured; Norges kirker gives forms and repairs but no heights; try the drawings by Olaf Nordhagen and the survey volumes for Østfold, Akershus and Buskerud.
+- **NO-14, window sizes.** No measured original window of a Norwegian parish church was noted apart from one gable opening at Rygge.
+- **NO-14, lamps and signs at churchyards before 1945.** Nothing was found; local photograph collections in the National Library of Norway are the place to look.
+- **NO-15, storey heights, wall thickness and room plans.** The railway's drawing archive at Bane NOR and the Norwegian Railway Museum (*Norsk jernbanemuseum*), Hamar.
+- **NO-15, colours of the Bergen-line and Rauma-line stations in the 1930s.** The catalogues of the national railway protection plan (*Landsverneplan*) on banenor.no, which refused this machine; the book *Neste stasjon*.
+- **NO-15, frame, cladding and size of the wooden snow sheds.** Norwegian Railway Museum; the older railway protection plan (*Verneplan for jernbanebygninger*, 1993) in Bane NOR's document store.
+- **NO-15, how the stations on the Dovre line came through the fighting of April 1940, building by building.** Railway war reports in the National Archives (*Riksarkivet*).
+- **NO-15, plans and materials of the mountain hotels at Finse, Geilo and Vatnahalsen.** County archives of Vestland; Hol local history collection.
+- **NO-16, storey heights of Stiftsgården and other standing palaces.** Ask Statsbygg, or look at the measured drawings in the National Heritage Board's archive.
+- **NO-16, paint colours of Stiftsgården, Hornemansgården and the Bergen houses in the late 1930s.** Trondheim byarkiv, the NTNU University Library and the University of Bergen picture collection.
+- **NO-16, damage to Damsgård hovedgård in the raid of 4 October 1944.** Bymuseet i Bergen and Bergen byarkiv.
+- **NO-16, a clear free photograph of Moldegård in Molde and of Høgedal in Arendal.** Romsdalsmuseet in Molde and KUBEN in Arendal; both houses belong to the type but were left out for want of a picture.
+- **NO-16, which rooms and grounds the occupiers changed at Kommandantboligen in Gravdal.** Bergen Militære Samfunn and the Resistance Museum in Oslo.
 
 ## Sweden
 
