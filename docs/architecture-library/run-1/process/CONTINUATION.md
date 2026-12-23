@@ -136,3 +136,9 @@
 - DK-24 was first meant for the seaweed-roofed farm of Læsø; too few of those houses have a free photograph.
 - Next candidates if the chapter grows: the water tower, the harbour warehouses of Copenhagen, the brick classicism of Varde and Ribe, the dune farm of West Jutland; their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## France, widened again (24 December 2026)
+- FR-25 to FR-31 are new, with 20 examples each; FR-1 to FR-8 grew to 20 each (84 more), and a few of their sentences were corrected on the way. `run1_styles.csv` went from 135 to 142 rows and `run1_examples.csv` from 2285 to 2509. Build with `run1_build.py --expect 142`.
+- Method: the ten surveys of 23 December, one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/lu-ch-fr-1/` of the project files; the list, the open points and the pages opened are in `notes/fr_depth_2.md`.
+- Next candidates if the chapter grows: the white stone house with stepped gables of the Soissonnais, the granite merchant's house of Brittany; their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

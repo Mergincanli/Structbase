@@ -127,6 +127,14 @@ These are the things the research looked for and could not find on any page it c
 - **FR-22 Périgord.** Which of the houses burnt in 1944 had slab roofs, and dates for the ordinary village houses. Look: the Archives départementales de la Dordogne, Périgueux.
 - **FR-23 market squares.** Damage of 1939 to 1945 on these squares, and photographs of the halls from before 1946. Look: the departmental archives of Gers, Lot-et-Garonne and Tarn-et-Garonne.
 - **FR-24 Corsican villages.** Building dates of the houses of the Castagniccia, and storey heights measured inside. Look: the Musée de la Corse, Corte; the Archives of Haute-Corse, Bastia.
+- **FR-1 to FR-8, the buildings added on 24 December 2026.** Window and door sizes inside the measured outlines, and the paint colours of joinery in the 1930s. Look: the regional inventory files named in each entry; measure on the street.
+- **FR-25 southern brick churches.** Builders of the village bell walls, the squares in front of the churches in the 1930s, and any damage of 1939 to 1945. Look: the Archives départementales de la Haute-Garonne, Toulouse; period postcards.
+- **FR-26 Toulouse.** Which fronts were still lime-washed in 1940, house by house; the builders of the low *toulousaines*; the date of the last fire of the castle mill (1940 or 1942). Look: the Archives municipales de Toulouse and its photograph collection.
+- **FR-27 bell-domed churches.** Photographs from before 1946 that show whether the bright tile patterns were there, and damage of 1940 and 1944 church by church. Look: the Archives départementales du Doubs and du Jura; the regional inventory of Bourgogne-Franche-Comté.
+- **FR-28 lava-stone towns.** Building histories of the houses of Salers, and the addresses of the houses burned in Murat in June 1944. Look: the Archives départementales du Cantal, Aurillac.
+- **FR-29 garrison towns.** Room heights in the barracks, and photographs of whole fronts from before 1946. Look: the relief models and plans at the Musée des Plans-reliefs, Paris; the Service historique de la Défense, Vincennes.
+- **FR-30 walled farms.** The inside of the houses, and any farm damaged in 1940 to 1945. Look: the Archives départementales de Seine-et-Marne and de l'Oise; the regional inventories of Île-de-France and Hauts-de-France.
+- **FR-31 Canal du Midi.** Shutter and plaster colours before 1945, and whether a lock or a canal bridge was hit in the war. Look: the canal archives of Voies navigables de France, Toulouse.
 
 ## Denmark
 

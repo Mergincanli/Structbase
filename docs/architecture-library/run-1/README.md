@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 135 styles and 2285 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 142 styles and 2509 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -124,6 +124,13 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [FR-22](styles/FR-22.md) | Périgord golden stone under stone slabs (*toits de lauzes*) | Regional or vernacular | France | High |  |
 | [FR-23](styles/FR-23.md) | South-western market hall and covered square (*bastide*, *halle*, *couverts*, *cornières*) | Urban or civic | France | High |  |
 | [FR-24](styles/FR-24.md) | Cap Corse and Castagniccia schist village (*casa-torra*, *teghje*, *palazzi di l'Americani*) | Regional or vernacular | France | High |  |
+| [FR-25](styles/FR-25.md) | Southern brick Gothic fortress-church and bell wall (*gothique méridional, clocher-mur*) | Regional or vernacular | France | High |  |
+| [FR-26](styles/FR-26.md) | Toulouse, the pink brick city (*ville rose*) | Urban or civic | France | High |  |
+| [FR-27](styles/FR-27.md) | Bell-domed tower church of Franche-Comté (*clocher comtois, dôme à l'impériale*) | Regional or vernacular | France | High |  |
+| [FR-28](styles/FR-28.md) | Black lava-stone town of the Auvergne (*pierre de Volvic*) | Urban or civic | France | High |  |
+| [FR-29](styles/FR-29.md) | Vauban garrison town (*place forte*, *caserne*) | Urban or civic | France | High |  |
+| [FR-30](styles/FR-30.md) | Walled great farm of the grain plateaus (*ferme à cour fermée*, *ferme briarde*) | Regional or vernacular | France | High |  |
+| [FR-31](styles/FR-31.md) | Canal du Midi lock, lock house and canal port (*écluse*, *maison éclusière*) | Regional or vernacular | France | High |  |
 | [DK-1](styles/DK-1.md) | Christian IV Renaissance (*Rosenborgstil*) | Urban or civic | Denmark | Medium |  |
 | [DK-2](styles/DK-2.md) | Half-timbered market town (*bindingsværk*) | Regional or vernacular | Denmark | Medium |  |
 | [DK-3](styles/DK-3.md) | Plastered merchant house with wall dormer (*gavlkvist*, *ildebrandshus*) | Urban or civic | Denmark | Medium |  |
