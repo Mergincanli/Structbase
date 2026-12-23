@@ -150,7 +150,7 @@ These are the things the research looked for and could not find on any page it c
 - **Hornbækhus' storey count and a measured Politigården court (DK-7).** Measure on site or ask Københavns Politi.
 - **Carlsberg's heights and colours (DK-8):** the Elephant Tower, Dipylon and Brewhouse heights, storey heights, glaze colours, and Tuborg's pre-1940 buildings. Read Danish Wikipedia in a browser, the Carlsberg Archives and the other Lokalplan 432 appendices.
 - **Dairy and Tange measurements (considered candidates):** a measured dairy's size, roof pitch, chimney height and brick colour (the "De smaa andelsmejerier" PDF and the Hjedding dairy museum page were seen, not opened), and the Tange powerhouse's façades and materials (ask the Gudenaacentralen operator).
-- **German-side examples for Prussian-era brick (considered candidate).** Try German Wikipedia and the Schleswig-Holstein monument list (Flensburg, Husum, Friedrichstadt).
+- **German-side examples for Prussian-era brick (DK-24).** Try German Wikipedia and the Schleswig-Holstein monument list (Flensburg, Husum, Friedrichstadt).
 - **DK-9, measured drawings of a smokehouse (chimney height, wall thickness, slope of the pyramid).** Ask Bornholms Museum in Rønne, or measure Peter Nielsens Røgeri in Hasle, which is open as a museum.
 - **DK-9, building dates of the smokehouses in Svaneke, Snogebæk and Helligpeder.** Look in the building files of Bornholms Ø-arkiv in Rønne.
 - **DK-9, storey heights and timber bay widths of the houses.** Look in the building files of Bornholms Ø-arkiv, or measure Erichsens Gård in Rønne, which is a museum.
@@ -190,6 +190,47 @@ These are the things the research looked for and could not find on any page it c
 - **DK-16, colours of lanterns, slats and gates in the 1930s, and any wartime camouflage or blackout.** Local archives in Thisted, Lemvig and Ringkøbing; the lighthouse lists (*Fyrliste*) of the 1930s.
 - **DK-16, capstans and winch houses on the beaches before 1945.** Photographs in the Fisheries and Maritime Museum, Esbjerg.
 - **DK-16, bathing hotels of the 1930s on this coast.** Postcards in the Royal Library and Lokalhistorisk Arkiv, Jammerbugt.
+- **DK-17, storey heights and window sizes beyond Rygård.** Survey drawings in the Danish National Art Library, Copenhagen, the likely home of the sheet by Valdemar Koch; repair files of the listed houses at the heritage agency (Slots- og Kulturstyrelsen).
+- **DK-17, barn sizes in metres.** Farm surveys of the National Museum of Denmark and the Green Museum at Gammel Estrup; the listing texts give bays only.
+- **DK-17, manors used by the German forces, apart from Møllerup and Gammel Ryomgård.** Files of the billeting committee (Udvalget for Indkvarteringserstatning) in the Danish National Archives (Rigsarkivet).
+- **DK-17, colours in the late 1930s, above all the timber at Rudbjerggård and the plaster at Møllerup.** Dated postcards and aerial photographs at the Royal Danish Library.
+- **DK-17, a good free photograph of Rygård and of the long barn at Østrupgård.** Local archives of Nyborg and Faaborg.
+- **DK-17, the date of the stair tower at Harridslevgård.** The two main sources disagree (1606 or 1753); the building file at the heritage agency should settle it.
+- **DK-18, measured heights of eaves and ridge, roof pitch, wall thickness, and sizes of doors and windows.** Measured drawings at the Royal Danish Library's collection of architectural drawings, the foundation Fonden Gamle Sønderho, or a tape measure on site.
+- **DK-18, height and roof rules in the preservation plans for Sønderho and Nordby.** The municipality, Fanø Kommune; its plan files could not be opened online.
+- **DK-18, wartime damage or changes to houses in the two villages.** The local archive on Fanø.
+- **DK-18, street lamps, signs and road surface in Sønderho in the 1930s.** Old photographs at the local archive and in Fanø Museum.
+- **DK-18, names of the bricklayers and carpenters who built the houses, and where the bricks were burnt.** Fanø Museum and the fire insurance records quoted in the listing texts.
+- **DK-19, measured house widths, bay widths and storey heights.** Look in the building files of Dragør municipality, or ask Museum Amager for Blichmann's 28 drawings.
+- **DK-19, house fronts and doors in Marstal.** Ask Marstal Søfartsmuseum for street photographs from before 1945, and look at Minors Hjem, Teglgade 11, a skipper's home of about 1770.
+- **DK-19, photographs of Troense's half-timbered houses by address.** Look on arkiv.dk and in the listing pages of the Danish heritage agency.
+- **DK-19, survey drawings of Ærøskøbing's houses.** See S. E. Rasmussen's town study in the journal Arkitekten, 1941, and the National Museum's book on historic houses in Ærøskøbing, 1975.
+- **DK-19, building date of Dragør's quarantine house and customs officer's house.** Ask Museum Amager; the page opened for Tolderboligen is only a stub.
+- **DK-20, date of the Bornholm cones.** Sources only say that they are probably medieval and much renewed; look for tree-ring dating reports at the National Museum of Denmark.
+- **DK-20, total height of the round churches in figures.** The survey texts give wall heights only; order Charles Christensen's drawings of 1935 and 1939 from the National Museum of Denmark.
+- **DK-20, fortified churches in Jutland apart from Thorsager.** No page opened calls one so; try C. A. Jensen's article of 1918 on Danish fortress churches in Aarbøger for nordisk Oldkyndighed.
+- **DK-20, war years 1940 to 1945 at these churches.** Nothing was found; try Bornholms Museum and the parish archives.
+- **DK-21, storey heights, eaves and wall thickness.** The drawings of the State Railways, held by the Danish Railway Museum in Odense and the National Archives; ask for sections of Varde, Slagelse and the Funen type of 1909.
+- **DK-21, sizes of engine sheds, goods sheds and signal boxes.** The same drawing collections; the pages opened give only the number of tracks.
+- **DK-21, look of name boards, clocks, posters and lamps in the 1930s.** The photograph collection of the Danish Railway Museum; the free photographs found are from 1875 to 1920 or later than 1990.
+- **DK-21, a photograph of a station building damaged in 1940–1945.** The Museum of Danish Resistance and Aage Trommer's study of railway sabotage; the pages opened name burned depots, cut tracks and wrecked engines, but no ruined station house.
+- **DK-21, the date of Hobro station.** Sources give 1893 or 1899–1901; the municipal building file would settle it.
+- **DK-22, eaves and tower heights in Viborg, Randers, Himmerland and Vendsyssel.** The National Museum's Danmarks Kirker has not published these counties; try the measured drawings in the Danish National Art Library and in H.B. Storck's Jydske Granitkirker of 1903.
+- **DK-22, share of churches still limewashed in the 1930s.** No count was found; compare the parish photographs in the National Museum and the Royal Library's aerial views of the 1930s and 1940s.
+- **DK-22, war damage from 1939 to 1945.** None was found in the pages opened; the churchwardens' inspection books would show it.
+- **DK-23, measured drawings of houses (storey height, gable width, window sizes).** Ask the building department of the National Museum, Tjóðsavnið, in Tórshavn, or look in the book *Færøsk arkitektur* (Arkitektens Forlag).
+- **DK-23, eaves heights and window sizes of the old timber churches.** Look in J.P. Gregoriussen, *Gomlu trækirkjurnar* (1995), which the church office quotes for its texts.
+- **DK-23, how many roofs were already iron, zinc or slate in the 1930s.** Compare dated village photographs in the National Museum and the Danish National Museum, and read reports by British visitors of 1940 to 1945.
+- **DK-23, building dates and sizes of boathouses, drying sheds and mills.** Ask the National Museum for its lists of protected buildings, starting with the mill at Skarvanes.
+- **DK-23, since when the stores on Tinganes are red, and when the church of Oyndarfjørður turned white.** Look in the church accounts and in old photographs of Tórshavn and Oyndarfjørður.
+- **DK-23, street lamps, shop signs and the exact British buildings in the villages.** Look for dated war photographs in the National Museum and the Imperial War Museums.
+- **DK-24, storey heights, window sizes and roof slopes.** Ask Aabenraa and Sønderborg municipalities for the scanned building files of Haderslevvej 1 and Kongevej 41.
+- **DK-24, a free photograph of the district office at Jomfrustien 8 and the court house at Nørregade 31, Tønder.** Take new pictures or ask Museum Sønderjylland.
+- **DK-24, the Jugend streets of Sønderborg (Helgolandsgade, Kastanie Allé, Alsgade).** The municipality's folder on Jugend houses is no longer at its address; ask the town archive for it.
+- **DK-24, building years of Jomfrustien 14 to 18 in Haderslev and of the present hotel front in Gråsten.** Look in the building files of the two municipalities.
+- **DK-24, whether Rådhusstræde 2 in Løgumkloster is the school of 1904.** Ask the local history archive in Løgumkloster.
+- **DK-24, street lamps, shop signs and shop colours of the 1930s.** Search the photograph archive of Museum Sønderjylland.
+- **DK-24, a photographed farm in this style.** Ask for pictures of the state farms built between 1896 and 1914.
 
 ## the Low Countries and Germany
 

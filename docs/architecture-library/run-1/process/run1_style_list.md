@@ -61,7 +61,7 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Denmark (8)
 
-(Widened to 16 on 22 December 2026, with DK-9 to DK-16; see `notes/dk_depth_1.md`. The codes DK-01 to DK-07 in the last column are those of the first survey and have nothing to do with the new entries.)
+(Widened to 16 on 22 December 2026, with DK-9 to DK-16, and to 24 on 23 December, with DK-17 to DK-24; see `notes/dk_depth_1.md` and `notes/dk_depth_2.md`. The codes DK-01 to DK-07 in the last column are those of the first survey and have nothing to do with the new entries.)
 
 | ID | Style | Cat. | From |
 |---|---|---|---|

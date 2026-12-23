@@ -128,3 +128,11 @@
 - Method: nine surveys (`notes/lu_survey_*.md`), one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/lu-ch-fr-1/` of the project files; the list, the open points and the pages opened are in `notes/lu_depth_1.md`.
 - Next candidates if the chapter grows: the Mondorf spa town, the village presbytery, the interwar house with bay window, the parish church of the state architects; their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Denmark, widened again (23 December 2026)
+- DK-17 to DK-24 are new, with 20 examples each; DK-1 to DK-16 are unchanged. `run1_styles.csv` went from 127 to 135 rows and `run1_examples.csv` from 2125 to 2285. Build with `run1_build.py --expect 135`.
+- Method: the two surveys of 22 December, one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/dkse-2/` of the project files; the list, the open points and the pages opened are in `notes/dk_depth_2.md`.
+- The three churches Østerlars, Sankt Ols (Olsker) and Horne stand in both DK-10 and DK-20, so that DK-20 shows all seven round churches.
+- DK-24 was first meant for the seaweed-roofed farm of Læsø; too few of those houses have a free photograph.
+- Next candidates if the chapter grows: the water tower, the harbour warehouses of Copenhagen, the brick classicism of Varde and Ribe, the dune farm of West Jutland; their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
