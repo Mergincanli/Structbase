@@ -168,3 +168,9 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - Method: eight surveys (`notes/hr_survey_*.md`), one writer per new style, then a second reader for every text, all first photographs on contact sheets. The state register can be searched offline with `hr.py`. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/pt-hu-hr-cz-1/` of the project files; the list, the open points and the pages opened are in `notes/hr_depth_1.md`.
 - Next candidates if the chapter grows: the rock fortresses of the frontier, Varaždin's palaces, Bollé's neo-Gothic. Their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Czechia, widened to 16 styles (24 December 2026)
+- CZ-7 to CZ-16 are new, with 20 examples each; CZ-1 to CZ-6 have 20 each (60 more). Run 3 has 125 rows in `run3_styles.csv` and 2307 in `run3_examples.csv` after it. Build with `run3_build.py --expect 125`. The code CZ-7 meant the sugar refinery in the notes of 20 December; it is now the border fortress.
+- Method: eight surveys (`notes/cz_survey_*.md`), one writer per style, then a second reader for every text, all first photographs on contact sheets. The monument lists can be searched offline with `cz.py`; `czsize.py` measures buildings. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/pt-hu-hr-cz-1/` of the project files; the list, the open points and the pages opened are in `notes/cz_depth_1.md`.
+- Next candidates if the chapter grows: the storeyed log house of the Kokořín country, the stone lookout tower with inn, the Haná farm with porch granary. Their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

@@ -23,6 +23,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Czechia (6; not padded)
 
+(Widened to 16 on 24 December 2026, with CZ-7 to CZ-16; see `notes/cz_depth_1.md`.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | CZ-1 | Bohemian–Moravian Renaissance town house with sgraffito and show gables: Telč, Slavonice, Prachatice, Prague | U | CS-1 |
