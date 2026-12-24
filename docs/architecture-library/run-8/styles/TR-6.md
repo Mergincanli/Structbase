@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Turkey | Medium | No |
 
-Data: the `TR-6` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-6` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Urban or civic
 **At a glance:** A row of narrow party-wall fronts, one house to one bay, each with a small closed bay window on the first floor and a balcony above it, in masonry or in boarded timber.
@@ -155,4 +155,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-6:** Period colours of rendered fronts: conservation reports of the Fener and Balat houses at the Istanbul conservation boards.
 - **TR-6:** Paving, kiosks and lamp posts of the side streets: Salt Research photographs and the İETT collection.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).

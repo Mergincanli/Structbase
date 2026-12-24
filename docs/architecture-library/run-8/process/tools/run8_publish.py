@@ -17,15 +17,15 @@ sys.dont_write_bytecode = True
 from publish_library import STYLE_COLS, Out, build_run  # noqa: E402
 
 RUN = dict(
-    num=8, folder='run-8', status='Done', date='22 December 2026',
-    title='Turkey, 1905 to 1935',
-    scope='Building styles of Turkey as its streets stood between 1905 and 1935: the city streets of Istanbul, İzmir and '
-          'Ankara, nine regional ways of building, and railways, piers and industry.',
+    num=8, folder='run-8', status='Done', date='24 December 2026',
+    title='Turkey',
+    scope='Building styles of Turkey: 24 styles of the streets as they stood between 1905 and 1935, and 18 older ones, from '
+          'Byzantine churches and Seljuk road inns to log houses and cape lighthouses, that still stood in the 1940s.',
     report='run8_report', entries_csv='run8_styles.csv', examples_csv='run8_examples.csv',
     schema='styles', cols=STYLE_COLS, ex_code='style_code',
     entry_word='style', entries_word='styles',
     countries={},
-    commons_note='Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small '
+    commons_note='Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small '
                  'versions of many of the photographs were looked at.',
     commons_note_none='A search of Wikimedia Commons on 22 December 2026 found no category for this entry; '
                       'each example says what to search for.',

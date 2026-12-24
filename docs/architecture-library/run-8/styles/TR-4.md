@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Turkey | Medium | Rank 6 |
 
-Data: the `TR-4` row of [run8_styles.csv](../run8_styles.csv) and its 10 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-4` row of [run8_styles.csv](../run8_styles.csv) and its 10 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A tall, flat street wall of five or six storeys in grey or honey stone, with carved or moulded plants, wrought-iron balconies and a local bay window; Vlora Han shows the same skin on an office block.
@@ -204,4 +204,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-4:** Address, date and architect of Yazıcızade and Papadopulos apartments: look at the architects' plaques on the street and in the Istanbul municipality's heritage files.
 - **TR-4:** Paving and lamp-post sizes in Beyoğlu and Kadıköy: look in the collections of the tram company İETT and the Atatürk Kitaplığı.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).

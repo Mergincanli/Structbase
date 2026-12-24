@@ -1,6 +1,6 @@
 ## Finish: from styles to kits
 
-This chapter turns the 24 entries into a build plan. It shows which styles can share a street in Istanbul about 1912, in İzmir about 1930 and in Ankara about 1930, which pairings look wrong, and which ten styles to build first, with two kit texts for each of the ten.
+This chapter turns the first 24 entries, TR-1 to TR-24, into a build plan. The eighteen older styles added on 24 December 2026 (TR-25 to TR-42) are not part of it: use them as landmarks and as the older streets and villages behind these fronts. It shows which styles can share a street in Istanbul about 1912, in İzmir about 1930 and in Ankara about 1930, which pairings look wrong, and which ten styles to build first, with two kit texts for each of the ten.
 
 ### 1. Styles that combine in one believable town
 

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Turkey | Medium | Rank 3 |
 
-Data: the `TR-1` row of [run8_styles.csv](../run8_styles.csv) and its 10 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-1` row of [run8_styles.csv](../run8_styles.csv) and its 10 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A long, symmetrical public block with a stepped-forward centre, pointed arches, turquoise tile and a low tiled roof on very wide eaves; in Ankara a dome or corner towers can sit on top.
@@ -206,4 +206,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-1:** Roof pitch, and stains or plants on the fronts: photographs and drawings in Salt Research and in the VEKAM archive in Ankara.
 - **TR-1:** Shapes of Ankara's lamp posts, kiosks and signs in the 1920s: VEKAM and Salt photographs of Ulus Meydanı.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).

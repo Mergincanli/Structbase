@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Turkey | High | Rank 1 |
 
-Data: the `TR-2` row of [run8_styles.csv](../run8_styles.csv) and its 10 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-2` row of [run8_styles.csv](../run8_styles.csv) and its 10 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A tall office block in a narrow business street, with a high arched base, a bay on consoles, turquoise and blue tile and deep eaves; some corner blocks add a dome or tower.
@@ -200,4 +200,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-2:** Street of the Third Vakıf Han: look in the Kadir Has University thesis *İstanbul Vakıf Hanları ve Koruma Sorunları*.
 - **TR-2:** Paving, kiosks and lamp-post sizes in Karaköy and Eminönü: look in the collections of the tram company İETT and the Rahmi M. Koç Museum.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).

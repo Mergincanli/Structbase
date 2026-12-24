@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Turkey | Medium | No |
 
-Data: the `TR-9` row of [run8_styles.csv](../run8_styles.csv) and its 9 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-9` row of [run8_styles.csv](../run8_styles.csv) and its 9 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A five-floor rendered block on a narrow plot, with a stepped top, one closed bay stack beside open balconies, cut-off window corners and a showpiece door of iron and glass.
@@ -142,4 +142,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-9:** Weathering and decay of combed marble render: look in restoration reports for Beyoğlu apartment houses.
 - **TR-9:** Paving, kiosks and lamp-post sizes: look in the collections of the tram company İETT and the Atatürk Kitaplığı.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).

@@ -8,9 +8,9 @@ and their Commons lines filled by fill_commons.py. The chapters are parts of one
 """
 import re, os, csv, sys, argparse, urllib.parse
 
-TITLE = "Reference library Run 8: building styles of Turkey, 1905 to 1935"
+TITLE = "Reference library Run 8: building styles of Turkey"
 COUNTRY = "Turkey"
-ENTRY_FILES = ["10_city.md", "20_regions.md", "30_industry.md"]
+ENTRY_FILES = ["10_city.md", "20_regions.md", "25_landmarks.md", "30_industry.md"]
 ORDER = ["00_method.md"] + ENTRY_FILES + ["40_finish.md"]
 FIELDS = ['1. Name and local term', '2. Regions and period', '3. Building types', '4. Silhouette and roof',
           '5. Facade', '6. Signature details', '7. Typical proportions', '8. Damaged and ruined look',
@@ -283,8 +283,8 @@ def main():
             if not r[col]:
                 problems.append(f'{c}: no {col} line')
         n_ex = len(e['examples'])
-        if not 7 <= n_ex <= 10:
-            problems.append(f'{c}: {n_ex} examples (want 7 to 10)')
+        if not 7 <= n_ex <= 20:
+            problems.append(f'{c}: {n_ex} examples (want 7 to 20)')
         for x in e['examples']:
             if not urls(x['maps']) or not urls(x['images']) or not x['commons']:
                 problems.append(f'{c}: example "{x["label"]}" lacks a Maps, Commons or Images line')

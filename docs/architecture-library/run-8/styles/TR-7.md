@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Turkey | Medium | Rank 8 |
 
-Data: the `TR-7` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-7` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Urban or civic
 **At a glance:** A two-storey terrace house on a raised basement, with a double iron door set back in a tall niche at one side and a light timber bay on iron brackets in the middle of the stone or rendered front.
@@ -200,4 +200,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-7:** Period colours of the fronts: conservation reports for Alsancak and Karataş.
 - **TR-7:** Street lamps, kiosks and paving: APİKAM and Salt Research photographs.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).
