@@ -66,6 +66,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Croatia (3; its coast, Istria and Dalmatia are in the shared SI–HR entries, and Zagreb's Lower Town is the type of Run 2's AT-1; not padded)
 
+(Widened to 16 on 24 December 2026, with HR-4 to HR-16; see `notes/hr_depth_1.md`.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | HR-1 | Posavina oak-plank house, with the Zagorje *hiža* (*posavska kuća*) | V | SC-HR-2 |

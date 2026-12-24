@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 102 styles and 1753 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 115 styles and 2047 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 
@@ -108,8 +108,21 @@ The report's own title is "Reference library Run 3: building styles of Poland, C
 | [SI-15](styles/SI-15.md) | Slovenian painted hill church with open porch (*podružnična cerkev z lopo*) | Regional or vernacular | Slovenia | High |  |
 | [SI-16](styles/SI-16.md) | Rupnik Line and Alpine Wall bunkers and mountain forts (*Rupnikova linija*, *Alpski zid*) | Industrial or infrastructure 1870–1939 | Slovenia | Medium |  |
 | [HR-1](styles/HR-1.md) | Posavina oak-plank house, with the Zagorje *hiža* (*posavska kuća*) | Regional or vernacular | Croatia | Medium |  |
-| [HR-2](styles/HR-2.md) | Early hydroelectric station: Ozalj's *Munjara*, Jaruga, Miljacka (*hidroelektrana*; *munjara*) | Industrial or infrastructure 1870–1939 | Croatia | Low |  |
+| [HR-2](styles/HR-2.md) | Early hydroelectric station: Ozalj's *Munjara*, Jaruga, Miljacka (*hidroelektrana*; *munjara*) | Industrial or infrastructure 1870–1939 | Croatia | Medium |  |
 | [HR-3](styles/HR-3.md) | Fiume (Rijeka) historicist port warehouse (*lučko skladište*, plural *lučka skladišta*) | Industrial or infrastructure 1870–1939 | Croatia | Medium | 10 |
+| [HR-4](styles/HR-4.md) | Stone lighthouse of the Adriatic (*svjetionik*, *lanterna*) | Industrial or infrastructure 1870–1939 | Croatia | High |  |
+| [HR-5](styles/HR-5.md) | Dubrovnik garden villa with boathouse (*ljetnikovac*) | Regional or vernacular | Croatia | High |  |
+| [HR-6](styles/HR-6.md) | Seaside castle and stone tower house of Dalmatia (*kaštel*, *kula*) | Regional or vernacular | Croatia | High |  |
+| [HR-7](styles/HR-7.md) | Tiny early medieval stone church (*starohrvatska crkvica*) | Regional or vernacular | Croatia | Medium |  |
+| [HR-8](styles/HR-8.md) | Ring fort of Pula and the stone coast forts (*pulski toranj*, *utvrda*) | Urban or civic | Croatia | High |  |
+| [HR-9](styles/HR-9.md) | Watermills on the falls: Rastoke, Gacka, Krka and Cetina (*mlinica*, *vodenica*) | Regional or vernacular | Croatia | Medium |  |
+| [HR-10](styles/HR-10.md) | Shingled mountain house of Gorski kotar (*goranska kuća*) | Regional or vernacular | Croatia | Medium |  |
+| [HR-11](styles/HR-11.md) | Imperial mountain road works (*Karolina, Jozefina, Lujzijana, Terezijana, Majstorska cesta, Rudolfina*) | Urban or civic | Croatia | High |  |
+| [HR-12](styles/HR-12.md) | Timber village chapel of Turopolje and Pokuplje (*drvena kapela*) | Regional or vernacular | Croatia | Medium |  |
+| [HR-13](styles/HR-13.md) | Pilgrimage church in an arcaded ring (*cinktor*, *proštenjarska crkva*) | Regional or vernacular | Croatia | High |  |
+| [HR-14](styles/HR-14.md) | Zagorje manor (*dvorac*, *kurija*) | Regional or vernacular | Croatia | Medium |  |
+| [HR-15](styles/HR-15.md) | Arcaded Baroque town of Slavonia (*kuća s trijemom*) | Urban or civic | Croatia | Medium |  |
+| [HR-16](styles/HR-16.md) | Domed national church (*vero Croatica*) | Expressive 1870–1939 | Croatia | Medium |  |
 | [LV-1](styles/LV-1.md) | Riga Old Town gabled merchant house and warehouse, as before June 1941 (*Vecrīga*) | Urban or civic | Latvia | Medium |  |
 | [LV-2](styles/LV-2.md) | Riga and Jūrmala wooden architecture (*koka apbūve*) | Regional or vernacular | Latvia | Medium |  |
 | [LV-3](styles/LV-3.md) | Riga eclectic-decorative and perpendicular Art Nouveau apartment house (*jūgendstils*) | Expressive 1870–1939 | Latvia | Medium | 4 |

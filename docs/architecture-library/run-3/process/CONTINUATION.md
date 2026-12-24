@@ -162,3 +162,9 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - Method: nine surveys (`notes/hu_survey_*.md`), one writer per new style, then a second reader for every text, all first photographs on contact sheets. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/pt-hu-hr-cz-1/` of the project files; the list, the open points and the pages opened are in `notes/hu_depth_1.md`.
 - Next candidates if the chapter grows: the brick gas, light and power works of Budapest, the great Protestant church of the Plain, the corner-balcony town of Győr. Their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Croatia, widened to 16 styles (24 December 2026)
+- HR-4 to HR-16 are new, with 20 examples each; HR-1 to HR-3 have 20 each (35 more, one of them in place of the grain store in Trieste). Run 3 has 115 rows in `run3_styles.csv` and 2047 in `run3_examples.csv` after it. Build with `run3_build.py --expect 115`.
+- Method: eight surveys (`notes/hr_survey_*.md`), one writer per new style, then a second reader for every text, all first photographs on contact sheets. The state register can be searched offline with `hr.py`. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/pt-hu-hr-cz-1/` of the project files; the list, the open points and the pages opened are in `notes/hr_depth_1.md`.
+- Next candidates if the chapter grows: the rock fortresses of the frontier, Varaždin's palaces, Bollé's neo-Gothic. Their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.
