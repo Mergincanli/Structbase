@@ -156,3 +156,9 @@ The built-in browser on Musti's PC ("MSI") went offline at 00:49 UTC on 20 Decem
 - Method: three surveys, one writer per new style, two for the older ones, numbers compared with the cited pages by script, all first photographs looked at, and a second reader for every text. Tools, briefs and texts are in `research/lv-1/` of the project files; the list, the weak points and the pages opened are in `notes/lv_depth_1.md`, the surveys in `notes/lv_survey_*.md`.
 - Next candidates if the chapter grows: the red-brick Liepāja of Paul Max Bertschy, the Lutheran country church of Courland, Daugavpils Fortress and the naval port Karosta; see "Considered" and the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## Hungary, widened to 16 styles (24 December 2026)
+- HU-8 to HU-16 are new, with 20 examples each; HU-1 to HU-7 have 20 each (75 more, three of them in place of examples without a photograph). Run 3 has 102 rows in `run3_styles.csv` and 1753 in `run3_examples.csv` after it. Build with `run3_build.py --expect 102`.
+- Method: nine surveys (`notes/hu_survey_*.md`), one writer per new style, then a second reader for every text, all first photographs on contact sheets. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/pt-hu-hr-cz-1/` of the project files; the list, the open points and the pages opened are in `notes/hu_depth_1.md`.
+- Next candidates if the chapter grows: the brick gas, light and power works of Budapest, the great Protestant church of the Plain, the corner-balcony town of Győr. Their building lists are in the survey notes.
+- The library's front page, `library.json` and `library-data.js` were not regenerated.

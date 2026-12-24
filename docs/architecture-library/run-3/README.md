@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 93 styles and 1501 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 102 styles and 1753 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 
@@ -79,9 +79,18 @@ The report's own title is "Reference library Run 3: building styles of Poland, C
 | [HU-2](styles/HU-2.md) | Great Plain earth-walled house with columned porch (*alföldi háztípus*, *oszloptornácos lakóház*) | Regional or vernacular | Hungary | Medium |  |
 | [HU-3](styles/HU-3.md) | Lechner's Hungarian Secession with Zsolnay ceramics (Zsolnay *pirogránit* and *majolika*) | Expressive 1870–1939 | Hungary | Medium |  |
 | [HU-4](styles/HU-4.md) | Transylvanian National Romanticism of Kós and Zrumeczky: the Budapest Zoo and the Wekerle estate (*Wekerletelep*) | Expressive 1870–1939 | Hungary | Medium |  |
-| [HU-5](styles/HU-5.md) | Interwar brick civic ensemble of the Klebelsberg programme: Szeged's Dóm tér (*Dóm tér*, *Fogadalmi templom*) | Expressive 1870–1939 | Hungary | Low |  |
+| [HU-5](styles/HU-5.md) | Interwar brick civic ensemble of the Klebelsberg programme: Szeged's Dóm tér (*Dóm tér*, *Fogadalmi templom*) | Expressive 1870–1939 | Hungary | Medium |  |
 | [HU-6](styles/HU-6.md) | Budapest iron-and-steel hall behind a historicist masonry front (*vásárcsarnok*, *pályaudvar*) | Industrial or infrastructure 1870–1939 | Hungary | Medium | 7 |
 | [HU-7](styles/HU-7.md) | Zielinski reinforced-concrete water tower (*vasbeton víztorony*) | Industrial or infrastructure 1870–1939 | Hungary | Medium |  |
+| [HU-8](styles/HU-8.md) | Timber belfry and white village church of the Upper Tisza (*fa harangláb*, *harangtorony*) | Regional or vernacular | Hungary | Medium |  |
+| [HU-9](styles/HU-9.md) | Stone farmhouse of the Balaton Uplands (*tornácos kőház*) | Regional or vernacular | Hungary | Medium |  |
+| [HU-10](styles/HU-10.md) | Danube German farm village of Tolna and Baranya (*sváb ház*, side gallery house) | Regional or vernacular | Hungary | Medium |  |
+| [HU-11](styles/HU-11.md) | Rock-cut village of the Bükk foot (*barlanglakás*, *pincelakás*, *kőhodály*) | Regional or vernacular | Hungary | Medium |  |
+| [HU-12](styles/HU-12.md) | Szentendre merchant's house (*szentendrei kereskedőház*) | Urban or civic | Hungary | High |  |
+| [HU-13](styles/HU-13.md) | Tokaj-Hegyalja wine merchant's town (*hegyaljai kereskedőház*, *borpince*) | Urban or civic | Hungary | Medium |  |
+| [HU-14](styles/HU-14.md) | Gentry manor with columned porch and estate granary (*kúria*, *uradalmi magtár*) | Regional or vernacular | Hungary | Medium |  |
+| [HU-15](styles/HU-15.md) | Great synagogue of the country towns (*zsinagóga*) | Expressive 1870–1939 | Hungary | High |  |
+| [HU-16](styles/HU-16.md) | Szeged's flowing-plaster Art Nouveau palace (*szecessziós bérpalota*) | Expressive 1870–1939 | Hungary | Medium |  |
 | [SI-1](styles/SI-1.md) | Upper Carniolan Alpine farmstead with the roofed double hayrack (*toplar*, *kozolec*) | Regional or vernacular | Slovenia | Medium |  |
 | [SI-2](styles/SI-2.md) | Plečnik's interwar Ljubljana (*Plečnikova Ljubljana*) | Expressive 1870–1939 | Slovenia | Medium |  |
 | [SI-3](styles/SI-3.md) | Kropa ironmasters' house (*fužinarska hiša*) | Regional or vernacular | Slovenia | Medium |  |
