@@ -317,10 +317,13 @@ const write = (name, data) => { const text = typeof data === 'string' ? data : J
 /**
  * Leaves out the pictures a page never gets to, or it would load up to 280 to show 24. The page deals them round the
  * buildings (`deal` in src/photo-choice.ts), tries no more than twice MOST, and gives each building its first two.
+ * A picture that a building links to by its own file name stays with that building: buildings of one village often share
+ * a category, and the first of them would take the others' pictures and show them under its own name.
  */
 function onlyShown(examples) {
-  const seen = new Set();
-  const piles = examples.map((x) => x.p.flatMap((page) => (page.f ?? []).filter(({ f }) => !seen.has(f) && seen.add(f)))); // a picture on two pages shows once, at the first
+  const seen = new Set(), owner = new Map();
+  for (const x of examples) for (const page of x.p) if (page.t?.startsWith('File:')) for (const { f } of page.f ?? []) if (!owner.has(f)) owner.set(f, x);
+  const piles = examples.map((x) => x.p.flatMap((page) => (page.f ?? []).filter(({ f }) => (owner.get(f) ?? x) === x && !seen.has(f) && seen.add(f)))); // a picture on two pages shows once, at the first
   let rounds = 2;
   while (piles.reduce((n, pile) => n + Math.min(rounds, pile.length), 0) < 2 * MOST && piles.some((pile) => pile.length > rounds)) rounds++;
   const kept = new Set(piles.flatMap((pile) => pile.slice(0, rounds)));
