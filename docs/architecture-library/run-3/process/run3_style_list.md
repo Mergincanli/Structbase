@@ -43,6 +43,8 @@ Categories: **U** classic urban or civic; **V** regional or vernacular town styl
 
 ## Hungary (7)
 
+(Widened to 16 on 24 December 2026, with HU-8 to HU-16; see `notes/hu_depth_1.md`. The *kúria*, named further down as a candidate, is now HU-14.)
+
 | ID | Style | Cat. | From |
 |---|---|---|---|
 | HU-1 | Budapest gallery-courtyard apartment house (*bérház*, *gangos ház*, *függőfolyosó*) | U | MA-2 |
