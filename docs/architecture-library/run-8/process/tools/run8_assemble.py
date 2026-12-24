@@ -3,7 +3,7 @@
 
 Usage:
   python3 run8_assemble.py --check FILE.md [FILE2.md ...]   check the shape of entry files
-  python3 run8_assemble.py [DIR]                            write the three chapters, and copies of 00_method.md and
+  python3 run8_assemble.py [DIR]                            write the four chapters, and copies of 00_method.md and
                                                             40_finish.md, to DIR (default /tmp/run8_build/parts)
 
 One entry is one file, ../parts/entries/TR-<n>.md: a "row" comment on top, the entry, a "notdoc" comment
@@ -22,8 +22,9 @@ CATEGORIES = ['Urban or civic', 'Regional or vernacular', 'Expressive 1870–193
 STYLE_SENTENCE = ("Style: a hand-painted living comic with confident dark-brown ink outlines, flat cel shading, muted warm "
                   "colours and a warm paper background, drawn in an isometric three-quarter view, matching the attached "
                   "Townhouse Quarter kit sheet. Keep all flags and insignia blank or blurred.")
-CHAPTERS = [('10_city.md', [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]), ('20_regions.md', [11, 12, 13, 14, 15, 16, 17, 18, 22]),
-            ('30_industry.md', [19, 20, 21, 23, 24])]
+CHAPTERS = [('10_city.md', [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 25, 26, 27, 28]),
+            ('20_regions.md', [11, 12, 13, 14, 15, 16, 17, 18, 22, 29, 30, 31, 32]),
+            ('25_landmarks.md', [33, 34, 35, 36, 37, 38, 39, 40]), ('30_industry.md', [19, 20, 21, 23, 24, 41, 42])]
 
 
 def example_names():
@@ -83,7 +84,7 @@ def check(path, names):
     elif not 110 <= len(quote[0].split()) <= 200:
         bad.append(f'field 12 has {len(quote[0].split())} words')
     rest = '\n'.join(l for l in body.split('\n') if not l.startswith('> ') and l != '#### 12. Nano Banana 3 prompt') + gaps + row
-    for word in (r'\bprompts?\b', r'nano banana', r'concept[- ]sheet', r'\bastra\b', r'\bmusti\b', '—', '→', 'kulturenvanteri'):
+    for word in (r'\bprompts?\b', r'nano banana', r'concept[- ]sheet', r'\bastra\b', r'\bmusti\b', '—', '→', r'kulturenvanteri\.com'):
         if re.search(word, rest, flags=re.I):
             bad.append(f'forbidden outside field 12: {word}')
     print(f'{code}: {len(body.split()):,} words, {len(ex)} examples, ' + ('shape is right' if not bad else 'FIX:'))

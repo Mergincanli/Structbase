@@ -57,6 +57,20 @@ These are the things the research looked for and could not find on any page it c
 - **TR-10:** Street addresses and present state of the Holzmeister buildings: Çankaya municipality and the Ankara conservation boards.
 - **TR-10:** Stains and plants on the fronts: photographs in the VEKAM archive and Salt Research.
 - **TR-10:** Lamp posts, kiosks and signs on Atatürk Bulvarı in the 1930s: VEKAM and Salt photographs.
+- **TR-25:** Measured heights and sections of the hans of Istanbul, Bursa and Edirne. Look: Vakıflar Genel Müdürlüğü archive in Ankara, and the theses of Ceyhan Güran and Gülhan Benli.
+- **TR-25:** Street photographs of the Istanbul hans from the 1930s and 1940s. Look: Encümen Arşivi of the İstanbul Archaeological Museums, the German Archaeological Institute in Istanbul and SALT Research.
+- **TR-25:** Insurance maps by Pervititch showing court sheds and roof materials han by han. Look: Atatürk Kitaplığı, Istanbul.
+- **TR-25:** Full size and room plan of Taş Han in Tokat. Look: Vakıflar Dergisi 56 (2021) and the Tokat regional office of the Vakıflar Genel Müdürlüğü.
+- **TR-26:** Measured drawings of the large fountains at the palace gate, Üsküdar, Tophane and Azapkapı, with heights and eave widths. Look: Naci Yüngül's booklets of the Istanbul water company (1955 and 1957) and the Ali Saim Ülgen papers at SALT Research, Istanbul.
+- **TR-26:** Sizes of the street kiosks, and how many still gave out water in the 1930s. Look: İzzet Kumbaracılar, İstanbul Sebilleri (1938), in the Atatürk Library, Istanbul.
+- **TR-26:** A dated street photograph of the 1930s or 1940s for Kabataş, Emirgan, Cağaloğlu and Maçka's fountain at its old place in Tophane. Look: the Encümen photograph archive of the Istanbul Archaeological Museums and the German Archaeological Institute, Istanbul.
+- **TR-27:** Measured drawings with storey heights for Yozgat, Tokat, Çorum and Bursa. Look: Hakkı Acun, Anadolu Saat Kuleleri (1994), National Library, Ankara, and the regional offices of the Vakıflar and the conservation boards.
+- **TR-27:** Heights of the towers at Merzifon and Göynük, and of the first tower at Samsun. Look: conservation board archives in Samsun and Ankara.
+- **TR-27:** Dated photographs of the 1930s and 1940s of Bursa's top storey and of the Edirne tower. Look: SALT Research, Istanbul, and the Ali Saim Ülgen archive.
+- **TR-27:** Any iron clock tower in a provincial town. Look: State Archives, Istanbul, and municipal archives of railway towns.
+- **TR-28:** Building years of the burnt government house at Aydın and the burnt school at Bilecik. Look: Presidency Ottoman Archives, Istanbul, and the provincial yearbooks (*salname*).
+- **TR-28:** Original paint colours of plastered fronts before 1945. Look: conservation board files in Samsun and Kütahya.
+- **TR-28:** Storey heights of the high schools. Look: thesis on the Kastamonu school at Gazi University, Ankara, and the plans of the Education Ministry in the Republic Archives.
 
 ## The regions
 
@@ -106,6 +120,48 @@ These are the things the research looked for and could not find on any page it c
 - **TR-22:** Door sizes: Table 11 in Sağlam and Yurttaş 2020; our copy of that table was not readable enough to print.
 - **TR-22:** Houses built between 1912 and 1933: no dated one was found; try the Erzurum conservation board.
 - **TR-22:** Paving, signs and benches in Erzurum: old postcards at Salt Research.
+- **TR-29:** Building years, owners and street addresses of single houses in İnebolu, and which were Greek, Armenian or Turkish homes. Look: the registration cards of the Ankara conservation board (*Ankara 1 Numaralı Kültür Varlıklarını Koruma Bölge Kurulu*) and the land registry at İnebolu.
+- **TR-29:** Measured drawings with storey heights. Look: the 2019 theses on İnebolu houses at Mimar Sinan University (Istanbul) and Hitit University (Çorum), whose texts were not reachable from here, and the street surveys of the İnebolu municipality.
+- **TR-29:** Free photographs of single houses from before 1946. Look: the Fakazlı collection of town photographs, used in the studies of 2012 and 2022.
+- **TR-30:** Photographs and measured drawings of the other log mosques round Çarşamba, Kavak and Akkuş, such as Şeyh Habil, Bekdemir and Ordu Köyü. Look: files of the Samsun conservation board and the archive of the General Directorate of Foundations in Ankara.
+- **TR-30:** Building years, owners and plans of the log farmhouses and barns in Bolu, Zonguldak, Çankırı and Kastamonu. Look: theses at the Mimar Sinan University and the Karabük University libraries, and the conservation board in Ankara.
+- **TR-30:** Pictures of log villages from the 1930s and 1940s, above all after the earthquakes of 1943 and 1944. Look: the MTA library, the Red Crescent archive and the State Archives in Ankara.
+- **TR-31:** Photographs of button houses and villages from before 1946. Look: Akseki and İbradı municipalities, family albums, and the photograph archive of the German Archaeological Institute in Istanbul.
+- **TR-31:** Building dates and owners of the single houses in Akseki, Ormana and Sarıhacılar. Look: registration files of the Antalya regional council for the protection of cultural property, and the printed Antalya culture inventory of 2005.
+- **TR-31:** Measured drawings of an Akseki town house in the button wall. Look: the thesis of 2001 on the Hacıgüzeller house in the library of Istanbul Technical University.
+- **TR-31:** The fires of 1915 and 1929 in Ormana: which streets burned and which houses are older. Look: Ottoman archives in Istanbul and the records of Ormana's former municipality.
+- **TR-32:** Measured plans and storey heights of ordinary cone houses at Göreme and Uçhisar. Look: the Nevşehir regional board for the protection of cultural property and theses in the YÖK national thesis centre, Ankara.
+- **TR-32:** Photographs of the villages in the 1940s, and proof of the damage at Çavuşin in 1939. Look: the German Archaeological Institute photo archive in Istanbul and the disaster authority AFAD, Ankara.
+- **TR-32:** Whole views with the names of the places for the Matson and Whiting pictures of 1935. Look: the Matson collection of the Library of Congress, Washington.
+
+## Older landmarks
+
+- **TR-33:** The outside of these churches between 1935 and 1945: only one of the photographs that Nicholas Artamonoff took then was found on Commons, Gül Camii in 1938. Look: Dumbarton Oaks, Washington, Image Collections and Fieldwork Archives, 544 photographs, by appointment.
+- **TR-33:** Colour and state of the plaster on each church about 1940. Look: repair files of the General Directorate of Foundations, Ankara and Istanbul, and of the Istanbul Archaeological Museums.
+- **TR-33:** Heights and wall thickness from measured sections. Look: the survey plates of Jean Ebersolt, and the drawings of the German Archaeological Institute in Istanbul.
+- **TR-34:** Measured sections and front drawings with eave and dome heights of the striped mosques and tombs. Look: the survey drawings of Sedat Çetintaş and Ekrem Hakkı Ayverdi, and the Vakıflar Genel Müdürlüğü archive in Ankara.
+- **TR-34:** Outside photographs of the 1920s to 1940s of the İznik soup house as a ruin, Hacı Özbek with its first porch, and the Bilecik soup house. Look: the Ali Saim Ülgen archive at SALT Research and the German Archaeological Institute in Istanbul.
+- **TR-34:** Free photographs of the Karaca Bey mosque in Karacabey and the Postinpuş Baba lodge in Yenişehir, before and after their rebuilding. Look: the Vakıflar regional office in Bursa.
+- **TR-34:** What was left of the tomb in Söğüt after 1921 and when it was repaired. Look: the State Archives in Ankara and the culture office in Bilecik.
+- **TR-35:** Photographs of the single mosques of Diyarbakır between 1920 and 1945. Look: the photograph archive of the Vakıflar Genel Müdürlüğü in Ankara.
+- **TR-35:** Measured heights and sections of the striped mosques. Look: Orhan Cezmi Tuncer's book on the mosques of Diyarbakır, and the survey drawings of the Vakıflar regional office in Diyarbakır.
+- **TR-35:** Dates and builders of small quarter mosques such as Lalebey and Kadı. Look: foundation deeds and court registers in the Ottoman archives in Istanbul.
+- **TR-36:** Photographs of these churches from 1930 to 1945. Look: the German Archaeological Institute in Istanbul, the photograph archive of the Directorate General of Foundations in Ankara, and family albums of officers and teachers posted to Kars, Van and Muş.
+- **TR-36:** Measured heights of drum and cone for the churches of Van and Muş. Look: the drawings in Walter Bachmann's book of 1913 on churches and mosques in Armenia and Kurdistan, and the Van surveys of Jean-Michel Thierry.
+- **TR-36:** Whether services were held in the church of Kayseri in the 1940s. Look: the archive of the Armenian Patriarchate of Istanbul and the church foundation in Kayseri.
+- **TR-37:** Measured heights and sections of the village churches and their belfries. Look: Artuklu University in Mardin, open archive of theses, and the regional conservation boards in Diyarbakır and Şanlıurfa.
+- **TR-37:** Photographs of the churches between 1930 and 1945. Look: Salt Research in Istanbul (station reports from Mardin) and the archive of the Syriac Orthodox archbishopric in Mardin.
+- **TR-37:** Building dates of the bell lanterns at Altıntaş, Gülgöze, İdil, Dereiçi, Üçköy and Mor Barsavmo. Look: the inscriptions on the towers and the archive of the bishopric at Mor Gabriel.
+- **TR-37:** Bell's own pictures and diaries of 1909 and 1911 for the villages not used here. Look: Gertrude Bell Archive, Newcastle University.
+- **TR-38:** Wall and tower heights of the inns. Look: the drawings in Kurt Erdmann, *Das anatolische Karavansaray des 13. Jahrhunderts* (1961), and the survey archive of the General Directorate of Foundations in Ankara.
+- **TR-38:** Dated photographs of the inns in the 1930s and 1940s. Look: the Ali Saim Ülgen archive at SALT Research in Istanbul, and the photographs of Rudolf Riefstahl and Albert Gabriel.
+- **TR-38:** How the inn at Tercan stood before its repairs, and which parts are Ottoman. Look: the regional office of the Foundations in Erzurum.
+- **TR-39:** Measured heights of the towers at Gevaş, Divriği, Tercan, Karaman and Tokat. Look: Orhan Cezmi Tuncer, Anadolu Kümbetleri (1986 to 1992) and Hakkı Önkal, Anadolu Selçuklu Türbeleri (1996), National Library, Ankara.
+- **TR-39:** Dated photographs of the Kayseri, Niğde, Sivas and Tokat towers from the 1930s and 1940s. Look: Ali Saim Ülgen archive, SALT Research, Istanbul, and the archive of the Vakıflar Genel Müdürlüğü, Ankara.
+- **TR-39:** The date when Karakurt and Kırkkızlar got their new roofs. Look: regional offices of the Vakıflar in Kayseri and Tokat.
+- **TR-40:** Heights and tower widths of Kozan, Tumlu, Bodrumkale and Koz. Look: large plans of Robert W. Edwards's book of 1987, Dumbarton Oaks, Washington; for Koz the survey in Istanbuler Mitteilungen, German Archaeological Institute, Istanbul.
+- **TR-40:** Photographs of the castles from the 1920s and 1930s. Look: the articles of J. Gottwald and the photograph collection of the German Archaeological Institute, Istanbul.
+- **TR-40:** What the earthquake of 20 March 1945 did to Anavarza, Yılankale and Tumlu. Look: Kandilli Observatory, Istanbul, and the Adana Museum.
 
 ## Railways, piers and industry
 
@@ -132,7 +188,14 @@ These are the things the research looked for and could not find on any page it c
 - **TR-24:** Heights of the original chimneys: old photographs of the Ayvalık shore, and the building catalogue of the METU thesis on the olive-oil industry.
 - **TR-24:** Colours, soot and planting of the works: worth photographing on the street in Ayvalık and Cunda.
 - **TR-24:** The year of the earthquake that broke the chimneys, printed as 1944 and as 1945: the national earthquake catalogue.
+- **TR-41:** Measured drawings of most of the 407 bridges. Look: Highways 10th Regional Directorate, Trabzon.
+- **TR-41:** Dates, sizes and builders of the Yağlıdere, Alucra, Araklı and Torul bridges. Look: files of the Trabzon Regional Board for the Protection of Cultural Property.
+- **TR-41:** Photographs of the 1930s and 1940s that show the bridges before the cement repairs. Look: municipal and family collections in Rize and Trabzon.
+- **TR-42:** Measured plans of the keepers' houses, with room sizes. Look: the drawings of the Directorate of Coastal Safety in Istanbul, and the theses on lighthouses at Yıldız Technical University and Gebze.
+- **TR-42:** What the two world wars did to single lights beyond Cape Helles. Look: the Ottoman state archive in Istanbul and the naval archive in Istanbul.
+- **TR-42:** Clear photographs of tower and house from before 1946. Look: the postcard collection of Klaus Huelse, and SALT Research in Istanbul.
+- **TR-42:** A free photograph of a light on the Dardanelles itself that shows the whole house, at Gelibolu or Cape Helles. Look: Çanakkale museums and the Imperial War Museum in London.
 
 ---
 
-Previous: [Finish: from styles to kits](05_finish.md)
+Previous: [Finish: from styles to kits](06_finish.md)

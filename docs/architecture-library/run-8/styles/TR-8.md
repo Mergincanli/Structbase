@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Turkey | Medium | Rank 4 |
 
-Data: the `TR-8` row of [run8_styles.csv](../run8_styles.csv) and its 9 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-8` row of [run8_styles.csv](../run8_styles.csv) and its 9 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A long, low corner block on İzmir's boulevards, two to four storeys high, with a small dome or a tiled tower on the cut corner, wide eaves and bright tile panels.
@@ -194,4 +194,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-8:** Original render colours: paint layers in conservation reports, not today's photographs.
 - **TR-8:** Lamps, kiosks and paving on the boulevards: photographs in the city archive APİKAM and in Salt Research.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).

@@ -61,3 +61,30 @@ Categories: **U** Urban or civic; **V** Regional or vernacular; **X** Expressive
 - **Concrete grain silo** of the early 1930s (TR-A2 in `rail_industry.md`): no sizes in round 1.
 - **Sugar-factory town** (Alpullu, Uşak): folded into TR-21.
 - **Dropped:** Florya Marine Mansion (plain white modernism, by Musti's rule); Mecidiyeköy liqueur factory (demolished 2012); İzmir's cubic flat-roofed blocks; Bodrum cube house and Harran beehive house (nothing dated to the period); İskenderun (the only documented block is of 1939–40).
+
+## Eighteen older styles, added 24 December 2026
+
+Asked for on 23 December 2026: 18 new Turkish styles with 20 real buildings each. Picked from 25 worked-out types of six surveys (`../research-notes/tr_survey_*.md`) for an outline that no entry of the library has yet.
+
+| ID | Style | Chapter | Survey |
+|---|---|---|---|
+| TR-25 | City courtyard han of Istanbul, Bursa and Edirne | `10_city.md` | istanbul_marmara |
+| TR-26 | Istanbul fountain house and drink kiosk | `10_city.md` | istanbul_marmara |
+| TR-27 | Provincial clock tower | `10_city.md` | monuments |
+| TR-28 | Late Ottoman government house and state school | `10_city.md` | state_works |
+| TR-29 | İnebolu boarded house | `20_regions.md` | black_sea |
+| TR-30 | Log building of the forest belt | `20_regions.md` | black_sea |
+| TR-31 | Button house of the western Taurus | `20_regions.md` | south_central |
+| TR-32 | Rock-cut village of Cappadocia | `20_regions.md` | south_central |
+| TR-33 | Byzantine brick church turned mosque | `25_landmarks.md` | istanbul_marmara |
+| TR-34 | Early Ottoman striped mosque, tomb and soup house | `25_landmarks.md` | istanbul_marmara |
+| TR-35 | Black-and-white striped mosque of the south-east | `25_landmarks.md` | east |
+| TR-36 | Armenian church with drum and cone | `25_landmarks.md` | east |
+| TR-37 | Syriac monastery and village church of the Tur Abdin | `25_landmarks.md` | east |
+| TR-38 | Seljuk caravanserai | `25_landmarks.md` | monuments |
+| TR-39 | Tomb tower of central and eastern Anatolia | `25_landmarks.md` | monuments |
+| TR-40 | Rock castle of Cilicia | `25_landmarks.md` | south_central |
+| TR-41 | Humped stone bridge of the eastern Black Sea | `30_industry.md` | black_sea |
+| TR-42 | Cape lighthouse of the Turkish coasts | `30_industry.md` | state_works |
+
+**Reserves, strongest first:** Georgian church of the Çoruh valleys; barracks with towers; provincial domed mosque; windmill and domed cistern of the Bodrum peninsula; long stone bridge with pointed arches; rock castle and beys' palace of the east; sultan's mosque with a palace wing. Their building lists are in the survey notes.

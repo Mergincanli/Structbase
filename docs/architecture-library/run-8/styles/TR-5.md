@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Turkey | High | No |
 
-Data: the `TR-5` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-5` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A boarded timber house on a masonry base, under a broken roof with a turret or raised gable, where the ornament hangs from deep eaves and balconies and the wall faces stay plain.
@@ -155,4 +155,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-5:** Garden walls, gates and paving of the summer suburbs: old photographs in Salt Research and the Istanbul Metropolitan Municipality's Atatürk Library.
 - **TR-5:** State today of Ahmet Ratip Paşa Köşkü and Abdülmecid Efendi Köşkü: the conservation board for Üsküdar.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).

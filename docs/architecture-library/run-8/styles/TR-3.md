@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Turkey | Medium | No |
 
-Data: the `TR-3` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database on 22 December 2026, and small versions of many of the photographs were looked at.
+Data: the `TR-3` row of [run8_styles.csv](../run8_styles.csv) and its 8 example places in [run8_examples.csv](../run8_examples.csv). Its Wikimedia Commons pages were checked through the Commons database between 22 and 24 December 2026, and small versions of many of the photographs were looked at.
 
 **Category:** Urban or civic
 **At a glance:** An upright rental block of four to seven storeys over shops, with bays or half-round projections, arches and wide tiled eaves; the big ones stand round open courts.
@@ -135,4 +135,4 @@ What the research could not find for this entry, and where to look instead:
 - **TR-3:** Roof pitch, and stains or plants on the fronts: photographs in the VEKAM archive and Salt Research.
 - **TR-3:** Street paving, kiosks and shop signs in Laleli and Ulus: photographs in Salt Research and VEKAM.
 
-More gaps that apply here: [Not documented online › City streets](../06_not-documented-online.md#city-streets).
+More gaps that apply here: [Not documented online › City streets](../07_not-documented-online.md#city-streets).
