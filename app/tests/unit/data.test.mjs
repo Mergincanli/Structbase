@@ -193,8 +193,9 @@ describe('the built data', () => {
     const look = (p) => looks[p.f]?.toLowerCase();
     const all = (page) => choose((index[page.t] ?? []).filter((p) => !never.includes(p.f) && !/[in]/.test(look(p) ?? '')).map((p) => (look(p) ? { ...p, s: look(p) } : p)), page.t ?? '', 99).map(({ q, ...p }) => p); // the page does not hear of Commons' own marks
     const dealt = (examples, photosOf) => {
-      const seen = new Set();
-      return deal(examples.map((x, i) => x.p.flatMap(photosOf).filter((p) => !seen.has(p.f) && seen.add(p.f)).map((p) => ({ p, i }))), (s) => s.p).map(({ p, i }) => `${i} ${p.f}`);
+      const seen = new Set(), owner = new Map(); // a picture that a building links to by its file name is that building's
+      for (const x of examples) for (const page of x.p) if (page.t?.startsWith('File:')) for (const { f } of photosOf(page)) if (!owner.has(f)) owner.set(f, x);
+      return deal(examples.map((x, i) => x.p.flatMap(photosOf).filter((p) => (owner.get(p.f) ?? x) === x && !seen.has(p.f) && seen.add(p.f)).map((p) => ({ p, i }))), (s) => s.p).map(({ p, i }) => `${i} ${p.f}`);
     };
     for (const e of site.index.entries) {
       const { examples } = site.read(`entry/${e.id}.json`), sent = dealt(examples, (page) => page.f ?? []), had = dealt(examples, all);
