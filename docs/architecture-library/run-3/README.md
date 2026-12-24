@@ -2,7 +2,7 @@
 
 # Run 3: Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia
 
-Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 115 styles and 2047 example places.
+Building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia (mainly Riga), the styles they share with each other, and four local spotlights. Delivered on 20 December 2026: 125 styles and 2307 example places.
 
 The report's own title is "Reference library Run 3: building styles of Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia and Latvia".
 
@@ -71,6 +71,16 @@ The report's own title is "Reference library Run 3: building styles of Poland, C
 | [CZ-4](styles/CZ-4.md) | Prague Art Nouveau (*pražská secese*) | Expressive 1870–1939 | Czechia | Medium | 3 |
 | [CZ-5](styles/CZ-5.md) | Czech Cubism (*český kubismus*) | Expressive 1870–1939 | Czechia | Medium |  |
 | [CZ-6](styles/CZ-6.md) | Rondocubism (*rondokubismus*) | Expressive 1870–1939 | Czechia | Medium |  |
+| [CZ-7](styles/CZ-7.md) | Czechoslovak border fortress (*pěchotní srub*, *řopík*, *dělostřelecká tvrz*) | Industrial or infrastructure 1870–1939 | Czechia | High |  |
+| [CZ-8](styles/CZ-8.md) | Hop store of Žatec with drying kiln and sulphur chimney (*sklad chmele*, *sušárna chmele*, *sirná komora*) | Industrial or infrastructure 1870–1939 | Czechia | High |  |
+| [CZ-9](styles/CZ-9.md) | Log house with patterned gable of the Jizera valley (*pojizerský roubený dům*, gable *lomenice*) | Regional or vernacular | Czechia | High |  |
+| [CZ-10](styles/CZ-10.md) | Broumov farmstead with a show gable (*broumovský statek*) | Regional or vernacular | Czechia | High |  |
+| [CZ-11](styles/CZ-11.md) | Bohemian timber bell tower (*štenýřová zvonice*, *polygonální zvonice*) | Regional or vernacular | Czechia | Medium |  |
+| [CZ-12](styles/CZ-12.md) | Stone dam with castle towers, and river weir with gate towers (*údolní přehrada*, *zdymadlo*) | Industrial or infrastructure 1870–1939 | Czechia | Medium |  |
+| [CZ-13](styles/CZ-13.md) | Santini's Baroque Gothic (*barokní gotika*) | Urban or civic | Czechia | Medium |  |
+| [CZ-14](styles/CZ-14.md) | Painted clay house of Slovácko (*slovácký dům*, porch *žudro*) | Regional or vernacular | Czechia | Medium |  |
+| [CZ-15](styles/CZ-15.md) | Liechtenstein estate buildings in coloured brick (*režné zdivo*) | Expressive 1870–1939 | Czechia | High |  |
+| [CZ-16](styles/CZ-16.md) | Bohemian Gothic tower and town gate with a steep chisel roof (*věž s dlátkovou střechou*, *městská brána*) | Urban or civic | Czechia | Medium |  |
 | [SK-1](styles/SK-1.md) | East Slovak (Spiš and Šariš) Renaissance attic town (*atikový štít*, *štítková atika*, *kaštieľ*) | Urban or civic | Slovakia | Medium |  |
 | [SK-2](styles/SK-2.md) | Central Slovak mining town on its caldera slopes (*meštiansky dom*, *pavlač*, *kalvária*) | Urban or civic | Slovakia | Low |  |
 | [SK-3](styles/SK-3.md) | Central Slovak log village of Liptov and Orava, with Čičmany's painted log houses (*zrubový dom*, *čičmanský dom*) | Regional or vernacular | Slovakia | Medium |  |
