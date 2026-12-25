@@ -37,9 +37,9 @@ test('filters open as their own page and apply at once', async ({ page }) => {
   await page.getByRole('button', { name: /^Filter/ }).tap();
   const dialog = page.locator('.filter-dialog');
   await dialog.getByRole('button', { name: /WW2 village/ }).tap();
-  await dialog.getByRole('button', { name: /22/ }).last().tap();
+  await dialog.getByRole('button', { name: /26/ }).last().tap();
   await expect(dialog).toBeHidden();
-  await expect(page.locator('.results .card')).toHaveCount(22);
+  await expect(page.locator('.results .card')).toHaveCount(26);
 });
 
 test('a sheet puts the prompts within reach', async ({ page }) => {
