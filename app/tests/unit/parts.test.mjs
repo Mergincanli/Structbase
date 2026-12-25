@@ -8,7 +8,7 @@ import { gazetteer, locate } from '../../scripts/lib/places.mjs';
 import { blocks, toHtml } from '../../scripts/lib/text.mjs';
 import { draw, floating, covered } from '../../scripts/lib/draw.mjs';
 import { describe as standIn } from '../../scripts/lib/draw-auto.mjs';
-import { drawMap, project } from '../../scripts/lib/map.mjs';
+import { drawMap, project, zoneShape } from '../../scripts/lib/map.mjs';
 import { judge, written } from '../../scripts/look.mjs';
 import { hashOf, oddAddress } from '../../scripts/photos.mjs';
 import { photoUrl } from '../../src/commons.ts';
@@ -111,6 +111,14 @@ test('countries keep their near islands and lose the far ones, and Crimea is Ukr
   assert.ok(countries.FR.box[2] >= corsica - 5, 'France keeps Corsica');
   assert.ok(countries.UA.box[3] >= yalta - 5, 'Ukraine reaches the south coast of Crimea');
   assert.ok(countries.NO.box[1] > drawn[1] + 300 && countries.ES.box[3] < drawn[3] - 300, 'there is land and sea to spare on every side');
+});
+
+test('a front whose places lie far apart gets an outline for each group of them', () => {
+  const near = [[0, 0], [10, 0], [20, 0], [10, 10], [0, 10], [20, 10]], far = near.map(([x, y]) => [x + 100, y]), outlines = (points) => zoneShape(points).d.match(/M/g).length;
+  assert.equal(outlines(near), 1);
+  assert.equal(outlines([...near, ...far]), 2);
+  assert.equal(outlines([...near, [70, 0], [72, 0]]), 1, 'two strays stay with the rest');
+  assert.deepEqual(zoneShape([...near, ...far]).box, [zoneShape(near).box[0], zoneShape(near).box[1], zoneShape(far).box[2], zoneShape(far).box[3]]);
 });
 
 test('a drawing is repeatable and closed', () => {

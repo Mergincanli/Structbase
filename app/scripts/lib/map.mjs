@@ -91,8 +91,31 @@ function giveBackCrimea(geometries, isoOf, isCrimea) {
   Object.assign(ukraine, { arcs: [...(ukraine.type === 'Polygon' ? [ukraine.arcs] : ukraine.arcs), crimea], type: 'MultiPolygon' });
 }
 
-/** A soft outline round a group of places, like a zone pencilled on a staff map. */
+/** Places a stretch of empty country apart make separate groups; a few strays stay with the group nearest to them. */
+function groups(points, gap = 30, few = 5) {
+  const apart = (a, b) => Math.min(...a.flatMap((p) => b.map((q) => Math.hypot(p[0] - q[0], p[1] - q[1]))));
+  const found = [];
+  for (const p of points) {
+    const near = found.filter((g) => apart(g, [p]) <= gap);
+    for (const g of near) found.splice(found.indexOf(g), 1);
+    found.push([p, ...near.flat()]);
+  }
+  while (found.length > 1) {
+    const small = found.find((g) => g.length < few);
+    if (!small) break;
+    found.splice(found.indexOf(small), 1);
+    found.toSorted((a, b) => apart(a, small) - apart(b, small))[0].push(...small);
+  }
+  return found;
+}
+
+/** A soft outline round a front's places, like a zone pencilled on a staff map: one for each group of them. */
 export function zoneShape(points, radius = 13) {
+  const parts = groups(points).map((g) => outlineOf(g, radius)), edge = (i, pick) => pick(...parts.map((p) => p.box[i]));
+  return { d: parts.map((p) => p.d).join(''), box: [edge(0, Math.min), edge(1, Math.min), edge(2, Math.max), edge(3, Math.max)] };
+}
+
+function outlineOf(points, radius) {
   const ring = [];
   for (const [x, y] of points) for (let i = 0; i < 16; i++) ring.push([x + radius * Math.cos((i * Math.PI) / 8), y + radius * Math.sin((i * Math.PI) / 8)]);
   const outline = hull(ring);
