@@ -4,7 +4,8 @@ import { go, href } from '../router';
 import { layers } from '../store';
 import { Failed, useMedia, useTitle, Waiting } from '../ui/bits';
 import { Icon, StarIcon } from '../ui/icons';
-import { Camera, spread, type Mark, type Padding, type View } from './camera';
+import { spread, type Mark } from './spread';
+import { Camera, type Padding, type View } from './camera';
 import { Drawer } from './Drawer';
 import { Landmarks } from './Landmarks';
 import { Legend, type LayerKey } from './Legend';
@@ -199,14 +200,14 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
 
   /** Everything that floats over the overview, spread so that nothing hides anything else. */
   const floating = useMemo(() => {
-    interface Item { key: string; at: [number, number]; w: number; h: number; weight?: number }
+    interface Item { key: string; at: [number, number]; w: number; h: number; weight?: number; town?: number }
     const items: Item[] = [];
     if (on.includes('countries')) for (const [iso, c] of labelled) items.push({ key: `c:${iso}`, at: c.label, w: iso === 'LU' ? 26 : 8.4 * index.countries[iso].length * size + 14, h: iso === 'LU' ? 18 : 38 * size, weight: 8 });
     if (on.includes('pairs')) for (const r of pairs) items.push({ key: r.key, at: map.ribbons[r.key].middle, w: 25, h: 25 });
-    if (on.includes('spots')) for (const r of spots) items.push({ key: r.key, at: point(index.entries[r.own[0]].pins[0]), w: 25, h: 25 });
-    if (on.includes('picks')) for (const e of picks) items.push({ key: `p:${e.id}`, at: point(e.pins[0]), w: 29, h: 29 });
+    if (on.includes('spots')) for (const r of spots) { const town = index.entries[r.own[0]].pins[0]; items.push({ key: r.key, at: point(town), w: 25, h: 25, town }); }
+    if (on.includes('picks')) for (const e of picks) items.push({ key: `p:${e.id}`, at: point(e.pins[0]), w: 29, h: 29, town: e.pins[0] });
     if (on.includes('zones')) for (const r of zones) { const b = map.zones[r.key].box; items.push({ key: r.key, at: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], w: 7.4 * r.name.length + 22, h: 24 }); }
-    const moves = spread(items.map((i): Mark => ({ x: i.at[0] * k, y: i.at[1] * k, w: i.w, h: i.h, weight: i.weight })));
+    const moves = spread(items.map(({ at, ...size }): Mark => ({ ...size, x: at[0] * k, y: at[1] * k })));
     return new Map(items.map((i, n) => [i.key, { at: i.at, by: moves[n] }]));
   }, [k, on.join(), map, size]);
 
@@ -227,9 +228,9 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     const items = all.map(({ card, big }) => {
       const town = card.pins.find((p) => !region.iso || map.towns[p][3] === region.iso) ?? card.pins[0];
       const px = (big ? (few ? 128 : all.length > 14 ? 78 : 92) : 50) * scale;
-      return { card, big, few, px, at: point(town) };
+      return { card, big, few, px, town, at: point(town) };
     });
-    const moves = spread(items.map((i) => ({ x: i.at[0] * target, y: i.at[1] * target - i.px * 0.4, w: i.px * 0.94, h: i.px * 0.84 + (few ? 30 : 0) })), 0.05, 160);
+    const moves = spread(items.map((i) => ({ x: i.at[0] * target, y: i.at[1] * target - i.px * 0.4, w: i.px * 0.94, h: i.px * 0.84 + (few ? 30 : 0), town: i.town })), 0.05, 160);
     return items.map((i, n) => ({ ...i, by: moves[n] }));
   }, [region?.key, map, ready, narrow, shapes, on.includes('zones')]);
 
