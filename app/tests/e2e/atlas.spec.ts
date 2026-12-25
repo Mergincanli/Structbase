@@ -104,7 +104,7 @@ test('a border style, a spotlight and a front zone each open their own drawer', 
   await whole.click(); // with something open, this closes it too
   await expect(page.locator('.drawer')).toHaveCount(0);
   await page.getByRole('switch', { name: /WW2 villages/ }).click();
-  await expect(page.locator('.zone-label')).toHaveCount(7);
+  await expect(page.locator('.zone-label')).toHaveCount(8);
   await page.locator('.zone-label[data-region=ww2-normandy]').click();
   await expect(page.locator('.drawer h2')).toHaveText('Normandy');
   await expect(page.locator('.drawer .card')).toHaveCount(3);

@@ -8,9 +8,10 @@ import re, os, csv, urllib.parse, subprocess, sys
 
 PARTS = os.environ.get("RUN4_PARTS", "/home/claude/reports/run4_parts")
 BUILD = os.environ.get("RUN4_BUILD", "/home/claude/reports/run4_build")
-TITLE = "WW2 Western Front villages 1944–45: reference library (Run 4)"
+TITLE = "WW2 front-line villages 1944–45: reference library (Run 4)"
 REGION_FILES = ["03_normandy.md", "04_picardy_npdc.md", "05_ardennes.md", "06_netherlands.md",
-                "07_alsace_lorraine.md", "08_rhineland.md", "09_bavaria.md"]
+                "07_alsace_lorraine.md", "08_rhineland.md", "09_bavaria.md",
+                "09a_winter_line.md", "09b_gothic_line.md", "09c_poland_1944.md", "09d_poland_1945.md"]
 ORDER = ["00_method.md", "01_media.md"] + REGION_FILES + ["10_finish.md", "02_common.md"]
 FIELDS = ['1. Name, region and typifying places', '2. Buildings', '3. Streets',
           '4. Street furniture and village features', '5. Landscape and vegetation by season',
