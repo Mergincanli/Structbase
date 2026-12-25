@@ -2197,6 +2197,13 @@
   "Borgo Sabotino": { "near": "Borgo Sabotino-Foce Verde", "iso": "IT" },
   "Strada Litoranea": { "near": "Prato di Coppola", "iso": "IT" },
   "Le Ferriere": { "near": "Genio Civile", "iso": "IT" },
-  "Tor Tre Ponti": { "near": "Latina Scalo", "iso": "IT" }
+  "Tor Tre Ponti": { "near": "Latina Scalo", "iso": "IT" },
+  "Moosburg an der Isar": { "near": "Moosburg", "iso": "DE", "exact": true },
+  "Weilheim in Oberbayern": { "near": "Weilheim", "iso": "DE", "by": [ 47.84, 11.15 ], "exact": true },
+  "Trostberg": { "near": "Trostberg an der Alz", "iso": "DE", "exact": true },
+  "Steinach near Straubing": { "near": "Steinach", "iso": "DE", "by": [ 48.95, 12.61 ] },
+  "Bernried": { "near": "Tutzing", "iso": "DE" },
+  "Schwandorf": { "near": "Wackersdorf", "iso": "DE" },
+  "Littoria": { "near": "Latina", "iso": "IT", "exact": true }
  }
 }

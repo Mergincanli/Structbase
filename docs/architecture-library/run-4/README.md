@@ -2,7 +2,7 @@
 
 # Run 4: WW2 front-line villages, 1944–45
 
-Village and small-town types of the front lines of 1944–45: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria; in Italy the Winter Line with Anzio. Delivered on 16 December 2026: 26 village types and 480 example places.
+Village and small-town types of the front lines of 1944–45: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria; in Italy the Winter Line with Anzio. Delivered on 16 December 2026: 26 village types and 520 example places.
 
 The report's own title is "WW2 front-line villages 1944–45: reference library (Run 4)".
 
