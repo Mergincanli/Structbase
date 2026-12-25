@@ -128,7 +128,7 @@ Built by script from the region chapters. Bold lead-ins are the bullet headings 
 - Kind: Village
 - Chapter table row: | ARD-1 | Central Ardenne plateau farm hamlet and crossroads village (Bastogne perimeter) | Bastogne, Noville, Foy, Bizory, Marvie, Champs, Recogne; Éislek variant: Hosingen, Marnach | Bastogne's ring villages, 18 December 1944 to January 1945; the Luxembourg ridge road from 16 December 1944 | Medium |
 - Reference works matched to this ID in the media table: Band of Brothers (2001), Medal of Honor: Allied Assault and Spearhead (2002), Call of Duty, United Offensive, Call of Duty 2 (2003–2005), Company of Heroes 2: Ardennes Assault (2014), Hell Let Loose (2021 onward)
-- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:267, 8:274, 9:3655, 10:173, 11:778
+- Words per field (citation URLs removed): 1:212, 2:310, 3:150, 4:207, 5:135, 6:257, 7:267, 8:274, 9:3673, 10:173, 11:778
 - Field 1 (full, links removed):
 
 - **Setting.** No local name for the type was found. Its farm is the *ferme à logis dominant* (a farm whose dwelling outweighs its byre and barn), on a plateau mostly above 500 m where villages shelter at valley heads or on valley slopes, near water ([Haute-Sûre park charter]).
