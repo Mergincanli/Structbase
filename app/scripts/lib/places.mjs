@@ -70,6 +70,10 @@ function byRule(byName, part, rule) {
   const hits = (byName.get(key(rule.near)) ?? []).filter((c) => c.iso === rule.iso);
   const hit = rule.by ? hits.find((c) => Math.hypot(c.lat - rule.by[0], c.lon - rule.by[1]) < 0.2) : hits[0];
   if (!hit || (!rule.by && hits.length > 1 && spread(hits) > 0.15)) throw new Error(`config/places.json: "${rule.near}" (${rule.iso}) does not name one town in the gazetteer`);
+  if (rule.at) {
+    if (Math.hypot(rule.at[0] - hit.lat, (rule.at[1] - hit.lon) * Math.cos(hit.lat * Math.PI / 180)) > 0.5) throw new Error(`config/places.json: "${part}" lies more than 55 km from "${rule.near}"`);
+    return { town: part, iso: rule.as ?? hit.iso, lat: rule.at[0], lon: rule.at[1], approx: false };
+  }
   return { town: rule.exact ? part.replace(/ City$| NV$/, '') : part, iso: rule.as ?? hit.iso, lat: hit.lat, lon: hit.lon, approx: !rule.exact };
 }
 

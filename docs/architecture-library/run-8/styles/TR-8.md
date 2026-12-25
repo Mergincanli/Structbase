@@ -109,7 +109,7 @@ Style, not building type: a low street-line block with an accented corner, stone
   - Images: [Google Images: İzmir Milli Kütüphane İzmir](https://www.google.com/search?tbm=isch&q=%C4%B0zmir+Milli+K%C3%BCt%C3%BCphane+%C4%B0zmir)
 - **Banca Commerciale Italiana, Cumhuriyet Bulvarı 66, İzmir**. The long low type of 1928, a bank office again after restoration ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)).
   - Maps: [Google Maps: Cumhuriyet Bulvarı 66, Konak, İzmir, Turkey](https://www.google.com/maps/search/?api=1&query=Cumhuriyet+Bulvar%C4%B1+66,+Konak,+%C4%B0zmir,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Banca Commerciale Italiana, Cumhuriyet Bulvarı 66, İzmir".
+  - Commons: [Commons: Banca Commerciale Italiana Building (İzmir)](https://commons.wikimedia.org/wiki/Category:Banca_Commerciale_Italiana_Building_%28%C4%B0zmir%29) (category for the building)
   - Images: [Google Images: Banca Commerciale Italiana binası İzmir](https://www.google.com/search?tbm=isch&q=Banca+Commerciale+Italiana+binas%C4%B1+%C4%B0zmir)
 
 ## 12. Nano Banana 3 prompt

@@ -66,3 +66,61 @@ export function search(index: Index, words: Words | undefined, query: string): F
   const buildings = (words?.examples ?? []).filter((x) => terms.every((t) => x.folded.includes(` ${t}`)));
   return { score: score!, buildings };
 }
+
+/** How many letters to add, drop, change or swap with a neighbour to get from one word to the other; more than `most` counts as Infinity. */
+export function distance(a: string, b: string, most: number): number {
+  if (Math.abs(a.length - b.length) > most) return Infinity;
+  let last: number[] = [], row = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const now = [i];
+    for (let j = 1; j <= b.length; j++) {
+      now[j] = Math.min(row[j] + 1, now[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) now[j] = Math.min(now[j], last[j - 2] + 1);
+    }
+    if (Math.min(...now) > most) return Infinity;
+    [last, row] = [row, now];
+  }
+  return row[b.length] > most ? Infinity : row[b.length];
+}
+
+const spelled = new WeakMap<Words, Map<string, { word: string; n: number }>>();
+/** Every word the library knows, without accents, with the way it is written and how often it occurs. Names count more than running text. */
+function spellings(index: Index, words: Words) {
+  let all = spelled.get(words);
+  if (!all) {
+    all = new Map();
+    const add = (text: string, n: number) => {
+      for (const word of text.split(/[^\p{L}\p{M}\p{N}]+/u)) {
+        const key = fold(word), known = all!.get(key);
+        if (key.length < 4) continue;
+        if (known) known.n += n; else all!.set(key, { word, n });
+      }
+    };
+    for (const country of Object.values(index.countries)) add(country, 50);
+    for (const x of words.examples) add(`${x.name} ${x.area}`, 5);
+    for (const e of index.entries) add(`${e.n} ${e.term ?? ''}`, 5);
+    words.list.forEach((w, i) => add(w, words.hits[i].split('.').length));
+    spelled.set(words, all);
+  }
+  return all;
+}
+
+/** For a search that found nothing: the same words with the unknown ones put right, if that does find something. */
+export function didYouMean(index: Index, words: Words, query: string): string | null {
+  const all = spellings(index, words);
+  let changed = false;
+  const better = query.trim().split(/[^\p{L}\p{M}\p{N}]+/u).filter(Boolean).map((typed) => {
+    const term = fold(typed);
+    if (term.length < 4 || search(index, words, term)?.score.size) return typed;
+    const most = term.length < 7 ? 1 : 2;
+    let best: { word: string; n: number } | undefined, least = Infinity;
+    for (const [key, known] of all) {
+      const d = distance(term, key, most) + (key[0] === term[0] ? 0 : 0.5); // the first letter is seldom wrong
+      if (d < least || (d === least && d < Infinity && known.n > best!.n)) { best = known; least = d; }
+    }
+    if (!best) return typed;
+    changed = true;
+    return best.word;
+  }).join(' ');
+  return changed && search(index, words, better)?.score.size ? better : null;
+}

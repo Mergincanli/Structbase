@@ -5,7 +5,7 @@ import { go, href } from '../router';
 import { EntryCard, useMedia, useTitle } from '../ui/bits';
 import { CategoryIcon, Icon, KitIcon } from '../ui/icons';
 import { countFor, GROUPS, none, passes, readQuery, writeQuery, type Group, type Query, type Sort } from './filters';
-import { search, unpack, type Words } from './search';
+import { didYouMean, search, unpack, type Words } from './search';
 
 export function Catalog({ index }: { index: Index }) {
   useTitle('Catalog');
@@ -109,7 +109,7 @@ export function Catalog({ index }: { index: Index }) {
           )}
           {results.length > 0
             ? <div class="cards">{results.map(({ e }, n) => <EntryCard key={e.id} card={e} index={index} first={n < 12} eager={n < 4} />)}</div>
-            : <Nothing query={query} index={index} words={!!words} chosen={chosen} toggle={toggle} clear={() => change({ q: '', sort: query.sort, on: none() })} allowed={allowed} />}
+            : <Nothing query={query} index={index} words={words} chosen={chosen} toggle={toggle} say={(q) => change({ ...query, q })} clear={() => change({ q: '', sort: query.sort, on: none() })} allowed={allowed} />}
         </section>
       </div>
 
@@ -139,14 +139,16 @@ function useLabels(index: Index) {
   };
 }
 
-function Nothing({ query, index, words, chosen, toggle, clear, allowed }: { query: Query; index: Index; words: boolean; chosen: { g: Group; v: string; name: string }[]; toggle: (g: Group, v: string) => void; clear: () => void; allowed: (i: number) => boolean }) {
+function Nothing({ query, index, words, chosen, toggle, say, clear, allowed }: { query: Query; index: Index; words?: Words; say: (q: string) => void; chosen: { g: Group; v: string; name: string }[]; toggle: (g: Group, v: string) => void; clear: () => void; allowed: (i: number) => boolean }) {
+  const meant = useMemo(() => (words && query.q && !search(index, words, query.q)?.score.size ? didYouMean(index, words, query.q) : null), [index, words, query.q]);
   if (query.q && !words) return <p class="nothing" role="status">Looking through the full text</p>;
   const helps = chosen.map((c) => ({ ...c, n: index.entries.filter((e, i) => allowed(i) && passes(e, i, { ...query.on, [c.g]: query.on[c.g].filter((x) => x !== c.v) }, index)).length })).filter((c) => c.n);
   return (
     <div class="nothing">
       <h2>Nothing matches all of that</h2>
+      {meant && <p class="meant" role="status">Did you mean <button type="button" class="link" onClick={() => say(meant)}>{meant}</button>?</p>}
       {helps.length > 0 && <><p>Dropping one filter helps:</p><div class="chosen">{helps.map((c) => <button key={c.g + c.v} type="button" class="chip" onClick={() => toggle(c.g, c.v)}>Without {c.name}: {c.n}</button>)}</div></>}
-      {!helps.length && <p>Try a shorter word, a town or a material such as “clinker” or “slate”.</p>}
+      {!helps.length && !meant && <p>Try a shorter word, a town or a material such as “clinker” or “slate”.</p>}
       <button type="button" class="button" onClick={clear}>Start over</button>
     </div>
   );
@@ -155,7 +157,7 @@ function Nothing({ query, index, words, chosen, toggle, clear, allowed }: { quer
 function Filters({ index, query, toggle, set, count }: { index: Index; query: Query; toggle: (g: Group, v: string) => void; set: (g: Group, v: string[]) => void; count: (g: Group, v: string) => number }) {
   const { on } = query;
   const confidences = [...new Set(index.entries.map((e) => e.conf.toLowerCase()))].sort((a, b) => ['high', 'medium', 'low'].indexOf(a) - ['high', 'medium', 'low'].indexOf(b));
-  const isos = Object.keys(index.countries);
+  const isos = Object.keys(index.countries).sort((a, b) => index.countries[a].localeCompare(index.countries[b], 'en'));
   const special = index.regions.filter((r) => r.kind !== 'country');
   const row = (g: Group, v: string, name: string, icon?: preact.ComponentChildren) => {
     const n = count(g, v), picked = on[g].includes(v);

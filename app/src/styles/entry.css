@@ -143,8 +143,11 @@
 .locator-line { fill: none; stroke: var(--ink); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .locator-line.faint { opacity: .35; }
 .locator-river { fill: none; stroke: #7fa79e; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.locator-pin rect { fill: var(--sheet); stroke: var(--ink); }
-.locator-pin.on rect { fill: var(--brick); }
+.locator-pin { cursor: pointer; }
+.locator-pin.on { pointer-events: none; }
+.locator-hit { fill: transparent; }
+.locator-dot { fill: var(--sheet); stroke: var(--ink); }
+.locator-pin.on .locator-dot { fill: var(--brick); }
 .locator-pin text { font-family: var(--head); font-weight: 800; fill: var(--ink); }
 .locator-pin.on text:not(.locator-name) { fill: #fff; }
 .locator-name { paint-order: stroke; stroke: var(--sheet); stroke-linejoin: round; }

@@ -21,7 +21,8 @@ The build stops if a row would be dropped or could not go on the map. It prints 
 | File in `app/config/` | What it holds |
 | --- | --- |
 | `names.json` | Short names for cards, where the research name is long |
-| `places.json` | Towns the gazetteer does not know, or knows twice |
+| `places.json` | Towns the gazetteer does not know, or knows twice. `at` is the exact spot of a village (from the full GeoNames list), `near` the listed town it lies by; without `at` the pin stands on `near` and the sheet calls it approximate. The build stops when the two are more than 55 km apart |
+| `runs.json` | Title and date of a run that `library.json` does not name yet. A new run needs a line here or there, or a test fails |
 | `regions.json` | Country colours and label positions, names of border regions, front zones, the buildings on the overview (`landmarks` by hand, or `faces`: which styles stand for a country that places its own) |
 | `photos.json` | The photo each card opens with, picked by eye, and pictures that never show |
 | `years.json` | When a style older than the year 1000 was built. The build reads later years from the research text, but not these. Years before Christ are negative |
@@ -72,6 +73,8 @@ The test `the first visit stays light` prints what a first visit weighs.
 
 - A country's styles lie in a sheet along the foot of a phone or an upright tablet, and in a drawer beside the map everywhere else. `SHEET` in `src/atlas/Atlas.tsx` and the media query in `styles/atlas.css` split at the same sizes: change both together. `SHORT` says where the map key starts folded up, because it would cover a country.
 - The map fits itself to what is free of the key, the drawer or the sheet, and does so again when a tablet is turned or a window changes shape. A view that somebody chose stays until the tablet is turned.
+- Where a country is too narrow for its buildings on a phone, `atlas/groups.ts` leaves one marker with a number for those that would overlap. A tap zooms in until they come apart, or lays out the buildings of one town around it. `camera.ts` can push the map up by the height of the sheet, so that a southern country does not lie behind it.
+- The small map under "Real places" shows one pin per town, with a number when several buildings stand there, and writes only the names that fit (`entry/locator.ts`). The list beside it names them all.
 - Buildings of one town stand in a round group around it, and groups that touch push each other aside (`src/atlas/spread.ts`).
 - On a touch screen everything to tap is at least 44 pixels high (`@media (pointer: coarse)` in each style file). A mouse keeps the smaller sizes.
 - `tests/e2e/tablet.spec.ts` checks all of this at 820 x 1180 and 1180 x 820.

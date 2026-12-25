@@ -80,7 +80,7 @@ This is Run 8 of the reference library: 42 real building styles of Turkey, descr
 
 ## Links
 
-- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 6,666 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
+- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 6,676 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from building names or addresses. They were not opened, and the Maps links never use coordinates.
 - **Photo links.** Every Wikimedia Commons category was checked through the Commons database on 22 December 2026. Of the 213 buildings of TR-1 to TR-24, 81 link to a category or file of their own, 57 to a wider one (their street, quarter, or type of house; the line says which) and 75 have none. Commons categories that turned out to show later buildings, such as the ones for Ankara's Court of Cassation and Court of Accounts, are left out. Each of the 360 buildings of TR-25 to TR-42 opens with a photograph file of its own, looked at twice.
 

@@ -14,7 +14,7 @@ import { hashOf, oddAddress } from '../../scripts/photos.mjs';
 import { photoUrl } from '../../src/commons.ts';
 import { choose } from '../../src/photo-choice.ts';
 import { passes, readQuery, writeQuery } from '../../src/catalog/filters.ts';
-import { search, unpack } from '../../src/catalog/search.ts';
+import { didYouMean, distance, search, unpack } from '../../src/catalog/search.ts';
 import { build } from './helpers.mjs';
 
 describe('CSV reader', () => {
@@ -174,6 +174,19 @@ describe('search and filters', () => {
   });
   test('needs every word', () => assert.ok(first('amsterdam brick').length <= first('amsterdam').length));
   test('works on names alone while the word list loads', () => assert.ok(search(index, undefined, 'canal house').score.size > 0));
+  test('puts a typing mistake right', () => {
+    assert.equal(didYouMean(index, words, 'amsterdm'), 'Amsterdam');
+    assert.equal(didYouMean(index, words, 'Copenhagne'), 'Copenhagen');
+    assert.equal(didYouMean(index, words, 'half-timbred denmark'), 'half timbered denmark');
+    assert.equal(didYouMean(index, words, 'qqqqqqqq'), null);
+    assert.equal(didYouMean(index, words, 'xyz'), null);
+  });
+  test('counts the letters between two words', () => {
+    assert.equal(distance('gdansk', 'gdansk', 2), 0);
+    assert.equal(distance('gdnask', 'gdansk', 1), 1); // two letters swapped are one mistake
+    assert.equal(distance('riga', 'riva', 1), 1);
+    assert.equal(distance('riga', 'roma', 1), Infinity);
+  });
   test('a query survives its address', () => {
     const q = readQuery('?q=brick%20gable&cat=urban,village&era=1&place=nl&kit=tall&run=1&conf=High&pick=1&sort=old');
     assert.deepEqual(readQuery(writeQuery(q)), q);

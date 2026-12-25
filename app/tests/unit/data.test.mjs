@@ -33,6 +33,7 @@ test('no row gets lost on the way in', () => {
   assert.ok(entries >= 167 && examples >= 577, 'the first four runs alone hold 167 entries and 577 examples');
 });
 
+test('every run has a title and a date to show', () => { for (const r of site.index.runs) assert.ok(r.title !== `Run ${r.run}` && r.date, `add run ${r.run} to app/config/runs.json`); });
 test('the build leaves the research files alone', () => assert.equal(print(), researchBefore));
 
 describe('the built data', () => {

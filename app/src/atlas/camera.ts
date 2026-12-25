@@ -13,6 +13,8 @@ export class Camera {
   maxK = 14;
   /** Whether somebody moved the map since the page last placed it. */
   moved = false;
+  /** How much of the stage's foot lies under a sheet. The map may be pushed up by that much more, or the south would stay behind it. */
+  private covered = 0;
   private frame = 0;
   private settle = 0;
 
@@ -32,7 +34,7 @@ export class Camera {
       const middle = Math.min(size / 2 - b0 * k, Math.max(size / 2 - b1 * k, at));
       return size > (d1 - d0) * k ? (size - (d0 + d1) * k) / 2 : Math.min(-d0 * k, Math.max(size - d1 * k, middle));
     };
-    const x = keep(v.x, w, x0, x1, left, right), y = keep(v.y, h, y0, y1, top, bottom);
+    const x = keep(v.x, w, x0, x1, left, right), y = keep(v.y, h - this.covered, y0, y1, top, bottom);
     this.view = { k, x, y };
     this.onChange(this.view, moving);
     if (moving) {
@@ -45,7 +47,7 @@ export class Camera {
   destroy() { this.stop(); clearTimeout(this.settle); }
 
   set(v: View) { this.stop(); this.moved = true; this.apply(v, true); }
-  jump(v: View) { this.stop(); clearTimeout(this.settle); this.apply(v, false); }
+  jump(v: View, covered = this.covered) { this.stop(); clearTimeout(this.settle); this.covered = covered; this.apply(v, false); }
   pan(dx: number, dy: number) { this.set({ ...this.view, x: this.view.x + dx, y: this.view.y + dy }); }
 
   /** Zooms about a point given in stage pixels. */
@@ -65,9 +67,10 @@ export class Camera {
     return { k, x: pad.left + iw / 2 - ((x0 + x1) / 2) * k, y: pad.top + ih / 2 - ((y0 + y1) / 2) * k };
   }
 
-  fly(to: View, ms = 850) {
+  fly(to: View, ms = 850, covered = this.covered) {
     this.stop();
-    if (reduced()) { this.jump(to); return; }
+    if (reduced()) { this.jump(to, covered); return; }
+    const under = this.covered;
     const from = this.view, start = performance.now(), { w, h } = this.size;
     // move the point under the stage's middle in a straight line while the scale changes evenly
     const centre = (v: View) => [(w / 2 - v.x) / v.k, (h / 2 - v.y) / v.k] as const;
@@ -79,6 +82,7 @@ export class Camera {
       const g = Math.abs(to.k / from.k - 1) < 0.02 ? e : (1 / from.k - 1 / even) / (1 / from.k - 1 / to.k);
       const k = even * (1 - lift * Math.sin(Math.PI * t));
       const cx = ax + (bx - ax) * g, cy = ay + (by - ay) * g;
+      this.covered = under + (covered - under) * e;
       this.apply({ k, x: w / 2 - cx * k, y: h / 2 - cy * k }, true);
       if (t < 1) this.frame = requestAnimationFrame(step);
       else this.jump(to);

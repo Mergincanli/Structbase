@@ -36,6 +36,7 @@ const regionsConfig = config('regions.json');
 const { leads, never } = config('photos.json');
 const drawings = config('drawings.json');
 const unsaid = config('unsaid.json');
+const runTitles = config('runs.json').runs;
 const olderThan1000 = config('years.json').built;
 const photoFile = join(APP, 'data', 'photos.json');
 const photos = existsSync(photoFile) ? JSON.parse(readFileSync(photoFile, 'utf8')) : {};
@@ -410,7 +411,7 @@ map.towns = townList;
 write('map.json', share(map));
 
 const runInfo = runs.map((run) => {
-  const m = manifest.runs.find((x) => x.run === run.run) ?? {};
+  const m = manifest.runs.find((x) => x.run === run.run) ?? runTitles[run.run] ?? {};
   return { run: run.run, title: m.title ?? `Run ${run.run}`, date: m.date ?? '', entries: run.entries.length, examples: run.examples.length };
 });
 const index = {
