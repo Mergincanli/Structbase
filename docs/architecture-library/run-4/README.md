@@ -2,7 +2,7 @@
 
 # Run 4: WW2 front-line villages, 1944–45
 
-Village and small-town types of the front lines of 1944–45: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria; in Italy the Winter Line with Anzio. Delivered on 16 December 2026: 26 village types and 520 example places.
+Village and small-town types of the front lines of 1944–45: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria; in Italy the Winter Line with Anzio and the Gothic Line; in Poland the Vistula front of 1944 and the fighting from Masuria to the Oder in 1945. Delivered on 16 December 2026: 39 village types and 780 example places.
 
 The report's own title is "WW2 front-line villages 1944–45: reference library (Run 4)".
 
@@ -28,9 +28,12 @@ The report's own title is "WW2 front-line villages 1944–45: reference library 
 8. [The Rhineland](08_rhineland.md)
 9. [Bavaria](09_bavaria.md)
 10. [The Winter Line and Anzio](10_winter-line-anzio.md)
-11. [Finish: from research to kit](11_finish.md)
-12. [Common to every type: streets, signs, village features, proportions and wartime dressing](12_common-to-every-type.md)
-13. [Not documented online: things to look up yourself](13_not-documented-online.md)
+11. [The Gothic Line](11_gothic-line.md)
+12. [Poland 1944: the Vistula, the Narew and the Dukla Pass](12_poland-1944.md)
+13. [Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia](13_poland-1945.md)
+14. [Finish: from research to kit](14_finish.md)
+15. [Common to every type: streets, signs, village features, proportions and wartime dressing](15_common-to-every-type.md)
+16. [Not documented online: things to look up yourself](16_not-documented-online.md)
 
 ## Entries
 
@@ -62,3 +65,16 @@ The report's own title is "WW2 front-line villages 1944–45: reference library 
 | [WIN-2](styles/WIN-2.md) | Maiella and upper Sangro stone village | Mountain village and small mountain town | The Winter Line and Anzio | Medium |  |
 | [WIN-3](styles/WIN-3.md) | Gustav Line limestone village | Village and small hill town | The Winter Line and Anzio | High |  |
 | [WIN-4](styles/WIN-4.md) | Pontine reclamation village and farm of the Anzio beachhead | Village, small new town and scattered farm | The Winter Line and Anzio | High |  |
+| [GOT-1](styles/GOT-1.md) | Tuscan hill village and ridge town | Walled village, small town and tenant farm on a hill | The Gothic Line | High |  |
+| [GOT-2](styles/GOT-2.md) | Apennine stone village | Mountain village, pass road and lone farm of grey sandstone | The Gothic Line | High |  |
+| [GOT-3](styles/GOT-3.md) | Brick ridge village of the Adriatic hills | Walled hilltop village, farmyard and white hill road of red and ochre brick | The Gothic Line | High |  |
+| [GOT-4](styles/GOT-4.md) | Brick town of the Romagna plain | Small market town, river dyke and hemp farm on dead-flat drained land | The Gothic Line | High |  |
+| [POL-1](styles/POL-1.md) | Market village of the Sandomierz upland | Village and market bourg | Poland 1944: the Vistula, the Narew and the Dukla Pass | Medium |  |
+| [POL-2](styles/POL-2.md) | Log village of the Vistula and Narew bridgeheads | Village | Poland 1944: the Vistula, the Narew and the Dukla Pass | Medium |  |
+| [POL-3](styles/POL-3.md) | Timber and brick small town east of Warsaw | Small town | Poland 1944: the Vistula, the Narew and the Dukla Pass | Medium |  |
+| [POL-4](styles/POL-4.md) | Foothill and Lemko village at the Dukla Pass | Village and small market town | Poland 1944: the Vistula, the Narew and the Dukla Pass | Medium |  |
+| [POL-5](styles/POL-5.md) | Masurian brick village and lake town | Village and small town | Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia | Medium |  |
+| [POL-6](styles/POL-6.md) | Pomeranian Wall village | Village | Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia | Medium |  |
+| [POL-7](styles/POL-7.md) | Oder and Neumark village | Village | Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia | Medium |  |
+| [POL-8](styles/POL-8.md) | Silesian street village and market town | Village and market bourg | Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia | Medium |  |
+| [POL-CH](styles/POL-CH.md) | East Elbian estate house | Country house | Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia | Medium |  |

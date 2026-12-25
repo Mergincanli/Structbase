@@ -101,7 +101,8 @@ RUNS = [
          title='WW2 front-line villages, 1944–45',
          scope='Village and small-town types of the front lines of 1944–45: Normandy, Picardy and the Nord, '
                'the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, '
-               'the Rhineland and Bavaria; in Italy the Winter Line with Anzio.',
+               'the Rhineland and Bavaria; in Italy the Winter Line with Anzio and the Gothic Line; '
+               'in Poland the Vistula front of 1944 and the fighting from Masuria to the Oder in 1945.',
          report='run4_report', entries_csv='run4_village_types.csv', examples_csv='run4_examples.csv',
          schema='villages', cols=VILLAGE_COLS, ex_code='type_id',
          entry_word='village type', entries_word='village types',
@@ -114,6 +115,9 @@ RUNS = [
              'The Rhineland': ['Germany'],
              'Bavaria': ['Germany'],
              'The Winter Line and Anzio': ['Italy'],
+             'The Gothic Line': ['Italy'],
+             'Poland 1944: the Vistula, the Narew and the Dukla Pass': ['Poland'],
+             'Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia': ['Poland'],
          },
          # Run 4's photo links were checked again through the Commons API on 20 December 2026.
          commons_note='Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: '

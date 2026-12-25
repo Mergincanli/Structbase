@@ -201,4 +201,4 @@ Data: the `NOR-2` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › Normandy, including the bocage](../13_not-documented-online.md#normandy-including-the-bocage).
+Gaps that apply here: [Not documented online › Normandy, including the bocage](../16_not-documented-online.md#normandy-including-the-bocage).

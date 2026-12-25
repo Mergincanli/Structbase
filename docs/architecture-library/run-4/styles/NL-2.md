@@ -188,4 +188,4 @@ Season: late September 1944, the week of the battle.
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › The southern Netherlands and the Arnhem area](../13_not-documented-online.md#the-southern-netherlands-and-the-arnhem-area).
+Gaps that apply here: [Not documented online › The southern Netherlands and the Arnhem area](../16_not-documented-online.md#the-southern-netherlands-and-the-arnhem-area).

@@ -205,4 +205,4 @@ What the research could not find for this entry, and where to look instead:
 
 - **Schloss Wässerndorf's fire.** Detail of 5 April 1945. Look in: the Sonntagsblatt article and Burgenwelt sheet named in BAV-CH.
 
-More gaps that apply here: [Not documented online › Bavaria](../13_not-documented-online.md#bavaria).
+More gaps that apply here: [Not documented online › Bavaria](../16_not-documented-online.md#bavaria).

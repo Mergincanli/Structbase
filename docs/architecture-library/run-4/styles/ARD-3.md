@@ -207,4 +207,4 @@ Data: the `ARD-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › The Belgian and Luxembourg Ardennes](../13_not-documented-online.md#the-belgian-and-luxembourg-ardennes).
+Gaps that apply here: [Not documented online › The Belgian and Luxembourg Ardennes](../16_not-documented-online.md#the-belgian-and-luxembourg-ardennes).
