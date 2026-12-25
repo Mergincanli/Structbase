@@ -6,9 +6,10 @@ import { Icon } from '../ui/icons';
 import { Html } from './Sections';
 import { fullText } from '../store';
 import type { Shot } from './Photos';
+import { layOut, NAME } from './locator';
 
-/** A small map of this entry's buildings. Pins stand at town level. */
-function Locator({ detail, lit, setLit }: { detail: Detail; lit: number | null; setLit: (i: number | null) => void }) {
+/** A small map of this entry's buildings. Pins stand at town level; a number says how many buildings a town has. */
+function Locator({ detail, lit, setLit, goTo }: { detail: Detail; lit: number | null; setLit: (i: number | null) => void; goTo: (i: number) => void }) {
   const { data: map } = useLoaded<MapData>('map.json');
   if (!map) return <div class="locator" />;
   const xs = detail.examples.map((e) => map.towns[e.t][1]);
@@ -18,11 +19,11 @@ function Locator({ detail, lit, setLit }: { detail: Detail; lit: number | null; 
   const h = w / ratio;
   const [x, y] = [(Math.max(...xs) + Math.min(...xs) - w) / 2, (Math.max(...ys) + Math.min(...ys) - h) / 2];
   const u = w / 420; // one screen pixel, near enough
-  const spots = new Map<number, number[]>(); // buildings of one town, or of towns too close to tell apart, share a pin
-  detail.examples.forEach((e, i) => {
-    const near = [...spots.keys()].find((t) => Math.hypot(map.towns[t][1] - xs[i], map.towns[t][2] - ys[i]) < 30 * u) ?? e.t;
-    spots.set(near, [...(spots.get(near) ?? []), i]);
-  });
+  const town = (i: number) => map.towns[detail.examples[i].t][0];
+  const pins = layOut(detail.examples.map((_, i) => ({ x: xs[i], y: ys[i], name: town(i) })), { x, y, w, h }, u);
+  const on = lit === null ? undefined : pins.find((p) => p.list.includes(lit));
+  const right = on && on.x < x + w * 0.62;
+  const spot = on && ((town(lit!) === on.name && on.label) || { x: on.x + (right ? 1 : -1) * (on.r + 4 * u), y: on.y + 5 * u, anchor: right ? 'start' as const : 'end' as const });
   return (
     <svg class="locator" viewBox={`${x} ${y} ${w} ${h}`} role="img" aria-label="Map of the buildings">
       <rect x={x} y={y} width={w} height={h} fill="#a9c4bd" />
@@ -31,19 +32,22 @@ function Locator({ detail, lit, setLit }: { detail: Detail; lit: number | null; 
       <path class="locator-line faint" d={map.faint.map(([d]) => d).join('')} />
       <path class="locator-line" d={map.borders.join('')} />
       <path d={map.rivers.join('')} class="locator-river" /><path d={map.lakes} fill="#a9c4bd" />
-      {[...spots].map(([t, list]) => {
-        const [name, px, py] = map.towns[t];
-        const right = px < x + w * 0.62;
-        const on = lit !== null && list.includes(lit);
-        const number = list.map((i) => i + 1).join('·');
-        return (
-          <g key={t} class={on ? 'locator-pin on' : 'locator-pin'} onPointerEnter={() => setLit(list[0])} onPointerLeave={() => setLit(null)}>
-            <rect x={px - (7 + number.length * 4) * u} y={py - 11 * u} width={(14 + number.length * 8) * u} height={22 * u} rx={11 * u} stroke-width={1.6 * u} />
-            <text x={px} y={py + 5 * u} font-size={15 * u} text-anchor="middle">{number}</text>
-            <text class="locator-name" x={px + (right ? 1 : -1) * (13 + number.length * 4) * u} y={py + 5 * u} font-size={16 * u} stroke-width={3.4 * u} text-anchor={right ? 'start' : 'end'}>{name}</text>
-          </g>
-        );
-      })}
+      {pins.map((p) => (
+        <g key={p.list[0]} class="locator-pin" onPointerEnter={() => setLit(p.list[0])} onPointerLeave={() => setLit(null)} onClick={() => goTo(p.list[0])}>
+          <title>{p.list.map((i) => `${i + 1}. ${detail.examples[i].n}`).join('\n')}</title>
+          <circle class="locator-hit" cx={p.x} cy={p.y} r={Math.max(p.r, 16 * u)} />
+          <circle class="locator-dot" cx={p.x} cy={p.y} r={p.r} stroke-width={1.6 * u} />
+          {p.list.length > 1 && <text x={p.x} y={p.y + 5 * u} font-size={15 * u} text-anchor="middle">{p.list.length}</text>}
+          {p.label && p !== on && <text class="locator-name" x={p.label.x} y={p.label.y} font-size={NAME * u} stroke-width={3.4 * u} text-anchor={p.label.anchor}>{p.name}</text>}
+        </g>
+      ))}
+      {on && ( // the lit pin once more, above all names; a pin may stand for a few towns close together, so it says which
+        <g class="locator-pin on">
+          <circle class="locator-dot" cx={on.x} cy={on.y} r={on.r} stroke-width={1.6 * u} />
+          {on.list.length > 1 && <text x={on.x} y={on.y + 5 * u} font-size={15 * u} text-anchor="middle">{on.list.length}</text>}
+          <text class="locator-name" x={spot!.x} y={spot!.y} font-size={NAME * u} stroke-width={3.4 * u} text-anchor={spot!.anchor}>{town(lit!)}</text>
+        </g>
+      )}
     </svg>
   );
 }
@@ -58,6 +62,7 @@ export function Places({ detail, shots }: { detail: Detail; shots: Shot[] }) {
     document.getElementById(`b${which}`)?.scrollIntoView({ block: 'center' });
     setLit(Number(which) - 1);
   }, []);
+  const goTo = (i: number) => { setLit(i); document.getElementById(`b${i + 1}`)?.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
   return (
     <div class="places-tab">
       <h2 class="visually-hidden">Real places</h2>
@@ -84,7 +89,7 @@ export function Places({ detail, shots }: { detail: Detail; shots: Shot[] }) {
           );
         })}
       </ol>
-      <div class="locator-frame sheet"><Locator detail={detail} lit={lit} setLit={setLit} /></div>
+      <div class="locator-frame sheet"><Locator detail={detail} lit={lit} setLit={setLit} goTo={goTo} /></div>
     </div>
   );
 }

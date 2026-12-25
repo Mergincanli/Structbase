@@ -1,0 +1,9 @@
+{
+  "about": "Titles and dates of the runs that docs/architecture-library/library.json does not list yet. A run it does list takes its words from there. Leave out countries that hidden.json hides.",
+  "runs": {
+    "5": { "title": "United Kingdom, Ireland, Norway, Sweden, Finland, Estonia and Lithuania", "date": "22 December 2026" },
+    "6": { "title": "Italy, Spain and Portugal", "date": "22 December 2026" },
+    "7": { "title": "Russia, Ukraine and Romania", "date": "22 December 2026" },
+    "8": { "title": "Turkey", "date": "24 December 2026" }
+  }
+}

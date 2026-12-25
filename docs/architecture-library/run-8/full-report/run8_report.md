@@ -80,7 +80,7 @@ This is Run 8 of the reference library: 42 real building styles of Turkey, descr
 
 ### Links
 
-- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 6,666 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
+- **Only opened pages.** Every link to a source points to a page that a researcher actually opened. A script checked all 6,676 links to sources and Wikimedia Commons in this document against the logs; none falls outside them.
 - **Search links.** The Google Maps and Google Images links are searches built from building names or addresses. They were not opened, and the Maps links never use coordinates.
 - **Photo links.** Every Wikimedia Commons category was checked through the Commons database on 22 December 2026. Of the 213 buildings of TR-1 to TR-24, 81 link to a category or file of their own, 57 to a wider one (their street, quarter, or type of house; the line says which) and 75 have none. Commons categories that turned out to show later buildings, such as the ones for Ankara's Court of Cassation and Court of Accounts, are left out. Each of the 360 buildings of TR-25 to TR-42 opens with a photograph file of its own, looked at twice.
 
@@ -576,7 +576,7 @@ Style, not building type: national-style eaves, arches and ornament on a tall st
 #### 11. Real examples
 - **Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Istanbul**. The kit model for size, about 1909, once called Demirciyan; architect unknown. Listed in 1981 and well preserved ([ITU record, Tevfik Tura Apartmanı](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab)).
   - Maps: [Google Maps: Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Kadıköy, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Tevfik+Tura+Apartman%C4%B1,+Karakolhane+Caddesi+19,+Kad%C4%B1k%C3%B6y,+Istanbul,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Istanbul".
+  - Commons: [Commons: File:Tevfik Tura Apartmanı.jpg](https://commons.wikimedia.org/wiki/File:Tevfik_Tura_Apartman%C4%B1.jpg) (file; the grey street front with its bays, photograph of 2026)
   - Images: [Google Images: Tevfik Tura Apartmanı Yeldeğirmeni Istanbul](https://www.google.com/search?tbm=isch&q=Tevfik+Tura+Apartman%C4%B1+Yelde%C4%9Firmeni+Istanbul)
 - **Frej Apartmanı, Okçu Musa Caddesi 1, Istanbul**. Dated 1905–06 by a traveller's list ([Grande Flânerie, Art Nouveau in Istanbul](https://grandeflanerie.com/istanbulartnouveau/)); a newspaper leaves it open between 1890 and 1910 ([Daily Sabah 2016, Art Nouveau in Beyoğlu](https://www.dailysabah.com/feature/2016/01/30/stories-from-the-art-nouveau-buildings-of-beyoglu)).
   - Maps: [Google Maps: Frej Apartmanı, Okçu Musa Caddesi 1, Şişhane, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Frej+Apartman%C4%B1,+Ok%C3%A7u+Musa+Caddesi+1,+%C5%9Ei%C5%9Fhane,+Istanbul,+Turkey)
@@ -596,7 +596,7 @@ Style, not building type: national-style eaves, arches and ornament on a tall st
   - Images: [Google Images: Mısır Apartmanı Beyoğlu Istanbul](https://www.google.com/search?tbm=isch&q=M%C4%B1s%C4%B1r+Apartman%C4%B1+Beyo%C4%9Flu+Istanbul)
 - **Kehribarcı Apartmanı, Yeldeğirmeni, Istanbul**. The bay-window version, 1909, by the builder Levhi Kehribarcı, at the corner of İskele and Akif Bey streets. It survives ([Kayhan Tunalı 2026, Yeldeğirmeni apartments](https://dergipark.org.tr/tr/download/article-file/4675135)).
   - Maps: [Google Maps: Kehribarcı Apartmanı, İskele Sokak, Yeldeğirmeni, Kadıköy, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Kehribarc%C4%B1+Apartman%C4%B1,+%C4%B0skele+Sokak,+Yelde%C4%9Firmeni,+Kad%C4%B1k%C3%B6y,+Istanbul,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Kehribarcı Apartmanı, Yeldeğirmeni, Istanbul".
+  - Commons: [Commons: File:Kehribarcı Apartmanı.jpg](https://commons.wikimedia.org/wiki/File:Kehribarc%C4%B1_Apartman%C4%B1.jpg) (file; the narrow plum-coloured street front, photograph of 2026)
   - Images: [Google Images: Kehribarcı Apartmanı Yeldeğirmeni Istanbul](https://www.google.com/search?tbm=isch&q=Kehribarc%C4%B1+Apartman%C4%B1+Yelde%C4%9Firmeni+Istanbul)
 - **Italian Apartmanı, Yeldeğirmeni, Istanbul**. A symmetrical rental block of 1909, also called Valpreda Apartmanı. It survives; its architect is not named ([Kayhan Tunalı 2026, Yeldeğirmeni apartments](https://dergipark.org.tr/tr/download/article-file/4675135)).
   - Maps: [Google Maps: Valpreda Apartmanı, Yeldeğirmeni, Kadıköy, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Valpreda+Apartman%C4%B1,+Yelde%C4%9Firmeni,+Kad%C4%B1k%C3%B6y,+Istanbul,+Turkey)
@@ -1003,7 +1003,7 @@ Roof pitch, ridge direction and eaves depth were not found.
   - Images: [Google Images: Kikiras evi Sakız tipi ev İzmir](https://www.google.com/search?tbm=isch&q=Kikiras+evi+Sak%C4%B1z+tipi+ev+%C4%B0zmir)
 - **Anadolu Apartmanı, Mithatpaşa Caddesi, İzmir**. Begun in 1905 for two Egyptian merchants and still standing in Göztepe, without its garden ([Yeni Asır, İzmir apartments](https://www.yeniasir.com.tr/izmir/2026/11/30/izmirin-hafizasinda-sakli-apartmanlar-apartmanlarindan-izmiri-okuyun)). It is an apartment block, called the first in İzmir ([Çıkış, METU JFA, national-style houses in İzmir](https://jfa.arch.metu.edu.tr/uploads/docs/sayilar/sayi-28-2/45-61.pdf)), so a neighbour of the type and not a terrace house.
   - Maps: [Google Maps: Anadolu Apartmanı, Mithatpaşa Caddesi, Göztepe, İzmir, Turkey](https://www.google.com/maps/search/?api=1&query=Anadolu+Apartman%C4%B1,+Mithatpa%C5%9Fa+Caddesi,+G%C3%B6ztepe,+%C4%B0zmir,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Anadolu Apartmanı, Mithatpaşa Caddesi, İzmir".
+  - Commons: [Commons: File:A photograph of the building’s exterior-1.jpg](https://commons.wikimedia.org/wiki/File:A_photograph_of_the_building%E2%80%99s_exterior-1.jpg) (file; the whole street front, photograph of 2016) · [Commons: Anadolu Apartment](https://commons.wikimedia.org/wiki/Category:Anadolu_Apartment) (category for the building)
   - Images: [Google Images: Anadolu Apartmanı Mithatpaşa Caddesi İzmir](https://www.google.com/search?tbm=isch&q=Anadolu+Apartman%C4%B1+Mithatpa%C5%9Fa+Caddesi+%C4%B0zmir)
 - **1120 Sokak 20, Hilal, İzmir**. Stand-in, 1901, the date on its fanlight grille. A basement and two floors with a central hall; its state today is not given, and the article once prints the street as 1220 ([Uçar and Bubur 2018, Hilal houses](https://dergipark.org.tr/tr/download/article-file/510456)).
   - Maps: [Google Maps: 1120 Sokak 20, Hilal, Konak, İzmir, Turkey](https://www.google.com/maps/search/?api=1&query=1120+Sokak+20,+Hilal,+Konak,+%C4%B0zmir,+Turkey)
@@ -1023,7 +1023,7 @@ Roof pitch, ridge direction and eaves depth were not found.
   - Images: [Google Images: 1469 Sokak Alsancak cumbalı ev](https://www.google.com/search?tbm=isch&q=1469+Sokak+Alsancak+cumbal%C4%B1+ev)
 - **Löhner Mansion, Cemal Gürsel Caddesi 264, İzmir**. Early 1900s, no exact year. A detached house, useful for its bay, its brick-faced corners and its hipped roof with carved timber eaves. It was restored in 2003 and 2004 and is a kindergarten ([İzmir municipality, Löhner Mansion](https://testvisitizmir.izmir.bel.tr/en/Destinasyon/11648)).
   - Maps: [Google Maps: Löhner Köşkü, Cemal Gürsel Caddesi 264, Karşıyaka, İzmir, Turkey](https://www.google.com/maps/search/?api=1&query=L%C3%B6hner+K%C3%B6%C5%9Fk%C3%BC,+Cemal+G%C3%BCrsel+Caddesi+264,+Kar%C5%9F%C4%B1yaka,+%C4%B0zmir,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Löhner Mansion, Cemal Gürsel Caddesi 264, İzmir".
+  - Commons: [Commons: Lochner Köşkü](https://commons.wikimedia.org/wiki/Category:Lochner_K%C3%B6%C5%9Fk%C3%BC) (category for the building)
   - Images: [Google Images: Löhner Köşkü Karşıyaka İzmir](https://www.google.com/search?tbm=isch&q=L%C3%B6hner+K%C3%B6%C5%9Fk%C3%BC+Kar%C5%9F%C4%B1yaka+%C4%B0zmir)
 - **Bay-window house in Karataş, İzmir**. Stand-in, late 19th century. The only house here with a measured front, with a central timber bay and an iron door; the paper gives no address ([CIPA paper, Karataş house](https://www.cipaheritagedocumentation.org/wp-content/uploads/2018/12/Buyukkilic-e.a.-Documentation-of-the-architectural-characteristics-of-a-historical-house.pdf)).
   - Maps: [Google Maps: Karataş, Konak, İzmir, Turkey](https://www.google.com/maps/search/?api=1&query=Karata%C5%9F,+Konak,+%C4%B0zmir,+Turkey)
@@ -1158,7 +1158,7 @@ Style, not building type: a low street-line block with an accented corner, stone
   - Images: [Google Images: İzmir Milli Kütüphane İzmir](https://www.google.com/search?tbm=isch&q=%C4%B0zmir+Milli+K%C3%BCt%C3%BCphane+%C4%B0zmir)
 - **Banca Commerciale Italiana, Cumhuriyet Bulvarı 66, İzmir**. The long low type of 1928, a bank office again after restoration ([Mongeri article](https://dergipark.org.tr/en/download/article-file/5148543)).
   - Maps: [Google Maps: Cumhuriyet Bulvarı 66, Konak, İzmir, Turkey](https://www.google.com/maps/search/?api=1&query=Cumhuriyet+Bulvar%C4%B1+66,+Konak,+%C4%B0zmir,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Banca Commerciale Italiana, Cumhuriyet Bulvarı 66, İzmir".
+  - Commons: [Commons: Banca Commerciale Italiana Building (İzmir)](https://commons.wikimedia.org/wiki/Category:Banca_Commerciale_Italiana_Building_%28%C4%B0zmir%29) (category for the building)
   - Images: [Google Images: Banca Commerciale Italiana binası İzmir](https://www.google.com/search?tbm=isch&q=Banca+Commerciale+Italiana+binas%C4%B1+%C4%B0zmir)
 
 #### 12. Nano Banana 3 prompt
@@ -1416,7 +1416,7 @@ All metric figures come from one building. Window sizes, bay widths and the thic
   - Images: [Google Images: Ankara Ticaret Lisesi Egli Ankara](https://www.google.com/search?tbm=isch&q=Ankara+Ticaret+Lisesi+Egli+Ankara)
 - **Music Teachers' School, Cebeci, Ankara**. The courtyard school, by Egli, 1927 to 1929, extended in 1937 and the 1950s; the tiled top storey at the front is a later addition ([Goethe-Institut: State Conservatory](https://www.goethe.de/ins/tr/ank/prj/urs/geb/bil/kon/trindex.htm)).
   - Maps: [Google Maps: Musiki Muallim Mektebi, Cebeci, Ankara, Turkey](https://www.google.com/maps/search/?api=1&query=Musiki+Muallim+Mektebi,+Cebeci,+Ankara,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Music Teachers' School, Cebeci, Ankara".
+  - Commons: [Commons: File:Musiki Muallim Mektebi (literally Music Teachers’ School, later became Ankara State Conservatory), 1930s (16230087064).jpg](https://commons.wikimedia.org/wiki/File:Musiki_Muallim_Mektebi_%28literally_Music_Teachers%E2%80%99_School,_later_became_Ankara_State_Conservatory%29,_1930s_%2816230087064%29.jpg) (file; the entrance in the 1930s)
   - Images: [Google Images: Musiki Muallim Mektebi Cebeci Ankara](https://www.google.com/search?tbm=isch&q=Musiki+Muallim+Mektebi+Cebeci+Ankara)
 
 #### 12. Nano Banana 3 prompt
@@ -2783,7 +2783,7 @@ No mason or architect is named in any source that was opened. The citadel's buil
   - Images: [Google Images: Diyarbakır Arkeoloji Müzesi İçkale](https://www.google.com/search?tbm=isch&q=Diyarbak%C4%B1r+Arkeoloji+M%C3%BCzesi+%C4%B0%C3%A7kale)
 - **Dengbej House, Kılıçlı Sokak 6, Diyarbakır**. Stand-in, undated; the author suggests the 19th century. The model for the two-arch open room and the eave on corbels, restored and in use ([Dağtekin 2017, Dengbej House](https://dergipark.org.tr/en/download/article-file/432137)).
   - Maps: [Google Maps: Dengbej Evi, Kılıçlı Sokak 6, Diyarbakır, Turkey](https://www.google.com/maps/search/?api=1&query=Dengbej+Evi,+K%C4%B1l%C4%B1%C3%A7l%C4%B1+Sokak+6,+Diyarbak%C4%B1r,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Dengbej House, Kılıçlı Sokak 6, Diyarbakır".
+  - Commons: [Commons: File:Mala Dengbêjan Amed 2010.JPG](https://commons.wikimedia.org/wiki/File:Mala_Dengb%C3%AAjan_Amed_2010.JPG) (file; the courtyard with its basalt arches, photograph of 2010)
   - Images: [Google Images: Dengbej Evi Diyarbakır](https://www.google.com/search?tbm=isch&q=Dengbej+Evi+Diyarbak%C4%B1r)
 - **Esma Ocak House, Göçmen Sokak 17, Diyarbakır**. Stand-in, undated. A courtyard house in the Savaş quarter, surveyed in 2009 ([Payaslı Oğuz & Halifeoğlu 2017](https://dergipark.org.tr/en/download/article-file/432169)). Photographs show its black and white court front ([Commons: Esma Ocak Evi](https://commons.wikimedia.org/wiki/Category:Esma_Ocak_Evi)). Its state after 2015–16 was not found.
   - Maps: [Google Maps: Esma Ocak Evi, Göçmen Sokak 17, Diyarbakır, Turkey](https://www.google.com/maps/search/?api=1&query=Esma+Ocak+Evi,+G%C3%B6%C3%A7men+Sokak+17,+Diyarbak%C4%B1r,+Turkey)
@@ -6192,11 +6192,11 @@ All figures are from Silahtarağa ([Cengizkan 2000](https://jfa.arch.metu.edu.tr
   - Images: [Google Images: Alpullu Şeker Fabrikası Kırklareli](https://www.google.com/search?tbm=isch&q=Alpullu+%C5%9Eeker+Fabrikas%C4%B1+K%C4%B1rklareli)
 - **Sugar factory, Uşak**. Alpullu's twin in time, founded on 6 November 1925 and opened in 1926 ([gzt, first sugar factories](https://www.gzt.com/mimari/cumhuriyetin-ilk-seker-fabrikalari-ve-sanayi-mirasi-3648341)), built by Škoda; its state was not found ([Durukan Kopuz 2018, first sugar factories](https://www.az.itu.edu.tr/jfa/article/download/263/238/333)).
   - Maps: [Google Maps: Uşak Şeker Fabrikası, Uşak, Turkey](https://www.google.com/maps/search/?api=1&query=U%C5%9Fak+%C5%9Eeker+Fabrikas%C4%B1,+U%C5%9Fak,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Sugar factory, Uşak".
+  - Commons: [Commons: File:Uşak Şeker Fabrikası Kuruluşdaki Resmi.jpg](https://commons.wikimedia.org/wiki/File:U%C5%9Fak_%C5%9Eeker_Fabrikas%C4%B1_Kurulu%C5%9Fdaki_Resmi.jpg) (file; the works beside the railway, old photograph)
   - Images: [Google Images: Uşak Şeker Fabrikası Uşak](https://www.google.com/search?tbm=isch&q=U%C5%9Fak+%C5%9Eeker+Fabrikas%C4%B1+U%C5%9Fak)
 - **Sugar factory, Eskişehir**. The later version, opened on 5 December 1933 to plans by Breuhaus de Groot ([Durukan Kopuz 2018, first sugar factories](https://www.az.itu.edu.tr/jfa/article/download/263/238/333)), in a settlement of about 100 buildings ([Dilek, Öztürk and Baysan 2021](https://dergipark.org.tr/en/download/article-file/1541351)); its state was not found.
   - Maps: [Google Maps: Eskişehir Şeker Fabrikası, Eskişehir, Turkey](https://www.google.com/maps/search/?api=1&query=Eski%C5%9Fehir+%C5%9Eeker+Fabrikas%C4%B1,+Eski%C5%9Fehir,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Sugar factory, Eskişehir".
+  - Commons: [Commons: File:Eskişehir-Şeker-Fabrikası.jpg](https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir-%C5%9Eeker-Fabrikas%C4%B1.jpg) (file; the works on an old postcard)
   - Images: [Google Images: Eskişehir Şeker Fabrikası Eskişehir](https://www.google.com/search?tbm=isch&q=Eski%C5%9Fehir+%C5%9Eeker+Fabrikas%C4%B1+Eski%C5%9Fehir)
 
 #### 12. Nano Banana 3 prompt

@@ -7,6 +7,7 @@ import { Icon, StarIcon } from '../ui/icons';
 import { spread, type Mark } from './spread';
 import { Camera, type Padding, type View } from './camera';
 import { Drawer } from './Drawer';
+import { gather } from './groups';
 import { Landmarks } from './Landmarks';
 import { Legend, type LayerKey } from './Legend';
 import { near } from './near';
@@ -24,6 +25,7 @@ const around = (points: [number, number][], pad: number): Box => [
 const SHEET = '(max-width: 760px), (max-width: 1000px) and (orientation: portrait)';
 /** Here the open key would lie over the United Kingdom or the zoom buttons, so it folds up. */
 const SHORT = '(max-width: 1100px) and (orientation: landscape), (max-height: 620px)';
+const GROUPED = 44; // the size of a building or a group on a crowded phone map: just enough for a finger
 const ROAM = 400; // how far the middle of the map may leave the covered countries
 /** Country names shrink a little as the whole map gets smaller, so that more countries still fit. */
 const sizeAt = (k: number) => Math.round(Math.min(1, Math.max(0.72, 0.24 + k)) * 100) / 100;
@@ -70,11 +72,13 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
 
   // ------------------------------------------------------------ camera
 
+  /** How much of the stage's foot the sheet of an open region hides, with the menu bar of a phone below it; 0 beside a drawer. */
+  const under = (open: boolean) => { const { w, h } = camera.current!.size; return open && narrow ? h * 0.56 + (w > 760 ? 8 : 70) : 0; };
   /** What the legend covers when nothing is open, and what the drawer covers when a region is. */
   const clear = (open: boolean): Padding => {
     const { w, h } = camera.current!.size;
     const edge = h < 620 ? 14 : 34;
-    if (open) return narrow ? { top: 46, right: 34, bottom: h * 0.56 + (w > 760 ? 34 : 92), left: 34 } : { top: 80, right: (w > 1100 ? 470 : 430) + 60, bottom: 70, left: 70 };
+    if (open) return narrow ? { top: w > 760 ? 46 : 30, right: 34, bottom: under(true) + (w > 760 ? 26 : 22), left: 34 } : { top: 80, right: (w > 1100 ? 470 : 430) + 60, bottom: 70, left: 70 };
     return narrow ? { top: 60, right: 14, bottom: 60, left: 14 } : { top: edge, right: 40, bottom: edge, left: w > 1100 && !short ? 300 : 40 };
   };
   const middle = (pad: Padding) => { const { w, h } = camera.current!.size; return [(pad.left + w - pad.right) / 2, (pad.top + h - pad.bottom) / 2]; };
@@ -143,7 +147,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     camera.current = cam;
     cam.minK = Math.min(overview().k * 0.75, 0.5);
     const left = near.take(), beside = !region && left ? viewOfEntry(left) : undefined;
-    cam.jump(region ? viewOf(region) : beside ?? overview());
+    cam.jump(region ? viewOf(region) : beside ?? overview(), under(!!region || !!beside));
     cam.moved = !!beside;
     setReady(true);
     const quiet = cam.listen();
@@ -155,7 +159,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
         else setShapes((n) => n + 1);
         lying = w > h;
       }
-      else if (first && beside) cam.fly(pulledBack(beside), 700);
+      else if (first && beside) cam.fly(pulledBack(beside), 700, 0);
       first = false; // it also reports the size it starts with
     });
     resize.observe(stage.current!);
@@ -170,8 +174,8 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     setHover(null); setActive(null);
     const cam = camera.current!, back = !region && near.take();
     cam.moved = !!back;
-    if (region) cam.fly(viewOf(region), opened ? 900 : 1000);
-    else cam.fly(back ? pulledBack(cam.view) : overview(), 800);
+    if (region) cam.fly(viewOf(region), opened ? 900 : 1000, under(true));
+    else cam.fly(back ? pulledBack(cam.view) : overview(), 800, 0);
   }, [region?.key]);
 
   const laidOut = useRef(false);
@@ -181,7 +185,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
       cam.moved = false;
       cam.minK = 0.2; // the old limit may be too close for the new shape
       cam.minK = Math.min(overview().k * 0.75, 0.5);
-      cam.jump(region ? viewOf(region) : overview());
+      cam.jump(region ? viewOf(region) : overview(), under(!!region));
     }
     laidOut.current = true;
   }, [narrow, short, shapes]);
@@ -217,7 +221,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
   };
 
   /** The open region's own buildings, standing at their towns. */
-  const buildings = useMemo(() => {
+  const standing = useMemo(() => {
     if (!region) return [];
     if (!camera.current) return []; // it knows the scale they will be seen at
     const target = viewOf(region).k;
@@ -233,6 +237,43 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     const moves = spread(items.map((i) => ({ x: i.at[0] * target, y: i.at[1] * target - i.px * 0.4, w: i.px * 0.94, h: i.px * 0.84 + (few ? 30 : 0), town: i.town })), 0.05, 160);
     return items.map((i, n) => ({ ...i, by: moves[n] }));
   }, [region?.key, map, ready, narrow, shapes, on.includes('zones')]);
+
+  /** In a sheet's small window a full country would push its buildings into the sea and the neighbours. */
+  const crowded = narrow && standing.some(({ by, px }) => Math.hypot(...by) > px * 1.6);
+  const [unfolded, setUnfolded] = useState<{ ids: string[]; k: number } | null>(null); // the buildings of one town, opened by a tap
+  useEffect(() => setUnfolded(null), [region?.key, narrow, shapes]);
+  useEffect(() => { if (unfolded && k < unfolded.k * 0.7) setUnfolded(null); }, [k]);
+
+  const arrived = useRef<string | undefined>(undefined); // the region that k belongs to: on the way to a new one, k is still the old scale
+  useEffect(() => { arrived.current = region?.key; }, [k]);
+
+  /** What a crowded map shows at this scale: buildings at their towns, and one marker for those that would cover each other. */
+  const { buildings, groups } = useMemo(() => {
+    if (!crowded || !region) return { buildings: standing, groups: [] };
+    const px = GROUPED, scale = arrived.current === region.key ? k : viewOf(region).k;
+    const box = (at: [number, number]) => ({ x: at[0] * scale, y: at[1] * scale, w: px, h: px });
+    const open = standing.filter((b) => unfolded?.ids.includes(b.card.id)), rest = standing.filter((b) => !open.includes(b));
+    const ring = spread(open.map((b) => ({ ...box(b.at), town: b.town })), 0.05, 160);
+    const alone = open.map((b, n) => ({ ...b, px, by: [ring[n][0], ring[n][1] + px * 0.4] as [number, number] }));
+    const groups: { ids: string[]; at: [number, number]; lead: string; towns: [number, number][] }[] = [];
+    for (const g of gather(rest.map((b) => box(b.at)), GROUPED)) {
+      const members = g.list.map((i) => rest[i]);
+      if (members.length === 1) alone.push({ ...members[0], px, by: [0, px * 0.4] });
+      else groups.push({ ids: members.map((b) => b.card.id), at: [g.x / scale, g.y / scale], lead: members[0].card.id, towns: members.map((b) => b.at) });
+    }
+    return { buildings: alone, groups };
+  }, [standing, crowded, k, unfolded]);
+
+  /** Goes as near as it takes for a group to fall apart. Buildings of one town never do, so those stand around it. */
+  const openGroup = ({ ids, towns }: { ids: string[]; towns: [number, number][] }) => {
+    const cam = camera.current!, pad = clear(true), closest = 9;
+    const apart = new Set(towns.map(String)).size > 1;
+    const to = cam.fit(around(towns, apart ? 6 : 14), pad, Math.max(closest, cam.view.k));
+    const falls = apart && gather(towns.map(([x, y]) => ({ x: x * to.k, y: y * to.k })), GROUPED).length > 1;
+    if (!falls) setUnfolded({ ids, k: to.k });
+    cam.moved = true;
+    cam.fly(to, 600);
+  };
 
   const activeCard = active ? index.entries.find((e) => e.id === active) : undefined;
   const lit = hover?.region ?? null;
@@ -327,6 +368,11 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
               <img src={drawingUrl(card.id)} alt="" draggable={false} /><span>{card.n}</span>
             </a>
           ))}
+          {region && groups.map((g) => (
+            <button key={g.ids.join()} type="button" class={`mark building-group${active && g.ids.includes(active) ? ' lit' : ''}`} style={{ '--mx': g.at[0], '--my': g.at[1] }} aria-label={`${g.ids.length} buildings close together: zoom in`} onClick={() => openGroup(g)}>
+              <img src={drawingUrl(g.lead)} alt="" draggable={false} /><b>{g.ids.length}</b>
+            </button>
+          ))}
         </div>
       </div>
 
@@ -360,9 +406,10 @@ function Focus({ region, map }: { region: Region; map: MapData }) {
 
 function RegionStrip({ index, on }: { index: Index; on: string[] }) {
   const kinds = [on.includes('countries') && 'country', on.includes('zones') && 'zone', on.includes('pairs') && 'pair', on.includes('spots') && 'spot'];
+  const byName = (a: Region, b: Region) => (a.kind === 'country' && b.kind === 'country' ? a.name.localeCompare(b.name, 'en') : 0); // the countries lead the list
   return (
     <nav class="region-strip" aria-label="Regions" data-panel>
-      {index.regions.filter((r) => kinds.includes(r.kind)).map((r) => <a key={r.key} class={`chip kind-${r.kind}`} href={href.region(r.key)}>{r.name}</a>)}
+      {index.regions.filter((r) => kinds.includes(r.kind)).sort(byName).map((r) => <a key={r.key} class={`chip kind-${r.kind}`} href={href.region(r.key)}>{r.name}</a>)}
     </nav>
   );
 }

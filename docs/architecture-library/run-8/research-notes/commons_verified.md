@@ -1,5 +1,7 @@
 # Wikimedia Commons pages for Run 8
 
+Searched again on 25 December 2026, signed in to the API, with Turkish and local names, for the 75 buildings without a picture: nine more have one, and each picture was looked at. For the others nothing was found, or only the wrong building (the new Court of Cassation, Konya Lisesi for the school of 1917, a school in Mardin that its photographer could not name, an outbuilding of the Ahmet Ratip Paşa mansion).
+
 Checked on 22 December 2026 through the Commons API in a browser: every category and file below exists, and thumbnails of most of them were looked at (what they show is in `photo_notes.md`). "Category for the street", "town" or "type" means that no category for the building itself was found, so the building may or may not be among the pictures. Where nothing is given, a search of category names by building and street found nothing.
 
 The bold names are the final example names of the chapters. `../process/tools/fill_commons.py` matches on them.
@@ -72,7 +74,7 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 ## TR-4 · Istanbul Art Nouveau apartment house, with Vlora Han as the office variant
 
 - **Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Istanbul**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Istanbul".
+  - Commons: [Commons: File:Tevfik Tura Apartmanı.jpg](https://commons.wikimedia.org/wiki/File:Tevfik_Tura_Apartman%C4%B1.jpg) (file; the grey street front with its bays, photograph of 2026)
 - **Frej Apartmanı, Okçu Musa Caddesi 1, Istanbul**
   - Commons: [Commons: Frej Apartment](https://commons.wikimedia.org/wiki/Category:Frej_Apartment) (category for the building)
 - **Meşrutiyet Caddesi 68, Tepebaşı, Istanbul**
@@ -82,7 +84,7 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 - **Mısır Apartmanı, İstiklal Caddesi, Istanbul**
   - Commons: [Commons: Mısır Apartment](https://commons.wikimedia.org/wiki/Category:M%C4%B1s%C4%B1r_Apartment) (category for the building)
 - **Kehribarcı Apartmanı, Yeldeğirmeni, Istanbul**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Kehribarcı Apartmanı, Yeldeğirmeni, Istanbul".
+  - Commons: [Commons: File:Kehribarcı Apartmanı.jpg](https://commons.wikimedia.org/wiki/File:Kehribarc%C4%B1_Apartman%C4%B1.jpg) (file; the narrow plum-coloured street front, photograph of 2026)
 - **Italian Apartmanı, Yeldeğirmeni, Istanbul**
   - Commons: [Commons: Valpreda Apartment](https://commons.wikimedia.org/wiki/Category:Valpreda_Apartment) (category for the building)
 - **Baudouy Apartmanı, Meşrutiyet Caddesi, Istanbul**
@@ -135,7 +137,7 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 - **Kikiras house, İzmir**
   - Commons: [Commons: Houses in İzmir](https://commons.wikimedia.org/wiki/Category:Houses_in_%C4%B0zmir) (category for the type, not for this building alone)
 - **Anadolu Apartmanı, Mithatpaşa Caddesi, İzmir**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Anadolu Apartmanı, Mithatpaşa Caddesi, İzmir".
+  - Commons: [Commons: File:A photograph of the building’s exterior-1.jpg](https://commons.wikimedia.org/wiki/File:A_photograph_of_the_building%E2%80%99s_exterior-1.jpg) (file; the whole street front, photograph of 2016) · [Commons: Anadolu Apartment](https://commons.wikimedia.org/wiki/Category:Anadolu_Apartment) (category for the building)
 - **1120 Sokak 20, Hilal, İzmir**
   - Commons: [Commons: Houses in İzmir](https://commons.wikimedia.org/wiki/Category:Houses_in_%C4%B0zmir) (category for the type, not for this building alone)
 - **1226 Sokak 4, Hilal, İzmir**
@@ -145,7 +147,7 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 - **1469 Sokak 5, Alsancak, İzmir**
   - Commons: [Commons: Houses in İzmir](https://commons.wikimedia.org/wiki/Category:Houses_in_%C4%B0zmir) (category for the type, not for this building alone)
 - **Löhner Mansion, Cemal Gürsel Caddesi 264, İzmir**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Löhner Mansion, Cemal Gürsel Caddesi 264, İzmir".
+  - Commons: [Commons: Lochner Köşkü](https://commons.wikimedia.org/wiki/Category:Lochner_K%C3%B6%C5%9Fk%C3%BC) (category for the building)
 - **Bay-window house in Karataş, İzmir**
   - Commons: [Commons: Karataş, İzmir](https://commons.wikimedia.org/wiki/Category:Karata%C5%9F,_%C4%B0zmir) (category for the street or quarter, not for this building alone)
 
@@ -168,7 +170,7 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 - **National Library, Milli Kütüphane Caddesi, İzmir**
   - Commons: [Commons: İzmir National Library](https://commons.wikimedia.org/wiki/Category:%C4%B0zmir_National_Library) (category for the building)
 - **Banca Commerciale Italiana, Cumhuriyet Bulvarı 66, İzmir**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Banca Commerciale Italiana, Cumhuriyet Bulvarı 66, İzmir".
+  - Commons: [Commons: Banca Commerciale Italiana Building (İzmir)](https://commons.wikimedia.org/wiki/Category:Banca_Commerciale_Italiana_Building_%28%C4%B0zmir%29) (category for the building)
 
 ## TR-9 · Istanbul Art Deco apartment house
 
@@ -212,7 +214,7 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 - **Commercial High School, Sıhhiye, Ankara**
   - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Commercial High School, Sıhhiye, Ankara".
 - **Music Teachers' School, Cebeci, Ankara**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Music Teachers' School, Cebeci, Ankara".
+  - Commons: [Commons: File:Musiki Muallim Mektebi (literally Music Teachers’ School, later became Ankara State Conservatory), 1930s (16230087064).jpg](https://commons.wikimedia.org/wiki/File:Musiki_Muallim_Mektebi_%28literally_Music_Teachers%E2%80%99_School,_later_became_Ankara_State_Conservatory%29,_1930s_%2816230087064%29.jpg) (file; the entrance in the 1930s)
 
 ## TR-11 · Timber-frame Anatolian town house (*hımış*), with the grid-planned Edirne Kaleiçi house, Antalya, Tirilye and Muğla as variants
 
@@ -290,7 +292,7 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 - **Museum administration, İçkale, Diyarbakır**
   - Commons: [Commons: Diyarbakır Archaeological Museum](https://commons.wikimedia.org/wiki/Category:Diyarbak%C4%B1r_Archaeological_Museum) (category for the building) · [Commons: Diyarbakır İçkale](https://commons.wikimedia.org/wiki/Category:Diyarbak%C4%B1r_%C4%B0%C3%A7kale) (category for the street or quarter, not for this building alone)
 - **Dengbej House, Kılıçlı Sokak 6, Diyarbakır**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Dengbej House, Kılıçlı Sokak 6, Diyarbakır".
+  - Commons: [Commons: File:Mala Dengbêjan Amed 2010.JPG](https://commons.wikimedia.org/wiki/File:Mala_Dengb%C3%AAjan_Amed_2010.JPG) (file; the courtyard with its basalt arches, photograph of 2010)
 - **Esma Ocak House, Göçmen Sokak 17, Diyarbakır**
   - Commons: [Commons: Esma Ocak Evi](https://commons.wikimedia.org/wiki/Category:Esma_Ocak_Evi) (category for the building)
 - **Cemil Paşa Konağı, Sur, Diyarbakır**
@@ -439,9 +441,9 @@ The bold names are the final example names of the chapters. `../process/tools/fi
 - **Sugar factory, Alpullu**
   - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Sugar factory, Alpullu".
 - **Sugar factory, Uşak**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Sugar factory, Uşak".
+  - Commons: [Commons: File:Uşak Şeker Fabrikası Kuruluşdaki Resmi.jpg](https://commons.wikimedia.org/wiki/File:U%C5%9Fak_%C5%9Eeker_Fabrikas%C4%B1_Kurulu%C5%9Fdaki_Resmi.jpg) (file; the works beside the railway, old photograph)
 - **Sugar factory, Eskişehir**
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Sugar factory, Eskişehir".
+  - Commons: [Commons: File:Eskişehir-Şeker-Fabrikası.jpg](https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir-%C5%9Eeker-Fabrikas%C4%B1.jpg) (file; the works on an old postcard)
 
 ## TR-22 · Erzurum stone house with timber bands
 

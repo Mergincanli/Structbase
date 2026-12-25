@@ -51,7 +51,7 @@ export function About({ index }: { index: Index }) {
           <dt>Colours</dt>
           <dd>The swatches are approximate tones read from colour words in the text, not measured paint.</dd>
           <dt>Pins</dt>
-          <dd>Pins stand on the town, not on the building. A few stand on the nearest listed town and say so. The Google Maps button searches for the building by name.</dd>
+          <dd>Pins stand on the town, not on the building. Where a village could not be found, its pin stands on the nearest listed town, and the building says so. The Google Maps button searches for the building by name.</dd>
           <dt>350 cm fit</dt>
           <dd>The class is read from the entry’s own fit note. “Not measured” means the research found no storey height.</dd>
         </dl>

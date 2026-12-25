@@ -5,6 +5,8 @@ import { readFileSync } from 'node:fs';
 import { before, describe, test } from 'node:test';
 import { lines, share } from '../../scripts/lib/arcs.mjs';
 import { unfold } from '../../src/atlas/shapes.ts';
+import { gather } from '../../src/atlas/groups.ts';
+import { layOut, NAME, widthOf } from '../../src/entry/locator.ts';
 import { spread } from '../../src/atlas/spread.ts';
 import { CELL, COLUMNS, GAP, spot, TALL } from '../../src/atlas/sprite.ts';
 import { build } from './helpers.mjs';
@@ -30,8 +32,8 @@ test('shapes come out of the map file as they went in', () => {
 });
 
 describe('the real map', () => {
-  let map, landmarks;
-  before(() => { const site = build(); map = unfold(site.read('map.json')); landmarks = map.landmarks; });
+  let map, landmarks, site;
+  before(() => { site = build(); map = unfold(site.read('map.json')); landmarks = map.landmarks; });
 
   test('draws an edge as a shore if one piece of land has it, and never if two have it', () => {
     const edges = new Map();
@@ -45,6 +47,28 @@ describe('the real map', () => {
   test('keeps its lines in short pieces, or a slow computer pays for whole coasts', () => {
     const longest = Math.max(...[...map.shores, ...map.borders, ...map.rivers].map((d) => d.length));
     assert.ok(longest < 20_000, `one path of ${longest} characters`);
+  });
+
+  test('the small map of every sheet keeps its pins and names apart, and loses no building', () => {
+    let named = 0, all = 0;
+    for (const { id } of site.index.entries) {
+      const { examples } = site.read(`entry/${id}.json`);
+      const places = examples.map((e) => ({ name: site.map.towns[e.t][0], x: site.map.towns[e.t][1], y: site.map.towns[e.t][2] }));
+      const [xs, ys] = [places.map((p) => p.x), places.map((p) => p.y)];
+      const w = Math.max(150, Math.max(...xs) - Math.min(...xs) + 92, (Math.max(...ys) - Math.min(...ys) + 92) * 4 / 3), h = w * 0.75, u = w / 420;
+      const pins = layOut(places, { x: (Math.max(...xs) + Math.min(...xs) - w) / 2, y: (Math.max(...ys) + Math.min(...ys) - h) / 2, w, h }, u);
+      assert.deepEqual(pins.flatMap((p) => p.list).sort((a, b) => a - b), examples.map((_, i) => i), id);
+      const names = pins.flatMap((p) => {
+        const wide = widthOf(p.name) * u, from = p.label && (p.label.anchor === 'start' ? p.label.x : p.label.anchor === 'end' ? p.label.x - wide : p.label.x - wide / 2);
+        return p.label ? [[from, p.label.y - NAME * u * 0.83, from + wide, p.label.y + NAME * u * 0.17]] : [];
+      });
+      pins.forEach((p, i) => pins.slice(0, i).forEach((q) => assert.ok(Math.hypot(p.x - q.x, p.y - q.y) >= p.r + q.r - 0.01, `${id}: two pins overlap`)));
+      const hits = names.flatMap((a, i) => names.slice(0, i).filter((b) => Math.min(a[2], b[2]) - Math.max(a[0], b[0]) > 0.01 && Math.min(a[3], b[3]) - Math.max(a[1], b[1]) > 0.01));
+      assert.equal(hits.length, 0, id);
+      assert.ok(names.length, `${id}: no town has a name`);
+      named += names.length; all += pins.length;
+    }
+    assert.ok(named / all > 0.9, `${named} of ${all} pins have a name`);
   });
 
   test('has a place for every small building on their one picture', () => {
@@ -76,6 +100,14 @@ describe('marks that would cover each other', () => {
     assert.equal(covered(rest), 0);
     assert.ok(Math.hypot(free.x - 900, free.y - 90) < 2);
   });
+});
+
+test('a crowded phone map gathers what would overlap and keeps every building once', () => {
+  const marks = [[10, 10], [20, 12], [30, 40], [300, 300], [330, 300], [600, 20]].map(([x, y]) => ({ x, y }));
+  assert.deepEqual(gather(marks, 44).map((g) => g.list).sort((a, b) => a[0] - b[0]), [[0, 1, 2], [3, 4], [5]]);
+  const many = Array.from({ length: 45 }, (_, i) => ({ x: (i * 37) % 150, y: (i * 53) % 150 })), groups = gather(many, 44);
+  assert.deepEqual(groups.flatMap((g) => g.list).sort((a, b) => a - b), many.map((_, i) => i));
+  groups.forEach((a, i) => groups.slice(0, i).forEach((b) => assert.ok(Math.abs(a.x - b.x) >= 44 || Math.abs(a.y - b.y) >= 44)));
 });
 
 test('the page asks for the size of that picture that the map will use', () => {

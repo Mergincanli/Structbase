@@ -40,3 +40,10 @@ test('an empty result offers a way back', async ({ page }) => {
   await page.locator('.nothing button').first().click();
   await expect(page.locator('.results .card')).toHaveCount(index.entries.length);
 });
+
+test('a typing mistake gets a suggestion that works', async ({ page }) => {
+  await page.goto('catalog/?q=amsterdm');
+  await page.getByRole('button', { name: 'Amsterdam', exact: true }).click();
+  await expect(page.getByRole('searchbox')).toHaveValue('Amsterdam');
+  await expect(page.locator('.results .card').first()).toBeVisible();
+});

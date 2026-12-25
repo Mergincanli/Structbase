@@ -74,7 +74,7 @@ Data: the `TR-4` row of [run8_styles.csv](../run8_styles.csv) and its 10 example
 ## 11. Real examples
 - **Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Istanbul**. The kit model for size, about 1909, once called Demirciyan; architect unknown. Listed in 1981 and well preserved ([ITU record, Tevfik Tura Apartmanı](https://polen.itu.edu.tr/items/f587ddae-852b-42dc-8764-a907e913a3ab)).
   - Maps: [Google Maps: Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Kadıköy, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Tevfik+Tura+Apartman%C4%B1,+Karakolhane+Caddesi+19,+Kad%C4%B1k%C3%B6y,+Istanbul,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Tevfik Tura Apartmanı, Karakolhane Caddesi 19, Istanbul".
+  - Commons: [Commons: File:Tevfik Tura Apartmanı.jpg](https://commons.wikimedia.org/wiki/File:Tevfik_Tura_Apartman%C4%B1.jpg) (file; the grey street front with its bays, photograph of 2026)
   - Images: [Google Images: Tevfik Tura Apartmanı Yeldeğirmeni Istanbul](https://www.google.com/search?tbm=isch&q=Tevfik+Tura+Apartman%C4%B1+Yelde%C4%9Firmeni+Istanbul)
 - **Frej Apartmanı, Okçu Musa Caddesi 1, Istanbul**. Dated 1905–06 by a traveller's list ([Grande Flânerie, Art Nouveau in Istanbul](https://grandeflanerie.com/istanbulartnouveau/)); a newspaper leaves it open between 1890 and 1910 ([Daily Sabah 2016, Art Nouveau in Beyoğlu](https://www.dailysabah.com/feature/2016/01/30/stories-from-the-art-nouveau-buildings-of-beyoglu)).
   - Maps: [Google Maps: Frej Apartmanı, Okçu Musa Caddesi 1, Şişhane, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Frej+Apartman%C4%B1,+Ok%C3%A7u+Musa+Caddesi+1,+%C5%9Ei%C5%9Fhane,+Istanbul,+Turkey)
@@ -94,7 +94,7 @@ Data: the `TR-4` row of [run8_styles.csv](../run8_styles.csv) and its 10 example
   - Images: [Google Images: Mısır Apartmanı Beyoğlu Istanbul](https://www.google.com/search?tbm=isch&q=M%C4%B1s%C4%B1r+Apartman%C4%B1+Beyo%C4%9Flu+Istanbul)
 - **Kehribarcı Apartmanı, Yeldeğirmeni, Istanbul**. The bay-window version, 1909, by the builder Levhi Kehribarcı, at the corner of İskele and Akif Bey streets. It survives ([Kayhan Tunalı 2026, Yeldeğirmeni apartments](https://dergipark.org.tr/tr/download/article-file/4675135)).
   - Maps: [Google Maps: Kehribarcı Apartmanı, İskele Sokak, Yeldeğirmeni, Kadıköy, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Kehribarc%C4%B1+Apartman%C4%B1,+%C4%B0skele+Sokak,+Yelde%C4%9Firmeni,+Kad%C4%B1k%C3%B6y,+Istanbul,+Turkey)
-  - Commons: no category or file found for this building. Look up yourself: search Wikimedia Commons for "Kehribarcı Apartmanı, Yeldeğirmeni, Istanbul".
+  - Commons: [Commons: File:Kehribarcı Apartmanı.jpg](https://commons.wikimedia.org/wiki/File:Kehribarc%C4%B1_Apartman%C4%B1.jpg) (file; the narrow plum-coloured street front, photograph of 2026)
   - Images: [Google Images: Kehribarcı Apartmanı Yeldeğirmeni Istanbul](https://www.google.com/search?tbm=isch&q=Kehribarc%C4%B1+Apartman%C4%B1+Yelde%C4%9Firmeni+Istanbul)
 - **Italian Apartmanı, Yeldeğirmeni, Istanbul**. A symmetrical rental block of 1909, also called Valpreda Apartmanı. It survives; its architect is not named ([Kayhan Tunalı 2026, Yeldeğirmeni apartments](https://dergipark.org.tr/tr/download/article-file/4675135)).
   - Maps: [Google Maps: Valpreda Apartmanı, Yeldeğirmeni, Kadıköy, Istanbul, Turkey](https://www.google.com/maps/search/?api=1&query=Valpreda+Apartman%C4%B1,+Yelde%C4%9Firmeni,+Kad%C4%B1k%C3%B6y,+Istanbul,+Turkey)

@@ -51,3 +51,29 @@ test('a sheet puts the prompts within reach', async ({ page }) => {
   await page.locator('.hero .pin-button').tap();
   await expect(page.locator('.top .count')).toHaveText('1');
 });
+
+test('a full country keeps its buildings at home and opens its groups', async ({ page }) => {
+  for (const country of ['italy', 'turkey', 'france', 'germany']) {
+    await page.goto(`region/${country}/`);
+    await settled(page);
+    await expect(page.locator('.building-group').first()).toBeVisible();
+    // the markers slide out from the middle of the country: count once they have landed
+    const strays = () => page.evaluate(() => {
+      const land = document.querySelector('.country.open')!.getBoundingClientRect(), room = 24;
+      return [...document.querySelectorAll('.building, .building-group')].map((e) => e.getBoundingClientRect()).filter((r) => {
+        const x = (r.left + r.right) / 2, y = (r.top + r.bottom) / 2;
+        return x < land.left - room || x > land.right + room || y < land.top - room || y > land.bottom + room;
+      }).length;
+    });
+    await expect.poll(strays, { message: country }).toBe(0);
+  }
+  // tapping one group after another reaches single buildings
+  await page.goto('region/turkey/');
+  await settled(page);
+  for (let i = 0; i < 8; i++) {
+    if (await page.locator('.building').count() > 1) break;
+    await page.locator('.building-group').first().tap();
+    await page.waitForTimeout(900);
+  }
+  expect(await page.locator('.building').count()).toBeGreaterThan(1);
+});

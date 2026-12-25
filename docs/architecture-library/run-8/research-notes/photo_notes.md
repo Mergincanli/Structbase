@@ -314,3 +314,16 @@ Read on 22 December 2026 through the Commons API in a browser (file list, and th
 - <https://commons.wikimedia.org/wiki/Category:%C4%B0zmir_National_Library>
 - <https://commons.wikimedia.org/wiki/Category:%C4%B0zmir_Police_Memorial_House>
 - <https://commons.wikimedia.org/wiki/Category:%C5%9Eahtana_Kona%C4%9F%C4%B1>
+
+## LINK LOG — OPENED (25 December 2026, through the Commons API, pictures looked at)
+
+- <https://commons.wikimedia.org/wiki/File:Tevfik_Tura_Apartman%C4%B1.jpg>
+- <https://commons.wikimedia.org/wiki/File:Kehribarc%C4%B1_Apartman%C4%B1.jpg>
+- <https://commons.wikimedia.org/wiki/File:A_photograph_of_the_building%E2%80%99s_exterior-1.jpg>
+- <https://commons.wikimedia.org/wiki/Category:Anadolu_Apartment>
+- <https://commons.wikimedia.org/wiki/Category:Lochner_K%C3%B6%C5%9Fk%C3%BC>
+- <https://commons.wikimedia.org/wiki/Category:Banca_Commerciale_Italiana_Building_%28%C4%B0zmir%29>
+- <https://commons.wikimedia.org/wiki/File:Musiki_Muallim_Mektebi_%28literally_Music_Teachers%E2%80%99_School,_later_became_Ankara_State_Conservatory%29,_1930s_%2816230087064%29.jpg>
+- <https://commons.wikimedia.org/wiki/File:Mala_Dengb%C3%AAjan_Amed_2010.JPG>
+- <https://commons.wikimedia.org/wiki/File:U%C5%9Fak_%C5%9Eeker_Fabrikas%C4%B1_Kurulu%C5%9Fdaki_Resmi.jpg>
+- <https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir-%C5%9Eeker-Fabrikas%C4%B1.jpg>
