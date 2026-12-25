@@ -19,7 +19,7 @@ test('filters combine, count, show in the address and survive a reload', async (
   await page.goto('catalog/');
   const panel = page.getByRole('complementary', { name: 'Filters' });
   await panel.getByRole('button', { name: /WW2 village/ }).click();
-  await expect(page.locator('.results .card')).toHaveCount(26);
+  await expect(page.locator('.results .card')).toHaveCount(39);
   await expect(page).toHaveURL(/cat=village/);
   await panel.getByRole('button', { name: /Build-first picks/ }).click();
   await expect(page.locator('.results .card')).toHaveCount(5);

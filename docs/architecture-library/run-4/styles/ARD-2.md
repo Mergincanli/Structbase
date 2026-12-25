@@ -197,4 +197,4 @@ What the research could not find for this entry, and where to look instead:
 
 - **Beech house hedges on the Belgian side** (species, heights, villages); the heights in ARD-2 come from the German side. Look at the Ostbelgien tourism page on the "hedge views" landscape frame and the Botrange nature park's landscape fold-out.
 
-More gaps that apply here: [Not documented online › The Belgian and Luxembourg Ardennes](../13_not-documented-online.md#the-belgian-and-luxembourg-ardennes).
+More gaps that apply here: [Not documented online › The Belgian and Luxembourg Ardennes](../16_not-documented-online.md#the-belgian-and-luxembourg-ardennes).

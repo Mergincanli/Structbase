@@ -205,4 +205,4 @@ What the research could not find for this entry, and where to look instead:
 
 - **Photographs.** None was viewed. Commons categories found in searches but never opened: "1940 in Nord", "Albert (Somme)" and "Historical images of Boulogne-sur-Mer" ("Hondschoote" was read through the Commons database on 20 December 2026 and is now linked in NPC-1); a stock-library copy of a 1940 German photograph of flooding at Bergues was also found and not opened. Look in Library and Archives Canada (Department of National Defence photographs) for Boulogne, Calais and Cap Gris-Nez in September 1944, the Bundesarchiv picture database and ECPAD for 1940 and the occupation, and IWM series F (1940) and B (1944–45).
 
-More gaps that apply here: [Not documented online › Picardy and Nord-Pas-de-Calais](../13_not-documented-online.md#picardy-and-nord-pas-de-calais).
+More gaps that apply here: [Not documented online › Picardy and Nord-Pas-de-Calais](../16_not-documented-online.md#picardy-and-nord-pas-de-calais).

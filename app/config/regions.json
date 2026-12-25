@@ -52,7 +52,10 @@
     "Alsace-Lorraine": { "name": "Alsace-Lorraine", "slug": "ww2-alsace-lorraine", "date": "Winter 1944" },
     "The Rhineland": { "name": "The Rhineland", "slug": "ww2-rhineland", "date": "Early 1945" },
     "Bavaria": { "name": "Bavaria", "slug": "ww2-bavaria", "date": "April 1945" },
-    "The Winter Line and Anzio": { "name": "Winter Line and Anzio", "slug": "ww2-winter-line", "date": "Winter 1943 to spring 1944" }
+    "The Winter Line and Anzio": { "name": "Winter Line and Anzio", "slug": "ww2-winter-line", "date": "Winter 1943 to spring 1944" },
+    "Poland 1944: the Vistula, the Narew and the Dukla Pass": { "name": "The Vistula front", "slug": "ww2-vistula", "date": "Summer and autumn 1944" },
+    "Poland 1945: Masuria, the Pomeranian Wall, the Oder and Silesia": { "name": "Masuria to the Oder", "slug": "ww2-oder", "date": "January to May 1945" },
+    "The Gothic Line": { "name": "Gothic Line", "slug": "ww2-gothic-line", "date": "Summer 1944 to spring 1945" }
   },
   "landmarks": [
     { "entry": "1:NL-1", "at": [3.0, 53.35], "size": 1 },

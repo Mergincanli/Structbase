@@ -209,4 +209,4 @@ Season: 22 September 1944, a day of heavy rain on the corridor.
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › The southern Netherlands and the Arnhem area](../13_not-documented-online.md#the-southern-netherlands-and-the-arnhem-area).
+Gaps that apply here: [Not documented online › The southern Netherlands and the Arnhem area](../16_not-documented-online.md#the-southern-netherlands-and-the-arnhem-area).

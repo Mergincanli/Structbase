@@ -261,4 +261,4 @@ Sources: see ALS-3, fields 2, 7 and 8.
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › Alsace-Lorraine](../13_not-documented-online.md#alsace-lorraine).
+Gaps that apply here: [Not documented online › Alsace-Lorraine](../16_not-documented-online.md#alsace-lorraine).

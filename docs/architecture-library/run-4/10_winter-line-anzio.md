@@ -699,4 +699,4 @@ After the landings of September 1943 the Allied armies pushed north from Salerno
 
 ---
 
-Previous: [Bavaria](09_bavaria.md) · Next: [Finish: from research to kit](11_finish.md)
+Previous: [Bavaria](09_bavaria.md) · Next: [The Gothic Line](11_gothic-line.md)

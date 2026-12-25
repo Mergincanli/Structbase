@@ -292,4 +292,4 @@ Sources: see NOR-1, fields 2, 7 and 8.
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › Normandy, including the bocage](../13_not-documented-online.md#normandy-including-the-bocage).
+Gaps that apply here: [Not documented online › Normandy, including the bocage](../16_not-documented-online.md#normandy-including-the-bocage).

@@ -195,4 +195,4 @@ Season: autumn, early October 1944; the flooded winter is in fields 5 to 7.
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › The southern Netherlands and the Arnhem area](../13_not-documented-online.md#the-southern-netherlands-and-the-arnhem-area).
+Gaps that apply here: [Not documented online › The southern Netherlands and the Arnhem area](../16_not-documented-online.md#the-southern-netherlands-and-the-arnhem-area).
