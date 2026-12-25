@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { before, describe, test } from 'node:test';
 import { lines, share } from '../../scripts/lib/arcs.mjs';
 import { unfold } from '../../src/atlas/shapes.ts';
+import { spread } from '../../src/atlas/spread.ts';
 import { CELL, COLUMNS, GAP, spot, TALL } from '../../src/atlas/sprite.ts';
 import { build } from './helpers.mjs';
 
@@ -52,6 +53,28 @@ describe('the real map', () => {
     const places = landmarks.map((_, i) => spot(i));
     assert.equal(new Set(places.map(({ x, y }) => `${x} ${y}`)).size, landmarks.length);
     assert.ok(places.every(({ x }) => x + CELL + GAP <= COLUMNS * (CELL + 2 * GAP)));
+  });
+});
+
+describe('marks that would cover each other', () => {
+  const stand = (marks) => { const by = spread(marks); return marks.map((m, i) => ({ ...m, x: m.x + by[i][0], y: m.y + by[i][1] })); };
+  const covered = (marks) => marks.flatMap((a, i) => marks.slice(0, i).filter((b) => (a.w + b.w) / 2 - Math.abs(a.x - b.x) > 2 && (a.h + b.h) / 2 - Math.abs(a.y - b.y) > 2)).length;
+  const middle = (marks, side) => marks.reduce((s, m) => s + m[side], 0) / marks.length;
+
+  test('stand around the town they share, as a group and not as a tower', () => {
+    for (let n = 2; n <= 14; n++) {
+      const group = stand(Array.from({ length: n }, () => ({ x: 400, y: 300, w: 73, h: 66, town: 1 })));
+      const span = (side, size) => Math.max(...group.map((m) => m[side])) - Math.min(...group.map((m) => m[side])) + group[0][size];
+      assert.equal(covered(group), 0, `${n} marks cover each other`);
+      assert.ok(Math.abs(middle(group, 'x') - 400) < 3 && Math.abs(middle(group, 'y') - 300) < 3, `${n} marks stand beside their town`);
+      if (n > 3) assert.ok(Math.max(span('x', 'w') / span('y', 'h'), span('y', 'h') / span('x', 'w')) < 2, `${n} marks measure ${span('x', 'w')} by ${span('y', 'h')}`);
+    }
+  });
+
+  test('make room for a neighbour, and leave alone what is free', () => {
+    const [free, ...rest] = stand([{ x: 900, y: 90, w: 73, h: 66, town: 1 }, ...Array.from({ length: 7 }, () => ({ x: 400, y: 300, w: 73, h: 66, town: 2 })), { x: 430, y: 320, w: 47, h: 42, town: 3 }]);
+    assert.equal(covered(rest), 0);
+    assert.ok(Math.hypot(free.x - 900, free.y - 90) < 2);
   });
 });
 

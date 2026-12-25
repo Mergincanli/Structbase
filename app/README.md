@@ -72,6 +72,7 @@ The test `the first visit stays light` prints what a first visit weighs.
 
 - A country's styles lie in a sheet along the foot of a phone or an upright tablet, and in a drawer beside the map everywhere else. `SHEET` in `src/atlas/Atlas.tsx` and the media query in `styles/atlas.css` split at the same sizes: change both together. `SHORT` says where the map key starts folded up, because it would cover a country.
 - The map fits itself to what is free of the key, the drawer or the sheet, and does so again when a tablet is turned or a window changes shape. A view that somebody chose stays until the tablet is turned.
+- Buildings of one town stand in a round group around it, and groups that touch push each other aside (`src/atlas/spread.ts`).
 - On a touch screen everything to tap is at least 44 pixels high (`@media (pointer: coarse)` in each style file). A mouse keeps the smaller sizes.
 - `tests/e2e/tablet.spec.ts` checks all of this at 820 x 1180 and 1180 x 820.
 
