@@ -1,10 +1,10 @@
 [Architecture library](../README.md) › Run 4
 
-# Run 4: WW2 Western Front villages, 1944–45
+# Run 4: WW2 front-line villages, 1944–45
 
-Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria. Delivered on 16 December 2026: 22 village types and 220 example places.
+Village and small-town types of the front lines of 1944–45: Normandy, Picardy and the Nord, the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, the Rhineland and Bavaria; in Italy the Winter Line with Anzio. Delivered on 16 December 2026: 26 village types and 480 example places.
 
-The report's own title is "WW2 Western Front villages 1944–45: reference library (Run 4)".
+The report's own title is "WW2 front-line villages 1944–45: reference library (Run 4)".
 
 ## What is in this folder
 
@@ -27,9 +27,10 @@ The report's own title is "WW2 Western Front villages 1944–45: reference libra
 7. [Alsace-Lorraine](07_alsace-lorraine.md)
 8. [The Rhineland](08_rhineland.md)
 9. [Bavaria](09_bavaria.md)
-10. [Finish: from research to kit](10_finish.md)
-11. [Common to every type: streets, signs, village features, proportions and wartime dressing](11_common-to-every-type.md)
-12. [Not documented online: things to look up yourself](12_not-documented-online.md)
+10. [The Winter Line and Anzio](10_winter-line-anzio.md)
+11. [Finish: from research to kit](11_finish.md)
+12. [Common to every type: streets, signs, village features, proportions and wartime dressing](12_common-to-every-type.md)
+13. [Not documented online: things to look up yourself](13_not-documented-online.md)
 
 ## Entries
 
@@ -57,3 +58,7 @@ The report's own title is "WW2 Western Front villages 1944–45: reference libra
 | [BAV-2](styles/BAV-2.md) | Upper Bavarian Alpine-foothill farm village and resort, with the Berchtesgaden pair-farm variant | Village | Bavaria | Medium |  |
 | [BAV-3](styles/BAV-3.md) | Old Bavarian–Swabian river-terrace market town (Landsberg am Lech) | Small town | Bavaria | Medium |  |
 | [BAV-CH](styles/BAV-CH.md) | Bavarian country house: the Obersalzberg Landhaus compound and three wider variants | Country house | Bavaria | Medium |  |
+| [WIN-1](styles/WIN-1.md) | Adriatic ridge village of the Ortona front | Village, small town and farm hamlet on a ridge | The Winter Line and Anzio | High |  |
+| [WIN-2](styles/WIN-2.md) | Maiella and upper Sangro stone village | Mountain village and small mountain town | The Winter Line and Anzio | Medium |  |
+| [WIN-3](styles/WIN-3.md) | Gustav Line limestone village | Village and small hill town | The Winter Line and Anzio | High |  |
+| [WIN-4](styles/WIN-4.md) | Pontine reclamation village and farm of the Anzio beachhead | Village, small new town and scattered farm | The Winter Line and Anzio | High |  |

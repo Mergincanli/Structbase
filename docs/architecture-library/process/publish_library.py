@@ -98,10 +98,10 @@ RUNS = [
                       'counts, parent categories and the dates in the files\' metadata), but nobody has looked at the '
                       'photos before you, and a category can also hold modern views of rebuilt places.'),
     dict(num=4, folder='run-4', status='Done', date='16 December 2026',
-         title='WW2 Western Front villages, 1944–45',
-         scope='Village and small-town types of the 1944–45 Western Front: Normandy, Picardy and the Nord, '
+         title='WW2 front-line villages, 1944–45',
+         scope='Village and small-town types of the front lines of 1944–45: Normandy, Picardy and the Nord, '
                'the Belgian and Luxembourg Ardennes, the southern Netherlands, Alsace-Lorraine, '
-               'the Rhineland and Bavaria.',
+               'the Rhineland and Bavaria; in Italy the Winter Line with Anzio.',
          report='run4_report', entries_csv='run4_village_types.csv', examples_csv='run4_examples.csv',
          schema='villages', cols=VILLAGE_COLS, ex_code='type_id',
          entry_word='village type', entries_word='village types',
@@ -113,6 +113,7 @@ RUNS = [
              'Alsace-Lorraine': ['France'],
              'The Rhineland': ['Germany'],
              'Bavaria': ['Germany'],
+             'The Winter Line and Anzio': ['Italy'],
          },
          # Run 4's photo links were checked again through the Commons API on 20 December 2026.
          commons_note='Its Wikimedia Commons categories and files were checked through the Commons API on 20 December 2026: '

@@ -601,4 +601,4 @@ Bavaria had no candidate type left without a slot. The Berchtesgaden pair farm i
 
 ---
 
-Previous: [The Rhineland](08_rhineland.md) · Next: [Finish: from research to kit](10_finish.md)
+Previous: [The Rhineland](08_rhineland.md) · Next: [The Winter Line and Anzio](10_winter-line-anzio.md)

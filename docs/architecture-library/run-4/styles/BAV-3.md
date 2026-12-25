@@ -140,4 +140,4 @@ Data: the `BAV-3` row of [run4_village_types.csv](../run4_village_types.csv) and
 
 ## Not documented online
 
-Gaps that apply here: [Not documented online › Bavaria](../12_not-documented-online.md#bavaria).
+Gaps that apply here: [Not documented online › Bavaria](../13_not-documented-online.md#bavaria).

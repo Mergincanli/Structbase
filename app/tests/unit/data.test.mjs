@@ -63,7 +63,7 @@ describe('the built data', () => {
     const count = (kind) => site.index.regions.filter((r) => r.kind === kind).length;
     assert.equal(count('country'), site.index.covered.length);
     assert.equal(count('spot'), runs.flatMap((r) => r.entries).filter((r) => /^SP-/.test(r.code ?? '')).length);
-    const first = { country: 15, pair: 25, spot: 12, zone: 7 }; // Runs 1 to 4
+    const first = { country: 15, pair: 25, spot: 12, zone: 8 }; // Runs 1 to 4
     for (const kind in first) assert.ok(count(kind) >= first[kind], `${count(kind)} of kind ${kind}`);
     for (const r of site.index.regions) {
       if (r.kind === 'pair') assert.ok(site.map.ribbons[r.key]?.arcs.length, `${r.key} has no ribbon`);

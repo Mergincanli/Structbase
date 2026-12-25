@@ -29,7 +29,7 @@ test('layers sit behind one button', async ({ page }) => {
   await settled(page);
   await page.getByRole('button', { name: 'Layers' }).tap();
   await page.getByRole('switch', { name: /WW2 villages/ }).tap();
-  await expect(page.locator('.zone-label')).toHaveCount(7);
+  await expect(page.locator('.zone-label')).toHaveCount(8);
 });
 
 test('filters open as their own page and apply at once', async ({ page }) => {
