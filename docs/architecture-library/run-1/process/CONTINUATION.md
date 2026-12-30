@@ -142,3 +142,8 @@
 - Method: the ten surveys of 23 December, one writer per style, a second reader for every text, all first photographs looked at. Tools, briefs and entry texts are in `research/lu-ch-fr-1/` of the project files; the list, the open points and the pages opened are in `notes/fr_depth_2.md`.
 - Next candidates if the chapter grows: the white stone house with stepped gables of the Soissonnais, the granite merchant's house of Brittany; their building lists are in the survey notes.
 - The library's front page, `library.json` and `library-data.js` were not regenerated.
+
+## The grand casino and the Kurhaus (30 December 2026)
+- New: FRDE-4 (12 examples), FR-32 (20) and NLBE-2 (7). `run1_styles.csv` went from 142 to 145 rows. Build with `run1_build.py --expect 145`.
+- `40_finish.md` has a section 4 with Astra kit prompts for FRDE-4 and FR-32. `run1_build.py` puts them in the CSV without a build-first rank and without a concept sheet; the ten of section 3 stay as they are.
+- Notes, open points and pages: `notes/casino_kurhaus_1.md`. Entry texts and tools: `research/casino-kurhaus-1/` of the project files.

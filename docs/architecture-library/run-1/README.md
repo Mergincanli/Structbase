@@ -2,7 +2,7 @@
 
 # Run 1: Netherlands, Belgium, Luxembourg, France and Denmark
 
-Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 142 styles and 2509 example places.
+Building styles of the Netherlands, Belgium, Luxembourg, France and Denmark, the styles they share with their neighbours, and four local spotlights. Delivered on 17 December 2026: 145 styles and 2548 example places.
 
 The report's own title is "Reference library Run 1: building styles of the Low Countries, France and Denmark".
 
@@ -131,6 +131,7 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [FR-29](styles/FR-29.md) | Vauban garrison town (*place forte*, *caserne*) | Urban or civic | France | High |  |
 | [FR-30](styles/FR-30.md) | Walled great farm of the grain plateaus (*ferme à cour fermée*, *ferme briarde*) | Regional or vernacular | France | High |  |
 | [FR-31](styles/FR-31.md) | Canal du Midi lock, lock house and canal port (*écluse*, *maison éclusière*) | Regional or vernacular | France | High |  |
+| [FR-32](styles/FR-32.md) | Art Deco seaside casino (*casino municipal*, *casino de la plage*) | Urban or civic | France | High |  |
 | [DK-1](styles/DK-1.md) | Christian IV Renaissance (*Rosenborgstil*) | Urban or civic | Denmark | Medium |  |
 | [DK-2](styles/DK-2.md) | Half-timbered market town (*bindingsværk*) | Regional or vernacular | Denmark | Medium |  |
 | [DK-3](styles/DK-3.md) | Plastered merchant house with wall dormer (*gavlkvist*, *ildebrandshus*) | Urban or civic | Denmark | Medium |  |
@@ -156,6 +157,7 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [DK-23](styles/DK-23.md) | Faroese turf-roofed village and timber church (*bygd*, *trækirkja*) | Regional or vernacular | Denmark | Medium |  |
 | [DK-24](styles/DK-24.md) | North Schleswig civic brick, Jugend and home-region style (*hjemstavnsstil*, German *Heimatschutz*) | Expressive 1870–1939 | Denmark | Medium |  |
 | [NLBE-1](styles/NLBE-1.md) | Mosan (Maasland) Renaissance (Dutch *Maaslandse renaissance*, French *Renaissance mosane*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
+| [NLBE-2](styles/NLBE-2.md) | North Sea kurhaus and kursaal (Dutch *kurhaus*, *kurzaal*, *badpaviljoen*, French and Dutch *kursaal*, *casino*) | Expressive 1870–1939 | Shared styles: the Low Countries and Germany | Medium |  |
 | [NLDE-1](styles/NLDE-1.md) | Low German hall house (Dutch *hallehuis*, German *Niederdeutsches Hallenhaus*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
 | [NLDE-2](styles/NLDE-2.md) | Gulf house (German *Gulfhaus*; in Groningen the *Oldambtster boerderij*) | Regional or vernacular | Shared styles: the Low Countries and Germany | Medium |  |
 | [NLDE-3](styles/NLDE-3.md) | Twente–Westmünsterland cotton mill (Dutch *stoomspinnerij*, German *Baumwollspinnerei*) | Industrial or infrastructure 1870–1939 | Shared styles: the Low Countries and Germany | Medium |  |
@@ -167,6 +169,7 @@ The report's own title is "Reference library Run 1: building styles of the Low C
 | [FRDE-1](styles/FRDE-1.md) | Upper Rhine half-timbered house: Alsace and Baden (French *maison à colombages*, German *alemannisches Fachwerkhaus*) | Regional or vernacular | Shared styles: France's northern and eastern borders | High |  |
 | [FRDE-2](styles/FRDE-2.md) | Wilhelmine Reichsland architecture: Strasbourg Neustadt and Metz Imperial Quarter (French *architecture wilhelmienne*, German *Neustadt*) | Urban or civic | Shared styles: France's northern and eastern borders | Medium |  |
 | [FRDE-3](styles/FRDE-3.md) | Lorraine street-village house, with the Belgian Gaume and the Saarland (French *maison lorraine*, *usoir*; German *Lothringer Haus*) | Regional or vernacular | Shared styles: France's northern and eastern borders | High |  |
+| [FRDE-4](styles/FRDE-4.md) | Upper Rhine Kurhaus and casino (French *casino*, German *Kurhaus*, *Konversationshaus*, *Kursaal*) | Urban or civic | Shared styles: France's northern and eastern borders | High |  |
 | [FRCH-1](styles/FRCH-1.md) | Alpine timber chalet (Savoyard and Swiss *chalet*; Valais *mazot* and *raccard*) | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
 | [FRIT-1](styles/FRIT-1.md) | Ligurian painted-façade town (French *façades peintes*, *trompe-l'œil*; Italian *finestre dipinte*) | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |
 | [FRES-1](styles/FRES-1.md) | Basque house and neo-Basque villa (French Basque *etxe*, *néo-basque*; Spanish *caserío*, Basque *baserri*) | Regional or vernacular | Shared styles: the Alps, the Riviera, the Basque coast and the Danish border | Medium |  |

@@ -162,6 +162,13 @@ def parse_finish(text):
         astra = re.search(r'```text\n(.*?)```', part, flags=re.S)
         out[m.group(1)] = {'rank': rank, 'sheet': quote_block(sheet.group(1)) if sheet else '',
                            'astra': astra.group(1).strip() if astra else ''}
+    # section 4: Astra kit prompts outside the ten, without a rank or a concept sheet
+    s4 = re.search(r'^### 4\..*?$(.*?)(?=^### |\Z)', text, flags=re.M | re.S)
+    for part in re.split(r'\n(?=#### )', s4.group(1) if s4 else ''):
+        m = re.match(r'#### (' + CODE + r') · ', part)
+        astra = re.search(r'```text\n(.*?)```', part, flags=re.S)
+        if m and m.group(1) not in out:
+            out[m.group(1)] = {'rank': '', 'sheet': '', 'astra': astra.group(1).strip() if astra else ''}
     return out
 
 
@@ -294,16 +301,17 @@ def main():
     if '{{' in report or '<<' in report:
         problems.append('unexpanded placeholder left in the report')
     if finish:
-        if len(finish) != 10:
-            problems.append(f'finish has {len(finish)} prompt entries, expected 10')
+        ranked = [f for f in finish.values() if f['rank']]
+        if len(ranked) != 10:
+            problems.append(f'finish has {len(ranked)} ranked prompt entries, expected 10')
         for code, f in finish.items():
             if code not in seen:
                 problems.append(f'finish {code}: not an entry code')
-            if not f['sheet']:
+            if f['rank'] and not f['sheet']:
                 problems.append(f'finish {code}: empty concept sheet prompt')
             if KIT_RULES not in ' '.join(f['astra'].split()):
                 problems.append(f'finish {code}: Astra prompt lacks the kit rules word for word')
-            if not f['sheet'].endswith(STYLE_SENTENCE):
+            if f['rank'] and not f['sheet'].endswith(STYLE_SENTENCE):
                 problems.append(f'finish {code}: concept sheet prompt does not end with the style sentence')
     print(f"report: {rp} ({len(report.split()):,} words, {n_links:,} checked links)")
     print(f"csv: {cp} ({len(rows)} rows, {len(cols)} columns); examples: {ep} ({len(erows)} rows)")

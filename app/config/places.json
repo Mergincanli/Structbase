@@ -2275,6 +2275,8 @@
   "Dawidy": { "near": "Młynary", "iso": "PL" },
   "Gierczyce": { "near": "Wojciechowice", "iso": "PL", "at": [ 50.797, 21.525 ] },
   "Chyrowa": { "near": "Dukla", "iso": "PL", "at": [ 49.521, 21.618 ] },
-  "Chróstnik": { "near": "Lubin", "iso": "PL", "by": [ 51.4, 16.2 ], "at": [ 51.357, 16.163 ] }
+  "Chróstnik": { "near": "Lubin", "iso": "PL", "by": [ 51.4, 16.2 ], "at": [ 51.357, 16.163 ] },
+  "Soorts-Hossegor": { "near": "Saint-Vincent-de-Tyrosse", "iso": "FR", "at": [ 43.66, -1.435 ] },
+  "Baden bei Wien": { "near": "Baden", "iso": "AT", "exact": true }
  }
 }

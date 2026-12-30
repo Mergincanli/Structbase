@@ -14,6 +14,7 @@ These are the things the research looked for and could not find on any page it c
 - **Portico sizes in Treviso, Padua, Bassano and Conegliano, and anything measured in Trento (IT-3).** Measure on the street, or ask the municipal planning offices.
 - **Bologna's storeys above the portico and roof pitch (IT-3).** The "Misure" appendix of the Tamerlani thesis, in a browser.
 - **Storey heights, window sizes, roof pitch and lava-town plaster colours (IT-4).** Ragusa's repair project for Palazzo Cosentini, on the city's website, may open in a browser.
+- **Spa casinos (IT-5).** Plan, room sizes and ceiling heights of the casino of San Pellegrino Terme. Look in: the municipal archive of San Pellegrino Terme; the building is a spa entrance and can be visited.
 - **Liberty storey heights, window spacing and stone colours (IT-5).** Permit drawings in the city archives of Turin and Milan, and the plates of *Edilizia Moderna* 1905 and 1910, in a browser.
 - **War damage to named Liberty houses in 1943 (IT-5).** Milan's and Turin's photographic archives.
 - **Brescia's post office, and arch sizes in Genoa and Bergamo (IT-6).** Ask Brescia's city archive, and a stone supplier for samples of Valle Strona marble and Baveno diorite; the drawings in the *Disegnarecon* paper on Genoa have a scale. Bolzano, Trieste and Livorno were not reached.

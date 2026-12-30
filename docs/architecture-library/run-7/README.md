@@ -2,7 +2,7 @@
 
 # Run 7: Russia, Ukraine, Romania, Bulgaria and Serbia
 
-Building styles of Russia, Ukraine, Romania, Bulgaria and Serbia, the styles these countries share, and four local spotlights. Delivered on 22 December 2026: 41 styles and 152 example places.
+Building styles of Russia, Ukraine, Romania, Bulgaria and Serbia, the styles these countries share, and four local spotlights. Delivered on 22 December 2026: 42 styles and 158 example places.
 
 The report's own title is "Reference library Run 7: building styles of Russia, Ukraine, Romania, Bulgaria and Serbia".
 
@@ -56,6 +56,7 @@ The report's own title is "Reference library Run 7: building styles of Russia, U
 | [RO-6](styles/RO-6.md) | Saxon village street with walled gates and fortified church (*sat săsesc*, *biserică fortificată*) | Regional or vernacular | Romania | High |  |
 | [RO-7](styles/RO-7.md) | Saligny's harbour silo-warehouse (*magazie cu silozuri*) | Industrial or infrastructure 1870–1939 | Romania | Medium |  |
 | [RO-8](styles/RO-8.md) | Interwar brick-pier works of the Malaxa type (*Uzinele Malaxa*) | Industrial or infrastructure 1870–1939 | Romania | Low |  |
+| [RO-9](styles/RO-9.md) | Romanian spa and seaside casino (*cazinou*, *cazino*) | Expressive 1870–1939 | Romania | Medium |  |
 | [BG-1](styles/BG-1.md) | Plovdiv symmetrical Revival house (*plovdivska simetrichna kashta*) | Urban or civic | Bulgaria | Medium | 10 |
 | [BG-2](styles/BG-2.md) | Bulgarian national style: striped masonry, small domes and majolica (*natsionalen romantizam*) | Expressive 1870–1939 | Bulgaria | Medium |  |
 | [BG-3](styles/BG-3.md) | Balkan Mountain timber house with open gallery (*chardak*) | Regional or vernacular | Bulgaria | Medium |  |
