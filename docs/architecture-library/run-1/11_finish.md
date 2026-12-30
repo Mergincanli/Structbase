@@ -2,7 +2,7 @@
 
 # Finish: from styles to kits
 
-This chapter turns the entries into a build plan: real towns where the styles stand together, combinations to avoid, a sample town for the target scene, the ten styles to build first, and a Nano Banana 3 concept-sheet prompt and an Astra kit prompt for each of the ten. Every fact is copied, with its citation, from the entries; where I combine styles that no source places side by side, I call it a designer's combination.
+This chapter turns the entries into a build plan: real towns where the styles stand together, combinations to avoid, a sample town for the target scene, the ten styles to build first, and a Nano Banana 3 concept-sheet prompt and an Astra kit prompt for each of the ten. Section 4 adds two Astra kit prompts for a landmark, the Kurhaus and the casino. Every fact is copied, with its citation, from the entries; where I combine styles that no source places side by side, I call it a designer's combination.
 
 ## 1. Styles that combine in one believable town
 
@@ -549,6 +549,115 @@ Textures: hand-painted in the art style, flat shading, muted warm colours, with 
 ```
 
 Sources: see LU-3, fields 1, 2, 3, 4, 5, 6, 7, 8, 9 and 11.
+
+## 4. Kit prompts for a landmark: the Kurhaus and the casino
+
+Two more paste-ready Astra prompts, added on 30 December 2026 for the two pleasure houses that can stand in the middle of a map, inside and out. They are not part of the ten above and have no place in that order. The single concept image for each is field 12 of its entry. The line under each names the fields it draws on.
+
+### FRDE-4 · Upper Rhine Kurhaus and casino (French *casino*, German *Kurhaus*, *Konversationshaus*, *Kursaal*)
+
+#### Astra kit prompt
+
+```text
+Build a modular Blender kit for Unreal Engine 5.9 of the Upper Rhine Kurhaus and casino (casino, Kurhaus, Konversationshaus, Kursaal), the pleasure house of a spa town, outside and inside, as it stood in the 1930s. It must assemble the Kurhaus in Baden-Baden (1821 to 1824, gaming rooms of 1855) and, with the tall set, the front of the Kurhaus in Wiesbaden (1905 to 1907). It is one landmark in the middle of a map: the player walks in through the portico, crosses the great hall and goes on into the gaming rooms.
+
+Reference: the houses in the 1930s
+- Walls: white render with pale sandstone bases, frames and columns (Baden-Baden), or brown-grey sandstone (Wiesbaden).
+- Roof: a grey hipped roof with wide bracketed eaves over the hall; low roofs behind a balustrade on the wings; a copper dome with a lantern in the tall set.
+- Openings: wing ground-floor window 210 by 400 cm over a 60 cm carved apron; upper window 165 by 200 cm; three portico doors of 210 by 460 cm with leaves 305 cm high.
+- Forms: great hall in the middle behind the columns, low wings of equal bays on both sides, a two-storey pavilion with a pediment at each end. A real wing bay is 475 cm.
+- Signature details: eight Corinthian columns about 920 cm high and 440 cm apart under a frieze with griffins, or six Ionic columns 1,210 cm high and 130 cm thick; round medallions between the upper windows; balustrade.
+- Great hall: 40 by 18 m and 17 m high in Wiesbaden, 380 square metres and 11 m high in Baden-Baden; columns carry a gallery all round; coffered ceiling, parquet, five chandeliers, chairs only along the walls.
+- Gaming rooms: four rooms in a row with double doors in one line: a white, a red, a yellow and a green one, with gilded panels, mirrors, painted ceilings, curtains and a stone-look dado. The Baden-Baden sizes are not documented; the Wiesbaden rooms are about 10 m deep and 11.5 to 24 m long.
+- Furniture: long green tables with rounded ends and a wheel in the middle, rakes, light spindle-back chairs close round the table, wall benches, crystal chandeliers on cloth-covered cords, gas lamps with glass globes for the older look. Pale parquet round the tables, no carpet.
+- Street: lawn with two cascade fountains, rows of clipped trees, lamp posts with several glass globes, a music pavilion.
+- Wartime damage look: Homburg was bombed to its foundations, Cannstatt burned out, Wiesbaden lost most of its rooms. No photograph of the wreck was found, so this is an estimate: the timber roof over the wide hall goes first, columns and walls stand, the ceiling lies on the parquet with chandelier frames in it.
+- Leave out: slot machines, modern roulette screens, exit signs, glass terraces built after 1945.
+
+Pieces. Each piece has intact, damaged and ruined versions; walls are 1 bay by 1 storey unless stated. Damaged means render off in patches, cracked frames, empty windows and plaster ornament hanging; ruined means a broken top edge over a heap of rubble.
+1. Plinth: 50 cm and 100 cm high, with a wide stair of 400 cm.
+2. Hall-storey window wall: 600 cm high, window 210 by 400 cm with carved apron; one version glazed to the floor as a garden door.
+3. Hall-storey plain wall and door wall: 600 cm high.
+4. Upper window wall: 350 cm high, window 165 by 200 cm, medallion on the bay joint.
+5. Pier strip: 75 cm wide, 600 and 350 cm high, to stretch eight bays to the real 38 m.
+6. Giant column: base, shaft and capital as separate parts; 900 cm Corinthian and 1,200 cm Ionic. Ruined: a stump and a fallen shaft in drums.
+7. Portico top: frieze and cornice in 400 cm lengths, pediment, ceiling with coffers.
+8. Portico door wall: three doors with a half-round window about 10 m wide above, in 400 cm parts.
+9. End pavilion set: corner pier, pilaster, triple window, small pediment.
+10. Balustrade and cornice: 400 cm lengths, end post, vase.
+11. Roof: hipped hall roof with bracketed eaves in 400 cm parts; dome in eight segments with lantern. Ruined: bare trusses and ribs.
+12. Great hall set: inside column with gallery slab and railing, two-storey wall panel, coffered ceiling panel 400 by 400 cm. Ruined: ceiling panels broken on the floor.
+13. Gaming room set: one 400 by 600 cm wall panel in four colours, mirror, fireplace, double door with carved top, curtain, ceiling panel, stone-look dado.
+14. Floors: parquet 400 by 400 cm in two patterns, black and white marble with small red squares, stair flight.
+15. Furniture: roulette table, card table, chair, wall bench, croupier's high seat, rake, five-lamp and large crystal chandelier, wall lamp, potted palm, bar counter with shelf, reading table, music stand, stage edge.
+16. Garden set: fountain bowl, lamp post with globes, bench, clipped tree, music pavilion.
+17. Rubble: render and brick, column drums, plaster ornament, charred beams, chandelier frame.
+
+Kit rules
+400 cm bays, 350 cm storeys, 40 cm walls, pivot at the bottom-left corner. Walls are built one storey at a time, solid, with painted inside faces. Doors and windows are real openings, with closed versions as optional separate pieces. Damage variants use the same pieces. Collision uses Unreal UCX boxes. Triangle budgets: under 500 for plain walls, pillars and slabs; under 3,000 for window, door and ruined walls; under 1,500 for rubble. Foliage is alpha-cut cards. Use a shared atlas at about 5 px per cm. Deliver an audit table, the .blend, one FBX per piece and the atlas PNG. If the style's real storeys are much taller than 350 cm, say so and suggest a taller storey variant.
+
+Storey height
+Real storeys are much taller than 350 cm. Read from the 1907 scale plates of Wiesbaden: ground storey 600 cm, upper storey 360 cm, cornice at 1,220 cm with the plinth, balustrade top at 1,420 cm. So the wings need one taller piece of 600 cm with a normal 350 cm piece on top: 950 cm against 960 cm. The hall needs no floors inside: 1,700 cm is just under five storeys, 1,100 cm is three storeys and a 50 cm plinth. Columns cost more triangles than a wall; keep each under 3,000 and say so in the audit table.
+
+Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: white render, pale yellow-grey sandstone, slate grey, green-grey copper; inside white and gold, deep red, warm yellow and soft green, brown parquet, black and white marble, green table cloth; any sign, flag or insignia on a texture stays blank or illegible.
+```
+
+Sources: see FRDE-4, fields 4, 5, 6, 7, 8 and 11. The number and kind of pieces, the bar counter, the croupier's seat and the damage are choices for the kit, not documented facts.
+
+### FR-32 · Art Deco seaside casino (*casino municipal*, *casino de la plage*)
+
+#### Astra kit prompt
+
+```text
+Build a modular Blender kit for Unreal Engine 5.9 of the French Art Deco seaside casino (casino municipal, casino de la plage), outside and inside, as it stood in the 1930s. It must assemble the Casino municipal in Biarritz (1928 to 1929), with its sea front and its town front, and smaller casinos such as Dax (1928) and Vittel (1929 to 1930) from the same pieces. It is one landmark in the middle of a map: the player comes in under the canopy on the town side, crosses the gallery, and reaches the gaming rooms, the bar, the dance floor and the terrace over the beach.
+
+Reference: the casinos in the 1930s
+- Walls: reinforced concrete frame with white render; ribbed yellow-beige panels; tooth-like blocks under the cornices; lozenge reliefs in the parapet.
+- Roof: flat, in steps, behind low parapets; two square towers with stepped caps over the town entrance.
+- Openings, read from photographs: tall window 240 by 570 cm; single big window 420 to 470 cm wide; four glass doors of 130 by 380 cm, 230 cm apart; Vittel's wide window 650 by 430 cm.
+- Forms: sea front with an arcade about 660 cm high under a terrace, then one tall hall storey, parapet at about 16 m, top at 24.5 m; town front only 7.4 m high. The main block is 63 m long.
+- Order of the sea front, from left to right: a bay of three tall windows, one big window, a narrow strip with small windows, a projecting middle with three tall windows and three groups of small windows above, then the same in mirror.
+- Signature details: canopy at 500 cm on fan-shaped brackets, iron terrace rails, metal windows with small panes, raised letters over the door (blank or illegible in the texture).
+- Gaming room: about 15.6 by 20.8 m with eight oval tables of 220 by 380 cm, 14 to 16 bentwood chairs each, lamps on long rods hanging low over every table, tall staff desks, a round buttoned seat with a palm in the middle.
+- Small-stakes room: 29 by 13.5 m with two cross-shaped tables, a wheel in the middle of each.
+- Bar: long dark counter, turned wooden stools, tub chairs, dark panelling 200 cm high, small multi-arm lamps on chains, patterned carpet with a bare strip along the bar.
+- Restaurant and dance floor: round smooth columns, stepped ceiling with a fluted band, skylight with a sun and rays, small stage, wooden floor set into the carpet, tub chairs, long curtains.
+- Street: terrace with iron rails, striped beach tents, tubs with clipped bushes, palms.
+- Wartime damage look: Dieppe's casino was destroyed and the one in Cannes damaged; no close photograph was found, so this is an estimate: the concrete frame stands, wall panels fall out, slabs hang on bent rods, render drops in sheets with rust stains, metal windows twist.
+- Leave out: slot machines, glass extensions, neon and modern signs, air-conditioning units.
+
+Pieces. Each piece has intact, damaged and ruined versions; walls are 1 bay by 1 storey unless stated. Damaged means render off to grey concrete, broken panes and bent rails; ruined means an open frame with bent rods over broken slabs.
+1. Arcade bay: 400 by 700 cm, glazed; open version; corner.
+2. Hall wall with tall window: 400 by 700 cm, window 240 by 570 cm. Three in a row make the three-window bay.
+3. Hall wall with big window: 600 by 700 cm, window 450 by 570 cm.
+4. Strip: 200 by 700 cm with small windows one above the other.
+5. Plain wall and ribbed panel wall: 400 by 350 cm and 400 by 700 cm.
+6. Upper wall with a group of three small windows: 400 by 350 cm.
+7. Wide garden window: 800 by 700 cm, window 650 by 430 cm, lattice panel beside it.
+8. Frame: column 40 by 40 cm and beam, 350 and 700 cm high, for ruins and open porches.
+9. Parapet and cornice: 200 cm high with lozenge relief, 40 cm cornice with tooth-like blocks, step-back corner.
+10. Tower: 400 by 400 cm, 350 cm storeys, stepped cap.
+11. Entrance: four-door wall 1,200 by 700 cm in three parts, canopy with fan-shaped brackets. Ruined: canopy hanging from one side.
+12. Rotunda: curved wall, window and roof edge for a half circle of 1,200 cm radius in 400 cm parts.
+13. Terrace: slab, iron rail 400 cm, stair to the beach, sea wall.
+14. Floor and roof slab 400 by 400 cm; skylight panel with sun rays; stepped ceiling edge; round inside column 700 cm high.
+15. Inside walls: 400 by 700 cm panel in dark wood with white field, 200 cm dado, stained-glass panel, main stair with metal rail, double door.
+16. Floors: patterned carpet with border, dance floor of wood, tiled hall floor.
+17. Gaming set: oval table, cross-shaped table with wheel, roulette table, bentwood chair, staff desk, round seat with palm, rod lamp.
+18. Bar and restaurant set: counter 400 cm with corner, back shelf, stool, tub chair, round table with cloth, chain lamp, stage edge, music stand, curtain.
+19. Beach set: striped tent, folding chair, tub with clipped bush, palm, lamp post.
+20. Rubble: concrete panels with bent rods, render sheets, twisted window, broken glass.
+
+Kit rules
+400 cm bays, 350 cm storeys, 40 cm walls, pivot at the bottom-left corner. Walls are built one storey at a time, solid, with painted inside faces. Doors and windows are real openings, with closed versions as optional separate pieces. Damage variants use the same pieces. Collision uses Unreal UCX boxes. Triangle budgets: under 500 for plain walls, pillars and slabs; under 3,000 for window, door and ruined walls; under 1,500 for rubble. Foliage is alpha-cut cards. Use a shared atlas at about 5 px per cm. Deliver an audit table, the .blend, one FBX per piece and the atlas PNG. If the style's real storeys are much taller than 350 cm, say so and suggest a taller storey variant.
+
+Storey height
+Real storeys are twice 350 cm. Measured from the air in Biarritz: sea eaves at 1,590 cm, top at 2,450 cm, town eaves at 740 cm. So most walls use one 700 cm piece (2 by 350): 700 for the arcade, 700 for the hall and a 200 cm parapet make 1,600 cm. The town front is one 700 cm piece with a 40 cm cornice. Small rooms, offices and the towers use normal 350 cm storeys, so both heights meet at every second floor. Room heights inside are not documented; use 700 cm less the slab. A gaming room of 1,600 by 2,000 cm is 4 by 5 bays.
+
+Textures: hand-painted in the art style, flat shading, muted warm colours, with the palette: white to cream render, yellow-beige panels, dark metal, green and black ironwork, grey concrete at the breaks with rust stains; inside dark brown wood, cream and gold, green table cloth, a carpet in dark red and brown (colour is an estimate, the photographs are black and white); any sign, flag or insignia on a texture stays blank or illegible.
+```
+
+Sources: see FR-32, fields 4, 5, 6, 7, 8 and 11. The number and kind of pieces, the carpet colours and the damage are choices for the kit, not documented facts.
 
 ---
 

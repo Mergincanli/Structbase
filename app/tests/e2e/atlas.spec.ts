@@ -95,7 +95,7 @@ test('a border style, a spotlight and a front zone each open their own drawer', 
   await settled(page);
   await page.locator('.pair-badge[data-region=fr-de]').click();
   await expect(page.locator('.drawer h2')).toHaveText('Alsace-Lorraine and the Upper Rhine');
-  await expect(page.locator('.drawer .card')).toHaveCount(3);
+  await expect(page.locator('.drawer .card')).toHaveCount(4);
   const whole = page.getByRole('button', { name: 'Show all of Europe' });
   await page.locator('.drawer .close').click();
   await whole.click();

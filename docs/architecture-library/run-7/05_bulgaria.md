@@ -610,6 +610,8 @@ No source describes ageing. Inference: salt wind turns the boards silver-grey, n
 
 **Cooperative apartment house** (Sofia, 1930s). The city gave 673 plots to housing cooperatives in the two years to 1925 ([Kolev, University of Sofia: housing policy](https://annual.uni-sofia.bg/index.php/hist/article/download/1230/836/1827)). One example, at 37 Moskovska Street, has six floors and dates from the first half of the 1930s. The only page found describes the type largely as plain modern work, and its one curved front in stone tile dates from 1943, too late for this library ([Free Sofia Tour: modernist architecture](https://freesofiatour.com/blog/bulgarian-modernist-architecture-sofia-top-8-examples/)).
 
+**Sea casinos of Burgas and Varna** (*morsko kazino*). Burgas held a competition in 1936 and chose the design of Victoria Angelova-Vinarova, one of the first women architects of the country; the house stands on the main walk of the Sea Garden over the bay ([Wikipedia (bg): Sea casino, Burgas](https://bg.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE_%D0%BA%D0%B0%D0%B7%D0%B8%D0%BD%D0%BE_(%D0%91%D1%83%D1%80%D0%B3%D0%B0%D1%81))). Varna's was begun in 1926 by Zhelyazko Bogdanov, with a hall of 300 m² and a terrace with a colonnade, by a page that names no sources ([Wikipedia (bg): Sea casino, Varna](https://bg.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE_%D0%BA%D0%B0%D0%B7%D0%B8%D0%BD%D0%BE_(%D0%92%D0%B0%D1%80%D0%BD%D0%B0))). Two buildings, one of them close to plain modern work, are too few for a style; the Romanian casinos up the coast are RO-9.
+
 **Ruse and Varna.** The Danube and sea ports were not researched: no page on their fronts could be opened.
 
 ---

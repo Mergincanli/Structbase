@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Italy | Medium | Rank 5 |
 
-Data: the `IT-5` row of [run6_styles.csv](../run6_styles.csv) and its 10 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `IT-5` row of [run6_styles.csv](../run6_styles.csv) and its 11 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A tall, flat-topped city block on a base of rough, rock-like stone, its upper walls grown over with cement flowers, painted tiles and curling iron, and in Turin a glazed bay window down the middle.
@@ -19,12 +19,14 @@ Italian Art Nouveau, called *stile Liberty* or *stile floreale* ("floral style")
 
 - **Milan and Turin.** About 1900 to 1914; the dated houses here were built between 1901 and 1906 ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196); [Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)).
 - **Palermo, the southern variant.** About 1889 to 1914 ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)). Its street blocks have the same parts in warmer colours; its turreted villas are a different, landmark outline.
+- **The spas.** San Pellegrino Terme got its casino in 1904–07 ([Wikipedia (it): Casinò di San Pellegrino Terme](https://it.wikipedia.org/wiki/Casin%C3%B2_di_San_Pellegrino_Terme)), Montecatini its Kursaal in 1907, of which only the front, the portico and the garden are left ([UNESCO nomination text](https://whc.unesco.org/document/172275)).
 - **Elsewhere.** Pesaro's Villino Ruggeri, 1902–07, is a free-standing villa ([Arte Liberty: Villino Ruggeri](https://www.arteliberty.it/pesaro_villino_ruggeri_ing.html)).
 
 ## 3. Building types
 
 - **Apartment house.** Casa Battaini, Milan, has four storeys over a raised ground floor without shops ([Edilizia Moderna 1910](https://digit.biblio.polito.it/secure/5677/1/Edilizia%20Moderna_1910_compresso.pdf)).
 - **Corner block with shops.** Palazzo Ammirata, via Roma 391, Palermo, has shops, flats and a polygonal corner turret ([Regione Siciliana, Liberty guide](https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/lemappedeltesoro/le_mappe_del_tesoro/volume%2013%20ENG%20low.pdf)).
+- **Spa casino.** San Pellegrino Terme: a two-storey pleasure house between corner turrets, 36 m high, with a marble stair to the gaming room ([Wikipedia (it): Casinò di San Pellegrino Terme](https://it.wikipedia.org/wiki/Casin%C3%B2_di_San_Pellegrino_Terme)). The older casinos of Sanremo and Monte Carlo are FRMC-1 in Run 1.
 - **Villa.** Villino Ruggeri, at most 15 m high on about 90 m² ([Arte Liberty: Villino Ruggeri](https://www.arteliberty.it/pesaro_villino_ruggeri_ing.html)).
 
 ## 4. Silhouette and roof
@@ -74,6 +76,7 @@ Not documented online. Inference, for painting only: soot settles in deep relief
 - **Giuseppe Sommaruga.** Palazzo Castiglioni ([Lombardia Beni Culturali: Palazzo Castiglioni](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00196)).
 - **Giovan Battista Bossi.** Casa Galimberti, with ironwork by Arcari and tiles by Brambilla and Pinzauti ([Lombardia Beni Culturali: Casa Galimberti](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00393)).
 - **Alfredo Campanini.** Casa Campanini, with ironwork by the Mazzucotelli firm ([Lombardia Beni Culturali: Casa Campanini](https://lombardiabeniculturali.it/architetture/schede-complete/LMD80-00318)).
+- **Romolo Squadrelli.** The casino of San Pellegrino Terme ([Wikipedia (it): Casinò di San Pellegrino Terme](https://it.wikipedia.org/wiki/Casin%C3%B2_di_San_Pellegrino_Terme)), with ironwork by Mazzucotelli and glass by Beltrami ([Arte Liberty: San Pellegrino Terme](https://www.arteliberty.it/s.pellegrino_storia_ing.html)).
 - **Pietro Fenoglio.** Casa Fenoglio, Turin ([SIGEC: Casa Fenoglio](https://sigecweb.beniculturali.it/sigec/item/print/ICCD14446444)).
 - **Ernesto Basile.** Palazzo Utveggio, Palermo ([University of Palermo: Palazzo Utveggio](https://iris.unipa.it/retrieve/e3ad8916-b32b-da0e-e053-3705fe0a2b96/PDF_PALAZZO%20UTVEGGIO.pdf)).
 
@@ -119,6 +122,10 @@ Not documented online. Inference, for painting only: soot settles in deep relief
   - Maps: [Google Maps: Villino Ruggeri, Piazzale della Libertà, Pesaro, Italy](https://www.google.com/maps/search/?api=1&query=Villino+Ruggeri,+Piazzale+della+Libert%C3%A0,+Pesaro,+Italy)
   - Commons: [Commons: File:Villa Ruggeri de Giovanni Brega Pesaro 1902.png](https://commons.wikimedia.org/wiki/File:Villa_Ruggeri_de_Giovanni_Brega_Pesaro_1902.png) (file; the front) · [Commons: Villino Ruggeri](https://commons.wikimedia.org/wiki/Category:Villino_Ruggeri) (category, 2 files; none dated before 1946) (checked through the Commons API and looked at on 22 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Villino Ruggeri Pesaro liberty](https://www.google.com/search?tbm=isch&q=Villino+Ruggeri+Pesaro+liberty)
+- **Casinò Municipale, via Bartolomeo Villa 16, San Pellegrino Terme (Lombardy, Italy)**. The spa casino of the style, built from 1904 to 1906 by Romolo Squadrelli and opened in 1907, with the casino of Monte Carlo as its model; play stopped in 1917 and for good in 1924, apart from a short return in 1946. The front is yellow render and artificial stone between two corner turrets with tall wrought-iron poles, 36 m to the top. Three carved wooden doors stand below five windows with small balconies, busts of musicians in red Verona marble look down between them, and low arcades swing out at both sides over a gravel forecourt ([Wikipedia (it): Casinò di San Pellegrino Terme](https://it.wikipedia.org/wiki/Casin%C3%B2_di_San_Pellegrino_Terme)). Inside, a floor of fine Venetian terrazzo makes a flower at the door; red Verona marble columns lead to a stair of white Carrara marble with a red carpet that splits in two and climbs to the roulette room ([Wikipedia (it): Casinò di San Pellegrino Terme](https://it.wikipedia.org/wiki/Casin%C3%B2_di_San_Pellegrino_Terme)). The side rooms have carved wooden ceilings with gold, Malerba painted the ceiling panels, and Beltrami made the coloured glass of the ballroom ([Arte Liberty: San Pellegrino Terme](https://www.arteliberty.it/s.pellegrino_storia_ing.html)).
+  - Maps: [Google Maps: Casinò Municipale, via Bartolomeo Villa 16, San Pellegrino Terme, Italy](https://www.google.com/maps/search/?api=1&query=Casin%C3%B2+Municipale,+via+Bartolomeo+Villa+16,+San+Pellegrino+Terme,+Italy)
+  - Commons: [Commons: File:Casinò di San Pellegrino Esterno.jpg](https://commons.wikimedia.org/wiki/File:Casin%C3%B2_di_San_Pellegrino_Esterno.jpg) (file; the front with its two turrets) · [Commons: File:Casinò San Pellegrino interno.jpg](https://commons.wikimedia.org/wiki/File:Casin%C3%B2_San_Pellegrino_interno.jpg) (file; the stair hall) · [Commons: Casinò (San Pellegrino Terme)](https://commons.wikimedia.org/wiki/Category:Casin%C3%B2_%28San_Pellegrino_Terme%29) (category, 18 files; none dated before 1946) (checked through the Commons API and by looking at the pictures on 30 December 2026; pick photographs from before 1945)
+  - Images: [Google Images: Casinò San Pellegrino Terme interno scalone](https://www.google.com/search?tbm=isch&q=Casin%C3%B2+San+Pellegrino+Terme+interno+scalone)
 
 ## 12. Nano Banana 3 prompt
 
@@ -143,6 +150,9 @@ Not documented online. Inference, for painting only: soot settles in deep relief
 - [Arte Liberty: Villino Ruggeri, Pesaro](https://www.arteliberty.it/pesaro_villino_ruggeri_ing.html): height, footprint, dates.
 - [Wikipedia: Casa Fenoglio-Lafleur](https://en.wikipedia.org/wiki/Casa_Fenoglio-Lafleur): oriel, restoration.
 - [Wikipedia: Trams in Milan](https://en.wikipedia.org/wiki/Trams_in_Milan): gauge, roof poles.
+- [Wikipedia (it): Casinò di San Pellegrino Terme](https://it.wikipedia.org/wiki/Casin%C3%B2_di_San_Pellegrino_Terme): dates, front, rooms.
+- [Arte Liberty: San Pellegrino Terme](https://www.arteliberty.it/s.pellegrino_storia_ing.html): makers, side rooms, ballroom.
+- [UNESCO nomination text](https://whc.unesco.org/document/172275): the Kursaal of Montecatini Terme.
 
 ## 14. Confidence
 
@@ -202,6 +212,7 @@ Sources: see IT-5, fields 2, 3, 4, 5, 6, 7, 8, 9 and 11.
 
 What the research could not find for this entry, and where to look instead:
 
+- **Spa casinos (IT-5).** Plan, room sizes and ceiling heights of the casino of San Pellegrino Terme. Look in: the municipal archive of San Pellegrino Terme; the building is a spa entrance and can be visited.
 - **Liberty storey heights, window spacing and stone colours (IT-5).** Permit drawings in the city archives of Turin and Milan, and the plates of *Edilizia Moderna* 1905 and 1910, in a browser.
 - **War damage to named Liberty houses in 1943 (IT-5).** Milan's and Turin's photographic archives.
 
