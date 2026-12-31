@@ -104,10 +104,10 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Maps: [Google Maps: Robert Samut Hall, Triq Sarria, Floriana, Malta](https://www.google.com/maps/search/?api=1&query=Robert+Samut+Hall,+Triq+Sarria,+Floriana,+Malta)
   - Commons: [Commons: Robert Samut Hall](https://commons.wikimedia.org/wiki/Category:Robert_Samut_Hall) (category)
   - Images: [Google Images: British period building Robert Samut Hall Floriana](https://www.google.com/search?tbm=isch&q=British+period+building+Robert+Samut+Hall+Floriana)
-- **Our Lady of Lourdes, Mġarr Harbour, Mġarr (Gozo)**. A slim Gothic church of 1888 by Galizia on the rock above the ferry harbour ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
-  - Maps: [Google Maps: Our Lady of Lourdes, Mġarr Harbour, Mġarr, Malta](https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Lourdes,+M%C4%A1arr+Harbour,+M%C4%A1arr,+Malta)
+- **Our Lady of Lourdes, Mġarr Harbour, Għajnsielem (Gozo)**. A slim Gothic church of 1888 by Galizia on the rock above the ferry harbour ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
+  - Maps: [Google Maps: Our Lady of Lourdes, Mġarr Harbour, Għajnsielem, Malta](https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Lourdes,+M%C4%A1arr+Harbour,+G%C4%A7ajnsielem,+Malta)
   - Commons: [Commons: Our Lady of Lourdes Church (Għajnsielem)](https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Lourdes_Church_(G%C4%A7ajnsielem)) (category)
-  - Images: [Google Images: British period building Our Lady of Lourdes Mġarr](https://www.google.com/search?tbm=isch&q=British+period+building+Our+Lady+of+Lourdes+M%C4%A1arr)
+  - Images: [Google Images: British period building Our Lady of Lourdes Għajnsielem](https://www.google.com/search?tbm=isch&q=British+period+building+Our+Lady+of+Lourdes+G%C4%A7ajnsielem)
 - **Carmelite Church, Balluta Bay, St Julian's (Malta)**. A Gothic chapel of 1859 grew here in steps, in 1877 and again in 1900, behind the palm trees of the bay ([Wikipedia: Carmelite Church, Balluta](https://en.wikipedia.org/wiki/Carmelite_Church,_Balluta)).
   - Maps: [Google Maps: Carmelite Church, Balluta Bay, St Julian's, Malta](https://www.google.com/maps/search/?api=1&query=Carmelite+Church,+Balluta+Bay,+St+Julian%27s,+Malta)
   - Commons: [Commons: Our Lady of Mount Carmel (St. Julian's)](https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Mount_Carmel_(St._Julian%27s)) (category)

@@ -241,7 +241,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
 ### IS-2 · Turf and timber country church (*torfkirkja*, *timburkirkja*)
 
 **Category:** Regional or vernacular
-**At a glance:** The smallest churches in Europe: a dark wooden gable with a white cross between two turf walls, or a white and red wooden box with a square tower and a pointed iron roof, alone in an empty valley.
+**At a glance:** Churches hardly bigger than a shed: a dark wooden gable with a white cross between two turf walls, or a white and red wooden box with a square tower and a pointed iron roof, alone in an empty valley.
 
 #### 1. Name and local term
 
@@ -1401,7 +1401,7 @@ The gabled manner is *burstastíll*, after the row of gables on the turf farm. T
   - Maps: [Google Maps: Smithy of Stálsmiðjan, Mýrargata 22, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Smithy+of+St%C3%A1lsmi%C3%B0jan,+M%C3%BDrargata+22,+Reykjav%C3%ADk,+Iceland)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Smithy of Stálsmiðjan, Reykjavík".
   - Images: [Google Images: viti síldarverksmiðja Smithy of Stálsmiðjan Reykjavík](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Smithy+of+St%C3%A1lsmi%C3%B0jan+Reykjav%C3%ADk)
-- **Reykjanesviti, Reykjanes (Southwest Iceland)**. The tall white tower of Iceland's first light station: a tapering round tower of concrete, 31 m high ([Wikipedia: Reykjanesviti](https://en.wikipedia.org/wiki/Reykjanesviti); [Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
+- **Reykjanesviti, Reykjanes (Southwest Iceland)**. The tall white tower of Iceland's oldest light station: a tapering round tower of concrete, 31 m high ([Wikipedia: Reykjanesviti](https://en.wikipedia.org/wiki/Reykjanesviti); [Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Reykjanesviti, Reykjanes, Iceland](https://www.google.com/maps/search/?api=1&query=Reykjanesviti,+Reykjanes,+Iceland)
   - Commons: [Commons: Reykjanesviti](https://commons.wikimedia.org/wiki/Category:Reykjanesviti) (category)
   - Images: [Google Images: viti síldarverksmiðja Reykjanesviti Reykjanes](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Reykjanesviti+Reykjanes)
@@ -2052,10 +2052,10 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Maps: [Google Maps: Cittadella, Victoria, Malta](https://www.google.com/maps/search/?api=1&query=Cittadella,+Victoria,+Malta)
   - Commons: [Commons: Cittadella (Gozo)](https://commons.wikimedia.org/wiki/Category:Cittadella_(Gozo)) (category)
   - Images: [Google Images: fort tower Cittadella Victoria](https://www.google.com/search?tbm=isch&q=fort+tower+Cittadella+Victoria)
-- **Fort Chambray, Għajnsielem, Mġarr (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
-  - Maps: [Google Maps: Fort Chambray, Għajnsielem, Mġarr, Malta](https://www.google.com/maps/search/?api=1&query=Fort+Chambray,+G%C4%A7ajnsielem,+M%C4%A1arr,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Mġarr".
-  - Images: [Google Images: fort tower Fort Chambray Mġarr](https://www.google.com/search?tbm=isch&q=fort+tower+Fort+Chambray+M%C4%A1arr)
+- **Fort Chambray, Mġarr, Għajnsielem (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
+  - Maps: [Google Maps: Fort Chambray, Mġarr, Għajnsielem, Malta](https://www.google.com/maps/search/?api=1&query=Fort+Chambray,+M%C4%A1arr,+G%C4%A7ajnsielem,+Malta)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Għajnsielem".
+  - Images: [Google Images: fort tower Fort Chambray Għajnsielem](https://www.google.com/search?tbm=isch&q=fort+tower+Fort+Chambray+G%C4%A7ajnsielem)
 - **St Agatha's Tower, Triq tad-Daħar, Mellieħa (Malta)**. The Red Tower of 1647–49 by Antonio Garsin: a square block with a turret on each corner, walls about four metres thick at the foot, fish-tail battlements and a low zigzag wall around it ([Wikipedia: Saint Agatha's Tower](https://en.wikipedia.org/wiki/Saint_Agatha%27s_Tower)).
   - Maps: [Google Maps: St Agatha's Tower, Triq tad-Daħar, Mellieħa, Malta](https://www.google.com/maps/search/?api=1&query=St+Agatha%27s+Tower,+Triq+tad-Da%C4%A7ar,+Mellie%C4%A7a,+Malta)
   - Commons: [Commons: St. Agatha's Tower](https://commons.wikimedia.org/wiki/Category:St._Agatha%27s_Tower) (category)
@@ -2495,10 +2495,10 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Maps: [Google Maps: Robert Samut Hall, Triq Sarria, Floriana, Malta](https://www.google.com/maps/search/?api=1&query=Robert+Samut+Hall,+Triq+Sarria,+Floriana,+Malta)
   - Commons: [Commons: Robert Samut Hall](https://commons.wikimedia.org/wiki/Category:Robert_Samut_Hall) (category)
   - Images: [Google Images: British period building Robert Samut Hall Floriana](https://www.google.com/search?tbm=isch&q=British+period+building+Robert+Samut+Hall+Floriana)
-- **Our Lady of Lourdes, Mġarr Harbour, Mġarr (Gozo)**. A slim Gothic church of 1888 by Galizia on the rock above the ferry harbour ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
-  - Maps: [Google Maps: Our Lady of Lourdes, Mġarr Harbour, Mġarr, Malta](https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Lourdes,+M%C4%A1arr+Harbour,+M%C4%A1arr,+Malta)
+- **Our Lady of Lourdes, Mġarr Harbour, Għajnsielem (Gozo)**. A slim Gothic church of 1888 by Galizia on the rock above the ferry harbour ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
+  - Maps: [Google Maps: Our Lady of Lourdes, Mġarr Harbour, Għajnsielem, Malta](https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Lourdes,+M%C4%A1arr+Harbour,+G%C4%A7ajnsielem,+Malta)
   - Commons: [Commons: Our Lady of Lourdes Church (Għajnsielem)](https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Lourdes_Church_(G%C4%A7ajnsielem)) (category)
-  - Images: [Google Images: British period building Our Lady of Lourdes Mġarr](https://www.google.com/search?tbm=isch&q=British+period+building+Our+Lady+of+Lourdes+M%C4%A1arr)
+  - Images: [Google Images: British period building Our Lady of Lourdes Għajnsielem](https://www.google.com/search?tbm=isch&q=British+period+building+Our+Lady+of+Lourdes+G%C4%A7ajnsielem)
 - **Carmelite Church, Balluta Bay, St Julian's (Malta)**. A Gothic chapel of 1859 grew here in steps, in 1877 and again in 1900, behind the palm trees of the bay ([Wikipedia: Carmelite Church, Balluta](https://en.wikipedia.org/wiki/Carmelite_Church,_Balluta)).
   - Maps: [Google Maps: Carmelite Church, Balluta Bay, St Julian's, Malta](https://www.google.com/maps/search/?api=1&query=Carmelite+Church,+Balluta+Bay,+St+Julian%27s,+Malta)
   - Commons: [Commons: Our Lady of Mount Carmel (St. Julian's)](https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Mount_Carmel_(St._Julian%27s)) (category)

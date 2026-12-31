@@ -102,10 +102,10 @@ Data: the `MT-4` row of [run9_styles.csv](../run9_styles.csv) and its 20 example
   - Maps: [Google Maps: Cittadella, Victoria, Malta](https://www.google.com/maps/search/?api=1&query=Cittadella,+Victoria,+Malta)
   - Commons: [Commons: Cittadella (Gozo)](https://commons.wikimedia.org/wiki/Category:Cittadella_(Gozo)) (category)
   - Images: [Google Images: fort tower Cittadella Victoria](https://www.google.com/search?tbm=isch&q=fort+tower+Cittadella+Victoria)
-- **Fort Chambray, Għajnsielem, Mġarr (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
-  - Maps: [Google Maps: Fort Chambray, Għajnsielem, Mġarr, Malta](https://www.google.com/maps/search/?api=1&query=Fort+Chambray,+G%C4%A7ajnsielem,+M%C4%A1arr,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Mġarr".
-  - Images: [Google Images: fort tower Fort Chambray Mġarr](https://www.google.com/search?tbm=isch&q=fort+tower+Fort+Chambray+M%C4%A1arr)
+- **Fort Chambray, Mġarr, Għajnsielem (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
+  - Maps: [Google Maps: Fort Chambray, Mġarr, Għajnsielem, Malta](https://www.google.com/maps/search/?api=1&query=Fort+Chambray,+M%C4%A1arr,+G%C4%A7ajnsielem,+Malta)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Għajnsielem".
+  - Images: [Google Images: fort tower Fort Chambray Għajnsielem](https://www.google.com/search?tbm=isch&q=fort+tower+Fort+Chambray+G%C4%A7ajnsielem)
 - **St Agatha's Tower, Triq tad-Daħar, Mellieħa (Malta)**. The Red Tower of 1647–49 by Antonio Garsin: a square block with a turret on each corner, walls about four metres thick at the foot, fish-tail battlements and a low zigzag wall around it ([Wikipedia: Saint Agatha's Tower](https://en.wikipedia.org/wiki/Saint_Agatha%27s_Tower)).
   - Maps: [Google Maps: St Agatha's Tower, Triq tad-Daħar, Mellieħa, Malta](https://www.google.com/maps/search/?api=1&query=St+Agatha%27s+Tower,+Triq+tad-Da%C4%A7ar,+Mellie%C4%A7a,+Malta)
   - Commons: [Commons: St. Agatha's Tower](https://commons.wikimedia.org/wiki/Category:St._Agatha%27s_Tower) (category)

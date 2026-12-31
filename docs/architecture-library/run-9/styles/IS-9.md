@@ -87,7 +87,7 @@ Data: the `IS-9` row of [run9_styles.csv](../run9_styles.csv) and its 15 example
   - Maps: [Google Maps: Smithy of Stálsmiðjan, Mýrargata 22, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Smithy+of+St%C3%A1lsmi%C3%B0jan,+M%C3%BDrargata+22,+Reykjav%C3%ADk,+Iceland)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Smithy of Stálsmiðjan, Reykjavík".
   - Images: [Google Images: viti síldarverksmiðja Smithy of Stálsmiðjan Reykjavík](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Smithy+of+St%C3%A1lsmi%C3%B0jan+Reykjav%C3%ADk)
-- **Reykjanesviti, Reykjanes (Southwest Iceland)**. The tall white tower of Iceland's first light station: a tapering round tower of concrete, 31 m high ([Wikipedia: Reykjanesviti](https://en.wikipedia.org/wiki/Reykjanesviti); [Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
+- **Reykjanesviti, Reykjanes (Southwest Iceland)**. The tall white tower of Iceland's oldest light station: a tapering round tower of concrete, 31 m high ([Wikipedia: Reykjanesviti](https://en.wikipedia.org/wiki/Reykjanesviti); [Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Reykjanesviti, Reykjanes, Iceland](https://www.google.com/maps/search/?api=1&query=Reykjanesviti,+Reykjanes,+Iceland)
   - Commons: [Commons: Reykjanesviti](https://commons.wikimedia.org/wiki/Category:Reykjanesviti) (category)
   - Images: [Google Images: viti síldarverksmiðja Reykjanesviti Reykjanes](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Reykjanesviti+Reykjanes)

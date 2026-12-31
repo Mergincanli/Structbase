@@ -7,10 +7,13 @@ type Box = readonly [number, number, number, number];
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ease = (t: number) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2);
 
+/** How near a visitor can come to the map; the lines are drawn for this. */
+export const CLOSEST = 14;
+
 export class Camera {
   view: View = { k: 1, x: 0, y: 0 };
   minK = 0.2;
-  maxK = 14;
+  maxK = CLOSEST;
   /** Whether somebody moved the map since the page last placed it. */
   moved = false;
   /** How much of the stage's foot lies under a sheet. The map may be pushed up by that much more, or the south would stay behind it. */

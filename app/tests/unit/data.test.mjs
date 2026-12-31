@@ -15,7 +15,7 @@ import { build } from './helpers.mjs';
 const research = readRuns();
 const runs = withoutHidden(research); // without the countries in config/hidden.json
 const print = () => createHash('md5').update(readdirSync(LIBRARY, { recursive: true }).filter((f) => /^run-\d.*\.(csv|md)$/.test(f)).sort().map((f) => readFileSync(join(LIBRARY, f)).toString('base64')).join()).digest('hex');
-const older = JSON.parse(readFileSync(new URL('../../config/years.json', import.meta.url), 'utf8')).built;
+const { built: older, corrected } = JSON.parse(readFileSync(new URL('../../config/years.json', import.meta.url), 'utf8'));
 const entries = runs.reduce((n, r) => n + r.entries.length, 0);
 const examples = runs.reduce((n, r) => n + r.examples.length, 0);
 const squash = (t) => t.replace(/\s+/g, ' ').trim();
@@ -160,6 +160,23 @@ describe('the built data', () => {
       assert.deepEqual([e.years, e.eras.map((i) => site.index.eras[i])], [years, ['Before 1700']], key);
     }
     assert.deepEqual([[1890, 1914], [1905, 1905], [-600, -400], [-100, 200], [313, 600]].map(yearsText), ['1890–1914', '1905', '600–400 BC', '100 BC–AD 200', 'AD 313–600']);
+  });
+
+  test('pins every building of an island country on its islands, whatever else in Europe bears the same name', () => {
+    for (const iso of ['IS', 'MT']) {
+      const own = site.index.entries.filter((e) => e.iso.length === 1 && e.iso[0] === iso);
+      assert.ok(own.length, iso);
+      for (const e of own) for (const p of e.pins) assert.equal(site.map.towns[p][3], iso, `${e.id}: ${site.map.towns[p][0]}`);
+    }
+  });
+
+  test('gives a style its own building time where its text names other years too', () => {
+    for (const [key, years] of Object.entries(corrected)) {
+      const e = site.index.entries.find((x) => `${x.run}:${x.code}` === key);
+      assert.ok(e, `config/years.json: ${key} is not an entry`);
+      assert.ok(years[0] >= 1000 && years[0] < years[1], key);
+      assert.deepEqual(e.years, years, key);
+    }
   });
 
   test('is the same every time', () => {

@@ -1,5 +1,5 @@
 {
-  "about": "When a style older than the year 1000 was built: [first year, last year], years before Christ negative. The build reads later years from the research text itself. Keys are run:code. Rounded; the style's own page has the details.",
+  "about": "When a style was built: [first year, last year], years before Christ negative. The build reads the years from the research text itself, with two exceptions. 'built' holds the styles older than the year 1000, which it cannot read. 'corrected' holds styles whose text also names years that are not their own building time, such as a restoration. Keys are run:code. Rounded; the style's own page has the details.",
   "built": {
     "1:BE-21": [980, 1250],
     "3:HR-7": [780, 1300],
@@ -15,6 +15,19 @@
     "8:TR-33": [463, 1325],
     "8:TR-36": [480, 1648],
     "8:TR-37": [359, 1200],
-    "8:TR-40": [968, 1600]
+    "8:TR-40": [968, 1600],
+    "9:MT-9": [-4100, -2500]
+  },
+  "corrected": {
+    "6:ES-11": [1300, 1499],
+    "6:ES-14": [1500, 1799],
+    "6:ES-18": [1480, 1550],
+    "6:ES-20": [1033, 1499],
+    "6:ES-22": [1400, 1799],
+    "6:ES-23": [1400, 1833],
+    "6:ES-28": [1575, 1899],
+    "9:IS-6": [1906, 1930],
+    "9:IS-8": [1933, 1949],
+    "9:MT-6": [1233, 1599]
   }
 }

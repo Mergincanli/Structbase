@@ -9,7 +9,7 @@
 Data: the `IS-2` row of [run9_styles.csv](../run9_styles.csv) and its 15 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
 
 **Category:** Regional or vernacular
-**At a glance:** The smallest churches in Europe: a dark wooden gable with a white cross between two turf walls, or a white and red wooden box with a square tower and a pointed iron roof, alone in an empty valley.
+**At a glance:** Churches hardly bigger than a shed: a dark wooden gable with a white cross between two turf walls, or a white and red wooden box with a square tower and a pointed iron roof, alone in an empty valley.
 
 ## 1. Name and local term
 

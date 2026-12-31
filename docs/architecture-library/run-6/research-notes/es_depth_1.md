@@ -243,6 +243,7 @@ Pages opened on 30 and 31 December 2026 for ES-9 to ES-28 and for the extra buil
 - https://www.enciclopedia.cat/lart-gotic-a-catalunya/tipus-i-evolucio-de-les-cases-urbanes : Enciclopèdia Catalana: Gothic town houses
 - https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf : Esencia de Cantabria: walk through Carmona
 - https://www.ifema.es/visita-madrid/historia/corralas-de-madrid-guia-historia-visitas : IFEMA: guide to the corralas of Madrid
+- https://www.juntadeandalucia.es/boja/2001/4/222 : Government of Andalusia: notice on the Casa Arizón (2001)
 - https://www.lacasonadeljou.com/rutas/i/71733213/ruta-la-arquitectura-de-indianos-en-colombres : La Casona del Jou: the villas of Colombres
 - https://www.ourtenerife.com/blog/tenerife-historic-mansions : Our Tenerife: historic mansions
 - https://www.publico.es/en-ruta/ruta-conocer-casas-indianas-asturias.html : Público: emigrants' villas in Asturias
@@ -252,6 +253,7 @@ Pages opened on 30 and 31 December 2026 for ES-9 to ES-28 and for the extra buil
 - https://www.turismodearagon.com/ficha/torre-de-el-salvador-teruel/ : Turismo de Aragón: Torre de El Salvador
 - https://www.turismodearagon.com/rutas-por-aragon/el-mudejar-de-las-comarcas-de-calatayud-y-del-aranda/ : Turismo de Aragón: Mudéjar round Calatayud
 - https://www.ull.es/cultura/aula-cultural-carpinteria/en/carpinteria-patrimonial/ : University of La Laguna: heritage carpentry
+- https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/ : Patio Colorado (Pablo de Olavide University): El Puerto de Santa María
 - https://www.valencia.es/documents/d/guest/44-la-casa-dels-bous-and-les-tenyidores : City of Valencia: La Casa dels Bous
 - https://www.valencia.es/documents/d/guest/54-modernist-complex : City of Valencia: Modernista group in El Cabanyal
 - https://www.webtenerife.co.uk/tenerife/art-and-culture/architecture/traditional/balcones-canarios/ : Tenerife tourism: Canarian balconies

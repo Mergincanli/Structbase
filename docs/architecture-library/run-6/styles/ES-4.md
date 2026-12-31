@@ -123,10 +123,10 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
   - Maps: [Google Maps: Calle Mayor, Alcalá de Henares, Alcalá de Henares, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Mayor,+Alcal%C3%A1+de+Henares,+Alcal%C3%A1+de+Henares,+Spain)
   - Commons: [Commons: Calle Mayor, Alcalá de Henares](https://commons.wikimedia.org/wiki/Category:Calle_Mayor,_Alcal%C3%A1_de_Henares) (category)
   - Images: [Google Images: plaza porticada Calle Mayor, Alcalá de Henares Alcalá de Henares](https://www.google.com/search?tbm=isch&q=plaza+porticada+Calle+Mayor,+Alcal%C3%A1+de+Henares+Alcal%C3%A1+de+Henares)
-- **Main street of Medina de Rioseco, Medina de Rioseco (Castile and León)**. An old street with arcades ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
-  - Maps: [Google Maps: Main street of Medina de Rioseco, Medina de Rioseco, Spain](https://www.google.com/maps/search/?api=1&query=Main+street+of+Medina+de+Rioseco,+Medina+de+Rioseco,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Main street of Medina de Rioseco, Medina de Rioseco".
-  - Images: [Google Images: plaza porticada Main street of Medina de Rioseco Medina de Rioseco](https://www.google.com/search?tbm=isch&q=plaza+porticada+Main+street+of+Medina+de+Rioseco+Medina+de+Rioseco)
+- **Arcades of Medina de Rioseco, Medina de Rioseco (Castile and León)**. A town listed for its arcades; the page does not name the street ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Arcades of Medina de Rioseco, Medina de Rioseco, Spain](https://www.google.com/maps/search/?api=1&query=Arcades+of+Medina+de+Rioseco,+Medina+de+Rioseco,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Arcades of Medina de Rioseco, Medina de Rioseco".
+  - Images: [Google Images: plaza porticada Arcades of Medina de Rioseco Medina de Rioseco](https://www.google.com/search?tbm=isch&q=plaza+porticada+Arcades+of+Medina+de+Rioseco+Medina+de+Rioseco)
 - **Plaza de la Corredera, Córdoba (Andalusia)**. The big southern cousin, an arcaded square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: [Google Maps: Plaza de la Corredera, Córdoba, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Corredera,+C%C3%B3rdoba,+Spain)
   - Commons: [Commons: Plaza de la Corredera, Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Plaza_de_la_Corredera,_C%C3%B3rdoba,_Spain) (category)

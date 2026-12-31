@@ -96,10 +96,10 @@
   - Maps: {{MAPS: Cittadella, Victoria, Malta}}
   - Commons: [Commons: Cittadella (Gozo)](https://commons.wikimedia.org/wiki/Category:Cittadella_(Gozo)) (category)
   - Images: {{IMAGES: fort tower Cittadella Victoria}}
-- **Fort Chambray, Għajnsielem, Mġarr (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
-  - Maps: {{MAPS: Fort Chambray, Għajnsielem, Mġarr, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Mġarr".
-  - Images: {{IMAGES: fort tower Fort Chambray Mġarr}}
+- **Fort Chambray, Mġarr, Għajnsielem (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
+  - Maps: {{MAPS: Fort Chambray, Mġarr, Għajnsielem, Malta}}
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Għajnsielem".
+  - Images: {{IMAGES: fort tower Fort Chambray Għajnsielem}}
 - **St Agatha's Tower, Triq tad-Daħar, Mellieħa (Malta)**. The Red Tower of 1647–49 by Antonio Garsin: a square block with a turret on each corner, walls about four metres thick at the foot, fish-tail battlements and a low zigzag wall around it ([Wikipedia: Saint Agatha's Tower](https://en.wikipedia.org/wiki/Saint_Agatha%27s_Tower)).
   - Maps: {{MAPS: St Agatha's Tower, Triq tad-Daħar, Mellieħa, Malta}}
   - Commons: [Commons: St. Agatha's Tower](https://commons.wikimedia.org/wiki/Category:St._Agatha%27s_Tower) (category)

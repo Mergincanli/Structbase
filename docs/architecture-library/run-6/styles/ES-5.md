@@ -122,20 +122,20 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
   - Maps: [Google Maps: Casa de las Cinco Torres, Cádiz, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+las+Cinco+Torres,+C%C3%A1diz,+Spain)
   - Commons: [Commons: Casa de las Cinco Torres](https://commons.wikimedia.org/wiki/Category:Casa_de_las_Cinco_Torres) (category)
   - Images: [Google Images: casa patio palacio Casa de las Cinco Torres Cádiz](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Casa+de+las+Cinco+Torres+C%C3%A1diz)
-- **Palacio de Araníbar, El Puerto de Santa María (Andalusia)**. A merchant's palace of about 1660 ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
+- **Palacio de Araníbar, El Puerto de Santa María (Andalusia)**. A merchant's palace of about 1660 ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: [Google Maps: Palacio de Araníbar, El Puerto de Santa María, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Aran%C3%ADbar,+El+Puerto+de+Santa+Mar%C3%ADa,+Spain)
   - Commons: [Commons: Palacio de Araníbar](https://commons.wikimedia.org/wiki/Category:Palacio_de_Aran%C3%ADbar) (category)
   - Images: [Google Images: casa patio palacio Palacio de Araníbar El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Palacio+de+Aran%C3%ADbar+El+Puerto+de+Santa+Mar%C3%ADa)
-- **Palacio de Valdivieso, El Puerto de Santa María (Andalusia)**. A 17th-century palace whose doorway has plain columns and a double gable ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
+- **Palacio de Valdivieso, El Puerto de Santa María (Andalusia)**. A 17th-century palace whose doorway has plain columns and a double gable ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: [Google Maps: Palacio de Valdivieso, El Puerto de Santa María, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Valdivieso,+El+Puerto+de+Santa+Mar%C3%ADa,+Spain)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Valdivieso, El Puerto de Santa María".
   - Images: [Google Images: casa patio palacio Palacio de Valdivieso El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Palacio+de+Valdivieso+El+Puerto+de+Santa+Mar%C3%ADa)
-- **Palacio de Purullena, El Puerto de Santa María (Andalusia)**. An 18th-century palace with a tower and rococo rooms ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
+- **Palacio de Purullena, El Puerto de Santa María (Andalusia)**. An 18th-century palace with a tower and rococo rooms ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: [Google Maps: Palacio de Purullena, El Puerto de Santa María, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Purullena,+El+Puerto+de+Santa+Mar%C3%ADa,+Spain)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Purullena, El Puerto de Santa María".
   - Images: [Google Images: casa patio palacio Palacio de Purullena El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Palacio+de+Purullena+El+Puerto+de+Santa+Mar%C3%ADa)
-- **Casa de Arizón, Sanlúcar de Barrameda (Andalusia)**. An early 18th-century house with its own warehouses and a watchtower ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
-  - Maps: [Google Maps: Casa de Arizón, Sanlúcar de Barrameda, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+Ariz%C3%B3n,+Sanl%C3%BAcar+de+Barrameda,+Spain)
+- **Casa de Arizón, Calle Banda de la Playa 75, Sanlúcar de Barrameda (Andalusia)**. An early 18th-century house with its own warehouses and a watchtower ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Government of Andalusia: notice on the Casa Arizón (2001)](https://www.juntadeandalucia.es/boja/2001/4/222)).
+  - Maps: [Google Maps: Casa de Arizón, Calle Banda de la Playa 75, Sanlúcar de Barrameda, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+Ariz%C3%B3n,+Calle+Banda+de+la+Playa+75,+Sanl%C3%BAcar+de+Barrameda,+Spain)
   - Commons: [Commons: Casa de Arizón](https://commons.wikimedia.org/wiki/Category:Casa_de_Ariz%C3%B3n) (category)
   - Images: [Google Images: casa patio palacio Casa de Arizón Sanlúcar de Barrameda](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Casa+de+Ariz%C3%B3n+Sanl%C3%BAcar+de+Barrameda)
 - **Palacio de Lebrija, Calle Cuna, Seville (Andalusia)**. A trader's palace ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
@@ -174,6 +174,8 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
 - [Wikipedia (Spanish): Casa del Almirante (Cádiz)](https://es.wikipedia.org/wiki/Casa_del_Almirante_(C%C3%A1diz)): the building Casa del Almirante.
 - [Wikipedia (Spanish): Casa de las Cadenas (Cádiz)](https://es.wikipedia.org/wiki/Casa_de_las_Cadenas_(C%C3%A1diz)): the building Casa de las Cadenas.
 - [Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias): the buildings Torre Tavira (Casa de Recaño), Casa de las Cinco Torres, Palacio de Araníbar and 6 more.
+- [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/): the buildings Palacio de Araníbar, Palacio de Valdivieso, Palacio de Purullena.
+- [Government of Andalusia: notice on the Casa Arizón (2001)](https://www.juntadeandalucia.es/boja/2001/4/222): the building Casa de Arizón.
 
 ## 14. Confidence
 

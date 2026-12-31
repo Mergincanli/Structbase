@@ -5,7 +5,7 @@ import { layers } from '../store';
 import { Failed, useMedia, useTitle, Waiting } from '../ui/bits';
 import { Icon, StarIcon } from '../ui/icons';
 import { spread, type Mark } from './spread';
-import { Camera, type Padding, type View } from './camera';
+import { Camera, CLOSEST, type Padding, type View } from './camera';
 import { Drawer } from './Drawer';
 import { gather } from './groups';
 import { Landmarks } from './Landmarks';
@@ -101,7 +101,9 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     if (r.kind === 'pair') points.push(map.ribbons[r.key].middle);
     return around(points, r.kind === 'spot' ? 45 : 22);
   };
-  const viewOf = (r: Region) => camera.current!.fit(boxOf(r), clear(true), 9);
+  /** A country as small as Malta is shown from nearer by than a map of Europe is made for; elsewhere the lines would turn coarse. */
+  const nearest = (r?: Region) => { const [x0, y0, x1, y1] = r?.kind === 'country' ? map.countries[r.iso!].box : [0, 0, 99, 99]; return Math.max(x1 - x0, y1 - y0) < 20 ? 24 : 9; };
+  const viewOf = (r: Region) => camera.current!.fit(boxOf(r), clear(true), nearest(r));
   /** An entry's town in the middle, as close as its region is shown. */
   const viewOfEntry = (id: string): View | undefined => {
     const card = index.entries.find((e) => e.id === id);
@@ -146,6 +148,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     }, [home[0] - ROAM, home[1] - ROAM, home[2] + ROAM, home[3] + ROAM], map.drawn);
     camera.current = cam;
     cam.minK = Math.min(overview().k * 0.75, 0.5);
+    cam.maxK = Math.max(cam.maxK, nearest(region));
     const left = near.take(), beside = !region && left ? viewOfEntry(left) : undefined;
     cam.jump(region ? viewOf(region) : beside ?? overview(), under(!!region || !!beside));
     cam.moved = !!beside;
@@ -174,6 +177,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     setHover(null); setActive(null);
     const cam = camera.current!, back = !region && near.take();
     cam.moved = !!back;
+    cam.maxK = Math.max(CLOSEST, nearest(region), cam.view.k); // never less than now, or the flight would start with a jolt
     if (region) cam.fly(viewOf(region), opened ? 900 : 1000, under(true));
     else cam.fly(back ? pulledBack(cam.view) : overview(), 800, 0);
   }, [region?.key]);

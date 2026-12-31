@@ -81,7 +81,7 @@
   - Maps: {{MAPS: Smithy of Stálsmiðjan, Mýrargata 22, Reykjavík, Iceland}}
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Smithy of Stálsmiðjan, Reykjavík".
   - Images: {{IMAGES: viti síldarverksmiðja Smithy of Stálsmiðjan Reykjavík}}
-- **Reykjanesviti, Reykjanes (Southwest Iceland)**. The tall white tower of Iceland's first light station: a tapering round tower of concrete, 31 m high ([Wikipedia: Reykjanesviti](https://en.wikipedia.org/wiki/Reykjanesviti); [Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
+- **Reykjanesviti, Reykjanes (Southwest Iceland)**. The tall white tower of Iceland's oldest light station: a tapering round tower of concrete, 31 m high ([Wikipedia: Reykjanesviti](https://en.wikipedia.org/wiki/Reykjanesviti); [Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: {{MAPS: Reykjanesviti, Reykjanes, Iceland}}
   - Commons: [Commons: Reykjanesviti](https://commons.wikimedia.org/wiki/Category:Reykjanesviti) (category)
   - Images: {{IMAGES: viti síldarverksmiðja Reykjanesviti Reykjanes}}

@@ -721,10 +721,10 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
   - Maps: [Google Maps: Calle Mayor, Alcalá de Henares, Alcalá de Henares, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Mayor,+Alcal%C3%A1+de+Henares,+Alcal%C3%A1+de+Henares,+Spain)
   - Commons: [Commons: Calle Mayor, Alcalá de Henares](https://commons.wikimedia.org/wiki/Category:Calle_Mayor,_Alcal%C3%A1_de_Henares) (category)
   - Images: [Google Images: plaza porticada Calle Mayor, Alcalá de Henares Alcalá de Henares](https://www.google.com/search?tbm=isch&q=plaza+porticada+Calle+Mayor,+Alcal%C3%A1+de+Henares+Alcal%C3%A1+de+Henares)
-- **Main street of Medina de Rioseco, Medina de Rioseco (Castile and León)**. An old street with arcades ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
-  - Maps: [Google Maps: Main street of Medina de Rioseco, Medina de Rioseco, Spain](https://www.google.com/maps/search/?api=1&query=Main+street+of+Medina+de+Rioseco,+Medina+de+Rioseco,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Main street of Medina de Rioseco, Medina de Rioseco".
-  - Images: [Google Images: plaza porticada Main street of Medina de Rioseco Medina de Rioseco](https://www.google.com/search?tbm=isch&q=plaza+porticada+Main+street+of+Medina+de+Rioseco+Medina+de+Rioseco)
+- **Arcades of Medina de Rioseco, Medina de Rioseco (Castile and León)**. A town listed for its arcades; the page does not name the street ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Arcades of Medina de Rioseco, Medina de Rioseco, Spain](https://www.google.com/maps/search/?api=1&query=Arcades+of+Medina+de+Rioseco,+Medina+de+Rioseco,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Arcades of Medina de Rioseco, Medina de Rioseco".
+  - Images: [Google Images: plaza porticada Arcades of Medina de Rioseco Medina de Rioseco](https://www.google.com/search?tbm=isch&q=plaza+porticada+Arcades+of+Medina+de+Rioseco+Medina+de+Rioseco)
 - **Plaza de la Corredera, Córdoba (Andalusia)**. The big southern cousin, an arcaded square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: [Google Maps: Plaza de la Corredera, Córdoba, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Corredera,+C%C3%B3rdoba,+Spain)
   - Commons: [Commons: Plaza de la Corredera, Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Plaza_de_la_Corredera,_C%C3%B3rdoba,_Spain) (category)
@@ -876,20 +876,20 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
   - Maps: [Google Maps: Casa de las Cinco Torres, Cádiz, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+las+Cinco+Torres,+C%C3%A1diz,+Spain)
   - Commons: [Commons: Casa de las Cinco Torres](https://commons.wikimedia.org/wiki/Category:Casa_de_las_Cinco_Torres) (category)
   - Images: [Google Images: casa patio palacio Casa de las Cinco Torres Cádiz](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Casa+de+las+Cinco+Torres+C%C3%A1diz)
-- **Palacio de Araníbar, El Puerto de Santa María (Andalusia)**. A merchant's palace of about 1660 ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
+- **Palacio de Araníbar, El Puerto de Santa María (Andalusia)**. A merchant's palace of about 1660 ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: [Google Maps: Palacio de Araníbar, El Puerto de Santa María, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Aran%C3%ADbar,+El+Puerto+de+Santa+Mar%C3%ADa,+Spain)
   - Commons: [Commons: Palacio de Araníbar](https://commons.wikimedia.org/wiki/Category:Palacio_de_Aran%C3%ADbar) (category)
   - Images: [Google Images: casa patio palacio Palacio de Araníbar El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Palacio+de+Aran%C3%ADbar+El+Puerto+de+Santa+Mar%C3%ADa)
-- **Palacio de Valdivieso, El Puerto de Santa María (Andalusia)**. A 17th-century palace whose doorway has plain columns and a double gable ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
+- **Palacio de Valdivieso, El Puerto de Santa María (Andalusia)**. A 17th-century palace whose doorway has plain columns and a double gable ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: [Google Maps: Palacio de Valdivieso, El Puerto de Santa María, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Valdivieso,+El+Puerto+de+Santa+Mar%C3%ADa,+Spain)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Valdivieso, El Puerto de Santa María".
   - Images: [Google Images: casa patio palacio Palacio de Valdivieso El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Palacio+de+Valdivieso+El+Puerto+de+Santa+Mar%C3%ADa)
-- **Palacio de Purullena, El Puerto de Santa María (Andalusia)**. An 18th-century palace with a tower and rococo rooms ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
+- **Palacio de Purullena, El Puerto de Santa María (Andalusia)**. An 18th-century palace with a tower and rococo rooms ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: [Google Maps: Palacio de Purullena, El Puerto de Santa María, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Purullena,+El+Puerto+de+Santa+Mar%C3%ADa,+Spain)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Purullena, El Puerto de Santa María".
   - Images: [Google Images: casa patio palacio Palacio de Purullena El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Palacio+de+Purullena+El+Puerto+de+Santa+Mar%C3%ADa)
-- **Casa de Arizón, Sanlúcar de Barrameda (Andalusia)**. An early 18th-century house with its own warehouses and a watchtower ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
-  - Maps: [Google Maps: Casa de Arizón, Sanlúcar de Barrameda, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+Ariz%C3%B3n,+Sanl%C3%BAcar+de+Barrameda,+Spain)
+- **Casa de Arizón, Calle Banda de la Playa 75, Sanlúcar de Barrameda (Andalusia)**. An early 18th-century house with its own warehouses and a watchtower ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Government of Andalusia: notice on the Casa Arizón (2001)](https://www.juntadeandalucia.es/boja/2001/4/222)).
+  - Maps: [Google Maps: Casa de Arizón, Calle Banda de la Playa 75, Sanlúcar de Barrameda, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+Ariz%C3%B3n,+Calle+Banda+de+la+Playa+75,+Sanl%C3%BAcar+de+Barrameda,+Spain)
   - Commons: [Commons: Casa de Arizón](https://commons.wikimedia.org/wiki/Category:Casa_de_Ariz%C3%B3n) (category)
   - Images: [Google Images: casa patio palacio Casa de Arizón Sanlúcar de Barrameda](https://www.google.com/search?tbm=isch&q=casa+patio+palacio+Casa+de+Ariz%C3%B3n+Sanl%C3%BAcar+de+Barrameda)
 - **Palacio de Lebrija, Calle Cuna, Seville (Andalusia)**. A trader's palace ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
@@ -928,6 +928,8 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
 - [Wikipedia (Spanish): Casa del Almirante (Cádiz)](https://es.wikipedia.org/wiki/Casa_del_Almirante_(C%C3%A1diz)): the building Casa del Almirante.
 - [Wikipedia (Spanish): Casa de las Cadenas (Cádiz)](https://es.wikipedia.org/wiki/Casa_de_las_Cadenas_(C%C3%A1diz)): the building Casa de las Cadenas.
 - [Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias): the buildings Torre Tavira (Casa de Recaño), Casa de las Cinco Torres, Palacio de Araníbar and 6 more.
+- [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/): the buildings Palacio de Araníbar, Palacio de Valdivieso, Palacio de Purullena.
+- [Government of Andalusia: notice on the Casa Arizón (2001)](https://www.juntadeandalucia.es/boja/2001/4/222): the building Casa de Arizón.
 
 ### 14. Confidence
 
@@ -1465,7 +1467,7 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
   - Maps: [Google Maps: Casa del Termómetro, Oviedo, Spain](https://www.google.com/maps/search/?api=1&query=Casa+del+Term%C3%B3metro,+Oviedo,+Spain)
   - Commons: [Commons: Edificio El Termómetro](https://commons.wikimedia.org/wiki/Category:Edificio_El_Term%C3%B3metro) (category)
   - Images: [Google Images: edificio años 30 Casa del Termómetro Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+del+Term%C3%B3metro+Oviedo)
-- **Casa Blanca, Oviedo (Asturias)**. The city's best-known Art Deco house ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
+- **Casa Blanca, Oviedo (Asturias)**. Named as the building that stands best for Art Deco in the city ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
   - Maps: [Google Maps: Casa Blanca, Oviedo, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Blanca,+Oviedo,+Spain)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Blanca, Oviedo".
   - Images: [Google Images: edificio años 30 Casa Blanca Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+Blanca+Oviedo)
@@ -2430,34 +2432,34 @@ The house is a *casona* or *casa montañesa*, named after the mountain country o
   - Maps: [Google Maps: Palacio de los Hornillos, Arenas de Iguña, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+los+Hornillos,+Arenas+de+Igu%C3%B1a,+Spain)
   - Commons: [Commons: Palacio de los Hornillos](https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Hornillos) (category)
   - Images: [Google Images: casona montañesa Palacio de los Hornillos Arenas de Iguña](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Palacio+de+los+Hornillos+Arenas+de+Igu%C3%B1a)
-- **Palacio de Mier, Carmona (Cantabria)**. A palace of 1715 by Francisco Díaz de Cossío: cut stone, a tower at each side and a big coat of arms. It was once an inn ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
-  - Maps: [Google Maps: Palacio de Mier, Carmona, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Mier,+Carmona,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Mier, Carmona".
-  - Images: [Google Images: casona montañesa Palacio de Mier Carmona](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Palacio+de+Mier+Carmona)
-- **Casa de Cossío y Mier, Calle de la Joya, Carmona (Cantabria)**. Dated 1670: a cut-stone front over ground-floor arches, with two projecting balconies ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
-  - Maps: [Google Maps: Casa de Cossío y Mier, Calle de la Joya, Carmona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+Coss%C3%ADo+y+Mier,+Calle+de+la+Joya,+Carmona,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa de Cossío y Mier, Carmona".
-  - Images: [Google Images: casona montañesa Casa de Cossío y Mier Carmona](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casa+de+Coss%C3%ADo+y+Mier+Carmona)
-- **Casona beside the church, Carmona (Cantabria)**. Dated 1671: an arcade of two arches, a balcony and a small dormer ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
-  - Maps: [Google Maps: Casona beside the church, Carmona, Spain](https://www.google.com/maps/search/?api=1&query=Casona+beside+the+church,+Carmona,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona beside the church, Carmona".
-  - Images: [Google Images: casona montañesa Casona beside the church Carmona](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+beside+the+church+Carmona)
-- **Casona de la Nozalea, Carmona (Cantabria)**. An early, closed house dated 1653: a coat of arms, two upper windows and no balcony ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
-  - Maps: [Google Maps: Casona de la Nozalea, Carmona, Spain](https://www.google.com/maps/search/?api=1&query=Casona+de+la+Nozalea,+Carmona,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona de la Nozalea, Carmona".
-  - Images: [Google Images: casona montañesa Casona de la Nozalea Carmona](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+de+la+Nozalea+Carmona)
-- **Casona de la Vera, Carmona (Cantabria)**. An 18th-century house of two floors with an open porch between two side rooms and one carved stone pillar ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
-  - Maps: [Google Maps: Casona de la Vera, Carmona, Spain](https://www.google.com/maps/search/?api=1&query=Casona+de+la+Vera,+Carmona,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona de la Vera, Carmona".
-  - Images: [Google Images: casona montañesa Casona de la Vera Carmona](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+de+la+Vera+Carmona)
-- **Casona de Cossío, Barrio del Robleu, Carmona (Cantabria)**. A cut-stone house of two floors with a shield and no balcony ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
-  - Maps: [Google Maps: Casona de Cossío, Barrio del Robleu, Carmona, Spain](https://www.google.com/maps/search/?api=1&query=Casona+de+Coss%C3%ADo,+Barrio+del+Robleu,+Carmona,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona de Cossío, Carmona".
-  - Images: [Google Images: casona montañesa Casona de Cossío Carmona](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+de+Coss%C3%ADo+Carmona)
-- **Casa llana, Calle San Roque, Carmona (Cantabria)**. The poor ancestor, 16th century: a low house with one big arch, now in bad condition ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
-  - Maps: [Google Maps: Casa llana, Calle San Roque, Carmona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+llana,+Calle+San+Roque,+Carmona,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa llana, Calle San Roque, Carmona".
-  - Images: [Google Images: casona montañesa Casa llana, Calle San Roque Carmona](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casa+llana,+Calle+San+Roque+Carmona)
+- **Palacio de Mier, Carmona, Cantabria (Cantabria)**. A palace of 1715 by Francisco Díaz de Cossío: cut stone, a tower at each side and a big coat of arms. It was once an inn ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
+  - Maps: [Google Maps: Palacio de Mier, Carmona, Cantabria, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Mier,+Carmona,+Cantabria,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Mier, Carmona, Cantabria".
+  - Images: [Google Images: casona montañesa Palacio de Mier Carmona, Cantabria](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Palacio+de+Mier+Carmona,+Cantabria)
+- **Casa de Cossío y Mier, Calle de la Joya, Carmona, Cantabria (Cantabria)**. Dated 1670: a cut-stone front over ground-floor arches, with two projecting balconies ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
+  - Maps: [Google Maps: Casa de Cossío y Mier, Calle de la Joya, Carmona, Cantabria, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+Coss%C3%ADo+y+Mier,+Calle+de+la+Joya,+Carmona,+Cantabria,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa de Cossío y Mier, Carmona, Cantabria".
+  - Images: [Google Images: casona montañesa Casa de Cossío y Mier Carmona, Cantabria](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casa+de+Coss%C3%ADo+y+Mier+Carmona,+Cantabria)
+- **Casona beside the church, Carmona, Cantabria (Cantabria)**. Dated 1671: an arcade of two arches, a balcony and a small dormer ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
+  - Maps: [Google Maps: Casona beside the church, Carmona, Cantabria, Spain](https://www.google.com/maps/search/?api=1&query=Casona+beside+the+church,+Carmona,+Cantabria,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona beside the church, Carmona, Cantabria".
+  - Images: [Google Images: casona montañesa Casona beside the church Carmona, Cantabria](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+beside+the+church+Carmona,+Cantabria)
+- **Casona de la Nozalea, Carmona, Cantabria (Cantabria)**. An early, closed house dated 1653: a coat of arms, two upper windows and no balcony ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
+  - Maps: [Google Maps: Casona de la Nozalea, Carmona, Cantabria, Spain](https://www.google.com/maps/search/?api=1&query=Casona+de+la+Nozalea,+Carmona,+Cantabria,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona de la Nozalea, Carmona, Cantabria".
+  - Images: [Google Images: casona montañesa Casona de la Nozalea Carmona, Cantabria](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+de+la+Nozalea+Carmona,+Cantabria)
+- **Casona de la Vera, Carmona, Cantabria (Cantabria)**. An 18th-century house of two floors with an open porch between two side rooms and one carved stone pillar ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
+  - Maps: [Google Maps: Casona de la Vera, Carmona, Cantabria, Spain](https://www.google.com/maps/search/?api=1&query=Casona+de+la+Vera,+Carmona,+Cantabria,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona de la Vera, Carmona, Cantabria".
+  - Images: [Google Images: casona montañesa Casona de la Vera Carmona, Cantabria](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+de+la+Vera+Carmona,+Cantabria)
+- **Casona de Cossío, Barrio del Robleu, Carmona, Cantabria (Cantabria)**. A cut-stone house of two floors with a shield and no balcony ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
+  - Maps: [Google Maps: Casona de Cossío, Barrio del Robleu, Carmona, Cantabria, Spain](https://www.google.com/maps/search/?api=1&query=Casona+de+Coss%C3%ADo,+Barrio+del+Robleu,+Carmona,+Cantabria,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona de Cossío, Carmona, Cantabria".
+  - Images: [Google Images: casona montañesa Casona de Cossío Carmona, Cantabria](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casona+de+Coss%C3%ADo+Carmona,+Cantabria)
+- **Casa llana, Calle San Roque, Carmona, Cantabria (Cantabria)**. The poor ancestor, 16th century: a low house with one big arch, now in bad condition ([Esencia de Cantabria: walk through Carmona](https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf)).
+  - Maps: [Google Maps: Casa llana, Calle San Roque, Carmona, Cantabria, Spain](https://www.google.com/maps/search/?api=1&query=Casa+llana,+Calle+San+Roque,+Carmona,+Cantabria,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa llana, Calle San Roque, Carmona, Cantabria".
+  - Images: [Google Images: casona montañesa Casa llana, Calle San Roque Carmona, Cantabria](https://www.google.com/search?tbm=isch&q=casona+monta%C3%B1esa+Casa+llana,+Calle+San+Roque+Carmona,+Cantabria)
 - **Casona de Miera Rubalcaba, Liérganes (Cantabria)**. A decorated classical house with a walled orchard and the cross of Rubalcaba on its shield ([University of Cantabria: casona styles](https://grupos.unican.es/arte/Ingles/Temas/Cason/Estil)).
   - Maps: [Google Maps: Casona de Miera Rubalcaba, Liérganes, Spain](https://www.google.com/maps/search/?api=1&query=Casona+de+Miera+Rubalcaba,+Li%C3%A9rganes,+Spain)
   - Commons: [Commons: File:Rubalcaba Lierganes.JPG](https://commons.wikimedia.org/wiki/File:Rubalcaba_Lierganes.JPG) (file)
@@ -3090,11 +3092,11 @@ The town style is *barroco compostelano*, the baroque of Santiago de Compostela.
   - Maps: [Google Maps: Sacra Capilla del Salvador, Plaza Vázquez de Molina, Úbeda, Spain](https://www.google.com/maps/search/?api=1&query=Sacra+Capilla+del+Salvador,+Plaza+V%C3%A1zquez+de+Molina,+%C3%9Abeda,+Spain)
   - Commons: [Commons: Church of El Salvador, Úbeda](https://commons.wikimedia.org/wiki/Category:Church_of_El_Salvador,_%C3%9Abeda) (category)
   - Images: [Google Images: plateresco Sacra Capilla del Salvador Úbeda](https://www.google.com/search?tbm=isch&q=plateresco+Sacra+Capilla+del+Salvador+%C3%9Abeda)
-- **Palacio de Jabalquinto, Plaza de Santa Cruz, Baeza (Andalusia)**. The best-known palace of the walled town ([Wikipedia (Spanish): Patrimonio histórico de Baeza (Jaén)](https://es.wikipedia.org/wiki/Patrimonio_hist%C3%B3rico_de_Baeza_(Ja%C3%A9n))).
+- **Palacio de Jabalquinto, Plaza de Santa Cruz, Baeza (Andalusia)**. The most prominent palace inside the town walls and one of the signs of Baeza ([Wikipedia (Spanish): Patrimonio histórico de Baeza (Jaén)](https://es.wikipedia.org/wiki/Patrimonio_hist%C3%B3rico_de_Baeza_(Ja%C3%A9n))).
   - Maps: [Google Maps: Palacio de Jabalquinto, Plaza de Santa Cruz, Baeza, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Jabalquinto,+Plaza+de+Santa+Cruz,+Baeza,+Spain)
   - Commons: [Commons: Palacio de Jabalquinto](https://commons.wikimedia.org/wiki/Category:Palacio_de_Jabalquinto) (category)
   - Images: [Google Images: plateresco Palacio de Jabalquinto Baeza](https://www.google.com/search?tbm=isch&q=plateresco+Palacio+de+Jabalquinto+Baeza)
-- **Antigua Carnicería, Baeza (Andalusia)**. The butchers' hall of the 16th century, moved stone by stone to a new spot in the 1960s ([Wikipedia (Spanish): Patrimonio histórico de Baeza (Jaén)](https://es.wikipedia.org/wiki/Patrimonio_hist%C3%B3rico_de_Baeza_(Ja%C3%A9n))).
+- **Antigua Carnicería, Baeza (Andalusia)**. The butchers' hall of the 16th century, moved to a new spot in the 1960s ([Wikipedia (Spanish): Patrimonio histórico de Baeza (Jaén)](https://es.wikipedia.org/wiki/Patrimonio_hist%C3%B3rico_de_Baeza_(Ja%C3%A9n))).
   - Maps: [Google Maps: Antigua Carnicería, Baeza, Spain](https://www.google.com/maps/search/?api=1&query=Antigua+Carnicer%C3%ADa,+Baeza,+Spain)
   - Commons: [Commons: Antiguas Carnicerías, Baeza](https://commons.wikimedia.org/wiki/Category:Antiguas_Carnicer%C3%ADas,_Baeza) (category)
   - Images: [Google Images: plateresco Antigua Carnicería Baeza](https://www.google.com/search?tbm=isch&q=plateresco+Antigua+Carnicer%C3%ADa+Baeza)
@@ -4602,7 +4604,7 @@ The name comes from the Gran Vía, the street cut through old Madrid from 1910 o
   - Maps: [Google Maps: Windmills of Consuegra, Cerro Calderico, Consuegra, Spain](https://www.google.com/maps/search/?api=1&query=Windmills+of+Consuegra,+Cerro+Calderico,+Consuegra,+Spain)
   - Commons: [Commons: Molinos de Consuegra](https://commons.wikimedia.org/wiki/Category:Molinos_de_Consuegra) (category)
   - Images: [Google Images: La Mancha arquitectura Windmills of Consuegra Consuegra](https://www.google.com/search?tbm=isch&q=La+Mancha+arquitectura+Windmills+of+Consuegra+Consuegra)
-- **Molino Sancho, Cerro Calderico, Consuegra (Castile-La Mancha)**. The mill where the first flour of the season is ground at a festival ([Wikipedia (Spanish): Molinos de Consuegra](https://es.wikipedia.org/wiki/Molinos_de_Consuegra)).
+- **Molino Sancho, Cerro Calderico, Consuegra (Castile-La Mancha)**. The mill where a milling festival is held on a Saturday late in October ([Wikipedia (Spanish): Molinos de Consuegra](https://es.wikipedia.org/wiki/Molinos_de_Consuegra)).
   - Maps: [Google Maps: Molino Sancho, Cerro Calderico, Consuegra, Spain](https://www.google.com/maps/search/?api=1&query=Molino+Sancho,+Cerro+Calderico,+Consuegra,+Spain)
   - Commons: [Commons: Molinos de Consuegra](https://commons.wikimedia.org/wiki/Category:Molinos_de_Consuegra) (category)
   - Images: [Google Images: La Mancha arquitectura Molino Sancho Consuegra](https://www.google.com/search?tbm=isch&q=La+Mancha+arquitectura+Molino+Sancho+Consuegra)

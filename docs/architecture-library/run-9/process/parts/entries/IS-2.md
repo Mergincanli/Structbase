@@ -3,7 +3,7 @@
 ### IS-2 · Turf and timber country church (*torfkirkja*, *timburkirkja*)
 
 **Category:** Regional or vernacular
-**At a glance:** The smallest churches in Europe: a dark wooden gable with a white cross between two turf walls, or a white and red wooden box with a square tower and a pointed iron roof, alone in an empty valley.
+**At a glance:** Churches hardly bigger than a shed: a dark wooden gable with a white cross between two turf walls, or a white and red wooden box with a square tower and a pointed iron roof, alone in an empty valley.
 
 #### 1. Name and local term
 

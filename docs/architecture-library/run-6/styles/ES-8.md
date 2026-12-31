@@ -147,7 +147,7 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
   - Maps: [Google Maps: Casa del Termómetro, Oviedo, Spain](https://www.google.com/maps/search/?api=1&query=Casa+del+Term%C3%B3metro,+Oviedo,+Spain)
   - Commons: [Commons: Edificio El Termómetro](https://commons.wikimedia.org/wiki/Category:Edificio_El_Term%C3%B3metro) (category)
   - Images: [Google Images: edificio años 30 Casa del Termómetro Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+del+Term%C3%B3metro+Oviedo)
-- **Casa Blanca, Oviedo (Asturias)**. The city's best-known Art Deco house ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
+- **Casa Blanca, Oviedo (Asturias)**. Named as the building that stands best for Art Deco in the city ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
   - Maps: [Google Maps: Casa Blanca, Oviedo, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Blanca,+Oviedo,+Spain)
   - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Blanca, Oviedo".
   - Images: [Google Images: edificio años 30 Casa Blanca Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+Blanca+Oviedo)

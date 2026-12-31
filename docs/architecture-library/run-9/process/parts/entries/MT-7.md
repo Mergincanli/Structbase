@@ -98,10 +98,10 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Maps: {{MAPS: Robert Samut Hall, Triq Sarria, Floriana, Malta}}
   - Commons: [Commons: Robert Samut Hall](https://commons.wikimedia.org/wiki/Category:Robert_Samut_Hall) (category)
   - Images: {{IMAGES: British period building Robert Samut Hall Floriana}}
-- **Our Lady of Lourdes, Mġarr Harbour, Mġarr (Gozo)**. A slim Gothic church of 1888 by Galizia on the rock above the ferry harbour ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
-  - Maps: {{MAPS: Our Lady of Lourdes, Mġarr Harbour, Mġarr, Malta}}
+- **Our Lady of Lourdes, Mġarr Harbour, Għajnsielem (Gozo)**. A slim Gothic church of 1888 by Galizia on the rock above the ferry harbour ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
+  - Maps: {{MAPS: Our Lady of Lourdes, Mġarr Harbour, Għajnsielem, Malta}}
   - Commons: [Commons: Our Lady of Lourdes Church (Għajnsielem)](https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Lourdes_Church_(G%C4%A7ajnsielem)) (category)
-  - Images: {{IMAGES: British period building Our Lady of Lourdes Mġarr}}
+  - Images: {{IMAGES: British period building Our Lady of Lourdes Għajnsielem}}
 - **Carmelite Church, Balluta Bay, St Julian's (Malta)**. A Gothic chapel of 1859 grew here in steps, in 1877 and again in 1900, behind the palm trees of the bay ([Wikipedia: Carmelite Church, Balluta](https://en.wikipedia.org/wiki/Carmelite_Church,_Balluta)).
   - Maps: {{MAPS: Carmelite Church, Balluta Bay, St Julian's, Malta}}
   - Commons: [Commons: Our Lady of Mount Carmel (St. Julian's)](https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Mount_Carmel_(St._Julian%27s)) (category)
