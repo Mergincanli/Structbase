@@ -34,7 +34,7 @@ function Sheet({ index, at }: { index: Index; at: number }) {
   const card = index.entries[at];
   useTitle(card.n);
   const { data: detail, error, retry } = useLoaded<Detail>(`entry/${card.id}.json`);
-  const { shots, searching } = useShots(detail);
+  const { shots, ...asking } = useShots(detail);
   const region = index.regions.find((r) => r.key === card.home);
   const [prev, next] = [index.entries[at - 1], index.entries[at + 1]];
   const narrow = useMedia('(max-width: 760px)'); // a phone gets the prompts in the page, a wide screen as a bar along its foot
@@ -66,7 +66,7 @@ function Sheet({ index, at }: { index: Index; at: number }) {
 
       {error ? <Failed what="This sheet" retry={retry} /> : !detail ? <Waiting what="the sheet" /> : (
         <>
-          <PhotoStrip key={card.id} shots={shots} searching={searching} examples={detail.examples} />
+          <PhotoStrip key={card.id} shots={shots} {...asking} examples={detail.examples} />
           {prompts && narrow && <prompts.PromptBar id={card.id} />}
           <Tabs detail={detail} card={card} shots={shots} />
           <More index={index} at={at} />

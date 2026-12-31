@@ -527,7 +527,7 @@ The limestone factory of northern Estonia. No opened page gives the style a name
   - Images: {{IMAGES: Kreenholm Manufactory limestone cotton mill Narva 1930s}}
 - **Limestone barracks, Kalda 8, Narva (Estonia)**. Workers' housing of the early 1870s in the same stone ([Visit Narva: old barracks](https://qr.visitnarva.ee/?p=484)). What the war did to it was not found.
   - Maps: {{MAPS: Kalda 8, Narva, Estonia}}
-  - Commons: [Commons: Kreenholm buildings](https://commons.wikimedia.org/wiki/Category:Kreenholm_buildings) (category for the whole works, 88 files; none dated before 1946) (pick photographs from before 1945)
+  - Commons: [Commons: File:Kreenholmi elukasarm Kalda tn. 8 14010.jpg](https://commons.wikimedia.org/wiki/File:Kreenholmi_elukasarm_Kalda_tn._8_14010.jpg) (file; the long limestone front from the north-west, 2011) · [Commons: File:Kreenholmi elukasarm Kalda tn. 8 14010-1.jpg](https://commons.wikimedia.org/wiki/File:Kreenholmi_elukasarm_Kalda_tn._8_14010-1.jpg) (file; from the south-west, 2011) · [Commons: Kreenholm buildings](https://commons.wikimedia.org/wiki/Category:Kreenholm_buildings) (category for the whole works, 88 files; none dated before 1946) (checked through the Commons API and looked at on 31 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Kreenholm limestone workers barracks Kalda Narva}}
 - **Rotermann Old Flour Storage, Rotermanni 9, Tallinn (Estonia)**. The flour store of 1904. **Two storeys were added in 2006–09**, so use the lower walls only ([archiweb](https://archiweb.cz/en/b/stary-a-novy-sklad-mouky-rotermann-rotermanni-vana-ja-uus-jahuladu)).
   - Maps: {{MAPS: Rotermanni 9, Tallinn, Estonia}}

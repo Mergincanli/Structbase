@@ -210,7 +210,7 @@ No source describes the weathering. Estimates from the materials:
   - Images: {{IMAGES: Clerys department store facade Dublin}}
 - **Hammam Buildings, 11–13 O'Connell Street Upper, Dublin (County Dublin)**. Green slate and copper dormers over Portland stone, 1926–29, on ground ruined in 1922; most original upper windows are lost ([NIAH](https://www.buildingsofireland.ie/buildings-search/building/50010545/hammam-buildings-oconnell-street-upper-dublin-1-dublin-city)).
   - Maps: {{MAPS: Hammam Buildings, 11–13 O'Connell Street Upper, Dublin, Ireland}}
-  - Commons: [Commons: O'Connell Street, Dublin](https://commons.wikimedia.org/wiki/Category:O'Connell_Street,_Dublin) (category for the whole street, 343 files; 46 dated before 1946, the latest 1932) (pick photographs from before 1945)
+  - Commons: [Commons: File:Hammam Buildings, Dublin.jpg](https://commons.wikimedia.org/wiki/File:Hammam_Buildings,_Dublin.jpg) (file; the stone ground floor and the entrance only, late 1990s) · [Commons: O'Connell Street, Dublin](https://commons.wikimedia.org/wiki/Category:O'Connell_Street,_Dublin) (category for the whole street, 343 files; 46 dated before 1946, the latest 1932) (checked through the Commons API and looked at on 31 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: {{IMAGES: Hammam Buildings O'Connell Street Dublin}}
 - **Former Roches Stores, St Patrick's Street, Cork (County Cork)**. The copper-domed, plastered store on the site of four burned buildings, dated 1924–25 by its own article ([NIAH](https://www.buildingsofireland.ie/building-of-the-month/roches-stores-saint-patricks-street-cork-county-cork/)) and 1925–26 by the [Cork City introduction](https://www.buildingsofireland.ie/app/uploads/2019/10/Cork-City.pdf).
   - Maps: {{MAPS: Roches Stores, St Patrick's Street, Cork, Ireland}}
@@ -439,7 +439,7 @@ No source describes the weathering. Estimates from the materials:
   - Images: {{IMAGES: stone maltings Island Street Enniscorthy}}
 - **Murphy's Brewery malt house, Leitrim Street, Cork (County Cork)**. The pyramid-roofed kiln and tower of about 1890; it survives, with a glazed entrance and east extension of about 2000 to leave out ([NIAH](https://www.buildingsofireland.ie/buildings-search/building/20862091/heineken-murphys-brewery-leitrim-street-cork-city-blackpool-cork)).
   - Maps: {{MAPS: Murphy's Brewery, Leitrim Street, Cork, Ireland}}
-  - Commons: none verified. Look up yourself: search Wikimedia Commons for "Murphy's Brewery malt house, Leitrim Street, Cork".
+  - Commons: [Commons: File:Heineken-Murphy's Brewery, Cork in 2012.jpg](https://commons.wikimedia.org/wiki/File:Heineken-Murphy's_Brewery,_Cork_in_2012.jpg) (file; the stone malt house with its kiln roof, and the glass hall of about 2000) · [Commons: File:Murphy's Brewery, Cork in 2011.jpg](https://commons.wikimedia.org/wiki/File:Murphy's_Brewery,_Cork_in_2011.jpg) (file; the same from the front) (checked through the Commons API and looked at on 31 December 2026; modern photographs: leave out the glass hall, signs and cars)
   - Images: {{IMAGES: Murphy's Brewery malt house Leitrim Street Cork}}
 - **Old Midleton Distillery, Distillery Walk, Midleton (County Cork)**. Limestone malt blocks of about 1840 with a square brick chimney ([NIAH](https://www.buildingsofireland.ie/buildings-search/building/20830061/midleton-distillery-distillery-walk-townparks-midleton-co-cork)); the site with the most published sizes.
   - Maps: {{MAPS: Old Midleton Distillery, Distillery Walk, Midleton, Ireland}}

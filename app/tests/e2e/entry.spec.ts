@@ -107,3 +107,29 @@ test('a visitor who gets no photos hears so within seconds, and Wikimedia is not
   await expect(page.locator('.no-photos')).toBeVisible({ timeout: 10_000 });
   expect(asked.size).toBeLessThan(40);
 });
+
+test('the list at the end of the photo row fits its box, however many buildings it names', async ({ page }) => {
+  await page.goto('entry/r1-nl-1/');
+  const end = page.locator('.strip-end');
+  expect(await end.getByRole('link').count()).toBeGreaterThan(15);
+  await end.getByRole('link').last().scrollIntoViewIfNeeded();
+  expect(await end.evaluate((box) => {
+    const { top, right, bottom } = box.getBoundingClientRect();
+    return [...box.querySelectorAll('b, li')].filter((e) => { const r = e.getBoundingClientRect(); return r.top < top || r.bottom > bottom || r.right > right; }).length;
+  })).toBe(0);
+});
+
+test('when Commons does not answer a look-up, the page says so instead of claiming there are no photos', async ({ page }) => {
+  await page.route(/data\/entry\/r1-nl-1\.json/, async (r) => { // as if its links were newer than the photo index
+    const detail = await (await r.fetch()).json();
+    for (const e of detail.examples) for (const p of e.p) delete p.f;
+    await r.fulfill({ json: detail });
+  });
+  await page.unroute(/commons\.wikimedia\.org\/w\/api\.php/);
+  await fakeCommons(page, { api: false });
+  await page.goto('entry/r1-nl-1/');
+  await expect(page.locator('.no-photos')).toContainText('Wikimedia Commons is not answering right now.', { timeout: 15_000 });
+  await fakeCommons(page);
+  await page.getByRole('button', { name: 'Try the photos again' }).click();
+  await expect(page.locator('.strip .photo.shown').first()).toBeVisible();
+});

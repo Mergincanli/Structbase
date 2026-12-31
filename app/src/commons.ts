@@ -59,9 +59,10 @@ function remembered(title: string): Photo[] | null {
 interface ApiPage { title: string; imageinfo?: { width: number; height: number; mime: string; thumburl?: string; extmetadata?: Record<string, { value: string }> }[] }
 const plain = (s = '') => s.replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
 
-function lookUp(title: string): Promise<Photo[]> {
+/** The pictures of a page, or null when Commons did not answer, which says nothing about whether there are any. */
+function lookUp(title: string): Promise<Photo[] | null> {
   return new Promise((resolve) => {
-    const giveUp = () => { asked.delete(title); resolve([]); };
+    const giveUp = () => { asked.delete(title); resolve(null); };
     const run = async () => {
       if (Date.now() < downUntil) { giveUp(); return; }
       const which: Record<string, string> = title.startsWith('Category:')
@@ -96,12 +97,16 @@ function lookUp(title: string): Promise<Photo[]> {
   });
 }
 
-const asked = new Map<string, Promise<Photo[]>>();
+const asked = new Map<string, Promise<Photo[] | null>>();
 
-/** Photos for a set of Commons pages: those in the index at once, the rest as the API answers. */
-export function usePhotos(pages: CommonsPage[]): { photos: { page: CommonsPage; photo: Photo }[]; searching: boolean } {
+/**
+ * Photos for a set of Commons pages: those in the index at once, the rest as the API answers.
+ * `silent` says that some pages got no answer; `again` asks for those once more.
+ */
+export function usePhotos(pages: CommonsPage[]): { photos: { page: CommonsPage; photo: Photo }[]; searching: boolean; silent: boolean; again: () => void } {
   const key = pages.map((p) => p.u).join('|');
-  const [live, set] = useState<Record<string, Photo[]>>({});
+  const [live, set] = useState<Record<string, Photo[] | null>>({});
+  const [round, setRound] = useState(0);
   const missing = pages.filter((p) => p.t && !p.f);
   useEffect(() => {
     let on = true;
@@ -112,11 +117,16 @@ export function usePhotos(pages: CommonsPage[]): { photos: { page: CommonsPage; 
       asked.get(title)!.then((list) => on && set((now) => ({ ...now, [title]: list })));
     }
     return () => { on = false; };
-  }, [key]);
+  }, [key, round]);
   const photos = useMemo(() => {
     const seen = new Set<string>();
     return pages.flatMap((page) => (page.f ?? live[page.t ?? ''] ?? []).map((photo) => ({ page, photo })))
       .filter(({ photo }) => !seen.has(photo.f) && seen.add(photo.f));
   }, [key, live]);
-  return { photos, searching: missing.some((p) => !live[p.t!]) };
+  const again = () => {
+    downUntil = 0; // somebody asks, so do not wait out the minute
+    set((now) => Object.fromEntries(Object.entries(now).filter(([, list]) => list)));
+    setRound((n) => n + 1);
+  };
+  return { photos, searching: missing.some((p) => live[p.t!] === undefined), silent: missing.some((p) => live[p.t!] === null), again };
 }

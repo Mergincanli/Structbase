@@ -89,7 +89,7 @@ Owners are known, not architects.
   - Images: [Google Images: Cula Greceanu Măldărești](https://www.google.com/search?tbm=isch&q=Cula+Greceanu+M%C4%83ld%C4%83re%C8%99ti)
 - **Cula Duca, Măldărești (Oltenia, Vâlcea county)**. A compact rectangle of three storeys, built in 1812 with reliefs dated 1827; restored 1966–67; listed ([Kule.ro: Cula Duca](https://www.kule.ro/en/cule/valcea/item/cula-duca)).
   - Maps: [Google Maps: Cula Duca, Măldărești, Romania](https://www.google.com/maps/search/?api=1&query=Cula+Duca,+M%C4%83ld%C4%83re%C8%99ti,+Romania)
-  - Commons: [Commons: Cula Duca](https://commons.wikimedia.org/wiki/Category:Cula_Duca) (category) (pick photographs from before 1945)
+  - Commons: [Commons: File:Cula Duca.jpg](https://commons.wikimedia.org/wiki/File:Cula_Duca.jpg) (file; the white tower house with its open gallery, 2011) · [Commons: Cula Duca](https://commons.wikimedia.org/wiki/Category:Cula_Duca) (category) (checked through the Commons API and looked at on 31 December 2026; modern photographs: leave out new shopfronts, signs and cars)
   - Images: [Google Images: Cula Duca Măldărești](https://www.google.com/search?tbm=isch&q=Cula+Duca+M%C4%83ld%C4%83re%C8%99ti)
 - **Cula Crăsnaru, Groșerea (Oltenia, Gorj county)**. The measured model. Its oak was felled in or just after the winter of 1814/15; the ground floor was altered about 1898–1902; restored 1966–67, with a new roof in 2023 ([Tree-ring study: Groșerea and Zătreni](https://auash.uab.ro/up/AUASH/articles/analize_dendrocronologice_la_culele_din_groserea_gorj_si_zatreni_valcea-article-file-69f2a50f6a7fc.pdf)).
   - Maps: [Google Maps: Cula Crăsnaru, Groșerea, Romania](https://www.google.com/maps/search/?api=1&query=Cula+Cr%C4%83snaru,+Gro%C8%99erea,+Romania)
