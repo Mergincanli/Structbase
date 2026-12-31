@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | High | Rank 2 |
 
-Data: the `ES-1` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `ES-1` row of [run6_styles.csv](../run6_styles.csv) and its 20 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A six-storey, flat-roofed street wall whose corners are cut off at 45°, with coloured and scratched stucco, a glazed bay on the main floor and a pointed turret or a wavy crest where the block turns.
@@ -100,6 +100,70 @@ Catalan *casa modernista*, the regional form of Art Nouveau. *Eixample* ("extens
   - Maps: [Google Maps: Edificio Chapa, Gran Vía Marqués del Turia 69, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Chapa,+Gran+V%C3%ADa+Marqu%C3%A9s+del+Turia+69,+Valencia,+Spain)
   - Commons: [Commons: Cases Chapa (València)](https://commons.wikimedia.org/wiki/Category:Cases_Chapa_(Val%C3%A8ncia)) (category) · [Commons: Gran Via del Marqués del Túria](https://commons.wikimedia.org/wiki/Category:Gran_Via_del_Marqu%C3%A9s_del_T%C3%BAria) (category for the whole street) (pick photographs from before 1945)
   - Images: [Google Images: Modernismo Edificio Chapa Valencia](https://www.google.com/search?tbm=isch&q=Modernismo+Edificio+Chapa+Valencia)
+- **Casa Thomas, Carrer de Mallorca 293, Barcelona (Catalonia)**. A house and workshop of 1895–98 by Lluís Domènech i Montaner with a neo-Gothic front. Three more floors were added in 1912 ([Wikipedia (Spanish): Casa Thomas](https://es.wikipedia.org/wiki/Casa_Thomas)).
+  - Maps: [Google Maps: Casa Thomas, Carrer de Mallorca 293, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Thomas,+Carrer+de+Mallorca+293,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Thomas](https://commons.wikimedia.org/wiki/Category:Casa_Thomas) (category)
+  - Images: [Google Images: modernisme Casa Thomas Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Thomas+Barcelona)
+- **Casa Comalat, Avinguda Diagonal 442, Barcelona (Catalonia)**. Two faces, 1911, by Salvador Valeri: carved stone with a green tile hat on the Diagonal, and coloured ceramics on Carrer de Còrsega ([Wikipedia (Spanish): Casa Comalat](https://es.wikipedia.org/wiki/Casa_Comalat)).
+  - Maps: [Google Maps: Casa Comalat, Avinguda Diagonal 442, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Comalat,+Avinguda+Diagonal+442,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Comalat](https://commons.wikimedia.org/wiki/Category:Casa_Comalat) (category)
+  - Images: [Google Images: modernisme Casa Comalat Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Comalat+Barcelona)
+- **Casa Fuster, Passeig de Gràcia, Barcelona (Catalonia)**. A marble corner house of 1908–11 by Domènech i Montaner with three-lobed windows and French-style attics. Saved by protest in 1962, now a hotel ([Wikipedia (Spanish): Casa Fuster](https://es.wikipedia.org/wiki/Casa_Fuster)).
+  - Maps: [Google Maps: Casa Fuster, Passeig de Gràcia, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Fuster,+Passeig+de+Gr%C3%A0cia,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Fuster](https://commons.wikimedia.org/wiki/Category:Casa_Fuster) (category)
+  - Images: [Google Images: modernisme Casa Fuster Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Fuster+Barcelona)
+- **Palau Macaya, Passeig de Sant Joan 108, Barcelona (Catalonia)**. A white front of 1898–1900 by Puig i Cadafalch with ochre scratched plaster and carved stone. One capital shows a cyclist ([Wikipedia (Spanish): Casa Macaya](https://es.wikipedia.org/wiki/Casa_Macaya)).
+  - Maps: [Google Maps: Palau Macaya, Passeig de Sant Joan 108, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Palau+Macaya,+Passeig+de+Sant+Joan+108,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Macaya](https://commons.wikimedia.org/wiki/Category:Casa_Macaya) (category)
+  - Images: [Google Images: modernisme Palau Macaya Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Palau+Macaya+Barcelona)
+- **Casa Sayrach, Avinguda Diagonal 423–425, Barcelona (Catalonia)**. A late one, 1918, by Manuel Sayrach under the spell of Gaudí ([Wikipedia (Spanish): Manuel Sayrach](https://es.wikipedia.org/wiki/Manuel_Sayrach)).
+  - Maps: [Google Maps: Casa Sayrach, Avinguda Diagonal 423–425, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Sayrach,+Avinguda+Diagonal+423%E2%80%93425,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Sayrach](https://commons.wikimedia.org/wiki/Category:Casa_Sayrach) (category)
+  - Images: [Google Images: modernisme Casa Sayrach Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Sayrach+Barcelona)
+- **Second Casa Sayrach, Carrer d'Enric Granados 153–155, Barcelona (Catalonia)**. Sayrach's second house, 1926 ([Wikipedia (Spanish): Manuel Sayrach](https://es.wikipedia.org/wiki/Manuel_Sayrach)).
+  - Maps: [Google Maps: Second Casa Sayrach, Carrer d'Enric Granados 153–155, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Second+Casa+Sayrach,+Carrer+d%27Enric+Granados+153%E2%80%93155,+Barcelona,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Second Casa Sayrach, Barcelona".
+  - Images: [Google Images: modernisme Second Casa Sayrach Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Second+Casa+Sayrach+Barcelona)
+- **Masia Freixa, Terrassa (Catalonia)**. A mill rebuilt as a villa in 1907–14 by Lluís Muncunill: rows of tall curved arches under a wavy brick roof, with an eight-sided corner tower ([Wikipedia (Spanish): Masía Freixa](https://es.wikipedia.org/wiki/Mas%C3%ADa_Freixa)).
+  - Maps: [Google Maps: Masia Freixa, Terrassa, Spain](https://www.google.com/maps/search/?api=1&query=Masia+Freixa,+Terrassa,+Spain)
+  - Commons: [Commons: Masia Freixa](https://commons.wikimedia.org/wiki/Category:Masia_Freixa) (category)
+  - Images: [Google Images: modernisme Masia Freixa Terrassa](https://www.google.com/search?tbm=isch&q=modernisme+Masia+Freixa+Terrassa)
+- **Casa Rull, Carrer de Sant Joan, Reus (Catalonia)**. One of the houses on the town's Modernisme walk ([Wikipedia (Spanish): Reus (Tarragona)](https://es.wikipedia.org/wiki/Reus_(Tarragona))).
+  - Maps: [Google Maps: Casa Rull, Carrer de Sant Joan, Reus, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Rull,+Carrer+de+Sant+Joan,+Reus,+Spain)
+  - Commons: [Commons: Casa Rull](https://commons.wikimedia.org/wiki/Category:Casa_Rull) (category)
+  - Images: [Google Images: modernisme Casa Rull Reus](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Rull+Reus)
+- **Casa Pinyol, Plaça del Mercadal, Reus (Catalonia)**. A house by Pere Caselles on the same square as Casa Navàs ([Wikipedia (Spanish): Reus (Tarragona)](https://es.wikipedia.org/wiki/Reus_(Tarragona))).
+  - Maps: [Google Maps: Casa Pinyol, Plaça del Mercadal, Reus, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Pinyol,+Pla%C3%A7a+del+Mercadal,+Reus,+Spain)
+  - Commons: [Commons: Casa Piñol](https://commons.wikimedia.org/wiki/Category:Casa_Pi%C3%B1ol) (category)
+  - Images: [Google Images: modernisme Casa Pinyol Reus](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Pinyol+Reus)
+- **Casa Gasull, Carrer de Sant Joan, Reus (Catalonia)**. Another house on the town's Modernisme walk ([Wikipedia (Spanish): Reus (Tarragona)](https://es.wikipedia.org/wiki/Reus_(Tarragona))).
+  - Maps: [Google Maps: Casa Gasull, Carrer de Sant Joan, Reus, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Gasull,+Carrer+de+Sant+Joan,+Reus,+Spain)
+  - Commons: [Commons: Casa Gasull](https://commons.wikimedia.org/wiki/Category:Casa_Gasull) (category)
+  - Images: [Google Images: modernisme Casa Gasull Reus](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Gasull+Reus)
+- **Institut Pere Mata, Reus (Catalonia)**. A hospital of separate pavilions, 1897–1912, by Domènech i Montaner ([Wikipedia (Spanish): Reus (Tarragona)](https://es.wikipedia.org/wiki/Reus_(Tarragona))).
+  - Maps: [Google Maps: Institut Pere Mata, Reus, Spain](https://www.google.com/maps/search/?api=1&query=Institut+Pere+Mata,+Reus,+Spain)
+  - Commons: [Commons: Institut Pere Mata](https://commons.wikimedia.org/wiki/Category:Institut_Pere_Mata) (category)
+  - Images: [Google Images: modernisme Institut Pere Mata Reus](https://www.google.com/search?tbm=isch&q=modernisme+Institut+Pere+Mata+Reus)
+- **Casa Enric Batlló, Barcelona (Catalonia)**. A block of flats of 1892–96 by José Vilaseca ([Wikipedia (Spanish): Modernismo catalán](https://es.wikipedia.org/wiki/Modernismo_catal%C3%A1n)).
+  - Maps: [Google Maps: Casa Enric Batlló, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Enric+Batll%C3%B3,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Enric Batlló](https://commons.wikimedia.org/wiki/Category:Casa_Enric_Batll%C3%B3) (category)
+  - Images: [Google Images: modernisme Casa Enric Batlló Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Enric+Batll%C3%B3+Barcelona)
+- **Cases Cabot, Barcelona (Catalonia)**. A pair of 1901–05 by José Vilaseca ([Wikipedia (Spanish): Modernismo catalán](https://es.wikipedia.org/wiki/Modernismo_catal%C3%A1n)).
+  - Maps: [Google Maps: Cases Cabot, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Cases+Cabot,+Barcelona,+Spain)
+  - Commons: [Commons: Cases Cabot](https://commons.wikimedia.org/wiki/Category:Cases_Cabot) (category)
+  - Images: [Google Images: modernisme Cases Cabot Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Cases+Cabot+Barcelona)
+- **Casa Comas d'Argemir, Barcelona (Catalonia)**. A house of 1903–04 by José Vilaseca ([Wikipedia (Spanish): Modernismo catalán](https://es.wikipedia.org/wiki/Modernismo_catal%C3%A1n)).
+  - Maps: [Google Maps: Casa Comas d'Argemir, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Comas+d%27Argemir,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Comas d'Argemir](https://commons.wikimedia.org/wiki/Category:Casa_Comas_d%27Argemir) (category)
+  - Images: [Google Images: modernisme Casa Comas d'Argemir Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Comas+d%27Argemir+Barcelona)
+- **Casa Bonaventura Ferrer, Barcelona (Catalonia)**. A house of 1905–06 by Pere Falqués ([Wikipedia (Spanish): Modernismo catalán](https://es.wikipedia.org/wiki/Modernismo_catal%C3%A1n)).
+  - Maps: [Google Maps: Casa Bonaventura Ferrer, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Bonaventura+Ferrer,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Bonaventura Ferrer](https://commons.wikimedia.org/wiki/Category:Casa_Bonaventura_Ferrer) (category)
+  - Images: [Google Images: modernisme Casa Bonaventura Ferrer Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Bonaventura+Ferrer+Barcelona)
+- **Casa Lleó Morera, Passeig de Gràcia, Barcelona (Catalonia)**. Lluís Domènech i Montaner's house on the avenue where Gaudí and Puig i Cadafalch built too ([Wikipedia (Spanish): Modernismo catalán](https://es.wikipedia.org/wiki/Modernismo_catal%C3%A1n); [Wikipedia (Spanish): Paseo de Gracia](https://es.wikipedia.org/wiki/Paseo_de_Gracia)).
+  - Maps: [Google Maps: Casa Lleó Morera, Passeig de Gràcia, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Lle%C3%B3+Morera,+Passeig+de+Gr%C3%A0cia,+Barcelona,+Spain)
+  - Commons: [Commons: Casa Lleó Morera](https://commons.wikimedia.org/wiki/Category:Casa_Lle%C3%B3_Morera) (category)
+  - Images: [Google Images: modernisme Casa Lleó Morera Barcelona](https://www.google.com/search?tbm=isch&q=modernisme+Casa+Lle%C3%B3+Morera+Barcelona)
 
 ## 12. Nano Banana 3 prompt
 
@@ -126,6 +190,15 @@ Catalan *casa modernista*, the regional form of Art Nouveau. *Eixample* ("extens
 - [University of Zaragoza, Muñoz Oliete 2016: modernista Teruel](https://zaguan.unizar.es/record/56567/files/TAZ-TFG-2016-2372.pdf?version=1): Teruel's houses, colours, war loss.
 - [Gallego and Solé 2018: bomb scars in Barcelona](https://revistaseug.ugr.es/index.php/erph/article/download/17857/15632): shrapnel marks.
 - [Wikipedia: Street furniture in Barcelona](https://en.wikipedia.org/wiki/Street_furniture_in_Barcelona): lamps, pavement tiles, kiosk.
+- [Wikipedia (Spanish): Casa Thomas](https://es.wikipedia.org/wiki/Casa_Thomas): the building Casa Thomas.
+- [Wikipedia (Spanish): Casa Comalat](https://es.wikipedia.org/wiki/Casa_Comalat): the building Casa Comalat.
+- [Wikipedia (Spanish): Casa Fuster](https://es.wikipedia.org/wiki/Casa_Fuster): the building Casa Fuster.
+- [Wikipedia (Spanish): Casa Macaya](https://es.wikipedia.org/wiki/Casa_Macaya): the building Palau Macaya.
+- [Wikipedia (Spanish): Manuel Sayrach](https://es.wikipedia.org/wiki/Manuel_Sayrach): the buildings Casa Sayrach, Second Casa Sayrach.
+- [Wikipedia (Spanish): Masía Freixa](https://es.wikipedia.org/wiki/Mas%C3%ADa_Freixa): the building Masia Freixa.
+- [Wikipedia (Spanish): Reus (Tarragona)](https://es.wikipedia.org/wiki/Reus_(Tarragona)): the buildings Casa Rull, Casa Pinyol, Casa Gasull and 1 more.
+- [Wikipedia (Spanish): Modernismo catalán](https://es.wikipedia.org/wiki/Modernismo_catal%C3%A1n): the buildings Casa Enric Batlló, Cases Cabot, Casa Comas d'Argemir and 2 more.
+- [Wikipedia (Spanish): Paseo de Gracia](https://es.wikipedia.org/wiki/Paseo_de_Gracia): the building Casa Lleó Morera.
 
 ## 14. Confidence
 

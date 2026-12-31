@@ -1,0 +1,387 @@
+# Run 9: pages opened
+
+Pages opened on 30 and 31 December 2026 for Iceland and Malta.
+
+## LINK LOG — OPENED
+
+- https://abandonedspaces.com/industry/djupavik.html : Abandoned Spaces: herring factory in Djúpavík
+- https://adriantrew.substack.com/p/the-maltese-balcony : Adrian Trew: the Maltese balcony
+- https://core.ac.uk/download/83021985.pdf : Lino Bianco 2016: rural buildings of Malta
+- https://en.wikipedia.org/wiki/%C3%86des_Danielis : Wikipedia: Ædes Danielis
+- https://en.wikipedia.org/wiki/%C4%A0gantija : Wikipedia: Ġgantija
+- https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim : Wikipedia: Ħaġar Qim
+- https://en.wikipedia.org/wiki/Addolorata_Cemetery,_Paola : Wikipedia: Addolorata Cemetery, Paola
+- https://en.wikipedia.org/wiki/Admiralty_House_(Valletta) : Wikipedia: Admiralty House (Valletta)
+- https://en.wikipedia.org/wiki/Al%C3%BEingish%C3%BAsi%C3%B0 : Wikipedia: Alþingishúsið
+- https://en.wikipedia.org/wiki/Andrea_Vassallo_(architect) : Wikipedia: Andrea Vassallo (architect)
+- https://en.wikipedia.org/wiki/Architecture_of_Malta : Wikipedia: Architecture of Malta
+- https://en.wikipedia.org/wiki/Auberge_d%27Angleterre : Wikipedia: Auberge d'Angleterre
+- https://en.wikipedia.org/wiki/Auberge_d%27Aragon : Wikipedia: Auberge d'Aragon
+- https://en.wikipedia.org/wiki/Auberge_d%27Italie : Wikipedia: Auberge d'Italie
+- https://en.wikipedia.org/wiki/Auberge_de_Bavi%C3%A8re : Wikipedia: Auberge de Bavière
+- https://en.wikipedia.org/wiki/Auberge_de_Castille : Wikipedia: Auberge de Castille
+- https://en.wikipedia.org/wiki/Auberge_de_Provence : Wikipedia: Auberge de Provence
+- https://en.wikipedia.org/wiki/Balluta_Buildings : Wikipedia: Balluta Buildings
+- https://en.wikipedia.org/wiki/Banca_Giuratale_(Valletta) : Wikipedia: Banca Giuratale (Valletta)
+- https://en.wikipedia.org/wiki/Basilica_of_St._Peter_and_St._Paul,_Nadur : Wikipedia: Basilica of St. Peter and St. Paul, Nadur
+- https://en.wikipedia.org/wiki/Basilica_of_the_Nativity_of_Our_Lady,_Xag%C4%A7ra : Wikipedia: Basilica of the Nativity of Our Lady, Xagħra
+- https://en.wikipedia.org/wiki/Basilica_of_the_Visitation,_G%C4%A7arb : Wikipedia: Basilica of the Visitation, Għarb
+- https://en.wikipedia.org/wiki/Bor%C4%A1_in-Nadur : Wikipedia: Borġ in-Nadur
+- https://en.wikipedia.org/wiki/Bu%C4%A1ibba_Temple : Wikipedia: Buġibba Temple
+- https://en.wikipedia.org/wiki/Carmelite_Church,_Balluta : Wikipedia: Carmelite Church, Balluta
+- https://en.wikipedia.org/wiki/Casa_Cosmana_Navarra : Wikipedia: Casa Cosmana Navarra
+- https://en.wikipedia.org/wiki/Casa_Leoni : Wikipedia: Casa Leoni
+- https://en.wikipedia.org/wiki/Casa_Perellos : Wikipedia: Casa Perellos
+- https://en.wikipedia.org/wiki/Casa_Rocca_Piccola : Wikipedia: Casa Rocca Piccola
+- https://en.wikipedia.org/wiki/Castellania_(Valletta) : Wikipedia: Castellania (Valletta)
+- https://en.wikipedia.org/wiki/Cathedral_of_the_Assumption,_Gozo : Wikipedia: Cathedral of the Assumption, Gozo
+- https://en.wikipedia.org/wiki/Chapel_of_St_Basil,_Mqabba : Wikipedia: Chapel of St Basil, Mqabba
+- https://en.wikipedia.org/wiki/Chapel_of_the_Annunciation,_%C5%BBurrieq : Wikipedia: Chapel of the Annunciation, Żurrieq
+- https://en.wikipedia.org/wiki/Christ_the_King_Cathedral_(Reykjav%C3%ADk) : Wikipedia: Christ the King Cathedral (Reykjavík)
+- https://en.wikipedia.org/wiki/Church_of_St_Catherine,_%C5%BBejtun : Wikipedia: Church of St Catherine, Żejtun
+- https://en.wikipedia.org/wiki/De_Redin_towers : Wikipedia: De Redin towers
+- https://en.wikipedia.org/wiki/Dj%C3%BApav%C3%ADk : Wikipedia: Djúpavík
+- https://en.wikipedia.org/wiki/Dyrh%C3%B3laey_Lighthouse : Wikipedia: Dyrhólaey Lighthouse
+- https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia : Wikipedia: Emanuele Luigi Galizia
+- https://en.wikipedia.org/wiki/Fort_Manoel : Wikipedia: Fort Manoel
+- https://en.wikipedia.org/wiki/Fort_Ricasoli : Wikipedia: Fort Ricasoli
+- https://en.wikipedia.org/wiki/Fort_Rinella : Wikipedia: Fort Rinella
+- https://en.wikipedia.org/wiki/Fort_Saint_Angelo : Wikipedia: Fort Saint Angelo
+- https://en.wikipedia.org/wiki/Fort_Saint_Elmo : Wikipedia: Fort Saint Elmo
+- https://en.wikipedia.org/wiki/Fortifications_of_Malta : Wikipedia: Fortifications of Malta
+- https://en.wikipedia.org/wiki/Gallarija : Wikipedia: Gallarija
+- https://en.wikipedia.org/wiki/Gar%C3%B0skagaviti : Wikipedia: Garðskagaviti
+- https://en.wikipedia.org/wiki/Girna : Wikipedia: Girna
+- https://en.wikipedia.org/wiki/Giuseppe_Psaila : Wikipedia: Giuseppe Psaila
+- https://en.wikipedia.org/wiki/Grandmaster%27s_Palace_(Valletta) : Wikipedia: Grandmaster's Palace (Valletta)
+- https://en.wikipedia.org/wiki/Gu%C3%B0j%C3%B3n_Sam%C3%BAelsson : Wikipedia: Guðjón Samúelsson
+- https://en.wikipedia.org/wiki/Hjalteyri : Wikipedia: Hjalteyri
+- https://en.wikipedia.org/wiki/Hostel_de_Verdelin : Wikipedia: Hostel de Verdelin
+- https://en.wikipedia.org/wiki/Hotel_Phoenicia : Wikipedia: Hotel Phoenicia
+- https://en.wikipedia.org/wiki/Inquisitor%27s_Palace : Wikipedia: Inquisitor's Palace
+- https://en.wikipedia.org/wiki/Kordin_Temples : Wikipedia: Kordin Temples
+- https://en.wikipedia.org/wiki/Lascaris_towers : Wikipedia: Lascaris towers
+- https://en.wikipedia.org/wiki/List_of_fortifications_in_Malta : Wikipedia: List of fortifications in Malta
+- https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland : Wikipedia: List of lighthouses in Iceland
+- https://en.wikipedia.org/wiki/List_of_monuments_in_%C5%BBejtun : Wikipedia: List of monuments in Żejtun
+- https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina : Wikipedia: List of monuments in Mdina
+- https://en.wikipedia.org/wiki/List_of_monuments_in_Sliema : Wikipedia: List of monuments in Sliema
+- https://en.wikipedia.org/wiki/List_of_monuments_in_Valletta : Wikipedia: List of monuments in Valletta
+- https://en.wikipedia.org/wiki/List_of_windmills_in_Malta : Wikipedia: List of windmills in Malta
+- https://en.wikipedia.org/wiki/Lorenzo_Gaf%C3%A0 : Wikipedia: Lorenzo Gafà
+- https://en.wikipedia.org/wiki/Main_Guard_(Valletta) : Wikipedia: Main Guard (Valletta)
+- https://en.wikipedia.org/wiki/Malta_Maritime_Museum : Wikipedia: Malta Maritime Museum
+- https://en.wikipedia.org/wiki/Maltese_Baroque_architecture : Wikipedia: Maltese Baroque architecture
+- https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta : Wikipedia: Megalithic Temples of Malta
+- https://en.wikipedia.org/wiki/Messina_Palace : Wikipedia: Messina Palace
+- https://en.wikipedia.org/wiki/Mnajdra : Wikipedia: Mnajdra
+- https://en.wikipedia.org/wiki/Muscats_Motors : Wikipedia: Muscats Motors
+- https://en.wikipedia.org/wiki/National_Library_of_Malta : Wikipedia: National Library of Malta
+- https://en.wikipedia.org/wiki/National_Theatre_of_Iceland : Wikipedia: National Theatre of Iceland
+- https://en.wikipedia.org/wiki/Orpheum_Theatre_(Malta) : Wikipedia: Orpheum Theatre (Malta)
+- https://en.wikipedia.org/wiki/Palazzo_Costanzo : Wikipedia: Palazzo Costanzo
+- https://en.wikipedia.org/wiki/Palazzo_Dorell : Wikipedia: Palazzo Dorell
+- https://en.wikipedia.org/wiki/Palazzo_Falson : Wikipedia: Palazzo Falson
+- https://en.wikipedia.org/wiki/Palazzo_Ferreria : Wikipedia: Palazzo Ferreria
+- https://en.wikipedia.org/wiki/Palazzo_Nasciaro : Wikipedia: Palazzo Nasciaro
+- https://en.wikipedia.org/wiki/Palazzo_Parisio_(Valletta) : Wikipedia: Palazzo Parisio (Valletta)
+- https://en.wikipedia.org/wiki/Palazzo_Santa_Sofia : Wikipedia: Palazzo Santa Sofia
+- https://en.wikipedia.org/wiki/Palazzo_Vilhena : Wikipedia: Palazzo Vilhena
+- https://en.wikipedia.org/wiki/Parish_Church_of_St_George,_Qormi : Wikipedia: Parish Church of St George, Qormi
+- https://en.wikipedia.org/wiki/Parish_Church_of_the_Assumption_of_Mary,_%C5%BBebbu%C4%A1 : Wikipedia: Parish Church of the Assumption of Mary, Żebbuġ
+- https://en.wikipedia.org/wiki/Parish_Church_of_the_Nativity_of_the_Virgin_Mary,_Mellie%C4%A7a : Wikipedia: Parish Church of the Nativity of the Virgin Mary, Mellieħa
+- https://en.wikipedia.org/wiki/Reykjanesviti : Wikipedia: Reykjanesviti
+- https://en.wikipedia.org/wiki/Robert_Samut_Hall : Wikipedia: Robert Samut Hall
+- https://en.wikipedia.org/wiki/RoseVille : Wikipedia: RoseVille
+- https://en.wikipedia.org/wiki/Rotunda_of_Mosta : Wikipedia: Rotunda of Mosta
+- https://en.wikipedia.org/wiki/Royal_Opera_House,_Valletta : Wikipedia: Royal Opera House, Valletta
+- https://en.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0 : Wikipedia: Safnahúsið
+- https://en.wikipedia.org/wiki/Saint_Agatha%27s_Tower : Wikipedia: Saint Agatha's Tower
+- https://en.wikipedia.org/wiki/San_Anton_Palace : Wikipedia: San Anton Palace
+- https://en.wikipedia.org/wiki/Santa_Cecilia_Chapel : Wikipedia: Santa Cecilia Chapel
+- https://en.wikipedia.org/wiki/Santa_Verna : Wikipedia: Santa Verna
+- https://en.wikipedia.org/wiki/Selmun_Palace : Wikipedia: Selmun Palace
+- https://en.wikipedia.org/wiki/Skorba_Temples : Wikipedia: Skorba Temples
+- https://en.wikipedia.org/wiki/Spinola_Palace_(St._Julian%27s) : Wikipedia: Spinola Palace (St. Julian's)
+- https://en.wikipedia.org/wiki/St._John%27s_Co-Cathedral : Wikipedia: St. John's Co-Cathedral
+- https://en.wikipedia.org/wiki/St._Lawrence%27s_Church,_Vittoriosa : Wikipedia: St. Lawrence's Church, Vittoriosa
+- https://en.wikipedia.org/wiki/St._Paul%27s_Cathedral,_Mdina : Wikipedia: St. Paul's Cathedral, Mdina
+- https://en.wikipedia.org/wiki/St_Agatha%27s_chapel,_Mdina : Wikipedia: St Agatha's chapel, Mdina
+- https://en.wikipedia.org/wiki/St_George%27s_Basilica,_Victoria : Wikipedia: St George's Basilica, Victoria
+- https://en.wikipedia.org/wiki/St_Paul%27s_Pro-Cathedral,_Valletta : Wikipedia: St Paul's Pro-Cathedral, Valletta
+- https://en.wikipedia.org/wiki/Ta%27_%C4%A6a%C4%A1rat_Temples : Wikipedia: Ta' Ħaġrat Temples
+- https://en.wikipedia.org/wiki/Ta%27_Cisju_Farmhouse : Wikipedia: Ta' Cisju Farmhouse
+- https://en.wikipedia.org/wiki/Ta%27_Xindi_Farmhouse : Wikipedia: Ta' Xindi Farmhouse
+- https://en.wikipedia.org/wiki/Tal-Qadi_Temple : Wikipedia: Tal-Qadi Temple
+- https://en.wikipedia.org/wiki/Tarxien_Temples : Wikipedia: Tarxien Temples
+- https://en.wikipedia.org/wiki/The_Devil%27s_Farmhouse : Wikipedia: The Devil's Farmhouse
+- https://en.wikipedia.org/wiki/Turkish_Military_Cemetery : Wikipedia: Turkish Military Cemetery
+- https://en.wikipedia.org/wiki/Valletta_Waterfront : Wikipedia: Valletta Waterfront
+- https://en.wikipedia.org/wiki/Verdala_Palace : Wikipedia: Verdala Palace
+- https://en.wikipedia.org/wiki/Vi%C3%B0ey : Wikipedia: Viðey
+- https://en.wikipedia.org/wiki/Victoria_Gate_(Valletta) : Wikipedia: Victoria Gate (Valletta)
+- https://en.wikipedia.org/wiki/Villa_Bighi : Wikipedia: Villa Bighi
+- https://en.wikipedia.org/wiki/Villa_Rosa_(St._Julian%27s) : Wikipedia: Villa Rosa (St. Julian's)
+- https://en.wikipedia.org/wiki/Villino_Ellul : Wikipedia: Villino Ellul
+- https://en.wikipedia.org/wiki/Wignacourt_towers : Wikipedia: Wignacourt towers
+- https://en.wikipedia.org/wiki/William_Scamp : Wikipedia: William Scamp
+- https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past : Guide to Iceland: list of turf houses
+- https://husaskraning.minjastofnun.is/Husakonnun_12.pdf : Reykjavik building survey: Mýrargata area
+- https://husaskraning.minjastofnun.is/Husakonnun_54.pdf : Reykjavik building survey: Þingholt area
+- https://iris.polito.it/retrieve/handle/11583/2715611/212701/arts-07-00068-v2.pdf : Sofia Nannini: from turf to concrete (Arts, 2018)
+- https://iris.polito.it/retrieve/handle/11583/2809699/345924 : Sofia Nannini: Icelandic concrete surfaces (steining)
+- https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf : Sofia Nannini: The Icelandic Concrete Saga
+- https://iris.polito.it/retrieve/handle/11583/2982354/670848 : Sofia Nannini: concrete housing in Reykjavik
+- https://island.is/en/o/landspitali/history-of-landspitali : Landspítali: history
+- https://laisland.mx/en/places/icelandic-architecture-part-2-functionalism : La Islandia: Icelandic functionalism
+- https://sah.org/publications-and-research/sah-blog/sah-blog/2016/08/02/museums-in-and-out-of-doors-curating-art-history-and-nature-on-the-island : Society of Architectural Historians: museums of Iceland
+- https://visiticeland.com/article/reykjavik-architectur : Visit Iceland: Reykjavik's architectural landmarks
+- https://whc.unesco.org/fr/listesindicatives/5589/ : UNESCO tentative list: the turf house tradition
+- https://www.e-architect.com/articles/characteristics-of-a-maltese-town-house : e-architect: characteristics of a Maltese town house
+- https://www.meer.com/en/2134-turf-and-timber : Meer: Turf and timber
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/adalstraeti-10 : National register of Iceland: Aðalstræti 10
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/adalstraeti-4 : National register of Iceland: Gamla apótekið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/akureyrarkirkja : National register of Iceland: Akureyrarkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/austurbaejarskoli : National register of Iceland: Austurbæjarskóli
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/austurstraeti-16 : National register of Iceland: Austurstræti 16
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/baenhus-nupsstad : National register of Iceland: Núpsstaður chapel
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/bakkagerdiskirkja : National register of Iceland: Bakkagerðiskirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/bokhladan-flatey : National register of Iceland: Bókhlaðan
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/brydebud-vik : National register of Iceland: Brydebúð
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/bustarfell : National register of Iceland: Bustarfell
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/domkirkjan-i-reykjavik : National register of Iceland: Reykjavík Cathedral
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/edinborgarhusid-isafirdi : National register of Iceland: Edinborgarhúsið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/faktorshusid-nedstakaupstad-isafirdi : National register of Iceland: Faktorshúsið, Neðstikaupstaður
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/frikirkjuvegur-11 : National register of Iceland: Fríkirkjuvegur 11
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/gamla-sjukrahusid-isafirdi : National register of Iceland: Gamla sjúkrahúsið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/gamli-barnaskolinn-seydisfirdi : National register of Iceland: Gamli barnaskólinn
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/glaumbaer-skagafirdi : National register of Iceland: Glaumbær
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/grafarkirkja : National register of Iceland: Grafarkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/grundarkirkja : National register of Iceland: Grundarkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnargata-2-fischershus-keflavik : National register of Iceland: Fischershús
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-11 : National register of Iceland: Laxdalshús
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-20 : National register of Iceland: Höepfnershús
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-57 : National register of Iceland: Samkomuhúsið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-96 : National register of Iceland: Hamborg and París
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/handverks-og-husstjornarskolinn-hallormsstad : National register of Iceland: Hallormsstaður school
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hegningarhusid : National register of Iceland: Hegningarhúsið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/heradsskolinn-laugarvatni : National register of Iceland: Héraðsskólinn at Laugarvatn
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hofdi : National register of Iceland: Höfði
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hofskirkja : National register of Iceland: Hofskirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/holadomkirkja : National register of Iceland: Hóladómkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/husavikurkirkja : National register of Iceland: Húsavíkurkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/husid-eyrarbakka : National register of Iceland: Húsið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hvalsneskirkja : National register of Iceland: Hvalsneskirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hverfisgata-83 : National register of Iceland: Bjarnaborg
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/keldnabaerinn : National register of Iceland: Keldur
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/knappsstadakirkja : National register of Iceland: Knappstaðakirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/krambudin-nedstakaupstad-isafirdi : National register of Iceland: Krambúðin, Neðstikaupstaður
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/landakirkja : National register of Iceland: Landakirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/landspitalinn : National register of Iceland: Landspítalinn, old building
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/langabud-djupavogi : National register of Iceland: Langabúð
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/laufasbaerinn : National register of Iceland: Laufás
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/listasafn-einars-jonssonar-hnitbjorg : National register of Iceland: Hnitbjörg
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/menntaskolinn-a-akureyri : National register of Iceland: Menntaskólinn á Akureyri
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/minjasafnskirkjan : National register of Iceland: Minjasafnskirkjan
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/nonnahus-adalstraeti-54-a : National register of Iceland: Nonnahús
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/norska-sjomannaheimilid-siglufirdi : National register of Iceland: Norska sjómannaheimilið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/pakkhus-hofsosi : National register of Iceland: Pakkhúsið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/posthusstraeti-11 : National register of Iceland: Hótel Borg
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/posthusstraeti-2 : National register of Iceland: Eimskip house
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/radhus-vestmannaeyja : National register of Iceland: Town hall
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/roaldsbrakki-siglufirdi : National register of Iceland: Róaldsbrakki
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/saudarkrokskirkja : National register of Iceland: Sauðárkrókskirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/saurbaejarkirkja-2 : National register of Iceland: Saurbæjarkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/seydisfjardarkirkja : National register of Iceland: Seyðisfjarðarkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/skriduklaustur : National register of Iceland: Skriðuklaustur
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/stjornarradshusid : National register of Iceland: Stjórnarráðshúsið
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/stykkisholmskirkja : National register of Iceland: Stykkishólmskirkja, old church
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/sundholl-reykjavikur : National register of Iceland: Sundhöllin
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/thverarbaerinn : National register of Iceland: Þverá
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-18 : National register of Iceland: Tjarnargata 18
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-22 : National register of Iceland: Tjarnargata 22
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-32 : National register of Iceland: Ráðherrabústaðurinn
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjoruhusid-nedstakaupstad-isafirdi : National register of Iceland: Tjöruhúsið, Neðstikaupstaður
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/turnhusid-nedstakaupstad-isafirdi : National register of Iceland: Turnhúsið, Neðstikaupstaður
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/vatneyrarbud-patreksfirdi : National register of Iceland: Vatneyrarbúð
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/verkamannabustadirnir-vid-hringbraut : National register of Iceland: Workers' housing at Hringbraut
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/vidimyrarkirkja : National register of Iceland: Víðimýrarkirkja
+- https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/villa-nova-saudarkroki : National register of Iceland: Villa Nova
+- https://www.um.edu.mt/library/oar/bitstream/123456789/144599/1/2518IMSIMS590005036905_1.PDF : University of Malta: study of the Maltese timber balcony
+- https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf : Visit Akureyri: building history walk
+- https://yourfriendinreykjavik.com/?p=17668 : Your Friend in Reykjavik: architects of the city
+- https://yourfriendinreykjavik.com/corrugated-iron-in-iceland : Your Friend in Reykjavik: corrugated iron in Iceland
+
+## LINK LOG — COMMONS PAGES OPENED THROUGH THE COMMONS DATABASE
+
+Found with searches limited to Commons; the app's photo index then read every one through the Commons database.
+
+- https://commons.wikimedia.org/wiki/Category:%C3%81rb%C3%A6jarsafn
+- https://commons.wikimedia.org/wiki/Category:%C3%81smundarsafn
+- https://commons.wikimedia.org/wiki/Category:%C3%9Ej%C3%B3%C3%B0leikh%C3%BAs
+- https://commons.wikimedia.org/wiki/Category:%C4%A0gantija
+- https://commons.wikimedia.org/wiki/Category:%C4%A6a%C4%A1ar_Qim
+- https://commons.wikimedia.org/wiki/Category:Addolorata_Cemetery
+- https://commons.wikimedia.org/wiki/Category:Admiralty_House_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Akureyrarkirkja
+- https://commons.wikimedia.org/wiki/Category:Al%C3%BEingish%C3%BAsi%C3%B0
+- https://commons.wikimedia.org/wiki/Category:Arnarnesviti
+- https://commons.wikimedia.org/wiki/Category:Auberge_d%27Angleterre_(Birgu)
+- https://commons.wikimedia.org/wiki/Category:Auberge_d%27Aragon_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Auberge_d%27Italie_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Auberge_de_Bavi%C3%A8re
+- https://commons.wikimedia.org/wiki/Category:Auberge_de_Castille_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Auberge_de_Provence_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Austurb%C3%A6jarsk%C3%B3li
+- https://commons.wikimedia.org/wiki/Category:B%C3%A6nh%C3%BAsi%C3%B0_%C3%A1_N%C3%BApssta%C3%B0
+- https://commons.wikimedia.org/wiki/Category:Balluta_Buildings
+- https://commons.wikimedia.org/wiki/Category:Banca_Giuratale_(Mdina)
+- https://commons.wikimedia.org/wiki/Category:Banca_Giuratale_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Basilica_of_St._Peter_and_St._Paul,_Nadur
+- https://commons.wikimedia.org/wiki/Category:Basilica_of_the_Visitation,_G%C4%A7arb
+- https://commons.wikimedia.org/wiki/Category:Bighi_hospital
+- https://commons.wikimedia.org/wiki/Category:Bor%C4%A1_in-Nadur
+- https://commons.wikimedia.org/wiki/Category:Bu%C4%A1ibba_Temple
+- https://commons.wikimedia.org/wiki/Category:Casa_Cosmana_Navarra
+- https://commons.wikimedia.org/wiki/Category:Casa_Leoni_(Santa_Venera)
+- https://commons.wikimedia.org/wiki/Category:Casa_Perellos
+- https://commons.wikimedia.org/wiki/Category:Casa_Rocca_Piccola
+- https://commons.wikimedia.org/wiki/Category:Cathedral_of_the_Assumption,_Gozo
+- https://commons.wikimedia.org/wiki/Category:Chapel_of_the_Annunciation_(%C4%A6al_Millieri)
+- https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Nicholas,_Si%C4%A1%C4%A1iewi
+- https://commons.wikimedia.org/wiki/Category:Church_of_St._Basil,_Mqabba
+- https://commons.wikimedia.org/wiki/Category:Church_of_the_Madonna_tal-%C4%A6erba
+- https://commons.wikimedia.org/wiki/Category:Cittadella_(Gozo)
+- https://commons.wikimedia.org/wiki/Category:Corte_Capitanale
+- https://commons.wikimedia.org/wiki/Category:Culture_House,_Reykjav%C3%ADk
+- https://commons.wikimedia.org/wiki/Category:D%C3%B3mkirkjan_%C3%AD_Reykjav%C3%ADk
+- https://commons.wikimedia.org/wiki/Category:Devil%27s_Farmhouse
+- https://commons.wikimedia.org/wiki/Category:Dj%C3%BApav%C3%ADk
+- https://commons.wikimedia.org/wiki/Category:Dyrh%C3%B3laviti
+- https://commons.wikimedia.org/wiki/Category:Einar_J%C3%B3nsson_Museum
+- https://commons.wikimedia.org/wiki/Category:Fort_Manoel
+- https://commons.wikimedia.org/wiki/Category:Fort_Ricasoli
+- https://commons.wikimedia.org/wiki/Category:Fort_Rinella
+- https://commons.wikimedia.org/wiki/Category:Fort_St._Angelo
+- https://commons.wikimedia.org/wiki/Category:Fort_Tign%C3%A9
+- https://commons.wikimedia.org/wiki/Category:Fortifications_of_Valletta
+- https://commons.wikimedia.org/wiki/Category:Fr%C3%ADkirkjuvegur_11
+- https://commons.wikimedia.org/wiki/Category:G%C4%A7ajn_Tuffie%C4%A7a_Tower
+- https://commons.wikimedia.org/wiki/Category:G%C4%A7allis_Tower
+- https://commons.wikimedia.org/wiki/Category:Gallarija
+- https://commons.wikimedia.org/wiki/Category:Gar%C3%B0skagaviti_(1897)
+- https://commons.wikimedia.org/wiki/Category:Glaumb%C3%A6r
+- https://commons.wikimedia.org/wiki/Category:Grandmaster%27s_Palace
+- https://commons.wikimedia.org/wiki/Category:Greek%27s_Gate_(Mdina)
+- https://commons.wikimedia.org/wiki/Category:Grenja%C3%B0arsta%C3%B0ur
+- https://commons.wikimedia.org/wiki/Category:Grundarkirkja
+- https://commons.wikimedia.org/wiki/Category:H%C3%A9ra%C3%B0ssk%C3%B3linn_%C3%A1_Laugarvatni
+- https://commons.wikimedia.org/wiki/Category:H%C3%B3lad%C3%B3mkirkja
+- https://commons.wikimedia.org/wiki/Category:H%C3%B3psnesviti
+- https://commons.wikimedia.org/wiki/Category:H%C3%B6f%C3%B0i
+- https://commons.wikimedia.org/wiki/Category:H%C3%BAsav%C3%ADkurkirkja
+- https://commons.wikimedia.org/wiki/Category:Hallgr%C3%ADmskirkja
+- https://commons.wikimedia.org/wiki/Category:Hegningarh%C3%BAsi%C3%B0
+- https://commons.wikimedia.org/wiki/Category:Hostel_de_Verdelin
+- https://commons.wikimedia.org/wiki/Category:Hotel_Borg
+- https://commons.wikimedia.org/wiki/Category:Hvalsneskirkja
+- https://commons.wikimedia.org/wiki/Category:Inquisitor%27s_Palace_in_Birgu
+- https://commons.wikimedia.org/wiki/Category:Is-Suq_tal-Belt
+- https://commons.wikimedia.org/wiki/Category:Keldur
+- https://commons.wikimedia.org/wiki/Category:Knarrar%C3%B3sviti
+- https://commons.wikimedia.org/wiki/Category:Kordin_III_Temples
+- https://commons.wikimedia.org/wiki/Category:Landakotskirkja
+- https://commons.wikimedia.org/wiki/Category:Landsp%C3%ADtali
+- https://commons.wikimedia.org/wiki/Category:Lauf%C3%A1s
+- https://commons.wikimedia.org/wiki/Category:Main_Guard_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Malta_Maritime_Museum
+- https://commons.wikimedia.org/wiki/Category:Mdina_Main_Gate
+- https://commons.wikimedia.org/wiki/Category:Mellie%C4%A7a_Parish_Church
+- https://commons.wikimedia.org/wiki/Category:Messina_Palace
+- https://commons.wikimedia.org/wiki/Category:N%C3%BApssta%C3%B0ur
+- https://commons.wikimedia.org/wiki/Category:Nadur_Tower
+- https://commons.wikimedia.org/wiki/Category:Orpheum_Theatre_(Malta)
+- https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Lourdes_Church_(G%C4%A7ajnsielem)
+- https://commons.wikimedia.org/wiki/Category:Our_Lady_of_Mount_Carmel_(St._Julian%27s)
+- https://commons.wikimedia.org/wiki/Category:Palazzo_Dorell
+- https://commons.wikimedia.org/wiki/Category:Palazzo_Falson
+- https://commons.wikimedia.org/wiki/Category:Palazzo_Ferreria
+- https://commons.wikimedia.org/wiki/Category:Palazzo_Nasciaro
+- https://commons.wikimedia.org/wiki/Category:Palazzo_Parisio_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Palazzo_Santa_Sofia
+- https://commons.wikimedia.org/wiki/Category:Parish_Church_of_St._George,_Qormi
+- https://commons.wikimedia.org/wiki/Category:Parish_Church_of_St._Mary,_%C5%BBebbu%C4%A1,_Gozo
+- https://commons.wikimedia.org/wiki/Category:Parish_Church_of_the_Nativity_of_Our_Lady,_Xag%C4%A7ra
+- https://commons.wikimedia.org/wiki/Category:Reykjanesviti
+- https://commons.wikimedia.org/wiki/Category:Robert_Samut_Hall
+- https://commons.wikimedia.org/wiki/Category:Rotunda_of_St._Marija_Assunta
+- https://commons.wikimedia.org/wiki/Category:Royal_Opera_House_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Saint_George_Basilica,_Victoria
+- https://commons.wikimedia.org/wiki/Category:San_Anton_Palace
+- https://commons.wikimedia.org/wiki/Category:Santa_Cecilia_Chapel
+- https://commons.wikimedia.org/wiki/Category:Santa_Verna
+- https://commons.wikimedia.org/wiki/Category:Selmun_Palace
+- https://commons.wikimedia.org/wiki/Category:Sey%C3%B0isfjar%C3%B0arkirkja
+- https://commons.wikimedia.org/wiki/Category:Sigurh%C3%A6%C3%B0ir
+- https://commons.wikimedia.org/wiki/Category:Sk%C3%B3gasafn
+- https://commons.wikimedia.org/wiki/Category:Skorba_Temples
+- https://commons.wikimedia.org/wiki/Category:Skri%C3%B0uklaustur
+- https://commons.wikimedia.org/wiki/Category:Sliema_Point_Battery
+- https://commons.wikimedia.org/wiki/Category:Spinola_Palace_(St._Julian%27s)
+- https://commons.wikimedia.org/wiki/Category:St%C3%B3rh%C3%B6f%C3%B0i
+- https://commons.wikimedia.org/wiki/Category:St._Agatha%27s_Tower
+- https://commons.wikimedia.org/wiki/Category:St._Agatha_Chapel_(Mdina)
+- https://commons.wikimedia.org/wiki/Category:St._John%27s_Co-Cathedral
+- https://commons.wikimedia.org/wiki/Category:St._Lawrence%27s_Church,_Birgu
+- https://commons.wikimedia.org/wiki/Category:St._Paul%27s_Bay_Tower
+- https://commons.wikimedia.org/wiki/Category:St._Paul%27s_Cathedral,_Mdina
+- https://commons.wikimedia.org/wiki/Category:St._Paul%27s_Church_(Rabat)
+- https://commons.wikimedia.org/wiki/Category:St_Catherine_Parish_Church,_%C5%BBejtun
+- https://commons.wikimedia.org/wiki/Category:St_Paul%27s_Pro-Cathedral_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:St_Thomas_Tower
+- https://commons.wikimedia.org/wiki/Category:Stj%C3%B3rnarr%C3%A1%C3%B0sh%C3%BAsi%C3%B0
+- https://commons.wikimedia.org/wiki/Category:Sv%C3%B6rtuloft_Lighthouse
+- https://commons.wikimedia.org/wiki/Category:Ta%27_Braxia_Cemetery
+- https://commons.wikimedia.org/wiki/Category:Ta%27_Cisju_Farmhouse
+- https://commons.wikimedia.org/wiki/Category:Ta%27_Ganu_Windmill
+- https://commons.wikimedia.org/wiki/Category:Ta%27_Kola_Windmill
+- https://commons.wikimedia.org/wiki/Category:Ta%27_Mar%C5%BCiena_Windmill
+- https://commons.wikimedia.org/wiki/Category:Tal-Qadi_Temple
+- https://commons.wikimedia.org/wiki/Category:Tarxien_Temples
+- https://commons.wikimedia.org/wiki/Category:Tas-Sil%C4%A1_Temples
+- https://commons.wikimedia.org/wiki/Category:Teatro_Manoel
+- https://commons.wikimedia.org/wiki/Category:Torre_dello_Standardo
+- https://commons.wikimedia.org/wiki/Category:Triq_it-Torri_(Sliema)
+- https://commons.wikimedia.org/wiki/Category:Turkish_Military_Cemetery_(Malta)
+- https://commons.wikimedia.org/wiki/Category:University_of_Iceland_(Main_building)
+- https://commons.wikimedia.org/wiki/Category:V%C3%AD%C3%B0im%C3%BDrarkirkja
+- https://commons.wikimedia.org/wiki/Category:V%C3%ADfilssta%C3%B0ir
+- https://commons.wikimedia.org/wiki/Category:Valletta_Waterfront
+- https://commons.wikimedia.org/wiki/Category:Verdala_Palace
+- https://commons.wikimedia.org/wiki/Category:Vi%C3%B0eyjarstofa
+- https://commons.wikimedia.org/wiki/Category:Victoria_Gate_(Valletta)
+- https://commons.wikimedia.org/wiki/Category:Vilhena_Palace
+- https://commons.wikimedia.org/wiki/Category:Villa_Alhambra
+- https://commons.wikimedia.org/wiki/Category:Villa_Rosa_(St._Julian%27s)
+- https://commons.wikimedia.org/wiki/Category:Villa_Roseville
+- https://commons.wikimedia.org/wiki/Category:Villino_Ellul
+- https://commons.wikimedia.org/wiki/Category:Wardija_Tower
+- https://commons.wikimedia.org/wiki/Category:Xarolla_Windmill
+- https://commons.wikimedia.org/wiki/Category:Xlendi_Tower
+- https://commons.wikimedia.org/wiki/File:Antiguo_faro_de_Akranes,_Vesturland,_Islandia,_2014-08-14,_DD_008.JPG
+- https://commons.wikimedia.org/wiki/File:Flatey-bokasafn.jpg
+- https://commons.wikimedia.org/wiki/File:Fort_St._Elmo;_Valletta,_Malta.jpg
+- https://commons.wikimedia.org/wiki/File:Hofskirkja,_Hofi_%C3%AD_%C3%96r%C3%A6fum.JPG
+- https://commons.wikimedia.org/wiki/File:Iceland_Saenautasel_Earth_covered_home_outside.JPG
+- https://commons.wikimedia.org/wiki/File:Landakirkja.JPG
+- https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Vjal_il-Re_Dwardu_VII_-_MCP_car_park%2BMalta_Memorial%2BHotel_Phoenicia_02_ies.jpg
+- https://commons.wikimedia.org/wiki/File:Nonnahus.JPG
+- https://commons.wikimedia.org/wiki/File:Pakkh%C3%BAsi%C3%B0-Hofs%C3%B3s-Iceland-20030602.jpg
+- https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_%C3%9Eingholtsstr%C3%A6ti_29_A.jpg
+- https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_S%C3%B3leyjargata_1.jpg
+- https://commons.wikimedia.org/wiki/File:Stanta_Margherita_Lines.jpg
+- https://commons.wikimedia.org/wiki/File:Sundh%C3%B6ll_Reykjav%C3%ADkur_1.jpg
+- https://commons.wikimedia.org/wiki/File:Ta%27Hagrat2.jpg
+- https://commons.wikimedia.org/wiki/File:Tal-Ghaqba_Windmill,_Naxxar,_Malta_-_Front_view.jpg
+- https://commons.wikimedia.org/wiki/File:Temple_solaire_Mnajdra.jpg
+- https://commons.wikimedia.org/wiki/File:Torre_de_Dwejra,_isla_de_Gozo,_Malta,_2021-08-22,_DD_38.jpg

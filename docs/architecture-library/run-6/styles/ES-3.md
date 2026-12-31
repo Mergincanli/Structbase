@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Spain | Medium | No |
 
-Data: the `ES-3` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `ES-3` row of [run6_styles.csv](../run6_styles.csv) and its 15 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Urban or civic
 **At a glance:** A whole street front of small white-framed panes, hung in front of the stone wall from the first floor to the attic, so that a harbour row looks like one long glass screen.
@@ -99,6 +99,50 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
   - Maps: [Google Maps: Paseo de Salamanca 7, San Sebastián, Spain](https://www.google.com/maps/search/?api=1&query=Paseo+de+Salamanca+7,+San+Sebasti%C3%A1n,+Spain)
   - Commons: [Commons: Paseo de Salamanca, Donostia-San Sebastián](https://commons.wikimedia.org/wiki/Category:Paseo_de_Salamanca,_Donostia-San_Sebasti%C3%A1n) (category for the whole street) (pick photographs from before 1945)
   - Images: [Google Images: mirador acristalado Paseo de Salamanca San Sebastián](https://www.google.com/search?tbm=isch&q=mirador+acristalado+Paseo+de+Salamanca+San+Sebasti%C3%A1n)
+- **Riego de Agua 33–35, Calle Riego de Agua 33–35, A Coruña (Galicia)**. A house by the master builder Gabriel Vitini Alonso, one of the first in the row of glass fronts that faces the harbour ([Wikipedia (Spanish): Galerías de La Coruña](https://es.wikipedia.org/wiki/Galer%C3%ADas_de_La_Coru%C3%B1a)).
+  - Maps: [Google Maps: Riego de Agua 33–35, Calle Riego de Agua 33–35, A Coruña, Spain](https://www.google.com/maps/search/?api=1&query=Riego+de+Agua+33%E2%80%9335,+Calle+Riego+de+Agua+33%E2%80%9335,+A+Coru%C3%B1a,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Riego de Agua 33–35, A Coruña".
+  - Images: [Google Images: galería acristalada Riego de Agua 33–35 A Coruña](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Riego+de+Agua+33%E2%80%9335+A+Coru%C3%B1a)
+- **Casa Pereira, Ferrol (Galicia)**. A town house of 1912 by Rodolfo Ucha Piñeiro in two upright halves, with mixed materials and plant patterns ([Wikipedia (Spanish): Casa Pereira](https://es.wikipedia.org/wiki/Casa_Pereira)).
+  - Maps: [Google Maps: Casa Pereira, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Pereira,+Ferrol,+Spain)
+  - Commons: [Commons: Casa Pereira](https://commons.wikimedia.org/wiki/Category:Casa_Pereira) (category)
+  - Images: [Google Images: galería acristalada Casa Pereira Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Pereira+Ferrol)
+- **Casa Rodríguez Fernández, Calle Rubalcava, Ferrol (Galicia)**. A small house of 1912 by Ucha: two floors and an attic behind a stepped gable ([Wikipedia (Spanish): Casa Rodríguez Fernández](https://es.wikipedia.org/wiki/Casa_Rodr%C3%ADguez_Fern%C3%A1ndez)).
+  - Maps: [Google Maps: Casa Rodríguez Fernández, Calle Rubalcava, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Rodr%C3%ADguez+Fern%C3%A1ndez,+Calle+Rubalcava,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Rodríguez Fernández, Ferrol".
+  - Images: [Google Images: galería acristalada Casa Rodríguez Fernández Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Rodr%C3%ADguez+Fern%C3%A1ndez+Ferrol)
+- **Casa Antón, Ferrol (Galicia)**. A corner house of 1918 by Ucha with a six-sided timber-framed glass bay and a thin spire. An extra floor was added in 1960 ([Wikipedia (Spanish): Casa Antón](https://es.wikipedia.org/wiki/Casa_Ant%C3%B3n)).
+  - Maps: [Google Maps: Casa Antón, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Ant%C3%B3n,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Antón, Ferrol".
+  - Images: [Google Images: galería acristalada Casa Antón Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Ant%C3%B3n+Ferrol)
+- **Chalé de Canido, Ferrol (Galicia)**. A villa of 1921–25 by Ucha: a four-storey tower with a cut-off pyramid roof, and glazed galleries on granite brackets or iron columns ([Wikipedia (Spanish): Chalé de Canido](https://es.wikipedia.org/wiki/Chal%C3%A9_de_Canido)).
+  - Maps: [Google Maps: Chalé de Canido, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Chal%C3%A9+de+Canido,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Chalé de Canido, Ferrol".
+  - Images: [Google Images: galería acristalada Chalé de Canido Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Chal%C3%A9+de+Canido+Ferrol)
+- **Glass fronts of the Avenida de la Marina, A Coruña (Galicia)**. The 19th-century row of glass fronts that faces the harbour ([Wikipedia (Spanish): Galerías de La Coruña](https://es.wikipedia.org/wiki/Galer%C3%ADas_de_La_Coru%C3%B1a)).
+  - Maps: [Google Maps: Glass fronts of the Avenida de la Marina, A Coruña, Spain](https://www.google.com/maps/search/?api=1&query=Glass+fronts+of+the+Avenida+de+la+Marina,+A+Coru%C3%B1a,+Spain)
+  - Commons: [Commons: Galerías of A Coruña](https://commons.wikimedia.org/wiki/Category:Galer%C3%ADas_of_A_Coru%C3%B1a) (category)
+  - Images: [Google Images: galería acristalada Glass fronts of the Avenida de la Marina A Coruña](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Glass+fronts+of+the+Avenida+de+la+Marina+A+Coru%C3%B1a)
+- **Casa Romero, Ferrol (Galicia)**. A town house of 1910 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
+  - Maps: [Google Maps: Casa Romero, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Romero,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Romero, Ferrol".
+  - Images: [Google Images: galería acristalada Casa Romero Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Romero+Ferrol)
+- **Hotel Suizo, Ferrol (Galicia)**. A hotel of 1910–13 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
+  - Maps: [Google Maps: Hotel Suizo, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Hotel+Suizo,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hotel Suizo, Ferrol".
+  - Images: [Google Images: galería acristalada Hotel Suizo Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Hotel+Suizo+Ferrol)
+- **Casa Brañas, Ferrol (Galicia)**. A town house of 1913 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
+  - Maps: [Google Maps: Casa Brañas, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Bra%C3%B1as,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Brañas, Ferrol".
+  - Images: [Google Images: galería acristalada Casa Brañas Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Bra%C3%B1as+Ferrol)
+- **Offices of El Correo Gallego, Ferrol (Galicia)**. A newspaper house of 1912 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
+  - Maps: [Google Maps: Offices of El Correo Gallego, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Offices+of+El+Correo+Gallego,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Offices of El Correo Gallego, Ferrol".
+  - Images: [Google Images: galería acristalada Offices of El Correo Gallego Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Offices+of+El+Correo+Gallego+Ferrol)
+- **Casino de Ferrol, Ferrol (Galicia)**. A club house of 1921 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
+  - Maps: [Google Maps: Casino de Ferrol, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casino+de+Ferrol,+Ferrol,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casino de Ferrol, Ferrol".
+  - Images: [Google Images: galería acristalada Casino de Ferrol Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casino+de+Ferrol+Ferrol)
 
 ## 12. Nano Banana 3 prompt
 
@@ -123,6 +167,12 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
 - [Salazar 2004: Bilbao building rules](https://ojs.ehu.eus/index.php/Bidebarrieta/article/view/18559/16399): Bilbao's storey heights of 1853.
 - [Vázquez Astorga 2008: Betanzos in the 1930s](http://anuariobrigantino.betanzos.net/Ab2008PDF/2008%20355-374.pdf): projections and the 1930s version in Betanzos.
 - [Wikipedia (Spanish): Santander fire of 1941](https://es.wikipedia.org/wiki/Incendio_de_Santander_de_1941): the fire of 1941.
+- [Wikipedia (Spanish): Galerías de La Coruña](https://es.wikipedia.org/wiki/Galer%C3%ADas_de_La_Coru%C3%B1a): the buildings Riego de Agua 33–35, Glass fronts of the Avenida de la Marina.
+- [Wikipedia (Spanish): Casa Pereira](https://es.wikipedia.org/wiki/Casa_Pereira): the building Casa Pereira.
+- [Wikipedia (Spanish): Casa Rodríguez Fernández](https://es.wikipedia.org/wiki/Casa_Rodr%C3%ADguez_Fern%C3%A1ndez): the building Casa Rodríguez Fernández.
+- [Wikipedia (Spanish): Casa Antón](https://es.wikipedia.org/wiki/Casa_Ant%C3%B3n): the building Casa Antón.
+- [Wikipedia (Spanish): Chalé de Canido](https://es.wikipedia.org/wiki/Chal%C3%A9_de_Canido): the building Chalé de Canido.
+- [Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha): the buildings Casa Romero, Hotel Suizo, Casa Brañas and 2 more.
 
 ## 14. Confidence
 

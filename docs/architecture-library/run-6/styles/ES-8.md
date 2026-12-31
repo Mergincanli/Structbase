@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | Medium | Rank 6 |
 
-Data: the `ES-8` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `ES-8` row of [run6_styles.csv](../run6_styles.csv) and its 18 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A big-city street wall about 25 m high on a tall shop base, where every corner competes for attention: a gilded or slate dome around 1910, a stepped or curved tower with long horizontal bands by the 1930s.
@@ -107,6 +107,62 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
   - Maps: [Google Maps: Alameda de Urquijo 58, Bilbao, Spain](https://www.google.com/maps/search/?api=1&query=Alameda+de+Urquijo+58,+Bilbao,+Spain)
   - Commons: [Commons: Alameda de Urquijo](https://commons.wikimedia.org/wiki/Category:Alameda_de_Urquijo) (category for the whole street) · [Commons: Apartment buildings in Bilbao](https://commons.wikimedia.org/wiki/Category:Apartment_buildings_in_Bilbao) (category for the type in Bilbao) (pick photographs from before 1945)
   - Images: [Google Images: racionalismo Alameda de Urquijo Bilbao](https://www.google.com/search?tbm=isch&q=racionalismo+Alameda+de+Urquijo+Bilbao)
+- **Finca Roja, Calle Jesús, Valencia (Valencian Community)**. A whole block of flats of 1929–33 by Enrique Viedma Vidal: red brick, bow windows, green tile and small corner towers round a garden ([Wikipedia (Spanish): Finca Roja](https://es.wikipedia.org/wiki/Finca_Roja)).
+  - Maps: [Google Maps: Finca Roja, Calle Jesús, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Finca+Roja,+Calle+Jes%C3%BAs,+Valencia,+Spain)
+  - Commons: [Commons: Finca Roja](https://commons.wikimedia.org/wiki/Category:Finca_Roja) (category)
+  - Images: [Google Images: edificio años 30 Finca Roja Valencia](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Finca+Roja+Valencia)
+- **Edificio Cuadrado, Calle Guillem de Castro 49, Valencia (Valencian Community)**. A corner of 1930–33 by Joaquín Rieta in bare brick and Art Deco lines ([Wikipedia (Spanish): Edificio Cuadrado](https://es.wikipedia.org/wiki/Edificio_Cuadrado)).
+  - Maps: [Google Maps: Edificio Cuadrado, Calle Guillem de Castro 49, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Cuadrado,+Calle+Guillem+de+Castro+49,+Valencia,+Spain)
+  - Commons: [Commons: Edifici Cuadrado](https://commons.wikimedia.org/wiki/Category:Edifici_Cuadrado) (category)
+  - Images: [Google Images: edificio años 30 Edificio Cuadrado Valencia](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Edificio+Cuadrado+Valencia)
+- **Edificio Balanzá, Calle Ribera 1, Valencia (Valencian Community)**. Seven storeys and an attic over shops, 1928–31, with a small corner tower and the first metal canopy ([Wikipedia (Spanish): Edificio Balanzá](https://es.wikipedia.org/wiki/Edificio_Balanz%C3%A1)).
+  - Maps: [Google Maps: Edificio Balanzá, Calle Ribera 1, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Balanz%C3%A1,+Calle+Ribera+1,+Valencia,+Spain)
+  - Commons: [Commons: Casa Balanzá](https://commons.wikimedia.org/wiki/Category:Casa_Balanz%C3%A1) (category)
+  - Images: [Google Images: edificio años 30 Edificio Balanzá Valencia](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Edificio+Balanz%C3%A1+Valencia)
+- **Edificio Barrachina, Plaza del Ayuntamiento 2, Valencia (Valencian Community)**. A classical block of 1929–30 by Javier Goerlich and Francisco Almenar: seven storeys, an attic and a corner tower ([Wikipedia (Spanish): Edificio Barrachina](https://es.wikipedia.org/wiki/Edificio_Barrachina)).
+  - Maps: [Google Maps: Edificio Barrachina, Plaza del Ayuntamiento 2, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Barrachina,+Plaza+del+Ayuntamiento+2,+Valencia,+Spain)
+  - Commons: [Commons: Edifici Barrachina](https://commons.wikimedia.org/wiki/Category:Edifici_Barrachina) (category)
+  - Images: [Google Images: edificio años 30 Edificio Barrachina Valencia](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Edificio+Barrachina+Valencia)
+- **Edificio Roca, Calle San Vicente 34, Valencia (Valencian Community)**. A slim nine-storey tower house of 1934–36 by Vicente Valls Gadea with a rounded lower bay ([Wikipedia (Spanish): Edificio Roca](https://es.wikipedia.org/wiki/Edificio_Roca)).
+  - Maps: [Google Maps: Edificio Roca, Calle San Vicente 34, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Edificio+Roca,+Calle+San+Vicente+34,+Valencia,+Spain)
+  - Commons: [Commons: Edifici Roca](https://commons.wikimedia.org/wiki/Category:Edifici_Roca) (category)
+  - Images: [Google Images: edificio años 30 Edificio Roca Valencia](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Edificio+Roca+Valencia)
+- **Casa Judía, Valencia (Valencian Community)**. A block of flats of 1930 by Juan Guardiola ([Wikipedia (Spanish): Art déco valenciano](https://es.wikipedia.org/wiki/Art_d%C3%A9co_valenciano)).
+  - Maps: [Google Maps: Casa Judía, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Jud%C3%ADa,+Valencia,+Spain)
+  - Commons: [Commons: Casa Jueva (València)](https://commons.wikimedia.org/wiki/Category:Casa_Jueva_(Val%C3%A8ncia)) (category)
+  - Images: [Google Images: edificio años 30 Casa Judía Valencia](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+Jud%C3%ADa+Valencia)
+- **Cine Rialto, Valencia (Valencian Community)**. A cinema opened in 1939, now the film archive ([Wikipedia (Spanish): Art déco valenciano](https://es.wikipedia.org/wiki/Art_d%C3%A9co_valenciano)).
+  - Maps: [Google Maps: Cine Rialto, Valencia, Spain](https://www.google.com/maps/search/?api=1&query=Cine+Rialto,+Valencia,+Spain)
+  - Commons: [Commons: Rialto Building (València)](https://commons.wikimedia.org/wiki/Category:Rialto_Building_(Val%C3%A8ncia)) (category)
+  - Images: [Google Images: edificio años 30 Cine Rialto Valencia](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Cine+Rialto+Valencia)
+- **Ateneo Sueco del Socorro, Sueca (Valencian Community)**. A club house in full Art Deco by Juan Guardiola ([Wikipedia (Spanish): Art déco valenciano](https://es.wikipedia.org/wiki/Art_d%C3%A9co_valenciano)).
+  - Maps: [Google Maps: Ateneo Sueco del Socorro, Sueca, Spain](https://www.google.com/maps/search/?api=1&query=Ateneo+Sueco+del+Socorro,+Sueca,+Spain)
+  - Commons: [Commons: Ateneu Suecà del Socors](https://commons.wikimedia.org/wiki/Category:Ateneu_Suec%C3%A0_del_Socors) (category)
+  - Images: [Google Images: edificio años 30 Ateneo Sueco del Socorro Sueca](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Ateneo+Sueco+del+Socorro+Sueca)
+- **Hotel Atlántico, Gran Vía, Madrid (Community of Madrid)**. A French-looking block of 1920–23 by Joaquín Saldaña with a domed turret on the left and a Greek terrace on top ([Wikipedia (Spanish): Hotel Atlántico](https://es.wikipedia.org/wiki/Hotel_Atl%C3%A1ntico)).
+  - Maps: [Google Maps: Hotel Atlántico, Gran Vía, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Hotel+Atl%C3%A1ntico,+Gran+V%C3%ADa,+Madrid,+Spain)
+  - Commons: [Commons: File:Hotel Atlántico (Gran Vía 38, Madrid) 01.jpg](https://commons.wikimedia.org/wiki/File:Hotel_Atl%C3%A1ntico_(Gran_V%C3%ADa_38,_Madrid)_01.jpg) (file)
+  - Images: [Google Images: edificio años 30 Hotel Atlántico Madrid](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Hotel+Atl%C3%A1ntico+Madrid)
+- **Casa del Termómetro, Oviedo (Asturias)**. A corner block of the late 1930s by the Somolinos brothers ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
+  - Maps: [Google Maps: Casa del Termómetro, Oviedo, Spain](https://www.google.com/maps/search/?api=1&query=Casa+del+Term%C3%B3metro,+Oviedo,+Spain)
+  - Commons: [Commons: Edificio El Termómetro](https://commons.wikimedia.org/wiki/Category:Edificio_El_Term%C3%B3metro) (category)
+  - Images: [Google Images: edificio años 30 Casa del Termómetro Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+del+Term%C3%B3metro+Oviedo)
+- **Casa Blanca, Oviedo (Asturias)**. The city's best-known Art Deco house ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
+  - Maps: [Google Maps: Casa Blanca, Oviedo, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Blanca,+Oviedo,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Blanca, Oviedo".
+  - Images: [Google Images: edificio años 30 Casa Blanca Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+Blanca+Oviedo)
+- **Calle Cabrales 62, Gijón (Asturias)**. A notable Art Deco house of the 1930s ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
+  - Maps: [Google Maps: Calle Cabrales 62, Gijón, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Cabrales+62,+Gij%C3%B3n,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Calle Cabrales 62, Gijón".
+  - Images: [Google Images: edificio años 30 Calle Cabrales 62 Gijón](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Calle+Cabrales+62+Gij%C3%B3n)
+- **Bus station, Gijón (Asturias)**. A bus station of 1939 by Manuel and Juan Manuel del Busto ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
+  - Maps: [Google Maps: Bus station, Gijón, Spain](https://www.google.com/maps/search/?api=1&query=Bus+station,+Gij%C3%B3n,+Spain)
+  - Commons: [Commons: Gijón Bus Station](https://commons.wikimedia.org/wiki/Category:Gij%C3%B3n_Bus_Station) (category)
+  - Images: [Google Images: edificio años 30 Bus station Gijón](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Bus+station+Gij%C3%B3n)
+- **Fire station, Gijón (Asturias)**. A city fire station of 1936 by José Avelino Díaz ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
+  - Maps: [Google Maps: Fire station, Gijón, Spain](https://www.google.com/maps/search/?api=1&query=Fire+station,+Gij%C3%B3n,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fire station, Gijón".
+  - Images: [Google Images: edificio años 30 Fire station Gijón](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Fire+station+Gij%C3%B3n)
 
 ## 12. Nano Banana 3 prompt
 
@@ -135,6 +191,14 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
 - [University of Valencia site: Gran Vía walk](https://www.uv.es/functanalys/encuentros/2015/Encuentro/files/granvia.pdf): shelling, kiosk and undated neon (a walk handout).
 - [Community of Madrid: tram catalogue](https://www.comunidad.madrid/archivos/images/EXPOSICIONES_VIRTUALES/TRANVIAS/Catalogo_Tranvia.pdf): tram tracks, wire and setts.
 - [Wikipedia: Hotel Florida, Madrid](https://en.wikipedia.org/wiki/Hotel_Florida_%28Madrid%29): the lost Hotel Florida.
+- [Wikipedia (Spanish): Finca Roja](https://es.wikipedia.org/wiki/Finca_Roja): the building Finca Roja.
+- [Wikipedia (Spanish): Edificio Cuadrado](https://es.wikipedia.org/wiki/Edificio_Cuadrado): the building Edificio Cuadrado.
+- [Wikipedia (Spanish): Edificio Balanzá](https://es.wikipedia.org/wiki/Edificio_Balanz%C3%A1): the building Edificio Balanzá.
+- [Wikipedia (Spanish): Edificio Barrachina](https://es.wikipedia.org/wiki/Edificio_Barrachina): the building Edificio Barrachina.
+- [Wikipedia (Spanish): Edificio Roca](https://es.wikipedia.org/wiki/Edificio_Roca): the building Edificio Roca.
+- [Wikipedia (Spanish): Art déco valenciano](https://es.wikipedia.org/wiki/Art_d%C3%A9co_valenciano): the buildings Casa Judía, Cine Rialto, Ateneo Sueco del Socorro.
+- [Wikipedia (Spanish): Hotel Atlántico](https://es.wikipedia.org/wiki/Hotel_Atl%C3%A1ntico): the building Hotel Atlántico.
+- [Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias): the buildings Casa del Termómetro, Casa Blanca, Calle Cabrales 62 and 2 more.
 
 ## 14. Confidence
 
