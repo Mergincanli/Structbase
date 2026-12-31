@@ -38,6 +38,28 @@ These are the things the research looked for and could not find on any page it c
 - **Street furniture of the 1930s.** The shape and colour of post boxes, tram poles, lamp heights, sett sizes, tiled street-name plates in Seville, and the colour of Madrid's trams in that decade. Try the postal museum and the EMT transport collection in Madrid, or dated photographs.
 - **Weathering.** Almost everything in field 9 is inference; only rusting cornices, yearly limewash and the gallery as a weather buffer are sourced.
 - **War damage.** Not researched: Lleida, Belchite, Nules, Oviedo and Guernica. For ES-3, ES-4, ES-5 and ES-7 no damage was found, which is not proof that there was none.
+- **ES-9.** Madrid's storey heights: the town rules of 1854 and 1892 were opened without the figures; look in the city archive.
+- **ES-9.** War damage in Lavapiés 1936–39: photographs in the regional archive.
+- **ES-10.** Heights and plans of the Teruel towers: the restoration reports of the regional government.
+- **ES-10.** Front widths of the Zaragoza palaces: the city's catalogue of protected buildings.
+- **ES-11.** Storey heights of the Montcada palaces: survey drawings in the city archive of Barcelona.
+- **ES-12.** Tile makers and pattern names: the ceramic museum in Manises.
+- **ES-13.** Measured fronts in Cartagena and Melilla: the plans in the municipal archives.
+- **ES-14.** Sizes of a *casona*: the drawings in the Cantabrian heritage inventory.
+- **ES-15.** Plans of the Quinta Guadalupe: the Archivo de Indianos in Colombres.
+- **ES-16.** Storey heights in the Rúa do Vilar: the plans of the Consorcio de Santiago.
+- **ES-17.** Heights of the towers of Cáceres: the city's special plan for the old town.
+- **ES-18.** Measured drawings of the Salamanca fronts: the university's own survey.
+- **ES-19.** Spire framing: the restoration drawings of the Casa de la Villa in Madrid.
+- **ES-20.** Wall sections: the survey sheets of the national castle plan.
+- **ES-21.** Sizes of ordinary Moorish houses in Granada: the excavation reports of the Alhambra trust.
+- **ES-22.** Measured houses: the special plan for the old town of Albarracín.
+- **ES-23.** Heights and balcony depth: the measured drawings in the island heritage catalogue.
+- **ES-24.** Column spacing of the Born market: the plans in the city archive of Barcelona.
+- **ES-25.** Plans of the engine houses: the mining archive of Asturias in El Entrego.
+- **ES-26.** Floor heights: the building files of the Gran Vía in the city archive.
+- **ES-27.** Plans of the churches of the Boí valley: the world heritage file.
+- **ES-28.** Drawings of the gearing: the town museum of Campo de Criptana.
 
 ## Portugal
 

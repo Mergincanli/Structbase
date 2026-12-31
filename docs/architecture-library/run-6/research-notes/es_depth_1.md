@@ -1,0 +1,699 @@
+# Spain, widened: pages opened
+
+Pages opened on 30 and 31 December 2026 for ES-9 to ES-28 and for the extra buildings of ES-1 to ES-8. Every style and building of this round was written from these pages; a street that no page gives is left out.
+
+## LINK LOG — OPENED
+
+- http://www.odyssea.eu/ftp/sudoe2/BIBLIOTECA%20ENTREGABLES%20ODYSSEA%20SUDOE2/CANTABRIA/Odyssea_%20markers%20listing%20SANTILLANA%20DEL%20MAR.pdf : Odyssea: Santillana del Mar
+- https://asturias.com/casonas-indianas-de-llanes/ : asturias.com: emigrants' houses of Llanes
+- https://asturias.com/somao/ : asturias.com: Somao
+- https://chdetrujillo.com/la-decoracion-y-articulacion-de-paramentos-arquitectonicos-en-la-ciudad-de-trujillo-los-esgrafiados-a-la-cal/?pdf=2550 : Coloquios Históricos de Extremadura: Trujillo sgraffito
+- https://core.ac.uk/download/153563264.pdf : Study of traditional Canarian houses (ULPGC)
+- https://core.ac.uk/download/270269994.pdf : González-Redondo 2014: Calle del Pez 36
+- https://cultural.valencia.es/en/monument/popular-art-nouveau-ensemble-of-cabanyal/ : City of Valencia: popular Art Nouveau of El Cabanyal
+- https://cultural.valencia.es/wp-content/uploads/2023/06/Fichas.pdf : City of Valencia: façade finishes of El Cabanyal
+- https://cultural.valencia.es/wp-content/uploads/2023/06/Rehabilitando-El-Cabanyal.pdf : City of Valencia: Rehabilitando El Cabanyal
+- https://dbc.wroc.pl//Content/115840/08_Breczewska_Esgrafiado%20segoviano.pdf : Bręczewska-Kulesza: Segovia sgraffito
+- https://dialnet.unirioja.es/descarga/libro/614643.pdf : Vernacular Extremadura II
+- https://en.ara.cat/special-content/how-was-it-to-live-in-textile-colony-journey-to-the-industrial-past-of-catalonia_1_5908361.html : Ara: life in a textile colony
+- https://en.asturias.com/ruta-de-las-casonas-de-indianos/ : asturias.com: emigrants' houses round Colombres
+- https://en.wikipedia.org/wiki/Alc%C3%A1zar_Genil : Wikipedia: Alcázar Genil
+- https://en.wikipedia.org/wiki/Alcazaba_of_Almer%C3%ADa : Wikipedia: Alcazaba of Almería
+- https://en.wikipedia.org/wiki/Alcazaba_of_Badajoz : Wikipedia: Alcazaba of Badajoz
+- https://en.wikipedia.org/wiki/Arab_Baths_of_Ja%C3%A9n : Wikipedia: Arab Baths of Jaén
+- https://en.wikipedia.org/wiki/Casa_de_los_Balcones : Wikipedia: Casa de los Balcones
+- https://en.wikipedia.org/wiki/Casa_de_los_Coroneles : Wikipedia: Casa de los Coroneles
+- https://en.wikipedia.org/wiki/Casa_monta%C3%B1esa : Wikipedia: Casa montañesa
+- https://en.wikipedia.org/wiki/Castle_of_Gormaz : Wikipedia: Castle of Gormaz
+- https://en.wikipedia.org/wiki/Catalan_Gothic : Wikipedia: Catalan Gothic
+- https://en.wikipedia.org/wiki/Catalan_Romanesque_Churches_of_the_Vall_de_Bo%C3%AD : Wikipedia: Catalan Romanesque Churches of the Vall de Boí
+- https://en.wikipedia.org/wiki/Church_of_Saint_Mary_of_Eunate : Wikipedia: Church of Saint Mary of Eunate
+- https://en.wikipedia.org/wiki/List_of_Moorish_structures_in_Spain_and_Portugal : Wikipedia: List of Moorish structures in Spain and Portugal
+- https://en.wikipedia.org/wiki/Old_Town_of_C%C3%A1ceres : Old Town of Cáceres
+- https://en.wikipedia.org/wiki/Pazo : Wikipedia: Pazo
+- https://en.wikipedia.org/wiki/Pazo_de_Louriz%C3%A1n : Wikipedia: Pazo de Lourizán
+- https://en.wikipedia.org/wiki/Pazo_de_Mugartegui : Wikipedia: Pazo de Mugartegui
+- https://en.wikipedia.org/wiki/Plaza_de_la_Pedreira : Wikipedia: Plaza de la Pedreira
+- https://en.wikipedia.org/wiki/Sant_Climent,_Ta%C3%BCll : Wikipedia: Sant Climent, Taüll
+- https://en.wikipedia.org/wiki/Spanish_Romanesque : Wikipedia: Spanish Romanesque
+- https://en.wikipedia.org/wiki/Tauste : Wikipedia: Tauste
+- https://en.wikipedia.org/wiki/Torre_de_San_Mart%C3%ADn : Wikipedia: Torre de San Martín
+- https://en.wikipedia.org/wiki/Tower_of_the_church_of_San_Salvador : Wikipedia: Tower of the church of San Salvador
+- https://es.hispanopedia.com/wiki/Corrala : Hispanopedia: Corrala
+- https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_Segovia : Wikipedia (Spanish): Alcázar de Segovia
+- https://es.wikipedia.org/wiki/Alcazaba_de_M%C3%A1laga : Wikipedia (Spanish): Alcazaba de Málaga
+- https://es.wikipedia.org/wiki/Alcazaba_de_la_Alhambra : Wikipedia (Spanish): Alcazaba de la Alhambra
+- https://es.wikipedia.org/wiki/Almagro_(Ciudad_Real) : Wikipedia (Spanish): Almagro (Ciudad Real)
+- https://es.wikipedia.org/wiki/Antonio_Palacios_Ramilo : Wikipedia (Spanish): Antonio Palacios Ramilo
+- https://es.wikipedia.org/wiki/Arquitectura_de_Asturias : Wikipedia (Spanish): Arquitectura de Asturias
+- https://es.wikipedia.org/wiki/Arquitectura_de_Madrid : Wikipedia (Spanish): Arquitectura de Madrid
+- https://es.wikipedia.org/wiki/Arquitectura_herreriana : Wikipedia (Spanish): Arquitectura herreriana
+- https://es.wikipedia.org/wiki/Arquitectura_mud%C3%A9jar_de_Arag%C3%B3n : Wikipedia (Spanish): Arquitectura mudéjar de Aragón
+- https://es.wikipedia.org/wiki/Arquitectura_renacentista_de_Zaragoza : Wikipedia (Spanish): Arquitectura renacentista de Zaragoza
+- https://es.wikipedia.org/wiki/Arquitectura_renacentista_espa%C3%B1ola : Wikipedia (Spanish): Arquitectura renacentista española
+- https://es.wikipedia.org/wiki/Art_d%C3%A9co_valenciano : Wikipedia (Spanish): Art déco valenciano
+- https://es.wikipedia.org/wiki/Arte_de_Al-Andalus : Wikipedia (Spanish): Arte de Al-Andalus
+- https://es.wikipedia.org/wiki/Atarazanas_Reales_de_Barcelona : Wikipedia (Spanish): Atarazanas Reales de Barcelona
+- https://es.wikipedia.org/wiki/Barrio_G%C3%B3tico_de_Barcelona : Wikipedia (Spanish): Barrio Gótico de Barcelona
+- https://es.wikipedia.org/wiki/Bodega_Cooperativa_de_Rub%C3%AD : Wikipedia (Spanish): Bodega Cooperativa de Rubí
+- https://es.wikipedia.org/wiki/Cable_Ingl%C3%A9s : Wikipedia (Spanish): Cable Inglés
+- https://es.wikipedia.org/wiki/Calle_Cuna_(Sevilla) : Wikipedia (Spanish): Calle Cuna (Sevilla)
+- https://es.wikipedia.org/wiki/Calle_de_Montcada : Wikipedia (Spanish): Calle de Montcada
+- https://es.wikipedia.org/wiki/Casa_Ant%C3%B3n : Wikipedia (Spanish): Casa Antón
+- https://es.wikipedia.org/wiki/Casa_Comalat : Wikipedia (Spanish): Casa Comalat
+- https://es.wikipedia.org/wiki/Casa_Fuster : Wikipedia (Spanish): Casa Fuster
+- https://es.wikipedia.org/wiki/Casa_Gallardo : Wikipedia (Spanish): Casa Gallardo
+- https://es.wikipedia.org/wiki/Casa_Lercaro : Wikipedia (Spanish): Casa Lercaro
+- https://es.wikipedia.org/wiki/Casa_Luca_de_Tena : Wikipedia (Spanish): Casa Luca de Tena
+- https://es.wikipedia.org/wiki/Casa_Macaya : Wikipedia (Spanish): Casa Macaya
+- https://es.wikipedia.org/wiki/Casa_Pereira : Wikipedia (Spanish): Casa Pereira
+- https://es.wikipedia.org/wiki/Casa_Rodr%C3%ADguez_Fern%C3%A1ndez : Wikipedia (Spanish): Casa Rodríguez Fernández
+- https://es.wikipedia.org/wiki/Casa_Salazar_(La_Laguna) : Wikipedia (Spanish): Casa Salazar (La Laguna)
+- https://es.wikipedia.org/wiki/Casa_Thomas : Wikipedia (Spanish): Casa Thomas
+- https://es.wikipedia.org/wiki/Casa_consistorial_de_Sevilla : Wikipedia (Spanish): Casa consistorial de Sevilla
+- https://es.wikipedia.org/wiki/Casa_de_Col%C3%B3n_(Las_Palmas_de_Gran_Canaria) : Wikipedia (Spanish): Casa de Colón (Las Palmas de Gran Canaria)
+- https://es.wikipedia.org/wiki/Casa_de_indiano : Wikipedia (Spanish): Casa de indiano
+- https://es.wikipedia.org/wiki/Casa_de_la_Canonja : Wikipedia (Spanish): Casa de la Canonja
+- https://es.wikipedia.org/wiki/Casa_de_la_Ciutat : Wikipedia (Spanish): Casa de la Ciutat
+- https://es.wikipedia.org/wiki/Casa_de_las_Cadenas_(C%C3%A1diz) : Wikipedia (Spanish): Casa de las Cadenas (Cádiz)
+- https://es.wikipedia.org/wiki/Casa_de_las_Conchas_(Salamanca) : Wikipedia (Spanish): Casa de las Conchas (Salamanca)
+- https://es.wikipedia.org/wiki/Casa_de_las_Cuatro_Torres : Wikipedia (Spanish): Casa de las Cuatro Torres
+- https://es.wikipedia.org/wiki/Casa_de_los_Picos : Wikipedia (Spanish): Casa de los Picos
+- https://es.wikipedia.org/wiki/Casa_del_Almirante_(C%C3%A1diz) : Wikipedia (Spanish): Casa del Almirante (Cádiz)
+- https://es.wikipedia.org/wiki/Casa_del_Maragato : Wikipedia (Spanish): Casa del Maragato
+- https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias : Wikipedia (Spanish): Casas-palacio de Cargadores a Indias
+- https://es.wikipedia.org/wiki/Casas_Colgadas : Wikipedia (Spanish): Casas Colgadas
+- https://es.wikipedia.org/wiki/Casona_de_Tudanca : Wikipedia (Spanish): Casona de Tudanca
+- https://es.wikipedia.org/wiki/Castilletes_de_Asturias : Wikipedia (Spanish): Castilletes de Asturias
+- https://es.wikipedia.org/wiki/Castillo_de_Almansa : Wikipedia (Spanish): Castillo de Almansa
+- https://es.wikipedia.org/wiki/Castillo_de_Bellver : Wikipedia (Spanish): Castillo de Bellver
+- https://es.wikipedia.org/wiki/Castillo_de_Belmonte : Wikipedia (Spanish): Castillo de Belmonte
+- https://es.wikipedia.org/wiki/Castillo_de_Calatrava_la_Nueva : Wikipedia (Spanish): Castillo de Calatrava la Nueva
+- https://es.wikipedia.org/wiki/Castillo_de_Coca : Wikipedia (Spanish): Castillo de Coca
+- https://es.wikipedia.org/wiki/Castillo_de_Escalona : Wikipedia (Spanish): Castillo de Escalona
+- https://es.wikipedia.org/wiki/Castillo_de_Fuensalda%C3%B1a : Wikipedia (Spanish): Castillo de Fuensaldaña
+- https://es.wikipedia.org/wiki/Castillo_de_Javier : Wikipedia (Spanish): Castillo de Javier
+- https://es.wikipedia.org/wiki/Castillo_de_La_Calahorra : Wikipedia (Spanish): Castillo de La Calahorra
+- https://es.wikipedia.org/wiki/Castillo_de_Loarre : Wikipedia (Spanish): Castillo de Loarre
+- https://es.wikipedia.org/wiki/Castillo_de_Manzanares_el_Real : Wikipedia (Spanish): Castillo de Manzanares el Real
+- https://es.wikipedia.org/wiki/Castillo_de_Pe%C3%B1afiel : Wikipedia (Spanish): Castillo de Peñafiel
+- https://es.wikipedia.org/wiki/Castillo_de_Ponferrada : Wikipedia (Spanish): Castillo de Ponferrada
+- https://es.wikipedia.org/wiki/Castillo_de_Torrelobat%C3%B3n : Wikipedia (Spanish): Castillo de Torrelobatón
+- https://es.wikipedia.org/wiki/Castillo_de_Tur%C3%A9gano : Wikipedia (Spanish): Castillo de Turégano
+- https://es.wikipedia.org/wiki/Castillo_de_Villena : Wikipedia (Spanish): Castillo de Villena
+- https://es.wikipedia.org/wiki/Castillo_de_la_Mota : Wikipedia (Spanish): Castillo de la Mota
+- https://es.wikipedia.org/wiki/Chal%C3%A9_de_Canido : Wikipedia (Spanish): Chalé de Canido
+- https://es.wikipedia.org/wiki/Chapitel_madrile%C3%B1o : Wikipedia (Spanish): Chapitel madrileño
+- https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres : Wikipedia (Spanish): Ciudad Monumental de Cáceres
+- https://es.wikipedia.org/wiki/Clemente_Fern%C3%A1ndez_Sarela : Wikipedia (Spanish): Clemente Fernández Sarela
+- https://es.wikipedia.org/wiki/Colegiata_de_Santa_Mar%C3%ADa_la_Mayor_(Calatayud) : Wikipedia (Spanish): Colegiata de Santa María la Mayor (Calatayud)
+- https://es.wikipedia.org/wiki/Colonia_Sed%C3%B3 : Wikipedia (Spanish): Colonia Sedó
+- https://es.wikipedia.org/wiki/Conjunto_hist%C3%B3rico_de_Albarrac%C3%ADn : Wikipedia (Spanish): Conjunto histórico de Albarracín
+- https://es.wikipedia.org/wiki/Conjunto_hist%C3%B3rico_de_Covarrubias : Wikipedia (Spanish): Conjunto histórico de Covarrubias
+- https://es.wikipedia.org/wiki/Convento_de_Santa_Clara_(Santiago_de_Compostela) : Wikipedia (Spanish): Convento de Santa Clara (Santiago de Compostela)
+- https://es.wikipedia.org/wiki/Domingo_Antonio_de_Andrade : Wikipedia (Spanish): Domingo Antonio de Andrade
+- https://es.wikipedia.org/wiki/Edificio_Balanz%C3%A1 : Wikipedia (Spanish): Edificio Balanzá
+- https://es.wikipedia.org/wiki/Edificio_Barrachina : Wikipedia (Spanish): Edificio Barrachina
+- https://es.wikipedia.org/wiki/Edificio_Cuadrado : Wikipedia (Spanish): Edificio Cuadrado
+- https://es.wikipedia.org/wiki/Edificio_Metr%C3%B3polis : Wikipedia (Spanish): Edificio Metrópolis
+- https://es.wikipedia.org/wiki/Edificio_Roca : Wikipedia (Spanish): Edificio Roca
+- https://es.wikipedia.org/wiki/Edificio_de_la_Pia_Almoina_(Gerona) : Wikipedia (Spanish): Edificio de la Pia Almoina (Gerona)
+- https://es.wikipedia.org/wiki/El_Capricho_(Gaud%C3%AD) : Wikipedia (Spanish): El Capricho (Gaudí)
+- https://es.wikipedia.org/wiki/Estaci%C3%B3n_Internacional_de_Canfranc : Wikipedia (Spanish): Estación Internacional de Canfranc
+- https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Almer%C3%ADa : Wikipedia (Spanish): Estación de Almería
+- https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Atocha : Wikipedia (Spanish): Estación de Atocha
+- https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Pr%C3%ADncipe_P%C3%ADo : Wikipedia (Spanish): Estación de Príncipe Pío
+- https://es.wikipedia.org/wiki/F%C3%A1brica_de_La_Felguera : Wikipedia (Spanish): Fábrica de La Felguera
+- https://es.wikipedia.org/wiki/Finca_Roja : Wikipedia (Spanish): Finca Roja
+- https://es.wikipedia.org/wiki/Fr%C3%ADas_(Burgos) : Wikipedia (Spanish): Frías (Burgos)
+- https://es.wikipedia.org/wiki/Fundaci%C3%B3n_Archivo_de_Indianos : Wikipedia (Spanish): Fundación Archivo de Indianos
+- https://es.wikipedia.org/wiki/G%C3%B3tico_levantino : Wikipedia (Spanish): Gótico levantino
+- https://es.wikipedia.org/wiki/Galer%C3%ADas_de_La_Coru%C3%B1a : Wikipedia (Spanish): Galerías de La Coruña
+- https://es.wikipedia.org/wiki/Gran_V%C3%ADa : Wikipedia (Spanish): Gran Vía
+- https://es.wikipedia.org/wiki/Granada_musulmana : Wikipedia (Spanish): Granada musulmana
+- https://es.wikipedia.org/wiki/Historia_de_la_Puerta_del_Sol : Wikipedia (Spanish): Historia de la Puerta del Sol
+- https://es.wikipedia.org/wiki/Historia_de_la_industria_del_algod%C3%B3n_en_Catalu%C3%B1a : Wikipedia (Spanish): Historia de la industria del algodón en Cataluña
+- https://es.wikipedia.org/wiki/Hotel_Alfonso_XIII_(Sevilla) : Wikipedia (Spanish): Hotel Alfonso XIII (Sevilla)
+- https://es.wikipedia.org/wiki/Hotel_Atl%C3%A1ntico : Wikipedia (Spanish): Hotel Atlántico
+- https://es.wikipedia.org/wiki/Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_(Utebo) : Wikipedia (Spanish): Iglesia de Nuestra Señora de la Asunción (Utebo)
+- https://es.wikipedia.org/wiki/Iglesia_de_San_F%C3%A9lix_(Torralba_de_Ribota) : Wikipedia (Spanish): Iglesia de San Félix (Torralba de Ribota)
+- https://es.wikipedia.org/wiki/Iglesia_de_San_Lorenzo_(Sahag%C3%BAn) : Wikipedia (Spanish): Iglesia de San Lorenzo (Sahagún)
+- https://es.wikipedia.org/wiki/Iglesia_de_San_Pablo_(Zaragoza) : Wikipedia (Spanish): Iglesia de San Pablo (Zaragoza)
+- https://es.wikipedia.org/wiki/Iglesia_de_San_Pedro_(Teruel) : Wikipedia (Spanish): Iglesia de San Pedro (Teruel)
+- https://es.wikipedia.org/wiki/Iglesia_de_Santa_Mar%C3%ADa_(Tobed) : Wikipedia (Spanish): Iglesia de Santa María (Tobed)
+- https://es.wikipedia.org/wiki/Iglesia_de_la_Vera_Cruz_(Segovia) : Wikipedia (Spanish): Iglesia de la Vera Cruz (Segovia)
+- https://es.wikipedia.org/wiki/Juder%C3%ADa_de_Herv%C3%A1s : Wikipedia (Spanish): Judería de Hervás
+- https://es.wikipedia.org/wiki/La_Alberca_(Salamanca) : Wikipedia (Spanish): La Alberca (Salamanca)
+- https://es.wikipedia.org/wiki/Lonja_de_Palma_de_Mallorca : Wikipedia (Spanish): Lonja de Palma de Mallorca
+- https://es.wikipedia.org/wiki/Manuel_Sayrach : Wikipedia (Spanish): Manuel Sayrach
+- https://es.wikipedia.org/wiki/Mas%C3%ADa_Freixa : Wikipedia (Spanish): Masía Freixa
+- https://es.wikipedia.org/wiki/Mercado_Central_de_Salamanca : Wikipedia (Spanish): Mercado Central de Salamanca
+- https://es.wikipedia.org/wiki/Mercado_Central_de_Valencia : Wikipedia (Spanish): Mercado Central de Valencia
+- https://es.wikipedia.org/wiki/Mercado_Central_de_Zaragoza : Wikipedia (Spanish): Mercado Central de Zaragoza
+- https://es.wikipedia.org/wiki/Mercado_Met%C3%A1lico_(Badajoz) : Wikipedia (Spanish): Mercado Metálico (Badajoz)
+- https://es.wikipedia.org/wiki/Mercado_de_Atarazanas : Wikipedia (Spanish): Mercado de Atarazanas
+- https://es.wikipedia.org/wiki/Mercado_de_Col%C3%B3n : Wikipedia (Spanish): Mercado de Colón
+- https://es.wikipedia.org/wiki/Mercado_de_San_Antonio_(Barcelona) : Wikipedia (Spanish): Mercado de San Antonio (Barcelona)
+- https://es.wikipedia.org/wiki/Mercado_de_San_Miguel : Wikipedia (Spanish): Mercado de San Miguel
+- https://es.wikipedia.org/wiki/Mercado_de_Santa_Fe : Wikipedia (Spanish): Mercado de Santa Fe
+- https://es.wikipedia.org/wiki/Mercado_de_la_Ribera : Wikipedia (Spanish): Mercado de la Ribera
+- https://es.wikipedia.org/wiki/Mercado_del_Borne : Wikipedia (Spanish): Mercado del Borne
+- https://es.wikipedia.org/wiki/Mercado_del_Val : Wikipedia (Spanish): Mercado del Val
+- https://es.wikipedia.org/wiki/Mina-Fundici%C3%B3n_La_Tortilla : Wikipedia (Spanish): Mina-Fundición La Tortilla
+- https://es.wikipedia.org/wiki/Mina_La_Jayona : Wikipedia (Spanish): Mina La Jayona
+- https://es.wikipedia.org/wiki/Mina_de_Pe%C3%B1a_del_Hierro : Wikipedia (Spanish): Mina de Peña del Hierro
+- https://es.wikipedia.org/wiki/Modernismo_catal%C3%A1n : Wikipedia (Spanish): Modernismo catalán
+- https://es.wikipedia.org/wiki/Modernismo_en_Alcoy : Wikipedia (Spanish): Modernismo en Alcoy
+- https://es.wikipedia.org/wiki/Modernismo_en_Cartagena_y_La_Uni%C3%B3n : Wikipedia (Spanish): Modernismo en Cartagena y La Unión
+- https://es.wikipedia.org/wiki/Modernismo_melillense : Wikipedia (Spanish): Modernismo melillense
+- https://es.wikipedia.org/wiki/Molino_de_viento_El_Zurdo : Wikipedia (Spanish): Molino de viento El Zurdo
+- https://es.wikipedia.org/wiki/Molinos_de_Alc%C3%A1zar_de_San_Juan : Wikipedia (Spanish): Molinos de Alcázar de San Juan
+- https://es.wikipedia.org/wiki/Molinos_de_Campo_de_Criptana : Wikipedia (Spanish): Molinos de Campo de Criptana
+- https://es.wikipedia.org/wiki/Molinos_de_Consuegra : Wikipedia (Spanish): Molinos de Consuegra
+- https://es.wikipedia.org/wiki/Monasterio_de_San_Juan_de_Duero : Wikipedia (Spanish): Monasterio de San Juan de Duero
+- https://es.wikipedia.org/wiki/Monasterio_de_San_Mart%C3%ADn_Pinario : Wikipedia (Spanish): Monasterio de San Martín Pinario
+- https://es.wikipedia.org/wiki/Monasterio_de_Ucl%C3%A9s : Wikipedia (Spanish): Monasterio de Uclés
+- https://es.wikipedia.org/wiki/Monasterio_del_Escorial : Wikipedia (Spanish): Monasterio del Escorial
+- https://es.wikipedia.org/wiki/Monumentos_medievales_de_Zaragoza : Wikipedia (Spanish): Monumentos medievales de Zaragoza
+- https://es.wikipedia.org/wiki/Muelle_de_mineral_de_la_compa%C3%B1%C3%ADa_Riotinto : Wikipedia (Spanish): Muelle de mineral de la compañía Riotinto
+- https://es.wikipedia.org/wiki/Muralla_de_%C3%81vila : Wikipedia (Spanish): Muralla de Ávila
+- https://es.wikipedia.org/wiki/Museo_de_Sant_Cugat : Wikipedia (Spanish): Museo de Sant Cugat
+- https://es.wikipedia.org/wiki/Museo_del_Ferrocarril_de_Madrid : Wikipedia (Spanish): Museo del Ferrocarril de Madrid
+- https://es.wikipedia.org/wiki/Neomud%C3%A9jar : Wikipedia (Spanish): Neomudéjar
+- https://es.wikipedia.org/wiki/Palacio_Real_de_Olite : Wikipedia (Spanish): Palacio Real de Olite
+- https://es.wikipedia.org/wiki/Palacio_de_Elsedo : Wikipedia (Spanish): Palacio de Elsedo
+- https://es.wikipedia.org/wiki/Palacio_de_Mirabel : Wikipedia (Spanish): Palacio de Mirabel
+- https://es.wikipedia.org/wiki/Palacio_de_Nava : Wikipedia (Spanish): Palacio de Nava
+- https://es.wikipedia.org/wiki/Palacio_de_Rajoy : Wikipedia (Spanish): Palacio de Rajoy
+- https://es.wikipedia.org/wiki/Palacio_de_San_Carlos_(Trujillo) : Wikipedia (Spanish): Palacio de San Carlos (Trujillo)
+- https://es.wikipedia.org/wiki/Palacio_de_Santa_Cruz_(Valladolid) : Wikipedia (Spanish): Palacio de Santa Cruz (Valladolid)
+- https://es.wikipedia.org/wiki/Palacio_de_So%C3%B1anes : Wikipedia (Spanish): Palacio de Soñanes
+- https://es.wikipedia.org/wiki/Palacio_de_Velarde_(Santillana_del_Mar) : Wikipedia (Spanish): Palacio de Velarde (Santillana del Mar)
+- https://es.wikipedia.org/wiki/Palacio_de_la_Aljafer%C3%ADa : Wikipedia (Spanish): Palacio de la Aljafería
+- https://es.wikipedia.org/wiki/Palacio_de_la_Generalidad_de_Catalu%C3%B1a : Wikipedia (Spanish): Palacio de la Generalidad de Cataluña
+- https://es.wikipedia.org/wiki/Palacio_de_la_Paeria : Wikipedia (Spanish): Palacio de la Paeria
+- https://es.wikipedia.org/wiki/Palacio_de_los_Hornillos : Wikipedia (Spanish): Palacio de los Hornillos
+- https://es.wikipedia.org/wiki/Palacio_de_los_Orellana_Pizarro : Wikipedia (Spanish): Palacio de los Orellana Pizarro
+- https://es.wikipedia.org/wiki/Palacio_del_Consejo : Wikipedia (Spanish): Palacio del Consejo
+- https://es.wikipedia.org/wiki/Palacio_del_Marqu%C3%A9s_de_Gaviria : Wikipedia (Spanish): Palacio del Marqués de Gaviria
+- https://es.wikipedia.org/wiki/Palacio_ducal_de_Lerma : Wikipedia (Spanish): Palacio ducal de Lerma
+- https://es.wikipedia.org/wiki/Palacios_nazar%C3%ADes : Wikipedia (Spanish): Palacios nazaríes
+- https://es.wikipedia.org/wiki/Paseo_de_Gracia : Wikipedia (Spanish): Paseo de Gracia
+- https://es.wikipedia.org/wiki/Patrimonio_hist%C3%B3rico_de_Baeza_(Ja%C3%A9n) : Wikipedia (Spanish): Patrimonio histórico de Baeza (Jaén)
+- https://es.wikipedia.org/wiki/Pazo_de_Fefi%C3%B1anes : Wikipedia (Spanish): Pazo de Fefiñanes
+- https://es.wikipedia.org/wiki/Pazo_de_Oca : Wikipedia (Spanish): Pazo de Oca
+- https://es.wikipedia.org/wiki/Pinell_de_Bray : Wikipedia (Spanish): Pinell de Bray
+- https://es.wikipedia.org/wiki/Plateresco : Wikipedia (Spanish): Plateresco
+- https://es.wikipedia.org/wiki/Plaza_Mayor_de_Almagro : Wikipedia (Spanish): Plaza Mayor de Almagro
+- https://es.wikipedia.org/wiki/Plaza_Mayor_de_San_Carlos_del_Valle : Wikipedia (Spanish): Plaza Mayor de San Carlos del Valle
+- https://es.wikipedia.org/wiki/Plaza_Mayor_de_Tembleque : Wikipedia (Spanish): Plaza Mayor de Tembleque
+- https://es.wikipedia.org/wiki/Plaza_Mayor_de_Valladolid : Wikipedia (Spanish): Plaza Mayor de Valladolid
+- https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla) : Wikipedia (Spanish): Plaza de América (Sevilla)
+- https://es.wikipedia.org/wiki/Porticado : Wikipedia (Spanish): Porticado
+- https://es.wikipedia.org/wiki/Pozo_Santa_B%C3%A1rbara_(Tur%C3%B3n) : Wikipedia (Spanish): Pozo Santa Bárbara (Turón)
+- https://es.wikipedia.org/wiki/Pozo_Sot%C3%B3n : Wikipedia (Spanish): Pozo Sotón
+- https://es.wikipedia.org/wiki/Real_F%C3%A1brica_de_Artiller%C3%ADa_de_Sevilla : Wikipedia (Spanish): Real Fábrica de Artillería de Sevilla
+- https://es.wikipedia.org/wiki/Regionalismo_historicista_en_Andaluc%C3%ADa : Wikipedia (Spanish): historicist regionalism in Andalusia
+- https://es.wikipedia.org/wiki/Reus_(Tarragona) : Wikipedia (Spanish): Reus (Tarragona)
+- https://es.wikipedia.org/wiki/Rodolfo_Ucha : Wikipedia (Spanish): Rodolfo Ucha
+- https://es.wikipedia.org/wiki/Rom%C3%A1nico_espa%C3%B1ol : Wikipedia (Spanish): Románico español
+- https://es.wikipedia.org/wiki/Sacra_Capilla_del_Salvador : Wikipedia (Spanish): Sacra Capilla del Salvador
+- https://es.wikipedia.org/wiki/Torre%C3%B3n_de_Lozoya : Wikipedia (Spanish): Torreón de Lozoya
+- https://es.wikipedia.org/wiki/Torre_de_los_Moreno : Wikipedia (Spanish): Torre de los Moreno
+- https://es.wikipedia.org/wiki/Villa_Exc%C3%A9lsior : Wikipedia (Spanish): Villa Excélsior
+- https://grupos.unican.es/arte/Ingles/Temas/Cason/Barroc/Default.htm : University of Cantabria: the baroque casona
+- https://grupos.unican.es/arte/Ingles/Temas/Cason/Estil : University of Cantabria: casona styles
+- https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/1057/1135/1589 : Informes 1995: Santiago
+- https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/1164/1249/1703 : Pérez and Sanz, Restauración de la torre del Salvador de Teruel, 1993
+- https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/2105/2307/2746 : Informes de la Construcción: architects' college, Zaragoza
+- https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/6083/7516 : Informes de la Construcción: old houses of Madrid
+- https://mdc.ulpgc.es/files/original/f78e67d072f451663fd989d623b605db726a9f45.pdf : ULPGC: balconies of old Las Palmas
+- https://oa.upm.es/65390/1/1988_basicos_GG.pdf : García Grinda 1988: Castilian popular houses
+- https://oa.upm.es/93407/3/TFG_DE%20SANDE_O_M.pdf : UPM thesis: emigrants' houses of Asturias
+- https://papiro.unizar.es/ojs/index.php/artigrama/article/download/7658/6378/27420 : Artigrama 6-7, casas palacio de Zaragoza
+- https://papiro.unizar.es/ojs/index.php/artigrama/article/download/8040/6737/28402 : Gómez Urdáñez, Zaragoza y su arquitectura civil, 1997
+- https://patrimoni.gencat.cat/en/article/wine-routes-camp-de-tarragona : Catalan heritage: wine routes of Tarragona
+- https://patrimoni.gencat.cat/en/collection/espluga-de-francoli-agricultural-cooperative-winery : Catalan heritage: winery of L'Espluga de Francolí
+- https://patrimoni.gencat.cat/en/scope/industrial?page=1 : Catalan heritage: industrial sites
+- https://revistaseug.ugr.es/index.php/erph/article/download/17857/15632 : Gallego and Solé 2018: bomb scars in Barcelona
+- https://turismoycultura.alcazardesanjuan.es/wp-content/uploads/2023/03/MOLINOS.pdf : Alcázar de San Juan: the windmills
+- https://www.atlasobscura.com/places/balcones-de-la-avenida-maritima : Atlas Obscura: balconies of the Avenida Marítima
+- https://www.diaridetarragona.com/gastronomia/215786/catedrales-del-vino-historia-viva-aj19671724.html : Diari de Tarragona: wine cathedrals
+- https://www.enciclopedia.cat/lart-gotic-a-catalunya/les-cases-de-barcelona : Enciclopèdia Catalana: Gothic houses of Barcelona
+- https://www.enciclopedia.cat/lart-gotic-a-catalunya/tipus-i-evolucio-de-les-cases-urbanes : Enciclopèdia Catalana: Gothic town houses
+- https://www.esenciadecantabria.com/wp-content/uploads/Ruta-auto-guiada-por-Carmona.pdf : Esencia de Cantabria: walk through Carmona
+- https://www.ifema.es/visita-madrid/historia/corralas-de-madrid-guia-historia-visitas : IFEMA: guide to the corralas of Madrid
+- https://www.juntadeandalucia.es/boja/2001/4/222 : Government of Andalusia: notice on the Casa Arizón (2001)
+- https://www.lacasonadeljou.com/rutas/i/71733213/ruta-la-arquitectura-de-indianos-en-colombres : La Casona del Jou: the villas of Colombres
+- https://www.ourtenerife.com/blog/tenerife-historic-mansions : Our Tenerife: historic mansions
+- https://www.publico.es/en-ruta/ruta-conocer-casas-indianas-asturias.html : Público: emigrants' villas in Asturias
+- https://www.realacademiatoledo.es/wp-content/uploads/2014/02/files_temastoledanos_09.%20Floklore%20toledano.%20arquitectura,%20por%20A%20Sanchez-Horneros%20Gomez.pdf : Toledo academy: folk architecture
+- https://www.santiagoturismo.com/files/2022/12/03FOLLmonuTURI3PT.pdf : Santiago Turismo: monuments guide
+- https://www.tenerife.es/documentos/PatrimonioTenerife/CatalogoBIC.pdf : Cabildo de Tenerife: catalogue of protected buildings
+- https://www.turismodearagon.com/ficha/torre-de-el-salvador-teruel/ : Turismo de Aragón: Torre de El Salvador
+- https://www.turismodearagon.com/rutas-por-aragon/el-mudejar-de-las-comarcas-de-calatayud-y-del-aranda/ : Turismo de Aragón: Mudéjar round Calatayud
+- https://www.ull.es/cultura/aula-cultural-carpinteria/en/carpinteria-patrimonial/ : University of La Laguna: heritage carpentry
+- https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/ : Patio Colorado (Pablo de Olavide University): El Puerto de Santa María
+- https://www.valencia.es/documents/d/guest/44-la-casa-dels-bous-and-les-tenyidores : City of Valencia: La Casa dels Bous
+- https://www.valencia.es/documents/d/guest/54-modernist-complex : City of Valencia: Modernista group in El Cabanyal
+- https://www.webtenerife.co.uk/tenerife/art-and-culture/architecture/traditional/balcones-canarios/ : Tenerife tourism: Canarian balconies
+- https://www.webtenerife.co.uk/tenerife/the-island/municipalities/garachico/places-interest/casa-ponte/ : Tenerife tourist board: Casa de los Ponte
+- https://www.webtenerife.co.uk/tenerife/the-island/municipalities/orotava/places-interest/casa-mesa : Tenerife tourist board: Casa Mesa
+- https://www.zaragoza.es/sede/servicio/monumento/25 : Ayuntamiento de Zaragoza, Casa de Miguel Donlope
+- https://zaguan.unizar.es/record/47656/files/TAZ-TFG-2015-3231_ANE.pdf?version=1 : University of Zaragoza 2015: survey of palaces
+
+## LINK LOG — COMMONS PAGES OPENED THROUGH THE COMMONS DATABASE
+
+Found with searches on Commons. The best picture of every page was then looked at, on 31 December 2026, and pages that showed another building were replaced or taken out.
+
+- https://commons.wikimedia.org/wiki/Category:Alc%C3%A1zar_Genil
+- https://commons.wikimedia.org/wiki/Category:Alc%C3%A1zar_of_Segovia
+- https://commons.wikimedia.org/wiki/Category:Alc%C3%A1zar_of_Toledo
+- https://commons.wikimedia.org/wiki/Category:Alcazaba_de_Almer%C3%ADa
+- https://commons.wikimedia.org/wiki/Category:Alcazaba_of_the_Alhambra
+- https://commons.wikimedia.org/wiki/Category:Almer%C3%ADa_train_station
+- https://commons.wikimedia.org/wiki/Category:Alminar_de_San_Juan,_C%C3%B3rdoba
+- https://commons.wikimedia.org/wiki/Category:Antiguas_Carnicer%C3%ADas,_Baeza
+- https://commons.wikimedia.org/wiki/Category:Aranjuez_train_station
+- https://commons.wikimedia.org/wiki/Category:Arc_de_Triomf_de_Barcelona
+- https://commons.wikimedia.org/wiki/Category:Archivo_Hist%C3%B3rico_Provincial_de_C%C3%A1diz_(Casa_de_las_Cadenas)
+- https://commons.wikimedia.org/wiki/Category:Archivo_de_Indianos,_Colombres
+- https://commons.wikimedia.org/wiki/Category:Asland_old_cement_factory
+- https://commons.wikimedia.org/wiki/Category:Ateneu_Suec%C3%A0_del_Socors
+- https://commons.wikimedia.org/wiki/Category:Atocha_train_station
+- https://commons.wikimedia.org/wiki/Category:Ba%C3%B1os_%C3%A1rabes_de_Ja%C3%A9n
+- https://commons.wikimedia.org/wiki/Category:Badajoz_Alcazaba
+- https://commons.wikimedia.org/wiki/Category:Barrio_Jud%C3%ADo_de_Herv%C3%A1s
+- https://commons.wikimedia.org/wiki/Category:Bell_Tower_of_Church_of_San_Jos%C3%A9,_Granada
+- https://commons.wikimedia.org/wiki/Category:Bellver_Castle_-_Whole
+- https://commons.wikimedia.org/wiki/Category:Biblioteca_Joaqu%C3%ADn_Leguina_building
+- https://commons.wikimedia.org/wiki/Category:Borgony%C3%A0
+- https://commons.wikimedia.org/wiki/Category:C%C3%ADrculo_de_Bellas_Artes
+- https://commons.wikimedia.org/wiki/Category:Cable_Ingl%C3%A9s
+- https://commons.wikimedia.org/wiki/Category:Cal_Pons
+- https://commons.wikimedia.org/wiki/Category:Calle_Mayor,_Alcal%C3%A1_de_Henares
+- https://commons.wikimedia.org/wiki/Category:Calle_Mayor,_Palencia
+- https://commons.wikimedia.org/wiki/Category:Calle_de_la_Cava_Baja,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Calle_del_Sombrerete,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Can_Batll%C3%B3_(la_Bordeta)
+- https://commons.wikimedia.org/wiki/Category:Canfranc_train_station
+- https://commons.wikimedia.org/wiki/Category:Capilla_del_Carmen_(Sevilla)
+- https://commons.wikimedia.org/wiki/Category:Carrer_del_Bisbe_bridge
+- https://commons.wikimedia.org/wiki/Category:Casa_Anchieta
+- https://commons.wikimedia.org/wiki/Category:Casa_Balanz%C3%A1
+- https://commons.wikimedia.org/wiki/Category:Casa_Bonaventura_Ferrer
+- https://commons.wikimedia.org/wiki/Category:Casa_Cervell%C3%B3-Giudice
+- https://commons.wikimedia.org/wiki/Category:Casa_Comalat
+- https://commons.wikimedia.org/wiki/Category:Casa_Comas_d%27Argemir
+- https://commons.wikimedia.org/wiki/Category:Casa_Cordero,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Casa_Encendida,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Casa_Enric_Batll%C3%B3
+- https://commons.wikimedia.org/wiki/Category:Casa_Fuerte_de_Adeje
+- https://commons.wikimedia.org/wiki/Category:Casa_Fuster
+- https://commons.wikimedia.org/wiki/Category:Casa_Gallardo,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Casa_Gasull
+- https://commons.wikimedia.org/wiki/Category:Casa_Jueva_(Val%C3%A8ncia)
+- https://commons.wikimedia.org/wiki/Category:Casa_Laporta
+- https://commons.wikimedia.org/wiki/Category:Casa_Lercaro_(La_Orotava)
+- https://commons.wikimedia.org/wiki/Category:Casa_Lle%C3%B3_Morera
+- https://commons.wikimedia.org/wiki/Category:Casa_Luca_de_Tena,_Seville
+- https://commons.wikimedia.org/wiki/Category:Casa_Macaya
+- https://commons.wikimedia.org/wiki/Category:Casa_Maestre
+- https://commons.wikimedia.org/wiki/Category:Casa_Matesanz,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Casa_Melul,_Melilla
+- https://commons.wikimedia.org/wiki/Category:Casa_Miranda
+- https://commons.wikimedia.org/wiki/Category:Casa_Padell%C3%A0s
+- https://commons.wikimedia.org/wiki/Category:Casa_Palazuelo,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Casa_Pereira
+- https://commons.wikimedia.org/wiki/Category:Casa_Pi%C3%B1ol
+- https://commons.wikimedia.org/wiki/Category:Casa_Pinillos
+- https://commons.wikimedia.org/wiki/Category:Casa_Rull
+- https://commons.wikimedia.org/wiki/Category:Casa_Salazar,_San_Crist%C3%B3bal_de_La_Laguna
+- https://commons.wikimedia.org/wiki/Category:Casa_Sayrach
+- https://commons.wikimedia.org/wiki/Category:Casa_Thomas
+- https://commons.wikimedia.org/wiki/Category:Casa_da_Conga
+- https://commons.wikimedia.org/wiki/Category:Casa_da_Parra
+- https://commons.wikimedia.org/wiki/Category:Casa_das_Pomas
+- https://commons.wikimedia.org/wiki/Category:Casa_de_Ariz%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Casa_de_Col%C3%B3n_(Las_Palmas_de_Gran_Canaria)
+- https://commons.wikimedia.org/wiki/Category:Casa_de_Enrique_P%C3%A9rez_Villaamil,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Casa_de_Jos%C3%A9_Garc%C3%ADa_%C3%81lvaro,_Melilla
+- https://commons.wikimedia.org/wiki/Category:Casa_de_la_Ciutat_(Barcelona)
+- https://commons.wikimedia.org/wiki/Category:Casa_de_la_Julianeta
+- https://commons.wikimedia.org/wiki/Category:Casa_de_la_Panader%C3%ADa
+- https://commons.wikimedia.org/wiki/Category:Casa_de_la_Villa,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Casa_de_las_Cinco_Torres
+- https://commons.wikimedia.org/wiki/Category:Casa_de_las_Conchas_(Salamanca)
+- https://commons.wikimedia.org/wiki/Category:Casa_de_las_Cuatro_Torres
+- https://commons.wikimedia.org/wiki/Category:Casa_de_los_Balcones
+- https://commons.wikimedia.org/wiki/Category:Casa_de_los_Capitanes_Generales
+- https://commons.wikimedia.org/wiki/Category:Casa_de_los_Coroneles
+- https://commons.wikimedia.org/wiki/Category:Casa_de_los_Navarro_de_Arzuriaga
+- https://commons.wikimedia.org/wiki/Category:Casa_de_los_Picos
+- https://commons.wikimedia.org/wiki/Category:Casa_de_los_Pinelo_(Sevilla)
+- https://commons.wikimedia.org/wiki/Category:Casa_del_Almirante,_C%C3%A1diz
+- https://commons.wikimedia.org/wiki/Category:Casa_del_Cabildo,_Santiago_de_Compostela
+- https://commons.wikimedia.org/wiki/Category:Casa_del_De%C3%A1n,_Santiago_de_Compostela
+- https://commons.wikimedia.org/wiki/Category:Casa_del_P%C3%B3pulo,_Baeza
+- https://commons.wikimedia.org/wiki/Category:Casa_del_Pavo
+- https://commons.wikimedia.org/wiki/Category:Casas_Colgadas_de_Cuenca
+- https://commons.wikimedia.org/wiki/Category:Cases_Cabot
+- https://commons.wikimedia.org/wiki/Category:Casino_Militar,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Castillo_de_Almansa
+- https://commons.wikimedia.org/wiki/Category:Castillo_de_Fuensalda%C3%B1a
+- https://commons.wikimedia.org/wiki/Category:Castillo_de_La_Calahorra
+- https://commons.wikimedia.org/wiki/Category:Castillo_de_la_Atalaya
+- https://commons.wikimedia.org/wiki/Category:Castillo_de_la_Mota
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Belmonte_(Cuenca)
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Calatrava_la_Nueva
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Coca
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Escalona
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Gormaz
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Javier
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Manzanares_el_Real
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Pe%C3%B1afiel
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Ponferrada
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Torrelobat%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Castle_of_Tur%C3%A9gano
+- https://commons.wikimedia.org/wiki/Category:Catedral_Vieja_de_Salamanca
+- https://commons.wikimedia.org/wiki/Category:Cathedral_of_Jaca
+- https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Barber%C3%A0_de_la_Conca
+- https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Falset
+- https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Nulles
+- https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Rub%C3%AD
+- https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Sarral
+- https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_l%27Espluga_de_Francol%C3%AD
+- https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_del_Pinell_de_Brai
+- https://commons.wikimedia.org/wiki/Category:Central_Market,_Zaragoza
+- https://commons.wikimedia.org/wiki/Category:Cercle_Industrial_d%27Alcoi
+- https://commons.wikimedia.org/wiki/Category:Church_of_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n,_Utebo
+- https://commons.wikimedia.org/wiki/Category:Church_of_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n,_Valdemorillo
+- https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Felix,_Torralba_de_Ribota
+- https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Martin_of_Tours,_Fr%C3%B3mista
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Andr%C3%A9s,_Calatayud
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Bernab%C3%A9,_El_Escorial
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Esteban,_Segovia
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Gil_Abad_(Zaragoza)
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Lorenzo,_Sahag%C3%BAn
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Miguel_de_los_Navarros_(Zaragoza)
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Nicol%C3%A1s_de_los_Servitas,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Pablo,_Zaragoza
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Pedro,_Teruel
+- https://commons.wikimedia.org/wiki/Category:Church_of_San_Sebasti%C3%A1n,_Villacast%C3%ADn
+- https://commons.wikimedia.org/wiki/Category:Church_of_Santa_Cristina,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Church_of_Santa_Mar%C3%ADa_Magdalena,_Zaragoza
+- https://commons.wikimedia.org/wiki/Category:Church_of_Santa_Mar%C3%ADa_de_Eunate
+- https://commons.wikimedia.org/wiki/Category:Church_of_Santo_Domingo,_Soria
+- https://commons.wikimedia.org/wiki/Category:Church_of_Virgen_de_la_Paloma_and_San_Pedro_el_Real
+- https://commons.wikimedia.org/wiki/Category:Church_of_the_True_Cross,_Segovia
+- https://commons.wikimedia.org/wiki/Category:Cloister_of_the_Monastery_of_San_Juan_de_Duero,_Soria
+- https://commons.wikimedia.org/wiki/Category:Col%C3%B2nia_Sed%C3%B3
+- https://commons.wikimedia.org/wiki/Category:Col%C3%B2nia_Vidal
+- https://commons.wikimedia.org/wiki/Category:Colegiate_church_of_Santa_Mar%C3%ADa_la_Mayor_in_Calatayud_-_church_portal
+- https://commons.wikimedia.org/wiki/Category:Colegiate_church_of_Santa_Mar%C3%ADa_la_Mayor_in_Calatayud_-_tower
+- https://commons.wikimedia.org/wiki/Category:College_of_A_Nosa_Se%C3%B1ora_da_Antiga_de_Monforte_de_Lemos
+- https://commons.wikimedia.org/wiki/Category:Collegiate_church_of_San_Luis,_Villagarc%C3%ADa_de_Campos
+- https://commons.wikimedia.org/wiki/Category:Collegiate_of_Santa_Juliana,_Santillana_del_Mar
+- https://commons.wikimedia.org/wiki/Category:Convent_of_San_Francisco,_Baeza
+- https://commons.wikimedia.org/wiki/Category:Convent_of_San_Marcos,_Le%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Convent_of_Santa_Clara_de_Santiago_de_Compostela
+- https://commons.wikimedia.org/wiki/Category:Corral_del_Carb%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Corrala_de_Arniches,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Corrala_de_la_calle_del_Tribulete
+- https://commons.wikimedia.org/wiki/Category:Correos,_Zaragoza
+- https://commons.wikimedia.org/wiki/Category:Cuarto_Real_de_Santo_Domingo
+- https://commons.wikimedia.org/wiki/Category:Drassanes_Reials_de_Barcelona
+- https://commons.wikimedia.org/wiki/Category:Edifici_Barrachina
+- https://commons.wikimedia.org/wiki/Category:Edifici_Cuadrado
+- https://commons.wikimedia.org/wiki/Category:Edifici_Roca
+- https://commons.wikimedia.org/wiki/Category:Edificio_Ciudad_de_Londres,_Sevilla
+- https://commons.wikimedia.org/wiki/Category:Edificio_Coliseum
+- https://commons.wikimedia.org/wiki/Category:Edificio_El_Term%C3%B3metro
+- https://commons.wikimedia.org/wiki/Category:Edificio_Madrid-Par%C3%ADs
+- https://commons.wikimedia.org/wiki/Category:Edificio_Telef%C3%B3nica,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Edificio_de_la_C%C3%A1mara_Oficial_de_Comercio,_Industria_y_Navegaci%C3%B3n_(Melilla)
+- https://commons.wikimedia.org/wiki/Category:El_Ba%C3%B1uelo
+- https://commons.wikimedia.org/wiki/Category:El_Capricho_(Gaud%C3%AD)
+- https://commons.wikimedia.org/wiki/Category:Esgl%C3%A9sia_de_Santa_Eul%C3%A0lia_d%27Erill_la_Vall
+- https://commons.wikimedia.org/wiki/Category:Esgl%C3%A9sia_de_Santa_Maria_de_Cardet
+- https://commons.wikimedia.org/wiki/Category:Esgl%C3%A9sia_de_la_Nativitat_de_Durro
+- https://commons.wikimedia.org/wiki/Category:Exterior_del_Palacio_Real_de_Olite
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_Palacio_de_Carlos_V
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_Santa_Maria_del_Mar
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Casa_Zapata
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Cathedral_of_Barcelona
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Cathedral_of_Zamora
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_San_Ferm%C3%ADn_de_los_Navarros
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_San_Pedro,_Teruel
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_Santo_Domingo,_Soria
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Convent_of_San_Esteban,_Salamanca
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Monastery_of_San_Lorenzo_de_El_Escorial
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Palacio_de_las_Veletas
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_cathedral_of_Valladolid
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_church_of_San_Gil_Abad_(Zaragoza)
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_church_of_San_Miguel_de_los_Navarros_(Zaragoza)
+- https://commons.wikimedia.org/wiki/Category:Exterior_of_the_church_of_Santa_Mar%C3%ADa_Magdalena_(Zaragoza)
+- https://commons.wikimedia.org/wiki/Category:Fabra_i_Coats
+- https://commons.wikimedia.org/wiki/Category:Fefi%C3%B1%C3%A1ns_Palace
+- https://commons.wikimedia.org/wiki/Category:Finca_Roja
+- https://commons.wikimedia.org/wiki/Category:Fr%C3%ADas
+- https://commons.wikimedia.org/wiki/Category:Galer%C3%ADas_of_A_Coru%C3%B1a
+- https://commons.wikimedia.org/wiki/Category:Gate_of_Carlos_V,_Viveiro
+- https://commons.wikimedia.org/wiki/Category:Generalife
+- https://commons.wikimedia.org/wiki/Category:Gij%C3%B3n_Bus_Station
+- https://commons.wikimedia.org/wiki/Category:Giralda
+- https://commons.wikimedia.org/wiki/Category:Gran_Hotel_de_Cartagena
+- https://commons.wikimedia.org/wiki/Category:Gran_Teatro_Falla
+- https://commons.wikimedia.org/wiki/Category:Gran_V%C3%ADa_24,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Grassy_Building,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Hospital_de_Jornaleros_de_Maudes
+- https://commons.wikimedia.org/wiki/Category:Hostal_of_the_Reyes_Cat%C3%B3licos,_Santiago_de_Compostela
+- https://commons.wikimedia.org/wiki/Category:Hotel_Alfonso_XIII,_Seville
+- https://commons.wikimedia.org/wiki/Category:Hotel_El_Suizo,_Ferrol
+- https://commons.wikimedia.org/wiki/Category:Huelva-T%C3%A9rmino_train_station
+- https://commons.wikimedia.org/wiki/Category:Iglesia_de_Santa_Mar%C3%ADa,_Tauste
+- https://commons.wikimedia.org/wiki/Category:Iglesia_de_Santa_Mar%C3%ADa_(Ateca)
+- https://commons.wikimedia.org/wiki/Category:Iglesia_de_Santa_Mar%C3%ADa_(Tobed)
+- https://commons.wikimedia.org/wiki/Category:Iglesia_de_Santa_Tecla,_Cervera_de_la_Ca%C3%B1ada
+- https://commons.wikimedia.org/wiki/Category:Infanto_Windmill
+- https://commons.wikimedia.org/wiki/Category:Institut_Pere_Mata
+- https://commons.wikimedia.org/wiki/Category:Instituto_Cervantes,_Madrid_(ex_Banco_del_R%C3%ADo_de_la_Plata)
+- https://commons.wikimedia.org/wiki/Category:La_Alberca,_Salamanca
+- https://commons.wikimedia.org/wiki/Category:La_Pia_Almoina_(Girona)
+- https://commons.wikimedia.org/wiki/Category:Llotja_de_Palma
+- https://commons.wikimedia.org/wiki/Category:Llotja_del_peix,_Cabanyal
+- https://commons.wikimedia.org/wiki/Category:Loarre_castle
+- https://commons.wikimedia.org/wiki/Category:Lonja_de_Zaragoza
+- https://commons.wikimedia.org/wiki/Category:Los_Guzmanes_Palace,_Le%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Main_facade_of_the_Cathedral_of_Girona
+- https://commons.wikimedia.org/wiki/Category:Main_facade_of_the_Escuelas_Mayores_(Universidad_de_Salamanca)
+- https://commons.wikimedia.org/wiki/Category:Main_facade_of_the_cathedral_of_Valladolid
+- https://commons.wikimedia.org/wiki/Category:Masia_Freixa
+- https://commons.wikimedia.org/wiki/Category:Matadero_Madrid
+- https://commons.wikimedia.org/wiki/Category:Mercado_Central_de_Salamanca
+- https://commons.wikimedia.org/wiki/Category:Mercado_Met%C3%A1lico,_Badajoz
+- https://commons.wikimedia.org/wiki/Category:Mercado_de_Atarazanas
+- https://commons.wikimedia.org/wiki/Category:Mercado_de_Col%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Mercado_de_San_Miguel
+- https://commons.wikimedia.org/wiki/Category:Mercado_de_Santa_Fe,_Huelva
+- https://commons.wikimedia.org/wiki/Category:Mercado_de_la_Ribera,_Bilbao
+- https://commons.wikimedia.org/wiki/Category:Mercado_del_Val
+- https://commons.wikimedia.org/wiki/Category:Mercat_Central_de_Val%C3%A8ncia
+- https://commons.wikimedia.org/wiki/Category:Mercat_de_Sant_Antoni
+- https://commons.wikimedia.org/wiki/Category:Mercat_del_Born
+- https://commons.wikimedia.org/wiki/Category:Mina-Fundici%C3%B3n_La_Tortilla
+- https://commons.wikimedia.org/wiki/Category:Mina_La_Jayona
+- https://commons.wikimedia.org/wiki/Category:Mina_de_Arnao
+- https://commons.wikimedia.org/wiki/Category:Molinos_de_Consuegra
+- https://commons.wikimedia.org/wiki/Category:Monastery_of_San_Juan_de_Duero,_Soria
+- https://commons.wikimedia.org/wiki/Category:Monastery_of_San_Marti%C3%B1o_Pinario
+- https://commons.wikimedia.org/wiki/Category:Monastery_of_Ucl%C3%A9s
+- https://commons.wikimedia.org/wiki/Category:Monestir_de_Sant_Pere_de_Rodes
+- https://commons.wikimedia.org/wiki/Category:Mud%C3%A9jar_Pavilion
+- https://commons.wikimedia.org/wiki/Category:Muelle_de_mineral_de_la_compa%C3%B1%C3%ADa_Riotinto
+- https://commons.wikimedia.org/wiki/Category:Museo_Arqueol%C3%B3gico_de_Sevilla
+- https://commons.wikimedia.org/wiki/Category:Museo_de_la_Siderurgia_de_Asturias_(MUSI)
+- https://commons.wikimedia.org/wiki/Category:Museo_del_Ferrocarril_(Madrid)
+- https://commons.wikimedia.org/wiki/Category:Old_La_Reconquista_Department_Store,_Melilla
+- https://commons.wikimedia.org/wiki/Category:Paeria_de_Lleida
+- https://commons.wikimedia.org/wiki/Category:Palace_of_Elsedo
+- https://commons.wikimedia.org/wiki/Category:Palace_of_Laredo
+- https://commons.wikimedia.org/wiki/Category:Palace_of_Monterrey
+- https://commons.wikimedia.org/wiki/Category:Palace_of_Raxoi
+- https://commons.wikimedia.org/wiki/Category:Palace_of_Santa_Cruz,_Valladolid
+- https://commons.wikimedia.org/wiki/Category:Palacio_Ducal,_Lerma
+- https://commons.wikimedia.org/wiki/Category:Palacio_Juan_Pizarro_de_Orellana
+- https://commons.wikimedia.org/wiki/Category:Palacio_Longoria,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Aguirre
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Aran%C3%ADbar
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Argillo
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Benamej%C3%AD
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Carvajal
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Cibeles
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Jabalquinto
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Ma%C3%B1ara
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Nava,_San_Crist%C3%B3bal_de_La_Laguna
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Santa_Cruz,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_So%C3%B1anes
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_Velarde
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_la_Aljafer%C3%ADa_(Zaragoza)
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_la_Condesa_de_Lebrija
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_la_M%C3%BAsica,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_la_Marquesa_de_Arg%C3%BCelles
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_la_Prensa,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Condes_de_Valdepara%C3%ADso_(Almagro)
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Consejos,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Golfines_de_Abajo
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Golfines_de_Arriba
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Hornillos
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Luna
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Reyes_de_Navarra,_Estella
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_Toledo-Moctezuma
+- https://commons.wikimedia.org/wiki/Category:Palacio_de_los_duques_de_San_Carlos_(Trujillo)
+- https://commons.wikimedia.org/wiki/Category:Palacio_del_Marqu%C3%A9s_de_Gaviria
+- https://commons.wikimedia.org/wiki/Category:Palacio_del_Marqu%C3%A9s_de_Mirabel
+- https://commons.wikimedia.org/wiki/Category:Palacio_del_Marqu%C3%A9s_de_la_Motilla,_Sevilla
+- https://commons.wikimedia.org/wiki/Category:Palau_Aguilar
+- https://commons.wikimedia.org/wiki/Category:Palau_Dalmases
+- https://commons.wikimedia.org/wiki/Category:Palau_de_la_Generalitat_de_Catalunya
+- https://commons.wikimedia.org/wiki/Category:Palau_del_Consell_(Palma)
+- https://commons.wikimedia.org/wiki/Category:Palau_del_Marqu%C3%A8s_de_Li%C3%B3
+- https://commons.wikimedia.org/wiki/Category:Parc_de_bombers_(Alcoy)
+- https://commons.wikimedia.org/wiki/Category:Partal
+- https://commons.wikimedia.org/wiki/Category:Patio_de_los_Leones
+- https://commons.wikimedia.org/wiki/Category:Pazo_de_Benda%C3%B1a_(Eugenio_Granell_Museum)
+- https://commons.wikimedia.org/wiki/Category:Pazo_de_Louriz%C3%A1n
+- https://commons.wikimedia.org/wiki/Category:Pazo_de_Mugartegui
+- https://commons.wikimedia.org/wiki/Category:Pazo_de_Oca
+- https://commons.wikimedia.org/wiki/Category:Pe%C3%B1a_del_Hierro_Mine
+- https://commons.wikimedia.org/wiki/Category:Pia_Almoina
+- https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Almagro
+- https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_San_Carlos_del_Valle
+- https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Tembleque
+- https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Valladolid
+- https://commons.wikimedia.org/wiki/Category:Plaza_de_la_Corredera,_C%C3%B3rdoba,_Spain
+- https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_El_Bibio
+- https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_Granada
+- https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_Toledo
+- https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_la_Malagueta
+- https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_las_Ventas
+- https://commons.wikimedia.org/wiki/Category:Porches_in_Medina_de_Rioseco
+- https://commons.wikimedia.org/wiki/Category:Portada_del_Alhor%C3%AD
+- https://commons.wikimedia.org/wiki/Category:Pozo_Barredo
+- https://commons.wikimedia.org/wiki/Category:Pozo_Santa_B%C3%A1rbara_(Tur%C3%B3n)
+- https://commons.wikimedia.org/wiki/Category:Pr%C3%ADncipe_P%C3%ADo_train_station
+- https://commons.wikimedia.org/wiki/Category:Praza_da_Pedreira
+- https://commons.wikimedia.org/wiki/Category:Puente_de_Segovia,_Madrid
+- https://commons.wikimedia.org/wiki/Category:Puerta_Antigua_de_Bisagra
+- https://commons.wikimedia.org/wiki/Category:Puerta_de_Elvira
+- https://commons.wikimedia.org/wiki/Category:Real_F%C3%A1brica_de_Artiller%C3%ADa,_Seville
+- https://commons.wikimedia.org/wiki/Category:Real_Maestranza_de_Caballer%C3%ADa_de_Zaragoza
+- https://commons.wikimedia.org/wiki/Category:Rectorado_de_la_Universidad_de_M%C3%A1laga
+- https://commons.wikimedia.org/wiki/Category:Renaissance_facade_of_the_Colegio_Mayor_de_San_Ildefonso,_University_of_Alcal%C3%A1
+- https://commons.wikimedia.org/wiki/Category:Rialto_Building_(Val%C3%A8ncia)
+- https://commons.wikimedia.org/wiki/Category:Royal_Pavilion,_Seville
+- https://commons.wikimedia.org/wiki/Category:Sacra_Capilla_del_Salvador,_%C3%9Abeda
+- https://commons.wikimedia.org/wiki/Category:Sant_Climent_de_Ta%C3%BCll
+- https://commons.wikimedia.org/wiki/Category:Sant_Joan_de_Bo%C3%AD
+- https://commons.wikimedia.org/wiki/Category:Santa_Maria_de_Ta%C3%BCll
+- https://commons.wikimedia.org/wiki/Category:Santa_Maria_del_Mar
+- https://commons.wikimedia.org/wiki/Category:Sede_de_la_Gran_Pe%C3%B1a_(Madrid)
+- https://commons.wikimedia.org/wiki/Category:Seguros_La_Estrella_Building,_Madrid
+- https://commons.wikimedia.org/wiki/Category:South_facade_of_the_Bas%C3%ADlica_de_San_Isidoro_de_Le%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Teatro_Garc%C3%ADa_Barb%C3%B3n
+- https://commons.wikimedia.org/wiki/Category:Teatro_Kursaal-Fernando_Arrabal,_Melilla
+- https://commons.wikimedia.org/wiki/Category:Torre%C3%B3n_of_Lozoya
+- https://commons.wikimedia.org/wiki/Category:Torre_Tavira
+- https://commons.wikimedia.org/wiki/Category:Torre_de_Bujaco_y_ermita_de_la_Paz_(C%C3%A1ceres)
+- https://commons.wikimedia.org/wiki/Category:Torre_de_Don_Borja
+- https://commons.wikimedia.org/wiki/Category:Torre_dos_Moreno
+- https://commons.wikimedia.org/wiki/Category:Torres_Bermejas
+- https://commons.wikimedia.org/wiki/Category:Tower_of_the_Church_of_San_Mart%C3%ADn,_Teruel
+- https://commons.wikimedia.org/wiki/Category:Tower_of_the_Church_of_el_Salvador,_Teruel
+- https://commons.wikimedia.org/wiki/Category:Towers_in_the_Alcazaba_of_M%C3%A1laga
+- https://commons.wikimedia.org/wiki/Category:Town_hall_of_Cartagena,_Spain
+- https://commons.wikimedia.org/wiki/Category:Town_hall_of_M%C3%A1laga
+- https://commons.wikimedia.org/wiki/Category:Town_hall_of_O_Porri%C3%B1o
+- https://commons.wikimedia.org/wiki/Category:Town_hall_of_Santillana_del_Mar
+- https://commons.wikimedia.org/wiki/Category:Town_hall_of_Seville
+- https://commons.wikimedia.org/wiki/Category:Trituradora_y_Tolva_de_Pe%C3%B1a_de_Hierro
+- https://commons.wikimedia.org/wiki/Category:University_Sancti_Spiritus,_O%C3%B1ati
+- https://commons.wikimedia.org/wiki/Category:Viladomiu_Nou
+- https://commons.wikimedia.org/wiki/Category:Walls_in_the_Alcazaba_of_M%C3%A1laga
+- https://commons.wikimedia.org/wiki/Category:Walls_of_%C3%81vila
+- https://commons.wikimedia.org/wiki/Category:Windmills_in_Alc%C3%A1zar_de_San_Juan
+- https://commons.wikimedia.org/wiki/Category:Windmills_in_Campo_de_Criptana
+- https://commons.wikimedia.org/wiki/File:713_Edifici_al_carrer_de_la_Reina_172,_el_Cabanyal_(Val%C3%A8ncia).jpg
+- https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn_-_Casa_de_los_Dolz_de_Espejo_-_Portada.jpg
+- https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn_-_Casas_de_la_Brigadiera_%26_Dolz_de_Espejo.jpg
+- https://commons.wikimedia.org/wiki/File:Almagro_-_Portada_de_los_Xedler_2.jpg
+- https://commons.wikimedia.org/wiki/File:Almagro_Portada_de_los_Xedler_278.jpg
+- https://commons.wikimedia.org/wiki/File:Badajoz_-_Edificio_de_Correos.jpg
+- https://commons.wikimedia.org/wiki/File:Balcones_de_la_Avenida_Maritima_-_Santa_Cruz_de_La_Palma_14.jpg
+- https://commons.wikimedia.org/wiki/File:C%C3%A1ceres_-_Torre_de_los_Sande_3.jpg
+- https://commons.wikimedia.org/wiki/File:CASA_DE_LAS_FIERAS_(MELILLA).jpg
+- https://commons.wikimedia.org/wiki/File:Caceres_-_Palacio_de_la_Generala.jpg
+- https://commons.wikimedia.org/wiki/File:Caceres_torre_del_palacio_de_las_Ciguenas.jpg
+- https://commons.wikimedia.org/wiki/File:Cartagena_-_Casa_Clares_01.jpg
+- https://commons.wikimedia.org/wiki/File:Cartagena_-_Casa_Clares_02.jpg
+- https://commons.wikimedia.org/wiki/File:Cartagena_Casa_Cervantes.jpg
+- https://commons.wikimedia.org/wiki/File:Casa_Capit%C3%A1n_01.jpg
+- https://commons.wikimedia.org/wiki/File:Casa_Llagostera.jpg
+- https://commons.wikimedia.org/wiki/File:Casa_Ossuna_La_Laguna.jpg
+- https://commons.wikimedia.org/wiki/File:Casa_Rodr%C3%ADguez_Fern%C3%A1ndez_Wiki.jpg
+- https://commons.wikimedia.org/wiki/File:Casa_Tortosa_Melilla.jpg
+- https://commons.wikimedia.org/wiki/File:Casa_de_Do%C3%B1a_Sancha._Covarrubias_(Burgos).jpg
+- https://commons.wikimedia.org/wiki/File:Casa_de_las_Fieras.jpg
+- https://commons.wikimedia.org/wiki/File:Casa_de_los_Wessel_(Almagro).jpg
+- https://commons.wikimedia.org/wiki/File:Casa_del_obispo_Pe%C3%B1a_(41426128732).jpg
+- https://commons.wikimedia.org/wiki/File:Casa_dels_bous_i_llotja_del_peix,_Cabanyal.JPG
+- https://commons.wikimedia.org/wiki/File:Casona_de_Tudanca_(Cantabria).jpg
+- https://commons.wikimedia.org/wiki/File:Celler_cooperatiu_de_Sant_Cugat_-_20240102_173709.jpg
+- https://commons.wikimedia.org/wiki/File:Chal%C3%A9_de_Canido_2012.jpg
+- https://commons.wikimedia.org/wiki/File:Colmenar_de_Oreja_-_Iglesia_de_Santa_Mar%C3%ADa_la_Mayor_2.jpg
+- https://commons.wikimedia.org/wiki/File:Corrala_de_la_Ribera_de_Curtidores_-_03.JPG
+- https://commons.wikimedia.org/wiki/File:Fachada_de_la_biblioteca_municipal_Casa_de_la_Reina,_Valencia.jpg
+- https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Bra%C3%B1as_(1913).JPG
+- https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Romero_1.JPG
+- https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Romero_2.JPG
+- https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casino_Ferrolano_1.JPG
+- https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casino_Ferrolano_2.JPG
+- https://commons.wikimedia.org/wiki/File:Ferrol_-_Casa_Ant%C3%B3n_1.JPG
+- https://commons.wikimedia.org/wiki/File:Ferrol_-_Casa_Ant%C3%B3n_2.JPG
+- https://commons.wikimedia.org/wiki/File:Granada_Spain_Alhambra-Palacio-de-Comares-01.jpg
+- https://commons.wikimedia.org/wiki/File:Hospital_Ni%C3%B1o_Jesus.JPG
+- https://commons.wikimedia.org/wiki/File:Hotel_Atl%C3%A1ntico_(Gran_V%C3%ADa_38,_Madrid)_01.jpg
+- https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_la_Mayor-Colmenar_de_Oreja.JPG
+- https://commons.wikimedia.org/wiki/File:La_Escalinata_(Teruel).jpg
+- https://commons.wikimedia.org/wiki/File:Llanes_-_Casa_de_los_Leones_(Villa_Flora)_1.jpg
+- https://commons.wikimedia.org/wiki/File:Llanes_-_Casa_de_los_Leones_(Villa_Flora)_2.jpg
+- https://commons.wikimedia.org/wiki/File:Llotja_de_Mar_Barcelona.JPG
+- https://commons.wikimedia.org/wiki/File:Modesta_Sama.jpg
+- https://commons.wikimedia.org/wiki/File:Orotava_Jimenez_01.jpg
+- https://commons.wikimedia.org/wiki/File:Oviedo_-_Casa_Blanca_1.jpg
+- https://commons.wikimedia.org/wiki/File:Oviedo_-_Casa_Blanca_2.jpg
+- https://commons.wikimedia.org/wiki/File:Palacio_de_Mayoralgo,_C%C3%A1ceres.JPG
+- https://commons.wikimedia.org/wiki/File:Palacio_de_Partarr%C3%ADu.jpg
+- https://commons.wikimedia.org/wiki/File:Palacio_de_Purullena_001_-_El_Puerto_de_Santa_Mar%C3%ADa.jpg
+- https://commons.wikimedia.org/wiki/File:Palacio_de_Purullena_002_-_El_Puerto_de_Santa_Mar%C3%ADa.jpg
+- https://commons.wikimedia.org/wiki/File:Palacio_de_Purullena_003_-_El_Puerto_de_Santa_Mar%C3%ADa.jpg
+- https://commons.wikimedia.org/wiki/File:Palacio_de_Valdivieso_(36849170382).jpg
+- https://commons.wikimedia.org/wiki/File:Palacio_de_Valdivieso_(36879623381).jpg
+- https://commons.wikimedia.org/wiki/File:Palacio_de_la_Generala,_C%C3%A1ceres.jpg
+- https://commons.wikimedia.org/wiki/File:Patio_del_Palacio_de_los_F%C3%BAcares,_Almagro.jpg
+- https://commons.wikimedia.org/wiki/File:Plaza_mayor_de_l%27Ainsa.jpg
+- https://commons.wikimedia.org/wiki/File:Pozo_Espinos_Tur%C3%B3n.jpg
+- https://commons.wikimedia.org/wiki/File:Pozo_Pumarabule,_Siero.jpg
+- https://commons.wikimedia.org/wiki/File:Pozo_Pumarabule.jpg
+- https://commons.wikimedia.org/wiki/File:Pozo_Sot%C3%B3n_Asturias_.jpg
+- https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz._Plaza_Mayor.jpg
+- https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_1.jpg
+- https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_2.jpg
+- https://commons.wikimedia.org/wiki/File:Santa_%C3%9Arsula_-_Casa_del_Capit%C3%A1n_(RI-51-0011165_1_03.2015).jpg
+- https://commons.wikimedia.org/wiki/File:Santiago_Catedral.Reloxo_da_Berenguela_613.jpg
+- https://commons.wikimedia.org/wiki/File:Santillana_del_Mar_-_Casa_de_los_S%C3%A1nchez_Tagle_1.jpg
+- https://commons.wikimedia.org/wiki/File:Torre_de_los_Espaderos,_C%C3%A1ceres.JPG
+- https://commons.wikimedia.org/wiki/File:Villa_Anita.JPG
+- https://commons.wikimedia.org/wiki/File:Villa_Anita_-_panoramio.jpg
+- https://commons.wikimedia.org/wiki/File:Villa_Excelsior-Luarca-2007_Wiki.jpg
+- https://commons.wikimedia.org/wiki/File:Villa_Rosario_Ribadesella.jpg

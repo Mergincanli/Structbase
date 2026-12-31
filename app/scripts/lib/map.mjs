@@ -11,7 +11,7 @@ export const WIDTH = 1600;
 export const HEIGHT = 1300;
 /** What is drawn: far past the plate on every side, so that no window size meets the edge of the land. */
 export const DRAWN = [-1000, -900, 3000, 2200];
-const ISLANDS = 130; // about 300 km: parts further out than this from their country stay out, such as the Azores and Svalbard
+const ISLANDS = 130; // about 300 km: parts further out than this from their country stay out, such as Svalbard, unless a building of the library stands there
 
 const projection = geoConicConformal().parallels([42, 58]).rotate([-11, 0]).center([0, 50.4]).scale(2750).translate([WIDTH / 2, HEIGHT / 2]).precision(0.2);
 export const project = ([lon, lat]) => projection([lon, lat]).map((v) => Math.round(v * 10) / 10);
@@ -20,8 +20,11 @@ export const project = ([lon, lat]) => projection([lon, lat]).map((v) => Math.ro
 const NUMERIC = {
   528: 'NL', 56: 'BE', 442: 'LU', 250: 'FR', 208: 'DK', 276: 'DE', 40: 'AT', 756: 'CH', 616: 'PL', 203: 'CZ', 703: 'SK', 348: 'HU', 705: 'SI', 191: 'HR', 428: 'LV',
   380: 'IT', 724: 'ES', 492: 'MC', 233: 'EE', 440: 'LT', 578: 'NO', 752: 'SE', 246: 'FI', 826: 'GB', 372: 'IE', 620: 'PT', 642: 'RO', 100: 'BG', 688: 'RS', 70: 'BA', 499: 'ME',
-  8: 'AL', 300: 'GR', 807: 'MK', 804: 'UA', 112: 'BY', 498: 'MD', 438: 'LI', 643: 'RU', 792: 'TR',
+  8: 'AL', 300: 'GR', 807: 'MK', 804: 'UA', 112: 'BY', 498: 'MD', 438: 'LI', 643: 'RU', 792: 'TR', 352: 'IS', 470: 'MT',
 };
+
+/** Whether two boxes lie within `gap` of each other. */
+const beside = (a, b, gap) => a[0] < b[2] + gap && a[2] > b[0] - gap && a[1] < b[3] + gap && a[3] > b[1] - gap;
 
 /** Rewrites d3's absolute path as relative moves with one decimal: about half the size. */
 function compact(d, precision = 10) {
@@ -131,9 +134,10 @@ function outlineOf(points, radius) {
 }
 
 /**
- * @param {{covered: string[], pairs: {key: string, isos: string[], clip?: number[]}[]}} options
+ * @param {{covered: string[], pairs: {key: string, isos: string[], clip?: number[]}[], towns?: [string, number, number, string][]}} options
+ *   `towns` are the places on the map: name, x, y and country
  */
-export function drawMap({ covered, pairs }) {
+export function drawMap({ covered, pairs, towns = [] }) {
   const [left, top, right, bottom] = DRAWN;
   projection.clipExtent([[left, top], [right, bottom]]);
   const world = require('world-atlas/countries-10m.json');
@@ -150,8 +154,12 @@ export function drawMap({ covered, pairs }) {
 
   // simplify in lon/lat: enough detail for a close look at Luxembourg, no more
   const weighted = presimplify({ ...world, objects: { countries: { type: 'GeometryCollection', geometries: all } } });
-  for (const arc of weighted.arcs) for (const point of arc) if (point[0] < -25 || point[0] > 45 || point[1] < 34) point[2] /= 12; // the far edges are only ever seen from afar
+  const atlantic = ([lon, lat]) => lon < -13.35 && lat > 27.5 && lat < 40; // the Canaries, Madeira and the Azores
+  for (const arc of weighted.arcs) for (const point of arc) if ((point[0] < -25 || point[0] > 45 || point[1] < 34) && !atlantic(point)) point[2] /= 12; // the far edges are only ever seen from afar
   for (const arc of weighted.arcs) for (const point of arc) point[2] *= Math.cos((point[1] * Math.PI) / 180); // degrees get narrower to the north, so Norway needs no finer line than Italy
+  for (const g of all) if (covered.includes(isoOf(g)) && geoPath(projection).area(feature(world, g)) < 150) { // Malta is seen from so near that every point counts
+    for (const i of g.arcs.flat(3)) for (const point of weighted.arcs[i < 0 ? ~i : i]) point[2] = Infinity;
+  }
   const topology = simplify(weighted, 0.00025);
   const geometries = topology.objects.countries.geometries;
   const rough = simplify(weighted, 0.012); // for land the library does not cover: every point is painted again after each zoom
@@ -170,13 +178,15 @@ export function drawMap({ covered, pairs }) {
   for (const iso of covered) {
     const g = byIso.get(iso);
     if (!g) throw new Error(`No map shape for ${COUNTRY[iso] ?? iso}`);
-    const whole = solid(feature(topology, g).geometry);
+    const small = geoPath(projection).area(feature(topology, g)) * 0.005; // a country as small as Malta keeps its small islands
+    const whole = solid(feature(topology, g).geometry, Math.min(1.2, small));
     const parts = whole.coordinates.map((rings) => { const part = { type: 'Polygon', coordinates: rings }; return { part, box: path.bounds(part).flat(), size: path.area(part) }; }).sort((a, b) => b.size - a.size);
     const [{ part: largest, box: main }] = parts;
-    const close = parts.filter(({ box }) => box[0] < main[2] + ISLANDS && box[2] > main[0] - ISLANDS && box[1] < main[3] + ISLANDS && box[3] > main[1] - ISLANDS);
-    const shape = { type: 'MultiPolygon', coordinates: close.map(({ part }) => part.coordinates) };
+    const close = parts.filter((p) => beside(p.box, main, ISLANDS));
+    const lived = parts.filter((p) => !close.includes(p) && towns.some(([, x, y, of]) => of === iso && beside(p.box, [x, y, x, y], 5))); // with their whole group: all of the Canaries
+    const shape = { type: 'MultiPolygon', coordinates: close.map(({ part }) => part.coordinates) }, far = parts.filter((p) => !close.includes(p) && lived.some((l) => beside(p.box, l.box, 60))).map(({ part }) => part.coordinates);
     const [[x0, y0], [x1, y1]] = path.bounds(shape);
-    countries[iso] = { d: draw(shape), box: [x0, y0, x1, y1].map(Math.round), centre: path.centroid(largest).map(Math.round), area: Math.round(path.area(shape)), room: roomIn(largest.coordinates[0].map((c) => projection(c))) };
+    countries[iso] = { d: draw({ ...shape, coordinates: [...shape.coordinates, ...far] }), box: [x0, y0, x1, y1].map(Math.round), centre: path.centroid(largest).map(Math.round), area: Math.round(path.area(shape)), room: roomIn(largest.coordinates[0].map((c) => projection(c))) };
   }
   const inCovered = (g) => covered.includes(isoOf(g));
   const other = draw(solid(merge(rough, rough.objects.countries.geometries.filter((g) => !inCovered(g))), 25), 5);

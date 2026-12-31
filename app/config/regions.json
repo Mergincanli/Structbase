@@ -15,7 +15,8 @@
     "HU": { "colour": "mustard", "label": [19.6, 46.55] },
     "SI": { "colour": "sand", "label": [14.3, 46.5] },
     "HR": { "colour": "slate", "label": [16.3, 45.4] },
-    "LV": { "colour": "mustard", "label": [25.9, 56.7] }
+    "LV": { "colour": "mustard", "label": [25.9, 56.7] },
+    "MT": { "colour": "brick", "label": [14.4, 35.4] }
   },
   "pairs": {
     "NL-BE": { "name": "The Meuse towns" },
@@ -82,9 +83,11 @@
     { "entry": "3:HU-3", "at": [18.9, 47.5], "size": 0.95 },
     { "entry": "3:HU-2", "at": [21.4, 47.55], "size": 0.75 },
     { "entry": "3:SIHR-1", "at": [15.0, 43.85], "size": 0.85 },
-    { "entry": "3:LV-3", "at": [23.3, 56.95], "size": 1 }
+    { "entry": "3:LV-3", "at": [23.3, 56.95], "size": 1 },
+    { "entry": "9:MT-3", "at": [14.4, 36.1], "size": 0.75 }
   ],
   "faces": {
+    "IS": ["9:IS-1", "9:IS-4", "9:IS-7"],
     "GB": ["5:UK-2", "5:UK-3", "5:UK-5"],
     "SE": ["5:SE-4", "5:SE-3", "5:SE-2"],
     "IT": ["6:IT-1", "6:IT-2", "6:IT-4"],

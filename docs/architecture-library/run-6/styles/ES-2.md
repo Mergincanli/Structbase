@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Spain | High | Rank 1 |
 
-Data: the `ES-2` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `ES-2` row of [run6_styles.csv](../run6_styles.csv) and its 20 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Plain brick walls under a roof made of thin curved vaults, which reads from the end as a row of breaking waves, with a tall chimney at the mill and a water-tank tower at the winery.
@@ -98,6 +98,70 @@ Catalan *vapor* (a steam-driven mill), *fàbrica* and, for the winery, *celler c
   - Maps: [Google Maps: Celler Cooperatiu, Avinguda Via Catalunya 28, Gandesa, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Avinguda+Via+Catalunya+28,+Gandesa,+Spain)
   - Commons: [Commons: Celler Cooperatiu de Gandesa](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Gandesa) (category) (pick photographs from before 1945)
   - Images: [Google Images: Celler Cooperatiu wine cathedral Gandesa](https://www.google.com/search?tbm=isch&q=Celler+Cooperatiu+wine+cathedral+Gandesa)
+- **Celler Cooperatiu, El Pinell de Brai, El Pinell de Brai (Catalonia)**. A "wine cathedral" by Cèsar Martinell with a painted tile frieze by Xavier Nogués ([Wikipedia (Spanish): Pinell de Bray](https://es.wikipedia.org/wiki/Pinell_de_Bray)).
+  - Maps: [Google Maps: Celler Cooperatiu, El Pinell de Brai, El Pinell de Brai, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+El+Pinell+de+Brai,+El+Pinell+de+Brai,+Spain)
+  - Commons: [Commons: Celler Cooperatiu del Pinell de Brai](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_del_Pinell_de_Brai) (category)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, El Pinell de Brai El Pinell de Brai](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+El+Pinell+de+Brai+El+Pinell+de+Brai)
+- **Celler Cooperatiu, Rubí, Rubí (Catalonia)**. Martinell's brick winery of 1920–21: half-round windows with pillars, a two-sided roof and hanging walkways inside. Reopened in 2013 ([Wikipedia (Spanish): Bodega Cooperativa de Rubí](https://es.wikipedia.org/wiki/Bodega_Cooperativa_de_Rub%C3%AD)).
+  - Maps: [Google Maps: Celler Cooperatiu, Rubí, Rubí, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Rub%C3%AD,+Rub%C3%AD,+Spain)
+  - Commons: [Commons: Celler Cooperatiu de Rubí](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Rub%C3%AD) (category)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Rubí Rubí](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Rub%C3%AD+Rub%C3%AD)
+- **Celler Cooperatiu, Sant Cugat, Sant Cugat del Vallès (Catalonia)**. A winery of 1921 by Martinell that still has its press, scales and belts ([Wikipedia (Spanish): Museo de Sant Cugat](https://es.wikipedia.org/wiki/Museo_de_Sant_Cugat)).
+  - Maps: [Google Maps: Celler Cooperatiu, Sant Cugat, Sant Cugat del Vallès, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Sant+Cugat,+Sant+Cugat+del+Vall%C3%A8s,+Spain)
+  - Commons: [Commons: File:Celler cooperatiu de Sant Cugat - 20240102 173709.jpg](https://commons.wikimedia.org/wiki/File:Celler_cooperatiu_de_Sant_Cugat_-_20240102_173709.jpg) (file)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Sant Cugat Sant Cugat del Vallès](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Sant+Cugat+Sant+Cugat+del+Vall%C3%A8s)
+- **Colònia Sedó, Esparreguera (Catalonia)**. A mill village founded in 1846: halls, chimneys, an aqueduct, a church with a school and seven parallel streets of workers' houses ([Wikipedia (Spanish): Colonia Sedó](https://es.wikipedia.org/wiki/Colonia_Sed%C3%B3)).
+  - Maps: [Google Maps: Colònia Sedó, Esparreguera, Spain](https://www.google.com/maps/search/?api=1&query=Col%C3%B2nia+Sed%C3%B3,+Esparreguera,+Spain)
+  - Commons: [Commons: Colònia Sedó](https://commons.wikimedia.org/wiki/Category:Col%C3%B2nia_Sed%C3%B3) (category)
+  - Images: [Google Images: celler colònia tèxtil Colònia Sedó Esparreguera](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Col%C3%B2nia+Sed%C3%B3+Esparreguera)
+- **Can Batlló, Barcelona (Catalonia)**. A big cotton mill. One of its buildings now holds the Escola Industrial ([Wikipedia (Spanish): Historia de la industria del algodón en Cataluña](https://es.wikipedia.org/wiki/Historia_de_la_industria_del_algod%C3%B3n_en_Catalu%C3%B1a)).
+  - Maps: [Google Maps: Can Batlló, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Can+Batll%C3%B3,+Barcelona,+Spain)
+  - Commons: [Commons: Can Batlló (la Bordeta)](https://commons.wikimedia.org/wiki/Category:Can_Batll%C3%B3_(la_Bordeta)) (category)
+  - Images: [Google Images: celler colònia tèxtil Can Batlló Barcelona](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Can+Batll%C3%B3+Barcelona)
+- **Fabra i Coats, Barcelona (Catalonia)**. A thread mill that worked until 2005 ([Wikipedia (Spanish): Historia de la industria del algodón en Cataluña](https://es.wikipedia.org/wiki/Historia_de_la_industria_del_algod%C3%B3n_en_Catalu%C3%B1a)).
+  - Maps: [Google Maps: Fabra i Coats, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Fabra+i+Coats,+Barcelona,+Spain)
+  - Commons: [Commons: Fabra i Coats](https://commons.wikimedia.org/wiki/Category:Fabra_i_Coats) (category)
+  - Images: [Google Images: celler colònia tèxtil Fabra i Coats Barcelona](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Fabra+i+Coats+Barcelona)
+- **Celler Cooperatiu, L'Espluga de Francolí, L'Espluga de Francolí (Catalonia)**. An early one, 1913 by Pere Domènech i Roura: pointed arches, cross-shaped pillars and a round brick water tower with a tiled cone. Made bigger in 1929 ([Catalan heritage: winery of L'Espluga de Francolí](https://patrimoni.gencat.cat/en/collection/espluga-de-francoli-agricultural-cooperative-winery)).
+  - Maps: [Google Maps: Celler Cooperatiu, L'Espluga de Francolí, L'Espluga de Francolí, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+L%27Espluga+de+Francol%C3%AD,+L%27Espluga+de+Francol%C3%AD,+Spain)
+  - Commons: [Commons: Celler Cooperatiu de l'Espluga de Francolí](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_l%27Espluga_de_Francol%C3%AD) (category)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, L'Espluga de Francolí L'Espluga de Francolí](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+L%27Espluga+de+Francol%C3%AD+L%27Espluga+de+Francol%C3%AD)
+- **Celler Cooperatiu, Nulles, Nulles (Catalonia)**. A stone and brick winery by Cèsar Martinell, with windows made to control light and heat ([Diari de Tarragona: wine cathedrals](https://www.diaridetarragona.com/gastronomia/215786/catedrales-del-vino-historia-viva-aj19671724.html)).
+  - Maps: [Google Maps: Celler Cooperatiu, Nulles, Nulles, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Nulles,+Nulles,+Spain)
+  - Commons: [Commons: Celler Cooperatiu de Nulles](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Nulles) (category)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Nulles Nulles](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Nulles+Nulles)
+- **Celler Cooperatiu, Falset, Falset (Catalonia)**. A winery in the Modernisme style ([Diari de Tarragona: wine cathedrals](https://www.diaridetarragona.com/gastronomia/215786/catedrales-del-vino-historia-viva-aj19671724.html)).
+  - Maps: [Google Maps: Celler Cooperatiu, Falset, Falset, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Falset,+Falset,+Spain)
+  - Commons: [Commons: Celler Cooperatiu de Falset](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Falset) (category)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Falset Falset](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Falset+Falset)
+- **Celler Cooperatiu, Barberà de la Conca, Barberà de la Conca (Catalonia)**. One of the "wine cathedrals" ([Catalan heritage: wine routes of Tarragona](https://patrimoni.gencat.cat/en/article/wine-routes-camp-de-tarragona)).
+  - Maps: [Google Maps: Celler Cooperatiu, Barberà de la Conca, Barberà de la Conca, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Barber%C3%A0+de+la+Conca,+Barber%C3%A0+de+la+Conca,+Spain)
+  - Commons: [Commons: Celler Cooperatiu de Barberà de la Conca](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Barber%C3%A0_de_la_Conca) (category)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Barberà de la Conca Barberà de la Conca](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Barber%C3%A0+de+la+Conca+Barber%C3%A0+de+la+Conca)
+- **Celler Cooperatiu, Sarral, Sarral (Catalonia)**. A village winery by Pere Domènech i Roura ([Diari de Tarragona: wine cathedrals](https://www.diaridetarragona.com/gastronomia/215786/catedrales-del-vino-historia-viva-aj19671724.html)).
+  - Maps: [Google Maps: Celler Cooperatiu, Sarral, Sarral, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Sarral,+Sarral,+Spain)
+  - Commons: [Commons: Celler Cooperatiu de Sarral](https://commons.wikimedia.org/wiki/Category:Celler_Cooperatiu_de_Sarral) (category)
+  - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Sarral Sarral](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Sarral+Sarral)
+- **Colònia Vidal, Puig-reig (Catalonia)**. A mill village on the Llobregat: brick workers' houses, a school, wash basins and shared showers. Now a museum ([Ara: life in a textile colony](https://en.ara.cat/special-content/how-was-it-to-live-in-textile-colony-journey-to-the-industrial-past-of-catalonia_1_5908361.html)).
+  - Maps: [Google Maps: Colònia Vidal, Puig-reig, Spain](https://www.google.com/maps/search/?api=1&query=Col%C3%B2nia+Vidal,+Puig-reig,+Spain)
+  - Commons: [Commons: Colònia Vidal](https://commons.wikimedia.org/wiki/Category:Col%C3%B2nia_Vidal) (category)
+  - Images: [Google Images: celler colònia tèxtil Colònia Vidal Puig-reig](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Col%C3%B2nia+Vidal+Puig-reig)
+- **Cal Pons, Puig-reig (Catalonia)**. A mill village of 1875 with a neo-Gothic church known as the cathedral of the valley ([Ara: life in a textile colony](https://en.ara.cat/special-content/how-was-it-to-live-in-textile-colony-journey-to-the-industrial-past-of-catalonia_1_5908361.html)).
+  - Maps: [Google Maps: Cal Pons, Puig-reig, Spain](https://www.google.com/maps/search/?api=1&query=Cal+Pons,+Puig-reig,+Spain)
+  - Commons: [Commons: Cal Pons](https://commons.wikimedia.org/wiki/Category:Cal_Pons) (category)
+  - Images: [Google Images: celler colònia tèxtil Cal Pons Puig-reig](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Cal+Pons+Puig-reig)
+- **Viladomiu Nou, Gironella (Catalonia)**. A mill village with the owner's tower house of the early 20th century ([Ara: life in a textile colony](https://en.ara.cat/special-content/how-was-it-to-live-in-textile-colony-journey-to-the-industrial-past-of-catalonia_1_5908361.html)).
+  - Maps: [Google Maps: Viladomiu Nou, Gironella, Spain](https://www.google.com/maps/search/?api=1&query=Viladomiu+Nou,+Gironella,+Spain)
+  - Commons: [Commons: Viladomiu Nou](https://commons.wikimedia.org/wiki/Category:Viladomiu_Nou) (category)
+  - Images: [Google Images: celler colònia tèxtil Viladomiu Nou Gironella](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Viladomiu+Nou+Gironella)
+- **Borgonyà, Sant Vicenç de Torelló (Catalonia)**. A mill village of the thread firm J&P Coats, late 19th century, still lived in ([Ara: life in a textile colony](https://en.ara.cat/special-content/how-was-it-to-live-in-textile-colony-journey-to-the-industrial-past-of-catalonia_1_5908361.html)).
+  - Maps: [Google Maps: Borgonyà, Sant Vicenç de Torelló, Spain](https://www.google.com/maps/search/?api=1&query=Borgony%C3%A0,+Sant+Vicen%C3%A7+de+Torell%C3%B3,+Spain)
+  - Commons: [Commons: Borgonyà](https://commons.wikimedia.org/wiki/Category:Borgony%C3%A0) (category)
+  - Images: [Google Images: celler colònia tèxtil Borgonyà Sant Vicenç de Torelló](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Borgony%C3%A0+Sant+Vicen%C3%A7+de+Torell%C3%B3)
+- **Asland cement works, Castellar de n'Hug (Catalonia)**. A cement factory of 1904 under thin brick vaults. Now a museum ([Catalan heritage: industrial sites](https://patrimoni.gencat.cat/en/scope/industrial?page=1)).
+  - Maps: [Google Maps: Asland cement works, Castellar de n'Hug, Spain](https://www.google.com/maps/search/?api=1&query=Asland+cement+works,+Castellar+de+n%27Hug,+Spain)
+  - Commons: [Commons: Asland old cement factory](https://commons.wikimedia.org/wiki/Category:Asland_old_cement_factory) (category)
+  - Images: [Google Images: celler colònia tèxtil Asland cement works Castellar de n'Hug](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Asland+cement+works+Castellar+de+n%27Hug)
 
 ## 12. Nano Banana 3 prompt
 
@@ -126,6 +190,16 @@ Catalan *vapor* (a steam-driven mill), *fàbrica* and, for the winery, *celler c
 - [UPC 2017: construction of Catalan mills](https://core.ac.uk/download/87656305.pdf): wall thickness of older mills.
 - [Diari de Tarragona: Pinell de Brai winery](https://www.diaridetarragona.com/ebre/210024/la-catedral-del-vi-del-pinell-de-brai-un-temple-sense-raims-db21023707.html): bombing of El Pinell de Brai.
 - [Catalan heritage: old village of Corbera d'Ebre](https://patrimoni.gencat.cat/en/collection/poble-vell-de-corbera-debre): Corbera d'Ebre's ruins.
+- [Wikipedia (Spanish): Pinell de Bray](https://es.wikipedia.org/wiki/Pinell_de_Bray): the building Celler Cooperatiu, El Pinell de Brai.
+- [Wikipedia (Spanish): Bodega Cooperativa de Rubí](https://es.wikipedia.org/wiki/Bodega_Cooperativa_de_Rub%C3%AD): the building Celler Cooperatiu, Rubí.
+- [Wikipedia (Spanish): Museo de Sant Cugat](https://es.wikipedia.org/wiki/Museo_de_Sant_Cugat): the building Celler Cooperatiu, Sant Cugat.
+- [Wikipedia (Spanish): Colonia Sedó](https://es.wikipedia.org/wiki/Colonia_Sed%C3%B3): the building Colònia Sedó.
+- [Wikipedia (Spanish): Historia de la industria del algodón en Cataluña](https://es.wikipedia.org/wiki/Historia_de_la_industria_del_algod%C3%B3n_en_Catalu%C3%B1a): the buildings Can Batlló, Fabra i Coats.
+- [Catalan heritage: winery of L'Espluga de Francolí](https://patrimoni.gencat.cat/en/collection/espluga-de-francoli-agricultural-cooperative-winery): the building Celler Cooperatiu, L'Espluga de Francolí.
+- [Diari de Tarragona: wine cathedrals](https://www.diaridetarragona.com/gastronomia/215786/catedrales-del-vino-historia-viva-aj19671724.html): the buildings Celler Cooperatiu, Nulles, Celler Cooperatiu, Falset, Celler Cooperatiu, Sarral.
+- [Catalan heritage: wine routes of Tarragona](https://patrimoni.gencat.cat/en/article/wine-routes-camp-de-tarragona): the building Celler Cooperatiu, Barberà de la Conca.
+- [Ara: life in a textile colony](https://en.ara.cat/special-content/how-was-it-to-live-in-textile-colony-journey-to-the-industrial-past-of-catalonia_1_5908361.html): the buildings Colònia Vidal, Cal Pons, Viladomiu Nou and 1 more.
+- [Catalan heritage: industrial sites](https://patrimoni.gencat.cat/en/scope/industrial?page=1): the building Asland cement works.
 
 ## 14. Confidence
 

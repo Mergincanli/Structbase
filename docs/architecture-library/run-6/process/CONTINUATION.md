@@ -20,3 +20,9 @@ Never edit the chapters, `styles/` or CSVs at the top of `run-6/` by hand: they 
 - PT-8 to PT-16 are new, with 20 examples each; PT-1 to PT-7 have 20 each (113 more). Build with `run6_build.py --expect 68`; `run6_examples.csv` gained 293 rows.
 - Method: nine surveys (`research-notes/pt_survey_*.md`), one writer per style, then a second reader for every entry, all first photographs on contact sheets. Tools, briefs, entry texts and the scripts that put them in the chapter are in `research/pt-hu-hr-cz-1/` of the project files; the list, the open points and the pages opened are in `research-notes/pt_depth_1.md`.
 - Next candidates if the chapter grows: the buttress church of the Alentejo, the black-stone front of São Miguel, the Romanesque church of the Tâmega. Their building lists are in the survey notes.
+
+## Spain, widened (31 December 2026)
+- ES-9 to ES-28 are new; ES-1 to ES-8 got 110 more buildings. Build with `run6_build.py --expect 88`; `run6_examples.csv` gained 467 rows.
+- The new entries stand in `parts/11_spain.md` like all others, so edit them there. The compact sheets, building lists and scripts they were made from are in `research/spain-iceland-malta/` of the project files; the pages opened are in `research-notes/es_depth_1.md`.
+- Thin spots: storey heights and window sizes of nearly all new styles; buildings of ES-22 (11) and ES-9 (13); Commons pages for the houses of El Cabanyal (ES-12), the emigrants' villas (ES-15) and Ferrol (ES-3), where searches found none.
+- Next candidates if the chapter grows: the *barraca* of Valencia, the cave houses of Guadix, Toledo's brick-and-rubble houses, the *colonias* of cheap houses.
