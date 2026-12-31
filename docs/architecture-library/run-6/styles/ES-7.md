@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | Medium | No |
 
-Data: the `ES-7` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `ES-7` row of [run6_styles.csv](../run6_styles.csv) and its 17 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Red brick and white plaster fronts trimmed with bright glazed tile, arcades and iron grilles, ending at the corner in a round or square lookout tower with a coloured tile roof.
@@ -102,6 +102,58 @@ Spanish *regionalismo sevillano* or *andaluz*: a revival of local brick, tile an
   - Maps: [Google Maps: Casas de Félix Sáenz, Paseo de Reding 37, Málaga, Spain](https://www.google.com/maps/search/?api=1&query=Casas+de+F%C3%A9lix+S%C3%A1enz,+Paseo+de+Reding+37,+M%C3%A1laga,+Spain)
   - Commons: [Commons: Casas de Félix Sáenz](https://commons.wikimedia.org/wiki/Category:Casas_de_F%C3%A9lix_S%C3%A1enz) (category) · [Commons: Paseo de Reding](https://commons.wikimedia.org/wiki/Category:Paseo_de_Reding) (category for the whole street) (pick photographs from before 1945)
   - Images: [Google Images: Casas de Félix Sáenz Málaga](https://www.google.com/search?tbm=isch&q=Casas+de+F%C3%A9lix+S%C3%A1enz+M%C3%A1laga)
+- **Casa Luca de Tena, Avenida de la Palmera 48, Seville (Andalusia)**. A villa of 1923–26 by Aníbal González with a loggia on two levels, marble columns and tiled pilasters ([Wikipedia (Spanish): Casa Luca de Tena](https://es.wikipedia.org/wiki/Casa_Luca_de_Tena)).
+  - Maps: [Google Maps: Casa Luca de Tena, Avenida de la Palmera 48, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Luca+de+Tena,+Avenida+de+la+Palmera+48,+Seville,+Spain)
+  - Commons: [Commons: Casa Luca de Tena, Seville](https://commons.wikimedia.org/wiki/Category:Casa_Luca_de_Tena,_Seville) (category)
+  - Images: [Google Images: regionalismo Casa Luca de Tena Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Casa+Luca+de+Tena+Seville)
+- **Hotel Alfonso XIII, Seville (Andalusia)**. The grand hotel of 1916–28 by José Espiau y Muñoz, in brick, plaster and tile ([Wikipedia (Spanish): Hotel Alfonso XIII (Sevilla)](https://es.wikipedia.org/wiki/Hotel_Alfonso_XIII_(Sevilla))).
+  - Maps: [Google Maps: Hotel Alfonso XIII, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Hotel+Alfonso+XIII,+Seville,+Spain)
+  - Commons: [Commons: Hotel Alfonso XIII, Seville](https://commons.wikimedia.org/wiki/Category:Hotel_Alfonso_XIII,_Seville) (category)
+  - Images: [Google Images: regionalismo Hotel Alfonso XIII Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Hotel+Alfonso+XIII+Seville)
+- **Pabellón Mudéjar, Plaza de América, Seville (Andalusia)**. One of three pavilions of 1913–16 by Aníbal González, this one in the Moorish brick manner. Now a museum of folk art ([Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla))).
+  - Maps: [Google Maps: Pabellón Mudéjar, Plaza de América, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Pabell%C3%B3n+Mud%C3%A9jar,+Plaza+de+Am%C3%A9rica,+Seville,+Spain)
+  - Commons: [Commons: Mudéjar Pavilion](https://commons.wikimedia.org/wiki/Category:Mud%C3%A9jar_Pavilion) (category)
+  - Images: [Google Images: regionalismo Pabellón Mudéjar Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Pabell%C3%B3n+Mud%C3%A9jar+Seville)
+- **Pabellón Real, Plaza de América, Seville (Andalusia)**. The small Gothic one of the three pavilions ([Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla))).
+  - Maps: [Google Maps: Pabellón Real, Plaza de América, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Pabell%C3%B3n+Real,+Plaza+de+Am%C3%A9rica,+Seville,+Spain)
+  - Commons: [Commons: Royal Pavilion, Seville](https://commons.wikimedia.org/wiki/Category:Royal_Pavilion,_Seville) (category)
+  - Images: [Google Images: regionalismo Pabellón Real Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Pabell%C3%B3n+Real+Seville)
+- **Museo Arqueológico, Plaza de América, Seville (Andalusia)**. The Renaissance one of the three pavilions ([Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla))).
+  - Maps: [Google Maps: Museo Arqueológico, Plaza de América, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Museo+Arqueol%C3%B3gico,+Plaza+de+Am%C3%A9rica,+Seville,+Spain)
+  - Commons: [Commons: Museo Arqueológico de Sevilla](https://commons.wikimedia.org/wiki/Category:Museo_Arqueol%C3%B3gico_de_Sevilla) (category)
+  - Images: [Google Images: regionalismo Museo Arqueológico Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Museo+Arqueol%C3%B3gico+Seville)
+- **Capilla del Carmen, Seville (Andalusia)**. A small chapel by Aníbal González ([Wikipedia (Spanish): historicist regionalism in Andalusia](https://es.wikipedia.org/wiki/Regionalismo_historicista_en_Andaluc%C3%ADa)).
+  - Maps: [Google Maps: Capilla del Carmen, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Capilla+del+Carmen,+Seville,+Spain)
+  - Commons: [Commons: Capilla del Carmen (Sevilla)](https://commons.wikimedia.org/wiki/Category:Capilla_del_Carmen_(Sevilla)) (category)
+  - Images: [Google Images: regionalismo Capilla del Carmen Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Capilla+del+Carmen+Seville)
+- **Ciudad de Londres, Calle Cuna, corner of Calle Cerrajería, Seville (Andalusia)**. A shop building of 1912 by José Espiau y Muñoz ([Wikipedia (Spanish): Calle Cuna (Sevilla)](https://es.wikipedia.org/wiki/Calle_Cuna_(Sevilla))).
+  - Maps: [Google Maps: Ciudad de Londres, Calle Cuna, corner of Calle Cerrajería, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Ciudad+de+Londres,+Calle+Cuna,+corner+of+Calle+Cerrajer%C3%ADa,+Seville,+Spain)
+  - Commons: [Commons: Edificio Ciudad de Londres, Sevilla](https://commons.wikimedia.org/wiki/Category:Edificio_Ciudad_de_Londres,_Sevilla) (category)
+  - Images: [Google Images: regionalismo Ciudad de Londres Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Ciudad+de+Londres+Seville)
+- **Calle Cuna 51, Seville (Andalusia)**. A town house of 1909 by Juan Talavera y Heredia ([Wikipedia (Spanish): Calle Cuna (Sevilla)](https://es.wikipedia.org/wiki/Calle_Cuna_(Sevilla))).
+  - Maps: [Google Maps: Calle Cuna 51, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Cuna+51,+Seville,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Calle Cuna 51, Seville".
+  - Images: [Google Images: regionalismo Calle Cuna 51 Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Calle+Cuna+51+Seville)
+- **Corner house of Calle Cuna and Villasís, Calle Cuna, corner of Villasís, Seville (Andalusia)**. A corner house of 1912 by Aníbal González ([Wikipedia (Spanish): Calle Cuna (Sevilla)](https://es.wikipedia.org/wiki/Calle_Cuna_(Sevilla))).
+  - Maps: [Google Maps: Corner house of Calle Cuna and Villasís, Calle Cuna, corner of Villasís, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Corner+house+of+Calle+Cuna+and+Villas%C3%ADs,+Calle+Cuna,+corner+of+Villas%C3%ADs,+Seville,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Corner house of Calle Cuna and Villasís, Seville".
+  - Images: [Google Images: regionalismo Corner house of Calle Cuna and Villasís Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Corner+house+of+Calle+Cuna+and+Villas%C3%ADs+Seville)
+- **Calle Cuna 33 and 41, Seville (Andalusia)**. Two town houses by Aníbal González ([Wikipedia (Spanish): Calle Cuna (Sevilla)](https://es.wikipedia.org/wiki/Calle_Cuna_(Sevilla))).
+  - Maps: [Google Maps: Calle Cuna 33 and 41, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Cuna+33+and+41,+Seville,+Spain)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Calle Cuna 33 and 41, Seville".
+  - Images: [Google Images: regionalismo Calle Cuna 33 and 41 Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Calle+Cuna+33+and+41+Seville)
+- **Palacio de la Motilla, Calle Cuna, Seville (Andalusia)**. A palace of 1924 in Italian Gothic ([Wikipedia (Spanish): Calle Cuna (Sevilla)](https://es.wikipedia.org/wiki/Calle_Cuna_(Sevilla))).
+  - Maps: [Google Maps: Palacio de la Motilla, Calle Cuna, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+la+Motilla,+Calle+Cuna,+Seville,+Spain)
+  - Commons: [Commons: Palacio del Marqués de la Motilla, Sevilla](https://commons.wikimedia.org/wiki/Category:Palacio_del_Marqu%C3%A9s_de_la_Motilla,_Sevilla) (category)
+  - Images: [Google Images: regionalismo Palacio de la Motilla Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Palacio+de+la+Motilla+Seville)
+- **Post office, Málaga, Málaga (Andalusia)**. The old post office by Teodoro de Anasagasti ([Wikipedia (Spanish): historicist regionalism in Andalusia](https://es.wikipedia.org/wiki/Regionalismo_historicista_en_Andaluc%C3%ADa)).
+  - Maps: [Google Maps: Post office, Málaga, Málaga, Spain](https://www.google.com/maps/search/?api=1&query=Post+office,+M%C3%A1laga,+M%C3%A1laga,+Spain)
+  - Commons: [Commons: Rectorado de la Universidad de Málaga](https://commons.wikimedia.org/wiki/Category:Rectorado_de_la_Universidad_de_M%C3%A1laga) (category)
+  - Images: [Google Images: regionalismo Post office, Málaga Málaga](https://www.google.com/search?tbm=isch&q=regionalismo+Post+office,+M%C3%A1laga+M%C3%A1laga)
+- **Town hall, Málaga, Málaga (Andalusia)**. The town hall by Fernando Guerrero Strachan and Manuel Rivera Vera ([Wikipedia (Spanish): historicist regionalism in Andalusia](https://es.wikipedia.org/wiki/Regionalismo_historicista_en_Andaluc%C3%ADa)).
+  - Maps: [Google Maps: Town hall, Málaga, Málaga, Spain](https://www.google.com/maps/search/?api=1&query=Town+hall,+M%C3%A1laga,+M%C3%A1laga,+Spain)
+  - Commons: [Commons: Town hall of Málaga](https://commons.wikimedia.org/wiki/Category:Town_hall_of_M%C3%A1laga) (category)
+  - Images: [Google Images: regionalismo Town hall, Málaga Málaga](https://www.google.com/search?tbm=isch&q=regionalismo+Town+hall,+M%C3%A1laga+M%C3%A1laga)
 
 ## 12. Nano Banana 3 prompt
 
@@ -125,6 +177,11 @@ Spanish *regionalismo sevillano* or *andaluz*: a revival of local brick, tile an
 - [Sevilla Secreta: Aníbal González outside Seville](https://sevillasecreta.co/en/works-anibal-gonzalez-out-sevilla/): works outside Seville (city magazine).
 - [Sevilla Secreta: the Studebaker tile panel](https://sevillasecreta.co/azulejo-studebaker-sevilla/): the tile advertisement of 1924.
 - [Badajoz city: guide to its squares](https://turismo.aytobadajoz.es/wp-content/uploads/2023/03/01_RUTA_PLAZAS_EDIF_ESP_WEB_compressed.pdf): the example in Badajoz.
+- [Wikipedia (Spanish): Casa Luca de Tena](https://es.wikipedia.org/wiki/Casa_Luca_de_Tena): the building Casa Luca de Tena.
+- [Wikipedia (Spanish): Hotel Alfonso XIII (Sevilla)](https://es.wikipedia.org/wiki/Hotel_Alfonso_XIII_(Sevilla)): the building Hotel Alfonso XIII.
+- [Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla)): the buildings Pabellón Mudéjar, Pabellón Real, Museo Arqueológico.
+- [Wikipedia (Spanish): historicist regionalism in Andalusia](https://es.wikipedia.org/wiki/Regionalismo_historicista_en_Andaluc%C3%ADa): the buildings Capilla del Carmen, Post office, Málaga, Town hall, Málaga.
+- [Wikipedia (Spanish): Calle Cuna (Sevilla)](https://es.wikipedia.org/wiki/Calle_Cuna_(Sevilla)): the buildings Ciudad de Londres, Calle Cuna 51, Corner house of Calle Cuna and Villasís and 2 more.
 
 ## 14. Confidence
 

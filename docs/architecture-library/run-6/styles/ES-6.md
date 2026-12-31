@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Spain | Medium | Rank 4 |
 
-Data: the `ES-6` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `ES-6` row of [run6_styles.csv](../run6_styles.csv) and its 24 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Low, symmetrical red-brick buildings whose only ornament is the brick itself, laid in stepped cornices, diamonds, herringbone and Moorish arches, with one slim tower on the grand ones.
@@ -102,6 +102,86 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
   - Maps: [Google Maps: Calle de Avelino Montero Ríos 19, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Calle+de+Avelino+Montero+R%C3%ADos+19,+Madrid,+Spain)
   - Commons: [Commons: File:Calle de Avelino Montero Ríos, Madrid.JPG](https://commons.wikimedia.org/wiki/File:Calle_de_Avelino_Montero_R%C3%ADos,_Madrid.JPG) (single file) · [Commons: Historicist architecture in Madrid](https://commons.wikimedia.org/wiki/Category:Historicist_architecture_in_Madrid) (category for the type in Madrid) (pick photographs from before 1945)
   - Images: [Google Images: casas neomudéjares Tetuán Madrid](https://www.google.com/search?tbm=isch&q=casas+neomud%C3%A9jares+Tetu%C3%A1n+Madrid)
+- **Las Ventas bullring, Madrid (Community of Madrid)**. A big late bullring of 1922–29 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Las Ventas bullring, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Las+Ventas+bullring,+Madrid,+Spain)
+  - Commons: [Commons: Plaza de toros de las Ventas](https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_las_Ventas) (category)
+  - Images: [Google Images: neomudéjar Las Ventas bullring Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Las+Ventas+bullring+Madrid)
+- **Church of San Fermín de los Navarros, Madrid (Community of Madrid)**. A brick church of 1891 by Eugenio Jiménez Correa and Carlos Velasco ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Church of San Fermín de los Navarros, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+San+Ferm%C3%ADn+de+los+Navarros,+Madrid,+Spain)
+  - Commons: [Commons: Exterior of the Church of San Fermín de los Navarros](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_San_Ferm%C3%ADn_de_los_Navarros) (category)
+  - Images: [Google Images: neomudéjar Church of San Fermín de los Navarros Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Church+of+San+Ferm%C3%ADn+de+los+Navarros+Madrid)
+- **Church of La Paloma, Madrid (Community of Madrid)**. A brick church by Lorenzo Álvarez Capra, finished in 1912 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Church of La Paloma, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+La+Paloma,+Madrid,+Spain)
+  - Commons: [Commons: Church of Virgen de la Paloma and San Pedro el Real](https://commons.wikimedia.org/wiki/Category:Church_of_Virgen_de_la_Paloma_and_San_Pedro_el_Real) (category)
+  - Images: [Google Images: neomudéjar Church of La Paloma Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Church+of+La+Paloma+Madrid)
+- **Church of Santa Cristina, Madrid (Community of Madrid)**. A church of 1906 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Church of Santa Cristina, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+Santa+Cristina,+Madrid,+Spain)
+  - Commons: [Commons: Church of Santa Cristina, Madrid](https://commons.wikimedia.org/wiki/Category:Church_of_Santa_Cristina,_Madrid) (category)
+  - Images: [Google Images: neomudéjar Church of Santa Cristina Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Church+of+Santa+Cristina+Madrid)
+- **Hospital del Niño Jesús, Madrid (Community of Madrid)**. A children's hospital whose church is of 1885, by Francisco Jareño ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Hospital del Niño Jesús, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Hospital+del+Ni%C3%B1o+Jes%C3%BAs,+Madrid,+Spain)
+  - Commons: [Commons: File:Hospital Niño Jesus.JPG](https://commons.wikimedia.org/wiki/File:Hospital_Ni%C3%B1o_Jesus.JPG) (file)
+  - Images: [Google Images: neomudéjar Hospital del Niño Jesús Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Hospital+del+Ni%C3%B1o+Jes%C3%BAs+Madrid)
+- **El Águila brewery, Madrid (Community of Madrid)**. A beer factory of 1912 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: El Águila brewery, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=El+%C3%81guila+brewery,+Madrid,+Spain)
+  - Commons: [Commons: Biblioteca Joaquín Leguina building](https://commons.wikimedia.org/wiki/Category:Biblioteca_Joaqu%C3%ADn_Leguina_building) (category)
+  - Images: [Google Images: neomudéjar El Águila brewery Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+El+%C3%81guila+brewery+Madrid)
+- **Matadero, Madrid (Community of Madrid)**. The city slaughterhouse by Luis Bellido ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Matadero, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Matadero,+Madrid,+Spain)
+  - Commons: [Commons: Matadero Madrid](https://commons.wikimedia.org/wiki/Category:Matadero_Madrid) (category)
+  - Images: [Google Images: neomudéjar Matadero Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Matadero+Madrid)
+- **La Casa Encendida, Madrid (Community of Madrid)**. A savings house by Fernando Arbós ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: La Casa Encendida, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=La+Casa+Encendida,+Madrid,+Spain)
+  - Commons: [Commons: Casa Encendida, Madrid](https://commons.wikimedia.org/wiki/Category:Casa_Encendida,_Madrid) (category)
+  - Images: [Google Images: neomudéjar La Casa Encendida Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+La+Casa+Encendida+Madrid)
+- **Toledo bullring, Toledo (Castile-La Mancha)**. An early one, 1866 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Toledo bullring, Toledo, Spain](https://www.google.com/maps/search/?api=1&query=Toledo+bullring,+Toledo,+Spain)
+  - Commons: [Commons: Plaza de toros de Toledo](https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_Toledo) (category)
+  - Images: [Google Images: neomudéjar Toledo bullring Toledo](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Toledo+bullring+Toledo)
+- **La Malagueta bullring, Málaga (Andalusia)**. A bullring of 1876 by Joaquín Rucoba ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: La Malagueta bullring, Málaga, Spain](https://www.google.com/maps/search/?api=1&query=La+Malagueta+bullring,+M%C3%A1laga,+Spain)
+  - Commons: [Commons: Plaza de toros de la Malagueta](https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_la_Malagueta) (category)
+  - Images: [Google Images: neomudéjar La Malagueta bullring Málaga](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+La+Malagueta+bullring+M%C3%A1laga)
+- **El Bibio bullring, Gijón (Asturias)**. A bullring of 1888, far from the south ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: El Bibio bullring, Gijón, Spain](https://www.google.com/maps/search/?api=1&query=El+Bibio+bullring,+Gij%C3%B3n,+Spain)
+  - Commons: [Commons: Plaza de toros de El Bibio](https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_El_Bibio) (category)
+  - Images: [Google Images: neomudéjar El Bibio bullring Gijón](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+El+Bibio+bullring+Gij%C3%B3n)
+- **Granada bullring, Granada (Andalusia)**. A late one of 1928 by Ángel Casas ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Granada bullring, Granada, Spain](https://www.google.com/maps/search/?api=1&query=Granada+bullring,+Granada,+Spain)
+  - Commons: [Commons: Plaza de toros de Granada](https://commons.wikimedia.org/wiki/Category:Plaza_de_toros_de_Granada) (category)
+  - Images: [Google Images: neomudéjar Granada bullring Granada](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Granada+bullring+Granada)
+- **Huelva-Término station, Huelva (Andalusia)**. A railway station of 1880 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Huelva-Término station, Huelva, Spain](https://www.google.com/maps/search/?api=1&query=Huelva-T%C3%A9rmino+station,+Huelva,+Spain)
+  - Commons: [Commons: Huelva-Término train station](https://commons.wikimedia.org/wiki/Category:Huelva-T%C3%A9rmino_train_station) (category)
+  - Images: [Google Images: neomudéjar Huelva-Término station Huelva](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Huelva-T%C3%A9rmino+station+Huelva)
+- **Aranjuez station, Aranjuez (Community of Madrid)**. A long station of 1922–27 in red brick with tiles and a clock tower ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Aranjuez station, Aranjuez, Spain](https://www.google.com/maps/search/?api=1&query=Aranjuez+station,+Aranjuez,+Spain)
+  - Commons: [Commons: Aranjuez train station](https://commons.wikimedia.org/wiki/Category:Aranjuez_train_station) (category)
+  - Images: [Google Images: neomudéjar Aranjuez station Aranjuez](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Aranjuez+station+Aranjuez)
+- **Escalinata, Teruel (Aragon)**. The brick stairs from the station to the old town, 1921 by José Torán ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Escalinata, Teruel, Spain](https://www.google.com/maps/search/?api=1&query=Escalinata,+Teruel,+Spain)
+  - Commons: [Commons: File:La Escalinata (Teruel).jpg](https://commons.wikimedia.org/wiki/File:La_Escalinata_(Teruel).jpg) (file)
+  - Images: [Google Images: neomudéjar Escalinata Teruel](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Escalinata+Teruel)
+- **Post office, Zaragoza, Zaragoza (Aragon)**. A post office of 1925–26 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Post office, Zaragoza, Zaragoza, Spain](https://www.google.com/maps/search/?api=1&query=Post+office,+Zaragoza,+Zaragoza,+Spain)
+  - Commons: [Commons: Correos, Zaragoza](https://commons.wikimedia.org/wiki/Category:Correos,_Zaragoza) (category)
+  - Images: [Google Images: neomudéjar Post office, Zaragoza Zaragoza](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Post+office,+Zaragoza+Zaragoza)
+- **Post office, Badajoz, Badajoz (Extremadura)**. A post office of 1928–31 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Post office, Badajoz, Badajoz, Spain](https://www.google.com/maps/search/?api=1&query=Post+office,+Badajoz,+Badajoz,+Spain)
+  - Commons: [Commons: File:Badajoz - Edificio de Correos.jpg](https://commons.wikimedia.org/wiki/File:Badajoz_-_Edificio_de_Correos.jpg) (file)
+  - Images: [Google Images: neomudéjar Post office, Badajoz Badajoz](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Post+office,+Badajoz+Badajoz)
+- **Gran Teatro Falla, Cádiz (Andalusia)**. A theatre begun in 1884 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Gran Teatro Falla, Cádiz, Spain](https://www.google.com/maps/search/?api=1&query=Gran+Teatro+Falla,+C%C3%A1diz,+Spain)
+  - Commons: [Commons: Gran Teatro Falla](https://commons.wikimedia.org/wiki/Category:Gran_Teatro_Falla) (category)
+  - Images: [Google Images: neomudéjar Gran Teatro Falla Cádiz](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Gran+Teatro+Falla+C%C3%A1diz)
+- **Arc de Triomf, Barcelona (Catalonia)**. A brick gate of 1888 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Arc de Triomf, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Arc+de+Triomf,+Barcelona,+Spain)
+  - Commons: [Commons: Arc de Triomf de Barcelona](https://commons.wikimedia.org/wiki/Category:Arc_de_Triomf_de_Barcelona) (category)
+  - Images: [Google Images: neomudéjar Arc de Triomf Barcelona](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Arc+de+Triomf+Barcelona)
+- **Palacio Laredo, Alcalá de Henares (Community of Madrid)**. A villa of 1884 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
+  - Maps: [Google Maps: Palacio Laredo, Alcalá de Henares, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+Laredo,+Alcal%C3%A1+de+Henares,+Spain)
+  - Commons: [Commons: Palace of Laredo](https://commons.wikimedia.org/wiki/Category:Palace_of_Laredo) (category)
+  - Images: [Google Images: neomudéjar Palacio Laredo Alcalá de Henares](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Palacio+Laredo+Alcal%C3%A1+de+Henares)
 
 ## 12. Nano Banana 3 prompt
 
@@ -130,6 +210,7 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
 - [El Debate, press: Madrid street lamps](https://www.eldebate.com/espana/madrid/20260527/curiosa-farola-republicana-permanece-junto-palacio-real-madrid-cns_422086.html): Madrid's lamp models (press).
 - [Spanish Army: leaflet on Argüelles in the war](https://ejercito.defensa.gob.es/Galerias/Imagenes/unidades/Madrid/ihycm/Noticias/2025/20250317-curso-patrimonio/cuadernillo_argueelles.pdf): barricades in Argüelles.
 - [Artículo14, press: Toledo station](https://www.articulo14.es/espana-por-la-igualdad/la-joya-neomudejar-del-siglo-xx-que-no-tiene-fama-tiene-una-torre-de-30-metros-esta-declarada-bien-de-interes-cultural-y-se-le-conoce-como-el-big-ben-espanol-20250620.html): Toledo's tower height, tile roof and war repairs (press).
+- [Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar): the buildings Las Ventas bullring, Church of San Fermín de los Navarros, Church of La Paloma and 17 more.
 
 ## 14. Confidence
 

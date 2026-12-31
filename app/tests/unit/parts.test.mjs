@@ -114,6 +114,13 @@ test('countries keep their near islands and lose the far ones, and Crimea is Ukr
   assert.ok(countries.NO.box[1] > drawn[1] + 300 && countries.ES.box[3] < drawn[3] - 300, 'there is land and sea to spare on every side');
 });
 
+test('far islands are drawn, all of their group, where a building of the library stands', () => {
+  const teide = project([-16.6, 28.3]), without = drawMap({ covered: ['ES'], pairs: [] }).countries.ES, withPlace = drawMap({ covered: ['ES'], pairs: [], towns: [['La Laguna', ...teide, 'ES']] }).countries.ES;
+  const parts = (c) => c.d.match(/M/g).length;
+  assert.ok(parts(withPlace) >= parts(without) + 6, 'the Canary Islands are there');
+  assert.deepEqual(withPlace.box, without.box, 'the country is shown as large as before');
+});
+
 test('a front whose places lie far apart gets an outline for each group of them', () => {
   const near = [[0, 0], [10, 0], [20, 0], [10, 10], [0, 10], [20, 10]], far = near.map(([x, y]) => [x + 100, y]), outlines = (points) => zoneShape(points).d.match(/M/g).length;
   assert.equal(outlines(near), 1);

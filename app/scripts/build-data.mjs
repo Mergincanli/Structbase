@@ -38,7 +38,7 @@ const { leads, never } = config('photos.json');
 const drawings = config('drawings.json');
 const unsaid = config('unsaid.json');
 const runTitles = config('runs.json').runs;
-const olderThan1000 = config('years.json').built;
+const givenYears = { ...config('years.json').built, ...config('years.json').corrected };
 const photoFile = join(APP, 'data', 'photos.json');
 const photos = existsSync(photoFile) ? JSON.parse(readFileSync(photoFile, 'utf8')) : {};
 const looks = JSON.parse(readFileSync(join(APP, 'data', 'looks.json'), 'utf8')); // what each picture shows; see scripts/look.mjs
@@ -351,7 +351,7 @@ const cards = rows.map((r) => {
   if (best) photoCount++;
   const category = r.village ? 'village' : CATEGORIES.find((c) => c.match?.test(r.row.category))?.key;
   if (!category) throw new Error(`${r.key}: unknown category "${r.row.category}"`);
-  const years = r.village ? null : olderThan1000[r.key] ?? styleYears(r.row);
+  const years = r.village ? null : givenYears[r.key] ?? styleYears(r.row);
   const first = d.sections.find((s) => s.tab === 'look')?.list[0];
   const kitText = r.village ? blocks(r.row.f08_proportions).filter((b) => /kit/i.test(b.lead)).map((b) => plain(b.text)).join(' ') : plain(r.row.real_storey_vs_350cm);
   const colours = d.palette.list ?? d.palette.seasons[0]?.list ?? [];
@@ -369,7 +369,7 @@ const cards = rows.map((r) => {
   };
 });
 
-const map = drawMap({ covered, pairs });
+const map = drawMap({ covered, pairs, towns: townList });
 for (const iso of covered) { // a country that runs off the plate, such as Russia, is shown as far as its places go
   const c = map.countries[iso], at = townList.filter((t) => t[3] === iso);
   const far = Math.max(map.width, ...at.map((t) => Math.ceil(t[1]) + 60));

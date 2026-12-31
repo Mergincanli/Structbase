@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Spain | Medium | No |
 
-Data: the `ES-4` row of [run6_styles.csv](../run6_styles.csv) and its 4 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
+Data: the `ES-4` row of [run6_styles.csv](../run6_styles.csv) and its 12 example places in [run6_examples.csv](../run6_examples.csv). Its Wikimedia Commons pages were found on 22 December 2026 with searches limited to Commons, and the app's photo index found pictures behind each of them; nobody has looked at the photographs yet. The Italian examples whose line gives file counts were added later that day: their links were checked through the Commons API, and the first photograph of each was looked at.
 
 **Category:** Regional or vernacular
 **At a glance:** A ring of low, plastered houses with tiled roofs at uneven heights, their upper floors resting on stone columns or timber posts, so that a shadowed walkway runs round the whole square.
@@ -99,6 +99,38 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
   - Maps: [Google Maps: Plaza Mayor, Chinchón, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor,+Chinch%C3%B3n,+Spain)
   - Commons: [Commons: Plaza Mayor, Chinchón](https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Chinch%C3%B3n) (category) (pick photographs from before 1945)
   - Images: [Google Images: balcones Plaza Mayor Chinchón](https://www.google.com/search?tbm=isch&q=balcones+Plaza+Mayor+Chinch%C3%B3n)
+- **Plaza Mayor, Valladolid, Valladolid (Castile and León)**. The model for the rest: laid out by Francisco de Salamanca after the fire of 1561, with arcades on granite columns and houses of three storeys ([Wikipedia (Spanish): Plaza Mayor de Valladolid](https://es.wikipedia.org/wiki/Plaza_Mayor_de_Valladolid)).
+  - Maps: [Google Maps: Plaza Mayor, Valladolid, Valladolid, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor,+Valladolid,+Valladolid,+Spain)
+  - Commons: [Commons: Plaza Mayor, Valladolid](https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Valladolid) (category)
+  - Images: [Google Images: plaza porticada Plaza Mayor, Valladolid Valladolid](https://www.google.com/search?tbm=isch&q=plaza+porticada+Plaza+Mayor,+Valladolid+Valladolid)
+- **Plaza Mayor, Tembleque, Tembleque (Castile-La Mancha)**. An arcaded square that recalls the old open-air theatres. The west side fell down in 2013 and was put back in 2016–17 ([Wikipedia (Spanish): Plaza Mayor de Tembleque](https://es.wikipedia.org/wiki/Plaza_Mayor_de_Tembleque)).
+  - Maps: [Google Maps: Plaza Mayor, Tembleque, Tembleque, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor,+Tembleque,+Tembleque,+Spain)
+  - Commons: [Commons: Plaza Mayor, Tembleque](https://commons.wikimedia.org/wiki/Category:Plaza_Mayor,_Tembleque) (category)
+  - Images: [Google Images: plaza porticada Plaza Mayor, Tembleque Tembleque](https://www.google.com/search?tbm=isch&q=plaza+porticada+Plaza+Mayor,+Tembleque+Tembleque)
+- **Calle Mayor, Palencia, Palencia (Castile and León)**. A main street with arcades ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Calle Mayor, Palencia, Palencia, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Mayor,+Palencia,+Palencia,+Spain)
+  - Commons: [Commons: Calle Mayor, Palencia](https://commons.wikimedia.org/wiki/Category:Calle_Mayor,_Palencia) (category)
+  - Images: [Google Images: plaza porticada Calle Mayor, Palencia Palencia](https://www.google.com/search?tbm=isch&q=plaza+porticada+Calle+Mayor,+Palencia+Palencia)
+- **Plaza Mayor, Aínsa, Aínsa (Aragon)**. An arcaded square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Plaza Mayor, Aínsa, Aínsa, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor,+A%C3%ADnsa,+A%C3%ADnsa,+Spain)
+  - Commons: [Commons: File:Plaza mayor de l'Ainsa.jpg](https://commons.wikimedia.org/wiki/File:Plaza_mayor_de_l%27Ainsa.jpg) (file)
+  - Images: [Google Images: plaza porticada Plaza Mayor, Aínsa Aínsa](https://www.google.com/search?tbm=isch&q=plaza+porticada+Plaza+Mayor,+A%C3%ADnsa+A%C3%ADnsa)
+- **Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz (Castile and León)**. An arcaded village square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor,+San+Esteban+de+Gormaz,+San+Esteban+de+Gormaz,+Spain)
+  - Commons: [Commons: File:San Esteban de Gormaz. Plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz._Plaza_Mayor.jpg) (file) · [Commons: File:San Esteban de Gormaz - Plaza Mayor 1.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_1.jpg) (file) · [Commons: File:San Esteban de Gormaz - Plaza Mayor 2.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_2.jpg) (file)
+  - Images: [Google Images: plaza porticada Plaza Mayor, San Esteban de Gormaz San Esteban de Gormaz](https://www.google.com/search?tbm=isch&q=plaza+porticada+Plaza+Mayor,+San+Esteban+de+Gormaz+San+Esteban+de+Gormaz)
+- **Calle Mayor, Alcalá de Henares, Alcalá de Henares (Community of Madrid)**. A shopping street with arcades ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Calle Mayor, Alcalá de Henares, Alcalá de Henares, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Mayor,+Alcal%C3%A1+de+Henares,+Alcal%C3%A1+de+Henares,+Spain)
+  - Commons: [Commons: Calle Mayor, Alcalá de Henares](https://commons.wikimedia.org/wiki/Category:Calle_Mayor,_Alcal%C3%A1_de_Henares) (category)
+  - Images: [Google Images: plaza porticada Calle Mayor, Alcalá de Henares Alcalá de Henares](https://www.google.com/search?tbm=isch&q=plaza+porticada+Calle+Mayor,+Alcal%C3%A1+de+Henares+Alcal%C3%A1+de+Henares)
+- **Arcades of Medina de Rioseco, Medina de Rioseco (Castile and León)**. A town listed for its arcades; the page does not name the street ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Arcades of Medina de Rioseco, Medina de Rioseco, Spain](https://www.google.com/maps/search/?api=1&query=Arcades+of+Medina+de+Rioseco,+Medina+de+Rioseco,+Spain)
+  - Commons: [Commons: Porches in Medina de Rioseco](https://commons.wikimedia.org/wiki/Category:Porches_in_Medina_de_Rioseco) (category)
+  - Images: [Google Images: plaza porticada Arcades of Medina de Rioseco Medina de Rioseco](https://www.google.com/search?tbm=isch&q=plaza+porticada+Arcades+of+Medina+de+Rioseco+Medina+de+Rioseco)
+- **Plaza de la Corredera, Córdoba (Andalusia)**. The big southern cousin, an arcaded square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
+  - Maps: [Google Maps: Plaza de la Corredera, Córdoba, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Corredera,+C%C3%B3rdoba,+Spain)
+  - Commons: [Commons: Plaza de la Corredera, Córdoba, Spain](https://commons.wikimedia.org/wiki/Category:Plaza_de_la_Corredera,_C%C3%B3rdoba,_Spain) (category)
+  - Images: [Google Images: plaza porticada Plaza de la Corredera Córdoba](https://www.google.com/search?tbm=isch&q=plaza+porticada+Plaza+de+la+Corredera+C%C3%B3rdoba)
 
 ## 12. Nano Banana 3 prompt
 
@@ -122,6 +154,9 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
 - [Pueblos más Bonitos: Plaza Mayor, Almagro](https://lospueblosmasbonitosdeespana.org/en/pueblos/almagro/pois/plaza-mayor-de-almagro): Almagro's galleries.
 - [Arquitectura 31, 1920: Torres Balbás on old squares](https://www.coam.org/media/Default%20Files/fundacion/biblioteca/revista-arquitectura-100/1918-1931/docs/revista-articulos/revista-arquitectura-1920-n31-pag309-314.pdf): the shops under the arcades in 1920.
 - [Hispanopedia: Plaza Mayor, Chinchón](https://es.hispanopedia.com/wiki/Plaza_Mayor_de_Chinch%C3%B3n): Chinchón as a bullring (wiki).
+- [Wikipedia (Spanish): Plaza Mayor de Valladolid](https://es.wikipedia.org/wiki/Plaza_Mayor_de_Valladolid): the building Plaza Mayor, Valladolid.
+- [Wikipedia (Spanish): Plaza Mayor de Tembleque](https://es.wikipedia.org/wiki/Plaza_Mayor_de_Tembleque): the building Plaza Mayor, Tembleque.
+- [Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado): the buildings Calle Mayor, Palencia, Plaza Mayor, Aínsa, Plaza Mayor, San Esteban de Gormaz and 3 more.
 
 ## 14. Confidence
 

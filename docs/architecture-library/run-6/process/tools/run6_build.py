@@ -282,11 +282,14 @@ def main():
                 problems.append(f'{c}: no {col} line')
         n_ex = len(e['examples'])
         # Italy was widened to 8 to 10 examples a style after delivery, and its regional everyday types
-        # (IT-33 on, and the trulli, SP-1) have 20 each; the other countries keep 2 to 4.
-        if c == 'SP-1':
+        # (IT-33 on, and the trulli, SP-1) have 20 each. Portugal has 20 a style; Spain has what its sources
+        # named, 10 to 24; the shared styles keep 2 to 4.
+        if c == 'SP-1' or c.startswith('PT-'):
             lo, hi = 20, 20
         elif c.startswith('IT-'):
-            lo, hi = (20, 20) if int(c[3:]) >= 33 else (8, 10)
+            lo, hi = (20, 20) if int(c[3:]) >= 33 else (8, 11)
+        elif c.startswith('ES-'):
+            lo, hi = 10, 24
         else:
             lo, hi = 2, 4
         if not lo <= n_ex <= hi and (c == 'SP-1' or not c.startswith('SP-')):

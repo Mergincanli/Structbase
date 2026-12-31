@@ -14,7 +14,7 @@ export const ISO = {
   Poland: 'PL', Czechia: 'CZ', Slovakia: 'SK', Hungary: 'HU', Slovenia: 'SI', Croatia: 'HR', Latvia: 'LV', Italy: 'IT', Spain: 'ES', Monaco: 'MC',
   // not covered yet; listed so a later run lights up without a code change
   Estonia: 'EE', Lithuania: 'LT', Norway: 'NO', Sweden: 'SE', Finland: 'FI', 'United Kingdom': 'GB', Ireland: 'IE', Portugal: 'PT', Romania: 'RO', Bulgaria: 'BG',
-  Serbia: 'RS', 'Bosnia and Herzegovina': 'BA', Montenegro: 'ME', Albania: 'AL', Greece: 'GR', 'North Macedonia': 'MK', Ukraine: 'UA', Belarus: 'BY', Moldova: 'MD', Liechtenstein: 'LI', Russia: 'RU', Turkey: 'TR', 'Faroe Islands': 'FO',
+  Serbia: 'RS', 'Bosnia and Herzegovina': 'BA', Montenegro: 'ME', Albania: 'AL', Greece: 'GR', 'North Macedonia': 'MK', Ukraine: 'UA', Belarus: 'BY', Moldova: 'MD', Liechtenstein: 'LI', Russia: 'RU', Turkey: 'TR', 'Faroe Islands': 'FO', Iceland: 'IS', Malta: 'MT',
 };
 export const COUNTRY = Object.fromEntries(Object.entries(ISO).map(([name, iso]) => [iso, name]));
 
@@ -53,7 +53,7 @@ export function locate(byName, { name, query = '', isos }) {
   const candidates = [...pieces(name), ...pieces(query)].filter((p) => { const k = key(p); if (seen.has(k)) return false; seen.add(k); return true; });
   for (const part of candidates) {
     const rule = manual.towns[part];
-    if (rule) return byRule(byName, part, rule);
+    if (rule && (!rule.only || isos.includes(rule.iso))) return byRule(byName, part, rule);
   }
   for (const pool of [isos, null]) {
     for (const part of candidates) {
@@ -71,7 +71,8 @@ function byRule(byName, part, rule) {
   const hit = rule.by ? hits.find((c) => Math.hypot(c.lat - rule.by[0], c.lon - rule.by[1]) < 0.2) : hits[0];
   if (!hit || (!rule.by && hits.length > 1 && spread(hits) > 0.15)) throw new Error(`config/places.json: "${rule.near}" (${rule.iso}) does not name one town in the gazetteer`);
   if (rule.at) {
-    if (Math.hypot(rule.at[0] - hit.lat, (rule.at[1] - hit.lon) * Math.cos(hit.lat * Math.PI / 180)) > 0.5) throw new Error(`config/places.json: "${part}" lies more than 55 km from "${rule.near}"`);
+    const reach = rule.iso === 'IS' ? 130 : 55; // Iceland's towns lie far apart
+    if (Math.hypot(rule.at[0] - hit.lat, (rule.at[1] - hit.lon) * Math.cos(hit.lat * Math.PI / 180)) * 111 > reach) throw new Error(`config/places.json: "${part}" lies more than ${reach} km from "${rule.near}"`);
     return { town: part, iso: rule.as ?? hit.iso, lat: rule.at[0], lon: rule.at[1], approx: false };
   }
   return { town: rule.exact ? part.replace(/ City$| NV$/, '') : part, iso: rule.as ?? hit.iso, lat: hit.lat, lon: hit.lon, approx: !rule.exact };

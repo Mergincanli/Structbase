@@ -12,7 +12,7 @@
    does not draw the others again. While the map moves, the browser only shifts and stretches the finished layers.
    The film itself never moves or grows, only what lies on it: that keeps the lines on it as sharp as the print. */
 .plate, .overlay { position: absolute; left: 0; top: 0; transform-origin: 0 0; --z: 1; }
-.film { position: absolute; inset: 0; pointer-events: none; will-change: transform; }
+.film { position: absolute; inset: 0; pointer-events: none; will-change: transform; overflow: hidden; } /* cut off at the window: a film as large as the map is sometimes printed coarsely by Chrome, which blurred Iceland and Malta */
 .moving :is(.plate, .overlay, .marks) { will-change: transform; }
 .plate-svg { overflow: visible; }
 .plate-svg.over { position: absolute; left: 0; top: 0; pointer-events: none; }

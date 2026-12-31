@@ -2,7 +2,7 @@
 
 # Run 6: Italy, Spain and Portugal
 
-Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 68 styles and 838 example places.
+Building styles of Italy, Spain and Portugal, the styles Spain and Portugal share, and four local spotlights. Delivered on 22 December 2026: 88 styles and 1305 example places.
 
 The report's own title is "Reference library Run 6: building styles of Italy, Spain and Portugal".
 
@@ -77,6 +77,26 @@ The report's own title is "Reference library Run 6: building styles of Italy, Sp
 | [ES-6](styles/ES-6.md) | Neo-Mudéjar patterned brick (*neomudéjar*) | Expressive 1870–1939 | Spain | Medium | 4 |
 | [ES-7](styles/ES-7.md) | Andalusian Regionalism in carved brick and tile (*regionalismo sevillano*, *regionalismo andaluz*) | Expressive 1870–1939 | Spain | Medium |  |
 | [ES-8](styles/ES-8.md) | Gran Vía block: corner dome or tower to streamlined corner, 1910–1936 (*eclecticismo*, *racionalismo*) | Expressive 1870–1939 | Spain | Medium | 6 |
+| [ES-9](styles/ES-9.md) | Madrid balcony block with a galleried yard (*casa de vecindad*, *corrala*) | Urban or civic | Spain | Medium |  |
+| [ES-10](styles/ES-10.md) | Aragonese Mudéjar tower and brick palace (*mudéjar aragonés*, *casa-palacio aragonesa*) | Regional or vernacular | Spain | Medium |  |
+| [ES-11](styles/ES-11.md) | Catalan Gothic stone town (*gòtic civil català*, *casal*) | Urban or civic | Spain | Medium |  |
+| [ES-12](styles/ES-12.md) | Tiled fisherman's house of El Cabanyal (*casa popular del Cabanyal*) | Regional or vernacular | Spain | High |  |
+| [ES-13](styles/ES-13.md) | Mining-boom Modernismo of Cartagena, Alcoy and Melilla (*modernismo cartagenero*, *melillense*) | Expressive 1870–1939 | Spain | Medium |  |
+| [ES-14](styles/ES-14.md) | Cantabrian stone manor (*casona montañesa*) | Regional or vernacular | Spain | Medium |  |
+| [ES-15](styles/ES-15.md) | Villa of the returned emigrant (*casa de indianos*) | Expressive 1870–1939 | Spain | Medium |  |
+| [ES-16](styles/ES-16.md) | Galician granite baroque and the pazo (*barroco compostelano*, *pazo*) | Urban or civic | Spain | Medium |  |
+| [ES-17](styles/ES-17.md) | Extremaduran granite tower house and scratched-plaster town (*casa solariega*, *esgrafiado*) | Urban or civic | Spain | Medium |  |
+| [ES-18](styles/ES-18.md) | Plateresque and Renaissance stone front (*plateresco*) | Urban or civic | Spain | Medium |  |
+| [ES-19](styles/ES-19.md) | Herrerian granite block with slate spires (*estilo herreriano*, *chapitel*) | Urban or civic | Spain | Medium |  |
+| [ES-20](styles/ES-20.md) | Spanish castle and town wall (*castillo*, *muralla*) | Urban or civic | Spain | Medium |  |
+| [ES-21](styles/ES-21.md) | Nasrid and Moorish house, palace and fort (*arte andalusí*, *nazarí*) | Regional or vernacular | Spain | High |  |
+| [ES-22](styles/ES-22.md) | Timber-framed hill town (*casa de entramado*, *casas colgadas*) | Regional or vernacular | Spain | Medium |  |
+| [ES-23](styles/ES-23.md) | Canarian balcony house (*casa canaria*, *balcón canario*) | Regional or vernacular | Spain | High |  |
+| [ES-24](styles/ES-24.md) | Iron and glass market and station (*arquitectura del hierro*) | Expressive 1870–1939 | Spain | Medium |  |
+| [ES-25](styles/ES-25.md) | Mining and metal works (*cuenca minera*) | Industrial or infrastructure 1870–1939 | Spain | Medium |  |
+| [ES-26](styles/ES-26.md) | Gran Vía palace: bank, post office and big store (*eclecticismo monumental*) | Expressive 1870–1939 | Spain | Medium |  |
+| [ES-27](styles/ES-27.md) | Romanesque church and tower (*románico*) | Urban or civic | Spain | Medium |  |
+| [ES-28](styles/ES-28.md) | La Mancha windmill and white plaza (*molino manchego*, *plaza mayor*) | Regional or vernacular | Spain | High |  |
 | [PT-1](styles/PT-1.md) | Pombaline block (*edifício pombalino*) | Urban or civic | Portugal | High | 3 |
 | [PT-2](styles/PT-2.md) | Porto narrow tiled house (*casa burguesa do Porto*) | Urban or civic | Portugal | Medium |  |
 | [PT-3](styles/PT-3.md) | Lisbon azulejo-fronted apartment house (*prédio de rendimento*, *gaioleiro*) | Urban or civic | Portugal | Medium | 7 |
