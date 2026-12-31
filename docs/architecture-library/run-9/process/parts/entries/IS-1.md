@@ -66,7 +66,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
 
 - **Glaumbær, Skagafjörður (Northwest Iceland)**. Six timber gables in a row towards the yard, built in stages from about 1830 to 1880 and joined by dark passages. The whole farm is 32 by 28 m and is a museum ([National register of Iceland: Glaumbær](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/glaumbaer-skagafirdi)).
   - Maps: {{MAPS: Glaumbær, Skagafjörður, Iceland}}
-  - Commons: [Commons: Glaumbær](https://commons.wikimedia.org/wiki/Category:Glaumb%C3%A6r) (category)
+  - Commons: [Commons: Turf houses in Glaumbær](https://commons.wikimedia.org/wiki/Category:Turf_houses_in_Glaumb%C3%A6r) (category)
   - Images: {{IMAGES: torfbær turf house Glaumbær Skagafjörður}}
 - **Laufás, Eyjafjörður (Northeast Iceland)**. Twelve buildings of 1840–77 on a rectangle of 29 by 28 m, with five west gables, six-pane windows and a carved woman's head over a door ([National register of Iceland: Laufás](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/laufasbaerinn)).
   - Maps: {{MAPS: Laufás, Eyjafjörður, Iceland}}

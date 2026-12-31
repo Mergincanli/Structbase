@@ -842,7 +842,7 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
 
 - **Casa Pinillos, Plaza de Mina 6, Cádiz (Andalusia)**. From 1715, front redrawn in 1825: the one house with surveyed floor levels. Now part of the museum; its tower top was replaced after 1983 ([IAPH: Casa Pinillos, Cádiz](https://www.iaph.es/revistaph/index.php/revistaph/article/view/3401/4336)).
   - Maps: [Google Maps: Casa Pinillos, Plaza de Mina 6, Cádiz, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Pinillos,+Plaza+de+Mina+6,+C%C3%A1diz,+Spain)
-  - Commons: [Commons: Plaza de Mina, Cádiz](https://commons.wikimedia.org/wiki/Category:Plaza_de_Mina,_C%C3%A1diz) (category for the whole square) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Pinillos](https://commons.wikimedia.org/wiki/Category:Casa_Pinillos) (category) (pick photographs from before 1945)
   - Images: [Google Images: Casa Pinillos torre mirador Cádiz](https://www.google.com/search?tbm=isch&q=Casa+Pinillos+torre+mirador+C%C3%A1diz)
 - **Casa Palacio de los Mora, Calle Ancha 28–30, Cádiz (Andalusia)**. The 19th-century version with large iron-and-glass openings, dated 1862 ([Laboratorio de Arte: Isabelline façades of Cádiz](https://revistascientificas.us.es/index.php/LAB-ARTE/article/download/19287/16888/72461)) or about 1860 ([Cirici Narváez 2010: the lookout towers of Cádiz](https://revistascientificas.us.es/index.php/LAB-ARTE/article/download/19125/16704/71782)). Its tower has two square stages and a glazed eight-sided gallery ([Cirici Narváez 2010: the lookout towers of Cádiz](https://revistascientificas.us.es/index.php/LAB-ARTE/article/download/19125/16704/71782)).
   - Maps: [Google Maps: Casa Palacio de los Mora, Calle Ancha 28, Cádiz, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Palacio+de+los+Mora,+Calle+Ancha+28,+C%C3%A1diz,+Spain)
@@ -850,7 +850,7 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
   - Images: [Google Images: Palacio de los Mora Calle Ancha Cádiz](https://www.google.com/search?tbm=isch&q=Palacio+de+los+Mora+Calle+Ancha+C%C3%A1diz)
 - **Casa Vizarrón, Plaza del Polvorista 10, El Puerto de Santa María (Andalusia)**. The lower, wider version: seven bays, two storeys, a terrace parapet and chained patio arches. Listed in 2006; date and architect are not given ([BOJA 223, 2006: listing of Casa Vizarrón](https://www.juntadeandalucia.es/boja/2006/223/66)).
   - Maps: [Google Maps: Casa Vizarrón, Plaza del Polvorista 10, El Puerto de Santa María, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Vizarr%C3%B3n,+Plaza+del+Polvorista+10,+El+Puerto+de+Santa+Mar%C3%ADa,+Spain)
-  - Commons: [Commons: Casa Vizarrón](https://commons.wikimedia.org/wiki/Category:Casa_Vizarr%C3%B3n) (category) · [Commons: Conjunto histórico artístico de El Puerto de Santa María](https://commons.wikimedia.org/wiki/Category:Conjunto_hist%C3%B3rico_art%C3%ADstico_de_El_Puerto_de_Santa_Mar%C3%ADa) (category for the whole town) (pick photographs from before 1945)
+  - Commons: [Commons: Casa Vizarrón](https://commons.wikimedia.org/wiki/Category:Casa_Vizarr%C3%B3n) (category) (pick photographs from before 1945)
   - Images: [Google Images: Casa de las Cadenas Vizarrón El Puerto de Santa María](https://www.google.com/search?tbm=isch&q=Casa+de+las+Cadenas+Vizarr%C3%B3n+El+Puerto+de+Santa+Mar%C3%ADa)
 - **Calle Barrionuevo 10, Córdoba (Andalusia)**. The patio house variant, built in 1908, with a gallery cantilevered over the court ([Revista de Humanidades 46: courtyard houses of Córdoba](https://dialnet.unirioja.es/descarga/articulo/8746098.pdf)).
   - Maps: [Google Maps: Calle Barrionuevo 10, Córdoba, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Barrionuevo+10,+C%C3%B3rdoba,+Spain)
@@ -1037,7 +1037,7 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
   - Images: [Google Images: neomudéjar Las Ventas bullring Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Las+Ventas+bullring+Madrid)
 - **Church of San Fermín de los Navarros, Madrid (Community of Madrid)**. A brick church of 1891 by Eugenio Jiménez Correa and Carlos Velasco ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: [Google Maps: Church of San Fermín de los Navarros, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+San+Ferm%C3%ADn+de+los+Navarros,+Madrid,+Spain)
-  - Commons: [Commons: Church of San Fermín de los Navarros](https://commons.wikimedia.org/wiki/Category:Church_of_San_Ferm%C3%ADn_de_los_Navarros) (category)
+  - Commons: [Commons: Exterior of the Church of San Fermín de los Navarros](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_San_Ferm%C3%ADn_de_los_Navarros) (category)
   - Images: [Google Images: neomudéjar Church of San Fermín de los Navarros Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Church+of+San+Ferm%C3%ADn+de+los+Navarros+Madrid)
 - **Church of La Paloma, Madrid (Community of Madrid)**. A brick church by Lorenzo Álvarez Capra, finished in 1912 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: [Google Maps: Church of La Paloma, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+La+Paloma,+Madrid,+Spain)
@@ -1747,11 +1747,11 @@ The towers and churches are *mudéjar aragonés*, brick architecture in the Moor
   - Images: [Google Images: mudéjar aragonés Tower of El Salvador Teruel](https://www.google.com/search?tbm=isch&q=mud%C3%A9jar+aragon%C3%A9s+Tower+of+El+Salvador+Teruel)
 - **Church of San Pedro, Teruel (Aragon)**. The oldest of Teruel's Mudéjar towers, late 13th century, beside a church begun in 1392. The cloister was redone in neo-Gothic in 1901–02 ([Wikipedia (Spanish): Iglesia de San Pedro (Teruel)](https://es.wikipedia.org/wiki/Iglesia_de_San_Pedro_(Teruel))).
   - Maps: [Google Maps: Church of San Pedro, Teruel, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+San+Pedro,+Teruel,+Spain)
-  - Commons: [Commons: Church of San Pedro, Teruel](https://commons.wikimedia.org/wiki/Category:Church_of_San_Pedro,_Teruel) (category)
+  - Commons: [Commons: Exterior of the Church of San Pedro, Teruel](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_San_Pedro,_Teruel) (category) · [Commons: Church of San Pedro, Teruel](https://commons.wikimedia.org/wiki/Category:Church_of_San_Pedro,_Teruel) (category)
   - Images: [Google Images: mudéjar aragonés Church of San Pedro Teruel](https://www.google.com/search?tbm=isch&q=mud%C3%A9jar+aragon%C3%A9s+Church+of+San+Pedro+Teruel)
 - **Santa María la Mayor, Calatayud (Aragon)**. An eight-sided tower with buttresses on its corners, belfries of the 15th and 17th centuries and a slate spire of about 1770. The doorway is of 1525 ([Wikipedia (Spanish): Colegiata de Santa María la Mayor (Calatayud)](https://es.wikipedia.org/wiki/Colegiata_de_Santa_Mar%C3%ADa_la_Mayor_(Calatayud))).
   - Maps: [Google Maps: Santa María la Mayor, Calatayud, Spain](https://www.google.com/maps/search/?api=1&query=Santa+Mar%C3%ADa+la+Mayor,+Calatayud,+Spain)
-  - Commons: [Commons: Colegiate church of Santa María la Mayor in Calatayud](https://commons.wikimedia.org/wiki/Category:Colegiate_church_of_Santa_Mar%C3%ADa_la_Mayor_in_Calatayud) (category)
+  - Commons: [Commons: Colegiate church of Santa María la Mayor in Calatayud - tower](https://commons.wikimedia.org/wiki/Category:Colegiate_church_of_Santa_Mar%C3%ADa_la_Mayor_in_Calatayud_-_tower) (category) · [Commons: Colegiate church of Santa María la Mayor in Calatayud - church portal](https://commons.wikimedia.org/wiki/Category:Colegiate_church_of_Santa_Mar%C3%ADa_la_Mayor_in_Calatayud_-_church_portal) (category)
   - Images: [Google Images: mudéjar aragonés Santa María la Mayor Calatayud](https://www.google.com/search?tbm=isch&q=mud%C3%A9jar+aragon%C3%A9s+Santa+Mar%C3%ADa+la+Mayor+Calatayud)
 - **Church of San Pablo, Calle San Pablo, Zaragoza (Aragon)**. An eight-sided brick tower built as a tower within a tower, beside a church of about 1300. The spire was renewed in 1849 ([Wikipedia (Spanish): Iglesia de San Pablo (Zaragoza)](https://es.wikipedia.org/wiki/Iglesia_de_San_Pablo_(Zaragoza)); [Wikipedia (Spanish): Monumentos medievales de Zaragoza](https://es.wikipedia.org/wiki/Monumentos_medievales_de_Zaragoza)).
   - Maps: [Google Maps: Church of San Pablo, Calle San Pablo, Zaragoza, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+San+Pablo,+Calle+San+Pablo,+Zaragoza,+Spain)
@@ -1759,15 +1759,15 @@ The towers and churches are *mudéjar aragonés*, brick architecture in the Moor
   - Images: [Google Images: mudéjar aragonés Church of San Pablo Zaragoza](https://www.google.com/search?tbm=isch&q=mud%C3%A9jar+aragon%C3%A9s+Church+of+San+Pablo+Zaragoza)
 - **Church of San Gil Abad, Zaragoza (Aragon)**. A square 14th-century tower that works as a buttress, with raised brick diamonds and crossed arches ([Wikipedia (Spanish): Monumentos medievales de Zaragoza](https://es.wikipedia.org/wiki/Monumentos_medievales_de_Zaragoza)).
   - Maps: [Google Maps: Church of San Gil Abad, Zaragoza, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+San+Gil+Abad,+Zaragoza,+Spain)
-  - Commons: [Commons: Church of San Gil Abad (Zaragoza)](https://commons.wikimedia.org/wiki/Category:Church_of_San_Gil_Abad_(Zaragoza)) (category)
+  - Commons: [Commons: Exterior of the church of San Gil Abad (Zaragoza)](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_church_of_San_Gil_Abad_(Zaragoza)) (category) · [Commons: Church of San Gil Abad (Zaragoza)](https://commons.wikimedia.org/wiki/Category:Church_of_San_Gil_Abad_(Zaragoza)) (category)
   - Images: [Google Images: mudéjar aragonés Church of San Gil Abad Zaragoza](https://www.google.com/search?tbm=isch&q=mud%C3%A9jar+aragon%C3%A9s+Church+of+San+Gil+Abad+Zaragoza)
 - **Church of San Miguel de los Navarros, Zaragoza (Aragon)**. A square 14th-century tower covered in dense brick tracery ([Wikipedia (Spanish): Monumentos medievales de Zaragoza](https://es.wikipedia.org/wiki/Monumentos_medievales_de_Zaragoza)).
   - Maps: [Google Maps: Church of San Miguel de los Navarros, Zaragoza, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+San+Miguel+de+los+Navarros,+Zaragoza,+Spain)
-  - Commons: [Commons: Church of San Miguel de los Navarros (Zaragoza)](https://commons.wikimedia.org/wiki/Category:Church_of_San_Miguel_de_los_Navarros_(Zaragoza)) (category)
+  - Commons: [Commons: Exterior of the church of San Miguel de los Navarros (Zaragoza)](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_church_of_San_Miguel_de_los_Navarros_(Zaragoza)) (category) · [Commons: Church of San Miguel de los Navarros (Zaragoza)](https://commons.wikimedia.org/wiki/Category:Church_of_San_Miguel_de_los_Navarros_(Zaragoza)) (category)
   - Images: [Google Images: mudéjar aragonés Church of San Miguel de los Navarros Zaragoza](https://www.google.com/search?tbm=isch&q=mud%C3%A9jar+aragon%C3%A9s+Church+of+San+Miguel+de+los+Navarros+Zaragoza)
 - **Church of Santa María Magdalena, Zaragoza (Aragon)**. A square 14th-century tower in three stages with bands of white and green glazed tile, and brick diamonds on the apse ([Wikipedia (Spanish): Monumentos medievales de Zaragoza](https://es.wikipedia.org/wiki/Monumentos_medievales_de_Zaragoza)).
   - Maps: [Google Maps: Church of Santa María Magdalena, Zaragoza, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+Santa+Mar%C3%ADa+Magdalena,+Zaragoza,+Spain)
-  - Commons: [Commons: Church of Santa María Magdalena, Zaragoza](https://commons.wikimedia.org/wiki/Category:Church_of_Santa_Mar%C3%ADa_Magdalena,_Zaragoza) (category)
+  - Commons: [Commons: Exterior of the church of Santa María Magdalena (Zaragoza)](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_church_of_Santa_Mar%C3%ADa_Magdalena_(Zaragoza)) (category) · [Commons: Church of Santa María Magdalena, Zaragoza](https://commons.wikimedia.org/wiki/Category:Church_of_Santa_Mar%C3%ADa_Magdalena,_Zaragoza) (category)
   - Images: [Google Images: mudéjar aragonés Church of Santa María Magdalena Zaragoza](https://www.google.com/search?tbm=isch&q=mud%C3%A9jar+aragon%C3%A9s+Church+of+Santa+Mar%C3%ADa+Magdalena+Zaragoza)
 - **Lonja de Zaragoza, Plaza del Pilar, Zaragoza (Aragon)**. The merchants' hall of 1541–51 by Juan de Sariñena, with painted busts and stucco heads, a row of small arches and a deep eave ([Wikipedia (Spanish): Arquitectura renacentista de Zaragoza](https://es.wikipedia.org/wiki/Arquitectura_renacentista_de_Zaragoza)).
   - Maps: [Google Maps: Lonja de Zaragoza, Plaza del Pilar, Zaragoza, Spain](https://www.google.com/maps/search/?api=1&query=Lonja+de+Zaragoza,+Plaza+del+Pilar,+Zaragoza,+Spain)
@@ -1952,7 +1952,7 @@ In Catalan the merchant's town palace is a *casal*, the open gallery under the r
   - Images: [Google Images: gòtic civil català Palaces of Carrer de Montcada Barcelona](https://www.google.com/search?tbm=isch&q=g%C3%B2tic+civil+catal%C3%A0+Palaces+of+Carrer+de+Montcada+Barcelona)
 - **Santa Maria del Mar, Barcelona (Catalonia)**. A church begun in 1329, in three aisles on eight-sided piers ([Wikipedia: Catalan Gothic](https://en.wikipedia.org/wiki/Catalan_Gothic)).
   - Maps: [Google Maps: Santa Maria del Mar, Barcelona, Spain](https://www.google.com/maps/search/?api=1&query=Santa+Maria+del+Mar,+Barcelona,+Spain)
-  - Commons: [Commons: Santa Maria del Mar](https://commons.wikimedia.org/wiki/Category:Santa_Maria_del_Mar) (category)
+  - Commons: [Commons: Exterior of Santa Maria del Mar](https://commons.wikimedia.org/wiki/Category:Exterior_of_Santa_Maria_del_Mar) (category) · [Commons: Santa Maria del Mar](https://commons.wikimedia.org/wiki/Category:Santa_Maria_del_Mar) (category)
   - Images: [Google Images: gòtic civil català Santa Maria del Mar Barcelona](https://www.google.com/search?tbm=isch&q=g%C3%B2tic+civil+catal%C3%A0+Santa+Maria+del+Mar+Barcelona)
 - **Girona Cathedral, Girona (Catalonia)**. One single nave without aisles, agreed on in 1417 ([Wikipedia: Catalan Gothic](https://en.wikipedia.org/wiki/Catalan_Gothic)).
   - Maps: [Google Maps: Girona Cathedral, Girona, Spain](https://www.google.com/maps/search/?api=1&query=Girona+Cathedral,+Girona,+Spain)
@@ -2270,7 +2270,7 @@ Spanish *modernismo* is the local Art Nouveau. This entry covers three towns tha
   - Images: [Google Images: modernismo Casa Maestre Cartagena](https://www.google.com/search?tbm=isch&q=modernismo+Casa+Maestre+Cartagena)
 - **Casa Zapata, Cartagena (Region of Murcia)**. A villa of 1909 by Beltrí, already calmer in style. Now a school ([Wikipedia (Spanish): Modernismo en Cartagena y La Unión](https://es.wikipedia.org/wiki/Modernismo_en_Cartagena_y_La_Uni%C3%B3n)).
   - Maps: [Google Maps: Casa Zapata, Cartagena, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Zapata,+Cartagena,+Spain)
-  - Commons: [Commons: Casa Zapata](https://commons.wikimedia.org/wiki/Category:Casa_Zapata) (category)
+  - Commons: [Commons: Exterior of the Casa Zapata](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Casa_Zapata) (category)
   - Images: [Google Images: modernismo Casa Zapata Cartagena](https://www.google.com/search?tbm=isch&q=modernismo+Casa+Zapata+Cartagena)
 - **Casa Clares, Cartagena (Region of Murcia)**. A house of 1906 by Mario Spottorno ([Wikipedia (Spanish): Modernismo en Cartagena y La Unión](https://es.wikipedia.org/wiki/Modernismo_en_Cartagena_y_La_Uni%C3%B3n)).
   - Maps: [Google Maps: Casa Clares, Cartagena, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Clares,+Cartagena,+Spain)
@@ -2908,7 +2908,7 @@ The town style is *barroco compostelano*, the baroque of Santiago de Compostela.
   - Images: [Google Images: casa palacio granito esgrafiado Palacio de las Cigüeñas Cáceres](https://www.google.com/search?tbm=isch&q=casa+palacio+granito+esgrafiado+Palacio+de+las+Cig%C3%BCe%C3%B1as+C%C3%A1ceres)
 - **Casa de las Veletas, Plaza de las Veletas, Cáceres (Extremadura)**. A palace over an Almohad water tank, the oldest in the town ([Wikipedia (Spanish): Ciudad Monumental de Cáceres](https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres)).
   - Maps: [Google Maps: Casa de las Veletas, Plaza de las Veletas, Cáceres, Spain](https://www.google.com/maps/search/?api=1&query=Casa+de+las+Veletas,+Plaza+de+las+Veletas,+C%C3%A1ceres,+Spain)
-  - Commons: [Commons: Museo de Cáceres](https://commons.wikimedia.org/wiki/Category:Museo_de_C%C3%A1ceres) (category)
+  - Commons: [Commons: Exterior of the Palacio de las Veletas](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Palacio_de_las_Veletas) (category)
   - Images: [Google Images: casa palacio granito esgrafiado Casa de las Veletas Cáceres](https://www.google.com/search?tbm=isch&q=casa+palacio+granito+esgrafiado+Casa+de+las+Veletas+C%C3%A1ceres)
 - **Palacio de Toledo-Moctezuma, Plaza del Conde de Canilleros, Cáceres (Extremadura)**. A palace that now holds the provincial archive ([Wikipedia (Spanish): Ciudad Monumental de Cáceres](https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres)).
   - Maps: [Google Maps: Palacio de Toledo-Moctezuma, Plaza del Conde de Canilleros, Cáceres, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Toledo-Moctezuma,+Plaza+del+Conde+de+Canilleros,+C%C3%A1ceres,+Spain)
@@ -3046,7 +3046,7 @@ The town style is *barroco compostelano*, the baroque of Santiago de Compostela.
   - Images: [Google Images: plateresco University of Salamanca, front Salamanca](https://www.google.com/search?tbm=isch&q=plateresco+University+of+Salamanca,+front+Salamanca)
 - **Convent of San Esteban, Salamanca (Castile and León)**. A late church front of 1590–92 by Juan Ribero de Rada ([Wikipedia (Spanish): Plateresco](https://es.wikipedia.org/wiki/Plateresco)).
   - Maps: [Google Maps: Convent of San Esteban, Salamanca, Spain](https://www.google.com/maps/search/?api=1&query=Convent+of+San+Esteban,+Salamanca,+Spain)
-  - Commons: [Commons: Convent of San Esteban, Salamanca](https://commons.wikimedia.org/wiki/Category:Convent_of_San_Esteban,_Salamanca) (category)
+  - Commons: [Commons: Exterior of the Convent of San Esteban, Salamanca](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Convent_of_San_Esteban,_Salamanca) (category)
   - Images: [Google Images: plateresco Convent of San Esteban Salamanca](https://www.google.com/search?tbm=isch&q=plateresco+Convent+of+San+Esteban+Salamanca)
 - **Palacio de Monterrey, Salamanca (Castile and León)**. A town palace by Rodrigo Gil de Hontañón ([Wikipedia (Spanish): Arquitectura renacentista española](https://es.wikipedia.org/wiki/Arquitectura_renacentista_espa%C3%B1ola)).
   - Maps: [Google Maps: Palacio de Monterrey, Salamanca, Spain](https://www.google.com/maps/search/?api=1&query=Palacio+de+Monterrey,+Salamanca,+Spain)
@@ -3070,7 +3070,7 @@ The town style is *barroco compostelano*, the baroque of Santiago de Compostela.
   - Images: [Google Images: plateresco Palacio de los Guzmanes León](https://www.google.com/search?tbm=isch&q=plateresco+Palacio+de+los+Guzmanes+Le%C3%B3n)
 - **Colegio Mayor de San Ildefonso, Alcalá de Henares (Community of Madrid)**. The university front of 1537–53, designed by Rodrigo Gil de Hontañón ([Wikipedia (Spanish): Plateresco](https://es.wikipedia.org/wiki/Plateresco)).
   - Maps: [Google Maps: Colegio Mayor de San Ildefonso, Alcalá de Henares, Spain](https://www.google.com/maps/search/?api=1&query=Colegio+Mayor+de+San+Ildefonso,+Alcal%C3%A1+de+Henares,+Spain)
-  - Commons: [Commons: Colegio Mayor de San Ildefonso (Alcalá de Henares)](https://commons.wikimedia.org/wiki/Category:Colegio_Mayor_de_San_Ildefonso_(Alcal%C3%A1_de_Henares)) (category)
+  - Commons: [Commons: Renaissance facade of the Colegio Mayor de San Ildefonso, University of Alcalá](https://commons.wikimedia.org/wiki/Category:Renaissance_facade_of_the_Colegio_Mayor_de_San_Ildefonso,_University_of_Alcal%C3%A1) (category)
   - Images: [Google Images: plateresco Colegio Mayor de San Ildefonso Alcalá de Henares](https://www.google.com/search?tbm=isch&q=plateresco+Colegio+Mayor+de+San+Ildefonso+Alcal%C3%A1+de+Henares)
 - **City hall of Seville, Seville (Andalusia)**. Built mainly in 1526–64 and begun by Diego de Riaño, with fine reliefs and statues of Hercules and Julius Caesar ([Wikipedia (Spanish): Casa consistorial de Sevilla](https://es.wikipedia.org/wiki/Casa_consistorial_de_Sevilla)).
   - Maps: [Google Maps: City hall of Seville, Seville, Spain](https://www.google.com/maps/search/?api=1&query=City+hall+of+Seville,+Seville,+Spain)
@@ -3204,7 +3204,7 @@ The style is named after the architect Juan de Herrera ([Wikipedia (Spanish): Ar
   - Images: [Google Images: herreriano chapitel Church of San Bernabé El Escorial](https://www.google.com/search?tbm=isch&q=herreriano+chapitel+Church+of+San+Bernab%C3%A9+El+Escorial)
 - **Valladolid Cathedral, Valladolid (Castile and León)**. Juan de Herrera's design for a cathedral ([Wikipedia (Spanish): Arquitectura herreriana](https://es.wikipedia.org/wiki/Arquitectura_herreriana)).
   - Maps: [Google Maps: Valladolid Cathedral, Valladolid, Spain](https://www.google.com/maps/search/?api=1&query=Valladolid+Cathedral,+Valladolid,+Spain)
-  - Commons: [Commons: Cathedral of Valladolid](https://commons.wikimedia.org/wiki/Category:Cathedral_of_Valladolid) (category)
+  - Commons: [Commons: Main facade of the cathedral of Valladolid](https://commons.wikimedia.org/wiki/Category:Main_facade_of_the_cathedral_of_Valladolid) (category) · [Commons: Exterior of the cathedral of Valladolid](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_cathedral_of_Valladolid) (category)
   - Images: [Google Images: herreriano chapitel Valladolid Cathedral Valladolid](https://www.google.com/search?tbm=isch&q=herreriano+chapitel+Valladolid+Cathedral+Valladolid)
 - **Puente de Segovia, Calle de Segovia, Madrid (Community of Madrid)**. A stone bridge by Juan de Herrera ([Wikipedia (Spanish): Arquitectura herreriana](https://es.wikipedia.org/wiki/Arquitectura_herreriana)).
   - Maps: [Google Maps: Puente de Segovia, Calle de Segovia, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Puente+de+Segovia,+Calle+de+Segovia,+Madrid,+Spain)
@@ -3377,7 +3377,7 @@ The style is named after the architect Juan de Herrera ([Wikipedia (Spanish): Ar
   - Images: [Google Images: castillo Royal Palace of Olite Olite](https://www.google.com/search?tbm=isch&q=castillo+Royal+Palace+of+Olite+Olite)
 - **Bellver Castle, Palma (Balearic Islands)**. The round one: a circular castle of 1300–11 by Pere Salvà for James II, with a keep that stands apart ([Wikipedia (Spanish): Castillo de Bellver](https://es.wikipedia.org/wiki/Castillo_de_Bellver)).
   - Maps: [Google Maps: Bellver Castle, Palma, Spain](https://www.google.com/maps/search/?api=1&query=Bellver+Castle,+Palma,+Spain)
-  - Commons: [Commons: Bellver Castle](https://commons.wikimedia.org/wiki/Category:Bellver_Castle) (category)
+  - Commons: [Commons: Bellver Castle - Whole](https://commons.wikimedia.org/wiki/Category:Bellver_Castle_-_Whole) (category)
   - Images: [Google Images: castillo Bellver Castle Palma](https://www.google.com/search?tbm=isch&q=castillo+Bellver+Castle+Palma)
 - **Alcázar of Segovia, Segovia (Castile and León)**. Begun in the 12th century. The big tower of John II dates from 1440–65, the slate roofs from Philip II; a fire gutted it in 1862 ([Wikipedia (Spanish): Alcázar de Segovia](https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_Segovia)).
   - Maps: [Google Maps: Alcázar of Segovia, Segovia, Spain](https://www.google.com/maps/search/?api=1&query=Alc%C3%A1zar+of+Segovia,+Segovia,+Spain)
@@ -3522,7 +3522,7 @@ The style is named after the architect Juan de Herrera ([Wikipedia (Spanish): Ar
 
 - **Alcazaba of Málaga, Málaga (Andalusia)**. A Moorish palace-fort inside three rings of walls with eight fortified gates. Its builders reused Roman columns; restored in the 1930s ([Wikipedia (Spanish): Alcazaba de Málaga](https://es.wikipedia.org/wiki/Alcazaba_de_M%C3%A1laga)).
   - Maps: [Google Maps: Alcazaba of Málaga, Málaga, Spain](https://www.google.com/maps/search/?api=1&query=Alcazaba+of+M%C3%A1laga,+M%C3%A1laga,+Spain)
-  - Commons: [Commons: Alcazaba of Málaga](https://commons.wikimedia.org/wiki/Category:Alcazaba_of_M%C3%A1laga) (category)
+  - Commons: [Commons: Walls in the Alcazaba of Málaga](https://commons.wikimedia.org/wiki/Category:Walls_in_the_Alcazaba_of_M%C3%A1laga) (category) · [Commons: Towers in the Alcazaba of Málaga](https://commons.wikimedia.org/wiki/Category:Towers_in_the_Alcazaba_of_M%C3%A1laga) (category)
   - Images: [Google Images: arte nazarí andalusí Alcazaba of Málaga Málaga](https://www.google.com/search?tbm=isch&q=arte+nazar%C3%AD+andalus%C3%AD+Alcazaba+of+M%C3%A1laga+M%C3%A1laga)
 - **Alcazaba of the Alhambra, Granada (Andalusia)**. The fortress end of the Alhambra, from 1238: rammed earth, lime concrete and brick, with a keep 26 m tall ([Wikipedia (Spanish): Alcazaba de la Alhambra](https://es.wikipedia.org/wiki/Alcazaba_de_la_Alhambra)).
   - Maps: [Google Maps: Alcazaba of the Alhambra, Granada, Spain](https://www.google.com/maps/search/?api=1&query=Alcazaba+of+the+Alhambra,+Granada,+Spain)
@@ -4144,7 +4144,7 @@ A *castillete* is the winding tower over a mine shaft, a *cargadero* a loading p
   - Images: [Google Images: patrimonio minero Riotinto ore pier Huelva](https://www.google.com/search?tbm=isch&q=patrimonio+minero+Riotinto+ore+pier+Huelva)
 - **Mine of Peña del Hierro, Nerva (Andalusia)**. An open pit worked from 1853 to 1972, with a crushing plant, a manager's house and workers' housing ([Wikipedia (Spanish): Mina de Peña del Hierro](https://es.wikipedia.org/wiki/Mina_de_Pe%C3%B1a_del_Hierro)).
   - Maps: [Google Maps: Mine of Peña del Hierro, Nerva, Spain](https://www.google.com/maps/search/?api=1&query=Mine+of+Pe%C3%B1a+del+Hierro,+Nerva,+Spain)
-  - Commons: [Commons: Peña del Hierro Mine](https://commons.wikimedia.org/wiki/Category:Pe%C3%B1a_del_Hierro_Mine) (category)
+  - Commons: [Commons: Trituradora y Tolva de Peña de Hierro](https://commons.wikimedia.org/wiki/Category:Trituradora_y_Tolva_de_Pe%C3%B1a_de_Hierro) (category) · [Commons: Peña del Hierro Mine](https://commons.wikimedia.org/wiki/Category:Pe%C3%B1a_del_Hierro_Mine) (category)
   - Images: [Google Images: patrimonio minero Mine of Peña del Hierro Nerva](https://www.google.com/search?tbm=isch&q=patrimonio+minero+Mine+of+Pe%C3%B1a+del+Hierro+Nerva)
 - **La Tortilla lead works, Linares (Andalusia)**. A mine and smelter of the 1870s and 1880s; ruined halls and two chimneys are left ([Wikipedia (Spanish): Mina-Fundición La Tortilla](https://es.wikipedia.org/wiki/Mina-Fundici%C3%B3n_La_Tortilla)).
   - Maps: [Google Maps: La Tortilla lead works, Linares, Spain](https://www.google.com/maps/search/?api=1&query=La+Tortilla+lead+works,+Linares,+Spain)
@@ -4480,11 +4480,11 @@ The name comes from the Gran Vía, the street cut through old Madrid from 1910 o
   - Images: [Google Images: románico Church of the Vera Cruz Segovia](https://www.google.com/search?tbm=isch&q=rom%C3%A1nico+Church+of+the+Vera+Cruz+Segovia)
 - **San Juan de Duero, Soria (Castile and León)**. The ruin: a cloister of 44 arches without a roof, round on one side, pointed and crossing each other on another. 12th and 13th centuries ([Wikipedia (Spanish): Monasterio de San Juan de Duero](https://es.wikipedia.org/wiki/Monasterio_de_San_Juan_de_Duero)).
   - Maps: [Google Maps: San Juan de Duero, Soria, Spain](https://www.google.com/maps/search/?api=1&query=San+Juan+de+Duero,+Soria,+Spain)
-  - Commons: [Commons: Monastery of San Juan de Duero, Soria](https://commons.wikimedia.org/wiki/Category:Monastery_of_San_Juan_de_Duero,_Soria) (category)
+  - Commons: [Commons: Cloister of the Monastery of San Juan de Duero, Soria](https://commons.wikimedia.org/wiki/Category:Cloister_of_the_Monastery_of_San_Juan_de_Duero,_Soria) (category) · [Commons: Monastery of San Juan de Duero, Soria](https://commons.wikimedia.org/wiki/Category:Monastery_of_San_Juan_de_Duero,_Soria) (category)
   - Images: [Google Images: románico San Juan de Duero Soria](https://www.google.com/search?tbm=isch&q=rom%C3%A1nico+San+Juan+de+Duero+Soria)
 - **Santo Domingo, Soria (Castile and León)**. A church with a richly carved front of the late 12th century ([Wikipedia (Spanish): Románico español](https://es.wikipedia.org/wiki/Rom%C3%A1nico_espa%C3%B1ol)).
   - Maps: [Google Maps: Santo Domingo, Soria, Spain](https://www.google.com/maps/search/?api=1&query=Santo+Domingo,+Soria,+Spain)
-  - Commons: [Commons: Church of Santo Domingo, Soria](https://commons.wikimedia.org/wiki/Category:Church_of_Santo_Domingo,_Soria) (category)
+  - Commons: [Commons: Exterior of the Church of Santo Domingo, Soria](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_Santo_Domingo,_Soria) (category) · [Commons: Church of Santo Domingo, Soria](https://commons.wikimedia.org/wiki/Category:Church_of_Santo_Domingo,_Soria) (category)
   - Images: [Google Images: románico Santo Domingo Soria](https://www.google.com/search?tbm=isch&q=rom%C3%A1nico+Santo+Domingo+Soria)
 - **Old Cathedral of Salamanca, Salamanca (Castile and León)**. A 12th-century cathedral with a dome tower finished in 1236 ([Wikipedia: Spanish Romanesque](https://en.wikipedia.org/wiki/Spanish_Romanesque); [Wikipedia (Spanish): Románico español](https://es.wikipedia.org/wiki/Rom%C3%A1nico_espa%C3%B1ol)).
   - Maps: [Google Maps: Old Cathedral of Salamanca, Salamanca, Spain](https://www.google.com/maps/search/?api=1&query=Old+Cathedral+of+Salamanca,+Salamanca,+Spain)

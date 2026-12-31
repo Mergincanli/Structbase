@@ -108,7 +108,7 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
   - Images: [Google Images: neomudéjar Las Ventas bullring Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Las+Ventas+bullring+Madrid)
 - **Church of San Fermín de los Navarros, Madrid (Community of Madrid)**. A brick church of 1891 by Eugenio Jiménez Correa and Carlos Velasco ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: [Google Maps: Church of San Fermín de los Navarros, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+San+Ferm%C3%ADn+de+los+Navarros,+Madrid,+Spain)
-  - Commons: [Commons: Church of San Fermín de los Navarros](https://commons.wikimedia.org/wiki/Category:Church_of_San_Ferm%C3%ADn_de_los_Navarros) (category)
+  - Commons: [Commons: Exterior of the Church of San Fermín de los Navarros](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Church_of_San_Ferm%C3%ADn_de_los_Navarros) (category)
   - Images: [Google Images: neomudéjar Church of San Fermín de los Navarros Madrid](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Church+of+San+Ferm%C3%ADn+de+los+Navarros+Madrid)
 - **Church of La Paloma, Madrid (Community of Madrid)**. A brick church by Lorenzo Álvarez Capra, finished in 1912 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: [Google Maps: Church of La Paloma, Madrid, Spain](https://www.google.com/maps/search/?api=1&query=Church+of+La+Paloma,+Madrid,+Spain)

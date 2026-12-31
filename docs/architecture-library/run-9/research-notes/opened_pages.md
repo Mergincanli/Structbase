@@ -272,7 +272,6 @@ Found with searches on Commons. The best picture of every page was then looked a
 - https://commons.wikimedia.org/wiki/Category:G%C4%A7ajn_Tuffie%C4%A7a_Tower
 - https://commons.wikimedia.org/wiki/Category:G%C4%A7allis_Tower
 - https://commons.wikimedia.org/wiki/Category:Gar%C3%B0skagaviti_(1897)
-- https://commons.wikimedia.org/wiki/Category:Glaumb%C3%A6r
 - https://commons.wikimedia.org/wiki/Category:Grafarkirkja
 - https://commons.wikimedia.org/wiki/Category:Grand_Harbour_Dock_no._1
 - https://commons.wikimedia.org/wiki/Category:Grandmaster%27s_Palace
@@ -365,6 +364,7 @@ Found with searches on Commons. The best picture of every page was then looked a
 - https://commons.wikimedia.org/wiki/Category:Tas-Sil%C4%A1_Temples
 - https://commons.wikimedia.org/wiki/Category:Teatro_Manoel
 - https://commons.wikimedia.org/wiki/Category:Torre_dello_Standardo
+- https://commons.wikimedia.org/wiki/Category:Turf_houses_in_Glaumb%C3%A6r
 - https://commons.wikimedia.org/wiki/Category:Turkish_Military_Cemetery_(Malta)
 - https://commons.wikimedia.org/wiki/Category:University_of_Iceland_(Main_building)
 - https://commons.wikimedia.org/wiki/Category:V%C3%AD%C3%B0im%C3%BDrarkirkja
