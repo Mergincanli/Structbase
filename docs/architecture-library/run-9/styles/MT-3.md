@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Malta | High | No |
 
-Data: the `MT-3` row of [run9_styles.csv](../run9_styles.csv) and its 15 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `MT-3` row of [run9_styles.csv](../run9_styles.csv) and its 15 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Urban or civic
 **At a glance:** Every village has a cathedral of its own: a golden front between two bell towers with clocks, a big dome behind, and all roads running towards its steps.

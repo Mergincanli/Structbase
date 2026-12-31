@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Iceland | Medium | No |
 
-Data: the `IS-8` row of [run9_styles.csv](../run9_styles.csv) and its 14 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `IS-8` row of [run9_styles.csv](../run9_styles.csv) and its 14 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Expressive 1870–1939
 **At a glance:** Soft grey blocks that sparkle a little: walls crusted with crushed stone and shells, windows that wrap round the corner, rounded balconies and a low roof hidden behind an edge.

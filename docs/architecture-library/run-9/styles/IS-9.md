@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Industrial or infrastructure 1870–1939 | Iceland | Medium | No |
 
-Data: the `IS-9` row of [run9_styles.csv](../run9_styles.csv) and its 15 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `IS-9` row of [run9_styles.csv](../run9_styles.csv) and its 15 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Industrial or infrastructure 1870–1939
 **At a glance:** Bare concrete giants at the end of the world: a factory as long as a street under a fjord wall, rusty tanks and a ship pulled ashore, and on the capes small square lighthouses in white or bright orange.

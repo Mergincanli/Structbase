@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Iceland | High | No |
 
-Data: the `IS-3` row of [run9_styles.csv](../run9_styles.csv) and its 18 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `IS-3` row of [run9_styles.csv](../run9_styles.csv) and its 18 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Urban or civic
 **At a glance:** A long low house of tarred logs with small white windows and a very steep roof, brought in pieces by ship; next to it a plain pale stone house with a hipped roof, as sober as a Danish country office.

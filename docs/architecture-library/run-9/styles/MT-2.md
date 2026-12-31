@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Malta | High | No |
 
-Data: the `MT-2` row of [run9_styles.csv](../run9_styles.csv) and its 20 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `MT-2` row of [run9_styles.csv](../run9_styles.csv) and its 20 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Urban or civic
 **At a glance:** Long calm blocks of golden stone built by an order of knights: huge rough corner stones, one strong cornice and even rows of framed windows, and in the middle a gate that suddenly breaks out in columns, trophies and coats of arms.

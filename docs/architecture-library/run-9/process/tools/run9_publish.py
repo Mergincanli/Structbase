@@ -25,8 +25,8 @@ RUN = dict(
     schema='styles', cols=STYLE_COLS, ex_code='style_code',
     entry_word='style', entries_word='styles',
     countries={},
-    commons_note='Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app\'s '
-                 'photo index then read each of them through the Commons database.',
+    commons_note='Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best '
+                 'picture of each was looked at, and pages that showed another building were replaced or taken out.',
     commons_note_none='A search limited to Wikimedia Commons on 31 December 2026 found no category for this entry; '
                       'each example says what to search for.',
     photo_caveat='Live from Wikimedia Commons. Run 9 found these categories by searching Commons. They show today\'s '

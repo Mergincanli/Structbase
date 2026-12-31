@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Urban or civic | Malta | High | No |
 
-Data: the `MT-4` row of [run9_styles.csv](../run9_styles.csv) and its 20 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `MT-4` row of [run9_styles.csv](../run9_styles.csv) and its 20 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Urban or civic
 **At a glance:** Golden walls that grow out of the rock: slanted bastions as sharp as ship bows round the harbours, and along the coast lonely square towers with a turret on each corner, each within sight of the next.

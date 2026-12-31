@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Malta | High | No |
 
-Data: the `MT-5` row of [run9_styles.csv](../run9_styles.csv) and its 14 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `MT-5` row of [run9_styles.csv](../run9_styles.csv) and its 14 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Regional or vernacular
 **At a glance:** Blocks of golden stone among dry walls and prickly pears: a farm like a closed cube with a court inside, a round hut of loose stones like a beehive, and a slim round mill tower growing out of a low square house.

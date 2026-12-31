@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Malta | High | No |
 
-Data: the `MT-1` row of [run9_styles.csv](../run9_styles.csv) and its 14 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `MT-1` row of [run9_styles.csv](../run9_styles.csv) and its 14 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Regional or vernacular
 **At a glance:** Honey-coloured stone on both sides of a steep street, and on every house a wooden box with little windows, painted green, red or blue, hanging over the pavement like a row of ship cabins.

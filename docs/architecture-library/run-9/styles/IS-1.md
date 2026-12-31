@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Regional or vernacular | Iceland | High | No |
 
-Data: the `IS-1` row of [run9_styles.csv](../run9_styles.csv) and its 19 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `IS-1` row of [run9_styles.csv](../run9_styles.csv) and its 19 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Regional or vernacular
 **At a glance:** A village of little green hills with wooden faces: five or six pointed white or dark timber gables in a row, thick walls of stone and turf between them, and grass growing over every roof.

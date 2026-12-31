@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Expressive 1870–1939 | Malta | High | No |
 
-Data: the `MT-8` row of [run9_styles.csv](../run9_styles.csv) and its 19 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches limited to Commons; the app's photo index then read each of them through the Commons database.
+Data: the `MT-8` row of [run9_styles.csv](../run9_styles.csv) and its 19 example places in [run9_examples.csv](../run9_examples.csv). Its Wikimedia Commons pages were found on 31 December 2026 with searches on Commons; the best picture of each was looked at, and pages that showed another building were replaced or taken out.
 
 **Category:** Expressive 1870–1939
 **At a glance:** A seaside front with a wink: tall arches with a laughing child's head, flowers over the door, coloured tiles, and next door a smooth cinema with round corners.
