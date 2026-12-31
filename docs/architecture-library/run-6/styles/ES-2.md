@@ -108,7 +108,7 @@ Catalan *vapor* (a steam-driven mill), *fàbrica* and, for the winery, *celler c
   - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Rubí Rubí](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Rub%C3%AD+Rub%C3%AD)
 - **Celler Cooperatiu, Sant Cugat, Sant Cugat del Vallès (Catalonia)**. A winery of 1921 by Martinell that still has its press, scales and belts ([Wikipedia (Spanish): Museo de Sant Cugat](https://es.wikipedia.org/wiki/Museo_de_Sant_Cugat)).
   - Maps: [Google Maps: Celler Cooperatiu, Sant Cugat, Sant Cugat del Vallès, Spain](https://www.google.com/maps/search/?api=1&query=Celler+Cooperatiu,+Sant+Cugat,+Sant+Cugat+del+Vall%C3%A8s,+Spain)
-  - Commons: [Commons: Museu de Sant Cugat](https://commons.wikimedia.org/wiki/Category:Museu_de_Sant_Cugat) (category)
+  - Commons: [Commons: File:Celler cooperatiu de Sant Cugat - 20240102 173709.jpg](https://commons.wikimedia.org/wiki/File:Celler_cooperatiu_de_Sant_Cugat_-_20240102_173709.jpg) (file)
   - Images: [Google Images: celler colònia tèxtil Celler Cooperatiu, Sant Cugat Sant Cugat del Vallès](https://www.google.com/search?tbm=isch&q=celler+col%C3%B2nia+t%C3%A8xtil+Celler+Cooperatiu,+Sant+Cugat+Sant+Cugat+del+Vall%C3%A8s)
 - **Colònia Sedó, Esparreguera (Catalonia)**. A mill village founded in 1846: halls, chimneys, an aqueduct, a church with a school and seven parallel streets of workers' houses ([Wikipedia (Spanish): Colonia Sedó](https://es.wikipedia.org/wiki/Colonia_Sed%C3%B3)).
   - Maps: [Google Maps: Colònia Sedó, Esparreguera, Spain](https://www.google.com/maps/search/?api=1&query=Col%C3%B2nia+Sed%C3%B3,+Esparreguera,+Spain)

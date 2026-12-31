@@ -72,15 +72,15 @@ Writers often call the look Siculo-Norman, but the best houses are of the 15th c
   - Images: {{IMAGES: medieval house chapel Palazzo Santa Sofia Mdina}}
 - **Palazzo Costanzo, Villegaignon Street, Mdina (Malta)**. The town's later, calmer kind of house, finished in 1666: a plain symmetrical wall, an oval window over the door and an open balcony on simple brackets ([Wikipedia: Palazzo Costanzo](https://en.wikipedia.org/wiki/Palazzo_Costanzo)).
   - Maps: {{MAPS: Palazzo Costanzo, Villegaignon Street, Mdina, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palazzo Costanzo, Mdina".
+  - Commons: [Commons: File:Palazzo Costanzo.jpeg](https://commons.wikimedia.org/wiki/File:Palazzo_Costanzo.jpeg) (file)
   - Images: {{IMAGES: medieval house chapel Palazzo Costanzo Mdina}}
 - **Palazzo Testaferrata, 29 Villegaignon Street, Mdina (Malta)**. One of the noble houses in the row along the main street, on the national list of monuments ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: {{MAPS: Palazzo Testaferrata, 29 Villegaignon Street, Mdina, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palazzo Testaferrata, Mdina".
+  - Commons: [Commons: Palazzo Testaferrata](https://commons.wikimedia.org/wiki/Category:Palazzo_Testaferrata) (category)
   - Images: {{IMAGES: medieval house chapel Palazzo Testaferrata Mdina}}
 - **Casa Mdina, 20 Villegaignon Street, Mdina (Malta)**. A listed old house at the corner of St Agatha's square ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: {{MAPS: Casa Mdina, 20 Villegaignon Street, Mdina, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Mdina, Mdina".
+  - Commons: [Commons: File:Casa Mdina, Mdina, isla de Malta, Malta, 2021-08-25, DD 157.jpg](https://commons.wikimedia.org/wiki/File:Casa_Mdina,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_157.jpg) (file) · [Commons: File:Casa Mdina.jpg](https://commons.wikimedia.org/wiki/File:Casa_Mdina.jpg) (file)
   - Images: {{IMAGES: medieval house chapel Casa Mdina Mdina}}
 - **Palazzo Ferriol, St Nicholas Street, Mdina (Malta)**. A listed house in the quiet eastern lanes, away from the main street ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: {{MAPS: Palazzo Ferriol, St Nicholas Street, Mdina, Malta}}
@@ -92,7 +92,7 @@ Writers often call the look Siculo-Norman, but the best houses are of the 15th c
   - Images: {{IMAGES: medieval house chapel Corte Capitanale Mdina}}
 - **Herald's Loggia, Council Square, Mdina (Malta)**. A small open loggia from which the town's decrees were read, across from the court ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: {{MAPS: Herald's Loggia, Council Square, Mdina, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Herald's Loggia, Mdina".
+  - Commons: [Commons: File:Herald's Loggia.jpg](https://commons.wikimedia.org/wiki/File:Herald%27s_Loggia.jpg) (file)
   - Images: {{IMAGES: medieval house chapel Herald's Loggia Mdina}}
 - **Banca Giuratale, Villegaignon Street, Mdina (Malta)**. The town council's house of 1726–28, also from Mondion's rebuilding ([Wikipedia: Maltese Baroque architecture](https://en.wikipedia.org/wiki/Maltese_Baroque_architecture)).
   - Maps: {{MAPS: Banca Giuratale, Villegaignon Street, Mdina, Malta}}

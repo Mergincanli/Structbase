@@ -108,7 +108,7 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Images: {{IMAGES: British period building Carmelite Church St Julian's}}
 - **Vincenzo Bugeja Institute, St Joseph High Road, Ħamrun (Malta)**. A large charity school of 1880 by Galizia ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
   - Maps: {{MAPS: Vincenzo Bugeja Institute, St Joseph High Road, Ħamrun, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Vincenzo Bugeja Institute, Ħamrun".
+  - Commons: [Commons: File:Istituto Tecnico Vincenzo Bugeja.jpg](https://commons.wikimedia.org/wiki/File:Istituto_Tecnico_Vincenzo_Bugeja.jpg) (file) · [Commons: File:Santa Venera Institute Vincenzo Bugeja.jpg](https://commons.wikimedia.org/wiki/File:Santa_Venera_Institute_Vincenzo_Bugeja.jpg) (file)
   - Images: {{IMAGES: British period building Vincenzo Bugeja Institute Ħamrun}}
 - **Ta' Braxia Cemetery, Triq Nazzjonali, Pietà (Malta)**. A walled garden cemetery for foreigners, laid out by Galizia in 1855; a domed stone chapel to Lady Hamilton-Gordon was added later ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia); [Wikipedia: Architecture of Malta](https://en.wikipedia.org/wiki/Architecture_of_Malta)).
   - Maps: {{MAPS: Ta' Braxia Cemetery, Triq Nazzjonali, Pietà, Malta}}
@@ -116,7 +116,7 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Images: {{IMAGES: British period building Ta' Braxia Cemetery Pietà}}
 - **Casino Notabile, Saqqajja, Rabat (Malta)**. A little pleasure pavilion of 1888 by Webster Paulson on the edge of the hill below Mdina, in a French manner ([Wikipedia: Architecture of Malta](https://en.wikipedia.org/wiki/Architecture_of_Malta)).
   - Maps: {{MAPS: Casino Notabile, Saqqajja, Rabat, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casino Notabile, Rabat".
+  - Commons: [Commons: Casino Notabile](https://commons.wikimedia.org/wiki/Category:Casino_Notabile) (category)
   - Images: {{IMAGES: British period building Casino Notabile Rabat}}
 - **Covered market, Merchants Street, Valletta (Malta)**. An iron market hall of 1859–61, built under Galizia's direction with Scamp as adviser ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia); [Wikipedia: William Scamp](https://en.wikipedia.org/wiki/William_Scamp)).
   - Maps: {{MAPS: Covered market, Merchants Street, Valletta, Malta}}
@@ -124,7 +124,7 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Images: {{IMAGES: British period building Covered market Valletta}}
 - **Dockyard No. 1 Dock, Dock 1, Cospicua (Malta)**. The first dry dock, begun in 1844 and opened in 1848, cut into the heart of the town. Some of the workshops around it were lost in the war ([Wikipedia: William Scamp](https://en.wikipedia.org/wiki/William_Scamp)).
   - Maps: {{MAPS: Dockyard No. 1 Dock, Dock 1, Cospicua, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Dockyard No. 1 Dock, Cospicua".
+  - Commons: [Commons: Grand Harbour Dock no. 1](https://commons.wikimedia.org/wiki/Category:Grand_Harbour_Dock_no._1) (category)
   - Images: {{IMAGES: British period building Dockyard No. 1 Dock Cospicua}}
 - **Valletta Waterfront, Pinto Stores, Pinto Wharf, Floriana (Malta)**. A row of quayside stores of 1752; their fronts were rebuilt after wartime bombs. The doors are painted by cargo: blue for fish, green for greens, yellow for wheat, red for wine ([Wikipedia: Valletta Waterfront](https://en.wikipedia.org/wiki/Valletta_Waterfront)).
   - Maps: {{MAPS: Valletta Waterfront, Pinto Stores, Pinto Wharf, Floriana, Malta}}

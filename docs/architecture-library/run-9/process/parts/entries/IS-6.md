@@ -64,7 +64,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
 
 - **Safnahúsið, Hverfisgata 15, Reykjavík (Capital Region)**. The national library of 1906–08 by Johannes Magdahl Nielsen: planned in stone and copper, built in concrete and iron, with crests of famous writers ([Wikipedia: Safnahúsið](https://en.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0)).
   - Maps: {{MAPS: Safnahúsið, Hverfisgata 15, Reykjavík, Iceland}}
-  - Commons: [Commons: Culture House, Reykjavík](https://commons.wikimedia.org/wiki/Category:Culture_House,_Reykjav%C3%ADk) (category)
+  - Commons: [Commons: Þjóðmenningarhús](https://commons.wikimedia.org/wiki/Category:%C3%9Ej%C3%B3%C3%B0menningarh%C3%BAs) (category)
   - Images: {{IMAGES: steinsteypuhús Safnahúsið Reykjavík}}
 - **Skólabrú 2, Reykjavík (Capital Region)**. A concrete house of 1912 by Rögnvaldur Ólafsson: thick walls, rounded gables and a proud corner ([Sofia Nannini: concrete housing in Reykjavik](https://iris.polito.it/retrieve/handle/11583/2982354/670848)).
   - Maps: {{MAPS: Skólabrú 2, Reykjavík, Iceland}}
@@ -72,7 +72,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: {{IMAGES: steinsteypuhús Skólabrú 2 Reykjavík}}
 - **Austurstræti 16, Reykjavík (Capital Region)**. Guðjón Samúelsson's corner block of 1916–18 in reinforced concrete, with a protected pharmacy inside ([National register of Iceland: Austurstræti 16](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/austurstraeti-16)).
   - Maps: {{MAPS: Austurstræti 16, Reykjavík, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Austurstræti 16, Reykjavík".
+  - Commons: [Commons: File:Reykjavík - Austurstræti 16 - Iceland.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_Austurstr%C3%A6ti_16_-_Iceland.jpg) (file) · [Commons: File:Reykjavík - Austurstræti 16 (2).jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_Austurstr%C3%A6ti_16_(2).jpg) (file)
   - Images: {{IMAGES: steinsteypuhús Austurstræti 16 Reykjavík}}
 - **Eimskip house, Pósthússtræti 2, Reykjavík (Capital Region)**. The steamship company's office of 1919, also by Guðjón Samúelsson ([National register of Iceland: Eimskip house](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/posthusstraeti-2)).
   - Maps: {{MAPS: Eimskip house, Pósthússtræti 2, Reykjavík, Iceland}}
@@ -108,7 +108,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: {{IMAGES: steinsteypuhús Bergþórugata 39–45 Reykjavík}}
 - **Hverfisgata 12, Reykjavík (Capital Region)**. A house of 1910, one of the early concrete ones ([Sofia Nannini: from turf to concrete (Arts, 2018)](https://iris.polito.it/retrieve/handle/11583/2715611/212701/arts-07-00068-v2.pdf)).
   - Maps: {{MAPS: Hverfisgata 12, Reykjavík, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hverfisgata 12, Reykjavík".
+  - Commons: [Commons: File:Hverfisgata 12 (4267258752).jpg](https://commons.wikimedia.org/wiki/File:Hverfisgata_12_(4267258752).jpg) (file)
   - Images: {{IMAGES: steinsteypuhús Hverfisgata 12 Reykjavík}}
 - **Oddeyrargata 26–36, Akureyri (Northeast Iceland)**. A row of houses of 1926–34 in concrete classicism ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: {{MAPS: Oddeyrargata 26–36, Akureyri, Iceland}}
@@ -128,7 +128,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: {{IMAGES: steinsteypuhús Sveinatunga Norðurárdalur}}
 - **Vífilsstaðir, Garðabær (Capital Region)**. A sanatorium of 1908–10 by Rögnvaldur Ólafsson ([Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf); [Your Friend in Reykjavik: architects of the city](https://yourfriendinreykjavik.com/?p=17668)).
   - Maps: {{MAPS: Vífilsstaðir, Garðabær, Iceland}}
-  - Commons: [Commons: Vífilsstaðir](https://commons.wikimedia.org/wiki/Category:V%C3%ADfilssta%C3%B0ir) (category)
+  - Commons: [Commons: File:Vifilsstaðaspítali.jpg](https://commons.wikimedia.org/wiki/File:Vifilssta%C3%B0asp%C3%ADtali.jpg) (file)
   - Images: {{IMAGES: steinsteypuhús Vífilsstaðir Garðabær}}
 - **Þingholtsstræti 29a, Reykjavík (Capital Region)**. A neo-baroque villa in concrete, 1916 by Einar Erlendsson, later the city library ([Your Friend in Reykjavik: architects of the city](https://yourfriendinreykjavik.com/?p=17668)).
   - Maps: {{MAPS: Þingholtsstræti 29a, Reykjavík, Iceland}}

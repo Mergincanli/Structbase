@@ -78,7 +78,7 @@ The temples have no original name; English writers say megalithic, "of great sto
   - Images: [Google Images: megalithic temple Ħaġar Qim Qrendi](https://www.google.com/search?tbm=isch&q=megalithic+temple+%C4%A6a%C4%A1ar+Qim+Qrendi)
 - **Mnajdra, Triq Ħaġar Qim, Qrendi (Malta)**. Three clover-leaf temples in a hollow by the sea, half a kilometre from Ħaġar Qim, with a door that catches the sun at the turn of the seasons. Vandals pushed over about 60 stones in 2001 ([Wikipedia: Mnajdra](https://en.wikipedia.org/wiki/Mnajdra); [Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: [Google Maps: Mnajdra, Triq Ħaġar Qim, Qrendi, Malta](https://www.google.com/maps/search/?api=1&query=Mnajdra,+Triq+%C4%A6a%C4%A1ar+Qim,+Qrendi,+Malta)
-  - Commons: [Commons: File:Temple solaire Mnajdra.jpg](https://commons.wikimedia.org/wiki/File:Temple_solaire_Mnajdra.jpg) (file)
+  - Commons: [Commons: Mnajdra](https://commons.wikimedia.org/wiki/Category:Mnajdra) (category)
   - Images: [Google Images: megalithic temple Mnajdra Qrendi](https://www.google.com/search?tbm=isch&q=megalithic+temple+Mnajdra+Qrendi)
 - **Tarxien Temples, Triq it-Tempji Neolitiċi, Tarxien (Malta)**. Four temples of about 3250–2800 BC, now among houses. The middle one has six rounded rooms, 23 m long; screens are carved with spirals and animals. The entrance was put together again in 1956 ([Wikipedia: Tarxien Temples](https://en.wikipedia.org/wiki/Tarxien_Temples); [Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: [Google Maps: Tarxien Temples, Triq it-Tempji Neolitiċi, Tarxien, Malta](https://www.google.com/maps/search/?api=1&query=Tarxien+Temples,+Triq+it-Tempji+Neoliti%C4%8Bi,+Tarxien,+Malta)
@@ -122,7 +122,7 @@ The temples have no original name; English writers say megalithic, "of great sto
   - Images: [Google Images: megalithic temple Tas-Silġ Marsaxlokk](https://www.google.com/search?tbm=isch&q=megalithic+temple+Tas-Sil%C4%A1+Marsaxlokk)
 - **Xemxija Temple, Xemxija Heights, St Paul's Bay (Malta)**. Two scattered temple ruins on the heritage trail above the bay ([Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: [Google Maps: Xemxija Temple, Xemxija Heights, St Paul's Bay, Malta](https://www.google.com/maps/search/?api=1&query=Xemxija+Temple,+Xemxija+Heights,+St+Paul%27s+Bay,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Xemxija Temple, St Paul's Bay".
+  - Commons: [Commons: File:Malta - St. Paul's Bay - Xemxija Heritage Trail - Xemxija Temple 1 03 ies.jpg](https://commons.wikimedia.org/wiki/File:Malta_-_St._Paul%27s_Bay_-_Xemxija_Heritage_Trail_-_Xemxija_Temple_1_03_ies.jpg) (file)
   - Images: [Google Images: megalithic temple Xemxija Temple St Paul's Bay](https://www.google.com/search?tbm=isch&q=megalithic+temple+Xemxija+Temple+St+Paul%27s+Bay)
 
 ## 12. Nano Banana 3 prompt

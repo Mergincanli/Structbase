@@ -83,7 +83,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: {{IMAGES: gallarija townhouse Casa Cosmana Navarra Rabat}}
 - **Aedes Danielis, Carlo Diacono Square, Żejtun (Malta)**. A house of 1660 with a life-size prophet Daniel in a niche, dates and lions' heads cut in the front ([Wikipedia: Ædes Danielis](https://en.wikipedia.org/wiki/%C3%86des_Danielis)).
   - Maps: {{MAPS: Aedes Danielis, Carlo Diacono Square, Żejtun, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Aedes Danielis, Żejtun".
+  - Commons: [Commons: Aedes Danielis Palace](https://commons.wikimedia.org/wiki/Category:Aedes_Danielis_Palace) (category)
   - Images: {{IMAGES: gallarija townhouse Aedes Danielis Żejtun}}
 - **Palazzo Dorell, Vjal it-Torri, Gudja (Malta)**. A country house of about 1660–70 with low wings round an open forecourt, British headquarters in 1798–1800 ([Wikipedia: Palazzo Dorell](https://en.wikipedia.org/wiki/Palazzo_Dorell)).
   - Maps: {{MAPS: Palazzo Dorell, Vjal it-Torri, Gudja, Malta}}
@@ -99,11 +99,11 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: {{IMAGES: gallarija townhouse Palazzino 1787 Żejtun}}
 - **House with a stone gallarija, 55 Ħal Tarxien Street, Żejtun (Malta)**. A plain village house that is listed for its closed balcony made of stone instead of timber ([Wikipedia: List of monuments in Żejtun](https://en.wikipedia.org/wiki/List_of_monuments_in_%C5%BBejtun)).
   - Maps: {{MAPS: House with a stone gallarija, 55 Ħal Tarxien Street, Żejtun, Malta}}
-  - Commons: [Commons: Gallarija](https://commons.wikimedia.org/wiki/Category:Gallarija) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "House with a stone gallarija, Żejtun".
   - Images: {{IMAGES: gallarija townhouse House with a stone gallarija Żejtun}}
 - **Villa Cagliares, Dun Mikiel Cassar Street, Żejtun (Malta)**. A listed old villa on the edge of the village core ([Wikipedia: List of monuments in Żejtun](https://en.wikipedia.org/wiki/List_of_monuments_in_%C5%BBejtun)).
   - Maps: {{MAPS: Villa Cagliares, Dun Mikiel Cassar Street, Żejtun, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Villa Cagliares, Żejtun".
+  - Commons: [Commons: File:Villa Cagliares 04.jpg](https://commons.wikimedia.org/wiki/File:Villa_Cagliares_04.jpg) (file) · [Commons: File:Villa Cagliares 07.jpg](https://commons.wikimedia.org/wiki/File:Villa_Cagliares_07.jpg) (file) · [Commons: File:Villa Cagliares 05.jpg](https://commons.wikimedia.org/wiki/File:Villa_Cagliares_05.jpg) (file)
   - Images: {{IMAGES: gallarija townhouse Villa Cagliares Żejtun}}
 - **Palazzo Caraffa, 95 Old Bakery Street, Valletta (Malta)**. A corner palace on the national list, at the crossing with St Christopher Street ([Wikipedia: List of monuments in Valletta](https://en.wikipedia.org/wiki/List_of_monuments_in_Valletta)).
   - Maps: {{MAPS: Palazzo Caraffa, 95 Old Bakery Street, Valletta, Malta}}
@@ -111,7 +111,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: {{IMAGES: gallarija townhouse Palazzo Caraffa Valletta}}
 - **Palazzo de La Salle, 219 Republic Street, Valletta (Malta)**. A listed palace in the main street, near the Grandmaster's Palace ([Wikipedia: List of monuments in Valletta](https://en.wikipedia.org/wiki/List_of_monuments_in_Valletta)).
   - Maps: {{MAPS: Palazzo de La Salle, 219 Republic Street, Valletta, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palazzo de La Salle, Valletta".
+  - Commons: [Commons: Palazzo de la Salle](https://commons.wikimedia.org/wiki/Category:Palazzo_de_la_Salle) (category)
   - Images: {{IMAGES: gallarija townhouse Palazzo de La Salle Valletta}}
 - **Manoel Theatre, 115 Old Theatre Street, Valletta (Malta)**. The city's old theatre hides behind an ordinary house front in the street where closed balconies are first drawn, about 1675 ([Wikipedia: List of monuments in Valletta](https://en.wikipedia.org/wiki/List_of_monuments_in_Valletta); [Wikipedia: Gallarija](https://en.wikipedia.org/wiki/Gallarija)).
   - Maps: {{MAPS: Manoel Theatre, 115 Old Theatre Street, Valletta, Malta}}

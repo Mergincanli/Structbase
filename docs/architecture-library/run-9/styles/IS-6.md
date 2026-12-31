@@ -70,7 +70,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
 
 - **Safnahúsið, Hverfisgata 15, Reykjavík (Capital Region)**. The national library of 1906–08 by Johannes Magdahl Nielsen: planned in stone and copper, built in concrete and iron, with crests of famous writers ([Wikipedia: Safnahúsið](https://en.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0)).
   - Maps: [Google Maps: Safnahúsið, Hverfisgata 15, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Safnah%C3%BAsi%C3%B0,+Hverfisgata+15,+Reykjav%C3%ADk,+Iceland)
-  - Commons: [Commons: Culture House, Reykjavík](https://commons.wikimedia.org/wiki/Category:Culture_House,_Reykjav%C3%ADk) (category)
+  - Commons: [Commons: Þjóðmenningarhús](https://commons.wikimedia.org/wiki/Category:%C3%9Ej%C3%B3%C3%B0menningarh%C3%BAs) (category)
   - Images: [Google Images: steinsteypuhús Safnahúsið Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Safnah%C3%BAsi%C3%B0+Reykjav%C3%ADk)
 - **Skólabrú 2, Reykjavík (Capital Region)**. A concrete house of 1912 by Rögnvaldur Ólafsson: thick walls, rounded gables and a proud corner ([Sofia Nannini: concrete housing in Reykjavik](https://iris.polito.it/retrieve/handle/11583/2982354/670848)).
   - Maps: [Google Maps: Skólabrú 2, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Sk%C3%B3labr%C3%BA+2,+Reykjav%C3%ADk,+Iceland)
@@ -78,7 +78,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: [Google Images: steinsteypuhús Skólabrú 2 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Sk%C3%B3labr%C3%BA+2+Reykjav%C3%ADk)
 - **Austurstræti 16, Reykjavík (Capital Region)**. Guðjón Samúelsson's corner block of 1916–18 in reinforced concrete, with a protected pharmacy inside ([National register of Iceland: Austurstræti 16](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/austurstraeti-16)).
   - Maps: [Google Maps: Austurstræti 16, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Austurstr%C3%A6ti+16,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Austurstræti 16, Reykjavík".
+  - Commons: [Commons: File:Reykjavík - Austurstræti 16 - Iceland.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_Austurstr%C3%A6ti_16_-_Iceland.jpg) (file) · [Commons: File:Reykjavík - Austurstræti 16 (2).jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_Austurstr%C3%A6ti_16_(2).jpg) (file)
   - Images: [Google Images: steinsteypuhús Austurstræti 16 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Austurstr%C3%A6ti+16+Reykjav%C3%ADk)
 - **Eimskip house, Pósthússtræti 2, Reykjavík (Capital Region)**. The steamship company's office of 1919, also by Guðjón Samúelsson ([National register of Iceland: Eimskip house](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/posthusstraeti-2)).
   - Maps: [Google Maps: Eimskip house, Pósthússtræti 2, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Eimskip+house,+P%C3%B3sth%C3%BAsstr%C3%A6ti+2,+Reykjav%C3%ADk,+Iceland)
@@ -114,7 +114,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: [Google Images: steinsteypuhús Bergþórugata 39–45 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Berg%C3%BE%C3%B3rugata+39%E2%80%9345+Reykjav%C3%ADk)
 - **Hverfisgata 12, Reykjavík (Capital Region)**. A house of 1910, one of the early concrete ones ([Sofia Nannini: from turf to concrete (Arts, 2018)](https://iris.polito.it/retrieve/handle/11583/2715611/212701/arts-07-00068-v2.pdf)).
   - Maps: [Google Maps: Hverfisgata 12, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Hverfisgata+12,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hverfisgata 12, Reykjavík".
+  - Commons: [Commons: File:Hverfisgata 12 (4267258752).jpg](https://commons.wikimedia.org/wiki/File:Hverfisgata_12_(4267258752).jpg) (file)
   - Images: [Google Images: steinsteypuhús Hverfisgata 12 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Hverfisgata+12+Reykjav%C3%ADk)
 - **Oddeyrargata 26–36, Akureyri (Northeast Iceland)**. A row of houses of 1926–34 in concrete classicism ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Oddeyrargata 26–36, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Oddeyrargata+26%E2%80%9336,+Akureyri,+Iceland)
@@ -134,7 +134,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: [Google Images: steinsteypuhús Sveinatunga Norðurárdalur](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Sveinatunga+Nor%C3%B0ur%C3%A1rdalur)
 - **Vífilsstaðir, Garðabær (Capital Region)**. A sanatorium of 1908–10 by Rögnvaldur Ólafsson ([Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf); [Your Friend in Reykjavik: architects of the city](https://yourfriendinreykjavik.com/?p=17668)).
   - Maps: [Google Maps: Vífilsstaðir, Garðabær, Iceland](https://www.google.com/maps/search/?api=1&query=V%C3%ADfilssta%C3%B0ir,+Gar%C3%B0ab%C3%A6r,+Iceland)
-  - Commons: [Commons: Vífilsstaðir](https://commons.wikimedia.org/wiki/Category:V%C3%ADfilssta%C3%B0ir) (category)
+  - Commons: [Commons: File:Vifilsstaðaspítali.jpg](https://commons.wikimedia.org/wiki/File:Vifilssta%C3%B0asp%C3%ADtali.jpg) (file)
   - Images: [Google Images: steinsteypuhús Vífilsstaðir Garðabær](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+V%C3%ADfilssta%C3%B0ir+Gar%C3%B0ab%C3%A6r)
 - **Þingholtsstræti 29a, Reykjavík (Capital Region)**. A neo-baroque villa in concrete, 1916 by Einar Erlendsson, later the city library ([Your Friend in Reykjavik: architects of the city](https://yourfriendinreykjavik.com/?p=17668)).
   - Maps: [Google Maps: Þingholtsstræti 29a, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=%C3%9Eingholtsstr%C3%A6ti+29a,+Reykjav%C3%ADk,+Iceland)

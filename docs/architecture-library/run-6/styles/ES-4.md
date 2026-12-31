@@ -117,7 +117,7 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
   - Images: [Google Images: plaza porticada Plaza Mayor, Aínsa Aínsa](https://www.google.com/search?tbm=isch&q=plaza+porticada+Plaza+Mayor,+A%C3%ADnsa+A%C3%ADnsa)
 - **Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz (Castile and León)**. An arcaded village square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: [Google Maps: Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+Mayor,+San+Esteban+de+Gormaz,+San+Esteban+de+Gormaz,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz".
+  - Commons: [Commons: File:San Esteban de Gormaz. Plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz._Plaza_Mayor.jpg) (file) · [Commons: File:San Esteban de Gormaz - Plaza Mayor 1.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_1.jpg) (file) · [Commons: File:San Esteban de Gormaz - Plaza Mayor 2.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_2.jpg) (file)
   - Images: [Google Images: plaza porticada Plaza Mayor, San Esteban de Gormaz San Esteban de Gormaz](https://www.google.com/search?tbm=isch&q=plaza+porticada+Plaza+Mayor,+San+Esteban+de+Gormaz+San+Esteban+de+Gormaz)
 - **Calle Mayor, Alcalá de Henares, Alcalá de Henares (Community of Madrid)**. A shopping street with arcades ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: [Google Maps: Calle Mayor, Alcalá de Henares, Alcalá de Henares, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Mayor,+Alcal%C3%A1+de+Henares,+Alcal%C3%A1+de+Henares,+Spain)
@@ -125,7 +125,7 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
   - Images: [Google Images: plaza porticada Calle Mayor, Alcalá de Henares Alcalá de Henares](https://www.google.com/search?tbm=isch&q=plaza+porticada+Calle+Mayor,+Alcal%C3%A1+de+Henares+Alcal%C3%A1+de+Henares)
 - **Arcades of Medina de Rioseco, Medina de Rioseco (Castile and León)**. A town listed for its arcades; the page does not name the street ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: [Google Maps: Arcades of Medina de Rioseco, Medina de Rioseco, Spain](https://www.google.com/maps/search/?api=1&query=Arcades+of+Medina+de+Rioseco,+Medina+de+Rioseco,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Arcades of Medina de Rioseco, Medina de Rioseco".
+  - Commons: [Commons: Porches in Medina de Rioseco](https://commons.wikimedia.org/wiki/Category:Porches_in_Medina_de_Rioseco) (category)
   - Images: [Google Images: plaza porticada Arcades of Medina de Rioseco Medina de Rioseco](https://www.google.com/search?tbm=isch&q=plaza+porticada+Arcades+of+Medina+de+Rioseco+Medina+de+Rioseco)
 - **Plaza de la Corredera, Córdoba (Andalusia)**. The big southern cousin, an arcaded square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: [Google Maps: Plaza de la Corredera, Córdoba, Spain](https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Corredera,+C%C3%B3rdoba,+Spain)

@@ -168,7 +168,7 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
   - Images: [Google Images: neomudéjar Post office, Zaragoza Zaragoza](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Post+office,+Zaragoza+Zaragoza)
 - **Post office, Badajoz, Badajoz (Extremadura)**. A post office of 1928–31 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: [Google Maps: Post office, Badajoz, Badajoz, Spain](https://www.google.com/maps/search/?api=1&query=Post+office,+Badajoz,+Badajoz,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Post office, Badajoz, Badajoz".
+  - Commons: [Commons: File:Badajoz - Edificio de Correos.jpg](https://commons.wikimedia.org/wiki/File:Badajoz_-_Edificio_de_Correos.jpg) (file)
   - Images: [Google Images: neomudéjar Post office, Badajoz Badajoz](https://www.google.com/search?tbm=isch&q=neomud%C3%A9jar+Post+office,+Badajoz+Badajoz)
 - **Gran Teatro Falla, Cádiz (Andalusia)**. A theatre begun in 1884 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: [Google Maps: Gran Teatro Falla, Cádiz, Spain](https://www.google.com/maps/search/?api=1&query=Gran+Teatro+Falla,+C%C3%A1diz,+Spain)

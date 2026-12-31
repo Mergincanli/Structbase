@@ -74,7 +74,7 @@
   - Images: {{IMAGES: bárujárnshús Ívarssel Reykjavík}}
 - **Bjarnaborg, Hverfisgata 83, Reykjavík (Capital Region)**. A big timber house of 1901–02 ([National register of Iceland: Bjarnaborg](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hverfisgata-83)).
   - Maps: {{MAPS: Bjarnaborg, Hverfisgata 83, Reykjavík, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Bjarnaborg, Reykjavík".
+  - Commons: [Commons: File:Bjarnaborg1.jpg](https://commons.wikimedia.org/wiki/File:Bjarnaborg1.jpg) (file)
   - Images: {{IMAGES: bárujárnshús Bjarnaborg Reykjavík}}
 - **Norðurstígur 7, Reykjavík (Capital Region)**. A house of 1907 with a corner turret ([Reykjavik building survey: Mýrargata area](https://husaskraning.minjastofnun.is/Husakonnun_12.pdf)).
   - Maps: {{MAPS: Norðurstígur 7, Reykjavík, Iceland}}
@@ -126,7 +126,7 @@
   - Images: {{IMAGES: bárujárnshús Nonnahús Akureyri}}
 - **Friðbjarnarhús, Aðalstræti 46, Akureyri (Northeast Iceland)**. A bookbinder's house of 1851 ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: {{MAPS: Friðbjarnarhús, Aðalstræti 46, Akureyri, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Friðbjarnarhús, Akureyri".
+  - Commons: [Commons: File:Friðbjarnarhús Akureyri 20210228 120217.jpg](https://commons.wikimedia.org/wiki/File:Fri%C3%B0bjarnarh%C3%BAs_Akureyri_20210228_120217.jpg) (file) · [Commons: File:Friðbjarnarhús Akureyri 20210228 120712.jpg](https://commons.wikimedia.org/wiki/File:Fri%C3%B0bjarnarh%C3%BAs_Akureyri_20210228_120712.jpg) (file)
   - Images: {{IMAGES: bárujárnshús Friðbjarnarhús Akureyri}}
 - **Gamla apótekið, Aðalstræti 4, Akureyri (Northeast Iceland)**. The old pharmacy, 1859 by Jón Christinn Stephánsson ([National register of Iceland: Gamla apótekið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/adalstraeti-4)).
   - Maps: {{MAPS: Gamla apótekið, Aðalstræti 4, Akureyri, Iceland}}

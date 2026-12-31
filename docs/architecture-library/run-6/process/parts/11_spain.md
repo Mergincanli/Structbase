@@ -333,7 +333,7 @@ Catalan *vapor* (a steam-driven mill), *fàbrica* and, for the winery, *celler c
   - Images: {{IMAGES: celler colònia tèxtil Celler Cooperatiu, Rubí Rubí}}
 - **Celler Cooperatiu, Sant Cugat, Sant Cugat del Vallès (Catalonia)**. A winery of 1921 by Martinell that still has its press, scales and belts ([Wikipedia (Spanish): Museo de Sant Cugat](https://es.wikipedia.org/wiki/Museo_de_Sant_Cugat)).
   - Maps: {{MAPS: Celler Cooperatiu, Sant Cugat, Sant Cugat del Vallès, Spain}}
-  - Commons: [Commons: Museu de Sant Cugat](https://commons.wikimedia.org/wiki/Category:Museu_de_Sant_Cugat) (category)
+  - Commons: [Commons: File:Celler cooperatiu de Sant Cugat - 20240102 173709.jpg](https://commons.wikimedia.org/wiki/File:Celler_cooperatiu_de_Sant_Cugat_-_20240102_173709.jpg) (file)
   - Images: {{IMAGES: celler colònia tèxtil Celler Cooperatiu, Sant Cugat Sant Cugat del Vallès}}
 - **Colònia Sedó, Esparreguera (Catalonia)**. A mill village founded in 1846: halls, chimneys, an aqueduct, a church with a school and seven parallel streets of workers' houses ([Wikipedia (Spanish): Colonia Sedó](https://es.wikipedia.org/wiki/Colonia_Sed%C3%B3)).
   - Maps: {{MAPS: Colònia Sedó, Esparreguera, Spain}}
@@ -533,15 +533,15 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
   - Images: {{IMAGES: galería acristalada Casa Pereira Ferrol}}
 - **Casa Rodríguez Fernández, Calle Rubalcava, Ferrol (Galicia)**. A small house of 1912 by Ucha: two floors and an attic behind a stepped gable ([Wikipedia (Spanish): Casa Rodríguez Fernández](https://es.wikipedia.org/wiki/Casa_Rodr%C3%ADguez_Fern%C3%A1ndez)).
   - Maps: {{MAPS: Casa Rodríguez Fernández, Calle Rubalcava, Ferrol, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Rodríguez Fernández, Ferrol".
+  - Commons: [Commons: File:Casa Rodríguez Fernández Wiki.jpg](https://commons.wikimedia.org/wiki/File:Casa_Rodr%C3%ADguez_Fern%C3%A1ndez_Wiki.jpg) (file)
   - Images: {{IMAGES: galería acristalada Casa Rodríguez Fernández Ferrol}}
 - **Casa Antón, Ferrol (Galicia)**. A corner house of 1918 by Ucha with a six-sided timber-framed glass bay and a thin spire. An extra floor was added in 1960 ([Wikipedia (Spanish): Casa Antón](https://es.wikipedia.org/wiki/Casa_Ant%C3%B3n)).
   - Maps: {{MAPS: Casa Antón, Ferrol, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Antón, Ferrol".
+  - Commons: [Commons: File:Ferrol - Casa Antón 1.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Casa_Ant%C3%B3n_1.JPG) (file) · [Commons: File:Ferrol - Casa Antón 2.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Casa_Ant%C3%B3n_2.JPG) (file)
   - Images: {{IMAGES: galería acristalada Casa Antón Ferrol}}
 - **Chalé de Canido, Ferrol (Galicia)**. A villa of 1921–25 by Ucha: a four-storey tower with a cut-off pyramid roof, and glazed galleries on granite brackets or iron columns ([Wikipedia (Spanish): Chalé de Canido](https://es.wikipedia.org/wiki/Chal%C3%A9_de_Canido)).
   - Maps: {{MAPS: Chalé de Canido, Ferrol, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Chalé de Canido, Ferrol".
+  - Commons: [Commons: File:Chalé de Canido 2012.jpg](https://commons.wikimedia.org/wiki/File:Chal%C3%A9_de_Canido_2012.jpg) (file)
   - Images: {{IMAGES: galería acristalada Chalé de Canido Ferrol}}
 - **Glass fronts of the Avenida de la Marina, A Coruña (Galicia)**. The 19th-century row of glass fronts that faces the harbour ([Wikipedia (Spanish): Galerías de La Coruña](https://es.wikipedia.org/wiki/Galer%C3%ADas_de_La_Coru%C3%B1a)).
   - Maps: {{MAPS: Glass fronts of the Avenida de la Marina, A Coruña, Spain}}
@@ -549,15 +549,15 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
   - Images: {{IMAGES: galería acristalada Glass fronts of the Avenida de la Marina A Coruña}}
 - **Casa Romero, Ferrol (Galicia)**. A town house of 1910 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: {{MAPS: Casa Romero, Ferrol, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Romero, Ferrol".
+  - Commons: [Commons: File:Ferrol - Barrio de La Magdalena - Casa Romero 1.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Romero_1.JPG) (file) · [Commons: File:Ferrol - Barrio de La Magdalena - Casa Romero 2.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Romero_2.JPG) (file)
   - Images: {{IMAGES: galería acristalada Casa Romero Ferrol}}
 - **Hotel Suizo, Ferrol (Galicia)**. A hotel of 1910–13 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: {{MAPS: Hotel Suizo, Ferrol, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hotel Suizo, Ferrol".
+  - Commons: [Commons: Hotel El Suizo, Ferrol](https://commons.wikimedia.org/wiki/Category:Hotel_El_Suizo,_Ferrol) (category)
   - Images: {{IMAGES: galería acristalada Hotel Suizo Ferrol}}
 - **Casa Brañas, Ferrol (Galicia)**. A town house of 1913 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: {{MAPS: Casa Brañas, Ferrol, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Brañas, Ferrol".
+  - Commons: [Commons: File:Ferrol - Barrio de La Magdalena - Casa Brañas (1913).JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Bra%C3%B1as_(1913).JPG) (file)
   - Images: {{IMAGES: galería acristalada Casa Brañas Ferrol}}
 - **Offices of El Correo Gallego, Ferrol (Galicia)**. A newspaper house of 1912 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: {{MAPS: Offices of El Correo Gallego, Ferrol, Spain}}
@@ -565,7 +565,7 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
   - Images: {{IMAGES: galería acristalada Offices of El Correo Gallego Ferrol}}
 - **Casino de Ferrol, Ferrol (Galicia)**. A club house of 1921 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: {{MAPS: Casino de Ferrol, Ferrol, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casino de Ferrol, Ferrol".
+  - Commons: [Commons: File:Ferrol - Barrio de La Magdalena - Casino Ferrolano 1.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casino_Ferrolano_1.JPG) (file) · [Commons: File:Ferrol - Barrio de La Magdalena - Casino Ferrolano 2.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casino_Ferrolano_2.JPG) (file)
   - Images: {{IMAGES: galería acristalada Casino de Ferrol Ferrol}}
 
 #### 12. Nano Banana 3 prompt
@@ -713,7 +713,7 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
   - Images: {{IMAGES: plaza porticada Plaza Mayor, Aínsa Aínsa}}
 - **Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz (Castile and León)**. An arcaded village square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: {{MAPS: Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Plaza Mayor, San Esteban de Gormaz, San Esteban de Gormaz".
+  - Commons: [Commons: File:San Esteban de Gormaz. Plaza Mayor.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz._Plaza_Mayor.jpg) (file) · [Commons: File:San Esteban de Gormaz - Plaza Mayor 1.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_1.jpg) (file) · [Commons: File:San Esteban de Gormaz - Plaza Mayor 2.jpg](https://commons.wikimedia.org/wiki/File:San_Esteban_de_Gormaz_-_Plaza_Mayor_2.jpg) (file)
   - Images: {{IMAGES: plaza porticada Plaza Mayor, San Esteban de Gormaz San Esteban de Gormaz}}
 - **Calle Mayor, Alcalá de Henares, Alcalá de Henares (Community of Madrid)**. A shopping street with arcades ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: {{MAPS: Calle Mayor, Alcalá de Henares, Alcalá de Henares, Spain}}
@@ -721,7 +721,7 @@ Spanish *casa con soportales*: a house over an arcade (*soportal*). The square i
   - Images: {{IMAGES: plaza porticada Calle Mayor, Alcalá de Henares Alcalá de Henares}}
 - **Arcades of Medina de Rioseco, Medina de Rioseco (Castile and León)**. A town listed for its arcades; the page does not name the street ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: {{MAPS: Arcades of Medina de Rioseco, Medina de Rioseco, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Arcades of Medina de Rioseco, Medina de Rioseco".
+  - Commons: [Commons: Porches in Medina de Rioseco](https://commons.wikimedia.org/wiki/Category:Porches_in_Medina_de_Rioseco) (category)
   - Images: {{IMAGES: plaza porticada Arcades of Medina de Rioseco Medina de Rioseco}}
 - **Plaza de la Corredera, Córdoba (Andalusia)**. The big southern cousin, an arcaded square ([Wikipedia (Spanish): Porticado](https://es.wikipedia.org/wiki/Porticado)).
   - Maps: {{MAPS: Plaza de la Corredera, Córdoba, Spain}}
@@ -864,7 +864,7 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
   - Images: {{IMAGES: casa patio palacio Casa del Almirante Cádiz}}
 - **Casa de las Cadenas, Calle Cristóbal Colón 12, Cádiz (Andalusia)**. Built in 1693: shelly stone at the foot, white walls above and a marble doorway with twisted columns ([Wikipedia (Spanish): Casa de las Cadenas (Cádiz)](https://es.wikipedia.org/wiki/Casa_de_las_Cadenas_(C%C3%A1diz))).
   - Maps: {{MAPS: Casa de las Cadenas, Calle Cristóbal Colón 12, Cádiz, Spain}}
-  - Commons: [Commons: Casa de las Cadenas (Cádiz)](https://commons.wikimedia.org/wiki/Category:Casa_de_las_Cadenas_(C%C3%A1diz)) (category)
+  - Commons: [Commons: Archivo Histórico Provincial de Cádiz (Casa de las Cadenas)](https://commons.wikimedia.org/wiki/Category:Archivo_Hist%C3%B3rico_Provincial_de_C%C3%A1diz_(Casa_de_las_Cadenas)) (category)
   - Images: {{IMAGES: casa patio palacio Casa de las Cadenas Cádiz}}
 - **Torre Tavira (Casa de Recaño), Cádiz (Andalusia)**. A house of about 1730 with the highest tower in the old town, the port's official lookout from 1788 ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias)).
   - Maps: {{MAPS: Torre Tavira, Cádiz, Spain}}
@@ -880,11 +880,11 @@ Spanish *casa de cargador*, merchant's house, with a *torre-mirador*, a private 
   - Images: {{IMAGES: casa patio palacio Palacio de Araníbar El Puerto de Santa María}}
 - **Palacio de Valdivieso, El Puerto de Santa María (Andalusia)**. A 17th-century palace whose doorway has plain columns and a double gable ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: {{MAPS: Palacio de Valdivieso, El Puerto de Santa María, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Valdivieso, El Puerto de Santa María".
+  - Commons: [Commons: File:Palacio de Valdivieso (36879623381).jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Valdivieso_(36879623381).jpg) (file) · [Commons: File:Palacio de Valdivieso (36849170382).jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Valdivieso_(36849170382).jpg) (file)
   - Images: {{IMAGES: casa patio palacio Palacio de Valdivieso El Puerto de Santa María}}
 - **Palacio de Purullena, El Puerto de Santa María (Andalusia)**. An 18th-century palace with a tower and rococo rooms ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Patio Colorado (Pablo de Olavide University): El Puerto de Santa María](https://www.upo.es/patio-colorado/2021/06/15/la-ciudad-de-los-cien-palacios-el-puerto-de-santa-maria/)).
   - Maps: {{MAPS: Palacio de Purullena, El Puerto de Santa María, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de Purullena, El Puerto de Santa María".
+  - Commons: [Commons: File:Palacio de Purullena 001 - El Puerto de Santa María.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Purullena_001_-_El_Puerto_de_Santa_Mar%C3%ADa.jpg) (file) · [Commons: File:Palacio de Purullena 002 - El Puerto de Santa María.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Purullena_002_-_El_Puerto_de_Santa_Mar%C3%ADa.jpg) (file) · [Commons: File:Palacio de Purullena 003 - El Puerto de Santa María.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Purullena_003_-_El_Puerto_de_Santa_Mar%C3%ADa.jpg) (file)
   - Images: {{IMAGES: casa patio palacio Palacio de Purullena El Puerto de Santa María}}
 - **Casa de Arizón, Calle Banda de la Playa 75, Sanlúcar de Barrameda (Andalusia)**. An early 18th-century house with its own warehouses and a watchtower ([Wikipedia (Spanish): Casas-palacio de Cargadores a Indias](https://es.wikipedia.org/wiki/Casas-palacio_de_Cargadores_a_Indias); [Government of Andalusia: notice on the Casa Arizón (2001)](https://www.juntadeandalucia.es/boja/2001/4/222)).
   - Maps: {{MAPS: Casa de Arizón, Calle Banda de la Playa 75, Sanlúcar de Barrameda, Spain}}
@@ -1095,7 +1095,7 @@ Spanish *neomudéjar*: a revival that mixes Spanish Islamic ornament with Christ
   - Images: {{IMAGES: neomudéjar Post office, Zaragoza Zaragoza}}
 - **Post office, Badajoz, Badajoz (Extremadura)**. A post office of 1928–31 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: {{MAPS: Post office, Badajoz, Badajoz, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Post office, Badajoz, Badajoz".
+  - Commons: [Commons: File:Badajoz - Edificio de Correos.jpg](https://commons.wikimedia.org/wiki/File:Badajoz_-_Edificio_de_Correos.jpg) (file)
   - Images: {{IMAGES: neomudéjar Post office, Badajoz Badajoz}}
 - **Gran Teatro Falla, Cádiz (Andalusia)**. A theatre begun in 1884 ([Wikipedia (Spanish): Neomudéjar](https://es.wikipedia.org/wiki/Neomud%C3%A9jar)).
   - Maps: {{MAPS: Gran Teatro Falla, Cádiz, Spain}}
@@ -1245,11 +1245,11 @@ Spanish *regionalismo sevillano* or *andaluz*: a revival of local brick, tile an
   - Images: {{IMAGES: regionalismo Casa Luca de Tena Seville}}
 - **Hotel Alfonso XIII, Seville (Andalusia)**. The grand hotel of 1916–28 by José Espiau y Muñoz, in brick, plaster and tile ([Wikipedia (Spanish): Hotel Alfonso XIII (Sevilla)](https://es.wikipedia.org/wiki/Hotel_Alfonso_XIII_(Sevilla))).
   - Maps: {{MAPS: Hotel Alfonso XIII, Seville, Spain}}
-  - Commons: [Commons: Hotel Alfonso XIII, Sevilla](https://commons.wikimedia.org/wiki/Category:Hotel_Alfonso_XIII,_Sevilla) (category)
+  - Commons: [Commons: Hotel Alfonso XIII, Seville](https://commons.wikimedia.org/wiki/Category:Hotel_Alfonso_XIII,_Seville) (category)
   - Images: {{IMAGES: regionalismo Hotel Alfonso XIII Seville}}
 - **Pabellón Mudéjar, Plaza de América, Seville (Andalusia)**. One of three pavilions of 1913–16 by Aníbal González, this one in the Moorish brick manner. Now a museum of folk art ([Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla))).
   - Maps: {{MAPS: Pabellón Mudéjar, Plaza de América, Seville, Spain}}
-  - Commons: [Commons: Plaza de América (Sevilla)](https://commons.wikimedia.org/wiki/Category:Plaza_de_Am%C3%A9rica_(Sevilla)) (category)
+  - Commons: [Commons: Mudéjar Pavilion](https://commons.wikimedia.org/wiki/Category:Mud%C3%A9jar_Pavilion) (category)
   - Images: {{IMAGES: regionalismo Pabellón Mudéjar Seville}}
 - **Pabellón Real, Plaza de América, Seville (Andalusia)**. The small Gothic one of the three pavilions ([Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla))).
   - Maps: {{MAPS: Pabellón Real, Plaza de América, Seville, Spain}}
@@ -1467,7 +1467,7 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
   - Images: {{IMAGES: edificio años 30 Casa del Termómetro Oviedo}}
 - **Casa Blanca, Oviedo (Asturias)**. Named as the building that stands best for Art Deco in the city ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
   - Maps: {{MAPS: Casa Blanca, Oviedo, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Blanca, Oviedo".
+  - Commons: [Commons: File:Oviedo - Casa Blanca 1.jpg](https://commons.wikimedia.org/wiki/File:Oviedo_-_Casa_Blanca_1.jpg) (file) · [Commons: File:Oviedo - Casa Blanca 2.jpg](https://commons.wikimedia.org/wiki/File:Oviedo_-_Casa_Blanca_2.jpg) (file)
   - Images: {{IMAGES: edificio años 30 Casa Blanca Oviedo}}
 - **Calle Cabrales 62, Gijón (Asturias)**. A notable Art Deco house of the 1930s ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
   - Maps: {{MAPS: Calle Cabrales 62, Gijón, Spain}}
@@ -1603,11 +1603,11 @@ The English name joins the two halves of the building. In Madrid the yard house 
   - Images: {{IMAGES: corrala casa antigua Corrala de Tribulete Madrid}}
 - **Corrala de Miguel Servet, Calle de Miguel Servet, corner of Calle del Espino, Madrid (Community of Madrid)**. Built for cigarette workers, in 1790 or 1839; the source gives both dates. Restored by the city ([Hispanopedia: Corrala](https://es.hispanopedia.com/wiki/Corrala)).
   - Maps: {{MAPS: Corrala de Miguel Servet, Calle de Miguel Servet, corner of Calle del Espino, Madrid, Spain}}
-  - Commons: [Commons: File:Calle de Miguel Servet (Madrid).jpg](https://commons.wikimedia.org/wiki/File:Calle_de_Miguel_Servet_(Madrid).jpg) (file)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Corrala de Miguel Servet, Madrid".
   - Images: {{IMAGES: corrala casa antigua Corrala de Miguel Servet Madrid}}
 - **Corrala of the Rastro (Museo La Corrala), Calle de Carlos Arniches, Madrid (Community of Madrid)**. A gallery house by the flea market; a museum of folk life since 2010 ([Hispanopedia: Corrala](https://es.hispanopedia.com/wiki/Corrala)).
   - Maps: {{MAPS: Corrala of the Rastro, Calle de Carlos Arniches, Madrid, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Corrala of the Rastro, Madrid".
+  - Commons: [Commons: Corrala de Arniches, Madrid](https://commons.wikimedia.org/wiki/Category:Corrala_de_Arniches,_Madrid) (category)
   - Images: {{IMAGES: corrala casa antigua Corrala of the Rastro Madrid}}
 - **Posada del León de Oro, Calle de la Cava Baja 12, Madrid (Community of Madrid)**. An old inn with galleries round its yard, restored in 2001 ([Hispanopedia: Corrala](https://es.hispanopedia.com/wiki/Corrala)).
   - Maps: {{MAPS: Posada del León de Oro, Calle de la Cava Baja 12, Madrid, Spain}}
@@ -1938,7 +1938,7 @@ In Catalan the merchant's town palace is a *casal*, the open gallery under the r
   - Images: {{IMAGES: gòtic civil català Casa de la Ciutat Barcelona}}
 - **Pia Almoina (Casa de la Canonja), Pla de la Seu, Barcelona (Catalonia)**. A three-storey Gothic wing of about 1423 with an extension of 1546 under a Renaissance arcade ([Wikipedia (Spanish): Casa de la Canonja](https://es.wikipedia.org/wiki/Casa_de_la_Canonja)).
   - Maps: {{MAPS: Pia Almoina, Pla de la Seu, Barcelona, Spain}}
-  - Commons: [Commons: Pia Almoina de Barcelona](https://commons.wikimedia.org/wiki/Category:Pia_Almoina_de_Barcelona) (category)
+  - Commons: [Commons: Pia Almoina](https://commons.wikimedia.org/wiki/Category:Pia_Almoina) (category)
   - Images: {{IMAGES: gòtic civil català Pia Almoina Barcelona}}
 - **Llotja de Barcelona, Barcelona (Catalonia)**. The merchants' exchange, whose hall of 1380–92 has three naves of arches under a timber roof ([Wikipedia: Catalan Gothic](https://en.wikipedia.org/wiki/Catalan_Gothic)).
   - Maps: {{MAPS: Llotja de Barcelona, Barcelona, Spain}}
@@ -1962,7 +1962,7 @@ In Catalan the merchant's town palace is a *casal*, the open gallery under the r
   - Images: {{IMAGES: gòtic civil català Palau Berenguer d'Aguilar Barcelona}}
 - **Palau Cervelló-Giudice, Carrer de Montcada, Barcelona (Catalonia)**. One of the town palaces of the street, long used as an art gallery ([Wikipedia (Spanish): Calle de Montcada](https://es.wikipedia.org/wiki/Calle_de_Montcada)).
   - Maps: {{MAPS: Palau Cervelló-Giudice, Carrer de Montcada, Barcelona, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palau Cervelló-Giudice, Barcelona".
+  - Commons: [Commons: Casa Cervelló-Giudice](https://commons.wikimedia.org/wiki/Category:Casa_Cervell%C3%B3-Giudice) (category)
   - Images: {{IMAGES: gòtic civil català Palau Cervelló-Giudice Barcelona}}
 - **Palau dels Marquesos de Llió, Carrer de Montcada, Barcelona (Catalonia)**. A Gothic town palace of the same street, now part of a museum of world cultures ([Wikipedia (Spanish): Calle de Montcada](https://es.wikipedia.org/wiki/Calle_de_Montcada)).
   - Maps: {{MAPS: Palau dels Marquesos de Llió, Carrer de Montcada, Barcelona, Spain}}
@@ -2086,7 +2086,7 @@ El Cabanyal is the old fishing quarter of Valencia. The heritage office calls th
 
 - **Casa de la Reina, Calle de la Reina 85, Valencia (Valencian Community)**. The rich neighbour, 1859–62: cast-iron columns in the hall and a workshop with its own windmill behind ([City of Valencia: Rehabilitando El Cabanyal](https://cultural.valencia.es/wp-content/uploads/2023/06/Rehabilitando-El-Cabanyal.pdf)).
   - Maps: {{MAPS: Casa de la Reina, Calle de la Reina 85, Valencia, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa de la Reina, Valencia".
+  - Commons: [Commons: File:Fachada de la biblioteca municipal Casa de la Reina, Valencia.jpg](https://commons.wikimedia.org/wiki/File:Fachada_de_la_biblioteca_municipal_Casa_de_la_Reina,_Valencia.jpg) (file)
   - Images: {{IMAGES: casa azulejos Cabanyal Casa de la Reina Valencia}}
 - **Calle de la Reina 51, Valencia (Valencian Community)**. A summer house of the mid-19th century, one of the few left from the street laid out in 1840 ([City of Valencia: Rehabilitando El Cabanyal](https://cultural.valencia.es/wp-content/uploads/2023/06/Rehabilitando-El-Cabanyal.pdf)).
   - Maps: {{MAPS: Calle de la Reina 51, Valencia, Spain}}
@@ -2118,7 +2118,7 @@ El Cabanyal is the old fishing quarter of Valencia. The heritage office calls th
   - Images: {{IMAGES: casa azulejos Cabanyal Calle Tramoyeres 25 Valencia}}
 - **El Casinet, Carrer de Josep Benlliure 272, Valencia (Valencian Community)**. A building of 1909 with its own artesian well ([City of Valencia: Rehabilitando El Cabanyal](https://cultural.valencia.es/wp-content/uploads/2023/06/Rehabilitando-El-Cabanyal.pdf)).
   - Maps: {{MAPS: El Casinet, Carrer de Josep Benlliure 272, Valencia, Spain}}
-  - Commons: [Commons: Carrer de Josep Benlliure](https://commons.wikimedia.org/wiki/Category:Carrer_de_Josep_Benlliure) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "El Casinet, Valencia".
   - Images: {{IMAGES: casa azulejos Cabanyal El Casinet Valencia}}
 - **Calle Josep Benlliure 317, Carrer de Josep Benlliure 317, Valencia (Valencian Community)**. A late, larger block of 1928: three homes below and four above ([City of Valencia: Rehabilitando El Cabanyal](https://cultural.valencia.es/wp-content/uploads/2023/06/Rehabilitando-El-Cabanyal.pdf)).
   - Maps: {{MAPS: Calle Josep Benlliure 317, Carrer de Josep Benlliure 317, Valencia, Spain}}
@@ -2138,7 +2138,7 @@ El Cabanyal is the old fishing quarter of Valencia. The heritage office calls th
   - Images: {{IMAGES: casa azulejos Cabanyal Calle Pare Lluís Navarro 333 Valencia}}
 - **Calle Eugenia Viñes 187, Carrer d'Eugènia Viñes 187, Valencia (Valencian Community)**. A Modernista house of 1922 ([City of Valencia: Rehabilitando El Cabanyal](https://cultural.valencia.es/wp-content/uploads/2023/06/Rehabilitando-El-Cabanyal.pdf)).
   - Maps: {{MAPS: Calle Eugenia Viñes 187, Carrer d'Eugènia Viñes 187, Valencia, Spain}}
-  - Commons: [Commons: Carrer d'Eugènia Viñes](https://commons.wikimedia.org/wiki/Category:Carrer_d%27Eug%C3%A8nia_Vi%C3%B1es) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Calle Eugenia Viñes 187, Valencia".
   - Images: {{IMAGES: casa azulejos Cabanyal Calle Eugenia Viñes 187 Valencia}}
 - **Calle Escalante 335, Carrer d'Escalante 335, Valencia (Valencian Community)**. Art Deco on its way to plain lines, 1936 ([City of Valencia: Rehabilitando El Cabanyal](https://cultural.valencia.es/wp-content/uploads/2023/06/Rehabilitando-El-Cabanyal.pdf)).
   - Maps: {{MAPS: Calle Escalante 335, Carrer d'Escalante 335, Valencia, Spain}}
@@ -2272,11 +2272,11 @@ Spanish *modernismo* is the local Art Nouveau. This entry covers three towns tha
   - Images: {{IMAGES: modernismo Casa Zapata Cartagena}}
 - **Casa Clares, Cartagena (Region of Murcia)**. A house of 1906 by Mario Spottorno ([Wikipedia (Spanish): Modernismo en Cartagena y La Unión](https://es.wikipedia.org/wiki/Modernismo_en_Cartagena_y_La_Uni%C3%B3n)).
   - Maps: {{MAPS: Casa Clares, Cartagena, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Clares, Cartagena".
+  - Commons: [Commons: File:Cartagena - Casa Clares 01.jpg](https://commons.wikimedia.org/wiki/File:Cartagena_-_Casa_Clares_01.jpg) (file) · [Commons: File:Cartagena - Casa Clares 02.jpg](https://commons.wikimedia.org/wiki/File:Cartagena_-_Casa_Clares_02.jpg) (file)
   - Images: {{IMAGES: modernismo Casa Clares Cartagena}}
 - **Railway station, Cartagena (Region of Murcia)**. A station of 1909 by Rafael Peyroncely ([Wikipedia (Spanish): Modernismo en Cartagena y La Unión](https://es.wikipedia.org/wiki/Modernismo_en_Cartagena_y_La_Uni%C3%B3n)).
   - Maps: {{MAPS: Railway station, Cartagena, Spain}}
-  - Commons: [Commons: Estación Cartagena](https://commons.wikimedia.org/wiki/Category:Estaci%C3%B3n_Cartagena) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Railway station, Cartagena".
   - Images: {{IMAGES: modernismo Railway station Cartagena}}
 - **Casa del Pavo, Alcoy (Valencian Community)**. The Peacock House of 1908–09 by Vicente Pascual Pastor: wrought-iron balconies, a bird over the door and mosaic along the top ([Wikipedia (Spanish): Modernismo en Alcoy](https://es.wikipedia.org/wiki/Modernismo_en_Alcoy)).
   - Maps: {{MAPS: Casa del Pavo, Alcoy, Spain}}
@@ -2300,7 +2300,7 @@ Spanish *modernismo* is the local Art Nouveau. This entry covers three towns tha
   - Images: {{IMAGES: modernismo Casa de los Elefantes Melilla}}
 - **Casa de las Fieras, Melilla (Melilla)**. The House of the Wild Beasts, 1914, by Alzugaray ([Wikipedia (Spanish): Modernismo melillense](https://es.wikipedia.org/wiki/Modernismo_melillense)).
   - Maps: {{MAPS: Casa de las Fieras, Melilla, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa de las Fieras, Melilla".
+  - Commons: [Commons: File:CASA DE LAS FIERAS (MELILLA).jpg](https://commons.wikimedia.org/wiki/File:CASA_DE_LAS_FIERAS_(MELILLA).jpg) (file) · [Commons: File:Casa de las Fieras.jpg](https://commons.wikimedia.org/wiki/File:Casa_de_las_Fieras.jpg) (file)
   - Images: {{IMAGES: modernismo Casa de las Fieras Melilla}}
 - **Casa Tortosa, Melilla (Melilla)**. A house of 1914–15 by Enrique Nieto in his floral manner ([Wikipedia (Spanish): Modernismo melillense](https://es.wikipedia.org/wiki/Modernismo_melillense)).
   - Maps: {{MAPS: Casa Tortosa, Melilla, Spain}}
@@ -2460,11 +2460,11 @@ The house is a *casona* or *casa montañesa*, named after the mountain country o
   - Images: {{IMAGES: casona montañesa Casa llana, Calle San Roque Carmona, Cantabria}}
 - **Casona de Miera Rubalcaba, Liérganes (Cantabria)**. A decorated classical house with a walled orchard and the cross of Rubalcaba on its shield ([University of Cantabria: casona styles](https://grupos.unican.es/arte/Ingles/Temas/Cason/Estil)).
   - Maps: {{MAPS: Casona de Miera Rubalcaba, Liérganes, Spain}}
-  - Commons: [Commons: File:Rubalcaba Lierganes.JPG](https://commons.wikimedia.org/wiki/File:Rubalcaba_Lierganes.JPG) (file)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casona de Miera Rubalcaba, Liérganes".
   - Images: {{IMAGES: casona montañesa Casona de Miera Rubalcaba Liérganes}}
 - **Town hall, Santillana del Mar (Cantabria)**. The sober classical trend: two storeys of dressed stone over a pointed-arch porch ([University of Cantabria: casona styles](https://grupos.unican.es/arte/Ingles/Temas/Cason/Estil)).
   - Maps: {{MAPS: Town hall, Santillana del Mar, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Town hall, Santillana del Mar".
+  - Commons: [Commons: Town hall of Santillana del Mar](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Santillana_del_Mar) (category)
   - Images: {{IMAGES: casona montañesa Town hall Santillana del Mar}}
 - **Torre de Don Borja, Santillana del Mar (Cantabria)**. A stone tower house on the main square, from the same sober trend ([University of Cantabria: casona styles](https://grupos.unican.es/arte/Ingles/Temas/Cason/Estil)).
   - Maps: {{MAPS: Torre de Don Borja, Santillana del Mar, Spain}}
@@ -2583,11 +2583,11 @@ An *indiano* is a man who left poor and came home rich from the Americas; his ho
   - Images: {{IMAGES: casa de indianos Villa La Argentina Luarca}}
 - **Villa Rosario, Ribadesella (Asturias)**. A beach villa of 1915 with two towers and coloured glazed roof tiles. Now a hotel ([UPM thesis: emigrants' houses of Asturias](https://oa.upm.es/93407/3/TFG_DE%20SANDE_O_M.pdf); [Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
   - Maps: {{MAPS: Villa Rosario, Ribadesella, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Villa Rosario, Ribadesella".
+  - Commons: [Commons: File:Villa Rosario Ribadesella.jpg](https://commons.wikimedia.org/wiki/File:Villa_Rosario_Ribadesella.jpg) (file)
   - Images: {{IMAGES: casa de indianos Villa Rosario Ribadesella}}
 - **Villa Anita, Boal (Asturias)**. A T-shaped house of 1926 with coloured tiles and a red front door ([UPM thesis: emigrants' houses of Asturias](https://oa.upm.es/93407/3/TFG_DE%20SANDE_O_M.pdf)).
   - Maps: {{MAPS: Villa Anita, Boal, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Villa Anita, Boal".
+  - Commons: [Commons: File:Villa Anita.JPG](https://commons.wikimedia.org/wiki/File:Villa_Anita.JPG) (file) · [Commons: File:Villa Anita - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Villa_Anita_-_panoramio.jpg) (file)
   - Images: {{IMAGES: casa de indianos Villa Anita Boal}}
 - **La Casona, Somao (Asturias)**. A red house with white window frames of about 1900, a gallery on cast-iron columns, a grand stair facing the sea and a giant sequoia ([asturias.com: Somao](https://asturias.com/somao/); [UPM thesis: emigrants' houses of Asturias](https://oa.upm.es/93407/3/TFG_DE%20SANDE_O_M.pdf)).
   - Maps: {{MAPS: La Casona, Somao, Spain}}
@@ -2611,11 +2611,11 @@ An *indiano* is a man who left poor and came home rich from the Americas; his ho
   - Images: {{IMAGES: casa de indianos Casa Los Barquitos Llanes}}
 - **Palacio de la Marquesa de Argüelles, Avenida de la Concepción, Llanes (Asturias)**. A wedding present of 1890–95: a classical front with a gable, a double stair and palms ([asturias.com: emigrants' houses of Llanes](https://asturias.com/casonas-indianas-de-llanes/)).
   - Maps: {{MAPS: Palacio de la Marquesa de Argüelles, Avenida de la Concepción, Llanes, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de la Marquesa de Argüelles, Llanes".
+  - Commons: [Commons: Palacio de la Marquesa de Argüelles](https://commons.wikimedia.org/wiki/Category:Palacio_de_la_Marquesa_de_Arg%C3%BCelles) (category)
   - Images: {{IMAGES: casa de indianos Palacio de la Marquesa de Argüelles Llanes}}
 - **Villa Flora (Casa de los Leones), Calle Pidal, Llanes (Asturias)**. A bright house with flower mosaics under the eaves, paid for in Veracruz ([asturias.com: emigrants' houses of Llanes](https://asturias.com/casonas-indianas-de-llanes/)).
   - Maps: {{MAPS: Villa Flora, Calle Pidal, Llanes, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Villa Flora, Llanes".
+  - Commons: [Commons: File:Llanes - Casa de los Leones (Villa Flora) 1.jpg](https://commons.wikimedia.org/wiki/File:Llanes_-_Casa_de_los_Leones_(Villa_Flora)_1.jpg) (file) · [Commons: File:Llanes - Casa de los Leones (Villa Flora) 2.jpg](https://commons.wikimedia.org/wiki/File:Llanes_-_Casa_de_los_Leones_(Villa_Flora)_2.jpg) (file)
   - Images: {{IMAGES: casa de indianos Villa Flora Llanes}}
 - **Chalé Lamadrid, Calle Pidal, Llanes (Asturias)**. Built in 1895–96 by the master builder Juan Sordo Mijares, with a front in three parts and a gallery at the back. Now flats ([asturias.com: emigrants' houses of Llanes](https://asturias.com/casonas-indianas-de-llanes/)).
   - Maps: {{MAPS: Chalé Lamadrid, Calle Pidal, Llanes, Spain}}
@@ -2914,19 +2914,19 @@ The town style is *barroco compostelano*, the baroque of Santiago de Compostela.
   - Images: {{IMAGES: casa palacio granito esgrafiado Palacio de Toledo-Moctezuma Cáceres}}
 - **Palacio de Mayoralgo, Plaza de Santa María, Cáceres (Extremadura)**. A palace on the cathedral square, now the seat of a foundation ([Wikipedia (Spanish): Ciudad Monumental de Cáceres](https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres)).
   - Maps: {{MAPS: Palacio de Mayoralgo, Plaza de Santa María, Cáceres, Spain}}
-  - Commons: [Commons: Castle of Mayoralgo](https://commons.wikimedia.org/wiki/Category:Castle_of_Mayoralgo) (category)
+  - Commons: [Commons: File:Palacio de Mayoralgo, Cáceres.JPG](https://commons.wikimedia.org/wiki/File:Palacio_de_Mayoralgo,_C%C3%A1ceres.JPG) (file)
   - Images: {{IMAGES: casa palacio granito esgrafiado Palacio de Mayoralgo Cáceres}}
 - **Palacio de la Generala, Plaza de los Caldereros, Cáceres (Extremadura)**. A palace used by the university ([Wikipedia (Spanish): Ciudad Monumental de Cáceres](https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres)).
   - Maps: {{MAPS: Palacio de la Generala, Plaza de los Caldereros, Cáceres, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palacio de la Generala, Cáceres".
+  - Commons: [Commons: File:Palacio de la Generala, Cáceres.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_la_Generala,_C%C3%A1ceres.jpg) (file) · [Commons: File:Caceres - Palacio de la Generala.jpg](https://commons.wikimedia.org/wiki/File:Caceres_-_Palacio_de_la_Generala.jpg) (file)
   - Images: {{IMAGES: casa palacio granito esgrafiado Palacio de la Generala Cáceres}}
 - **Torre de Sande, Cáceres (Extremadura)**. A tower beside the church of San Mateo, part of the Saavedra house ([Wikipedia (Spanish): Ciudad Monumental de Cáceres](https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres)).
   - Maps: {{MAPS: Torre de Sande, Cáceres, Spain}}
-  - Commons: [Commons: Sande tower](https://commons.wikimedia.org/wiki/Category:Sande_tower) (category)
+  - Commons: [Commons: File:Cáceres - Torre de los Sande 3.jpg](https://commons.wikimedia.org/wiki/File:C%C3%A1ceres_-_Torre_de_los_Sande_3.jpg) (file)
   - Images: {{IMAGES: casa palacio granito esgrafiado Torre de Sande Cáceres}}
 - **Torre de los Espaderos, Calle Tiendas, Cáceres (Extremadura)**. A tower at the end of the shopkeepers' street ([Wikipedia (Spanish): Ciudad Monumental de Cáceres](https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres)).
   - Maps: {{MAPS: Torre de los Espaderos, Calle Tiendas, Cáceres, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Torre de los Espaderos, Cáceres".
+  - Commons: [Commons: File:Torre de los Espaderos, Cáceres.JPG](https://commons.wikimedia.org/wiki/File:Torre_de_los_Espaderos,_C%C3%A1ceres.JPG) (file)
   - Images: {{IMAGES: casa palacio granito esgrafiado Torre de los Espaderos Cáceres}}
 - **Torre de Bujaco, Cáceres (Extremadura)**. A tower on the town wall beside the Arch of the Star ([Wikipedia (Spanish): Ciudad Monumental de Cáceres](https://es.wikipedia.org/wiki/Ciudad_Monumental_de_C%C3%A1ceres)).
   - Maps: {{MAPS: Torre de Bujaco, Cáceres, Spain}}
@@ -3072,7 +3072,7 @@ The town style is *barroco compostelano*, the baroque of Santiago de Compostela.
   - Images: {{IMAGES: plateresco Colegio Mayor de San Ildefonso Alcalá de Henares}}
 - **City hall of Seville, Seville (Andalusia)**. Built mainly in 1526–64 and begun by Diego de Riaño, with fine reliefs and statues of Hercules and Julius Caesar ([Wikipedia (Spanish): Casa consistorial de Sevilla](https://es.wikipedia.org/wiki/Casa_consistorial_de_Sevilla)).
   - Maps: {{MAPS: City hall of Seville, Seville, Spain}}
-  - Commons: [Commons: Casa consistorial de Sevilla](https://commons.wikimedia.org/wiki/Category:Casa_consistorial_de_Sevilla) (category)
+  - Commons: [Commons: Town hall of Seville](https://commons.wikimedia.org/wiki/Category:Town_hall_of_Seville) (category)
   - Images: {{IMAGES: plateresco City hall of Seville Seville}}
 - **University of Oñati, Oñati (Basque Country)**. A front of 1546, credited to the Frenchman Pierre Picart ([Wikipedia (Spanish): Plateresco](https://es.wikipedia.org/wiki/Plateresco)).
   - Maps: {{MAPS: University of Oñati, Oñati, Spain}}
@@ -3084,11 +3084,11 @@ The town style is *barroco compostelano*, the baroque of Santiago de Compostela.
   - Images: {{IMAGES: plateresco Puerta de Carlos V Viveiro}}
 - **Portada del Alhorí, Alcaraz (Castile-La Mancha)**. The doorway of the town granary, about 1530, by the young Andrés de Vandelvira ([Wikipedia (Spanish): Plateresco](https://es.wikipedia.org/wiki/Plateresco)).
   - Maps: {{MAPS: Portada del Alhorí, Alcaraz, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Portada del Alhorí, Alcaraz".
+  - Commons: [Commons: Portada del Alhorí](https://commons.wikimedia.org/wiki/Category:Portada_del_Alhor%C3%AD) (category)
   - Images: {{IMAGES: plateresco Portada del Alhorí Alcaraz}}
 - **Sacra Capilla del Salvador, Plaza Vázquez de Molina, Úbeda (Andalusia)**. A burial church of 1536–59 by Diego de Siloé and Andrés de Vandelvira, with a doorway carved by Esteban Jamete. The high altar was lost to fire in the Civil War ([Wikipedia (Spanish): Sacra Capilla del Salvador](https://es.wikipedia.org/wiki/Sacra_Capilla_del_Salvador)).
   - Maps: {{MAPS: Sacra Capilla del Salvador, Plaza Vázquez de Molina, Úbeda, Spain}}
-  - Commons: [Commons: Church of El Salvador, Úbeda](https://commons.wikimedia.org/wiki/Category:Church_of_El_Salvador,_%C3%9Abeda) (category)
+  - Commons: [Commons: Sacra Capilla del Salvador, Úbeda](https://commons.wikimedia.org/wiki/Category:Sacra_Capilla_del_Salvador,_%C3%9Abeda) (category)
   - Images: {{IMAGES: plateresco Sacra Capilla del Salvador Úbeda}}
 - **Palacio de Jabalquinto, Plaza de Santa Cruz, Baeza (Andalusia)**. The most prominent palace inside the town walls and one of the signs of Baeza ([Wikipedia (Spanish): Patrimonio histórico de Baeza (Jaén)](https://es.wikipedia.org/wiki/Patrimonio_hist%C3%B3rico_de_Baeza_(Ja%C3%A9n))).
   - Maps: {{MAPS: Palacio de Jabalquinto, Plaza de Santa Cruz, Baeza, Spain}}
@@ -3194,7 +3194,7 @@ The style is named after the architect Juan de Herrera ([Wikipedia (Spanish): Ar
 
 - **Monastery of El Escorial, San Lorenzo de El Escorial (Community of Madrid)**. The source of the style, 1563–84, begun by Juan Bautista de Toledo and finished by Juan de Herrera: a granite block of about 205 by 162 m, stripped of ornament ([Wikipedia (Spanish): Monasterio del Escorial](https://es.wikipedia.org/wiki/Monasterio_del_Escorial)).
   - Maps: {{MAPS: Monastery of El Escorial, San Lorenzo de El Escorial, Spain}}
-  - Commons: [Commons: Monasterio de El Escorial](https://commons.wikimedia.org/wiki/Category:Monasterio_de_El_Escorial) (category)
+  - Commons: [Commons: Exterior of the Monastery of San Lorenzo de El Escorial](https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Monastery_of_San_Lorenzo_de_El_Escorial) (category)
   - Images: {{IMAGES: herreriano chapitel Monastery of El Escorial San Lorenzo de El Escorial}}
 - **Church of San Bernabé, El Escorial (Community of Madrid)**. The village church by Francisco de Mora ([Wikipedia (Spanish): Arquitectura herreriana](https://es.wikipedia.org/wiki/Arquitectura_herreriana)).
   - Maps: {{MAPS: Church of San Bernabé, El Escorial, Spain}}
@@ -3258,7 +3258,7 @@ The style is named after the architect Juan de Herrera ([Wikipedia (Spanish): Ar
   - Images: {{IMAGES: herreriano chapitel Alcázar of Toledo Toledo}}
 - **Church of Santa María la Mayor, Colmenar de Oreja (Community of Madrid)**. A parish church whose tower got a slate spire in the 16th century ([Wikipedia (Spanish): Chapitel madrileño](https://es.wikipedia.org/wiki/Chapitel_madrile%C3%B1o)).
   - Maps: {{MAPS: Church of Santa María la Mayor, Colmenar de Oreja, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Church of Santa María la Mayor, Colmenar de Oreja".
+  - Commons: [Commons: File:Iglesia de Santa María la Mayor-Colmenar de Oreja.JPG](https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_la_Mayor-Colmenar_de_Oreja.JPG) (file) · [Commons: File:Colmenar de Oreja - Iglesia de Santa María la Mayor 2.jpg](https://commons.wikimedia.org/wiki/File:Colmenar_de_Oreja_-_Iglesia_de_Santa_Mar%C3%ADa_la_Mayor_2.jpg) (file)
   - Images: {{IMAGES: herreriano chapitel Church of Santa María la Mayor Colmenar de Oreja}}
 
 #### 12. Nano Banana 3 prompt
@@ -3690,11 +3690,11 @@ The style is named after the architect Juan de Herrera ([Wikipedia (Spanish): Ar
   - Images: {{IMAGES: casa entramado madera Casas colgantes Albarracín}}
 - **Casa de los Dolz de Espejo, Calle Azagra, Albarracín (Aragon)**. A noble house of the 15th century ([Wikipedia (Spanish): Conjunto histórico de Albarracín](https://es.wikipedia.org/wiki/Conjunto_hist%C3%B3rico_de_Albarrac%C3%ADn)).
   - Maps: {{MAPS: Casa de los Dolz de Espejo, Calle Azagra, Albarracín, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa de los Dolz de Espejo, Albarracín".
+  - Commons: [Commons: File:Albarracín - Casa de los Dolz de Espejo - Portada.jpg](https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn_-_Casa_de_los_Dolz_de_Espejo_-_Portada.jpg) (file) · [Commons: File:Albarracín - Casas de la Brigadiera & Dolz de Espejo.jpg](https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn_-_Casas_de_la_Brigadiera_%26_Dolz_de_Espejo.jpg) (file)
   - Images: {{IMAGES: casa entramado madera Casa de los Dolz de Espejo Albarracín}}
 - **Casa de la Brigadiera, Calle Azagra, Albarracín (Aragon)**. A town house that is now a hotel ([Wikipedia (Spanish): Conjunto histórico de Albarracín](https://es.wikipedia.org/wiki/Conjunto_hist%C3%B3rico_de_Albarrac%C3%ADn)).
   - Maps: {{MAPS: Casa de la Brigadiera, Calle Azagra, Albarracín, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa de la Brigadiera, Albarracín".
+  - Commons: [Commons: File:Albarracín - Casas de la Brigadiera & Dolz de Espejo.jpg](https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn_-_Casas_de_la_Brigadiera_%26_Dolz_de_Espejo.jpg) (file)
   - Images: {{IMAGES: casa entramado madera Casa de la Brigadiera Albarracín}}
 - **Casa de los Navarro de Arzuriaga, Calle Palacios, Albarracín (Aragon)**. A noble house of the 17th century, four storeys high, restored in the mid-1970s ([Wikipedia (Spanish): Conjunto histórico de Albarracín](https://es.wikipedia.org/wiki/Conjunto_hist%C3%B3rico_de_Albarrac%C3%ADn)).
   - Maps: {{MAPS: Casa de los Navarro de Arzuriaga, Calle Palacios, Albarracín, Spain}}
@@ -3714,11 +3714,11 @@ The style is named after the architect Juan de Herrera ([Wikipedia (Spanish): Ar
   - Images: {{IMAGES: casa entramado madera Casa de Doña Sancha Covarrubias}}
 - **Casa del Obispo Peña, Covarrubias (Castile and León)**. Carved beam ends and eaves, and a set-back sun gallery beside a closed bay that juts out ([Wikipedia (Spanish): Conjunto histórico de Covarrubias](https://es.wikipedia.org/wiki/Conjunto_hist%C3%B3rico_de_Covarrubias)).
   - Maps: {{MAPS: Casa del Obispo Peña, Covarrubias, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa del Obispo Peña, Covarrubias".
+  - Commons: [Commons: File:Casa del obispo Peña (41426128732).jpg](https://commons.wikimedia.org/wiki/File:Casa_del_obispo_Pe%C3%B1a_(41426128732).jpg) (file)
   - Images: {{IMAGES: casa entramado madera Casa del Obispo Peña Covarrubias}}
 - **Old Jewish quarter of Hervás, Calle Sinagoga, Calle Rabilero, Hervás (Extremadura)**. Narrow lanes of chestnut frames, mud brick and granite, with upper floors that jut far out ([Wikipedia (Spanish): Judería de Hervás](https://es.wikipedia.org/wiki/Juder%C3%ADa_de_Herv%C3%A1s)).
   - Maps: {{MAPS: Old Jewish quarter of Hervás, Calle Sinagoga, Calle Rabilero, Hervás, Spain}}
-  - Commons: [Commons: Judería de Hervás](https://commons.wikimedia.org/wiki/Category:Juder%C3%ADa_de_Herv%C3%A1s) (category)
+  - Commons: [Commons: Barrio Judío de Hervás](https://commons.wikimedia.org/wiki/Category:Barrio_Jud%C3%ADo_de_Herv%C3%A1s) (category)
   - Images: {{IMAGES: casa entramado madera Old Jewish quarter of Hervás Hervás}}
 - **Hanging houses of Frías, Frías (Castile and León)**. Medieval houses built against each other on the rock: timber frames filled with porous tufa stone, sun galleries upstairs ([Wikipedia (Spanish): Frías (Burgos)](https://es.wikipedia.org/wiki/Fr%C3%ADas_(Burgos))).
   - Maps: {{MAPS: Hanging houses of Frías, Frías, Spain}}
@@ -3836,7 +3836,7 @@ The *balcón canario* is the roofed timber balcony of the Canary Islands ([Study
   - Images: {{IMAGES: balcón canario Casa de los Coroneles La Oliva}}
 - **Casa Mesa and Casa Torrehermosa, Calle Tomás Zerolo 27, La Orotava (Canary Islands)**. A 16th-century house, later split in two: one half has a finely carved stone doorway, the other a fine balcony ([Tenerife tourist board: Casa Mesa](https://www.webtenerife.co.uk/tenerife/the-island/municipalities/orotava/places-interest/casa-mesa)).
   - Maps: {{MAPS: Casa Mesa and Casa Torrehermosa, Calle Tomás Zerolo 27, La Orotava, Spain}}
-  - Commons: [Commons: Casa de Mesa](https://commons.wikimedia.org/wiki/Category:Casa_de_Mesa) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Mesa and Casa Torrehermosa, La Orotava".
   - Images: {{IMAGES: balcón canario Casa Mesa and Casa Torrehermosa La Orotava}}
 - **Casa Jiménez Franchi, Calle San Francisco, La Orotava (Canary Islands)**. The 17th-century neighbour of the Casa de los Balcones ([Our Tenerife: historic mansions](https://www.ourtenerife.com/blog/tenerife-historic-mansions)).
   - Maps: {{MAPS: Casa Jiménez Franchi, Calle San Francisco, La Orotava, Spain}}
@@ -3856,7 +3856,7 @@ The *balcón canario* is the roofed timber balcony of the Canary Islands ([Study
   - Images: {{IMAGES: balcón canario Casa Anchieta La Laguna}}
 - **Casa del Capitán, Calle Capitán, Santa Úrsula (Canary Islands)**. An L-shaped house of the 17th century with its old balcony, scratched plaster round the windows, cut-stone corners and a hipped tile roof ([Cabildo de Tenerife: catalogue of protected buildings](https://www.tenerife.es/documentos/PatrimonioTenerife/CatalogoBIC.pdf)).
   - Maps: {{MAPS: Casa del Capitán, Calle Capitán, Santa Úrsula, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa del Capitán, Santa Úrsula".
+  - Commons: [Commons: File:Santa Úrsula - Casa del Capitán (RI-51-0011165 1 03.2015).jpg](https://commons.wikimedia.org/wiki/File:Santa_%C3%9Arsula_-_Casa_del_Capit%C3%A1n_(RI-51-0011165_1_03.2015).jpg) (file) · [Commons: File:Casa Capitán 01.jpg](https://commons.wikimedia.org/wiki/File:Casa_Capit%C3%A1n_01.jpg) (file)
   - Images: {{IMAGES: balcón canario Casa del Capitán Santa Úrsula}}
 - **Casa Miranda, Calle de Las Lonjas, Puerto de la Cruz (Canary Islands)**. An 18th-century merchant's house of two to three storeys on a corner ([Cabildo de Tenerife: catalogue of protected buildings](https://www.tenerife.es/documentos/PatrimonioTenerife/CatalogoBIC.pdf)).
   - Maps: {{MAPS: Casa Miranda, Calle de Las Lonjas, Puerto de la Cruz, Spain}}
@@ -3868,7 +3868,7 @@ The *balcón canario* is the roofed timber balcony of the Canary Islands ([Study
   - Images: {{IMAGES: balcón canario Casa Fuerte Adeje}}
 - **Casa Ossuna, La Laguna (Canary Islands)**. Three storeys with a balcony along the whole top floor, where grain was dried ([Study of traditional Canarian houses (ULPGC)](https://core.ac.uk/download/153563264.pdf)).
   - Maps: {{MAPS: Casa Ossuna, La Laguna, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Ossuna, La Laguna".
+  - Commons: [Commons: File:Casa Ossuna La Laguna.jpg](https://commons.wikimedia.org/wiki/File:Casa_Ossuna_La_Laguna.jpg) (file)
   - Images: {{IMAGES: balcón canario Casa Ossuna La Laguna}}
 - **Casa de los Ponte, Calle Esteban de Ponte 31, Garachico (Canary Islands)**. An 18th-century town palace, now a hotel ([Tenerife tourist board: Casa de los Ponte](https://www.webtenerife.co.uk/tenerife/the-island/municipalities/garachico/places-interest/casa-ponte/)).
   - Maps: {{MAPS: Casa de los Ponte, Calle Esteban de Ponte 31, Garachico, Spain}}
@@ -4166,7 +4166,7 @@ A *castillete* is the winding tower over a mine shaft, a *cargadero* a loading p
   - Images: {{IMAGES: patrimonio minero San Julián de Box pit Oviedo}}
 - **Pozo Espinos, Turón (Asturias)**. A riveted iron tower only about 7 m high, 1927, with a timber cabin ([Wikipedia (Spanish): Castilletes de Asturias](https://es.wikipedia.org/wiki/Castilletes_de_Asturias)).
   - Maps: {{MAPS: Pozo Espinos, Turón, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Pozo Espinos, Turón".
+  - Commons: [Commons: File:Pozo Espinos Turón.jpg](https://commons.wikimedia.org/wiki/File:Pozo_Espinos_Tur%C3%B3n.jpg) (file)
   - Images: {{IMAGES: patrimonio minero Pozo Espinos Turón}}
 - **Pozo Barredo, Mieres (Asturias)**. A riveted headframe of 1941, about 31 m high ([Wikipedia (Spanish): Castilletes de Asturias](https://es.wikipedia.org/wiki/Castilletes_de_Asturias)).
   - Maps: {{MAPS: Pozo Barredo, Mieres, Spain}}
@@ -4186,11 +4186,11 @@ A *castillete* is the winding tower over a mine shaft, a *cargadero* a loading p
   - Images: {{IMAGES: patrimonio minero Cable Inglés Almería}}
 - **Pumarabule pit, Marta headframe, Siero (Asturias)**. A riveted headframe of 1917, 16 m high, with two 3 m wheels for a flat cable ([Wikipedia (Spanish): Castilletes de Asturias](https://es.wikipedia.org/wiki/Castilletes_de_Asturias)).
   - Maps: {{MAPS: Pumarabule pit, Marta headframe, Siero, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Pumarabule pit, Marta headframe, Siero".
+  - Commons: [Commons: File:Pozo Pumarabule.jpg](https://commons.wikimedia.org/wiki/File:Pozo_Pumarabule.jpg) (file) · [Commons: File:Pozo Pumarabule, Siero.jpg](https://commons.wikimedia.org/wiki/File:Pozo_Pumarabule,_Siero.jpg) (file)
   - Images: {{IMAGES: patrimonio minero Pumarabule pit, Marta headframe Siero}}
 - **Modesta pit, Langreo (Asturias)**. A headframe of about 1930, restored in 2017–18 ([Wikipedia (Spanish): Castilletes de Asturias](https://es.wikipedia.org/wiki/Castilletes_de_Asturias)).
   - Maps: {{MAPS: Modesta pit, Langreo, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Modesta pit, Langreo".
+  - Commons: [Commons: File:Modesta Sama.jpg](https://commons.wikimedia.org/wiki/File:Modesta_Sama.jpg) (file)
   - Images: {{IMAGES: patrimonio minero Modesta pit Langreo}}
 - **Royal Artillery Factory, Seville (Andalusia)**. A royal gun foundry built from 1725 to 1796: a brick front in two tiers with a round-arched gate between flat pillars and a broken gable ([Wikipedia (Spanish): Real Fábrica de Artillería de Sevilla](https://es.wikipedia.org/wiki/Real_F%C3%A1brica_de_Artiller%C3%ADa_de_Sevilla)).
   - Maps: {{MAPS: Royal Artillery Factory, Seville, Spain}}
@@ -4351,7 +4351,7 @@ The name comes from the Gran Vía, the street cut through old Madrid from 1910 o
   - Images: {{IMAGES: Gran Vía edificio historia Teatro García Barbón Vigo}}
 - **Town hall, O Porriño (Galicia)**. A granite town hall in a medieval manner, 1921, by Palacios ([Wikipedia (Spanish): Antonio Palacios Ramilo](https://es.wikipedia.org/wiki/Antonio_Palacios_Ramilo)).
   - Maps: {{MAPS: Town hall, O Porriño, Spain}}
-  - Commons: [Commons: Casa do Concello of O Porriño](https://commons.wikimedia.org/wiki/Category:Casa_do_Concello_of_O_Porri%C3%B1o) (category)
+  - Commons: [Commons: Town hall of O Porriño](https://commons.wikimedia.org/wiki/Category:Town_hall_of_O_Porri%C3%B1o) (category)
   - Images: {{IMAGES: Gran Vía edificio historia Town hall O Porriño}}
 
 #### 12. Nano Banana 3 prompt
@@ -4660,7 +4660,7 @@ The name comes from the Gran Vía, the street cut through old Madrid from 1910 o
   - Images: {{IMAGES: La Mancha arquitectura Casa de los Wessel Almagro}}
 - **Casa de los Xedler, Calle de las Nieves, Almagro (Castile-La Mancha)**. A 16th-century house front that was moved here from another street after the Civil War ([Wikipedia (Spanish): Almagro (Ciudad Real)](https://es.wikipedia.org/wiki/Almagro_(Ciudad_Real))).
   - Maps: {{MAPS: Casa de los Xedler, Calle de las Nieves, Almagro, Spain}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa de los Xedler, Almagro".
+  - Commons: [Commons: File:Almagro - Portada de los Xedler 2.jpg](https://commons.wikimedia.org/wiki/File:Almagro_-_Portada_de_los_Xedler_2.jpg) (file) · [Commons: File:Almagro Portada de los Xedler 278.jpg](https://commons.wikimedia.org/wiki/File:Almagro_Portada_de_los_Xedler_278.jpg) (file)
   - Images: {{IMAGES: La Mancha arquitectura Casa de los Xedler Almagro}}
 
 #### 12. Nano Banana 3 prompt

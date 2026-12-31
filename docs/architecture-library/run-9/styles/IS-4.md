@@ -80,7 +80,7 @@ Data: the `IS-4` row of [run9_styles.csv](../run9_styles.csv) and its 18 example
   - Images: [Google Images: bárujárnshús Ívarssel Reykjavík](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+%C3%8Dvarssel+Reykjav%C3%ADk)
 - **Bjarnaborg, Hverfisgata 83, Reykjavík (Capital Region)**. A big timber house of 1901–02 ([National register of Iceland: Bjarnaborg](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hverfisgata-83)).
   - Maps: [Google Maps: Bjarnaborg, Hverfisgata 83, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Bjarnaborg,+Hverfisgata+83,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Bjarnaborg, Reykjavík".
+  - Commons: [Commons: File:Bjarnaborg1.jpg](https://commons.wikimedia.org/wiki/File:Bjarnaborg1.jpg) (file)
   - Images: [Google Images: bárujárnshús Bjarnaborg Reykjavík](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+Bjarnaborg+Reykjav%C3%ADk)
 - **Norðurstígur 7, Reykjavík (Capital Region)**. A house of 1907 with a corner turret ([Reykjavik building survey: Mýrargata area](https://husaskraning.minjastofnun.is/Husakonnun_12.pdf)).
   - Maps: [Google Maps: Norðurstígur 7, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Nor%C3%B0urst%C3%ADgur+7,+Reykjav%C3%ADk,+Iceland)
@@ -132,7 +132,7 @@ Data: the `IS-4` row of [run9_styles.csv](../run9_styles.csv) and its 18 example
   - Images: [Google Images: bárujárnshús Nonnahús Akureyri](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+Nonnah%C3%BAs+Akureyri)
 - **Friðbjarnarhús, Aðalstræti 46, Akureyri (Northeast Iceland)**. A bookbinder's house of 1851 ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Friðbjarnarhús, Aðalstræti 46, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Fri%C3%B0bjarnarh%C3%BAs,+A%C3%B0alstr%C3%A6ti+46,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Friðbjarnarhús, Akureyri".
+  - Commons: [Commons: File:Friðbjarnarhús Akureyri 20210228 120217.jpg](https://commons.wikimedia.org/wiki/File:Fri%C3%B0bjarnarh%C3%BAs_Akureyri_20210228_120217.jpg) (file) · [Commons: File:Friðbjarnarhús Akureyri 20210228 120712.jpg](https://commons.wikimedia.org/wiki/File:Fri%C3%B0bjarnarh%C3%BAs_Akureyri_20210228_120712.jpg) (file)
   - Images: [Google Images: bárujárnshús Friðbjarnarhús Akureyri](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+Fri%C3%B0bjarnarh%C3%BAs+Akureyri)
 - **Gamla apótekið, Aðalstræti 4, Akureyri (Northeast Iceland)**. The old pharmacy, 1859 by Jón Christinn Stephánsson ([National register of Iceland: Gamla apótekið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/adalstraeti-4)).
   - Maps: [Google Maps: Gamla apótekið, Aðalstræti 4, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Gamla+ap%C3%B3teki%C3%B0,+A%C3%B0alstr%C3%A6ti+4,+Akureyri,+Iceland)

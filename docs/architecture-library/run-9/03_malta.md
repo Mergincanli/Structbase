@@ -99,7 +99,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: gallarija townhouse Casa Cosmana Navarra Rabat](https://www.google.com/search?tbm=isch&q=gallarija+townhouse+Casa+Cosmana+Navarra+Rabat)
 - **Aedes Danielis, Carlo Diacono Square, Żejtun (Malta)**. A house of 1660 with a life-size prophet Daniel in a niche, dates and lions' heads cut in the front ([Wikipedia: Ædes Danielis](https://en.wikipedia.org/wiki/%C3%86des_Danielis)).
   - Maps: [Google Maps: Aedes Danielis, Carlo Diacono Square, Żejtun, Malta](https://www.google.com/maps/search/?api=1&query=Aedes+Danielis,+Carlo+Diacono+Square,+%C5%BBejtun,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Aedes Danielis, Żejtun".
+  - Commons: [Commons: Aedes Danielis Palace](https://commons.wikimedia.org/wiki/Category:Aedes_Danielis_Palace) (category)
   - Images: [Google Images: gallarija townhouse Aedes Danielis Żejtun](https://www.google.com/search?tbm=isch&q=gallarija+townhouse+Aedes+Danielis+%C5%BBejtun)
 - **Palazzo Dorell, Vjal it-Torri, Gudja (Malta)**. A country house of about 1660–70 with low wings round an open forecourt, British headquarters in 1798–1800 ([Wikipedia: Palazzo Dorell](https://en.wikipedia.org/wiki/Palazzo_Dorell)).
   - Maps: [Google Maps: Palazzo Dorell, Vjal it-Torri, Gudja, Malta](https://www.google.com/maps/search/?api=1&query=Palazzo+Dorell,+Vjal+it-Torri,+Gudja,+Malta)
@@ -115,11 +115,11 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: gallarija townhouse Palazzino 1787 Żejtun](https://www.google.com/search?tbm=isch&q=gallarija+townhouse+Palazzino+1787+%C5%BBejtun)
 - **House with a stone gallarija, 55 Ħal Tarxien Street, Żejtun (Malta)**. A plain village house that is listed for its closed balcony made of stone instead of timber ([Wikipedia: List of monuments in Żejtun](https://en.wikipedia.org/wiki/List_of_monuments_in_%C5%BBejtun)).
   - Maps: [Google Maps: House with a stone gallarija, 55 Ħal Tarxien Street, Żejtun, Malta](https://www.google.com/maps/search/?api=1&query=House+with+a+stone+gallarija,+55+%C4%A6al+Tarxien+Street,+%C5%BBejtun,+Malta)
-  - Commons: [Commons: Gallarija](https://commons.wikimedia.org/wiki/Category:Gallarija) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "House with a stone gallarija, Żejtun".
   - Images: [Google Images: gallarija townhouse House with a stone gallarija Żejtun](https://www.google.com/search?tbm=isch&q=gallarija+townhouse+House+with+a+stone+gallarija+%C5%BBejtun)
 - **Villa Cagliares, Dun Mikiel Cassar Street, Żejtun (Malta)**. A listed old villa on the edge of the village core ([Wikipedia: List of monuments in Żejtun](https://en.wikipedia.org/wiki/List_of_monuments_in_%C5%BBejtun)).
   - Maps: [Google Maps: Villa Cagliares, Dun Mikiel Cassar Street, Żejtun, Malta](https://www.google.com/maps/search/?api=1&query=Villa+Cagliares,+Dun+Mikiel+Cassar+Street,+%C5%BBejtun,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Villa Cagliares, Żejtun".
+  - Commons: [Commons: File:Villa Cagliares 04.jpg](https://commons.wikimedia.org/wiki/File:Villa_Cagliares_04.jpg) (file) · [Commons: File:Villa Cagliares 07.jpg](https://commons.wikimedia.org/wiki/File:Villa_Cagliares_07.jpg) (file) · [Commons: File:Villa Cagliares 05.jpg](https://commons.wikimedia.org/wiki/File:Villa_Cagliares_05.jpg) (file)
   - Images: [Google Images: gallarija townhouse Villa Cagliares Żejtun](https://www.google.com/search?tbm=isch&q=gallarija+townhouse+Villa+Cagliares+%C5%BBejtun)
 - **Palazzo Caraffa, 95 Old Bakery Street, Valletta (Malta)**. A corner palace on the national list, at the crossing with St Christopher Street ([Wikipedia: List of monuments in Valletta](https://en.wikipedia.org/wiki/List_of_monuments_in_Valletta)).
   - Maps: [Google Maps: Palazzo Caraffa, 95 Old Bakery Street, Valletta, Malta](https://www.google.com/maps/search/?api=1&query=Palazzo+Caraffa,+95+Old+Bakery+Street,+Valletta,+Malta)
@@ -127,7 +127,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: gallarija townhouse Palazzo Caraffa Valletta](https://www.google.com/search?tbm=isch&q=gallarija+townhouse+Palazzo+Caraffa+Valletta)
 - **Palazzo de La Salle, 219 Republic Street, Valletta (Malta)**. A listed palace in the main street, near the Grandmaster's Palace ([Wikipedia: List of monuments in Valletta](https://en.wikipedia.org/wiki/List_of_monuments_in_Valletta)).
   - Maps: [Google Maps: Palazzo de La Salle, 219 Republic Street, Valletta, Malta](https://www.google.com/maps/search/?api=1&query=Palazzo+de+La+Salle,+219+Republic+Street,+Valletta,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palazzo de La Salle, Valletta".
+  - Commons: [Commons: Palazzo de la Salle](https://commons.wikimedia.org/wiki/Category:Palazzo_de_la_Salle) (category)
   - Images: [Google Images: gallarija townhouse Palazzo de La Salle Valletta](https://www.google.com/search?tbm=isch&q=gallarija+townhouse+Palazzo+de+La+Salle+Valletta)
 - **Manoel Theatre, 115 Old Theatre Street, Valletta (Malta)**. The city's old theatre hides behind an ordinary house front in the street where closed balconies are first drawn, about 1675 ([Wikipedia: List of monuments in Valletta](https://en.wikipedia.org/wiki/List_of_monuments_in_Valletta); [Wikipedia: Gallarija](https://en.wikipedia.org/wiki/Gallarija)).
   - Maps: [Google Maps: Manoel Theatre, 115 Old Theatre Street, Valletta, Malta](https://www.google.com/maps/search/?api=1&query=Manoel+Theatre,+115+Old+Theatre+Street,+Valletta,+Malta)
@@ -265,7 +265,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: palace auberge Casa Rocca Piccola Valletta](https://www.google.com/search?tbm=isch&q=palace+auberge+Casa+Rocca+Piccola+Valletta)
 - **Castellania, Merchants Street, Valletta (Malta)**. The law court of the Order, 1757–60, by Francesco Zerafa and Giuseppe Bonici. A symmetrical limestone front with a marble doorway, a balcony and the figures of Justice and Truth. Part of it fell to a bomb on 4 April 1942 ([Wikipedia: Castellania (Valletta)](https://en.wikipedia.org/wiki/Castellania_(Valletta))).
   - Maps: [Google Maps: Castellania, Merchants Street, Valletta, Malta](https://www.google.com/maps/search/?api=1&query=Castellania,+Merchants+Street,+Valletta,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Castellania, Valletta".
+  - Commons: [Commons: File:Castellania (Valletta) Facade.jpg](https://commons.wikimedia.org/wiki/File:Castellania_(Valletta)_Facade.jpg) (file) · [Commons: File:Castellania, Valletta 001.jpg](https://commons.wikimedia.org/wiki/File:Castellania,_Valletta_001.jpg) (file)
   - Images: [Google Images: palace auberge Castellania Valletta](https://www.google.com/search?tbm=isch&q=palace+auberge+Castellania+Valletta)
 - **Selmun Palace, Mellieħa (Malta)**. A square 18th-century country palace that dresses as a fort: false corner bastions, a balcony all the way round, an ornate window over the door and a small bell gable on the roof ([Wikipedia: Selmun Palace](https://en.wikipedia.org/wiki/Selmun_Palace)).
   - Maps: [Google Maps: Selmun Palace, Mellieħa, Malta](https://www.google.com/maps/search/?api=1&query=Selmun+Palace,+Mellie%C4%A7a,+Malta)
@@ -285,7 +285,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: palace auberge Spinola Palace St Julian's](https://www.google.com/search?tbm=isch&q=palace+auberge+Spinola+Palace+St+Julian%27s)
 - **National Library, Republic Square, Valletta (Malta)**. The last great building of the Order, by Stefano Ittar, finished in 1796. A calm front on an open arcade, with Doric and Ionic columns and a balustraded balcony over the door ([Wikipedia: National Library of Malta](https://en.wikipedia.org/wiki/National_Library_of_Malta)).
   - Maps: [Google Maps: National Library, Republic Square, Valletta, Malta](https://www.google.com/maps/search/?api=1&query=National+Library,+Republic+Square,+Valletta,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "National Library, Valletta".
+  - Commons: [Commons: File:National Library in Valletta.jpg](https://commons.wikimedia.org/wiki/File:National_Library_in_Valletta.jpg) (file) · [Commons: File:National Library Valletta.jpg](https://commons.wikimedia.org/wiki/File:National_Library_Valletta.jpg) (file)
   - Images: [Google Images: palace auberge National Library Valletta](https://www.google.com/search?tbm=isch&q=palace+auberge+National+Library+Valletta)
 - **Banca Giuratale, Merchants Street, Valletta (Malta)**. The town council's palace, acquired in 1721, to Carapecchia's design. Doric columns beside the gate, arched openings below, five windows above and a carved trophy in the centre ([Wikipedia: Banca Giuratale (Valletta)](https://en.wikipedia.org/wiki/Banca_Giuratale_(Valletta))).
   - Maps: [Google Maps: Banca Giuratale, Merchants Street, Valletta, Malta](https://www.google.com/maps/search/?api=1&query=Banca+Giuratale,+Merchants+Street,+Valletta,+Malta)
@@ -584,7 +584,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: fort tower Cittadella Victoria](https://www.google.com/search?tbm=isch&q=fort+tower+Cittadella+Victoria)
 - **Fort Chambray, Mġarr, Għajnsielem (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
   - Maps: [Google Maps: Fort Chambray, Mġarr, Għajnsielem, Malta](https://www.google.com/maps/search/?api=1&query=Fort+Chambray,+M%C4%A1arr,+G%C4%A7ajnsielem,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Għajnsielem".
+  - Commons: [Commons: File:Fort Chambray 0001.jpg](https://commons.wikimedia.org/wiki/File:Fort_Chambray_0001.jpg) (file) · [Commons: File:Fort Chambray Għajnsielem Gozo Malta 2014 1.jpg](https://commons.wikimedia.org/wiki/File:Fort_Chambray_G%C4%A7ajnsielem_Gozo_Malta_2014_1.jpg) (file)
   - Images: [Google Images: fort tower Fort Chambray Għajnsielem](https://www.google.com/search?tbm=isch&q=fort+tower+Fort+Chambray+G%C4%A7ajnsielem)
 - **St Agatha's Tower, Triq tad-Daħar, Mellieħa (Malta)**. The Red Tower of 1647–49 by Antonio Garsin: a square block with a turret on each corner, walls about four metres thick at the foot, fish-tail battlements and a low zigzag wall around it ([Wikipedia: Saint Agatha's Tower](https://en.wikipedia.org/wiki/Saint_Agatha%27s_Tower)).
   - Maps: [Google Maps: St Agatha's Tower, Triq tad-Daħar, Mellieħa, Malta](https://www.google.com/maps/search/?api=1&query=St+Agatha%27s+Tower,+Triq+tad-Da%C4%A7ar,+Mellie%C4%A7a,+Malta)
@@ -600,7 +600,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: fort tower St Thomas Tower Marsaskala](https://www.google.com/search?tbm=isch&q=fort+tower+St+Thomas+Tower+Marsaskala)
 - **St Mary's Tower, Comino, Għajnsielem (Gozo)**. A lone square tower of 1618 on the tiny island between Malta and Gozo, with corner bastions and the founder's arms still in place. It was a lookout until 2002 ([Wikipedia: Wignacourt towers](https://en.wikipedia.org/wiki/Wignacourt_towers)).
   - Maps: [Google Maps: St Mary's Tower, Comino, Għajnsielem, Malta](https://www.google.com/maps/search/?api=1&query=St+Mary%27s+Tower,+Comino,+G%C4%A7ajnsielem,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "St Mary's Tower, Għajnsielem".
+  - Commons: [Commons: File:Malta - Ghajnsielem - Comino - St. Mary's Tower 07 ies.jpg](https://commons.wikimedia.org/wiki/File:Malta_-_Ghajnsielem_-_Comino_-_St._Mary%27s_Tower_07_ies.jpg) (file) · [Commons: File:Malta - Ghajnsielem - Comino - St. Mary's Tower 01 ies.jpg](https://commons.wikimedia.org/wiki/File:Malta_-_Ghajnsielem_-_Comino_-_St._Mary%27s_Tower_01_ies.jpg) (file) · [Commons: File:St. Mary's Tower, Għajnsielem, Malta.02.jpg](https://commons.wikimedia.org/wiki/File:St._Mary%27s_Tower,_G%C4%A7ajnsielem,_Malta.02.jpg) (file)
   - Images: [Google Images: fort tower St Mary's Tower Għajnsielem](https://www.google.com/search?tbm=isch&q=fort+tower+St+Mary%27s+Tower+G%C4%A7ajnsielem)
 - **Għajn Tuffieħa Tower, Għajn Tuffieħa Bay, Mġarr (Malta)**. One of the plain little watchtowers of 1637: a square stone box alone on a cliff above two beaches ([Wikipedia: Lascaris towers](https://en.wikipedia.org/wiki/Lascaris_towers)).
   - Maps: [Google Maps: Għajn Tuffieħa Tower, Għajn Tuffieħa Bay, Mġarr, Malta](https://www.google.com/maps/search/?api=1&query=G%C4%A7ajn+Tuffie%C4%A7a+Tower,+G%C4%A7ajn+Tuffie%C4%A7a+Bay,+M%C4%A1arr,+Malta)
@@ -716,7 +716,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: windmill farmhouse The Devil's Farmhouse Mellieħa](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+The+Devil%27s+Farmhouse+Mellie%C4%A7a)
 - **Ta' Xindi Farmhouse, Kappara, San Ġwann (Malta)**. A two-storey limestone farmhouse of the 18th century that served the rebels as headquarters and hospital in 1798–1800. A plaque on the front tells the story ([Wikipedia: Ta' Xindi Farmhouse](https://en.wikipedia.org/wiki/Ta%27_Xindi_Farmhouse)).
   - Maps: [Google Maps: Ta' Xindi Farmhouse, Kappara, San Ġwann, Malta](https://www.google.com/maps/search/?api=1&query=Ta%27+Xindi+Farmhouse,+Kappara,+San+%C4%A0wann,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ta' Xindi Farmhouse, San Ġwann".
+  - Commons: [Commons: Ta' Xindi Farmhouse](https://commons.wikimedia.org/wiki/Category:Ta%27_Xindi_Farmhouse) (category)
   - Images: [Google Images: windmill farmhouse Ta' Xindi Farmhouse San Ġwann](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Ta%27+Xindi+Farmhouse+San+%C4%A0wann)
 - **Ta' Cisju Farmhouse, Ħal Muselmiet, Naxxar (Malta)**. Dated 1730. Two floors, a wide arched door for carts, one small window above it and stone spouts at roof level; the big lower window is later ([Wikipedia: Ta' Cisju Farmhouse](https://en.wikipedia.org/wiki/Ta%27_Cisju_Farmhouse)).
   - Maps: [Google Maps: Ta' Cisju Farmhouse, Ħal Muselmiet, Naxxar, Malta](https://www.google.com/maps/search/?api=1&query=Ta%27+Cisju+Farmhouse,+%C4%A6al+Muselmiet,+Naxxar,+Malta)
@@ -740,7 +740,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: windmill farmhouse Ta' Ganu Windmill Birkirkara](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Ta%27+Ganu+Windmill+Birkirkara)
 - **Tal-Mirakli Windmill, Triq Annibale Preca, Lija (Malta)**. One of the mills that Grand Master Cotoner's foundation put up in 1674; restored in 1991–92 for the village ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: [Google Maps: Tal-Mirakli Windmill, Triq Annibale Preca, Lija, Malta](https://www.google.com/maps/search/?api=1&query=Tal-Mirakli+Windmill,+Triq+Annibale+Preca,+Lija,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tal-Mirakli Windmill, Lija".
+  - Commons: [Commons: Tal-Mirakli Windmill](https://commons.wikimedia.org/wiki/Category:Tal-Mirakli_Windmill) (category)
   - Images: [Google Images: windmill farmhouse Tal-Mirakli Windmill Lija](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Tal-Mirakli+Windmill+Lija)
 - **Ta' Marżiena Windmill, Triq ta' Marżiena, Victoria (Gozo)**. A tower of 1783 that has lost its sails ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: [Google Maps: Ta' Marżiena Windmill, Triq ta' Marżiena, Victoria, Malta](https://www.google.com/maps/search/?api=1&query=Ta%27+Mar%C5%BCiena+Windmill,+Triq+ta%27+Mar%C5%BCiena,+Victoria,+Malta)
@@ -748,7 +748,7 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: windmill farmhouse Ta' Marżiena Windmill Victoria](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Ta%27+Mar%C5%BCiena+Windmill+Victoria)
 - **Il-Ġdida Windmill, Triq il-Mitħna, Nadur (Gozo)**. "The new one", 1787, replaced a mill of 1727 that was pulled down in the same year. The sails are gone ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: [Google Maps: Il-Ġdida Windmill, Triq il-Mitħna, Nadur, Malta](https://www.google.com/maps/search/?api=1&query=Il-%C4%A0dida+Windmill,+Triq+il-Mit%C4%A7na,+Nadur,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Il-Ġdida Windmill, Nadur".
+  - Commons: [Commons: Il-Ġdida Windmill, Nadur](https://commons.wikimedia.org/wiki/Category:Il-%C4%A0dida_Windmill,_Nadur) (category)
   - Images: [Google Images: windmill farmhouse Il-Ġdida Windmill Nadur](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Il-%C4%A0dida+Windmill+Nadur)
 - **Ta' Randu Windmill, Triq il-Mitħna, Qala (Gozo)**. A late mill of 1853 that ground corn until 1977, longer than any other on the islands ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: [Google Maps: Ta' Randu Windmill, Triq il-Mitħna, Qala, Malta](https://www.google.com/maps/search/?api=1&query=Ta%27+Randu+Windmill,+Triq+il-Mit%C4%A7na,+Qala,+Malta)
@@ -760,11 +760,11 @@ The *gallarija* is the closed timber balcony ([Wikipedia: Gallarija](https://en.
   - Images: [Google Images: windmill farmhouse Santa Luċija Windmill Kerċem](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Santa+Lu%C4%8Bija+Windmill+Ker%C4%8Bem)
 - **Ta' Kerċeppu Windmill, Triq il-Mitħna, Siġġiewi (Malta)**. A tower of about 1800 at the edge of the village; its sails are gone ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: [Google Maps: Ta' Kerċeppu Windmill, Triq il-Mitħna, Siġġiewi, Malta](https://www.google.com/maps/search/?api=1&query=Ta%27+Ker%C4%8Beppu+Windmill,+Triq+il-Mit%C4%A7na,+Si%C4%A1%C4%A1iewi,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ta' Kerċeppu Windmill, Siġġiewi".
+  - Commons: [Commons: Ta' Kerċeppu Windmill](https://commons.wikimedia.org/wiki/Category:Ta%27_Ker%C4%8Beppu_Windmill) (category)
   - Images: [Google Images: windmill farmhouse Ta' Kerċeppu Windmill Siġġiewi](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Ta%27+Ker%C4%8Beppu+Windmill+Si%C4%A1%C4%A1iewi)
 - **Qrendi Windmill, Triq il-Mitħna, Qrendi (Malta)**. About 1695: a round tower over a square mill house, without sails ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: [Google Maps: Qrendi Windmill, Triq il-Mitħna, Qrendi, Malta](https://www.google.com/maps/search/?api=1&query=Qrendi+Windmill,+Triq+il-Mit%C4%A7na,+Qrendi,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Qrendi Windmill, Qrendi".
+  - Commons: [Commons: File:Qrendi windmill and niche of St Catherine 01.jpg](https://commons.wikimedia.org/wiki/File:Qrendi_windmill_and_niche_of_St_Catherine_01.jpg) (file) · [Commons: File:Qrendi windmill and niche of St Catherine 02.jpg](https://commons.wikimedia.org/wiki/File:Qrendi_windmill_and_niche_of_St_Catherine_02.jpg) (file)
   - Images: [Google Images: windmill farmhouse Qrendi Windmill Qrendi](https://www.google.com/search?tbm=isch&q=windmill+farmhouse+Qrendi+Windmill+Qrendi)
 
 ### 12. Nano Banana 3 prompt
@@ -856,15 +856,15 @@ Writers often call the look Siculo-Norman, but the best houses are of the 15th c
   - Images: [Google Images: medieval house chapel Palazzo Santa Sofia Mdina](https://www.google.com/search?tbm=isch&q=medieval+house+chapel+Palazzo+Santa+Sofia+Mdina)
 - **Palazzo Costanzo, Villegaignon Street, Mdina (Malta)**. The town's later, calmer kind of house, finished in 1666: a plain symmetrical wall, an oval window over the door and an open balcony on simple brackets ([Wikipedia: Palazzo Costanzo](https://en.wikipedia.org/wiki/Palazzo_Costanzo)).
   - Maps: [Google Maps: Palazzo Costanzo, Villegaignon Street, Mdina, Malta](https://www.google.com/maps/search/?api=1&query=Palazzo+Costanzo,+Villegaignon+Street,+Mdina,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palazzo Costanzo, Mdina".
+  - Commons: [Commons: File:Palazzo Costanzo.jpeg](https://commons.wikimedia.org/wiki/File:Palazzo_Costanzo.jpeg) (file)
   - Images: [Google Images: medieval house chapel Palazzo Costanzo Mdina](https://www.google.com/search?tbm=isch&q=medieval+house+chapel+Palazzo+Costanzo+Mdina)
 - **Palazzo Testaferrata, 29 Villegaignon Street, Mdina (Malta)**. One of the noble houses in the row along the main street, on the national list of monuments ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: [Google Maps: Palazzo Testaferrata, 29 Villegaignon Street, Mdina, Malta](https://www.google.com/maps/search/?api=1&query=Palazzo+Testaferrata,+29+Villegaignon+Street,+Mdina,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Palazzo Testaferrata, Mdina".
+  - Commons: [Commons: Palazzo Testaferrata](https://commons.wikimedia.org/wiki/Category:Palazzo_Testaferrata) (category)
   - Images: [Google Images: medieval house chapel Palazzo Testaferrata Mdina](https://www.google.com/search?tbm=isch&q=medieval+house+chapel+Palazzo+Testaferrata+Mdina)
 - **Casa Mdina, 20 Villegaignon Street, Mdina (Malta)**. A listed old house at the corner of St Agatha's square ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: [Google Maps: Casa Mdina, 20 Villegaignon Street, Mdina, Malta](https://www.google.com/maps/search/?api=1&query=Casa+Mdina,+20+Villegaignon+Street,+Mdina,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Mdina, Mdina".
+  - Commons: [Commons: File:Casa Mdina, Mdina, isla de Malta, Malta, 2021-08-25, DD 157.jpg](https://commons.wikimedia.org/wiki/File:Casa_Mdina,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_157.jpg) (file) · [Commons: File:Casa Mdina.jpg](https://commons.wikimedia.org/wiki/File:Casa_Mdina.jpg) (file)
   - Images: [Google Images: medieval house chapel Casa Mdina Mdina](https://www.google.com/search?tbm=isch&q=medieval+house+chapel+Casa+Mdina+Mdina)
 - **Palazzo Ferriol, St Nicholas Street, Mdina (Malta)**. A listed house in the quiet eastern lanes, away from the main street ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: [Google Maps: Palazzo Ferriol, St Nicholas Street, Mdina, Malta](https://www.google.com/maps/search/?api=1&query=Palazzo+Ferriol,+St+Nicholas+Street,+Mdina,+Malta)
@@ -876,7 +876,7 @@ Writers often call the look Siculo-Norman, but the best houses are of the 15th c
   - Images: [Google Images: medieval house chapel Corte Capitanale Mdina](https://www.google.com/search?tbm=isch&q=medieval+house+chapel+Corte+Capitanale+Mdina)
 - **Herald's Loggia, Council Square, Mdina (Malta)**. A small open loggia from which the town's decrees were read, across from the court ([Wikipedia: List of monuments in Mdina](https://en.wikipedia.org/wiki/List_of_monuments_in_Mdina)).
   - Maps: [Google Maps: Herald's Loggia, Council Square, Mdina, Malta](https://www.google.com/maps/search/?api=1&query=Herald%27s+Loggia,+Council+Square,+Mdina,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Herald's Loggia, Mdina".
+  - Commons: [Commons: File:Herald's Loggia.jpg](https://commons.wikimedia.org/wiki/File:Herald%27s_Loggia.jpg) (file)
   - Images: [Google Images: medieval house chapel Herald's Loggia Mdina](https://www.google.com/search?tbm=isch&q=medieval+house+chapel+Herald%27s+Loggia+Mdina)
 - **Banca Giuratale, Villegaignon Street, Mdina (Malta)**. The town council's house of 1726–28, also from Mondion's rebuilding ([Wikipedia: Maltese Baroque architecture](https://en.wikipedia.org/wiki/Maltese_Baroque_architecture)).
   - Maps: [Google Maps: Banca Giuratale, Villegaignon Street, Mdina, Malta](https://www.google.com/maps/search/?api=1&query=Banca+Giuratale,+Villegaignon+Street,+Mdina,+Malta)
@@ -1035,7 +1035,7 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Images: [Google Images: British period building Carmelite Church St Julian's](https://www.google.com/search?tbm=isch&q=British+period+building+Carmelite+Church+St+Julian%27s)
 - **Vincenzo Bugeja Institute, St Joseph High Road, Ħamrun (Malta)**. A large charity school of 1880 by Galizia ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia)).
   - Maps: [Google Maps: Vincenzo Bugeja Institute, St Joseph High Road, Ħamrun, Malta](https://www.google.com/maps/search/?api=1&query=Vincenzo+Bugeja+Institute,+St+Joseph+High+Road,+%C4%A6amrun,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Vincenzo Bugeja Institute, Ħamrun".
+  - Commons: [Commons: File:Istituto Tecnico Vincenzo Bugeja.jpg](https://commons.wikimedia.org/wiki/File:Istituto_Tecnico_Vincenzo_Bugeja.jpg) (file) · [Commons: File:Santa Venera Institute Vincenzo Bugeja.jpg](https://commons.wikimedia.org/wiki/File:Santa_Venera_Institute_Vincenzo_Bugeja.jpg) (file)
   - Images: [Google Images: British period building Vincenzo Bugeja Institute Ħamrun](https://www.google.com/search?tbm=isch&q=British+period+building+Vincenzo+Bugeja+Institute+%C4%A6amrun)
 - **Ta' Braxia Cemetery, Triq Nazzjonali, Pietà (Malta)**. A walled garden cemetery for foreigners, laid out by Galizia in 1855; a domed stone chapel to Lady Hamilton-Gordon was added later ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia); [Wikipedia: Architecture of Malta](https://en.wikipedia.org/wiki/Architecture_of_Malta)).
   - Maps: [Google Maps: Ta' Braxia Cemetery, Triq Nazzjonali, Pietà, Malta](https://www.google.com/maps/search/?api=1&query=Ta%27+Braxia+Cemetery,+Triq+Nazzjonali,+Piet%C3%A0,+Malta)
@@ -1043,7 +1043,7 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Images: [Google Images: British period building Ta' Braxia Cemetery Pietà](https://www.google.com/search?tbm=isch&q=British+period+building+Ta%27+Braxia+Cemetery+Piet%C3%A0)
 - **Casino Notabile, Saqqajja, Rabat (Malta)**. A little pleasure pavilion of 1888 by Webster Paulson on the edge of the hill below Mdina, in a French manner ([Wikipedia: Architecture of Malta](https://en.wikipedia.org/wiki/Architecture_of_Malta)).
   - Maps: [Google Maps: Casino Notabile, Saqqajja, Rabat, Malta](https://www.google.com/maps/search/?api=1&query=Casino+Notabile,+Saqqajja,+Rabat,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casino Notabile, Rabat".
+  - Commons: [Commons: Casino Notabile](https://commons.wikimedia.org/wiki/Category:Casino_Notabile) (category)
   - Images: [Google Images: British period building Casino Notabile Rabat](https://www.google.com/search?tbm=isch&q=British+period+building+Casino+Notabile+Rabat)
 - **Covered market, Merchants Street, Valletta (Malta)**. An iron market hall of 1859–61, built under Galizia's direction with Scamp as adviser ([Wikipedia: Emanuele Luigi Galizia](https://en.wikipedia.org/wiki/Emanuele_Luigi_Galizia); [Wikipedia: William Scamp](https://en.wikipedia.org/wiki/William_Scamp)).
   - Maps: [Google Maps: Covered market, Merchants Street, Valletta, Malta](https://www.google.com/maps/search/?api=1&query=Covered+market,+Merchants+Street,+Valletta,+Malta)
@@ -1051,7 +1051,7 @@ There is no single Maltese name; the entry groups what was built for or under th
   - Images: [Google Images: British period building Covered market Valletta](https://www.google.com/search?tbm=isch&q=British+period+building+Covered+market+Valletta)
 - **Dockyard No. 1 Dock, Dock 1, Cospicua (Malta)**. The first dry dock, begun in 1844 and opened in 1848, cut into the heart of the town. Some of the workshops around it were lost in the war ([Wikipedia: William Scamp](https://en.wikipedia.org/wiki/William_Scamp)).
   - Maps: [Google Maps: Dockyard No. 1 Dock, Dock 1, Cospicua, Malta](https://www.google.com/maps/search/?api=1&query=Dockyard+No.+1+Dock,+Dock+1,+Cospicua,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Dockyard No. 1 Dock, Cospicua".
+  - Commons: [Commons: Grand Harbour Dock no. 1](https://commons.wikimedia.org/wiki/Category:Grand_Harbour_Dock_no._1) (category)
   - Images: [Google Images: British period building Dockyard No. 1 Dock Cospicua](https://www.google.com/search?tbm=isch&q=British+period+building+Dockyard+No.+1+Dock+Cospicua)
 - **Valletta Waterfront, Pinto Stores, Pinto Wharf, Floriana (Malta)**. A row of quayside stores of 1752; their fronts were rebuilt after wartime bombs. The doors are painted by cargo: blue for fish, green for greens, yellow for wheat, red for wine ([Wikipedia: Valletta Waterfront](https://en.wikipedia.org/wiki/Valletta_Waterfront)).
   - Maps: [Google Maps: Valletta Waterfront, Pinto Stores, Pinto Wharf, Floriana, Malta](https://www.google.com/maps/search/?api=1&query=Valletta+Waterfront,+Pinto+Stores,+Pinto+Wharf,+Floriana,+Malta)
@@ -1166,7 +1166,7 @@ English writers speak of Maltese Art Nouveau and Art Deco ([Wikipedia: Architect
   - Images: [Google Images: Art Nouveau Art Deco house Balluta Buildings St Julian's](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Art+Deco+house+Balluta+Buildings+St+Julian%27s)
 - **225 Tower Road, Sliema (Malta)**. Psaila's seafront villa of 1914 for Antonio Cassar Torregiani. It became a bank in 2012–13 and grew a third floor in the same style ([Wikipedia: Giuseppe Psaila](https://en.wikipedia.org/wiki/Giuseppe_Psaila)).
   - Maps: [Google Maps: 225 Tower Road, Sliema, Malta](https://www.google.com/maps/search/?api=1&query=225+Tower+Road,+Sliema,+Malta)
-  - Commons: [Commons: Triq it-Torri (Sliema)](https://commons.wikimedia.org/wiki/Category:Triq_it-Torri_(Sliema)) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "225 Tower Road, Sliema".
   - Images: [Google Images: Art Nouveau Art Deco house 225 Tower Road Sliema](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Art+Deco+house+225+Tower+Road+Sliema)
 - **Houses in Triq Dun Karm Psaila, Sliema (Malta)**. Terraced houses by Psaila with columns at the entrance, flowers carved over the door and three-cornered air vents ([Wikipedia: Giuseppe Psaila](https://en.wikipedia.org/wiki/Giuseppe_Psaila)).
   - Maps: [Google Maps: Houses in Triq Dun Karm Psaila, Sliema, Malta](https://www.google.com/maps/search/?api=1&query=Houses+in+Triq+Dun+Karm+Psaila,+Sliema,+Malta)
@@ -1210,11 +1210,11 @@ English writers speak of Maltese Art Nouveau and Art Deco ([Wikipedia: Architect
   - Images: [Google Images: Art Nouveau Art Deco house Villino Ellul Ta' Xbiex](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Art+Deco+house+Villino+Ellul+Ta%27+Xbiex)
 - **Colombo House, Triq D'Argens, Gżira (Malta)**. The architect Joseph Colombo's townhouse of 1936, the local terraced house in a new, streamlined dress ([Wikipedia: Architecture of Malta](https://en.wikipedia.org/wiki/Architecture_of_Malta)).
   - Maps: [Google Maps: Colombo House, Triq D'Argens, Gżira, Malta](https://www.google.com/maps/search/?api=1&query=Colombo+House,+Triq+D%27Argens,+G%C5%BCira,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Colombo House, Gżira".
+  - Commons: [Commons: File:Art Deco House in Gzira.jpg](https://commons.wikimedia.org/wiki/File:Art_Deco_House_in_Gzira.jpg) (file)
   - Images: [Google Images: Art Nouveau Art Deco house Colombo House Gżira](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Art+Deco+house+Colombo+House+G%C5%BCira)
 - **Muscat's Motors, Triq D'Argens, Gżira (Malta)**. A garage by Colombo of about 1945 on the site of one of 1934: long level lines, round edges, corner windows and a clock tower in the middle ([Wikipedia: Muscats Motors](https://en.wikipedia.org/wiki/Muscats_Motors)).
   - Maps: [Google Maps: Muscat's Motors, Triq D'Argens, Gżira, Malta](https://www.google.com/maps/search/?api=1&query=Muscat%27s+Motors,+Triq+D%27Argens,+G%C5%BCira,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Muscat's Motors, Gżira".
+  - Commons: [Commons: File:Gżira, Muscat Motors (central view).jpg](https://commons.wikimedia.org/wiki/File:G%C5%BCira,_Muscat_Motors_(central_view).jpg) (file) · [Commons: File:Gżira, Muscat Motors.jpg](https://commons.wikimedia.org/wiki/File:G%C5%BCira,_Muscat_Motors.jpg) (file)
   - Images: [Google Images: Art Nouveau Art Deco house Muscat's Motors Gżira](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Art+Deco+house+Muscat%27s+Motors+G%C5%BCira)
 - **Hotel Phoenicia, The Mall, Floriana (Malta)**. A big arrow-shaped hotel just outside the city gate by William Binnie, begun in 1936. Bombed in 1942 and opened in 1947; one floor is of the 1990s ([Wikipedia: Hotel Phoenicia](https://en.wikipedia.org/wiki/Hotel_Phoenicia)).
   - Maps: [Google Maps: Hotel Phoenicia, The Mall, Floriana, Malta](https://www.google.com/maps/search/?api=1&query=Hotel+Phoenicia,+The+Mall,+Floriana,+Malta)
@@ -1226,7 +1226,7 @@ English writers speak of Maltese Art Nouveau and Art Deco ([Wikipedia: Architect
   - Images: [Google Images: Art Nouveau Art Deco house Our Lady of Tal-Ħerba Birkirkara](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Art+Deco+house+Our+Lady+of+Tal-%C4%A6erba+Birkirkara)
 - **Ta' Pinu, Triq ta' Pinu, Għarb (Gozo)**. Vassallo's pilgrimage church, round-arched and richly cut, alone in the fields of Gozo ([Wikipedia: Andrea Vassallo (architect)](https://en.wikipedia.org/wiki/Andrea_Vassallo_(architect))).
   - Maps: [Google Maps: Ta' Pinu, Triq ta' Pinu, Għarb, Malta](https://www.google.com/maps/search/?api=1&query=Ta%27+Pinu,+Triq+ta%27+Pinu,+G%C4%A7arb,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ta' Pinu, Għarb".
+  - Commons: [Commons: File:Ta' Pinu Shrine, Għarb, Malta.01.jpg](https://commons.wikimedia.org/wiki/File:Ta%27_Pinu_Shrine,_G%C4%A7arb,_Malta.01.jpg) (file) · [Commons: File:Santuario Nacional de la Virgen de Ta 'Pinu, Għarb, isla de Gozo, Malta, 2021-08-22, DD 31.jpg](https://commons.wikimedia.org/wiki/File:Santuario_Nacional_de_la_Virgen_de_Ta_%27Pinu,_G%C4%A7arb,_isla_de_Gozo,_Malta,_2021-08-22,_DD_31.jpg) (file)
   - Images: [Google Images: Art Nouveau Art Deco house Ta' Pinu Għarb](https://www.google.com/search?tbm=isch&q=Art+Nouveau+Art+Deco+house+Ta%27+Pinu+G%C4%A7arb)
 - **Sliema Primary School, Triq Blanche Huber, Sliema (Malta)**. A large classical school of about 1908–10 by Vassallo ([Wikipedia: Andrea Vassallo (architect)](https://en.wikipedia.org/wiki/Andrea_Vassallo_(architect))).
   - Maps: [Google Maps: Sliema Primary School, Triq Blanche Huber, Sliema, Malta](https://www.google.com/maps/search/?api=1&query=Sliema+Primary+School,+Triq+Blanche+Huber,+Sliema,+Malta)
@@ -1331,7 +1331,7 @@ The temples have no original name; English writers say megalithic, "of great sto
   - Images: [Google Images: megalithic temple Ħaġar Qim Qrendi](https://www.google.com/search?tbm=isch&q=megalithic+temple+%C4%A6a%C4%A1ar+Qim+Qrendi)
 - **Mnajdra, Triq Ħaġar Qim, Qrendi (Malta)**. Three clover-leaf temples in a hollow by the sea, half a kilometre from Ħaġar Qim, with a door that catches the sun at the turn of the seasons. Vandals pushed over about 60 stones in 2001 ([Wikipedia: Mnajdra](https://en.wikipedia.org/wiki/Mnajdra); [Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: [Google Maps: Mnajdra, Triq Ħaġar Qim, Qrendi, Malta](https://www.google.com/maps/search/?api=1&query=Mnajdra,+Triq+%C4%A6a%C4%A1ar+Qim,+Qrendi,+Malta)
-  - Commons: [Commons: File:Temple solaire Mnajdra.jpg](https://commons.wikimedia.org/wiki/File:Temple_solaire_Mnajdra.jpg) (file)
+  - Commons: [Commons: Mnajdra](https://commons.wikimedia.org/wiki/Category:Mnajdra) (category)
   - Images: [Google Images: megalithic temple Mnajdra Qrendi](https://www.google.com/search?tbm=isch&q=megalithic+temple+Mnajdra+Qrendi)
 - **Tarxien Temples, Triq it-Tempji Neolitiċi, Tarxien (Malta)**. Four temples of about 3250–2800 BC, now among houses. The middle one has six rounded rooms, 23 m long; screens are carved with spirals and animals. The entrance was put together again in 1956 ([Wikipedia: Tarxien Temples](https://en.wikipedia.org/wiki/Tarxien_Temples); [Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: [Google Maps: Tarxien Temples, Triq it-Tempji Neolitiċi, Tarxien, Malta](https://www.google.com/maps/search/?api=1&query=Tarxien+Temples,+Triq+it-Tempji+Neoliti%C4%8Bi,+Tarxien,+Malta)
@@ -1375,7 +1375,7 @@ The temples have no original name; English writers say megalithic, "of great sto
   - Images: [Google Images: megalithic temple Tas-Silġ Marsaxlokk](https://www.google.com/search?tbm=isch&q=megalithic+temple+Tas-Sil%C4%A1+Marsaxlokk)
 - **Xemxija Temple, Xemxija Heights, St Paul's Bay (Malta)**. Two scattered temple ruins on the heritage trail above the bay ([Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: [Google Maps: Xemxija Temple, Xemxija Heights, St Paul's Bay, Malta](https://www.google.com/maps/search/?api=1&query=Xemxija+Temple,+Xemxija+Heights,+St+Paul%27s+Bay,+Malta)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Xemxija Temple, St Paul's Bay".
+  - Commons: [Commons: File:Malta - St. Paul's Bay - Xemxija Heritage Trail - Xemxija Temple 1 03 ies.jpg](https://commons.wikimedia.org/wiki/File:Malta_-_St._Paul%27s_Bay_-_Xemxija_Heritage_Trail_-_Xemxija_Temple_1_03_ies.jpg) (file)
   - Images: [Google Images: megalithic temple Xemxija Temple St Paul's Bay](https://www.google.com/search?tbm=isch&q=megalithic+temple+Xemxija+Temple+St+Paul%27s+Bay)
 
 ### 12. Nano Banana 3 prompt

@@ -74,7 +74,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: {{IMAGES: torfbær turf house Laufás Eyjafjörður}}
 - **Bustarfell, Vopnafjörður (East Iceland)**. A row front of 1851–52 with 17 buildings behind it, stone below and turf above. Kitchen walls were later mended with concrete ([National register of Iceland: Bustarfell](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/bustarfell); [Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf)).
   - Maps: {{MAPS: Bustarfell, Vopnafjörður, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Bustarfell, Vopnafjörður".
+  - Commons: [Commons: Bustarfell](https://commons.wikimedia.org/wiki/Category:Bustarfell) (category)
   - Images: {{IMAGES: torfbær turf house Bustarfell Vopnafjörður}}
 - **Grenjaðarstaður, Aðaldalur (Northeast Iceland)**. Ten joined houses on 29 by 24 m with walls of lava stone and turf ([UNESCO tentative list: the turf house tradition](https://whc.unesco.org/fr/listesindicatives/5589/)).
   - Maps: {{MAPS: Grenjaðarstaður, Aðaldalur, Iceland}}
@@ -110,11 +110,11 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: {{IMAGES: torfbær turf house Grænavatn Mývatn}}
 - **Tyrfingsstaðir, Skagafjörður (Northwest Iceland)**. A farm of 1870–95 that got a timber front in 1904 ([UNESCO tentative list: the turf house tradition](https://whc.unesco.org/fr/listesindicatives/5589/)).
   - Maps: {{MAPS: Tyrfingsstaðir, Skagafjörður, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tyrfingsstaðir, Skagafjörður".
+  - Commons: [Commons: File:Tyrfingsstaðir1.JPG](https://commons.wikimedia.org/wiki/File:Tyrfingssta%C3%B0ir1.JPG) (file) · [Commons: File:Tyrfingsstaðir2.JPG](https://commons.wikimedia.org/wiki/File:Tyrfingssta%C3%B0ir2.JPG) (file)
   - Images: {{IMAGES: torfbær turf house Tyrfingsstaðir Skagafjörður}}
 - **Stóru-Akrar, Skagafjörður (Northwest Iceland)**. The door house, passage and court room of 1743–45, which are what is left of a big farm ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: {{MAPS: Stóru-Akrar, Skagafjörður, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Stóru-Akrar, Skagafjörður".
+  - Commons: [Commons: File:Gamli bærinn á Ökrum.JPG](https://commons.wikimedia.org/wiki/File:Gamli_b%C3%A6rinn_%C3%A1_%C3%96krum.JPG) (file)
   - Images: {{IMAGES: torfbær turf house Stóru-Akrar Skagafjörður}}
 - **Nýibær, Hólar (Northwest Iceland)**. A farm of 1860 beside the old bishop's church ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: {{MAPS: Nýibær, Hólar, Iceland}}
@@ -122,7 +122,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: {{IMAGES: torfbær turf house Nýibær Hólar}}
 - **Selið, Skaftafell (South Iceland)**. A farm of 1912 ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: {{MAPS: Selið, Skaftafell, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Selið, Skaftafell".
+  - Commons: [Commons: File:Sel Farmhouse.jpg](https://commons.wikimedia.org/wiki/File:Sel_Farmhouse.jpg) (file)
   - Images: {{IMAGES: torfbær turf house Selið Skaftafell}}
 - **Lindarbakki, Borgarfjörður eystri (East Iceland)**. A tiny red timber front under thick turf, from 1899 and 1934 ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: {{MAPS: Lindarbakki, Borgarfjörður eystri, Iceland}}
@@ -134,7 +134,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: {{IMAGES: torfbær turf house Sænautasel Jökuldalsheiði}}
 - **Litlibær, Skötufjörður (Westfjords)**. A small turf farm in the Westfjords ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: {{MAPS: Litlibær, Skötufjörður, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Litlibær, Skötufjörður".
+  - Commons: [Commons: File:Litlibær.JPG](https://commons.wikimedia.org/wiki/File:Litlib%C3%A6r.JPG) (file)
   - Images: {{IMAGES: torfbær turf house Litlibær Skötufjörður}}
 - **Skógar museum farms, Skógar (South Iceland)**. Several turf houses that were gathered in one museum ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: {{MAPS: Skógar museum farms, Skógar, Iceland}}

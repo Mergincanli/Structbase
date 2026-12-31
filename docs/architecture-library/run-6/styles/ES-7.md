@@ -108,11 +108,11 @@ Spanish *regionalismo sevillano* or *andaluz*: a revival of local brick, tile an
   - Images: [Google Images: regionalismo Casa Luca de Tena Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Casa+Luca+de+Tena+Seville)
 - **Hotel Alfonso XIII, Seville (Andalusia)**. The grand hotel of 1916–28 by José Espiau y Muñoz, in brick, plaster and tile ([Wikipedia (Spanish): Hotel Alfonso XIII (Sevilla)](https://es.wikipedia.org/wiki/Hotel_Alfonso_XIII_(Sevilla))).
   - Maps: [Google Maps: Hotel Alfonso XIII, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Hotel+Alfonso+XIII,+Seville,+Spain)
-  - Commons: [Commons: Hotel Alfonso XIII, Sevilla](https://commons.wikimedia.org/wiki/Category:Hotel_Alfonso_XIII,_Sevilla) (category)
+  - Commons: [Commons: Hotel Alfonso XIII, Seville](https://commons.wikimedia.org/wiki/Category:Hotel_Alfonso_XIII,_Seville) (category)
   - Images: [Google Images: regionalismo Hotel Alfonso XIII Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Hotel+Alfonso+XIII+Seville)
 - **Pabellón Mudéjar, Plaza de América, Seville (Andalusia)**. One of three pavilions of 1913–16 by Aníbal González, this one in the Moorish brick manner. Now a museum of folk art ([Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla))).
   - Maps: [Google Maps: Pabellón Mudéjar, Plaza de América, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Pabell%C3%B3n+Mud%C3%A9jar,+Plaza+de+Am%C3%A9rica,+Seville,+Spain)
-  - Commons: [Commons: Plaza de América (Sevilla)](https://commons.wikimedia.org/wiki/Category:Plaza_de_Am%C3%A9rica_(Sevilla)) (category)
+  - Commons: [Commons: Mudéjar Pavilion](https://commons.wikimedia.org/wiki/Category:Mud%C3%A9jar_Pavilion) (category)
   - Images: [Google Images: regionalismo Pabellón Mudéjar Seville](https://www.google.com/search?tbm=isch&q=regionalismo+Pabell%C3%B3n+Mud%C3%A9jar+Seville)
 - **Pabellón Real, Plaza de América, Seville (Andalusia)**. The small Gothic one of the three pavilions ([Wikipedia (Spanish): Plaza de América (Sevilla)](https://es.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica_(Sevilla))).
   - Maps: [Google Maps: Pabellón Real, Plaza de América, Seville, Spain](https://www.google.com/maps/search/?api=1&query=Pabell%C3%B3n+Real,+Plaza+de+Am%C3%A9rica,+Seville,+Spain)

@@ -103,7 +103,7 @@
   - Images: {{IMAGES: fúnkis hús Íþróttahúsið Akureyri}}
 - **Viðborðssel, Hornafjörður (East Iceland)**. An empty concrete farmhouse of 1928, left in 1960 ([Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf)).
   - Maps: {{MAPS: Viðborðssel, Hornafjörður, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Viðborðssel, Hornafjörður".
+  - Commons: [Commons: Viðborðssel](https://commons.wikimedia.org/wiki/Category:Vi%C3%B0bor%C3%B0ssel) (category)
   - Images: {{IMAGES: fúnkis hús Viðborðssel Hornafjörður}}
 - **Sundhöllin, Barónsstígur, Reykjavík (Capital Region)**. The indoor swimming hall, begun in 1929 in concrete to designs by Guðjón Samúelsson ([National register of Iceland: Sundhöllin](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/sundholl-reykjavikur); [Wikipedia: Guðjón Samúelsson](https://en.wikipedia.org/wiki/Gu%C3%B0j%C3%B3n_Sam%C3%BAelsson)).
   - Maps: {{MAPS: Sundhöllin, Barónsstígur, Reykjavík, Iceland}}

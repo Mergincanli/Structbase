@@ -149,7 +149,7 @@ Named after Madrid's Gran Vía ("great way"). The early version is Spanish *ecle
   - Images: [Google Images: edificio años 30 Casa del Termómetro Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+del+Term%C3%B3metro+Oviedo)
 - **Casa Blanca, Oviedo (Asturias)**. Named as the building that stands best for Art Deco in the city ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
   - Maps: [Google Maps: Casa Blanca, Oviedo, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Blanca,+Oviedo,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Blanca, Oviedo".
+  - Commons: [Commons: File:Oviedo - Casa Blanca 1.jpg](https://commons.wikimedia.org/wiki/File:Oviedo_-_Casa_Blanca_1.jpg) (file) · [Commons: File:Oviedo - Casa Blanca 2.jpg](https://commons.wikimedia.org/wiki/File:Oviedo_-_Casa_Blanca_2.jpg) (file)
   - Images: [Google Images: edificio años 30 Casa Blanca Oviedo](https://www.google.com/search?tbm=isch&q=edificio+a%C3%B1os+30+Casa+Blanca+Oviedo)
 - **Calle Cabrales 62, Gijón (Asturias)**. A notable Art Deco house of the 1930s ([Wikipedia (Spanish): Arquitectura de Asturias](https://es.wikipedia.org/wiki/Arquitectura_de_Asturias)).
   - Maps: [Google Maps: Calle Cabrales 62, Gijón, Spain](https://www.google.com/maps/search/?api=1&query=Calle+Cabrales+62,+Gij%C3%B3n,+Spain)

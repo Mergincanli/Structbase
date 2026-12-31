@@ -31,7 +31,7 @@ This is Run 9 of the reference library: 18 real building styles of two island co
 
 - **Only opened pages.** Every link to a source points to a page that was opened. A script checked all <<LINK_COUNT>> links to sources and Wikimedia Commons in this document against the log in `research-notes/`.
 - **Search links.** The Google Maps and Google Images links are searches built from names. They were not opened, and the Maps links never use coordinates.
-- **Photo links.** The Wikimedia Commons pages were found with searches limited to Commons and then read by the app's photo index. Where none was found, the line says what to search for.
+- **Photo links.** The Wikimedia Commons pages were found with searches on Commons. The best picture of every page was then looked at, on 31 December 2026, and pages that showed another building were replaced or taken out. Where none was found, the line says what to search for.
 
 ### Confidence, gaps and the kit grid
 

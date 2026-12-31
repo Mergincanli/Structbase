@@ -77,15 +77,15 @@ Data: the `IS-5` row of [run9_styles.csv](../run9_styles.csv) and its 18 example
   - Images: [Google Images: sveitserhús timber villa Fríkirkjuvegur 11 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Fr%C3%ADkirkjuvegur+11+Reykjav%C3%ADk)
 - **Tjarnargata 18, Reykjavík (Capital Region)**. One of a row of timber villas in this street, 1905 ([National register of Iceland: Tjarnargata 18](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-18)).
   - Maps: [Google Maps: Tjarnargata 18, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Tjarnargata+18,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tjarnargata 18, Reykjavík".
+  - Commons: [Commons: File:Reykjavík Tjarnargata 18.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_Tjarnargata_18.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Tjarnargata 18 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Tjarnargata+18+Reykjav%C3%ADk)
 - **Tjarnargata 22, Reykjavík (Capital Region)**. Another villa of the row, 1906 ([National register of Iceland: Tjarnargata 22](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-22)).
   - Maps: [Google Maps: Tjarnargata 22, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Tjarnargata+22,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tjarnargata 22, Reykjavík".
+  - Commons: [Commons: File:Reykjavík Tjarnargata 22.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_Tjarnargata_22.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Tjarnargata 22 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Tjarnargata+22+Reykjav%C3%ADk)
 - **Ráðherrabústaðurinn, Tjarnargata 32, Reykjavík (Capital Region)**. The minister's house, built here in 1907 from a house that first stood in Önundarfjörður ([National register of Iceland: Ráðherrabústaðurinn](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-32)).
   - Maps: [Google Maps: Ráðherrabústaðurinn, Tjarnargata 32, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=R%C3%A1%C3%B0herrab%C3%BAsta%C3%B0urinn,+Tjarnargata+32,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ráðherrabústaðurinn, Reykjavík".
+  - Commons: [Commons: Ráðherrabústaðurinn](https://commons.wikimedia.org/wiki/Category:R%C3%A1%C3%B0herrab%C3%BAsta%C3%B0urinn) (category)
   - Images: [Google Images: sveitserhús timber villa Ráðherrabústaðurinn Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+R%C3%A1%C3%B0herrab%C3%BAsta%C3%B0urinn+Reykjav%C3%ADk)
 - **Grundarstígur 6, Reykjavík (Capital Region)**. A house of 1906 in the Swiss style with Art Nouveau windows ([Reykjavik building survey: Þingholt area](https://husaskraning.minjastofnun.is/Husakonnun_54.pdf)).
   - Maps: [Google Maps: Grundarstígur 6, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Grundarst%C3%ADgur+6,+Reykjav%C3%ADk,+Iceland)
@@ -93,11 +93,11 @@ Data: the `IS-5` row of [run9_styles.csv](../run9_styles.csv) and its 18 example
   - Images: [Google Images: sveitserhús timber villa Grundarstígur 6 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Grundarst%C3%ADgur+6+Reykjav%C3%ADk)
 - **Menntaskólinn á Akureyri, Akureyri (Northeast Iceland)**. A timber school of 1904–05 by Snorri and Sigtryggur Jónsson, 42.5 m long with a wing at each end ([National register of Iceland: Menntaskólinn á Akureyri](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/menntaskolinn-a-akureyri)).
   - Maps: [Google Maps: Menntaskólinn á Akureyri, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Menntask%C3%B3linn+%C3%A1+Akureyri,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Menntaskólinn á Akureyri, Akureyri".
+  - Commons: [Commons: Menntaskólinn á Akureyri (Gamli Skóli)](https://commons.wikimedia.org/wiki/Category:Menntask%C3%B3linn_%C3%A1_Akureyri_(Gamli_Sk%C3%B3li)) (category) · [Commons: File:Menntaskólinn á Akureyri að sumri til.jpg](https://commons.wikimedia.org/wiki/File:Menntask%C3%B3linn_%C3%A1_Akureyri_a%C3%B0_sumri_til.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Menntaskólinn á Akureyri Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Menntask%C3%B3linn+%C3%A1+Akureyri+Akureyri)
 - **Samkomuhúsið, Hafnarstræti 57, Akureyri (Northeast Iceland)**. The town's meeting house and theatre of 1906–07, with an eight-sided spire and carved boards on the gables ([National register of Iceland: Samkomuhúsið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-57)).
   - Maps: [Google Maps: Samkomuhúsið, Hafnarstræti 57, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Samkomuh%C3%BAsi%C3%B0,+Hafnarstr%C3%A6ti+57,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Samkomuhúsið, Akureyri".
+  - Commons: [Commons: Samkomuhúsið](https://commons.wikimedia.org/wiki/Category:Samkomuh%C3%BAsi%C3%B0) (category)
   - Images: [Google Images: sveitserhús timber villa Samkomuhúsið Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Samkomuh%C3%BAsi%C3%B0+Akureyri)
 - **Sigurhæðir, Eyrarlandsvegur 3, Akureyri (Northeast Iceland)**. A poet's house of 1903 ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Sigurhæðir, Eyrarlandsvegur 3, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Sigurh%C3%A6%C3%B0ir,+Eyrarlandsvegur+3,+Akureyri,+Iceland)
@@ -105,11 +105,11 @@ Data: the `IS-5` row of [run9_styles.csv](../run9_styles.csv) and its 18 example
   - Images: [Google Images: sveitserhús timber villa Sigurhæðir Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Sigurh%C3%A6%C3%B0ir+Akureyri)
 - **Höepfnershús, Hafnarstræti 20, Akureyri (Northeast Iceland)**. A merchant's house of 1911, 15.2 by 10.7 m: a cut-off corner, balconies, dormers and a flagpole ([National register of Iceland: Höepfnershús](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-20)).
   - Maps: [Google Maps: Höepfnershús, Hafnarstræti 20, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=H%C3%B6epfnersh%C3%BAs,+Hafnarstr%C3%A6ti+20,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Höepfnershús, Akureyri".
+  - Commons: [Commons: File:Hoepfnershus.jpg](https://commons.wikimedia.org/wiki/File:Hoepfnershus.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Höepfnershús Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+H%C3%B6epfnersh%C3%BAs+Akureyri)
 - **Túliníusarhús, Hafnarstræti 18, Akureyri (Northeast Iceland)**. A merchant's house of 1901–02 ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Túliníusarhús, Hafnarstræti 18, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=T%C3%BAlin%C3%ADusarh%C3%BAs,+Hafnarstr%C3%A6ti+18,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Túliníusarhús, Akureyri".
+  - Commons: [Commons: File:Tuliniusarhus.jpg](https://commons.wikimedia.org/wiki/File:Tuliniusarhus.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Túliníusarhús Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+T%C3%BAlin%C3%ADusarh%C3%BAs+Akureyri)
 - **Barnaskólinn, Hafnarstræti 53, Akureyri (Northeast Iceland)**. A school of 1900 that was once thought the best school building in Iceland ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Barnaskólinn, Hafnarstræti 53, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Barnask%C3%B3linn,+Hafnarstr%C3%A6ti+53,+Akureyri,+Iceland)
@@ -129,7 +129,7 @@ Data: the `IS-5` row of [run9_styles.csv](../run9_styles.csv) and its 18 example
   - Images: [Google Images: sveitserhús timber villa Hamborg and París Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Hamborg+and+Par%C3%ADs+Akureyri)
 - **Villa Nova, Sauðárkrókur (Northwest Iceland)**. A kit house from Norway, 1903, 16 by 9.7 m: carved rafter ends, cross windows and a veranda with railings ([National register of Iceland: Villa Nova](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/villa-nova-saudarkroki)).
   - Maps: [Google Maps: Villa Nova, Sauðárkrókur, Iceland](https://www.google.com/maps/search/?api=1&query=Villa+Nova,+Sau%C3%B0%C3%A1rkr%C3%B3kur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Villa Nova, Sauðárkrókur".
+  - Commons: [Commons: File:Sauðárkrokur Villa Nova.jpg](https://commons.wikimedia.org/wiki/File:Sau%C3%B0%C3%A1rkrokur_Villa_Nova.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Villa Nova Sauðárkrókur](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Villa+Nova+Sau%C3%B0%C3%A1rkr%C3%B3kur)
 - **Gamli barnaskólinn, Seyðisfjörður (East Iceland)**. A school of 1907, cut by the Strømmen works in Norway: 21.4 by 11.4 m, a hipped iron roof and three chimneys ([National register of Iceland: Gamli barnaskólinn](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/gamli-barnaskolinn-seydisfirdi)).
   - Maps: [Google Maps: Gamli barnaskólinn, Seyðisfjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Gamli+barnask%C3%B3linn,+Sey%C3%B0isfj%C3%B6r%C3%B0ur,+Iceland)

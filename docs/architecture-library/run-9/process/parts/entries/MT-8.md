@@ -68,7 +68,7 @@ English writers speak of Maltese Art Nouveau and Art Deco ([Wikipedia: Architect
   - Images: {{IMAGES: Art Nouveau Art Deco house Balluta Buildings St Julian's}}
 - **225 Tower Road, Sliema (Malta)**. Psaila's seafront villa of 1914 for Antonio Cassar Torregiani. It became a bank in 2012–13 and grew a third floor in the same style ([Wikipedia: Giuseppe Psaila](https://en.wikipedia.org/wiki/Giuseppe_Psaila)).
   - Maps: {{MAPS: 225 Tower Road, Sliema, Malta}}
-  - Commons: [Commons: Triq it-Torri (Sliema)](https://commons.wikimedia.org/wiki/Category:Triq_it-Torri_(Sliema)) (category)
+  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "225 Tower Road, Sliema".
   - Images: {{IMAGES: Art Nouveau Art Deco house 225 Tower Road Sliema}}
 - **Houses in Triq Dun Karm Psaila, Sliema (Malta)**. Terraced houses by Psaila with columns at the entrance, flowers carved over the door and three-cornered air vents ([Wikipedia: Giuseppe Psaila](https://en.wikipedia.org/wiki/Giuseppe_Psaila)).
   - Maps: {{MAPS: Houses in Triq Dun Karm Psaila, Sliema, Malta}}
@@ -112,11 +112,11 @@ English writers speak of Maltese Art Nouveau and Art Deco ([Wikipedia: Architect
   - Images: {{IMAGES: Art Nouveau Art Deco house Villino Ellul Ta' Xbiex}}
 - **Colombo House, Triq D'Argens, Gżira (Malta)**. The architect Joseph Colombo's townhouse of 1936, the local terraced house in a new, streamlined dress ([Wikipedia: Architecture of Malta](https://en.wikipedia.org/wiki/Architecture_of_Malta)).
   - Maps: {{MAPS: Colombo House, Triq D'Argens, Gżira, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Colombo House, Gżira".
+  - Commons: [Commons: File:Art Deco House in Gzira.jpg](https://commons.wikimedia.org/wiki/File:Art_Deco_House_in_Gzira.jpg) (file)
   - Images: {{IMAGES: Art Nouveau Art Deco house Colombo House Gżira}}
 - **Muscat's Motors, Triq D'Argens, Gżira (Malta)**. A garage by Colombo of about 1945 on the site of one of 1934: long level lines, round edges, corner windows and a clock tower in the middle ([Wikipedia: Muscats Motors](https://en.wikipedia.org/wiki/Muscats_Motors)).
   - Maps: {{MAPS: Muscat's Motors, Triq D'Argens, Gżira, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Muscat's Motors, Gżira".
+  - Commons: [Commons: File:Gżira, Muscat Motors (central view).jpg](https://commons.wikimedia.org/wiki/File:G%C5%BCira,_Muscat_Motors_(central_view).jpg) (file) · [Commons: File:Gżira, Muscat Motors.jpg](https://commons.wikimedia.org/wiki/File:G%C5%BCira,_Muscat_Motors.jpg) (file)
   - Images: {{IMAGES: Art Nouveau Art Deco house Muscat's Motors Gżira}}
 - **Hotel Phoenicia, The Mall, Floriana (Malta)**. A big arrow-shaped hotel just outside the city gate by William Binnie, begun in 1936. Bombed in 1942 and opened in 1947; one floor is of the 1990s ([Wikipedia: Hotel Phoenicia](https://en.wikipedia.org/wiki/Hotel_Phoenicia)).
   - Maps: {{MAPS: Hotel Phoenicia, The Mall, Floriana, Malta}}
@@ -128,7 +128,7 @@ English writers speak of Maltese Art Nouveau and Art Deco ([Wikipedia: Architect
   - Images: {{IMAGES: Art Nouveau Art Deco house Our Lady of Tal-Ħerba Birkirkara}}
 - **Ta' Pinu, Triq ta' Pinu, Għarb (Gozo)**. Vassallo's pilgrimage church, round-arched and richly cut, alone in the fields of Gozo ([Wikipedia: Andrea Vassallo (architect)](https://en.wikipedia.org/wiki/Andrea_Vassallo_(architect))).
   - Maps: {{MAPS: Ta' Pinu, Triq ta' Pinu, Għarb, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ta' Pinu, Għarb".
+  - Commons: [Commons: File:Ta' Pinu Shrine, Għarb, Malta.01.jpg](https://commons.wikimedia.org/wiki/File:Ta%27_Pinu_Shrine,_G%C4%A7arb,_Malta.01.jpg) (file) · [Commons: File:Santuario Nacional de la Virgen de Ta 'Pinu, Għarb, isla de Gozo, Malta, 2021-08-22, DD 31.jpg](https://commons.wikimedia.org/wiki/File:Santuario_Nacional_de_la_Virgen_de_Ta_%27Pinu,_G%C4%A7arb,_isla_de_Gozo,_Malta,_2021-08-22,_DD_31.jpg) (file)
   - Images: {{IMAGES: Art Nouveau Art Deco house Ta' Pinu Għarb}}
 - **Sliema Primary School, Triq Blanche Huber, Sliema (Malta)**. A large classical school of about 1908–10 by Vassallo ([Wikipedia: Andrea Vassallo (architect)](https://en.wikipedia.org/wiki/Andrea_Vassallo_(architect))).
   - Maps: {{MAPS: Sliema Primary School, Triq Blanche Huber, Sliema, Malta}}

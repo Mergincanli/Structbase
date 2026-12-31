@@ -109,7 +109,7 @@ Data: the `IS-8` row of [run9_styles.csv](../run9_styles.csv) and its 14 example
   - Images: [Google Images: fúnkis hús Íþróttahúsið Akureyri](https://www.google.com/search?tbm=isch&q=f%C3%BAnkis+h%C3%BAs+%C3%8D%C3%BEr%C3%B3ttah%C3%BAsi%C3%B0+Akureyri)
 - **Viðborðssel, Hornafjörður (East Iceland)**. An empty concrete farmhouse of 1928, left in 1960 ([Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf)).
   - Maps: [Google Maps: Viðborðssel, Hornafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Vi%C3%B0bor%C3%B0ssel,+Hornafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Viðborðssel, Hornafjörður".
+  - Commons: [Commons: Viðborðssel](https://commons.wikimedia.org/wiki/Category:Vi%C3%B0bor%C3%B0ssel) (category)
   - Images: [Google Images: fúnkis hús Viðborðssel Hornafjörður](https://www.google.com/search?tbm=isch&q=f%C3%BAnkis+h%C3%BAs+Vi%C3%B0bor%C3%B0ssel+Hornafj%C3%B6r%C3%B0ur)
 - **Sundhöllin, Barónsstígur, Reykjavík (Capital Region)**. The indoor swimming hall, begun in 1929 in concrete to designs by Guðjón Samúelsson ([National register of Iceland: Sundhöllin](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/sundholl-reykjavikur); [Wikipedia: Guðjón Samúelsson](https://en.wikipedia.org/wiki/Gu%C3%B0j%C3%B3n_Sam%C3%BAelsson)).
   - Maps: [Google Maps: Sundhöllin, Barónsstígur, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Sundh%C3%B6llin,+Bar%C3%B3nsst%C3%ADgur,+Reykjav%C3%ADk,+Iceland)

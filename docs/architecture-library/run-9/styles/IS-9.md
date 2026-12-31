@@ -73,11 +73,11 @@ Data: the `IS-9` row of [run9_styles.csv](../run9_styles.csv) and its 15 example
   - Images: [Google Images: viti síldarverksmiðja Djúpavík herring factory Djúpavík](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Dj%C3%BApav%C3%ADk+herring+factory+Dj%C3%BApav%C3%ADk)
 - **Hjalteyri herring factory, Hjalteyri (Northeast Iceland)**. A plant of 1937 by the company Kveldúlfur that ran until 1966 ([Wikipedia: Hjalteyri](https://en.wikipedia.org/wiki/Hjalteyri)).
   - Maps: [Google Maps: Hjalteyri herring factory, Hjalteyri, Iceland](https://www.google.com/maps/search/?api=1&query=Hjalteyri+herring+factory,+Hjalteyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hjalteyri herring factory, Hjalteyri".
+  - Commons: [Commons: File:Hjalteyri, Blick auf die ehemalige Fischfabrik - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Hjalteyri,_Blick_auf_die_ehemalige_Fischfabrik_-_panoramio.jpg) (file)
   - Images: [Google Images: viti síldarverksmiðja Hjalteyri herring factory Hjalteyri](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Hjalteyri+herring+factory+Hjalteyri)
 - **Róaldsbrakki, Siglufjörður (Northeast Iceland)**. A Norwegian salting house of 1906–07 on posts over the water: three storeys and an attic, 12 by 15 m, with cargo doors. Now the herring museum ([National register of Iceland: Róaldsbrakki](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/roaldsbrakki-siglufirdi)).
   - Maps: [Google Maps: Róaldsbrakki, Siglufjörður, Iceland](https://www.google.com/maps/search/?api=1&query=R%C3%B3aldsbrakki,+Siglufj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Róaldsbrakki, Siglufjörður".
+  - Commons: [Commons: File:Siglufjörður-Roaldsbrakki SaltingStation -HiRes.jpg](https://commons.wikimedia.org/wiki/File:Siglufj%C3%B6r%C3%B0ur-Roaldsbrakki_SaltingStation_-HiRes.jpg) (file)
   - Images: [Google Images: viti síldarverksmiðja Róaldsbrakki Siglufjörður](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+R%C3%B3aldsbrakki+Siglufj%C3%B6r%C3%B0ur)
 - **Alliance house, Grandagarður 2, Reykjavík (Capital Region)**. A fish-drying house of 1925 by Guðmundur H. Þorláksson, in plastered concrete, with rails for the drying racks in the floor ([Reykjavik building survey: Mýrargata area](https://husaskraning.minjastofnun.is/Husakonnun_12.pdf)).
   - Maps: [Google Maps: Alliance house, Grandagarður 2, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Alliance+house,+Grandagar%C3%B0ur+2,+Reykjav%C3%ADk,+Iceland)
@@ -113,7 +113,7 @@ Data: the `IS-9` row of [run9_styles.csv](../run9_styles.csv) and its 15 example
   - Images: [Google Images: viti síldarverksmiðja Knarrarósviti Stokkseyri](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Knarrar%C3%B3sviti+Stokkseyri)
 - **Dalatangaviti, old tower, Dalatangi (East Iceland)**. A stubby white tower of 1895, 5 m high ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Dalatangaviti, old tower, Dalatangi, Iceland](https://www.google.com/maps/search/?api=1&query=Dalatangaviti,+old+tower,+Dalatangi,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Dalatangaviti, old tower, Dalatangi".
+  - Commons: [Commons: File:Dalatangi.jpg](https://commons.wikimedia.org/wiki/File:Dalatangi.jpg) (file)
   - Images: [Google Images: viti síldarverksmiðja Dalatangaviti, old tower Dalatangi](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Dalatangaviti,+old+tower+Dalatangi)
 - **Arnarnesviti, Skutulsfjörður (Westfjords)**. A small orange tower of 1921, 6 m high, shaped like a pyramid ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Arnarnesviti, Skutulsfjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Arnarnesviti,+Skutulsfj%C3%B6r%C3%B0ur,+Iceland)
@@ -121,7 +121,7 @@ Data: the `IS-9` row of [run9_styles.csv](../run9_styles.csv) and its 15 example
   - Images: [Google Images: viti síldarverksmiðja Arnarnesviti Skutulsfjörður](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Arnarnesviti+Skutulsfj%C3%B6r%C3%B0ur)
 - **Stórhöfðaviti, Vestmannaeyjar (South Iceland)**. A white lighthouse of 1906 on the southern cape, only 7 m high ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Stórhöfðaviti, Vestmannaeyjar, Iceland](https://www.google.com/maps/search/?api=1&query=St%C3%B3rh%C3%B6f%C3%B0aviti,+Vestmannaeyjar,+Iceland)
-  - Commons: [Commons: Stórhöfði](https://commons.wikimedia.org/wiki/Category:St%C3%B3rh%C3%B6f%C3%B0i) (category)
+  - Commons: [Commons: Stórhöfðaviti](https://commons.wikimedia.org/wiki/Category:St%C3%B3rh%C3%B6f%C3%B0aviti) (category)
   - Images: [Google Images: viti síldarverksmiðja Stórhöfðaviti Vestmannaeyjar](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+St%C3%B3rh%C3%B6f%C3%B0aviti+Vestmannaeyjar)
 - **Hópsnesviti, Grindavík (Southwest Iceland)**. A square orange tower of 1928, 8 m high ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Hópsnesviti, Grindavík, Iceland](https://www.google.com/maps/search/?api=1&query=H%C3%B3psnesviti,+Grindav%C3%ADk,+Iceland)

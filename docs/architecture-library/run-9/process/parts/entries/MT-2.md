@@ -105,7 +105,7 @@
   - Images: {{IMAGES: palace auberge Casa Rocca Piccola Valletta}}
 - **Castellania, Merchants Street, Valletta (Malta)**. The law court of the Order, 1757–60, by Francesco Zerafa and Giuseppe Bonici. A symmetrical limestone front with a marble doorway, a balcony and the figures of Justice and Truth. Part of it fell to a bomb on 4 April 1942 ([Wikipedia: Castellania (Valletta)](https://en.wikipedia.org/wiki/Castellania_(Valletta))).
   - Maps: {{MAPS: Castellania, Merchants Street, Valletta, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Castellania, Valletta".
+  - Commons: [Commons: File:Castellania (Valletta) Facade.jpg](https://commons.wikimedia.org/wiki/File:Castellania_(Valletta)_Facade.jpg) (file) · [Commons: File:Castellania, Valletta 001.jpg](https://commons.wikimedia.org/wiki/File:Castellania,_Valletta_001.jpg) (file)
   - Images: {{IMAGES: palace auberge Castellania Valletta}}
 - **Selmun Palace, Mellieħa (Malta)**. A square 18th-century country palace that dresses as a fort: false corner bastions, a balcony all the way round, an ornate window over the door and a small bell gable on the roof ([Wikipedia: Selmun Palace](https://en.wikipedia.org/wiki/Selmun_Palace)).
   - Maps: {{MAPS: Selmun Palace, Mellieħa, Malta}}
@@ -125,7 +125,7 @@
   - Images: {{IMAGES: palace auberge Spinola Palace St Julian's}}
 - **National Library, Republic Square, Valletta (Malta)**. The last great building of the Order, by Stefano Ittar, finished in 1796. A calm front on an open arcade, with Doric and Ionic columns and a balustraded balcony over the door ([Wikipedia: National Library of Malta](https://en.wikipedia.org/wiki/National_Library_of_Malta)).
   - Maps: {{MAPS: National Library, Republic Square, Valletta, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "National Library, Valletta".
+  - Commons: [Commons: File:National Library in Valletta.jpg](https://commons.wikimedia.org/wiki/File:National_Library_in_Valletta.jpg) (file) · [Commons: File:National Library Valletta.jpg](https://commons.wikimedia.org/wiki/File:National_Library_Valletta.jpg) (file)
   - Images: {{IMAGES: palace auberge National Library Valletta}}
 - **Banca Giuratale, Merchants Street, Valletta (Malta)**. The town council's palace, acquired in 1721, to Carapecchia's design. Doric columns beside the gate, arched openings below, five windows above and a carved trophy in the centre ([Wikipedia: Banca Giuratale (Valletta)](https://en.wikipedia.org/wiki/Banca_Giuratale_(Valletta))).
   - Maps: {{MAPS: Banca Giuratale, Merchants Street, Valletta, Malta}}

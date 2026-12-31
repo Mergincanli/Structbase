@@ -98,7 +98,7 @@
   - Images: {{IMAGES: fort tower Cittadella Victoria}}
 - **Fort Chambray, Mġarr, Għajnsielem (Gozo)**. A cliff-top fort of 1749 to the 1760s, meant to replace the Cittadella with a new town that never came. It was a hospital later ([Wikipedia: Fortifications of Malta](https://en.wikipedia.org/wiki/Fortifications_of_Malta)).
   - Maps: {{MAPS: Fort Chambray, Mġarr, Għajnsielem, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Fort Chambray, Għajnsielem".
+  - Commons: [Commons: File:Fort Chambray 0001.jpg](https://commons.wikimedia.org/wiki/File:Fort_Chambray_0001.jpg) (file) · [Commons: File:Fort Chambray Għajnsielem Gozo Malta 2014 1.jpg](https://commons.wikimedia.org/wiki/File:Fort_Chambray_G%C4%A7ajnsielem_Gozo_Malta_2014_1.jpg) (file)
   - Images: {{IMAGES: fort tower Fort Chambray Għajnsielem}}
 - **St Agatha's Tower, Triq tad-Daħar, Mellieħa (Malta)**. The Red Tower of 1647–49 by Antonio Garsin: a square block with a turret on each corner, walls about four metres thick at the foot, fish-tail battlements and a low zigzag wall around it ([Wikipedia: Saint Agatha's Tower](https://en.wikipedia.org/wiki/Saint_Agatha%27s_Tower)).
   - Maps: {{MAPS: St Agatha's Tower, Triq tad-Daħar, Mellieħa, Malta}}
@@ -114,7 +114,7 @@
   - Images: {{IMAGES: fort tower St Thomas Tower Marsaskala}}
 - **St Mary's Tower, Comino, Għajnsielem (Gozo)**. A lone square tower of 1618 on the tiny island between Malta and Gozo, with corner bastions and the founder's arms still in place. It was a lookout until 2002 ([Wikipedia: Wignacourt towers](https://en.wikipedia.org/wiki/Wignacourt_towers)).
   - Maps: {{MAPS: St Mary's Tower, Comino, Għajnsielem, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "St Mary's Tower, Għajnsielem".
+  - Commons: [Commons: File:Malta - Ghajnsielem - Comino - St. Mary's Tower 07 ies.jpg](https://commons.wikimedia.org/wiki/File:Malta_-_Ghajnsielem_-_Comino_-_St._Mary%27s_Tower_07_ies.jpg) (file) · [Commons: File:Malta - Ghajnsielem - Comino - St. Mary's Tower 01 ies.jpg](https://commons.wikimedia.org/wiki/File:Malta_-_Ghajnsielem_-_Comino_-_St._Mary%27s_Tower_01_ies.jpg) (file) · [Commons: File:St. Mary's Tower, Għajnsielem, Malta.02.jpg](https://commons.wikimedia.org/wiki/File:St._Mary%27s_Tower,_G%C4%A7ajnsielem,_Malta.02.jpg) (file)
   - Images: {{IMAGES: fort tower St Mary's Tower Għajnsielem}}
 - **Għajn Tuffieħa Tower, Għajn Tuffieħa Bay, Mġarr (Malta)**. One of the plain little watchtowers of 1637: a square stone box alone on a cliff above two beaches ([Wikipedia: Lascaris towers](https://en.wikipedia.org/wiki/Lascaris_towers)).
   - Maps: {{MAPS: Għajn Tuffieħa Tower, Għajn Tuffieħa Bay, Mġarr, Malta}}

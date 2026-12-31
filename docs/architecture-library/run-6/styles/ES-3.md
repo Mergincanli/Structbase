@@ -109,15 +109,15 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
   - Images: [Google Images: galería acristalada Casa Pereira Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Pereira+Ferrol)
 - **Casa Rodríguez Fernández, Calle Rubalcava, Ferrol (Galicia)**. A small house of 1912 by Ucha: two floors and an attic behind a stepped gable ([Wikipedia (Spanish): Casa Rodríguez Fernández](https://es.wikipedia.org/wiki/Casa_Rodr%C3%ADguez_Fern%C3%A1ndez)).
   - Maps: [Google Maps: Casa Rodríguez Fernández, Calle Rubalcava, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Rodr%C3%ADguez+Fern%C3%A1ndez,+Calle+Rubalcava,+Ferrol,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Rodríguez Fernández, Ferrol".
+  - Commons: [Commons: File:Casa Rodríguez Fernández Wiki.jpg](https://commons.wikimedia.org/wiki/File:Casa_Rodr%C3%ADguez_Fern%C3%A1ndez_Wiki.jpg) (file)
   - Images: [Google Images: galería acristalada Casa Rodríguez Fernández Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Rodr%C3%ADguez+Fern%C3%A1ndez+Ferrol)
 - **Casa Antón, Ferrol (Galicia)**. A corner house of 1918 by Ucha with a six-sided timber-framed glass bay and a thin spire. An extra floor was added in 1960 ([Wikipedia (Spanish): Casa Antón](https://es.wikipedia.org/wiki/Casa_Ant%C3%B3n)).
   - Maps: [Google Maps: Casa Antón, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Ant%C3%B3n,+Ferrol,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Antón, Ferrol".
+  - Commons: [Commons: File:Ferrol - Casa Antón 1.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Casa_Ant%C3%B3n_1.JPG) (file) · [Commons: File:Ferrol - Casa Antón 2.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Casa_Ant%C3%B3n_2.JPG) (file)
   - Images: [Google Images: galería acristalada Casa Antón Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Ant%C3%B3n+Ferrol)
 - **Chalé de Canido, Ferrol (Galicia)**. A villa of 1921–25 by Ucha: a four-storey tower with a cut-off pyramid roof, and glazed galleries on granite brackets or iron columns ([Wikipedia (Spanish): Chalé de Canido](https://es.wikipedia.org/wiki/Chal%C3%A9_de_Canido)).
   - Maps: [Google Maps: Chalé de Canido, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Chal%C3%A9+de+Canido,+Ferrol,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Chalé de Canido, Ferrol".
+  - Commons: [Commons: File:Chalé de Canido 2012.jpg](https://commons.wikimedia.org/wiki/File:Chal%C3%A9_de_Canido_2012.jpg) (file)
   - Images: [Google Images: galería acristalada Chalé de Canido Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Chal%C3%A9+de+Canido+Ferrol)
 - **Glass fronts of the Avenida de la Marina, A Coruña (Galicia)**. The 19th-century row of glass fronts that faces the harbour ([Wikipedia (Spanish): Galerías de La Coruña](https://es.wikipedia.org/wiki/Galer%C3%ADas_de_La_Coru%C3%B1a)).
   - Maps: [Google Maps: Glass fronts of the Avenida de la Marina, A Coruña, Spain](https://www.google.com/maps/search/?api=1&query=Glass+fronts+of+the+Avenida+de+la+Marina,+A+Coru%C3%B1a,+Spain)
@@ -125,15 +125,15 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
   - Images: [Google Images: galería acristalada Glass fronts of the Avenida de la Marina A Coruña](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Glass+fronts+of+the+Avenida+de+la+Marina+A+Coru%C3%B1a)
 - **Casa Romero, Ferrol (Galicia)**. A town house of 1910 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: [Google Maps: Casa Romero, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Romero,+Ferrol,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Romero, Ferrol".
+  - Commons: [Commons: File:Ferrol - Barrio de La Magdalena - Casa Romero 1.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Romero_1.JPG) (file) · [Commons: File:Ferrol - Barrio de La Magdalena - Casa Romero 2.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Romero_2.JPG) (file)
   - Images: [Google Images: galería acristalada Casa Romero Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Romero+Ferrol)
 - **Hotel Suizo, Ferrol (Galicia)**. A hotel of 1910–13 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: [Google Maps: Hotel Suizo, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Hotel+Suizo,+Ferrol,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hotel Suizo, Ferrol".
+  - Commons: [Commons: Hotel El Suizo, Ferrol](https://commons.wikimedia.org/wiki/Category:Hotel_El_Suizo,_Ferrol) (category)
   - Images: [Google Images: galería acristalada Hotel Suizo Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Hotel+Suizo+Ferrol)
 - **Casa Brañas, Ferrol (Galicia)**. A town house of 1913 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: [Google Maps: Casa Brañas, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casa+Bra%C3%B1as,+Ferrol,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casa Brañas, Ferrol".
+  - Commons: [Commons: File:Ferrol - Barrio de La Magdalena - Casa Brañas (1913).JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casa_Bra%C3%B1as_(1913).JPG) (file)
   - Images: [Google Images: galería acristalada Casa Brañas Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casa+Bra%C3%B1as+Ferrol)
 - **Offices of El Correo Gallego, Ferrol (Galicia)**. A newspaper house of 1912 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: [Google Maps: Offices of El Correo Gallego, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Offices+of+El+Correo+Gallego,+Ferrol,+Spain)
@@ -141,7 +141,7 @@ Spanish and Galician *galería* is a glazed timber enclosure that runs along the
   - Images: [Google Images: galería acristalada Offices of El Correo Gallego Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Offices+of+El+Correo+Gallego+Ferrol)
 - **Casino de Ferrol, Ferrol (Galicia)**. A club house of 1921 by Ucha ([Wikipedia (Spanish): Rodolfo Ucha](https://es.wikipedia.org/wiki/Rodolfo_Ucha)).
   - Maps: [Google Maps: Casino de Ferrol, Ferrol, Spain](https://www.google.com/maps/search/?api=1&query=Casino+de+Ferrol,+Ferrol,+Spain)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Casino de Ferrol, Ferrol".
+  - Commons: [Commons: File:Ferrol - Barrio de La Magdalena - Casino Ferrolano 1.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casino_Ferrolano_1.JPG) (file) · [Commons: File:Ferrol - Barrio de La Magdalena - Casino Ferrolano 2.JPG](https://commons.wikimedia.org/wiki/File:Ferrol_-_Barrio_de_La_Magdalena_-_Casino_Ferrolano_2.JPG) (file)
   - Images: [Google Images: galería acristalada Casino de Ferrol Ferrol](https://www.google.com/search?tbm=isch&q=galer%C3%ADa+acristalada+Casino+de+Ferrol+Ferrol)
 
 ## 12. Nano Banana 3 prompt

@@ -95,7 +95,7 @@ The gabled manner is *burstastíll*, after the row of gables on the turf farm. T
   - Images: {{IMAGES: Guðjón Samúelsson Skriðuklaustur Fljótsdalur}}
 - **Landspítalinn, old building, Reykjavík (Capital Region)**. The national hospital, 1926–30, in concrete, with a carved relief over the door ([National register of Iceland: Landspítalinn, old building](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/landspitalinn); [Landspítali: history](https://island.is/en/o/landspitali/history-of-landspitali)).
   - Maps: {{MAPS: Landspítalinn, old building, Reykjavík, Iceland}}
-  - Commons: [Commons: Landspítali](https://commons.wikimedia.org/wiki/Category:Landsp%C3%ADtali) (category)
+  - Commons: [Commons: File:Landsspitalinn nielsen.jpg](https://commons.wikimedia.org/wiki/File:Landsspitalinn_nielsen.jpg) (file)
   - Images: {{IMAGES: Guðjón Samúelsson Landspítalinn, old building Reykjavík}}
 - **Hallormsstaður school, Hallormsstaður (East Iceland)**. A weaving and housekeeping school of 1929–30 by Jóhann Franklín Kristjánsson, with its first furniture ([National register of Iceland: Hallormsstaður school](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/handverks-og-husstjornarskolinn-hallormsstad)).
   - Maps: {{MAPS: Hallormsstaður school, Hallormsstaður, Iceland}}

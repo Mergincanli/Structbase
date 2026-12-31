@@ -92,15 +92,15 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: gamalt hús old house Reykjavík Cathedral Reykjavík](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Reykjav%C3%ADk+Cathedral+Reykjav%C3%ADk)
 - **Aðalstræti 10, Reykjavík (Capital Region)**. A timber house of 1765 from the time of the wool workshops ([National register of Iceland: Aðalstræti 10](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/adalstraeti-10)).
   - Maps: [Google Maps: Aðalstræti 10, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=A%C3%B0alstr%C3%A6ti+10,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Aðalstræti 10, Reykjavík".
+  - Commons: [Commons: File:Reykjavík - Aðalstræti 10.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_A%C3%B0alstr%C3%A6ti_10.jpg) (file)
   - Images: [Google Images: gamalt hús old house Aðalstræti 10 Reykjavík](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+A%C3%B0alstr%C3%A6ti+10+Reykjav%C3%ADk)
 - **Húsið, Eyrarbakki (South Iceland)**. A merchant's timber house of 1765 behind a wall of stone and turf. Now a museum ([National register of Iceland: Húsið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/husid-eyrarbakka)).
   - Maps: [Google Maps: Húsið, Eyrarbakki, Iceland](https://www.google.com/maps/search/?api=1&query=H%C3%BAsi%C3%B0,+Eyrarbakki,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Húsið, Eyrarbakki".
+  - Commons: [Commons: File:Husið,Eyrarbakki.JPG](https://commons.wikimedia.org/wiki/File:Husi%C3%B0,Eyrarbakki.JPG) (file)
   - Images: [Google Images: gamalt hús old house Húsið Eyrarbakki](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+H%C3%BAsi%C3%B0+Eyrarbakki)
 - **Faktorshúsið, Neðstikaupstaður, Ísafjörður (Westfjords)**. The manager's log house of 1765, 9.6 by 7.8 m, with twelve-pane windows, a dormer and a flagpole ([National register of Iceland: Faktorshúsið, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/faktorshusid-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Faktorshúsið, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Faktorsh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Faktorshúsið, Neðstikaupstaður, Ísafjörður".
+  - Commons: [Commons: File:Ísafjörður 14.JPG](https://commons.wikimedia.org/wiki/File:%C3%8Dsafj%C3%B6r%C3%B0ur_14.JPG) (file)
   - Images: [Google Images: gamalt hús old house Faktorshúsið, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Faktorsh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Krambúðin, Neðstikaupstaður, Ísafjörður (Westfjords)**. The shop of 1757, 14 by 7.7 m: small-paned windows under a plain steep gable ([National register of Iceland: Krambúðin, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/krambudin-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Krambúðin, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Kramb%C3%BA%C3%B0in,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
@@ -108,11 +108,11 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: gamalt hús old house Krambúðin, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Kramb%C3%BA%C3%B0in,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Tjöruhúsið, Neðstikaupstaður, Ísafjörður (Westfjords)**. The tar store, a log frame on a stone base with shutters, 15.3 by 6.5 m ([National register of Iceland: Tjöruhúsið, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjoruhusid-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Tjöruhúsið, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Tj%C3%B6ruh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tjöruhúsið, Neðstikaupstaður, Ísafjörður".
+  - Commons: [Commons: File:HaborRestaurantIsafirdirIce.JPG](https://commons.wikimedia.org/wiki/File:HaborRestaurantIsafirdirIce.JPG) (file)
   - Images: [Google Images: gamalt hús old house Tjöruhúsið, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Tj%C3%B6ruh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Turnhúsið, Neðstikaupstaður, Ísafjörður (Westfjords)**. A warehouse of 1785, 19 by 10 m, with a small square lookout tower on the roof ([National register of Iceland: Turnhúsið, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/turnhusid-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Turnhúsið, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Turnh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Turnhúsið, Neðstikaupstaður, Ísafjörður".
+  - Commons: [Commons: File:FisherMuseumIsafirdiIce.JPG](https://commons.wikimedia.org/wiki/File:FisherMuseumIsafirdiIce.JPG) (file) · [Commons: File:Ísafjörður 12.JPG](https://commons.wikimedia.org/wiki/File:%C3%8Dsafj%C3%B6r%C3%B0ur_12.JPG) (file)
   - Images: [Google Images: gamalt hús old house Turnhúsið, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Turnh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Pakkhúsið, Hofsós (Northwest Iceland)**. A log-built store of 1773, 12 by 8 m, from the Danish trade ([National register of Iceland: Pakkhúsið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/pakkhus-hofsosi)).
   - Maps: [Google Maps: Pakkhúsið, Hofsós, Iceland](https://www.google.com/maps/search/?api=1&query=Pakkh%C3%BAsi%C3%B0,+Hofs%C3%B3s,+Iceland)
@@ -120,15 +120,15 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: gamalt hús old house Pakkhúsið Hofsós](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Pakkh%C3%BAsi%C3%B0+Hofs%C3%B3s)
 - **Langabúð, Djúpivogur (East Iceland)**. A long low store of 1849–52, 39 by 8 m, made with timber from older houses ([National register of Iceland: Langabúð](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/langabud-djupavogi)).
   - Maps: [Google Maps: Langabúð, Djúpivogur, Iceland](https://www.google.com/maps/search/?api=1&query=Langab%C3%BA%C3%B0,+Dj%C3%BApivogur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Langabúð, Djúpivogur".
+  - Commons: [Commons: Langabúð](https://commons.wikimedia.org/wiki/Category:Langab%C3%BA%C3%B0) (category)
   - Images: [Google Images: gamalt hús old house Langabúð Djúpivogur](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Langab%C3%BA%C3%B0+Dj%C3%BApivogur)
 - **Laxdalshús, Hafnarstræti 11, Akureyri (Northeast Iceland)**. The oldest house in town, 1795: one low storey, a high gable and a door in the middle, 13.4 by 6.4 m ([National register of Iceland: Laxdalshús](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-11)).
   - Maps: [Google Maps: Laxdalshús, Hafnarstræti 11, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Laxdalsh%C3%BAs,+Hafnarstr%C3%A6ti+11,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Laxdalshús, Akureyri".
+  - Commons: [Commons: File:Laxdalshus.JPG](https://commons.wikimedia.org/wiki/File:Laxdalshus.JPG) (file)
   - Images: [Google Images: gamalt hús old house Laxdalshús Akureyri](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Laxdalsh%C3%BAs+Akureyri)
 - **Brydebúð, Vík í Mýrdal (South Iceland)**. A shop and home of 1830–31 that was shipped here from Vestmannaeyjar in 1895. 18.8 by 9.5 m, with a front dormer ([National register of Iceland: Brydebúð](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/brydebud-vik)).
   - Maps: [Google Maps: Brydebúð, Vík í Mýrdal, Iceland](https://www.google.com/maps/search/?api=1&query=Brydeb%C3%BA%C3%B0,+V%C3%ADk+%C3%AD+M%C3%BDrdal,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Brydebúð, Vík í Mýrdal".
+  - Commons: [Commons: File:Vík Brydebuð.jpg](https://commons.wikimedia.org/wiki/File:V%C3%ADk_Brydebu%C3%B0.jpg) (file)
   - Images: [Google Images: gamalt hús old house Brydebúð Vík í Mýrdal](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Brydeb%C3%BA%C3%B0+V%C3%ADk+%C3%AD+M%C3%BDrdal)
 - **Gamli spítalinn, Aðalstræti 14, Akureyri (Northeast Iceland)**. A house of 1836 that became the town hospital and its only public bath house ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Gamli spítalinn, Aðalstræti 14, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Gamli+sp%C3%ADtalinn,+A%C3%B0alstr%C3%A6ti+14,+Akureyri,+Iceland)

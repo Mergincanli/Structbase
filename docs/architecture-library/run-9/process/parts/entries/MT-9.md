@@ -72,7 +72,7 @@ The temples have no original name; English writers say megalithic, "of great sto
   - Images: {{IMAGES: megalithic temple Ħaġar Qim Qrendi}}
 - **Mnajdra, Triq Ħaġar Qim, Qrendi (Malta)**. Three clover-leaf temples in a hollow by the sea, half a kilometre from Ħaġar Qim, with a door that catches the sun at the turn of the seasons. Vandals pushed over about 60 stones in 2001 ([Wikipedia: Mnajdra](https://en.wikipedia.org/wiki/Mnajdra); [Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: {{MAPS: Mnajdra, Triq Ħaġar Qim, Qrendi, Malta}}
-  - Commons: [Commons: File:Temple solaire Mnajdra.jpg](https://commons.wikimedia.org/wiki/File:Temple_solaire_Mnajdra.jpg) (file)
+  - Commons: [Commons: Mnajdra](https://commons.wikimedia.org/wiki/Category:Mnajdra) (category)
   - Images: {{IMAGES: megalithic temple Mnajdra Qrendi}}
 - **Tarxien Temples, Triq it-Tempji Neolitiċi, Tarxien (Malta)**. Four temples of about 3250–2800 BC, now among houses. The middle one has six rounded rooms, 23 m long; screens are carved with spirals and animals. The entrance was put together again in 1956 ([Wikipedia: Tarxien Temples](https://en.wikipedia.org/wiki/Tarxien_Temples); [Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: {{MAPS: Tarxien Temples, Triq it-Tempji Neolitiċi, Tarxien, Malta}}
@@ -116,7 +116,7 @@ The temples have no original name; English writers say megalithic, "of great sto
   - Images: {{IMAGES: megalithic temple Tas-Silġ Marsaxlokk}}
 - **Xemxija Temple, Xemxija Heights, St Paul's Bay (Malta)**. Two scattered temple ruins on the heritage trail above the bay ([Wikipedia: Megalithic Temples of Malta](https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta)).
   - Maps: {{MAPS: Xemxija Temple, Xemxija Heights, St Paul's Bay, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Xemxija Temple, St Paul's Bay".
+  - Commons: [Commons: File:Malta - St. Paul's Bay - Xemxija Heritage Trail - Xemxija Temple 1 03 ies.jpg](https://commons.wikimedia.org/wiki/File:Malta_-_St._Paul%27s_Bay_-_Xemxija_Heritage_Trail_-_Xemxija_Temple_1_03_ies.jpg) (file)
   - Images: {{IMAGES: megalithic temple Xemxija Temple St Paul's Bay}}
 
 #### 12. Nano Banana 3 prompt

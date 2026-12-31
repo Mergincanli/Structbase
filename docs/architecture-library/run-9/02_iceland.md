@@ -90,7 +90,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: [Google Images: torfbær turf house Laufás Eyjafjörður](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+Lauf%C3%A1s+Eyjafj%C3%B6r%C3%B0ur)
 - **Bustarfell, Vopnafjörður (East Iceland)**. A row front of 1851–52 with 17 buildings behind it, stone below and turf above. Kitchen walls were later mended with concrete ([National register of Iceland: Bustarfell](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/bustarfell); [Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf)).
   - Maps: [Google Maps: Bustarfell, Vopnafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Bustarfell,+Vopnafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Bustarfell, Vopnafjörður".
+  - Commons: [Commons: Bustarfell](https://commons.wikimedia.org/wiki/Category:Bustarfell) (category)
   - Images: [Google Images: torfbær turf house Bustarfell Vopnafjörður](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+Bustarfell+Vopnafj%C3%B6r%C3%B0ur)
 - **Grenjaðarstaður, Aðaldalur (Northeast Iceland)**. Ten joined houses on 29 by 24 m with walls of lava stone and turf ([UNESCO tentative list: the turf house tradition](https://whc.unesco.org/fr/listesindicatives/5589/)).
   - Maps: [Google Maps: Grenjaðarstaður, Aðaldalur, Iceland](https://www.google.com/maps/search/?api=1&query=Grenja%C3%B0arsta%C3%B0ur,+A%C3%B0aldalur,+Iceland)
@@ -126,11 +126,11 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: [Google Images: torfbær turf house Grænavatn Mývatn](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+Gr%C3%A6navatn+M%C3%BDvatn)
 - **Tyrfingsstaðir, Skagafjörður (Northwest Iceland)**. A farm of 1870–95 that got a timber front in 1904 ([UNESCO tentative list: the turf house tradition](https://whc.unesco.org/fr/listesindicatives/5589/)).
   - Maps: [Google Maps: Tyrfingsstaðir, Skagafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Tyrfingssta%C3%B0ir,+Skagafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tyrfingsstaðir, Skagafjörður".
+  - Commons: [Commons: File:Tyrfingsstaðir1.JPG](https://commons.wikimedia.org/wiki/File:Tyrfingssta%C3%B0ir1.JPG) (file) · [Commons: File:Tyrfingsstaðir2.JPG](https://commons.wikimedia.org/wiki/File:Tyrfingssta%C3%B0ir2.JPG) (file)
   - Images: [Google Images: torfbær turf house Tyrfingsstaðir Skagafjörður](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+Tyrfingssta%C3%B0ir+Skagafj%C3%B6r%C3%B0ur)
 - **Stóru-Akrar, Skagafjörður (Northwest Iceland)**. The door house, passage and court room of 1743–45, which are what is left of a big farm ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: [Google Maps: Stóru-Akrar, Skagafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=St%C3%B3ru-Akrar,+Skagafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Stóru-Akrar, Skagafjörður".
+  - Commons: [Commons: File:Gamli bærinn á Ökrum.JPG](https://commons.wikimedia.org/wiki/File:Gamli_b%C3%A6rinn_%C3%A1_%C3%96krum.JPG) (file)
   - Images: [Google Images: torfbær turf house Stóru-Akrar Skagafjörður](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+St%C3%B3ru-Akrar+Skagafj%C3%B6r%C3%B0ur)
 - **Nýibær, Hólar (Northwest Iceland)**. A farm of 1860 beside the old bishop's church ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: [Google Maps: Nýibær, Hólar, Iceland](https://www.google.com/maps/search/?api=1&query=N%C3%BDib%C3%A6r,+H%C3%B3lar,+Iceland)
@@ -138,7 +138,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: [Google Images: torfbær turf house Nýibær Hólar](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+N%C3%BDib%C3%A6r+H%C3%B3lar)
 - **Selið, Skaftafell (South Iceland)**. A farm of 1912 ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: [Google Maps: Selið, Skaftafell, Iceland](https://www.google.com/maps/search/?api=1&query=Seli%C3%B0,+Skaftafell,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Selið, Skaftafell".
+  - Commons: [Commons: File:Sel Farmhouse.jpg](https://commons.wikimedia.org/wiki/File:Sel_Farmhouse.jpg) (file)
   - Images: [Google Images: torfbær turf house Selið Skaftafell](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+Seli%C3%B0+Skaftafell)
 - **Lindarbakki, Borgarfjörður eystri (East Iceland)**. A tiny red timber front under thick turf, from 1899 and 1934 ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: [Google Maps: Lindarbakki, Borgarfjörður eystri, Iceland](https://www.google.com/maps/search/?api=1&query=Lindarbakki,+Borgarfj%C3%B6r%C3%B0ur+eystri,+Iceland)
@@ -150,7 +150,7 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: [Google Images: torfbær turf house Sænautasel Jökuldalsheiði](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+S%C3%A6nautasel+J%C3%B6kuldalshei%C3%B0i)
 - **Litlibær, Skötufjörður (Westfjords)**. A small turf farm in the Westfjords ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: [Google Maps: Litlibær, Skötufjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Litlib%C3%A6r,+Sk%C3%B6tufj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Litlibær, Skötufjörður".
+  - Commons: [Commons: File:Litlibær.JPG](https://commons.wikimedia.org/wiki/File:Litlib%C3%A6r.JPG) (file)
   - Images: [Google Images: torfbær turf house Litlibær Skötufjörður](https://www.google.com/search?tbm=isch&q=torfb%C3%A6r+turf+house+Litlib%C3%A6r+Sk%C3%B6tufj%C3%B6r%C3%B0ur)
 - **Skógar museum farms, Skógar (South Iceland)**. Several turf houses that were gathered in one museum ([Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: [Google Maps: Skógar museum farms, Skógar, Iceland](https://www.google.com/maps/search/?api=1&query=Sk%C3%B3gar+museum+farms,+Sk%C3%B3gar,+Iceland)
@@ -252,11 +252,11 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: [Google Images: kirkja church Hofskirkja Öræfi](https://www.google.com/search?tbm=isch&q=kirkja+church+Hofskirkja+%C3%96r%C3%A6fi)
 - **Saurbæjarkirkja, Eyjafjörður (Northeast Iceland)**. The largest turf church, 1858 by Ólafur Briem: side walls about 2 m thick, tarred gables and a small bell turret ([National register of Iceland: Saurbæjarkirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/saurbaejarkirkja-2); [Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: [Google Maps: Saurbæjarkirkja, Eyjafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Saurb%C3%A6jarkirkja,+Eyjafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Saurbæjarkirkja, Eyjafjörður".
+  - Commons: [Commons: File:Saurbæjarkirkja-Church-Iceland-1.jpg](https://commons.wikimedia.org/wiki/File:Saurb%C3%A6jarkirkja-Church-Iceland-1.jpg) (file) · [Commons: File:Saurbæjarkirkja-Church-Iceland-2.jpg](https://commons.wikimedia.org/wiki/File:Saurb%C3%A6jarkirkja-Church-Iceland-2.jpg) (file) · [Commons: File:Saurbæjarkirkja-Church-Iceland-3.jpg](https://commons.wikimedia.org/wiki/File:Saurb%C3%A6jarkirkja-Church-Iceland-3.jpg) (file)
   - Images: [Google Images: kirkja church Saurbæjarkirkja Eyjafjörður](https://www.google.com/search?tbm=isch&q=kirkja+church+Saurb%C3%A6jarkirkja+Eyjafj%C3%B6r%C3%B0ur)
 - **Grafarkirkja, Höfðaströnd (Northwest Iceland)**. A tiny turf chapel of the 17th century with carved wind boards, used as a shed for two centuries and put back in 1948 ([National register of Iceland: Grafarkirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/grafarkirkja)).
   - Maps: [Google Maps: Grafarkirkja, Höfðaströnd, Iceland](https://www.google.com/maps/search/?api=1&query=Grafarkirkja,+H%C3%B6f%C3%B0astr%C3%B6nd,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Grafarkirkja, Höfðaströnd".
+  - Commons: [Commons: Grafarkirkja](https://commons.wikimedia.org/wiki/Category:Grafarkirkja) (category)
   - Images: [Google Images: kirkja church Grafarkirkja Höfðaströnd](https://www.google.com/search?tbm=isch&q=kirkja+church+Grafarkirkja+H%C3%B6f%C3%B0astr%C3%B6nd)
 - **Núpsstaður chapel, Fljótshverfi (South Iceland)**. A turf chapel only 2.5 m wide inside, first known in 1657 ([National register of Iceland: Núpsstaður chapel](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/baenhus-nupsstad)).
   - Maps: [Google Maps: Núpsstaður chapel, Fljótshverfi, Iceland](https://www.google.com/maps/search/?api=1&query=N%C3%BApssta%C3%B0ur+chapel,+Flj%C3%B3tshverfi,+Iceland)
@@ -264,15 +264,15 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: [Google Images: kirkja church Núpsstaður chapel Fljótshverfi](https://www.google.com/search?tbm=isch&q=kirkja+church+N%C3%BApssta%C3%B0ur+chapel+Flj%C3%B3tshverfi)
 - **Knappstaðakirkja, Fljót (Northwest Iceland)**. A small timber church of 1840 with upright boards and a bell porch, built after an earthquake had broken the older one ([National register of Iceland: Knappstaðakirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/knappsstadakirkja)).
   - Maps: [Google Maps: Knappstaðakirkja, Fljót, Iceland](https://www.google.com/maps/search/?api=1&query=Knappsta%C3%B0akirkja,+Flj%C3%B3t,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Knappstaðakirkja, Fljót".
+  - Commons: [Commons: File:Knappsstadakirkja2010.JPG](https://commons.wikimedia.org/wiki/File:Knappsstadakirkja2010.JPG) (file)
   - Images: [Google Images: kirkja church Knappstaðakirkja Fljót](https://www.google.com/search?tbm=isch&q=kirkja+church+Knappsta%C3%B0akirkja+Flj%C3%B3t)
 - **Minjasafnskirkjan, Aðalstræti 56, Akureyri (Northeast Iceland)**. A small timber church of 1846 by Þorsteinn Daníelsson, moved here from Svalbarð in the early 1970s ([National register of Iceland: Minjasafnskirkjan](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/minjasafnskirkjan)).
   - Maps: [Google Maps: Minjasafnskirkjan, Aðalstræti 56, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Minjasafnskirkjan,+A%C3%B0alstr%C3%A6ti+56,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Minjasafnskirkjan, Akureyri".
+  - Commons: [Commons: File:Minjasafnskirkjan á Akureyri 20210228 120012.jpg](https://commons.wikimedia.org/wiki/File:Minjasafnskirkjan_%C3%A1_Akureyri_20210228_120012.jpg) (file)
   - Images: [Google Images: kirkja church Minjasafnskirkjan Akureyri](https://www.google.com/search?tbm=isch&q=kirkja+church+Minjasafnskirkjan+Akureyri)
 - **Stykkishólmskirkja, old church, Stykkishólmur (West Iceland)**. A timber church of 1878–79 by Helgi Helgason with a square tower on the front gable and arched windows ([National register of Iceland: Stykkishólmskirkja, old church](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/stykkisholmskirkja)).
   - Maps: [Google Maps: Stykkishólmskirkja, old church, Stykkishólmur, Iceland](https://www.google.com/maps/search/?api=1&query=Stykkish%C3%B3lmskirkja,+old+church,+Stykkish%C3%B3lmur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Stykkishólmskirkja, old church, Stykkishólmur".
+  - Commons: [Commons: File:ChurchStykkisholmur2Ice.JPG](https://commons.wikimedia.org/wiki/File:ChurchStykkisholmur2Ice.JPG) (file)
   - Images: [Google Images: kirkja church Stykkishólmskirkja, old church Stykkishólmur](https://www.google.com/search?tbm=isch&q=kirkja+church+Stykkish%C3%B3lmskirkja,+old+church+Stykkish%C3%B3lmur)
 - **Hvalsneskirkja, Suðurnes (Southwest Iceland)**. Cut stone instead of timber, 1886–87 by the mason Magnús Magnússon, with a small timber tower ([National register of Iceland: Hvalsneskirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hvalsneskirkja)).
   - Maps: [Google Maps: Hvalsneskirkja, Suðurnes, Iceland](https://www.google.com/maps/search/?api=1&query=Hvalsneskirkja,+Su%C3%B0urnes,+Iceland)
@@ -280,11 +280,11 @@ The turf house is the *torfbær*; the late kind with its row of front gables is 
   - Images: [Google Images: kirkja church Hvalsneskirkja Suðurnes](https://www.google.com/search?tbm=isch&q=kirkja+church+Hvalsneskirkja+Su%C3%B0urnes)
 - **Sauðárkrókskirkja, Sauðárkrókur (Northwest Iceland)**. A town church of 1892 by Þorsteinn Sigurðsson with pointed cast-iron windows and an eight-sided spire ([National register of Iceland: Sauðárkrókskirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/saudarkrokskirkja)).
   - Maps: [Google Maps: Sauðárkrókskirkja, Sauðárkrókur, Iceland](https://www.google.com/maps/search/?api=1&query=Sau%C3%B0%C3%A1rkr%C3%B3kskirkja,+Sau%C3%B0%C3%A1rkr%C3%B3kur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Sauðárkrókskirkja, Sauðárkrókur".
+  - Commons: [Commons: File:Saudárkrókurchurch2010.jpg](https://commons.wikimedia.org/wiki/File:Saud%C3%A1rkr%C3%B3kurchurch2010.jpg) (file)
   - Images: [Google Images: kirkja church Sauðárkrókskirkja Sauðárkrókur](https://www.google.com/search?tbm=isch&q=kirkja+church+Sau%C3%B0%C3%A1rkr%C3%B3kskirkja+Sau%C3%B0%C3%A1rkr%C3%B3kur)
 - **Bakkagerðiskirkja, Borgarfjörður eystri (East Iceland)**. A village church of 1900–01 with arched windows and a pyramid roof on the tower ([National register of Iceland: Bakkagerðiskirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/bakkagerdiskirkja)).
   - Maps: [Google Maps: Bakkagerðiskirkja, Borgarfjörður eystri, Iceland](https://www.google.com/maps/search/?api=1&query=Bakkager%C3%B0iskirkja,+Borgarfj%C3%B6r%C3%B0ur+eystri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Bakkagerðiskirkja, Borgarfjörður eystri".
+  - Commons: [Commons: File:BakkagerdiChurch.JPG](https://commons.wikimedia.org/wiki/File:BakkagerdiChurch.JPG) (file)
   - Images: [Google Images: kirkja church Bakkagerðiskirkja Borgarfjörður eystri](https://www.google.com/search?tbm=isch&q=kirkja+church+Bakkager%C3%B0iskirkja+Borgarfj%C3%B6r%C3%B0ur+eystri)
 - **Grundarkirkja, Eyjafjörður (Northeast Iceland)**. A farmer's own church of 1904–05 with an onion-shaped spire, a rich painted inside and iron on the roof ([National register of Iceland: Grundarkirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/grundarkirkja)).
   - Maps: [Google Maps: Grundarkirkja, Eyjafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Grundarkirkja,+Eyjafj%C3%B6r%C3%B0ur,+Iceland)
@@ -416,15 +416,15 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: gamalt hús old house Reykjavík Cathedral Reykjavík](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Reykjav%C3%ADk+Cathedral+Reykjav%C3%ADk)
 - **Aðalstræti 10, Reykjavík (Capital Region)**. A timber house of 1765 from the time of the wool workshops ([National register of Iceland: Aðalstræti 10](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/adalstraeti-10)).
   - Maps: [Google Maps: Aðalstræti 10, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=A%C3%B0alstr%C3%A6ti+10,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Aðalstræti 10, Reykjavík".
+  - Commons: [Commons: File:Reykjavík - Aðalstræti 10.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_A%C3%B0alstr%C3%A6ti_10.jpg) (file)
   - Images: [Google Images: gamalt hús old house Aðalstræti 10 Reykjavík](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+A%C3%B0alstr%C3%A6ti+10+Reykjav%C3%ADk)
 - **Húsið, Eyrarbakki (South Iceland)**. A merchant's timber house of 1765 behind a wall of stone and turf. Now a museum ([National register of Iceland: Húsið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/husid-eyrarbakka)).
   - Maps: [Google Maps: Húsið, Eyrarbakki, Iceland](https://www.google.com/maps/search/?api=1&query=H%C3%BAsi%C3%B0,+Eyrarbakki,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Húsið, Eyrarbakki".
+  - Commons: [Commons: File:Husið,Eyrarbakki.JPG](https://commons.wikimedia.org/wiki/File:Husi%C3%B0,Eyrarbakki.JPG) (file)
   - Images: [Google Images: gamalt hús old house Húsið Eyrarbakki](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+H%C3%BAsi%C3%B0+Eyrarbakki)
 - **Faktorshúsið, Neðstikaupstaður, Ísafjörður (Westfjords)**. The manager's log house of 1765, 9.6 by 7.8 m, with twelve-pane windows, a dormer and a flagpole ([National register of Iceland: Faktorshúsið, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/faktorshusid-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Faktorshúsið, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Faktorsh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Faktorshúsið, Neðstikaupstaður, Ísafjörður".
+  - Commons: [Commons: File:Ísafjörður 14.JPG](https://commons.wikimedia.org/wiki/File:%C3%8Dsafj%C3%B6r%C3%B0ur_14.JPG) (file)
   - Images: [Google Images: gamalt hús old house Faktorshúsið, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Faktorsh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Krambúðin, Neðstikaupstaður, Ísafjörður (Westfjords)**. The shop of 1757, 14 by 7.7 m: small-paned windows under a plain steep gable ([National register of Iceland: Krambúðin, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/krambudin-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Krambúðin, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Kramb%C3%BA%C3%B0in,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
@@ -432,11 +432,11 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: gamalt hús old house Krambúðin, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Kramb%C3%BA%C3%B0in,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Tjöruhúsið, Neðstikaupstaður, Ísafjörður (Westfjords)**. The tar store, a log frame on a stone base with shutters, 15.3 by 6.5 m ([National register of Iceland: Tjöruhúsið, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjoruhusid-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Tjöruhúsið, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Tj%C3%B6ruh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tjöruhúsið, Neðstikaupstaður, Ísafjörður".
+  - Commons: [Commons: File:HaborRestaurantIsafirdirIce.JPG](https://commons.wikimedia.org/wiki/File:HaborRestaurantIsafirdirIce.JPG) (file)
   - Images: [Google Images: gamalt hús old house Tjöruhúsið, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Tj%C3%B6ruh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Turnhúsið, Neðstikaupstaður, Ísafjörður (Westfjords)**. A warehouse of 1785, 19 by 10 m, with a small square lookout tower on the roof ([National register of Iceland: Turnhúsið, Neðstikaupstaður](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/turnhusid-nedstakaupstad-isafirdi)).
   - Maps: [Google Maps: Turnhúsið, Neðstikaupstaður, Ísafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Turnh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur,+%C3%8Dsafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Turnhúsið, Neðstikaupstaður, Ísafjörður".
+  - Commons: [Commons: File:FisherMuseumIsafirdiIce.JPG](https://commons.wikimedia.org/wiki/File:FisherMuseumIsafirdiIce.JPG) (file) · [Commons: File:Ísafjörður 12.JPG](https://commons.wikimedia.org/wiki/File:%C3%8Dsafj%C3%B6r%C3%B0ur_12.JPG) (file)
   - Images: [Google Images: gamalt hús old house Turnhúsið, Neðstikaupstaður Ísafjörður](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Turnh%C3%BAsi%C3%B0,+Ne%C3%B0stikaupsta%C3%B0ur+%C3%8Dsafj%C3%B6r%C3%B0ur)
 - **Pakkhúsið, Hofsós (Northwest Iceland)**. A log-built store of 1773, 12 by 8 m, from the Danish trade ([National register of Iceland: Pakkhúsið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/pakkhus-hofsosi)).
   - Maps: [Google Maps: Pakkhúsið, Hofsós, Iceland](https://www.google.com/maps/search/?api=1&query=Pakkh%C3%BAsi%C3%B0,+Hofs%C3%B3s,+Iceland)
@@ -444,15 +444,15 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: gamalt hús old house Pakkhúsið Hofsós](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Pakkh%C3%BAsi%C3%B0+Hofs%C3%B3s)
 - **Langabúð, Djúpivogur (East Iceland)**. A long low store of 1849–52, 39 by 8 m, made with timber from older houses ([National register of Iceland: Langabúð](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/langabud-djupavogi)).
   - Maps: [Google Maps: Langabúð, Djúpivogur, Iceland](https://www.google.com/maps/search/?api=1&query=Langab%C3%BA%C3%B0,+Dj%C3%BApivogur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Langabúð, Djúpivogur".
+  - Commons: [Commons: Langabúð](https://commons.wikimedia.org/wiki/Category:Langab%C3%BA%C3%B0) (category)
   - Images: [Google Images: gamalt hús old house Langabúð Djúpivogur](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Langab%C3%BA%C3%B0+Dj%C3%BApivogur)
 - **Laxdalshús, Hafnarstræti 11, Akureyri (Northeast Iceland)**. The oldest house in town, 1795: one low storey, a high gable and a door in the middle, 13.4 by 6.4 m ([National register of Iceland: Laxdalshús](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-11)).
   - Maps: [Google Maps: Laxdalshús, Hafnarstræti 11, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Laxdalsh%C3%BAs,+Hafnarstr%C3%A6ti+11,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Laxdalshús, Akureyri".
+  - Commons: [Commons: File:Laxdalshus.JPG](https://commons.wikimedia.org/wiki/File:Laxdalshus.JPG) (file)
   - Images: [Google Images: gamalt hús old house Laxdalshús Akureyri](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Laxdalsh%C3%BAs+Akureyri)
 - **Brydebúð, Vík í Mýrdal (South Iceland)**. A shop and home of 1830–31 that was shipped here from Vestmannaeyjar in 1895. 18.8 by 9.5 m, with a front dormer ([National register of Iceland: Brydebúð](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/brydebud-vik)).
   - Maps: [Google Maps: Brydebúð, Vík í Mýrdal, Iceland](https://www.google.com/maps/search/?api=1&query=Brydeb%C3%BA%C3%B0,+V%C3%ADk+%C3%AD+M%C3%BDrdal,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Brydebúð, Vík í Mýrdal".
+  - Commons: [Commons: File:Vík Brydebuð.jpg](https://commons.wikimedia.org/wiki/File:V%C3%ADk_Brydebu%C3%B0.jpg) (file)
   - Images: [Google Images: gamalt hús old house Brydebúð Vík í Mýrdal](https://www.google.com/search?tbm=isch&q=gamalt+h%C3%BAs+old+house+Brydeb%C3%BA%C3%B0+V%C3%ADk+%C3%AD+M%C3%BDrdal)
 - **Gamli spítalinn, Aðalstræti 14, Akureyri (Northeast Iceland)**. A house of 1836 that became the town hospital and its only public bath house ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Gamli spítalinn, Aðalstræti 14, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Gamli+sp%C3%ADtalinn,+A%C3%B0alstr%C3%A6ti+14,+Akureyri,+Iceland)
@@ -572,7 +572,7 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: bárujárnshús Ívarssel Reykjavík](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+%C3%8Dvarssel+Reykjav%C3%ADk)
 - **Bjarnaborg, Hverfisgata 83, Reykjavík (Capital Region)**. A big timber house of 1901–02 ([National register of Iceland: Bjarnaborg](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hverfisgata-83)).
   - Maps: [Google Maps: Bjarnaborg, Hverfisgata 83, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Bjarnaborg,+Hverfisgata+83,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Bjarnaborg, Reykjavík".
+  - Commons: [Commons: File:Bjarnaborg1.jpg](https://commons.wikimedia.org/wiki/File:Bjarnaborg1.jpg) (file)
   - Images: [Google Images: bárujárnshús Bjarnaborg Reykjavík](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+Bjarnaborg+Reykjav%C3%ADk)
 - **Norðurstígur 7, Reykjavík (Capital Region)**. A house of 1907 with a corner turret ([Reykjavik building survey: Mýrargata area](https://husaskraning.minjastofnun.is/Husakonnun_12.pdf)).
   - Maps: [Google Maps: Norðurstígur 7, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Nor%C3%B0urst%C3%ADgur+7,+Reykjav%C3%ADk,+Iceland)
@@ -624,7 +624,7 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: bárujárnshús Nonnahús Akureyri](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+Nonnah%C3%BAs+Akureyri)
 - **Friðbjarnarhús, Aðalstræti 46, Akureyri (Northeast Iceland)**. A bookbinder's house of 1851 ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Friðbjarnarhús, Aðalstræti 46, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Fri%C3%B0bjarnarh%C3%BAs,+A%C3%B0alstr%C3%A6ti+46,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Friðbjarnarhús, Akureyri".
+  - Commons: [Commons: File:Friðbjarnarhús Akureyri 20210228 120217.jpg](https://commons.wikimedia.org/wiki/File:Fri%C3%B0bjarnarh%C3%BAs_Akureyri_20210228_120217.jpg) (file) · [Commons: File:Friðbjarnarhús Akureyri 20210228 120712.jpg](https://commons.wikimedia.org/wiki/File:Fri%C3%B0bjarnarh%C3%BAs_Akureyri_20210228_120712.jpg) (file)
   - Images: [Google Images: bárujárnshús Friðbjarnarhús Akureyri](https://www.google.com/search?tbm=isch&q=b%C3%A1ruj%C3%A1rnsh%C3%BAs+Fri%C3%B0bjarnarh%C3%BAs+Akureyri)
 - **Gamla apótekið, Aðalstræti 4, Akureyri (Northeast Iceland)**. The old pharmacy, 1859 by Jón Christinn Stephánsson ([National register of Iceland: Gamla apótekið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/adalstraeti-4)).
   - Maps: [Google Maps: Gamla apótekið, Aðalstræti 4, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Gamla+ap%C3%B3teki%C3%B0,+A%C3%B0alstr%C3%A6ti+4,+Akureyri,+Iceland)
@@ -729,15 +729,15 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: sveitserhús timber villa Fríkirkjuvegur 11 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Fr%C3%ADkirkjuvegur+11+Reykjav%C3%ADk)
 - **Tjarnargata 18, Reykjavík (Capital Region)**. One of a row of timber villas in this street, 1905 ([National register of Iceland: Tjarnargata 18](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-18)).
   - Maps: [Google Maps: Tjarnargata 18, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Tjarnargata+18,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tjarnargata 18, Reykjavík".
+  - Commons: [Commons: File:Reykjavík Tjarnargata 18.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_Tjarnargata_18.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Tjarnargata 18 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Tjarnargata+18+Reykjav%C3%ADk)
 - **Tjarnargata 22, Reykjavík (Capital Region)**. Another villa of the row, 1906 ([National register of Iceland: Tjarnargata 22](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-22)).
   - Maps: [Google Maps: Tjarnargata 22, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Tjarnargata+22,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tjarnargata 22, Reykjavík".
+  - Commons: [Commons: File:Reykjavík Tjarnargata 22.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_Tjarnargata_22.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Tjarnargata 22 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Tjarnargata+22+Reykjav%C3%ADk)
 - **Ráðherrabústaðurinn, Tjarnargata 32, Reykjavík (Capital Region)**. The minister's house, built here in 1907 from a house that first stood in Önundarfjörður ([National register of Iceland: Ráðherrabústaðurinn](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/tjarnargata-32)).
   - Maps: [Google Maps: Ráðherrabústaðurinn, Tjarnargata 32, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=R%C3%A1%C3%B0herrab%C3%BAsta%C3%B0urinn,+Tjarnargata+32,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ráðherrabústaðurinn, Reykjavík".
+  - Commons: [Commons: Ráðherrabústaðurinn](https://commons.wikimedia.org/wiki/Category:R%C3%A1%C3%B0herrab%C3%BAsta%C3%B0urinn) (category)
   - Images: [Google Images: sveitserhús timber villa Ráðherrabústaðurinn Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+R%C3%A1%C3%B0herrab%C3%BAsta%C3%B0urinn+Reykjav%C3%ADk)
 - **Grundarstígur 6, Reykjavík (Capital Region)**. A house of 1906 in the Swiss style with Art Nouveau windows ([Reykjavik building survey: Þingholt area](https://husaskraning.minjastofnun.is/Husakonnun_54.pdf)).
   - Maps: [Google Maps: Grundarstígur 6, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Grundarst%C3%ADgur+6,+Reykjav%C3%ADk,+Iceland)
@@ -745,11 +745,11 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: sveitserhús timber villa Grundarstígur 6 Reykjavík](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Grundarst%C3%ADgur+6+Reykjav%C3%ADk)
 - **Menntaskólinn á Akureyri, Akureyri (Northeast Iceland)**. A timber school of 1904–05 by Snorri and Sigtryggur Jónsson, 42.5 m long with a wing at each end ([National register of Iceland: Menntaskólinn á Akureyri](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/menntaskolinn-a-akureyri)).
   - Maps: [Google Maps: Menntaskólinn á Akureyri, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Menntask%C3%B3linn+%C3%A1+Akureyri,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Menntaskólinn á Akureyri, Akureyri".
+  - Commons: [Commons: Menntaskólinn á Akureyri (Gamli Skóli)](https://commons.wikimedia.org/wiki/Category:Menntask%C3%B3linn_%C3%A1_Akureyri_(Gamli_Sk%C3%B3li)) (category) · [Commons: File:Menntaskólinn á Akureyri að sumri til.jpg](https://commons.wikimedia.org/wiki/File:Menntask%C3%B3linn_%C3%A1_Akureyri_a%C3%B0_sumri_til.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Menntaskólinn á Akureyri Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Menntask%C3%B3linn+%C3%A1+Akureyri+Akureyri)
 - **Samkomuhúsið, Hafnarstræti 57, Akureyri (Northeast Iceland)**. The town's meeting house and theatre of 1906–07, with an eight-sided spire and carved boards on the gables ([National register of Iceland: Samkomuhúsið](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-57)).
   - Maps: [Google Maps: Samkomuhúsið, Hafnarstræti 57, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Samkomuh%C3%BAsi%C3%B0,+Hafnarstr%C3%A6ti+57,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Samkomuhúsið, Akureyri".
+  - Commons: [Commons: Samkomuhúsið](https://commons.wikimedia.org/wiki/Category:Samkomuh%C3%BAsi%C3%B0) (category)
   - Images: [Google Images: sveitserhús timber villa Samkomuhúsið Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Samkomuh%C3%BAsi%C3%B0+Akureyri)
 - **Sigurhæðir, Eyrarlandsvegur 3, Akureyri (Northeast Iceland)**. A poet's house of 1903 ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Sigurhæðir, Eyrarlandsvegur 3, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Sigurh%C3%A6%C3%B0ir,+Eyrarlandsvegur+3,+Akureyri,+Iceland)
@@ -757,11 +757,11 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: sveitserhús timber villa Sigurhæðir Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Sigurh%C3%A6%C3%B0ir+Akureyri)
 - **Höepfnershús, Hafnarstræti 20, Akureyri (Northeast Iceland)**. A merchant's house of 1911, 15.2 by 10.7 m: a cut-off corner, balconies, dormers and a flagpole ([National register of Iceland: Höepfnershús](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hafnarstraeti-20)).
   - Maps: [Google Maps: Höepfnershús, Hafnarstræti 20, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=H%C3%B6epfnersh%C3%BAs,+Hafnarstr%C3%A6ti+20,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Höepfnershús, Akureyri".
+  - Commons: [Commons: File:Hoepfnershus.jpg](https://commons.wikimedia.org/wiki/File:Hoepfnershus.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Höepfnershús Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+H%C3%B6epfnersh%C3%BAs+Akureyri)
 - **Túliníusarhús, Hafnarstræti 18, Akureyri (Northeast Iceland)**. A merchant's house of 1901–02 ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Túliníusarhús, Hafnarstræti 18, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=T%C3%BAlin%C3%ADusarh%C3%BAs,+Hafnarstr%C3%A6ti+18,+Akureyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Túliníusarhús, Akureyri".
+  - Commons: [Commons: File:Tuliniusarhus.jpg](https://commons.wikimedia.org/wiki/File:Tuliniusarhus.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Túliníusarhús Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+T%C3%BAlin%C3%ADusarh%C3%BAs+Akureyri)
 - **Barnaskólinn, Hafnarstræti 53, Akureyri (Northeast Iceland)**. A school of 1900 that was once thought the best school building in Iceland ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Barnaskólinn, Hafnarstræti 53, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Barnask%C3%B3linn,+Hafnarstr%C3%A6ti+53,+Akureyri,+Iceland)
@@ -781,7 +781,7 @@ The Icelandic words are *kaupmannshús*, merchant's house, and *pakkhús*, store
   - Images: [Google Images: sveitserhús timber villa Hamborg and París Akureyri](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Hamborg+and+Par%C3%ADs+Akureyri)
 - **Villa Nova, Sauðárkrókur (Northwest Iceland)**. A kit house from Norway, 1903, 16 by 9.7 m: carved rafter ends, cross windows and a veranda with railings ([National register of Iceland: Villa Nova](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/villa-nova-saudarkroki)).
   - Maps: [Google Maps: Villa Nova, Sauðárkrókur, Iceland](https://www.google.com/maps/search/?api=1&query=Villa+Nova,+Sau%C3%B0%C3%A1rkr%C3%B3kur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Villa Nova, Sauðárkrókur".
+  - Commons: [Commons: File:Sauðárkrokur Villa Nova.jpg](https://commons.wikimedia.org/wiki/File:Sau%C3%B0%C3%A1rkrokur_Villa_Nova.jpg) (file)
   - Images: [Google Images: sveitserhús timber villa Villa Nova Sauðárkrókur](https://www.google.com/search?tbm=isch&q=sveitserh%C3%BAs+timber+villa+Villa+Nova+Sau%C3%B0%C3%A1rkr%C3%B3kur)
 - **Gamli barnaskólinn, Seyðisfjörður (East Iceland)**. A school of 1907, cut by the Strømmen works in Norway: 21.4 by 11.4 m, a hipped iron roof and three chimneys ([National register of Iceland: Gamli barnaskólinn](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/gamli-barnaskolinn-seydisfirdi)).
   - Maps: [Google Maps: Gamli barnaskólinn, Seyðisfjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Gamli+barnask%C3%B3linn,+Sey%C3%B0isfj%C3%B6r%C3%B0ur,+Iceland)
@@ -883,7 +883,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
 
 - **Safnahúsið, Hverfisgata 15, Reykjavík (Capital Region)**. The national library of 1906–08 by Johannes Magdahl Nielsen: planned in stone and copper, built in concrete and iron, with crests of famous writers ([Wikipedia: Safnahúsið](https://en.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0)).
   - Maps: [Google Maps: Safnahúsið, Hverfisgata 15, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Safnah%C3%BAsi%C3%B0,+Hverfisgata+15,+Reykjav%C3%ADk,+Iceland)
-  - Commons: [Commons: Culture House, Reykjavík](https://commons.wikimedia.org/wiki/Category:Culture_House,_Reykjav%C3%ADk) (category)
+  - Commons: [Commons: Þjóðmenningarhús](https://commons.wikimedia.org/wiki/Category:%C3%9Ej%C3%B3%C3%B0menningarh%C3%BAs) (category)
   - Images: [Google Images: steinsteypuhús Safnahúsið Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Safnah%C3%BAsi%C3%B0+Reykjav%C3%ADk)
 - **Skólabrú 2, Reykjavík (Capital Region)**. A concrete house of 1912 by Rögnvaldur Ólafsson: thick walls, rounded gables and a proud corner ([Sofia Nannini: concrete housing in Reykjavik](https://iris.polito.it/retrieve/handle/11583/2982354/670848)).
   - Maps: [Google Maps: Skólabrú 2, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Sk%C3%B3labr%C3%BA+2,+Reykjav%C3%ADk,+Iceland)
@@ -891,7 +891,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: [Google Images: steinsteypuhús Skólabrú 2 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Sk%C3%B3labr%C3%BA+2+Reykjav%C3%ADk)
 - **Austurstræti 16, Reykjavík (Capital Region)**. Guðjón Samúelsson's corner block of 1916–18 in reinforced concrete, with a protected pharmacy inside ([National register of Iceland: Austurstræti 16](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/austurstraeti-16)).
   - Maps: [Google Maps: Austurstræti 16, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Austurstr%C3%A6ti+16,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Austurstræti 16, Reykjavík".
+  - Commons: [Commons: File:Reykjavík - Austurstræti 16 - Iceland.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_Austurstr%C3%A6ti_16_-_Iceland.jpg) (file) · [Commons: File:Reykjavík - Austurstræti 16 (2).jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_Austurstr%C3%A6ti_16_(2).jpg) (file)
   - Images: [Google Images: steinsteypuhús Austurstræti 16 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Austurstr%C3%A6ti+16+Reykjav%C3%ADk)
 - **Eimskip house, Pósthússtræti 2, Reykjavík (Capital Region)**. The steamship company's office of 1919, also by Guðjón Samúelsson ([National register of Iceland: Eimskip house](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/posthusstraeti-2)).
   - Maps: [Google Maps: Eimskip house, Pósthússtræti 2, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Eimskip+house,+P%C3%B3sth%C3%BAsstr%C3%A6ti+2,+Reykjav%C3%ADk,+Iceland)
@@ -927,7 +927,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: [Google Images: steinsteypuhús Bergþórugata 39–45 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Berg%C3%BE%C3%B3rugata+39%E2%80%9345+Reykjav%C3%ADk)
 - **Hverfisgata 12, Reykjavík (Capital Region)**. A house of 1910, one of the early concrete ones ([Sofia Nannini: from turf to concrete (Arts, 2018)](https://iris.polito.it/retrieve/handle/11583/2715611/212701/arts-07-00068-v2.pdf)).
   - Maps: [Google Maps: Hverfisgata 12, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Hverfisgata+12,+Reykjav%C3%ADk,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hverfisgata 12, Reykjavík".
+  - Commons: [Commons: File:Hverfisgata 12 (4267258752).jpg](https://commons.wikimedia.org/wiki/File:Hverfisgata_12_(4267258752).jpg) (file)
   - Images: [Google Images: steinsteypuhús Hverfisgata 12 Reykjavík](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Hverfisgata+12+Reykjav%C3%ADk)
 - **Oddeyrargata 26–36, Akureyri (Northeast Iceland)**. A row of houses of 1926–34 in concrete classicism ([Visit Akureyri: building history walk](https://www.visitakureyri.is/static/files/2012-VISIT/pdf/gongukort-byggingarsaga-leid-a.pdf)).
   - Maps: [Google Maps: Oddeyrargata 26–36, Akureyri, Iceland](https://www.google.com/maps/search/?api=1&query=Oddeyrargata+26%E2%80%9336,+Akureyri,+Iceland)
@@ -947,7 +947,7 @@ The Icelandic word is a loose translation of what writers call concrete classici
   - Images: [Google Images: steinsteypuhús Sveinatunga Norðurárdalur](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+Sveinatunga+Nor%C3%B0ur%C3%A1rdalur)
 - **Vífilsstaðir, Garðabær (Capital Region)**. A sanatorium of 1908–10 by Rögnvaldur Ólafsson ([Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf); [Your Friend in Reykjavik: architects of the city](https://yourfriendinreykjavik.com/?p=17668)).
   - Maps: [Google Maps: Vífilsstaðir, Garðabær, Iceland](https://www.google.com/maps/search/?api=1&query=V%C3%ADfilssta%C3%B0ir,+Gar%C3%B0ab%C3%A6r,+Iceland)
-  - Commons: [Commons: Vífilsstaðir](https://commons.wikimedia.org/wiki/Category:V%C3%ADfilssta%C3%B0ir) (category)
+  - Commons: [Commons: File:Vifilsstaðaspítali.jpg](https://commons.wikimedia.org/wiki/File:Vifilssta%C3%B0asp%C3%ADtali.jpg) (file)
   - Images: [Google Images: steinsteypuhús Vífilsstaðir Garðabær](https://www.google.com/search?tbm=isch&q=steinsteypuh%C3%BAs+V%C3%ADfilssta%C3%B0ir+Gar%C3%B0ab%C3%A6r)
 - **Þingholtsstræti 29a, Reykjavík (Capital Region)**. A neo-baroque villa in concrete, 1916 by Einar Erlendsson, later the city library ([Your Friend in Reykjavik: architects of the city](https://yourfriendinreykjavik.com/?p=17668)).
   - Maps: [Google Maps: Þingholtsstræti 29a, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=%C3%9Eingholtsstr%C3%A6ti+29a,+Reykjav%C3%ADk,+Iceland)
@@ -1079,7 +1079,7 @@ The gabled manner is *burstastíll*, after the row of gables on the turf farm. T
   - Images: [Google Images: Guðjón Samúelsson Skriðuklaustur Fljótsdalur](https://www.google.com/search?tbm=isch&q=Gu%C3%B0j%C3%B3n+Sam%C3%BAelsson+Skri%C3%B0uklaustur+Flj%C3%B3tsdalur)
 - **Landspítalinn, old building, Reykjavík (Capital Region)**. The national hospital, 1926–30, in concrete, with a carved relief over the door ([National register of Iceland: Landspítalinn, old building](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/landspitalinn); [Landspítali: history](https://island.is/en/o/landspitali/history-of-landspitali)).
   - Maps: [Google Maps: Landspítalinn, old building, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Landsp%C3%ADtalinn,+old+building,+Reykjav%C3%ADk,+Iceland)
-  - Commons: [Commons: Landspítali](https://commons.wikimedia.org/wiki/Category:Landsp%C3%ADtali) (category)
+  - Commons: [Commons: File:Landsspitalinn nielsen.jpg](https://commons.wikimedia.org/wiki/File:Landsspitalinn_nielsen.jpg) (file)
   - Images: [Google Images: Guðjón Samúelsson Landspítalinn, old building Reykjavík](https://www.google.com/search?tbm=isch&q=Gu%C3%B0j%C3%B3n+Sam%C3%BAelsson+Landsp%C3%ADtalinn,+old+building+Reykjav%C3%ADk)
 - **Hallormsstaður school, Hallormsstaður (East Iceland)**. A weaving and housekeeping school of 1929–30 by Jóhann Franklín Kristjánsson, with its first furniture ([National register of Iceland: Hallormsstaður school](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/handverks-og-husstjornarskolinn-hallormsstad)).
   - Maps: [Google Maps: Hallormsstaður school, Hallormsstaður, Iceland](https://www.google.com/maps/search/?api=1&query=Hallormssta%C3%B0ur+school,+Hallormssta%C3%B0ur,+Iceland)
@@ -1221,7 +1221,7 @@ The gabled manner is *burstastíll*, after the row of gables on the turf farm. T
   - Images: [Google Images: fúnkis hús Íþróttahúsið Akureyri](https://www.google.com/search?tbm=isch&q=f%C3%BAnkis+h%C3%BAs+%C3%8D%C3%BEr%C3%B3ttah%C3%BAsi%C3%B0+Akureyri)
 - **Viðborðssel, Hornafjörður (East Iceland)**. An empty concrete farmhouse of 1928, left in 1960 ([Sofia Nannini: The Icelandic Concrete Saga](https://iris.polito.it/retrieve/handle/11583/2898038/e384c433-75e2-d4b2-e053-9f05fe0a1d67/conv_2021_02_22_nannini_sofia_the_icelandic_concrete_saga_phd_dissertation.pdf)).
   - Maps: [Google Maps: Viðborðssel, Hornafjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Vi%C3%B0bor%C3%B0ssel,+Hornafj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Viðborðssel, Hornafjörður".
+  - Commons: [Commons: Viðborðssel](https://commons.wikimedia.org/wiki/Category:Vi%C3%B0bor%C3%B0ssel) (category)
   - Images: [Google Images: fúnkis hús Viðborðssel Hornafjörður](https://www.google.com/search?tbm=isch&q=f%C3%BAnkis+h%C3%BAs+Vi%C3%B0bor%C3%B0ssel+Hornafj%C3%B6r%C3%B0ur)
 - **Sundhöllin, Barónsstígur, Reykjavík (Capital Region)**. The indoor swimming hall, begun in 1929 in concrete to designs by Guðjón Samúelsson ([National register of Iceland: Sundhöllin](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/sundholl-reykjavikur); [Wikipedia: Guðjón Samúelsson](https://en.wikipedia.org/wiki/Gu%C3%B0j%C3%B3n_Sam%C3%BAelsson)).
   - Maps: [Google Maps: Sundhöllin, Barónsstígur, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Sundh%C3%B6llin,+Bar%C3%B3nsst%C3%ADgur,+Reykjav%C3%ADk,+Iceland)
@@ -1327,11 +1327,11 @@ The gabled manner is *burstastíll*, after the row of gables on the turf farm. T
   - Images: [Google Images: viti síldarverksmiðja Djúpavík herring factory Djúpavík](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Dj%C3%BApav%C3%ADk+herring+factory+Dj%C3%BApav%C3%ADk)
 - **Hjalteyri herring factory, Hjalteyri (Northeast Iceland)**. A plant of 1937 by the company Kveldúlfur that ran until 1966 ([Wikipedia: Hjalteyri](https://en.wikipedia.org/wiki/Hjalteyri)).
   - Maps: [Google Maps: Hjalteyri herring factory, Hjalteyri, Iceland](https://www.google.com/maps/search/?api=1&query=Hjalteyri+herring+factory,+Hjalteyri,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Hjalteyri herring factory, Hjalteyri".
+  - Commons: [Commons: File:Hjalteyri, Blick auf die ehemalige Fischfabrik - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Hjalteyri,_Blick_auf_die_ehemalige_Fischfabrik_-_panoramio.jpg) (file)
   - Images: [Google Images: viti síldarverksmiðja Hjalteyri herring factory Hjalteyri](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Hjalteyri+herring+factory+Hjalteyri)
 - **Róaldsbrakki, Siglufjörður (Northeast Iceland)**. A Norwegian salting house of 1906–07 on posts over the water: three storeys and an attic, 12 by 15 m, with cargo doors. Now the herring museum ([National register of Iceland: Róaldsbrakki](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/roaldsbrakki-siglufirdi)).
   - Maps: [Google Maps: Róaldsbrakki, Siglufjörður, Iceland](https://www.google.com/maps/search/?api=1&query=R%C3%B3aldsbrakki,+Siglufj%C3%B6r%C3%B0ur,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Róaldsbrakki, Siglufjörður".
+  - Commons: [Commons: File:Siglufjörður-Roaldsbrakki SaltingStation -HiRes.jpg](https://commons.wikimedia.org/wiki/File:Siglufj%C3%B6r%C3%B0ur-Roaldsbrakki_SaltingStation_-HiRes.jpg) (file)
   - Images: [Google Images: viti síldarverksmiðja Róaldsbrakki Siglufjörður](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+R%C3%B3aldsbrakki+Siglufj%C3%B6r%C3%B0ur)
 - **Alliance house, Grandagarður 2, Reykjavík (Capital Region)**. A fish-drying house of 1925 by Guðmundur H. Þorláksson, in plastered concrete, with rails for the drying racks in the floor ([Reykjavik building survey: Mýrargata area](https://husaskraning.minjastofnun.is/Husakonnun_12.pdf)).
   - Maps: [Google Maps: Alliance house, Grandagarður 2, Reykjavík, Iceland](https://www.google.com/maps/search/?api=1&query=Alliance+house,+Grandagar%C3%B0ur+2,+Reykjav%C3%ADk,+Iceland)
@@ -1367,7 +1367,7 @@ The gabled manner is *burstastíll*, after the row of gables on the turf farm. T
   - Images: [Google Images: viti síldarverksmiðja Knarrarósviti Stokkseyri](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Knarrar%C3%B3sviti+Stokkseyri)
 - **Dalatangaviti, old tower, Dalatangi (East Iceland)**. A stubby white tower of 1895, 5 m high ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Dalatangaviti, old tower, Dalatangi, Iceland](https://www.google.com/maps/search/?api=1&query=Dalatangaviti,+old+tower,+Dalatangi,+Iceland)
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Dalatangaviti, old tower, Dalatangi".
+  - Commons: [Commons: File:Dalatangi.jpg](https://commons.wikimedia.org/wiki/File:Dalatangi.jpg) (file)
   - Images: [Google Images: viti síldarverksmiðja Dalatangaviti, old tower Dalatangi](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Dalatangaviti,+old+tower+Dalatangi)
 - **Arnarnesviti, Skutulsfjörður (Westfjords)**. A small orange tower of 1921, 6 m high, shaped like a pyramid ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Arnarnesviti, Skutulsfjörður, Iceland](https://www.google.com/maps/search/?api=1&query=Arnarnesviti,+Skutulsfj%C3%B6r%C3%B0ur,+Iceland)
@@ -1375,7 +1375,7 @@ The gabled manner is *burstastíll*, after the row of gables on the turf farm. T
   - Images: [Google Images: viti síldarverksmiðja Arnarnesviti Skutulsfjörður](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+Arnarnesviti+Skutulsfj%C3%B6r%C3%B0ur)
 - **Stórhöfðaviti, Vestmannaeyjar (South Iceland)**. A white lighthouse of 1906 on the southern cape, only 7 m high ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Stórhöfðaviti, Vestmannaeyjar, Iceland](https://www.google.com/maps/search/?api=1&query=St%C3%B3rh%C3%B6f%C3%B0aviti,+Vestmannaeyjar,+Iceland)
-  - Commons: [Commons: Stórhöfði](https://commons.wikimedia.org/wiki/Category:St%C3%B3rh%C3%B6f%C3%B0i) (category)
+  - Commons: [Commons: Stórhöfðaviti](https://commons.wikimedia.org/wiki/Category:St%C3%B3rh%C3%B6f%C3%B0aviti) (category)
   - Images: [Google Images: viti síldarverksmiðja Stórhöfðaviti Vestmannaeyjar](https://www.google.com/search?tbm=isch&q=viti+s%C3%ADldarverksmi%C3%B0ja+St%C3%B3rh%C3%B6f%C3%B0aviti+Vestmannaeyjar)
 - **Hópsnesviti, Grindavík (Southwest Iceland)**. A square orange tower of 1928, 8 m high ([Wikipedia: List of lighthouses in Iceland](https://en.wikipedia.org/wiki/List_of_lighthouses_in_Iceland)).
   - Maps: [Google Maps: Hópsnesviti, Grindavík, Iceland](https://www.google.com/maps/search/?api=1&query=H%C3%B3psnesviti,+Grindav%C3%ADk,+Iceland)

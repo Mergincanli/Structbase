@@ -68,7 +68,7 @@
   - Images: {{IMAGES: windmill farmhouse The Devil's Farmhouse Mellieħa}}
 - **Ta' Xindi Farmhouse, Kappara, San Ġwann (Malta)**. A two-storey limestone farmhouse of the 18th century that served the rebels as headquarters and hospital in 1798–1800. A plaque on the front tells the story ([Wikipedia: Ta' Xindi Farmhouse](https://en.wikipedia.org/wiki/Ta%27_Xindi_Farmhouse)).
   - Maps: {{MAPS: Ta' Xindi Farmhouse, Kappara, San Ġwann, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ta' Xindi Farmhouse, San Ġwann".
+  - Commons: [Commons: Ta' Xindi Farmhouse](https://commons.wikimedia.org/wiki/Category:Ta%27_Xindi_Farmhouse) (category)
   - Images: {{IMAGES: windmill farmhouse Ta' Xindi Farmhouse San Ġwann}}
 - **Ta' Cisju Farmhouse, Ħal Muselmiet, Naxxar (Malta)**. Dated 1730. Two floors, a wide arched door for carts, one small window above it and stone spouts at roof level; the big lower window is later ([Wikipedia: Ta' Cisju Farmhouse](https://en.wikipedia.org/wiki/Ta%27_Cisju_Farmhouse)).
   - Maps: {{MAPS: Ta' Cisju Farmhouse, Ħal Muselmiet, Naxxar, Malta}}
@@ -92,7 +92,7 @@
   - Images: {{IMAGES: windmill farmhouse Ta' Ganu Windmill Birkirkara}}
 - **Tal-Mirakli Windmill, Triq Annibale Preca, Lija (Malta)**. One of the mills that Grand Master Cotoner's foundation put up in 1674; restored in 1991–92 for the village ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: {{MAPS: Tal-Mirakli Windmill, Triq Annibale Preca, Lija, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Tal-Mirakli Windmill, Lija".
+  - Commons: [Commons: Tal-Mirakli Windmill](https://commons.wikimedia.org/wiki/Category:Tal-Mirakli_Windmill) (category)
   - Images: {{IMAGES: windmill farmhouse Tal-Mirakli Windmill Lija}}
 - **Ta' Marżiena Windmill, Triq ta' Marżiena, Victoria (Gozo)**. A tower of 1783 that has lost its sails ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: {{MAPS: Ta' Marżiena Windmill, Triq ta' Marżiena, Victoria, Malta}}
@@ -100,7 +100,7 @@
   - Images: {{IMAGES: windmill farmhouse Ta' Marżiena Windmill Victoria}}
 - **Il-Ġdida Windmill, Triq il-Mitħna, Nadur (Gozo)**. "The new one", 1787, replaced a mill of 1727 that was pulled down in the same year. The sails are gone ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: {{MAPS: Il-Ġdida Windmill, Triq il-Mitħna, Nadur, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Il-Ġdida Windmill, Nadur".
+  - Commons: [Commons: Il-Ġdida Windmill, Nadur](https://commons.wikimedia.org/wiki/Category:Il-%C4%A0dida_Windmill,_Nadur) (category)
   - Images: {{IMAGES: windmill farmhouse Il-Ġdida Windmill Nadur}}
 - **Ta' Randu Windmill, Triq il-Mitħna, Qala (Gozo)**. A late mill of 1853 that ground corn until 1977, longer than any other on the islands ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: {{MAPS: Ta' Randu Windmill, Triq il-Mitħna, Qala, Malta}}
@@ -112,11 +112,11 @@
   - Images: {{IMAGES: windmill farmhouse Santa Luċija Windmill Kerċem}}
 - **Ta' Kerċeppu Windmill, Triq il-Mitħna, Siġġiewi (Malta)**. A tower of about 1800 at the edge of the village; its sails are gone ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: {{MAPS: Ta' Kerċeppu Windmill, Triq il-Mitħna, Siġġiewi, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Ta' Kerċeppu Windmill, Siġġiewi".
+  - Commons: [Commons: Ta' Kerċeppu Windmill](https://commons.wikimedia.org/wiki/Category:Ta%27_Ker%C4%8Beppu_Windmill) (category)
   - Images: {{IMAGES: windmill farmhouse Ta' Kerċeppu Windmill Siġġiewi}}
 - **Qrendi Windmill, Triq il-Mitħna, Qrendi (Malta)**. About 1695: a round tower over a square mill house, without sails ([Wikipedia: List of windmills in Malta](https://en.wikipedia.org/wiki/List_of_windmills_in_Malta)).
   - Maps: {{MAPS: Qrendi Windmill, Triq il-Mitħna, Qrendi, Malta}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Qrendi Windmill, Qrendi".
+  - Commons: [Commons: File:Qrendi windmill and niche of St Catherine 01.jpg](https://commons.wikimedia.org/wiki/File:Qrendi_windmill_and_niche_of_St_Catherine_01.jpg) (file) · [Commons: File:Qrendi windmill and niche of St Catherine 02.jpg](https://commons.wikimedia.org/wiki/File:Qrendi_windmill_and_niche_of_St_Catherine_02.jpg) (file)
   - Images: {{IMAGES: windmill farmhouse Qrendi Windmill Qrendi}}
 
 #### 12. Nano Banana 3 prompt

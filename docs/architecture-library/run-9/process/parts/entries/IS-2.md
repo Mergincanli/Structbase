@@ -74,11 +74,11 @@
   - Images: {{IMAGES: kirkja church Hofskirkja Öræfi}}
 - **Saurbæjarkirkja, Eyjafjörður (Northeast Iceland)**. The largest turf church, 1858 by Ólafur Briem: side walls about 2 m thick, tarred gables and a small bell turret ([National register of Iceland: Saurbæjarkirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/saurbaejarkirkja-2); [Guide to Iceland: list of turf houses](https://guidetoiceland.is/connect-with-locals/regina/a-list-of-the-beautiful-icelandic-turf-houses-the-inheritance-of-generations-past)).
   - Maps: {{MAPS: Saurbæjarkirkja, Eyjafjörður, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Saurbæjarkirkja, Eyjafjörður".
+  - Commons: [Commons: File:Saurbæjarkirkja-Church-Iceland-1.jpg](https://commons.wikimedia.org/wiki/File:Saurb%C3%A6jarkirkja-Church-Iceland-1.jpg) (file) · [Commons: File:Saurbæjarkirkja-Church-Iceland-2.jpg](https://commons.wikimedia.org/wiki/File:Saurb%C3%A6jarkirkja-Church-Iceland-2.jpg) (file) · [Commons: File:Saurbæjarkirkja-Church-Iceland-3.jpg](https://commons.wikimedia.org/wiki/File:Saurb%C3%A6jarkirkja-Church-Iceland-3.jpg) (file)
   - Images: {{IMAGES: kirkja church Saurbæjarkirkja Eyjafjörður}}
 - **Grafarkirkja, Höfðaströnd (Northwest Iceland)**. A tiny turf chapel of the 17th century with carved wind boards, used as a shed for two centuries and put back in 1948 ([National register of Iceland: Grafarkirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/grafarkirkja)).
   - Maps: {{MAPS: Grafarkirkja, Höfðaströnd, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Grafarkirkja, Höfðaströnd".
+  - Commons: [Commons: Grafarkirkja](https://commons.wikimedia.org/wiki/Category:Grafarkirkja) (category)
   - Images: {{IMAGES: kirkja church Grafarkirkja Höfðaströnd}}
 - **Núpsstaður chapel, Fljótshverfi (South Iceland)**. A turf chapel only 2.5 m wide inside, first known in 1657 ([National register of Iceland: Núpsstaður chapel](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/baenhus-nupsstad)).
   - Maps: {{MAPS: Núpsstaður chapel, Fljótshverfi, Iceland}}
@@ -86,15 +86,15 @@
   - Images: {{IMAGES: kirkja church Núpsstaður chapel Fljótshverfi}}
 - **Knappstaðakirkja, Fljót (Northwest Iceland)**. A small timber church of 1840 with upright boards and a bell porch, built after an earthquake had broken the older one ([National register of Iceland: Knappstaðakirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/knappsstadakirkja)).
   - Maps: {{MAPS: Knappstaðakirkja, Fljót, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Knappstaðakirkja, Fljót".
+  - Commons: [Commons: File:Knappsstadakirkja2010.JPG](https://commons.wikimedia.org/wiki/File:Knappsstadakirkja2010.JPG) (file)
   - Images: {{IMAGES: kirkja church Knappstaðakirkja Fljót}}
 - **Minjasafnskirkjan, Aðalstræti 56, Akureyri (Northeast Iceland)**. A small timber church of 1846 by Þorsteinn Daníelsson, moved here from Svalbarð in the early 1970s ([National register of Iceland: Minjasafnskirkjan](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/minjasafnskirkjan)).
   - Maps: {{MAPS: Minjasafnskirkjan, Aðalstræti 56, Akureyri, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Minjasafnskirkjan, Akureyri".
+  - Commons: [Commons: File:Minjasafnskirkjan á Akureyri 20210228 120012.jpg](https://commons.wikimedia.org/wiki/File:Minjasafnskirkjan_%C3%A1_Akureyri_20210228_120012.jpg) (file)
   - Images: {{IMAGES: kirkja church Minjasafnskirkjan Akureyri}}
 - **Stykkishólmskirkja, old church, Stykkishólmur (West Iceland)**. A timber church of 1878–79 by Helgi Helgason with a square tower on the front gable and arched windows ([National register of Iceland: Stykkishólmskirkja, old church](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/stykkisholmskirkja)).
   - Maps: {{MAPS: Stykkishólmskirkja, old church, Stykkishólmur, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Stykkishólmskirkja, old church, Stykkishólmur".
+  - Commons: [Commons: File:ChurchStykkisholmur2Ice.JPG](https://commons.wikimedia.org/wiki/File:ChurchStykkisholmur2Ice.JPG) (file)
   - Images: {{IMAGES: kirkja church Stykkishólmskirkja, old church Stykkishólmur}}
 - **Hvalsneskirkja, Suðurnes (Southwest Iceland)**. Cut stone instead of timber, 1886–87 by the mason Magnús Magnússon, with a small timber tower ([National register of Iceland: Hvalsneskirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/hvalsneskirkja)).
   - Maps: {{MAPS: Hvalsneskirkja, Suðurnes, Iceland}}
@@ -102,11 +102,11 @@
   - Images: {{IMAGES: kirkja church Hvalsneskirkja Suðurnes}}
 - **Sauðárkrókskirkja, Sauðárkrókur (Northwest Iceland)**. A town church of 1892 by Þorsteinn Sigurðsson with pointed cast-iron windows and an eight-sided spire ([National register of Iceland: Sauðárkrókskirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/saudarkrokskirkja)).
   - Maps: {{MAPS: Sauðárkrókskirkja, Sauðárkrókur, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Sauðárkrókskirkja, Sauðárkrókur".
+  - Commons: [Commons: File:Saudárkrókurchurch2010.jpg](https://commons.wikimedia.org/wiki/File:Saud%C3%A1rkr%C3%B3kurchurch2010.jpg) (file)
   - Images: {{IMAGES: kirkja church Sauðárkrókskirkja Sauðárkrókur}}
 - **Bakkagerðiskirkja, Borgarfjörður eystri (East Iceland)**. A village church of 1900–01 with arched windows and a pyramid roof on the tower ([National register of Iceland: Bakkagerðiskirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/bakkagerdiskirkja)).
   - Maps: {{MAPS: Bakkagerðiskirkja, Borgarfjörður eystri, Iceland}}
-  - Commons: none found by search. Look up yourself: search Wikimedia Commons for "Bakkagerðiskirkja, Borgarfjörður eystri".
+  - Commons: [Commons: File:BakkagerdiChurch.JPG](https://commons.wikimedia.org/wiki/File:BakkagerdiChurch.JPG) (file)
   - Images: {{IMAGES: kirkja church Bakkagerðiskirkja Borgarfjörður eystri}}
 - **Grundarkirkja, Eyjafjörður (Northeast Iceland)**. A farmer's own church of 1904–05 with an onion-shaped spire, a rich painted inside and iron on the roof ([National register of Iceland: Grundarkirkja](https://www.minjastofnun.is/is/byggingararfur/fridlyst-hus-og-mannvirki/grundarkirkja)).
   - Maps: {{MAPS: Grundarkirkja, Eyjafjörður, Iceland}}
