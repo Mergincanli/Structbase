@@ -91,7 +91,7 @@ function Stage({ index, map, region }: { index: Index; map: MapData; region?: Re
     if (!narrow) return fit;
     // a phone shows the middle of the map larger; the rest is a swipe away
     const k = Math.max(fit.k, Math.min(0.62, (h - 40) / (home[3] - home[1])));
-    return { k, x: w / 2 - 760 * k, y: h / 2 - 690 * k };
+    return { k, x: w / 2 - 760 * k, y: h / 2 - (w > 760 ? 595 : 690) * k }; // on a tablet a little further north, or Iceland lies under the key
   };
 
   const boxOf = (r: Region): Box => {
