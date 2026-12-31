@@ -33,8 +33,12 @@
 .strip .photo.shown { opacity: 1; }
 .strip button:hover .photo { transform: scale(1.025); }
 .strip figcaption { padding-top: 6px; color: var(--ink-2); font-size: .95rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.strip-end { flex: none; width: 250px; height: 264px; display: flex; flex-direction: column; justify-content: center; gap: 9px; padding: 0 22px; line-height: 1.25; }
+.strip-end { flex: none; height: 265px; display: flex; flex-direction: column; gap: 10px; padding: 0 22px; } /* as high as the photos */
 .strip-end b { font: 800 1.5rem/1 var(--head); }
+.strip-end ul { margin: 0; padding: 0; list-style: none; display: grid; grid-auto-flow: column; grid-template-rows: repeat(5, 44px); grid-auto-columns: 226px; gap: 0 22px; } /* the rest goes beside them */
+.strip-end li { position: relative; }
+.strip-end a { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; line-height: 1.2; overflow-wrap: anywhere; }
+.strip-end a::after { content: ''; position: absolute; inset: 0; } /* the whole row can be tapped */
 .strip-left, .strip-right { position: absolute; top: 108px; }
 .strip-left { left: -20px; }
 .strip-right { right: -20px; }
@@ -220,6 +224,8 @@
   .entry, .entry:has(.prompt-bar) { padding-top: 6px; padding-bottom: 60px; }
   .strip { margin: 0 -16px; padding: 0 16px 10px; scroll-padding: 16px; }
   .strip figure { height: 232px; }
+  .strip-end { height: 205px; gap: 5px; }
+  .strip-end ul { grid-template-rows: repeat(4, 44px); }
   .strip-left, .strip-right { display: none; }
   .hero-glance { font-size: 1.16rem; }
   .facts { grid-template-columns: 1fr 1fr; gap: 0 18px; margin: 16px 0 18px; }

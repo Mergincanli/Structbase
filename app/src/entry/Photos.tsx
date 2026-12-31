@@ -6,20 +6,21 @@ import { CommonsPhoto } from '../ui/bits';
 import { Icon } from '../ui/icons';
 
 export interface Shot { photo: Photo; example: number }
+type Asking = Omit<ReturnType<typeof usePhotos>, 'photos'>;
 const REFUSED = 8; // this many failures before the first photo shows means Wikimedia is refusing or out of reach
 
 /** Photos of an entry, dealt round its buildings. The build leaves out those that `good` below never gets to. */
-export function useShots(detail: Detail | undefined): { shots: Shot[]; searching: boolean } {
+export function useShots(detail: Detail | undefined): { shots: Shot[] } & Asking {
   const pages = detail?.examples.flatMap((e) => e.p) ?? [];
-  const { photos, searching } = usePhotos(pages);
+  const { photos, searching, ...asking } = usePhotos(pages);
   const shots = useMemo(() => {
     const piles = (detail?.examples ?? []).map((e, example) => photos.filter(({ page }) => e.p.includes(page)).map(({ photo }): Shot => ({ photo, example })));
     return deal(piles, (s) => s.photo);
   }, [detail, photos]);
-  return { shots, searching: searching && !!detail };
+  return { shots, searching: searching && !!detail, ...asking };
 }
 
-export function PhotoStrip({ shots, searching, examples }: { shots: Shot[]; searching: boolean; examples: Example[] }) {
+export function PhotoStrip({ shots, searching, silent, again, examples }: { shots: Shot[]; examples: Example[] } & Asking) {
   const strip = useRef<HTMLDivElement>(null);
   const [broken, setBroken] = useState<string[]>([]);
   const [loaded, setLoaded] = useState(false);
@@ -42,9 +43,9 @@ export function PhotoStrip({ shots, searching, examples }: { shots: Shot[]; sear
     const links = examples.flatMap((e) => (e.p.length ? [{ u: e.p[0].u, n: e.n, w: 'Wikimedia Commons' }] : [{ u: e.g, n: e.n, w: 'Google Images' }]));
     return (
       <div class="no-photos">
-        <p><strong>{shots.length ? 'The photos did not load.' : 'No Commons photos were found for these buildings.'}</strong> See them at the source:</p>
+        <p><strong>{shots.length ? 'The photos did not load.' : silent ? 'Wikimedia Commons is not answering right now.' : 'No Commons photos were found for these buildings.'}</strong> See them at the source:</p>
         <ul>{links.map((l) => <li key={l.n}><a href={l.u} title={l.w}>{l.n}</a></li>)}</ul>
-        {shots.length > 0 && <button type="button" class="button plain small" onClick={() => { setBroken([]); setLoaded(false); }}>Try the photos again</button>}
+        {(shots.length > 0 || silent) && <button type="button" class="button plain small" onClick={() => { setBroken([]); setLoaded(false); again(); }}>Try the photos again</button>}
       </div>
     );
   }
@@ -60,7 +61,12 @@ export function PhotoStrip({ shots, searching, examples }: { shots: Shot[]; sear
             <figcaption>{examples[s.example].n}</figcaption>
           </figure>
         ))}
-        {shots.length > MOST && <p class="strip-end"><b>More on Commons</b>{examples.filter((e) => e.p.length).map((e) => <a key={e.n} href={e.p[0].u}>{e.n}</a>)}</p>}
+        {shots.length > MOST && (
+          <div class="strip-end">
+            <b>More on Commons</b>
+            <ul>{examples.filter((e) => e.p.length).map((e) => <li key={e.n}><a href={e.p[0].u} title={e.n}>{e.n}</a></li>)}</ul>
+          </div>
+        )}
       </div>
       {!edge.start && <button type="button" class="round strip-left" aria-label="Earlier photos" onClick={() => slide(-1)}><Icon name="left" /></button>}
       {!edge.end && <button type="button" class="round strip-right" aria-label="More photos" onClick={() => slide(1)}><Icon name="right" /></button>}

@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { before, describe, test } from 'node:test';
 import { withoutHidden } from '../../scripts/lib/hidden.mjs';
 import { LIBRARY, readManifest, readRuns } from '../../scripts/lib/library.mjs';
+import { commonWords, owners } from '../../scripts/lib/owners.mjs';
 import { ISO } from '../../scripts/lib/places.mjs';
 import { choose, deal, MOST } from '../../src/photo-choice.ts';
 import { yearsText } from '../../src/years.ts';
@@ -193,10 +194,10 @@ describe('the built data', () => {
     const { never } = JSON.parse(readFileSync(new URL('../../config/photos.json', import.meta.url), 'utf8'));
     const look = (p) => looks[p.f]?.toLowerCase();
     const all = (page) => choose((index[page.t] ?? []).filter((p) => !never.includes(p.f) && !/[in]/.test(look(p) ?? '')).map((p) => (look(p) ? { ...p, s: look(p) } : p)), page.t ?? '', 99).map(({ q, ...p }) => p); // the page does not hear of Commons' own marks
+    const common = commonWords(site.index.entries.flatMap((e) => site.read(`entry/${e.id}.json`).examples.map((x) => x.n)));
     const dealt = (examples, photosOf) => {
-      const seen = new Set(), owner = new Map(); // a picture that a building links to by its file name is that building's
-      for (const x of examples) for (const page of x.p) if (page.t?.startsWith('File:')) for (const { f } of photosOf(page)) if (!owner.has(f)) owner.set(f, x);
-      return deal(examples.map((x, i) => x.p.flatMap(photosOf).filter((p) => (owner.get(p.f) ?? x) === x && !seen.has(p.f) && seen.add(p.f)).map((p) => ({ p, i }))), (s) => s.p).map(({ p, i }) => `${i} ${p.f}`);
+      const full = examples.map((x) => ({ ...x, p: x.p.map((page) => ({ ...page, f: photosOf(page) })) })), owner = owners(full, common), seen = new Set();
+      return deal(full.map((x, i) => x.p.flatMap((page) => page.f).filter((p) => owner.get(p.f) === x && !seen.has(p.f) && seen.add(p.f)).map((p) => ({ p, i }))), (s) => s.p).map(({ p, i }) => `${i} ${p.f}`);
     };
     for (const e of site.index.entries) {
       const { examples } = site.read(`entry/${e.id}.json`), sent = dealt(examples, (page) => page.f ?? []), had = dealt(examples, all);

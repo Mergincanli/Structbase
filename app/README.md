@@ -92,6 +92,8 @@ Commons categories also hold pots, plaques, portraits, maps and rooms. `data/loo
 
 A capital letter was given by eye, by Claude on contact sheets; a small one by an image model that learned from the capitals (`config/look-model.json`). The capitals cover nearly every picture that a sheet showed on 22 December 2026. The **Photo index** workflow looks at new pictures by itself, so a new run needs nothing extra. To overrule a letter, change it in `data/looks.json` to the right capital; nothing overwrites it.
 
+Buildings of one town often link to the same Commons category. `scripts/lib/owners.mjs` then says whose photo it is: the building that links to the picture by its own file name, else the one whose name or address is in the file name, else the one with a much smaller category, else the first. To overrule it, put a `File:` link first in that building's row in the CSV.
+
 ## The opening
 
 The front page starts with a paper map that rolls out over a wooden floor and becomes the page (`src/opening/`, plain WebGL 2, 13 KB, loaded on its own).

@@ -4,6 +4,7 @@ import { before, describe, test } from 'node:test';
 import { parseCsv } from '../../scripts/lib/csv.mjs';
 import { kitClass } from '../../scripts/lib/kit.mjs';
 import { swatches } from '../../scripts/lib/palette.mjs';
+import { commonWords, owners } from '../../scripts/lib/owners.mjs';
 import { gazetteer, locate } from '../../scripts/lib/places.mjs';
 import { blocks, toHtml } from '../../scripts/lib/text.mjs';
 import { draw, floating, covered } from '../../scripts/lib/draw.mjs';
@@ -199,5 +200,27 @@ describe('search and filters', () => {
     assert.equal(count('?cat=village'), all.filter((e) => e.cat === 'village').length);
     assert.equal(count('?pick=1'), all.filter((e) => e.rank).length);
     assert.equal(count('?run=1,2') + count(`?run=${index.runs.map((r) => r.run).filter((n) => n > 2)}`), all.length);
+  });
+});
+
+describe('a picture that two buildings link to', () => {
+  const page = (t, ...files) => ({ t, f: files.map((f) => ({ f })) });
+  const of = (file, ...examples) => owners(examples, commonWords([])).get(file).n;
+  test('belongs to the one that links to it by its own name', () => {
+    assert.equal(of('Well.jpg', { n: 'Mill, Lede', p: [page('Category:Lede', 'Well.jpg')] }, { n: 'Farm, Lede', p: [page('File:Well.jpg', 'Well.jpg')] }), 'Farm, Lede');
+  });
+  test('belongs to the one named in its file name', () => {
+    const both = () => [page('Category:Cule', 'Cula Duca.jpg', 'Kalno g. 4.jpg')];
+    assert.equal(of('Cula Duca.jpg', { n: 'Cula Greceanu, Maldaresti', p: both() }, { n: 'Cula Duca, Maldaresti', p: both() }), 'Cula Duca, Maldaresti');
+    assert.equal(of('Kalno g. 4.jpg', { n: 'Villa Elisabeth, Kalno g. 5', p: both() }, { n: 'Villa Hubertus, Kalno g. 4', p: both() }), 'Villa Hubertus, Kalno g. 4');
+  });
+  test('a house number without its street says nothing', () => {
+    const both = () => [page('Category:Lviv', '2 Hlibova.jpg')];
+    assert.equal(of('2 Hlibova.jpg', { n: 'Bank, Ruska 20, Lviv', p: both() }, { n: 'Dormitory, Ozarkevycha 2, Lviv', p: both() }), 'Bank, Ruska 20, Lviv');
+  });
+  test('belongs to the one with the much smaller category, or else to the first', () => {
+    const wide = { n: 'Prosper, Bottrop', p: [page('Category:Pit towers', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg')] };
+    assert.equal(of('a.jpg', wide, { n: 'Tiefbau, Bochum', p: [page('Category:Tiefbau', 'a.jpg', 'b.jpg')] }), 'Tiefbau, Bochum');
+    assert.equal(of('a.jpg', wide, { n: 'Carl, Essen', p: [page('Category:Essen', 'a.jpg', 'b.jpg', 'e.jpg')] }), 'Prosper, Bottrop');
   });
 });
